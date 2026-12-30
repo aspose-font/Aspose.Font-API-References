@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Http::Headers::HttpResponseHeaders::set_TransferEncodingChunked"
+title: "System::Net::Http::Headers::HttpResponseHeaders::set_TransferEncodingChunked metodo"
 linktitle: "set_TransferEncodingChunked"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::Headers::HttpResponseHeaders::set_TransferEncodingChunked. Imposta un valore che indica se il valore dell'intestazione ''Transfer-Encoding'' contiene ''Chunked'' in C++."
+description: "System::Net::Http::Headers::HttpResponseHeaders::set_TransferEncodingChunked metodo. Imposta un valore che indica se il valore dell'intestazione ''Transfer-Encoding'' contiene ''Chunked'' in C++."
 type: docs
 weight: 3000
 url: /it/cpp/system.net.http.headers/httpresponseheaders/set_transferencodingchunked/

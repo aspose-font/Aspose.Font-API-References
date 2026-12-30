@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::IKVCollection::Contains Methode"
 linktitle: "Contains"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::IKVCollection::Contains Methode. Prüft, ob das Element im Container in C++ vorhanden ist."
+description: "System::Collections::Generic::IKVCollection::Contains Methode. Prüft, ob ein Element im Container vorhanden ist in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.collections.generic/ikvcollection/contains/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/ikvcollection/contains/
 ## IKVCollection::Contains method
 
 
-Überprüft, ob das Element im Container vorhanden ist.
+Prüft, ob ein Element im Container vorhanden ist.
 
 ```cpp
 virtual bool System::Collections::Generic::IKVCollection<T>::Contains(const T &item) const override
@@ -19,7 +19,7 @@ virtual bool System::Collections::Generic::IKVCollection<T>::Contains(const T &i
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Element | const T\& | Zu suchendes Element. |
+| Element | const T\& | Element, nach dem gesucht werden soll. |
 
 ### ReturnValue
 

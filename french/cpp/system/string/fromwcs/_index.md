@@ -1,10 +1,10 @@
 ---
-title: "Méthode System::String::FromWCS"
+title: "System::String::FromWCS méthode"
 linktitle: "FromWCS"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::String::FromWCS. Crée String à partir d'une widestring en C++."
+description: "System::String::FromWCS méthode. Crée une chaîne à partir d'une chaîne large en C++."
 type: docs
-weight: 7100
+weight: 7200
 url: /fr/cpp/system/string/fromwcs/
 ---
 ## String::FromWCS method
@@ -27,7 +27,6 @@ static String System::String::FromWCS(const std::wstring &wcs)
 
 ## Voir aussi
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,6 +1,6 @@
 ---
 title: "Metodo System::ValueType::Equals"
-linktitle: "Uguali"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::ValueType::Equals. Supporta il confronto di tipi valore e tipi riferimento in C++."
 type: docs

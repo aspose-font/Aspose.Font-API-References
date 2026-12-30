@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Collections::Generic::Queue::get_Count"
+title: "System::Collections::Generic::Queue::get_Count méthode"
 linktitle: "get_Count"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::Generic::Queue::get_Count. Obtient le nombre d'éléments dans la file d'attente en C++."
+description: "System::Collections::Generic::Queue::get_Count méthode. Obtient le nombre d'éléments dans la file d'attente en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.collections.generic/queue/get_count/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/queue/get_count/
 ## Queue::get_Count method
 
 
-Obtient le nombre d'éléments dans la queue.
+Obtient le nombre d'éléments dans la file d'attente.
 
 ```cpp
 virtual int System::Collections::Generic::Queue<T>::get_Count() const

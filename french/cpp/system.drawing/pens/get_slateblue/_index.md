@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_SlateBlue méthode"
-linktitle: "get_BleuArdoise"
+linktitle: "get_SlateBlue"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_SlateBlue méthode. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF6A5ACD en C++."
 type: docs

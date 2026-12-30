@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/matrix/get_offsetx/
 ## Matrix::get_OffsetX method
 
 
-Renvoie la valeur de translation X de la matrice représentée par l’objet actuel.
+Renvoie la valeur de translation X de la matrice représentée par l'objet actuel.
 
 ```cpp
 float System::Drawing::Drawing2D::Matrix::get_OffsetX() const

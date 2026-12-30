@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ValueIterator::ShiftIteratorBy metodo"
+title: "System::Collections::Generic::ValueIterator::ShiftIteratorBy method"
 linktitle: "ShiftIteratorBy"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::ValueIterator::ShiftIteratorBy metodo. Sposta l'iteratore del numero specificato di passi in C++."
+description: "System::Collections::Generic::ValueIterator::ShiftIteratorBy method. Sposta l'iteratore del numero specificato di passi in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.collections.generic/valueiterator/shiftiteratorby/

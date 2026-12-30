@@ -28,7 +28,6 @@ System::SharedPtr<WebRequest> System::Net::WebRequest::HttpRequestCreator::Creat
 ## См. также
 
 * Typedef [SharedPtr](../../../../system/sharedptr/)
-* Class [WebRequest](../../)
 * Class [Uri](../../../../system/uri/)
 * Class [HttpRequestCreator](../)
 * Class [WebRequest](../../)

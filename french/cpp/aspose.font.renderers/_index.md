@@ -4,7 +4,7 @@ linktitle: "Aspose::Font::Renderers"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser l'espace de noms Aspose::Font::Renderers en C++."
 type: docs
-weight: 1100
+weight: 1300
 url: /fr/cpp/aspose.font.renderers/
 ---
 
@@ -14,7 +14,7 @@ url: /fr/cpp/aspose.font.renderers/
 
 | Classe | Description |
 | --- | --- |
-| [GlyphOutlineRenderer](./glyphoutlinerenderer/) | Représente le rendu du contour des glyphes. |
+| [GlyphOutlineRenderer](./glyphoutlinerenderer/) | Représente le rendu du contour de glyphe. |
 | [GlyphRendererBase](./glyphrendererbase/) | Représente la classe de base pour les rendus de glyphes. |
 | [IGlyphRenderer](./iglyphrenderer/) | Interface utilisée pour rendre les glyphes. |
 | [RenderingUtils](./renderingutils/) | Fournit des méthodes utilitaires pour le rendu. |

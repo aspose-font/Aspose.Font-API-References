@@ -1,6 +1,6 @@
 ---
 title: "System::Text::ICUEncoder::Convert metodo"
-linktitle: "Convert"
+linktitle: "Converti"
 second_title: "Aspose.Font per C++"
 description: "System::Text::ICUEncoder::Convert metodo. Converte i caratteri in byte in C++."
 type: docs
@@ -25,7 +25,7 @@ virtual void System::Text::ICUEncoder::Convert(ArrayPtr<char_t> chars, int charI
 | byte | ArrayPtr\<uint8_t\> | Buffer di byte di destinazione. |
 | byteIndex | int | Offset dell'array di destinazione. |
 | byteCount | int | Dimensione dell'array di destinazione. |
-| flush | bool | Se true, pulisce lo stato interno del codificatore dopo il calcolo. |
+| flush | bool | Se true, pulisce lo stato interno dell'encoder dopo il calcolo. |
 | charsUsed | int\& | Riferimento a una variabile per memorizzare il conteggio dei caratteri letti. |
 | bytesUsed | int\& | Riferimento a una variabile per memorizzare il conteggio dei byte scritti. |
 | completed | bool\& | Riferimento a una variabile da impostare a true se il buffer di input è stato esaurito e a false altrimenti. |
@@ -52,7 +52,7 @@ virtual void System::Text::ICUEncoder::Convert(const char_t *chars, int charCoun
 | charCount | int | Dimensione del buffer di input. |
 | byte | uint8_t * | Buffer di byte di destinazione. |
 | byteCount | int | Dimensione dell'array di destinazione. |
-| flush | bool | Se true, pulisce lo stato interno del codificatore dopo il calcolo. |
+| flush | bool | Se true, pulisce lo stato interno dell'encoder dopo il calcolo. |
 | charsUsed | int\& | Riferimento a una variabile per memorizzare il conteggio dei caratteri letti. |
 | bytesUsed | int\& | Riferimento a una variabile per memorizzare il conteggio dei byte scritti. |
 | completed | bool\& | Riferimento a una variabile da impostare a true se il buffer di input è stato esaurito e a false altrimenti. |

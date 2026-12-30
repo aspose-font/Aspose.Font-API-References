@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/fontfamily/getlinespacing/
 ## FontFamily::GetLineSpacing method
 
 
-Gibt den Zeilenabstand der vom aktuellen Objekt dargestellten Schriftfamilie für den angegebenen Schriftsstil zurück.
+Gibt den Zeilenabstand der Schriftfamilie zurück, die vom aktuellen Objekt für den angegebenen Schriftschnitt repräsentiert wird.
 
 ```cpp
 int System::Drawing::FontFamily::GetLineSpacing(FontStyle style)

@@ -1,9 +1,9 @@
 ---
 title: "GlyphId"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示字体中可用的字形 ID。"
 type: docs
-weight: 50
+weight: 52
 url: /zh/java/com.aspose.font/glyphid/
 ---
 **Inheritance:**
@@ -12,18 +12,18 @@ java.lang.Object
 public abstract class GlyphId
 ```
 
-表示字体中可用的字形 ID。字形 ID 是字形的唯一编号，取决于字体类型。例如：Type1 的 ID 是字形名称，属于 ( GlyphStringId ) 类的实例。TTF 的 ID 是整数索引，属于 ( GlyphUInt32Id ) 类的实例。
+表示字体中可用的字形 ID。字形 ID 是字形的唯一编号，取决于字体类型。例如：Type1 的 ID 是字形名称，是 ( GlyphStringId ) 类的实例。TTF 的 ID 是整数索引，是 ( GlyphUInt32Id ) 类的实例。
 ## 方法
 
 | 方法 | 描述 |
 | --- | --- |
-| [equals(Object obj)](#equals-java.lang.Object-) | 如果两个字形 ID 不相等则返回 true。 |
+| [equals(Object obj)](#equals-java.lang.Object-) | 如果两个 glyph ids 不相等，则返回 true。 |
 | [getClass()](#getClass--) |  |
 | [hashCode()](#hashCode--) | 返回对象的哈希码。 |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [op_Equality(GlyphId obj1, Object obj2)](#op-Equality-com.aspose.font.GlyphId-java.lang.Object-) | 如果两个字形 ID 相等则返回 true。 |
-| [op_Inequality(GlyphId obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphId-java.lang.Object-) | 如果两个字形 ID 不相等则返回 true。 |
+| [op_Equality(GlyphId obj1, Object obj2)](#op-Equality-com.aspose.font.GlyphId-java.lang.Object-) | 如果两个 glyph ids 相等，则返回 true。 |
+| [op_Inequality(GlyphId obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphId-java.lang.Object-) | 如果两个 glyph ids 不相等，则返回 true。 |
 | [toGlyphStringId()](#toGlyphStringId--) | 虚拟转换为 GlyphStringId。 |
 | [toGlyphUInt32Id()](#toGlyphUInt32Id--) | 虚拟转换为 GlyphUInt32Id。 |
 | [toString()](#toString--) | 返回字形 ID 的字符串表示。 |
@@ -36,7 +36,7 @@ public boolean equals(Object obj)
 ```
 
 
-如果两个字形 ID 不相等则返回 true。
+如果两个 glyph ids 不相等，则返回 true。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -87,7 +87,7 @@ public static boolean op_Equality(GlyphId obj1, Object obj2)
 ```
 
 
-如果两个字形 ID 相等则返回 true。
+如果两个 glyph ids 相等，则返回 true。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -103,7 +103,7 @@ public static boolean op_Inequality(GlyphId obj1, Object obj2)
 ```
 
 
-如果两个字形 ID 不相等则返回 true。
+如果两个 glyph ids 不相等，则返回 true。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -119,7 +119,7 @@ public GlyphStringId toGlyphStringId()
 ```
 
 
-对 GlyphStringId 的虚拟强制转换。GlyphStringId 重写以返回实例。
+虚拟转换为 GlyphStringId。GlyphStringId 重写以返回实例。
 
 **Returns:**
 [GlyphStringId](../../com.aspose.font/glyphstringid) - null

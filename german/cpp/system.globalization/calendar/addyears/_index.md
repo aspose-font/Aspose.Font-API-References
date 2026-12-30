@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/calendar/addyears/
 ## Calendar::AddYears method
 
 
-Fügt dem Zeitpunkt Jahre hinzu.
+Fügt Jahre zum Zeitpunkt hinzu.
 
 ```cpp
 virtual DateTime System::Globalization::Calendar::AddYears(DateTime time, int years) const

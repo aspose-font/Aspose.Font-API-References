@@ -10,7 +10,7 @@ url: /it/cpp/system.io/file/open/
 ## File::Open(const String\&, FileMode) method
 
 
-Apre il file specificato nella modalità specificata per lettura e scrittura e senza condivisione.
+Apre il file specificato nella modalità specificata per lettura e scrittura senza condivisione.
 
 ```cpp
 static FileStreamPtr System::IO::File::Open(const String &path, FileMode mode)
@@ -19,8 +19,8 @@ static FileStreamPtr System::IO::File::Open(const String &path, FileMode mode)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | Il percorso del file da aprire |
-| mode | FileMode | Specifica la modalità con cui aprire il file |
+| percorso | const String\\& | Il percorso del file da aprire |
+| modalità | FileMode | Specifica la modalità con cui aprire il file |
 
 ### ReturnValue
 
@@ -37,7 +37,7 @@ Un oggetto [FileStream](../../filestream/) associato al file aperto
 ## File::Open(const String\&, FileMode, FileAccess, FileShare) method
 
 
-Apre il file specificato nella modalità specificata, con il tipo di accesso specificato e l'opzione di condivisione.
+Apre il file specificato nella modalità specificata, con il tipo di accesso e l'opzione di condivisione specificati.
 
 ```cpp
 static FileStreamPtr System::IO::File::Open(const String &path, FileMode mode, FileAccess access, FileShare share=FileShare::None)
@@ -46,8 +46,8 @@ static FileStreamPtr System::IO::File::Open(const String &path, FileMode mode, F
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | Il percorso del file da aprire |
-| mode | FileMode | Specifica la modalità con cui aprire il file |
+| percorso | const String\\& | Il percorso del file da aprire |
+| modalità | FileMode | Specifica la modalità con cui aprire il file |
 | access | FileAccess | Il tipo di accesso richiesto |
 | share | FileShare | Il tipo di accesso che altri oggetti [FileStream](../../filestream/) hanno al file aperto |
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::set_NativeDigits طريقة"
+title: "طريقة System::Globalization::NumberFormatInfo::set_NativeDigits"
 linktitle: "set_NativeDigits"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::NumberFormatInfo::set_NativeDigits طريقة. يحدد رموز الأرقام (0 إلى 9) في C++."
+description: "طريقة System::Globalization::NumberFormatInfo::set_NativeDigits. يحدد رموز الأرقام (0 إلى 9) في C++."
 type: docs
 weight: 4200
 url: /ar/cpp/system.globalization/numberformatinfo/set_nativedigits/
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_NativeDigits(const ArrayPtr<St
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) من رموز الأرقام. |
+| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) لرموز الأرقام. |
 
 ## انظر أيضًا
 

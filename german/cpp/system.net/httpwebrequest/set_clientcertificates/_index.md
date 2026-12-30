@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebRequest::set_ClientCertificates Methode"
 linktitle: "set_ClientCertificates"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpWebRequest::set_ClientCertificates Methode. Legt die Sammlung der Zertifikate fest, die mit der aktuellen Anforderung verknüpft sind, in C++."
+description: "System::Net::HttpWebRequest::set_ClientCertificates Methode. Setzt die Sammlung der Zertifikate, die mit der aktuellen Anforderung verknüpft sind, in C++."
 type: docs
 weight: 4000
 url: /de/cpp/system.net/httpwebrequest/set_clientcertificates/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpwebrequest/set_clientcertificates/
 ## HttpWebRequest::set_ClientCertificates method
 
 
-Setzt die Sammlung der Zertifikate, die mit der aktuellen Anforderung verknüpft sind.
+Legt die Sammlung der Zertifikate fest, die mit der aktuellen Anforderung verknüpft sind.
 
 ```cpp
 virtual void System::Net::HttpWebRequest::set_ClientCertificates(System::SharedPtr<System::Security::Cryptography::X509Certificates::X509CertificateCollection> value)

@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/pathgradientbrush/get_focusscales/
 ## PathGradientBrush::get_FocusScales method
 
 
-Получает точку фокуса для затухания градиента.
+Получает точку фокуса падения градиента.
 
 ```cpp
 PointF System::Drawing::Drawing2D::PathGradientBrush::get_FocusScales() const

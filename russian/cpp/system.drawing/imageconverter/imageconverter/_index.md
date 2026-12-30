@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::ImageConverter::ImageConverter конструктор"
+title: "Конструктор System::Drawing::ImageConverter::ImageConverter"
 linktitle: "ImageConverter"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::ImageConverter::ImageConverter конструктор. Создаёт новый экземпляр ImageConverter в C++."
+description: "Конструктор System::Drawing::ImageConverter::ImageConverter. Создаёт новый экземпляр ImageConverter в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.drawing/imageconverter/imageconverter/

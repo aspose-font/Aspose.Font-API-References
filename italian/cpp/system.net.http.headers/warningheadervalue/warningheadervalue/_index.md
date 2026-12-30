@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::WarningHeaderValue::WarningHeaderValue costruttore"
 linktitle: "WarningHeaderValue"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::WarningHeaderValue::WarningHeaderValue costruttore. Costruisce una nuova istanza in C++."
+description: "System::Net::Http::Headers::WarningHeaderValue::WarningHeaderValue costruttore. Crea una nuova istanza in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net.http.headers/warningheadervalue/warningheadervalue/

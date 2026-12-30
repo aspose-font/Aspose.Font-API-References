@@ -1,5 +1,5 @@
 ---
-title: "System::TimeSpan::ToString метод"
+title: "Метод System::TimeSpan::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
 description: "System::TimeSpan::ToString метод. Возвращает строковое представление временного интервала, представленного текущим объектом, в C++."

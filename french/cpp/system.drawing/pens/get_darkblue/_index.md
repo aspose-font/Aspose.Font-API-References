@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Pens::get_DarkBlue méthode"
-linktitle: "obtenir_BleuFoncé"
+linktitle: "get_DarkBlue"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Pens::get_DarkBlue méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF00008B en C++."
+description: "System::Drawing::Pens::get_DarkBlue méthode. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF00008B en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.drawing/pens/get_darkblue/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pens/get_darkblue/
 ## Pens::get_DarkBlue method
 
 
-Renvoie un objet [Pen](../../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF00008B.
+Retourne un objet [Pen](../../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF00008B.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_DarkBlue()

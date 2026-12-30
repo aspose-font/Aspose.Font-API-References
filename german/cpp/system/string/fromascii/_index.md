@@ -1,16 +1,16 @@
 ---
-title: "System::String::FromAscii‑Methode"
+title: "System::String::FromAscii Methode"
 linktitle: "FromAscii"
 second_title: "Aspose.Font für C++"
-description: "System::String::FromAscii‑Methode. Erstellt einen String aus einer ASCII‑Zeichenkette in C++."
+description: "System::String::FromAscii Methode. Erstellt einen String aus einer ASCII-Zeichenkette in C++."
 type: docs
-weight: 6700
+weight: 6800
 url: /de/cpp/system/string/fromascii/
 ---
 ## String::FromAscii(const char *) method
 
 
-Erstellt [String](../) aus einer ASCII‑Zeichenkette.
+Erstellt [String](../) aus einer ASCII-Zeichenkette.
 
 ```cpp
 static String System::String::FromAscii(const char *asciiStr)
@@ -28,13 +28,12 @@ static String System::String::FromAscii(const char *asciiStr)
 ## Siehe auch
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::FromAscii(const char *, int) method
 
 
-Erstellt [String](../) aus einer ASCII‑Zeichenkette.
+Erstellt [String](../) aus einer ASCII-Zeichenkette.
 
 ```cpp
 static String System::String::FromAscii(const char *asciiStr, int len)
@@ -53,13 +52,12 @@ static String System::String::FromAscii(const char *asciiStr, int len)
 ## Siehe auch
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::FromAscii(const std::string\&) method
 
 
-Erstellt [String](../) aus einer ASCII‑Zeichenkette.
+Erstellt [String](../) aus einer ASCII-Zeichenkette.
 
 ```cpp
 static String System::String::FromAscii(const std::string &asciiStr)
@@ -76,7 +74,6 @@ static String System::String::FromAscii(const std::string &asciiStr)
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

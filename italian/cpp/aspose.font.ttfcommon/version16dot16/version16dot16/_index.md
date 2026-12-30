@@ -33,7 +33,7 @@ Aspose::Font::TtfCommon::Version16Dot16::Version16Dot16(uint16_t majorNumber, ui
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| majorNumber | uint16_t | Numero di versione maggiore |
+| majorNumber | uint16_t | Numero di versione principale |
 | minorNumber | uint16_t | Numero di versione minore |
 
 ## Vedi anche

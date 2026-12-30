@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::Glyphs::CompositeGlyphComponentList::SetTemplateWeakPtr"
+title: "Aspose::Font::Glyphs::CompositeGlyphComponentList::SetTemplateWeakPtr méthode"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Glyphs::CompositeGlyphComponentList::SetTemplateWeakPtr méthode. Définit le nᵉ argument de modèle comme un pointeur faible (plutôt que partagé). Permet de basculer les pointeurs dans les conteneurs en mode faible en C++."
+description: "Aspose::Font::Glyphs::CompositeGlyphComponentList::SetTemplateWeakPtr méthode. Définit le n''ième argument de modèle comme un pointeur faible (plutôt que partagé). Permet de basculer les pointeurs dans les conteneurs en mode faible en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font.glyphs/compositeglyphcomponentlist/settemplateweakptr/

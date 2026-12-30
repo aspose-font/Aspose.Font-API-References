@@ -1,8 +1,8 @@
 ---
-title: "Typedef System::Collections::Generic::Queue::IEnumeratorPtr"
+title: "System::Collections::Generic::Queue::IEnumeratorPtr typedef"
 linktitle: "IEnumeratorPtr"
 second_title: "Aspose.Font pour C++"
-description: "Typedef System::Collections::Generic::Queue::IEnumeratorPtr. Type d'énumérateur en C++."
+description: "System::Collections::Generic::Queue::IEnumeratorPtr typedef. Type d'énumérateur en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.collections.generic/queue/ienumeratorptr/

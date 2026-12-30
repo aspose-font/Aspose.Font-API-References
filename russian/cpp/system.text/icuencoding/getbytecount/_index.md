@@ -40,7 +40,7 @@ virtual int System::Text::Encoding::GetByteCount(ArrayPtr<char_t> chars, int ind
 ## ICUEncoding::GetByteCount(const char_t *, int) method
 
 
-Получить количество символов, необходимых для кодирования буфера символов.
+Получите количество символов, необходимых для кодирования буфера символов.
 
 ```cpp
 int System::Text::ICUEncoding::GetByteCount(const char_t *chars, int count) override

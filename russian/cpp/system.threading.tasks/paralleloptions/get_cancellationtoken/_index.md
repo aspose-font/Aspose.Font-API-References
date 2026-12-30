@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Threading::Tasks::ParallelOptions::get_CancellationToken"
+title: "System::Threading::Tasks::ParallelOptions::get_CancellationToken метод"
 linktitle: "get_CancellationToken"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::Tasks::ParallelOptions::get_CancellationToken. Возвращает CancellationToken, связанный с этим экземпляром ParallelOptions в C++."
+description: "System::Threading::Tasks::ParallelOptions::get_CancellationToken метод. Получает CancellationToken, связанный с этим экземпляром ParallelOptions в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.threading.tasks/paralleloptions/get_cancellationtoken/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.threading.tasks/paralleloptions/get_cancellationtoken/
 ## ParallelOptions::get_CancellationToken method
 
 
-Возвращает [CancellationToken](../../../system.threading/cancellationtoken/), связанный с этим экземпляром [ParallelOptions](../).
+Получает [CancellationToken](../../../system.threading/cancellationtoken/) связанный с этим экземпляром [ParallelOptions](../).
 
 ```cpp
 const CancellationToken & System::Threading::Tasks::ParallelOptions::get_CancellationToken()
@@ -19,7 +19,7 @@ const CancellationToken & System::Threading::Tasks::ParallelOptions::get_Cancell
 
 ### ReturnValue
 
-Токен отмены [CancellationToken](../../../system.threading/cancellationtoken/), который можно использовать для отмены параллельных операций.
+Этот [CancellationToken](../../../system.threading/cancellationtoken/) может использоваться для отмены параллельных операций.
 
 ## См. также
 

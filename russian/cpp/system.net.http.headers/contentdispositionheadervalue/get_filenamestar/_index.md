@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_FileNameStar метод"
+title: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_FileNameStar method"
 linktitle: "get_FileNameStar"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_FileNameStar метод. Получает значение, определяющее, как сформировать имена файлов для сохранения полезной нагрузки сообщения. Оно используется, когда сущности отсоединены и сохраняются в отдельных файлах на C++."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_FileNameStar method. Получает значение, определяющее, как сформировать имена файлов для сохранения полезной нагрузки сообщения. Оно используется, когда сущности отсоединены и сохраняются в отдельных файлах в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.net.http.headers/contentdispositionheadervalue/get_filenamestar/

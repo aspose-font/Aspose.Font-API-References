@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::X509IssuerSerial::set_SerialNumber méthode"
+title: "Méthode System::Security::Cryptography::Xml::X509IssuerSerial::set_SerialNumber"
 linktitle: "set_SerialNumber"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode set_SerialNumber de la classe System::Security::Cryptography::Xml::X509IssuerSerial en C++."

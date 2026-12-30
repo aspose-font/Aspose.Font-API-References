@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::Equals method"
+title: "System::Uri::Equals метод"
 linktitle: "Equals"
 second_title: "Aspose.Font для C++"
-description: "System::Uri::Equals method. Определяет, равны ли URI, представленные текущим и указанным объектами, в C++."
+description: "System::Uri::Equals метод. Определяет, равны ли URI, представленные текущим и указанным объектами, в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system/uri/equals/
@@ -23,12 +23,11 @@ virtual bool System::Uri::Equals(SharedPtr<Object> comparand) override
 
 ### ReturnValue
 
-True, если URI равны, иначе - false.
+True, если URI равны, иначе - false
 
 ## См. также
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Object](../../object/)
 * Class [Uri](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

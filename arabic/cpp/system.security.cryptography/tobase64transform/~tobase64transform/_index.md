@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::ToBase64Transform::~ToBase64Transform"
+title: "System::Security::Cryptography::ToBase64Transform::~ToBase64Transform طريقة"
 linktitle: "~ToBase64Transform"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::ToBase64Transform::~ToBase64Transform. المُدمّر في C++."
+description: "System::Security::Cryptography::ToBase64Transform::~ToBase64Transform طريقة. المدمر في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography/tobase64transform/~tobase64transform/

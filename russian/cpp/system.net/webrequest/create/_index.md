@@ -19,7 +19,7 @@ static System::SharedPtr<WebRequest> System::Net::WebRequest::Create(String requ
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| requestUriString | String | URI, используемый для создания нового экземпляра класса [WebRequest](../). |
+| requestUriString | String | The URI, который используется для создания нового экземпляра класса [WebRequest](../). |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ static System::SharedPtr<WebRequest> System::Net::WebRequest::Create(String requ
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WebRequest](../)
 * Class [String](../../../system/string/)
 * Class [WebRequest](../)
 * Namespace [System::Net](../../)
@@ -45,7 +44,7 @@ static System::SharedPtr<WebRequest> System::Net::WebRequest::Create(System::Sha
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| requestUri | System::SharedPtr\<Uri\> | URI, используемый для создания нового экземпляра класса [WebRequest](../). |
+| requestUri | System::SharedPtr\<Uri\> | The URI, который используется для создания нового экземпляра класса [WebRequest](../). |
 
 ### ReturnValue
 
@@ -54,7 +53,6 @@ static System::SharedPtr<WebRequest> System::Net::WebRequest::Create(System::Sha
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WebRequest](../)
 * Class [Uri](../../../system/uri/)
 * Class [WebRequest](../)
 * Namespace [System::Net](../../)

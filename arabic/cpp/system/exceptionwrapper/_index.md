@@ -4,7 +4,7 @@ linktitle: "ExceptionWrapper"
 second_title: "Aspose.Font لـ C++"
 description: "فئة System::ExceptionWrapper. قالب يمثل غلاف الاستثناءات المشتقة من فئة Exception في C++."
 type: docs
-weight: 2600
+weight: 2800
 url: /ar/cpp/system/exceptionwrapper/
 ---
 ## ExceptionWrapper class
@@ -21,13 +21,13 @@ template<typename T>class ExceptionWrapper
 | طريقة | الوصف |
 | --- | --- |
 | [ExceptionWrapper](./exceptionwrapper/)(std::nullptr_t) | ينشئ نسخة فارغة من فئة [ExceptionWrapper](./) لا تمثل أي استثناء. |
-| [ExceptionWrapper](./exceptionwrapper/)(const ExceptionPtr\&) | ينشئ نسخة من فئة [ExceptionWrapper](./) تحتوي على المؤشر الممرر. |
+| [ExceptionWrapper](./exceptionwrapper/)(const ExceptionPtr\&) | ينشئ نسخة من فئة [ExceptionWrapper](./) تحتوي على المؤشر الممرّر. |
 | [ExceptionWrapper](./exceptionwrapper/)(const ExceptionWrapper\&) | منشئ النسخ. |
 | [ExceptionWrapper](./exceptionwrapper/)(ExceptionWrapper\&&) | منشئ نقل. |
-| explicit [ExceptionWrapper](./exceptionwrapper/)(Args\&&...) | منشئ يمرر المعلمات إلى منشئي فئة [Exception](../exception/) وينشئ مؤشرًا ذكيًا يحتفظ بنسخة جديدة من فئة [Exception](../exception/). |
+| explicit [ExceptionWrapper](./exceptionwrapper/)(Args\&&...) | منشئ يمرّر المعاملات إلى منشئي فئة [Exception](../exception/) وينشئ مؤشرًا ذكيًا يحتفظ بنسخة جديدة من فئة [Exception](../exception/). |
 | static [operator new](./operatornew/)(std::size_t) |  |
 | static [operator new[]](./operatornew[]/)(std::size_t) |  |
-| [operator SharedPtr< Object >](./operatorsharedptr_object_/)() | عامل تحويل ضمني إلى [SharedPtr<Object>](../sharedptr/) |
+| [operator SharedPtr< Object >](./operatorsharedptr_object_/)() | عامل تحويل ضمني إلى [SharedPtr<Object>](../sharedptr/). |
 | [operator->](./operator-_/)() const | يسمح بالوصول إلى أعضاء كائن [Exception](../exception/). |
 | [operator=](./operator=/)(const ExceptionWrapper\&) | عامل الإسناد. |
 | [operator=](./operator=/)(ExceptionWrapper\&&) | عامل إسناد النقل. |
@@ -36,7 +36,7 @@ template<typename T>class ExceptionWrapper
 
 | تعريف نوع | الوصف |
 | --- | --- |
-| [ExceptionType](./exceptiontype/) | يُستخدم في وظائف التحويل. |
+| [ExceptionType](./exceptiontype/) | يُستخدم لتقنيات التحويل. |
 ## انظر أيضًا
 
 * Namespace [System](../)

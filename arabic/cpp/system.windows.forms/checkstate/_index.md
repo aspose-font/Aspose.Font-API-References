@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::CheckState تعداد"
+title: "System::Windows::Forms::CheckState enum"
 linktitle: "CheckState"
 second_title: "Aspose.Font لـ C++"
-description: "System::Windows::Forms::CheckState تعداد. حالة عنصر تحكم قابل للفحص (مثل مربع الاختيار) في C++."
+description: "System::Windows::Forms::CheckState enum. حالة عنصر تحكم قابل للفحص (مثل خانة الاختيار) في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.windows.forms/checkstate/
@@ -20,9 +20,9 @@ enum class CheckState
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| غير محدد | 0 | غير محدد. |
-| محدد | 1 | محدد. |
-| غير محدد | 2 | حالة الانتقال التي تُظهر عادةً بالظل. |
+| Unchecked | 0 | Unchecked. |
+| Checked | 1 | Checked. |
+| Indeterminate | 2 | حالة الانتقال التي يتم تصويرها عادةً بالظل. |
 
 ## انظر أيضًا
 

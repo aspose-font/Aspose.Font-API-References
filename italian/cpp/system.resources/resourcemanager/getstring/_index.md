@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Resources::ResourceManager::GetString"
+title: "System::Resources::ResourceManager::GetString metodo"
 linktitle: "GetString"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Resources::ResourceManager::GetString. Ottiene la risorsa stringa in C++."
+description: "System::Resources::ResourceManager::GetString metodo. Ottiene la risorsa stringa in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.resources/resourcemanager/getstring/
@@ -44,7 +44,7 @@ virtual String System::Resources::ResourceManager::GetString(String name, Shared
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | nome | Stringa | Nome della risorsa. |
-| cultura | SharedPtr\<System::Globalization::CultureInfo\> | Culture da utilizzare durante la ricerca e la decodifica delle risorse. |
+| cultura | SharedPtr\<System::Globalization::CultureInfo\> | Culture da utilizzare durante la ricerca delle risorse e la decodifica. |
 
 ### ReturnValue
 

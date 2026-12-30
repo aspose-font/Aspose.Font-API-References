@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathItem::get_ValueAsInt method"
-linktitle: "obtenir_ValeurEnInt"
+title: "System::Xml::XPath::XPathItem::get_ValueAsInt méthode"
+linktitle: "get_ValueAsInt"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XPath::XPathItem::get_ValueAsInt method. Lorsqu'il est remplacé dans une classe dérivée, récupère la valeur de l'élément comme un Int32 en C++."
+description: "System::Xml::XPath::XPathItem::get_ValueAsInt méthode. Lorsqu'elle est remplacée dans une classe dérivée, récupère la valeur de l'élément comme un Int32 en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.xml.xpath/xpathitem/get_valueasint/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.xpath/xpathitem/get_valueasint/
 ## XPathItem::get_ValueAsInt method
 
 
-Lorsqu'il est remplacé dans une classe dérivée, récupère la valeur de l'élément comme un [Int32](../../../system/int32/).
+Lorsqu'elle est remplacée dans une classe dérivée, récupère la valeur de l'élément comme un [Int32](../../../system/int32/).
 
 ```cpp
 virtual int32_t System::Xml::XPath::XPathItem::get_ValueAsInt()=0

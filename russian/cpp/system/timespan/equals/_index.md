@@ -1,8 +1,8 @@
 ---
-title: "System::TimeSpan::Equals метод"
+title: "Метод System::TimeSpan::Equals"
 linktitle: "Equals"
 second_title: "Aspose.Font для C++"
-description: "System::TimeSpan::Equals метод. Определяет, равен ли временной интервал, представленный текущим объектом, временному интервалу, представленному указанным объектом, в C++."
+description: "Метод System::TimeSpan::Equals. Определяет, равен ли временной интервал, представленный текущим объектом, интервалу, представленному указанным объектом в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system/timespan/equals/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/timespan/equals/
 ## TimeSpan::Equals(const SharedPtr\<Object\>\&) const method
 
 
-Определяет, равен ли интервал времени, представленный текущим объектом, интервалу времени, представленного указанным объектом.
+Определяет, равен ли временной интервал, представленный текущим объектом, интервалу, представленного указанным объектом.
 
 ```cpp
 bool System::TimeSpan::Equals(const SharedPtr<Object> &obj) const
@@ -19,11 +19,11 @@ bool System::TimeSpan::Equals(const SharedPtr<Object> &obj) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | const SharedPtr\<Object\>\& | Объект [TimeSpan](../), с которым сравнивается текущий объект |
+| obj | const SharedPtr\<Object\>\& | Объект [TimeSpan](../) для сравнения с текущим объектом |
 
 ### ReturnValue
 
-True если текущий объект и указанный объект представляют один и тот же интервал времени, иначе — false
+True, если текущий объект и указанный объект представляют один и тот же интервал времени, иначе - false
 
 ## См. также
 
@@ -35,7 +35,7 @@ True если текущий объект и указанный объект п�
 ## TimeSpan::Equals(TimeSpan) const method
 
 
-Определяет, равен ли интервал времени, представленный текущим объектом, интервалу времени, представленного указанным объектом.
+Определяет, равен ли временной интервал, представленный текущим объектом, интервалу, представленного указанным объектом.
 
 ```cpp
 bool System::TimeSpan::Equals(TimeSpan value) const
@@ -44,22 +44,21 @@ bool System::TimeSpan::Equals(TimeSpan value) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| value | TimeSpan | Объект [TimeSpan](../), с которым сравнивается текущий объект |
+| value | TimeSpan | Объект [TimeSpan](../) для сравнения с текущим объектом |
 
 ### ReturnValue
 
-True если текущий объект и указанный объект представляют один и тот же интервал времени, иначе — false
+True, если текущий объект и указанный объект представляют один и тот же интервал времени, иначе - false
 
 ## См. также
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::Equals(TimeSpan, TimeSpan) method
 
 
-Возвращает true, если указанные объекты представляют один и тот же интервал времени, иначе — false.
+Возвращает true, если указанные объекты представляют один и тот же временной интервал, иначе — false.
 
 ```cpp
 static constexpr bool System::TimeSpan::Equals(TimeSpan a, TimeSpan b)
@@ -67,7 +66,6 @@ static constexpr bool System::TimeSpan::Equals(TimeSpan a, TimeSpan b)
 
 ## См. также
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

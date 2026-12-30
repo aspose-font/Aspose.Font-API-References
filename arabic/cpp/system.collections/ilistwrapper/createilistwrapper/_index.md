@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IListWrapper::CreateIListWrapper طريقة"
+title: "طريقة System::Collections::IListWrapper::CreateIListWrapper"
 linktitle: "CreateIListWrapper"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::IListWrapper::CreateIListWrapper طريقة. ينشئ كائنًا يعمل مع المجموعة الأصلية عبر واجهة غير عامة في C++."
+description: "طريقة System::Collections::IListWrapper::CreateIListWrapper. ينشئ كائنًا يعمل مع المجموعة الأصلية عبر واجهة غير عامة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections/ilistwrapper/createilistwrapper/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections/ilistwrapper/createilistwrapper/
 ## IListWrapper::CreateIListWrapper method
 
 
-ينشئ كائنًا يعمل مع المجموعة الأصلية عبر واجهة غير عامة.
+ينشئ كائن يعمل مع المجموعة الأصلية عبر واجهة غير عامة.
 
 ```cpp
 virtual SmartPtr<System::Collections::IList> System::Collections::IListWrapper::CreateIListWrapper()

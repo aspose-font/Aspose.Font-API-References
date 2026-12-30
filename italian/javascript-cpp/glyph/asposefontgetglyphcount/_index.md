@@ -1,13 +1,13 @@
 ---
 title: "AsposeFontGetGlyphCount"
 second_title: "Aspose.Font per JavaScript via C++"
-description: "Ottieni informazioni (metadati) da un file Font."
+description: "Ottieni informazioni (metadata) da un file di font."
 type: docs
 url: /it/javascript-cpp/glyph/asposefontgetglyphcount/
 ---
 ## AsposeFontGetGlyphCount function
 
-_Ottieni il conteggio dei glifi del font._
+_Ottieni il conteggio dei glifi del carattere._
 
 ```js
 function AsposeFontGetGlyphCount(
@@ -19,15 +19,15 @@ function AsposeFontGetGlyphCount(
 | Parametro | Tipo | Descrizione |
 | --------- | ---- | ----------- |
 | fileBlob | Oggetto Blob | Contenuto del font sorgente per la conversione. |
-| fileName | stringa | Nome file. |
+| fileName | string | Nome file. |
 
 ### Valore di ritorno
 
-oggetto JSON
+Oggetto JSON
 | Campo | Descrizione |
 | ----- | ----------- |
 |  | errorCode | codice errore (0 nessun errore) |
-|  | errorText | testo errore (\"\" nessun errore) |
+|  | errorText | (\"\" nessun errore) |
 |  | glyphCount | conteggio dei glifi |
 
 ### Esempi

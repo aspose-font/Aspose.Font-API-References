@@ -1,10 +1,10 @@
 ---
 title: "System::GetType< System::String > yöntemi"
 linktitle: "ObjectType::GetType< System::String >"
-second_title: "Aspose.Font için C++"
-description: "System::GetType< System::String > yöntemi. typeof() çevirisini uygular. C++'ta String için aşırı yükleme."
+second_title: "Aspose.Font C++ için"
+description: "System::GetType< System::String > yöntemi. typeof() çevirisini uygular. C++'da String için aşırı yükleme."
 type: docs
-weight: 25800
+weight: 27800
 url: /tr/cpp/system/objecttype.gettype_system.string_/
 ---
 ## System::ObjectType::GetType< System::String > method

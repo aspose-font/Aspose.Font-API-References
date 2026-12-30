@@ -2,7 +2,7 @@
 title: "System::Net::Dns::GetHostEntry-Methode"
 linktitle: "GetHostEntry"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Dns::GetHostEntry-Methode. Erstellt eine neue Instanz der IPHostEntry-Klasse mithilfe des angegebenen Strings, der einen Hostnamen oder eine IP-Adresse enthält, in C++."
+description: "System::Net::Dns::GetHostEntry-Methode. Erstellt eine neue Instanz der IPHostEntry-Klasse mithilfe der angegebenen Zeichenkette, die einen Hostnamen oder eine IP-Adresse in C++ enthält."
 type: docs
 weight: 1200
 url: /de/cpp/system.net/dns/gethostentry/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/dns/gethostentry/
 ## Dns::GetHostEntry(String) method
 
 
-Erstellt eine neue IPHostEntry-class-Instanz mithilfe des angegebenen Strings, der einen Hostnamen oder eine IP-Adresse enthält.
+Erstellt eine neue IPHostEntry-Klasse-Instanz unter Verwendung der angegebenen Zeichenkette, die einen Hostnamen oder eine IP-Adresse enthält.
 
 ```cpp
 static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostEntry(String hostNameOrAddress)
@@ -19,7 +19,7 @@ static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostEntry(String host
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| hostNameOrAddress | String | Ein String, der einen Hostnamen oder eine IP-Adresse enthält. |
+| hostNameOrAddress | String | Eine Zeichenkette, die einen Hostnamen oder eine IP-Adresse enthält. |
 
 ### ReturnValue
 
@@ -36,7 +36,7 @@ Eine neu erstellte Instanz der IPHostEntry-Klasse.
 ## Dns::GetHostEntry(System::SharedPtr\<IPAddress\>) method
 
 
-Erstellt eine neue IPHostEntry-class-Instanz mit der angegebenen IP-Adresse.
+Erstellt eine neue IPHostEntry-Klasse-Instanz unter Verwendung der angegebenen IP-Adresse.
 
 ```cpp
 static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostEntry(System::SharedPtr<IPAddress> address)
@@ -45,7 +45,7 @@ static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostEntry(System::Sha
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| address | System::SharedPtr\<IPAddress\> | Die IP-Adresse. |
+| Adresse | System::SharedPtr\<IPAddress\> | Die IP-Adresse. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetCertHashString method"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetCertHashString طريقة"
 linktitle: "GetCertHashString"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetCertHashString method. يحصل على تجزئة SHA1 للكائن الحالي كسلسلة سداسية عشرية في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetCertHashString طريقة. يحصل على تجزئة SHA1 للكائن الحالي كسلسلة سداسية عشرية في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/getcerthashstring/

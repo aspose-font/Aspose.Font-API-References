@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/viaheadervalue/get_receivedby/
 ## ViaHeaderValue::get_ReceivedBy method
 
 
-Renvoie l’hôte et le port auxquels la requête ou la réponse a été reçue.
+Renvoie l''hôte et le port auxquels la requête ou la réponse a été reçue.
 
 ```cpp
 String System::Net::Http::Headers::ViaHeaderValue::get_ReceivedBy()
@@ -19,7 +19,7 @@ String System::Net::Http::Headers::ViaHeaderValue::get_ReceivedBy()
 
 ### ReturnValue
 
-L'hôte et le port auxquels la requête ou la réponse a été reçue.
+L'hôte et le port par lesquels la requête ou la réponse a été reçue.
 
 ## Voir aussi
 

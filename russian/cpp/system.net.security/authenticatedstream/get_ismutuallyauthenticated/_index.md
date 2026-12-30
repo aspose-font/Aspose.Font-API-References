@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Security::AuthenticatedStream::get_IsMutuallyAuthenticated метод"
+title: "System::Net::Security::AuthenticatedStream::get_IsMutuallyAuthenticated method"
 linktitle: "get_IsMutuallyAuthenticated"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Security::AuthenticatedStream::get_IsMutuallyAuthenticated метод. Возвращает значение, указывающее, аутентифицированы ли сервер и клиент в C++."
+description: "System::Net::Security::AuthenticatedStream::get_IsMutuallyAuthenticated method. Возвращает значение, указывающее, аутентифицированы ли сервер и клиент, в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.net.security/authenticatedstream/get_ismutuallyauthenticated/

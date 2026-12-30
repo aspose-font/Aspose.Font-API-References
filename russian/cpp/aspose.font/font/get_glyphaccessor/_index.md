@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Font::get_GlyphAccessor метод"
+title: "Метод Aspose::Font::Font::get_GlyphAccessor"
 linktitle: "get_GlyphAccessor"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Font::get_GlyphAccessor метод. Доступ к глифам шрифта. Получает глифы и их идентификаторы в C++."
+description: "Метод Aspose::Font::Font::get_GlyphAccessor. Доступ к глифам шрифта. Получает глифы и их идентификаторы в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/aspose.font/font/get_glyphaccessor/

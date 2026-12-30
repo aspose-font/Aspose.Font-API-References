@@ -2,7 +2,7 @@
 title: "System::Globalization::KoreanCalendar::GetEra Methode"
 linktitle: "GetEra"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::KoreanCalendar::GetEra Methode. Gibt die Ära für den angegebenen Zeitpunkt zurück in C++."
+description: "System::Globalization::KoreanCalendar::GetEra Methode. Gibt die Ära für den angegebenen Zeitpunkt in C++ zurück."
 type: docs
 weight: 1200
 url: /de/cpp/system.globalization/koreancalendar/getera/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/koreancalendar/getera/
 ## KoreanCalendar::GetEra method
 
 
-Liefert die Ära für den angegebenen Zeitpunkt.
+Ermittelt die Ära für den angegebenen Zeitpunkt.
 
 ```cpp
 int System::Globalization::KoreanCalendar::GetEra(DateTime time) const override

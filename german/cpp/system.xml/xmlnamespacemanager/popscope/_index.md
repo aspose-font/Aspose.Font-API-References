@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNamespaceManager::PopScope-Methode"
 linktitle: "PopScope"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNamespaceManager::PopScope-Methode. Entfernt einen Namespace‑Bereich vom Stack in C++."
+description: "System::Xml::XmlNamespaceManager::PopScope-Methode. Entfernt einen Namensraum‑Bereich vom Stapel in C++."
 type: docs
 weight: 1000
 url: /de/cpp/system.xml/xmlnamespacemanager/popscope/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlnamespacemanager/popscope/
 ## XmlNamespaceManager::PopScope method
 
 
-Entfernt einen Namensraum‑Bereich vom Stapel.
+Entfernt einen Namensraum‑Gültigkeitsbereich vom Stapel.
 
 ```cpp
 virtual bool System::Xml::XmlNamespaceManager::PopScope()

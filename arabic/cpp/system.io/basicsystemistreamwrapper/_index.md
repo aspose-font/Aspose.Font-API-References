@@ -1,8 +1,8 @@
 ---
-title: "الفئة System::IO::BasicSystemIStreamWrapper"
+title: "System::IO::BasicSystemIStreamWrapper فئة"
 linktitle: "BasicSystemIStreamWrapper"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::BasicSystemIStreamWrapper class. تمثل غلافًا مشابهًا لـ std::istream يستخدم BasicSystemIOStreamBuf كذاكرة داخلية في C++."
+description: "System::IO::BasicSystemIStreamWrapper فئة. يمثل غلافًا شبيهًا بـ std::istream يستخدم BasicSystemIOStreamBuf كذاكرة داخلية في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.io/basicsystemistreamwrapper/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/basicsystemistreamwrapper/
 ## BasicSystemIStreamWrapper class
 
 
-تمثل غلافًا مشابهًا لـ std::istream يستخدم [BasicSystemIOStreamBuf](../basicsystemiostreambuf/) كذاكرة داخلية.
+يمثل غلافًا شبيهًا بـ std::istream يستخدم [BasicSystemIOStreamBuf](../basicsystemiostreambuf/) كذاكرة داخلية.
 
 ```cpp
 template<typename Elem,typename Traits>class BasicSystemIStreamWrapper : public std::basic_istream<Elem, std::char_traits<Elem>>
@@ -26,7 +26,7 @@ template<typename Elem,typename Traits>class BasicSystemIStreamWrapper : public 
 | [BasicSystemIStreamWrapper](./basicsystemistreamwrapper/)(BasicSystemIStreamWrapper\&&) | منشئ نقل. |
 | [operator=](./operator=/)(const BasicSystemIStreamWrapper\&) | عامل إسناد النسخ. محذوف. |
 | [operator=](./operator=/)(BasicSystemIStreamWrapper\&&) | عامل إسناد النقل. |
-| [swap](./swap/)(BasicSystemIStreamWrapper\&) | استدعاء لتبديل *this و **right** إذا لم يكونا متساويين. |
+| [swap](./swap/)(BasicSystemIStreamWrapper\&) | استدعاء swap *this و **right** إذا لم يكونا متساويين. |
 ## Typedefs
 
 | تعريف نوع | الوصف |

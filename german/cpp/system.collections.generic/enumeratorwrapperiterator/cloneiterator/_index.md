@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::EnumeratorWrapperIterator::CloneIterator Methode"
 linktitle: "CloneIterator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::EnumeratorWrapperIterator::CloneIterator-Methode. Klont den aktuellen Iterator in C++."
+description: "System::Collections::Generic::EnumeratorWrapperIterator::CloneIterator Methode. Klont den aktuellen Iterator in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.collections.generic/enumeratorwrapperiterator/cloneiterator/

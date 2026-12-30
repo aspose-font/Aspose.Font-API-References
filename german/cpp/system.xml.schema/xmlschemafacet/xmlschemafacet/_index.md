@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaFacet::XmlSchemaFacet Konstruktor"
 linktitle: "XmlSchemaFacet"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaFacet::XmlSchemaFacet Konstruktor. Initialisiert eine neue Instanz der XmlSchemaFacet-Klasse in C++."
+description: "System::Xml::Schema::XmlSchemaFacet::XmlSchemaFacet Konstruktor. Initialisiert eine neue Instanz der Klasse XmlSchemaFacet in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.schema/xmlschemafacet/xmlschemafacet/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemafacet/xmlschemafacet/
 ## XmlSchemaFacet::XmlSchemaFacet constructor
 
 
-Initialisiert eine neue Instanz der [XmlSchemaFacet](../)-Klasse.
+Initialisiert eine neue Instanz der Klasse [XmlSchemaFacet](../).
 
 ```cpp
 System::Xml::Schema::XmlSchemaFacet::XmlSchemaFacet()

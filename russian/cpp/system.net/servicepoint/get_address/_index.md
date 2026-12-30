@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/servicepoint/get_address/
 ## ServicePoint::get_Address method
 
 
-Возвращает URI сервера, к которому подключён текущий экземпляр.
+Возвращает URI сервера, к которому подключается текущий экземпляр.
 
 ```cpp
 System::SharedPtr<Uri> System::Net::ServicePoint::get_Address()

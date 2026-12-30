@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::get_DomainImplicit метод"
 linktitle: "get_DomainImplicit"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Cookie::get_DomainImplicit метод. Получает значение, указывающее, является ли домен неявным, в C++."
+description: "System::Net::Cookie::get_DomainImplicit метод. Получает значение, указывающее, является ли домен неявным в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.net/cookie/get_domainimplicit/

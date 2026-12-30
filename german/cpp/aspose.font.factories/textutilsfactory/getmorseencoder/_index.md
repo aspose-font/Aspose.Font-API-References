@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Factories::TextUtilsFactory::GetMorseEncoder method"
+title: "Aspose::Font::Factories::TextUtilsFactory::GetMorseEncoder Methode"
 linktitle: "GetMorseEncoder"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Factories::TextUtilsFactory::GetMorseEncoder method. Gibt eine IMorseEncoder-Instanz in C++ zurück."
+description: "Aspose::Font::Factories::TextUtilsFactory::GetMorseEncoder Methode. Gibt eine IMorseEncoder-Instanz in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/aspose.font.factories/textutilsfactory/getmorseencoder/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.factories/textutilsfactory/getmorseencoder/
 ## TextUtilsFactory::GetMorseEncoder method
 
 
-Ruft [IMorseEncoder](../) Instanz ab.
+Ruft die [IMorseEncoder](../) Instanz ab.
 
 ```cpp
 System::SharedPtr<TextUtils::IMorseEncoder> Aspose::Font::Factories::TextUtilsFactory::GetMorseEncoder()

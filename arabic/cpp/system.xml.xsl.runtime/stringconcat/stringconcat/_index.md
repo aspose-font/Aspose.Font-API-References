@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::Runtime::StringConcat::StringConcat constructor"
+title: "منشئ System::Xml::Xsl::Runtime::StringConcat::StringConcat"
 linktitle: "StringConcat"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Xsl::Runtime::StringConcat::StringConcat constructor. المُنشئ الافتراضي في C++."
+description: "منشئ System::Xml::Xsl::Runtime::StringConcat::StringConcat. المنشئ الافتراضي في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.xsl.runtime/stringconcat/stringconcat/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xsl.runtime/stringconcat/stringconcat/
 ## StringConcat::StringConcat constructor
 
 
-منشئ افتراضي.
+المنشئ الافتراضي.
 
 ```cpp
 System::Xml::Xsl::Runtime::StringConcat::StringConcat()

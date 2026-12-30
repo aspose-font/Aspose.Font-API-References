@@ -24,7 +24,6 @@ StringBuilder * System::Text::StringBuilder::AppendLine()
 ## См. также
 
 * Class [StringBuilder](../)
-* Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::AppendLine(const String\&) method
@@ -47,7 +46,6 @@ StringBuilder * System::Text::StringBuilder::AppendLine(const String &str)
 
 ## См. также
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)

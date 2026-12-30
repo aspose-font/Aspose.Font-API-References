@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::CacheControlHeaderValue::get_MaxStaleLimit طريقة"
 linktitle: "get_MaxStaleLimit"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::get_MaxStaleLimit طريقة. يحصل على القيمة بالثواني التي تحدد الوقت الذي سيقبل فيه العميل الاستجابات المنتهية الصلاحية في C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::get_MaxStaleLimit طريقة. يحصل على القيمة بالثواني التي تحدد المدة التي سيقبل خلالها العميل الاستجابات المنتهية الصلاحية في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net.http.headers/cachecontrolheadervalue/get_maxstalelimit/
@@ -19,7 +19,7 @@ Nullable<TimeSpan> System::Net::Http::Headers::CacheControlHeaderValue::get_MaxS
 
 ### ReturnValue
 
-القيمة بالثواني التي تحدد الوقت الذي سيقبل فيه العميل الاستجابات المنتهية الصلاحية.
+القيمة بالثواني التي تحدد المدة التي سيقبل خلالها العميل الاستجابات المنتهية الصلاحية.
 
 ## انظر أيضًا
 

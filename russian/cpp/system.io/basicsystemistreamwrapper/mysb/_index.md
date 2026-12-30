@@ -13,7 +13,7 @@ url: /ru/cpp/system.io/basicsystemistreamwrapper/mysb/
 
 
 ```cpp
-using System::IO::BasicSystemIStreamWrapper< Elem, Traits >::Mysb =  BasicSystemIOStreamBuf<char_type, traits_type>
+using System::IO::BasicSystemIStreamWrapper< Elem, Traits >::Mysb = BasicSystemIOStreamBuf<char_type, traits_type>
 ```
 
 ## См. также

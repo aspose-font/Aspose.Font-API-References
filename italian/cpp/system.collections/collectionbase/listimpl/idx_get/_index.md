@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::CollectionBase::ListImpl::idx_get method"
+title: "System::Collections::CollectionBase::ListImpl::idx_get metodo"
 linktitle: "idx_get"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::CollectionBase::ListImpl::idx_get method. Restituisce l'elemento all'indice specificato in C++."
+description: "System::Collections::CollectionBase::ListImpl::idx_get metodo. Restituisce l'elemento all'indice specificato in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.collections/collectionbase/listimpl/idx_get/
@@ -19,7 +19,7 @@ T System::Collections::CollectionBase<T>::ListImpl::idx_get(int32_t index)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int32_t | L'indice basato su zero dell'elemento da ottenere o impostare. |
+| indice | int32_t | L'indice a base zero dell'elemento da ottenere o impostare. |
 
 ### ReturnValue
 

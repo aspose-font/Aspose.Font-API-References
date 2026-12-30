@@ -2,7 +2,7 @@
 title: "System::Xml::Resolvers::XmlPreloadedResolver::ResolveUri Methode"
 linktitle: "ResolveUri"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Resolvers::XmlPreloadedResolver::ResolveUri Methode. Ermittelt die absolute URI aus der Basis- und relativen URI in C++."
+description: "System::Xml::Resolvers::XmlPreloadedResolver::ResolveUri Methode. Löst die absolute URI aus den Basis- und relativen URIs in C++ auf."
 type: docs
 weight: 600
 url: /de/cpp/system.xml.resolvers/xmlpreloadedresolver/resolveuri/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.resolvers/xmlpreloadedresolver/resolveuri/
 ## XmlPreloadedResolver::ResolveUri method
 
 
-Löst den absoluten URI aus dem Basis- und relativen URI auf.
+Löst den absoluten URI aus dem Basis-URI und relativen URIs auf.
 
 ```cpp
 SharedPtr<Uri> System::Xml::Resolvers::XmlPreloadedResolver::ResolveUri(SharedPtr<Uri> baseUri, String relativeUri) override
@@ -20,7 +20,7 @@ SharedPtr<Uri> System::Xml::Resolvers::XmlPreloadedResolver::ResolveUri(SharedPt
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | baseUri | SharedPtr\<Uri\> | Die Basis-URI, die zum Auflösen der relativen URI verwendet wird. |
-| relativeUri | String | Die aufzulösende URI. Die URI kann absolut oder relativ sein. Wenn sie absolut ist, ersetzt dieser Wert effektiv den **baseUri**-Wert. Wenn sie relativ ist, wird sie mit dem **baseUri** kombiniert, um eine absolute URI zu erzeugen. |
+| relativeUri | String | Der URI zum Auflösen. Der URI kann absolut oder relativ sein. Wenn er absolut ist, ersetzt dieser Wert effektiv den **baseUri**-Wert. Wenn er relativ ist, wird er mit dem **baseUri** kombiniert, um einen absoluten URI zu erzeugen. |
 
 ### ReturnValue
 

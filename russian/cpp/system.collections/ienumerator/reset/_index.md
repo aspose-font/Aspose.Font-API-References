@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::IEnumerator::Reset"
+title: "System::Collections::IEnumerator::Reset метод"
 linktitle: "Reset"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::IEnumerator::Reset. Сбрасывает перечислитель в позицию перед первым элементом в C++."
+description: "System::Collections::IEnumerator::Reset метод. Сбрасывает перечислитель в позицию перед первым элементом в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.collections/ienumerator/reset/

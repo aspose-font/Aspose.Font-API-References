@@ -2,15 +2,15 @@
 title: "System::Security::Cryptography::X509Certificates::X509KeyUsageExtension classe"
 linktitle: "X509KeyUsageExtension"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::X509Certificates::X509KeyUsageExtension class. Oggetto di estensione per conservare informazioni aggiuntive sull'uso di una chiave. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Security::Cryptography::X509Certificates::X509KeyUsageExtension classe. Oggetto di estensione per conservare informazioni aggiuntive sull'uso di una chiave. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarla alle funzioni come argomento in C++."
 type: docs
-weight: 1600
+weight: 1900
 url: /it/cpp/system.security.cryptography.x509certificates/x509keyusageextension/
 ---
 ## X509KeyUsageExtension class
 
 
-Oggetto di estensione per conservare informazioni aggiuntive sull'uso di una chiave. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Oggetto di estensione per conservare informazioni aggiuntive sull'uso di una chiave. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class X509KeyUsageExtension : public System::Security::Cryptography::X509Certificates::X509Extension

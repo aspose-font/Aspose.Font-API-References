@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmltextwriter/set_quotechar/
 ## XmlTextWriter::set_QuoteChar method
 
 
-Définit le caractère à utiliser pour citer les valeurs d'attribut.
+Définit le caractère à utiliser pour entourer les valeurs d'attributs.
 
 ```cpp
 void System::Xml::XmlTextWriter::set_QuoteChar(char16_t value)

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::bitset-Typedef"
+title: "System::Collections::BitArray::bitset Typedef"
 linktitle: "bitset"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::BitArray::bitset-Typedef. RTTI-Informationen in C++."
+description: "System::Collections::BitArray::bitset Typedef. RTTI-Informationen in C++."
 type: docs
 weight: 2800
 url: /de/cpp/system.collections/bitarray/bitset/

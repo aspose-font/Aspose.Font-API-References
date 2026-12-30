@@ -28,6 +28,5 @@ int System::Version::CompareTo(const Version &ver) const
 ## См. также
 
 * Class [Version](../)
-* Class [Version](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

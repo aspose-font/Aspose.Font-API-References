@@ -29,7 +29,6 @@ Un'istanza della classe [TimeSpan](../../timespan/) che rappresenta l'intervallo
 
 * Class [TimeSpan](../../timespan/)
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::Subtract(TimeSpan) const method
@@ -52,7 +51,6 @@ Una nuova istanza della classe [DateTime](../) che rappresenta il valore di data
 
 ## Vedi anche
 
-* Class [DateTime](../)
 * Class [TimeSpan](../../timespan/)
 * Class [DateTime](../)
 * Namespace [System](../../)

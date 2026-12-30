@@ -22,7 +22,7 @@ public NameRecord[] GetNameRecordsByNameId(NameId nameId)
 
 [`NameRecord`](../../ttfnametable.namerecord/) 结构数组
 
-### 另见
+### 另请参阅
 
 * class [NameRecord](../../ttfnametable.namerecord/)
 * enum [NameId](../../ttfnametable.nameid/)

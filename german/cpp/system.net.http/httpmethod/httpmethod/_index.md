@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpMethod::HttpMethod Konstruktor"
 linktitle: "HttpMethod"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::HttpMethod::HttpMethod Konstruktor. Erstellt eine neue Instanz in C++."
+description: "System::Net::Http::HttpMethod::HttpMethod Konstruktor. Erzeugt eine neue Instanz in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.net.http/httpmethod/httpmethod/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http/httpmethod/httpmethod/
 ## HttpMethod::HttpMethod constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::HttpMethod::HttpMethod(String method)
@@ -19,7 +19,7 @@ System::Net::Http::HttpMethod::HttpMethod(String method)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Methode | String | Eine Zeichenkettenrepräsentation der HTTP-Methode. |
+| Methode | String | Eine String-Darstellung der HTTP-Methode. |
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Ttf::TtfFontMetrics::set_Descender метод"
+title: "Aspose::Font::Ttf::TtfFontMetrics::set_Descender method"
 linktitle: "set_Descender"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Ttf::TtfFontMetrics::set_Descender метод. Получает значение descender в C++."
+description: "Aspose::Font::Ttf::TtfFontMetrics::set_Descender method. Получает значение descender в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/aspose.font.ttf/ttffontmetrics/set_descender/

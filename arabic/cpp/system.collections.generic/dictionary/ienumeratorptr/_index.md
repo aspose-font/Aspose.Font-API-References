@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Dictionary::IEnumeratorPtr تعريف نوع"
+title: "System::Collections::Generic::Dictionary::IEnumeratorPtr typedef"
 linktitle: "IEnumeratorPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::Dictionary::IEnumeratorPtr تعريف نوع. مؤشر إلى العداد في C++."
+description: "System::Collections::Generic::Dictionary::IEnumeratorPtr typedef. مؤشر إلى المُعدِّد في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.collections.generic/dictionary/ienumeratorptr/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/dictionary/ienumeratorptr/
 ## IEnumeratorPtr typedef
 
 
-مؤشر إلى المكرّر.
+مؤشر إلى المُعدِّد.
 
 ```cpp
 typedef SharedPtr< IEnumerator<KVPair> > System::Collections::Generic::Dictionary< TKey, TValue >::IEnumeratorPtr

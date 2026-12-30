@@ -1,6 +1,6 @@
 ---
 title: "System::Diagnostics::TraceListener::Write-Methode"
-linktitle: "Write"
+linktitle: "Schreiben"
 second_title: "Aspose.Font für C++"
 description: "System::Diagnostics::TraceListener::Write-Methode. RTTI-Informationen in C++."
 type: docs
@@ -23,7 +23,7 @@ virtual void System::Diagnostics::TraceListener::Write(System::String message)
 ## Hinweise
 
 
-Schreibt Nachricht an den Debugger.
+Schreibt eine Nachricht in den Debugger.
 ## Siehe auch
 
 * Class [String](../../../system/string/)

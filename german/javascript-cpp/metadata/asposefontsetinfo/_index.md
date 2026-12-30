@@ -1,7 +1,7 @@
 ---
 title: "AsposeFontSetInfo"
 second_title: "Aspose.Font für JavaScript über C++"
-description: "Informationen (Metadaten) in eine Font-Datei setzen."
+description: "Setze Informationen (Metadaten) in eine Font-Datei."
 type: docs
 url: /de/javascript-cpp/metadata/asposefontsetinfo/
 ---
@@ -27,8 +27,8 @@ function AsposeFontSetInfo(
 | fileName | string | Dateiname. |
 | nameId | TtfNameTableNameId | Namensbezeichner, logische Zeichenkettenkategorie, angegeben durch die [`NameId`](../../enumerations/ttfnametablenameid/) Aufzählung |
 |  | platformId | TtfNameTablePlatformId | Plattformbezeichner |
-| platformSpecificId | int | Plattform-spezifischer Codierungsbezeichner. Bitte verwenden Sie einen Wert aus einer der folgenden Aufzählungen – [`UnicodePlatformSpecificId`](../../enumerations/ttfnametableunicodeplatformspecificid/), [`MacPlatformSpecificId`](../../ttfnametable.macplatformspecificid/), [`MSPlatformSpecificId`](../../enumerations/ttfnametablemsplatformspecificid/). Welche Aufzählung zu verwenden ist, wird durch den Kontext (*platformId* Parameter) definiert. |
-| languageId | int | Sprachbezeichner. Bitte verwenden Sie einen Wert aus der [`MSLanguageId`](../../enumerations/ttfnametablemslanguageid/) oder [`MacLanguageId`](../../enumerations/ttfnametablemaclanguageid/) Aufzählung, abhängig vom Kontext, definiert durch den *platformId* Parameter. |
+| platformSpecificId | int | Plattform-spezifischer Kodierungsbezeichner. Bitte verwenden Sie einen Wert aus einer der folgenden Aufzählungen – [`UnicodePlatformSpecificId`](../../enumerations/ttfnametableunicodeplatformspecificid/), [`MacPlatformSpecificId`](../../ttfnametable.macplatformspecificid/), [`MSPlatformSpecificId`](../../enumerations/ttfnametablemsplatformspecificid/). Welche Aufzählung zu verwenden ist, wird durch den Kontext (*platformId* Parameter) definiert. |
+| languageId | int | Sprachbezeichner. Bitte verwenden Sie einen Wert aus den [`MSLanguageId`](../../enumerations/ttfnametablemslanguageid/) oder [`MacLanguageId`](../../enumerations/ttfnametablemaclanguageid/) Aufzählungen, abhängig vom Kontext, definiert durch den *platformId* Parameter. |
 |  | text | string | Tatsächliche Zeichenkettendaten |
 
 ### Rückgabewert
@@ -37,7 +37,7 @@ JSON-Objekt
 | Feld | Beschreibung |
 | ----- | ----------- |
 |  | errorCode | Fehlercode (0 kein Fehler) |
-|  | errorText | Fehlertext ("" kein Fehler) |
+|  | errorText | Fehlertext (\"\" kein Fehler) |
 |  | fileNameResult | Ergebnisdateiname |
 
 ### Beispiele

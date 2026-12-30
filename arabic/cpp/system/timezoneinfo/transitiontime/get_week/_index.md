@@ -10,7 +10,7 @@ url: /ar/cpp/system/timezoneinfo/transitiontime/get_week/
 ## TransitionTime::get_Week method
 
 
-يعيد الرقم الترتيبي للأسبوع من الشهر الذي يحدث فيه تغيير الوقت.
+يرجع الرقم الترتيبي للأسبوع من الشهر الذي يحدث فيه تغيير الوقت.
 
 ```cpp
 int System::TimeZoneInfo::TransitionTime::get_Week() const

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::IGlyphAccessor::GetGlyphsForText method"
+title: "طريقة Aspose::Font::Glyphs::IGlyphAccessor::GetGlyphsForText"
 linktitle: "GetGlyphsForText"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Glyphs::IGlyphAccessor::GetGlyphsForText method. احصل على تمثيل الأشكال للنص في C++."
+description: "طريقة Aspose::Font::Glyphs::IGlyphAccessor::GetGlyphsForText. احصل على تمثيل glyphs للنص في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font.glyphs/iglyphaccessor/getglyphsfortext/
@@ -10,16 +10,16 @@ url: /ar/cpp/aspose.font.glyphs/iglyphaccessor/getglyphsfortext/
 ## IGlyphAccessor::GetGlyphsForText method
 
 
-احصل على تمثيل الرموز للنص.
+احصل على تمثيل الحروف للنص.
 
 ```cpp
-virtual System::ArrayPtr<System::SharedPtr<GlyphId>> Aspose::Font::Glyphs::IGlyphAccessor::GetGlyphsForText(System::String text)=0
+virtual System::ArrayPtr<System::SharedPtr<GlyphId>> Aspose::Font::Glyphs::IGlyphAccessor::GetGlyphsForText(const System::String &text)=0
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| نص | System::String | نص الإدخال. |
+| نص | const System::String\& | نص الإدخال. |
 
 ### ReturnValue
 

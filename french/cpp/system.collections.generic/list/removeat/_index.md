@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::RemoveAt method"
-linktitle: "SupprimerÀ"
+title: "Méthode System::Collections::Generic::List::RemoveAt"
+linktitle: "RemoveAt"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::List::RemoveAt method. Supprime l'élément à la position spécifiée en C++."
+description: "Méthode System::Collections::Generic::List::RemoveAt. Supprime l'élément à la position spécifiée en C++."
 type: docs
 weight: 3900
 url: /fr/cpp/system.collections.generic/list/removeat/
@@ -19,7 +19,7 @@ void System::Collections::Generic::List<T>::RemoveAt(int index) override
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | int | Indice de l'élément à supprimer. |
+| index | int | [Index](../../../system/index/) pour supprimer l'élément à. |
 
 ## Voir aussi
 

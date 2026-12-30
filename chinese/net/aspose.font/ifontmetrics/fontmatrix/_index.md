@@ -1,7 +1,7 @@
 ---
 title: "IFontMetrics.FontMatrix"
 second_title: "Aspose.Font for .NET API 参考"
-description: "IFontMetrics 属性。获取字体变换矩阵。"
+description: "IFontMetrics 属性。获取字体变换矩阵"
 type: docs
 weight: 40
 url: /zh/net/aspose.font/ifontmetrics/fontmatrix/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font/ifontmetrics/fontmatrix/
 public TransformationMatrix FontMatrix { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TransformationMatrix](../../transformationmatrix/)
 * interface [IFontMetrics](../)

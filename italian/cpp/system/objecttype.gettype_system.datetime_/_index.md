@@ -4,7 +4,7 @@ linktitle: "ObjectType::GetType< System::DateTime >"
 second_title: "Aspose.Font per C++"
 description: "metodo System::GetType< System::DateTime >. Implementa la traduzione di typeof(). Sovraccarico per DateTime in C++."
 type: docs
-weight: 25700
+weight: 27700
 url: /it/cpp/system/objecttype.gettype_system.datetime_/
 ---
 ## System::ObjectType::GetType< System::DateTime > method

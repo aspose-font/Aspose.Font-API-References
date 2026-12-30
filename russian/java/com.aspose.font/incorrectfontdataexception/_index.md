@@ -1,9 +1,9 @@
 ---
 title: "IncorrectFontDataException"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет исключения для случаев, когда некоторые значения объекта Font недействительны."
 type: docs
-weight: 57
+weight: 59
 url: /ru/java/com.aspose.font/incorrectfontdataexception/
 ---
 **Inheritance:**
@@ -78,7 +78,7 @@ public IncorrectFontDataException(String message, RuntimeException innerExceptio
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | message | java.lang.String | Сообщение, описывающее ошибку. |
-| innerException | java.lang.RuntimeException | Исключение, являющееся причиной текущего исключения. |
+| innerException | java.lang.RuntimeException | Исключение, которое является причиной текущего исключения. |
 
 ### addSuppressed(Throwable arg0) {#addSuppressed-java.lang.Throwable-}
 ```

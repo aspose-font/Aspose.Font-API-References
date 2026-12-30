@@ -2,7 +2,7 @@
 title: "Aspose::Font::IFontEncoding::GidToUnicode طريقة"
 linktitle: "GidToUnicode"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::IFontEncoding::GidToUnicode طريقة. يقوم بفك تشفير Gid إلى Unicode. معرف الشكل (Glyph id) هو رقم فريد للشكل، ويعتمد على نوع الخط. على سبيل المثال: Type1''s هو اسم شكل، وهو مثال على الفئة (GlyphStringId). معرف TTF هو فهرس عدد صحيح، وهو مثال على الفئة (GlyphUInt32Id) في C++."
+description: "Aspose::Font::IFontEncoding::GidToUnicode طريقة. يقوم بفك تشفير Gid إلى Unicode. Glyph id هو رقم فريد لحرف، يعتمد على نوع الخط. على سبيل المثال: Type1''s id هو اسم حرف، مثال على فئة (GlyphStringId). TTF''s id هو فهرس عدد صحيح، مثال على فئة (GlyphUInt32Id) في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font/ifontencoding/gidtounicode/
@@ -10,20 +10,20 @@ url: /ar/cpp/aspose.font/ifontencoding/gidtounicode/
 ## IFontEncoding::GidToUnicode method
 
 
-يقوم بفك تشفير Gid إلى Unicode. معرف الشكل هو رقم فريد للشكل، ويعتمد على نوع الخط. على سبيل المثال: [Type1](../../../aspose.font.type1/)'s هو اسم شكل، وهو مثال على الفئة ([GlyphStringId](../)). معرف TTF هو فهرس عدد صحيح، وهو مثال على الفئة ([GlyphUInt32Id](../)).
+يقوم بفك تشفير Gid إلى Unicode. Glyph id هو رقم فريد لحرف، يعتمد على نوع الخط. على سبيل المثال: [Type1](../../../aspose.font.type1/)'s id هو اسم حرف، مثال على فئة ([GlyphStringId](../)) . TTF's id هو فهرس عدد صحيح، مثال على فئة ([GlyphUInt32Id](../)) .
 
 ```cpp
-virtual uint32_t Aspose::Font::IFontEncoding::GidToUnicode(System::SharedPtr<Glyphs::GlyphId> gid)=0
+virtual uint32_t Aspose::Font::IFontEncoding::GidToUnicode(const System::SharedPtr<Glyphs::GlyphId> &gid)=0
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| gid | System::SharedPtr\<Glyphs::GlyphId\> | معرف الشكل للرمز المراد فك ترميزه. |
+| gid | const System::SharedPtr\<Glyphs::GlyphId\>\& | معرف glyph للرمز المراد فك ترميزه. |
 
 ### ReturnValue
 
-قيمة يونيكود المرتبطة بمعرف الشكل الممرَّر.
+قيمة Unicode المتعلقة بـ glyph id الممررة.
 
 ## انظر أيضًا
 

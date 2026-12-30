@@ -1,16 +1,16 @@
 ---
 title: "طريقة System::String::Format"
-linktitle: "تنسيق"
+linktitle: "Format"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::String::Format. تنسق السلسلة بأسلوب C# في C++."
+description: "طريقة System::String::Format. تقوم بتنسيق السلسلة بأسلوب C# في C++."
 type: docs
-weight: 6600
+weight: 6700
 url: /ar/cpp/system/string/format/
 ---
 ## String::Format(const SharedPtr\<IFormatProvider\>\&, const String\&, const Args\&...) method
 
 
-يصيغ السلسلة بنمط C#.
+يقوم بتنسيق السلسلة بأسلوب C#.
 
 ```cpp
 template<class...> String System::String::Format(const SharedPtr<IFormatProvider> &fp, const String &format, const Args &... args)
@@ -19,17 +19,16 @@ template<class...> String System::String::Format(const SharedPtr<IFormatProvider
 
 | معامل | الوصف |
 | --- | --- |
-| المعاملات | معاملات لتنسيق السلسلة. |
+| Args | معاملات لتنسيق السلسلة. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fp | const SharedPtr\<IFormatProvider\>\& | مزود التنسيق لاستخدامه في تحويل المعاملات إلى سلاسل. |
+| fp | const SharedPtr\<IFormatProvider\>\& | مقدم التنسيق لاستخدامه لتحويل المعاملات إلى سلاسل. |
 | صيغة | const String\& | سلسلة التنسيق. |
 | args | const Args\&... | معاملات لتنسيق السلسلة. |
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
 * Class [String](../)
@@ -38,7 +37,7 @@ template<class...> String System::String::Format(const SharedPtr<IFormatProvider
 ## String::Format(const String\&, const Args\&...) method
 
 
-يصيغ السلسلة بنمط C#.
+يقوم بتنسيق السلسلة بأسلوب C#.
 
 ```cpp
 template<class...> String System::String::Format(const String &format, const Args &... args)
@@ -47,7 +46,7 @@ template<class...> String System::String::Format(const String &format, const Arg
 
 | معامل | الوصف |
 | --- | --- |
-| المعاملات | معاملات لتنسيق السلسلة. |
+| Args | معاملات لتنسيق السلسلة. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
@@ -57,13 +56,12 @@ template<class...> String System::String::Format(const String &format, const Arg
 ## انظر أيضًا
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Format(const String\&, const System::ArrayPtr\<T\>\&) method
 
 
-يصيغ السلسلة بنمط C#.
+يقوم بتنسيق السلسلة بأسلوب C#.
 
 ```cpp
 template<class T> String System::String::Format(const String &format, const System::ArrayPtr<T> &args)
@@ -81,7 +79,6 @@ template<class T> String System::String::Format(const String &format, const Syst
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -89,7 +86,7 @@ template<class T> String System::String::Format(const String &format, const Syst
 ## String::Format(std::nullptr_t, const char16_t(&), const Args\&...) method
 
 
-يصيغ السلسلة بنمط C#.
+يقوم بتنسيق السلسلة بأسلوب C#.
 
 ```cpp
 template<std::size_t,class...> String System::String::Format(std::nullptr_t, const char16_t(&format)[N], const Args &... args)
@@ -98,7 +95,7 @@ template<std::size_t,class...> String System::String::Format(std::nullptr_t, con
 
 | معامل | الوصف |
 | --- | --- |
-| المعاملات | معاملات لتنسيق السلسلة. |
+| Args | معاملات لتنسيق السلسلة. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
@@ -108,13 +105,12 @@ template<std::size_t,class...> String System::String::Format(std::nullptr_t, con
 ## انظر أيضًا
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Format(std::nullptr_t, const String\&, const Args\&...) method
 
 
-يصيغ السلسلة بنمط C#.
+يقوم بتنسيق السلسلة بأسلوب C#.
 
 ```cpp
 template<class...> String System::String::Format(std::nullptr_t, const String &format, const Args &... args)
@@ -123,7 +119,7 @@ template<class...> String System::String::Format(std::nullptr_t, const String &f
 
 | معامل | الوصف |
 | --- | --- |
-| المعاملات | معاملات لتنسيق السلسلة. |
+| Args | معاملات لتنسيق السلسلة. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
@@ -132,7 +128,6 @@ template<class...> String System::String::Format(std::nullptr_t, const String &f
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

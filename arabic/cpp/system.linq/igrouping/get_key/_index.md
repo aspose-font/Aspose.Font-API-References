@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Linq::IGrouping::get_Key"
+title: "System::Linq::IGrouping::get_Key method"
 linktitle: "get_Key"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة get_Key من الفئة System::Linq::IGrouping في C++."

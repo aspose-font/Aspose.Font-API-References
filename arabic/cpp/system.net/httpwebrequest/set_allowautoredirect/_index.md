@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebRequest::set_AllowAutoRedirect طريقة"
 linktitle: "set_AllowAutoRedirect"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpWebRequest::set_AllowAutoRedirect طريقة. يحدد قيمة تشير إلى ما إذا كان يجب على الطلب اتباع عمليات إعادة التوجيه في C++."
+description: "System::Net::HttpWebRequest::set_AllowAutoRedirect طريقة. يضبط قيمة تشير إلى ما إذا كان يجب على الطلب متابعة عمليات إعادة التوجيه في C++."
 type: docs
 weight: 3700
 url: /ar/cpp/system.net/httpwebrequest/set_allowautoredirect/
@@ -19,7 +19,7 @@ virtual void System::Net::HttpWebRequest::set_AllowAutoRedirect(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي يجب تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

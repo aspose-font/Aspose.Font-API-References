@@ -23,7 +23,6 @@ Crée une copie de l'objet actuel et renvoie un pointeur partagé vers celui-ci.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [UmAlQuraCalendar](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

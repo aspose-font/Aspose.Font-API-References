@@ -1,10 +1,10 @@
 ---
 title: "System::Collections::Generic::IEnumerable::LINQ_Contains yöntemi"
 linktitle: "LINQ_Contains"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_Contains yöntemi. Bir dizinin belirli bir değeri içerip içermediğini C++'ta belirler."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::IEnumerable::LINQ_Contains yöntemi. Bir dizinin C++'da belirtilen bir değeri içerip içermediğini belirler."
 type: docs
-weight: 1100
+weight: 1200
 url: /tr/cpp/system.collections.generic/ienumerable/linq_contains/
 ---
 ## IEnumerable::LINQ_Contains method
@@ -19,7 +19,7 @@ bool System::Collections::Generic::IEnumerable<T>::LINQ_Contains(T value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | T | Dizide bulunacak değer. |
+| value | T | Dizide bulunacak değer. |
 
 ### ReturnValue
 

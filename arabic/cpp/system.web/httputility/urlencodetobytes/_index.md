@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Web::HttpUtility::UrlEncodeToBytes"
+title: "System::Web::HttpUtility::UrlEncodeToBytes طريقة"
 linktitle: "UrlEncodeToBytes"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Web::HttpUtility::UrlEncodeToBytes. تقوم بترميز جزء URI في C++."
+description: "System::Web::HttpUtility::UrlEncodeToBytes طريقة. يقوم بترميز جزء URI في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.web/httputility/urlencodetobytes/
@@ -23,7 +23,7 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlEncodeToBytes(cons
 
 ### ReturnValue
 
-جزء URI مُرمّز.
+جزء URI المُرمّز.
 
 ## انظر أيضًا
 
@@ -49,7 +49,7 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlEncodeToBytes(cons
 
 ### ReturnValue
 
-جزء URI مُرمّز.
+جزء URI المُرمّز.
 
 ## انظر أيضًا
 
@@ -76,7 +76,7 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlEncodeToBytes(cons
 
 ### ReturnValue
 
-جزء URI مُرمّز.
+جزء URI المُرمّز.
 
 ## انظر أيضًا
 
@@ -97,12 +97,12 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlEncodeToBytes(cons
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | بايتات | const System::ArrayPtr\<uint8_t\>\& | جزء URI للترميز. |
-| إزاحة | int32_t | الإزاحة في مصفوفة البايتات المعطاة. |
-| count | int32_t | عدد البايتات للقراءة من. |
+| الإزاحة | int32_t | الإزاحة في مصفوفة البايتات المعطاة. |
+| عدد | int32_t | عدد البايتات للقراءة من. |
 
 ### ReturnValue
 
-جزء URI مُرمّز.
+جزء URI المُرمّز.
 
 ## انظر أيضًا
 

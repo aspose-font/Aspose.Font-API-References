@@ -1,8 +1,8 @@
 ---
 title: "System::DateTime::TryParseExact yöntemi"
 linktitle: "TryParseExact"
-second_title: "Aspose.Font için C++"
-description: "C++'da System::DateTime sınıfının TryParseExact yöntemini nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "C++'ta System::DateTime sınıfının TryParseExact yöntemini nasıl kullanılır."
 type: docs
 weight: 7000
 url: /tr/cpp/system/datetime/tryparseexact/
@@ -24,7 +24,6 @@ static bool System::DateTime::TryParseExact(const String &s, const ArrayPtr<Stri
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::TryParseExact(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, Globalization::DateTimeStyles, DateTime\&) method
@@ -44,13 +43,12 @@ static bool System::DateTime::TryParseExact(const String &s, const ArrayPtr<Stri
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::TryParseExact(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles, DateTime\&) method
 
 
-Belirtilen tarih ve saat değerinin dize temsili, belirtilen biçimler, kültüre özgü biçim bilgileri ve stil kullanılarak eşdeğer [DateTime](../) nesnesine dönüştürülür. Dize temsili biçimi, belirtilen biçimlerden bir veya daha fazlasıyla tam olarak eşleşmelidir.
+Belirtilen tarih ve saat değerinin dize temsiliğini, belirtilen biçimler, kültüre özgü biçim bilgileri ve stil kullanarak eşdeğer [DateTime](../) nesnesine dönüştürür. Dize temsiliğinin biçimi, belirtilen biçimlerden bir veya daha fazlasıyla tam olarak eşleşmelidir.
 
 ```cpp
 static bool System::DateTime::TryParseExact(const String &s, const ArrayPtr<String> &formats, const SharedPtr<IFormatProvider> &provider, Globalization::DateTimeStyles styles, DateTime &result)
@@ -62,12 +60,12 @@ static bool System::DateTime::TryParseExact(const String &s, const ArrayPtr<Stri
 | s | const String\& | Dönüştürülecek tarih ve saat değerinin dize temsili. |
 | biçimler | const ArrayPtr\<String\>\& | Dize biçimlerinin dizisi. |
 | provider | const SharedPtr\<IFormatProvider\>\& | Kültüre özgü biçim bilgilerini sağlayan [IFormatProvider](../../iformatprovider/) nesnesi. |
-| styles | Globalization::DateTimeStyles | **s** hakkında ek bilgi, **s** içinde bulunabilecek stil öğeleri hakkında bilgi veya **s**'nin bir [DateTime](../) nesnesine dönüşümü hakkında bilgi sağlayan enum değerlerinin bit düzeyinde bir birleşimi. |
-| result | DateTime\& | Dönüşüm başarılı olursa dönüşüm sonucunu içeren çıktı argümanı. |
+| styles | Globalization::DateTimeStyles | **s** hakkında ek bilgi, **s** içinde bulunabilecek stil öğeleri veya **s**'den bir [DateTime](../) nesnesine dönüşüm hakkında ek bilgi sağlayan enum değerlerinin bit düzeyinde bir kombinasyonu. |
+| sonuç | DateTime\& | Dönüştürme başarılı olursa, dönüşüm sonucunu içeren çıktı argümanı. |
 
 ### ReturnValue
 
-Dönüşüm başarılıysa true, aksi takdirde false.
+Dönüşüm başarılıysa doğru, aksi takdirde - yanlış.
 
 ## Ayrıca Bakınız
 
@@ -76,7 +74,6 @@ Dönüşüm başarılıysa true, aksi takdirde false.
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -94,7 +91,6 @@ static bool System::DateTime::TryParseExact(const String &s, const ArrayPtr<Stri
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -114,7 +110,6 @@ static bool System::DateTime::TryParseExact(const String &s, const String &forma
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::TryParseExact(const String\&, const String\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, Globalization::DateTimeStyles, DateTime\&) method
@@ -133,13 +128,12 @@ static bool System::DateTime::TryParseExact(const String &s, const String &forma
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::TryParseExact(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles, DateTime\&) method
 
 
-Belirtilen tarih ve saat değerinin dize temsili, belirtilen biçim, kültüre özgü biçim bilgileri ve stil kullanılarak eşdeğer [DateTime](../) nesnesine dönüştürülür. Dize temsili biçimi, belirtilen biçimle tam olarak eşleşmelidir.
+Belirtilen tarih ve saat değerinin dize temsilini, belirtilen biçim, kültüre özgü biçim bilgisi ve stil kullanarak eşdeğer [DateTime](../) nesnesine dönüştürür. Dize temsilinin biçimi, belirtilen biçimle tam olarak eşleşmelidir.
 
 ```cpp
 static bool System::DateTime::TryParseExact(const String &s, const String &format, const SharedPtr<IFormatProvider> &provider, Globalization::DateTimeStyles styles, DateTime &result)
@@ -151,12 +145,12 @@ static bool System::DateTime::TryParseExact(const String &s, const String &forma
 | s | const String\& | Dönüştürülecek tarih ve saat değerinin dize temsili. |
 | biçim | const String\& | Dize biçimi. |
 | provider | const SharedPtr\<IFormatProvider\>\& | Kültüre özgü biçim bilgilerini sağlayan [IFormatProvider](../../iformatprovider/) nesnesi. |
-| styles | Globalization::DateTimeStyles | **s** hakkında ek bilgi, **s** içinde bulunabilecek stil öğeleri hakkında bilgi veya **s**'nin bir [DateTime](../) nesnesine dönüşümü hakkında bilgi sağlayan enum değerlerinin bit düzeyinde bir birleşimi. |
-| result | DateTime\& | Dönüşüm başarılı olursa dönüşüm sonucunu içeren çıktı argümanı. |
+| styles | Globalization::DateTimeStyles | **s** hakkında ek bilgi, **s** içinde bulunabilecek stil öğeleri veya **s**'den bir [DateTime](../) nesnesine dönüşüm hakkında ek bilgi sağlayan enum değerlerinin bit düzeyinde bir kombinasyonu. |
+| sonuç | DateTime\& | Dönüştürme başarılı olursa, dönüşüm sonucunu içeren çıktı argümanı. |
 
 ### ReturnValue
 
-Dönüşüm başarılıysa true, aksi takdirde false.
+Dönüşüm başarılıysa doğru, aksi takdirde - yanlış.
 
 ## Ayrıca Bakınız
 
@@ -164,7 +158,6 @@ Dönüşüm başarılıysa true, aksi takdirde false.
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -181,7 +174,6 @@ static bool System::DateTime::TryParseExact(const String &s, const String &forma
 
 * Class [String](../../string/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

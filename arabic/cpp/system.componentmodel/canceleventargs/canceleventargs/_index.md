@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::ComponentModel::CancelEventArgs::CancelEventArgs"
+title: "System::ComponentModel::CancelEventArgs::CancelEventArgs منشئ"
 linktitle: "CancelEventArgs"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::ComponentModel::CancelEventArgs::CancelEventArgs. المنشئ؛ يضبط خاصية Cancel إلى false في C++."
+description: "System::ComponentModel::CancelEventArgs::CancelEventArgs منشئ. منشئ؛ يضبط خاصية Cancel إلى false في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.componentmodel/canceleventargs/canceleventargs/
@@ -37,7 +37,7 @@ System::ComponentModel::CancelEventArgs::CancelEventArgs(bool cancel)
 ## ملاحظات
 
 
-المُنشئ.
+منشئ.
 ## انظر أيضًا
 
 * Class [CancelEventArgs](../)

@@ -2,7 +2,7 @@
 title: "طريقة System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator="
 linktitle: "operator="
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator=. تُعيّن مجموعة المفوضين التي يمثلها الكائن المحدد إلى الكائن الحالي. ونتيجة لذلك، يشير كلا الكائنين إلى نفس مجموعة المفوضين في C++."
+description: "طريقة System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator=. تُعيّن مجموعة المفوضين التي يمثلها الكائن المحدد إلى الكائن الحالي. نتيجةً لذلك، يشير كلا الكائنين إلى نفس مجموعة المفوضين في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system/multicastdelegate_returntype(argumenttypes...)_/operator=/
@@ -19,7 +19,7 @@ MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::ope
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| o | const MulticastDelegate\& | مثال من فئة MulticastDelegate يحتوي على مجموعة المفوضين التي سيتم تعيينها إلى الكائن الحالي. |
+| o | const MulticastDelegate\\& | مثال من فئة MulticastDelegate يحتوي على مجموعة المفوضين التي سيتم تعيينها إلى الكائن الحالي. |
 
 ## انظر أيضًا
 
@@ -38,7 +38,7 @@ MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::ope
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| o | MulticastDelegate\&& | مثال من فئة MulticastDelegate لنقل مجموعة المفوضين منه. |
+| o | MulticastDelegate\\&& | مثال من فئة MulticastDelegate لنقل مجموعة المفوضين منه. |
 
 ## انظر أيضًا
 

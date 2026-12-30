@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soapheaderattribute/soapheaderattribu
 ## SoapHeaderAttribute::SoapHeaderAttribute constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Web::Services::Protocols::SoapHeaderAttribute::SoapHeaderAttribute(String memberName)
@@ -19,7 +19,7 @@ System::Web::Services::Protocols::SoapHeaderAttribute::SoapHeaderAttribute(Strin
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| memberName | String | Ein Name einer Member-Variablen des XML SOAP-Dienstes, die zum Empfangen des SOAP-Header-Inhalts verwendet wird. |
+| memberName | String | Ein Mitgliedsvariablenname des XML SOAP-Dienstes, der zum Empfangen des SOAP-Header-Inhalts verwendet wird. |
 
 ## Siehe auch
 

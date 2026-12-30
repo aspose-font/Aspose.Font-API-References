@@ -19,7 +19,7 @@ System::Threading::Mutex::Mutex()
 ## ملاحظات
 
 
-يبني mutex غير مملوك.
+ينشئ mutex غير مملوك.
 ## انظر أيضًا
 
 * Class [Mutex](../)
@@ -28,7 +28,7 @@ System::Threading::Mutex::Mutex()
 ## Mutex::Mutex(bool) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Threading::Mutex::Mutex(bool initiallyOwned)
@@ -37,7 +37,7 @@ System::Threading::Mutex::Mutex(bool initiallyOwned)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| initiallyOwned | bool | إذا كان true، فإن الـ mutex الذي يتم بناؤه مملوك مبدئيًا. |
+| initiallyOwned | bool | إذا كان true، فإن الـ mutex الذي يتم إنشاؤه مملوك في البداية. |
 
 ## انظر أيضًا
 
@@ -47,7 +47,7 @@ System::Threading::Mutex::Mutex(bool initiallyOwned)
 ## Mutex::Mutex(bool, const String\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Threading::Mutex::Mutex(bool initiallyOwned, const String &name)
@@ -56,7 +56,7 @@ System::Threading::Mutex::Mutex(bool initiallyOwned, const String &name)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| initiallyOwned | bool | إذا كان true، فإن الـ mutex الذي يتم بناؤه مملوك مبدئيًا. |
+| initiallyOwned | bool | إذا كان true، فإن الـ mutex الذي يتم إنشاؤه مملوك في البداية. |
 | name | const String\& | اسم الـ mutex. |
 
 ## انظر أيضًا

@@ -1,9 +1,9 @@
 ---
 title: "GlyphState"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "指定字形状态。"
 type: docs
-weight: 138
+weight: 149
 url: /zh/java/com.aspose.font/glyphstate/
 ---
 **Inheritance:**

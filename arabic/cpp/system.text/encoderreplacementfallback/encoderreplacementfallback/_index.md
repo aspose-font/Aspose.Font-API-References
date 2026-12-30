@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/encoderreplacementfallback/encoderreplacementfallback/
 ## EncoderReplacementFallback::EncoderReplacementFallback() constructor
 
 
-منشئ يستخدم سلسلة الاستبدال "?" الافتراضية.
+منشئ يستخدم سلسلة الاستبدال الافتراضية \"?\".
 
 ```cpp
 System::Text::EncoderReplacementFallback::EncoderReplacementFallback()
@@ -24,7 +24,7 @@ System::Text::EncoderReplacementFallback::EncoderReplacementFallback()
 ## EncoderReplacementFallback::EncoderReplacementFallback(const String\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Text::EncoderReplacementFallback::EncoderReplacementFallback(const String &replacement_)

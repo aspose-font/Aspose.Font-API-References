@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::RSAPKCS1SignatureFormatter::SetKey(
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключ | System::SharedPtr\<AsymmetricAlgorithm\> | Алгоритм, из которого извлекается ключ. |
+| key | System::SharedPtr\<AsymmetricAlgorithm\> | Алгоритм, из которого извлекается ключ. |
 
 ## См. также
 

@@ -23,7 +23,7 @@ int System::Collections::Generic::SortedList<TKey, TValue>::IndexOfValue(TValue 
 
 ### ReturnValue
 
-Indice de la première occurrence de la valeur spécifiée ou -1 si non trouvée.
+[Index](../../../system/index/) of the first occurrence of specified value or -1 if not found.
 
 ## Voir aussi
 

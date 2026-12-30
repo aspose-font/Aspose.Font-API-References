@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttfheadtable/ymax/
 public short YMax { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfHeadTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

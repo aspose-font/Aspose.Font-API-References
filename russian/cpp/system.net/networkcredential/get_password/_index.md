@@ -1,8 +1,8 @@
 ---
-title: "System::Net::NetworkCredential::get_Password метод"
+title: "System::Net::NetworkCredential::get_Password method"
 linktitle: "get_Password"
 second_title: "Aspose.Font для C++"
-description: "System::Net::NetworkCredential::get_Password метод. Получает пароль в C++."
+description: "System::Net::NetworkCredential::get_Password method. Получает пароль в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.net/networkcredential/get_password/

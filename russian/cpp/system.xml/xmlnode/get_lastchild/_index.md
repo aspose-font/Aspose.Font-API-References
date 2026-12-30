@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNode::get_LastChild method"
 linktitle: "get_LastChild"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlNode::get_LastChild method. Возвращает последний дочерний узел узла в C++."
+description: "System::Xml::XmlNode::get_LastChild method. Возвращает последний дочерний узел в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.xml/xmlnode/get_lastchild/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlnode/get_lastchild/
 ## XmlNode::get_LastChild method
 
 
-Возвращает последний дочерний узел.
+Возвращает последний дочерний узел узла.
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::XmlNode::get_LastChild() final
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNode::get_LastChild() final
 
 ### ReturnValue
 
-Последний дочерний узел узла. Если такого узла нет, возвращается **nullptr**.
+Последний дочерний узел. Если такого узла нет, возвращается **nullptr**.
 
 ## См. также
 

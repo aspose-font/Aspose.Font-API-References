@@ -2,7 +2,7 @@
 title: "طريقة System::Int32::Parse"
 linktitle: "تحليل"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة Parse في فئة System::Int32 في C++."
+description: "كيفية استخدام طريقة Parse من الفئة System::Int32 في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system/int32/parse/
@@ -58,7 +58,7 @@ static int32_t System::Int32::Parse(const ReadOnlySpan<char16_t> &span, std::nul
 ## Int32::Parse(const String\&) method
 
 
-يحوّل السلسلة المحددة التي تحتوي على تمثيل عدد إلى عدد صحيح موقع 32‑بت مكافئ.
+يحوِّل السلسلة المحددة التي تحتوي على تمثيل نصي لعدد إلى عدد صحيح موقع 32-بت مكافئ.
 
 ```cpp
 static int32_t System::Int32::Parse(const String &value)
@@ -67,11 +67,11 @@ static int32_t System::Int32::Parse(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | السلسلة للتحويل. |
+| القيمة | const String\& | السلسلة للتحويل. |
 
 ### ReturnValue
 
-عدد صحيح موقع 32-بت يساوي الرقم الممثَّل بالسلسلة المحددة.
+عدد صحيح موقع 32-بت يساوي الرقم الممثّل بالسلسلة المحددة.
 
 ## انظر أيضًا
 
@@ -116,7 +116,7 @@ static int32_t System::Int32::Parse(const String &value, const SharedPtr<Globali
 ## Int32::Parse(const String\&, const SharedPtr\<IFormatProvider\>\&) method
 
 
-يحوّل السلسلة المحددة التي تحتوي على تمثيل عدد إلى عدد صحيح موقع 32‑بت مكافئ باستخدام معلومات التنسيق المقدمة.
+يحوِّل السلسلة المحددة التي تحتوي على تمثيل نصي لعدد إلى عدد صحيح موقع 32-بت مكافئ باستخدام معلومات التنسيق المقدَّمة.
 
 ```cpp
 static int32_t System::Int32::Parse(const String &value, const SharedPtr<IFormatProvider> &provider)
@@ -125,12 +125,12 @@ static int32_t System::Int32::Parse(const String &value, const SharedPtr<IFormat
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | السلسلة للتحويل. |
+| القيمة | const String\& | السلسلة للتحويل. |
 | المزود | const SharedPtr\<IFormatProvider\>\& | مؤشر إلى كائن يحتوي على معلومات تنسيق السلسلة. |
 
 ### ReturnValue
 
-عدد صحيح موقع 32-بت يساوي الرقم الممثَّل بالسلسلة المحددة.
+عدد صحيح موقع 32-بت يساوي الرقم الممثّل بالسلسلة المحددة.
 
 ## انظر أيضًا
 
@@ -179,7 +179,7 @@ static int32_t System::Int32::Parse(const String &value, Globalization::NumberSt
 ## Int32::Parse(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&) method
 
 
-يحوّل السلسلة المحددة التي تحتوي على تمثيل عدد إلى عدد صحيح موقع 32‑بت مكافئ باستخدام معلومات التنسيق المقدمة ونمط الرقم.
+يحوِّل السلسلة المحددة التي تحتوي على تمثيل نصي لعدد إلى عدد صحيح موقع 32-بت مكافئ باستخدام معلومات التنسيق المقدَّمة ونمط الرقم.
 
 ```cpp
 static int32_t System::Int32::Parse(const String &value, Globalization::NumberStyles styles, const SharedPtr<IFormatProvider> &provider)
@@ -188,13 +188,13 @@ static int32_t System::Int32::Parse(const String &value, Globalization::NumberSt
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | السلسلة للتحويل. |
-| الأنماط | Globalization::NumberStyles | تركيبة بتية من قيم تعداد NumberStyles تحدد النمط المسموح به لتمثيل السلسلة للعدد. |
+| القيمة | const String\& | السلسلة للتحويل. |
+| styles | Globalization::NumberStyles | تركيبة بتية من قيم تعداد NumberStyles التي تحدد النمط المسموح به لتمثيل العدد على شكل نص. |
 | المزود | const SharedPtr\<IFormatProvider\>\& | مؤشر إلى كائن يحتوي على معلومات تنسيق السلسلة. |
 
 ### ReturnValue
 
-عدد صحيح موقع 32-بت يساوي الرقم الممثَّل بالسلسلة المحددة.
+عدد صحيح موقع 32-بت يساوي الرقم الممثّل بالسلسلة المحددة.
 
 ## انظر أيضًا
 

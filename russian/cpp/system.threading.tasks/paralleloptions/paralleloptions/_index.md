@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Threading::Tasks::ParallelOptions::ParallelOptions"
+title: "System::Threading::Tasks::ParallelOptions::ParallelOptions constructor"
 linktitle: "ParallelOptions"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Threading::Tasks::ParallelOptions::ParallelOptions. Создаёт экземпляр ParallelOptions со значениями по умолчанию в C++."
+description: "System::Threading::Tasks::ParallelOptions::ParallelOptions constructor. Создаёт экземпляр ParallelOptions со значениями по умолчанию в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.threading.tasks/paralleloptions/paralleloptions/

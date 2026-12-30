@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Brushes::get_Salmon"
+title: "System::Drawing::Brushes::get_Salmon طريقة"
 linktitle: "get_Salmon"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Brushes::get_Salmon. تُرجع لون التعبئة الصلبة الذي قيمته الست عشرية #FFFA8072 في C++."
+description: "System::Drawing::Brushes::get_Salmon طريقة. تُرجع لون التعبئة الصلب الذي قيمته الست عشرية #FFFA8072 في C++."
 type: docs
 weight: 11800
 url: /ar/cpp/system.drawing/brushes/get_salmon/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_salmon/
 ## Brushes::get_Salmon method
 
 
-يرجع لون التعبئة الصلب الذي قيمته السداسية #FFFA8072.
+يعيد لون التعبئة الصلب الذي قيمته السداسية #FFFA8072.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Salmon()

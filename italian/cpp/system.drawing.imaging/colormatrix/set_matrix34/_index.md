@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ColorMatrix::set_Matrix34 metodo"
 linktitle: "set_Matrix34"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Imaging::ColorMatrix::set_Matrix34 metodo. Imposta un valore nella 3ª riga e nella 4ª colonna in C++."
+description: "System::Drawing::Imaging::ColorMatrix::set_Matrix34 metodo. Imposta un valore nella terza riga e nella quarta colonna in C++."
 type: docs
 weight: 4800
 url: /it/cpp/system.drawing.imaging/colormatrix/set_matrix34/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.imaging/colormatrix/set_matrix34/
 ## ColorMatrix::set_Matrix34 method
 
 
-Imposta un valore nella riga 3 e nella colonna 4.
+Imposta un valore nella terza riga e nella quinta colonna.
 
 ```cpp
 void System::Drawing::Imaging::ColorMatrix::set_Matrix34(float value)

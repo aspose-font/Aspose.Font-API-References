@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::TransformChain::GetEnumerator Methode"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font für C++"
-description: "Wie man die GetEnumerator-Methode der System::Security::Cryptography::Xml::TransformChain-Klasse in C++ verwendet."
+description: "Wie man die GetEnumerator-Methode der Klasse System::Security::Cryptography::Xml::TransformChain in C++ verwendet."
 type: docs
 weight: 400
 url: /de/cpp/system.security.cryptography.xml/transformchain/getenumerator/

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::AsnEncodedData::set_RawData"
+title: "System::Security::Cryptography::AsnEncodedData::set_RawData طريقة"
 linktitle: "set_RawData"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::AsnEncodedData::set_RawData. تعيين البيانات المشفرة الخام في C++."
+description: "System::Security::Cryptography::AsnEncodedData::set_RawData طريقة. يضبط البيانات المشفرة الخام في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.security.cryptography/asnencodeddata/set_rawdata/
@@ -19,7 +19,7 @@ void System::Security::Cryptography::AsnEncodedData::set_RawData(const ByteArray
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const ByteArrayPtr\& | مصفوفة البيانات المشفرة بتنسيق بايت. |
+| القيمة | const ByteArrayPtr\& | مصفوفة البيانات المشفرة في تنسيق بايت. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::HttpRequestHeaders::get_ConnectionClose"
+title: "System::Net::Http::Headers::HttpRequestHeaders::get_ConnectionClose طريقة"
 linktitle: "get_ConnectionClose"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::HttpRequestHeaders::get_ConnectionClose. يحصل على قيمة تشير إلى ما إذا كانت قيمة رأس ''Connection'' تحتوي على ''Close'' في C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_ConnectionClose طريقة. يحصل على قيمة تشير إلى ما إذا كانت قيمة رأس ''Connection'' تحتوي على ''Close'' في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.net.http.headers/httprequestheaders/get_connectionclose/

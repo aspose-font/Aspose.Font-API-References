@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Dns::GetHostByName طريقة"
+title: "طريقة System::Net::Dns::GetHostByName"
 linktitle: "GetHostByName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Dns::GetHostByName طريقة. معلومات RTTI في C++."
+description: "طريقة System::Net::Dns::GetHostByName. معلومات RTTI في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.net/dns/gethostbyname/
@@ -19,15 +19,15 @@ static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostByName(String hos
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| hostName | String | اسم المضيف. |
+| hostName | سلسلة | اسم المضيف. |
 
 ### ReturnValue
 
-كائن جديد تم إنشاؤه من فئة IPHostEntry-class.
+مثيل جديد من فئة IPHostEntry.
 ## ملاحظات
 
 
-ينشئ مثيلًا جديدًا من الفئة IPHostEntry-class باستخدام اسم المضيف المحدد.
+ينشئ نسخة جديدة من فئة IPHostEntry باستخدام اسم المضيف المحدد.
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

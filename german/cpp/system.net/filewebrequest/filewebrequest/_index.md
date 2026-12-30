@@ -1,8 +1,8 @@
 ---
-title: "System::Net::FileWebRequest::FileWebRequest-Konstruktor"
+title: "System::Net::FileWebRequest::FileWebRequest Konstruktor"
 linktitle: "FileWebRequest"
 second_title: "Aspose.Font für C++"
-description: "System::Net::FileWebRequest::FileWebRequest-Konstruktor. Erstellt eine neue Instanz in C++."
+description: "System::Net::FileWebRequest::FileWebRequest Konstruktor. Konstruiert eine neue Instanz in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.net/filewebrequest/filewebrequest/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/filewebrequest/filewebrequest/
 ## FileWebRequest::FileWebRequest constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::FileWebRequest::FileWebRequest(System::SharedPtr<Uri> uri)

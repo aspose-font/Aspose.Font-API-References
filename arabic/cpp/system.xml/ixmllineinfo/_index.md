@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Xml::IXmlLineInfo"
+title: "System::Xml::IXmlLineInfo class"
 linktitle: "IXmlLineInfo"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Xml::IXmlLineInfo. توفر واجهة لتمكين الفئة من إرجاع معلومات السطر والموضع في C++."
+description: "System::Xml::IXmlLineInfo class. يوفر واجهة لتمكين فئة من إرجاع معلومات السطر والموضع في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml/ixmllineinfo/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/ixmllineinfo/
 ## IXmlLineInfo class
 
 
-يوفر واجهة لتمكين فئة من إرجاع معلومات السطر والموضع.
+يوفر واجهة لتمكين الفئة من إرجاع معلومات السطر والموقع.
 
 ```cpp
 class IXmlLineInfo : public virtual System::Object
@@ -20,9 +20,9 @@ class IXmlLineInfo : public virtual System::Object
 
 | طريقة | الوصف |
 | --- | --- |
-| virtual [get_LineNumber](./get_linenumber/)() | يعيد رقم السطر الحالي. |
-| virtual [get_LinePosition](./get_lineposition/)() | يعيد موضع السطر الحالي. |
-| virtual [HasLineInfo](./haslineinfo/)() | يرجع قيمة تشير إلى ما إذا كانت الفئة يمكنها إرجاع معلومات السطر. |
+| virtual [get_LineNumber](./get_linenumber/)() | يرجع رقم السطر الحالي. |
+| virtual [get_LinePosition](./get_lineposition/)() | يرجع موضع السطر الحالي. |
+| virtual [HasLineInfo](./haslineinfo/)() | يرجع قيمة تشير إلى ما إذا كان الصنف يمكنه إرجاع معلومات السطر. |
 ## انظر أيضًا
 
 * Class [Object](../../system/object/)

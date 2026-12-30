@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSimpleContentExtension::get_AnyAttribute metodo"
 linktitle: "get_AnyAttribute"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaSimpleContentExtension::get_AnyAttribute metodo. Restituisce l'XmlSchemaAnyAttribute da utilizzare per il valore dell'attributo in C++."
+description: "System::Xml::Schema::XmlSchemaSimpleContentExtension::get_AnyAttribute method. Restituisce l'XmlSchemaAnyAttribute da utilizzare per il valore dell'attributo in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.xml.schema/xmlschemasimplecontentextension/get_anyattribute/
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaAnyAttribute> System::Xml::Schema::XmlSchemaSimpleContentExte
 
 ### ReturnValue
 
-Il [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/). Opzionale.
+Il [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/). Facoltativo.
 
 ## Vedi anche
 

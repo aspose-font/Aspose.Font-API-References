@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaCompilationSettings::XmlSchemaCompilationSettings Konstruktor"
+title: "System::Xml::Schema::XmlSchemaCompilationSettings::XmlSchemaCompilationSettings-Konstruktor"
 linktitle: "XmlSchemaCompilationSettings"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaCompilationSettings::XmlSchemaCompilationSettings Konstruktor. Initialisiert eine neue Instanz der XmlSchemaCompilationSettings Klasse in C++."
+description: "System::Xml::Schema::XmlSchemaCompilationSettings::XmlSchemaCompilationSettings-Konstruktor. Initialisiert eine neue Instanz der XmlSchemaCompilationSettings-Klasse in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.schema/xmlschemacompilationsettings/xmlschemacompilationsettings/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemacompilationsettings/xmlschemacompilation
 ## XmlSchemaCompilationSettings::XmlSchemaCompilationSettings constructor
 
 
-Initialisiert eine neue Instanz der [XmlSchemaCompilationSettings](../) Klasse.
+Initialisiert eine neue Instanz der [XmlSchemaCompilationSettings](../)-Klasse.
 
 ```cpp
 System::Xml::Schema::XmlSchemaCompilationSettings::XmlSchemaCompilationSettings()

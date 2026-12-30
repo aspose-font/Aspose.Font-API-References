@@ -19,6 +19,5 @@ DateTime System::DateTime::ToLocalTime() const
 ## Vedi anche
 
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

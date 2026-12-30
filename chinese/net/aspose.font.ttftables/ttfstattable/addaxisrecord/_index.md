@@ -8,7 +8,7 @@ url: /zh/net/aspose.font.ttftables/ttfstattable/addaxisrecord/
 ---
 ## TtfStatTable.AddAxisRecord method
 
-向表中添加 Axis Record 结构。
+向表中添加轴记录结构。
 
 ```csharp
 public void AddAxisRecord(AxisRecord axisRecord)
@@ -18,7 +18,7 @@ public void AddAxisRecord(AxisRecord axisRecord)
 | --- | --- | --- |
 | axisRecord | AxisRecord | AxisRecord 结构 |
 
-### 另见
+### 另请参阅
 
 * class [AxisRecord](../../ttfstattable.axisrecord/)
 * class [TtfStatTable](../)

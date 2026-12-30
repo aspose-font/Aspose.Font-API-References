@@ -3,7 +3,7 @@ title: "FontBBox"
 second_title: "Aspose.Font för Java API-referens"
 description: "representerar teckensnittets begränsningsruta."
 type: docs
-weight: 34
+weight: 35
 url: /sv/java/com.aspose.font/fontbbox/
 ---
 **Inheritance:**
@@ -19,10 +19,10 @@ representerar teckensnittets begränsningsruta.
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getXMax()](#getXMax--) | Hämtar XMax-värdet. |
-| [getXMin()](#getXMin--) | Hämtar XMin‑värdet. |
-| [getYMax()](#getYMax--) | Hämtar YMax‑värdet. |
-| [getYMin()](#getYMin--) | Hämtar YMin‑värdet. |
+| [getXMax()](#getXMax--) | Hämtar XMax‑värde. |
+| [getXMin()](#getXMin--) | Hämtar XMin‑värde. |
+| [getYMax()](#getYMax--) | Hämtar YMax‑värde. |
+| [getYMin()](#getYMin--) | Hämtar YMin‑värde. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -61,40 +61,40 @@ public double getXMax()
 ```
 
 
-Hämtar XMax-värdet.
+Hämtar XMax‑värde.
 
 **Returns:**
-double – XMax‑värdet.
+double - XMax‑värde.
 ### getXMin() {#getXMin--}
 ```
 public double getXMin()
 ```
 
 
-Hämtar XMin‑värdet.
+Hämtar XMin‑värde.
 
 **Returns:**
-double – XMin‑värdet.
+double - XMin‑värde.
 ### getYMax() {#getYMax--}
 ```
 public double getYMax()
 ```
 
 
-Hämtar YMax‑värdet.
+Hämtar YMax‑värde.
 
 **Returns:**
-double – YMax‑värdet.
+double - YMax‑värde.
 ### getYMin() {#getYMin--}
 ```
 public double getYMin()
 ```
 
 
-Hämtar YMin‑värdet.
+Hämtar YMin‑värde.
 
 **Returns:**
-double – YMin‑värdet.
+double - YMin‑värde.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

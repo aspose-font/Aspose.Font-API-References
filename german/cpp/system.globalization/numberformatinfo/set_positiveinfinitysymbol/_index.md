@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::set_PositiveInfinitySymbol Methode"
 linktitle: "set_PositiveInfinitySymbol"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::NumberFormatInfo::set_PositiveInfinitySymbol Methode. Setzt das Symbol für positive Unendlichkeit in C++."
+description: "System::Globalization::NumberFormatInfo::set_PositiveInfinitySymbol Methode. Legt das Symbol für positive Unendlichkeit in C++ fest."
 type: docs
 weight: 5800
 url: /de/cpp/system.globalization/numberformatinfo/set_positiveinfinitysymbol/

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNodeReader::get_SchemaInfo طريقة"
 linktitle: "get_SchemaInfo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlNodeReader::get_SchemaInfo طريقة. يرجع معلومات المخطط التي تم تعيينها للعقدة الحالية في C++."
+description: "System::Xml::XmlNodeReader::get_SchemaInfo طريقة. تُرجع معلومات المخطط التي تم تعيينها للعقدة الحالية في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.xml/xmlnodereader/get_schemainfo/

@@ -1,8 +1,8 @@
 ---
-title: "System::Runtime::Serialization::SerializationInfo::AddValue metodo"
+title: "Metodo System::Runtime::Serialization::SerializationInfo::AddValue"
 linktitle: "AddValue"
 second_title: "Aspose.Font per C++"
-description: "System::Runtime::Serialization::SerializationInfo::AddValue metodo. Inserisce un valore booleano. Non implementato in C++."
+description: "System::Runtime::Serialization::SerializationInfo::AddValue method. Inserisce un valore booleano. Non implementato in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.runtime.serialization/serializationinfo/addvalue/
@@ -10,7 +10,7 @@ url: /it/cpp/system.runtime.serialization/serializationinfo/addvalue/
 ## SerializationInfo::AddValue(const System::String\&, bool) method
 
 
-Inserisce valore booleano. Non implementato.
+Imposta valore booleano. Not implemented.
 
 ```cpp
 void System::Runtime::Serialization::SerializationInfo::AddValue(const System::String &name, bool value)
@@ -31,7 +31,7 @@ void System::Runtime::Serialization::SerializationInfo::AddValue(const System::S
 ## SerializationInfo::AddValue(const System::String\&, const System::SharedPtr\<System::Object\>\&) method
 
 
-Inserisce valore oggetto. Non implementato.
+Imposta valore oggetto. Not implemented.
 
 ```cpp
 void System::Runtime::Serialization::SerializationInfo::AddValue(const System::String &name, const System::SharedPtr<System::Object> &value)
@@ -54,7 +54,7 @@ void System::Runtime::Serialization::SerializationInfo::AddValue(const System::S
 ## SerializationInfo::AddValue(const System::String\&, const System::SharedPtr\<System::Object\>\&, const System::TypeInfo\&) method
 
 
-Inserisce valore oggetto con tipo specificato. Non implementato.
+Imposta valore oggetto con tipo specificato. Not implemented.
 
 ```cpp
 void System::Runtime::Serialization::SerializationInfo::AddValue(const System::String &name, const System::SharedPtr<System::Object> &value, const System::TypeInfo &type)
@@ -65,7 +65,7 @@ void System::Runtime::Serialization::SerializationInfo::AddValue(const System::S
 | --- | --- | --- |
 | nome | const System::String\& | Nome del valore. |
 | valore | const System::SharedPtr\<System::Object\>\& | Valore da inserire. |
-| tipo | const System::TypeInfo\& | Il tipo del valore da inserire. |
+| tipo | const System::TypeInfo\& | Il Tipo del valore da inserire. |
 
 ## Vedi anche
 
@@ -79,7 +79,7 @@ void System::Runtime::Serialization::SerializationInfo::AddValue(const System::S
 ## SerializationInfo::AddValue(const System::String\&, float) method
 
 
-Inserisce valore float. Non implementato.
+Imposta valore float. Not implemented.
 
 ```cpp
 void System::Runtime::Serialization::SerializationInfo::AddValue(const System::String &name, float value)
@@ -100,7 +100,7 @@ void System::Runtime::Serialization::SerializationInfo::AddValue(const System::S
 ## SerializationInfo::AddValue(const System::String\&, short) method
 
 
-Inserisce valore short. Non implementato.
+Imposta valore short. Not implemented.
 
 ```cpp
 void System::Runtime::Serialization::SerializationInfo::AddValue(const System::String &name, short value)

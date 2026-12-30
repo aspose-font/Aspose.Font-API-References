@@ -1,9 +1,9 @@
 ---
 title: "StreamSource"
 second_title: "Aspose.Font för Java API-referens"
-description: "Definierar ett sätt att hämta en filström när den behövs."
+description: "Definierar ett sätt att få en filström när den behövs."
 type: docs
-weight: 74
+weight: 82
 url: /sv/java/com.aspose.font/streamsource/
 ---
 **Inheritance:**
@@ -12,26 +12,26 @@ java.lang.Object
 public abstract class StreamSource
 ```
 
-Definierar ett sätt att hämta en filström när den behövs.
+Definierar ett sätt att få en filström när den behövs.
 ## Konstruktörer
 
 | Konstruktor | Beskrivning |
 | --- | --- |
-| [StreamSource()](#StreamSource--) | Initierar instans av strömkälla. |
+| [StreamSource()](#StreamSource--) | Initierar stream source-instans. |
 ## Metoder
 
 | Metod | Beskrivning |
 | --- | --- |
-| [deepClone()](#deepClone--) | Klonar strömkälla-objektet. |
+| [deepClone()](#deepClone--) | Klonar strömkällobjektet. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getFontStream()](#getFontStream--) | Returnerar teckensnittström. |
-| [getOffset()](#getOffset--) | Hämtar förskjutning i källan. |
+| [getOffset()](#getOffset--) | Hämtar förskjutning inuti källan. |
 | [hashCode()](#hashCode--) |  |
-| [mustCloseAfterUse()](#mustCloseAfterUse--) | Avärvade klasser kan förhindra att strömmen stängs. |
+| [mustCloseAfterUse()](#mustCloseAfterUse--) | Arvingarna kan förhindra att strömmen stängs. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setOffset(long value)](#setOffset-long-) | Ställer in förskjutning i källan. |
+| [setOffset(long value)](#setOffset-long-) | Ställer in förskjutning inuti källan. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -42,7 +42,7 @@ public StreamSource()
 ```
 
 
-Initierar instans av strömkälla.
+Initierar stream source-instans.
 
 ### deepClone() {#deepClone--}
 ```
@@ -50,10 +50,10 @@ public abstract Object deepClone()
 ```
 
 
-Klonar strömkälla-objektet.
+Klonar strömkällobjektet.
 
 **Returns:**
-java.lang.Object - Kopia av strömkälla-objektet.
+java.lang.Object - Kopia av strömkällobjektet.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)
@@ -95,10 +95,10 @@ public long getOffset()
 ```
 
 
-Hämtar förskjutning i källan.
+Hämtar förskjutning inuti källan.
 
 **Returns:**
-long - Förskjutning i källan.
+long - Förskjutning inuti källan.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -115,10 +115,10 @@ public boolean mustCloseAfterUse()
 ```
 
 
-Avärvade klasser kan förhindra att strömmen stängs. Returnerar true om strömkälla vill att strömmen stängs efter användning. Annars returneras false.
+Arvingarna kan förhindra att strömmen stängs. Returnerar true om strömkällan vill att strömmen ska stängas efter användning. Returnerar annars false.
 
 **Returns:**
-boolean - True om strömkälla vill att strömmen stängs efter användning, annars false.
+boolean - True om strömkällan vill att strömmen ska stängas efter användning, annars false.
 ### notify() {#notify--}
 ```
 public final native void notify()
@@ -141,12 +141,12 @@ public void setOffset(long value)
 ```
 
 
-Ställer in förskjutning i källan.
+Ställer in förskjutning inuti källan.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| värde | long | Förskjutning i källan. |
+| värde | long | Förskjutning inuti källan. |
 
 ### toString() {#toString--}
 ```

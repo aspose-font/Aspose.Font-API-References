@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::PathGradientBrush::TranslateTransform méthode"
 linktitle: "TranslateTransform"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::TranslateTransform méthode. Déplace la transformation géométrique locale selon les dimensions spécifiées dans l'ordre spécifié en C++."
+description: "System::Drawing::Drawing2D::PathGradientBrush::TranslateTransform méthode. Déplace la transformation géométrique locale des dimensions spécifiées dans l'ordre spécifié en C++."
 type: docs
 weight: 2600
 url: /fr/cpp/system.drawing.drawing2d/pathgradientbrush/translatetransform/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/pathgradientbrush/translatetransform/
 ## PathGradientBrush::TranslateTransform method
 
 
-Déplace la transformation géométrique locale selon les dimensions spécifiées dans l'ordre spécifié.
+Déplace la transformation géométrique locale des dimensions spécifiées dans l'ordre spécifié.
 
 ```cpp
 void System::Drawing::Drawing2D::PathGradientBrush::TranslateTransform(float dx, float dy, Drawing2D::MatrixOrder order=Drawing2D::MatrixOrder::Prepend)
@@ -19,8 +19,8 @@ void System::Drawing::Drawing2D::PathGradientBrush::TranslateTransform(float dx,
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| dx | float | La valeur de translation en x |
-| dy | float | La valeur de translation en y |
+| dx | float | La valeur de la translation en x |
+| dy | float | La valeur de la translation en y |
 | ordre | Drawing2D::MatrixOrder | Spécifie l'ordre de l'opération |
 
 ## Voir aussi

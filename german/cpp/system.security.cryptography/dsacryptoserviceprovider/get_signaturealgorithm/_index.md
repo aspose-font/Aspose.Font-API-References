@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/dsacryptoserviceprovider/get_signature
 ## DSACryptoServiceProvider::get_SignatureAlgorithm method
 
 
-Ruft den zu verwendenden Signaturalgorithmus ab.
+Liefert den zu verwendenden Signatur‑Algorithmus.
 
 ```cpp
 String System::Security::Cryptography::DSACryptoServiceProvider::get_SignatureAlgorithm() override

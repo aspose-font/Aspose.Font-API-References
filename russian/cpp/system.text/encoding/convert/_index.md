@@ -1,6 +1,6 @@
 ---
 title: "System::Text::Encoding::Convert метод"
-linktitle: "Convert"
+linktitle: "Конвертировать"
 second_title: "Aspose.Font для C++"
 description: "System::Text::Encoding::Convert метод. Преобразует байты между двумя кодировками в C++."
 type: docs

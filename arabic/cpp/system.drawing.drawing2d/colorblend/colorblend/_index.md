@@ -2,7 +2,7 @@
 title: "منشئ System::Drawing::Drawing2D::ColorBlend::ColorBlend"
 linktitle: "ColorBlend"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Drawing::Drawing2D::ColorBlend::ColorBlend. يُنشئ نسخة جديدة من فئة ColorBlend في C++."
+description: "منشئ System::Drawing::Drawing2D::ColorBlend::ColorBlend. ينشئ مثيلاً جديداً لفئة ColorBlend في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing.drawing2d/colorblend/colorblend/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/colorblend/colorblend/
 ## ColorBlend::ColorBlend() constructor
 
 
-يُنشئ نسخة جديدة من الفئة [ColorBlend](../).
+ينشئ مثيلاً جديدًا من الفئة [ColorBlend](../).
 
 ```cpp
 System::Drawing::Drawing2D::ColorBlend::ColorBlend()
@@ -24,7 +24,7 @@ System::Drawing::Drawing2D::ColorBlend::ColorBlend()
 ## ColorBlend::ColorBlend(int) constructor
 
 
-يُنشئ نسخة جديدة من الفئة [Blend](../../blend/).
+ينشئ مثيلاً جديدًا من الفئة [Blend](../../blend/).
 
 ```cpp
 System::Drawing::Drawing2D::ColorBlend::ColorBlend(int count)
@@ -33,7 +33,7 @@ System::Drawing::Drawing2D::ColorBlend::ColorBlend(int count)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| count | int | عدد العناصر في مصفوفات Colors و Positions. |
+| عدد | int | عدد العناصر في مصفوفات Colors و Positions. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::StringFormat::StringFormat yapıcı"
+title: "System::Drawing::StringFormat::StringFormat constructor"
 linktitle: "StringFormat"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::StringFormat::StringFormat yapıcı. C++'da StringFormat sınıfının yeni bir örneğini oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::StringFormat::StringFormat constructor. C++'ta StringFormat sınıfının yeni bir örneğini oluşturur."
 type: docs
 weight: 100
 url: /tr/cpp/system.drawing/stringformat/stringformat/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/stringformat/stringformat/
 ## StringFormat::StringFormat() constructor
 
 
-[StringFormat](../) sınıfının yeni bir örneğini oluşturur.
+Yeni bir [StringFormat](../) sınıf örneği oluşturur.
 
 ```cpp
 System::Drawing::StringFormat::StringFormat()
@@ -39,13 +39,12 @@ System::Drawing::StringFormat::StringFormat(const SharedPtr<StringFormat> &forma
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [StringFormat](../)
-* Class [StringFormat](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringFormat::StringFormat(StringFormatFlags, int32_t) constructor
 
 
-Belirtilen format bayrakları ve dil ile [StringFormat](../) sınıfının yeni bir örneğini oluşturur.
+Belirtilen format bayrakları ve dil ile yeni bir [StringFormat](../) sınıf örneği oluşturur.
 
 ```cpp
 System::Drawing::StringFormat::StringFormat(StringFormatFlags options, int32_t language=0)

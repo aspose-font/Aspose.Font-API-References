@@ -19,7 +19,7 @@ bool System::Threading::Thread::get_IsThreadPoolThread()
 
 ### ReturnValue
 
-True, если поток является частью [ThreadPool](../../threadpool/), иначе false.
+True, если поток является частью [ThreadPool](../../threadpool/), false в противном случае.
 
 ## См. также
 

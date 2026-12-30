@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap::Code::Client campo"
-linktitle: "Cliente"
+title: "Campo System::Web::Services::Soap::Code::Client"
+linktitle: "Client"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Soap::Code::Client campo. La rappresentazione stringa del codice SOAP ''Client'' in C++."
+description: "Campo System::Web::Services::Soap::Code::Client. La rappresentazione stringa del codice SOAP ''Client'' in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.web.services/soap/code/client/

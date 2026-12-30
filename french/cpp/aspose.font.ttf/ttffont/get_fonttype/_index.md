@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Ttf::TtfFont::get_FontType méthode"
-linktitle: "obtenir_TypeDePolice"
+linktitle: "get_FontType"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Ttf::TtfFont::get_FontType méthode. Obtient le type de police. Retourne la valeur FontType.TTF en C++."
+description: "Aspose::Font::Ttf::TtfFont::get_FontType method. Obtient le type de police. Retourne la valeur FontType.TTF en C++."
 type: docs
 weight: 900
 url: /fr/cpp/aspose.font.ttf/ttffont/get_fonttype/

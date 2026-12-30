@@ -1,5 +1,5 @@
 ---
-title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_ResponseElementName-Methode"
+title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_ResponseElementName method"
 linktitle: "set_ResponseElementName"
 second_title: "Aspose.Font für C++"
 description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_ResponseElementName-Methode. Legt den Namen des XML-Elements fest, das mit der SOAP-Antwort verknüpft ist, in C++."
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soapdocumentmethodattribute/set_respo
 ## SoapDocumentMethodAttribute::set_ResponseElementName method
 
 
-Legt den Namen des XML-Elements fest, das mit der SOAP-Antwort verknüpft ist.
+Setzt den Namen des XML-Elements, das mit der SOAP-Antwort verknüpft ist.
 
 ```cpp
 void System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_ResponseElementName(String value)

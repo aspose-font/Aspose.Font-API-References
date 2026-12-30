@@ -25,7 +25,6 @@ Oggetto algoritmo.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [AsymmetricAlgorithm](../)
-* Class [AsymmetricAlgorithm](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## AsymmetricAlgorithm::Create(const String\&) method
@@ -40,7 +39,7 @@ static SharedPtr<AsymmetricAlgorithm> System::Security::Cryptography::Asymmetric
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| alg_name | const String\& | Nome algoritmo. |
+| alg_name | const String\\& | Nome dell'algoritmo. |
 
 ### ReturnValue
 
@@ -49,7 +48,6 @@ Oggetto algoritmo.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AsymmetricAlgorithm](../)
 * Class [String](../../../system/string/)
 * Class [AsymmetricAlgorithm](../)
 * Namespace [System::Security::Cryptography](../../)

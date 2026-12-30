@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::ICollection::get_Count Methode"
 linktitle: "get_Count"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::ICollection::get_Count Methode. Gibt die Anzahl der Elemente in der Sammlung in C++ zurück."
+description: "System::Collections::Generic::ICollection::get_Count Methode. Ermittelt die Anzahl der Elemente in der Sammlung in C++."
 type: docs
 weight: 700
 url: /de/cpp/system.collections.generic/icollection/get_count/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/icollection/get_count/
 ## ICollection::get_Count method
 
 
-Ermittelt die Anzahl der Elemente in der Sammlung.
+Liefert die Anzahl der Elemente in der Sammlung.
 
 ```cpp
 virtual int System::Collections::Generic::ICollection<T>::get_Count() const =0

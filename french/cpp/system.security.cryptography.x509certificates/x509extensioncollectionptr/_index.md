@@ -4,13 +4,13 @@ linktitle: "X509ExtensionCollectionPtr"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr classe. Pointeur vers une collection d'extensions X509. Ce type est un pointeur pour gérer la suppression d'autres objets. Il doit être alloué sur la pile et passé aux fonctions soit par valeur, soit par référence constante en C++."
 type: docs
-weight: 1400
+weight: 1700
 url: /fr/cpp/system.security.cryptography.x509certificates/x509extensioncollectionptr/
 ---
 ## X509ExtensionCollectionPtr class
 
 
-Pointeur vers une collection d'extensions X509. Ce type est un pointeur permettant de gérer la suppression d'autres objets. Il doit être alloué sur la pile et transmis aux fonctions soit par valeur, soit par référence constante.
+Pointeur vers une collection d'extensions X509. Ce type est un pointeur permettant de gérer la suppression d'autres objets. Il doit être alloué sur la pile et passé aux fonctions soit par valeur, soit par référence constante.
 
 ```cpp
 class X509ExtensionCollectionPtr : public System::SmartPtr<T0>

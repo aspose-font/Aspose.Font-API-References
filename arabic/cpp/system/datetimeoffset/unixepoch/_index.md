@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetimeoffset/unixepoch/
 ## UnixEpoch field
 
 
-يحصل على بداية حقبة يونكس.
+يسترجع بداية حقبة يونكس.
 
 ```cpp
 static const DateTimeOffset System::DateTimeOffset::UnixEpoch

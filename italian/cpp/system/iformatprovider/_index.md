@@ -1,16 +1,16 @@
 ---
-title: "System::IFormatProvider classe"
+title: "classe System::IFormatProvider"
 linktitle: "IFormatProvider"
 second_title: "Aspose.Font per C++"
-description: "classe System::IFormatProvider. Definisce un metodo che fornisce informazioni di formattazione. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject() . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "Classe System::IFormatProvider. Definisce un metodo che fornisce informazioni di formattazione. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
-weight: 3800
+weight: 4100
 url: /it/cpp/system/iformatprovider/
 ---
 ## IFormatProvider class
 
 
-Definisce un metodo che fornisce informazioni di formattazione. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Definisce un metodo che fornisce informazioni di formattazione. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class IFormatProvider : public virtual System::Object

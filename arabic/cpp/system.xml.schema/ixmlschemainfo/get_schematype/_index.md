@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::IXmlSchemaInfo::get_SchemaType"
+title: "System::Xml::Schema::IXmlSchemaInfo::get_SchemaType طريقة"
 linktitle: "get_SchemaType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::IXmlSchemaInfo::get_SchemaType. تُعيد نوع مخطط تعريف XML الثابت (XSD) لهذا العقدة XML التي تم التحقق منها في C++."
+description: "System::Xml::Schema::IXmlSchemaInfo::get_SchemaType طريقة. تُرجع نوع مخطط تعريف XML الثابت (XSD) لهذه العقدة XML التي تم التحقق منها في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml.schema/ixmlschemainfo/get_schematype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/ixmlschemainfo/get_schematype/
 ## IXmlSchemaInfo::get_SchemaType method
 
 
-يرجع نوع المخطط الثابت للغة تعريف مخطط XML (XSD) لهذا العقد XML المُتحقق منه.
+تُرجع نوع مخطط تعريف لغة XML [Schema](../../) الثابت (XSD) لهذه العقدة XML التي تم التحقق منها.
 
 ```cpp
 virtual SharedPtr<XmlSchemaType> System::Xml::Schema::IXmlSchemaInfo::get_SchemaType()=0
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlSchemaType> System::Xml::Schema::IXmlSchemaInfo::get_Schema
 
 ### ReturnValue
 
-نوع [XmlSchemaType](../../xmlschematype/) لهذا العقدة XML التي تم التحقق منها.
+نوع [XmlSchemaType](../../xmlschematype/) لهذه العقدة XML التي تم التحقق منها.
 
 ## انظر أيضًا
 

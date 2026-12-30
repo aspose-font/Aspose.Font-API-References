@@ -2,7 +2,7 @@
 title: "System::Collections::Concurrent::ConcurrentDictionary::get_KeysInternal-Methode"
 linktitle: "get_KeysInternal"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Concurrent::ConcurrentDictionary::get_KeysInternal-Methode. Gibt eine Wrapper‑Sammlung zurück, um auf die Dictionary‑Schlüssel in C++ zuzugreifen."
+description: "System::Collections::Concurrent::ConcurrentDictionary::get_KeysInternal-Methode. Gibt die Wrapper-Collection zurück, um auf die Dictionary-Schlüssel in C++ zuzugreifen."
 type: docs
 weight: 400
 url: /de/cpp/system.collections.concurrent/concurrentdictionary/get_keysinternal/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.concurrent/concurrentdictionary/get_keysinternal
 ## ConcurrentDictionary::get_KeysInternal method
 
 
-Erhält die Wrapper-Sammlung, um auf die Wörterbuchschlüssel zuzugreifen.
+Erhält die Wrapper‑Sammlung zum Zugriff auf die Wörterbuch‑Schlüssel.
 
 ```cpp
 virtual SharedPtr<typename ThisType::KeyCollection> System::Collections::Concurrent::ConcurrentDictionary<TKey, TValue>::get_KeysInternal() const override

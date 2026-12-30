@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::SecurityElement::get_Text"
+title: "System::Security::SecurityElement::get_Text metodo"
 linktitle: "get_Text"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::SecurityElement::get_Text. Ottiene il testo interno del tag in C++."
+description: "System::Security::SecurityElement::get_Text metodo. Ottiene il testo interno del tag in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.security/securityelement/get_text/

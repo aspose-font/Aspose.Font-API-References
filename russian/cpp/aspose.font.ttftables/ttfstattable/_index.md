@@ -34,16 +34,16 @@ class TtfStatTable : public Aspose::Font::TtfTables::TtfTableBase
 
 | Метод | Описание |
 | --- | --- |
-| [AddAxisRecord](./addaxisrecord/)(System::SharedPtr\<TtfStatTable::AxisRecord\>) | Добавляет структуру Axis Record в таблицу. |
-| [AddAxisValueTable](./addaxisvaluetable/)(System::SharedPtr\<TtfStatTable::AxisValueTableBase\>) | Добавляет структуру Axis Value Table в таблицу. |
+| [AddAxisRecord](./addaxisrecord/)(const System::SharedPtr\<TtfStatTable::AxisRecord\>\&) | Добавляет структуру Axis Record в таблицу. |
+| [AddAxisValueTable](./addaxisvaluetable/)(const System::SharedPtr\<TtfStatTable::AxisValueTableBase\>\&) | Добавляет структуру Axis Value Table в таблицу. |
 | [ClearAxisRecords](./clearaxisrecords/)() | Удаляет все записи осей из таблицы. |
 | [ClearAxisValueTables](./clearaxisvaluetables/)() | Удаляет все таблицы значений осей из таблицы. |
-| [get_AxisRecords](./get_axisrecords/)() | Возвращает массив осей дизайна. Массив осей — это массив структур типа Axis Record. Спецификация: запись оси предоставляет информацию об одной оси дизайна. |
+| [get_AxisRecords](./get_axisrecords/)() | Возвращает массив осей дизайна. Массив осей — это массив структур типа Axis Record. Spec: запись оси предоставляет информацию об одной оси дизайна. |
 | [get_AxisValueCount](./get_axisvaluecount/)() | Возвращает количество таблиц значений осей. |
-| [get_AxisValueTables](./get_axisvaluetables/)() | Возвращает массив таблиц Axis Value Tables. Спецификация: таблицы Axis Value Tables предоставляют детали конкретного значения атрибута стиля на определённой оси вариации дизайна, либо комбинацию значений осей вариации дизайна, а также связь этих значений с метками, используемыми в качестве элементов в названиях подсемейств. |
-| [get_DesignAxisCount](./get_designaxiscount/)() | Возвращает количество записей осей. Спецификация: в шрифте с таблицей 'fvar' это значение должно быть больше или равно значению axisCount в таблице 'fvar'. Во всех шрифтах оно должно быть больше нуля, если axisValueCount больше нуля. |
-| [get_ElidedFallbackName](./get_elidedfallbackname/)() | Спецификация: имя, используемое как резервное, когда проекция имён в конкретную модель шрифта приводит к названию подсемейства, содержащему только удаляемые элементы. |
-| [get_ElidedFallbackNameId](./get_elidedfallbacknameid/)() | Спецификация: идентификатор имени, используемый как резервный, когда проекция имён в конкретную модель шрифта приводит к названию подсемейства, содержащему только удаляемые элементы. |
+| [get_AxisValueTables](./get_axisvaluetables/)() | Возвращает массив таблиц значений осей. Spec: таблицы значений осей предоставляют детали относительно конкретного значения атрибута стиля на определённой оси вариации дизайна, либо комбинации значений осей вариаций дизайна, и отношения этих значений к меткам, используемым как элементы в названиях подсемейств. |
+| [get_DesignAxisCount](./get_designaxiscount/)() | Возвращает количество записей осей. Spec: в шрифте с таблицей 'fvar' это значение должно быть больше или равно значению axisCount в таблице 'fvar'. Во всех шрифтах должно быть больше нуля, если axisValueCount больше нуля. |
+| [get_ElidedFallbackName](./get_elidedfallbackname/)() | Spec: имя, используемое в качестве резервного, когда проекция имён в конкретную модель шрифта приводит к названию подсемейства, содержащему только опускаемые элементы. |
+| [get_ElidedFallbackNameId](./get_elidedfallbacknameid/)() | Spec: идентификатор имени, используемый в качестве резервного, когда проекция имён в конкретную модель шрифта приводит к названию подсемейства, содержащему только опускаемые элементы. |
 | static [get_Tag](./get_tag/)() | Получает тег таблицы. |
 ## См. также
 

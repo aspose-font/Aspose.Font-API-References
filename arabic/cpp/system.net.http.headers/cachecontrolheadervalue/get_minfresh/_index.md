@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/cachecontrolheadervalue/get_minfresh/
 ## CacheControlHeaderValue::get_MinFresh method
 
 
-يحصل على القيمة التي تحدد عمر الصلاحية.
+يحصل على القيمة التي تحدد مدة صلاحية البيانات.
 
 ```cpp
 Nullable<TimeSpan> System::Net::Http::Headers::CacheControlHeaderValue::get_MinFresh()

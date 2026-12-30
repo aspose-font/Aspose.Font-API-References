@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CultureInfo::GetCultureInfoByIetfLanguageTag-Methode"
+title: "System::Globalization::CultureInfo::GetCultureInfoByIetfLanguageTag Methode"
 linktitle: "GetCultureInfoByIetfLanguageTag"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::CultureInfo::GetCultureInfoByIetfLanguageTag-Methode. Veraltet. Ruft ein schreibgeschütztes CultureInfo-Objekt anhand des angegebenen RFC‑4646-Sprachtags in C++ ab."
+description: "System::Globalization::CultureInfo::GetCultureInfoByIetfLanguageTag Methode. Veraltet. Gibt ein schreibgeschütztes CultureInfo-Objekt anhand des angegebenen RFC‑4646-Sprach-Tags in C++ zurück."
 type: docs
 weight: 4300
 url: /de/cpp/system.globalization/cultureinfo/getcultureinfobyietflanguagetag/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/cultureinfo/getcultureinfobyietflanguagetag/
 ## CultureInfo::GetCultureInfoByIetfLanguageTag method
 
 
-Veraltet. Ruft ein schreibgeschütztes [CultureInfo](../)-Objekt anhand des angegebenen RFC‑4646-Sprachtags ab.
+Veraltet. Gibt ein schreibgeschütztes [CultureInfo](../) Objekt anhand des angegebenen RFC‑4646-Sprach-Tags zurück.
 
 ```cpp
 static CultureInfoPtr System::Globalization::CultureInfo::GetCultureInfoByIetfLanguageTag(const String &name)

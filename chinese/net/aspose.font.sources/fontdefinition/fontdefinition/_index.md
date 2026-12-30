@@ -1,7 +1,7 @@
 ---
 title: "FontDefinition.FontDefinition"
 second_title: "Aspose.Font for .NET API 参考"
-description: "FontDefinition 构造函数。创建单文件字体定义。"
+description: "FontDefinition 构造函数。创建单文件字体定义"
 type: docs
 weight: 10
 url: /zh/net/aspose.font.sources/fontdefinition/fontdefinition/
@@ -18,9 +18,9 @@ public FontDefinition(FontType fontType, string fileExtension, StreamSource stre
 | --- | --- | --- |
 | fontType | FontType | 字体类型。 |
 | fileExtension | String | 字体文件扩展名。 |
-| streamSource | StreamSource | 字体流来源。 |
+| streamSource | StreamSource | 字体流源。 |
 
-### 另见
+### 另请参阅
 
 * enum [FontType](../../../aspose.font/fonttype/)
 * class [StreamSource](../../streamsource/)
@@ -41,9 +41,9 @@ public FontDefinition(FontType fontType, StreamSource streamSource)
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | fontType | FontType | 字体类型。 |
-| streamSource | StreamSource | 字体流来源。 |
+| streamSource | StreamSource | 字体流源。 |
 
-### 另见
+### 另请参阅
 
 * enum [FontType](../../../aspose.font/fonttype/)
 * class [StreamSource](../../streamsource/)
@@ -67,9 +67,9 @@ public FontDefinition(string fontName, FontType fontType, string fileExtension,
 | fontName | String | 字体名称。 |
 | fontType | FontType | 字体类型。 |
 | fileExtension | String | 字体文件扩展名。 |
-| streamSource | StreamSource | 字体流来源。 |
+| streamSource | StreamSource | 字体流源。 |
 
-### 另见
+### 另请参阅
 
 * enum [FontType](../../../aspose.font/fonttype/)
 * class [StreamSource](../../streamsource/)
@@ -92,7 +92,7 @@ public FontDefinition(FontType fontType, FontFileDefinition fileDefinition)
 | fontType | FontType | 字体类型。 |
 | fileDefinition | FontFileDefinition | FontFileDefinition. |
 
-### 另见
+### 另请参阅
 
 * enum [FontType](../../../aspose.font/fonttype/)
 * class [FontFileDefinition](../../fontfiledefinition/)
@@ -116,7 +116,7 @@ public FontDefinition(string fontName, FontType fontType, FontFileDefinition fil
 | fontType | FontType | 字体类型。 |
 | fileDefinition | FontFileDefinition | FontFileDefinition. |
 
-### 另见
+### 另请参阅
 
 * enum [FontType](../../../aspose.font/fonttype/)
 * class [FontFileDefinition](../../fontfiledefinition/)
@@ -142,7 +142,7 @@ public FontDefinition(string fontName, string postscriptName, FontType fontType,
 | fontType | FontType | 字体类型。 |
 | fileDefinition | FontFileDefinition | FontFileDefinition. |
 
-### 另见
+### 另请参阅
 
 * enum [FontType](../../../aspose.font/fonttype/)
 * class [FontFileDefinition](../../fontfiledefinition/)
@@ -165,7 +165,7 @@ public FontDefinition(FontType fontType, FontFileDefinition[] fileDefinitions)
 | fontType | FontType | 字体类型。 |
 | fileDefinitions | FontFileDefinition[] | FontFileDefinition 对象的数组。 |
 
-### 另见
+### 另请参阅
 
 * enum [FontType](../../../aspose.font/fonttype/)
 * class [FontFileDefinition](../../fontfiledefinition/)
@@ -191,7 +191,7 @@ public FontDefinition(string fontName, string postscriptName, FontType fontType,
 | fontType | FontType | 字体类型。 |
 | fileDefinitions | FontFileDefinition[] | FontFileDefinition 对象的数组。 |
 
-### 另见
+### 另请参阅
 
 * enum [FontType](../../../aspose.font/fonttype/)
 * class [FontFileDefinition](../../fontfiledefinition/)
@@ -217,7 +217,7 @@ public FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscr
 | fontType | FontType | 字体类型。 |
 | fileDefinition | FontFileDefinition | FontFileDefinition. |
 
-### 另见
+### 另请参阅
 
 * class [MultiLanguageString](../../../aspose.font/multilanguagestring/)
 * enum [FontType](../../../aspose.font/fonttype/)
@@ -244,7 +244,7 @@ public FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscr
 | fontType | FontType | 字体类型。 |
 | fileDefinitions | FontFileDefinition[] | FontFileDefinition 对象的数组。 |
 
-### 另见
+### 另请参阅
 
 * class [MultiLanguageString](../../../aspose.font/multilanguagestring/)
 * enum [FontType](../../../aspose.font/fonttype/)

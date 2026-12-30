@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::JapaneseCalendar::JapaneseCalendar-Konstruktor"
+title: "System::Globalization::JapaneseCalendar::JapaneseCalendar Konstruktor"
 linktitle: "JapaneseCalendar"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::JapaneseCalendar::JapaneseCalendar-Konstruktor. Konstruktor in C++."
+description: "System::Globalization::JapaneseCalendar::JapaneseCalendar Konstruktor. Konstruktor in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.globalization/japanesecalendar/japanesecalendar/

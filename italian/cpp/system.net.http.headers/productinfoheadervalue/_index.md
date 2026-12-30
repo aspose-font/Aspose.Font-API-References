@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ProductInfoHeaderValue classe"
+title: "classe System::Net::Http::Headers::ProductInfoHeaderValue"
 linktitle: "ProductInfoHeaderValue"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::ProductInfoHeaderValue classe. Rappresenta un prodotto o un commento in un valore dell'intestazione ''User-Agent''. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e usare questo puntatore per passarla alle funzioni come argomento in C++."
+description: "classe System::Net::Http::Headers::ProductInfoHeaderValue. Rappresenta un prodotto o un commento in un valore dell'intestazione ''User-Agent''. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject() function. Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system.net.http.headers/productinfoheadervalue/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/productinfoheadervalue/
 ## ProductInfoHeaderValue class
 
 
-Rappresenta un prodotto o un commento in un valore dell'intestazione 'User-Agent'. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/) . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usare questo puntatore per passarla alle funzioni come argomento.
+Rappresenta un prodotto o un commento in un valore dell'intestazione 'User-Agent'. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/) function. Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class ProductInfoHeaderValue : public System::ICloneable
@@ -29,8 +29,8 @@ class ProductInfoHeaderValue : public System::ICloneable
 | [ProductInfoHeaderValue](./productinfoheadervalue/)(String, String) | Crea una nuova istanza. |
 | [ProductInfoHeaderValue](./productinfoheadervalue/)(System::SharedPtr\<ProductHeaderValue\>) | Crea una nuova istanza. |
 | [ProductInfoHeaderValue](./productinfoheadervalue/)(String) | Crea una nuova istanza. |
-| [ToString](./tostring/)() const override | Analogo del metodo C# [Object.ToString()](../../system/object/tostring/). Consente la conversione di oggetti personalizzati in stringa. |
-| static [TryParse](./tryparse/)(String, System::SharedPtr\<ProductInfoHeaderValue\>\&) | Tenta di convertire una stringa passata in un'istanza della classe [ProductInfoHeaderValue](./). |
+| [ToString](./tostring/)() const override | Analogo del metodo C# [Object.ToString()](../../system/object/tostring/). Consente di convertire oggetti personalizzati in stringa. |
+| static [TryParse](./tryparse/)(String, System::SharedPtr\<ProductInfoHeaderValue\>\&) | Prova a convertire una stringa passata in un'istanza della classe [ProductInfoHeaderValue](./). |
 ## Vedi anche
 
 * Class [ICloneable](../../system/icloneable/)

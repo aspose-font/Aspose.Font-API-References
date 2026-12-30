@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::Cryptography::RSAPKCS1SignatureFormatter::SetKey"
+title: "System::Security::Cryptography::RSAPKCS1SignatureFormatter::SetKey method"
 linktitle: "SetKey"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::RSAPKCS1SignatureFormatter::SetKey. Imposta il valore della chiave. Non implementato in C++."
+description: "System::Security::Cryptography::RSAPKCS1SignatureFormatter::SetKey method. Imposta il valore della chiave. Non implementato in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.security.cryptography/rsapkcs1signatureformatter/setkey/
@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::RSAPKCS1SignatureFormatter::SetKey(
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| chiave | System::SharedPtr\<AsymmetricAlgorithm\> | Algoritmo da cui estrarre la chiave. |
+| key | System::SharedPtr\<AsymmetricAlgorithm\> | Algoritmo da cui estrarre la chiave. |
 
 ## Vedi anche
 

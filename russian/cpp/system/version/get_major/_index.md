@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Version::get_Major"
+title: "System::Version::get_Major метод"
 linktitle: "get_Major"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Version::get_Major. Возвращает мажорную версию в C++."
+description: "System::Version::get_Major метод. Возвращает основную версию в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system/version/get_major/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/version/get_major/
 ## Version::get_Major method
 
 
-Возвращает главный номер версии.
+Возвращает старшую версию.
 
 ```cpp
 int System::Version::get_Major() const

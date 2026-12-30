@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Net::Http::Headers::EntityTagHeaderValue::EntityTagHeaderValue"
+title: "System::Net::Http::Headers::EntityTagHeaderValue::EntityTagHeaderValue constructeur"
 linktitle: "EntityTagHeaderValue"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Net::Http::Headers::EntityTagHeaderValue::EntityTagHeaderValue. Crée une nouvelle instance en C++."
+description: "System::Net::Http::Headers::EntityTagHeaderValue::EntityTagHeaderValue constructeur. Crée une nouvelle instance en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net.http.headers/entitytagheadervalue/entitytagheadervalue/
@@ -19,7 +19,7 @@ System::Net::Http::Headers::EntityTagHeaderValue::EntityTagHeaderValue(String ta
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| étiquette | String | Une représentation sous forme de chaîne d'une instance de la classe EntityTagHeaderValue. |
+| balise | Chaîne | Une représentation sous forme de chaîne d'une instance de la classe EntityTagHeaderValue. |
 
 ## Voir aussi
 
@@ -39,8 +39,8 @@ System::Net::Http::Headers::EntityTagHeaderValue::EntityTagHeaderValue(String ta
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| étiquette | String | Une représentation sous forme de chaîne d'une instance de la classe EntityTagHeaderValue. |
-| estWeak | bool | Une valeur qui indique si l'instance actuelle est un validateur faible. |
+| balise | Chaîne | Une représentation sous forme de chaîne d'une instance de la classe EntityTagHeaderValue. |
+| isWeak | bool | Une valeur qui indique si l'instance actuelle est un validateur faible. |
 
 ## Voir aussi
 

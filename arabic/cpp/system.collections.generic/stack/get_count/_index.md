@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Stack::get_Count method"
+title: "System::Collections::Generic::Stack::get_Count طريقة"
 linktitle: "get_Count"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::Stack::get_Count. يعيد عدد العناصر في المكدس في C++."
+description: "System::Collections::Generic::Stack::get_Count طريقة. يحصل على عدد العناصر في المكدس في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.collections.generic/stack/get_count/

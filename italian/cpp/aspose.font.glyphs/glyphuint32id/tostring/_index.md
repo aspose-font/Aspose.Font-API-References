@@ -1,8 +1,8 @@
 ---
-title: "Metodo Aspose::Font::Glyphs::GlyphUInt32Id::ToString"
+title: "Aspose::Font::Glyphs::GlyphUInt32Id::ToString metodo"
 linktitle: "ToString"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::Glyphs::GlyphUInt32Id::ToString. Ottiene o imposta la rappresentazione stringa del valore intero in C++."
+description: "Aspose::Font::Glyphs::GlyphUInt32Id::ToString metodo. Ottiene o imposta la rappresentazione stringa del valore intero in C++."
 type: docs
 weight: 900
 url: /it/cpp/aspose.font.glyphs/glyphuint32id/tostring/

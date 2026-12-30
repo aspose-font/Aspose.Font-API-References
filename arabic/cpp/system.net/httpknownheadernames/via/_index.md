@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpKnownHeaderNames::Via حقل"
+title: "System::Net::HttpKnownHeaderNames::Via الحقل"
 linktitle: "Via"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpKnownHeaderNames::Via حقل. اسم الترويسة ''Via'' في C++."
+description: "حقل System::Net::HttpKnownHeaderNames::Via. اسم الرأس ''Via'' في C++."
 type: docs
 weight: 6000
 url: /ar/cpp/system.net/httpknownheadernames/via/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpknownheadernames/via/
 ## Via field
 
 
-اسم الرأس 'Via'.
+اسم رأس 'Via'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::Via

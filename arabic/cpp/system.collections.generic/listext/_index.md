@@ -1,16 +1,16 @@
 ---
-title: "System::Collections::Generic::ListExt فئة"
+title: "الفئة System::Collections::Generic::ListExt"
 linktitle: "ListExt"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::ListExt فئة. فئة List عامة تُنفّذ واجهة IListWrapper في C++."
+description: "الفئة System::Collections::Generic::ListExt. فئة List عامة تُنفّذ واجهة IListWrapper في C++."
 type: docs
-weight: 3400
+weight: 3800
 url: /ar/cpp/system.collections.generic/listext/
 ---
 ## ListExt class
 
 
-فئة [List](../list/) عامة تُنفّذ واجهة [IListWrapper](../../system.collections/ilistwrapper/).
+فئة عامة [List](../list/) تنفّذ واجهة [IListWrapper](../../system.collections/ilistwrapper/)
 
 ```cpp
 template<typename T>class ListExt : public System::Collections::Generic::List<T>,
@@ -22,9 +22,9 @@ template<typename T>class ListExt : public System::Collections::Generic::List<T>
 | طريقة | الوصف |
 | --- | --- |
 | [CreateIListWrapper](./createilistwrapper/)() override | معلومات RTTI. |
-| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | مساعد تنفيذ [IListWrapper](../../system.collections/ilistwrapper/) لأنواع المراجع. |
-| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | مساعد تنفيذ [IListWrapper](../../system.collections/ilistwrapper/) لأنواع القيم. |
-| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | مساعد تنفيذ [IListWrapper](../../system.collections/ilistwrapper/) لأنواع أخرى. |
+| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | مساعد تنفيذ [IListWrapper](../../system.collections/ilistwrapper/) للأنواع المرجعية. |
+| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | مساعد تنفيذ [IListWrapper](../../system.collections/ilistwrapper/) للأنواع القيمة. |
+| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | مساعد تنفيذ [IListWrapper](../../system.collections/ilistwrapper/) للأنواع الأخرى. |
 ## Typedefs
 
 | تعريف نوع | الوصف |

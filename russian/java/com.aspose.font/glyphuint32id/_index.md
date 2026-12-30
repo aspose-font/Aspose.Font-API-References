@@ -1,9 +1,9 @@
 ---
 title: "GlyphUInt32Id"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет целочисленный идентификатор глифа."
 type: docs
-weight: 55
+weight: 57
 url: /ru/java/com.aspose.font/glyphuint32id/
 ---
 **Inheritance:**
@@ -24,14 +24,14 @@ public class GlyphUInt32Id extends GlyphId
 | --- | --- |
 | [equals(Object obj)](#equals-java.lang.Object-) | Возвращает true, если Ids равны. |
 | [getClass()](#getClass--) |  |
-| [getNotDefId()](#getNotDefId--) | Получает неопределённый идентификатор глифа. |
+| [getNotDefId()](#getNotDefId--) | Получает неопределённый glyph id. |
 | [getValue()](#getValue--) | Получает целочисленное значение ID. |
 | [hashCode()](#hashCode--) | Реализация GetHashCode. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [op_Equality(GlyphId obj1, Object obj2)](#op-Equality-com.aspose.font.GlyphId-java.lang.Object-) | Возвращает true, если два идентификатора глифов равны. |
+| [op_Equality(GlyphId obj1, Object obj2)](#op-Equality-com.aspose.font.GlyphId-java.lang.Object-) | Возвращает true, если два glyph id равны. |
 | [op_Equality(GlyphUInt32Id obj1, Object obj2)](#op-Equality-com.aspose.font.GlyphUInt32Id-java.lang.Object-) | Реализация оператора равенства. |
-| [op_Inequality(GlyphId obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphId-java.lang.Object-) | Возвращает true, если два идентификатора глифов не равны. |
+| [op_Inequality(GlyphId obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphId-java.lang.Object-) | Возвращает true, если два glyph id не равны. |
 | [op_Inequality(GlyphUInt32Id obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphUInt32Id-java.lang.Object-) | Реализация оператора неравенства. |
 | [setValue(long value)](#setValue-long-) | Устанавливает целочисленное значение ID. |
 | [toGlyphStringId()](#toGlyphStringId--) | Виртуальное приведение к GlyphStringId. |
@@ -84,7 +84,7 @@ public static GlyphUInt32Id getNotDefId()
 ```
 
 
-Получает неопределённый идентификатор глифа.
+Получает неопределённый glyph id.
 
 **Returns:**
 [GlyphUInt32Id](../../com.aspose.font/glyphuint32id) - Not defined glyph id.
@@ -130,7 +130,7 @@ public static boolean op_Equality(GlyphId obj1, Object obj2)
 ```
 
 
-Возвращает true, если два идентификатора глифов равны.
+Возвращает true, если два glyph id равны.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -162,7 +162,7 @@ public static boolean op_Inequality(GlyphId obj1, Object obj2)
 ```
 
 
-Возвращает true, если два идентификатора глифов не равны.
+Возвращает true, если два glyph id не равны.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -199,7 +199,7 @@ public void setValue(long value)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | long | Целочисленное значение идентификатора. |
+| значение | long | Целочисленное значение ID. |
 
 ### toGlyphStringId() {#toGlyphStringId--}
 ```
@@ -207,7 +207,7 @@ public GlyphStringId toGlyphStringId()
 ```
 
 
-Виртуальное приведение к GlyphStringId. GlyphStringId переопределяет, чтобы вернуть экземпляр.
+Виртуальное приведение к GlyphStringId. GlyphStringId переопределяет метод, чтобы возвращать экземпляр.
 
 **Returns:**
 [GlyphStringId](../../com.aspose.font/glyphstringid) - null
@@ -230,7 +230,7 @@ public String toString()
 Получает строковое представление целочисленного значения.
 
 **Returns:**
-java.lang.String — идентификатор глифа
+java.lang.String - идентификатор глифа
 ### wait() {#wait--}
 ```
 public final void wait()

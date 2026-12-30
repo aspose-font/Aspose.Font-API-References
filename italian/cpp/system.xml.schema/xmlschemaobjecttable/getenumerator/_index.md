@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObjectTable::GetEnumerator metodo"
+title: "System::Xml::Schema::XmlSchemaObjectTable::GetEnumerator method"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaObjectTable::GetEnumerator metodo. Restituisce un enumeratore che può iterare attraverso l'XmlSchemaObjectTable in C++."
+description: "System::Xml::Schema::XmlSchemaObjectTable::GetEnumerator method. Restituisce un enumeratore che può iterare attraverso la XmlSchemaObjectTable in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.xml.schema/xmlschemaobjecttable/getenumerator/

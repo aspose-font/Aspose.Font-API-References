@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/stack/push/
 ## Stack::Push method
 
 
-Place l'élément du sommet de la pile.
+Place l'élément au sommet de la pile.
 
 ```cpp
 void System::Collections::Generic::Stack<T>::Push(const T &item)

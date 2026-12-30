@@ -19,15 +19,14 @@ bool System::Text::UTF8Encoding::operator==(const UTF8Encoding &other) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | const UTF8Encoding\& | [Encoding](../../encoding/) для сравнения с. |
+| other | const UTF8Encoding\& | [Encoding](../../encoding/) для сравнения. |
 
 ### ReturnValue
 
-True, если параметры совпадают, иначе false.
+True если параметры совпадают, false в противном случае.
 
 ## См. также
 
-* Class [UTF8Encoding](../)
 * Class [UTF8Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

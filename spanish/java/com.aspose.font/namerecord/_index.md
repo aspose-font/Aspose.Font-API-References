@@ -3,7 +3,7 @@ title: "NameRecord"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa la estructura NameRecord de la tabla de nombres."
 type: docs
-weight: 69
+weight: 72
 url: /es/java/com.aspose.font/namerecord/
 ---
 **Inheritance:**

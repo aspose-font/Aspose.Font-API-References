@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Interlocked::Decrement метод"
-linktitle: "Уменьшить"
+title: "Метод System::Threading::Interlocked::Decrement"
+linktitle: "Декремент"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Interlocked::Decrement метод. Уменьшает значение атомарно в C++."
+description: "Метод System::Threading::Interlocked::Decrement. Уменьшает значение атомарно в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.threading/interlocked/decrement/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.threading/interlocked/decrement/
 ## Interlocked::Decrement(int32_t\&) method
 
 
-Декрементирует значение атомарно.
+Уменьшает значение атомарно.
 
 ```cpp
 static int32_t System::Threading::Interlocked::Decrement(int32_t &location)
@@ -19,11 +19,11 @@ static int32_t System::Threading::Interlocked::Decrement(int32_t &location)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| location | int32_t\& | Ссылка на переменную для уменьшения. |
+| расположение | int32_t\& | Ссылка на переменную для декремента. |
 
 ### ReturnValue
 
-Значение переменной сразу после уменьшения.
+Значение переменной сразу после её декремента.
 
 ## См. также
 
@@ -33,7 +33,7 @@ static int32_t System::Threading::Interlocked::Decrement(int32_t &location)
 ## Interlocked::Decrement(int64_t\&) method
 
 
-Декрементирует значение атомарно.
+Уменьшает значение атомарно.
 
 ```cpp
 static int64_t System::Threading::Interlocked::Decrement(int64_t &location)
@@ -42,11 +42,11 @@ static int64_t System::Threading::Interlocked::Decrement(int64_t &location)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| location | int64_t\& | Ссылка на переменную для уменьшения. |
+| расположение | int64_t\& | Ссылка на переменную для декремента. |
 
 ### ReturnValue
 
-Значение переменной сразу после уменьшения.
+Значение переменной сразу после её декремента.
 
 ## См. также
 

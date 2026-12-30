@@ -19,7 +19,7 @@ static System::SharedPtr<ContentDispositionHeaderValue> System::Net::Http::Heade
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | String | Une chaîne à analyser. |
+| entrée | Chaîne | Une chaîne à analyser. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ Une instance de la classe [ContentDispositionHeaderValue](../).
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ContentDispositionHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [ContentDispositionHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

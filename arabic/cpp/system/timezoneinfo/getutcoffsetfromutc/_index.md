@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::GetUtcOffsetFromUtc طريقة"
+title: "طريقة System::TimeZoneInfo::GetUtcOffsetFromUtc"
 linktitle: "GetUtcOffsetFromUtc"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::TimeZoneInfo::GetUtcOffsetFromUtc. دالة مساعدة داخلية تُرجع إزاحة UTC لتاريخ‑وقت UTC في منطقة زمنية محددة. للاستخدام الداخلي في C++."
+description: "طريقة System::TimeZoneInfo::GetUtcOffsetFromUtc. دالة مساعدة داخلية تُعيد إزاحة UTC لتاريخ‑وقت UTC في منطقة زمنية محددة. للاستخدام الداخلي في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system/timezoneinfo/getutcoffsetfromutc/

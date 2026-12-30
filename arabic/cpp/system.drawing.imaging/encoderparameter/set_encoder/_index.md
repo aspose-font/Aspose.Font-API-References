@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::EncoderParameter::set_Encoder طريقة"
 linktitle: "set_Encoder"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::EncoderParameter::set_Encoder طريقة. يربط كائن Encoder المحدد مع كائن EncoderParameter الحالي في C++."
+description: "System::Drawing::Imaging::EncoderParameter::set_Encoder طريقة. يربط كائن Encoder المحدد بكائن EncoderParameter الحالي في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.drawing.imaging/encoderparameter/set_encoder/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/encoderparameter/set_encoder/
 ## EncoderParameter::set_Encoder method
 
 
-يربط الكائن [Encoder](../../encoder/) المحدد مع الكائن [EncoderParameter](../) الحالي.
+يربط الكائن [Encoder](../../encoder/) المحدد بالكائن [EncoderParameter](../) الحالي.
 
 ```cpp
 void System::Drawing::Imaging::EncoderParameter::set_Encoder(const EncoderPtr &value)
@@ -19,7 +19,7 @@ void System::Drawing::Imaging::EncoderParameter::set_Encoder(const EncoderPtr &v
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| value | const EncoderPtr\& | الكائن [Encoder](../../encoder/) لربط الكائن [EncoderParameter](../) الحالي به |
+| value | const EncoderPtr\& | كائن [Encoder](../../encoder/) لربط كائن [EncoderParameter](../) الحالي به |
 
 ## انظر أيضًا
 

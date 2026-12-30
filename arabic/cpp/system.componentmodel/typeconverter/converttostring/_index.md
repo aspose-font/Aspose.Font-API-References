@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::ComponentModel::TypeConverter::ConvertToString"
+title: "System::ComponentModel::TypeConverter::ConvertToString طريقة"
 linktitle: "ConvertToString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::ComponentModel::TypeConverter::ConvertToString. يحول الكائن إلى سلسلة في C++."
+description: "System::ComponentModel::TypeConverter::ConvertToString طريقة. يحول الكائن إلى سلسلة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.componentmodel/typeconverter/converttostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.componentmodel/typeconverter/converttostring/
 ## TypeConverter::ConvertToString(const System::SharedPtr\<ITypeDescriptorContext\>\&, const System::SharedPtr\<System::Globalization::CultureInfo\>\&, const System::SharedPtr\<System::Object\>\&) method
 
 
-يحوّل الكائن إلى سلسلة.
+يقوم بتحويل كائن إلى سلسلة.
 
 ```cpp
 System::String System::ComponentModel::TypeConverter::ConvertToString(const System::SharedPtr<ITypeDescriptorContext> &context, const System::SharedPtr<System::Globalization::CultureInfo> &culture, const System::SharedPtr<System::Object> &value)
@@ -20,12 +20,12 @@ System::String System::ComponentModel::TypeConverter::ConvertToString(const Syst
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) معلومات سياق التحويل. |
-| الثقافة | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | الثقافة المستخدمة عند تحويل الكائنات. |
+| الثقافة | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | الثقافة التي تُستخدم عند تحويل الكائنات. |
 | value | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) للتحويل. |
 
 ### ReturnValue
 
-الكائن المحول.
+الكائن المحوَّل.
 
 ## انظر أيضًا
 
@@ -40,7 +40,7 @@ System::String System::ComponentModel::TypeConverter::ConvertToString(const Syst
 ## TypeConverter::ConvertToString(const System::SharedPtr\<ITypeDescriptorContext\>\&, const System::SharedPtr\<System::Object\>\&) method
 
 
-يحوّل الكائن إلى سلسلة.
+يقوم بتحويل كائن إلى سلسلة.
 
 ```cpp
 System::String System::ComponentModel::TypeConverter::ConvertToString(const System::SharedPtr<ITypeDescriptorContext> &context, const System::SharedPtr<System::Object> &value)
@@ -54,7 +54,7 @@ System::String System::ComponentModel::TypeConverter::ConvertToString(const Syst
 
 ### ReturnValue
 
-الكائن المحول.
+الكائن المحوَّل.
 
 ## انظر أيضًا
 
@@ -68,7 +68,7 @@ System::String System::ComponentModel::TypeConverter::ConvertToString(const Syst
 ## TypeConverter::ConvertToString(const System::SharedPtr\<System::Object\>\&) method
 
 
-يحوّل الكائن إلى سلسلة.
+يقوم بتحويل كائن إلى سلسلة.
 
 ```cpp
 System::String System::ComponentModel::TypeConverter::ConvertToString(const System::SharedPtr<System::Object> &value)
@@ -81,7 +81,7 @@ System::String System::ComponentModel::TypeConverter::ConvertToString(const Syst
 
 ### ReturnValue
 
-الكائن المحول.
+الكائن المحوَّل.
 
 ## انظر أيضًا
 

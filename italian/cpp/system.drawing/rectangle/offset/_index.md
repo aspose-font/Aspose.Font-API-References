@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/rectangle/offset/
 ## Rectangle::Offset(const Point\&) method
 
 
-Sposta la posizione del rettangolo rappresentato dall'oggetto corrente degli importi specificati.
+Sposta la posizione del rettangolo rappresentato dall'oggetto corrente delle quantità specificate.
 
 ```cpp
 void System::Drawing::Rectangle::Offset(const Point &pos)
@@ -30,7 +30,7 @@ void System::Drawing::Rectangle::Offset(const Point &pos)
 ## Rectangle::Offset(int, int) method
 
 
-Sposta la posizione del rettangolo rappresentato dall'oggetto corrente degli importi specificati.
+Sposta la posizione del rettangolo rappresentato dall'oggetto corrente delle quantità specificate.
 
 ```cpp
 void System::Drawing::Rectangle::Offset(int x, int y)

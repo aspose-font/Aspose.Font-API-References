@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemacollection/copyto/
 ## XmlSchemaCollection::CopyTo method
 
 
-تنسخ جميع كائنات [XmlSchema](../../xmlschema/) من هذه المجموعة إلى المصفوفة المعطاة بدءًا من الفهرس المحدد.
+ينسخ جميع كائنات [XmlSchema](../../xmlschema/) من هذه المجموعة إلى المصفوفة المعطاة بدءًا من الفهرس المحدد.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaCollection::CopyTo(const ArrayPtr<SharedPtr<XmlSchema>> &array, int32_t index)
@@ -20,7 +20,7 @@ void System::Xml::Schema::XmlSchemaCollection::CopyTo(const ArrayPtr<SharedPtr<X
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | مصفوفة | const ArrayPtr\<SharedPtr\<XmlSchema\>\>\& | المصفوفة التي سيتم نسخ الكائنات إليها. |
-| الفهرس | int32_t | الفهرس في **array** حيث سيبدأ النسخ. |
+| المؤشر | int32_t | الفهرس في **array** حيث سيبدأ النسخ. |
 
 ## انظر أيضًا
 

@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services/soap12/code/rpcprocedurenotpresentsubcode/
 ## RpcProcedureNotPresentSubcode field
 
 
-Строковое представление кода 'ProcedureNotPresent' версии SOAP 1.2.
+Строковое представление кода SOAP версии 1.2 'ProcedureNotPresent'.
 
 ```cpp
 static const String System::Web::Services::Soap12::Code::RpcProcedureNotPresentSubcode

@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHeaderAttribute::set_Required metodo"
 linktitle: "set_Required"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Protocols::SoapHeaderAttribute::set_Required metodo. Imposta un valore che indica se l'intestazione SOAP deve essere compresa e processata dal servizio Web XML destinatario o dal client del servizio Web XML in C++."
+description: "System::Web::Services::Protocols::SoapHeaderAttribute::set_Required metodo. Imposta un valore che indica se l'intestazione SOAP deve essere compresa e processata dal servizio XML Web destinatario o dal client del servizio XML Web in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.web.services.protocols/soapheaderattribute/set_required/

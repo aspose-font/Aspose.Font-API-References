@@ -2,7 +2,7 @@
 title: "System::IO::BasicSystemIOStreamWrapper::AssignRV méthode"
 linktitle: "AssignRV"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::BasicSystemIOStreamWrapper::AssignRV méthode. Utilisée dans le constructeur de déplacement et l'opérateur d'affectation par déplacement pour réinitialiser les pointeurs et appeler swap() en C++."
+description: "System::IO::BasicSystemIOStreamWrapper::AssignRV méthode. Utilisée dans le constructeur de déplacement et l'opérateur d'affectation de déplacement pour réinitialiser les pointeurs et appeler swap() en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.io/basicsystemiostreamwrapper/assignrv/
@@ -19,11 +19,10 @@ void System::IO::BasicSystemIOStreamWrapper<Elem, Traits>::AssignRV(BasicSystemI
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| droite | BasicSystemIOStreamWrapper\&& | Référence rvalue vers l'objet à échanger |
+| droite | BasicSystemIOStreamWrapper\&& | Référence rvalue à l'objet à échanger |
 
 ## Voir aussi
 
-* Class [BasicSystemIOStreamWrapper](../)
 * Class [BasicSystemIOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

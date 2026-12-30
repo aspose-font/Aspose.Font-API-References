@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Net::CookieParser::CookieParser"
+title: "System::Net::CookieParser::CookieParser مُنشئ"
 linktitle: "CookieParser"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Net::CookieParser::CookieParser. معلومات RTTI في C++."
+description: "System::Net::CookieParser::CookieParser مُنشئ. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net/cookieparser/cookieparser/
@@ -19,7 +19,7 @@ System::Net::CookieParser::CookieParser(String cookieString)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| cookieString | String | تمثيل النص لسطر رأس ملف تعريف الارتباط للتحليل. |
+| cookieString | سلسلة | تمثيل النص لسطر رأس ملف تعريف الارتباط للتحليل. |
 ## ملاحظات
 
 

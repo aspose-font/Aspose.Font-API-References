@@ -10,7 +10,7 @@ url: /it/cpp/system.net.cache/httprequestcachepolicy/get_minfresh/
 ## HttpRequestCachePolicy::get_MinFresh method
 
 
-Ottiene l'età minima consentita per una risorsa.
+Restituisce l'età minima consentita per una risorsa.
 
 ```cpp
 TimeSpan System::Net::Cache::HttpRequestCachePolicy::get_MinFresh() const

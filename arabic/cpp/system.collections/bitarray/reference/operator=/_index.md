@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::Reference::operator= طريقة"
+title: "طريقة System::Collections::BitArray::Reference::operator=."
 linktitle: "operator="
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::BitArray::Reference::operator= طريقة. يضبط قيمة البت المرجعي في C++."
+description: "طريقة System::Collections::BitArray::Reference::operator=. يحدد قيمة البت المرجعي في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.collections/bitarray/reference/operator=/
@@ -19,7 +19,7 @@ Reference & System::Collections::BitArray::Reference::operator=(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | للتعيين. |
+| القيمة | bool | للتعيين. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Reference & System::Collections::BitArray::Reference::operator=(bool value)
 
 ## انظر أيضًا
 
-* Class [Reference](../)
 * Class [Reference](../)
 * Class [BitArray](../../)
 * Namespace [System::Collections](../../../)
@@ -44,7 +43,7 @@ Reference & System::Collections::BitArray::Reference::operator=(const Reference 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| reference | const Reference\& | [Reference](../) إلى البت المصدر. |
+| reference | const Reference\& | [Reference](../) للبت المصدر. |
 
 ### ReturnValue
 
@@ -52,7 +51,6 @@ Reference & System::Collections::BitArray::Reference::operator=(const Reference 
 
 ## انظر أيضًا
 
-* Class [Reference](../)
 * Class [Reference](../)
 * Class [BitArray](../../)
 * Namespace [System::Collections](../../../)

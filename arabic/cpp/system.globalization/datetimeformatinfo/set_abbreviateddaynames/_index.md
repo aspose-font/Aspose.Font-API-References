@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::set_AbbreviatedDayNames طريقة"
 linktitle: "set_AbbreviatedDayNames"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::DateTimeFormatInfo::set_AbbreviatedDayNames طريقة. يضبط أسماء الأيام المختصرة في C++."
+description: "System::Globalization::DateTimeFormatInfo::set_AbbreviatedDayNames طريقة. يحدد أسماء الأيام المختصرة في C++."
 type: docs
 weight: 4200
 url: /ar/cpp/system.globalization/datetimeformatinfo/set_abbreviateddaynames/

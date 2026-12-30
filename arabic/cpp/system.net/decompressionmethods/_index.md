@@ -1,16 +1,16 @@
 ---
-title: "System::Net::DecompressionMethods enum"
+title: "تعداد System::Net::DecompressionMethods"
 linktitle: "DecompressionMethods"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::DecompressionMethods enum. يعدد خوارزمية الضغط-فك الضغط في C++."
+description: "System::Net::DecompressionMethods enum. يعدد خوارزمية الضغط‑فك الضغط في C++."
 type: docs
-weight: 4300
+weight: 4400
 url: /ar/cpp/system.net/decompressionmethods/
 ---
 ## DecompressionMethods enum
 
 
-يسرد خوارزمية الضغط-فك الضغط. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../system/makeobject/). لا تقم بإنشاء مثال من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر [System::SmartPtr](../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
+يسرد خوارزمية الضغط وفك الضغط.
 
 ```cpp
 enum class DecompressionMethods
@@ -20,9 +20,9 @@ enum class DecompressionMethods
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| None | 0 | خوارزمية الضغط-فك الضغط غير مستخدمة. |
-| GZip | 1 | خوارزمية الضغط-فك الضغط gZip. |
-| Deflate | 2 | خوارزمية الضغط-فك الضغط deflate. |
+| بدون | 0 | خوارزمية الضغط‑فك الضغط غير مستخدمة. |
+| GZip | 1 | خوارزمية gZip للضغط‑فك الضغط. |
+| Deflate | 2 | خوارزمية deflate للضغط‑فك الضغط. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "فئة Aspose::Font::Renderers::GlyphOutlineRenderer"
+title: "Aspose::Font::Renderers::GlyphOutlineRenderer class"
 linktitle: "GlyphOutlineRenderer"
 second_title: "Aspose.Font لـ C++"
-description: "فئة Aspose::Font::Renderers::GlyphOutlineRenderer. تمثّل مُصنّف تصيير مخطط الحرف في C++."
+description: "Aspose::Font::Renderers::GlyphOutlineRenderer class. يمثل مُعالج مخطط glyph في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.renderers/glyphoutlinerenderer/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.renderers/glyphoutlinerenderer/
 ## GlyphOutlineRenderer class
 
 
-يمثل معالج مخطط الحرف.
+يمثل مُرسم مخطط الحرف.
 
 ```cpp
 class GlyphOutlineRenderer : public Aspose::Font::Renderers::GlyphRendererBase
@@ -20,7 +20,7 @@ class GlyphOutlineRenderer : public Aspose::Font::Renderers::GlyphRendererBase
 
 | طريقة | الوصف |
 | --- | --- |
-| [GlyphOutlineRenderer](./glyphoutlinerenderer/)(System::SharedPtr\<Rendering::IGlyphOutlinePainter\>) | يقوم بتهيئة كائن جديد من [GlyphOutlineRenderer](./). |
+| [GlyphOutlineRenderer](./glyphoutlinerenderer/)(const System::SharedPtr\<Rendering::IGlyphOutlinePainter\>\&) | يُهيئ كائنًا جديدًا من [GlyphOutlineRenderer](./). |
 ## انظر أيضًا
 
 * Class [GlyphRendererBase](../glyphrendererbase/)

@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::Schema::XmlSchemaComplexContentExtension::get_AnyAttribute"
 linktitle: "get_AnyAttribute"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaComplexContentExtension::get_AnyAttribute. تُرجع مكوّن XmlSchemaAnyAttribute لنموذج المحتوى المركب في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaComplexContentExtension::get_AnyAttribute. تُرجع مكوّن XmlSchemaAnyAttribute لنموذج المحتوى المعقّد في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.schema/xmlschemacomplexcontentextension/get_anyattribute/

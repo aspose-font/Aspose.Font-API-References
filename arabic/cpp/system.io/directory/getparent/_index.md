@@ -2,7 +2,7 @@
 title: "System::IO::Directory::GetParent طريقة"
 linktitle: "GetParent"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::Directory::GetParent طريقة. تُرجع مؤشرًا مشتركًا إلى كائن DirectoryInfo يمثل الدليل الأب للكيان المحدد في C++."
+description: "System::IO::Directory::GetParent طريقة. تُرجِع مؤشرًا مشتركًا إلى كائن DirectoryInfo يمثل الدليل الأب للكيان المحدد في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.io/directory/getparent/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/directory/getparent/
 ## Directory::GetParent method
 
 
-تُرجع مؤشرًا مشتركًا إلى كائن [DirectoryInfo](../../directoryinfo/) يمثل الدليل الأب للكيان المحدد.
+تُرجِع مؤشرًا مشتركًا إلى كائن [DirectoryInfo](../../directoryinfo/) يمثل الدليل الأب للكيان المحدد.
 
 ```cpp
 static DirectoryInfoPtr System::IO::Directory::GetParent(const String &path)
@@ -19,7 +19,7 @@ static DirectoryInfoPtr System::IO::Directory::GetParent(const String &path)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مسار | const String\& | المسار إلى الكيان الذي سيتم الحصول على والده |
+| مسار | const String\& | المسار إلى الكيان الذي يُراد الحصول على دليل أب له |
 
 ### ReturnValue
 

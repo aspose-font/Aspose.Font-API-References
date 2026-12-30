@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::Subtract metodu"
+title: "System::DateTime::Subtract yöntemi"
 linktitle: "Çıkar"
-second_title: "Aspose.Font için C++"
-description: "System::DateTime::Subtract metodu. Geçerli ve belirtilen nesnelerin temsil ettiği tarih ve saat değerleri arasındaki zaman aralığını temsil eden TimeSpan sınıfının bir örneğini döndürür (C++)."
+second_title: "Aspose.Font C++ için"
+description: "System::DateTime::Subtract yöntemi. C++'ta geçerli ve belirtilen nesneler tarafından temsil edilen tarih ve saat değerleri arasındaki zaman aralığını temsil eden bir TimeSpan sınıfı örneği döndürür."
 type: docs
 weight: 4200
 url: /tr/cpp/system/datetime/subtract/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/datetime/subtract/
 ## DateTime::Subtract(DateTime) const method
 
 
-Geçerli ve belirtilen nesnelerin temsil ettiği tarih ve saat değerleri arasındaki zaman aralığını temsil eden [TimeSpan](../../timespan/) sınıfının bir örneğini döndürür.
+Geçerli ve belirtilen nesneler tarafından temsil edilen tarih ve saat değerleri arasındaki zaman aralığını temsil eden bir [TimeSpan](../../timespan/) sınıf örneği döndürür.
 
 ```cpp
 TimeSpan System::DateTime::Subtract(DateTime value) const
@@ -19,23 +19,22 @@ TimeSpan System::DateTime::Subtract(DateTime value) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| value | DateTime | Hesaplanacak aralığın bir ucunu işaretleyen [DateTime](../) sınıfının bir örneği. |
+| value | DateTime | Hesaplanacak aralığın bir ucunu işaret eden bir [DateTime](../) sınıf örneği |
 
 ### ReturnValue
 
-Geçerli nesnenin temsil ettiği tarih ve saat değerleri ile **value** arasındaki zaman aralığını temsil eden [TimeSpan](../../timespan/) sınıfının bir örneği.
+Geçerli nesne tarafından temsil edilen tarih ve saat değerleri ile **value** arasındaki zaman aralığını temsil eden bir [TimeSpan](../../timespan/) sınıf örneği.
 
 ## Ayrıca Bakınız
 
 * Class [TimeSpan](../../timespan/)
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::Subtract(TimeSpan) const method
 
 
-Geçerli nesnenin temsil ettiği değerden belirtilen zaman aralığının çıkarılması sonucu oluşan tarih ve saat değerini temsil eden yeni bir [DateTime](../) sınıf örneği döndürür.
+Geçerli nesne tarafından temsil edilen değerden belirtilen zaman aralığının çıkarılması sonucu oluşan tarih ve saat değerini temsil eden yeni bir [DateTime](../) sınıf örneği döndürür.
 
 ```cpp
 DateTime System::DateTime::Subtract(TimeSpan duration) const
@@ -48,11 +47,10 @@ DateTime System::DateTime::Subtract(TimeSpan duration) const
 
 ### ReturnValue
 
-Geçerli nesnenin temsil ettiği değerden **duration** çıkarılması sonucu oluşan tarih ve saat değerini temsil eden yeni bir [DateTime](../) sınıf örneği.
+Geçerli nesne tarafından temsil edilen değerden **duration** çıkarılması sonucu oluşan tarih ve saat değerini temsil eden yeni bir [DateTime](../) sınıf örneği.
 
 ## Ayrıca Bakınız
 
-* Class [DateTime](../)
 * Class [TimeSpan](../../timespan/)
 * Class [DateTime](../)
 * Namespace [System](../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaMaxInclusiveFacet класс"
+title: "Класс System::Xml::Schema::XmlSchemaMaxInclusiveFacet"
 linktitle: "XmlSchemaMaxInclusiveFacet"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaMaxInclusiveFacet класс. Представляет элемент maxInclusive из XML Schema, как указано World Wide Web Consortium (W3C). Этот класс может использоваться для указания ограничения максимального значения элемента simpleType. Значение элемента должно быть меньше или равно значению элемента maxInclusive в C++."
+description: "Класс System::Xml::Schema::XmlSchemaMaxInclusiveFacet. Представляет элемент maxInclusive из XML Schema, как указано World Wide Web Consortium (W3C). Этот класс может использоваться для указания ограничения максимального значения элемента simpleType. Значение элемента должно быть меньше или равно значению элемента maxInclusive в C++."
 type: docs
 weight: 4300
 url: /ru/cpp/system.xml.schema/xmlschemamaxinclusivefacet/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemamaxinclusivefacet/
 ## XmlSchemaMaxInclusiveFacet class
 
 
-Представляет элемент **maxInclusive** из XML [Schema](../) как указано World Wide [Web](../../system.web/) Consortium (W3C). Этот класс может использоваться для указания ограничения максимального значения элемента **simpleType**. Значение элемента должно быть меньше или равно значению элемента **maxInclusive**.
+Представляет элемент **maxInclusive** из XML [Schema](../) в соответствии с World Wide [Web](../../system.web/) Consortium (W3C). Этот класс может использоваться для указания ограничения максимального значения элемента **simpleType**. Значение элемента должно быть меньше или равно значению элемента **maxInclusive**.
 
 ```cpp
 class XmlSchemaMaxInclusiveFacet : public System::Xml::Schema::XmlSchemaFacet
@@ -23,14 +23,14 @@ class XmlSchemaMaxInclusiveFacet : public System::Xml::Schema::XmlSchemaFacet
 | [XmlSchemaMaxInclusiveFacet](./xmlschemamaxinclusivefacet/)() | Инициализирует новый экземпляр класса [XmlSchemaMaxInclusiveFacet](./). |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## Примечания
 
 
 
-Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с использованием оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ## См. также
 

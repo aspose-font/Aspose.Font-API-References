@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::IKVCollection::Clear metodo"
-linktitle: "Clear"
+linktitle: "Cancella"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::Generic::IKVCollection::Clear metodo. Elimina tutti gli elementi dal contenitore in C++."
 type: docs

@@ -2,7 +2,7 @@
 title: "Aspose::Font::Type1::Type1FontMetrics::get_Ascender Methode"
 linktitle: "get_Ascender"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Type1::Type1FontMetrics::get_Ascender Methode. Ermittelt den Ascender‑Wert in C++."
+description: "Aspose::Font::Type1::Type1FontMetrics::get_Ascender Methode. Gibt den Ascender-Wert in C++ zurück."
 type: docs
 weight: 100
 url: /de/cpp/aspose.font.type1/type1fontmetrics/get_ascender/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.type1/type1fontmetrics/get_ascender/
 ## Type1FontMetrics::get_Ascender method
 
 
-Gibt den Aufstiegswert zurück.
+Liefert den Ascender-Wert.
 
 ```cpp
 double Aspose::Font::Type1::Type1FontMetrics::get_Ascender() override

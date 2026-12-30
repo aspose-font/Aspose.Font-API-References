@@ -1,8 +1,8 @@
 ---
-title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::MulticastDelegate yöntemi"
+title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::MulticastDelegate method"
 linktitle: "MulticastDelegate"
-second_title: "Aspose.Font için C++"
-description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::MulticastDelegate yöntemi. C++'da boş bir koleksiyon oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::MulticastDelegate method. C++'de boş bir koleksiyon oluşturur."
 type: docs
 weight: 100
 url: /tr/cpp/system/multicastdelegate_returntype(argumenttypes...)_/multicastdelegate/
@@ -24,7 +24,7 @@ System::MulticastDelegate<ReturnType(ArgumentTypes...)>::MulticastDelegate()
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::MulticastDelegate(Callback\&&) method
 
 
-Bir örnek oluşturur ve belirtilen temsilciyi temsilciler koleksiyonuna ekler.
+Bir örnek oluşturur ve belirtilen delege'i delege koleksiyonuna ekler.
 
 ```cpp
 System::MulticastDelegate<ReturnType(ArgumentTypes...)>::MulticastDelegate(Callback &&initial)
@@ -33,7 +33,7 @@ System::MulticastDelegate<ReturnType(ArgumentTypes...)>::MulticastDelegate(Callb
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| başlangıç | Callback\&& | Delegeler koleksiyonuna eklenecek bir delege |
+| başlangıç | Callback\&& | Temsilci koleksiyonuna eklemek için bir temsilci |
 
 ## Ayrıca Bakınız
 
@@ -44,7 +44,7 @@ System::MulticastDelegate<ReturnType(ArgumentTypes...)>::MulticastDelegate(Callb
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::MulticastDelegate(const MulticastDelegate\&) method
 
 
-Temsilci koleksiyonunun sığ bir kopyasını oluşturur.
+Delege koleksiyonunun yüzeysel bir kopyasını gerçekleştirir.
 
 ```cpp
 System::MulticastDelegate<ReturnType(ArgumentTypes...)>::MulticastDelegate(const MulticastDelegate &o)
@@ -53,7 +53,30 @@ System::MulticastDelegate<ReturnType(ArgumentTypes...)>::MulticastDelegate(const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| o | const MulticastDelegate\& | Delegeler koleksiyonunu kopyalamak için MulticastDelegate sınıfının bir örneği. |
+| o | const MulticastDelegate\& | MulticastDelegate sınıfının, temsilcilerin koleksiyonunu kopyalamak için bir örnek. |
+
+## Ayrıca Bakınız
+
+* Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## MulticastDelegate< ReturnType(ArgumentTypes...)>::MulticastDelegate(F\&&) method
+
+
+Bir örnek oluşturur ve belirtilen çağrılabilir nesneyi delege koleksiyonuna ekler. Lambda ifadelerini, fonktörleri ve std::function<ReturnType(ArgumentTypes...)> tipine dönüştürülebilen herhangi bir çağrılabilir nesneyi kabul eder.
+
+```cpp
+template<class F,typename std::enable_if< !std::is_same< typename std::decay< F >::type, MulticastDelegate >::value &&!std::is_convertible< typename std::decay< F >::type, MulticastDelegate >::value &&!std::is_same< typename std::decay< F >::type, std::nullptr_t >::value &&std::is_convertible< decltype(std::declval< typename std::decay< F >::type & >()(std::declval< ArgumentTypes >()...)), ReturnType >::value,int,::type> System::MulticastDelegate<ReturnType(ArgumentTypes...)>::MulticastDelegate(F &&arg)
+```
+
+
+| Parametre | Açıklama |
+| --- | --- |
+| F | Çağırılabilir nesnenin türü; temsilcinin argüman listesiyle çağrılabilir olmalı ve temsilcinin dönüş türüne dönüştürülebilir bir değer döndürmelidir. |
+
+| Parametre | Tür | Açıklama |
+| --- | --- | --- |
+| arg | F\&& | Temsilci koleksiyonuna eklenecek bir çağırılabilir nesne |
 
 ## Ayrıca Bakınız
 
@@ -72,7 +95,7 @@ System::MulticastDelegate<ReturnType(ArgumentTypes...)>::MulticastDelegate(Multi
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| o | MulticastDelegate\&& | Delegeler koleksiyonunu taşımak için MulticastDelegate sınıfının bir örneği. |
+| o | MulticastDelegate\&& | MulticastDelegate sınıfının, temsilcilerin koleksiyonunu taşımak için bir örnek. |
 
 ## Ayrıca Bakınız
 
@@ -82,7 +105,7 @@ System::MulticastDelegate<ReturnType(ArgumentTypes...)>::MulticastDelegate(Multi
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::MulticastDelegate(std::function\<ReturnType(ArgumentTypes...)>) method
 
 
-Bir örnek oluşturur ve belirtilen değeri temsilciler koleksiyonuna ekler.
+Bir örnek oluşturur ve belirtilen değeri delege koleksiyonuna ekler.
 
 ```cpp
 System::MulticastDelegate<ReturnType(ArgumentTypes...)>::MulticastDelegate(std::function<ReturnType(ArgumentTypes...)> arg)
@@ -91,7 +114,7 @@ System::MulticastDelegate<ReturnType(ArgumentTypes...)>::MulticastDelegate(std::
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| arg | std::function\<ReturnType(ArgumentTypes...)> | Delegeler koleksiyonuna eklenecek bir değer |
+| arg | std::function\<ReturnType(ArgumentTypes...)> | Temsilci koleksiyonuna eklenecek değerin türü; tür, [Callback](../callback/) türüne dönüştürülebilir olmalıdır. |
 
 ## Ayrıca Bakınız
 
@@ -115,7 +138,7 @@ System::MulticastDelegate<ReturnType(ArgumentTypes...)>::MulticastDelegate(std::
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::MulticastDelegate(T) method
 
 
-Bir örnek oluşturur ve belirtilen değeri temsilciler koleksiyonuna ekler.
+Bir örnek oluşturur ve belirtilen değeri delege koleksiyonuna ekler.
 
 ```cpp
 template<class T,typename> System::MulticastDelegate<ReturnType(ArgumentTypes...)>::MulticastDelegate(T arg)
@@ -124,11 +147,11 @@ template<class T,typename> System::MulticastDelegate<ReturnType(ArgumentTypes...
 
 | Parametre | Açıklama |
 | --- | --- |
-| T | Yeni oluşturulan örneğin delegeler koleksiyonuna eklenecek değerin türü; tür, [Callback](../callback/) tipine dönüştürülebilir olmalıdır. |
+| T | System::MulticastDelegate< ReturnType(ArgumentTypes...)>::connect method |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| arg | T | Delegeler koleksiyonuna eklenecek bir değer |
+| arg | T | Temsilci koleksiyonuna eklenecek değerin türü; tür, [Callback](../callback/) türüne dönüştürülebilir olmalıdır. |
 
 ## Ayrıca Bakınız
 

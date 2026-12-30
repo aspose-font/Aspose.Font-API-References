@@ -18,14 +18,14 @@ Anger MacPlatformSpecificId.
 
 | Namn | Värde | Beskrivning |
 | --- | --- | --- |
-|  | Roman | `0` | Roman plattformspecifikt värde. |
-|  | Japanese | `1` | Japansk plattformspecifikt värde. |
-|  | Traditional_Chinese | `2` | Traditionell kinesisk plattformspecifikt värde. |
-|  | Korean | `3` | Koreansk plattformspecifikt värde. |
-|  | Arabic | `4` | Arabisk plattformspecifikt värde. |
-|  | Hebrew | `5` | Hebrew plattformspecifikt värde. |
-|  | Greek | `6` | Greek plattformspecifikt värde. |
-|  | Russian | `7` | Russian plattformspecifikt värde. |
+|  | Roman | `0` | Romerskt plattformspecifikt värde. |
+|  | Japanese | `1` | Japanskt plattformspecifikt värde. |
+|  | Traditional_Chinese | `2` | Traditionellt kinesiskt plattformspecifikt värde. |
+|  | Korean | `3` | Koreanskt plattformspecifikt värde. |
+|  | Arabic | `4` | Arabiskt plattformspecifikt värde. |
+|  | Hebrew | `5` | Hebreiskt plattformspecifikt värde. |
+|  | Greek | `6` | Grekiskt plattformspecifikt värde. |
+|  | Russian | `7` | Ryskt plattformspecifikt värde. |
 |  | RSymbol | `8` | RSymbol plattformspecifikt värde. |
 |  | Devanagari | `9` | Devanagari plattformspecifikt värde. |
 |  | Gurmukhi | `10` | Gurmukhi plattformspecifikt värde. |
@@ -35,19 +35,19 @@ Anger MacPlatformSpecificId.
 |  | Tamil | `14` | Tamil plattformspecifikt värde. |
 |  | Telugu | `15` | Telugu plattformspecifikt värde. |
 |  | Kannada | `16` | Kannada plattformspecifikt värde. |
-|  | Malayalam | `17` | Malayalam plattformsspecifikt värde. |
-|  | Sinhalese | `18` | Sinhalese plattformsspecifikt värde. |
-|  | Burmese | `19` | Burmese plattformsspecifikt värde. |
-|  | Khmer | `20` | Khmer plattformsspecifikt värde. |
-|  | Thai | `21` | Thai plattformsspecifikt värde. |
-|  | Laotian | `22` | Laotian plattformsspecifikt värde. |
-|  | Georgian | `23` | Georgian plattformsspecifikt värde. |
-|  | Armenian | `24` | Armenian plattformsspecifikt värde. |
-|  | Simplified_Chinese | `25` | Simplified Chinese plattformsspecifikt värde. |
-|  | Tibetan | `26` | Tibetan plattformsspecifikt värde. |
+|  | Malayalam | `17` | Malayalam plattformspecifikt värde. |
+|  | Sinhalese | `18` | Singalesiskt plattformspecifikt värde. |
+|  | Burmese | `19` | Burmesiskt plattformspecifikt värde. |
+|  | Khmer | `20` | Khmer plattformspecifikt värde. |
+|  | Thai | `21` | Thailändskt plattformspecifikt värde. |
+|  | Laotian | `22` | Laotiskt plattformspecifikt värde. |
+|  | Georgian | `23` | Georgiskt plattformspecifikt värde. |
+|  | Armenian | `24` | Armeniskt plattformspecifikt värde. |
+|  | Simplified_Chinese | `25` | Förenklad kinesisk plattformspecifikt värde. |
+|  | Tibetan | `26` | Tibetiskt plattformspecifikt värde. |
 |  | Mongolian | `27` | Mongoliskt plattformspecifikt värde. |
 |  | Geez | `28` | Geez plattformspecifikt värde. |
-|  | Slavic | `29` | Slavisk plattformspecifikt värde. |
+|  | Slavic | `29` | Slaviskt plattformspecifikt värde. |
 |  | Vietnamese | `30` | Vietnamesiskt plattformspecifikt värde. |
 |  | Sindhi | `31` | Sindhi plattformspecifikt värde. |
 |  | Uninterpreted | `32` | Otolkat plattformspecifikt värde. |

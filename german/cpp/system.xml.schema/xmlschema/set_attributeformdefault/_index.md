@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschema/set_attributeformdefault/
 ## XmlSchema::set_AttributeFormDefault method
 
 
-Setzt die Form für Attribute, die im Zielnamensraum des Schemas deklariert sind.
+Legt das Format für Attribute fest, die im Ziel‑Namespace des Schemas deklariert sind.
 
 ```cpp
 void System::Xml::Schema::XmlSchema::set_AttributeFormDefault(XmlSchemaForm value)

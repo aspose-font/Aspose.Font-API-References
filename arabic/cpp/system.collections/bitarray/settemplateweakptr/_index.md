@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::BitArray::SetTemplateWeakPtr"
+title: "System::Collections::BitArray::SetTemplateWeakPtr method"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::BitArray::SetTemplateWeakPtr. تنفيذ رسمي لآلية القوالب الضعيفة؛ غير قابل للتطبيق على هذه الفئة في C++."
+description: "System::Collections::BitArray::SetTemplateWeakPtr method. تنفيذ رسمي لآلية وسائط القالب الضعيفة؛ غير قابل للتطبيق على هذه الفئة في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system.collections/bitarray/settemplateweakptr/

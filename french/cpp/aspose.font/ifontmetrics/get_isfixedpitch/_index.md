@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::IFontMetrics::get_IsFixedPitch"
+title: "Aspose::Font::IFontMetrics::get_IsFixedPitch méthode"
 linktitle: "get_IsFixedPitch"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::IFontMetrics::get_IsFixedPitch méthode. Vrai, si le Font est à chasse fixe en C++."
+description: "Aspose::Font::IFontMetrics::get_IsFixedPitch méthode. Vrai, si la police est à chasse fixe en C++."
 type: docs
 weight: 500
 url: /fr/cpp/aspose.font/ifontmetrics/get_isfixedpitch/

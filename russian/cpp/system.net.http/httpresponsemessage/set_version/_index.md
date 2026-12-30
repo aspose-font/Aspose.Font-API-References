@@ -19,7 +19,7 @@ void System::Net::Http::HttpResponseMessage::set_Version(System::Version value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::Version | Значение, которое будет установлено. |
+| value | System::Version | Значение, которое будет установлено. |
 
 ## См. также
 

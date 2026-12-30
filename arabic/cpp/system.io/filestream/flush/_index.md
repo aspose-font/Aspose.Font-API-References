@@ -2,7 +2,7 @@
 title: "طريقة System::IO::FileStream::Flush"
 linktitle: "Flush"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::FileStream::Flush. تقوم بمسح buffers هذا stream''s وتكتب جميع البيانات المخزنة مؤقتًا إلى الملف الأساسي في C++."
+description: "طريقة System::IO::FileStream::Flush. يقوم بمسح المخازن المؤقتة لهذا التدفق ويكتب جميع البيانات المخزنة مؤقتًا إلى الملف الأساسي في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.io/filestream/flush/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/filestream/flush/
 ## FileStream::Flush() method
 
 
-يمسح مخازن هذا التدفق ويكتب جميع البيانات المخزنة مؤقتًا إلى الملف الأساسي.
+يمسح مخازن هذا التدفق ويكتب جميع البيانات المخزنة إلى الملف الأساسي.
 
 ```cpp
 void System::IO::FileStream::Flush() override
@@ -24,7 +24,7 @@ void System::IO::FileStream::Flush() override
 ## FileStream::Flush(bool) method
 
 
-تمسح buffers هذا stream's وتكتب جميع البيانات المخزنة مؤقتًا إلى الملف الأساسي. مرادف للطريقة [Flush()](./).
+يقوم بمسح المخازن المؤقتة لهذا التدفق ويكتب جميع البيانات المخزنة مؤقتًا إلى الملف الأساسي. مرادف للطريقة [Flush()](./).
 
 ```cpp
 void System::IO::FileStream::Flush(bool flush_to_disk)
@@ -33,7 +33,7 @@ void System::IO::FileStream::Flush(bool flush_to_disk)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| flush_to_disk | bool | صحيح لتفريغ جميع buffers الوسيطة، وإلا - خطأ. |
+| flush_to_disk | bool | صحيح لتفريغ جميع المخازن المؤقتة الوسيطة، وإلا - خطأ. |
 
 ## انظر أيضًا
 

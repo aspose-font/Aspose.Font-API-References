@@ -19,7 +19,7 @@ void System::Xml::XmlTextWriter::set_Indentation(int32_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int32_t | Значение для установки. |
+| value | int32_t | Значение для установки. |
 
 ## См. также
 

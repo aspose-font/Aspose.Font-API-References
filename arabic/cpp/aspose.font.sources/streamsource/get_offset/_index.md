@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::StreamSource::get_Offset method"
+title: "طريقة Aspose::Font::Sources::StreamSource::get_Offset"
 linktitle: "get_Offset"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Sources::StreamSource::get_Offset method. يحصل على الإزاحة داخل المصدر في C++."
+description: "طريقة Aspose::Font::Sources::StreamSource::get_Offset. تحصل على الإزاحة داخل المصدر في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font.sources/streamsource/get_offset/

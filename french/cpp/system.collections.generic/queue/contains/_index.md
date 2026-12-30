@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/queue/contains/
 ## Queue::Contains method
 
 
-Vérifie si la queue contient un élément spécifique en utilisant l'opérateur == pour comparer les éléments.
+Vérifie si la file contient un élément spécifique en utilisant l'opérateur == pour comparer les éléments.
 
 ```cpp
 virtual bool System::Collections::Generic::Queue<T>::Contains(const T &item) const

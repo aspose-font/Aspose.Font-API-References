@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::IO::UnmanagedMemoryStream::Seek"
-linktitle: "Cerca"
+title: "System::IO::UnmanagedMemoryStream::Seek metodo"
+linktitle: "Seek"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::IO::UnmanagedMemoryStream::Seek. Imposta la posizione del flusso rappresentato dall'oggetto corrente in C++."
+description: "System::IO::UnmanagedMemoryStream::Seek metodo. Imposta la posizione del stream rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.io/unmanagedmemorystream/seek/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/unmanagedmemorystream/seek/
 ## UnmanagedMemoryStream::Seek method
 
 
-Imposta la posizione del flusso rappresentato dall'oggetto corrente.
+Imposta la posizione dello stream rappresentato dall'oggetto corrente.
 
 ```cpp
 virtual int64_t System::IO::UnmanagedMemoryStream::Seek(int64_t offset, SeekOrigin loc) override
@@ -24,7 +24,7 @@ virtual int64_t System::IO::UnmanagedMemoryStream::Seek(int64_t offset, SeekOrig
 
 ### ReturnValue
 
-La nuova posizione del flusso
+La nuova posizione dello stream
 
 ## Vedi anche
 

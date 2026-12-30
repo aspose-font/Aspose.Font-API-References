@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::TextureBrush::get_WrapMode"
 linktitle: "get_WrapMode"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::TextureBrush::get_WrapMode طريقة. تُرجع قيمة تحدد كيفية تكرار الفرشاة الممثلة بالكائن الحالي في C++."
+description: "طريقة System::Drawing::TextureBrush::get_WrapMode. تُرجع قيمة تحدد كيفية تكرار الفرشاة الممثلة بالكائن الحالي في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.drawing/texturebrush/get_wrapmode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/texturebrush/get_wrapmode/
 ## TextureBrush::get_WrapMode method
 
 
-يعيد قيمة تحدد طريقة تجانب الفرشاة الممثلة بواسطة الكائن الحالي.
+يعيد قيمة تحدد كيفية تجانب الفرشاة الممثلة بواسطة الكائن الحالي.
 
 ```cpp
 Drawing2D::WrapMode System::Drawing::TextureBrush::get_WrapMode()

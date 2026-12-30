@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::IKVCollection::Insert"
-linktitle: "Вставить"
+title: "System::Collections::Generic::IKVCollection::Insert метод"
+linktitle: "Insert"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::IKVCollection::Insert. Вставляет элемент в указанную позицию в C++."
+description: "System::Collections::Generic::IKVCollection::Insert метод. Вставляет элемент в указанную позицию в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.collections.generic/ikvcollection/insert/
@@ -20,7 +20,7 @@ virtual void System::Collections::Generic::IKVCollection<T>::Insert(int index, c
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | индекс | int | Позиция, в которую помещается элемент. |
-| элемент | const T\& | Элемент, который помещается в указанную позицию. |
+| item | const T\& | Элемент, который помещается в указанную позицию. |
 
 ## См. также
 

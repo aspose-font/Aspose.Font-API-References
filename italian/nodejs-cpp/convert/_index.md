@@ -10,7 +10,7 @@ url: /it/nodejs-cpp/convert/
 
 | Funzione | Descrizione |
 | -------- | ----------- |
-| [AsposeFontConvert](./asposefontconvert) | Converti un font nei formati supportati. |
+| [AsposeFontConvert](./asposefontconvert) | Converti un font in formati supportati. |
 | [AsposeFontConvertToTTF](./asposefontconverttottf/) | Converti un font in formato TTF. |
 | [AsposeFontConvertToWOFF](./asposefontconverttowoff/) | Converti un font in formato WOFF. |
 | [AsposeFontConvertToWOFF2](./asposefontconverttowoff2/) | Converti un font in formato WOFF2. |

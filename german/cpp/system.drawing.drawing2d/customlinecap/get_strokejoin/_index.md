@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::CustomLineCap::get_StrokeJoin Methode"
 linktitle: "get_StrokeJoin"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::CustomLineCap::get_StrokeJoin Methode. Gibt den LineJoin-Wert zurück, der bestimmt, wie die Linien dieses benutzerdefinierten Abschlusses in C++ verbunden werden."
+description: "System::Drawing::Drawing2D::CustomLineCap::get_StrokeJoin Methode. Gibt den LineJoin-Wert zurück, der bestimmt, wie die Linien dieser benutzerdefinierten Kappe in C++ verbunden werden."
 type: docs
 weight: 600
 url: /de/cpp/system.drawing.drawing2d/customlinecap/get_strokejoin/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.drawing2d/customlinecap/get_strokejoin/
 ## CustomLineCap::get_StrokeJoin method
 
 
-Gibt den [LineJoin](../../linejoin/) Wert zurück, der bestimmt, wie die Linien dieses benutzerdefinierten Abschlusses verbunden werden.
+Gibt den [LineJoin](../../linejoin/) Wert zurück, der bestimmt, wie die Linien dieser benutzerdefinierten Kappe verbunden werden.
 
 ```cpp
 LineJoin System::Drawing::Drawing2D::CustomLineCap::get_StrokeJoin() const

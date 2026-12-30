@@ -1,9 +1,9 @@
 ---
 title: "TtfPrepTable"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar prep‑tabellen i TTF‑typsnittsfilen."
+description: "Representerar prep‑tabellen i TTF‑fontfilen."
 type: docs
-weight: 108
+weight: 117
 url: /sv/java/com.aspose.font/ttfpreptable/
 ---
 **Inheritance:**
@@ -21,8 +21,8 @@ Representerar "prep"-tabellen i TTF-typsnittsfilen.
 | [getClass()](#getClass--) |  |
 | [getOffset()](#getOffset--) | Hämtar förskjutning från början av sfnt. |
 | [getProgram()](#getProgram--) | Uppsättning av instruktioner. |
-| [getTag()](#getTag--) | Hämtar tabellens tagg. |
-| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellarkivet. |
+| [getTag()](#getTag--) | Hämtar tabelltagg. |
+| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellens lagringsplats. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -81,17 +81,17 @@ public static String getTag()
 ```
 
 
-Hämtar tabellens tagg.
+Hämtar tabelltagg.
 
 **Returns:**
-java.lang.String - Tabellens tagg.
+java.lang.String - Tabelltagg.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
 ```
 
 
-Referens till TTF-tabellarkivet.
+Referens till TTF-tabellens lagringsplats.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - Reference to TTF table repository.

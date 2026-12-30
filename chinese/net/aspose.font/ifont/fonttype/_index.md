@@ -16,9 +16,9 @@ public FontType FontType { get; }
 
 ## 示例
 
-Type1, TrueType 等
+Type1、TrueType 等
 
-### 另见
+### 另请参阅
 
 * enum [FontType](../../fonttype/)
 * interface [IFont](../)

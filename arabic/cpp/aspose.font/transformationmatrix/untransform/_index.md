@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TransformationMatrix::UnTransform"
+title: "Aspose::Font::TransformationMatrix::UnTransform طريقة"
 linktitle: "UnTransform"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TransformationMatrix::UnTransform. يعيد تحويل x1 و y1 ويعيد x و y قبل مصفوفة التحويل في C++."
+description: "Aspose::Font::TransformationMatrix::UnTransform طريقة. يعيد تحويل x1 و y1 ويعيد x و y قبل مصفوفة التحويل في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/aspose.font/transformationmatrix/untransform/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/transformationmatrix/untransform/
 ## TransformationMatrix::UnTransform method
 
 
-يحول x1 و y1 إلى الخلف ويعيد x و y قبل مصفوفة التحويل.
+يعكس التحويل لـ x1 و y1 ويعيد x و y قبل مصفوفة التحويل.
 
 ```cpp
 void Aspose::Font::TransformationMatrix::UnTransform(double x1, double y1, double &x, double &y)
@@ -21,8 +21,8 @@ void Aspose::Font::TransformationMatrix::UnTransform(double x1, double y1, doubl
 | --- | --- | --- |
 | x1 | double | الإحداثي x1. |
 | y1 | double | الإحداثي y1. |
-| x | double\& | الإحداثي x تم إرجاعه بعد التحويل. |
-| y | double\& | الإحداثي y تم إرجاعه بعد التحويل. |
+| x | double\& | إحداثي x تم إرجاعه. |
+| y | double\& | إحداثي y تم إرجاعه. |
 
 ## انظر أيضًا
 

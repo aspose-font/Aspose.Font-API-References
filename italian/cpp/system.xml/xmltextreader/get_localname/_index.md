@@ -19,7 +19,7 @@ String System::Xml::XmlTextReader::get_LocalName() override
 
 ### ReturnValue
 
-Il nome del nodo corrente con il prefisso rimosso. Per esempio, **LocalName** è **book** per l'elemento **<bk:book>**. Per i tipi di nodo che non hanno un nome (come **[Text](../../../system.text/)**, **Comment**, ecc.), questo metodo restituisce [String::Empty](../../../system/string/empty/).
+Il nome del nodo corrente con il prefisso rimosso. Per esempio, **LocalName** è **book** per l'elemento **<bk:book>**. Per i tipi di nodo che non hanno un nome (come **[Text](../../../system.text/)**, **Comment**, e così via), questo metodo restituisce [String::Empty](../../../system/string/empty/).
 
 ## Vedi anche
 

@@ -1,10 +1,10 @@
 ---
-title: "classe System::Attribute"
-linktitle: "Attribut"
+title: "System::Attribute classe"
+linktitle: "Attribute"
 second_title: "Aspose.Font pour C++"
-description: "classe System::Attribute. Une classe de base pour les attributs personnalisés. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
+description: "System::Attribute classe. Une classe de base pour les attributs personnalisés. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
 type: docs
-weight: 400
+weight: 600
 url: /fr/cpp/system/attribute/
 ---
 ## Attribute class

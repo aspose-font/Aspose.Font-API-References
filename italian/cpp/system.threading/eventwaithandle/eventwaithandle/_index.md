@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::EventWaitHandle::EventWaitHandle costruttore"
+title: "Costruttore System::Threading::EventWaitHandle::EventWaitHandle"
 linktitle: "EventWaitHandle"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::EventWaitHandle::EventWaitHandle costruttore. Informazioni RTTI in C++."
+description: "Costruttore System::Threading::EventWaitHandle::EventWaitHandle. Informazioni RTTI in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.threading/eventwaithandle/eventwaithandle/
@@ -20,7 +20,7 @@ System::Threading::EventWaitHandle::EventWaitHandle(bool initialState, EventRese
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | initialState | bool | True per segnalato, false per non segnalato. |
-| mode | EventResetMode | Reimposta il thread dell'evento. |
+| modalità | EventResetMode | Reimposta il thread dell'evento. |
 ## Osservazioni
 
 

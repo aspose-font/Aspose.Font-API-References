@@ -2,7 +2,7 @@
 title: "Méthode System::Net::Sockets::TcpClient::set_SendBufferSize"
 linktitle: "set_SendBufferSize"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Sockets::TcpClient::set_SendBufferSize. Définit la taille du tampon utilisé pour l'envoi de données en C++."
+description: "System::Net::Sockets::TcpClient::set_SendBufferSize méthode. Définit la taille du tampon utilisé pour l'envoi de données en C++."
 type: docs
 weight: 2400
 url: /fr/cpp/system.net.sockets/tcpclient/set_sendbuffersize/

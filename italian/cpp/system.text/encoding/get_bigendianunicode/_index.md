@@ -10,7 +10,7 @@ url: /it/cpp/system.text/encoding/get_bigendianunicode/
 ## Encoding::get_BigEndianUnicode method
 
 
-Restituisce l'oggetto di codifica Unicode standard big-endian.
+Ottiene l'oggetto di codifica [Unicode](../../../system.text.unicode/) big-endian standard.
 
 ```cpp
 static EncodingPtr System::Text::Encoding::get_BigEndianUnicode()

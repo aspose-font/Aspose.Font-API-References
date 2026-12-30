@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriter::WriteCData-Methode"
 linktitle: "WriteCData"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlWriter::WriteCData-Methode. Wenn in einer abgeleiteten Klasse überschrieben, schreibt sie einen ...‑Block, der den angegebenen Text in C++ enthält."
+description: "System::Xml::XmlWriter::WriteCData-Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, schreibt sie einen ...‑Block, der den angegebenen Text in C++ enthält."
 type: docs
 weight: 1300
 url: /de/cpp/system.xml/xmlwriter/writecdata/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlwriter/writecdata/
 ## XmlWriter::WriteCData method
 
 
-Wenn in einer abgeleiteten Klasse überschrieben, schreibt einen **...**‑Block, der den angegebenen Text enthält, aus.
+Wenn in einer abgeleiteten Klasse überschrieben, schreibt es einen **...**‑Block, der den angegebenen Text enthält, aus.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteCData(String text)=0

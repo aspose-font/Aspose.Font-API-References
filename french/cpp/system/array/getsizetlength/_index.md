@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Array::GetSizeTLength"
+title: "méthode System::Array::GetSizeTLength"
 linktitle: "GetSizeTLength"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Array::GetSizeTLength. Retourne une variable std::size_t qui représente le nombre total de tous les éléments dans toutes les dimensions du tableau en C++."
+description: "méthode System::Array::GetSizeTLength. Renvoie une variable std::size_t qui représente le nombre total de tous les éléments dans toutes les dimensions du tableau en C++."
 type: docs
 weight: 2500
 url: /fr/cpp/system/array/getsizetlength/

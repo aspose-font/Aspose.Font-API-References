@@ -2,7 +2,7 @@
 title: "System::DateTime::FromFileTimeUtc méthode"
 linktitle: "FromFileTimeUtc"
 second_title: "Aspose.Font pour C++"
-description: "System::DateTime::FromFileTimeUtc méthode. Convertit le temps de fichier spécifié en une instance de la classe DateTime représentant la même valeur de date et d'heure que le temps UTC en C++."
+description: "System::DateTime::FromFileTimeUtc méthode. Convertit le File time spécifié en une instance de la classe DateTime représentant la même valeur de date et d'heure que le temps UTC en C++."
 type: docs
 weight: 5900
 url: /fr/cpp/system/datetime/fromfiletimeutc/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/datetime/fromfiletimeutc/
 ## DateTime::FromFileTimeUtc method
 
 
-Convertit le temps de fichier spécifié en une instance de la classe [DateTime](../) représentant la même valeur de date et d'heure que le temps UTC.
+Convertit le File time spécifié en une instance de la classe [DateTime](../) représentant la même valeur de date et d'heure que le temps UTC.
 
 ```cpp
 static DateTime System::DateTime::FromFileTimeUtc(int64_t file_time)
@@ -27,7 +27,6 @@ Une nouvelle instance de la classe [DateTime](../) représentant la même date e
 
 ## Voir aussi
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

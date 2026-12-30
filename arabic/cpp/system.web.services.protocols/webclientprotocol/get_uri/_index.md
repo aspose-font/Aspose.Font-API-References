@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services.protocols/webclientprotocol/get_uri/
 ## WebClientProtocol::get_Uri method
 
 
-يحصل على URI خدمة XML [Web](../../../system.web/).
+يحصل على URI خدمة [Web](../../../system.web/) XML.
 
 ```cpp
 System::SharedPtr<Uri> System::Web::Services::Protocols::WebClientProtocol::get_Uri()
@@ -19,7 +19,7 @@ System::SharedPtr<Uri> System::Web::Services::Protocols::WebClientProtocol::get_
 
 ### ReturnValue
 
-URI خدمة XML [Web](../../../system.web/).
+URI خدمة [Web](../../../system.web/) XML.
 
 ## انظر أيضًا
 

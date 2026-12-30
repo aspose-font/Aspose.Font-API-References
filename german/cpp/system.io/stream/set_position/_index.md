@@ -19,7 +19,7 @@ virtual void System::IO::Stream::set_Position(int64_t value)=0
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | int64_t | Der Byte-Offset, auf den die Position des Streams gesetzt werden soll |
+| Wert | int64_t | Der Byteversatz, um die Position des Streams festzulegen |
 
 ## Siehe auch
 

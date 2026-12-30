@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::Cryptography::HashAlgorithm::ComputeHash"
+title: "System::Security::Cryptography::HashAlgorithm::ComputeHash metodo"
 linktitle: "ComputeHash"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::HashAlgorithm::ComputeHash. Esegue l'hash del buffer in C++."
+description: "System::Security::Cryptography::HashAlgorithm::ComputeHash metodo. Esegue l'hash del buffer in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.security.cryptography/hashalgorithm/computehash/
@@ -73,7 +73,7 @@ ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(Sha
 
 ### ReturnValue
 
-Valore hash calcolato per tutti i dati dello stream.
+Valore hash calcolato per l'intero flusso di dati.
 
 ## Vedi anche
 

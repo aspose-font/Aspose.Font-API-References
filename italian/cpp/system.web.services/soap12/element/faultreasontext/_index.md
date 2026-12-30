@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services/soap12/element/faultreasontext/
 ## FaultReasonText field
 
 
-La rappresentazione stringa del nome dell'elemento '[Text](../../../../system.text/)'
+La rappresentazione stringa del nome dell'elemento '[Text](../../../../system.text/)' .
 
 ```cpp
 static const String System::Web::Services::Soap12::Element::FaultReasonText

@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/decoderfallback/get_maxcharcount/
 ## DecoderFallback::get_MaxCharCount method
 
 
-Получает максимальное количество символов, которые может вернуть резервный механизм.
+Получает максимальное количество символов, которое может быть возвращено откатом.
 
 ```cpp
 virtual int System::Text::DecoderFallback::get_MaxCharCount() const =0

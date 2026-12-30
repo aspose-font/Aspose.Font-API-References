@@ -1,10 +1,10 @@
 ---
-title: "Classe System::Collections::IEnumeratorImplRefType"
+title: "System::Collections::IEnumeratorImplRefType classe"
 linktitle: "IEnumeratorImplRefType"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Collections::IEnumeratorImplRefType. Wrapper qui crée une implémentation non générique de IEnumerator sur l'itérateur générique IEnumeratorImplRefType - wrapper pour les types de référence en C++."
+description: "System::Collections::IEnumeratorImplRefType classe. Wrapper qui crée une implémentation non générique de IEnumerator sur l'itérateur générique IEnumeratorImplRefType - wrapper pour les types de référence en C++."
 type: docs
-weight: 700
+weight: 800
 url: /fr/cpp/system.collections/ienumeratorimplreftype/
 ---
 ## IEnumeratorImplRefType class

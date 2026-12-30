@@ -1,8 +1,8 @@
 ---
-title: "System::Array::IndexOf method"
-linktitle: "IndexDe"
+title: "System::Array::IndexOf méthode"
+linktitle: "IndexOf"
 second_title: "Aspose.Font pour C++"
-description: "System::Array::IndexOf method. Détermine l'index de la première occurrence de l'élément spécifié dans le tableau en C++."
+description: "System::Array::IndexOf méthode. Détermine l'index de la première occurrence de l'élément spécifié dans le tableau en C++."
 type: docs
 weight: 2900
 url: /fr/cpp/system/array/indexof/
@@ -19,11 +19,11 @@ virtual int System::Array<T>::IndexOf(const T &item) const override
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| élément | const T\& | Index de l'élément dont l'index doit être déterminé |
+| élément | const T\& | Index de l'élément à déterminer |
 
 ### ReturnValue
 
-Index de la première occurrence de l'élément spécifié si l'élément est trouvé, sinon -1
+[Index](../../index/) of the first occurrence of the specified item if the item is found, otherwise -1
 
 ## Voir aussi
 
@@ -48,11 +48,11 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Ind
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | arr | const ArrayPtr\<ArrayType\>\& | [Array](../) pour rechercher l'élément spécifié |
-| valeur | const ValueType\& | Index de l'élément dont l'index doit être déterminé |
+| valeur | const ValueType\& | Index de l'élément à déterminer |
 
 ### ReturnValue
 
-Index de la première occurrence de l'élément spécifié si l'élément est trouvé, sinon -1
+[Index](../../index/) of the first occurrence specified item if the item is found, otherwise -1
 
 ## Voir aussi
 
@@ -79,12 +79,12 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Ind
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | arr | const ArrayPtr\<ArrayType\>\& | [Array](../) pour rechercher l'élément spécifié |
-| valeur | const ValueType\& | Index de l'élément dont l'index doit être déterminé |
-| startIndex | int | Index à partir duquel la recherche commence |
+| valeur | const ValueType\& | Index de l'élément à déterminer |
+| startIndex | int | [Index](../../index/) à partir duquel la recherche commence |
 
 ### ReturnValue
 
-Index de la première occurrence de l'élément spécifié si l'élément est trouvé, sinon -1
+[Index](../../index/) of the first occurrence of the specified item if the item is found, otherwise -1
 
 ## Voir aussi
 
@@ -111,13 +111,13 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Ind
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | arr | const ArrayPtr\<ArrayType\>\& | [Array](../) pour rechercher l'élément spécifié |
-| valeur | const ValueType\& | Index de l'élément dont l'index doit être déterminé |
-| startIndex | int | Index à partir duquel la recherche commence |
+| valeur | const ValueType\& | Index de l'élément à déterminer |
+| startIndex | int | [Index](../../index/) à partir duquel la recherche commence |
 | count | int | Nombre d'éléments de la plage à rechercher |
 
 ### ReturnValue
 
-Index de la première occurrence de l'élément spécifié si l'élément est trouvé, sinon -1
+[Index](../../index/) of the first occurrence of the specified item if the item is found, otherwise -1
 
 ## Voir aussi
 

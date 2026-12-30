@@ -19,8 +19,8 @@ System::Drawing::Drawing2D::AdjustableArrowCap::AdjustableArrowCap(float width, 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| width | float | Die Breite des Pfeils |
-| height | float | Die Höhe des Pfeils |
+| Breite | float | Die Breite des Pfeils |
+| Höhe | float | Die Höhe des Pfeils |
 | is_filled | bool | Gibt an, ob der Pfeil ausgefüllt sein soll (true) oder nicht (false) |
 
 ## Siehe auch

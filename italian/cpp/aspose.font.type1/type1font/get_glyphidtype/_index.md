@@ -2,7 +2,7 @@
 title: "Aspose::Font::Type1::Type1Font::get_GlyphIdType metodo"
 linktitle: "get_GlyphIdType"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Type1::Type1Font::get_GlyphIdType metodo. Specificazione del tipo di ID glifo in C++."
+description: "Aspose::Font::Type1::Type1Font::get_GlyphIdType metodo. Specifica il tipo di ID glifo in C++."
 type: docs
 weight: 900
 url: /it/cpp/aspose.font.type1/type1font/get_glyphidtype/

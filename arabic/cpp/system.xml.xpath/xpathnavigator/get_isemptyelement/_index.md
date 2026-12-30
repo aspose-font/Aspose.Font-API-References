@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::get_IsEmptyElement طريقة"
+title: "System::Xml::XPath::XPathNavigator::get_IsEmptyElement method"
 linktitle: "get_IsEmptyElement"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathNavigator::get_IsEmptyElement طريقة. عند تجاوزها في فئة مشتقة، تحصل على قيمة تشير إلى ما إذا كانت العقدة الحالية عنصرًا فارغًا بدون علامة إغلاق في C++."
+description: "System::Xml::XPath::XPathNavigator::get_IsEmptyElement method. When overridden in a derived class, gets a value that indicates whether the current node is an empty element without an end element tag in C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.xml.xpath/xpathnavigator/get_isemptyelement/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/get_isemptyelement/
 ## XPathNavigator::get_IsEmptyElement method
 
 
-عند تجاوزها في فئة مشتقة، يحصل على قيمة تشير إلى ما إذا كانت العقدة الحالية عنصرًا فارغًا بدون وسم إغلاق.
+عند تجاوزها في فئة مشتقة، يحصل على قيمة تشير إلى ما إذا كانت العقدة الحالية عنصرًا فارغًا بدون علامة إغلاق.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::get_IsEmptyElement()=0

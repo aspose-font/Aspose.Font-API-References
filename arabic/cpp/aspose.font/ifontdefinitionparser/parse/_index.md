@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::IFontDefinitionParser::Parse"
+title: "Aspose::Font::IFontDefinitionParser::Parse طريقة"
 linktitle: "تحليل"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::IFontDefinitionParser::Parse. يقوم بتحليل ملف الخط في C++."
+description: "Aspose::Font::IFontDefinitionParser::Parse طريقة. يحلل ملف الخط في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font/ifontdefinitionparser/parse/
@@ -13,7 +13,7 @@ url: /ar/cpp/aspose.font/ifontdefinitionparser/parse/
 يقوم بتحليل ملف الخط.
 
 ```cpp
-virtual System::SharedPtr<Sources::FontDefinition> Aspose::Font::IFontDefinitionParser::Parse(System::SharedPtr<Sources::StreamSource> fontStreamSource)=0
+virtual System::SharedPtr<Sources::FontDefinition> Aspose::Font::IFontDefinitionParser::Parse(const System::SharedPtr<Sources::StreamSource> &fontStreamSource)=0
 ```
 
 ## انظر أيضًا

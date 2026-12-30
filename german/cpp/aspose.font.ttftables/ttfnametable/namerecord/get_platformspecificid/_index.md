@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfNameTable::NameRecord::get_PlatformSpecificId Methode"
 linktitle: "get_PlatformSpecificId"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfNameTable::NameRecord::get_PlatformSpecificId Methode. Plattform-spezifischer Kodierungsidentifikator in C++."
+description: "Aspose::Font::TtfTables::TtfNameTable::NameRecord::get_PlatformSpecificId Methode. Plattform-spezifischer Codierungsidentifikator in C++."
 type: docs
 weight: 500
 url: /de/cpp/aspose.font.ttftables/ttfnametable/namerecord/get_platformspecificid/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfnametable/namerecord/get_platformspecifici
 ## NameRecord::get_PlatformSpecificId method
 
 
-Plattform-spezifischer Kodierungsidentifikator.
+Plattformspezifischer Kodierungsidentifikator.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfNameTable::NameRecord::get_PlatformSpecificId() const

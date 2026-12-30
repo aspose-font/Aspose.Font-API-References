@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Mutex::Set-Methode"
+title: "System::Threading::Mutex::Set method"
 linktitle: "Set"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Mutex::Set-Methode. Setzt den Mutex in den signaliserten Zustand. Nicht in C++ implementiert."
+description: "System::Threading::Mutex::Set method. Setzt den Mutex in den signaliserten Zustand. Nicht in C++ implementiert."
 type: docs
 weight: 400
 url: /de/cpp/system.threading/mutex/set/

@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::StringCollection::rbegin метод"
 linktitle: "rbegin"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Specialized::StringCollection::rbegin метод. Возвращает обратный итератор к первому элементу перевёрнутого контейнера. Он соответствует последнему элементу неперевёрнутого контейнера. Если контейнер пуст, возвращаемый итератор равен rend() в C++."
+description: "System::Collections::Specialized::StringCollection::rbegin метод. Возвращает обратный итератор на первый элемент перевёрнутого контейнера. Он соответствует последнему элементу неперевёрнутого контейнера. Если контейнер пуст, возвращаемый итератор равен rend() в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system.collections.specialized/stringcollection/rbegin/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.specialized/stringcollection/rbegin/
 ## StringCollection::rbegin() const method
 
 
-Возвращает обратный итератор к первому элементу перевёрнутого контейнера. Он соответствует последнему элементу неперевёрнутого контейнера. Если контейнер пуст, возвращённый итератор равен [rend()](../rend/).
+Возвращает обратный итератор на первый элемент перевёрнутого контейнера. Он соответствует последнему элементу неперевёрнутого контейнера. Если контейнер пуст, возвращаемый итератор равен [rend()](../rend/).
 
 ```cpp
 const_reverse_iterator System::Collections::Specialized::StringCollection::rbegin() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Specialized::StringCollection::rbegi
 
 ### ReturnValue
 
-Итератор, указывающий на последний элемент контейнера, объявленного как const.
+Итератор, указывающий на последний элемент const‑квалифицированного контейнера.
 
 ## См. также
 
@@ -30,7 +30,7 @@ const_reverse_iterator System::Collections::Specialized::StringCollection::rbegi
 ## StringCollection::rbegin() method
 
 
-Возвращает обратный итератор к первому элементу перевёрнутого контейнера. Он соответствует последнему элементу неперевёрнутого контейнера. Если контейнер пуст, возвращённый итератор равен [rend()](../rend/).
+Возвращает обратный итератор на первый элемент перевёрнутого контейнера. Он соответствует последнему элементу неперевёрнутого контейнера. Если контейнер пуст, возвращаемый итератор равен [rend()](../rend/).
 
 ```cpp
 reverse_iterator System::Collections::Specialized::StringCollection::rbegin() noexcept

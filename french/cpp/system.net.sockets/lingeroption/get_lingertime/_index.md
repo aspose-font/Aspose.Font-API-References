@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::LingerOption::get_LingerTime méthode"
+title: "Méthode System::Net::Sockets::LingerOption::get_LingerTime"
 linktitle: "get_LingerTime"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::LingerOption::get_LingerTime method. Obtient un délai d'expiration en secondes en C++."
+description: "Méthode System::Net::Sockets::LingerOption::get_LingerTime. Obtient un délai d’attente en secondes en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.net.sockets/lingeroption/get_lingertime/
@@ -19,7 +19,7 @@ int32_t System::Net::Sockets::LingerOption::get_LingerTime()
 
 ### ReturnValue
 
-Un délai d'expiration en secondes.
+Un délai d’attente en secondes.
 
 ## Voir aussi
 

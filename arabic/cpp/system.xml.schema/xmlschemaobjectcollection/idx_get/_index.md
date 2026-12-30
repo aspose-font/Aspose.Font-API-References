@@ -19,11 +19,11 @@ virtual SharedPtr<XmlSchemaObject> System::Xml::Schema::XmlSchemaObjectCollectio
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| index | int32_t | فهرس [XmlSchemaObject](../../xmlschemaobject/). |
+| index | int32_t | الفهرس الخاص بـ [XmlSchemaObject](../../xmlschemaobject/). |
 
 ### ReturnValue
 
-[XmlSchemaObject](../../xmlschemaobject/) عند الفهرس المحدد.
+الـ [XmlSchemaObject](../../xmlschemaobject/) عند الفهرس المحدد.
 
 ## انظر أيضًا
 

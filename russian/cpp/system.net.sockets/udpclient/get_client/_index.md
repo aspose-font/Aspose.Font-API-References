@@ -19,7 +19,7 @@ System::SharedPtr<Socket> System::Net::Sockets::UdpClient::get_Client()
 
 ### ReturnValue
 
-Основной сетевой сокет.
+Базовый сетевой сокет.
 ## Примечания
 
 

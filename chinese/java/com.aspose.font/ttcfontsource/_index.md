@@ -1,9 +1,9 @@
 ---
 title: "TtcFontSource"
-second_title: "Aspose.Font 适用于 Java API 参考"
-description: "表示 TTC 字体源。"
+second_title: "Aspose.Font for Java API 参考"
+description: "表示 TTC 字体来源。"
 type: docs
-weight: 80
+weight: 88
 url: /zh/java/com.aspose.font/ttcfontsource/
 ---
 **Inheritance:**
@@ -15,13 +15,13 @@ com.aspose.font.IFontSource
 public class TtcFontSource implements IFontSource
 ```
 
-表示 TTC 字体源。
+表示 TTC 字体来源。
 ## 构造函数
 
 | 构造函数 | 描述 |
 | --- | --- |
 | [TtcFontSource(StreamSource source)](#TtcFontSource-com.aspose.font.StreamSource-) | 基于提供 IStreamSource 流对象创建 TTC 字体源。 |
-| [TtcFontSource(String filePath)](#TtcFontSource-java.lang.String-) | 基于 TTC 字体集合文件路径创建 TTC 字体源。 |
+| [TtcFontSource(String filePath)](#TtcFontSource-java.lang.String-) | 基于 ttc 字体集合文件路径创建 TTC 字体源。 |
 ## 方法
 
 | 方法 | 描述 |
@@ -55,7 +55,7 @@ public TtcFontSource(String filePath)
 ```
 
 
-基于 TTC 字体集合文件路径创建 TTC 字体源。
+基于 ttc 字体集合文件路径创建 TTC 字体源。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -96,7 +96,7 @@ public FontDefinition[] getFontDefinitions()
 返回 TTC 字体源的字体定义数组。
 
 **Returns:**
-com.aspose.font.FontDefinition[] - 来自 TTC 字体源的所有字体定义。
+com.aspose.font.FontDefinition[] - 所有来自 TTC 字体源的字体定义。
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

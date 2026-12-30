@@ -1,8 +1,8 @@
 ---
-title: "Перечисление System::Net::CookieCollection::Stamp"
-linktitle: "Отметка"
+title: "System::Net::CookieCollection::Stamp enum"
+linktitle: "Stamp"
 second_title: "Aspose.Font для C++"
-description: "Перечисление System::Net::CookieCollection::Stamp. Информация RTTI в C++."
+description: "System::Net::CookieCollection::Stamp enum. RTTI информация в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.net/cookiecollection/stamp/
@@ -20,8 +20,8 @@ enum class Stamp
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| Проверка | 0 | Ничего не делать. |
-| Set | 1 | Установить текущую дату и время. |
+| Check | 0 | Ничего не делать. |
+| Set | 1 | Установить текущие дату и время. |
 | SetToUnused | 2 | Установить минимальное значение. |
 | SetToMaxUsed | 3 | Установить максимальное значение. |
 

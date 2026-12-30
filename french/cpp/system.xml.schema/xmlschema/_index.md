@@ -20,33 +20,33 @@ class XmlSchema : public System::Xml::Schema::XmlSchemaObject
 
 | Méthode | Description |
 | --- | --- |
-| [Compile](./compile/)(ValidationEventHandler) | Compile le modèle XML [Schema](../)[Object](../../system/object/) (SOM) en informations de schéma pour la validation. Utilisé pour vérifier la structure syntaxique et sémantique du SOM construit programmatiquement. La vérification de validation sémantique est effectuée lors de la compilation. |
-| [Compile](./compile/)(ValidationEventHandler, const SharedPtr\<XmlResolver\>\&) | Compile le modèle XML [Schema](../)[Object](../../system/object/) (SOM) en informations de schéma pour la validation. Utilisé pour vérifier la structure syntaxique et sémantique du SOM construit programmatiquement. La vérification de validation sémantique est effectuée lors de la compilation. |
+| [Compile](./compile/)(ValidationEventHandler) | Compile le modèle [Schema](../)[Object](../../system/object/) XML (SOM) en informations de schéma pour la validation. Utilisé pour vérifier la structure syntaxique et sémantique du SOM construit programmatiquement. La vérification de validation sémantique est effectuée lors de la compilation. |
+| [Compile](./compile/)(ValidationEventHandler, const SharedPtr\<XmlResolver\>\&) | Compile le modèle [Schema](../)[Object](../../system/object/) XML (SOM) en informations de schéma pour la validation. Utilisé pour vérifier la structure syntaxique et sémantique du SOM construit programmatiquement. La vérification de validation sémantique est effectuée lors de la compilation. |
 | [get_AttributeFormDefault](./get_attributeformdefault/)() | Renvoie la forme des attributs déclarés dans l'espace de noms cible du schéma. |
-| [get_AttributeGroups](./get_attributegroups/)() | Renvoie la valeur post‑schema‑compilation de tous les groupes d'attributs globaux du schéma. |
-| [get_Attributes](./get_attributes/)() | Renvoie la valeur post‑schema‑compilation de tous les attributs du schéma. |
+| [get_AttributeGroups](./get_attributegroups/)() | Renvoie la valeur après compilation du schéma de tous les groupes d'attributs globaux. |
+| [get_Attributes](./get_attributes/)() | Renvoie la valeur après compilation du schéma pour tous les attributs du schéma. |
 | [get_BlockDefault](./get_blockdefault/)() | Renvoie l'attribut **blockDefault** qui définit la valeur par défaut de l'attribut **block** sur les éléments et les types complexes dans le **targetNamespace** du schéma. |
 | [get_ElementFormDefault](./get_elementformdefault/)() | Renvoie la forme des éléments déclarés dans l'espace de noms cible du schéma. |
-| [get_Elements](./get_elements/)() | Renvoie la valeur post‑schema‑compilation de tous les éléments du schéma. |
+| [get_Elements](./get_elements/)() | Renvoie la valeur après compilation du schéma pour tous les éléments du schéma. |
 | [get_FinalDefault](./get_finaldefault/)() | Renvoie l'attribut **finalDefault** qui définit la valeur par défaut de l'attribut **final** sur les éléments et les types complexes dans l'espace de noms cible du schéma. |
-| [get_Groups](./get_groups/)() | Renvoie la valeur post‑schema‑compilation de tous les groupes du schéma. |
-| [get_Id](./get_id/)() | Renvoie l'ID de chaîne. |
+| [get_Groups](./get_groups/)() | Renvoie la valeur après compilation du schéma de tous les groupes. |
+| [get_Id](./get_id/)() | Renvoie l'ID sous forme de chaîne. |
 | [get_Includes](./get_includes/)() | Renvoie la collection des schémas inclus et importés. |
 | [get_IsCompiled](./get_iscompiled/)() | Indique si le schéma a été compilé. |
-| [get_Items](./get_items/)() | Renvoie la collection des éléments du schéma et est utilisée pour ajouter de nouveaux types d'éléments au niveau de l'élément **schema**. |
+| [get_Items](./get_items/)() | Renvoie la collection d'éléments de schéma dans le schéma et est utilisée pour ajouter de nouveaux types d'éléments au niveau de l'élément **schema**. |
 | [get_LineNumber](../xmlschemaobject/get_linenumber/)() | Renvoie le numéro de ligne dans le fichier auquel l'élément **schema** fait référence. |
 | [get_LinePosition](../xmlschemaobject/get_lineposition/)() | Renvoie la position de ligne dans le fichier auquel l'élément **schema** fait référence. |
-| [get_Namespaces](../xmlschemaobject/get_namespaces/)() | Renvoie le XmlSerializerNamespaces à utiliser avec cet objet de schéma. |
-| [get_Notations](./get_notations/)() | Renvoie la valeur post‑schema‑compilation de toutes les notations du schéma. |
+| [get_Namespaces](../xmlschemaobject/get_namespaces/)() | Renvoie les XmlSerializerNamespaces à utiliser avec cet objet de schéma. |
+| [get_Notations](./get_notations/)() | Renvoie la valeur post-compilation du schéma pour toutes les notations du schéma. |
 | [get_Parent](../xmlschemaobject/get_parent/)() | Renvoie le parent de cet [XmlSchemaObject](../xmlschemaobject/). |
-| [get_SchemaTypes](./get_schematypes/)() | Renvoie la valeur post‑schema‑compilation de tous les types de schéma du schéma. |
+| [get_SchemaTypes](./get_schematypes/)() | Renvoie la valeur post-compilation du schéma pour tous les types de schéma du schéma. |
 | [get_SourceUri](../xmlschemaobject/get_sourceuri/)() | Renvoie l'emplacement source du fichier qui a chargé le schéma. |
-| [get_TargetNamespace](./get_targetnamespace/)() | Renvoie l'Uniform Resource Identifier (URI) de l'espace de noms cible du schéma. |
+| [get_TargetNamespace](./get_targetnamespace/)() | Renvoie l'identifiant de ressource uniforme (URI) de l'espace de noms cible du schéma. |
 | [get_UnhandledAttributes](./get_unhandledattributes/)() | Renvoie les attributs qualifiés qui n'appartiennent pas à l'espace de noms cible du schéma. |
 | [get_Version](./get_version/)() | Renvoie la version du schéma. |
-| static [Read](./read/)(const SharedPtr\<IO::TextReader\>\&, ValidationEventHandler) | Lit un XML [Schema](../) à partir du [IO::TextReader](../../system.io/textreader/) fourni. |
-| static [Read](./read/)(const SharedPtr\<IO::Stream\>\&, ValidationEventHandler) | Lit un XML [Schema](../) à partir du flux fourni. |
-| static [Read](./read/)(const SharedPtr\<XmlReader\>\&, ValidationEventHandler) | Lit un XML [Schema](../) à partir du [XmlReader](../../system.xml/xmlreader/) fourni. |
+| static [Read](./read/)(const SharedPtr\<IO::TextReader\>\&, ValidationEventHandler) | Lit un [Schema](../) XML à partir du [IO::TextReader](../../system.io/textreader/) fourni. |
+| static [Read](./read/)(const SharedPtr\<IO::Stream\>\&, ValidationEventHandler) | Lit un [Schema](../) XML à partir du flux fourni. |
+| static [Read](./read/)(const SharedPtr\<XmlReader\>\&, ValidationEventHandler) | Lit un [Schema](../) XML à partir du [XmlReader](../../system.xml/xmlreader/) fourni. |
 | [set_AttributeFormDefault](./set_attributeformdefault/)(XmlSchemaForm) | Définit la forme des attributs déclarés dans l'espace de noms cible du schéma. |
 | [set_BlockDefault](./set_blockdefault/)(XmlSchemaDerivationMethod) | Définit l'attribut **blockDefault** qui définit la valeur par défaut de l'attribut **block** sur les éléments et les types complexes dans le **targetNamespace** du schéma. |
 | [set_ElementFormDefault](./set_elementformdefault/)(XmlSchemaForm) | Définit la forme des éléments déclarés dans l'espace de noms cible du schéma. |
@@ -54,10 +54,10 @@ class XmlSchema : public System::Xml::Schema::XmlSchemaObject
 | [set_Id](./set_id/)(const String\&) | Définit l'ID de chaîne. |
 | [set_LineNumber](../xmlschemaobject/set_linenumber/)(int32_t) | Définit le numéro de ligne dans le fichier auquel l'élément **schema** fait référence. |
 | [set_LinePosition](../xmlschemaobject/set_lineposition/)(int32_t) | Définit la position de ligne dans le fichier auquel l'élément **schema** fait référence. |
-| [set_Namespaces](../xmlschemaobject/set_namespaces/)(const SharedPtr\<System::Xml::Serialization::XmlSerializerNamespaces\>\&) | Définit les XmlSerializerNamespaces à utiliser avec cet objet schéma. |
+| [set_Namespaces](../xmlschemaobject/set_namespaces/)(const SharedPtr\<System::Xml::Serialization::XmlSerializerNamespaces\>\&) | Définit les XmlSerializerNamespaces à utiliser avec cet objet de schéma. |
 | [set_Parent](../xmlschemaobject/set_parent/)(const SharedPtr\<XmlSchemaObject\>\&) | Définit le parent de cet [XmlSchemaObject](../xmlschemaobject/). |
 | [set_SourceUri](../xmlschemaobject/set_sourceuri/)(const String\&) | Définit l'emplacement source du fichier qui a chargé le schéma. |
-| [set_TargetNamespace](./set_targetnamespace/)(const String\&) | Définit l'Uniform Resource Identifier (URI) de l'espace de noms cible du schéma. |
+| [set_TargetNamespace](./set_targetnamespace/)(const String\&) | Définit l'identifiant de ressource uniforme (URI) de l'espace de noms cible du schéma. |
 | [set_UnhandledAttributes](./set_unhandledattributes/)(const ArrayPtr\<SharedPtr\<XmlAttribute\>\>\&) | Définit les attributs qualifiés qui n'appartiennent pas à l'espace de noms cible du schéma. |
 | [set_Version](./set_version/)(const String\&) | Définit la version du schéma. |
 | [Write](./write/)(const SharedPtr\<IO::Stream\>\&) | Écrit le XML [Schema](../) dans le flux de données fourni. |
@@ -83,7 +83,7 @@ class XmlSchema : public System::Xml::Schema::XmlSchemaObject
 
 
 
-Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ## Voir aussi
 

@@ -2,7 +2,7 @@
 title: "طريقة System::WeakReference< T >::reset"
 linktitle: "reset"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة reset في فئة System::WeakReference< T > بلغة C++."
+description: "كيفية استخدام طريقة reset في فئة System::WeakReference< T > في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system/weakreference_t_/reset/

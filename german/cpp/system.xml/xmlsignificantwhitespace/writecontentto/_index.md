@@ -2,7 +2,7 @@
 title: "System::Xml::XmlSignificantWhitespace::WriteContentTo Methode"
 linktitle: "WriteContentTo"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlSignificantWhitespace::WriteContentTo Methode. Speichert alle Kinder des Knotens im angegebenen XmlWriter in C++."
+description: "System::Xml::XmlSignificantWhitespace::WriteContentTo Methode. Speichert alle Kindknoten des Knotens in den angegebenen XmlWriter in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.xml/xmlsignificantwhitespace/writecontentto/

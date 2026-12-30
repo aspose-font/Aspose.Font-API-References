@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecurityElement::SecurityElement constructeur"
+title: "Constructeur System::Security::SecurityElement::SecurityElement"
 linktitle: "SecurityElement"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::SecurityElement::SecurityElement constructeur. Constructeur en C++."
+description: "Constructeur System::Security::SecurityElement::SecurityElement. Constructeur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.security/securityelement/securityelement/
@@ -19,7 +19,7 @@ System::Security::SecurityElement::SecurityElement(const String &tag)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| étiquette | const String\& | Nom de balise XML. |
+| balise | const String\& | Nom de la balise XML. |
 
 ## Voir aussi
 
@@ -39,8 +39,8 @@ System::Security::SecurityElement::SecurityElement(const String &tag, const Stri
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| étiquette | const String\& | Nom de balise XML. |
-| texte | const String\& | Texte XML à l'intérieur de la balise donnée. |
+| balise | const String\& | Nom de la balise XML. |
+| text | const String\& | Texte XML à l'intérieur de la balise donnée. |
 
 ## Voir aussi
 

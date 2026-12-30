@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Text::PrivateFontCollection classe"
+title: "System::Drawing::Text::PrivateFontCollection class"
 linktitle: "PrivateFontCollection"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Text::PrivateFontCollection classe. Représente une collection de familles de polices fournies par l'application cliente. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour la transmettre aux fonctions en tant qu'argument en C++."
+description: "System::Drawing::Text::PrivateFontCollection class. Représente une collection de familles de polices fournie par l'application cliente. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour la transmettre aux fonctions en tant qu'argument en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.drawing.text/privatefontcollection/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.text/privatefontcollection/
 ## PrivateFontCollection class
 
 
-Représente une collection de familles de polices fournies par l'application cliente. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour la transmettre aux fonctions en tant qu'argument.
+Représente une collection de familles de polices fournie par l'application cliente. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ```cpp
 class PrivateFontCollection : public System::Drawing::Text::FontCollection

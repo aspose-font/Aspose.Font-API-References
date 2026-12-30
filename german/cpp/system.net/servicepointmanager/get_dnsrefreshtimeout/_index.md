@@ -10,7 +10,7 @@ url: /de/cpp/system.net/servicepointmanager/get_dnsrefreshtimeout/
 ## ServicePointManager::get_DnsRefreshTimeout method
 
 
-Gibt einen Timeout in Millisekunden zurück, während dessen eine DNS‑Auflösung als gültig betrachtet wird.
+Gibt einen Timeout in Millisekunden zurück, während dessen eine DNS-Auflösung als gültig betrachtet wird.
 
 ```cpp
 static int32_t System::Net::ServicePointManager::get_DnsRefreshTimeout()

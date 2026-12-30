@@ -1,16 +1,16 @@
 ---
 title: "Methode System::MakeYieldEnumerable"
-linktitle: "MakeYieldEnumerable"
+linktitle: "ErstelleYieldEnumerable"
 second_title: "Aspose.Font für C++"
-description: "Methode System::MakeYieldEnumerable. Erstellt ein IEnumerable aus einer Yield‑Funktion in C++."
+description: "Methode System::MakeYieldEnumerable. Erstellt ein IEnumerable aus einer Yield-Funktion in C++."
 type: docs
-weight: 25400
+weight: 27400
 url: /de/cpp/system/makeyieldenumerable/
 ---
 ## System::MakeYieldEnumerable method
 
 
-Erstellt ein IEnumerable aus einer Yield‑Funktion.
+Erstellt ein IEnumerable aus einer Yield-Funktion.
 
 ```cpp
 template<typename T> SharedPtr<Collections::Generic::IEnumerable<T>> System::MakeYieldEnumerable(const Details::YieldFunction<T> &fnc)
@@ -23,11 +23,11 @@ template<typename T> SharedPtr<Collections::Generic::IEnumerable<T>> System::Mak
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| fnc | const Details::YieldFunction\<T\>\& | Die auszuführende Yield‑Funktion |
+| fnc | const Details::YieldFunction\<T\>\& | Die auszuführende Yield-Funktion |
 
 ### ReturnValue
 
-Shared‑Pointer auf das IEnumerable
+Shared-Pointer auf das IEnumerable
 
 ## Siehe auch
 

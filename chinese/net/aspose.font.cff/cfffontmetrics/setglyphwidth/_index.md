@@ -17,9 +17,9 @@ public override void SetGlyphWidth(GlyphId glyphId, double value)
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | glyphId | GlyphId | 字形标识符。 |
-| 值 | Double | 新宽度 |
+| 值 | 双精度 | 新宽度 |
 
-### 另见
+### 另请参阅
 
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
 * class [CffFontMetrics](../)

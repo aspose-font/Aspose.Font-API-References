@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Sockets::Socket::BeginConnect méthode"
-linktitle: "DémarrerConnexion"
+linktitle: "BeginConnect"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Sockets::Socket::BeginConnect méthode. Initialise une opération de connexion asynchrone en C++."
 type: docs
@@ -19,10 +19,10 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::Socket::BeginConnect(Strin
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| hôte | String | Le nom d'hôte distant. |
+| hôte | Chaîne | Le nom d'hôte distant. |
 | port | int32_t | Le numéro de port de l'hôte distant. |
-| rappelRequête | AsyncCallback | Un callback qui sera appelé lorsque l'opération se termine. |
-| état | System::SharedPtr\<Object\> | Données fournies par l'utilisateur utilisées pour identifier de manière unique chaque opération de connexion asynchrone. |
+| requestCallback | AsyncCallback | Un rappel qui sera appelé lorsque l'opération se termine. |
+| state | System::SharedPtr\<Object\> | Données fournies par l'utilisateur utilisées pour identifier de manière unique chaque opération de connexion asynchrone. |
 
 ### ReturnValue
 
@@ -34,7 +34,6 @@ Un objet [IAsyncResult](../../../system/iasyncresult/) représentant l'opératio
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Class [String](../../../system/string/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -52,8 +51,8 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::Socket::BeginConnect(Syste
 | --- | --- | --- |
 | adresses | System::ArrayPtr\<System::SharedPtr\<IPAddress\>\> | Les adresses IP de l'hôte distant. |
 | port | int32_t | Le numéro de port de l'hôte distant. |
-| rappelRequête | AsyncCallback | Un callback qui sera appelé lorsque l'opération se termine. |
-| état | System::SharedPtr\<Object\> | Données fournies par l'utilisateur utilisées pour identifier de manière unique chaque opération de connexion asynchrone. |
+| requestCallback | AsyncCallback | Un rappel qui sera appelé lorsque l'opération se termine. |
+| state | System::SharedPtr\<Object\> | Données fournies par l'utilisateur utilisées pour identifier de manière unique chaque opération de connexion asynchrone. |
 
 ### ReturnValue
 
@@ -66,7 +65,6 @@ Un objet [IAsyncResult](../../../system/iasyncresult/) représentant l'opératio
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [IPAddress](../../../system.net/ipaddress/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -82,9 +80,9 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::Socket::BeginConnect(Syste
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| remoteEP | System::SharedPtr\<EndPoint\> | L'endpoint distant. |
-| rappel | AsyncCallback | Un callback qui sera appelé lorsque l'opération se termine. |
-| état | System::SharedPtr\<Object\> | Données fournies par l'utilisateur utilisées pour identifier de manière unique chaque opération de connexion asynchrone. |
+| remoteEP | System::SharedPtr\<EndPoint\> | L'extrémité distante. |
+| rappel | AsyncCallback | Un rappel qui sera appelé lorsque l'opération se termine. |
+| state | System::SharedPtr\<Object\> | Données fournies par l'utilisateur utilisées pour identifier de manière unique chaque opération de connexion asynchrone. |
 
 ### ReturnValue
 
@@ -96,7 +94,6 @@ Un objet [IAsyncResult](../../../system/iasyncresult/) représentant l'opératio
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Class [EndPoint](../../../system.net/endpoint/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -112,10 +109,10 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::Socket::BeginConnect(Syste
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| adresse | System::SharedPtr\<IPAddress\> | L'adresse IP de l'hôte distant. |
+| address | System::SharedPtr\<IPAddress\> | L'adresse IP de l'hôte distant. |
 | port | int32_t | Le numéro de port de l'hôte distant. |
-| rappelRequête | AsyncCallback | Un callback qui sera appelé lorsque l'opération se termine. |
-| état | System::SharedPtr\<Object\> | Données fournies par l'utilisateur utilisées pour identifier de manière unique chaque opération de connexion asynchrone. |
+| requestCallback | AsyncCallback | Un rappel qui sera appelé lorsque l'opération se termine. |
+| state | System::SharedPtr\<Object\> | Données fournies par l'utilisateur utilisées pour identifier de manière unique chaque opération de connexion asynchrone. |
 
 ### ReturnValue
 
@@ -127,7 +124,6 @@ Un objet [IAsyncResult](../../../system/iasyncresult/) représentant l'opératio
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Class [IPAddress](../../../system.net/ipaddress/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)

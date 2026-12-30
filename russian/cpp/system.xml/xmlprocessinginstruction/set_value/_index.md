@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlProcessingInstruction::set_Value метод"
+title: "Метод System::Xml::XmlProcessingInstruction::set_Value"
 linktitle: "set_Value"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlProcessingInstruction::set_Value метод. Устанавливает значение узла в C++."
+description: "Метод System::Xml::XmlProcessingInstruction::set_Value. Устанавливает значение узла в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.xml/xmlprocessinginstruction/set_value/
@@ -19,7 +19,7 @@ void System::Xml::XmlProcessingInstruction::set_Value(String value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Значение для установки. |
+| value | Строка | Значение для установки. |
 
 ## См. также
 

@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_StdVW méthode"
-linktitle: "obtenir_StdVW"
+linktitle: "get_StdVW"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_StdVW méthode. Obtient/Définit StdVW en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_stdvw/
 ## PrivateDictDataProvider::get_StdVW method
 
 
-Obtient/Définit StdVW.
+Obtient/definit StdVW.
 
 ```cpp
 int32_t Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_StdVW()

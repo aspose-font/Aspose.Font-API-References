@@ -10,7 +10,7 @@ url: /it/cpp/system.net/httpwebrequest/begingetrequeststream/
 ## HttpWebRequest::BeginGetRequestStream method
 
 
-Avvia un'operazione asincrona per ottenere un flusso per scrivere dati nella risorsa.
+Avvia un'operazione asincrona per ottenere uno stream per scrivere dati sulla risorsa.
 
 ```cpp
 System::SharedPtr<IAsyncResult> System::Net::HttpWebRequest::BeginGetRequestStream(AsyncCallback callback, System::SharedPtr<Object> state) override
@@ -19,8 +19,8 @@ System::SharedPtr<IAsyncResult> System::Net::HttpWebRequest::BeginGetRequestStre
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| callback | AsyncCallback | Una callback da chiamare al completamento dell'operazione. |
-| stato | System::SharedPtr\<Object\> | Dati forniti dall'utente utilizzati per identificare in modo univoco ogni operazione asincrona. |
+| callback | AsyncCallback | Una callback da chiamare quando l'operazione è completata. |
+| state | System::SharedPtr\<Object\> | Dati forniti dall'utente usati per identificare in modo univoco ogni operazione asincrona. |
 
 ### ReturnValue
 
@@ -31,7 +31,6 @@ Un oggetto [IAsyncResult](../../../system/iasyncresult/) che rappresenta l'opera
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [HttpWebRequest](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

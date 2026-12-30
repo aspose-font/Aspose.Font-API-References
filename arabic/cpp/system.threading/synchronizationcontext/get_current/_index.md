@@ -2,7 +2,7 @@
 title: "طريقة System::Threading::SynchronizationContext::get_Current"
 linktitle: "get_Current"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::SynchronizationContext::get_Current. يحصل على سياق المزامنة للخط الحالي في C++."
+description: "طريقة System::Threading::SynchronizationContext::get_Current. يحصل على سياق المزامنة للخيط الحالي في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.threading/synchronizationcontext/get_current/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading/synchronizationcontext/get_current/
 ## SynchronizationContext::get_Current method
 
 
-يحصل على سياق المزامنة للخلية الحالية.
+يحصل على سياق المزامنة للخيط الحالي.
 
 ```cpp
 static const SharedPtr<SynchronizationContext> & System::Threading::SynchronizationContext::get_Current()
@@ -24,12 +24,11 @@ static const SharedPtr<SynchronizationContext> & System::Threading::Synchronizat
 
 
 
-يرجع null إذا لم يتم تعيين سياق المزامنة للخط الحالي.
+يرجع null إذا لم يتم تعيين synchronization context للـ thread الحالي.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SynchronizationContext](../)
 * Class [SynchronizationContext](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

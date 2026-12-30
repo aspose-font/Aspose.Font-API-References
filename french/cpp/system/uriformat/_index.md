@@ -1,10 +1,10 @@
 ---
-title: "System::UriFormat enum"
+title: "Énumération System::UriFormat"
 linktitle: "UriFormat"
 second_title: "Aspose.Font pour C++"
-description: "System::UriFormat enum. Spécifie comment l’URI est échappé en C++."
+description: "Énumération System::UriFormat. Spécifie comment l'URI est échappé en C++."
 type: docs
-weight: 9000
+weight: 10000
 url: /fr/cpp/system/uriformat/
 ---
 ## UriFormat enum
@@ -20,9 +20,9 @@ enum class UriFormat
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| UriEscaped | 1 | Échappement selon la RFC‑2396. |
-| Non échappé | 2 | Pas d’échappement. |
-| SafeUnescaped | 3 | Seuls les caractères qui ont une signification réservée dans l’URI sont échappés. |
+| UriEscaped | 1 | Échappement selon la RFC-2396. |
+| Unescaped | 2 | Pas d'échappement. |
+| SafeUnescaped | 3 | Seuls les caractères qui ont une signification réservée dans l'URI sont échappés. |
 
 ## Voir aussi
 

@@ -2,7 +2,7 @@
 title: "System::Collections::CollectionBase::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::CollectionBase::Ptr typedef. Псевдоним для shared pointer к экземпляру этого класса в C++."
+description: "System::Collections::CollectionBase::Ptr typedef. Это псевдоним для shared pointer к экземпляру этого класса в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.collections/collectionbase/ptr/
@@ -13,7 +13,7 @@ url: /ru/cpp/system.collections/collectionbase/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Collections::CollectionBase< T >::Ptr =  SharedPtr<CollectionBase>
+using System::Collections::CollectionBase< T >::Ptr = SharedPtr<CollectionBase>
 ```
 
 ## См. также

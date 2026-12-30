@@ -10,7 +10,7 @@ url: /de/cpp/system.net/servicepoint/get_receivebuffersize/
 ## ServicePoint::get_ReceiveBufferSize method
 
 
-Liest die Größe des Empfangspuffers.
+Ermittelt die Größe des Empfangspuffers.
 
 ```cpp
 int32_t System::Net::ServicePoint::get_ReceiveBufferSize()

@@ -1,6 +1,6 @@
 ---
 title: "System::TimeSpan::GetHashCode Methode"
-linktitle: "HashCodeAbrufen"
+linktitle: "GetHashCode"
 second_title: "Aspose.Font für C++"
 description: "System::TimeSpan::GetHashCode Methode. Gibt einen Hashcode für das aktuelle Objekt in C++ zurück."
 type: docs

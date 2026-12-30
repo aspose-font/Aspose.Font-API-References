@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::HttpContentHeaders::get_Allow méthode"
-linktitle: "obtenir_Autoriser"
+linktitle: "get_Allow"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::Headers::HttpContentHeaders::get_Allow méthode. Informations RTTI en C++."
 type: docs

@@ -19,7 +19,7 @@ static CultureInfoPtr System::Globalization::CultureInfo::get_DefaultThreadCurre
 
 ### ReturnValue
 
-Objet de culture.
+Objet Culture.
 
 ## Voir aussi
 

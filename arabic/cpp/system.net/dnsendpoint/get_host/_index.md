@@ -23,7 +23,7 @@ String System::Net::DnsEndPoint::get_Host()
 ## ملاحظات
 
 
-تُرجِع اسم المضيف.
+تُرجع اسم مضيف.
 ## انظر أيضًا
 
 * Class [String](../../../system/string/)

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::SecurityElement::Copy"
-linktitle: "Copy"
+title: "System::Security::SecurityElement::Copy metodo"
+linktitle: "Copia"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::SecurityElement::Copy. Clona il tag in C++."
+description: "System::Security::SecurityElement::Copy metodo. Clona il tag in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.security/securityelement/copy/
@@ -23,7 +23,6 @@ Copia del tag.
 
 ## Vedi anche
 
-* Class [SecurityElement](../)
 * Class [SecurityElement](../)
 * Namespace [System::Security](../../)
 * Library [Aspose.Font for C++](../../../)

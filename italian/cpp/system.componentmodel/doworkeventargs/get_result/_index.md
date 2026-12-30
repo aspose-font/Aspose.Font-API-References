@@ -2,7 +2,7 @@
 title: "Metodo System::ComponentModel::DoWorkEventArgs::get_Result"
 linktitle: "get_Result"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::ComponentModel::DoWorkEventArgs::get_Result. Restituisce la proprietà Result; non implementato in C++."
+description: "Metodo System::ComponentModel::DoWorkEventArgs::get_Result. Ottiene la proprietà Result; non implementato in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.componentmodel/doworkeventargs/get_result/

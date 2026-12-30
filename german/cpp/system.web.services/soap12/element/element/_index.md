@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap12::Element::Element Konstruktor"
+title: "System::Web::Services::Soap12::Element::Element-Konstruktor"
 linktitle: "Element"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Soap12::Element::Element Konstruktor. Der Standardkonstruktor ist in C++ gelöscht."
+description: "System::Web::Services::Soap12::Element::Element-Konstruktor. Der Standardkonstruktor ist in C++ gelöscht."
 type: docs
 weight: 100
 url: /de/cpp/system.web.services/soap12/element/element/

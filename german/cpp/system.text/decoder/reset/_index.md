@@ -1,6 +1,6 @@
 ---
 title: "System::Text::Decoder::Reset Methode"
-linktitle: "Zurücksetzen"
+linktitle: "Reset"
 second_title: "Aspose.Font für C++"
 description: "System::Text::Decoder::Reset Methode. Bereinigt den internen Zustand des Decoders in C++."
 type: docs

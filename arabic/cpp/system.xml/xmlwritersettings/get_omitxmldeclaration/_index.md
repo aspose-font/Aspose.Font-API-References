@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlWriterSettings::get_OmitXmlDeclaration"
+title: "System::Xml::XmlWriterSettings::get_OmitXmlDeclaration طريقة"
 linktitle: "get_OmitXmlDeclaration"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlWriterSettings::get_OmitXmlDeclaration. تُرجع قيمة تشير إلى ما إذا كان يجب حذف إعلان XML في C++."
+description: "System::Xml::XmlWriterSettings::get_OmitXmlDeclaration طريقة. تُرجع قيمة تشير إلى ما إذا كان يجب حذف إعلان XML في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.xml/xmlwritersettings/get_omitxmldeclaration/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlwritersettings/get_omitxmldeclaration/
 ## XmlWriterSettings::get_OmitXmlDeclaration method
 
 
-يعيد قيمة تشير إلى ما إذا كان يجب حذف إعلان XML.
+يرجع قيمة تشير إلى ما إذا كان يجب حذف إعلان XML.
 
 ```cpp
 bool System::Xml::XmlWriterSettings::get_OmitXmlDeclaration()

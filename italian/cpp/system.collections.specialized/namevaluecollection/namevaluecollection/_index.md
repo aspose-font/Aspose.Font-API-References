@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::NameValueCollection::NameValueCollection constructor"
+title: "System::Collections::Specialized::NameValueCollection::NameValueCollection costruttore"
 linktitle: "NameValueCollection"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Specialized::NameValueCollection::NameValueCollection constructor. Inizializza una nuova istanza della classe NameValueCollection che è vuota in C++."
+description: "System::Collections::Specialized::NameValueCollection::NameValueCollection costruttore. Inizializza una nuova istanza della classe NameValueCollection che è vuota in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.collections.specialized/namevaluecollection/namevaluecollection/
@@ -24,7 +24,7 @@ System::Collections::Specialized::NameValueCollection::NameValueCollection()
 ## NameValueCollection::NameValueCollection(const System::SharedPtr\<NameValueCollection\>\&) constructor
 
 
-Copia le voci dal [NameValueCollection](../) specificato a un nuovo [NameValueCollection](../).
+Copia le voci dalla [NameValueCollection](../) specificata a una nuova [NameValueCollection](../).
 
 ```cpp
 System::Collections::Specialized::NameValueCollection::NameValueCollection(const System::SharedPtr<NameValueCollection> &col)
@@ -33,7 +33,6 @@ System::Collections::Specialized::NameValueCollection::NameValueCollection(const
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NameValueCollection](../)
 * Class [NameValueCollection](../)
 * Namespace [System::Collections::Specialized](../../)
 * Library [Aspose.Font for C++](../../../)

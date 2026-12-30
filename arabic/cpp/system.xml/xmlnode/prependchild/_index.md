@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlNode::PrependChild"
+title: "System::Xml::XmlNode::PrependChild طريقة"
 linktitle: "PrependChild"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlNode::PrependChild method. يضيف العقدة المحددة إلى بداية قائمة العقد الفرعية لهذا العقدة في C++."
+description: "System::Xml::XmlNode::PrependChild طريقة. يضيف العقدة المحددة إلى بداية قائمة العقد الفرعية لهذه العقدة في C++."
 type: docs
 weight: 3400
 url: /ar/cpp/system.xml/xmlnode/prependchild/
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNode::PrependChild(SharedPtr<XmlNode>
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| newChild | SharedPtr\<XmlNode\> | العقدة المراد إضافتها. يتم نقل جميع محتويات العقدة التي سيتم إضافتها إلى الموقع المحدد. |
+| newChild | SharedPtr\<XmlNode\> | العقدة المراد إضافتها. يتم نقل جميع محتويات العقدة التي ستُضاف إلى الموقع المحدد. |
 
 ### ReturnValue
 

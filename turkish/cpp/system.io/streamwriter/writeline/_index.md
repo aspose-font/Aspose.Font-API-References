@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StreamWriter::WriteLine method"
+title: "System::IO::StreamWriter::WriteLine metodu"
 linktitle: "WriteLine"
-second_title: "Aspose.Font için C++"
-description: "System::IO::StreamWriter::WriteLine yöntemi. C++'ta akışa satır sonlandırıcı karakterleri yazar."
+second_title: "Aspose.Font C++ için"
+description: "System::IO::StreamWriter::WriteLine metodu. C++'ta akışa satır sonlandırıcı karakterlerini yazar."
 type: docs
 weight: 1100
 url: /tr/cpp/system.io/streamwriter/writeline/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.io/streamwriter/writeline/
 ## StreamWriter::WriteLine() method
 
 
-Satır sonlandırıcı karakterlerini akışa yazar.
+Satır sonu karakterlerini akışa yazar.
 
 ```cpp
 void System::IO::StreamWriter::WriteLine() override
@@ -24,7 +24,7 @@ void System::IO::StreamWriter::WriteLine() override
 ## StreamWriter::WriteLine(const ArrayPtr\<char_t\>\&) method
 
 
-Belirtilen diziden tüm karakterleri, satır sonlandırma karakterleriyle birlikte akışa yazar.
+Belirtilen diziden tüm karakterleri, ardından satır sonu karakterlerini akışa yazar.
 
 ```cpp
 void System::IO::StreamWriter::WriteLine(const ArrayPtr<char_t> &buffer) override
@@ -33,7 +33,7 @@ void System::IO::StreamWriter::WriteLine(const ArrayPtr<char_t> &buffer) overrid
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Yazılacak karakterleri içeren dizi |
+| tampon | const ArrayPtr\<char_t\>\& | Yazılacak karakterleri içeren dizi |
 
 ## Ayrıca Bakınız
 
@@ -44,7 +44,7 @@ void System::IO::StreamWriter::WriteLine(const ArrayPtr<char_t> &buffer) overrid
 ## StreamWriter::WriteLine(const ArrayPtr\<char_t\>\&, int32_t, int32_t) method
 
 
-Belirtilen karakter dizisinden belirtilen UTF-16 karakter alt aralığını, satır sonlandırma karakterleriyle birlikte akışa yazar.
+Belirtilen karakter dizisinden UTF-16 karakterlerinin belirtilen alt aralığını, ardından satır sonu karakterlerini akışa yazar.
 
 ```cpp
 void System::IO::StreamWriter::WriteLine(const ArrayPtr<char_t> &buffer, int32_t index, int32_t count) override
@@ -53,9 +53,9 @@ void System::IO::StreamWriter::WriteLine(const ArrayPtr<char_t> &buffer, int32_t
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Yazılacak karakterleri içeren dizi |
-| indeks | int32_t | Yazılacak alt aralığın başladığı **buffer** içindeki 0 tabanlı indeks |
-| count | int32_t | Yazılacak alt aralıktaki karakter sayısı; -1, alt aralığın **buffer** dizisinin bittiği yerde sona erdiğini belirtir |
+| tampon | const ArrayPtr\<char_t\>\& | Yazılacak karakterleri içeren dizi |
+| indeks | int32_t | Yazılacak alt aralığın başladığı **buffer** içindeki öğenin 0 tabanlı indeksi |
+| sayım | int32_t | Yazılacak alt aralıktaki karakter sayısı; -1, alt aralığın **buffer** dizisinin sonuna kadar sürdüğünü belirtir |
 
 ## Ayrıca Bakınız
 
@@ -66,7 +66,7 @@ void System::IO::StreamWriter::WriteLine(const ArrayPtr<char_t> &buffer, int32_t
 ## StreamWriter::WriteLine(const char_t *) method
 
 
-Belirtilen C dizesini, satır sonlandırma karakterleriyle birlikte akışa yazar.
+Belirtilen c-dizgisini, ardından satır sonu karakterlerini akışa yazar.
 
 ```cpp
 void System::IO::StreamWriter::WriteLine(const char_t *buffer) override
@@ -75,7 +75,7 @@ void System::IO::StreamWriter::WriteLine(const char_t *buffer) override
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| buffer | const char_t * | Yazılacak c-string |
+| tampon | const char_t * | Yazılacak c-dizgisi |
 
 ## Ayrıca Bakınız
 
@@ -85,7 +85,7 @@ void System::IO::StreamWriter::WriteLine(const char_t *buffer) override
 ## StreamWriter::WriteLine(const SharedPtr\<Object\>\&) method
 
 
-Belirtilen nesnenin dize temsilini ve ardından satır sonlandırıcı karakterlerini akışa yazar.
+Belirtilen nesnenin dize temsilini, ardından satır sonu karakterlerini akışa yazar.
 
 ```cpp
 void System::IO::StreamWriter::WriteLine(const SharedPtr<Object> &obj) override
@@ -99,14 +99,13 @@ void System::IO::StreamWriter::WriteLine(const SharedPtr<Object> &obj) override
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [StreamWriter](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StreamWriter::WriteLine(const String\&) method
 
 
-Belirtilen dizeyi ve ardından satır sonlandırıcı karakterlerini akışa yazar.
+Belirtilen dizeyi, ardından satır sonu karakterlerini akışa yazar.
 
 ```cpp
 void System::IO::StreamWriter::WriteLine(const String &value) override
@@ -115,7 +114,7 @@ void System::IO::StreamWriter::WriteLine(const String &value) override
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const String\& | Yazılacak dize |
+| value | const String\& | Yazılacak dize |
 
 ## Ayrıca Bakınız
 
@@ -126,7 +125,7 @@ void System::IO::StreamWriter::WriteLine(const String &value) override
 ## StreamWriter::WriteLine(const System::SharedPtr\<T\>\&) method
 
 
-Belirtilen nesnenin dize temsilini ve ardından satır sonlandırıcı karakterlerini akışa yazar.
+Belirtilen nesnenin dize temsilini, ardından satır sonu karakterlerini akışa yazar.
 
 ```cpp
 template<typename T> void System::IO::StreamWriter::WriteLine(const System::SharedPtr<T> &obj)
@@ -135,7 +134,7 @@ template<typename T> void System::IO::StreamWriter::WriteLine(const System::Shar
 
 | Parametre | Açıklama |
 | --- | --- |
-| T | Nesnenin türü |
+| T | Objenin türü |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |

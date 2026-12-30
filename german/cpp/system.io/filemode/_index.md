@@ -24,7 +24,7 @@ enum class FileMode
 | Create | 2 | Erstelle eine neue Datei. Wenn die Datei bereits existiert, wird sie überschrieben. |
 | Open | 3 | Öffne eine vorhandene Datei. Wenn die Datei nicht existiert, wird eine Ausnahme ausgelöst. |
 | OpenOrCreate | 4 | Öffne eine vorhandene Datei oder erstelle eine neue, wenn sie nicht existiert. |
-| Abrunden | 5 | Öffne eine vorhandene Datei und kürze sie, sodass sie leer ist. Wenn die Datei nicht existiert, wird eine Ausnahme ausgelöst. |
+| Truncate | 5 | Öffne eine vorhandene Datei und kürze sie, sodass sie leer ist. Wenn die Datei nicht existiert, wird eine Ausnahme ausgelöst. |
 | Anhängen | 6 | Öffne eine vorhandene Datei und springe zum Ende, oder erstelle eine neue, wenn sie nicht existiert. |
 
 ## Siehe auch

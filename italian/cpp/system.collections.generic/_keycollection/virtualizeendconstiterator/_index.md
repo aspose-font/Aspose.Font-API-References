@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::_KeyCollection::virtualizeEndConstIterator metodo"
+title: "Metodo System::Collections::Generic::_KeyCollection::virtualizeEndConstIterator"
 linktitle: "virtualizeEndConstIterator"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::_KeyCollection::virtualizeEndConstIterator metodo. Ottiene l'implementazione dell'iteratore const di fine per il contenitore corrente in C++."
+description: "Metodo System::Collections::Generic::_KeyCollection::virtualizeEndConstIterator. Ottiene l'implementazione dell'iteratore const di fine per il contenitore corrente in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.collections.generic/_keycollection/virtualizeendconstiterator/

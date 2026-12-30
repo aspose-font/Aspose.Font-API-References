@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::BitArray::GetEnumerator"
+title: "System::Collections::BitArray::GetEnumerator метод"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::BitArray::GetEnumerator. Создаёт объект перечислителя в C++."
+description: "System::Collections::BitArray::GetEnumerator метод. Создаёт объект перечислителя в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.collections/bitarray/getenumerator/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections/bitarray/getenumerator/
 ## BitArray::GetEnumerator method
 
 
-Создаёт объект перечислителя.
+Создает объект перечислителя.
 
 ```cpp
 SharedPtr<Generic::IEnumerator<bool>> System::Collections::BitArray::GetEnumerator() override

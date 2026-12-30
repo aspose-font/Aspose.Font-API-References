@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/persiancalendar/get_eras/
 ## PersianCalendar::get_Eras method
 
 
-Restituisce l'elenco delle ere presenti nel calendario.
+Ottiene l'elenco delle ere presenti nel calendario.
 
 ```cpp
 ArrayPtr<int> System::Globalization::PersianCalendar::get_Eras() const override

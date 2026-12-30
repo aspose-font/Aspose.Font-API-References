@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexContentRestriction::set_BaseTypeName метод"
+title: "метод System::Xml::Schema::XmlSchemaComplexContentRestriction::set_BaseTypeName"
 linktitle: "set_BaseTypeName"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaComplexContentRestriction::set_BaseTypeName метод. Устанавливает имя сложного типа, от которого данный тип наследуется посредством ограничения, в C++."
+description: "метод System::Xml::Schema::XmlSchemaComplexContentRestriction::set_BaseTypeName. Устанавливает имя сложного типа, от которого этот тип получен ограничением, в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/set_basetypename/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/set_basetypena
 ## XmlSchemaComplexContentRestriction::set_BaseTypeName method
 
 
-Устанавливает имя сложного типа, от которого данный тип наследуется посредством ограничения.
+Устанавливает имя сложного типа, от которого данный тип получен путем ограничения.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaComplexContentRestriction::set_BaseTypeName(const SharedPtr<XmlQualifiedName> &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaComplexContentRestriction::set_BaseTypeName(c
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlQualifiedName\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlQualifiedName\>\& | Значение для установки. |
 
 ## См. также
 

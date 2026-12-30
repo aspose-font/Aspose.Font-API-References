@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ColorMap::get_OldColor méthode"
+title: "Méthode System::Drawing::Imaging::ColorMap::get_OldColor"
 linktitle: "get_OldColor"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::ColorMap::get_OldColor méthode. Retourne l'ancien objet Color représentant la couleur à convertir en C++."
+description: "Méthode System::Drawing::Imaging::ColorMap::get_OldColor. Retourne l'ancien objet Color représentant la couleur à convertir en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.drawing.imaging/colormap/get_oldcolor/

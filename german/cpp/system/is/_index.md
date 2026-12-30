@@ -1,16 +1,16 @@
 ---
 title: "System::Is-Methode"
-linktitle: "Ist"
+linktitle: "Is"
 second_title: "Aspose.Font für C++"
-description: "System::Is-Methode. Top-Level-Matching-Funktion. Wendet ein Muster auf einen Wert in C++ an."
+description: "System::Is-Methode. Top‑Level‑Abgleichsfunktion. Wendet ein Muster auf einen Wert in C++ an."
 type: docs
-weight: 22000
+weight: 23700
 url: /de/cpp/system/is/
 ---
 ## System::Is(const E\&, const A\&) method
 
 
-Top-Level-Matching-Funktion. Wendet ein Muster auf einen Wert an.
+Top‑Level‑Abgleichsfunktion. Wendet ein Muster auf einen Wert an.
 
 ```cpp
 template<typename A,typename E> std::enable_if_t<std::is_base_of<Details::Pattern, A>::value, bool> System::Is(const E &e, const A &a)
@@ -19,17 +19,17 @@ template<typename A,typename E> std::enable_if_t<std::is_base_of<Details::Patter
 
 | Parameter | Beschreibung |
 | --- | --- |
-| A | Muster-Typ (muss von Details::Pattern erben). |
-| E | Typ des zu matchenden Werts. |
+| A | Muster‑Typ (muss von Details::Pattern erben). |
+| E | Typ des zu vergleichenden Werts. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| e | const E\& | Wert, gegen den gematcht wird. |
-| a | const A\& | Anzuwendendes Muster. |
+| e | const E\& | Wert, gegen den verglichen wird. |
+| a | const A\& | Muster, das angewendet werden soll. |
 
 ### ReturnValue
 
-Wahr, wenn das Muster den Wert trifft.
+true, wenn das Muster auf den Wert zutrifft.
 
 ## Siehe auch
 
@@ -38,7 +38,7 @@ Wahr, wenn das Muster den Wert trifft.
 ## System::Is(const ExpressionT\&, const ConstantT\&) method
 
 
-Implementiert die 'is'-Konstantmuster-Übersetzung.
+Implementiert die Übersetzung des konstanten 'is'-Musters.
 
 ```cpp
 template<class ExpressionT,class ConstantT> std::enable_if_t<!std::is_base_of<Details::Pattern, ConstantT>::value, bool> System::Is(const ExpressionT &left, const ConstantT &constant)
@@ -48,7 +48,7 @@ template<class ExpressionT,class ConstantT> std::enable_if_t<!std::is_base_of<De
 | Parameter | Beschreibung |
 | --- | --- |
 | ExpressionT | Typ des linken Ausdrucks. |
-| ConstantT | Typ des Konstantenausdrucks. |
+| ConstantT | Typ des konstanten Ausdrucks. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
@@ -57,7 +57,7 @@ template<class ExpressionT,class ConstantT> std::enable_if_t<!std::is_base_of<De
 
 ### ReturnValue
 
-true, wenn die Typprüfung erfolgreich ist, sonst false.
+wahr, wenn die Typprüfung erfolgreich ist, sonst falsch.
 
 ## Siehe auch
 
@@ -66,7 +66,7 @@ true, wenn die Typprüfung erfolgreich ist, sonst false.
 ## System::Is(const ExpressionT\&, ResultT\&) method
 
 
-Implementiert die Übersetzung des 'is'-Deklarationsmusters.
+Implementiert die Übersetzung des Deklarations-'is'-Musters.
 
 ```cpp
 template<class PatternT,class ExpressionT,class ResultT> bool System::Is(const ExpressionT &left, ResultT &result)
@@ -75,18 +75,18 @@ template<class PatternT,class ExpressionT,class ResultT> bool System::Is(const E
 
 | Parameter | Beschreibung |
 | --- | --- |
-| PatternT | Typ zum Überprüfen. |
+| PatternT | Typ, der geprüft werden soll. |
 | ExpressionT | Typ des linken Ausdrucks. |
 | ResultT | Typ des Ergebnisausdrucks. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | links | const ExpressionT\& | Ausdruck, der geprüft wird. |
-| result | ResultT\& | Variable, die dem geprüften Typ zugewiesen wird. |
+| Ergebnis | ResultT\& | Variable, die dem geprüften Typ zugewiesen wird. |
 
 ### ReturnValue
 
-true, wenn die Typprüfung erfolgreich ist, sonst false.
+wahr, wenn die Typprüfung erfolgreich ist, sonst falsch.
 
 ## Siehe auch
 

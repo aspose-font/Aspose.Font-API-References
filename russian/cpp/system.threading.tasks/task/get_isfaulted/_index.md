@@ -2,9 +2,9 @@
 title: "System::Threading::Tasks::Task::get_IsFaulted метод"
 linktitle: "get_IsFaulted"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Tasks::Task::get_IsFaulted метод. Получает, завершилась ли задача из‑за необработанного исключения в C++."
+description: "System::Threading::Tasks::Task::get_IsFaulted метод. Получает информацию о том, завершилась ли задача из‑за необработанного исключения в C++."
 type: docs
-weight: 1600
+weight: 1700
 url: /ru/cpp/system.threading.tasks/task/get_isfaulted/
 ---
 ## Task::get_IsFaulted method

@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfhheatable/get_caretsloperun/
 ## TtfHheaTable::get_CaretSlopeRun method
 
 
-Ottiene l'inclinazione orizzontale del cursore.
+Ottiene caret slop run.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfHheaTable::get_CaretSlopeRun() const

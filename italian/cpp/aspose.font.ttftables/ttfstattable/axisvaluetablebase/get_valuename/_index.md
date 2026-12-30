@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_ValueName method"
+title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_ValueName metodo"
 linktitle: "get_ValueName"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_ValueName method. Ottiene il nome dalla tabella ''name'' che fornisce una stringa di visualizzazione per questo valore di attributo in C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_ValueName metodo. Ottiene il nome dalla tabella ''name'' che fornisce una stringa di visualizzazione per questo valore di attributo in C++."
 type: docs
 weight: 300
 url: /it/cpp/aspose.font.ttftables/ttfstattable/axisvaluetablebase/get_valuename/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfstattable/axisvaluetablebase/get_valuename
 ## AxisValueTableBase::get_ValueName method
 
 
-Ottiene il nome dalla tabella 'name' che fornisce una stringa di visualizzazione per questo valore di attributo.
+Restituisce il nome dalla tabella 'name' che fornisce una stringa visualizzabile per questo valore di attributo.
 
 ```cpp
 System::String Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_ValueName()

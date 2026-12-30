@@ -2,7 +2,7 @@
 title: "Aspose::Font::Cff::CffFont::get_GlyphIdType Methode"
 linktitle: "get_GlyphIdType"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Cff::CffFont::get_GlyphIdType Methode. Ruft die Glyph‑ID‑Typ‑Spezifikation in C++ ab."
+description: "Aspose::Font::Cff::CffFont::get_GlyphIdType Methode. Gibt die Spezifikation des Glyph-ID-Typs in C++ zurück."
 type: docs
 weight: 1000
 url: /de/cpp/aspose.font.cff/cfffont/get_glyphidtype/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cff/cfffont/get_glyphidtype/
 ## CffFont::get_GlyphIdType method
 
 
-Gibt die Glyphen-ID-Typenspezifikation zurück.
+Ruft die Glyphen-ID-Typ-Spezifikation ab.
 
 ```cpp
 Aspose::Font::Glyphs::GlyphIdType Aspose::Font::Cff::CffFont::get_GlyphIdType() override

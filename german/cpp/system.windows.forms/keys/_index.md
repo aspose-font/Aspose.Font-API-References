@@ -1,6 +1,6 @@
 ---
 title: "System::Windows::Forms::Keys Aufzählung"
-linktitle: "Tasten"
+linktitle: "Keys"
 second_title: "Aspose.Font für C++"
 description: "System::Windows::Forms::Keys Aufzählung. Bekannte Tasten in C++."
 type: docs
@@ -20,8 +20,8 @@ enum class Keys
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Modifikatoren | -65536 | Modifikatoren-Maske. |
-| Keine | 0 | Keine Taste. |
+| Modifikatoren | -65536 | Maskierung der Modifikatoren. |
+| None | 0 | Keine Taste. |
 | LButton | 1 | Linke Maustaste. |
 | RButton | 2 | Rechte Maustaste. |
 | Abbrechen | 3 | Abbrechen-Taste. |
@@ -30,54 +30,54 @@ enum class Keys
 | XButton2 | 6 | Zusätzliche Maustaste 2. |
 | Zurück | 8 | Zurück-Taste. |
 | Tab | 9 | Tab-Taste. |
-| Zeilenumbruch | 10 | Zeilenumbruch-Taste. |
-| Clear | 12 | Löschen-Taste. |
+| LineFeed | 10 | Zeilenumbruch-Taste. |
+| Löschen | 12 | Löschen-Taste. |
 | Eingabe | 13 | Eingabetaste. |
-| Enter | 13 | Eingabetaste. |
+| Eingabe | 13 | Eingabetaste. |
 | ShiftTaste | 16 | Umschalttaste. |
 | ControlKey | 17 | [Control](../control/) Taste. |
 | Menu | 18 | Menütaste. |
 | Pause | 19 | Pause-Taste. |
+| Groß | 20 | Großtaste. |
 | Feststelltaste | 20 | Feststelltaste. |
-| CapsLock | 20 | Caps Lock-Taste. |
-| KanaMode | 21 | Kana-Modus-Taste. |
-| HanguelMode | 21 | Hanguel-Modus-Taste. |
-| HangulMode | 21 | Hangul-Modus-Taste. |
-| JunjaMode | 23 | Junja-Modus-Taste. |
-| FinalMode | 24 | Final-Modus-Taste. |
-| HanjaMode | 25 | Hanja-Modus-Taste. |
-| KanjiMode | 25 | Kanji-Modus-Taste. |
+| KanaModus | 21 | Kana-Modustaste. |
+| HanguelModus | 21 | Hanguel-Modustaste. |
+| HangulModus | 21 | Hangul-Modustaste. |
+| JunjaModus | 23 | Junja-Modustaste. |
+| FinalModus | 24 | Final-Modustaste. |
+| HanjaModus | 25 | Hanja-Modustaste. |
+| KanjiModus | 25 | Kanji-Modustaste. |
 | Escape | 27 | Escape-Taste. |
 | IMEConvert | 28 | IME-Konvertierungstaste. |
-| IMENonconvert | 29 | IME-Non-Konvertierungstaste. |
+| IMENonconvert | 29 | IME Nicht-Konvertierungstaste. |
 | IMEAccept | 30 | IME-Akzeptiertaste. |
-| IMEAceept | 30 | IME-Akzeptiertaste – Variante mit einem Tippfehler. |
+| IMEAceept | 30 | IME-Akzeptiertaste - Variante mit einem Tippfehler. |
 | IMEModeChange | 31 | IME-Moduswechsel-Taste. |
-| Space | 32 | Space-Taste. |
+| Space | 32 | Leertaste. |
 | Prior | 33 | Prior-Taste. |
-| PageUp | 33 | PageUp-Taste. |
-| Next | 34 | Next-Taste. |
-| PageDown | 34 | PageDown-Taste. |
-| End | 35 | End-Taste. |
-| Home | 36 | Home-Taste. |
-| Left | 37 | Left-Taste. |
-| Up | 38 | Up-Taste. |
-| Right | 39 | Right-Taste. |
-| Down | 40 | Runtertaste. |
-| Auswählen | 41 | Auswahltaste. |
-| Print | 42 | Drucktaste. |
+| PageUp | 33 | Bild‑auf‑Taste. |
+| Next | 34 | Weiter‑Taste. |
+| PageDown | 34 | Bild‑ab‑Taste. |
+| End | 35 | Ende‑Taste. |
+| Start | 36 | Start-Taste. |
+| Links | 37 | Linke Taste. |
+| Oben | 38 | Obere Taste. |
+| Rechts | 39 | Rechte Taste. |
+| Unten | 40 | Untere Taste. |
+| Auswählen | 41 | Auswahl-Taste. |
+| Drucken | 42 | Druck-Taste. |
 | Ausführen | 43 | Ausführen-Taste. |
-| Schnappschuss | 44 | Schnappschusstaste. |
-| PrintScreen | 44 | Druckbildschirmtaste. |
-| Einfügen | 45 | Einfügtaste. |
-| Löschen | 46 | Entfernen-Taste. |
-| Hilfe | 47 | Hilfetaste. |
-| D0 | 48 | 0-Taste. |
-| D1 | 49 | 1-Taste. |
-| D2 | 50 | 2-Taste. |
-| D3 | 51 | 3-Taste. |
-| D4 | 52 | 4-Taste. |
-| D5 | 53 | 5-Taste. |
+| Schnappschuss | 44 | Schnappschuss-Taste. |
+| Druckbildschirm | 44 | Druckbildschirm-Taste. |
+| Einfügen | 45 | Einfügen-Taste. |
+| Löschen | 46 | Löschen-Taste. |
+| Hilfe | 47 | Hilfe-Taste. |
+| D0 | 48 | 0 Taste. |
+| D1 | 49 | 1 Taste. |
+| D2 | 50 | 2 Taste. |
+| D3 | 51 | 3 Taste. |
+| D4 | 52 | 4 Taste. |
+| D5 | 53 | 5 Taste. |
 | D6 | 54 | 6 Taste. |
 | D7 | 55 | 7 Taste. |
 | D8 | 56 | 8 Taste. |
@@ -90,13 +90,13 @@ enum class Keys
 | F | 70 | F Taste. |
 | G | 71 | G Taste. |
 | H | 72 | H Taste. |
-| I | 73 | I-Taste. |
-| J | 74 | J-Taste. |
-| K | 75 | K-Taste. |
-| L | 76 | L-Taste. |
-| M | 77 | M-Taste. |
-| N | 78 | N-Taste. |
-| O | 79 | O-Taste. |
+| I | 73 | I Taste. |
+| J | 74 | J Taste. |
+| K | 75 | K Taste. |
+| L | 76 | L Taste. |
+| M | 77 | M Taste. |
+| N | 78 | N Taste. |
+| O | 79 | O Taste. |
 | P | 80 | P-Taste. |
 | Q | 81 | Q-Taste. |
 | R | 82 | R-Taste. |
@@ -110,20 +110,20 @@ enum class Keys
 | Z | 90 | Z-Taste. |
 | LWin | 91 | Linke [Windows](../../system.windows/) Taste. |
 | RWin | 92 | Rechte [Windows](../../system.windows/) Taste. |
-| Apps | 93 | Anwendungstaste. |
-| Sleep | 95 | Ruhezustand-Taste. |
+| Apps | 93 | Anwendungen-Taste. |
+| Schlafen | 95 | Schlaf-Taste. |
 | NumPad0 | 96 | Numpad 0 Taste. |
 | NumPad1 | 97 | Numpad 1 Taste. |
 | NumPad2 | 98 | Numpad 2 Taste. |
 | NumPad3 | 99 | Numpad 3 Taste. |
 | NumPad4 | 100 | Numpad 4 Taste. |
 | NumPad5 | 101 | Numpad 5 Taste. |
-| NumPad6 | 102 | Numpad‑6‑Taste. |
-| NumPad7 | 103 | Numpad‑7‑Taste. |
-| NumPad8 | 104 | Numpad‑8‑Taste. |
-| NumPad9 | 105 | Numpad‑9‑Taste. |
-| Multiplizieren | 106 | Multiplikationstaste. |
-| Add | 107 | Add‑Taste. |
+| NumPad6 | 102 | Numpad 6 Taste. |
+| NumPad7 | 103 | Numpad 7 Taste. |
+| NumPad8 | 104 | Numpad 8 Taste. |
+| NumPad9 | 105 | Numpad 9 Taste. |
+| Multiplikation | 106 | Multiplikations-Taste. |
+| Addieren | 107 | Hinzufügen‑Taste. |
 | Trennzeichen | 108 | Trennzeichen‑Taste. |
 | Subtrahieren | 109 | Subtrahieren‑Taste. |
 | Decimal | 110 | [Decimal](../../system/decimal/) Punkt‑Taste. |
@@ -132,10 +132,10 @@ enum class Keys
 | F2 | 113 | F2‑Taste. |
 | F3 | 114 | F3‑Taste. |
 | F4 | 115 | F4‑Taste. |
-| F5 | 116 | F5-Taste. |
-| F6 | 117 | F6-Taste. |
-| F7 | 118 | F7-Taste. |
-| F8 | 119 | F8-Taste. |
+| F5 | 116 | F5‑Taste. |
+| F6 | 117 | F6‑Taste. |
+| F7 | 118 | F7‑Taste. |
+| F8 | 119 | F8‑Taste. |
 | F9 | 120 | F9-Taste. |
 | F10 | 121 | F10-Taste. |
 | F11 | 122 | F11-Taste. |
@@ -149,68 +149,68 @@ enum class Keys
 | F19 | 130 | F19-Taste. |
 | F20 | 131 | F20-Taste. |
 | F21 | 132 | F21-Taste. |
-| F22 | 133 | F22-Taste. |
-| F23 | 134 | F23-Taste. |
-| F24 | 135 | F24-Taste. |
-| NumLock | 144 | NumLock-Taste. |
-| Scroll | 145 | Scroll-Taste. |
+| F22 | 133 | F22‑Taste. |
+| F23 | 134 | F23‑Taste. |
+| F24 | 135 | F24‑Taste. |
+| NumLock | 144 | NumLock‑Taste. |
+| Scroll | 145 | Scroll‑Taste. |
 | LShiftKey | 160 | Linke Umschalttaste. |
 | RShiftKey | 161 | Rechte Umschalttaste. |
-| LControlKey | 162 | Linke Strg-Taste. |
-| RControlKey | 163 | Rechte Strg-Taste. |
-| LMenu | 164 | Linke Menü-Taste. |
-| RMenu | 165 | Rechte Menü-Taste. |
+| LControlKey | 162 | Linke Strg‑Taste. |
+| RControlKey | 163 | Rechte Strg‑Taste. |
+| LMenu | 164 | Linke Menütaste. |
+| RMenu | 165 | Rechte Menütaste. |
 | BrowserBack | 166 | Browser‑Zurück‑Taste. |
-| BrowserForward | 167 | Browser‑Vorwärts‑Taste. |
-| BrowserRefresh | 168 | Browser‑Aktualisieren‑Taste. |
+| BrowserForward | 167 | Browser‑Vorwärtstaste. |
+| BrowserRefresh | 168 | Browser‑Aktualisierungstaste. |
 | BrowserStop | 169 | Browser‑Stopp‑Taste. |
-| BrowserSearch | 170 | Browser‑Suche‑Taste. |
-| BrowserFavorites | 171 | Browser‑Favoriten‑Taste. |
-| BrowserHome | 172 | Browser‑Startseite‑Taste. |
-| VolumeMute | 173 | Lautstärke‑Stumm‑Taste. |
+| BrowserSearch | 170 | Browser‑Suchtaste. |
+| BrowserFavorites | 171 | Browser‑Lesezeichen‑Taste. |
+| BrowserHome | 172 | Browser‑Startseitentaste. |
+| VolumeMute | 173 | Lautstärke‑Stummschalttaste. |
 | VolumeDown | 174 | Lautstärke‑Leiser‑Taste. |
-| VolumeUp | 175 | Lautstärke erhöhen Taste. |
-| MediaNextTrack | 176 | Media nächste Titel-Taste. |
-| MediaPreviousTrack | 177 | Media vorheriger Titel-Taste. |
-| MediaStop | 178 | Media Stopp-Taste. |
-| MediaPlayPause | 179 | Media Wiedergabe/Pause-Taste. |
-| LaunchMail | 180 | Mail starten Taste. |
-| SelectMedia | 181 | Medien auswählen Taste. |
-| LaunchApplication1 | 182 | Anwendung starten Taste 1. |
-| LaunchApplication2 | 183 | Anwendung starten Taste 2. |
-| OemSemicolon | 186 | OEM Semikolon-Taste. |
+| VolumeUp | 175 | Lautstärke‑Lauter‑Taste. |
+| MediaNextTrack | 176 | Media‑Nächstes‑Stück‑Taste. |
+| MediaPreviousTrack | 177 | Media‑Vorheriges‑Stück‑Taste. |
+| MediaStop | 178 | Medien-Stopp-Taste. |
+| MediaPlayPause | 179 | Medien-Wiedergabe-/Pause-Taste. |
+| LaunchMail | 180 | E-Mail-Starttaste. |
+| SelectMedia | 181 | Medienauswahl-Taste. |
+| LaunchApplication1 | 182 | Anwendung starten-Taste 1. |
+| LaunchApplication2 | 183 | Anwendung starten-Taste 2. |
+| OemSemicolon | 186 | OEM-Strichpunkt-Taste. |
 | Oem1 | 186 | OEM-Taste 1. |
-| Oemplus | 187 | OEM Plus-Taste. |
+| Oemplus | 187 | OEM-Plus-Taste. |
 | Oemcomma | 188 | OEM Komma-Taste. |
 | OemMinus | 189 | OEM Minus-Taste. |
 | OemPeriod | 190 | OEM Punkt-Taste. |
-| OemQuestion | 191 | OEM Fragezeichen-Taste. |
-| Oem2 | 191 | OEM-Taste 2. |
+| OemQuestion | 191 | OEM Frage-Taste. |
+| Oem2 | 191 | OEM‑Taste 2. |
 | Oemtilde | 192 | OEM Tilde-Taste. |
-| Oem3 | 192 | OEM-Taste 3. |
-| OemOpenBrackets | 219 | OEM-Taste für öffnende Klammern. |
-| Oem4 | 219 | OEM-Taste 4. |
-| OemPipe | 220 | OEM-Taste für Pipe. |
-| Oem5 | 220 | OEM-Taste 5. |
-| OemCloseBrackets | 221 | OEM-Taste für schließende Klammern. |
-| Oem6 | 221 | OEM-Taste 6. |
-| OemQuotes | 222 | OEM-Taste für Anführungszeichen. |
-| Oem7 | 222 | OEM-Taste 7. |
-| Oem8 | 223 | OEM-Taste 8. |
-| OemBackslash | 226 | OEM-Backslash-Taste. |
-| Oem102 | 226 | OEM-Taste 102. |
-| ProcessKey | 229 | Prozesstaste. |
-| Packet | 231 | Paket-Taste. |
+| Oem3 | 192 | OEM‑Taste 3. |
+| OemOpenBrackets | 219 | OEM‑öffnende‑Klammern‑Taste. |
+| Oem4 | 219 | OEM‑Taste 4. |
+| OemPipe | 220 | OEM Pipe-Taste. |
+| Oem5 | 220 | OEM Taste 5. |
+| OemCloseBrackets | 221 | OEM-Schließende-Klammern-Taste. |
+| Oem6 | 221 | OEM Taste 6. |
+| OemQuotes | 222 | OEM Anführungszeichen-Taste. |
+| Oem7 | 222 | OEM Taste 7. |
+| Oem8 | 223 | OEM Taste 8. |
+| OemBackslash | 226 | OEM Backslash-Taste. |
+| Oem102 | 226 | OEM Taste 102. |
+| ProcessKey | 229 | Prozess-Taste. |
+| Paket | 231 | Paket-Taste. |
 | Attn | 246 | Aufmerksamkeitstaste. |
 | Crsel | 247 | CRSEL-Taste. |
 | Exsel | 248 | EXSEL-Taste. |
-| EraseEof | 249 | EOF-Löschtaste. |
-| Play | 250 | Wiedergabetaste. |
+| EraseEof | 249 | EOF-Lösch-Taste. |
+| Wiedergabe | 250 | Wiedergabe-Taste. |
 | Zoom | 251 | Zoom-Taste. |
-| NoName | 252 | Keine Namens-Taste. |
+| NoName | 252 | Kein-Name-Taste. |
 | Pa1 | 253 | Pal-Taste. |
 | OemClear | 254 | OEM-Löschtaste. |
-| KeyCode | 65535 | Tastencode-Maske. |
+| KeyCode | 65535 | Tastencodemaske. |
 | Shift | 65536 | Shift-Tastencode. |
 | Control | 131072 | [Control](../control/) Tastencode. |
 | Alt | 262144 | Alt-Tastencode. |

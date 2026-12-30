@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509ChainStatus::get_Status Methode"
 linktitle: "get_Status"
 second_title: "Aspose.Font für C++"
-description: "Wie man die get_Status Methode der Klasse System::Security::Cryptography::X509Certificates::X509ChainStatus in C++ verwendet."
+description: "Wie man die Methode get_Status der Klasse System::Security::Cryptography::X509Certificates::X509ChainStatus in C++ verwendet."
 type: docs
 weight: 200
 url: /de/cpp/system.security.cryptography.x509certificates/x509chainstatus/get_status/

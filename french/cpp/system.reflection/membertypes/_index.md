@@ -1,10 +1,10 @@
 ---
-title: "Énumération System::Reflection::MemberTypes"
+title: "System::Reflection::MemberTypes enum"
 linktitle: "MemberTypes"
 second_title: "Aspose.Font pour C++"
-description: "Énumération System::Reflection::MemberTypes. Marque chaque type de membre en C++."
+description: "System::Reflection::MemberTypes enum. Marque chaque type de membre en C++."
 type: docs
-weight: 1300
+weight: 1400
 url: /fr/cpp/system.reflection/membertypes/
 ---
 ## MemberTypes enum
@@ -26,7 +26,7 @@ enum class MemberTypes
 | Méthode | 8 | Spécifie que le membre est une méthode. |
 | Propriété | 16 | Spécifie que le membre est une propriété. |
 | TypeInfo | 32 | Spécifie que le membre est un type. |
-| Personnalisé | 64 | Spécifie que le membre est un type de membre personnalisé. |
+| Custom | 64 | Spécifie que le membre est un type de membre personnalisé. |
 | NestedType | 128 | Spécifie que le membre est un type imbriqué. |
 | Tous | 191 | Spécifie tous les types de membres. |
 

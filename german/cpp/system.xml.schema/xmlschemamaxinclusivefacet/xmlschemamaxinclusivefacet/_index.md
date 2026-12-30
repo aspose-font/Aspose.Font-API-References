@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaMaxInclusiveFacet::XmlSchemaMaxInclusiveFacet constructor"
+title: "System::Xml::Schema::XmlSchemaMaxInclusiveFacet::XmlSchemaMaxInclusiveFacet Konstruktor"
 linktitle: "XmlSchemaMaxInclusiveFacet"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaMaxInclusiveFacet::XmlSchemaMaxInclusiveFacet constructor. Initialisiert eine neue Instanz der XmlSchemaMaxInclusiveFacet-Klasse in C++."
+description: "System::Xml::Schema::XmlSchemaMaxInclusiveFacet::XmlSchemaMaxInclusiveFacet Konstruktor. Initialisiert eine neue Instanz der XmlSchemaMaxInclusiveFacet-Klasse in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.schema/xmlschemamaxinclusivefacet/xmlschemamaxinclusivefacet/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemamaxinclusivefacet/xmlschemamaxinclusivef
 ## XmlSchemaMaxInclusiveFacet::XmlSchemaMaxInclusiveFacet constructor
 
 
-Initialisiert eine neue Instanz der [XmlSchemaMaxInclusiveFacet](../)-Klasse.
+Initialisiert eine neue Instanz der [XmlSchemaMaxInclusiveFacet](../) Klasse.
 
 ```cpp
 System::Xml::Schema::XmlSchemaMaxInclusiveFacet::XmlSchemaMaxInclusiveFacet()

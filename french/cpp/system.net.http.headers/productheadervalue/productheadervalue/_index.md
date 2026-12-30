@@ -19,7 +19,7 @@ System::Net::Http::Headers::ProductHeaderValue::ProductHeaderValue(String name)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom du jeton du produit. |
+| nom | Chaîne | Le nom du jeton du produit. |
 
 ## Voir aussi
 
@@ -39,8 +39,8 @@ System::Net::Http::Headers::ProductHeaderValue::ProductHeaderValue(String name, 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom du jeton du produit. |
-| version | String | La version du jeton du produit. |
+| nom | Chaîne | Le nom du jeton du produit. |
+| version | Chaîne | La version du jeton du produit. |
 
 ## Voir aussi
 

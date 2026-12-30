@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapMessage::FindHeader метод"
 linktitle: "FindHeader"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Protocols::SoapMessage::FindHeader метод. Находит сопоставление заголовка по указанному типу заголовка в C++."
+description: "System::Web::Services::Protocols::SoapMessage::FindHeader метод. Найдите сопоставление заголовка по указанному типу заголовка в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.web.services.protocols/soapmessage/findheader/

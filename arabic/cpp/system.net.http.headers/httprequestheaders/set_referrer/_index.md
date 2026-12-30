@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders::set_Referrer طريقة"
 linktitle: "set_Referrer"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::set_Referrer طريقة. يضبط قيمة عنوان ''Referer'' في C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::set_Referrer طريقة. يحدد قيمة رأس ''Referer'' في C++."
 type: docs
 weight: 4700
 url: /ar/cpp/system.net.http.headers/httprequestheaders/set_referrer/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpRequestHeaders::set_Referrer(System::Shared
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<Uri\> | القيمة التي يجب تعيينها. |
+| القيمة | System::SharedPtr\<Uri\> | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

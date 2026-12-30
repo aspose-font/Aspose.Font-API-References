@@ -1,8 +1,8 @@
 ---
-title: "System::Runtime::Serialization::IFormatterConverter classe"
+title: "Classe System::Runtime::Serialization::IFormatterConverter"
 linktitle: "IFormatterConverter"
 second_title: "Aspose.Font pour C++"
-description: "System::Runtime::Serialization::IFormatterConverter classe. Fournit la connexion entre une instance de System::Runtime::Serialization::SerializationInfo et la classe fournie par le formateur la mieux adaptée pour analyser les données à l'intérieur de System::Runtime::Serialization::SerializationInfo en C++."
+description: "Classe System::Runtime::Serialization::IFormatterConverter. Fournit la connexion entre une instance de System::Runtime::Serialization::SerializationInfo et la classe fournie par le formateur la mieux adaptée pour analyser les données à l'intérieur de System::Runtime::Serialization::SerializationInfo en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.runtime.serialization/iformatterconverter/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.runtime.serialization/iformatterconverter/
 ## IFormatterConverter class
 
 
-Fournit la connexion entre une instance de [System::Runtime::Serialization::SerializationInfo](../serializationinfo/) et la classe fournie par le formateur la mieux adaptée pour analyser les données à l'intérieur de [System::Runtime::Serialization::SerializationInfo](../serializationinfo/).
+Fournit la connexion entre une instance de [System::Runtime::Serialization::SerializationInfo](../serializationinfo/) et la classe fournie par le formateur la mieux adaptée pour analyser les données à l'intérieur du [System::Runtime::Serialization::SerializationInfo](../serializationinfo/).
 
 ```cpp
 class IFormatterConverter : public System::Object
@@ -22,7 +22,7 @@ class IFormatterConverter : public System::Object
 | --- | --- |
 | virtual [Convert](./convert/)(System::SharedPtr\<Object\>, const TypeInfo\&) | Informations RTTI. |
 | virtual [Convert](./convert/)(System::SharedPtr\<Object\>, TypeCode) | Convertit une valeur en le [System::TypeCode](../../system/typecode/) donné. |
-| virtual [ToBoolean](./toboolean/)(System::SharedPtr\<Object\>) | Convertit une valeur en booléen. |
+| virtual [ToBoolean](./toboolean/)(System::SharedPtr\<Object\>) | Convertit une valeur en bool. |
 | virtual [ToByte](./tobyte/)(System::SharedPtr\<Object\>) | Convertit une valeur en uint8_t. |
 | virtual [ToChar](./tochar/)(System::SharedPtr\<Object\>) | Convertit une valeur en char16_t. |
 | virtual [ToDateTime](./todatetime/)(System::SharedPtr\<Object\>) | Convertit une valeur en [DateTime](../../system/datetime/). |

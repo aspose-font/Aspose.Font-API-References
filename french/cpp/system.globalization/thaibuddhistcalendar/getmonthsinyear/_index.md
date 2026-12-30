@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Globalization::ThaiBuddhistCalendar::GetMonthsInYear"
+title: "System::Globalization::ThaiBuddhistCalendar::GetMonthsInYear méthode"
 linktitle: "GetMonthsInYear"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Globalization::ThaiBuddhistCalendar::GetMonthsInYear. Informations RTTI en C++."
+description: "System::Globalization::ThaiBuddhistCalendar::GetMonthsInYear méthode. Informations RTTI en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.globalization/thaibuddhistcalendar/getmonthsinyear/
@@ -33,12 +33,12 @@ int System::Globalization::ThaiBuddhistCalendar::GetMonthsInYear(int year, int e
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| année | int | Année pour obtenir le nombre de mois. |
+| année | int | Année pour laquelle obtenir le nombre de mois. |
 | ère | int | Ère. |
 
 ### ReturnValue
 
-Nombre de mois dans l'année spécifiée de l'ère spécifiée.
+Nombre de mois dans l'année spécifiée d'une ère spécifiée.
 
 ## Voir aussi
 

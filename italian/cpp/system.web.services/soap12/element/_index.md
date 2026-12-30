@@ -1,8 +1,8 @@
 ---
 title: "System::Web::Services::Soap12::Element classe"
-linktitle: "Element"
+linktitle: "Elemento"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Web::Services::Soap12::Element. Contiene i nomi degli elementi di SOAP versione 1.2 in C++."
+description: "System::Web::Services::Soap12::Element classe. Contiene i nomi degli elementi di SOAP versione 1.2 in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.web.services/soap12/element/
@@ -25,12 +25,12 @@ class Element
 
 | Campo | Descrizione |
 | --- | --- |
-| static [FaultCode](./faultcode/) | La rappresentazione stringa del nome dell'elemento '[Code](../code/)' |
+| static [FaultCode](./faultcode/) | La rappresentazione stringa del nome dell'elemento '[Code](../code/)'. |
 | static [FaultCodeValue](./faultcodevalue/) | La rappresentazione stringa del nome dell'elemento 'Value'. |
 | static [FaultDetail](./faultdetail/) | La rappresentazione stringa del nome dell'elemento 'Detail'. |
 | static [FaultNode](./faultnode/) | La rappresentazione stringa del nome dell'elemento 'Node'. |
 | static [FaultReason](./faultreason/) | La rappresentazione stringa del nome dell'elemento 'Reason'. |
-| static [FaultReasonText](./faultreasontext/) | La rappresentazione stringa del nome dell'elemento '[Text](../../../system.text/)' |
+| static [FaultReasonText](./faultreasontext/) | La rappresentazione stringa del nome dell'elemento '[Text](../../../system.text/)'. |
 | static [FaultRole](./faultrole/) | La rappresentazione stringa del nome dell'elemento 'Role'. |
 | static [FaultSubcode](./faultsubcode/) | La rappresentazione stringa del nome dell'elemento 'Subcode'. |
 | static [Upgrade](./upgrade/) | La rappresentazione stringa del nome dell'elemento 'Upgrade'. |

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Permissions::SecurityPermissionFlag enum"
+title: "Enum System::Security::Permissions::SecurityPermissionFlag"
 linktitle: "SecurityPermissionFlag"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Permissions::SecurityPermissionFlag enum. Flag del permesso di sicurezza in C++."
+description: "Enum System::Security::Permissions::SecurityPermissionFlag. Flag del permesso di sicurezza in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.security.permissions/securitypermissionflag/
@@ -23,10 +23,10 @@ enum class SecurityPermissionFlag
 | NoFlags | 0 | Nessun accesso. |
 | Asserzione | 1 | Verifica che il permesso sia concesso. |
 | UnmanagedCode | 2 | Chiama codice non gestito. |
-| SkipVerification | 4 | Ignora la verifica del codice. |
+| SkipVerification | 4 | Salta la verifica del codice. |
 | Esecuzione | 8 | Esegui il codice. |
 | ControlThread | 16 | Esegui operazioni sui thread. |
-| ControlEvidence | 32 | Controlla o modifica le prove CLR. |
+| ControlEvidence | 32 | Controlla o modifica le evidenze CLR. |
 | ControlPolicy | 64 | Visualizza e modifica la politica. |
 | SerializationFormatter | 128 | Serializza. |
 | ControlDomainPolicy | 256 | Imposta la politica del dominio. |

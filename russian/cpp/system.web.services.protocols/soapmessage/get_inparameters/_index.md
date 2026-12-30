@@ -25,7 +25,6 @@ System::ArrayPtr<System::SharedPtr<Object>> System::Web::Services::Protocols::So
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [SoapMessage](../)
 * Namespace [System::Web::Services::Protocols](../../)
 * Library [Aspose.Font for C++](../../../)

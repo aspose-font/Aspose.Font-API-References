@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BufferedStream::SetLength طريقة"
+title: "طريقة System::IO::BufferedStream::SetLength"
 linktitle: "SetLength"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::BufferedStream::SetLength طريقة. تُعيّن طول التدفق الممثّل بواسطة الكائن الحالي في C++."
+description: "طريقة System::IO::BufferedStream::SetLength. تُعيّن طول الدفق الممثَّل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.io/bufferedstream/setlength/
@@ -19,7 +19,7 @@ virtual void System::IO::BufferedStream::SetLength(int64_t value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int64_t | الطول بالبايت لتعيينه |
+| القيمة | int64_t | الطول بالبايت لتعيينه |
 
 ## انظر أيضًا
 

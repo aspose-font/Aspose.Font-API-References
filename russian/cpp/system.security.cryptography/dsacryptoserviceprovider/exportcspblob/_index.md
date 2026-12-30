@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::DSACryptoServiceProvider::ExportCspBlob метод"
+title: "System::Security::Cryptography::DSACryptoServiceProvider::ExportCspBlob method"
 linktitle: "ExportCspBlob"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::DSACryptoServiceProvider::ExportCspBlob метод. Экспортирует блоб с информацией о ключе. Не реализовано в C++."
+description: "System::Security::Cryptography::DSACryptoServiceProvider::ExportCspBlob method. Экспортирует блоб с информацией о ключе. Не реализовано в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.security.cryptography/dsacryptoserviceprovider/exportcspblob/

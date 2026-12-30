@@ -22,7 +22,7 @@ public virtual Glyph GetGlyph(uint glyphIndex)
 
 与指定索引相关的字形。
 
-### 另见
+### 另请参阅
 
 * class [Glyph](../../../aspose.font.glyphs/glyph/)
 * class [TtfGlyfTable](../)

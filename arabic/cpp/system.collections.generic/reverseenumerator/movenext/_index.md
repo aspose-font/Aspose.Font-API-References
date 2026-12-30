@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ReverseEnumerator::MoveNext طريقة"
+title: "طريقة System::Collections::Generic::ReverseEnumerator::MoveNext"
 linktitle: "MoveNext"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::ReverseEnumerator::MoveNext طريقة. زيادة على نمط المُعدِّد في C++."
+description: "طريقة System::Collections::Generic::ReverseEnumerator::MoveNext. زيادة على نمط العداد في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.collections.generic/reverseenumerator/movenext/
@@ -19,7 +19,7 @@ bool System::Collections::Generic::ReverseEnumerator<Container, Element>::MoveNe
 
 ### ReturnValue
 
-true إذا كان المُعدِّد يشير إلى عنصر صالح، false إذا تم الوصول إلى نهاية الحاوية.
+صحيح إذا كان العداد يشير إلى عنصر صالح، خطأ إذا تم الوصول إلى نهاية الحاوية.
 
 ## انظر أيضًا
 

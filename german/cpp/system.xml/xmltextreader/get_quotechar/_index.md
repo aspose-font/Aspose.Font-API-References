@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextReader::get_QuoteChar Methode"
 linktitle: "get_QuoteChar"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlTextReader::get_QuoteChar Methode. Gibt das Anführungszeichenzeichen zurück, das verwendet wird, um den Wert eines Attributknotens in C++ zu umschließen."
+description: "System::Xml::XmlTextReader::get_QuoteChar Methode. Gibt das Anführungszeichen‑Zeichen zurück, das verwendet wird, um den Wert eines Attributknotens in C++ zu umschließen."
 type: docs
 weight: 2700
 url: /de/cpp/system.xml/xmltextreader/get_quotechar/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmltextreader/get_quotechar/
 ## XmlTextReader::get_QuoteChar method
 
 
-Gibt das Anführungszeichen‑Zeichen zurück, das zum Einschließen des Werts eines Attributknotens verwendet wird.
+Gibt das Anführungszeichen zurück, das zum Einschließen des Wertes eines Attributknotens verwendet wird.
 
 ```cpp
 char16_t System::Xml::XmlTextReader::get_QuoteChar() override
@@ -19,7 +19,7 @@ char16_t System::Xml::XmlTextReader::get_QuoteChar() override
 
 ### ReturnValue
 
-Das Anführungszeichenzeichen (" oder ') das verwendet wird, um den Wert eines Attributknotens zu umschließen.
+Das Anführungszeichen‑Zeichen (\" oder ') wird verwendet, um den Wert eines Attributknotens zu umschließen.
 
 ## Siehe auch
 

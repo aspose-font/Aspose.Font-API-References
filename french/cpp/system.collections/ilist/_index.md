@@ -1,10 +1,10 @@
 ---
-title: "Classe System::Collections::IList"
+title: "System::Collections::IList classe"
 linktitle: "IList"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Collections::IList. IList représente une collection non générique d'objets qui peuvent être accédés individuellement par indice en C++."
+description: "System::Collections::IList classe. IList représente une collection non générique d'objets qui peuvent être accédés individuellement par indice en C++."
 type: docs
-weight: 1000
+weight: 1100
 url: /fr/cpp/system.collections/ilist/
 ---
 ## IList class

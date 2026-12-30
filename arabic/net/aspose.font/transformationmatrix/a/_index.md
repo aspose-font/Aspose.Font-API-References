@@ -1,7 +1,7 @@
 ---
 title: "TransformationMatrix.A"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TransformationMatrix. يسترجع أو يعيّن قيمة مصفوفة التحويل A"
+description: "خاصية TransformationMatrix. تحصل أو تعيين قيمة مصفوفة التحويل A"
 type: docs
 weight: 20
 url: /ar/net/aspose.font/transformationmatrix/a/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font/transformationmatrix/a/
 public double A { get; set; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TransformationMatrix](../)
 * namespace [Aspose.Font](../../../aspose.font/)

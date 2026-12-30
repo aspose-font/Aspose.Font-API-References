@@ -1,10 +1,10 @@
 ---
-title: "System::Cast_noexcept metodo"
+title: "Metodo System::Cast_noexcept"
 linktitle: "Cast_noexcept"
 second_title: "Aspose.Font per C++"
-description: "System::Cast_noexcept metodo. Esegue il cast su oggetti SmartPtr in C++."
+description: "Metodo System::Cast_noexcept. Esegue il cast su oggetti SmartPtr in C++."
 type: docs
-weight: 15500
+weight: 16800
 url: /it/cpp/system/cast_noexcept/
 ---
 ## System::Cast_noexcept method

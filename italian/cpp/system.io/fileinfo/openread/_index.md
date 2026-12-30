@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileInfo::OpenRead method"
+title: "System::IO::FileInfo::OpenRead metodo"
 linktitle: "OpenRead"
 second_title: "Aspose.Font per C++"
-description: "System::IO::FileInfo::OpenRead method. Apre un file rappresentato dall'oggetto corrente solo per lettura, in modalità ''Open'' con accesso condiviso per la lettura in C++."
+description: "System::IO::FileInfo::OpenRead metodo. Apre un file rappresentato dall'oggetto corrente solo per lettura, in modalità ''Open'' con accesso condiviso per la lettura in C++."
 type: docs
 weight: 1700
 url: /it/cpp/system.io/fileinfo/openread/

@@ -1,8 +1,8 @@
 ---
-title: "System::Char::ToUpper method"
+title: "طريقة System::Char::ToUpper"
 linktitle: "ToUpper"
 second_title: "Aspose.Font لـ C++"
-description: "System::Char::ToUpper method. يحول الحرف المحدد إلى الأحرف الكبيرة في C++."
+description: "طريقة System::Char::ToUpper. يحول الحرف المحدد إلى حالة علوية في C++."
 type: docs
 weight: 2400
 url: /ar/cpp/system/char/toupper/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/char/toupper/
 ## Char::ToUpper(char_t) method
 
 
-يحوّل الحرف المحدد إلى حرف كبير.
+يحوّل الحرف المحدد إلى حالة كبيرة.
 
 ```cpp
 static char_t System::Char::ToUpper(char_t c)
@@ -19,11 +19,11 @@ static char_t System::Char::ToUpper(char_t c)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| c | char_t | الحرف للتحويل |
+| c | char_t | الحرف المراد تحويله |
 
 ### ReturnValue
 
-الحرف المحدد في حالة أحرف كبيرة إذا كان الحرف المحدد حرفًا صغيرًا، وإلا - الحرف المحدد
+الحرف المحدد بالحرف الكبير إذا كان الحرف المحدد حرفًا صغيرًا، وإلا - الحرف المحدد
 
 ## انظر أيضًا
 
@@ -33,7 +33,7 @@ static char_t System::Char::ToUpper(char_t c)
 ## Char::ToUpper(char_t, const SharedPtr\<Globalization::CultureInfo\>\&) method
 
 
-يحوّل الحرف المحدد إلى حرف كبير.
+يحوّل الحرف المحدد إلى حالة كبيرة.
 
 ```cpp
 static char_t System::Char::ToUpper(char_t c, const SharedPtr<Globalization::CultureInfo> &culture)
@@ -42,12 +42,12 @@ static char_t System::Char::ToUpper(char_t c, const SharedPtr<Globalization::Cul
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| c | char_t | الحرف للتحويل |
+| c | char_t | الحرف المراد تحويله |
 | الثقافة | const SharedPtr\<Globalization::CultureInfo\>\& | كائن يوفّر قواعد حالة الأحرف الخاصة بالثقافة. |
 
 ### ReturnValue
 
-الحرف المحدد في حالة أحرف كبيرة إذا كان الحرف المحدد حرفًا صغيرًا، وإلا - الحرف المحدد
+الحرف المحدد بالحرف الكبير إذا كان الحرف المحدد حرفًا صغيرًا، وإلا - الحرف المحدد
 
 ## انظر أيضًا
 

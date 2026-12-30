@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::CopyTo method"
+title: "System::Collections::Generic::LinkedList::CopyTo Methode"
 linktitle: "CopyTo"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::LinkedList::CopyTo method. Kopiert Containerdaten in vorhandene Array-Elemente in C++."
+description: "System::Collections::Generic::LinkedList::CopyTo Methode. Kopiert Containerdaten in vorhandene Array-Elemente in C++."
 type: docs
 weight: 1200
 url: /de/cpp/system.collections.generic/linkedlist/copyto/

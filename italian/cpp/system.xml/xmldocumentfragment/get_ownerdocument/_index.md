@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmldocumentfragment/get_ownerdocument/
 ## XmlDocumentFragment::get_OwnerDocument method
 
 
-Restituisce il [XmlDocument](../../xmldocument/) a cui appartiene questo nodo.
+Restituisce lo [XmlDocument](../../xmldocument/) a cui appartiene questo nodo.
 
 ```cpp
 SharedPtr<XmlDocument> System::Xml::XmlDocumentFragment::get_OwnerDocument() override
@@ -19,7 +19,7 @@ SharedPtr<XmlDocument> System::Xml::XmlDocumentFragment::get_OwnerDocument() ove
 
 ### ReturnValue
 
-Il [XmlDocument](../../xmldocument/) a cui appartiene questo nodo.
+L'[XmlDocument](../../xmldocument/) a cui appartiene questo nodo.
 
 ## Vedi anche
 

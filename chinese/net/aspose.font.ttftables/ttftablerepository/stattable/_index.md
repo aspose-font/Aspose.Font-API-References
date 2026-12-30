@@ -1,7 +1,7 @@
 ---
 title: "TtfTableRepository.StatTable"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfTableRepository 属性. 获取 STAT 表"
+description: "TtfTableRepository 属性。获取 STAT 表"
 type: docs
 weight: 170
 url: /zh/net/aspose.font.ttftables/ttftablerepository/stattable/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttftablerepository/stattable/
 public TtfStatTable StatTable { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfStatTable](../../ttfstattable/)
 * class [TtfTableRepository](../)

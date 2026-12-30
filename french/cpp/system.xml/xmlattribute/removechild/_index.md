@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlAttribute::RemoveChild méthode"
+title: "Méthode System::Xml::XmlAttribute::RemoveChild"
 linktitle: "RemoveChild"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlAttribute::RemoveChild méthode. Supprime le nœud enfant spécifié en C++."
+description: "Méthode System::Xml::XmlAttribute::RemoveChild. Supprime le nœud enfant spécifié en C++."
 type: docs
 weight: 1700
 url: /fr/cpp/system.xml/xmlattribute/removechild/

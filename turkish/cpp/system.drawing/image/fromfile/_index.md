@@ -1,10 +1,10 @@
 ---
 title: "System::Drawing::Image::FromFile yöntemi"
 linktitle: "FromFile"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Image::FromFile yöntemi. Belirtilen dosyadan bir Image nesnesi oluşturur C++'da."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Image::FromFile yöntemi. Belirtilen dosyadan C++'ta bir Image nesnesi oluşturur."
 type: docs
-weight: 2700
+weight: 2900
 url: /tr/cpp/system.drawing/image/fromfile/
 ---
 ## Image::FromFile method
@@ -20,7 +20,7 @@ static SharedPtr<Image> System::Drawing::Image::FromFile(const String &filename,
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | filename | const String\& | Görüntü verisi içeren dosyanın adı |
-| use_embedded_color_management | bool | IGNORED |
+| use_embedded_color_management | bool | YOK SAYILDI |
 
 ### ReturnValue
 

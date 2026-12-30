@@ -1,8 +1,8 @@
 ---
-title: "System::TimeSpan::TicksPerMinute campo"
+title: "Campo System::TimeSpan::TicksPerMinute"
 linktitle: "TicksPerMinute"
 second_title: "Aspose.Font per C++"
-description: "System::TimeSpan::TicksPerMinute campo. Il numero di intervalli di 100 nanosecondi in un minuto in C++."
+description: "Campo System::TimeSpan::TicksPerMinute. Il numero di intervalli di 100 nanosecondi in un minuto in C++."
 type: docs
 weight: 5200
 url: /it/cpp/system/timespan/ticksperminute/

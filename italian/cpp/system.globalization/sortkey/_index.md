@@ -1,8 +1,8 @@
 ---
-title: "classe System::Globalization::SortKey"
+title: "System::Globalization::SortKey classe"
 linktitle: "SortKey"
 second_title: "Aspose.Font per C++"
-description: "classe System::Globalization::SortKey. Mappatura di una stringa alla sua chiave di ordinamento. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Globalization::SortKey classe. Mappatura di una stringa alla sua chiave di ordinamento. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 2200
 url: /it/cpp/system.globalization/sortkey/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/sortkey/
 ## SortKey class
 
 
-Mappatura di una stringa alla sua chiave di ordinamento. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarlo alle funzioni come argomento.
+Mappatura di una stringa alla sua chiave di ordinamento. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class SortKey : public System::Object

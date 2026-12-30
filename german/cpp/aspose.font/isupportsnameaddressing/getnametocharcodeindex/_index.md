@@ -1,8 +1,8 @@
 ---
-title: "Methode Aspose::Font::ISupportsNameAddressing::GetNameToCharCodeIndex"
+title: "Aspose::Font::ISupportsNameAddressing::GetNameToCharCodeIndex Methode"
 linktitle: "GetNameToCharCodeIndex"
 second_title: "Aspose.Font für C++"
-description: "Methode Aspose::Font::ISupportsNameAddressing::GetNameToCharCodeIndex. Gibt das Namens‑zu‑Code‑Kartenobjekt in C++ zurück."
+description: "Aspose::Font::ISupportsNameAddressing::GetNameToCharCodeIndex Methode. Gibt ein Namens‑zu‑Code‑Kartenobjekt in C++ zurück."
 type: docs
 weight: 100
 url: /de/cpp/aspose.font/isupportsnameaddressing/getnametocharcodeindex/

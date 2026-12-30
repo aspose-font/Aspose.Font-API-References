@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Linq::IOrderedEnumerable::GetEnumerator"
+title: "System::Linq::IOrderedEnumerable::GetEnumerator metodo"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Linq::IOrderedEnumerable::GetEnumerator. Ottiene l'enumeratore in C++."
+description: "System::Linq::IOrderedEnumerable::GetEnumerator metodo. Ottiene l'enumeratore in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.linq/iorderedenumerable/getenumerator/

@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/decoderexceptionfallbackbuffer/getnextchar/
 ## DecoderExceptionFallbackBuffer::GetNextChar method
 
 
-Получает следующий доступный символ.
+Возвращает следующий доступный символ.
 
 ```cpp
 virtual char_t System::Text::DecoderExceptionFallbackBuffer::GetNextChar() override
@@ -19,7 +19,7 @@ virtual char_t System::Text::DecoderExceptionFallbackBuffer::GetNextChar() overr
 
 ### ReturnValue
 
-Всегда возвращает значение-заполнитель, так как ничего не буферизуется.
+Всегда возвращает значение-заполнитель, так как ничего фактически не буферизуется.
 
 ## См. также
 

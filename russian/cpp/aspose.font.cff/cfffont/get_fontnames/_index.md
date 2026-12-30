@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffFont::get_FontNames метод"
+title: "метод Aspose::Font::Cff::CffFont::get_FontNames"
 linktitle: "get_FontNames"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Cff::CffFont::get_FontNames метод. Получить имена шрифтов в C++."
+description: "метод Aspose::Font::Cff::CffFont::get_FontNames. Получить имена шрифтов в C++."
 type: docs
 weight: 700
 url: /ru/cpp/aspose.font.cff/cfffont/get_fontnames/

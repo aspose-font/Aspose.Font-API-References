@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ECDsaBotan::ECDsaBotan constructeur"
 linktitle: "ECDsaBotan"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Security::Cryptography::ECDsaBotan::ECDsaBotan. Constructeur. Utilise les paramètres par défaut en C++."
+description: "System::Security::Cryptography::ECDsaBotan::ECDsaBotan constructeur. Constructeur. Utilise les paramètres par défaut en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.security.cryptography/ecdsabotan/ecdsabotan/
@@ -33,7 +33,7 @@ System::Security::Cryptography::ECDsaBotan::ECDsaBotan(const Botan::ECDSA_Privat
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| clé | const Botan::ECDSA_PrivateKey\& | Clé privée Botan. |
+| key | const Botan::ECDSA_PrivateKey\& | Clé privée Botan. |
 
 ## Voir aussi
 
@@ -52,7 +52,7 @@ System::Security::Cryptography::ECDsaBotan::ECDsaBotan(const Botan::ECDSA_Public
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| clé | const Botan::ECDSA_PublicKey\& | Clé publique Botan. |
+| key | const Botan::ECDSA_PublicKey\& | Clé publique Botan. |
 
 ## Voir aussi
 
@@ -71,7 +71,7 @@ System::Security::Cryptography::ECDsaBotan::ECDsaBotan(const ECCurve &curve)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| curve | const ECCurve\& | Courbe utilisée pour créer la paire de clés publique/privée. |
+| courbe | const ECCurve\& | Courbe utilisée pour créer la paire de clés publique/privée. |
 
 ## Voir aussi
 
@@ -90,7 +90,7 @@ System::Security::Cryptography::ECDsaBotan::ECDsaBotan(const ECParameters &param
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| paramètres | const ECParameters\& | Paramètres d'algorithme. |
+| paramètres | const ECParameters\& | Paramètres de l'algorithme. |
 
 ## Voir aussi
 

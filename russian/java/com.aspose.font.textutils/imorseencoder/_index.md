@@ -1,7 +1,7 @@
 ---
 title: "IMorseEncoder"
-second_title: "Справочник API Aspose.Font for Java"
-description: "Объявляет функциональность для кодирования текста с помощью кода Морзе."
+second_title: "Справочник API Aspose.Font для Java"
+description: "Объявляет функциональность для кодирования текста кодом Морзе."
 type: docs
 weight: 14
 url: /ru/java/com.aspose.font.textutils/imorseencoder/

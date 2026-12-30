@@ -1,7 +1,7 @@
 ---
 title: "System::Security::Cryptography::RSAEncryptionPadding::get_OaepSHA512 metodu"
 linktitle: "get_OaepSHA512"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Security::Cryptography::RSAEncryptionPadding::get_OaepSHA512 metodu. C++'de SHA512 hash algoritmasıyla OAEP modunu alır."
 type: docs
 weight: 500
@@ -19,7 +19,6 @@ static SharedPtr<RSAEncryptionPadding> System::Security::Cryptography::RSAEncryp
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RSAEncryptionPadding](../)
 * Class [RSAEncryptionPadding](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::JulianCalendar::GetDaysInYear метод"
+title: "System::Globalization::JulianCalendar::GetDaysInYear method"
 linktitle: "GetDaysInYear"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::JulianCalendar::GetDaysInYear метод. Получает количество дней в указанном году в C++."
+description: "Метод System::Globalization::JulianCalendar::GetDaysInYear. Получает количество дней в указанном году в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.globalization/juliancalendar/getdaysinyear/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/juliancalendar/getdaysinyear/
 ## JulianCalendar::GetDaysInYear(int) const method
 
 
-Получает количество дней в указанном году.
+Возвращает количество дней в указанном году.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDaysInYear(int year) const
@@ -33,7 +33,7 @@ virtual int System::Globalization::Calendar::GetDaysInYear(int year) const
 ## JulianCalendar::GetDaysInYear(int, int) const method
 
 
-Получает количество дней в указанном году.
+Возвращает количество дней в указанном году.
 
 ```cpp
 int System::Globalization::JulianCalendar::GetDaysInYear(int year, int era) const override

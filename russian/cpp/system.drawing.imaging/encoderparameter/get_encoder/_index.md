@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Imaging::EncoderParameter::get_Encoder"
+title: "System::Drawing::Imaging::EncoderParameter::get_Encoder method"
 linktitle: "get_Encoder"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Imaging::EncoderParameter::get_Encoder. Возвращает объект Encoder, связанный с текущим объектом EncoderParameter в C++."
+description: "System::Drawing::Imaging::EncoderParameter::get_Encoder method. Возвращает объект Encoder, связанный с текущим объектом EncoderParameter в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.drawing.imaging/encoderparameter/get_encoder/

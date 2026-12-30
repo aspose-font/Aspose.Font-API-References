@@ -2,15 +2,15 @@
 title: "System::Collections::IListWrapper Klasse"
 linktitle: "IListWrapper"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::IListWrapper Klasse. Schnittstelle zur Unterstützung des Castings von generischen zu nicht-generischen Sammlungen in C++."
+description: "System::Collections::IListWrapper Klasse. Schnittstelle zur Unterstützung des Castens von generischen zu nicht-generischen Sammlungen in C++."
 type: docs
-weight: 1300
+weight: 1400
 url: /de/cpp/system.collections/ilistwrapper/
 ---
 ## IListWrapper class
 
 
-Schnittstelle zur Unterstützung des Castens von generischen zu nicht-generischen Sammlungen.
+Schnittstelle zur Unterstützung des Castings von generischen zu nicht‑generischen Sammlungen.
 
 ```cpp
 class IListWrapper
@@ -20,7 +20,7 @@ class IListWrapper
 
 | Methode | Beschreibung |
 | --- | --- |
-| virtual [CreateIListWrapper](./createilistwrapper/)() | Erstellt ein Objekt, das mit der ursprünglichen Sammlung über eine nicht-generische Schnittstelle arbeitet. |
+| virtual [CreateIListWrapper](./createilistwrapper/)() | Erstellt ein Objekt, das über die nicht-generische Schnittstelle mit der ursprünglichen Sammlung arbeitet. |
 ## Siehe auch
 
 * Namespace [System::Collections](../)

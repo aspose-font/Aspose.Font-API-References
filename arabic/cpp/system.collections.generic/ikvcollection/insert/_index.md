@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/ikvcollection/insert/
 ## IKVCollection::Insert method
 
 
-يدرج العنصر في الموضع المحدد.
+يدرج العنصر في الموقع المحدد.
 
 ```cpp
 virtual void System::Collections::Generic::IKVCollection<T>::Insert(int index, const T &item) override
@@ -19,7 +19,7 @@ virtual void System::Collections::Generic::IKVCollection<T>::Insert(int index, c
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | الموضع لوضع العنصر فيه. |
+| المؤشر | int | الموضع لوضع العنصر فيه. |
 | item | const T\& | العنصر لوضعه في الموضع المحدد. |
 
 ## انظر أيضًا

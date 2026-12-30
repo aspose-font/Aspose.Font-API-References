@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::BaseEnumerator Klasse"
 linktitle: "BaseEnumerator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::BaseEnumerator Klasse. Enumerator-Definition, um STL-artige Typen für die C#-artige Verwendung zu kapseln. Stellt keine Assertions zur Containerstruktur auf, außer der Existenz eines sequenziellen Iterators. Verwendet die Funktionen begin() und end(). Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr-Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Collections::Generic::BaseEnumerator Klasse. Enumerator-Definition, um STL‑artige Typen für die C#‑artige Nutzung zu kapseln. Stellt keine Annahmen über die Containerstruktur außer der Existenz eines sequentiellen Iterators. Verwendet die Funktionen begin() und end(). Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse stets in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
 weight: 600
 url: /de/cpp/system.collections.generic/baseenumerator/
@@ -19,16 +19,16 @@ template<typename Container,typename Element>class BaseEnumerator : public Syste
 
 | Parameter | Beschreibung |
 | --- | --- |
-| Container | STL-artiger Container-Typ. |
+| Container | STL‑artiger Containertyp. |
 | Element | Elementtyp. |
 ## Methoden
 
 | Methode | Beschreibung |
 | --- | --- |
 | [BaseEnumerator](./baseenumerator/)(const Object::ptr\&, Container\&) | Initialisiert den Iterator. |
-| [IsValid](./isvalid/)() const | Überprüft, ob [MoveNext()](./movenext/) aufgerufen wurde und das Ende nicht erreicht ist. |
-| [MoveNext](./movenext/)() override | Enumerator-artige Inkrementierung. |
-| [Reset](./reset/)() override | Setzt den Enumerator zurück, um ein erneutes Durchlaufen der Elemente zu ermöglichen. |
+| [IsValid](./isvalid/)() const | Prüft, ob [MoveNext()](./movenext/) aufgerufen wurde und das Ende nicht erreicht ist. |
+| [MoveNext](./movenext/)() override | Enumerator-ähnliche Inkrementierung. |
+| [Reset](./reset/)() override | Setzt den Enumerator zurück, um eine erneute Aufzählung der Elemente zu ermöglichen. |
 
 ## Siehe auch
 

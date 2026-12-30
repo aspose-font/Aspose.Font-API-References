@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriterSettings::get_ConformanceLevel метод"
 linktitle: "get_ConformanceLevel"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlWriterSettings::get_ConformanceLevel метод. Возвращает уровень соответствия, который XML‑писатель проверяет в выводе XML в C++."
+description: "System::Xml::XmlWriterSettings::get_ConformanceLevel метод. Возвращает уровень соответствия, который проверяет XML‑writer в выводе XML в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml/xmlwritersettings/get_conformancelevel/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlwritersettings/get_conformancelevel/
 ## XmlWriterSettings::get_ConformanceLevel method
 
 
-Возвращает уровень соответствия, который проверяет XML‑writer при выводе XML.
+Возвращает уровень соответствия, который XML‑писатель проверяет в выводе XML.
 
 ```cpp
 System::Xml::ConformanceLevel System::Xml::XmlWriterSettings::get_ConformanceLevel()
@@ -19,7 +19,7 @@ System::Xml::ConformanceLevel System::Xml::XmlWriterSettings::get_ConformanceLev
 
 ### ReturnValue
 
-Одно из значений перечисления, которое задаёт уровень соответствия (document, fragment или автоматическое определение). По умолчанию используется [ConformanceLevel::Document](../../conformancelevel/).
+Одно из значений перечисления, определяющее уровень соответствия (document, fragment или автоматическое определение). Значением по умолчанию является [ConformanceLevel::Document](../../conformancelevel/).
 
 ## См. также
 

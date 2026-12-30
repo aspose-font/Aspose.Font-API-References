@@ -1,9 +1,9 @@
 ---
 title: "TtfLtshTable"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 TTF 字体文件的线性阈值表。"
 type: docs
-weight: 103
+weight: 112
 url: /zh/java/com.aspose.font/ttfltshtable/
 ---
 **Inheritance:**
@@ -19,12 +19,12 @@ public class TtfLtshTable extends TtfTableBase
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getNumGlyphs()](#getNumGlyphs--) | 获取字形数量（来自 'maxp' 表中的 "numGlyphs"）。 |
+| [getNumGlyphs()](#getNumGlyphs--) | 获取字形数量（来自 'maxp' 表中的 \"numGlyphs\"）。 |
 | [getOffset()](#getOffset--) | 获取自 sfnt 开始的偏移量。 |
 | [getTag()](#getTag--) | 获取表标签。 |
 | [getTtfTables()](#getTtfTables--) | 指向 TTF 表仓库的引用。 |
-| [getVersion()](#getVersion--) | 获取表版本。 |
-| [getYPel(int glyphNum)](#getYPel-int-) | 如果 glyph/zero 编号不正确，则返回其垂直像素高度。 |
+| [getVersion()](#getVersion--) | 获取表 \\_version。 |
+| [getYPel(int glyphNum)](#getYPel-int-) | 返回字形的垂直像素高度；如果字形编号不正确则返回零。 |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -63,10 +63,10 @@ public int getNumGlyphs()
 ```
 
 
-获取字形数量（来自 'maxp' 表中的 "numGlyphs"）。
+获取字形数量（来自 'maxp' 表中的 \"numGlyphs\"）。
 
 **Returns:**
-int - 字形的数量（来自 'maxp' 表中的 "numGlyphs"）。
+int - 字形数量（来自 'maxp' 表中的 \"numGlyphs\"）。
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
@@ -103,17 +103,17 @@ public int getVersion()
 ```
 
 
-获取表版本。
+获取表 \\_version。
 
 **Returns:**
-int - 表版本。
+int - 表的 \_version。
 ### getYPel(int glyphNum) {#getYPel-int-}
 ```
 public byte getYPel(int glyphNum)
 ```
 
 
-如果 glyph/zero 编号不正确，则返回其垂直像素高度。
+返回字形的垂直像素高度；如果字形编号不正确则返回零。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -121,7 +121,7 @@ public byte getYPel(int glyphNum)
 | glyphNum | int | 字形编号（索引）。 |
 
 **Returns:**
-byte - 如果 glyph/zero 编号不正确，则返回其垂直像素高度。
+byte - 字形的垂直像素高度/如果字形编号不正确则为零。
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

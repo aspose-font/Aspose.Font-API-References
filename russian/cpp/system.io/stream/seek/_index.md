@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Stream::Seek метод"
+title: "System::IO::Stream::Seek method"
 linktitle: "Seek"
 second_title: "Aspose.Font для C++"
-description: "System::IO::Stream::Seek метод. Устанавливает позицию потока, представленного текущим объектом, в C++."
+description: "System::IO::Stream::Seek method. Устанавливает позицию потока, представленного текущим объектом, в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system.io/stream/seek/
@@ -19,7 +19,7 @@ virtual int64_t System::IO::Stream::Seek(int64_t offset, SeekOrigin origin)=0
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| смещение | int64_t | Смещение в байтах относительно позиции, указанной **origin** |
+| смещение | int64_t | Байтовое смещение относительно позиции, указанной параметром **origin** |
 | origin | SeekOrigin | Указывает позицию, от которой, и направление, в котором вычисляется смещение |
 
 ### ReturnValue

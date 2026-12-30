@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Authentication::CipherAlgorithmType énum"
+title: "System::Security::Authentication::CipherAlgorithmType enum"
 linktitle: "CipherAlgorithmType"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Authentication::CipherAlgorithmType enum. Énumère les algorithmes de chiffrement en C++."
@@ -20,7 +20,7 @@ enum class CipherAlgorithmType
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Aucun | 0 | Aucun algorithme de chiffrement n'est utilisé. |
+| None | 0 | Aucun algorithme de chiffrement n'est utilisé. |
 | Null | 24576 | Aucun algorithme de chiffrement n'est utilisé avec un algorithme de chiffrement 'Null'. |
 | Des | 26113 | L'algorithme DES. |
 | Rc2 | 26114 | L'algorithme RC2. |

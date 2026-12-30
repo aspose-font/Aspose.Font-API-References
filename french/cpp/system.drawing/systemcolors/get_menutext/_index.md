@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::SystemColors::get_MenuText méthode"
-linktitle: "obtenir_MenuText"
+linktitle: "get_MenuText"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::SystemColors::get_MenuText méthode. Retourne un objet Color qui représente la couleur du texte dans un menu en C++."
 type: docs

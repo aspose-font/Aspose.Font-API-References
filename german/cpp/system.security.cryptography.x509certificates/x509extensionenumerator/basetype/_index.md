@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator::BaseType typedef"
+title: "System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator::BaseType Typedef"
 linktitle: "BaseType"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator::BaseType typedef. Elterntyp in C++."
+description: "System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator::BaseType Typedef. Basistyp in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.security.cryptography.x509certificates/x509extensionenumerator/basetype/

@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_NavajoWhite Methode"
 linktitle: "get_NavajoWhite"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Color::get_NavajoWhite Methode. Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Schreibweise #FFFFDEAD ist, in C++."
+description: "System::Drawing::Color::get_NavajoWhite Methode. Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Schreibweise #FFFFDEAD in C++ ist."
 type: docs
 weight: 11600
 url: /de/cpp/system.drawing/color/get_navajowhite/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_NavajoWhite()
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

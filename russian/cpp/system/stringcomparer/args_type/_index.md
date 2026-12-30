@@ -1,8 +1,8 @@
 ---
-title: "typedef System::StringComparer::args_type"
+title: "typedef args_type в System::StringComparer"
 linktitle: "args_type"
 second_title: "Aspose.Font для C++"
-description: "typedef System::StringComparer::args_type. Информация RTTI в C++."
+description: "typedef args_type в System::StringComparer. Информация RTTI в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system/stringcomparer/args_type/

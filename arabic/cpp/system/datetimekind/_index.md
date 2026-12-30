@@ -1,10 +1,10 @@
 ---
-title: "System::DateTimeKind تعداد"
+title: "تعداد System::DateTimeKind"
 linktitle: "DateTimeKind"
 second_title: "Aspose.Font لـ C++"
-description: "System::DateTimeKind تعداد. قيم التعداد التي تمثل أنواع التاريخ والوقت في C++."
+description: "تعداد System::DateTimeKind. قيم التعداد تمثل أنواع التاريخ والوقت في C++."
 type: docs
-weight: 8000
+weight: 8900
 url: /ar/cpp/system/datetimekind/
 ---
 ## DateTimeKind enum

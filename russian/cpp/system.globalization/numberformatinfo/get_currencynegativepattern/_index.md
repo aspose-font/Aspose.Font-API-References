@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::NumberFormatInfo::get_CurrencyNegativePattern"
+title: "System::Globalization::NumberFormatInfo::get_CurrencyNegativePattern метод"
 linktitle: "get_CurrencyNegativePattern"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::NumberFormatInfo::get_CurrencyNegativePattern. Получает отрицательный шаблон валюты в C++."
+description: "System::Globalization::NumberFormatInfo::get_CurrencyNegativePattern метод. Получает отрицательный шаблон валюты в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.globalization/numberformatinfo/get_currencynegativepattern/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/numberformatinfo/get_currencynegativepattern/
 ## NumberFormatInfo::get_CurrencyNegativePattern method
 
 
-Получает отрицательный шаблон валюты.
+Возвращает отрицательный шаблон валюты.
 
 ```cpp
 int System::Globalization::NumberFormatInfo::get_CurrencyNegativePattern() const
@@ -19,7 +19,7 @@ int System::Globalization::NumberFormatInfo::get_CurrencyNegativePattern() const
 
 ### ReturnValue
 
-Индекс шаблона в массиве {"($n)", "-$n", "$-n", "$n-", "(n$)", "-n$", "n-$", "n$-", "-n $", "-$ n", "n $-", "$ n-", "$ -n", "n- $", "($ n)", "(n $)"}, где "n" — число, "-" — знак минуса, а "$" — символ валюты.
+[Index](../../../system/index/) of the pattern in array {"($n)", "-$n", "$-n", "$n-", "(n$)", "-n$", "n-$", "n$-", "-n $", "-$ n", "n $-", "$ n-", "$ -n", "n- $", "($ n)", "(n $)"}, where "n" is number, "-" is minus sign and "$" is currency symbol.
 
 ## См. также
 

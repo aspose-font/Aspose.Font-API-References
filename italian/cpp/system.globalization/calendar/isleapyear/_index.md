@@ -23,7 +23,7 @@ virtual bool System::Globalization::Calendar::IsLeapYear(int year) const
 
 ### ReturnValue
 
-Vero se l'anno specificato è bisestile, falso altrimenti.
+True se l'anno specificato è bisestile, false altrimenti.
 
 ## Vedi anche
 
@@ -47,7 +47,7 @@ virtual bool System::Globalization::Calendar::IsLeapYear(int year, int era) cons
 
 ### ReturnValue
 
-Vero se l'anno specificato è bisestile, falso altrimenti.
+True se l'anno specificato è bisestile, false altrimenti.
 
 ## Vedi anche
 

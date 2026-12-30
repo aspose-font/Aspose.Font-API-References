@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CultureInfo::ToString-Methode"
+title: "System::Globalization::CultureInfo::ToString Methode"
 linktitle: "ToString"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::CultureInfo::ToString-Methode. Konvertiert die Kultur in einen String in C++."
+description: "System::Globalization::CultureInfo::ToString Methode. Konvertiert die Kultur in einen String in C++."
 type: docs
 weight: 3400
 url: /de/cpp/system.globalization/cultureinfo/tostring/
@@ -19,7 +19,7 @@ String System::Globalization::CultureInfo::ToString() const override
 
 ### ReturnValue
 
-Der Name des [CultureInfo](../), z. B. "de-DE_phoneb", "en-US" oder "fj-FJ".
+Der Name des [CultureInfo](../), z.B. "de-DE_phoneb", "en-US" oder "fj-FJ".
 
 ## Siehe auch
 

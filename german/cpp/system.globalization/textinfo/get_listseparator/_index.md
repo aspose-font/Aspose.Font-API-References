@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::TextInfo::get_ListSeparator Methode"
+title: "System::Globalization::TextInfo::get_ListSeparator-Methode"
 linktitle: "get_ListSeparator"
 second_title: "Aspose.Font für C++"
 description: "System::Globalization::TextInfo::get_ListSeparator Methode. Gibt das Listentrennzeichen in C++ zurück."
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/textinfo/get_listseparator/
 ## TextInfo::get_ListSeparator method
 
 
-Ermittelt das Listentrennzeichen.
+Liefert das Listentrennzeichen.
 
 ```cpp
 virtual String System::Globalization::TextInfo::get_ListSeparator() const

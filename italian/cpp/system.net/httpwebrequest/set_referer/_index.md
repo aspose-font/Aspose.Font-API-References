@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebRequest::set_Referer metodo"
+title: "System::Net::HttpWebRequest::set_Referer method"
 linktitle: "set_Referer"
 second_title: "Aspose.Font per C++"
-description: "System::Net::HttpWebRequest::set_Referer metodo. Imposta un valore dell''Referer'' intestazione in C++."
+description: "System::Net::HttpWebRequest::set_Referer method. Imposta un valore dell'intestazione ''Referer'' in C++."
 type: docs
 weight: 5400
 url: /it/cpp/system.net/httpwebrequest/set_referer/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net/httpwebrequest/set_referer/
 ## HttpWebRequest::set_Referer method
 
 
-Imposta un valore dell'intestazione 'Referer'.
+Imposta un valore per l'intestazione 'Referer'.
 
 ```cpp
 virtual void System::Net::HttpWebRequest::set_Referer(System::String value)

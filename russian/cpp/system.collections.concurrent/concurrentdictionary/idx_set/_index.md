@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Concurrent::ConcurrentDictionary::idx_set"
+title: "System::Collections::Concurrent::ConcurrentDictionary::idx_set метод"
 linktitle: "idx_set"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Concurrent::ConcurrentDictionary::idx_set. Информация RTTI в C++."
+description: "System::Collections::Concurrent::ConcurrentDictionary::idx_set метод. Информация RTTI в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.collections.concurrent/concurrentdictionary/idx_set/
@@ -19,12 +19,12 @@ virtual void System::Collections::Concurrent::ConcurrentDictionary<TKey, TValue>
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключ | const TKey\& | Позиция, в которой устанавливается элемент. |
-| значение | TValue | Значение, которое устанавливается в конкретной позиции. |
+| key | const TKey\& | Позиция для установки элемента. |
+| value | TValue | Значение для установки в конкретной позиции. |
 ## Примечания
 
 
-Устанавливает элемент в конкретной позиции.
+Устанавливает элемент в указанной позиции.
 ## См. также
 
 * Class [ConcurrentDictionary](../)

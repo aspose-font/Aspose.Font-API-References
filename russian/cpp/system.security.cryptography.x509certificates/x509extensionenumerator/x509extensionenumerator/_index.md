@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator::X509ExtensionEnumerator"
+title: "System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator::X509ExtensionEnumerator конструктор"
 linktitle: "X509ExtensionEnumerator"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator::X509ExtensionEnumerator. Создаёт перечислитель в C++."
+description: "System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator::X509ExtensionEnumerator конструктор. Создаёт перечислитель в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography.x509certificates/x509extensionenumerator/x509extensionenumerator/
@@ -19,7 +19,7 @@ System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator::X509E
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| коллекция | const SharedPtr\<X509ExtensionCollection\>\& | Коллекция для итерации. |
+| коллекция | const SharedPtr\<X509ExtensionCollection\>\& | Коллекция для перебора. |
 
 ## См. также
 

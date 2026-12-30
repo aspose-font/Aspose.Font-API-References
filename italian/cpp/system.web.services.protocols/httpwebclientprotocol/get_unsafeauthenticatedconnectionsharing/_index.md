@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services.protocols/httpwebclientprotocol/get_unsafeauthe
 ## HttpWebClientProtocol::get_UnsafeAuthenticatedConnectionSharing method
 
 
-Ottiene un valore che indica se la condivisione della connessione è abilitata quando il client utilizza l'autenticazione NTLM.
+Restituisce un valore che indica se la condivisione della connessione è abilitata quando il client utilizza l'autenticazione NTLM.
 
 ```cpp
 bool System::Web::Services::Protocols::HttpWebClientProtocol::get_UnsafeAuthenticatedConnectionSharing()

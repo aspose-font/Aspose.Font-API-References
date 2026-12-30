@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReaderSettings::set_IgnoreWhitespace méthode"
+title: "System::Xml::XmlReaderSettings::set_IgnoreWhitespace method"
 linktitle: "set_IgnoreWhitespace"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlReaderSettings::set_IgnoreWhitespace méthode. Définit une valeur indiquant s'il faut ignorer les espaces blancs insignifiants en C++."
+description: "System::Xml::XmlReaderSettings::set_IgnoreWhitespace method. Définit une valeur indiquant s'il faut ignorer les espaces blancs insignifiants en C++."
 type: docs
 weight: 2700
 url: /fr/cpp/system.xml/xmlreadersettings/set_ignorewhitespace/

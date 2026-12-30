@@ -4,7 +4,7 @@ linktitle: "Pile"
 second_title: "Aspose.Font pour C++"
 description: "Classe System::Collections::Generic::Stack. Déclaration anticipée de la classe Stack en C++."
 type: docs
-weight: 4600
+weight: 5100
 url: /fr/cpp/system.collections.generic/stack/
 ---
 ## Stack class
@@ -34,9 +34,9 @@ template<typename T>class Stack : public System::Collections::Generic::IEnumerab
 | [data](./data/)() const | Accesseur de la structure de données interne. |
 | virtual [get_Count](./get_count/)() const | Obtient le nombre d'éléments dans la pile. |
 | [GetEnumerator](./getenumerator/)() override | Obtient l'énumérateur pour parcourir la pile actuelle. |
-| [Peek](./peek/)() | Obtient l'élément du sommet de la pile, mais le conserve dans la pile. |
-| [Pop](./pop/)() | Obtient l'élément du sommet de la pile. |
-| [Push](./push/)(const T\&) | Place l'élément du sommet de la pile. |
+| [Peek](./peek/)() | Récupère l'élément du sommet de la pile, mais le laisse dans la pile. |
+| [Pop](./pop/)() | Récupère l'élément du sommet de la pile. |
+| [Push](./push/)(const T\&) | Place l'élément au sommet de la pile. |
 | [Stack](./stack/)() | Construit une pile vide. |
 | [Stack](./stack/)(int) | Construit une pile vide. |
 | [Stack](./stack/)(IEnumerablePtr) | Constructeur de copie. |
@@ -77,7 +77,7 @@ void PrintItems(const SmartPtr<IEnumerable<int>> &stack)
 
 int main()
 {
-  // Crée l'instance de la classe Stack.
+  // Crée une instance de la classe Stack.
   auto stack = MakeObject<Stack<int>>();
 
   // Remplit la pile.

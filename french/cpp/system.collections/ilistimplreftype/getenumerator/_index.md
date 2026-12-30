@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Collections::IListImplRefType::GetEnumerator"
+title: "System::Collections::IListImplRefType::GetEnumerator méthode"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Collections::IListImplRefType::GetEnumerator. Implémentation de IEnumerable.GetEnumerator() qui renvoie un énumérateur parcourant une collection en C++."
+description: "Méthode System::Collections::IListImplRefType::GetEnumerator. Implémentation IEnumerable.GetEnumerator() Retourne un énumérateur qui parcourt une collection en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.collections/ilistimplreftype/getenumerator/

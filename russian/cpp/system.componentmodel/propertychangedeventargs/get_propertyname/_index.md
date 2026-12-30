@@ -1,8 +1,8 @@
 ---
-title: "Метод System::ComponentModel::PropertyChangedEventArgs::get_PropertyName"
+title: "System::ComponentModel::PropertyChangedEventArgs::get_PropertyName метод"
 linktitle: "get_PropertyName"
 second_title: "Aspose.Font для C++"
-description: "Метод System::ComponentModel::PropertyChangedEventArgs::get_PropertyName. Информация RTTI в C++."
+description: "System::ComponentModel::PropertyChangedEventArgs::get_PropertyName метод. Информация RTTI в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.componentmodel/propertychangedeventargs/get_propertyname/
@@ -23,7 +23,7 @@ virtual String System::ComponentModel::PropertyChangedEventArgs::get_PropertyNam
 ## Примечания
 
 
-Возвращает имя свойства, связанного с событием.
+Получает имя свойства, связанного с событием.
 ## См. также
 
 * Class [String](../../../system/string/)

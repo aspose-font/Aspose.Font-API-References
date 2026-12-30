@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpRequestHeaderExtensions::GetName طريقة"
+title: "طريقة System::Net::HttpRequestHeaderExtensions::GetName"
 linktitle: "GetName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpRequestHeaderExtensions::GetName طريقة. يعيد تمثيل النص للعنوان المحدد في C++."
+description: "طريقة System::Net::HttpRequestHeaderExtensions::GetName. تُعيد تمثيل النص للعنوان المحدد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net/httprequestheaderextensions/getname/
@@ -19,7 +19,7 @@ static String System::Net::HttpRequestHeaderExtensions::GetName(HttpRequestHeade
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رأس | HttpRequestHeader | عنوان يجب إرجاع تمثيل النص له. |
+| الرأس | HttpRequestHeader | عنوان يجب إرجاع تمثيل النص له. |
 
 ### ReturnValue
 

@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathitem/get_value/
 ## XPathItem::get_Value method
 
 
-Wird in einer abgeleiteten Klasse überschrieben, gibt den **string**‑Wert des Elements zurück.
+Wenn in einer abgeleiteten Klasse überschrieben, gibt den **string**‑Wert des Elements zurück.
 
 ```cpp
 virtual String System::Xml::XPath::XPathItem::get_Value()=0

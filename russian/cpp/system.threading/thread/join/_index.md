@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Threading::Thread::Join"
+title: "System::Threading::Thread::Join метод"
 linktitle: "Join"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::Thread::Join. Присоединяет управляемый поток. Выполняет неограниченное ожидание при необходимости в C++."
+description: "System::Threading::Thread::Join метод. Присоединяет управляемый поток. Выполняет неограниченное ожидание, если требуется, в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.threading/thread/join/
@@ -56,7 +56,7 @@ bool System::Threading::Thread::Join(TimeSpan timeout)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| timeout | TimeSpan | Объект [TimeSpan](../../../system/timespan/) задающий количество времени для ожидания завершения потока. |
+| timeout | TimeSpan | Объект [TimeSpan](../../../system/timespan/) задаёт количество времени, которое следует ждать завершения потока. |
 
 ### ReturnValue
 

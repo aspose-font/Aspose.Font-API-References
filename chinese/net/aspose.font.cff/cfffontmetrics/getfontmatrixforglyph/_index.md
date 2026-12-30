@@ -22,7 +22,7 @@ public TransformationMatrix GetFontMatrixForGlyph(GlyphId glyphId)
 
 字形变换矩阵。
 
-### 另见
+### 另请参阅
 
 * class [TransformationMatrix](../../../aspose.font/transformationmatrix/)
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)

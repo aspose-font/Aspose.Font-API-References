@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::FromImage-Methode"
+title: "System::Drawing::Graphics::FromImage method"
 linktitle: "FromImage"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::FromImage-Methode. Erstellt ein neues Graphics‑Objekt aus dem angegebenen Bild in C++."
+description: "System::Drawing::Graphics::FromImage method. Erstellt ein neues Graphics‑Objekt aus dem angegebenen Bild in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.drawing/graphics/fromimage/
@@ -28,7 +28,6 @@ Das erstellte [Graphics](../)-Objekt
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../)
 * Class [Image](../../image/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)

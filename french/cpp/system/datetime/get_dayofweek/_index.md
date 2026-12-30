@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::DateTime::get_DayOfWeek"
+title: "System::DateTime::get_DayOfWeek méthode"
 linktitle: "get_DayOfWeek"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::DateTime::get_DayOfWeek. Renvoie une valeur représentant un jour de la semaine qui est représenté par l'objet actuel en C++."
+description: "System::DateTime::get_DayOfWeek méthode. Retourne une valeur représentant un jour de la semaine qui est représenté par l'objet actuel en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system/datetime/get_dayofweek/

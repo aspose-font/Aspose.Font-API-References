@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::get_UseDefaultCredentials-Methode"
+title: "System::Net::WebRequest::get_UseDefaultCredentials Methode"
 linktitle: "get_UseDefaultCredentials"
 second_title: "Aspose.Font für C++"
-description: "System::Net::WebRequest::get_UseDefaultCredentials-Methode. Gibt einen Wert zurück, der angibt, ob die ''Credential''-Eigenschaft gleich der ''DefaultCredentials''-Eigenschaft in C++ ist."
+description: "System::Net::WebRequest::get_UseDefaultCredentials Methode. Gibt einen Wert zurück, der angibt, ob die ''Credential''-Eigenschaft gleich der ''DefaultCredentials''-Eigenschaft in C++ ist."
 type: docs
 weight: 2500
 url: /de/cpp/system.net/webrequest/get_usedefaultcredentials/
@@ -19,7 +19,7 @@ virtual bool System::Net::WebRequest::get_UseDefaultCredentials()
 
 ### ReturnValue
 
-Der Wert, der angibt, ob die 'Credential'-Eigenschaft gleich der 'DefaultCredentials'-Eigenschaft ist.
+Der Wert, der angibt, ob die Eigenschaft 'Credential' gleich der Eigenschaft 'DefaultCredentials' ist.
 
 ## Siehe auch
 

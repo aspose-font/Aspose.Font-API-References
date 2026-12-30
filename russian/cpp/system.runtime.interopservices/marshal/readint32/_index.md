@@ -1,10 +1,10 @@
 ---
-title: "Метод System::Runtime::InteropServices::Marshal::ReadInt32"
+title: "System::Runtime::InteropServices::Marshal::ReadInt32 метод"
 linktitle: "ReadInt32"
 second_title: "Aspose.Font для C++"
-description: "System::Runtime::InteropServices::Marshal::ReadInt32 метод. Считывает int из памяти в C++."
+description: "System::Runtime::InteropServices::Marshal::ReadInt32 метод. Читает int из памяти в C++."
 type: docs
-weight: 1100
+weight: 1200
 url: /ru/cpp/system.runtime.interopservices/marshal/readint32/
 ---
 ## Marshal::ReadInt32 method
@@ -19,7 +19,7 @@ static int32_t System::Runtime::InteropServices::Marshal::ReadInt32(IntPtr ptr, 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ptr | IntPtr | Буфер памяти. |
+| ptr | IntPtr | [Memory](../../../system/memory/) буфер. |
 | смещение | int | Смещение к буферу памяти. |
 
 ### ReturnValue

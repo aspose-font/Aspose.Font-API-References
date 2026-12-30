@@ -1,10 +1,10 @@
 ---
-title: "فئة System::Threading::EventWaitHandle"
+title: "System::Threading::EventWaitHandle فئة"
 linktitle: "EventWaitHandle"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Threading::EventWaitHandle. حدث يمكن إرساله إلى الخيط المنتظر. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام العامل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "System::Threading::EventWaitHandle فئة. حدث يمكن إرساله إلى الخيط المنتظر. يجب إنشاء كائنات هذه الفئة باستخدام الدالة System::MakeObject() فقط. لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل أو أعطال التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
-weight: 500
+weight: 700
 url: /ar/cpp/system.threading/eventwaithandle/
 ---
 ## EventWaitHandle class
@@ -22,13 +22,13 @@ class EventWaitHandle : public System::Threading::WaitHandle
 | --- | --- |
 | [EventWaitHandle](./eventwaithandle/)(bool, EventResetMode) | معلومات RTTI. |
 | virtual [Reset](./reset/)() | يضبط الحدث إلى حالة غير إشارة. |
-| virtual [Set](./set/)() | يضبط الحدث إلى حالة إشارة. |
+| virtual [Set](./set/)() | يضبط الحدث إلى حالة الإشارة. |
 | [~EventWaitHandle](./~eventwaithandle/)() | المدمر. |
 ## الحقول
 
 | حقل | الوصف |
 | --- | --- |
-| static [WaitTimeout](../waithandle/waittimeout/) | قيمة خاصة تُعاد من الدالة، وإلا تُعيد فهرس الكائن المُشار إليه في المصفوفة إذا تجاوز المهلة ولم يُشِر شيء. |
+| static [WaitTimeout](../waithandle/waittimeout/) | قيمة خاصة تُرجعها الدالة وإلا تُعيد فهرس الكائن المُشار إليه في المصفوفة، إذا تجاوز المهلة ولم يحدث أي إشارة. |
 ## انظر أيضًا
 
 * Class [WaitHandle](../waithandle/)

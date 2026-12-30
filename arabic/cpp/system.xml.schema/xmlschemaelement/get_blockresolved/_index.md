@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::get_BlockResolved طريقة"
+title: "طريقة System::Xml::Schema::XmlSchemaElement::get_BlockResolved"
 linktitle: "get_BlockResolved"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaElement::get_BlockResolved طريقة. تُرجع تفسير ما بعد التجميع لقيمة **Block** في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaElement::get_BlockResolved. تُرجع تفسير ما بعد التجميع لقيمة **Block** في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.schema/xmlschemaelement/get_blockresolved/

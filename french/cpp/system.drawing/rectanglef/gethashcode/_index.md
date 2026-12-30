@@ -2,7 +2,7 @@
 title: "System::Drawing::RectangleF::GetHashCode méthode"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::RectangleF::GetHashCode méthode. Retourne un code de hachage de l'objet actuel en C++."
+description: "System::Drawing::RectangleF::GetHashCode méthode. Renvoie un code de hachage de l'objet actuel en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.drawing/rectanglef/gethashcode/

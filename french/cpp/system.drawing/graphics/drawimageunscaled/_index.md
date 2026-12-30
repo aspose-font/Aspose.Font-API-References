@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::DrawImageUnscaled méthode"
 linktitle: "DrawImageUnscaled"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Graphics::DrawImageUnscaled méthode. Dessine une image spécifiée en utilisant sa taille physique d'origine à un emplacement spécifié en C++."
+description: "System::Drawing::Graphics::DrawImageUnscaled méthode. Dessine une image spécifiée en utilisant sa taille physique originale à un emplacement spécifié en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system.drawing/graphics/drawimageunscaled/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/graphics/drawimageunscaled/
 ## Graphics::DrawImageUnscaled(const SharedPtr\<Image\>\&, const Point\&) method
 
 
-Dessine une image spécifiée en utilisant sa taille physique d'origine à un emplacement spécifié.
+Dessine une image spécifiée en utilisant sa taille physique originale à un emplacement spécifié.
 
 ```cpp
 void System::Drawing::Graphics::DrawImageUnscaled(const SharedPtr<Image> &image, const Point &point)
@@ -33,7 +33,7 @@ void System::Drawing::Graphics::DrawImageUnscaled(const SharedPtr<Image> &image,
 ## Graphics::DrawImageUnscaled(const SharedPtr\<Image\>\&, const Rectangle\&) method
 
 
-Dessine une image spécifiée en utilisant sa taille physique d'origine à un emplacement spécifié.
+Dessine une image spécifiée en utilisant sa taille physique originale à un emplacement spécifié.
 
 ```cpp
 void System::Drawing::Graphics::DrawImageUnscaled(const SharedPtr<Image> &image, const Rectangle &rect)
@@ -56,7 +56,7 @@ void System::Drawing::Graphics::DrawImageUnscaled(const SharedPtr<Image> &image,
 ## Graphics::DrawImageUnscaled(const SharedPtr\<Image\>\&, int, int) method
 
 
-Dessine l'image spécifiée en utilisant sa taille physique d'origine à l'emplacement spécifié.
+Dessine l'image spécifiée en utilisant sa taille physique originale à l'emplacement spécifié.
 
 ```cpp
 void System::Drawing::Graphics::DrawImageUnscaled(const SharedPtr<Image> &image, int x, int y)
@@ -79,7 +79,7 @@ void System::Drawing::Graphics::DrawImageUnscaled(const SharedPtr<Image> &image,
 ## Graphics::DrawImageUnscaled(const SharedPtr\<Image\>\&, int, int, int, int) method
 
 
-Dessine une image spécifiée en utilisant sa taille physique d'origine à un emplacement spécifié.
+Dessine une image spécifiée en utilisant sa taille physique originale à un emplacement spécifié.
 
 ```cpp
 void System::Drawing::Graphics::DrawImageUnscaled(const SharedPtr<Image> &image, int x, int y, int width, int height)
@@ -91,8 +91,8 @@ void System::Drawing::Graphics::DrawImageUnscaled(const SharedPtr<Image> &image,
 | image | const SharedPtr\<Image\>\& | L'image à dessiner |
 | x | int | La coordonnée X du coin supérieur gauche de l'image dessinée |
 | y | int | La coordonnée Y du coin supérieur gauche de l'image dessinée |
-| width | int | Non utilisé |
-| height | int | Non utilisé |
+| largeur | int | Non utilisé |
+| hauteur | int | Non utilisé |
 
 ## Voir aussi
 

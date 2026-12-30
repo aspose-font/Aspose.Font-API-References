@@ -1,10 +1,10 @@
 ---
 title: "System::Threading::Tasks::Task::get_Scheduler yöntemi"
 linktitle: "get_Scheduler"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::Tasks::Task::get_Scheduler yöntemi. Bu görevle ilişkili zamanlayıcıyı C++'ta alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::Tasks::Task::get_Scheduler yöntemi. C++'ta bu görevle ilişkili zamanlayıcıyı alır."
 type: docs
-weight: 1700
+weight: 1800
 url: /tr/cpp/system.threading.tasks/task/get_scheduler/
 ---
 ## Task::get_Scheduler method

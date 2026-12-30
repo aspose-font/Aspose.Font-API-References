@@ -1,9 +1,9 @@
 ---
 title: "FontBBox"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt die Begrenzungsbox der Schriftart dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt die Begrenzungsbox einer Schrift dar."
 type: docs
-weight: 34
+weight: 35
 url: /de/java/com.aspose.font/fontbbox/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public class FontBBox
 ```
 
-Stellt die Begrenzungsbox der Schriftart dar.
+Stellt die Begrenzungsbox einer Schrift dar.
 ## Methoden
 
 | Methode | Beschreibung |
@@ -20,9 +20,9 @@ Stellt die Begrenzungsbox der Schriftart dar.
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getXMax()](#getXMax--) | Liefert den XMax-Wert. |
-| [getXMin()](#getXMin--) | Liest XMin-Wert. |
-| [getYMax()](#getYMax--) | Liest YMax-Wert. |
-| [getYMin()](#getYMin--) | Liest YMin-Wert. |
+| [getXMin()](#getXMin--) | Liefert den XMin-Wert. |
+| [getYMax()](#getYMax--) | Liefert den YMax-Wert. |
+| [getYMin()](#getYMin--) | Liefert den YMin-Wert. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -64,37 +64,37 @@ public double getXMax()
 Liefert den XMax-Wert.
 
 **Returns:**
-double - XMax-Wert.
+double – XMax-Wert.
 ### getXMin() {#getXMin--}
 ```
 public double getXMin()
 ```
 
 
-Liest XMin-Wert.
+Liefert den XMin-Wert.
 
 **Returns:**
-double - XMin-Wert.
+double – XMin-Wert.
 ### getYMax() {#getYMax--}
 ```
 public double getYMax()
 ```
 
 
-Liest YMax-Wert.
+Liefert den YMax-Wert.
 
 **Returns:**
-double - YMax-Wert.
+double – YMax-Wert.
 ### getYMin() {#getYMin--}
 ```
 public double getYMin()
 ```
 
 
-Liest YMin-Wert.
+Liefert den YMin-Wert.
 
 **Returns:**
-double - YMin-Wert.
+double – YMin-Wert.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

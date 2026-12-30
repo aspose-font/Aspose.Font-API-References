@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Collections::Generic::Queue::Enqueue"
+title: "System::Collections::Generic::Queue::Enqueue metodo"
 linktitle: "Enqueue"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Collections::Generic::Queue::Enqueue. Inserisce l'elemento alla fine della coda in C++."
+description: "System::Collections::Generic::Queue::Enqueue metodo. Inserisce l'elemento alla fine della coda in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.collections.generic/queue/enqueue/

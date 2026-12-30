@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml/xmlparsercontext/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::XmlParserContext::Ptr =  SharedPtr<XmlParserContext>
+using System::Xml::XmlParserContext::Ptr = SharedPtr<XmlParserContext>
 ```
 
 ## См. также

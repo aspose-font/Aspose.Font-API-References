@@ -10,7 +10,7 @@ url: /it/cpp/system.net.security/sslstream/get_readtimeout/
 ## SslStream::get_ReadTimeout method
 
 
-Ottiene un valore, in millisecondi, che determina per quanto tempo il flusso tenterà di leggere prima di scadere.
+Ottiene un valore, in millisecondi, che determina per quanto tempo lo stream tenterà di leggere prima di scadere.
 
 ```cpp
 int32_t System::Net::Security::SslStream::get_ReadTimeout() const override

@@ -19,8 +19,8 @@ virtual void System::Collections::Concurrent::ConcurrentDictionary<TKey, TValue>
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Schlüssel | const TKey\& | Position, an der das Element gesetzt werden soll. |
-| Wert | TValue | Wert, der an einer bestimmten Position gesetzt werden soll. |
+| Schlüssel | const TKey\& | Position, an der das Element gesetzt wird. |
+| Wert | TValue | Wert, der an einer bestimmten Position gesetzt wird. |
 ## Hinweise
 
 

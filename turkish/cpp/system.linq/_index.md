@@ -1,10 +1,10 @@
 ---
 title: "System::Linq ad alanı"
 linktitle: "System::Linq"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "C++'ta System::Linq ad alanını nasıl kullanılır."
 type: docs
-weight: 4500
+weight: 4900
 url: /tr/cpp/system.linq/
 ---
 

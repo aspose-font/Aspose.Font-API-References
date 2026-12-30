@@ -1,5 +1,5 @@
 ---
-title: "System::TimeSpan::IsNull метод"
+title: "Метод System::TimeSpan::IsNull"
 linktitle: "IsNull"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод IsNull класса System::TimeSpan в C++."

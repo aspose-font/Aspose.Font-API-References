@@ -1,10 +1,10 @@
 ---
-title: "System::Diagnostics::StopwatchPtr typedef"
+title: "System::Diagnostics::StopwatchPtr تعريف نوع"
 linktitle: "StopwatchPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Diagnostics::StopwatchPtr typedef. نوع المؤشر في C++."
+description: "System::Diagnostics::StopwatchPtr تعريف نوع. نوع المؤشر في C++."
 type: docs
-weight: 1200
+weight: 1300
 url: /ar/cpp/system.diagnostics/stopwatchptr/
 ---
 ## StopwatchPtr typedef

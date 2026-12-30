@@ -1,16 +1,16 @@
 ---
-title: "Перечисление System::Net::HttpResponseHeader"
+title: "System::Net::HttpResponseHeader enum"
 linktitle: "HttpResponseHeader"
 second_title: "Aspose.Font для C++"
-description: "System::Net::HttpResponseHeader enum. Перечисляет заголовки HTTP-ответов в C++."
+description: "System::Net::HttpResponseHeader enum. Перечисляет заголовки http-ответа в C++."
 type: docs
-weight: 4500
+weight: 4600
 url: /ru/cpp/system.net/httpresponseheader/
 ---
 ## HttpResponseHeader enum
 
 
-Перечисляет заголовки http-ответа.
+Перечисляет заголовки HTTP‑ответов.
 
 ```cpp
 enum class HttpResponseHeader

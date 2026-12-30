@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::get_First method"
+title: "طريقة System::Collections::Generic::LinkedList::get_First"
 linktitle: "get_First"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::LinkedList::get_First method. يحصل على مؤشر إلى العنصر الأول في القائمة في C++."
+description: "طريقة System::Collections::Generic::LinkedList::get_First. يحصل على المؤشر إلى العنصر الأول في القائمة في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.collections.generic/linkedlist/get_first/

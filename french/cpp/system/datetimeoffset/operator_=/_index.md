@@ -2,7 +2,7 @@
 title: "System::DateTimeOffset::operator<= méthode"
 linktitle: "operator<="
 second_title: "Aspose.Font pour C++"
-description: "System::DateTimeOffset::operator<= méthode. Détermine si l'objet actuel représente la valeur de date et d'heure qui est antérieure ou identique à la valeur représentée par l'objet DateTimeOffset spécifié en C++."
+description: "System::DateTimeOffset::operator<= méthode. Détermine si l'objet actuel représente la valeur de date et d'heure qui est antérieure ou égale à la valeur représentée par l'objet DateTimeOffset spécifié en C++."
 type: docs
 weight: 3700
 url: /fr/cpp/system/datetimeoffset/operator_=/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/datetimeoffset/operator_=/
 ## DateTimeOffset::operator<=(const DateTimeOffset\&) const method
 
 
-Détermine si l'objet actuel représente la valeur de date et d'heure qui est antérieure ou identique à la valeur représentée par l'objet [DateTimeOffset](../) spécifié.
+Détermine si l'objet actuel représente la valeur de date et d'heure qui est antérieure ou égale à la valeur représentée par l'objet [DateTimeOffset](../) spécifié.
 
 ```cpp
 bool System::DateTimeOffset::operator<=(const DateTimeOffset &other) const
@@ -19,15 +19,14 @@ bool System::DateTimeOffset::operator<=(const DateTimeOffset &other) const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| other | const DateTimeOffset\& | L'objet [DateTimeOffset](../) à comparer avec l'objet actuel |
+| other | const DateTimeOffset\& | L'objet [DateTimeOffset](../) avec lequel comparer l'objet actuel |
 
 ### ReturnValue
 
-Vrai si la valeur de date et d'heure représentée par l'objet actuel est antérieure ou identique à la valeur représentée par **other**, sinon - faux
+Vrai si la valeur de date et d'heure représentée par l'objet actuel est antérieure ou égale à la valeur représentée par **other**, sinon - faux
 
 ## Voir aussi
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -46,18 +45,18 @@ bool System::DateTimeOffset::operator<=(std::nullptr_t) const
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
-titre : System::DateTimeOffset::operator>= méthode
+titre: System::DateTimeOffset::operator>= méthode
 titreLien: operator>=
 deuxième_titre: Aspose.Font pour C++
-description: 'System::DateTimeOffset::operator>= method. Détermine si l'objet actuel représente la valeur de date et d'heure qui est postérieure ou identique à la valeur représentée par l'objet DateTimeOffset spécifié en C++.'
-type: documentation
-poids: 4000
-url: /cpp/system/datetimeoffset/operator_=/
+description : 'System::DateTimeOffset::operator>= méthode. Détermine si l'objet actuel représente la valeur de date et d'heure qui est postérieure ou égale à la valeur représentée par l'objet DateTimeOffset spécifié en C++.'
+type: docs
+poids : 4000
+url : /cpp/system/datetimeoffset/operator_=/
 ---
 ## DateTimeOffset::operator>=(const DateTimeOffset\&) const method
 
 
-Détermine si l'objet actuel représente la valeur de date et d'heure qui est postérieure ou identique à la valeur représentée par l'objet [DateTimeOffset](../) spécifié.
+Détermine si l'objet actuel représente la valeur de date et d'heure qui est postérieure ou égale à la valeur représentée par l'objet [DateTimeOffset](../) spécifié.
 
 ```cpp
 bool System::DateTimeOffset::operator>=(const DateTimeOffset &other) const
@@ -66,15 +65,14 @@ bool System::DateTimeOffset::operator>=(const DateTimeOffset &other) const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| other | const DateTimeOffset\& | L'objet [DateTimeOffset](../) à comparer avec l'objet actuel |
+| other | const DateTimeOffset\& | L'objet [DateTimeOffset](../) avec lequel comparer l'objet actuel |
 
 ### ReturnValue
 
-Vrai si la valeur de date et d'heure représentée par l'objet actuel est postérieure ou identique à la valeur représentée par **other**, sinon - false
+Vrai si la valeur de date et d'heure représentée par l'objet actuel est postérieure ou égale à la valeur représentée par **other**, sinon - faux
 
 ## Voir aussi
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

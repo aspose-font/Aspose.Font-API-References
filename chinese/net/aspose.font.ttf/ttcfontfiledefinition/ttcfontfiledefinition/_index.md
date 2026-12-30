@@ -22,7 +22,7 @@ public TtcFontFileDefinition(int fontIndex, string fileExtension, StreamSource s
 | streamSource | StreamSource | 字体文件集合的来源。 |
 | offset | Int64 | 字体文件集合中字体数据的偏移量，参见 OpenType 字体文件规范中的 TTC Header、Offset Table。 |
 
-### 另见
+### 另请参阅
 
 * class [StreamSource](../../../aspose.font.sources/streamsource/)
 * class [TtcFontFileDefinition](../)

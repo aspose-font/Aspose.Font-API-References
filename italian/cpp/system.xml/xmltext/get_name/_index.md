@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlText::get_Name metodo"
+title: "System::Xml::XmlText::get_Name method"
 linktitle: "get_Name"
 second_title: "Aspose.Font per C++"
 description: "System::Xml::XmlText::get_Name metodo. Restituisce il nome qualificato del nodo in C++."

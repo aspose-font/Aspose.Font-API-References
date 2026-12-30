@@ -19,7 +19,7 @@ System::Net::Http::Headers::HttpHeaderValueCollection<T>::HttpHeaderValueCollect
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| headerName | String | Le nom de l'en-tête. |
+| headerName | Chaîne | Le nom de l'en-tête. |
 | stockage | System::SharedPtr\<HttpHeaders\> | La collection des en-têtes HTTP. |
 
 ## Voir aussi
@@ -42,9 +42,9 @@ System::Net::Http::Headers::HttpHeaderValueCollection<T>::HttpHeaderValueCollect
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| headerName | String | Le nom de l'en-tête. |
+| headerName | Chaîne | Le nom de l'en-tête. |
 | stockage | System::SharedPtr\<HttpHeaders\> | La collection des en-têtes HTTP. |
-| validateur | Action\<System::SharedPtr\<HttpHeaderValueCollection\<T\>\>, T\> | Le délégué qui est utilisé pour valider les éléments ajoutés. |
+| validateur | Action\<System::SharedPtr\<HttpHeaderValueCollection\<T\>\>, T\> | Le délégué utilisé pour valider les éléments ajoutés. |
 
 ## Voir aussi
 
@@ -52,7 +52,6 @@ System::Net::Http::Headers::HttpHeaderValueCollection<T>::HttpHeaderValueCollect
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpHeaders](../../httpheaders/)
 * Typedef [Action](../../../system/action/)
-* Class [HttpHeaderValueCollection](../)
 * Class [HttpHeaderValueCollection](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -68,9 +67,9 @@ System::Net::Http::Headers::HttpHeaderValueCollection<T>::HttpHeaderValueCollect
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| headerName | String | Le nom de l'en-tête. |
+| headerName | Chaîne | Le nom de l'en-tête. |
 | stockage | System::SharedPtr\<HttpHeaders\> | La collection des en-têtes HTTP. |
-| valeurSpéciale | T | Une "valeur spéciale". |
+| specialValue | T | Une "valeur spéciale". |
 
 ## Voir aussi
 
@@ -92,10 +91,10 @@ System::Net::Http::Headers::HttpHeaderValueCollection<T>::HttpHeaderValueCollect
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| headerName | String | Le nom de l'en-tête. |
+| headerName | Chaîne | Le nom de l'en-tête. |
 | stockage | System::SharedPtr\<HttpHeaders\> | La collection des en-têtes HTTP. |
-| valeurSpéciale | T | Une "valeur spéciale". |
-| validateur | Action\<System::SharedPtr\<HttpHeaderValueCollection\<T\>\>, T\> | Le délégué qui est utilisé pour valider les éléments ajoutés. |
+| specialValue | T | Une "valeur spéciale". |
+| validateur | Action\<System::SharedPtr\<HttpHeaderValueCollection\<T\>\>, T\> | Le délégué utilisé pour valider les éléments ajoutés. |
 
 ## Voir aussi
 
@@ -103,7 +102,6 @@ System::Net::Http::Headers::HttpHeaderValueCollection<T>::HttpHeaderValueCollect
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpHeaders](../../httpheaders/)
 * Typedef [Action](../../../system/action/)
-* Class [HttpHeaderValueCollection](../)
 * Class [HttpHeaderValueCollection](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

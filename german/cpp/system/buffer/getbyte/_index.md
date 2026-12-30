@@ -10,7 +10,7 @@ url: /de/cpp/system/buffer/getbyte/
 ## Buffer::GetByte(const SharedPtr\<Array\<T\>\>\&, int) method
 
 
-Interpretieren das angegebene typisierte Array als rohes Byte‑Array und rufen den Byte‑Wert am angegebenen Byte‑Offset ab.
+Interpretiert das angegebene typisierte Array als rohes Byte‑Array und ruft den Byte‑Wert am angegebenen Byte‑Offset ab.
 
 ```cpp
 template<typename T> static uint8_t System::Buffer::GetByte(const SharedPtr<Array<T>> &array, int index)
@@ -40,7 +40,7 @@ Der Byte-Wert am angegebenen Index
 ## Buffer::GetByte(const System::Details::ArrayView\<T\>\&, int) method
 
 
-Interpretieren das angegebene typisierte Array als rohes Byte‑Array und rufen den Byte‑Wert am angegebenen Byte‑Offset ab.
+Interpretiert das angegebene typisierte Array als rohes Byte‑Array und ruft den Byte‑Wert am angegebenen Byte‑Offset ab.
 
 ```cpp
 template<typename T> static uint8_t System::Buffer::GetByte(const System::Details::ArrayView<T> &array, int index)
@@ -68,7 +68,7 @@ Der Byte-Wert am angegebenen Index
 ## Buffer::GetByte(const System::Details::StackArray\<T, N\>\&, int) method
 
 
-Interpretieren das angegebene typisierte Array als rohes Byte‑Array und rufen den Byte‑Wert am angegebenen Byte‑Offset ab.
+Interpretiert das angegebene typisierte Array als rohes Byte‑Array und ruft den Byte‑Wert am angegebenen Byte‑Offset ab.
 
 ```cpp
 template<typename T,std::size_t> static uint8_t System::Buffer::GetByte(const System::Details::StackArray<T, N> &array, int index)
@@ -77,7 +77,7 @@ template<typename T,std::size_t> static uint8_t System::Buffer::GetByte(const Sy
 
 | Parameter | Beschreibung |
 | --- | --- |
-| T | Der Typ der Elemente des Stack-Arrays |
+| T | Der Typ der Elemente des Stapel-Arrays |
 | N | Die Größe des Stack-Arrays |
 
 | Parameter | Typ | Beschreibung |

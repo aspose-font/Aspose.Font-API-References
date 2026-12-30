@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services/webservicebindingattribute/get_conformsto/
 ## WebServiceBindingAttribute::get_ConformsTo method
 
 
-Возвращает спецификацию WSI.
+Получает спецификацию WSI.
 
 ```cpp
 System::SharedPtr<WsiProfiles> System::Web::Services::WebServiceBindingAttribute::get_ConformsTo()

@@ -19,8 +19,8 @@ int32_t System::Xml::XmlTextReader::ReadBinHex(const ArrayPtr<uint8_t> &array, i
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| array | const ArrayPtr\<uint8_t\>\& | L'array di byte che funge da buffer a cui vengono scritti i byte binari decodificati. |
-| offset | int32_t | L'indice basato su zero nell'array che specifica dove il metodo può iniziare a scrivere nel buffer. |
+| array | const ArrayPtr\<uint8_t\>\& | L'array di byte che funge da buffer su cui vengono scritti i byte binari decodificati. |
+| offset | int32_t | L'indice a base zero nell'array che specifica dove il metodo può iniziare a scrivere nel buffer. |
 | len | int32_t | Il numero di byte da scrivere nel buffer. |
 
 ### ReturnValue

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::Decrypt method"
-linktitle: "Déchiffrer"
+title: "System::IO::File::Decrypt méthode"
+linktitle: "Decrypt"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::File::Decrypt method. NON IMPLEMENTÉ en C++."
+description: "System::IO::File::Decrypt méthode. NON IMPLEMENTÉ en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.io/file/decrypt/

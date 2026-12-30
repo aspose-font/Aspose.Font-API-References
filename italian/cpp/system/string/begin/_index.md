@@ -19,7 +19,7 @@ const UChar * System::String::begin() const
 
 ### ReturnValue
 
-Puntatore al buffer reale della stringa, terminato con null o meno.
+Puntatore al buffer reale della stringa, terminato o meno con null.
 
 ## Vedi anche
 

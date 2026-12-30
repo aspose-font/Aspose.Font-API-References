@@ -1,10 +1,10 @@
 ---
-title: "System::Reflection::MemberTypes تعداد"
+title: "تعداد System::Reflection::MemberTypes"
 linktitle: "MemberTypes"
 second_title: "Aspose.Font لـ C++"
-description: "System::Reflection::MemberTypes تعداد. يحدد كل نوع من الأعضاء في C++."
+description: "تعداد System::Reflection::MemberTypes. يحدد كل نوع من الأعضاء في C++."
 type: docs
-weight: 1300
+weight: 1400
 url: /ar/cpp/system.reflection/membertypes/
 ---
 ## MemberTypes enum
@@ -20,11 +20,11 @@ enum class MemberTypes
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| منشئ | 1 | يحدد أن العضو هو منشئ. |
+| Constructor | 1 | يحدد أن العضو هو مُنشئ. |
 | حدث | 2 | يحدد أن العضو هو حدث. |
 | حقل | 4 | يحدد أن العضو هو حقل. |
 | طريقة | 8 | يحدد أن العضو هو طريقة. |
-| خاصية | 16 | يحدد أن العضو هو خاصية. |
+| Property | 16 | يحدد أن العضو هو خاصية. |
 | TypeInfo | 32 | يحدد أن العضو هو نوع. |
 | مخصص | 64 | يحدد أن العضو هو نوع عضو مخصص. |
 | NestedType | 128 | يحدد أن العضو هو نوع متداخل. |

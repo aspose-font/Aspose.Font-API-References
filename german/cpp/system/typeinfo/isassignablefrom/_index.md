@@ -1,10 +1,10 @@
 ---
-title: "System::TypeInfo::IsAssignableFrom method"
+title: "System::TypeInfo::IsAssignableFrom-Methode"
 linktitle: "IsAssignableFrom"
 second_title: "Aspose.Font für C++"
-description: "System::TypeInfo::IsAssignableFrom method. Bestimmt, ob eine Instanz eines angegebenen Typs einer Variablen des aktuellen Typs in C++ zugewiesen werden kann."
+description: "System::TypeInfo::IsAssignableFrom-Methode. Bestimmt, ob eine Instanz eines angegebenen Typs einer Variablen des aktuellen Typs zugewiesen werden kann in C++."
 type: docs
-weight: 4300
+weight: 4600
 url: /de/cpp/system/typeinfo/isassignablefrom/
 ---
 ## TypeInfo::IsAssignableFrom method
@@ -19,11 +19,10 @@ bool System::TypeInfo::IsAssignableFrom(const TypeInfo &type) const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Typ | const TypeInfo\& | Der Typ, der mit dem aktuellen Typ verglichen werden soll |
+| Typ | const TypeInfo\& | der Typ, der mit dem aktuellen Typ verglichen werden soll |
 
 ## Siehe auch
 
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

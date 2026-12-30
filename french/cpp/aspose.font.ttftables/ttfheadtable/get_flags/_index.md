@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHeadTable::get_Flags méthode"
+title: "méthode Aspose::Font::TtfTables::TtfHeadTable::get_Flags"
 linktitle: "get_Flags"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfHeadTable::get_Flags méthode. Obtient le uint16 flags en C++."
+description: "méthode Aspose::Font::TtfTables::TtfHeadTable::get_Flags. Obtient uint16 flags en C++."
 type: docs
 weight: 400
 url: /fr/cpp/aspose.font.ttftables/ttfheadtable/get_flags/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttftables/ttfheadtable/get_flags/
 ## TtfHeadTable::get_Flags method
 
 
-Obtient uint16 indicateurs.
+Obtient uint16 flags.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfHeadTable::get_Flags() const

@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/get_schemainfo/
 ## XmlReader::get_SchemaInfo method
 
 
-يرجع معلومات المخطط التي تم تعيينها للعقدة الحالية نتيجة للتحقق من صحة المخطط.
+يعيد معلومات المخطط التي تم تعيينها للعقدة الحالية نتيجة للتحقق من صحة المخطط.
 
 ```cpp
 virtual SharedPtr<Schema::IXmlSchemaInfo> System::Xml::XmlReader::get_SchemaInfo()
@@ -19,7 +19,7 @@ virtual SharedPtr<Schema::IXmlSchemaInfo> System::Xml::XmlReader::get_SchemaInfo
 
 ### ReturnValue
 
-كائن IXmlSchemaInfo يحتوي على معلومات المخطط للعقدة الحالية. يمكن تعيين معلومات [Schema](../../../system.xml.schema/) على العناصر أو السمات أو على عقد النص ذات قيمة غير فارغة في [XmlReader::get_ValueType](../get_valuetype/). إذا لم تكن العقدة الحالية أحد أنواع العقد المذكورة أعلاه، أو إذا لم تقم نسخة [XmlReader](../) بالإبلاغ عن معلومات المخطط، فإن هذه الطريقة تُرجع **nullptr**. إذا تم استدعاء هذه الطريقة من كائن [XmlTextReader](../../xmltextreader/) أو [XmlValidatingReader](../../xmlvalidatingreader/)، فإنها دائمًا تُرجع **nullptr**. لا تُظهر تطبيقات [XmlReader](../) هذه معلومات المخطط عبر طريقة get_SchemaInfo.
+كائن IXmlSchemaInfo يحتوي على معلومات المخطط للعقدة الحالية. يمكن تعيين معلومات [Schema](../../../system.xml.schema/) على العناصر أو السمات أو على عقد النص بقيمة غير فارغة من [XmlReader::get_ValueType](../get_valuetype/). إذا لم تكن العقدة الحالية أحد أنواع العقد المذكورة أعلاه، أو إذا لم تقم نسخة [XmlReader](../) بالإبلاغ عن معلومات المخطط، فإن هذه الطريقة تُرجع **nullptr**. إذا تم استدعاء هذه الطريقة من كائن [XmlTextReader](../../xmltextreader/) أو [XmlValidatingReader](../../xmlvalidatingreader/)، فإنها دائمًا تُرجع **nullptr**. لا تُظهر تطبيقات [XmlReader](../) هذه معلومات المخطط عبر طريقة get_SchemaInfo.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfOs2Table::get_XAvgCharWidth"
+title: "Aspose::Font::TtfTables::TtfOs2Table::get_XAvgCharWidth طريقة"
 linktitle: "get_XAvgCharWidth"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfOs2Table::get_XAvgCharWidth. يحصل على معامل عرض الحرف المتوسط في C++."
+description: "Aspose::Font::TtfTables::TtfOs2Table::get_XAvgCharWidth طريقة. يحصل على معامل متوسط عرض الحرف في C++."
 type: docs
 weight: 2700
 url: /ar/cpp/aspose.font.ttftables/ttfos2table/get_xavgcharwidth/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfos2table/get_xavgcharwidth/
 ## TtfOs2Table::get_XAvgCharWidth method
 
 
-يحصل على معامل عرض الحرف المتوسط.
+يحصل على معلمة متوسط عرض الحرف.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfOs2Table::get_XAvgCharWidth() const

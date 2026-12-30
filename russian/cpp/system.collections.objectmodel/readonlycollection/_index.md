@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::ReadOnlyCollection класс"
+title: "класс System::Collections::ObjectModel::ReadOnlyCollection"
 linktitle: "ReadOnlyCollection"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection класс. Оборачивает конкретный контейнер для доступа к нему в режиме только для чтения. Объекты этого класса должны выделяться только с помощью функции System::MakeObject() function. Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "Класс System::Collections::ObjectModel::ReadOnlyCollection. Оборачивает конкретный контейнер для доступа к нему в режиме только для чтения. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.collections.objectmodel/readonlycollection/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.objectmodel/readonlycollection/
 ## ReadOnlyCollection class
 
 
-Оборачивает конкретный контейнер для доступа к нему в режиме только для чтения. Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/) . Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Оборачивает конкретный контейнер для доступа к нему в режиме только для чтения. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 template<typename T>class ReadOnlyCollection : public virtual System::Object,
@@ -25,14 +25,14 @@ template<typename T>class ReadOnlyCollection : public virtual System::Object,
 
 | Метод | Описание |
 | --- | --- |
-| [Contains](./contains/)(const T\&) const override | Проверяет, содержит ли контейнер указанный элемент. |
+| [Contains](./contains/)(const T\&) const override | Проверяет, содержит ли контейнер конкретный элемент. |
 | [CopyTo](./copyto/)(System::ArrayPtr\<T\>, int) override | Копирует элементы контейнера в существующие элементы массива. |
 | [get_Count](./get_count/)() const override | Получает количество элементов контейнера. |
 | [get_IsReadOnly](./get_isreadonly/)() const override | Проверяет, является ли коллекция только для чтения. |
 | [GetEnumerator](./getenumerator/)() override | Получает перечислитель коллекции. |
 | [idx_get](./idx_get/)(int) const override | Получает элемент в определённой позиции. |
-| [IndexOf](./indexof/)(const T\&) const override | Ищет определённый элемент в коллекции. |
-| [ReadOnlyCollection](./readonlycollection/)(const SharedPtr\<Generic::IList\<T\>\>\&) | Оборачивает только‑читаемую коллекцию вокруг определённой коллекции. |
+| [IndexOf](./indexof/)(const T\&) const override | Ищет конкретный элемент в коллекции. |
+| [ReadOnlyCollection](./readonlycollection/)(const SharedPtr\<Generic::IList\<T\>\>\&) | Оборачивает только‑читаемую коллекцию вокруг конкретной коллекции. |
 | [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | Ничего не делает, так как только‑читаемая коллекция лишь оборачивает данные и ничего не хранит. |
 | [virtualizeBeginConstIterator](./virtualizebeginconstiterator/)() const override | Получает реализацию константного итератора begin для текущего контейнера. |
 | [virtualizeBeginIterator](./virtualizebeginiterator/)() override | Получает реализацию итератора begin для текущего контейнера. |
@@ -40,7 +40,7 @@ template<typename T>class ReadOnlyCollection : public virtual System::Object,
 | [virtualizeEndIterator](./virtualizeenditerator/)() override | Получает реализацию итератора end для текущего контейнера. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [BaseType](./basetype/) | Реализованный интерфейс. |
 | [IEnumeratorPtr](./ienumeratorptr/) | Контейнер одинаковых элементов. |

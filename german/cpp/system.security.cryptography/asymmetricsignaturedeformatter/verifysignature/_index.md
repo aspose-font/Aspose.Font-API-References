@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::AsymmetricSignatureDeformatter::VerifySignature-Methode"
 linktitle: "VerifySignature"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::AsymmetricSignatureDeformatter::VerifySignature-Methode. Verifiziert die Signatur von Daten in C++."
+description: "System::Security::Cryptography::AsymmetricSignatureDeformatter::VerifySignature Methode. Verifiziert die Signatur der Daten in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.security.cryptography/asymmetricsignaturedeformatter/verifysignature/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/asymmetricsignaturedeformatter/verifys
 ## AsymmetricSignatureDeformatter::VerifySignature(System::ArrayPtr\<uint8_t\>, System::ArrayPtr\<uint8_t\>) method
 
 
-Verifiziert die Signatur der Daten.
+Überprüft die Signatur der Daten.
 
 ```cpp
 virtual bool System::Security::Cryptography::AsymmetricSignatureDeformatter::VerifySignature(System::ArrayPtr<uint8_t> rgbHash, System::ArrayPtr<uint8_t> rgbSignature)=0
@@ -19,12 +19,12 @@ virtual bool System::Security::Cryptography::AsymmetricSignatureDeformatter::Ver
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rgbHash | System::ArrayPtr\<uint8_t\> | [Daten](../../../system.data/) signiert mit **rgbSignature**. |
+| rgbHash | System::ArrayPtr\<uint8_t\> | [Data](../../../system.data/) signiert mit **rgbSignature**. |
 | rgbSignature | System::ArrayPtr\<uint8_t\> | Signatur, die für Daten verifiziert werden soll. |
 
 ### ReturnValue
 
-Wahr, wenn die Signaturprüfung erfolgreich ist, sonst falsch.
+Wahr, wenn die Signaturprüfung erfolgreich ist, andernfalls falsch.
 
 ## Siehe auch
 
@@ -35,7 +35,7 @@ Wahr, wenn die Signaturprüfung erfolgreich ist, sonst falsch.
 ## AsymmetricSignatureDeformatter::VerifySignature(System::SharedPtr\<HashAlgorithm\>, System::ArrayPtr\<uint8_t\>) method
 
 
-Verifiziert die Signatur der Daten. Nicht implementiert.
+Überprüft die Signatur der Daten. Nicht implementiert.
 
 ```cpp
 virtual bool System::Security::Cryptography::AsymmetricSignatureDeformatter::VerifySignature(System::SharedPtr<HashAlgorithm> hash, System::ArrayPtr<uint8_t> rgbSignature)
@@ -44,12 +44,12 @@ virtual bool System::Security::Cryptography::AsymmetricSignatureDeformatter::Ver
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| hash | System::SharedPtr\<HashAlgorithm\> | Algorithmus, der zum Hashen verwendet wird. |
+| Hash | System::SharedPtr\<HashAlgorithm\> | Algorithmus, der zum Hashen verwendet wird. |
 | rgbSignature | System::ArrayPtr\<uint8_t\> | Signatur, die für Daten verifiziert werden soll. |
 
 ### ReturnValue
 
-Wahr, wenn die Signaturprüfung erfolgreich ist, sonst falsch.
+Wahr, wenn die Signaturprüfung erfolgreich ist, andernfalls falsch.
 
 ## Siehe auch
 

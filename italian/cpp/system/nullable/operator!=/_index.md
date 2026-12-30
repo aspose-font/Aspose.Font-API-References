@@ -1,8 +1,8 @@
 ---
-title: "System::Nullable::operator!= metodo"
+title: "Metodo System::Nullable::operator!="
 linktitle: "operator!="
 second_title: "Aspose.Font per C++"
-description: "System::Nullable::operator!= metodo. Determina se il valore rappresentato dall'oggetto corrente non è uguale al valore rappresentato dall'oggetto Nullable specificato in C++."
+description: "Metodo System::Nullable::operator!=. Determina se il valore rappresentato dall'oggetto corrente non è uguale al valore rappresentato dall'oggetto Nullable specificato in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system/nullable/operator!=/
@@ -27,11 +27,10 @@ template<typename T1> bool System::Nullable<T>::operator!=(const Nullable<T1> &o
 
 ### ReturnValue
 
-True se il valore rappresentato dall'oggetto corrente non è uguale al valore rappresentato dall'oggetto [Nullable](../) specificato, altrimenti - false
+Vero se il valore rappresentato dall'oggetto corrente non è uguale al valore rappresentato dall'oggetto [Nullable](../) specificato, altrimenti - falso
 
 ## Vedi anche
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -47,15 +46,15 @@ template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System:
 
 | Parametro | Descrizione |
 | --- | --- |
-| T1 | Il tipo del valore con cui confrontare |
+| T1 | Il tipo del valore da confrontare con |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| altro | const T1\& | Un riferimento costante al valore con cui confrontare |
+| altro | const T1\& | Un riferimento costante al valore da confrontare con |
 
 ### ReturnValue
 
-True se il valore rappresentato dall'oggetto corrente non è uguale al valore specificato, altrimenti - false
+Vero se il valore rappresentato dall'oggetto corrente non è uguale al valore specificato, altrimenti - falso
 
 ## Vedi anche
 
@@ -65,7 +64,7 @@ True se il valore rappresentato dall'oggetto corrente non è uguale al valore sp
 ## Nullable::operator!=(std::nullptr_t) const method
 
 
-Determina se il valore rappresentato dall'oggetto corrente non è null.
+Determina se il valore rappresentato dall'oggetto corrente non è nullo.
 
 ```cpp
 bool System::Nullable<T>::operator!=(std::nullptr_t) const
@@ -74,7 +73,7 @@ bool System::Nullable<T>::operator!=(std::nullptr_t) const
 
 ### ReturnValue
 
-True se il valore rappresentato dall'oggetto corrente non è null, altrimenti - false
+Vero se il valore rappresentato dall'oggetto corrente non è nullo, altrimenti - falso
 
 ## Vedi anche
 

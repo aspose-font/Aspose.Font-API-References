@@ -1,10 +1,10 @@
 ---
 title: "System::TypeInfo::IsInstanceOfType yöntemi"
 linktitle: "IsInstanceOfType"
-second_title: "Aspose.Font için C++"
-description: "System::TypeInfo::IsInstanceOfType yöntemi. Belirtilen nesnenin C++'ta geçerli tipin bir örneği olup olmadığını belirler."
+second_title: "Aspose.Font C++ için"
+description: "System::TypeInfo::IsInstanceOfType yöntemi. Belirtilen nesnenin C++'deki geçerli tipin bir örneği olup olmadığını belirler."
 type: docs
-weight: 4500
+weight: 4800
 url: /tr/cpp/system/typeinfo/isinstanceoftype/
 ---
 ## TypeInfo::IsInstanceOfType method
@@ -19,11 +19,11 @@ bool System::TypeInfo::IsInstanceOfType(const SharedPtr<Object> &obj) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| obj | const SharedPtr\<Object\>\& | Geçerli tip ile karşılaştırılacak nesne |
+| obj | const SharedPtr\<Object\>\& | Mevcut tip ile karşılaştırılacak nesne |
 
 ### ReturnValue
 
-obj tarafından temsil edilen nesnenin kalıtım hiyerarşisinde geçerli tip bulunuyorsa true
+obj tarafından temsil edilen nesnenin kalıtım hiyerarşisinde mevcut tip bulunuyorsa doğru
 
 ## Ayrıca Bakınız
 

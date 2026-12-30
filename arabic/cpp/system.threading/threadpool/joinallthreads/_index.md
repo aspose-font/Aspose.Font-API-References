@@ -2,7 +2,7 @@
 title: "طريقة System::Threading::ThreadPool::JoinAllThreads"
 linktitle: "JoinAllThreads"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::ThreadPool::JoinAllThreads طريقة. ينضم إلى جميع الخيوط المملوكة. ينتظر إلى ما لا نهاية في C++."
+description: "طريقة System::Threading::ThreadPool::JoinAllThreads. ينضم إلى جميع الخيوط المملوكة. ينتظر إلى ما لا نهاية في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.threading/threadpool/joinallthreads/

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::DefaultBoxedValue::GetHashCode"
+title: "System::DefaultBoxedValue::GetHashCode метод"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font для C++"
-description: "Метод System::DefaultBoxedValue::GetHashCode. Возвращает хеш‑код для текущего объекта в C++."
+description: "System::DefaultBoxedValue::GetHashCode метод. Возвращает хеш-код для текущего объекта в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system/defaultboxedvalue/gethashcode/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/defaultboxedvalue/gethashcode/
 ## DefaultBoxedValue::GetHashCode method
 
 
-Возвращает хеш‑код текущего объекта.
+Возвращает хеш-код текущего объекта.
 
 ```cpp
 int System::DefaultBoxedValue<T>::GetHashCode() const override

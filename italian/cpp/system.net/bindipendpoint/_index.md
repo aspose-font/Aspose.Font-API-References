@@ -1,10 +1,10 @@
 ---
-title: "System::Net::BindIPEndPoint typedef"
+title: "typedef System::Net::BindIPEndPoint"
 linktitle: "BindIPEndPoint"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il typedef System::Net::BindIPEndPoint in C++."
 type: docs
-weight: 5100
+weight: 5200
 url: /it/cpp/system.net/bindipendpoint/
 ---
 ## BindIPEndPoint typedef
@@ -13,8 +13,8 @@ url: /it/cpp/system.net/bindipendpoint/
 
 
 ```cpp
-using System::Net::BindIPEndPoint =  System::MulticastDelegate<System::SharedPtr<IPEndPoint>(System::SharedPtr<ServicePoint>,
-                                                                               System::SharedPtr<IPEndPoint>, int32_t)>
+using System::Net::BindIPEndPoint = System::MulticastDelegate<System::SharedPtr<IPEndPoint>(System::SharedPtr<ServicePoint>,
+                                                                              System::SharedPtr<IPEndPoint>, int32_t)>
 ```
 
 ## Vedi anche

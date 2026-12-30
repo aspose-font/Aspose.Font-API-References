@@ -10,7 +10,7 @@ url: /fr/cpp/system.web.services/soap/conformanceclaim/
 ## ConformanceClaim field
 
 
-La valeur de l'attribut 'xmlns:wsi'.
+La valeur de l’attribut 'xmlns:wsi'.
 
 ```cpp
 static const String System::Web::Services::Soap::ConformanceClaim

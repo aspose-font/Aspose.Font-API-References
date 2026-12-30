@@ -1,8 +1,8 @@
 ---
-title: "System::Text::UTF8Encoding::operator== yöntemi"
+title: "System::Text::UTF8Encoding::operator== metod"
 linktitle: "operator=="
-second_title: "Aspose.Font için C++"
-description: "System::Text::UTF8Encoding::operator== yöntemi. C++'ta kodlama parametrelerini karşılaştırır."
+second_title: "Aspose.Font C++ için"
+description: "System::Text::UTF8Encoding::operator== yöntemi. C++'da kodlama parametrelerini karşılaştırır."
 type: docs
 weight: 800
 url: /tr/cpp/system.text/utf8encoding/operator==/
@@ -19,7 +19,7 @@ bool System::Text::UTF8Encoding::operator==(const UTF8Encoding &other) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | const UTF8Encoding\& | [Encoding](../../encoding/) ile karşılaştırmak için. |
+| other | const UTF8Encoding\& | [Encoding](../../encoding/) karşılaştırmak için. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Parametreler eşleşiyorsa doğru, aksi takdirde yanlış.
 
 ## Ayrıca Bakınız
 
-* Class [UTF8Encoding](../)
 * Class [UTF8Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

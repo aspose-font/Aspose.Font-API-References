@@ -46,7 +46,7 @@ SharedPtr<XmlNode> System::Xml::XmlNode::SelectSingleNode(const String &xpath, c
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | xpath | const String\& | Выражение [XPath](../../../system.xml.xpath/). |
-| nsmgr | const SharedPtr\<XmlNamespaceManager\>\& | Объект [XmlNamespaceManager](../../xmlnamespacemanager/), используемый для разрешения пространств имён префиксов в выражении [XPath](../../../system.xml.xpath/). |
+| nsmgr | const SharedPtr\<XmlNamespaceManager\>\& | Объект [XmlNamespaceManager](../../xmlnamespacemanager/) для разрешения пространств имён префиксов в выражении [XPath](../../../system.xml.xpath/). |
 
 ### ReturnValue
 

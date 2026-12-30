@@ -19,7 +19,7 @@ void System::ComponentModel::BackgroundWorker::set_WorkerReportsProgress(bool va
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | صحيح أو خاطئ. |
+| القيمة | bool | القيمة صحيحة أو خاطئة. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cookie::set_Domain method"
+title: "System::Net::Cookie::set_Domain Methode"
 linktitle: "set_Domain"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Cookie::set_Domain method. Setzt den Wert des ''Domain''-Attributs in C++."
+description: "System::Net::Cookie::set_Domain Methode. Setzt den Wert des ''Domain''-Attributs in C++."
 type: docs
 weight: 2800
 url: /de/cpp/system.net/cookie/set_domain/

@@ -33,18 +33,17 @@ System::Func<Args>::Func(const Func &func)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| func | const Func\& | [Object](../../object/) zum Kopieren von Daten aus. |
+| func | const Func\& | [Object](../../object/) zum Kopieren von Daten. |
 
 ## Siehe auch
 
-* Class [Func](../)
 * Class [Func](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Func::Func(Func\&&) constructor
 
 
-Move-Konstruktor.
+Move‑Konstruktor.
 
 ```cpp
 System::Func<Args>::Func(Func &&func) noexcept
@@ -53,18 +52,17 @@ System::Func<Args>::Func(Func &&func) noexcept
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| func | Func\&& | [Object](../../object/) zum Verschieben von Daten aus. |
+| func | Func\&& | [Object](../../object/) zum Verschieben von Daten. |
 
 ## Siehe auch
 
-* Class [Func](../)
 * Class [Func](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Func::Func(T\&&) constructor
 
 
-Konstruktor, der ein [Func](../)-Objekt erstellt und ihm einen Wert zuweist (entweder einen tatsächlichen Rückruf oder nullptr).
+Konstruktor, der ein [Func](../)-Objekt erstellt und ihm einen Wert (entweder tatsächlichen Callback oder nullptr) zuweist.
 
 ```cpp
 template<typename T> System::Func<Args>::Func(T &&arg)

@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::KVPairIterator::reference typedef"
 linktitle: "reference"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::Collections::Generic::KVPairIterator sınıfının System::Collections::Generic::KVPairIterator::reference typedef'ını nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'de System::Collections::Generic::KVPairIterator sınıfının System::Collections::Generic::KVPairIterator::reference typedef'ini nasıl kullanılır?"
 type: docs
 weight: 800
 url: /tr/cpp/system.collections.generic/kvpairiterator/reference/
@@ -13,7 +13,7 @@ url: /tr/cpp/system.collections.generic/kvpairiterator/reference/
 
 
 ```cpp
-using System::Collections::Generic::KVPairIterator< KVPair, Container >::reference =  value_type &
+using System::Collections::Generic::KVPairIterator< KVPair, Container >::reference = value_type &
 ```
 
 ## Ayrıca Bakınız

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::WarningHeaderValue::TryParse metodu"
+title: "System::Net::Http::Headers::WarningHeaderValue::TryParse yöntemi"
 linktitle: "TryParse"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Http::Headers::WarningHeaderValue::TryParse metodu. Geçirilen bir dizeyi C++'de WarningHeaderValue sınıfının bir örneğine dönüştürmeye çalışır."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Http::Headers::WarningHeaderValue::TryParse yöntemi. Geçilen bir dizeyi C++'ta WarningHeaderValue sınıfının bir örneğine dönüştürmeyi dener."
 type: docs
 weight: 1100
 url: /tr/cpp/system.net.http.headers/warningheadervalue/tryparse/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.net.http.headers/warningheadervalue/tryparse/
 ## WarningHeaderValue::TryParse method
 
 
-Geçirilen bir dizeyi [WarningHeaderValue](../) sınıfının bir örneğine dönüştürmeye çalışır.
+Geçilen bir dizeyi [WarningHeaderValue](../) sınıfının bir örneğine dönüştürmeyi dener.
 
 ```cpp
 static bool System::Net::Http::Headers::WarningHeaderValue::TryParse(String input, System::SharedPtr<WarningHeaderValue> &parsedValue)
@@ -24,13 +24,12 @@ static bool System::Net::Http::Headers::WarningHeaderValue::TryParse(String inpu
 
 ### ReturnValue
 
-Ayrıştırma başarılı bir şekilde tamamlandığında doğru, aksi takdirde yanlış.
+Ayrıştırma başarıyla tamamlandığında doğru, aksi takdirde yanlış.
 
 ## Ayrıca Bakınız
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WarningHeaderValue](../)
 * Class [WarningHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

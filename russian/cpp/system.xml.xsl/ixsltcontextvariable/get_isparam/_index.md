@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::IXsltContextVariable::get_IsParam метод"
+title: "Метод System::Xml::Xsl::IXsltContextVariable::get_IsParam"
 linktitle: "get_IsParam"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Xsl::IXsltContextVariable::get_IsParam метод. Возвращает значение, указывающее, является ли переменная параметром Extensible Stylesheet Language Transformations (XSLT). Это может быть параметром таблицы стилей или шаблона в C++."
+description: "Метод System::Xml::Xsl::IXsltContextVariable::get_IsParam. Возвращает значение, указывающее, является ли переменная параметром Extensible Stylesheet Language Transformations (XSLT). Это может быть параметром таблицы стилей или шаблона в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml.xsl/ixsltcontextvariable/get_isparam/

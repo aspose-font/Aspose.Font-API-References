@@ -1,6 +1,6 @@
 ---
 title: "System::Web::HttpResponse::Clear метод"
-linktitle: "Clear"
+linktitle: "Очистить"
 second_title: "Aspose.Font для C++"
 description: "System::Web::HttpResponse::Clear метод. Не реализовано в C++."
 type: docs

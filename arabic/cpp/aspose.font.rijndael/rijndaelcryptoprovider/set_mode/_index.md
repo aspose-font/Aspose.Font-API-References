@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::set_Mode method"
+title: "طريقة Aspose::Font::Rijndael::RijndaelCryptoProvider::set_Mode"
 linktitle: "set_Mode"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::set_Mode method. يضبط وضع الشيفرة (CBC, ECB) في C++."
+description: "طريقة Aspose::Font::Rijndael::RijndaelCryptoProvider::set_Mode. تعيين وضع الشيفرة (CBC, ECB) في C++."
 type: docs
 weight: 900
 url: /ar/cpp/aspose.font.rijndael/rijndaelcryptoprovider/set_mode/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.rijndael/rijndaelcryptoprovider/set_mode/
 ## RijndaelCryptoProvider::set_Mode method
 
 
-يضبط وضع الشيفرة (CBC, ECB).
+يضبط وضع التشفير (CBC, ECB).
 
 ```cpp
 void Aspose::Font::Rijndael::RijndaelCryptoProvider::set_Mode(System::Security::Cryptography::CipherMode value)

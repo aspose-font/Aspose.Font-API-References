@@ -1,0 +1,27 @@
+---
+title: "طريقة System::Text::Json::JsonSerializer::GetMetadataPropertyName"
+linktitle: "GetMetadataPropertyName"
+second_title: "Aspose.Font لـ C++"
+description: "كيفية استخدام طريقة GetMetadataPropertyName في فئة System::Text::Json::JsonSerializer بلغة C++."
+type: docs
+weight: 300
+url: /ar/cpp/system.text.json/jsonserializer/getmetadatapropertyname/
+---
+## JsonSerializer::GetMetadataPropertyName method
+
+
+
+
+```cpp
+static MetadataPropertyName System::Text::Json::JsonSerializer::GetMetadataPropertyName(ReadOnlySpan<uint8_t> propertyName, System::SharedPtr<Serialization::Metadata::PolymorphicTypeResolver> resolver)
+```
+
+## انظر أيضًا
+
+* Enum [MetadataPropertyName](../../metadatapropertyname/)
+* Class [ReadOnlySpan](../../../system/readonlyspan/)
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [PolymorphicTypeResolver](../../../system.text.json.serialization.metadata/polymorphictyperesolver/)
+* Class [JsonSerializer](../)
+* Namespace [System::Text::Json](../../)
+* Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileStream::get_CanWrite méthode"
+title: "Méthode System::IO::FileStream::get_CanWrite"
 linktitle: "get_CanWrite"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::FileStream::get_CanWrite méthode. Détermine si le flux est accessible en écriture en C++."
+description: "Méthode System::IO::FileStream::get_CanWrite. Détermine si le flux est accessible en écriture en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.io/filestream/get_canwrite/

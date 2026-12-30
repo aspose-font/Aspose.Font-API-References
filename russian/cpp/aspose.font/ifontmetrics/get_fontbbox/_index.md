@@ -2,7 +2,7 @@
 title: "Aspose::Font::IFontMetrics::get_FontBBox метод"
 linktitle: "get_FontBBox"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::IFontMetrics::get_FontBBox метод. Получает ограничивающий прямоугольник Font в C++."
+description: "Aspose::Font::IFontMetrics::get_FontBBox method. Получает ограничивающий прямоугольник шрифта в C++."
 type: docs
 weight: 300
 url: /ru/cpp/aspose.font/ifontmetrics/get_fontbbox/

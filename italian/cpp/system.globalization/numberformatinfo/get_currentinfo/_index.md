@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::get_CurrentInfo metodo"
+title: "Metodo System::Globalization::NumberFormatInfo::get_CurrentInfo"
 linktitle: "get_CurrentInfo"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::NumberFormatInfo::get_CurrentInfo metodo. Ottiene le informazioni sul formato numerico definite dalla cultura del thread corrente in C++."
+description: "Metodo System::Globalization::NumberFormatInfo::get_CurrentInfo. Ottiene le informazioni sul formato numerico definite dalla cultura del thread corrente in C++."
 type: docs
 weight: 6000
 url: /it/cpp/system.globalization/numberformatinfo/get_currentinfo/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/numberformatinfo/get_currentinfo/
 ## NumberFormatInfo::get_CurrentInfo method
 
 
-Ottiene le informazioni sul formato numerico definite dalla cultura del thread corrente.
+Restituisce le informazioni di formattazione numerica definite dalla cultura del thread corrente.
 
 ```cpp
 static NumberFormatInfoPtr System::Globalization::NumberFormatInfo::get_CurrentInfo()

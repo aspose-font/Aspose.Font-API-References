@@ -16,13 +16,13 @@ public double GetGlyphWidth(GlyphId glyphId)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphId | GlyphId | معرف الحرف. |
+| glyphId | GlyphId | معرف glyph. |
 
 ### قيمة الإرجاع
 
 عرض الحرف.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
 * interface [IFontMetrics](../)

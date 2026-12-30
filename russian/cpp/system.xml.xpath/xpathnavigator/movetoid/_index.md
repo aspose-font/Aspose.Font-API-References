@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::MoveToId метод"
 linktitle: "MoveToId"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XPath::XPathNavigator::MoveToId метод. При переопределении в производном классе перемещает к узлу, имеющему атрибут типа ID, значение которого соответствует указанной String в C++."
+description: "System::Xml::XPath::XPathNavigator::MoveToId метод. При переопределении в производном классе перемещает к узлу, имеющему атрибут типа ID, значение которого совпадает с указанной строкой в C++."
 type: docs
 weight: 5800
 url: /ru/cpp/system.xml.xpath/xpathnavigator/movetoid/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.xpath/xpathnavigator/movetoid/
 ## XPathNavigator::MoveToId method
 
 
-При переопределении в производном классе перемещает к узлу, имеющему атрибут типа **ID**, значение которого соответствует указанному [String](../../../system/string/).
+При переопределении в производном классе перемещает к узлу, имеющему атрибут типа **ID**, значение которого совпадает с указанным [String](../../../system/string/).
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToId(String id)=0

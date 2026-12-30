@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::Receive metodo"
+title: "Metodo System::Net::Sockets::Socket::Receive"
 linktitle: "Receive"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::Socket::Receive metodo. Riceve dati dal socket e li scrive nell'array di byte specificato in C++."
+description: "Metodo System::Net::Sockets::Socket::Receive. Riceve dati dal socket e li scrive nell'array di byte specificato in C++."
 type: docs
 weight: 4300
 url: /it/cpp/system.net.sockets/socket/receive/
@@ -45,7 +45,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, 
 | --- | --- | --- |
 | buffer | System::ArrayPtr\<uint8_t\> | L'array di byte in cui verranno assegnati i dati ricevuti. |
 | offset | int32_t | L'offset in byte nell'array specificato. |
-| size | int32_t | Il numero di byte da ricevere che verrà assegnato all'array di byte specificato dall'indice 'offset'. |
+| size | int32_t | Il numero di byte da ricevere che verrà assegnato all'array di byte specificato a partire dall'indice 'offset'. |
 | socketFlags | SocketFlags | Il comportamento di ricezione. |
 
 ### ReturnValue
@@ -73,7 +73,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, 
 | --- | --- | --- |
 | buffer | System::ArrayPtr\<uint8_t\> | L'array di byte in cui verranno assegnati i dati ricevuti. |
 | offset | int32_t | L'offset in byte nell'array specificato. |
-| size | int32_t | Il numero di byte da ricevere che verrà assegnato all'array di byte specificato dall'indice 'offset'. |
+| size | int32_t | Il numero di byte da ricevere che verrà assegnato all'array di byte specificato a partire dall'indice 'offset'. |
 | socketFlags | SocketFlags | Il comportamento di ricezione. |
 | errorCode | SocketError\& | Il parametro di output in cui verrà assegnato il codice di errore quando l'operazione di ricezione fallisce. |
 
@@ -179,7 +179,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 | --- | --- | --- |
 | buffer | System::Details::ArrayView\<uint8_t\> | L'array di byte in cui verranno assegnati i dati ricevuti. |
 | offset | int32_t | L'offset in byte nell'array specificato. |
-| size | int32_t | Il numero di byte da ricevere che verrà assegnato all'array di byte specificato dall'indice 'offset'. |
+| size | int32_t | Il numero di byte da ricevere che verrà assegnato all'array di byte specificato a partire dall'indice 'offset'. |
 | socketFlags | SocketFlags | Il comportamento di ricezione. |
 
 ### ReturnValue
@@ -206,7 +206,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 | --- | --- | --- |
 | buffer | System::Details::ArrayView\<uint8_t\> | L'array di byte in cui verranno assegnati i dati ricevuti. |
 | offset | int32_t | L'offset in byte nell'array specificato. |
-| size | int32_t | Il numero di byte da ricevere che verrà assegnato all'array di byte specificato dall'indice 'offset'. |
+| size | int32_t | Il numero di byte da ricevere che verrà assegnato all'array di byte specificato a partire dall'indice 'offset'. |
 | socketFlags | SocketFlags | Il comportamento di ricezione. |
 | errorCode | SocketError\& | Il parametro di output in cui verrà assegnato il codice di errore quando l'operazione di ricezione fallisce. |
 
@@ -309,7 +309,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 | --- | --- | --- |
 | buffer | System::Details::StackArray\<uint8_t, N\>\& | L'array di byte in cui verranno assegnati i dati ricevuti. |
 | offset | int32_t | L'offset in byte nell'array specificato. |
-| size | int32_t | Il numero di byte da ricevere che verrà assegnato all'array di byte specificato dall'indice 'offset'. |
+| size | int32_t | Il numero di byte da ricevere che verrà assegnato all'array di byte specificato a partire dall'indice 'offset'. |
 | socketFlags | SocketFlags | Il comportamento di ricezione. |
 
 ### ReturnValue
@@ -336,7 +336,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 | --- | --- | --- |
 | buffer | System::Details::StackArray\<uint8_t, N\>\& | L'array di byte in cui verranno assegnati i dati ricevuti. |
 | offset | int32_t | L'offset in byte nell'array specificato. |
-| size | int32_t | Il numero di byte da ricevere che verrà assegnato all'array di byte specificato dall'indice 'offset'. |
+| size | int32_t | Il numero di byte da ricevere che verrà assegnato all'array di byte specificato a partire dall'indice 'offset'. |
 | socketFlags | SocketFlags | Il comportamento di ricezione. |
 | errorCode | SocketError\& | Il parametro di output in cui verrà assegnato il codice di errore quando l'operazione di ricezione fallisce. |
 
@@ -414,11 +414,11 @@ int32_t System::Net::Sockets::Socket::Receive(System::SharedPtr<Collections::Gen
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| buffer | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Gli array di byte in cui verranno assegnati i dati ricevuti. |
+| buffers | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Gli array di byte in cui verranno assegnati i dati ricevuti. |
 
 ### ReturnValue
 
-Il numero di byte che vengono ricevuti.
+Il numero di byte che sono ricevuti.
 
 ## Vedi anche
 
@@ -440,7 +440,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::SharedPtr<Collections::Gen
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| buffer | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Gli array di byte in cui verranno assegnati i dati ricevuti. |
+| buffers | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Gli array di byte in cui verranno assegnati i dati ricevuti. |
 | socketFlags | SocketFlags | Il comportamento di ricezione. |
 
 ### ReturnValue
@@ -468,7 +468,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::SharedPtr<Collections::Gen
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| buffer | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Gli array di byte in cui verranno assegnati i dati ricevuti. |
+| buffers | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Gli array di byte in cui verranno assegnati i dati ricevuti. |
 | socketFlags | SocketFlags | Il comportamento di ricezione. |
 | errorCode | SocketError\& | Il parametro di output in cui verrà assegnato il codice di errore quando l'operazione di ricezione fallisce. |
 

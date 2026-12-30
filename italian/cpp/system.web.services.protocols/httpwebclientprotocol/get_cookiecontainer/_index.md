@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services.protocols/httpwebclientprotocol/get_cookieconta
 ## HttpWebClientProtocol::get_CookieContainer method
 
 
-Ottiene un contenitore utilizzato per memorizzare i cookie.
+Restituisce un contenitore utilizzato per memorizzare i cookie.
 
 ```cpp
 System::SharedPtr<System::Net::CookieContainer> System::Web::Services::Protocols::HttpWebClientProtocol::get_CookieContainer()

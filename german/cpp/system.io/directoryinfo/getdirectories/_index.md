@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::GetDirectories-Methode"
+title: "System::IO::DirectoryInfo::GetDirectories Methode"
 linktitle: "GetDirectories"
 second_title: "Aspose.Font für C++"
-description: "System::IO::DirectoryInfo::GetDirectories-Methode. Gibt ein Array zurück, das Shared-Pointer auf DirectoryInfo-Objekte enthält, die alle Verzeichnisse darstellen, die sich im durch das aktuelle Objekt repräsentierten Verzeichnis befinden, in C++."
+description: "System::IO::DirectoryInfo::GetDirectories Methode. Gibt ein Array zurück, das Shared-Pointer auf DirectoryInfo-Objekte enthält, die alle Verzeichnisse darstellen, die sich im Verzeichnis befinden, das vom aktuellen Objekt in C++ repräsentiert wird."
 type: docs
 weight: 1200
 url: /de/cpp/system.io/directoryinfo/getdirectories/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/directoryinfo/getdirectories/
 ## DirectoryInfo::GetDirectories() method
 
 
-Gibt ein Array zurück, das Shared-Pointer auf [DirectoryInfo](../)-Objekte enthält, die alle Verzeichnisse darstellen, die sich im durch das aktuelle Objekt repräsentierten Verzeichnis befinden.
+Gibt ein Array zurück, das Shared-Pointer auf [DirectoryInfo](../)-Objekte enthält, die alle Verzeichnisse darstellen, die sich im Verzeichnis befinden, das vom aktuellen Objekt repräsentiert wird.
 
 ```cpp
 ArrayPtr<DirectoryInfoPtr> System::IO::DirectoryInfo::GetDirectories()
@@ -39,7 +39,7 @@ ArrayPtr<DirectoryInfoPtr> System::IO::DirectoryInfo::GetDirectories(const Strin
 
 ### ReturnValue
 
-Ein Array von Shared-Pointern auf [DirectoryInfo](../)-Objekte, die die gefundenen Verzeichnisse darstellen, deren Namen **searchPattern** entsprechen.
+Ein Array von Shared-Pointern auf [DirectoryInfo](../)-Objekte, die die gefundenen Verzeichnisse darstellen, deren Namen mit **searchPattern** übereinstimmen
 
 ## Siehe auch
 
@@ -62,11 +62,11 @@ ArrayPtr<DirectoryInfoPtr> System::IO::DirectoryInfo::GetDirectories(const Strin
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | searchPattern | const String\& | Das Namensmuster der zu suchenden Verzeichnisse |
-| searchOption | SearchOption | Gibt an, ob die Suche nur im Verzeichnis, das vom aktuellen Objekt repräsentiert wird, oder im gesamten Verzeichnisbaum, der im Verzeichnis des aktuellen Objekts verwurzelt ist, durchgeführt werden muss. |
+| searchOption | SearchOption | Gibt an, ob die Suche nur im vom aktuellen Objekt repräsentierten Verzeichnis oder im gesamten Verzeichnisbaum, der im vom aktuellen Objekt repräsentierten Verzeichnis verwurzelt ist, durchgeführt werden muss |
 
 ### ReturnValue
 
-Ein Array von Shared-Pointern auf [DirectoryInfo](../)-Objekte, die die gefundenen Verzeichnisse darstellen, deren Namen **searchPattern** entsprechen.
+Ein Array von Shared-Pointern auf [DirectoryInfo](../)-Objekte, die die gefundenen Verzeichnisse darstellen, deren Namen mit **searchPattern** übereinstimmen
 
 ## Siehe auch
 

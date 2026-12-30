@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/systemcolors/get_highlight/
 ## SystemColors::get_Highlight method
 
 
-تُرجع كائن [Color](../../color/) يمثل لون خلفية العناصر المحددة.
+تُرجع كائنًا من [Color](../../color/) يمثل لون خلفية العناصر المحددة.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_Highlight()

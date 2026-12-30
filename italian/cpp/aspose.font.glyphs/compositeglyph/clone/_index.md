@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::CompositeGlyph::Clone metodo"
-linktitle: "Clona"
+title: "Metodo Clone di Aspose::Font::Glyphs::CompositeGlyph"
+linktitle: "Clone"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Glyphs::CompositeGlyph::Clone metodo. Restituisce una copia del glifo in C++."
+description: "Metodo Clone di Aspose::Font::Glyphs::CompositeGlyph. Restituisce una copia del glifo in C++."
 type: docs
 weight: 100
 url: /it/cpp/aspose.font.glyphs/compositeglyph/clone/

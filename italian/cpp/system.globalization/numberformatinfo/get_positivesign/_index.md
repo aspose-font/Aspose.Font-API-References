@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/numberformatinfo/get_positivesign/
 ## NumberFormatInfo::get_PositiveSign method
 
 
-Restituisce il segno positivo.
+Ottiene il segno positivo.
 
 ```cpp
 String System::Globalization::NumberFormatInfo::get_PositiveSign() const

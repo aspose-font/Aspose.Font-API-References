@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_Cornsilk Methode"
 linktitle: "get_Cornsilk"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Color::get_Cornsilk Methode. Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Schreibweise #FFFFF8DC ist in C++."
+description: "System::Drawing::Color::get_Cornsilk Methode. Gibt eine Farbe zurück, deren ARGB‑Wert in hexadezimaler Notation #FFFFF8DC in C++ ist."
 type: docs
 weight: 4000
 url: /de/cpp/system.drawing/color/get_cornsilk/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/color/get_cornsilk/
 ## Color::get_Cornsilk method
 
 
-Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Notation #FFFFF8DC ist.
+Gibt eine Farbe zurück, deren ARGB‑Wert in hexadezimaler Schreibweise #FFFFF8DC ist.
 
 ```cpp
 static Color System::Drawing::Color::get_Cornsilk()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Cornsilk()
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

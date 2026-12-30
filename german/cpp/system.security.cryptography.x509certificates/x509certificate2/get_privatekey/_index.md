@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_PrivateKey Methode"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_PrivateKey-Methode"
 linktitle: "get_PrivateKey"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_PrivateKey Methode. Ermittelt den privaten Schlüssel, der dem Zertifikat zugeordnet ist, in C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_PrivateKey-Methode. Gibt den privaten Schlüssel zurück, der dem Zertifikat in C++ zugeordnet ist."
 type: docs
 weight: 900
 url: /de/cpp/system.security.cryptography.x509certificates/x509certificate2/get_privatekey/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography.x509certificates/x509certificate2/get_
 ## X509Certificate2::get_PrivateKey method
 
 
-Liefert den privaten Schlüssel, der dem Zertifikat zugeordnet ist.
+Gibt den mit dem Zertifikat verknüpften privaten Schlüssel zurück.
 
 ```cpp
 SharedPtr<AsymmetricAlgorithm> System::Security::Cryptography::X509Certificates::X509Certificate2::get_PrivateKey() const
@@ -19,7 +19,7 @@ SharedPtr<AsymmetricAlgorithm> System::Security::Cryptography::X509Certificates:
 
 ### ReturnValue
 
-Privates Schlüsselobjekt (oder nullptr, falls nicht gesetzt).
+Privater Schlüsselobjekt (oder nullptr, falls nicht gesetzt).
 
 ## Siehe auch
 

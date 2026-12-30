@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::StringIndexDataProvider::GetString method"
+title: "Aspose::Font::CffDataProviders::StringIndexDataProvider::GetString метод"
 linktitle: "GetString"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::CffDataProviders::StringIndexDataProvider::GetString method. Получает строку по указанному индексу из структуры CFF String INDEX в C++."
+description: "Aspose::Font::CffDataProviders::StringIndexDataProvider::GetString метод. Получает строку по указанному индексу из структуры CFF String INDEX в C++."
 type: docs
 weight: 400
 url: /ru/cpp/aspose.font.cffdataproviders/stringindexdataprovider/getstring/
@@ -23,7 +23,7 @@ virtual System::String Aspose::Font::CffDataProviders::StringIndexDataProvider::
 
 ### ReturnValue
 
-String
+Строка
 
 ## См. также
 

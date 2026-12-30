@@ -1,8 +1,8 @@
 ---
 title: "System::Web::Services::Soap12::Attribute::Attribute Konstruktor"
-linktitle: "Attribute"
+linktitle: "Attribut"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Soap12::Attribute::Attribute Konstruktor. Der Standardkonstruktor ist in C++ gelöscht."
+description: "System::Web::Services::Soap12::Attribute::Attribute-Konstruktor. Der Standardkonstruktor ist in C++ gelöscht."
 type: docs
 weight: 100
 url: /de/cpp/system.web.services/soap12/attribute/attribute/

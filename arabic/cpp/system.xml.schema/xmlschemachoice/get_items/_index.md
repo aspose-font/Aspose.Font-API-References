@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaChoice::get_Items"
+title: "System::Xml::Schema::XmlSchemaChoice::get_Items طريقة"
 linktitle: "get_Items"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaChoice::get_Items. تُرجع مجموعة العناصر المحتواة مع المُركّب (choice): XmlSchemaElement، XmlSchemaGroupRef، XmlSchemaChoice، XmlSchemaSequence، أو XmlSchemaAny في C++."
+description: "System::Xml::Schema::XmlSchemaChoice::get_Items طريقة. تُرجع مجموعة العناصر المحتواة مع المُركّب (choice): XmlSchemaElement، XmlSchemaGroupRef، XmlSchemaChoice، XmlSchemaSequence، أو XmlSchemaAny في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.schema/xmlschemachoice/get_items/

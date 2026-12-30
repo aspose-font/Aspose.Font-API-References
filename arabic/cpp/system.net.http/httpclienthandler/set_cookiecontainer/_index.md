@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::HttpClientHandler::set_CookieContainer"
+title: "System::Net::Http::HttpClientHandler::set_CookieContainer طريقة"
 linktitle: "set_CookieContainer"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::HttpClientHandler::set_CookieContainer. تعيين حاوية الكوكيز التي تُستخدم لتخزين كوكيز الخادم في C++."
+description: "System::Net::Http::HttpClientHandler::set_CookieContainer طريقة. يضبط حاوية ملفات تعريف الارتباط التي تُستخدم لتخزين ملفات تعريف ارتباط الخادم في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net.http/httpclienthandler/set_cookiecontainer/
@@ -19,7 +19,7 @@ void System::Net::Http::HttpClientHandler::set_CookieContainer(System::SharedPtr
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<System::Net::CookieContainer\> | القيمة التي سيتم تعيينها. |
+| القيمة | System::SharedPtr\<System::Net::CookieContainer\> | القيمة التي سيتم تعيينها. |
 
 ## انظر أيضًا
 

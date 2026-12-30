@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::JapaneseCalendar::IsLeapMonth Methode"
+title: "Methode System::Globalization::JapaneseCalendar::IsLeapMonth"
 linktitle: "IsLeapMonth"
 second_title: "Aspose.Font für C++"
 description: "System::Globalization::JapaneseCalendar::IsLeapMonth Methode. Prüft, ob der Monat ein Schaltmonat ist, in C++."

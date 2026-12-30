@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/taiwanlunisolarcalendar/taiwanlunisolarcalenda
 ## TaiwanLunisolarCalendar::TaiwanLunisolarCalendar constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Globalization::TaiwanLunisolarCalendar::TaiwanLunisolarCalendar()

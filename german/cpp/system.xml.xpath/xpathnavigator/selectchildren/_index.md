@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::SelectChildren Methode"
+title: "System::Xml::XPath::XPathNavigator::SelectChildren-Methode"
 linktitle: "SelectChildren"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::SelectChildren Methode. Wählt alle Kindknoten des aktuellen Knotens aus, die den in C++ angegebenen lokalen Namen und Namespace-URI besitzen."
+description: "System::Xml::XPath::XPathNavigator::SelectChildren-Methode. Wählt alle Kindknoten des aktuellen Knotens aus, die den angegebenen lokalen Namen und die angegebene Namespace-URI in C++ besitzen."
 type: docs
 weight: 7300
 url: /de/cpp/system.xml.xpath/xpathnavigator/selectchildren/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathnavigator/selectchildren/
 ## XPathNavigator::SelectChildren(String, String) method
 
 
-Wählt alle untergeordneten Knoten des aktuellen Knotens aus, die den angegebenen lokalen Namen und die angegebene Namespace-URI besitzen.
+Wählt alle Kindknoten des aktuellen Knotens aus, die den angegebenen lokalen Namen und Namespace-URI besitzen.
 
 ```cpp
 virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectChildren(String name, String namespaceURI)
@@ -20,11 +20,11 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectC
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Name | String | Der lokale Name der Kindknoten. |
-| namespaceURI | String | Der Namespace-URI der Kindknoten. |
+| namespaceURI | String | Die Namespace-URI der Kindknoten. |
 
 ### ReturnValue
 
-Ein [XPathNodeIterator](../../xpathnodeiterator/) der die ausgewählten Knoten enthält.
+Ein [XPathNodeIterator](../../xpathnodeiterator/), der die ausgewählten Knoten enthält.
 
 ## Siehe auch
 
@@ -50,7 +50,7 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectC
 
 ### ReturnValue
 
-Ein [XPathNodeIterator](../../xpathnodeiterator/) der die ausgewählten Knoten enthält.
+Ein [XPathNodeIterator](../../xpathnodeiterator/), der die ausgewählten Knoten enthält.
 
 ## Siehe auch
 

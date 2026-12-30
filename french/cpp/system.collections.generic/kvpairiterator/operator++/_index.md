@@ -19,7 +19,6 @@ KVPairIterator & System::Collections::Generic::KVPairIterator<KVPair, Container>
 ## Voir aussi
 
 * Class [KVPairIterator](../)
-* Class [KVPairIterator](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)
 ## KVPairIterator::operator++(int) method
@@ -33,7 +32,6 @@ KVPairIterator System::Collections::Generic::KVPairIterator<KVPair, Container>::
 
 ## Voir aussi
 
-* Class [KVPairIterator](../)
 * Class [KVPairIterator](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

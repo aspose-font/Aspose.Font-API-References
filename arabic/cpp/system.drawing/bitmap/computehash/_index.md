@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Bitmap::ComputeHash"
+title: "System::Drawing::Bitmap::ComputeHash طريقة"
 linktitle: "ComputeHash"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Bitmap::ComputeHash. تحسب قيمة تجزئة SHA1 في C++."
+description: "System::Drawing::Bitmap::ComputeHash طريقة. يحسب قيمة تجزئة SHA1 في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.drawing/bitmap/computehash/
@@ -19,7 +19,7 @@ ArrayPtr<uint8_t> System::Drawing::Bitmap::ComputeHash()
 
 ### ReturnValue
 
-رمز التجزئة المحسوب.
+قيمة التجزئة المحسوبة.
 
 ## انظر أيضًا
 

@@ -1,10 +1,10 @@
 ---
-title: "Aspose::Font::TextUtils Namespace"
+title: "Namespace Aspose::Font::TextUtils"
 linktitle: "Aspose::Font::TextUtils"
 second_title: "Aspose.Font für C++"
-description: "Wie man den Aspose::Font::TextUtils-Namespace in C++ verwendet."
+description: "Wie man den Namespace Aspose::Font::TextUtils in C++ verwendet."
 type: docs
-weight: 1600
+weight: 1800
 url: /de/cpp/aspose.font.textutils/
 ---
 

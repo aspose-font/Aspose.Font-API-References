@@ -1,10 +1,10 @@
 ---
-title: "System::TaskPtr typedef"
+title: "typedef System::TaskPtr"
 linktitle: "TaskPtr"
 second_title: "Aspose.Font per C++"
-description: "System::TaskPtr typedef. Un alias per un puntatore intelligente che punta a un'istanza della classe System::Threading::Tasks::Task in C++."
+description: "typedef System::TaskPtr. Un alias per un puntatore intelligente che punta a un'istanza della classe System::Threading::Tasks::Task in C++."
 type: docs
-weight: 13300
+weight: 14600
 url: /it/cpp/system/taskptr/
 ---
 ## TaskPtr typedef

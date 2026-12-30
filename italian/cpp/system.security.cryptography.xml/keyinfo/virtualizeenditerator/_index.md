@@ -1,8 +1,8 @@
 ---
-title: "Metodo virtualizeEndIterator di System::Security::Cryptography::Xml::KeyInfo."
+title: "System::Security::Cryptography::Xml::KeyInfo::virtualizeEndIterator metodo"
 linktitle: "virtualizeEndIterator"
 second_title: "Aspose.Font per C++"
-description: "Metodo virtualizeEndIterator di System::Security::Cryptography::Xml::KeyInfo. Ottiene l'implementazione dell'iteratore di fine per il contenitore corrente in C++."
+description: "System::Security::Cryptography::Xml::KeyInfo::virtualizeEndIterator metodo. Ottiene l'implementazione dell'iteratore di fine per il contenitore corrente in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.security.cryptography.xml/keyinfo/virtualizeenditerator/

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::TextureBrush::RotateTransform طريقة"
+title: "طريقة System::Drawing::TextureBrush::RotateTransform"
 linktitle: "RotateTransform"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::TextureBrush::RotateTransform طريقة. يدور التحويل الهندسي المحلي بالزاوية المحددة بالترتيب المحدد في C++."
+description: "طريقة System::Drawing::TextureBrush::RotateTransform. تدور التحويل الهندسي المحلي بالزاوية المحددة وفق الترتيب المحدد في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.drawing/texturebrush/rotatetransform/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/texturebrush/rotatetransform/
 ## TextureBrush::RotateTransform method
 
 
-يدور التحويل الهندسي المحلي بالزاوية المحددة وفق الترتيب المحدد.
+يدور التحول الهندسي المحلي بالزاوية المحددة وفق الترتيب المحدد.
 
 ```cpp
 void System::Drawing::TextureBrush::RotateTransform(float angle, Drawing2D::MatrixOrder order=Drawing2D::MatrixOrder::Prepend)
@@ -20,7 +20,7 @@ void System::Drawing::TextureBrush::RotateTransform(float angle, Drawing2D::Matr
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | زاوية | float | زاوية الدوران |
-| ترتيب | Drawing2D::MatrixOrder | يحدد ترتيب العملية |
+| الترتيب | Drawing2D::MatrixOrder | يحدد ترتيب العملية |
 
 ## انظر أيضًا
 

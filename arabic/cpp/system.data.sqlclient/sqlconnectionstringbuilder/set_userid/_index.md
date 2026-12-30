@@ -2,7 +2,7 @@
 title: "System::Data::SqlClient::SqlConnectionStringBuilder::set_UserID طريقة"
 linktitle: "set_UserID"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة set_UserID. يضبط معرف المستخدم للاستخدام في الاتصال في C++."
+description: "System::Data::SqlClient::SqlConnectionStringBuilder::set_UserID طريقة. يحدد معرف المستخدم لاستخدامه في الاتصال في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.data.sqlclient/sqlconnectionstringbuilder/set_userid/
@@ -19,7 +19,7 @@ void System::Data::SqlClient::SqlConnectionStringBuilder::set_UserID(const Strin
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | سلسلة معرف المستخدم. |
+| القيمة | const String\& | سلسلة معرف المستخدم. |
 
 ## انظر أيضًا
 

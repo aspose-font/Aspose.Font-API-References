@@ -1,8 +1,8 @@
 ---
-title: "Поле System::DateTime::TicksPerHour"
+title: "System::DateTime::TicksPerHour поле"
 linktitle: "TicksPerHour"
 second_title: "Aspose.Font для C++"
-description: "Поле System::DateTime::TicksPerHour. Количество тиков в часе в C++."
+description: "System::DateTime::TicksPerHour поле. Количество тиков в часе в C++."
 type: docs
 weight: 7700
 url: /ru/cpp/system/datetime/ticksperhour/

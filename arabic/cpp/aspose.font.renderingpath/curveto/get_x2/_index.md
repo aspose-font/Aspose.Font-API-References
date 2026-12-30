@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::RenderingPath::CurveTo::get_X2"
+title: "Aspose::Font::RenderingPath::CurveTo::get_X2 طريقة"
 linktitle: "get_X2"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::RenderingPath::CurveTo::get_X2. يحصل على الإحداثي x2 في C++."
+description: "Aspose::Font::RenderingPath::CurveTo::get_X2 طريقة. يحصل على الإحداثي x2 في C++."
 type: docs
 weight: 600
 url: /ar/cpp/aspose.font.renderingpath/curveto/get_x2/

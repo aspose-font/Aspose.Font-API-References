@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Xml::XmlReaderSettings::Reset"
-linktitle: "إعادة تعيين"
+linktitle: "Reset"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReaderSettings::Reset. تعيد تعيين أعضاء فئة الإعدادات إلى قيمها الافتراضية في C++."
+description: "طريقة System::Xml::XmlReaderSettings::Reset. تُعيد تعيين أعضاء فئة الإعدادات إلى قيمها الافتراضية في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.xml/xmlreadersettings/reset/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreadersettings/reset/
 ## XmlReaderSettings::Reset method
 
 
-يعيد ضبط أعضاء فئة الإعدادات إلى القيم الافتراضية.
+يعيد ضبط أعضاء فئة الإعدادات إلى قيمها الافتراضية.
 
 ```cpp
 void System::Xml::XmlReaderSettings::Reset()

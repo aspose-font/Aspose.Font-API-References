@@ -4,7 +4,7 @@ linktitle: "System::Net::Security"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser l'espace de noms System::Net::Security en C++."
 type: docs
-weight: 5100
+weight: 5500
 url: /fr/cpp/system.net.security/
 ---
 
@@ -14,15 +14,15 @@ url: /fr/cpp/system.net.security/
 
 | Classe | Description |
 | --- | --- |
-| [AuthenticatedStream](./authenticatedstream/) | Contient les méthodes permettant de transmettre des informations d'identification à travers un flux. |
-| [SslStream](./sslstream/) | Un flux qui utilise le protocole SSL pour authentifier le serveur et éventuellement le client. |
+| [AuthenticatedStream](./authenticatedstream/) | Contient les méthodes permettant de transmettre des informations d'identification à travers un flux. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../system/smartptr/) et utilisez ce pointeur pour la transmettre aux fonctions en tant qu'argument. |
+| [SslStream](./sslstream/) | Un flux qui utilise le protocole SSL pour authentifier le serveur et, éventuellement, le client. |
 ## Enums
 
 | Énumération | Description |
 | --- | --- |
 | [AuthenticationLevel](./authenticationlevel/) | Drapeaux d'authentification spécifiques à WebRequest. |
 | [EncryptionPolicy](./encryptionpolicy/) | Énumère les politiques de chiffrement. |
-| [SslPolicyErrors](./sslpolicyerrors/) | Énumère les erreurs de politique SSL. |
+| [SslPolicyErrors](./sslpolicyerrors/) | Énumère les erreurs de politique de SSL. |
 ## Typedefs
 
 | Typedef | Description |

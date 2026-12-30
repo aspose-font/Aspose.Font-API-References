@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocumentType::get_PublicId-Methode"
+title: "System::Xml::XmlDocumentType::get_PublicId Methode"
 linktitle: "get_PublicId"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlDocumentType::get_PublicId-Methode. Gibt den Wert des öffentlichen Identifikators in der DOCTYPE‑Deklaration in C++ zurück."
+description: "System::Xml::XmlDocumentType::get_PublicId Methode. Gibt den Wert des öffentlichen Identifikators in der DOCTYPE-Deklaration zurück in C++."
 type: docs
 weight: 900
 url: /de/cpp/system.xml/xmldocumenttype/get_publicid/
@@ -19,7 +19,7 @@ String System::Xml::XmlDocumentType::get_PublicId()
 
 ### ReturnValue
 
-Der öffentliche Identifikator in der DOCTYPE. Wenn kein öffentlicher Identifikator vorhanden ist, wird **nullptr** zurückgegeben.
+Der öffentliche Identifikator im DOCTYPE. Wenn kein öffentlicher Identifikator vorhanden ist, wird **nullptr** zurückgegeben.
 
 ## Siehe auch
 

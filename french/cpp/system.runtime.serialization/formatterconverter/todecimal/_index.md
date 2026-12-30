@@ -29,7 +29,6 @@ La valeur convertie.
 
 * Class [Decimal](../../../system/decimal/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

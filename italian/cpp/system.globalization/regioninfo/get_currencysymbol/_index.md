@@ -2,7 +2,7 @@
 title: "System::Globalization::RegionInfo::get_CurrencySymbol metodo"
 linktitle: "get_CurrencySymbol"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::RegionInfo::get_CurrencySymbol metodo. Restituisce il simbolo di valuta in C++."
+description: "System::Globalization::RegionInfo::get_CurrencySymbol metodo. Ottiene il simbolo di valuta in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.globalization/regioninfo/get_currencysymbol/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/regioninfo/get_currencysymbol/
 ## RegionInfo::get_CurrencySymbol method
 
 
-Ottiene il simbolo della valuta.
+Restituisce il simbolo della valuta.
 
 ```cpp
 virtual String System::Globalization::RegionInfo::get_CurrencySymbol() const
@@ -19,7 +19,7 @@ virtual String System::Globalization::RegionInfo::get_CurrencySymbol() const
 
 ### ReturnValue
 
-Simbolo di valuta.
+Simbolo della valuta.
 
 ## Vedi anche
 

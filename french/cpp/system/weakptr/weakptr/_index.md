@@ -19,15 +19,14 @@ template<class Q,typename> System::WeakPtr<T>::WeakPtr(const SmartPtr<Q> &x)
 
 | Paramètre | Description |
 | --- | --- |
-| Q | Type pointé du pointeur source. |
+| Q | Type pointee du pointeur source. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| x | const SmartPtr\<Q\>\& | Pointeur à partir duquel copier la valeur pointée. |
+| x | const SmartPtr\<Q\>\& | Pointeur depuis lequel copier la valeur du pointee. |
 
 ## Voir aussi
 
-* Class [SmartPtr](../../smartptr/)
 * Class [WeakPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,7 +42,7 @@ System::WeakPtr<T>::WeakPtr(const SmartPtr_ &ptr)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| ptr | const SmartPtr_\& | Pointeur à partir duquel copier la valeur pointée. |
+| ptr | const SmartPtr_\& | Pointeur depuis lequel copier la valeur du pointee. |
 
 ## Voir aussi
 
@@ -63,15 +62,14 @@ template<class Q,typename> System::WeakPtr<T>::WeakPtr(const WeakPtr<Q> &x)
 
 | Paramètre | Description |
 | --- | --- |
-| Q | Type du pointeur source. |
+| Q | Type pointeur source. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| x | const WeakPtr\<Q\>\& | Pointeur à partir duquel copier la valeur pointée. |
+| x | const WeakPtr\<Q\>\& | Pointeur depuis lequel copier la valeur du pointee. |
 
 ## Voir aussi
 
-* Class [WeakPtr](../)
 * Class [WeakPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -87,7 +85,7 @@ System::WeakPtr<T>::WeakPtr(const WeakPtr_ &ptr)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| ptr | const WeakPtr_\& | Pointeur à partir duquel copier la valeur pointée. |
+| ptr | const WeakPtr_\& | Pointeur depuis lequel copier la valeur du pointee. |
 
 ## Voir aussi
 
@@ -98,7 +96,7 @@ System::WeakPtr<T>::WeakPtr(const WeakPtr_ &ptr)
 ## WeakPtr::WeakPtr(Pointee_ *) constructor
 
 
-Crée un pointeur faible vers l'objet donné.
+Crée un pointeur faible vers l''objet donné.
 
 ```cpp
 System::WeakPtr<T>::WeakPtr(Pointee_ *object)
@@ -127,7 +125,7 @@ System::WeakPtr<T>::WeakPtr(SmartPtr_ &&x)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| x | SmartPtr_\&& | Pointeur à partir duquel déplacer la valeur pointée. |
+| x | SmartPtr_\&& | Pointeur depuis lequel déplacer la valeur pointée. |
 
 ## Voir aussi
 

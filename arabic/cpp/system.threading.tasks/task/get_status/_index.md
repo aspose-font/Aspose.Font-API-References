@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::Tasks::Task::get_Status method"
+title: "طريقة System::Threading::Tasks::Task::get_Status"
 linktitle: "get_Status"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Tasks::Task::get_Status method. يحصل على الحالة الحالية للمهمة في C++."
+description: "طريقة System::Threading::Tasks::Task::get_Status. يحصل على الحالة الحالية للمهمة في C++."
 type: docs
-weight: 1800
+weight: 1900
 url: /ar/cpp/system.threading.tasks/task/get_status/
 ---
 ## Task::get_Status method

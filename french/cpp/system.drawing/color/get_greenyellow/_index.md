@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Drawing::Color::get_GreenYellow"
-linktitle: "obtenir_VertJaune"
+linktitle: "get_GreenYellow"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Drawing::Color::get_GreenYellow. Retourne une couleur dont la valeur ARGB en notation hexadécimale est #FFADFF2F en C++."
 type: docs
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_GreenYellow()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -4,7 +4,7 @@ linktitle: "RemoveAt"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::Generic::IList::RemoveAt metodo. Rimuove l'elemento all'indice specificato in C++."
 type: docs
-weight: 600
+weight: 700
 url: /it/cpp/system.collections.generic/ilist/removeat/
 ---
 ## IList::RemoveAt method
@@ -19,7 +19,7 @@ virtual void System::Collections::Generic::IList<T>::RemoveAt(int index)=0
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice per rimuovere l'elemento. |
+| index | int | [Index](../../../system/index/) per rimuovere l'elemento a |
 
 ## Vedi anche
 

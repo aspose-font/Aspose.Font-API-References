@@ -2,7 +2,7 @@
 title: "System::Net::IPEndPoint::IPv6Any Feld"
 linktitle: "IPv6Any"
 second_title: "Aspose.Font für C++"
-description: "System::Net::IPEndPoint::IPv6Any Feld. Der Endpunkt für jede IPv6-Adresse und jeden Port in C++."
+description: "System::Net::IPEndPoint::IPv6Any Feld. Der Endpunkt für jede IPv6‑Adresse und jeden Port in C++."
 type: docs
 weight: 1400
 url: /de/cpp/system.net/ipendpoint/ipv6any/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/ipendpoint/ipv6any/
 ## IPv6Any field
 
 
-Der Endpunkt für jede IPv6-Adresse und jeden Port.
+Der Endpunkt für jede IPv6‑Adresse und jeden Port.
 
 ```cpp
 static System::SharedPtr<IPEndPoint> System::Net::IPEndPoint::IPv6Any

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::RSA::ExportParameters"
+title: "System::Security::Cryptography::RSA::ExportParameters طريقة"
 linktitle: "ExportParameters"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::RSA::ExportParameters. تصدّر جميع المعلمات في C++."
+description: "System::Security::Cryptography::RSA::ExportParameters طريقة. يصدر جميع المعلمات في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.security.cryptography/rsa/exportparameters/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/rsa/exportparameters/
 ## RSA::ExportParameters method
 
 
-يصدّر جميع المعلمات.
+تصدير جميع المعلمات.
 
 ```cpp
 virtual RSAParameters System::Security::Cryptography::RSA::ExportParameters(bool include_private_parameters)=0

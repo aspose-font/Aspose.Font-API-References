@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/stream/ptr/
 ## Ptr typedef
 
 
-Псевдоним для shared pointer на этот класс.
+Псевдоним для shared pointer к этому классу.
 
 ```cpp
 typedef SharedPtr<Stream> System::IO::Stream::Ptr

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Drawing2D::GraphicsPath::AddEllipse"
+title: "System::Drawing::Drawing2D::GraphicsPath::AddEllipse طريقة"
 linktitle: "AddEllipse"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Drawing2D::GraphicsPath::AddEllipse. تضيف القطع الناقص المحدد إلى المسار الممثل بالكائن الحالي في C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::AddEllipse طريقة. يضيف القطع الناقص المحدد إلى المسار الممثل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.drawing.drawing2d/graphicspath/addellipse/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/graphicspath/addellipse/
 ## GraphicsPath::AddEllipse(const Rectangle\&) method
 
 
-يضيف القطع الناقص المحدد إلى المسار الممثل بواسطة الكائن الحالي.
+يضيف الشكل البيضاوي المحدد إلى المسار الممثل بواسطة الكائن الحالي.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddEllipse(const Rectangle &rect)
@@ -30,7 +30,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddEllipse(const Rectangle &rect)
 ## GraphicsPath::AddEllipse(const RectangleF\&) method
 
 
-يضيف القطع الناقص المحدد إلى المسار الممثل بواسطة الكائن الحالي.
+يضيف الشكل البيضاوي المحدد إلى المسار الممثل بواسطة الكائن الحالي.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddEllipse(const RectangleF &rect)
@@ -50,7 +50,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddEllipse(const RectangleF &rect
 ## GraphicsPath::AddEllipse(float, float, float, float) method
 
 
-يضيف القطع الناقص المحدد إلى المسار الممثل بواسطة الكائن الحالي.
+يضيف الشكل البيضاوي المحدد إلى المسار الممثل بواسطة الكائن الحالي.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddEllipse(float x, float y, float width, float height)
@@ -59,10 +59,10 @@ void System::Drawing::Drawing2D::GraphicsPath::AddEllipse(float x, float y, floa
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| x | float | الإحداثي X للزاوية العلوية اليسرى للمستطيل الذي يحد القطع الناقص المراد إضافته |
-| y | float | الإحداثي Y للزاوية العلوية اليسرى للمستطيل الذي يحد القطع الناقص المراد إضافته |
-| العرض | float | العرض للزاوية العلوية اليسرى للمستطيل الذي يحد القطع الناقص المراد إضافته |
-| الارتفاع | float | الارتفاع للزاوية العلوية اليسرى للمستطيل الذي يحد القطع الناقص المراد إضافته |
+| x | float | إحداثي X للزاوية العلوية اليسرى للمستطيل الذي يحد القطع الناقص المراد إضافته |
+| y | float | إحداثي Y للزاوية العلوية اليسرى للمستطيل الذي يحد القطع الناقص المراد إضافته |
+| العرض | float | عرض المستطيل الذي يحد القطع الناقص المراد إضافته |
+| الارتفاع | float | ارتفاع المستطيل الذي يحد القطع الناقص المراد إضافته |
 
 ## انظر أيضًا
 
@@ -72,7 +72,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddEllipse(float x, float y, floa
 ## GraphicsPath::AddEllipse(int, int, int, int) method
 
 
-يضيف القطع الناقص المحدد إلى المسار الممثل بواسطة الكائن الحالي.
+يضيف الشكل البيضاوي المحدد إلى المسار الممثل بواسطة الكائن الحالي.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddEllipse(int x, int y, int width, int height)
@@ -81,10 +81,10 @@ void System::Drawing::Drawing2D::GraphicsPath::AddEllipse(int x, int y, int widt
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| x | int | الإحداثي X للزاوية العلوية اليسرى للمستطيل الذي يحد القطع الناقص المراد إضافته |
-| y | int | الإحداثي Y للزاوية العلوية اليسرى للمستطيل الذي يحد القطع الناقص المراد إضافته |
-| العرض | int | العرض للزاوية العلوية اليسرى للمستطيل الذي يحد القطع الناقص المراد إضافته |
-| الارتفاع | int | الارتفاع للزاوية العلوية اليسرى للمستطيل الذي يحد القطع الناقص المراد إضافته |
+| x | int | إحداثي X للزاوية العلوية اليسرى للمستطيل الذي يحد القطع الناقص المراد إضافته |
+| y | int | إحداثي Y للزاوية العلوية اليسرى للمستطيل الذي يحد القطع الناقص المراد إضافته |
+| العرض | int | عرض المستطيل الذي يحد القطع الناقص المراد إضافته |
+| الارتفاع | int | ارتفاع المستطيل الذي يحد القطع الناقص المراد إضافته |
 
 ## انظر أيضًا
 

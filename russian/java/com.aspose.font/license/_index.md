@@ -1,9 +1,9 @@
 ---
 title: "Лицензия"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Предоставляет методы лицензирования компонента."
 type: docs
-weight: 58
+weight: 61
 url: /ru/java/com.aspose.font/license/
 ---
 **Inheritance:**
@@ -17,7 +17,7 @@ public class License
 В этом примере будет предпринята попытка найти файл лицензии с именем MyLicense.lic в папке, содержащей компонент, в папке, содержащей вызывающую сборку, в папке входной сборки, а затем во встроенных ресурсах вызывающей сборки.
 
 License license = new License();
-license.setLicense(\"MyLicense.lic\");
+license.setLicense("MyLicense.lic");
 ## Конструкторы
 
 | Конструктор | Описание |
@@ -49,7 +49,7 @@ public License()
 В этом примере будет предпринята попытка найти файл лицензии с именем MyLicense.lic в папке, содержащей компонент, в папке, содержащей вызывающую сборку, в папке входной сборки, а затем во встроенных ресурсах вызывающей сборки.
 
 License license = new License();
-license.setLicense(\"MyLicense.lic\");
+license.setLicense("MyLicense.lic");
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -139,12 +139,12 @@ public void setLicense(String licenseName)
 В этом примере будет предпринята попытка найти файл лицензии с именем MyLicense.lic в папке, содержащей компонент, в папке, содержащей вызывающую сборку, в папке входной сборки, а затем во встроенных ресурсах вызывающей сборки.
 
 License license = new License();
-license.setLicense(\"MyLicense.lic\");
+license.setLicense("MyLicense.lic");
 
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| licenseName | java.lang.String | Может быть полным или коротким именем файла, или именем встроенного ресурса. Используйте пустую строку, чтобы переключиться в режим оценки. |
+| licenseName | java.lang.String | Может быть полным или коротким именем файла или именем встроенного ресурса. Используйте пустую строку, чтобы переключиться в режим оценки. |
 
 ### toString() {#toString--}
 ```

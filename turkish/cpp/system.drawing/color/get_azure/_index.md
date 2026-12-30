@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::get_Azure metodu"
+title: "System::Drawing::Color::get_Azure yöntemi"
 linktitle: "get_Azure"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_Azure metodu. ARGB değeri onaltılık gösterimde #FFF0FFFF olan bir renk döndürür C++'da."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_Azure metodu. C++'da onaltılık gösterimde ARGB değeri #FFF0FFFF olan bir renk döndürür."
 type: docs
 weight: 2600
 url: /tr/cpp/system.drawing/color/get_azure/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/color/get_azure/
 ## Color::get_Azure method
 
 
-ARGB değeri onaltılık gösterimde #FFF0FFFF olan bir rengi döndürür.
+Onaltılık gösterimde ARGB değeri #FFF0FFFF olan bir renk döndürür.
 
 ```cpp
 static Color System::Drawing::Color::get_Azure()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Azure()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

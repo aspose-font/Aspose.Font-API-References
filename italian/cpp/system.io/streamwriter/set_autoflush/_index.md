@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StreamWriter::set_AutoFlush metodo"
+title: "Metodo System::IO::StreamWriter::set_AutoFlush"
 linktitle: "set_AutoFlush"
 second_title: "Aspose.Font per C++"
-description: "System::IO::StreamWriter::set_AutoFlush metodo. Restituisce un valore che specifica se lo StreamWriter deve svuotare i dati nello stream sottostante ogni volta che il metodo StreamWriter::Write viene chiamato in C++."
+description: "Metodo System::IO::StreamWriter::set_AutoFlush. Restituisce un valore che specifica se lo StreamWriter deve svuotare i dati nello stream sottostante ogni volta che viene chiamato il metodo StreamWriter::Write in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.io/streamwriter/set_autoflush/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/streamwriter/set_autoflush/
 ## StreamWriter::set_AutoFlush method
 
 
-Restituisce un valore che specifica se il [StreamWriter](../) deve svuotare i dati nello stream sottostante ogni volta che il metodo [StreamWriter::Write](../write/) viene chiamato.
+Restituisce un valore che specifica se il [StreamWriter](../) deve svuotare i dati nello stream sottostante ogni volta che viene chiamato il metodo [StreamWriter::Write](../write/).
 
 ```cpp
 void System::IO::StreamWriter::set_AutoFlush(bool value)

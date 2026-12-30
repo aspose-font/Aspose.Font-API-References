@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::ObjectModel::Collection::get_Items"
 linktitle: "get_Items"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::ObjectModel::Collection::get_Items. مُستخرج بنية البيانات الداخلية في C++."
+description: "طريقة System::Collections::ObjectModel::Collection::get_Items. وصول إلى بنية البيانات الداخلية في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.collections.objectmodel/collection/get_items/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.objectmodel/collection/get_items/
 ## Collection::get_Items() method
 
 
-مُستَخدِم بنية البيانات الداخلية.
+مستخرج بنية البيانات الداخلية.
 
 ```cpp
 SharedPtr<Generic::IList<T>> System::Collections::ObjectModel::Collection<T>::get_Items()
@@ -31,7 +31,7 @@ SharedPtr<Generic::IList<T>> System::Collections::ObjectModel::Collection<T>::ge
 ## Collection::get_Items() const method
 
 
-مُستَخدِم بنية البيانات الداخلية.
+مستخرج بنية البيانات الداخلية.
 
 ```cpp
 const Generic::ListPtr<T> System::Collections::ObjectModel::Collection<T>::get_Items() const

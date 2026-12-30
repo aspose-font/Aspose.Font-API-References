@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Linq::Enumerable::Empty"
+title: "System::Linq::Enumerable::Empty metodo"
 linktitle: "Vuoto"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Linq::Enumerable::Empty. Restituisce un oggetto IEnumerable vuoto in C++."
+description: "System::Linq::Enumerable::Empty metodo. Restituisce un oggetto IEnumerable vuoto in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.linq/enumerable/empty/

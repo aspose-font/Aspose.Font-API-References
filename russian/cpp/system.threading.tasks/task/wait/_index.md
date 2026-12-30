@@ -1,10 +1,10 @@
 ---
 title: "System::Threading::Tasks::Task::Wait метод"
-linktitle: "Ждать"
+linktitle: "Ожидание"
 second_title: "Aspose.Font для C++"
 description: "System::Threading::Tasks::Task::Wait метод. Ожидает завершения задачи в C++."
 type: docs
-weight: 2500
+weight: 2600
 url: /ru/cpp/system.threading.tasks/task/wait/
 ---
 ## Task::Wait() method

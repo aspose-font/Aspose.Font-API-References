@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509ChainStatus::get_StatusInformation méthode"
+title: "méthode get_StatusInformation de System::Security::Cryptography::X509Certificates::X509ChainStatus"
 linktitle: "get_StatusInformation"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode get_StatusInformation de la classe System::Security::Cryptography::X509Certificates::X509ChainStatus en C++."

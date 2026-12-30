@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfheadtable/get_glyphdataformat/
 ## TtfHeadTable::get_GlyphDataFormat method
 
 
-Restituisce int16 glyphDataFormat 0 per il formato corrente.
+Ottiene int16 glyphDataFormat 0 per il formato corrente.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfHeadTable::get_GlyphDataFormat() const

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Diagnostics::TraceListener::WriteLine"
+title: "System::Diagnostics::TraceListener::WriteLine طريقة"
 linktitle: "WriteLine"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Diagnostics::TraceListener::WriteLine. يكتب سطرًا إلى المصحح في C++."
+description: "System::Diagnostics::TraceListener::WriteLine طريقة. يكتب سطرًا إلى المصحّح في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.diagnostics/tracelistener/writeline/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.diagnostics/tracelistener/writeline/
 ## TraceListener::WriteLine method
 
 
-يكتب سطرًا إلى المصحّح.
+يكتب سطرًا إلى المصحح.
 
 ```cpp
 virtual void System::Diagnostics::TraceListener::WriteLine(System::String message)
@@ -19,7 +19,7 @@ virtual void System::Diagnostics::TraceListener::WriteLine(System::String messag
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رسالة | System::String | رسالة للكتابة. |
+| message | System::String | رسالة للكتابة. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "Champ Aspose::Font::AssemblyConstants::Version"
+title: "Aspose::Font::AssemblyConstants::Version champ"
 linktitle: "Version"
 second_title: "Aspose.Font pour C++"
-description: "Champ Aspose::Font::AssemblyConstants::Version. La version de l'assembly en C++."
+description: "Aspose::Font::AssemblyConstants::Version champ. La version de l'assembly en C++."
 type: docs
 weight: 700
 url: /fr/cpp/aspose.font/assemblyconstants/version/

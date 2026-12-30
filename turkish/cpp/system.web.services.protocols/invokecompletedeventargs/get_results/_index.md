@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::InvokeCompletedEventArgs::get_Results metodu"
+title: "System::Web::Services::Protocols::InvokeCompletedEventArgs::get_Results method"
 linktitle: "get_Results"
-second_title: "Aspose.Font için C++"
-description: "System::Web::Services::Protocols::InvokeCompletedEventArgs::get_Results metodu. C++'ta asenkron işlem sonuçlarının bir koleksiyonunu döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Web::Services::Protocols::InvokeCompletedEventArgs::get_Results yöntemi. C++'ta asenkron işlem sonuçlarının bir koleksiyonunu döndürür."
 type: docs
 weight: 200
 url: /tr/cpp/system.web.services.protocols/invokecompletedeventargs/get_results/
@@ -25,7 +25,6 @@ Asenkron işlem sonuçlarının bir koleksiyonu.
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [InvokeCompletedEventArgs](../)
 * Namespace [System::Web::Services::Protocols](../../)
 * Library [Aspose.Font for C++](../../../)

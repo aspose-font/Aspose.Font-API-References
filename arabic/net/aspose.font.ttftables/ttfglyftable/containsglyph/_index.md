@@ -8,7 +8,7 @@ url: /ar/net/aspose.font.ttftables/ttfglyftable/containsglyph/
 ---
 ## TtfGlyfTable.ContainsGlyph method
 
-تُعيد true إذا كان الجدول يحتوي على glyph بالـ glyphIndex
+يرجع true إذا كان الجدول يحتوي على glyph مع glyphIndex.
 
 ```csharp
 public virtual bool ContainsGlyph(int glyphIndex)
@@ -20,9 +20,9 @@ public virtual bool ContainsGlyph(int glyphIndex)
 
 ### قيمة الإرجاع
 
-True إذا كان الجدول يحتوي على glyph للفهارس المحددة، false غير ذلك.
+True إذا كان الجدول يحتوي على glyph للمؤشر المحدد، false خلاف ذلك.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfGlyfTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

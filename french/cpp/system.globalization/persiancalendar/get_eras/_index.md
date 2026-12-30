@@ -2,7 +2,7 @@
 title: "System::Globalization::PersianCalendar::get_Eras méthode"
 linktitle: "get_Eras"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::PersianCalendar::get_Eras méthode. Obtient la liste des ères existantes dans le calendrier en C++."
+description: "System::Globalization::PersianCalendar::get_Eras méthode. Récupère la liste des ères existantes dans le calendrier en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.globalization/persiancalendar/get_eras/

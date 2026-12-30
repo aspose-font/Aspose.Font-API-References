@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::get_IsNode méthode"
-linktitle: "obtenir_EstNœud"
+title: "Méthode System::Xml::XPath::XPathNavigator::get_IsNode"
+linktitle: "get_IsNode"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XPath::XPathNavigator::get_IsNode méthode. Retourne une valeur indiquant si le nœud actuel représente un nœud XPath en C++."
+description: "Méthode System::Xml::XPath::XPathNavigator::get_IsNode. Retourne une valeur indiquant si le nœud actuel représente un nœud XPath en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system.xml.xpath/xpathnavigator/get_isnode/

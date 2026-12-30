@@ -2,7 +2,7 @@
 title: "System::Xml::Xsl::XslTransform::set_XmlResolver Methode"
 linktitle: "set_XmlResolver"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Xsl::XslTransform::set_XmlResolver Methode. Legt den XmlResolver fest, der verwendet wird, um externe Ressourcen aufzulösen, wenn die XslTransform::Transform-Methode in C++ aufgerufen wird."
+description: "System::Xml::Xsl::XslTransform::set_XmlResolver Methode. Legt den XmlResolver fest, der zum Auflösen externer Ressourcen verwendet wird, wenn die XslTransform::Transform Methode in C++ aufgerufen wird."
 type: docs
 weight: 300
 url: /de/cpp/system.xml.xsl/xsltransform/set_xmlresolver/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xsl/xsltransform/set_xmlresolver/
 ## XslTransform::set_XmlResolver method
 
 
-Legt den [XmlResolver](../../../system.xml/xmlresolver/) fest, der verwendet wird, um externe Ressourcen aufzulösen, wenn die [XslTransform::Transform](../transform/) Methode aufgerufen wird.
+Legt den [XmlResolver](../../../system.xml/xmlresolver/) fest, der zum Auflösen externer Ressourcen verwendet wird, wenn die [XslTransform::Transform](../transform/) Methode aufgerufen wird.
 
 ```cpp
 void System::Xml::Xsl::XslTransform::set_XmlResolver(const SharedPtr<System::Xml::XmlResolver> &value)

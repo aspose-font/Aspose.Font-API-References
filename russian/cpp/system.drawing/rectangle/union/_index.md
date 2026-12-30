@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Rectangle::Union метод"
+title: "Метод System::Drawing::Rectangle::Union"
 linktitle: "Union"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Rectangle::Union метод. Возвращает прямоугольник, являющийся результатом объединения указанных прямоугольников в C++."
+description: "Метод System::Drawing::Rectangle::Union. Возвращает прямоугольник, являющийся результатом объединения указанных прямоугольников, в C++."
 type: docs
 weight: 3400
 url: /ru/cpp/system.drawing/rectangle/union/
@@ -28,7 +28,6 @@ static Rectangle System::Drawing::Rectangle::Union(const Rectangle &a, const Rec
 
 ## См. также
 
-* Class [Rectangle](../)
 * Class [Rectangle](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

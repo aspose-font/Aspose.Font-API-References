@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::get_LocalName méthode"
+title: "System::Xml::XmlValidatingReader::get_LocalName method"
 linktitle: "get_LocalName"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlValidatingReader::get_LocalName méthode. Renvoie le nom local du nœud actuel en C++."
+description: "System::Xml::XmlValidatingReader::get_LocalName method. Retourne le nom local du nœud actuel en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.xml/xmlvalidatingreader/get_localname/

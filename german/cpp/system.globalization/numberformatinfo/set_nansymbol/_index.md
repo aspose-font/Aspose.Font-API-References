@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::set_NaNSymbol Methode"
 linktitle: "set_NaNSymbol"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::NumberFormatInfo::set_NaNSymbol Methode. Legt das Not-a-Number‑Symbol in C++ fest."
+description: "System::Globalization::NumberFormatInfo::set_NaNSymbol Methode. Legt das Not-a-Number Symbol in C++ fest."
 type: docs
 weight: 4100
 url: /de/cpp/system.globalization/numberformatinfo/set_nansymbol/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/set_nansymbol/
 ## NumberFormatInfo::set_NaNSymbol method
 
 
-Legt das Symbol für Nicht‑eine‑Zahl fest.
+Legt das NaN‑Symbol fest.
 
 ```cpp
 void System::Globalization::NumberFormatInfo::set_NaNSymbol(const String &value)

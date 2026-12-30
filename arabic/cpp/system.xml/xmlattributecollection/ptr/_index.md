@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlAttributeCollection::Ptr تعريف نوع"
+title: "System::Xml::XmlAttributeCollection::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font لـ C++"
 description: "System::Xml::XmlAttributeCollection::Ptr typedef. اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة في C++."
@@ -10,10 +10,10 @@ url: /ar/cpp/system.xml/xmlattributecollection/ptr/
 ## Ptr typedef
 
 
-اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة.
+اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة.
 
 ```cpp
-using System::Xml::XmlAttributeCollection::Ptr =  SharedPtr<XmlAttributeCollection>
+using System::Xml::XmlAttributeCollection::Ptr = SharedPtr<XmlAttributeCollection>
 ```
 
 ## انظر أيضًا

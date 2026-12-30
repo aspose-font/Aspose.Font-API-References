@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::SymmetricAlgorithm::set_IV Methode"
 linktitle: "set_IV"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::set_IV Methode. Legt den Anfangswert der kryptografischen Operation in C++ fest."
+description: "System::Security::Cryptography::SymmetricAlgorithm::set_IV Methode. Legt den Initialwert der kryptografischen Operation in C++ fest."
 type: docs
 weight: 1400
 url: /de/cpp/system.security.cryptography/symmetricalgorithm/set_iv/
@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::SymmetricAlgorithm::set_IV(System::
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | System::ArrayPtr\<uint8_t\> | Zu setzender Anfangswert. |
+| Wert | System::ArrayPtr\<uint8_t\> | Zu setzender Initialwert. |
 
 ## Siehe auch
 

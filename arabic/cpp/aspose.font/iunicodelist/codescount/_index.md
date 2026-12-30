@@ -2,7 +2,7 @@
 title: "Aspose::Font::IUnicodeList::CodesCount طريقة"
 linktitle: "CodesCount"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة CodesCount في فئة Aspose::Font::IUnicodeList بلغة C++."
+description: "كيفية استخدام طريقة CodesCount في فئة Aspose::Font::IUnicodeList في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font/iunicodelist/codescount/
@@ -13,7 +13,7 @@ url: /ar/cpp/aspose.font/iunicodelist/codescount/
 
 
 ```cpp
-virtual int32_t Aspose::Font::IUnicodeList::CodesCount(System::String name)=0
+virtual int32_t Aspose::Font::IUnicodeList::CodesCount(const System::String &name)=0
 ```
 
 ## انظر أيضًا

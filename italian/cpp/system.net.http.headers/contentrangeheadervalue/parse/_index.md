@@ -28,7 +28,6 @@ Un'istanza della classe [ContentRangeHeaderValue](../).
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ContentRangeHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [ContentRangeHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

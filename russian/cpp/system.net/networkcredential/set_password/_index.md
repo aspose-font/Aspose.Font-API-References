@@ -1,8 +1,8 @@
 ---
-title: "System::Net::NetworkCredential::set_Password метод"
+title: "System::Net::NetworkCredential::set_Password method"
 linktitle: "set_Password"
 second_title: "Aspose.Font для C++"
-description: "System::Net::NetworkCredential::set_Password метод. Устанавливает пароль в C++."
+description: "System::Net::NetworkCredential::set_Password method. Устанавливает пароль в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.net/networkcredential/set_password/
@@ -19,7 +19,7 @@ void System::Net::NetworkCredential::set_Password(String value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Пароль для установки. |
+| value | Строка | Пароль для установки. |
 
 ## См. также
 

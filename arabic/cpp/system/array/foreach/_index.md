@@ -1,16 +1,16 @@
 ---
-title: "System::Array::ForEach method"
+title: "طريقة System::Array::ForEach"
 linktitle: "ForEach"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Array::ForEach. تنفّذ الإجراء المحدد على كل عنصر من المصفوفة المحددة في C++."
+description: "طريقة System::Array::ForEach. تُجري الإجراء المحدد على كل عنصر من المصفوفة المحددة في C++."
 type: docs
-weight: 5400
+weight: 5600
 url: /ar/cpp/system/array/foreach/
 ---
 ## Array::ForEach method
 
 
-ينفّذ الإجراء المحدد على كل عنصر من المصفوفة المحددة.
+ينفذ الإجراء المحدد على كل عنصر من المصفوفة المحددة.
 
 ```cpp
 static void System::Array<T>::ForEach(const ArrayPtr<T> &arr, System::Action<T> action)
@@ -20,7 +20,7 @@ static void System::Array<T>::ForEach(const ArrayPtr<T> &arr, System::Action<T> 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | arr | const ArrayPtr\<T\>\& | المصفوفة الهدف |
-| action | System::Action\<T\> | الإجراء الذي يُنفّذ على كل عنصر من المصفوفة |
+| action | System::Action\<T\> | الإجراء الذي يجب تنفيذه على كل عنصر في المصفوفة |
 
 ## انظر أيضًا
 

@@ -1,10 +1,10 @@
 ---
-title: "System::Console::SetIn-Methode"
+title: "System::Console::SetIn Methode"
 linktitle: "SetIn"
 second_title: "Aspose.Font für C++"
-description: "System::Console::SetIn-Methode. Setzt die In-Eigenschaft auf das angegebene TextReader-Objekt in C++."
+description: "System::Console::SetIn Methode. Setzt die In-Eigenschaft auf das angegebene TextReader-Objekt in C++."
 type: docs
-weight: 800
+weight: 900
 url: /de/cpp/system/console/setin/
 ---
 ## Console::SetIn method

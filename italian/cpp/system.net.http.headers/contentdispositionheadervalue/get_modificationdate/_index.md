@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/contentdispositionheadervalue/get_modificat
 ## ContentDispositionHeaderValue::get_ModificationDate method
 
 
-Restituisce la data di modifica del file.
+Ottiene la data di modifica del file.
 
 ```cpp
 Nullable<DateTimeOffset> System::Net::Http::Headers::ContentDispositionHeaderValue::get_ModificationDate()

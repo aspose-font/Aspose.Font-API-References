@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::Ttf::TtfFontMetrics::set_UnitsPerEM طريقة"
+title: "Aspose::Font::Ttf::TtfFontMetrics::set_UnitsPerEM method"
 linktitle: "set_UnitsPerEM"
 second_title: "Aspose.Font لـ C++"
 description: "Aspose::Font::Ttf::TtfFontMetrics::set_UnitsPerEM طريقة. يحصل على قيمة UnitsPerEM في C++."

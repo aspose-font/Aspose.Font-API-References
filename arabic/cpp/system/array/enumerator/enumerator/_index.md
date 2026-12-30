@@ -1,8 +1,8 @@
 ---
-title: "System::Array::Enumerator::Enumerator منشئ"
-linktitle: "المُعدِّد"
+title: "مؤشر مشترك إلى كائن [Array](../../)"
+linktitle: "Enumerator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Array::Enumerator::Enumerator منشئ. ينشئ كائن Enumerator جديد يمثل المصفوفة المحددة في C++."
+description: "طريقة System::Array::Enumerator::get_Current"
 type: docs
 weight: 100
 url: /ar/cpp/system/array/enumerator/enumerator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/array/enumerator/enumerator/
 ## Enumerator::Enumerator constructor
 
 
-ينشئ كائنًا جديدًا من [Enumerator](../) يمثل المصفوفة المحددة.
+طريقة System::Array::Enumerator::get_Current. تُرجع نسخة من العنصر الحالي في C++.
 
 ```cpp
 System::Array<T>::Enumerator::Enumerator(const SharedPtr<Array<T>> &arr)
@@ -24,7 +24,6 @@ System::Array<T>::Enumerator::Enumerator(const SharedPtr<Array<T>> &arr)
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../sharedptr/)
-* Class [Array](../../)
 * Class [Enumerator](../)
 * Class [Array](../../)
 * Namespace [System](../../../)

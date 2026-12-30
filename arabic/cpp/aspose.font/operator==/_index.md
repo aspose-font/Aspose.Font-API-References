@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::operator== method"
+title: "طريقة Aspose::Font::operator=="
 linktitle: "operator=="
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::operator== method. تنفيذ عامل المساواة في C++."
+description: "طريقة Aspose::Font::operator==. تنفيذ عامل المساواة في C++."
 type: docs
 weight: 3900
 url: /ar/cpp/aspose.font/operator==/

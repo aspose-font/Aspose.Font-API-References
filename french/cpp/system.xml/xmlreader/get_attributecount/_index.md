@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::get_AttributeCount méthode"
+title: "Méthode System::Xml::XmlReader::get_AttributeCount"
 linktitle: "get_AttributeCount"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlReader::get_AttributeCount méthode. Lorsqu'elle est substituée dans une classe dérivée, récupère le nombre d'attributs sur le nœud actuel en C++."
+description: "Méthode System::Xml::XmlReader::get_AttributeCount. Lorsqu'elle est remplacée dans une classe dérivée, obtient le nombre d'attributs sur le nœud actuel en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml/xmlreader/get_attributecount/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlreader/get_attributecount/
 ## XmlReader::get_AttributeCount method
 
 
-Lorsqu'il est remplacé dans une classe dérivée, obtient le nombre d'attributs du nœud actuel.
+Lorsqu'elle est remplacée dans une classe dérivée, obtient le nombre d'attributs du nœud actuel.
 
 ```cpp
 virtual int32_t System::Xml::XmlReader::get_AttributeCount()=0

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::HttpClient::get_MaxResponseContentBufferSize"
+title: "System::Net::Http::HttpClient::get_MaxResponseContentBufferSize طريقة"
 linktitle: "get_MaxResponseContentBufferSize"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::HttpClient::get_MaxResponseContentBufferSize. يحصل على الحد الأقصى لعدد البايتات لمحتوى الاستجابة في C++."
+description: "طريقة System::Net::Http::HttpClient::get_MaxResponseContentBufferSize. تحصل على الحد الأقصى لعدد البايتات لمحتوى الاستجابة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net.http/httpclient/get_maxresponsecontentbuffersize/

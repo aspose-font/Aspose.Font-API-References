@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Threading::Tasks::TaskScheduler::get_Id"
+title: "System::Threading::Tasks::TaskScheduler::get_Id méthode"
 linktitle: "get_Id"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Threading::Tasks::TaskScheduler::get_Id. Obtient l'ID unique pour ce TaskScheduler en C++."
+description: "System::Threading::Tasks::TaskScheduler::get_Id méthode. Obtient l'ID unique de ce TaskScheduler en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.threading.tasks/taskscheduler/get_id/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading.tasks/taskscheduler/get_id/
 ## TaskScheduler::get_Id method
 
 
-Obtient l'ID unique pour ce [TaskScheduler](../).
+Obtient l'ID unique de ce [TaskScheduler](../).
 
 ```cpp
 int32_t System::Threading::Tasks::TaskScheduler::get_Id() const
@@ -19,7 +19,7 @@ int32_t System::Threading::Tasks::TaskScheduler::get_Id() const
 
 ### ReturnValue
 
-L'ID unique pour ce [TaskScheduler](../).
+L'ID unique de ce [TaskScheduler](../).
 
 ## Voir aussi
 

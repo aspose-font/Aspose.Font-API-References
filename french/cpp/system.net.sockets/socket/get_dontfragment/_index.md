@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.sockets/socket/get_dontfragment/
 ## Socket::get_DontFragment method
 
 
-Obtient une valeur indiquant si le socket autorise la fragmentation des datagrammes IP.
+Obtient une valeur qui indique si le socket autorise la fragmentation des datagrammes IP.
 
 ```cpp
 bool System::Net::Sockets::Socket::get_DontFragment()

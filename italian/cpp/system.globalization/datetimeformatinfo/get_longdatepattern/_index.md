@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/datetimeformatinfo/get_longdatepattern/
 ## DateTimeFormatInfo::get_LongDatePattern method
 
 
-Ottiene il modello di data lunga.
+Restituisce il modello di data lunga.
 
 ```cpp
 String System::Globalization::DateTimeFormatInfo::get_LongDatePattern() const

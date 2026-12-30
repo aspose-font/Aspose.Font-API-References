@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_Name Methode"
 linktitle: "set_Name"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_Name Methode. Setzt einen Namen für einen Teil des Inhaltskörpers in C++."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_Name Methode. Legt einen Namen für einen Teil des Inhaltskörpers in C++ fest."
 type: docs
 weight: 1800
 url: /de/cpp/system.net.http.headers/contentdispositionheadervalue/set_name/

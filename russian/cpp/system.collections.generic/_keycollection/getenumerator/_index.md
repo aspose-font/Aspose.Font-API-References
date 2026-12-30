@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::_KeyCollection::GetEnumerator метод"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::_KeyCollection::GetEnumerator метод. Получает перечислитель, проходящий по ключам в C++."
+description: "System::Collections::Generic::_KeyCollection::GetEnumerator метод. Получает перечислитель, перебирающий ключи в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.collections.generic/_keycollection/getenumerator/

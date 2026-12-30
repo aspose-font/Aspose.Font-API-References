@@ -44,7 +44,7 @@ System::Collections::Generic::List<T>::List(IEnumerablePtr collection)
 ## List::List(int) constructor
 
 
-Создаёт список с предопределённой ёмкостью.
+Создаёт список с заранее определённой ёмкостью.
 
 ```cpp
 System::Collections::Generic::List<T>::List(int capacity)

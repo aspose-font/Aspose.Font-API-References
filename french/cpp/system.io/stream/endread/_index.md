@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/stream/endread/
 ## Stream::EndRead method
 
 
-Attends jusqu'à ce que l'opération de lecture asynchrone spécifiée soit terminée.
+Attend que l'opération de lecture asynchrone spécifiée se termine.
 
 ```cpp
 virtual int System::IO::Stream::EndRead(System::SharedPtr<System::IAsyncResult> asyncResult)

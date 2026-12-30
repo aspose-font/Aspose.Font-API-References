@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders فئة"
+title: "System::Net::Http::Headers::HttpRequestHeaders class"
 linktitle: "HttpRequestHeaders"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders فئة. تمثّل مجموعة رؤوس ''Request''. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders class. يمثل مجموعة رؤوس ''Request''. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject() . لا تقم بإنشاء مثيل من هذا النوع على المكدس أو باستخدام عامل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل أو أخطاء تأكيد. دائمًا قم بلف هذه الفئة في مؤشر System::SmartPtr واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.net.http.headers/httprequestheaders/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httprequestheaders/
 ## HttpRequestHeaders class
 
 
-تمثّل مجموعة رؤوس 'Request'. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
+يمثل مجموعة رؤوس 'Request'. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/) . لا تقم بإنشاء مثيل من هذا النوع على المكدس أو باستخدام عامل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل أو أخطاء تأكيد. دائمًا قم بلف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ```cpp
 class HttpRequestHeaders : public System::Net::Http::Headers::HttpHeaders
@@ -20,7 +20,7 @@ class HttpRequestHeaders : public System::Net::Http::Headers::HttpHeaders
 
 | طريقة | الوصف |
 | --- | --- |
-| [AddHeaders](./addheaders/)(System::SharedPtr\<HttpHeaders\>) override | يقوم بدمج كائن فئة HttpHeaders المحدد مع الكائن الحالي. |
+| [AddHeaders](./addheaders/)(System::SharedPtr\<HttpHeaders\>) override | يقوم بدمج مثيل HttpHeaders-class المحدد مع المثيل الحالي. |
 | static [AddKnownHeaders](./addknownheaders/)(System::SharedPtr\<Collections::Generic::HashSet\<String\>\>) | يضيف الرؤوس المعروفة إلى المجموعة المحددة. |
 | [get_Accept](./get_accept/)() | معلومات RTTI. |
 | [get_AcceptCharset](./get_acceptcharset/)() | يعيد قيمة رأس 'Accept-Charset'. |
@@ -35,40 +35,40 @@ class HttpRequestHeaders : public System::Net::Http::Headers::HttpHeaders
 | [get_ExpectContinue](./get_expectcontinue/)() | يحصل على قيمة تشير إلى ما إذا كانت قيمة رأس 'Expect' تحتوي على 'Continue'. |
 | [get_From](./get_from/)() | يحصل على قيمة رأس 'From'. |
 | [get_Host](./get_host/)() | يحصل على قيمة رأس 'Host'. |
-| [get_IfMatch](./get_ifmatch/)() | يعيد قيمة رأس 'If-Match'. |
-| [get_IfModifiedSince](./get_ifmodifiedsince/)() | يحصل على قيمة رأس 'If-Modified-Since'. |
-| [get_IfNoneMatch](./get_ifnonematch/)() | يعيد قيمة رأس 'If-None-Match'. |
-| [get_IfRange](./get_ifrange/)() | يحصل على قيمة رأس 'If-Range'. |
-| [get_IfUnmodifiedSince](./get_ifunmodifiedsince/)() | يحصل على قيمة رأس 'If-Unmodified-Since'. |
-| [get_MaxForwards](./get_maxforwards/)() | يحصل على قيمة رأس 'Max-Forwards'. |
-| [get_Pragma](./get_pragma/)() | يعيد قيمة رأس 'Pragma'. |
-| [get_ProxyAuthorization](./get_proxyauthorization/)() | يحصل على قيمة رأس 'Proxy-Authorization'. |
-| [get_Range](./get_range/)() | يحصل على قيمة رأس 'Range'. |
+| [get_IfMatch](./get_ifmatch/)() | يرجع قيمة من رأس 'If-Match'. |
+| [get_IfModifiedSince](./get_ifmodifiedsince/)() | يحصل على قيمة من رأس 'If-Modified-Since'. |
+| [get_IfNoneMatch](./get_ifnonematch/)() | يرجع قيمة من رأس 'If-None-Match'. |
+| [get_IfRange](./get_ifrange/)() | يحصل على قيمة من رأس 'If-Range'. |
+| [get_IfUnmodifiedSince](./get_ifunmodifiedsince/)() | يحصل على قيمة من رأس 'If-Unmodified-Since'. |
+| [get_MaxForwards](./get_maxforwards/)() | يحصل على قيمة من رأس 'Max-Forwards'. |
+| [get_Pragma](./get_pragma/)() | يرجع قيمة من رأس 'Pragma'. |
+| [get_ProxyAuthorization](./get_proxyauthorization/)() | يحصل على قيمة من رأس 'Proxy-Authorization'. |
+| [get_Range](./get_range/)() | يحصل على قيمة من رأس '[Range](../../system/range/)'. |
 | [get_Referrer](./get_referrer/)() | يحصل على قيمة رأس 'Referer'. |
-| [get_TE](./get_te/)() | يعيد قيمة رأس 'TE'. |
-| [get_Trailer](./get_trailer/)() | يعيد قيمة رأس 'Trailer'. |
-| [get_TransferEncoding](./get_transferencoding/)() | يعيد قيمة رأس 'Transfer-Encoding'. |
-| [get_TransferEncodingChunked](./get_transferencodingchunked/)() | يحصل على قيمة تشير إلى ما إذا كانت قيمة رأس 'Transfer-Encoding' تحتوي على 'Chunked'. |
-| [get_Upgrade](./get_upgrade/)() | يعيد قيمة رأس 'Upgrade'. |
-| [get_UserAgent](./get_useragent/)() | يعيد قيمة رأس 'User-Agent'. |
-| [get_Via](./get_via/)() | يعيد قيمة رأس 'Via'. |
-| [get_Warning](./get_warning/)() | يعيد قيمة رأس 'Warning'. |
+| [get_TE](./get_te/)() | يرجع قيمة من رأس 'TE'. |
+| [get_Trailer](./get_trailer/)() | يرجع قيمة من رأس 'Trailer'. |
+| [get_TransferEncoding](./get_transferencoding/)() | يرجع قيمة من رأس 'Transfer-Encoding'. |
+| [get_TransferEncodingChunked](./get_transferencodingchunked/)() | يحصل على قيمة تشير إلى ما إذا كان قيمة رأس 'Transfer-Encoding' تحتوي على 'Chunked'. |
+| [get_Upgrade](./get_upgrade/)() | يرجع قيمة من رأس 'Upgrade'. |
+| [get_UserAgent](./get_useragent/)() | يرجع قيمة من رأس 'User-Agent'. |
+| [get_Via](./get_via/)() | يرجع قيمة من رأس 'Via'. |
+| [get_Warning](./get_warning/)() | يرجع قيمة من رأس 'Warning'. |
 | [HttpRequestHeaders](./httprequestheaders/)() | ينشئ نسخة جديدة. |
 | [set_Authorization](./set_authorization/)(System::SharedPtr\<AuthenticationHeaderValue\>) | يضبط قيمة رأس 'Authorization'. |
 | [set_CacheControl](./set_cachecontrol/)(System::SharedPtr\<CacheControlHeaderValue\>) | يضبط قيمة رأس 'Cache-Control'. |
-| [set_ConnectionClose](./set_connectionclose/)(Nullable\<bool\>) | يضبط قيمة تشير إلى ما إذا كانت قيمة رأس 'Connection' تحتوي على 'Close'. |
+| [set_ConnectionClose](./set_connectionclose/)(Nullable\<bool\>) | يضبط قيمة تشير إلى ما إذا كان قيمة رأس 'Connection' يحتوي على 'Close'. |
 | [set_Date](./set_date/)(Nullable\<DateTimeOffset\>) | يضبط قيمة رأس 'Date'. |
-| [set_ExpectContinue](./set_expectcontinue/)(Nullable\<bool\>) | يضبط قيمة تشير إلى ما إذا كانت قيمة رأس 'Expect' تحتوي على 'Continue'. |
+| [set_ExpectContinue](./set_expectcontinue/)(Nullable\<bool\>) | يضبط قيمة تشير إلى ما إذا كان قيمة رأس 'Expect' يحتوي على 'Continue'. |
 | [set_From](./set_from/)(String) | يضبط قيمة رأس 'From'. |
 | [set_Host](./set_host/)(String) | يضبط قيمة رأس 'Host'. |
 | [set_IfModifiedSince](./set_ifmodifiedsince/)(Nullable\<DateTimeOffset\>) | يضبط قيمة رأس 'If-Modified-Since'. |
-| [set_IfRange](./set_ifrange/)(System::SharedPtr\<RangeConditionHeaderValue\>) | يضبط قيمة رأس 'If-Range'. |
-| [set_IfUnmodifiedSince](./set_ifunmodifiedsince/)(Nullable\<DateTimeOffset\>) | يضبط قيمة رأس 'If-Unmodified-Since'. |
-| [set_MaxForwards](./set_maxforwards/)(Nullable\<int32_t\>) | يضبط قيمة رأس 'Max-Forwards'. |
-| [set_ProxyAuthorization](./set_proxyauthorization/)(System::SharedPtr\<AuthenticationHeaderValue\>) | يضبط قيمة رأس 'Proxy-Authorization'. |
-| [set_Range](./set_range/)(System::SharedPtr\<RangeHeaderValue\>) | يضبط قيمة رأس 'Range'. |
+| [set_IfRange](./set_ifrange/)(System::SharedPtr\<RangeConditionHeaderValue\>) | يضبط قيمة لعنوان 'If-Range'. |
+| [set_IfUnmodifiedSince](./set_ifunmodifiedsince/)(Nullable\<DateTimeOffset\>) | يضبط قيمة لعنوان 'If-Unmodified-Since'. |
+| [set_MaxForwards](./set_maxforwards/)(Nullable\<int32_t\>) | يضبط قيمة لعنوان 'Max-Forwards'. |
+| [set_ProxyAuthorization](./set_proxyauthorization/)(System::SharedPtr\<AuthenticationHeaderValue\>) | يضبط قيمة لعنوان 'Proxy-Authorization'. |
+| [set_Range](./set_range/)(System::SharedPtr\<RangeHeaderValue\>) | يضبط قيمة لعنوان '[Range](../../system/range/)'. |
 | [set_Referrer](./set_referrer/)(System::SharedPtr\<Uri\>) | يضبط قيمة رأس 'Referer'. |
-| [set_TransferEncodingChunked](./set_transferencodingchunked/)(Nullable\<bool\>) | يضبط قيمة تشير إلى ما إذا كانت قيمة رأس 'Transfer-Encoding' تحتوي على 'Chunked'. |
+| [set_TransferEncodingChunked](./set_transferencodingchunked/)(Nullable\<bool\>) | يضبط قيمة تشير إلى ما إذا كانت قيمة عنوان 'Transfer-Encoding' تحتوي على 'Chunked'. |
 ## انظر أيضًا
 
 * Class [HttpHeaders](../httpheaders/)

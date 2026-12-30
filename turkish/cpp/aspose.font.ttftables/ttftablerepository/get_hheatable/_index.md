@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::TtfTables::TtfTableRepository::get_HheaTable metodu"
 linktitle: "get_HheaTable"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::TtfTables::TtfTableRepository::get_HheaTable metodu. C++'de hhea tablosunu alır."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::TtfTables::TtfTableRepository::get_HheaTable metodu. C++'ta hhea tablosunu alır."
 type: docs
 weight: 800
 url: /tr/cpp/aspose.font.ttftables/ttftablerepository/get_hheatable/
@@ -19,7 +19,6 @@ System::SharedPtr<TtfHheaTable> Aspose::Font::TtfTables::TtfTableRepository::get
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TtfHheaTable](../../ttfhheatable/)
 * Class [TtfTableRepository](../)
 * Namespace [Aspose::Font::TtfTables](../../)
 * Library [Aspose.Font for C++](../../../)

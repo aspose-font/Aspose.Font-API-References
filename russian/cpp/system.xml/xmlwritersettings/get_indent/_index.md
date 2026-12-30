@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlWriterSettings::get_Indent"
+title: "метод System::Xml::XmlWriterSettings::get_Indent"
 linktitle: "get_Indent"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlWriterSettings::get_Indent. Возвращает значение, указывающее, следует ли делать отступы элементов в C++."
+description: "Метод System::Xml::XmlWriterSettings::get_Indent. Возвращает значение, указывающее, следует ли делать отступы у элементов в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.xml/xmlwritersettings/get_indent/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlwritersettings/get_indent/
 ## XmlWriterSettings::get_Indent method
 
 
-Возвращает значение, указывающее, следует ли делать отступы элементов.
+Возвращает значение, указывающее, следует ли делать отступы у элементов.
 
 ```cpp
 bool System::Xml::XmlWriterSettings::get_Indent()

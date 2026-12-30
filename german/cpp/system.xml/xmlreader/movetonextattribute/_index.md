@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::MoveToNextAttribute Methode"
+title: "System::Xml::XmlReader::MoveToNextAttribute-Methode"
 linktitle: "MoveToNextAttribute"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlReader::MoveToNextAttribute Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, wechselt sie zum nächsten Attribut in C++."
+description: "System::Xml::XmlReader::MoveToNextAttribute-Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, wechselt sie zum nächsten Attribut in C++."
 type: docs
 weight: 3600
 url: /de/cpp/system.xml/xmlreader/movetonextattribute/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreader/movetonextattribute/
 ## XmlReader::MoveToNextAttribute method
 
 
-Wird in einer abgeleiteten Klasse überschrieben, wechselt es zum nächsten Attribut.
+Wird in einer abgeleiteten Klasse überschrieben, wechselt zum nächsten Attribut.
 
 ```cpp
 virtual bool System::Xml::XmlReader::MoveToNextAttribute()=0

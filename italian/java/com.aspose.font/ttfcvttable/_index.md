@@ -1,9 +1,9 @@
 ---
 title: "TtfCvtTable"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Rappresenta la Control Value Table CVT del file Font TTF."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Rappresenta la Control Value Table (CVT) del file Font TTF."
 type: docs
-weight: 91
+weight: 99
 url: /it/java/com.aspose.font/ttfcvttable/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfCvtTable extends TtfTableBase
 ```
 
-Rappresenta la Control Value Table (CVT) del file TTF Font.
+Rappresenta la Control Value Table (CVT) del file font TTF.
 ## Metodi
 
 | Metodo | Descrizione |
@@ -21,7 +21,7 @@ Rappresenta la Control Value Table (CVT) del file TTF Font.
 | [getClass()](#getClass--) |  |
 | [getControlValues()](#getControlValues--) | Ottiene l'elenco dei valori referenziabili dalle istruzioni. |
 | [getOffset()](#getOffset--) | Ottiene l'offset dall'inizio di sfnt. |
-| [getTag()](#getTag--) | Ottiene l'etichetta della tabella. |
+| [getTag()](#getTag--) | Ottiene il tag della tabella. |
 | [getTtfTables()](#getTtfTables--) | Riferimento al repository della tabella TTF. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -81,10 +81,10 @@ public static String getTag()
 ```
 
 
-Ottiene l'etichetta della tabella.
+Ottiene il tag della tabella.
 
 **Returns:**
-java.lang.String - Etichetta della tabella.
+java.lang.String - Tag della tabella.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()

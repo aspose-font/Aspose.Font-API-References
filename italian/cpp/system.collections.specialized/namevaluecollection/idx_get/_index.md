@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::NameValueCollection::idx_get metodo"
+title: "Metodo System::Collections::Specialized::NameValueCollection::idx_get"
 linktitle: "idx_get"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Specialized::NameValueCollection::idx_get metodo. Ottiene il valore all'indice specificato in C++."
+description: "Metodo System::Collections::Specialized::NameValueCollection::idx_get. Ottiene il valore all'indice specificato in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.collections.specialized/namevaluecollection/idx_get/
@@ -19,7 +19,7 @@ String System::Collections::Specialized::NameValueCollection::idx_get(const Stri
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome | const String\& | nome della voce. |
+| nome | const String\\& | Nome della voce. |
 
 ### ReturnValue
 

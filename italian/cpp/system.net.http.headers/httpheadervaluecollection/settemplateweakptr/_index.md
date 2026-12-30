@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaderValueCollection::SetTemplateWeakPtr metodo"
+title: "System::Net::Http::Headers::HttpHeaderValueCollection::SetTemplateWeakPtr method"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection::SetTemplateWeakPtr metodo. Imposta il n-esimo argomento template come puntatore debole (anziché condiviso). Consente di passare i puntatori nei contenitori alla modalità debole in C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection::SetTemplateWeakPtr method. Imposta il n''th argomento del template a un puntatore debole (anziché condiviso). Consente di passare i puntatori nei contenitori alla modalità debole in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.net.http.headers/httpheadervaluecollection/settemplateweakptr/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/httpheadervaluecollection/settemplateweakpt
 ## HttpHeaderValueCollection::SetTemplateWeakPtr method
 
 
-Imposta il n‑esimo argomento del template a un puntatore debole (invece di condiviso). Consente di passare i puntatori nei contenitori alla modalità debole.
+Imposta il n‑esimo argomento del modello come puntatore debole (anziché condiviso). Consente di passare i puntatori nei contenitori alla modalità debole.
 
 ```cpp
 void System::Net::Http::Headers::HttpHeaderValueCollection<T>::SetTemplateWeakPtr(uint32_t argument) override
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpHeaderValueCollection<T>::SetTemplateWeakPt
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| argomento | uint32_t | Indice dell'argomento del template da trattare come puntatore debole. |
+| argument | uint32_t | [Index](../../../system/index/) dell'argomento del modello da trattare come puntatore debole. |
 
 ## Vedi anche
 

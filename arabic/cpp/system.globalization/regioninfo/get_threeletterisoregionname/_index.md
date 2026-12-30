@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::RegionInfo::get_ThreeLetterISORegionName طريقة"
+title: "طريقة System::Globalization::RegionInfo::get_ThreeLetterISORegionName"
 linktitle: "get_ThreeLetterISORegionName"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Globalization::RegionInfo::get_ThreeLetterISORegionName. يحصل على رمز المنطقة ISO المكوّن من 3 أحرف في C++."

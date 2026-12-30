@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Color::get_DarkOliveGreen méthode"
-linktitle: "obtenir_VertOliveFoncé"
+linktitle: "get_DarkOliveGreen"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Color::get_DarkOliveGreen méthode. Renvoie une couleur dont la valeur ARGB en notation hexadécimale est #FF556B2F en C++."
 type: docs
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_DarkOliveGreen()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

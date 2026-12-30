@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Security::Cryptography::MD5"
+title: "System::Security::Cryptography::MD5 فئة"
 linktitle: "MD5"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Security::Cryptography::MD5. خوارزمية تجزئة MD5. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "System::Security::Cryptography::MD5 فئة. خوارزمية تجزئة MD5. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 2300
 url: /ar/cpp/system.security.cryptography/md5/

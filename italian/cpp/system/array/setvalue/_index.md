@@ -4,7 +4,7 @@ linktitle: "SetValue"
 second_title: "Aspose.Font per C++"
 description: "System::Array::SetValue metodo. Imposta il valore dell'elemento all'indice specificato in C++."
 type: docs
-weight: 4100
+weight: 4200
 url: /it/cpp/system/array/setvalue/
 ---
 ## Array::SetValue method
@@ -20,7 +20,7 @@ void System::Array<T>::SetValue(const T &value, int index)
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | valore | const T\& | Un riferimento const al valore da impostare |
-| indice | int | Indice dell'elemento |
+| index | int | [Index](../../index/) dell'elemento |
 
 ## Vedi anche
 

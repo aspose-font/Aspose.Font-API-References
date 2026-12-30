@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font/ifontmetrics/
 ## IFontMetrics class
 
 
-Définit une interface pour les outils de métriques du [Font](../font/).
+Définit une interface pour les outils de métriques de [Font](../font/).
 
 ```cpp
 class IFontMetrics : public virtual System::Object
@@ -30,21 +30,21 @@ class IFontMetrics : public virtual System::Object
 | virtual [get_TypoDescender](./get_typodescender/)() | Obtient la valeur de descendant typographique du [Font](../font/) en unités de [Font](../font/). |
 | virtual [get_TypoLineGap](./get_typolinegap/)() | Obtient la valeur typographique LineGap du [Font](../font/) en unités de [Font](../font/). |
 | virtual [get_UnitsPerEM](./get_unitsperem/)() | Obtient les unités par em. |
-| virtual [GetAscender](./getascender/)(double) | Renvoie l'ascendant pour une taille de [Font](../font/) spécifique. |
-| virtual [GetDescender](./getdescender/)(double) | Renvoie le descendant pour une taille de [Font](../font/) spécifique. |
-| virtual [GetGlyphBBox](./getglyphbbox/)(System::SharedPtr\<Glyphs::GlyphId\>) | Renvoie le BBox du glyphe. |
-| virtual [GetGlyphWidth](./getglyphwidth/)(System::SharedPtr\<Glyphs::GlyphId\>) | Renvoie la largeur du glyphe. |
-| virtual [GetKerningValue](./getkerningvalue/)(System::SharedPtr\<Glyphs::GlyphId\>, System::SharedPtr\<Glyphs::GlyphId\>) | Renvoie la valeur du crénage pour la paire de glyphes. |
-| virtual [GetTypoAscender](./gettypoascender/)(double) | Renvoie l'ascendant typographique pour une taille de [Font](../font/) spécifique. |
-| virtual [GetTypoDescender](./gettypodescender/)(double) | Renvoie le descendant typographique pour une taille de [Font](../font/) spécifique. |
-| virtual [GetTypoLineGap](./gettypolinegap/)(double) | Renvoie l'écart de ligne pour une taille de [Font](../font/) spécifique. |
-| virtual [MeasureString](./measurestring/)(System::String, double) | Mesure la chaîne et renvoie la largeur de la chaîne. |
+| virtual [GetAscender](./getascender/)(double) | Renvoie l'ascendant pour une taille spécifique de [Font](../font/). |
+| virtual [GetDescender](./getdescender/)(double) | Renvoie le descendant pour une taille spécifique de [Font](../font/). |
+| virtual [GetGlyphBBox](./getglyphbbox/)(const System::SharedPtr\<Glyphs::GlyphId\>\&) | Renvoie la BBox du glyphe. |
+| virtual [GetGlyphWidth](./getglyphwidth/)(const System::SharedPtr\<Glyphs::GlyphId\>\&) | Renvoie la largeur du glyphe. |
+| virtual [GetKerningValue](./getkerningvalue/)(const System::SharedPtr\<Glyphs::GlyphId\>\&, const System::SharedPtr\<Glyphs::GlyphId\>\&) | Renvoie la valeur du crénage pour la paire de glyphes. |
+| virtual [GetTypoAscender](./gettypoascender/)(double) | Renvoie l'ascendant typographique pour une taille spécifique de [Font](../font/). |
+| virtual [GetTypoDescender](./gettypodescender/)(double) | Renvoie le descendant typographique pour une taille spécifique de [Font](../font/). |
+| virtual [GetTypoLineGap](./gettypolinegap/)(double) | Renvoie l'écart de ligne pour une taille spécifique de [Font](../font/). |
+| virtual [MeasureString](./measurestring/)(const System::String\&, double) | Mesure la chaîne et renvoie la largeur de la chaîne. |
 | virtual [set_Ascender](./set_ascender/)(double) | Obtient la valeur d'ascendant du [Font](../font/) en unités de police. |
 | virtual [set_Descender](./set_descender/)(double) | Obtient la valeur de descendant du [Font](../font/) en unités de police. |
 | virtual [set_TypoAscender](./set_typoascender/)(double) | Obtient la valeur d'ascendant typographique du [Font](../font/) en unités de police. |
 | virtual [set_TypoDescender](./set_typodescender/)(double) | Obtient la valeur de descendant typographique du [Font](../font/) en unités de [Font](../font/). |
 | virtual [set_UnitsPerEM](./set_unitsperem/)(uint32_t) | Obtient les unités par em. |
-| virtual [SetGlyphWidth](./setglyphwidth/)(System::SharedPtr\<Glyphs::GlyphId\>, double) | Définit la largeur du glyphe. |
+| virtual [SetGlyphWidth](./setglyphwidth/)(const System::SharedPtr\<Glyphs::GlyphId\>\&, double) | Définit la largeur du glyphe. |
 ## Voir aussi
 
 * Class [Object](../../system/object/)

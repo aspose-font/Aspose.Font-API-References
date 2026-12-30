@@ -1,8 +1,8 @@
 ---
-title: "System::DynamicWeakPtr::operator== method"
+title: "Метод System::DynamicWeakPtr::operator=="
 linktitle: "operator=="
 second_title: "Aspose.Font для C++"
-description: "System::DynamicWeakPtr::operator== method. Проверяет, является ли умный указатель нулевым в C++."
+description: "Метод System::DynamicWeakPtr::operator==. Проверяет, является ли умный указатель нулевым в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system/dynamicweakptr/operator==/
@@ -19,7 +19,7 @@ bool System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator==(std::nullptr_t)
 
 ### ReturnValue
 
-True, если умный указатель равен null, иначе false.
+Истина, если умный указатель нулевой, и ложь в противном случае.
 
 ## См. также
 

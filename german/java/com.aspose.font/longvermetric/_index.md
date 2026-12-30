@@ -1,7 +1,7 @@
 ---
 title: "TtfVmtxTable.LongVerMetric"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt den vertikalen Metrikdatensatz dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt einen vertikalen Metrikdatensatz dar."
 type: docs
 weight: 10
 url: /de/java/com.aspose.font/ttfvmtxtable.longvermetric/
@@ -12,7 +12,7 @@ java.lang.Object
 public static class TtfVmtxTable.LongVerMetric
 ```
 
-Stellt den vertikalen Metrikdatensatz dar.
+Stellt einen vertikalen Metrikdatensatz dar.
 ## Konstruktoren
 
 | Konstruktor | Beschreibung |
@@ -25,9 +25,9 @@ Stellt den vertikalen Metrikdatensatz dar.
 | [clone()](#clone--) |  |
 | [equals(TtfVmtxTable.LongVerMetric obj1, TtfVmtxTable.LongVerMetric obj2)](#equals-com.aspose.font.TtfVmtxTable.LongVerMetric-com.aspose.font.TtfVmtxTable.LongVerMetric-) |  |
 | [equals(Object obj)](#equals-java.lang.Object-) |  |
-| [getAdvanceHeight()](#getAdvanceHeight--) | Ermittelt den Vorwärts‑Höhenwert. |
+| [getAdvanceHeight()](#getAdvanceHeight--) | Ermittelt den Vorwärts-Höhenwert. |
 | [getClass()](#getClass--) |  |
-| [getTopSideBearing()](#getTopSideBearing--) | Ermittelt den oberen Seitenabstandswert. |
+| [getTopSideBearing()](#getTopSideBearing--) | Ermittelt den oberen Seitenrandwert. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -88,10 +88,10 @@ public int getAdvanceHeight()
 ```
 
 
-Ermittelt den Vorwärts‑Höhenwert.
+Ermittelt den Vorwärts-Höhenwert.
 
 **Returns:**
-int - Der Vorwärts‑Höhenwert.
+int - Der Vorwärts-Höhenwert.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -108,10 +108,10 @@ public short getTopSideBearing()
 ```
 
 
-Ermittelt den oberen Seitenabstandswert.
+Ermittelt den oberen Seitenrandwert.
 
 **Returns:**
-short - Der Wert des oberen Seitenabstands.
+short - Der obere Seitenrandwert.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

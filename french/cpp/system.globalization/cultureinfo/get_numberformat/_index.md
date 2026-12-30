@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::Globalization::CultureInfo::get_NumberFormat."
+title: "Méthode System::Globalization::CultureInfo::get_NumberFormat"
 linktitle: "get_NumberFormat"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Globalization::CultureInfo::get_NumberFormat. Obtient les informations de format numérique en C++."

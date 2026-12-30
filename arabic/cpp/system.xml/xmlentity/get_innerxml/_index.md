@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlentity/get_innerxml/
 ## XmlEntity::get_InnerXml method
 
 
-يعيد الترميز الذي يمثل أبناء هذه العقدة.
+يعيد الترميز الذي يمثل أبناء هذا العقد.
 
 ```cpp
 String System::Xml::XmlEntity::get_InnerXml() override
@@ -19,7 +19,7 @@ String System::Xml::XmlEntity::get_InnerXml() override
 
 ### ReturnValue
 
-بالنسبة لعقد [XmlEntity](../)، يتم إرجاع [String::Empty](../../../system/string/empty/).
+بالنسبة لعقد [XmlEntity](../)، تُرجع [String::Empty](../../../system/string/empty/).
 
 ## انظر أيضًا
 

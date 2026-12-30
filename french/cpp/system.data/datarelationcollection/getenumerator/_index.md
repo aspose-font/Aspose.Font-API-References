@@ -23,7 +23,7 @@ Itérateur nouvellement créé.
 ## Remarques
 
 
-Obtient un énumérateur pour parcourir les enregistrements de dépendance.
+Obtient l'énumérateur pour parcourir les enregistrements de dépendance.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

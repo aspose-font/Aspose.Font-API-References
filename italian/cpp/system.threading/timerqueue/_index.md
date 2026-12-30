@@ -1,16 +1,16 @@
 ---
-title: "System::Threading::TimerQueue classe"
+title: "Classe System::Threading::TimerQueue"
 linktitle: "TimerQueue"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::TimerQueue classe. Coda che gestisce gli oggetti Timer. Questa è solo un'implementazione. Gli oggetti Timer si registrano lì autonomamente, non è necessario farlo per usarli - utilizza invece l'API della classe Timer. Questo è un tipo singleton con gestione della memoria effettuata tramite funzione(i) di accesso. Non dovresti mai creare istanze di esso direttamente in C++."
+description: "Classe System::Threading::TimerQueue. Coda che gestisce gli oggetti Timer. Si tratta solo di un'implementazione. Gli oggetti Timer si registrano lì autonomamente, non è necessario farlo per usarli - utilizza invece l'API della classe Timer. È un tipo singleton con gestione della memoria effettuata tramite funzione(i) di accesso. Non dovresti mai creare istanze di questo tipo direttamente in C++."
 type: docs
-weight: 1600
+weight: 1900
 url: /it/cpp/system.threading/timerqueue/
 ---
 ## TimerQueue class
 
 
-Coda che gestisce gli oggetti [Timer](../timer/). Questa è solo un'implementazione. Gli oggetti [Timer](../timer/) si registrano lì autonomamente, non è necessario farlo per usarli - utilizza invece l'API della classe [Timer](../timer/). Questo è un tipo singleton con gestione della memoria effettuata tramite funzione(i) di accesso. Non dovresti mai creare istanze di esso direttamente.
+Coda che gestisce gli oggetti [Timer](../timer/). Si tratta solo di un'implementazione. Gli oggetti [Timer](../timer/) si registrano lì autonomamente, non è necessario farlo per usarli - utilizza invece l'API della classe [Timer](../timer/). È un tipo singleton con gestione della memoria effettuata tramite funzione(i) di accesso. Non dovresti mai creare istanze di questo tipo direttamente.
 
 ```cpp
 class TimerQueue

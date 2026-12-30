@@ -1,8 +1,8 @@
 ---
-title: "System::Data::DataRelationCollection::GetEnumerator طريقة"
+title: "طريقة System::Data::DataRelationCollection::GetEnumerator"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Data::DataRelationCollection::GetEnumerator طريقة. معلومات RTTI في C++."
+description: "طريقة System::Data::DataRelationCollection::GetEnumerator. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.data/datarelationcollection/getenumerator/
@@ -19,11 +19,11 @@ System::SharedPtr<System::Collections::Generic::IEnumerator<System::SharedPtr<Sy
 
 ### ReturnValue
 
-المؤشر الذي تم إنشاؤه حديثًا.
+مؤشر تم إنشاؤه حديثًا.
 ## ملاحظات
 
 
-يحصل على enumerator للتكرار عبر سجلات الاعتماد.
+يحصل على المُعدِّد للتنقل عبر سجلات الاعتمادية.
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

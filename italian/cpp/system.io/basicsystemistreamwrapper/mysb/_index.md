@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSystemIStreamWrapper::Mysb typedef"
+title: "typedef Mysb di System::IO::BasicSystemIStreamWrapper"
 linktitle: "Mysb"
 second_title: "Aspose.Font per C++"
-description: "Come utilizzare il typedef System::IO::BasicSystemIStreamWrapper::Mysb della classe System::IO::BasicSystemIStreamWrapper in C++."
+description: "Come utilizzare il typedef Mysb di System::IO::BasicSystemIStreamWrapper nella classe System::IO::BasicSystemIStreamWrapper in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.io/basicsystemistreamwrapper/mysb/
@@ -13,7 +13,7 @@ url: /it/cpp/system.io/basicsystemistreamwrapper/mysb/
 
 
 ```cpp
-using System::IO::BasicSystemIStreamWrapper< Elem, Traits >::Mysb =  BasicSystemIOStreamBuf<char_type, traits_type>
+using System::IO::BasicSystemIStreamWrapper< Elem, Traits >::Mysb = BasicSystemIOStreamBuf<char_type, traits_type>
 ```
 
 ## Vedi anche

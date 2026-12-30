@@ -19,7 +19,7 @@ virtual void System::Collections::Generic::IKVCollection<T>::idx_set(int index, 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice in cui impostare l'elemento. |
+| index | int | [Index](../../../system/index/) dove impostare l'elemento. |
 | valore | T | Valore da impostare all'elemento specificato. |
 
 ## Vedi anche

@@ -1,16 +1,16 @@
 ---
-title: "méthode System::Drawing::Image::Save"
+title: "System::Drawing::Image::Save méthode"
 linktitle: "Save"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Drawing::Image::Save. Enregistre l'image représentée par l'objet actuel dans le flux spécifié en utilisant l'encodeur et les paramètres d'encodeur spécifiés en C++."
+description: "System::Drawing::Image::Save méthode. Enregistre l'image représentée par l'objet actuel dans le flux spécifié en utilisant l'encodeur et les paramètres d'encodeur spécifiés en C++."
 type: docs
-weight: 2200
+weight: 2300
 url: /fr/cpp/system.drawing/image/save/
 ---
 ## Image::Save(const SharedPtr\<System::IO::Stream\>\&, const Imaging::ImageCodecInfoPtr\&, const Imaging::EncoderParametersPtr\&) method
 
 
-Enregistre l'image représentée par l'objet actuel dans le flux spécifié en utilisant l'encodeur spécifié et ses paramètres.
+Enregistre l'image représentée par l'objet actuel dans le flux spécifié en utilisant l'encodeur et les paramètres d'encodeur spécifiés.
 
 ```cpp
 void System::Drawing::Image::Save(const SharedPtr<System::IO::Stream> &stream, const Imaging::ImageCodecInfoPtr &encoder, const Imaging::EncoderParametersPtr &encoder_params)
@@ -45,7 +45,7 @@ void System::Drawing::Image::Save(const SharedPtr<System::IO::Stream> &stream, c
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | flux | const SharedPtr\<System::IO::Stream\>\& | Un flux pour enregistrer l'image |
-| format | const Imaging::ImageFormatPtr\& | Un format pour enregistrer l'image |
+| format | const Imaging::ImageFormatPtr\& | Un format dans lequel enregistrer l'image |
 
 ## Voir aussi
 
@@ -112,7 +112,7 @@ void System::Drawing::Image::Save(const String &filename, const Imaging::ImageFo
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | filename | const String\& | Le nom du fichier dans lequel enregistrer l'image |
-| format | const Imaging::ImageFormatPtr\& | Un format pour enregistrer l'image |
+| format | const Imaging::ImageFormatPtr\& | Un format dans lequel enregistrer l'image |
 
 ## Voir aussi
 

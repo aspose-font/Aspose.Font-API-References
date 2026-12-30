@@ -19,7 +19,7 @@ String System::Net::Http::Headers::ProductHeaderValue::get_Name()
 
 ### ReturnValue
 
-Der Name des Produkt-Tokens.
+Der Name des Produkttokens.
 ## Hinweise
 
 

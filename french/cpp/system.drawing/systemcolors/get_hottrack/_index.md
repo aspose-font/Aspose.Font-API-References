@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::SystemColors::get_HotTrack"
-linktitle: "obtenir_HotTrack"
+title: "System::Drawing::SystemColors::get_HotTrack méthode"
+linktitle: "get_HotTrack"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::SystemColors::get_HotTrack. Renvoie un objet Color qui représente la couleur d’un élément hot-tracked en C++."
+description: "System::Drawing::SystemColors::get_HotTrack méthode. Renvoie un objet Color qui représente la couleur d'un élément survolé en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.drawing/systemcolors/get_hottrack/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/systemcolors/get_hottrack/
 ## SystemColors::get_HotTrack method
 
 
-Renvoie un objet [Color](../../color/) qui représente la couleur d’un élément hot-tracked.
+Renvoie un objet [Color](../../color/) qui représente la couleur d'un élément survolé.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_HotTrack()

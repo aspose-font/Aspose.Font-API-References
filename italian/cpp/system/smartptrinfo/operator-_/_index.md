@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtrInfo::operator-> method"
+title: "System::SmartPtrInfo::operator-> metodo"
 linktitle: "operator->"
 second_title: "Aspose.Font per C++"
-description: "System::SmartPtrInfo::operator-> method. Consente di chiamare i metodi di Object puntato dal puntatore referenziato in C++."
+description: "System::SmartPtrInfo::operator-> metodo. Consente di chiamare i metodi dell'Object puntato dal puntatore referenziato in C++."
 type: docs
 weight: 700
 url: /it/cpp/system/smartptrinfo/operator-_/

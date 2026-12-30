@@ -2,7 +2,7 @@
 title: "System::DateTimeOffset::get_DayOfWeek طريقة"
 linktitle: "get_DayOfWeek"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::DateTimeOffset::get_DayOfWeek. يسترجع يوم الأسبوع للكيان الحالي في C++."
+description: "System::DateTimeOffset::get_DayOfWeek طريقة. يحصل على يوم الأسبوع للكيان الحالي في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system/datetimeoffset/get_dayofweek/

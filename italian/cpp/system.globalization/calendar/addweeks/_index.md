@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::Calendar::AddWeeks metodo"
+title: "System::Globalization::Calendar::AddWeeks method"
 linktitle: "AddWeeks"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::Calendar::AddWeeks metodo. Aggiunge settimane al punto temporale in C++."
+description: "System::Globalization::Calendar::AddWeeks method. Aggiunge settimane al punto temporale in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.globalization/calendar/addweeks/
@@ -24,7 +24,7 @@ virtual DateTime System::Globalization::Calendar::AddWeeks(DateTime time, int we
 
 ### ReturnValue
 
-Punto temporale dopo il completamento del calcolo.
+Punto temporale dopo che il calcolo è stato eseguito.
 
 ## Vedi anche
 

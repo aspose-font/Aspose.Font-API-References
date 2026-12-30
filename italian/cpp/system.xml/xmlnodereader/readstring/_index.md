@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNodeReader::ReadString metodo"
+title: "System::Xml::XmlNodeReader::ReadString method"
 linktitle: "ReadString"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNodeReader::ReadString metodo. Legge il contenuto di un elemento o di un nodo di testo come stringa in C++."
+description: "System::Xml::XmlNodeReader::ReadString method. Legge il contenuto di un elemento o di un nodo di testo come stringa in C++."
 type: docs
 weight: 3600
 url: /it/cpp/system.xml/xmlnodereader/readstring/
@@ -19,7 +19,7 @@ String System::Xml::XmlNodeReader::ReadString() override
 
 ### ReturnValue
 
-Il contenuto dell'elemento o del nodo simile a testo (può includere CDATA, [Text](../../../system.text/) nodi, e così via). Può essere una stringa vuota se il lettore è posizionato su qualcosa di diverso da un elemento o nodo di testo, o se non c'è più contenuto testuale da restituire nel contesto corrente. Nota: Il nodo di testo può essere sia un elemento sia un nodo di testo attributo.
+Il contenuto dell'elemento o del nodo simile a testo (può includere nodi CDATA, [Text](../../../system.text/) e così via). Può essere una stringa vuota se il lettore è posizionato su qualcosa di diverso da un elemento o nodo di testo, o se non c'è più contenuto testuale da restituire nel contesto corrente. Nota: il nodo di testo può essere sia un elemento sia un nodo di testo attributo.
 
 ## Vedi anche
 

@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.specialized/stringcollection/stringcollection/
 ## StringCollection::StringCollection constructor
 
 
-Crea una raccolta di stringhe vuota.
+Crea una collezione di stringhe vuota.
 
 ```cpp
 System::Collections::Specialized::StringCollection::StringCollection()

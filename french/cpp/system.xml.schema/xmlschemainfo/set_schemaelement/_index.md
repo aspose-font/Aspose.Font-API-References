@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlSchemaInfo::set_SchemaElement méthode"
-linktitle: "définir_SchemaElement"
+linktitle: "set_SchemaElement"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::Schema::XmlSchemaInfo::set_SchemaElement méthode. Définit l'objet XmlSchemaElement compilé qui correspond à ce nœud XML validé en C++."
 type: docs

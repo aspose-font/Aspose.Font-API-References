@@ -22,4 +22,4 @@ Gibt UnicodePlatformSpecificId an.
 |  | Unicode1_1 | `1` | Unicode 1.1 Semantik. |
 |  | ISO10646_1993 | `2` | ISO 10646 1993 Semantik (veraltet). |
 |  | Unicode2_0 | `3` | Unicode 2.0 oder spätere Semantik. Nur Unicode BMP. |
-|  | Unicode2_0_Full | `4Unicode 2.0 and onwards semantics (non-BMP characters allowed)` | Vollständiges Unicode-Repertoire. |
+|  | Unicode2_0_Full | `4Unicode 2.0 and onwards semantics (non-BMP characters allowed)` | Vollständiges Unicode‑Repertoire. |

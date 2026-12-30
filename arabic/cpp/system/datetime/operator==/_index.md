@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::DateTime::operator=="
+title: "System::DateTime::operator== طريقة"
 linktitle: "operator=="
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::DateTime::operator==. تحدد ما إذا كان الكائن الحالي وكائن DateTime المحدد يمثلان نفس قيمة التاريخ والوقت في C++."
+description: "System::DateTime::operator== طريقة. تحدد ما إذا كان الكائن الحالي وكائن DateTime المحدد يمثلان نفس قيمة التاريخ والوقت في C++."
 type: docs
 weight: 3900
 url: /ar/cpp/system/datetime/operator==/
@@ -19,7 +19,7 @@ bool System::DateTime::operator==(DateTime other) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| other | DateTime | الكائن [DateTime](../) للمقارنة مع الكائن الحالي |
+| other | DateTime | كائن [DateTime](../) لمقارنة الكائن الحالي معه |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ bool System::DateTime::operator==(DateTime other) const
 
 ## انظر أيضًا
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

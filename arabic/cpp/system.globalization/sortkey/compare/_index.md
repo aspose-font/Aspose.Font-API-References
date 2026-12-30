@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Globalization::SortKey::Compare"
-linktitle: "Compare"
+linktitle: "قارن"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::SortKey::Compare. يقارن مفتاحي ترتيب في C++."
+description: "طريقة System::Globalization::SortKey::Compare. تقارن مفتاحي ترتيب في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.globalization/sortkey/compare/

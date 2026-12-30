@@ -3,7 +3,7 @@ title: "类 TtfCMapTable"
 second_title: "Aspose.Font for .NET API 参考"
 description: "Aspose.Font.TtfTables.TtfCMapTable 类。表示 TTF 字体文件的 cmap 表"
 type: docs
-weight: 1000
+weight: 1040
 url: /zh/net/aspose.font.ttftables/ttfcmaptable/
 ---
 ## TtfCMapTable class
@@ -18,8 +18,8 @@ public class TtfCMapTable : TtfTableBase
 
 | 名称 | 描述 |
 | --- | --- |
-| [Offset](../../aspose.font.ttftables/ttftablebase/offset/) { get; } | 获取 sfnt 开始处的偏移。 |
-| [TtfTables](../../aspose.font.ttftables/ttftablebase/ttftables/) { get; } | 对 TTF 表仓库的引用。 |
+| [Offset](../../aspose.font.ttftables/ttftablebase/offset/) { get; } | 获取相对于 sfnt 开始的偏移量。 |
+| [TtfTables](../../aspose.font.ttftables/ttftablebase/ttftables/) { get; } | 指向 TTF 表仓库的引用。 |
 | static [Tag](../../aspose.font.ttftables/ttfcmaptable/tag/) { get; } | 获取表标签。 |
 
 ## 方法
@@ -36,7 +36,7 @@ public class TtfCMapTable : TtfTableBase
 | --- | --- |
 | abstract class [TtfCMapSubtableDescription](../../aspose.font.ttftables/ttfcmaptable.ttfcmapsubtabledescription) | 提供关于 CMap 子表的简要信息。 |
 
-### 另见
+### 另请参阅
 
 * class [TtfTableBase](../ttftablebase/)
 * namespace [Aspose.Font.TtfTables](../../aspose.font.ttftables/)

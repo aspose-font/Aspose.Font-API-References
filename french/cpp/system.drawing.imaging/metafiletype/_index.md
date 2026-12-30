@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Imaging::MetafileType énum"
+title: "System::Drawing::Imaging::MetafileType enum"
 linktitle: "MetafileType"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Imaging::MetafileType enum. Représente un type de métafichier graphique en C++."
@@ -20,7 +20,7 @@ enum class MetafileType
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Invalide | 0 | Métafichier invalide. |
+| Invalid | 0 | Fichier méta invalide. |
 | Wmf | 1 | WMF standard. |
 | WmfPlaceable | 2 | Format [Metafile](../metafile/) placable. |
 | Emf | 3 | EMF (pas EMF+). |

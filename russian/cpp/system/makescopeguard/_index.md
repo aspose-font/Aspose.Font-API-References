@@ -1,10 +1,10 @@
 ---
-title: "Метод System::MakeScopeGuard"
+title: "System::MakeScopeGuard метод"
 linktitle: "MakeScopeGuard"
 second_title: "Aspose.Font для C++"
-description: "Метод System::MakeScopeGuard. Фабричная функция, создающая экземпляры класса ScopedGuard в C++."
+description: "System::MakeScopeGuard метод. Фабричная функция, создающая экземпляры класса ScopedGuard в C++."
 type: docs
-weight: 24800
+weight: 26600
 url: /ru/cpp/system/makescopeguard/
 ---
 ## System::MakeScopeGuard method
@@ -19,11 +19,11 @@ template<typename F> ScopeGuard<F> System::MakeScopeGuard(F f)
 
 | Параметр | Описание |
 | --- | --- |
-| Эта | тип объектa функции, который будет вызван сконструированным объектом ScopedGuard |
+| Эта | тип объект‑функции, который будет вызван сконструированным объектом ScopedGuard |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| f | F | Объект функции, который передаётся конструктору класса ScopedGuard. |
+| f | F | Объект функции, передаваемый в конструктор класса ScopedGuard. |
 
 ### ReturnValue
 

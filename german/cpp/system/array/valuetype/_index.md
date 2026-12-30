@@ -1,10 +1,10 @@
 ---
-title: "System::Array::ValueType typedef"
+title: "System::Array::ValueType-Typedef"
 linktitle: "ValueType"
 second_title: "Aspose.Font für C++"
-description: "System::Array::ValueType typedef. Alias für den Typ der Elemente des Arrays in C++."
+description: "System::Array::ValueType-Typedef. Alias für den Typ der Elemente des Arrays in C++."
 type: docs
-weight: 6700
+weight: 6900
 url: /de/cpp/system/array/valuetype/
 ---
 ## ValueType typedef
@@ -13,7 +13,7 @@ url: /de/cpp/system/array/valuetype/
 Alias für den Typ der Elemente des Arrays.
 
 ```cpp
-using System::Array< T >::ValueType =  T
+using System::Array< T >::ValueType = T
 ```
 
 ## Siehe auch

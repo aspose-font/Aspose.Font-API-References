@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/hijricalendar/get_maxsupporteddatetime/
 ## HijriCalendar::get_MaxSupportedDateTime method
 
 
-Point temporel maximal pris en charge par le calendrier.
+Point maximal dans le temps pris en charge par le calendrier.
 
 ```cpp
 DateTime System::Globalization::HijriCalendar::get_MaxSupportedDateTime() const override

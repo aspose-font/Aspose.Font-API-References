@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Size::Add"
-linktitle: "Add"
+title: "System::Drawing::Size::Add метод"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Size::Add. Возвращает новый объект Size, который является суммой указанного объекта Size, т.е. значение ширины которого равно сумме значений ширины указанных объектов, а значение высоты — сумме значений высоты указанных объектов, в C++."
+description: "System::Drawing::Size::Add метод. Возвращает новый объект Size, который является суммой указанного объекта Size, т.е. значение ширины которого равно сумме значений ширины указанных объектов, а значение высоты — сумме значений высоты указанных объектов в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.drawing/size/add/
@@ -28,7 +28,6 @@ static Size System::Drawing::Size::Add(const Size &size1, const Size &size2)
 
 ## См. также
 
-* Class [Size](../)
 * Class [Size](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

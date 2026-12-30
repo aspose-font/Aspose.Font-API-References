@@ -1,8 +1,8 @@
 ---
-title: "System::Array::idx_get method"
+title: "System::Array::idx_get metodo"
 linktitle: "idx_get"
 second_title: "Aspose.Font per C++"
-description: "System::Array::idx_get method. Restituisce l'elemento all'indice specificato in C++."
+description: "System::Array::idx_get metodo. Restituisce l'elemento all'indice specificato in C++."
 type: docs
 weight: 2700
 url: /it/cpp/system/array/idx_get/
@@ -19,7 +19,7 @@ virtual T System::Array<T>::idx_get(int index) const override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice dell'elemento da restituire |
+| index | int | [Index](../../index/) dell'elemento da restituire |
 
 ### ReturnValue
 

@@ -1,10 +1,10 @@
 ---
 title: "System::Greater yöntemi"
-linktitle: "Büyük"
-second_title: "Aspose.Font için C++"
-description: "System::Greater yöntemi. C++'ta ''>'' göreli desen çevirisini uygular."
+linktitle: "DahaBüyük"
+second_title: "Aspose.Font C++ için"
+description: "System::Greater yöntemi. C++'da ''>'' göreli desen çevirisini uygular."
 type: docs
-weight: 21800
+weight: 23500
 url: /tr/cpp/system/greater/
 ---
 ## System::Greater method
@@ -19,17 +19,17 @@ template<class ExpressionT,class ConstantT> bool System::Greater(const Expressio
 
 | Parametre | Açıklama |
 | --- | --- |
-| ExpressionT | sol ifade türü. |
-| ConstantT | sabit ifadenin türü. |
+| ExpressionT | sol ifade tipi. |
+| ConstantT | sabit ifade türü. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | sol | const ExpressionT\& | denetlenecek ifade. |
-| sabit | const ConstantT\& | soldaki ile karşılaştırılacak ifade. |
+| sabit | const ConstantT\& | sol ifadeyle karşılaştırılacak ifade. |
 
 ### ReturnValue
 
-tip kontrolü başarılıysa true, aksi takdirde false.
+tip denetimi başarılıysa true, aksi takdirde false.
 
 ## Ayrıca Bakınız
 

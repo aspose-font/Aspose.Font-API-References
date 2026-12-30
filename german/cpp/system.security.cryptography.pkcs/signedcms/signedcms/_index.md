@@ -19,7 +19,7 @@ System::Security::Cryptography::Pkcs::SignedCms::SignedCms(const SharedPtr<Conte
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Inhalt | const SharedPtr\<ContentInfo\>\& | Zu signierender Inhalt. |
+| Inhalt | const SharedPtr\<ContentInfo\>\& | Inhalt zum Signieren. |
 | abgetrennt | bool | Ob die Signatur abgetrennt ist. |
 
 ## Siehe auch

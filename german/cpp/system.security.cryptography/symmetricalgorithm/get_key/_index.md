@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/symmetricalgorithm/get_key/
 ## SymmetricAlgorithm::get_Key method
 
 
-Liefert den Schlüssel der kryptografischen Operation. Erstellt einen neuen, falls noch keiner erstellt wurde.
+Gibt den Schlüssel der kryptografischen Operation zurück. Erstellt einen neuen, falls noch keiner erstellt wurde.
 
 ```cpp
 virtual System::ArrayPtr<uint8_t> System::Security::Cryptography::SymmetricAlgorithm::get_Key()

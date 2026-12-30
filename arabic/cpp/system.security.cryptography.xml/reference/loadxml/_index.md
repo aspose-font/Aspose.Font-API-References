@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::Xml::Reference::LoadXml"
 linktitle: "LoadXml"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة LoadXml لفئة System::Security::Cryptography::Xml::Reference في C++."
+description: "كيفية استخدام طريقة LoadXml من فئة System::Security::Cryptography::Xml::Reference في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.security.cryptography.xml/reference/loadxml/

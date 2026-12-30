@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::get_LongDatePattern Methode"
 linktitle: "get_LongDatePattern"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::DateTimeFormatInfo::get_LongDatePattern Methode. Ermittelt das lange Datumsformat in C++."
+description: "System::Globalization::DateTimeFormatInfo::get_LongDatePattern Methode. Gibt das lange Datumsformat in C++ zurück."
 type: docs
 weight: 1400
 url: /de/cpp/system.globalization/datetimeformatinfo/get_longdatepattern/

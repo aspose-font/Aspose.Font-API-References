@@ -10,7 +10,7 @@ url: /de/cpp/system.net/networkcredential/get_password/
 ## NetworkCredential::get_Password method
 
 
-Ruft das Passwort ab.
+Liefert das Passwort.
 
 ```cpp
 String System::Net::NetworkCredential::get_Password()

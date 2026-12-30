@@ -18,7 +18,7 @@ public GlyphId this[int index] { get; }
 | --- | --- |
 | 索引 | 列表中字形的索引 |
 
-### 另见
+### 另请参阅
 
 * class [GlyphId](../../glyphid/)
 * class [GlyphIdList](../)

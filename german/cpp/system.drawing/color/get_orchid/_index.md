@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/color/get_orchid/
 ## Color::get_Orchid method
 
 
-Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Notation #FFDA70D6 ist.
+Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Schreibweise #FFDA70D6 ist.
 
 ```cpp
 static Color System::Drawing::Color::get_Orchid()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Orchid()
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

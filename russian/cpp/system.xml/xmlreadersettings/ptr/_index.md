@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml/xmlreadersettings/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::XmlReaderSettings::Ptr =  SharedPtr<XmlReaderSettings>
+using System::Xml::XmlReaderSettings::Ptr = SharedPtr<XmlReaderSettings>
 ```
 
 ## См. также

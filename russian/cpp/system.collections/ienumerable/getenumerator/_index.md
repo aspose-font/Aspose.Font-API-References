@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IEnumerable::GetEnumerator метод"
+title: "Метод System::Collections::IEnumerable::GetEnumerator"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::IEnumerable::GetEnumerator метод. Информация RTTI в C++."
+description: "Метод System::Collections::IEnumerable::GetEnumerator. Информация RTTI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections/ienumerable/getenumerator/

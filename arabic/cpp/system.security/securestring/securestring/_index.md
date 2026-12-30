@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecureString::SecureString constructor"
+title: "System::Security::SecureString::SecureString منشئ"
 linktitle: "SecureString"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::SecureString::SecureString constructor. معلومات RTTI في C++."
+description: "System::Security::SecureString::SecureString منشئ. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security/securestring/securestring/
@@ -19,7 +19,7 @@ System::Security::SecureString::SecureString()
 ## ملاحظات
 
 
-منشئ افتراضي.
+المنشئ الافتراضي.
 ## انظر أيضًا
 
 * Class [SecureString](../)
@@ -28,7 +28,7 @@ System::Security::SecureString::SecureString()
 ## SecureString::SecureString(const char16_t *, int32_t) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::SecureString::SecureString(const char16_t *value, int32_t length)
@@ -37,8 +37,8 @@ System::Security::SecureString::SecureString(const char16_t *value, int32_t leng
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const char16_t * | مؤشر إلى مصفوفة من الأحرف. |
-| الطول | int32_t | عدد العناصر في مصفوفة **value**. |
+| القيمة | const char16_t * | مؤشر إلى مصفوفة من الأحرف. |
+| الطول | int32_t | عدد العناصر في المصفوفة **value**. |
 
 ## انظر أيضًا
 
@@ -56,7 +56,6 @@ System::Security::SecureString::SecureString(const SecureString &)=delete
 
 ## انظر أيضًا
 
-* Class [SecureString](../)
 * Class [SecureString](../)
 * Namespace [System::Security](../../)
 * Library [Aspose.Font for C++](../../../)

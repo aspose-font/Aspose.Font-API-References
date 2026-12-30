@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::CspKeyContainerInfo::get_HardwareDevice method"
+title: "System::Security::Cryptography::CspKeyContainerInfo::get_HardwareDevice طريقة"
 linktitle: "get_HardwareDevice"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::CspKeyContainerInfo::get_HardwareDevice method. يحصل على علم يوضح ما إذا كان المفتاح مفتاحًا ماديًا في C++."
+description: "System::Security::Cryptography::CspKeyContainerInfo::get_HardwareDevice طريقة. يحصل على علم يشير إلى ما إذا كان المفتاح مفتاحًا ماديًا في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.security.cryptography/cspkeycontainerinfo/get_hardwaredevice/

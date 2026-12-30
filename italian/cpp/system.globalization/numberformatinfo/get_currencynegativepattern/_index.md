@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::get_CurrencyNegativePattern metodo"
+title: "Metodo get_CurrencyNegativePattern di System::Globalization::NumberFormatInfo"
 linktitle: "get_CurrencyNegativePattern"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::NumberFormatInfo::get_CurrencyNegativePattern metodo. Ottiene il modello negativo della valuta in C++."
+description: "Metodo get_CurrencyNegativePattern di System::Globalization::NumberFormatInfo. Ottiene il modello di valuta negativa in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.globalization/numberformatinfo/get_currencynegativepattern/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/numberformatinfo/get_currencynegativepattern/
 ## NumberFormatInfo::get_CurrencyNegativePattern method
 
 
-Ottiene il modello negativo della valuta.
+Restituisce il modello negativo della valuta.
 
 ```cpp
 int System::Globalization::NumberFormatInfo::get_CurrencyNegativePattern() const
@@ -19,7 +19,7 @@ int System::Globalization::NumberFormatInfo::get_CurrencyNegativePattern() const
 
 ### ReturnValue
 
-Indice del modello nell'array {"($n)", "-$n", "$-n", "$n-", "(n$)", "-n$", "n-$", "n$-", "-n $", "-$ n", "n $-", "$ n-", "$ -n", "n- $", "($ n)", "(n $)"}, dove "n" è il numero, "-" è il segno meno e "$" è il simbolo della valuta.
+[Index](../../../system/index/) of the pattern in array {"($n)", "-$n", "$-n", "$n-", "(n$)", "-n$", "n-$", "n$-", "-n $", "-$ n", "n $-", "$ n-", "$ -n", "n- $", "($ n)", "(n $)"}, where "n" is number, "-" is minus sign and "$" is currency symbol.
 
 ## Vedi anche
 

@@ -23,7 +23,6 @@ void System::TypeInfo::AddAttribute(const ObjectPtr &attribute)
 
 ## Vedi anche
 
-* Class [SmartPtr](../../smartptr/)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

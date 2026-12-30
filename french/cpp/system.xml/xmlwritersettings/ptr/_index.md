@@ -13,7 +13,7 @@ url: /fr/cpp/system.xml/xmlwritersettings/ptr/
 Un alias pour un pointeur partagé vers une instance de cette classe.
 
 ```cpp
-using System::Xml::XmlWriterSettings::Ptr =  SharedPtr<XmlWriterSettings>
+using System::Xml::XmlWriterSettings::Ptr = SharedPtr<XmlWriterSettings>
 ```
 
 ## Voir aussi

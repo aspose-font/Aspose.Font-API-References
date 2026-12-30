@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Runtime::Serialization::SerializationInfo::SerializationInfo"
+title: "System::Runtime::Serialization::SerializationInfo::SerializationInfo конструктор"
 linktitle: "SerializationInfo"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Runtime::Serialization::SerializationInfo::SerializationInfo. Информация RTTI в C++."
+description: "System::Runtime::Serialization::SerializationInfo::SerializationInfo конструктор. Информация RTTI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.runtime.serialization/serializationinfo/serializationinfo/

@@ -19,8 +19,8 @@ void System::Collections::Specialized::StringCollection::idx_set(int index, cons
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | int | Index où définir la chaîne. |
-| value | const System::String\& | [String](../../../system/string/) valeur à définir à l'index spécifié. |
+| index | int | [Index](../../../system/index/) pour définir la chaîne à. |
+| value | const System::String\& | Valeur [String](../../../system/string/) à définir à l'index spécifié. |
 
 ## Voir aussi
 

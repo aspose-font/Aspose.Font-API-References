@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::HashAlgorithm::TransformBlock method"
+title: "System::Security::Cryptography::HashAlgorithm::TransformBlock Methode"
 linktitle: "TransformBlock"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::HashAlgorithm::TransformBlock method. Verarbeitet einen Datenblock und kopiert Daten in das Ausgabearray in C++."
+description: "System::Security::Cryptography::HashAlgorithm::TransformBlock Methode. Verarbeitet einen Datenblock und kopiert Daten in das Ausgabearray in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.security.cryptography/hashalgorithm/transformblock/
@@ -20,10 +20,10 @@ int System::Security::Cryptography::HashAlgorithm::TransformBlock(ArrayPtr<uint8
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | inputBuffer | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) zum Lesen von Daten. |
-| inputOffset | int | Versatz des Eingabepuffers. |
+| inputOffset | int | Offset des Eingabepuffers. |
 | inputCount | int | Anzahl der zu verarbeitenden Bytes. |
 | outputBuffer | ArrayPtr\<uint8_t\> | Ausgabepuffer, in den Daten kopiert werden; nullptr, um kein Kopieren durchzuführen. |
-| outputOffset | int | Versatz des Ausgabepuffers. |
+| outputOffset | int | Offset des Ausgabepuffers. |
 
 ### ReturnValue
 

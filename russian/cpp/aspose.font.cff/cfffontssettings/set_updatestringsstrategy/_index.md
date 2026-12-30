@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffFontsSettings::set_UpdateStringsStrategy method"
+title: "Aspose::Font::Cff::CffFontsSettings::set_UpdateStringsStrategy метод"
 linktitle: "set_UpdateStringsStrategy"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Cff::CffFontsSettings::set_UpdateStringsStrategy method. Стратегия обновления строк в структуре CFF String INDEX. По умолчанию в C++ используется параметр AddStringAsIs."
+description: "Aspose::Font::Cff::CffFontsSettings::set_UpdateStringsStrategy метод. Стратегия обновления строк в структуре CFF String INDEX. Параметр AddStringAsIs используется по умолчанию в C++."
 type: docs
 weight: 300
 url: /ru/cpp/aspose.font.cff/cfffontssettings/set_updatestringsstrategy/

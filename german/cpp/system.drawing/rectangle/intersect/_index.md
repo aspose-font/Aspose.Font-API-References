@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Rectangle::Intersect-Methode"
+title: "System::Drawing::Rectangle::Intersect Methode"
 linktitle: "Intersect"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Rectangle::Intersect-Methode. Ersetzt das vom aktuellen Objekt dargestellte Rechteck durch das Rechteck, das sich aus der Schnittmenge mit dem vom angegebenen Objekt dargestellten Rechteck in C++ ergibt."
+description: "System::Drawing::Rectangle::Intersect method. Ersetzt das vom aktuellen Objekt dargestellte Rechteck durch das Rechteck, das sich aus seiner Schnittmenge mit dem vom angegebenen Objekt dargestellten Rechteck in C++ ergibt."
 type: docs
 weight: 1700
 url: /de/cpp/system.drawing/rectangle/intersect/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/rectangle/intersect/
 ## Rectangle::Intersect(const Rectangle\&) method
 
 
-Ersetzt das durch das aktuelle Objekt dargestellte Rechteck durch das Rechteck, das aus seiner Schnittmenge mit dem durch das angegebene Objekt dargestellten Rechteck entsteht.
+Ersetzt das vom aktuellen Objekt dargestellte Rechteck durch das Rechteck, das sich aus seiner Schnittmenge mit dem vom angegebenen Objekt dargestellten Rechteck ergibt.
 
 ```cpp
 void System::Drawing::Rectangle::Intersect(const Rectangle &rect)
@@ -19,11 +19,10 @@ void System::Drawing::Rectangle::Intersect(const Rectangle &rect)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rect | const Rectangle\& | Das [Rectangle](../)-Objekt, das das Rechteck darstellt, das mit dem vom aktuellen Objekt dargestellten Rechteck geschnitten werden soll |
+| rect | const Rectangle\& | Das [Rectangle](../)-Objekt, das das Rechteck darstellt, mit dem das vom aktuellen Objekt dargestellte Rechteck geschnitten wird. |
 
 ## Siehe auch
 
-* Class [Rectangle](../)
 * Class [Rectangle](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -48,7 +47,6 @@ Das Ergebnis der Schnittmenge von **a** mit **b**
 
 ## Siehe auch
 
-* Class [Rectangle](../)
 * Class [Rectangle](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

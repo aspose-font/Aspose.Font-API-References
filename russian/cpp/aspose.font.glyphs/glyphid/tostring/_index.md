@@ -13,7 +13,7 @@ url: /ru/cpp/aspose.font.glyphs/glyphid/tostring/
 Возвращает строковое представление идентификатора глифа.
 
 ```cpp
-System::String Aspose::Font::Glyphs::GlyphId::ToString() const =0
+System::String Aspose::Font::Glyphs::GlyphId::ToString() const override=0
 ```
 
 

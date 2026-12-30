@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::SortVersion::operator!=."
+title: "System::Globalization::SortVersion::operator!= طريقة"
 linktitle: "operator!="
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::SortVersion::operator!=. يتحقق مما إذا كانت نسخة SortVersion الحالية غير مساوية لكائن SortVersion محدد في C++."
+description: "System::Globalization::SortVersion::operator!= طريقة. يتحقق مما إذا كانت نسخة SortVersion الحالية غير مساوية لكائن SortVersion محدد في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.globalization/sortversion/operator!=/
@@ -23,11 +23,10 @@ bool System::Globalization::SortVersion::operator!=(const SortVersion &other)
 
 ### ReturnValue
 
-صحيح إذا كانت الكائنات تمثل إصدارات مختلفة، وإلا - خطأ.
+صحيح إذا كان الكائنات تمثل إصدارات مختلفة، وإلا - خطأ.
 
 ## انظر أيضًا
 
-* Class [SortVersion](../)
 * Class [SortVersion](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

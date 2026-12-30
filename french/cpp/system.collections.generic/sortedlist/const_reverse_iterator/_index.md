@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedList::const_reverse_iterator typedef"
+title: "Typedef System::Collections::Generic::SortedList::const_reverse_iterator"
 linktitle: "const_reverse_iterator"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::SortedList::const_reverse_iterator typedef. Type d'itérateur inverse constant en C++."
+description: "Typedef System::Collections::Generic::SortedList::const_reverse_iterator. Type d'itérateur constant en sens inverse en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.collections.generic/sortedlist/const_reverse_iterator/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/sortedlist/const_reverse_iterator/
 ## const_reverse_iterator typedef
 
 
-Type d'itérateur inverse const.
+Type d'itérateur inverse constant.
 
 ```cpp
 typedef map_t::const_reverse_iterator System::Collections::Generic::SortedList< TKey, TValue >::const_reverse_iterator

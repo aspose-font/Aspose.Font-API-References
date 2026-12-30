@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services/soap/element/
 ## Element class
 
 
-تحتوي على أسماء عناصر SOAP.
+يحتوي على أسماء عناصر SOAP.
 
 ```cpp
 class Element
@@ -20,7 +20,7 @@ class Element
 
 | طريقة | الوصف |
 | --- | --- |
-| [Element](./element/)() | المنشئ الافتراضي محذوف. |
+| [Element](./element/)() | تم حذف المنشئ الافتراضي. |
 ## الحقول
 
 | حقل | الوصف |

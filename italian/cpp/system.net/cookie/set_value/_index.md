@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::set_Value metodo"
 linktitle: "set_Value"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Cookie::set_Value metodo. Imposta il valore del cookie''s in C++."
+description: "System::Net::Cookie::set_Value metodo. Imposta il valore del cookie in C++."
 type: docs
 weight: 3700
 url: /it/cpp/system.net/cookie/set_value/

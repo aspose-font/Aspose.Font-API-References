@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Array::Clone"
-linktitle: "استنساخ"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Array::Clone. تنسخ المصفوفة في C++."
 type: docs

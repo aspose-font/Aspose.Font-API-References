@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cookie::get_Expires méthode"
+title: "Méthode System::Net::Cookie::get_Expires"
 linktitle: "get_Expires"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Cookie::get_Expires méthode. Obtient la valeur de l'attribut ''Expires'' en C++."
+description: "Méthode System::Net::Cookie::get_Expires. Obtient la valeur de l'attribut ''Expires'' en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.net/cookie/get_expires/

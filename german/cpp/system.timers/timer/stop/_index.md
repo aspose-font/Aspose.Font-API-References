@@ -1,6 +1,6 @@
 ---
 title: "System::Timers::Timer::Stop Methode"
-linktitle: "Stoppen"
+linktitle: "Stopp"
 second_title: "Aspose.Font für C++"
 description: "System::Timers::Timer::Stop Methode. Stoppt den Timer in C++."
 type: docs

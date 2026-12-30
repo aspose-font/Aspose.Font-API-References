@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::Security::Cryptography::ECDsaBotan::SignHash"
+title: "System::Security::Cryptography::ECDsaBotan::SignHash méthode"
 linktitle: "SignHash"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::ECDsaBotan::SignHash méthode. Calcule la signature de la valeur d'entrée spécifiée en C++."

@@ -2,7 +2,7 @@
 title: "Метод System::ObjectType::GetType"
 linktitle: "GetType"
 second_title: "Aspose.Font для C++"
-description: "Метод System::ObjectType::GetType. Реализует перевод typeof(). Перегрузка для примитивных типов в C++."
+description: "Метод System::ObjectType::GetType. Реализует перевод typeof(). Перегрузка для Void в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/objecttype/gettype/
@@ -10,10 +10,100 @@ url: /ru/cpp/system/objecttype/gettype/
 ## ObjectType::GetType() method
 
 
-Реализует перевод typeof(). Перегрузка для примитивных типов.
+Реализует перевод typeof(). Перегрузка для [Void](../../void/).
 
 ```cpp
-template<typename T> static std::enable_if<std::is_fundamental<T>::value &&!std::is_enum<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
+const System::TypeInfo & System::ObjectType::GetType()
+```
+
+## См. также
+
+* Class [TypeInfo](../../typeinfo/)
+* Class [ObjectType](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectType::GetType() method
+
+
+Реализует перевод typeof(). Перегрузка для bool.
+
+```cpp
+const System::TypeInfo & System::ObjectType::GetType()
+```
+
+## См. также
+
+* Class [TypeInfo](../../typeinfo/)
+* Class [ObjectType](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectType::GetType() method
+
+
+Реализует перевод typeof(). Перегрузка для int64_t.
+
+```cpp
+const System::TypeInfo & System::ObjectType::GetType()
+```
+
+## См. также
+
+* Class [TypeInfo](../../typeinfo/)
+* Class [ObjectType](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectType::GetType() method
+
+
+Реализует перевод typeof(). Перегрузка для int32_t.
+
+```cpp
+const System::TypeInfo & System::ObjectType::GetType()
+```
+
+## См. также
+
+* Class [TypeInfo](../../typeinfo/)
+* Class [ObjectType](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectType::GetType() method
+
+
+Реализует перевод typeof(). Перегрузка для char16_t.
+
+```cpp
+const System::TypeInfo & System::ObjectType::GetType()
+```
+
+## См. также
+
+* Class [TypeInfo](../../typeinfo/)
+* Class [ObjectType](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectType::GetType() method
+
+
+Реализует перевод typeof(). Перегрузка для uint8_t.
+
+```cpp
+const System::TypeInfo & System::ObjectType::GetType()
+```
+
+## См. также
+
+* Class [TypeInfo](../../typeinfo/)
+* Class [ObjectType](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectType::GetType() method
+
+
+Реализует перевод typeof(). Перегрузка для структур и указателей.
+
+```cpp
+template<typename T> static std::enable_if<!std::is_fundamental<T>::value &&!std::is_enum<T>::value &&IsBoxable<T>::value &&!detail::is_a<T, MulticastDelegate>::value &&!IsNullable<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
 ```
 
 
@@ -23,7 +113,76 @@ template<typename T> static std::enable_if<std::is_fundamental<T>::value &&!std:
 
 ### ReturnValue
 
-Константная ссылка на структуру [TypeInfo](../../typeinfo/), описывающую указанный тип.
+Константная ссылка на структуру [TypeInfo](../../typeinfo/), описывающую указанный тип структуры или тип указателя, если вызвано для [SmartPtr](../../smartptr/).
+
+## См. также
+
+* Class [ObjectType](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectType::GetType() method
+
+
+Реализует перевод typeof(). Перегрузка для MutlicastDelegate.
+
+```cpp
+template<typename T> static std::enable_if<detail::is_a<T, MulticastDelegate>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
+```
+
+
+| Параметр | Описание |
+| --- | --- |
+| T | Тип MutlicastDelegate. |
+
+### ReturnValue
+
+Константная ссылка на структуру [TypeInfo](../../typeinfo/), описывающую указанный тип структуры.
+
+## См. также
+
+* Class [ObjectType](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectType::GetType() method
+
+
+Реализует перевод typeof(). Перегрузка для [Nullable](../../nullable/).
+
+```cpp
+template<typename T> static std::enable_if<IsNullable<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
+```
+
+
+| Параметр | Описание |
+| --- | --- |
+| T | [Nullable](../../nullable/) тип. |
+
+### ReturnValue
+
+Константная ссылка на структуру [TypeInfo](../../typeinfo/), описывающую указанный тип структуры.
+
+## См. также
+
+* Class [ObjectType](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectType::GetType() method
+
+
+Реализует перевод typeof(). Перегрузка для структур и указателей.
+
+```cpp
+template<typename T> static std::enable_if<(!std::is_fundamental<T>::value &&!std::is_enum<T>::value &&!IsBoxable<T>::value)||IsExceptionWrapper<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
+```
+
+
+| Параметр | Описание |
+| --- | --- |
+| T | Примитивный тип. |
+
+### ReturnValue
+
+Константная ссылка на структуру [TypeInfo](../../typeinfo/), описывающую указанный тип структуры.
 
 ## См. также
 
@@ -56,10 +215,10 @@ template<typename T> static std::enable_if<std::is_enum<T>::value, constSystem::
 ## ObjectType::GetType() method
 
 
-Реализует перевод typeof(). Перегрузка для структур и указателей.
+Реализует перевод typeof(). Перегрузка для примитивных типов.
 
 ```cpp
-template<typename T> static std::enable_if<(!std::is_fundamental<T>::value &&!std::is_enum<T>::value &&!IsBoxable<T>::value)||IsExceptionWrapper<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
+template<typename T> static std::enable_if<std::is_fundamental<T>::value &&!std::is_enum<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
 ```
 
 
@@ -69,169 +228,10 @@ template<typename T> static std::enable_if<(!std::is_fundamental<T>::value &&!st
 
 ### ReturnValue
 
-Константная ссылка на структуру [TypeInfo](../../typeinfo/), описывающую указанную структуру.
+Константная ссылка на структуру [TypeInfo](../../typeinfo/), описывающую указанный тип.
 
 ## См. также
 
-* Class [ObjectType](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectType::GetType() method
-
-
-Реализует перевод typeof(). Перегрузка для [Nullable](../../nullable/).
-
-```cpp
-template<typename T> static std::enable_if<IsNullable<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
-```
-
-
-| Параметр | Описание |
-| --- | --- |
-| T | [Nullable](../../nullable/) тип. |
-
-### ReturnValue
-
-Константная ссылка на структуру [TypeInfo](../../typeinfo/), описывающую указанную структуру.
-
-## См. также
-
-* Class [ObjectType](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectType::GetType() method
-
-
-Реализует перевод typeof(). Перегрузка для MutlicastDelegate.
-
-```cpp
-template<typename T> static std::enable_if<detail::is_a<T, MulticastDelegate>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
-```
-
-
-| Параметр | Описание |
-| --- | --- |
-| T | Тип MutlicastDelegate. |
-
-### ReturnValue
-
-Константная ссылка на структуру [TypeInfo](../../typeinfo/), описывающую указанную структуру.
-
-## См. также
-
-* Class [ObjectType](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectType::GetType() method
-
-
-Реализует перевод typeof(). Перегрузка для структур и указателей.
-
-```cpp
-template<typename T> static std::enable_if<!std::is_fundamental<T>::value &&!std::is_enum<T>::value &&IsBoxable<T>::value &&!detail::is_a<T, MulticastDelegate>::value &&!IsNullable<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
-```
-
-
-| Параметр | Описание |
-| --- | --- |
-| T | Примитивный тип. |
-
-### ReturnValue
-
-Константная ссылка на структуру [TypeInfo](../../typeinfo/), описывающую указанную структуру или тип указателя, если вызывается для [SmartPtr](../../smartptr/).
-
-## См. также
-
-* Class [ObjectType](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectType::GetType() method
-
-
-Реализует перевод typeof(). Перегрузка для uint8_t.
-
-```cpp
-const System::TypeInfo & System::ObjectType::GetType()
-```
-
-## См. также
-
-* Class [TypeInfo](../../typeinfo/)
-* Class [ObjectType](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectType::GetType() method
-
-
-Реализует перевод typeof(). Перегрузка для char16_t.
-
-```cpp
-const System::TypeInfo & System::ObjectType::GetType()
-```
-
-## См. также
-
-* Class [TypeInfo](../../typeinfo/)
-* Class [ObjectType](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectType::GetType() method
-
-
-Реализует перевод typeof(). Перегрузка для int32_t.
-
-```cpp
-const System::TypeInfo & System::ObjectType::GetType()
-```
-
-## См. также
-
-* Class [TypeInfo](../../typeinfo/)
-* Class [ObjectType](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectType::GetType() method
-
-
-Реализует перевод typeof(). Перегрузка для int64_t.
-
-```cpp
-const System::TypeInfo & System::ObjectType::GetType()
-```
-
-## См. также
-
-* Class [TypeInfo](../../typeinfo/)
-* Class [ObjectType](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectType::GetType() method
-
-
-Реализует перевод typeof(). Перегрузка для bool.
-
-```cpp
-const System::TypeInfo & System::ObjectType::GetType()
-```
-
-## См. также
-
-* Class [TypeInfo](../../typeinfo/)
-* Class [ObjectType](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectType::GetType() method
-
-
-Реализует перевод typeof(). Перегрузка для [Void](../../void/).
-
-```cpp
-const System::TypeInfo & System::ObjectType::GetType()
-```
-
-## См. также
-
-* Class [TypeInfo](../../typeinfo/)
 * Class [ObjectType](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -263,16 +263,16 @@ static const System::TypeInfo & System::ObjectType::GetType(const String &obj)
 ## ObjectType::GetType(const T\&) method
 
 
-Реализует перевод typeof(). Перегрузка для умных указателей.
+Реализует перевод typeof(). Перегрузка для исключений.
 
 ```cpp
-template<typename T> static std::enable_if<IsSmartPtr<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType(const T &obj)
+template<typename T> static std::enable_if<IsExceptionWrapper<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType(const T &obj)
 ```
 
 
 | Параметр | Описание |
 | --- | --- |
-| T | Тип указателя на объект. |
+| T | Тип [Exception](../../exception/). |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -317,16 +317,16 @@ template<typename T> static std::enable_if<!IsExceptionWrapper<T>::value &&!IsSm
 ## ObjectType::GetType(const T\&) method
 
 
-Реализует перевод typeof(). Перегрузка для исключений.
+Реализует перевод typeof(). Перегрузка для умных указателей.
 
 ```cpp
-template<typename T> static std::enable_if<IsExceptionWrapper<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType(const T &obj)
+template<typename T> static std::enable_if<IsSmartPtr<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType(const T &obj)
 ```
 
 
 | Параметр | Описание |
 | --- | --- |
-| T | Тип [Exception](../../exception/). |
+| T | Тип указательного объекта. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -335,33 +335,6 @@ template<typename T> static std::enable_if<IsExceptionWrapper<T>::value, constSy
 ### ReturnValue
 
 Константная ссылка на структуру [TypeInfo](../../typeinfo/), описывающую конечный класс переданного объекта.
-
-## См. также
-
-* Class [ObjectType](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectType::GetType(const T) method
-
-
-Реализует перевод typeof(). Перегрузка для примитивных типов.
-
-```cpp
-template<typename T> static std::enable_if<std::is_fundamental<T>::value||std::is_enum<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType(const T obj)
-```
-
-
-| Параметр | Описание |
-| --- | --- |
-| T | Примитивный тип. |
-
-| Параметр | Тип | Описание |
-| --- | --- | --- |
-| obj | const T | IGNORED |
-
-### ReturnValue
-
-Константная ссылка на структуру [TypeInfo](../../typeinfo/), описывающую тип переданного объекта.
 
 ## См. также
 
@@ -388,7 +361,34 @@ template<typename T> static std::enable_if<IsNullable<T>::value, constSystem::Ty
 
 ### ReturnValue
 
-Константная ссылка на структуру [TypeInfo](../../typeinfo/), описывающую тип переданного объекта.
+Константная ссылка на структуру [TypeInfo](../../typeinfo/), описывающую тип передаваемого объекта.
+
+## См. также
+
+* Class [ObjectType](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectType::GetType(const T) method
+
+
+Реализует перевод typeof(). Перегрузка для примитивных типов.
+
+```cpp
+template<typename T> static std::enable_if<std::is_fundamental<T>::value||std::is_enum<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType(const T obj)
+```
+
+
+| Параметр | Описание |
+| --- | --- |
+| T | Примитивный тип. |
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| obj | const T | IGNORED |
+
+### ReturnValue
+
+Константная ссылка на структуру [TypeInfo](../../typeinfo/), описывающую тип передаваемого объекта.
 
 ## См. также
 

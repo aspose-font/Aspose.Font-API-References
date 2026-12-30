@@ -2,7 +2,7 @@
 title: "System::Drawing::Rectangle::Inflate méthode"
 linktitle: "Inflate"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Rectangle::Inflate méthode. Augmente la largeur et la hauteur du rectangle représenté par l'objet actuel, tout en maintenant la position du centre géométrique du rectangle. La largeur et la hauteur sont augmentées dans les deux sens par les quantités spécifiées par les valeurs de largeur et de hauteur de l'objet Size spécifié, respectivement en C++."
+description: "System::Drawing::Rectangle::Inflate méthode. Augmente la largeur et la hauteur du rectangle représenté par l'objet actuel, tout en maintenant la position du centre géométrique du rectangle. La largeur et la hauteur sont augmentées dans les deux sens selon les valeurs de largeur et de hauteur spécifiées par l'objet size indiqué, respectivement, en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.drawing/rectangle/inflate/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/rectangle/inflate/
 ## Rectangle::Inflate(const Size\&) method
 
 
-Augmente la largeur et la hauteur du rectangle représenté par l'objet actuel, en conservant la position du centre géométrique du rectangle. La largeur et la hauteur sont augmentées dans les deux sens des quantités spécifiées par les valeurs de largeur et de hauteur de l'objet taille spécifié, respectivement.
+Augmente la largeur et la hauteur du rectangle représenté par l'objet actuel, tout en conservant la position du centre géométrique du rectangle. La largeur et la hauteur sont augmentées dans les deux directions des valeurs de largeur et de hauteur spécifiées par l'objet taille indiqué, respectivement.
 
 ```cpp
 void System::Drawing::Rectangle::Inflate(const Size &size)
@@ -30,7 +30,7 @@ void System::Drawing::Rectangle::Inflate(const Size &size)
 ## Rectangle::Inflate(int, int) method
 
 
-Augmente la largeur et la hauteur du rectangle représenté par l'objet actuel, en conservant la position du centre géométrique du rectangle. La largeur et la hauteur sont augmentées dans les deux sens des quantités spécifiées.
+Augmente la largeur et la hauteur du rectangle représenté par l'objet actuel, tout en conservant la position du centre géométrique du rectangle. La largeur et la hauteur sont augmentées dans les deux directions des valeurs spécifiées.
 
 ```cpp
 void System::Drawing::Rectangle::Inflate(int width, int height)
@@ -39,8 +39,8 @@ void System::Drawing::Rectangle::Inflate(int width, int height)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| width | int | La quantité par laquelle la largeur du rectangle doit être augmentée dans les deux sens |
-| height | int | La quantité par laquelle la hauteur du rectangle doit être augmentée dans les deux sens |
+| largeur | int | La quantité par laquelle la largeur du rectangle doit être augmentée dans les deux sens |
+| hauteur | int | La quantité par laquelle la hauteur du rectangle doit être augmentée dans les deux sens |
 
 ## Voir aussi
 
@@ -50,7 +50,7 @@ void System::Drawing::Rectangle::Inflate(int width, int height)
 ## Rectangle::Inflate(const Rectangle\&, int, int) method
 
 
-Augmente la largeur et la hauteur du rectangle représenté par l'objet spécifié, en conservant la position du centre géométrique du rectangle. La largeur et la hauteur sont augmentées dans les deux sens des quantités spécifiées.
+Augmente la largeur et la hauteur du rectangle représenté par l'objet spécifié, tout en conservant la position du centre géométrique du rectangle. La largeur et la hauteur sont augmentées dans les deux directions des valeurs spécifiées.
 
 ```cpp
 static Rectangle System::Drawing::Rectangle::Inflate(const Rectangle &rect, int x, int y)
@@ -69,7 +69,6 @@ L'objet [Rectangle](../) représentant le rectangle agrandi
 
 ## Voir aussi
 
-* Class [Rectangle](../)
 * Class [Rectangle](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,16 +1,16 @@
 ---
-title: "System::SmartPtrInfo class"
+title: "فئة System::SmartPtrInfo"
 linktitle: "SmartPtrInfo"
 second_title: "Aspose.Font لـ C++"
-description: "System::SmartPtrInfo class. فئة خدمة لاختبار وتعديل محتويات SmartPtr''s دون معرفة النوع النهائي. تُستخدم لجمع القمامة واكتشاف مراجع الحلقة، إلخ. فكر فيها كـ ''pointer to pointer''. لا يمكننا استخدام النوع الأساسي لـ SmartPtr'' لأنه لا يوجد؛ بدلاً من ذلك، نستخدم فئة ''info'' هذه في C++."
+description: "فئة System::SmartPtrInfo. فئة خدمة لاختبار وتعديل محتويات SmartPtr''s دون معرفة النوع النهائي. تُستخدم لجمع القمامة واكتشاف حلقات الإشارة، إلخ. فكر فيها كـ ''pointer to pointer''. لا يمكننا استخدام basetype الخاص بـ SmartPtr'' لأنه لا يملك أي؛ بدلاً من ذلك، نستخدم فئة ''info'' هذه في C++."
 type: docs
-weight: 5600
+weight: 6500
 url: /ar/cpp/system/smartptrinfo/
 ---
 ## SmartPtrInfo class
 
 
-فئة خدمة لاختبار وتعديل محتويات [SmartPtr](../smartptr/)'s دون معرفة النوع النهائي. تُستخدم لجمع القمامة واكتشاف مراجع الحلقة، إلخ. فكر فيها كـ 'pointer to pointer'. لا يمكننا استخدام النوع الأساسي لـ [SmartPtr](../smartptr/)' لأنه لا يوجد؛ بدلاً من ذلك، نستخدم فئة 'info' هذه.
+فئة خدمة لاختبار وتعديل محتويات [SmartPtr](../smartptr/)'s دون معرفة النوع النهائي. تُستخدم لجمع القمامة واكتشاف حلقات الإشارة، إلخ. فكر فيها كـ 'pointer to pointer'. لا يمكننا استخدام basetype الخاص بـ [SmartPtr](../smartptr/)'s لأنه لا يملك أي؛ بدلاً من ذلك، نستخدم فئة 'info' هذه.
 
 ```cpp
 class SmartPtrInfo
@@ -22,13 +22,13 @@ class SmartPtrInfo
 | --- | --- |
 | [getInternalPtr](./getinternalptr/)() const | يحصل على الكائن الخام الذي يشير إليه المؤشر المرجعي. |
 | [getObject](./getobject/)() const | يحصل على الكائن الذي يشير إليه المؤشر المرجعي. |
-| [getOwned](./getowned/)() const | يحصل على مؤشر الكائن المملوك. |
+| [getOwned](./getowned/)() const | يحصل على المؤشر المملوك للكائن. |
 | [operator bool](./operatorbool/)() const | يتحقق مما إذا كان كائن info يشير إلى مؤشر غير فارغ. |
 | [operator!](./operator!/)() const | يتحقق مما إذا كان كائن info لا يشير إلى مؤشر غير فارغ. |
-| [operator->](./operator-_/)() const | يسمح باستدعاء أساليب [Object](../object/) التي يشير إليها المؤشر المرجعي. |
-| [operator<](./operator_/)(const SmartPtrInfo\&) const | يقارن قيم المؤشرات التي يشير إليها كائنان من نوع info باستخدام عملية أقل. |
+| [operator->](./operator-_/)() const | يسمح باستدعاء طرق [Object](../object/) التي يشير إليها المؤشر المرجعي. |
+| [operator<](./operator_/)(const SmartPtrInfo\&) const | يقارن القيم الخاصة بالمؤشرات التي يشير إليها كائنان info باستخدام مقارنة أقل. |
 | [SmartPtrInfo](./smartptrinfo/)() | ينشئ كائن [SmartPtrInfo](./) فارغ. |
-| explicit [SmartPtrInfo](./smartptrinfo/)(const SmartPtr\<T\>\&) | ينشئ كائن [SmartPtrInfo](./) يحتوي على معلومات حول مؤشر ذكي محدد. |
+| explicit [SmartPtrInfo](./smartptrinfo/)(const SmartPtr\<T\>\&) | ينشئ كائن [SmartPtrInfo](./) مع معلومات حول مؤشر ذكي محدد. |
 ## انظر أيضًا
 
 * Namespace [System](../)

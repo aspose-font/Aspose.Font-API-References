@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::XmlSerializer::WsdlTypesNamespace поле"
+title: "Поле WsdlTypesNamespace в System::Xml::Serialization::XmlSerializer"
 linktitle: "WsdlTypesNamespace"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Serialization::XmlSerializer::WsdlTypesNamespace поле. Имя пространства имен типов WSDL в C++."
+description: "Поле WsdlTypesNamespace в System::Xml::Serialization::XmlSerializer. Имя пространства имен типов WSDL в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml.serialization/xmlserializer/wsdltypesnamespace/

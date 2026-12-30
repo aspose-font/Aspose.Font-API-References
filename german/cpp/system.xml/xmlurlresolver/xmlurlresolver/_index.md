@@ -2,7 +2,7 @@
 title: "System::Xml::XmlUrlResolver::XmlUrlResolver Konstruktor"
 linktitle: "XmlUrlResolver"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlUrlResolver::XmlUrlResolver Konstruktor. Initialisiert eine neue Instanz der XmlUrlResolver‑Klasse in C++."
+description: "System::Xml::XmlUrlResolver::XmlUrlResolver Konstruktor. Initialisiert eine neue Instanz der XmlUrlResolver-Klasse in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml/xmlurlresolver/xmlurlresolver/

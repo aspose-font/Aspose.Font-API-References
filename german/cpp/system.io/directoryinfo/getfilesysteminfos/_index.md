@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::GetFileSystemInfos-Methode"
+title: "System::IO::DirectoryInfo::GetFileSystemInfos Methode"
 linktitle: "GetFileSystemInfos"
 second_title: "Aspose.Font für C++"
-description: "System::IO::DirectoryInfo::GetFileSystemInfos-Methode. Gibt ein Array zurück, das Shared-Pointer zu FileSystemInfo-Objekten enthält, die alle Dateien und Verzeichnisse darstellen, die sich im durch das aktuelle Objekt dargestellten Verzeichnis in C++ befinden."
+description: "System::IO::DirectoryInfo::GetFileSystemInfos Methode. Gibt ein Array zurück, das Shared-Pointer auf FileSystemInfo-Objekte enthält, die alle Dateien und Verzeichnisse darstellen, die sich im Verzeichnis befinden, das vom aktuellen Objekt repräsentiert wird, in C++."
 type: docs
 weight: 1400
 url: /de/cpp/system.io/directoryinfo/getfilesysteminfos/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/directoryinfo/getfilesysteminfos/
 ## DirectoryInfo::GetFileSystemInfos() method
 
 
-Gibt ein Array zurück, das Shared-Pointer zu [FileSystemInfo](../../filesysteminfo/)-Objekten enthält, die alle Dateien und Verzeichnisse darstellen, die sich im durch das aktuelle Objekt dargestellten Verzeichnis befinden.
+Gibt ein Array zurück, das Shared-Pointer auf [FileSystemInfo](../../filesysteminfo/)-Objekte enthält, die alle Dateien und Verzeichnisse darstellen, die sich im Verzeichnis befinden, das vom aktuellen Objekt repräsentiert wird.
 
 ```cpp
 ArrayPtr<FileSystemInfoPtr> System::IO::DirectoryInfo::GetFileSystemInfos()
@@ -26,7 +26,7 @@ ArrayPtr<FileSystemInfoPtr> System::IO::DirectoryInfo::GetFileSystemInfos()
 ## DirectoryInfo::GetFileSystemInfos(const String\&) method
 
 
-Durchsucht die Dateien und Verzeichnisse, die die angegebenen Suchkriterien im vom aktuellen Objekt repräsentierten Verzeichnis erfüllen.
+Durchsucht das vom aktuellen Objekt repräsentierte Verzeichnis nach Dateien und Verzeichnissen, die die angegebenen Suchkriterien erfüllen.
 
 ```cpp
 ArrayPtr<FileSystemInfoPtr> System::IO::DirectoryInfo::GetFileSystemInfos(const String &searchPattern)
@@ -39,7 +39,7 @@ ArrayPtr<FileSystemInfoPtr> System::IO::DirectoryInfo::GetFileSystemInfos(const 
 
 ### ReturnValue
 
-Ein Array von Shared-Pointern zu [FileSystemInfo](../../filesysteminfo/)-Objekten, die die gefundenen Dateien und Verzeichnisse darstellen, deren Namen mit **searchPattern** übereinstimmen.
+Ein Array von Shared-Pointern auf [FileSystemInfo](../../filesysteminfo/)-Objekte, die die gefundenen Dateien und Verzeichnisse darstellen, deren Namen dem **searchPattern** entsprechen.
 
 ## Siehe auch
 
@@ -52,7 +52,7 @@ Ein Array von Shared-Pointern zu [FileSystemInfo](../../filesysteminfo/)-Objekte
 ## DirectoryInfo::GetFileSystemInfos(const String\&, SearchOption) method
 
 
-Durchsucht die Dateien und Verzeichnisse, die die angegebenen Suchkriterien entweder im vom aktuellen Objekt repräsentierten Verzeichnis oder im gesamten Verzeichnisbaum, der im vom aktuellen Objekt repräsentierten Verzeichnis verwurzelt ist, erfüllen.
+Durchsucht entweder das vom aktuellen Objekt repräsentierte Verzeichnis oder den gesamten Verzeichnisbaum, der in diesem Verzeichnis verwurzelt ist, nach Dateien und Verzeichnissen, die die angegebenen Suchkriterien erfüllen.
 
 ```cpp
 ArrayPtr<FileSystemInfoPtr> System::IO::DirectoryInfo::GetFileSystemInfos(const String &searchPattern, SearchOption searchOption)
@@ -62,11 +62,11 @@ ArrayPtr<FileSystemInfoPtr> System::IO::DirectoryInfo::GetFileSystemInfos(const 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | searchPattern | const String\& | Das Namensmuster der zu suchenden Dateien und Verzeichnisse |
-| searchOption | SearchOption | Gibt an, ob die Suche nur im Verzeichnis, das vom aktuellen Objekt repräsentiert wird, oder im gesamten Verzeichnisbaum, der im Verzeichnis des aktuellen Objekts verwurzelt ist, durchgeführt werden muss. |
+| searchOption | SearchOption | Gibt an, ob die Suche nur im vom aktuellen Objekt repräsentierten Verzeichnis oder im gesamten Verzeichnisbaum, der im vom aktuellen Objekt repräsentierten Verzeichnis verwurzelt ist, durchgeführt werden muss |
 
 ### ReturnValue
 
-Ein Array von Shared-Pointern zu [FileSystemInfo](../../filesysteminfo/)-Objekten, die die gefundenen Dateien und Verzeichnisse darstellen, deren Namen mit **searchPattern** übereinstimmen.
+Ein Array von Shared-Pointern auf [FileSystemInfo](../../filesysteminfo/)-Objekte, die die gefundenen Dateien und Verzeichnisse darstellen, deren Namen dem **searchPattern** entsprechen.
 
 ## Siehe auch
 

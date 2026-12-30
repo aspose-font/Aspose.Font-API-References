@@ -1,8 +1,8 @@
 ---
-title: "System::Runtime::Serialization::FormatterConverter::ToDouble Methode"
+title: "System::Runtime::Serialization::FormatterConverter::ToDouble-Methode"
 linktitle: "ToDouble"
 second_title: "Aspose.Font für C++"
-description: "System::Runtime::Serialization::FormatterConverter::ToDouble Methode. Konvertiert einen Wert in ein double in C++."
+description: "System::Runtime::Serialization::FormatterConverter::ToDouble-Methode. Konvertiert einen Wert in ein double in C++."
 type: docs
 weight: 700
 url: /de/cpp/system.runtime.serialization/formatterconverter/todouble/
@@ -28,7 +28,6 @@ Der konvertierte Wert.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

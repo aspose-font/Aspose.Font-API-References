@@ -23,10 +23,10 @@ class StringReader : public System::IO::TextReader
 | [Close](./close/)() override | Ferme le flux. |
 | [Dispose](./dispose/)() override | Ne fait rien. |
 | [Dispose](./dispose/)(bool) override | Ne fait rien. |
-| [Peek](./peek/)() override | Lit un seul caractère du flux sans changer la position du flux. |
-| [Read](./read/)() override | Lit un caractère unique du flux. |
+| [Peek](./peek/)() override | Lit un seul caractère du flux sans modifier la position du flux. |
+| [Read](./read/)() override | Lit un seul caractère du flux. |
 | [Read](./read/)(ArrayPtr\<char_t\>, int, int) override | Lit le nombre spécifié de caractères du flux vers le tableau de caractères spécifié en commençant à la position indiquée. |
-| [ReadLine](./readline/)() override | Lit les caractères du flux jusqu'à la fin de la ligne actuelle. |
+| [ReadLine](./readline/)() override | Lit les caractères du flux jusqu'à la fin de la ligne courante. |
 | [ReadToEnd](./readtoend/)() override | Lit les caractères du flux jusqu'à la fin du flux. |
 | [StringReader](./stringreader/)(const String\&) | Construit une nouvelle instance de la classe [StringReader](./) qui lit des caractères à partir de la chaîne spécifiée. |
 ## Voir aussi

@@ -2,7 +2,7 @@
 title: "System::ObjectType::GetType Methode"
 linktitle: "GetType"
 second_title: "Aspose.Font für C++"
-description: "System::ObjectType::GetType Methode. Implementiert die Übersetzung von typeof(). Überladung für primitive Typen in C++."
+description: "System::ObjectType::GetType Methode. Implementiert die typeof()-Übersetzung. Überladung für Void in C++."
 type: docs
 weight: 100
 url: /de/cpp/system/objecttype/gettype/
@@ -10,46 +10,90 @@ url: /de/cpp/system/objecttype/gettype/
 ## ObjectType::GetType() method
 
 
-Implementiert die typeof()-Übersetzung. Überladung für primitive Typen.
+Implementiert die typeof()-Übersetzung. Überladung für [Void](../../void/).
 
 ```cpp
-template<typename T> static std::enable_if<std::is_fundamental<T>::value &&!std::is_enum<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
+const System::TypeInfo & System::ObjectType::GetType()
 ```
-
-
-| Parameter | Beschreibung |
-| --- | --- |
-| T | Primitiver Typ. |
-
-### ReturnValue
-
-Konstante Referenz auf die [TypeInfo](../../typeinfo/) Struktur, die den angegebenen Typ beschreibt.
 
 ## Siehe auch
 
+* Class [TypeInfo](../../typeinfo/)
 * Class [ObjectType](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ObjectType::GetType() method
 
 
-Implementiert die typeof()-Übersetzung. Überladung für Aufzählungstypen.
+Implementiert die typeof()-Übersetzung. Überladung für bool.
 
 ```cpp
-template<typename T> static std::enable_if<std::is_enum<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
+const System::TypeInfo & System::ObjectType::GetType()
 ```
-
-
-| Parameter | Beschreibung |
-| --- | --- |
-| T | Primitiver Typ. |
-
-### ReturnValue
-
-Konstante Referenz auf die [TypeInfo](../../typeinfo/) Struktur, die den angegebenen Typ beschreibt.
 
 ## Siehe auch
 
+* Class [TypeInfo](../../typeinfo/)
+* Class [ObjectType](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectType::GetType() method
+
+
+Implementiert die typeof()-Übersetzung. Überladung für int64_t.
+
+```cpp
+const System::TypeInfo & System::ObjectType::GetType()
+```
+
+## Siehe auch
+
+* Class [TypeInfo](../../typeinfo/)
+* Class [ObjectType](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectType::GetType() method
+
+
+Implementiert die typeof()-Übersetzung. Überladung für int32_t.
+
+```cpp
+const System::TypeInfo & System::ObjectType::GetType()
+```
+
+## Siehe auch
+
+* Class [TypeInfo](../../typeinfo/)
+* Class [ObjectType](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectType::GetType() method
+
+
+Implementiert die typeof()-Übersetzung. Überladung für char16_t.
+
+```cpp
+const System::TypeInfo & System::ObjectType::GetType()
+```
+
+## Siehe auch
+
+* Class [TypeInfo](../../typeinfo/)
+* Class [ObjectType](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectType::GetType() method
+
+
+Implementiert die typeof()-Übersetzung. Überladung für uint8_t.
+
+```cpp
+const System::TypeInfo & System::ObjectType::GetType()
+```
+
+## Siehe auch
+
+* Class [TypeInfo](../../typeinfo/)
 * Class [ObjectType](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -59,7 +103,7 @@ Konstante Referenz auf die [TypeInfo](../../typeinfo/) Struktur, die den angegeb
 Implementiert die typeof()-Übersetzung. Überladung für Strukturen und Pointer.
 
 ```cpp
-template<typename T> static std::enable_if<(!std::is_fundamental<T>::value &&!std::is_enum<T>::value &&!IsBoxable<T>::value)||IsExceptionWrapper<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
+template<typename T> static std::enable_if<!std::is_fundamental<T>::value &&!std::is_enum<T>::value &&IsBoxable<T>::value &&!detail::is_a<T, MulticastDelegate>::value &&!IsNullable<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
 ```
 
 
@@ -69,30 +113,7 @@ template<typename T> static std::enable_if<(!std::is_fundamental<T>::value &&!st
 
 ### ReturnValue
 
-Konstante Referenz auf die [TypeInfo](../../typeinfo/) Struktur, die die angegebene Struktur beschreibt.
-
-## Siehe auch
-
-* Class [ObjectType](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectType::GetType() method
-
-
-Implementiert die Übersetzung von typeof(). Überladung für [Nullable](../../nullable/).
-
-```cpp
-template<typename T> static std::enable_if<IsNullable<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
-```
-
-
-| Parameter | Beschreibung |
-| --- | --- |
-| T | [Nullable](../../nullable/) Typ. |
-
-### ReturnValue
-
-Konstante Referenz auf die [TypeInfo](../../typeinfo/) Struktur, die die angegebene Struktur beschreibt.
+Konstante Referenz auf die [TypeInfo](../../typeinfo/) Struktur, die die angegebene Struktur beschreibt oder den Zeigertyp, falls für [SmartPtr](../../smartptr/) aufgerufen wird.
 
 ## Siehe auch
 
@@ -125,10 +146,33 @@ Konstante Referenz auf die [TypeInfo](../../typeinfo/) Struktur, die die angegeb
 ## ObjectType::GetType() method
 
 
+Implementiert die typeof()-Übersetzung. Überladung für [Nullable](../../nullable/).
+
+```cpp
+template<typename T> static std::enable_if<IsNullable<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
+```
+
+
+| Parameter | Beschreibung |
+| --- | --- |
+| T | [Nullable](../../nullable/) Typ. |
+
+### ReturnValue
+
+Konstante Referenz auf die [TypeInfo](../../typeinfo/) Struktur, die die angegebene Struktur beschreibt.
+
+## Siehe auch
+
+* Class [ObjectType](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectType::GetType() method
+
+
 Implementiert die typeof()-Übersetzung. Überladung für Strukturen und Pointer.
 
 ```cpp
-template<typename T> static std::enable_if<!std::is_fundamental<T>::value &&!std::is_enum<T>::value &&IsBoxable<T>::value &&!detail::is_a<T, MulticastDelegate>::value &&!IsNullable<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
+template<typename T> static std::enable_if<(!std::is_fundamental<T>::value &&!std::is_enum<T>::value &&!IsBoxable<T>::value)||IsExceptionWrapper<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
 ```
 
 
@@ -138,7 +182,7 @@ template<typename T> static std::enable_if<!std::is_fundamental<T>::value &&!std
 
 ### ReturnValue
 
-Konstante Referenz auf die [TypeInfo](../../typeinfo/) Struktur, die die angegebene Struktur beschreibt oder den Zeigertyp, falls für [SmartPtr](../../smartptr/) aufgerufen wird.
+Konstante Referenz auf die [TypeInfo](../../typeinfo/) Struktur, die die angegebene Struktur beschreibt.
 
 ## Siehe auch
 
@@ -148,97 +192,53 @@ Konstante Referenz auf die [TypeInfo](../../typeinfo/) Struktur, die die angegeb
 ## ObjectType::GetType() method
 
 
-Implementiert die typeof()-Übersetzung. Überladung für uint8_t.
+Implementiert die typeof()-Übersetzung. Überladung für Aufzählungstypen.
 
 ```cpp
-const System::TypeInfo & System::ObjectType::GetType()
+template<typename T> static std::enable_if<std::is_enum<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
 ```
+
+
+| Parameter | Beschreibung |
+| --- | --- |
+| T | Primitiver Typ. |
+
+### ReturnValue
+
+Konstante Referenz auf die [TypeInfo](../../typeinfo/) Struktur, die den angegebenen Typ beschreibt.
 
 ## Siehe auch
 
-* Class [TypeInfo](../../typeinfo/)
 * Class [ObjectType](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ObjectType::GetType() method
 
 
-Implementiert die Übersetzung von typeof(). Überladung für char16_t.
+Implementiert die typeof()-Übersetzung. Überladung für primitive Typen.
 
 ```cpp
-const System::TypeInfo & System::ObjectType::GetType()
+template<typename T> static std::enable_if<std::is_fundamental<T>::value &&!std::is_enum<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType()
 ```
+
+
+| Parameter | Beschreibung |
+| --- | --- |
+| T | Primitiver Typ. |
+
+### ReturnValue
+
+Konstante Referenz auf die [TypeInfo](../../typeinfo/) Struktur, die den angegebenen Typ beschreibt.
 
 ## Siehe auch
 
-* Class [TypeInfo](../../typeinfo/)
-* Class [ObjectType](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectType::GetType() method
-
-
-Implementiert die Übersetzung von typeof(). Überladung für int32_t.
-
-```cpp
-const System::TypeInfo & System::ObjectType::GetType()
-```
-
-## Siehe auch
-
-* Class [TypeInfo](../../typeinfo/)
-* Class [ObjectType](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectType::GetType() method
-
-
-Implementiert die Übersetzung von typeof(). Überladung für int64_t.
-
-```cpp
-const System::TypeInfo & System::ObjectType::GetType()
-```
-
-## Siehe auch
-
-* Class [TypeInfo](../../typeinfo/)
-* Class [ObjectType](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectType::GetType() method
-
-
-Implementiert die Übersetzung von typeof(). Überladung für bool.
-
-```cpp
-const System::TypeInfo & System::ObjectType::GetType()
-```
-
-## Siehe auch
-
-* Class [TypeInfo](../../typeinfo/)
-* Class [ObjectType](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectType::GetType() method
-
-
-Implementiert die Übersetzung von typeof(). Überladung für [Void](../../void/).
-
-```cpp
-const System::TypeInfo & System::ObjectType::GetType()
-```
-
-## Siehe auch
-
-* Class [TypeInfo](../../typeinfo/)
 * Class [ObjectType](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ObjectType::GetType(const String\&) method
 
 
-Implementiert die typeof()-Übersetzung. Überladung für den string‑Typ.
+Implementiert die typeof()-Übersetzung. Überladung für String‑Typ.
 
 ```cpp
 static const System::TypeInfo & System::ObjectType::GetType(const String &obj)
@@ -263,16 +263,16 @@ Konstante Referenz auf die [TypeInfo](../../typeinfo/) Struktur, die den [String
 ## ObjectType::GetType(const T\&) method
 
 
-Implementiert die typeof()-Übersetzung. Überladung für Smart‑Pointer.
+Implementiert die typeof()-Übersetzung. Überladung für Ausnahmen.
 
 ```cpp
-template<typename T> static std::enable_if<IsSmartPtr<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType(const T &obj)
+template<typename T> static std::enable_if<IsExceptionWrapper<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType(const T &obj)
 ```
 
 
 | Parameter | Beschreibung |
 | --- | --- |
-| T | Zeiger-Objekttyp. |
+| T | [Exception](../../exception/) Typ. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
@@ -317,16 +317,16 @@ Konstante Referenz auf die [TypeInfo](../../typeinfo/) Struktur, die die endgül
 ## ObjectType::GetType(const T\&) method
 
 
-Implementiert die typeof()-Übersetzung. Überladung für Ausnahmen.
+Implementiert die typeof()-Übersetzung. Überladung für Smart‑Pointer.
 
 ```cpp
-template<typename T> static std::enable_if<IsExceptionWrapper<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType(const T &obj)
+template<typename T> static std::enable_if<IsSmartPtr<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType(const T &obj)
 ```
 
 
 | Parameter | Beschreibung |
 | --- | --- |
-| T | [Exception](../../exception/) Typ. |
+| T | Zeiger-Objekttyp. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
@@ -335,6 +335,33 @@ template<typename T> static std::enable_if<IsExceptionWrapper<T>::value, constSy
 ### ReturnValue
 
 Konstante Referenz auf die [TypeInfo](../../typeinfo/) Struktur, die die endgültige Klasse des übergebenen Objekts beschreibt.
+
+## Siehe auch
+
+* Class [ObjectType](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectType::GetType(const T) method
+
+
+Implementiert die typeof()-Übersetzung. Überladung für [Nullable](../../nullable/) Typen.
+
+```cpp
+template<typename T> static std::enable_if<IsNullable<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType(const T obj)
+```
+
+
+| Parameter | Beschreibung |
+| --- | --- |
+| T | [Nullable](../../nullable/) Typ. |
+
+| Parameter | Typ | Beschreibung |
+| --- | --- | --- |
+| obj | const T | IGNORED |
+
+### ReturnValue
+
+Konstante Referenz auf die [TypeInfo](../../typeinfo/) Struktur, die den Typ des übergebenen Objekts beschreibt.
 
 ## Siehe auch
 
@@ -354,33 +381,6 @@ template<typename T> static std::enable_if<std::is_fundamental<T>::value||std::i
 | Parameter | Beschreibung |
 | --- | --- |
 | T | Primitiver Typ. |
-
-| Parameter | Typ | Beschreibung |
-| --- | --- | --- |
-| obj | const T | IGNORED |
-
-### ReturnValue
-
-Konstante Referenz auf die [TypeInfo](../../typeinfo/) Struktur, die den Typ des übergebenen Objekts beschreibt.
-
-## Siehe auch
-
-* Class [ObjectType](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectType::GetType(const T) method
-
-
-Implementiert die Übersetzung von typeof(). Überladung für [Nullable](../../nullable/) Typen.
-
-```cpp
-template<typename T> static std::enable_if<IsNullable<T>::value, constSystem::TypeInfo &>::type System::ObjectType::GetType(const T obj)
-```
-
-
-| Parameter | Beschreibung |
-| --- | --- |
-| T | [Nullable](../../nullable/) Typ. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |

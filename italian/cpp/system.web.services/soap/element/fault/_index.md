@@ -1,6 +1,6 @@
 ---
 title: "System::Web::Services::Soap::Element::Fault campo"
-linktitle: "Fault"
+linktitle: "Errore"
 second_title: "Aspose.Font per C++"
 description: "System::Web::Services::Soap::Element::Fault campo. La rappresentazione stringa del nome dell'elemento ''Fault'' in C++."
 type: docs

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::set_Quality"
+title: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::set_Quality метод"
 linktitle: "set_Quality"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::set_Quality. Устанавливает значение качества в C++."
+description: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::set_Quality метод. Устанавливает значение качества в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.net.http.headers/mediatypewithqualityheadervalue/set_quality/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::set_Quality(Nu
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Nullable\<double\> | Значение, которое должно быть установлено. |
+| value | Nullable\<double\> | Значение, которое должно быть установлено. |
 
 ## См. также
 

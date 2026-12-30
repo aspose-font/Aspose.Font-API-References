@@ -10,7 +10,7 @@ url: /ru/cpp/system.threading.tasks/resultvaluetask/getawaiter/
 ## ResultValueTask::GetAwaiter method
 
 
-Получает awaiter для этой задачи, чтобы поддерживать выражения await.
+Возвращает awaiter для этой задачи, поддерживая выражения await.
 
 ```cpp
 Runtime::CompilerServices::ResultValueTaskAwaiter<T> System::Threading::Tasks::ResultValueTask<T>::GetAwaiter() const

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::Clone طريقة"
-linktitle: "استنساخ"
+title: "طريقة Clone في System::Globalization::NumberFormatInfo"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::NumberFormatInfo::Clone طريقة. ينسخ معلومات التنسيق في C++."
+description: "طريقة Clone في System::Globalization::NumberFormatInfo. تنسخ معلومات التنسيق في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.globalization/numberformatinfo/clone/
@@ -19,12 +19,11 @@ SharedPtr<Object> System::Globalization::NumberFormatInfo::Clone() override
 
 ### ReturnValue
 
-كائن جديد تم نسخه من الـ [NumberFormatInfo](../).
+كائن جديد تم نسخه من الـ [NumberFormatInfo](../) الحالي.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [NumberFormatInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

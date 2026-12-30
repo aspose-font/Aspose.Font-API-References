@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWriterSettings::set_NewLineOnAttributes method"
+title: "System::Xml::XmlWriterSettings::set_NewLineOnAttributes Methode"
 linktitle: "set_NewLineOnAttributes"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlWriterSettings::set_NewLineOnAttributes method. Legt einen Wert fest, der angibt, ob Attribute in C++ in einer neuen Zeile geschrieben werden sollen."
+description: "System::Xml::XmlWriterSettings::set_NewLineOnAttributes Methode. Legt einen Wert fest, der angibt, ob Attribute in C++ in einer neuen Zeile geschrieben werden sollen."
 type: docs
 weight: 2800
 url: /de/cpp/system.xml/xmlwritersettings/set_newlineonattributes/

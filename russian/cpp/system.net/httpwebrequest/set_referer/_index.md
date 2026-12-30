@@ -19,7 +19,7 @@ virtual void System::Net::HttpWebRequest::set_Referer(System::String value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::String | Значение, которое должно быть установлено. |
+| value | System::String | Значение, которое должно быть установлено. |
 
 ## См. также
 

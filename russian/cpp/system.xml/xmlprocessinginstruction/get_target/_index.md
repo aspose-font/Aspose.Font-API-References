@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlProcessingInstruction::get_Target метод"
+title: "Метод System::Xml::XmlProcessingInstruction::get_Target"
 linktitle: "get_Target"
 second_title: "Aspose.Font для C++"
 description: "System::Xml::XmlProcessingInstruction::get_Target метод. Возвращает цель инструкции обработки в C++."
@@ -19,7 +19,7 @@ String System::Xml::XmlProcessingInstruction::get_Target()
 
 ### ReturnValue
 
-Цель инструкции обработки.
+Цель инструкций обработки.
 
 ## См. также
 

@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Char::ConvertFromUtf32"
+title: "System::Char::ConvertFromUtf32 method"
 linktitle: "ConvertFromUtf32"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Char::ConvertFromUtf32. Преобразует кодовую единицу UTF-32 в экземпляр класса System::String в C++."
@@ -23,7 +23,7 @@ static String System::Char::ConvertFromUtf32(uint32_t utf32)
 
 ### ReturnValue
 
-Экземпляр класса [System::String](../../string/), представляющий указанный кодовый элемент UTF-32.
+Экземпляр класса [System::String](../../string/), представляющий указанную кодовую единицу UTF-32.
 
 ## См. также
 

@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlSchemaNotation::get_System()
 
 ### ReturnValue
 
-Идентификатор **system**. Значение должно быть действительным URI.
+Идентификатор **system**. Значение должно быть корректным URI.
 
 ## См. также
 

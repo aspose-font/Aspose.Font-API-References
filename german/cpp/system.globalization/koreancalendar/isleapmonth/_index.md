@@ -2,7 +2,7 @@
 title: "System::Globalization::KoreanCalendar::IsLeapMonth Methode"
 linktitle: "IsLeapMonth"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::KoreanCalendar::IsLeapMonth Methode. Prüft, ob der Monat in C++ ein Schaltmonat ist."
+description: "System::Globalization::KoreanCalendar::IsLeapMonth Methode. Prüft, ob der Monat ein Schaltmonat ist in C++."
 type: docs
 weight: 1800
 url: /de/cpp/system.globalization/koreancalendar/isleapmonth/

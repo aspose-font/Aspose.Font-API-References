@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::ByteContentStreamSource класс"
+title: "Класс Aspose::Font::Sources::ByteContentStreamSource"
 linktitle: "ByteContentStreamSource"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Sources::ByteContentStreamSource класс. Представляет источник потока, основанный на контентном потоке, в C++."
+description: "Класс Aspose::Font::Sources::ByteContentStreamSource. Представляет источник потока, основанный на контентном потоке, в C++."
 type: docs
 weight: 100
 url: /ru/cpp/aspose.font.sources/bytecontentstreamsource/
@@ -20,7 +20,7 @@ class ByteContentStreamSource : public Aspose::Font::Sources::StreamSource
 
 | Метод | Описание |
 | --- | --- |
-| [ByteContentStreamSource](./bytecontentstreamsource/)(System::ArrayPtr\<uint8_t\>) | Инициализирует новый объект [ByteContentStreamSource](./). |
+| [ByteContentStreamSource](./bytecontentstreamsource/)(const System::ArrayPtr\<uint8_t\>\&) | Инициализирует новый объект [ByteContentStreamSource](./). |
 | [Clone](./clone/)() override | Клонирует объект [ByteContentStreamSource](./). |
 | [GetFontStream](./getfontstream/)() override | Возвращает поток файлов шрифта. Не забудьте закрыть поток после использования. |
 ## См. также

@@ -1,16 +1,16 @@
 ---
-title: "System::Array::ConvertAll طريقة"
+title: "System::Array::ConvertAll method"
 linktitle: "ConvertAll"
 second_title: "Aspose.Font لـ C++"
-description: "System::Array::ConvertAll طريقة. ينشئ كائن Array جديد ويملأه بعناصر المصفوفة المحددة المحوَّلة إلى النوع OutputType باستخدام المفوض المحول المحدد في C++."
+description: "System::Array::ConvertAll method. ينشئ كائن Array جديد ويملأه بعناصر المصفوفة المحددة بعد تحويلها إلى النوع **OutputType** باستخدام المفوض المحول المحدد في C++."
 type: docs
-weight: 4800
+weight: 5000
 url: /ar/cpp/system/array/convertall/
 ---
 ## Array::ConvertAll(ArrayPtr\<InputType\>, Converter\<InputType, OutputType\>) method
 
 
-ينشئ كائنًا جديدًا من نوع [Array](../) ويملأه بعناصر المصفوفة المحددة التي تم تحويلها إلى النوع **OutputType** باستخدام مفوض التحويل المحدد.
+ينشئ كائنًا جديدًا من [Array](../) ويملأه بعناصر المصفوفة المحددة بعد تحويلها إلى النوع **OutputType** باستخدام المفوض المحول المحدد.
 
 ```cpp
 template<typename InputType,typename OutputType> static ArrayPtr<OutputType> System::Array<T>::ConvertAll(ArrayPtr<InputType> input_array, Converter<InputType, OutputType> converter)
@@ -24,12 +24,12 @@ template<typename InputType,typename OutputType> static ArrayPtr<OutputType> Sys
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| input_array | ArrayPtr\<InputType\> | كائن من نوع [Array](../) |
+| input_array | ArrayPtr\<InputType\> | كائن [Array](../) |
 | converter | Converter\<InputType, OutputType\> | كائن [Converter](../../converter/) يُستخدم لتحويل كل عنصر من مصفوفة الإدخال إلى قيم مكافئة من النوع **OutputType** |
 
 ### ReturnValue
 
-مصفوفة جديدة تحتوي على قيم من النوع **OutputType** مكافئة للقيم في **input_array**
+مصفوفة جديدة تحتوي على قيم من النوع **OutputType** مكافئة لقيم **input_array**
 
 ## انظر أيضًا
 
@@ -41,7 +41,7 @@ template<typename InputType,typename OutputType> static ArrayPtr<OutputType> Sys
 ## Array::ConvertAll(ArrayPtr\<InputType\>, std::function\<OutputType(InputType)>) method
 
 
-ينشئ كائنًا جديدًا من نوع [Array](../) ويملأه بعناصر المصفوفة المحددة التي تم تحويلها إلى النوع **OutputType** باستخدام كائن دالة التحويل المحدد.
+ينشئ كائنًا جديدًا من [Array](../) ويملأه بعناصر المصفوفة المحددة بعد تحويلها إلى النوع **OutputType** باستخدام كائن الدالة المحول المحدد.
 
 ```cpp
 template<typename InputType,typename OutputType> static ArrayPtr<OutputType> System::Array<T>::ConvertAll(ArrayPtr<InputType> input_array, std::function<OutputType(InputType)> converter)
@@ -55,12 +55,12 @@ template<typename InputType,typename OutputType> static ArrayPtr<OutputType> Sys
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| input_array | ArrayPtr\<InputType\> | كائن من نوع [Array](../) |
-| converter | std::function\<OutputType(InputType)> | كائن دالة يُستخدم لتحويل كل عنصر من مصفوفة الإدخال إلى قيم مكافئة من النوع **OutputType** |
+| input_array | ArrayPtr\<InputType\> | كائن [Array](../) |
+| محول | std::function\<OutputType(InputType)> | كائن دالة يُستخدم لتحويل كل عنصر من مصفوفة الإدخال إلى قيم مكافئة من النوع **OutputType** |
 
 ### ReturnValue
 
-مصفوفة جديدة تحتوي على قيم من النوع **OutputType** مكافئة للقيم في **input_array**
+مصفوفة جديدة تحتوي على قيم من النوع **OutputType** مكافئة لقيم **input_array**
 
 ## انظر أيضًا
 

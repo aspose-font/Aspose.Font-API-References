@@ -2,9 +2,9 @@
 title: "System::Runtime::InteropServices::Marshal::PtrToStringUni metodo"
 linktitle: "PtrToStringUni"
 second_title: "Aspose.Font per C++"
-description: "System::Runtime::InteropServices::Marshal::PtrToStringUni metodo. Crea una String gestita da una stringa unicode non gestita terminata con zero in C++."
+description: "System::Runtime::InteropServices::Marshal::PtrToStringUni metodo. Crea una String gestita da una stringa unicode terminata con zero non gestita in C++."
 type: docs
-weight: 700
+weight: 800
 url: /it/cpp/system.runtime.interopservices/marshal/ptrtostringuni/
 ---
 ## Marshal::PtrToStringUni(IntPtr) method

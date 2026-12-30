@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap класс"
+title: "Класс System::Web::Services::Soap"
 linktitle: "Soap"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Soap класс. Содержит строковые константы SOAP в C++."
+description: "Класс System::Web::Services::Soap. Содержит строковые константы SOAP в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.web.services/soap/
@@ -32,7 +32,7 @@ class Soap
 | --- | --- |
 | static [Action](./action/) | Строковое представление имени атрибута 'SOAPAction'. |
 | static [ArrayType](./arraytype/) | Строковое представление суффикса '[Array](../../system/array/)' |
-| static [BasicProfile1_1](./basicprofile1_1/) | URI заявления о соответствии. |
+| static [BasicProfile1_1](./basicprofile1_1/) | URI утверждения о соответствии. |
 | static [ClaimPrefix](./claimprefix/) | Префикс WS-I. |
 | static [ConformanceClaim](./conformanceclaim/) | Значение атрибута 'xmlns:wsi'. |
 | static [DimeContentType](./dimecontenttype/) | Строковое представление MIME‑типа 'application/dime'. |

@@ -1,8 +1,8 @@
 ---
 title: "System::Security::Cryptography::RSA::CreateFromXmlString yöntemi"
 linktitle: "CreateFromXmlString"
-second_title: "Aspose.Font için C++"
-description: "System::Security::Cryptography::RSA::CreateFromXmlString yöntemi. Belirtilen XML kodlu parametrelerle varsayılan RSA algoritması uygulamasını C++'ta oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::Security::Cryptography::RSA::CreateFromXmlString yöntemi. C++'ta belirtilen XML kodlu parametrelerle varsayılan RSA algoritma uygulamasını oluşturur."
 type: docs
 weight: 1600
 url: /tr/cpp/system.security.cryptography/rsa/createfromxmlstring/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.security.cryptography/rsa/createfromxmlstring/
 ## RSA::CreateFromXmlString method
 
 
-Varsayılan [RSA](../) algoritma uygulamasını belirtilen XML kodlu parametrelerle oluşturur.
+Belirtilen XML kodlu parametrelerle varsayılan [RSA](../) algoritma uygulamasını oluşturur.
 
 ```cpp
 static SharedPtr<RSA> System::Security::Cryptography::RSA::CreateFromXmlString(const String &xml_string)
@@ -24,7 +24,6 @@ static SharedPtr<RSA> System::Security::Cryptography::RSA::CreateFromXmlString(c
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RSA](../)
 * Class [String](../../../system/string/)
 * Class [RSA](../)
 * Namespace [System::Security::Cryptography](../../)

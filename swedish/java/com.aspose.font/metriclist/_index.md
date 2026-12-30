@@ -1,7 +1,7 @@
 ---
 title: "TtfHmtxTable.MetricList"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar lista över metriker"
+description: "Representerar lista över mått"
 type: docs
 weight: 11
 url: /sv/java/com.aspose.font/ttfhmtxtable.metriclist/
@@ -12,7 +12,7 @@ java.lang.Object
 public static class TtfHmtxTable.MetricList
 ```
 
-Representerar lista över metriker
+Representerar lista över mått
 ## Metoder
 
 | Metod | Beskrivning |
@@ -24,7 +24,7 @@ Representerar lista över metriker
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [size()](#size--) | Hämtar antal mått. |
+| [size()](#size--) | Hämtar antalet mått. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -111,7 +111,7 @@ public int size()
 ```
 
 
-Hämtar antal mått.
+Hämtar antalet mått.
 
 **Returns:**
 int - Antal mått.

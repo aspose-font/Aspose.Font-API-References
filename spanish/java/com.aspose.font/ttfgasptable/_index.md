@@ -3,7 +3,7 @@ title: "TtfGaspTable"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa la tabla gasp del archivo de fuente TTF."
 type: docs
-weight: 97
+weight: 106
 url: /es/java/com.aspose.font/ttfgasptable/
 ---
 **Inheritance:**
@@ -20,11 +20,11 @@ Representa la tabla "gasp" del archivo de fuente TTF.
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getGaspRanges()](#getGaspRanges--) | Obtiene la lista de registros GaspRange que proporciona comportamientos recomendados para varios tamaños ppem. |
-| [getNumRanges()](#getNumRanges--) | Obtiene registros GaspRange. |
-| [getOffset()](#getOffset--) | Obtiene el desplazamiento desde el inicio de sfnt. |
+| [getNumRanges()](#getNumRanges--) | Obtiene los registros GaspRange. |
+| [getOffset()](#getOffset--) | Obtiene el desplazamiento desde el comienzo de sfnt. |
 | [getTag()](#getTag--) | Obtiene la etiqueta de la tabla. |
 | [getTtfTables()](#getTtfTables--) | Referencia al repositorio de tabla TTF. |
-| [getVersion()](#getVersion--) | Obtiene la versión de la tabla. |
+| [getVersion()](#getVersion--) | Obtiene la \_version de la tabla. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -73,7 +73,7 @@ public int getNumRanges()
 ```
 
 
-Obtiene registros GaspRange.
+Obtiene los registros GaspRange.
 
 **Returns:**
 int - Registros GaspRange.
@@ -83,10 +83,10 @@ public long getOffset()
 ```
 
 
-Obtiene el desplazamiento desde el inicio de sfnt.
+Obtiene el desplazamiento desde el comienzo de sfnt.
 
 **Returns:**
-long - Desplazamiento desde el inicio de sfnt.
+long - Desplazamiento desde el comienzo de sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
@@ -113,10 +113,10 @@ public int getVersion()
 ```
 
 
-Obtiene la versión de la tabla.
+Obtiene la \_version de la tabla.
 
 **Returns:**
-int - La versión de la tabla.
+int - La \_version de la tabla.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

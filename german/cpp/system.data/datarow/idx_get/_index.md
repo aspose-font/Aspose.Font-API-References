@@ -27,7 +27,7 @@ Gepackter Wert.
 ## Hinweise
 
 
-Ruft das Objekt am angegebenen Spaltenindex ab.
+Gibt das Objekt am angegebenen Spaltenindex zurück.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

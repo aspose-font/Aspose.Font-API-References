@@ -1,8 +1,8 @@
 ---
-title: "System::BoxedValue::GetHashCode Methode"
-linktitle: "HashCodeAbrufen"
+title: "System::BoxedValue::GetHashCode-Methode"
+linktitle: "GetHashCode"
 second_title: "Aspose.Font für C++"
-description: "System::BoxedValue::GetHashCode Methode. Gibt einen Hashcode für das aktuelle Objekt in C++ zurück."
+description: "System::BoxedValue::GetHashCode-Methode. Gibt einen Hashcode für das aktuelle Objekt in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system/boxedvalue/gethashcode/

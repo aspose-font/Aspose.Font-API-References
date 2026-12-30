@@ -39,7 +39,6 @@ System::Drawing::StringFormat::StringFormat(const SharedPtr<StringFormat> &forma
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [StringFormat](../)
-* Class [StringFormat](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringFormat::StringFormat(StringFormatFlags, int32_t) constructor
@@ -54,7 +53,7 @@ System::Drawing::StringFormat::StringFormat(StringFormatFlags options, int32_t l
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| options | StringFormatFlags | Битовая комбинация значений перечисления [StringFormatFlags](../../stringformatflags/), определяющая формат строки, который будет представлять создаваемый объект. |
+| options | StringFormatFlags | Битовая комбинация значений перечисления [StringFormatFlags](../../stringformatflags/), определяющая строковый формат, который будет представлять создаваемый объект |
 | язык | int32_t | Язык текста |
 
 ## См. также

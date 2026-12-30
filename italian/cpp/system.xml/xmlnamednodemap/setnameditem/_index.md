@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNamedNodeMap::SetNamedItem metodo"
+title: "System::Xml::XmlNamedNodeMap::SetNamedItem method"
 linktitle: "SetNamedItem"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNamedNodeMap::SetNamedItem metodo. Aggiunge un XmlNode usando il suo valore XmlNode::get_Name in C++."
+description: "System::Xml::XmlNamedNodeMap::SetNamedItem method. Aggiunge un XmlNode usando il valore di XmlNode::get_Name in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.xml/xmlnamednodemap/setnameditem/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlnamednodemap/setnameditem/
 ## XmlNamedNodeMap::SetNamedItem method
 
 
-Aggiunge un [XmlNode](../../xmlnode/) utilizzando il valore del suo [XmlNode::get_Name](../../xmlnode/get_name/).
+Aggiunge un [XmlNode](../../xmlnode/) usando il suo valore [XmlNode::get_Name](../../xmlnode/get_name/).
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::XmlNamedNodeMap::SetNamedItem(SharedPtr<XmlNode> node)
@@ -23,7 +23,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNamedNodeMap::SetNamedItem(SharedPtr<
 
 ### ReturnValue
 
-Se il **node** sostituisce un nodo esistente con lo stesso nome, viene restituito il nodo vecchio; altrimenti, viene restituito **nullptr**.
+Se il **node** sostituisce un nodo esistente con lo stesso nome, il nodo vecchio viene restituito; altrimenti, viene restituito **nullptr**.
 
 ## Vedi anche
 

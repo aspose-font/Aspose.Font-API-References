@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpHeaderValueCollection::TryParseAdd طريقة"
 linktitle: "TryParseAdd"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection::TryParseAdd طريقة. يحاول تحليل تمثيل سلسلة رأس وإضافته إلى المجموعة الحالية في C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection::TryParseAdd طريقة. يحاول تحليل تمثيل نصي للترويسة وإضافته إلى المجموعة الحالية في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.net.http.headers/httpheadervaluecollection/tryparseadd/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httpheadervaluecollection/tryparseadd/
 ## HttpHeaderValueCollection::TryParseAdd method
 
 
-يحاول تحليل تمثيل نصي للعنوان وإضافته إلى المجموعة الحالية.
+يحاول تحليل تمثيل نصي للرأس وإضافته إلى المجموعة الحالية.
 
 ```cpp
 bool System::Net::Http::Headers::HttpHeaderValueCollection<T>::TryParseAdd(String input)
@@ -19,7 +19,7 @@ bool System::Net::Http::Headers::HttpHeaderValueCollection<T>::TryParseAdd(Strin
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | String | تمثيل سلسلة الرأس. |
+| الإدخال | سلسلة | تمثيل نصي للترويسة. |
 
 ### ReturnValue
 

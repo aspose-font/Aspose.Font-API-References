@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpknownheadernames/acceptencoding/
 ## AcceptEncoding field
 
 
-Заголовок 'Accept-Encoding'.
+Имя заголовка 'Accept-Encoding'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::AcceptEncoding

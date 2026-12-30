@@ -4,7 +4,7 @@ linktitle: "GetHRForException"
 second_title: "Aspose.Font для C++"
 description: "System::Runtime::InteropServices::Marshal::GetHRForException метод. Получает HResult из исключения в C++."
 type: docs
-weight: 400
+weight: 500
 url: /ru/cpp/system.runtime.interopservices/marshal/gethrforexception/
 ---
 ## Marshal::GetHRForException method

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Decimal::Truncate"
+title: "System::Decimal::Truncate metodo"
 linktitle: "Tronca"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Decimal::Truncate. Restituisce l'oggetto Decimal che rappresenta un valore la cui parte intera è uguale a quella del valore rappresentato dall'oggetto Decimal specificato, con tutte le cifre frazionarie scartate in C++."
+description: "System::Decimal::Truncate metodo. Restituisce l'oggetto Decimal che rappresenta un valore la cui parte intera è uguale a quella del valore rappresentato dall'oggetto Decimal specificato, con tutte le cifre frazionarie scartate in C++."
 type: docs
 weight: 5700
 url: /it/cpp/system/decimal/truncate/
@@ -27,7 +27,6 @@ Un oggetto [Decimal](../) che rappresenta un valore decimale la cui parte intera
 
 ## Vedi anche
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::Save metodo"
-linktitle: "Save"
+title: "Metodo System::Xml::XmlDocument::Save"
+linktitle: "Salva"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlDocument::Save metodo. Salva il documento XML nello stream specificato in C++."
+description: "Metodo System::Xml::XmlDocument::Save. Salva il documento XML nello stream specificato in C++."
 type: docs
 weight: 3700
 url: /it/cpp/system.xml/xmldocument/save/
@@ -40,7 +40,7 @@ virtual void System::Xml::XmlDocument::Save(SharedPtr<IO::TextWriter> writer)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| scrittore | SharedPtr\<IO::TextWriter\> | Il TextWriter in cui vuoi salvare. |
+| writer | SharedPtr\<IO::TextWriter\> | Il TextWriter su cui desideri salvare. |
 
 ## Vedi anche
 
@@ -52,7 +52,7 @@ virtual void System::Xml::XmlDocument::Save(SharedPtr<IO::TextWriter> writer)
 ## XmlDocument::Save(SharedPtr\<XmlWriter\>) method
 
 
-Salva il documento XML nel [XmlWriter](../../xmlwriter/) specificato.
+Salva il documento XML nello [XmlWriter](../../xmlwriter/) specificato.
 
 ```cpp
 virtual void System::Xml::XmlDocument::Save(SharedPtr<XmlWriter> w)
@@ -61,7 +61,7 @@ virtual void System::Xml::XmlDocument::Save(SharedPtr<XmlWriter> w)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| w | SharedPtr\<XmlWriter\> | Il [XmlWriter](../../xmlwriter/) a cui vuoi salvare. |
+| w | SharedPtr\<XmlWriter\> | Lo [XmlWriter](../../xmlwriter/) in cui desideri salvare. |
 
 ## Vedi anche
 
@@ -82,7 +82,7 @@ virtual void System::Xml::XmlDocument::Save(String filename)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | Stringa | Il percorso del file in cui vuoi salvare il documento. |
+| filename | Stringa | Il percorso del file in cui desideri salvare il documento. |
 
 ## Vedi anche
 

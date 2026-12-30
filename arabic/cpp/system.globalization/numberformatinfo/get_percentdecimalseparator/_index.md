@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::get_PercentDecimalSeparator طريقة"
+title: "System::Globalization::NumberFormatInfo::get_PercentDecimalSeparator method"
 linktitle: "get_PercentDecimalSeparator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::NumberFormatInfo::get_PercentDecimalSeparator طريقة. يحصل على فاصل العلامة العشرية في القيم النسبية في C++."
+description: "System::Globalization::NumberFormatInfo::get_PercentDecimalSeparator method. يحصل على الفاصل العشري في قيم النسبة المئوية في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system.globalization/numberformatinfo/get_percentdecimalseparator/

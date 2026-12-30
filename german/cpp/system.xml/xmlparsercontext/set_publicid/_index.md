@@ -2,7 +2,7 @@
 title: "System::Xml::XmlParserContext::set_PublicId Methode"
 linktitle: "set_PublicId"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlParserContext::set_PublicId-Methode. Legt den öffentlichen Bezeichner in C++ fest."
+description: "System::Xml::XmlParserContext::set_PublicId Methode. Setzt den öffentlichen Bezeichner in C++."
 type: docs
 weight: 1800
 url: /de/cpp/system.xml/xmlparsercontext/set_publicid/

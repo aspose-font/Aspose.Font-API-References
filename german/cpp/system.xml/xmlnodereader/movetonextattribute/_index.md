@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNodeReader::MoveToNextAttribute Methode"
 linktitle: "MoveToNextAttribute"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNodeReader::MoveToNextAttribute Methode. Bewegt zum nächsten Attribut in C++."
+description: "System::Xml::XmlNodeReader::MoveToNextAttribute Methode. Wechselt zum nächsten Attribut in C++."
 type: docs
 weight: 2900
 url: /de/cpp/system.xml/xmlnodereader/movetonextattribute/

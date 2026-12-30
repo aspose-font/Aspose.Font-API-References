@@ -19,7 +19,7 @@ static System::SharedPtr<WarningHeaderValue> System::Net::Http::Headers::Warning
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | String | Une chaîne à analyser. |
+| entrée | Chaîne | Une chaîne à analyser. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ Une instance de la classe [WarningHeaderValue](../).
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WarningHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [WarningHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

@@ -19,7 +19,7 @@ System::SmartPtr<T>::operator bool() const noexcept
 
 ### ReturnValue
 
-False если указатель равен null, иначе true.
+False, если указатель нулевой, иначе true.
 
 ## См. также
 

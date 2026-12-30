@@ -1,25 +1,25 @@
 ---
-title: "Aspose::Font::Type1::Type1MetricFont::GetGlyphById метод"
+title: "Возвращает глиф по идентификатору глифа. Не поддерживается для типа [Type1MetricFont](../)."
 linktitle: "GetGlyphById"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Type1::Type1MetricFont::GetGlyphById метод. Возвращает глиф по идентификатору глифа. Не поддерживается для типа Type1MetricFont в C++."
+description: "Aspose::Font::Type1::Type1MetricFont::get_FontStyle method"
 type: docs
 weight: 800
 url: /ru/cpp/aspose.font.type1/type1metricfont/getglyphbyid/
 ---
-## Type1MetricFont::GetGlyphById(System::SharedPtr\<Glyphs::GlyphId\>) method
+## Type1MetricFont::GetGlyphById(const System::SharedPtr\<Glyphs::GlyphId\>\&) method
 
 
-Возвращает глиф по идентификатору глифа. Не поддерживается для типа [Type1MetricFont](../).
+Aspose::Font::Type1::Type1MetricFont::get_FontStyle method. Получает стиль шрифта. Это значение вычисляется и представляется в обобщённом типе в C++.
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1MetricFont::GetGlyphById(System::SharedPtr<Glyphs::GlyphId> id) override
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1MetricFont::GetGlyphById(const System::SharedPtr<Glyphs::GlyphId> &id) override
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| id | System::SharedPtr\<Glyphs::GlyphId\> | Идентификатор глифа. |
+| id | const System::SharedPtr\<Glyphs::GlyphId\>\& | Идентификатор глифа. |
 
 ### ReturnValue
 
@@ -33,19 +33,19 @@ System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1MetricFont::GetGlyphB
 * Class [Type1MetricFont](../)
 * Namespace [Aspose::Font::Type1](../../)
 * Library [Aspose.Font for C++](../../../)
-## Type1MetricFont::GetGlyphById(System::String) method
+## Type1MetricFont::GetGlyphById(const System::String\&) method
 
 
-Возвращает глиф по идентификатору глифа. Не поддерживается для типа [Type1MetricFont](../).
+Aspose::Font::Type1::Type1MetricFont::get_FontStyle method. Получает стиль шрифта. Это значение вычисляется и представляется в обобщённом типе в C++.
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1MetricFont::GetGlyphById(System::String id) override
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1MetricFont::GetGlyphById(const System::String &id) override
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| id | System::String | Идентификатор глифа. |
+| id | const System::String\& | Идентификатор глифа. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaType::set_Final"
+title: "System::Xml::Schema::XmlSchemaType::set_Final طريقة"
 linktitle: "set_Final"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaType::set_Final. تُحدد السمة final لاشتقاق النوع التي تُشير إلى ما إذا كان يُسمح بمزيد من الاشتقاقات في C++."
+description: "System::Xml::Schema::XmlSchemaType::set_Final طريقة. يحدد الخاصية النهائية لاشتقاق النوع التي تشير إلى ما إذا كان السماح بمزيد من الاشتقاقات مسموحًا به في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.xml.schema/xmlschematype/set_final/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschematype/set_final/
 ## XmlSchemaType::set_Final method
 
 
-يضبط السمة final لاشتقاق النوع التي تشير إلى ما إذا كان السماح بمزيد من الاشتقاقات مسموحًا.
+يضبط الخاصية النهائية لتشتق النوع التي تشير إلى ما إذا كان يُسمح بمزيد من الاشتقاقات.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaType::set_Final(XmlSchemaDerivationMethod value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaType::set_Final(XmlSchemaDerivationMethod val
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | XmlSchemaDerivationMethod | القيمة التي سيتم تعيينها. |
+| القيمة | XmlSchemaDerivationMethod | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

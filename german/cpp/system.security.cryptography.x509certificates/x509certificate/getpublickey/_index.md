@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetPublicKey Methode"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetPublicKey-Methode"
 linktitle: "GetPublicKey"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetPublicKey Methode. Gibt den öffentlichen Schlüssel aus dem Zertifikat als Byte-Array in C++ zurück."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetPublicKey-Methode. Ruft den öffentlichen Schlüssel aus dem Zertifikat als Byte-Array in C++ ab."
 type: docs
 weight: 1900
 url: /de/cpp/system.security.cryptography.x509certificates/x509certificate/getpublickey/

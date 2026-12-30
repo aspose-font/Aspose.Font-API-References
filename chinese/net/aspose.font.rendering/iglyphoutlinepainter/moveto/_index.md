@@ -1,7 +1,7 @@
 ---
 title: "IGlyphOutlinePainter.MoveTo"
 second_title: "Aspose.Font for .NET API 参考"
-description: "IGlyphOutlinePainter 方法。处理 MoveTo 操作"
+description: "IGlyphOutlinePainter 方法. 处理 MoveTo 操作"
 type: docs
 weight: 40
 url: /zh/net/aspose.font.rendering/iglyphoutlinepainter/moveto/
@@ -18,7 +18,7 @@ public void MoveTo(MoveTo moveTo)
 | --- | --- | --- |
 | moveTo | MoveTo | MoveTo 参考 |
 
-### 另见
+### 另请参阅
 
 * class [MoveTo](../../../aspose.font.renderingpath/moveto/)
 * interface [IGlyphOutlinePainter](../)

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XPath::XPathNodeIterator::get_Count"
+title: "System::Xml::XPath::XPathNodeIterator::get_Count method"
 linktitle: "get_Count"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XPath::XPathNodeIterator::get_Count. Retourne l'index du dernier nœud dans l'ensemble de nœuds sélectionné en C++."
+description: "System::Xml::XPath::XPathNodeIterator::get_Count method. Retourne l'indice du dernier nœud dans l'ensemble de nœuds sélectionné en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml.xpath/xpathnodeiterator/get_count/
@@ -19,7 +19,7 @@ virtual int32_t System::Xml::XPath::XPathNodeIterator::get_Count()
 
 ### ReturnValue
 
-L'index du dernier nœud dans l'ensemble de nœuds sélectionné, ou 0 s'il n'y a aucun nœud sélectionné.
+L'indice du dernier nœud dans l'ensemble de nœuds sélectionné, ou 0 s'il n'y a aucun nœud sélectionné.
 
 ## Voir aussi
 

@@ -19,7 +19,6 @@ void System::Security::Cryptography::Xml::Reference::AddTransform(SharedPtr<Tran
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Transform](../../transform/)
 * Class [Reference](../)
 * Namespace [System::Security::Cryptography::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

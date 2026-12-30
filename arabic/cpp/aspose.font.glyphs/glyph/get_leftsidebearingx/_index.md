@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::Glyphs::Glyph::get_LeftSidebearingX"
+title: "Aspose::Font::Glyphs::Glyph::get_LeftSidebearingX method"
 linktitle: "get_LeftSidebearingX"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Glyphs::Glyph::get_LeftSidebearingX. يحصل على إحداثي الجانب الجانبي للرمز على المحور X في C++."
+description: "Aspose::Font::Glyphs::Glyph::get_LeftSidebearingX method. يحصل على إحداثي x للجانب الجانبي للglyph في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font.glyphs/glyph/get_leftsidebearingx/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.glyphs/glyph/get_leftsidebearingx/
 ## Glyph::get_LeftSidebearingX method
 
 
-يحصل على إحداثي x للجانب الجانبي للglyph.
+يحصل على إحداثي x للـ side bearing للشكل.
 
 ```cpp
 double Aspose::Font::Glyphs::Glyph::get_LeftSidebearingX()

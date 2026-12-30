@@ -19,11 +19,11 @@ virtual String System::Xml::XmlReader::LookupNamespace(const String &prefix)=0
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| prefisso | const String\& | Il prefisso il cui URI di namespace si desidera risolvere. Per corrispondere allo spazio dei nomi predefinito, passare una stringa vuota. |
+| prefisso | const String\\& | Il prefisso il cui URI di namespace si desidera risolvere. Per corrispondere al namespace predefinito, passare una stringa vuota. |
 
 ### ReturnValue
 
-L'URI di spazio dei nomi a cui il prefisso è associato o **nullptr** se non viene trovato alcun prefisso corrispondente.
+L'URI del namespace a cui il prefisso è mappato o **nullptr** se non viene trovato alcun prefisso corrispondente.
 
 ## Vedi anche
 

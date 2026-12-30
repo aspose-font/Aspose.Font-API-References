@@ -2,7 +2,7 @@
 title: "System::Drawing::TextureBrush::ScaleTransform metodo"
 linktitle: "ScaleTransform"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::TextureBrush::ScaleTransform metodo. Scala la trasformazione geometrica locale per i fattori specificati nell'ordine specificato in C++."
+description: "System::Drawing::TextureBrush::ScaleTransform method. Scala la trasformazione geometrica locale dei fattori specificati nell'ordine specificato in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.drawing/texturebrush/scaletransform/

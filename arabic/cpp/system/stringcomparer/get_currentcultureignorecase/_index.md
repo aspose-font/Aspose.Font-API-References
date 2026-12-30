@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::StringComparer::get_CurrentCultureIgnoreCase"
+title: "System::StringComparer::get_CurrentCultureIgnoreCase طريقة"
 linktitle: "get_CurrentCultureIgnoreCase"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::StringComparer::get_CurrentCultureIgnoreCase. كائن مفرد لمقارن يتجاهل حالة الأحرف للثقافة الحالية في C++."
+description: "System::StringComparer::get_CurrentCultureIgnoreCase طريقة. كائن مفرد لمقارن يتجاهل حالة الأحرف للثقافة الحالية في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system/stringcomparer/get_currentcultureignorecase/

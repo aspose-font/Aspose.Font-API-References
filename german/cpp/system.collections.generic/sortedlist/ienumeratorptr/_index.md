@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedList::IEnumeratorPtr‑Typedef"
+title: "System::Collections::Generic::SortedList::IEnumeratorPtr typedef"
 linktitle: "IEnumeratorPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::SortedList::IEnumeratorPtr‑Typedef. Enumerator‑Typ in C++."
+description: "System::Collections::Generic::SortedList::IEnumeratorPtr typedef. Enumerator-Typ in C++."
 type: docs
 weight: 1700
 url: /de/cpp/system.collections.generic/sortedlist/ienumeratorptr/

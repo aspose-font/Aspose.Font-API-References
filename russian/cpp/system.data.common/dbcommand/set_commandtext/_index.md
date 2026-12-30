@@ -1,8 +1,8 @@
 ---
-title: "System::Data::Common::DbCommand::set_CommandText метод"
+title: "Метод System::Data::Common::DbCommand::set_CommandText"
 linktitle: "set_CommandText"
 second_title: "Aspose.Font для C++"
-description: "System::Data::Common::DbCommand::set_CommandText метод. Устанавливает текст команды БД в C++."
+description: "Метод System::Data::Common::DbCommand::set_CommandText. Устанавливает текст команды БД в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.data.common/dbcommand/set_commandtext/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.data.common/dbcommand/set_commandtext/
 ## DbCommand::set_CommandText method
 
 
-Устанавливает текст команды БД.
+Устанавливает текст команды DB.
 
 ```cpp
 virtual void System::Data::Common::DbCommand::set_CommandText(String value) const =0
@@ -19,7 +19,7 @@ virtual void System::Data::Common::DbCommand::set_CommandText(String value) cons
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Текст команды. |
+| value | Строка | Текст команды. |
 
 ## См. также
 

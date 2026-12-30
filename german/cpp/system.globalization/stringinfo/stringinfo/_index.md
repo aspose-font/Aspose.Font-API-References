@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::StringInfo::StringInfo Konstruktor"
+title: "System::Globalization::StringInfo::StringInfo-Konstruktor"
 linktitle: "StringInfo"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::StringInfo::StringInfo Konstruktor. RTTI-Informationen in C++."
+description: "System::Globalization::StringInfo::StringInfo-Konstruktor. RTTI-Informationen in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.globalization/stringinfo/stringinfo/
@@ -37,7 +37,7 @@ System::Globalization::StringInfo::StringInfo(const String &value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| value | const String\& | Eine Zeichenkette, um dieses [StringInfo](../) Objekt zu initialisieren, |
+| value | const String\& | Eine Zeichenkette zum Initialisieren dieses [StringInfo](../)-Objekts, |
 
 ## Siehe auch
 
@@ -56,7 +56,6 @@ System::Globalization::StringInfo::StringInfo(const StringInfo &)=delete
 
 ## Siehe auch
 
-* Class [StringInfo](../)
 * Class [StringInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

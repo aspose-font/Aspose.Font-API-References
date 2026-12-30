@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ISet::Overlaps method"
-linktitle: "Overlaps"
+title: "System::Collections::Generic::ISet::Overlaps-Methode"
+linktitle: "Überlappungen"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::ISet::Overlaps method. Überprüft, ob die Menge mit einem anderen Container in C++ überlappt."
+description: "System::Collections::Generic::ISet::Overlaps-Methode. Prüft, ob die Menge mit einem anderen Container in C++ überlappt."
 type: docs
 weight: 800
 url: /de/cpp/system.collections.generic/iset/overlaps/
@@ -19,7 +19,7 @@ virtual bool System::Collections::Generic::ISet<T>::Overlaps(IEnumerablePtr othe
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| andere | IEnumerablePtr | Container, gegen den geprüft wird. |
+| anderes | IEnumerablePtr | Container, gegen den geprüft wird. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
 title: "System::TimeSpan::Add метод"
-linktitle: "Add"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
-description: "System::TimeSpan::Add метод. Возвращает новый экземпляр класса TimeSpan, представляющий интервал времени, который является суммой интервалов времени, представленных текущим и указанным объектами, в C++."
+description: "System::TimeSpan::Add метод. Возвращает новый экземпляр класса TimeSpan, представляющий интервал времени, являющийся суммой интервалов времени, представленных текущим и указанным объектами, в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system/timespan/add/
@@ -27,7 +27,6 @@ TimeSpan System::TimeSpan::Add(TimeSpan value) const
 
 ## См. также
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

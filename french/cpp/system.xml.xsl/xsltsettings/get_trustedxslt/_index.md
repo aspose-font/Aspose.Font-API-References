@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltSettings::get_TrustedXslt méthode"
+title: "Méthode System::Xml::Xsl::XsltSettings::get_TrustedXslt"
 linktitle: "get_TrustedXslt"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Xsl::XsltSettings::get_TrustedXslt méthode. Retourne un objet XsltSettings qui active la prise en charge de la fonction XSLT document() et des blocs de script intégrés en C++."
+description: "Méthode System::Xml::Xsl::XsltSettings::get_TrustedXslt. Retourne un objet XsltSettings qui active la prise en charge de la fonction XSLT document() et des blocs de script intégrés en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml.xsl/xsltsettings/get_trustedxslt/
@@ -24,7 +24,6 @@ Un objet [XsltSettings](../) avec les options [XsltSettings::set_EnableDocumentF
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XsltSettings](../)
 * Class [XsltSettings](../)
 * Namespace [System::Xml::Xsl](../../)
 * Library [Aspose.Font for C++](../../../)

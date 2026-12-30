@@ -1,5 +1,5 @@
 ---
-title: "Metodo System::Security::Cryptography::Xml::Transform::get_InputTypes"
+title: "System::Security::Cryptography::Xml::Transform::get_InputTypes metodo"
 linktitle: "get_InputTypes"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo get_InputTypes della classe System::Security::Cryptography::Xml::Transform in C++."

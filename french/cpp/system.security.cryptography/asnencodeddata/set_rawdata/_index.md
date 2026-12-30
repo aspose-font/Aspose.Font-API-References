@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Security::Cryptography::AsnEncodedData::set_RawData"
+title: "System::Security::Cryptography::AsnEncodedData::set_RawData méthode"
 linktitle: "set_RawData"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Security::Cryptography::AsnEncodedData::set_RawData. Définit les données encodées brutes en C++."
+description: "System::Security::Cryptography::AsnEncodedData::set_RawData méthode. Définit les données encodées brutes en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.security.cryptography/asnencodeddata/set_rawdata/
@@ -19,7 +19,7 @@ void System::Security::Cryptography::AsnEncodedData::set_RawData(const ByteArray
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | const ByteArrayPtr\& | Tableau de données encodées au format d'octets. |
+| valeur | const ByteArrayPtr\& | Tableau de données encodées au format d'octet. |
 
 ## Voir aussi
 

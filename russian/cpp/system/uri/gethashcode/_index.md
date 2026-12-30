@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::GetHashCode method"
+title: "System::Uri::GetHashCode метод"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font для C++"
-description: "System::Uri::GetHashCode method. Получает хеш‑код для URI в C++."
+description: "System::Uri::GetHashCode метод. Получает хеш-код URI в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/system/uri/gethashcode/
@@ -19,7 +19,7 @@ virtual int32_t System::Uri::GetHashCode() const override
 
 ### ReturnValue
 
-Хеш‑значение, сгенерированное для этого URI
+Хеш-значение, сгенерированное для этого URI
 
 ## См. также
 

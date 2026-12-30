@@ -1,10 +1,10 @@
 ---
-title: "التعداد System::StringComparison"
+title: "تعداد System::StringComparison"
 linktitle: "StringComparison"
 second_title: "Aspose.Font لـ C++"
-description: "التعداد System::StringComparison. يُعرّف نمط مقارنة السلاسل في C++."
+description: "تعداد System::StringComparison. يُعرّف نمط مقارنة السلاسل في C++."
 type: docs
-weight: 8600
+weight: 9600
 url: /ar/cpp/system/stringcomparison/
 ---
 ## StringComparison enum
@@ -22,8 +22,8 @@ enum class StringComparison
 | --- | --- | --- |
 | CurrentCulture | 0 | استخدم الثقافة الحالية. |
 | CurrentCultureIgnoreCase | 1 | استخدم الثقافة الحالية، لكن تجاهل حالة الأحرف. |
-| InvariantCulture | 2 | استخدم الثقافة المتجانسة. |
-| InvariantCultureIgnoreCase | 3 | استخدم الثقافة المتجانسة، لكن تجاهل حالة الأحرف. |
+| InvariantCulture | 2 | استخدم الثقافة الثابتة. |
+| InvariantCultureIgnoreCase | 3 | استخدم الثقافة الثابتة، لكن تجاهل حالة الأحرف. |
 | Ordinal | 4 | استخدم قواعد الفرز الترتيبي. |
 | OrdinalIgnoreCase | 5 | استخدم قواعد الفرز الترتيبي، لكن تجاهل حالة الأحرف. |
 

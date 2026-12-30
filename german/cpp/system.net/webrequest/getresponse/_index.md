@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::GetResponse method"
+title: "System::Net::WebRequest::GetResponse Methode"
 linktitle: "GetResponse"
 second_title: "Aspose.Font für C++"
-description: "System::Net::WebRequest::GetResponse method. Gibt die Webantwort zurück, die mit der aktuellen Webanforderung in C++ verknüpft ist."
+description: "System::Net::WebRequest::GetResponse Methode. Gibt die Webantwort zurück, die mit der aktuellen Webanfrage in C++ verknüpft ist."
 type: docs
 weight: 2700
 url: /de/cpp/system.net/webrequest/getresponse/

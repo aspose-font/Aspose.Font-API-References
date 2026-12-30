@@ -1,8 +1,8 @@
 ---
-title: "System::IEquatable::Equals method"
+title: "Méthode System::IEquatable::Equals"
 linktitle: "Equals"
 second_title: "Aspose.Font pour C++"
-description: "System::IEquatable::Equals method. Détermine si les objets actuel et spécifié sont égaux en C++."
+description: "Méthode System::IEquatable::Equals. Détermine si l'objet actuel et l'objet spécifié sont égaux en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/iequatable/equals/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/iequatable/equals/
 ## IEquatable::Equals method
 
 
-Détermine si l'objet actuel et l'objet spécifié sont égaux.
+Détermine si les objets actuel et spécifié sont égaux.
 
 ```cpp
 virtual bool System::IEquatable<T>::Equals(T other)=0

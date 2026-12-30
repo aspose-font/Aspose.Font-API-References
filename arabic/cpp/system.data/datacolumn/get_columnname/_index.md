@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Data::DataColumn::get_ColumnName"
+title: "System::Data::DataColumn::get_ColumnName method"
 linktitle: "get_ColumnName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Data::DataColumn::get_ColumnName. معلومات RTTI في C++."
+description: "System::Data::DataColumn::get_ColumnName method. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.data/datacolumn/get_columnname/

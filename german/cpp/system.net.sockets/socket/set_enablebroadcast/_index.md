@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::set_EnableBroadcast Methode"
 linktitle: "set_EnableBroadcast"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::Socket::set_EnableBroadcast-Methode. Legt einen Wert fest, der angibt, ob der Socket Broadcast-Pakete in C++ zulässt."
+description: "System::Net::Sockets::Socket::set_EnableBroadcast Methode. Legt einen Wert fest, der angibt, ob der Socket Broadcast-Pakete in C++ zulässt."
 type: docs
 weight: 5200
 url: /de/cpp/system.net.sockets/socket/set_enablebroadcast/

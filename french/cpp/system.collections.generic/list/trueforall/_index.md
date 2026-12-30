@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::TrueForAll method"
+title: "Méthode System::Collections::Generic::List::TrueForAll"
 linktitle: "TrueForAll"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::List::TrueForAll method. Détermine si chaque élément de la collection satisfait les conditions définies par le prédicat spécifié en C++."
+description: "Méthode System::Collections::Generic::List::TrueForAll. Détermine si chaque élément de la collection correspond aux conditions définies par le prédicat spécifié en C++."
 type: docs
 weight: 4700
 url: /fr/cpp/system.collections.generic/list/trueforall/
@@ -23,7 +23,7 @@ bool System::Collections::Generic::List<T>::TrueForAll(System::Predicate<T> matc
 
 ### ReturnValue
 
-Vrai si chaque élément satisfait les conditions, sinon faux.
+Vrai si chaque élément correspond aux conditions, sinon faux.
 
 ## Voir aussi
 

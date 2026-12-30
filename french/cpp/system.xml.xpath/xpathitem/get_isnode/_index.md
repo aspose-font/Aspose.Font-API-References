@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathItem::get_IsNode method"
-linktitle: "obtenir_EstNœud"
+title: "System::Xml::XPath::XPathItem::get_IsNode méthode"
+linktitle: "get_IsNode"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XPath::XPathItem::get_IsNode method. Lorsqu'il est remplacé dans une classe dérivée, récupère une valeur indiquant si l'élément représente un nœud XPath ou une valeur atomique en C++."
+description: "System::Xml::XPath::XPathItem::get_IsNode méthode. Lorsqu'elle est remplacée dans une classe dérivée, renvoie une valeur indiquant si l'élément représente un nœud XPath ou une valeur atomique en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml.xpath/xpathitem/get_isnode/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.xpath/xpathitem/get_isnode/
 ## XPathItem::get_IsNode method
 
 
-Lorsqu'il est remplacé dans une classe dérivée, récupère une valeur indiquant si l'élément représente un nœud [XPath](../../) ou une valeur atomique.
+Lorsqu'elle est remplacée dans une classe dérivée, renvoie une valeur indiquant si l'élément représente un nœud [XPath](../../) ou une valeur atomique.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathItem::get_IsNode()=0

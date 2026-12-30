@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Ttf::TtcFontFileDefinition::get_FontIndex méthode"
-linktitle: "obtenir_IndexDePolice"
+linktitle: "get_FontIndex"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Ttf::TtcFontFileDefinition::get_FontIndex méthode. Obtient l'index de la police à l'intérieur d'une police TTC dans C++."
+description: "Aspose::Font::Ttf::TtcFontFileDefinition::get_FontIndex méthode. Obtient l'index de la police à l'intérieur du TTC Font en C++."
 type: docs
 weight: 200
 url: /fr/cpp/aspose.font.ttf/ttcfontfiledefinition/get_fontindex/

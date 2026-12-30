@@ -19,12 +19,11 @@ static SharedPtr<SHA512> System::Security::Cryptography::SHA512::Create()
 
 ### ReturnValue
 
-Istanza dell'hash appena creata.
+Nuova istanza dell'hash creata.
 
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SHA512](../)
 * Class [SHA512](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -40,16 +39,15 @@ static SharedPtr<SHA512> System::Security::Cryptography::SHA512::Create(const St
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| algName | const String\& | Deve essere "System.Security.Cryptography.SHA512". |
+| algName | const String\\& | Deve essere "System.Security.Cryptography.SHA512". |
 
 ### ReturnValue
 
-Istanza dell'hash appena creata.
+Nuova istanza dell'hash creata.
 
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SHA512](../)
 * Class [String](../../../system/string/)
 * Class [SHA512](../)
 * Namespace [System::Security::Cryptography](../../)

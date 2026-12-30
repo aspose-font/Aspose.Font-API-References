@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Reflection::MemberInfo::TypeInternal::get_FullName"
+title: "System::Reflection::MemberInfo::TypeInternal::get_FullName method"
 linktitle: "get_FullName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Reflection::MemberInfo::TypeInternal::get_FullName. يحصل على الاسم الكامل للنوع في C++."
+description: "System::Reflection::MemberInfo::TypeInternal::get_FullName method. يحصل على الاسم الكامل للنوع في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.reflection/memberinfo/typeinternal/get_fullname/

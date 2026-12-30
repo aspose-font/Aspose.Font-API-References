@@ -20,7 +20,7 @@ enum class FillMode
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| Alternate | 0 | Modalità di riempimento Alternata. |
+| Alternate | 0 | Modalità di riempimento alternata. |
 | Winding | 1 |  |
 
 ## Vedi anche

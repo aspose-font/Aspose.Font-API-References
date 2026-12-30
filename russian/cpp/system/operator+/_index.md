@@ -2,9 +2,9 @@
 title: "Метод System::operator+"
 linktitle: "operator+"
 second_title: "Aspose.Font для C++"
-description: "Метод System::operator+. Конкатенация строк в C++."
+description: "Метод System::operator+ . Конкатенация строк в C++."
 type: docs
-weight: 27600
+weight: 29600
 url: /ru/cpp/system/operator+/
 ---
 ## System::operator+(const char_t, const String\&) method
@@ -19,7 +19,7 @@ String System::operator+(const char_t left, const String &right)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| лево | const char_t | Символ для конкатенации со строкой. |
+| левый | const char_t | Символ для конкатенации со строкой. |
 | right | const String\& | [String](../string/) для конкатенации. |
 
 ### ReturnValue
@@ -34,7 +34,7 @@ String System::operator+(const char_t left, const String &right)
 ## System::operator+(const T\&, const Decimal\&) method
 
 
-Возвращает новый экземпляр класса [Decimal](../decimal/), представляющий значение, которое является суммой указанного значения и значения, представленного указанным объектом [Decimal](../decimal/).
+Возвращает новый экземпляр класса [Decimal](../decimal/), представляющий значение, являющееся суммой указанного значения и значения, представленного указанным объектом [Decimal](../decimal/).
 
 ```cpp
 template<typename T,typename _> Decimal System::operator+(const T &x, const Decimal &d)
@@ -48,7 +48,7 @@ template<typename T,typename _> Decimal System::operator+(const T &x, const Deci
 
 ### ReturnValue
 
-Новый экземпляр класса [Decimal](../decimal/), представляющий значение, которое является суммой **x** и значения, представленного **d**.
+Новый экземпляр класса [Decimal](../decimal/), представляющий значение, являющееся суммой **x** и значения, представленного **d**.
 
 ## См. также
 
@@ -58,7 +58,7 @@ template<typename T,typename _> Decimal System::operator+(const T &x, const Deci
 ## System::operator+(const T1\&, const Nullable\<T2\>\&) method
 
 
-Суммирует значения, не допускающие null, и nullable‑значения.
+Суммирует не-nullable и nullable значения.
 
 ```cpp
 template<typename T1,typename T2,typename> System::Nullable<decltype(some+other.get_Value())> System::operator+(const T1 &some, const Nullable<T2> &other)
@@ -87,7 +87,7 @@ template<typename T1,typename T2,typename> System::Nullable<decltype(some+other.
 ## System::operator+(MulticastDelegate\<T\>, MulticastDelegate\<T\>) method
 
 
-Подключает все обратные вызовы из делегата правой стороны к концу списка обратных вызовов делегата левой стороны.
+Подключает все обратные вызовы из делегата правой руки к концу списка обратных вызовов делегата левой руки.
 
 ```cpp
 template<typename T> MulticastDelegate<T> System::operator+(MulticastDelegate<T> lhv, MulticastDelegate<T> rhv)
@@ -101,38 +101,10 @@ template<typename T> MulticastDelegate<T> System::operator+(MulticastDelegate<T>
 
 ### ReturnValue
 
-Возвращает делегат, содержащий обратные вызовы значения левой стороны, а затем правой.
+Возвращает делегат, содержащий обратные вызовы значения левой руки, а затем правой.
 
 ## См. также
 
-* Namespace [System](../)
-* Library [Aspose.Font for C++](../../)
-## System::operator+(T\&, const String\&) method
-
-
-[String](../string/) concatenation.
-
-```cpp
-template<typename T> std::enable_if<IsStringLiteral<T, char_t>::value, String>::type System::operator+(T &left, const String &right)
-```
-
-
-| Параметр | Описание |
-| --- | --- |
-| T | [String](../string/) литеральный тип. |
-
-| Параметр | Тип | Описание |
-| --- | --- | --- |
-| лево | T\& | Литерал для конкатенации со строкой. |
-| right | const String\& | [String](../string/) для конкатенации. |
-
-### ReturnValue
-
-Конкатенированная строка.
-
-## См. также
-
-* Class [String](../string/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ## System::operator+(T\&, const String\&) method
@@ -152,6 +124,34 @@ template<typename T> std::enable_if<IsStringPointer<T, char_t>::value, String>::
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | left | T\& | [String](../string/) указатель для конкатенации со строкой. |
+| right | const String\& | [String](../string/) для конкатенации. |
+
+### ReturnValue
+
+Конкатенированная строка.
+
+## См. также
+
+* Class [String](../string/)
+* Namespace [System](../)
+* Library [Aspose.Font for C++](../../)
+## System::operator+(T\&, const String\&) method
+
+
+[String](../string/) concatenation.
+
+```cpp
+template<typename T> std::enable_if<IsStringLiteral<T, char_t>::value, String>::type System::operator+(T &left, const String &right)
+```
+
+
+| Параметр | Описание |
+| --- | --- |
+| T | Тип литерала [String](../string/). |
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| левый | T\& | Литерал для конкатенации со строкой. |
 | right | const String\& | [String](../string/) для конкатенации. |
 
 ### ReturnValue

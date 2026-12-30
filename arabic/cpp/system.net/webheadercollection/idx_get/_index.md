@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebHeaderCollection::idx_get طريقة"
+title: "System::Net::WebHeaderCollection::idx_get method"
 linktitle: "idx_get"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebHeaderCollection::idx_get طريقة. يحصل على قيمة الرأس باستخدام رأس request''s المحدد في C++."
+description: "System::Net::WebHeaderCollection::idx_get method. يحصل على قيمة الرأس باستخدام رأس الطلب المحدد في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.net/webheadercollection/idx_get/
@@ -19,7 +19,7 @@ String System::Net::WebHeaderCollection::idx_get(HttpRequestHeader header)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رأس | HttpRequestHeader | الرأس. |
+| الرأس | HttpRequestHeader | الرأس. |
 
 ### ReturnValue
 
@@ -44,7 +44,7 @@ String System::Net::WebHeaderCollection::idx_get(HttpResponseHeader header)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رأس | HttpResponseHeader | الرأس. |
+| الرأس | HttpResponseHeader | الرأس. |
 
 ### ReturnValue
 
@@ -69,7 +69,7 @@ String System::Net::WebHeaderCollection::idx_get(String name)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الرأس. |
+| name | سلسلة | اسم الرأس. |
 
 ### ReturnValue
 

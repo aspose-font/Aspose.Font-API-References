@@ -2,7 +2,7 @@
 title: "طريقة System::Reflection::FieldInfo::GetValue"
 linktitle: "GetValue"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Reflection::FieldInfo::GetValue. تحصل على قيمة الخاصية من كائن محدد في C++."
+description: "طريقة System::Reflection::FieldInfo::GetValue. يحصل على قيمة الخاصية من كائن محدد في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.reflection/fieldinfo/getvalue/
@@ -19,7 +19,7 @@ System::SharedPtr<System::Object> System::Reflection::FieldInfo::GetValue(const 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) لقراءة الخاصية منه. |
+| obj | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) لقراءة الخاصية من |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::FontSpecificEncodings::RegisterEncoding طريقة"
+title: "طريقة Aspose::Font::Type1::FontSpecificEncodings::RegisterEncoding"
 linktitle: "RegisterEncoding"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Type1::FontSpecificEncodings::RegisterEncoding طريقة. سجّل الترميز للخطوط التي تدرك المستهلك في C++."
+description: "طريقة Aspose::Font::Type1::FontSpecificEncodings::RegisterEncoding. سجّل الترميز للخطوط المستهلكة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.type1/fontspecificencodings/registerencoding/
@@ -13,14 +13,14 @@ url: /ar/cpp/aspose.font.type1/fontspecificencodings/registerencoding/
 سجّل الترميز للخطوط المستهلكة.
 
 ```cpp
-void Aspose::Font::Type1::FontSpecificEncodings::RegisterEncoding(System::String fontName, System::ArrayPtr<System::String> encoding)
+void Aspose::Font::Type1::FontSpecificEncodings::RegisterEncoding(const System::String &fontName, const System::ArrayPtr<System::String> &encoding)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fontName | System::String | [Font](../../../aspose.font/font/) اسم. |
-| encoding | System::ArrayPtr\<System::String\> | الترميز. |
+| fontName | const System::String\& | اسم [Font](../../../aspose.font/font/). |
+| encoding | const System::ArrayPtr\<System::String\>\& | الترميز. |
 
 ## انظر أيضًا
 

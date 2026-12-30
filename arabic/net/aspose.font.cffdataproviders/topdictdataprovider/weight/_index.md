@@ -1,7 +1,7 @@
 ---
 title: "TopDictDataProvider.Weight"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "TopDictDataProvider خاصية. الحصول/التعيين Weight"
+description: "خاصية TopDictDataProvider. يحصل/يضبط Weight"
 type: docs
 weight: 250
 url: /ar/net/aspose.font.cffdataproviders/topdictdataprovider/weight/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.cffdataproviders/topdictdataprovider/weight/
 public string Weight { get; set; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TopDictDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

@@ -1,9 +1,9 @@
 ---
 title: "MoveTo"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar MoveTo-operation."
+description: "Representerar MoveTo‑operationen."
 type: docs
-weight: 65
+weight: 68
 url: /sv/java/com.aspose.font/moveto/
 ---
 **Inheritance:**
@@ -15,7 +15,7 @@ java.lang.Object
 public class MoveTo implements IPathSegment
 ```
 
-Representerar MoveTo-operation.
+Representerar MoveTo‑operationen.
 ## Metoder
 
 | Metod | Beskrivning |

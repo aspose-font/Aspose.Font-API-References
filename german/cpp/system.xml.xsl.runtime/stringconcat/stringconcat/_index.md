@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::Runtime::StringConcat::StringConcat Konstruktor"
+title: "System::Xml::Xsl::Runtime::StringConcat::StringConcat-Konstruktor"
 linktitle: "StringConcat"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Xsl::Runtime::StringConcat::StringConcat Konstruktor. Standardkonstruktor in C++."
+description: "System::Xml::Xsl::Runtime::StringConcat::StringConcat-Konstruktor. Standardkonstruktor in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.xsl.runtime/stringconcat/stringconcat/

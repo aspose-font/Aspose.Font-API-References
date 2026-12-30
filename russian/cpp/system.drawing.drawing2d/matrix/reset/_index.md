@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/matrix/reset/
 ## Matrix::Reset method
 
 
-Сбрасывает матрицу, представленную текущим объектом, так чтобы она стала единичной матрицей.
+Сбрасывает матрицу, представленную текущим объектом, делая её единичной матрицей.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::Reset()

@@ -2,7 +2,7 @@
 title: "Aspose::Font::Exceptions::FontAgrumentException typedef"
 linktitle: "FontAgrumentException"
 second_title: "Aspose.Font per C++"
-description: "Come utilizzare il typedef Aspose::Font::Exceptions::FontAgrumentException in C++."
+description: "Come utilizzare Aspose::Font::Exceptions::FontAgrumentException typedef in C++."
 type: docs
 weight: 200
 url: /it/cpp/aspose.font.exceptions/fontagrumentexception/
@@ -13,7 +13,7 @@ url: /it/cpp/aspose.font.exceptions/fontagrumentexception/
 
 
 ```cpp
-using Aspose::Font::Exceptions::FontAgrumentException =  System::ExceptionWrapper<Details_FontAgrumentException>
+using Aspose::Font::Exceptions::FontAgrumentException = System::ExceptionWrapper<Details_FontAgrumentException>
 ```
 
 ## Vedi anche

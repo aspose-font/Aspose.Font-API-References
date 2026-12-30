@@ -1,6 +1,6 @@
 ---
 title: "System::Web::Services::Soap::Element::FaultActor حقل"
-linktitle: "FaultActor"
+linktitle: "فاعل الخطأ"
 second_title: "Aspose.Font لـ C++"
 description: "System::Web::Services::Soap::Element::FaultActor حقل. تمثيل السلسلة لاسم العنصر ''faultactor'' في C++."
 type: docs

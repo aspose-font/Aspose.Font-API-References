@@ -4,7 +4,7 @@ linktitle: "System::Xml::Resolvers"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser l'espace de noms System::Xml::Resolvers en C++."
 type: docs
-weight: 7900
+weight: 9100
 url: /fr/cpp/system.xml.resolvers/
 ---
 

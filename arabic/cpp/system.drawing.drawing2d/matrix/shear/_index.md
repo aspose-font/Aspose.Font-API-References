@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::Shear طريقة"
-linktitle: "قص"
+title: "طريقة System::Drawing::Drawing2D::Matrix::Shear"
+linktitle: "Shear"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Drawing2D::Matrix::Shear. تطبق المتجه القص المحدد على المصفوفة التي يمثلها الكائن الحالي في C++."
+description: "طريقة System::Drawing::Drawing2D::Matrix::Shear. تُطبق المتجه القَطعي المحدد على المصفوفة التي يمثلها الكائن الحالي في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.drawing.drawing2d/matrix/shear/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/matrix/shear/
 ## Matrix::Shear(float, float) method
 
 
-يطبق متجه القص المحدد على المصفوفة الممثلة بواسطة الكائن الحالي.
+يطبق المتجه القص المحدد على المصفوفة التي يمثلها الكائن الحالي.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::Shear(float shearX, float shearY)
@@ -30,7 +30,7 @@ void System::Drawing::Drawing2D::Matrix::Shear(float shearX, float shearY)
 ## Matrix::Shear(float, float, MatrixOrder) method
 
 
-يطبق متجه القص المحدد على المصفوفة الممثلة بواسطة الكائن الحالي.
+يطبق المتجه القص المحدد على المصفوفة التي يمثلها الكائن الحالي.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::Shear(float shearX, float shearY, MatrixOrder order)
@@ -41,7 +41,7 @@ void System::Drawing::Drawing2D::Matrix::Shear(float shearX, float shearY, Matri
 | --- | --- | --- |
 | shearX | float | عامل القص الأفقي |
 | shearY | float | عامل القص العمودي |
-| ترتيب | MatrixOrder | ترتيب تطبيق متجه القص على المصفوفة |
+| الترتيب | MatrixOrder | الترتيب الذي يُطبق فيه متجه القص على المصفوفة |
 
 ## انظر أيضًا
 

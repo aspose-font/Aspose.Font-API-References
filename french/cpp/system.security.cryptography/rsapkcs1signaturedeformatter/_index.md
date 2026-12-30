@@ -1,8 +1,8 @@
 ---
-title: "classe System::Security::Cryptography::RSAPKCS1SignatureDeformatter"
+title: "System::Security::Cryptography::RSAPKCS1SignatureDeformatter classe"
 linktitle: "RSAPKCS1SignatureDeformatter"
 second_title: "Aspose.Font pour C++"
-description: "classe System::Security::Cryptography::RSAPKCS1SignatureDeformatter. Classe permettant de vérifier la signature RSA PKCS #1 v1.5. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject() . Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour la transmettre aux fonctions en tant qu'argument en C++."
+description: "System::Security::Cryptography::RSAPKCS1SignatureDeformatter classe. Classe permettant de vérifier la signature RSA PKCS #1 v1.5. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour la transmettre aux fonctions en argument en C++."
 type: docs
 weight: 3700
 url: /fr/cpp/system.security.cryptography/rsapkcs1signaturedeformatter/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/rsapkcs1signaturedeformatter/
 ## RSAPKCS1SignatureDeformatter class
 
 
-Classe permettant de vérifier la signature [RSA](../rsa/) PKCS # 1 v1.5. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour la transmettre aux fonctions en tant qu'argument.
+Classe permettant de vérifier la signature [RSA](../rsa/) PKCS #1 v1.5. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans le pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour la transmettre aux fonctions en argument.
 
 ```cpp
 class RSAPKCS1SignatureDeformatter : public System::Security::Cryptography::AsymmetricSignatureDeformatter

@@ -1,8 +1,8 @@
 ---
-title: "System::Guid::operator== metodu"
+title: "System::Guid::operator== yöntemi"
 linktitle: "operator=="
-second_title: "Aspose.Font için C++"
-description: "System::Guid::operator== yöntemi. Geçerli ve belirtilen nesneler tarafından temsil edilen GUID'lerin C++'ta eşit olup olmadığını belirler."
+second_title: "Aspose.Font C++ için"
+description: "System::Guid::operator== yöntemi. C++'ta mevcut ve belirtilen nesneler tarafından temsil edilen GUID'lerin eşit olup olmadığını belirler."
 type: docs
 weight: 800
 url: /tr/cpp/system/guid/operator==/
@@ -23,11 +23,10 @@ bool System::Guid::operator==(const Guid &b) const
 
 ### ReturnValue
 
-Geçerli ve belirtilen nesneler tarafından temsil edilen GUID'ler eşitse True, aksi takdirde false.
+Mevcut ve belirtilen nesneler tarafından temsil edilen GUID'ler eşitse doğru, aksi takdirde - yanlış
 
 ## Ayrıca Bakınız
 
-* Class [Guid](../)
 * Class [Guid](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

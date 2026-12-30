@@ -21,7 +21,7 @@ function AsposeFontConvert(
 
 | Параметр | Тип | Описание |
 | --------- | ---- | ----------- |
-| fileBlob | Объект Blob | Содержимое исходного шрифта для конвертации. |
+| fileBlob | Объект Blob | Содержимое исходного шрифта для преобразования. |
 | fileName | string | Имя файла. |
 | fontType | FontType | Тип шрифта для преобразования. |
 | fontSavingFormat | FontSavingFormats | Формат шрифта для преобразования. |

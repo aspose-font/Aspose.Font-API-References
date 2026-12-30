@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::FontMetrics::GetKerningValue metodu"
 linktitle: "GetKerningValue"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::FontMetrics::GetKerningValue metodu. C++'de glif çifti için kerning değerini döndürür."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::FontMetrics::GetKerningValue metodu. C++'da glif çifti için kerning değerini döndürür."
 type: docs
 weight: 1500
 url: /tr/cpp/aspose.font/fontmetrics/getkerningvalue/
@@ -13,14 +13,14 @@ url: /tr/cpp/aspose.font/fontmetrics/getkerningvalue/
 Glif çifti için kerning değerini döndürür.
 
 ```cpp
-double Aspose::Font::FontMetrics::GetKerningValue(System::SharedPtr<Glyphs::GlyphId> prevGlyphId, System::SharedPtr<Glyphs::GlyphId> nextGlyphId) override
+double Aspose::Font::FontMetrics::GetKerningValue(const System::SharedPtr<Glyphs::GlyphId> &prevGlyphId, const System::SharedPtr<Glyphs::GlyphId> &nextGlyphId) override
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| prevGlyphId | System::SharedPtr\<Glyphs::GlyphId\> | Çift içindeki ilk glif. |
-| nextGlyphId | System::SharedPtr\<Glyphs::GlyphId\> | [Font](../../font/) boyutu. |
+| prevGlyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Çifttaki ilk glif. |
+| nextGlyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | [Font](../../font/) boyutu. |
 
 ### ReturnValue
 

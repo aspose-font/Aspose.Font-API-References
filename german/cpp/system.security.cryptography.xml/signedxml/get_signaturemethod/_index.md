@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::SignedXml::get_SignatureMethod Methode"
 linktitle: "get_SignatureMethod"
 second_title: "Aspose.Font für C++"
-description: "Wie man die Methode get_SignatureMethod der Klasse System::Security::Cryptography::Xml::SignedXml in C++ verwendet."
+description: "Wie man die get_SignatureMethod-Methode der System::Security::Cryptography::Xml::SignedXml-Klasse in C++ verwendet."
 type: docs
 weight: 900
 url: /de/cpp/system.security.cryptography.xml/signedxml/get_signaturemethod/

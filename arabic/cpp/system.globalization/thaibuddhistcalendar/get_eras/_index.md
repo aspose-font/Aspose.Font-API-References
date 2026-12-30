@@ -1,8 +1,8 @@
 ---
-title: "طريقة get_Eras في System::Globalization::ThaiBuddhistCalendar"
+title: "System::Globalization::ThaiBuddhistCalendar::get_Eras طريقة"
 linktitle: "get_Eras"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة get_Eras في System::Globalization::ThaiBuddhistCalendar. يحصل على قائمة العصور الموجودة في التقويم في C++."
+description: "System::Globalization::ThaiBuddhistCalendar::get_Eras طريقة. يحصل على قائمة العصور الموجودة في التقويم في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.globalization/thaibuddhistcalendar/get_eras/

@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::IKVCollection::Insert metodo"
-linktitle: "Insert"
+linktitle: "Inserisci"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::Generic::IKVCollection::Insert metodo. Inserisce l'elemento nella posizione specificata in C++."
 type: docs

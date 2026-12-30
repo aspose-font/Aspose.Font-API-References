@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::BaseSet::ThisType typedef"
 linktitle: "ThisType"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::BaseSet::ThisType typedef. Сам тип в C++."
+description: "System::Collections::Generic::BaseSet::ThisType typedef. Тип самого себя в C++."
 type: docs
-weight: 2600
+weight: 2700
 url: /ru/cpp/system.collections.generic/baseset/thistype/
 ---
 ## ThisType typedef
@@ -13,7 +13,7 @@ url: /ru/cpp/system.collections.generic/baseset/thistype/
 Тип самого себя.
 
 ```cpp
-using System::Collections::Generic::BaseSet< T, SET_T >::ThisType =  System::Collections::Generic::BaseSet<T, SET_T>
+using System::Collections::Generic::BaseSet< T, SET_T >::ThisType = System::Collections::Generic::BaseSet<T, SET_T>
 ```
 
 ## См. также

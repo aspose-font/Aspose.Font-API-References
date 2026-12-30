@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/numberformatinfo/get_currencysymbol/
 ## NumberFormatInfo::get_CurrencySymbol method
 
 
-Получает символ валюты.
+Возвращает символ валюты.
 
 ```cpp
 String System::Globalization::NumberFormatInfo::get_CurrencySymbol() const

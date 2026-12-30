@@ -19,7 +19,7 @@ void System::Drawing::StringFormat::set_HotkeyPrefix(Text::HotkeyPrefix value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Text::HotkeyPrefix | Значение для установки |
+| value | Text::HotkeyPrefix | Значение для установки |
 
 ## См. также
 

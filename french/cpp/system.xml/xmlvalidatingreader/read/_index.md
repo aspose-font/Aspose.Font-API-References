@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::XmlValidatingReader::Read méthode"
-linktitle: "Read"
+linktitle: "Lire"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlValidatingReader::Read method. Lit le nœud suivant du flux en C++."
+description: "System::Xml::XmlValidatingReader::Read méthode. Lit le nœud suivant du flux en C++."
 type: docs
 weight: 3900
 url: /fr/cpp/system.xml/xmlvalidatingreader/read/

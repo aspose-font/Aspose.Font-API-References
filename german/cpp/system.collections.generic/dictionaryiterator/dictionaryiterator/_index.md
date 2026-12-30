@@ -30,7 +30,7 @@ System::Collections::Generic::DictionaryIterator<Dict>::DictionaryIterator(const
 ## DictionaryIterator::DictionaryIterator(DictionaryIterator\&&) constructor
 
 
-Move-Konstruktor.
+Move‑Konstruktor.
 
 ```cpp
 System::Collections::Generic::DictionaryIterator<Dict>::DictionaryIterator(DictionaryIterator &&other) noexcept
@@ -39,11 +39,10 @@ System::Collections::Generic::DictionaryIterator<Dict>::DictionaryIterator(Dicti
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| andere | DictionaryIterator\&& | Iterator, von dem Daten verschoben werden. |
+| anderes | DictionaryIterator\&& | Iteratro zum Verschieben von Daten aus. |
 
 ## Siehe auch
 
-* Class [DictionaryIterator](../)
 * Class [DictionaryIterator](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XmlAttributeCollection::Remove метод"
-linktitle: "Удалить"
+linktitle: "Remove"
 second_title: "Aspose.Font для C++"
 description: "System::Xml::XmlAttributeCollection::Remove метод. Удаляет указанный атрибут из коллекции в C++."
 type: docs

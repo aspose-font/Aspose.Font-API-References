@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::BaseDictionary::get_Count"
+title: "System::Collections::Generic::BaseDictionary::get_Count طريقة"
 linktitle: "get_Count"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::BaseDictionary::get_Count. يحصل على عدد العناصر في C++."
+description: "System::Collections::Generic::BaseDictionary::get_Count طريقة. يحصل على عدد العناصر في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.collections.generic/basedictionary/get_count/
@@ -19,7 +19,7 @@ int32_t System::Collections::Generic::BaseDictionary<Map>::get_Count() const ove
 
 ### ReturnValue
 
-عدد العناصر (أزواج المفتاح والقيمة) المحتفظ بها حاليًا.
+عدد العناصر (أزواج المفتاح والقيمة) المحتفظ بها حالياً.
 
 ## انظر أيضًا
 

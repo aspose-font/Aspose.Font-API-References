@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPAddress::ToString metodo"
+title: "System::Net::IPAddress::ToString method"
 linktitle: "ToString"
 second_title: "Aspose.Font per C++"
-description: "System::Net::IPAddress::ToString metodo. Analogo del metodo C# Object.ToString(). Consente di convertire oggetti personalizzati in stringa in C++."
+description: "System::Net::IPAddress::ToString method. Analogo del metodo C# Object.ToString(). Consente di convertire oggetti personalizzati in stringa in C++."
 type: docs
 weight: 1700
 url: /it/cpp/system.net/ipaddress/tostring/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net/ipaddress/tostring/
 ## IPAddress::ToString method
 
 
-Analogo del metodo C# [Object.ToString()](../../../system/object/tostring/) . Consente la conversione di oggetti personalizzati in stringa.
+Analogo del metodo C# [Object.ToString()](../../../system/object/tostring/). Consente la conversione di oggetti personalizzati in stringa.
 
 ```cpp
 String System::Net::IPAddress::ToString() const override

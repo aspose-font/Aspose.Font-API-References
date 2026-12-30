@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::Sockets::NetworkStream::SetLength"
+title: "System::Net::Sockets::NetworkStream::SetLength метод"
 linktitle: "SetLength"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Sockets::NetworkStream::SetLength. Устанавливает длину потока, представленного текущим объектом, в C++."
+description: "System::Net::Sockets::NetworkStream::SetLength метод. Устанавливает длину потока, представленного текущим объектом, в C++."
 type: docs
 weight: 2400
 url: /ru/cpp/system.net.sockets/networkstream/setlength/
@@ -19,7 +19,7 @@ void System::Net::Sockets::NetworkStream::SetLength(int64_t value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int64_t | Длина в байтах, которую необходимо установить |
+| value | int64_t | Длина в байтах, которую нужно установить |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::DateTimeFormatInfo::set_DateSeparator"
+title: "System::Globalization::DateTimeFormatInfo::set_DateSeparator طريقة"
 linktitle: "set_DateSeparator"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::DateTimeFormatInfo::set_DateSeparator. يضبط فاصل التاريخ في C++."
+description: "System::Globalization::DateTimeFormatInfo::set_DateSeparator طريقة. يحدد فاصل التاريخ في C++."
 type: docs
 weight: 4800
 url: /ar/cpp/system.globalization/datetimeformatinfo/set_dateseparator/
@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_DateSeparator(const String &
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | فاصل التاريخ. |
+| القيمة | const String\& | فاصل التاريخ. |
 
 ## انظر أيضًا
 

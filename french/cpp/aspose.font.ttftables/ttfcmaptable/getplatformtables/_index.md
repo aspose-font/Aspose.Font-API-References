@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfCMapTable::GetPlatformTables méthode"
+title: "Méthode Aspose::Font::TtfTables::TtfCMapTable::GetPlatformTables"
 linktitle: "GetPlatformTables"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfCMapTable::GetPlatformTables méthode. Retourne les sous-tables CMap pour planformId et platformSpecificId en C++."
+description: "Méthode Aspose::Font::TtfTables::TtfCMapTable::GetPlatformTables. Retourne les sous-tables CMap pour planformId et platformSpecificId en C++."
 type: docs
 weight: 400
 url: /fr/cpp/aspose.font.ttftables/ttfcmaptable/getplatformtables/
@@ -19,8 +19,8 @@ System::ArrayPtr<System::SharedPtr<TtfCMapFormats::TtfCMapFormatBaseTable>> Aspo
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| idPlateforme | uint16_t | Identifiant de la plateforme. |
-| idSpécifiquePlateforme | uint16_t | Identifiant d'encodage spécifique à la plateforme. |
+| platformId | uint16_t | Identifiant de la plateforme. |
+| platformSpecificId | uint16_t | Identifiant d'encodage spécifique à la plateforme. |
 
 ### ReturnValue
 

@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RSAEncryptionPaddingMode enum"
 linktitle: "RSAEncryptionPaddingMode"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::RSAEncryptionPaddingMode enum. Modalità di padding utilizzata con operazioni di crittografia o decrittografia RSA in C++."
+description: "System::Security::Cryptography::RSAEncryptionPaddingMode enum. Modalità di padding usata con operazioni di crittografia o decrittografia RSA in C++."
 type: docs
 weight: 6000
 url: /it/cpp/system.security.cryptography/rsaencryptionpaddingmode/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/rsaencryptionpaddingmode/
 ## RSAEncryptionPaddingMode enum
 
 
-Modalità di padding utilizzata con la crittografia o la decrittografia [RSA](../rsa/).
+Modalità di padding usata con la crittografia o la decrittografia [RSA](../rsa/).
 
 ```cpp
 enum class RSAEncryptionPaddingMode

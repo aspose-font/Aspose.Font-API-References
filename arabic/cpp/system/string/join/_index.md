@@ -2,9 +2,9 @@
 title: "طريقة System::String::Join"
 linktitle: "Join"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::String::Join. تقوم بدمج المصفوفة باستخدام السلسلة كفاصل في C++."
+description: "طريقة System::String::Join. تُدمج المصفوفة باستخدام السلسلة كفاصل في C++."
 type: docs
-weight: 7300
+weight: 7400
 url: /ar/cpp/system/string/join/
 ---
 ## String::Join(const String\&, const ArrayPtr\<SharedPtr\<Object\>\>\&) method
@@ -20,7 +20,7 @@ static String System::String::Join(const String &separator, const ArrayPtr<Share
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | separator | const String\& | [String](../) لتضع بين عناصر المصفوفة عند دمجها. |
-| parts | const ArrayPtr\<SharedPtr\<Object\>\>\& | [Array](../../array/) من الأجزاء للدمج. |
+| parts | const ArrayPtr\<SharedPtr\<Object\>\>\& | [Array](../../array/) من الأجزاء التي سيتم دمجها. |
 
 ### ReturnValue
 
@@ -28,10 +28,8 @@ static String System::String::Join(const String &separator, const ArrayPtr<Share
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Object](../../object/)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -48,9 +46,9 @@ static String System::String::Join(const String &separator, const ArrayPtr<Strin
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | separator | const String\& | [String](../) لتضع بين عناصر المصفوفة عند دمجها. |
-| parts | const ArrayPtr\<String\>\& | [Array](../../array/) من الأجزاء للدمج. |
+| parts | const ArrayPtr\<String\>\& | [Array](../../array/) من الأجزاء التي سيتم دمجها. |
 | startIndex | int | الفهرس الأول في المصفوفة للبدء بالدمج منه. |
-| count | int | عدد عناصر المصفوفة للدمج. -1 يعني 'حتى نهاية المصفوفة'. |
+| عدد | int | عدد عناصر المصفوفة التي سيتم دمجها. -1 يعني 'حتى نهاية المصفوفة'. |
 
 ### ReturnValue
 
@@ -58,7 +56,6 @@ static String System::String::Join(const String &separator, const ArrayPtr<Strin
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -84,7 +81,6 @@ static String System::String::Join(const String &separator, const SharedPtr<Syst
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Class [String](../)
@@ -103,9 +99,9 @@ static String System::String::Join(const String &separator, const System::Detail
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | separator | const String\& | [String](../) لتضع بين عناصر المصفوفة عند دمجها. |
-| الأجزاء | const System::Details::ArrayView\<String\>\& | ArrayView للأجزاء للدمج. |
+| الأجزاء | const System::Details::ArrayView\<String\>\& | ArrayView للأجزاء التي سيتم دمجها. |
 | startIndex | int | الفهرس الأول في المصفوفة للبدء بالدمج منه. |
-| count | int | عدد عناصر المصفوفة للدمج. -1 يعني 'حتى نهاية المصفوفة'. |
+| عدد | int | عدد عناصر المصفوفة التي سيتم دمجها. -1 يعني 'حتى نهاية المصفوفة'. |
 
 ### ReturnValue
 
@@ -113,7 +109,6 @@ static String System::String::Join(const String &separator, const System::Detail
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,6 +1,6 @@
 ---
 title: "CompositeGlyph"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示字体复合字形。"
 type: docs
 weight: 25
@@ -22,8 +22,8 @@ public class CompositeGlyph extends Glyph
 | [getClass()](#getClass--) |  |
 | [getComponents()](#getComponents--) | 获取组件列表。 |
 | [getGlyphBBox()](#getGlyphBBox--) | 获取字形的 BBox。 |
-| [getLeftSidebearingX()](#getLeftSidebearingX--) | 获取字形侧边距 x 坐标。 |
-| [getLeftSidebearingY()](#getLeftSidebearingY--) | 获取字形侧边距 y 坐标。 |
+| [getLeftSidebearingX()](#getLeftSidebearingX--) | 获取字形的侧边距 X 坐标。 |
+| [getLeftSidebearingY()](#getLeftSidebearingY--) | 获取字形的侧边距 Y 坐标。 |
 | [getPath()](#getPath--) | 获取字形路径。 |
 | [getSourceResolution()](#getSourceResolution--) | 获取源命令集的分辨率。 |
 | [getState()](#getState--) | 获取字形状态。 |
@@ -98,20 +98,20 @@ public double getLeftSidebearingX()
 ```
 
 
-获取字形侧边距 x 坐标。
+获取字形的侧边距 X 坐标。
 
 **Returns:**
-double - 字形侧边距 x 坐标。
+double - 字形侧位 x 坐标。
 ### getLeftSidebearingY() {#getLeftSidebearingY--}
 ```
 public double getLeftSidebearingY()
 ```
 
 
-获取字形侧边距 y 坐标。
+获取字形的侧边距 Y 坐标。
 
 **Returns:**
-double - 字形侧边距 y 坐标。
+double - 字形侧位 y 坐标。
 ### getPath() {#getPath--}
 ```
 public SegmentPath getPath()

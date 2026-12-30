@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAny::set_Namespace طريقة"
+title: "طريقة System::Xml::Schema::XmlSchemaAny::set_Namespace"
 linktitle: "set_Namespace"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaAny::set_Namespace طريقة. يضبط مساحات الأسماء التي تحتوي على العناصر التي يمكن استخدامها في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaAny::set_Namespace. تُعيّن مساحات الأسماء التي تحتوي على العناصر التي يمكن استخدامها في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.schema/xmlschemaany/set_namespace/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaAny::set_Namespace(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | القيمة التي سيتم تعيينها. |
+| القيمة | const String\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

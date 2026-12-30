@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::set_PercentGroupSizes metodo"
+title: "Metodo System::Globalization::NumberFormatInfo::set_PercentGroupSizes"
 linktitle: "set_PercentGroupSizes"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::NumberFormatInfo::set_PercentGroupSizes metodo. Imposta il numero di cifre per gruppo di valori percentuali in C++."
+description: "Metodo System::Globalization::NumberFormatInfo::set_PercentGroupSizes. Imposta il numero di cifre per gruppo di valore percentuale in C++."
 type: docs
 weight: 5300
 url: /it/cpp/system.globalization/numberformatinfo/set_percentgroupsizes/
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_PercentGroupSizes(const ArrayP
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| value | const ArrayPtr\<int\>\& | [Array](../../../system/array/) di cifre per gruppo, da sinistra a destra; ogni elemento deve essere da 1 a 9, l'ultimo può essere 0 che significa "combina tutti"; l'ultimo elemento si ripete. |
+| value | const ArrayPtr\<int\>\& | [Array](../../../system/array/) di cifre per gruppo, da sinistra a destra; ogni elemento deve essere da 1 a 9, l'ultimo può essere 0 che significa "combina tutto"; l'ultimo elemento si ripete. |
 
 ## Vedi anche
 

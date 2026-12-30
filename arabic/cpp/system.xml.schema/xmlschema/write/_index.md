@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchema::Write"
-linktitle: "Write"
+title: "System::Xml::Schema::XmlSchema::Write طريقة"
+linktitle: "كتابة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchema::Write. يكتب مخطط XML إلى تدفق البيانات المقدم في C++."
+description: "System::Xml::Schema::XmlSchema::Write طريقة. يكتب مخطط XML إلى تدفق البيانات المقدم في C++."
 type: docs
 weight: 2800
 url: /ar/cpp/system.xml.schema/xmlschema/write/

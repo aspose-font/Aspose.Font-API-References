@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Sockets::TcpClient::GetStream méthode"
+title: "Méthode System::Net::Sockets::TcpClient::GetStream"
 linktitle: "GetStream"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Net::Sockets::TcpClient::GetStream. Retourne le flux utilisé pour l'envoi et la réception de données en C++."

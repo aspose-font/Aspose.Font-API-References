@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::FontMetrics::get_FontMatrix"
+title: "Aspose::Font::FontMetrics::get_FontMatrix طريقة"
 linktitle: "get_FontMatrix"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::FontMetrics::get_FontMatrix. يحصل على قيمة FontMatrix في C++."
+description: "Aspose::Font::FontMetrics::get_FontMatrix طريقة. يحصل على قيمة FontMatrix في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font/fontmetrics/get_fontmatrix/

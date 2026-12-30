@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Brushes::get_Black méthode"
-linktitle: "obtenir_Noir"
+linktitle: "get_Black"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Brushes::get_Black méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF000000 en C++."
+description: "System::Drawing::Brushes::get_Black méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FF000000 en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.drawing/brushes/get_black/

@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::SignedXml::SignedXml costruttore"
+title: "costruttore System::Security::Cryptography::Xml::SignedXml::SignedXml"
 linktitle: "SignedXml"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il costruttore SignedXml della classe System::Security::Cryptography::Xml::SignedXml in C++."

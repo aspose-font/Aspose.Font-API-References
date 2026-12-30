@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::Ttf::TtfEncoding::DecodeToGidParameterized method"
+title: "Метод Aspose::Font::Ttf::TtfEncoding::DecodeToGidParameterized"
 linktitle: "DecodeToGidParameterized"
 second_title: "Aspose.Font для C++"
 description: "Метод Aspose::Font::Ttf::TtfEncoding::DecodeToGidParameterized. Параметризованная версия позволяет использовать конкретную таблицу CMap (не Unicode) в C++."
@@ -13,14 +13,14 @@ url: /ru/cpp/aspose.font.ttf/ttfencoding/decodetogidparameterized/
 Параметризованная версия позволяет использовать конкретную таблицу CMap (не Unicode).
 
 ```cpp
-System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Ttf::TtfEncoding::DecodeToGidParameterized(System::SharedPtr<IEncodingParameters> parameters, uint32_t charCode) override
+System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Ttf::TtfEncoding::DecodeToGidParameterized(const System::SharedPtr<IEncodingParameters> &parameters, uint32_t charCode) override
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| parameters | System::SharedPtr\<IEncodingParameters\> | Реализация интерфейса [IEncodingParameters](../../../aspose.font/iencodingparameters/). |
-| charCode | uint32_t | Код символа, для которого требуется получить идентификатор глифа. |
+| parameters | const System::SharedPtr\<IEncodingParameters\>\& | Реализация интерфейса [IEncodingParameters](../../../aspose.font/iencodingparameters/). |
+| charCode | uint32_t | Код символа, для которого нужно получить идентификатор глифа. |
 
 ### ReturnValue
 

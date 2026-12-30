@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::XmlException typedef"
 linktitle: "XmlException"
-second_title: "Aspose.Font için C++"
-description: "C++ içinde System::Xml::XmlException typedef nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "C++'da System::Xml::XmlException typedef nasıl kullanılır."
 type: docs
 weight: 6700
 url: /tr/cpp/system.xml/xmlexception/
@@ -13,7 +13,7 @@ url: /tr/cpp/system.xml/xmlexception/
 
 
 ```cpp
-using System::Xml::XmlException =  System::ExceptionWrapper<Details_XmlException>
+using System::Xml::XmlException = System::ExceptionWrapper<Details_XmlException>
 ```
 
 ## Ayrıca Bakınız

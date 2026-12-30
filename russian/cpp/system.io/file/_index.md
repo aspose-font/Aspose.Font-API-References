@@ -1,8 +1,8 @@
 ---
 title: "System::IO::File class"
-linktitle: "Файл"
+linktitle: "File"
 second_title: "Aspose.Font для C++"
-description: "System::IO::File class. Предоставляет методы для работы с файлами. Это статический тип без экземплярных сервисов. Вы никогда не должны создавать его экземпляры каким-либо способом в C++."
+description: "System::IO::File class. Предоставляет методы для работы с файлами. Это статический тип без сервисов экземпляра. Вы никогда не должны создавать его экземпляры какими бы то ни было способами в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.io/file/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/file/
 ## File class
 
 
-Предоставляет методы для работы с файлами. Это статический тип без экземплярных сервисов. Вы никогда не должны создавать его экземпляры никакими способами.
+Предоставляет методы для работы с файлами. Это статический тип без сервисов экземпляра. Вы никогда не должны создавать его экземпляры никакими способами.
 
 ```cpp
 class File
@@ -20,9 +20,9 @@ class File
 
 | Метод | Описание |
 | --- | --- |
-| static [AppendAllLines](./appendalllines/)(const String\&, const SharedPtr\<Collections::Generic::IEnumerable\<String\>\>\&, const EncodingPtr\&) | Добавляет строки из указанной коллекции строк в указанный файл, используя указанную кодировку, записывая каждую строку в новой строке. Если указанный файл не существует, он создаётся. Файл закрывается после записи всех строк. |
+| static [AppendAllLines](./appendalllines/)(const String\&, const SharedPtr\<Collections::Generic::IEnumerable\<String\>\>\&, const EncodingPtr\&) | Добавляет строки из указанной коллекции строк в указанный файл, используя указанную кодировку, записывая каждую строку в новой строке. Если указанный файл не существует, он будет создан. Файл закрывается после записи всех строк. |
 | static [AppendAllText](./appendalltext/)(const String\&, const String\&, const EncodingPtr\&) | Добавляет указанную строку в указанный файл, используя указанную кодировку. |
-| static [AppendText](./appendtext/)(const String\&) | Создаёт объект [StreamWriter](../streamwriter/), который добавляет текст в указанный файл, используя кодировку UTF-8. Если указанный файл не существует, он создаётся. |
+| static [AppendText](./appendtext/)(const String\&) | Создаёт объект [StreamWriter](../streamwriter/), который добавляет текст в указанный файл, используя кодировку UTF-8. Если указанный файл не существует, он будет создан. |
 | static [Copy](./copy/)(const String\&, const String\&, bool) | Копирует указанный файл в указанное место. Если файл назначения уже существует, параметр указывает, следует ли его перезаписать. |
 | static [Create](./create/)(const String\&, int32_t, FileOptions) | Создаёт новый файл (или перезаписывает существующий) и открывает его для чтения и записи, используя указанный размер буфера и параметры. |
 | static [CreateText](./createtext/)(const String\&) | Создаёт новый файл или открывает существующий для записи текста в кодировке UTF-8. |
@@ -32,14 +32,14 @@ class File
 | static [Exists](./exists/)(const String\&) | Определяет, указывает ли указанный путь на существующий файл. |
 | static [GetAttributes](./getattributes/)(const String\&) | Возвращает атрибуты указанной сущности. |
 | static [GetCreationTime](./getcreationtime/)(const String\&) | Возвращает время создания указанной сущности в локальном времени. |
-| static [GetCreationTimeUtc](./getcreationtimeutc/)(const String\&) | Возвращает время создания указанной сущности в UTC. |
+| static [GetCreationTimeUtc](./getcreationtimeutc/)(const String\&) | Возвращает время создания указанной сущности в формате UTC. |
 | static [GetLastAccessTime](./getlastaccesstime/)(const String\&) | Возвращает время последнего доступа к указанной сущности в локальном времени. |
-| static [GetLastAccessTimeUtc](./getlastaccesstimeutc/)(const String\&) | Возвращает время последнего доступа к указанной сущности в UTC. |
-| static [GetLastWriteTime](./getlastwritetime/)(const String\&) | Возвращает время последней записи указанного объекта в локальном времени. |
-| static [GetLastWriteTimeUtc](./getlastwritetimeutc/)(const String\&) | Возвращает время последней записи указанного объекта в формате UTC. |
+| static [GetLastAccessTimeUtc](./getlastaccesstimeutc/)(const String\&) | Возвращает время последнего доступа к указанной сущности в формате UTC. |
+| static [GetLastWriteTime](./getlastwritetime/)(const String\&) | Возвращает время последней записи указанной сущности в локальном времени. |
+| static [GetLastWriteTimeUtc](./getlastwritetimeutc/)(const String\&) | Возвращает время последней записи указанной сущности в формате UTC. |
 | static [Move](./move/)(const String\&, const String\&) | Перемещает указанный файл в новое место. |
-| static [Open](./open/)(const String\&, FileMode) | Открывает указанный файл в заданном режиме для чтения и записи без совместного доступа. |
-| static [Open](./open/)(const String\&, FileMode, FileAccess, FileShare) | Открывает указанный файл в заданном режиме, с указанным типом доступа и параметром совместного доступа. |
+| static [Open](./open/)(const String\&, FileMode) | Открывает указанный файл в указанном режиме для чтения и записи без совместного доступа. |
+| static [Open](./open/)(const String\&, FileMode, FileAccess, FileShare) | Открывает указанный файл в указанном режиме, с указанным типом доступа и параметром совместного доступа. |
 | static [OpenRead](./openread/)(const String\&) | Открывает указанный файл только для чтения в режиме 'Open' с совместным доступом для чтения. |
 | static [OpenText](./opentext/)(const String\&, const EncodingPtr\&) | Открывает указанный существующий файл для чтения текста с кодировкой UTF-8 без совместного доступа. |
 | static [OpenWrite](./openwrite/)(const String\&) | Открывает указанный файл только для записи в режиме 'OpenOrCreate' без совместного доступа. |
@@ -47,17 +47,17 @@ class File
 | static [ReadAllLines](./readalllines/)(const String\&, const EncodingPtr\&) | Считывает содержимое указанного текстового файла построчно в массив строк, используя указанную кодировку символов. |
 | static [ReadAllText](./readalltext/)(const String\&, const EncodingPtr\&) | Считывает содержимое указанного текстового файла в один объект [String](../../system/string/), используя указанную кодировку символов. |
 | static [ReadLines](./readlines/)(const String\&, const EncodingPtr\&) | Считывает содержимое указанного текстового файла построчно, используя указанную кодировку символов, и возвращает перечисляемую коллекцию строк, каждая из которых представляет отдельную строку содержимого файла. |
-| static [Replace](./replace/)(const String\&, const String\&, const String\&, bool) | Заменяет содержимое одного файла другим и создает резервную копию заменённого файла. |
+| static [Replace](./replace/)(const String\&, const String\&, const String\&, bool) | Заменяет содержимое одного файла другим и создаёт резервную копию заменённого файла. |
 | static [SetAttributes](./setattributes/)(const String\&, FileAttributes) | Устанавливает указанные атрибуты для указанного файла. |
 | static [SetCreationTime](./setcreationtime/)(const String\&, DateTime) | НЕ РЕАЛИЗОВАНО. |
 | static [SetCreationTimeUtc](./setcreationtimeutc/)(const String\&, DateTime) | НЕ РЕАЛИЗОВАНО. |
 | static [SetLastAccessTime](./setlastaccesstime/)(const String\&, DateTime) | НЕ РЕАЛИЗОВАНО. |
 | static [SetLastAccessTimeUtc](./setlastaccesstimeutc/)(const String\&, DateTime) | НЕ РЕАЛИЗОВАНО. |
-| static [SetLastWriteTime](./setlastwritetime/)(const String\&, DateTime) | Устанавливает время последней записи указанного объекта в локальном времени. |
-| static [SetLastWriteTimeUtc](./setlastwritetimeutc/)(const String\&, DateTime) | Устанавливает время последней записи указанного объекта в формате UTC. |
+| static [SetLastWriteTime](./setlastwritetime/)(const String\&, DateTime) | Устанавливает время последней записи указанной сущности как локальное время. |
+| static [SetLastWriteTimeUtc](./setlastwritetimeutc/)(const String\&, DateTime) | Устанавливает время последней записи указанной сущности как время UTC. |
 | static [WriteAllBytes](./writeallbytes/)(const String\&, const ArrayPtr\<uint8_t\>\&) | Перезаписывает указанный бинарный файл и записывает в него указанные байты. |
-| static [WriteAllLines](./writealllines/)(const String\&, const SharedPtr\<Collections::Generic::IEnumerable\<String\>\>\&, const EncodingPtr\&) | Создаёт новый текстовый файл или перезаписывает существующий и записывает в него все строки из указанной перечисляемой коллекции строк, каждую строку на новой линии, используя указанную кодировку. |
-| static [WriteAllLines](./writealllines/)(const String\&, const ArrayPtr\<String\>\&, const EncodingPtr\&) | Создаёт новый текстовый файл или перезаписывает существующий и записывает в него все строки из указанного массива строк, каждую строку на новой линии, используя указанную кодировку. |
+| static [WriteAllLines](./writealllines/)(const String\&, const SharedPtr\<Collections::Generic::IEnumerable\<String\>\>\&, const EncodingPtr\&) | Создаёт новый текстовый файл или перезаписывает существующий и записывает в него все строки из указанной перечислимой коллекции строк, каждую строку на новой строке, используя указанную кодировку. |
+| static [WriteAllLines](./writealllines/)(const String\&, const ArrayPtr\<String\>\&, const EncodingPtr\&) | Создаёт новый текстовый файл или перезаписывает существующий и записывает в него все строки из указанного массива строк, каждую строку на новой строке, используя указанную кодировку. |
 | static [WriteAllText](./writealltext/)(const String\&, const String\&, const EncodingPtr\&) | Создаёт новый текстовый файл или перезаписывает существующий и записывает в него содержимое указанной строки, используя указанную кодировку. |
 ## Поля
 

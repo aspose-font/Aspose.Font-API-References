@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::File::Create"
+title: "System::IO::File::Create method"
 linktitle: "Create"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::File::Create. تُنشئ ملفًا جديدًا (أو تُعيد كتابة الملف الموجود) وتفتحه للوصول للقراءة والكتابة باستخدام حجم المخزن المؤقت المحدد والخيارات في C++."
+description: "System::IO::File::Create method. ينشئ ملفًا جديدًا (أو يكتب فوق الموجود) ويفتحه للقراءة والكتابة باستخدام حجم المخزن المؤقت والخيارات المحددة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.io/file/create/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/file/create/
 ## File::Create method
 
 
-ينشئ ملفًا جديدًا (أو يستبدل الموجود) ويفتحه للوصول للقراءة والكتابة باستخدام حجم المخزن المؤقت والخيارات المحددة.
+ينشئ ملفًا جديدًا (أو يستبدل الموجود) ويفتحه للوصول للقراءة والكتابة باستخدام حجم المخزن المؤقت المحدد والخيارات.
 
 ```cpp
 static FileStreamPtr System::IO::File::Create(const String &path, int32_t bufferSize=DefaultBufferSize, FileOptions options=FileOptions::None)
@@ -19,9 +19,9 @@ static FileStreamPtr System::IO::File::Create(const String &path, int32_t buffer
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مسار | const String\& | مسار الملف الذي سيتم إنشاؤه أو إعادة كتابته |
+| مسار | const String\& | مسار الملف لإنشائه أو الكتابة فوقه |
 | bufferSize | int32_t | عدد البايتات المخزنة مؤقتًا عند القراءة من الملف والكتابة إليه |
-| الخيارات | FileOptions | يحدد كيفية إنشاء أو إعادة كتابة الملف |
+| خيارات | FileOptions | يحدد كيفية إنشاء الملف أو الكتابة فوقه |
 
 ### ReturnValue
 

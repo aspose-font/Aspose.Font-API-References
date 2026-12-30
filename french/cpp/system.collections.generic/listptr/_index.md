@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::ListPtr classe"
 linktitle: "ListPtr"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::ListPtr classe. Pointeur de liste avec opérateurs d'accès. Ce type est un pointeur pour gérer la suppression d''autre object''s. Il doit être alloué sur la pile et passé aux fonctions soit par valeur, soit par référence constante en C++."
+description: "Classe System::Collections::Generic::ListPtr. Pointeur de liste avec opérateurs d'accès. Ce type est un pointeur pour gérer la suppression d'autres objets. Il doit être alloué sur la pile et passé aux fonctions soit par valeur, soit par référence constante en C++."
 type: docs
-weight: 3500
+weight: 3900
 url: /fr/cpp/system.collections.generic/listptr/
 ---
 ## ListPtr class

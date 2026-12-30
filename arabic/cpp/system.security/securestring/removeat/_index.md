@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::SecureString::RemoveAt"
+title: "System::Security::SecureString::RemoveAt طريقة"
 linktitle: "RemoveAt"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::SecureString::RemoveAt. يزيل الحرف في الموضع المحدد في C++."
+description: "System::Security::SecureString::RemoveAt طريقة. يزيل الحرف في الموضع المحدد في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.security/securestring/removeat/
@@ -19,7 +19,7 @@ void System::Security::SecureString::RemoveAt(int32_t index)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int32_t | موضع الحرف. |
+| المؤشر | int32_t | موضع الحرف. |
 
 ## انظر أيضًا
 

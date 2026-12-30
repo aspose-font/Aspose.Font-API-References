@@ -4,7 +4,7 @@ linktitle: "BuildArray"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::BuildArray. Crée un tableau en C++."
 type: docs
-weight: 15200
+weight: 16500
 url: /fr/cpp/system/buildarray/
 ---
 ## System::BuildArray method

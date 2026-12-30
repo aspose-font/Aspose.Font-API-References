@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/directoryinfo/get_name/
 ## DirectoryInfo::get_Name method
 
 
-يرجع اسم الكيان الذي يشير إليه المسار الممثل بالكائن الحالي.
+يعيد اسم الكيان المشار إليه بالمسار الممثل بواسطة الكائن الحالي.
 
 ```cpp
 virtual String System::IO::DirectoryInfo::get_Name() override

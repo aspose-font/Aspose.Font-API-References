@@ -4,7 +4,7 @@ linktitle: "FromUtf8"
 second_title: "Aspose.Font для C++"
 description: "Метод System::String::FromUtf8. Создаёт String из строки utf8 в C++."
 type: docs
-weight: 7000
+weight: 7100
 url: /ru/cpp/system/string/fromutf8/
 ---
 ## String::FromUtf8(const char *) method
@@ -27,7 +27,6 @@ static String System::String::FromUtf8(const char *utf8)
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -53,7 +52,6 @@ static String System::String::FromUtf8(const char *utf8, int len)
 ## См. также
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::FromUtf8(const std::string\&) method
@@ -77,7 +75,6 @@ static String System::String::FromUtf8(const std::string &utf8)
 ## См. также
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::FromUtf8(const uint8_t *) method
@@ -100,7 +97,6 @@ static String System::String::FromUtf8(const uint8_t *utf8)
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Drawing::Image::get_Height"
+title: "System::Drawing::Image::get_Height méthode"
 linktitle: "get_Height"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Drawing::Image::get_Height. Retourne la hauteur de l'image en pixels en C++."
+description: "System::Drawing::Image::get_Height méthode. Retourne la hauteur de l'image en pixels en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.drawing/image/get_height/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/image/get_height/
 ## Image::get_Height method
 
 
-Renvoie la hauteur de l'image en pixels.
+Renvoie la hauteur de l’image en pixels.
 
 ```cpp
 virtual int System::Drawing::Image::get_Height() const =0

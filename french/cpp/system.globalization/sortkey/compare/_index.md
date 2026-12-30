@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::SortKey::Compare"
+title: "System::Globalization::SortKey::Compare méthode"
 linktitle: "Compare"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::SortKey::Compare. Compare deux clés de tri en C++."
+description: "System::Globalization::SortKey::Compare méthode. Compare deux clés de tri en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.globalization/sortkey/compare/
@@ -19,8 +19,8 @@ static int System::Globalization::SortKey::Compare(const SortKeyPtr &sortkey1, c
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| clétri1 | const SortKeyPtr\& | Première clé de tri. |
-| clétri2 | const SortKeyPtr\& | Deuxième clé de tri. |
+| sortkey1 | const SortKeyPtr\& | Première clé de tri. |
+| sortkey2 | const SortKeyPtr\& | Deuxième clé de tri. |
 
 ### ReturnValue
 

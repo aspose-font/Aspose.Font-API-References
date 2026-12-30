@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/httprequestheaders/httprequestheaders/
 ## HttpRequestHeaders::HttpRequestHeaders constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::HttpRequestHeaders::HttpRequestHeaders()

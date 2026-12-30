@@ -19,7 +19,7 @@ virtual String System::Xml::XmlWriter::get_XmlLang()
 
 ### ReturnValue
 
-L'ambito corrente **xml:lang**.
+L'ambito **xml:lang** corrente.
 
 ## Vedi anche
 

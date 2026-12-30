@@ -10,7 +10,7 @@ url: /de/cpp/system.net/cookie/discardattributename/
 ## DiscardAttributeName field
 
 
-Der Name des Attributs 'Discard'.
+Der Name des 'Discard'-Attributs.
 
 ```cpp
 static const String System::Net::Cookie::DiscardAttributeName

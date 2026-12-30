@@ -2,7 +2,7 @@
 title: "System::Globalization::ThaiBuddhistCalendar::get_MaxSupportedDateTime метод"
 linktitle: "get_MaxSupportedDateTime"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::ThaiBuddhistCalendar::get_MaxSupportedDateTime method. Максимальная точка во времени, поддерживаемая календарём в C++."
+description: "System::Globalization::ThaiBuddhistCalendar::get_MaxSupportedDateTime метод. Максимальная точка во времени, поддерживаемая календарём в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.globalization/thaibuddhistcalendar/get_maxsupporteddatetime/

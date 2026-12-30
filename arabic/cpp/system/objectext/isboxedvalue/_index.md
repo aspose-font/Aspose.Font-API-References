@@ -1,16 +1,16 @@
 ---
-title: "System::ObjectExt::IsBoxedValue طريقة"
+title: "طريقة System::ObjectExt::IsBoxedValue"
 linktitle: "IsBoxedValue"
 second_title: "Aspose.Font لـ C++"
-description: "System::ObjectExt::IsBoxedValue طريقة. يتحقق مما إذا كان الكائن قيمة مغلفة في C++."
+description: "طريقة System::ObjectExt::IsBoxedValue. تتحقق مما إذا كان الكائن قيمة معبأة في C++."
 type: docs
-weight: 1200
+weight: 1300
 url: /ar/cpp/system/objectext/isboxedvalue/
 ---
 ## ObjectExt::IsBoxedValue method
 
 
-يتحقق مما إذا كان الكائن قيمة مُعبأة.
+يتحقق مما إذا كان الكائن قيمةً معبأة.
 
 ```cpp
 static bool System::ObjectExt::IsBoxedValue(const SmartPtr<Object> &obj)
@@ -19,11 +19,11 @@ static bool System::ObjectExt::IsBoxedValue(const SmartPtr<Object> &obj)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | const SmartPtr\<Object\>\& | [Object](../../object/) لاختبار ما إذا كان قيمة مغلفة. |
+| obj | const SmartPtr\<Object\>\& | [Object](../../object/) لاختبار ما إذا كان قيمة معبأة. |
 
 ### ReturnValue
 
-صحيح إذا كان **obj** قيمة مغلفة، وإلا خطأ.
+صحيح إذا كان **obj** قيمةً مُعبأة، خطأً خلاف ذلك.
 
 ## انظر أيضًا
 

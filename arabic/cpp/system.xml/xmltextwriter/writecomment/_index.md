@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlTextWriter::WriteComment"
 linktitle: "WriteComment"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlTextWriter::WriteComment. تكتب تعليقًا يحتوي على النص المحدد في C++."
+description: "طريقة System::Xml::XmlTextWriter::WriteComment. يكتب تعليقًا يحتوي على النص المحدد في C++."
 type: docs
 weight: 2400
 url: /ar/cpp/system.xml/xmltextwriter/writecomment/

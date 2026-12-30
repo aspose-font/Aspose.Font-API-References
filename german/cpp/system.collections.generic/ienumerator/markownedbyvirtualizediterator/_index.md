@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::IEnumerator::MarkOwnedByVirtualizedIterator Methode"
 linktitle: "MarkOwnedByVirtualizedIterator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::IEnumerator::MarkOwnedByVirtualizedIterator Methode. Markiert den Enumerator, der vom virtualisierten Iterator in C++ besessen wird."
+description: "System::Collections::Generic::IEnumerator::MarkOwnedByVirtualizedIterator-Methode. Markiert den Enumerator, der vom virtualisierten Iterator in C++ besessen wird."
 type: docs
 weight: 900
 url: /de/cpp/system.collections.generic/ienumerator/markownedbyvirtualizediterator/

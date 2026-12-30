@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::GetFiles method"
+title: "System::IO::DirectoryInfo::GetFiles метод"
 linktitle: "GetFiles"
 second_title: "Aspose.Font для C++"
-description: "System::IO::DirectoryInfo::GetFiles method. Возвращает массив, содержащий разделяемые указатели на объекты FileInfo, представляющие все каталоги, расположенные в каталоге, представленном текущим объектом, в C++."
+description: "System::IO::DirectoryInfo::GetFiles метод. Возвращает массив, содержащий умные указатели на объекты FileInfo, представляющие все каталоги, расположенные в каталоге, представляемом текущим объектом, в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.io/directoryinfo/getfiles/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/directoryinfo/getfiles/
 ## DirectoryInfo::GetFiles() method
 
 
-Возвращает массив, содержащий разделяемые указатели на объекты [FileInfo](../../fileinfo/), представляющие все каталоги, расположенные в каталоге, представленном текущим объектом.
+Возвращает массив, содержащий умные указатели на объекты [FileInfo](../../fileinfo/), представляющие все каталоги, расположенные в каталоге, представляемом текущим объектом.
 
 ```cpp
 ArrayPtr<FileInfoPtr> System::IO::DirectoryInfo::GetFiles()
@@ -26,7 +26,7 @@ ArrayPtr<FileInfoPtr> System::IO::DirectoryInfo::GetFiles()
 ## DirectoryInfo::GetFiles(const String\&) method
 
 
-Ищет файлы, соответствующие указанным критериям поиска, в каталоге, представленном текущим объектом.
+Ищет файлы, соответствующие указанным критериям поиска, в каталоге, представляемом текущим объектом.
 
 ```cpp
 ArrayPtr<FileInfoPtr> System::IO::DirectoryInfo::GetFiles(const String &searchPattern)
@@ -39,7 +39,7 @@ ArrayPtr<FileInfoPtr> System::IO::DirectoryInfo::GetFiles(const String &searchPa
 
 ### ReturnValue
 
-Массив разделяемых указателей на объекты [FileInfo](../../fileinfo/), представляющие найденные файлы, имена которых соответствуют **searchPattern**
+Массив умных указателей на объекты [FileInfo](../../fileinfo/), представляющие найденные файлы, имена которых соответствуют **searchPattern**
 
 ## См. также
 
@@ -52,7 +52,7 @@ ArrayPtr<FileInfoPtr> System::IO::DirectoryInfo::GetFiles(const String &searchPa
 ## DirectoryInfo::GetFiles(const String\&, SearchOption) method
 
 
-Ищет файлы, соответствующие указанным критериям поиска, либо в каталоге, представленном текущим объектом, либо во всём дереве каталогов, корнем которого является каталог, представленный текущим объектом.
+Ищет файлы, соответствующие указанным критериям поиска, либо в каталоге, представляемом текущим объектом, либо во всём дереве каталогов, корнем которого является каталог, представляемый текущим объектом.
 
 ```cpp
 ArrayPtr<FileInfoPtr> System::IO::DirectoryInfo::GetFiles(const String &searchPattern, SearchOption searchOption)
@@ -62,11 +62,11 @@ ArrayPtr<FileInfoPtr> System::IO::DirectoryInfo::GetFiles(const String &searchPa
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | searchPattern | const String\& | Шаблон имени файлов для поиска |
-| searchOption | SearchOption | Указывает, следует ли выполнять поиск только в каталоге, представленном текущим объектом, или во всём дереве каталогов, корнем которого является каталог, представленный текущим объектом |
+| searchOption | SearchOption | Указывает, следует ли выполнять поиск только в каталоге, представляемом текущим объектом, или во всём дереве каталогов, корнем которого является каталог, представляемый текущим объектом |
 
 ### ReturnValue
 
-Массив разделяемых указателей на объекты [FileInfo](../../fileinfo/), представляющие найденные файлы, имена которых соответствуют **searchPattern**
+Массив умных указателей на объекты [FileInfo](../../fileinfo/), представляющие найденные файлы, имена которых соответствуют **searchPattern**
 
 ## См. также
 

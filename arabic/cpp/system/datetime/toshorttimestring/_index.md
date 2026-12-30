@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::ToShortTimeString طريقة"
+title: "طريقة System::DateTime::ToShortTimeString"
 linktitle: "ToShortTimeString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::DateTime::ToShortTimeString. تُرجِع سلسلة تحتوي على تمثيل الوقت القصير للكائن الحالي في C++."
+description: "طريقة System::DateTime::ToShortTimeString. تُرجع سلسلة تحتوي على تمثيل الوقت القصير للكائن الحالي في C++."
 type: docs
 weight: 5100
 url: /ar/cpp/system/datetime/toshorttimestring/

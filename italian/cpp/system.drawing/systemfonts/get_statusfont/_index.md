@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::SystemFonts::get_StatusFont"
+title: "System::Drawing::SystemFonts::get_StatusFont metodo"
 linktitle: "get_StatusFont"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::SystemFonts::get_StatusFont. NON IMPLEMENTATO in C++."
+description: "System::Drawing::SystemFonts::get_StatusFont metodo. NON IMPLEMENTATO in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.drawing/systemfonts/get_statusfont/

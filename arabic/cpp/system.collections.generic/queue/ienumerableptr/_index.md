@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Queue::IEnumerablePtr تعريف نوع"
+title: "تعريف نوع System::Collections::Generic::Queue::IEnumerablePtr"
 linktitle: "IEnumerablePtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::Queue::IEnumerablePtr تعريف نوع. حاوية لعناصر من نفس النوع في C++."
+description: "تعريف نوع System::Collections::Generic::Queue::IEnumerablePtr. حاوية لعناصر من نفس النوع في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.collections.generic/queue/ienumerableptr/

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::AsnEncodedData::CopyFrom metodo"
+title: "metodo System::Security::Cryptography::AsnEncodedData::CopyFrom"
 linktitle: "CopyFrom"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::AsnEncodedData::CopyFrom metodo. Copia i dati da un oggetto diverso in C++."
+description: "metodo System::Security::Cryptography::AsnEncodedData::CopyFrom. Copia i dati da un oggetto diverso in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.security.cryptography/asnencodeddata/copyfrom/
@@ -24,7 +24,6 @@ virtual void System::Security::Cryptography::AsnEncodedData::CopyFrom(const Shar
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AsnEncodedData](../)
 * Class [AsnEncodedData](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

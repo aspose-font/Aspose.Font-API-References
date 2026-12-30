@@ -2,7 +2,7 @@
 title: "منشئ System::Runtime::CompilerServices::ResultValueTaskAwaiter::ResultValueTaskAwaiter"
 linktitle: "ResultValueTaskAwaiter"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام منشئ ResultValueTaskAwaiter في فئة System::Runtime::CompilerServices::ResultValueTaskAwaiter بلغة C++."
+description: "كيفية استخدام منشئ ResultValueTaskAwaiter في فئة System::Runtime::CompilerServices::ResultValueTaskAwaiter في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.runtime.compilerservices/resultvaluetaskawaiter/resultvaluetaskawaiter/

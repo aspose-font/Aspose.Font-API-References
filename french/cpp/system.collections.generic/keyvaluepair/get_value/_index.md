@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::KeyValuePair::get_Value méthode"
+title: "Méthode System::Collections::Generic::KeyValuePair::get_Value"
 linktitle: "get_Value"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::KeyValuePair::get_Value méthode. Obtient la valeur en C++."
+description: "Méthode System::Collections::Generic::KeyValuePair::get_Value. Obtient la valeur en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.collections.generic/keyvaluepair/get_value/
@@ -19,7 +19,7 @@ const TValue & System::Collections::Generic::KeyValuePair<TKey, TValue>::get_Val
 
 ### ReturnValue
 
-Référence const à la valeur.
+Référence constante à la valeur.
 
 ## Voir aussi
 

@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/taiwancalendar/get_eras/
 ## TaiwanCalendar::get_Eras method
 
 
-Restituisce l'elenco delle ere presenti nel calendario.
+Ottiene l'elenco delle ere presenti nel calendario.
 
 ```cpp
 ArrayPtr<int> System::Globalization::TaiwanCalendar::get_Eras() const override

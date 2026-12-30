@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::FileSystemStreamSource classe"
+title: "Classe Aspose::Font::Sources::FileSystemStreamSource"
 linktitle: "FileSystemStreamSource"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Sources::FileSystemStreamSource classe. Rappresenta una sorgente di flusso basata sul file system in C++."
+description: "Classe Aspose::Font::Sources::FileSystemStreamSource. Rappresenta una sorgente di stream basata sul file system in C++."
 type: docs
 weight: 200
 url: /it/cpp/aspose.font.sources/filesystemstreamsource/
@@ -21,10 +21,10 @@ class FileSystemStreamSource : public Aspose::Font::Sources::StreamSource
 | Metodo | Descrizione |
 | --- | --- |
 | [Clone](./clone/)() override | Clona l'oggetto [FileSystemStreamSource](./). |
-| [FileSystemStreamSource](./filesystemstreamsource/)(System::String) | Inizializza un nuovo oggetto [FileSystemStreamSource](./). |
+| [FileSystemStreamSource](./filesystemstreamsource/)(const System::String\&) | Inizializza un nuovo oggetto [FileSystemStreamSource](./). |
 | [get_FileName](./get_filename/)() const | Ottiene il nome del file. |
-| [GetFontStream](./getfontstream/)() override | Restituisce il flusso del file font. Non dimenticare di chiudere il flusso dopo l'uso. |
-| [set_FileName](./set_filename/)(System::String) | Imposta il nome del file. |
+| [GetFontStream](./getfontstream/)() override | Restituisce il flusso del file del font. Non dimenticare di chiudere il flusso dopo l'uso. |
+| [set_FileName](./set_filename/)(const System::String\&) | Imposta il nome del file. |
 ## Vedi anche
 
 * Class [StreamSource](../streamsource/)

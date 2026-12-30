@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Imaging::PropertyItem::get_Len"
+title: "System::Drawing::Imaging::PropertyItem::get_Len méthode"
 linktitle: "get_Len"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::PropertyItem::get_Len méthode. Retourne la longueur de la propriété représentée par l'objet actuel en octets en C++."
+description: "System::Drawing::Imaging::PropertyItem::get_Len méthode. Renvoie la longueur de la propriété représentée par l'objet actuel en octets en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.drawing.imaging/propertyitem/get_len/

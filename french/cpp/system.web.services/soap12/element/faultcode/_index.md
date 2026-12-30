@@ -10,7 +10,7 @@ url: /fr/cpp/system.web.services/soap12/element/faultcode/
 ## FaultCode field
 
 
-La représentation sous forme de chaîne du nom de l'élément '[Code](../../code/)'.
+La représentation sous forme de chaîne du nom d'élément '[Code](../../code/)'.
 
 ```cpp
 static const String System::Web::Services::Soap12::Element::FaultCode

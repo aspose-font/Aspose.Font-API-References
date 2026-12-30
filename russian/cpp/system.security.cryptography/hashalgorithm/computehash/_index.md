@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::HashAlgorithm::ComputeHash method"
+title: "System::Security::Cryptography::HashAlgorithm::ComputeHash метод"
 linktitle: "ComputeHash"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::HashAlgorithm::ComputeHash method. Вычисляет хеш буфера в C++."
+description: "System::Security::Cryptography::HashAlgorithm::ComputeHash метод. Хеширует буфер в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.security.cryptography/hashalgorithm/computehash/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography/hashalgorithm/computehash/
 ## HashAlgorithm::ComputeHash(const ArrayPtr\<uint8_t\>\&) method
 
 
-Вычисляет хеш буфера.
+Хеширует буфер.
 
 ```cpp
 ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(const ArrayPtr<uint8_t> &buffer)
@@ -19,11 +19,11 @@ ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Исходный буфер. |
+| буфер | const ArrayPtr\<uint8_t\>\& | Исходный буфер. |
 
 ### ReturnValue
 
-Вычисленное хеш-значение.
+Вычисленное значение хеша.
 
 ## См. также
 
@@ -34,7 +34,7 @@ ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(con
 ## HashAlgorithm::ComputeHash(const ArrayPtr\<uint8_t\>\&, int, int) method
 
 
-Вычисляет хеш части буфера.
+Хеширует часть буфера.
 
 ```cpp
 ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(const ArrayPtr<uint8_t> &buffer, int offset, int count)
@@ -43,13 +43,13 @@ ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Исходный буфер. |
+| буфер | const ArrayPtr\<uint8_t\>\& | Исходный буфер. |
 | смещение | int | Смещение в исходном буфере. |
 | count | int | Количество байтов, используемых из исходного буфера. |
 
 ### ReturnValue
 
-Вычисленное хеш-значение.
+Вычисленное значение хеша.
 
 ## См. также
 
@@ -60,7 +60,7 @@ ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(con
 ## HashAlgorithm::ComputeHash(SharedPtr\<IO::Stream\> const\&) method
 
 
-Читает поток до конца и вычисляет хеш прочитанных данных.
+Читает поток до конца и вычисляет хеш для прочитанных данных.
 
 ```cpp
 ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(SharedPtr<IO::Stream> const &inputStream)
@@ -69,7 +69,7 @@ ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(Sha
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| inputStream | SharedPtr\<IO::Stream\> const\& | Поток для чтения данных. |
+| inputStream | SharedPtr\<IO::Stream\> const\& | Поток для чтения данных из. |
 
 ### ReturnValue
 

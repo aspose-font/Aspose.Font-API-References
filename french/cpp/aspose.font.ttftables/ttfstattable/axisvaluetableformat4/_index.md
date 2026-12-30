@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat4/
 ## AxisValueTableFormat4 class
 
 
-Représente le format de table de valeurs d'axe 4.
+Représente le format 4 de la table de valeurs d'axe.
 
 ```cpp
 class AxisValueTableFormat4 : public Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase
@@ -20,8 +20,8 @@ class AxisValueTableFormat4 : public Aspose::Font::TtfTables::TtfStatTable::Axis
 
 | Méthode | Description |
 | --- | --- |
-| [AxisValueTableFormat4](./axisvaluetableformat4/)(uint16_t, uint16_t, System::ArrayPtr\<System::SharedPtr\<TtfStatTable::AxisValue\>\>) | Constructeur. |
-| [get_AxisValues](./get_axisvalues/)() | Tableau d'enregistrements [AxisValue](../axisvalue/) qui fournissent la combinaison des valeurs d'axe, une pour chaque axe contributif. |
+| [AxisValueTableFormat4](./axisvaluetableformat4/)(uint16_t, uint16_t, const System::ArrayPtr\<System::SharedPtr\<TtfStatTable::AxisValue\>\>\&) | Constructeur. |
+| [get_AxisValues](./get_axisvalues/)() | Tableau de enregistrements [AxisValue](../axisvalue/) qui fournissent la combinaison des valeurs d'axe, une pour chaque axe contributif. |
 ## Voir aussi
 
 * Class [AxisValueTableBase](../axisvaluetablebase/)

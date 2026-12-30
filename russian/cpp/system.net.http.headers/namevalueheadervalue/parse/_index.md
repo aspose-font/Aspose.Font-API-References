@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::NameValueHeaderValue::Parse метод"
+title: "Метод System::Net::Http::Headers::NameValueHeaderValue::Parse"
 linktitle: "Разбор"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::NameValueHeaderValue::Parse метод. Преобразует переданную строку в экземпляр класса NameValueHeaderValue на C++."
+description: "Метод System::Net::Http::Headers::NameValueHeaderValue::Parse. Преобразует переданную строку в экземпляр класса NameValueHeaderValue на C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.net.http.headers/namevalueheadervalue/parse/
@@ -19,7 +19,7 @@ static System::SharedPtr<NameValueHeaderValue> System::Net::Http::Headers::NameV
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строка для разбора. |
+| ввод | Строка | Строка для разбора. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ static System::SharedPtr<NameValueHeaderValue> System::Net::Http::Headers::NameV
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NameValueHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [NameValueHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

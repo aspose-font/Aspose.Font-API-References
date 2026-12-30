@@ -21,8 +21,8 @@ class XmlElement : public System::Xml::XmlLinkedNode
 | Methode | Beschreibung |
 | --- | --- |
 | [CloneNode](./clonenode/)(bool) override | Erstellt ein Duplikat dieses Knotens. |
-| virtual [get_HasAttributes](./get_hasattributes/)() | Gibt einen **bool** Wert zurück, der angibt, ob der aktuelle Knoten Attribute hat. |
-| [get_InnerText](./get_innertext/)() override | Gibt die zusammengefügten Werte des Knotens und aller seiner Kindknoten zurück. |
+| virtual [get_HasAttributes](./get_hasattributes/)() | Gibt einen **bool**-Wert zurück, der angibt, ob der aktuelle Knoten Attribute hat. |
+| [get_InnerText](./get_innertext/)() override | Gibt die verketteten Werte des Knotens und aller seiner Kindknoten zurück. |
 | [get_InnerXml](./get_innerxml/)() override | Gibt das Markup zurück, das nur die Kindknoten dieses Knotens darstellt. |
 | [get_IsEmpty](./get_isempty/)() | Gibt das Tag-Format des Elements zurück. |
 | [get_LocalName](./get_localname/)() override | Gibt den lokalen Namen des aktuellen Knotens zurück. |
@@ -31,22 +31,22 @@ class XmlElement : public System::Xml::XmlLinkedNode
 | [get_NodeType](./get_nodetype/)() override | Gibt den Typ des aktuellen Knotens zurück. |
 | [get_OwnerDocument](./get_ownerdocument/)() override | Gibt das [XmlDocument](../xmldocument/) zurück, zu dem dieser Knoten gehört. |
 | [get_Prefix](./get_prefix/)() override | Gibt das Namespace-Präfix dieses Knotens zurück. |
-| [get_SchemaInfo](./get_schemainfo/)() override | Gibt das nach der Schema-Validierung zugewiesene Infoset zurück, das diesem Knoten als Ergebnis der Schema-Validierung zugewiesen wurde. |
+| [get_SchemaInfo](./get_schemainfo/)() override | Gibt das nach der Schemavalidierung zugewiesene Infoset zurück, das diesem Knoten als Ergebnis der Schemavalidierung zugewiesen wurde. |
 | virtual [GetAttribute](./getattribute/)(String) | Gibt den Wert des Attributs mit dem angegebenen Namen zurück. |
-| virtual [GetAttribute](./getattribute/)(String, String) | Gibt den Wert des Attributs mit dem angegebenen lokalen Namen und Namespace-URI zurück. |
+| virtual [GetAttribute](./getattribute/)(String, String) | Gibt den Wert des Attributs mit dem angegebenen lokalen Namen und der Namespace-URI zurück. |
 | virtual [GetAttributeNode](./getattributenode/)(String) | Gibt das [XmlAttribute](../xmlattribute/) mit dem angegebenen Namen zurück. |
-| virtual [GetAttributeNode](./getattributenode/)(String, String) | Gibt das [XmlAttribute](../xmlattribute/) mit dem angegebenen lokalen Namen und Namespace-URI zurück. |
+| virtual [GetAttributeNode](./getattributenode/)(String, String) | Gibt das [XmlAttribute](../xmlattribute/) mit dem angegebenen lokalen Namen und der Namespace-URI zurück. |
 | virtual [GetElementsByTagName](./getelementsbytagname/)(String) | Gibt eine [XmlNodeList](../xmlnodelist/) zurück, die eine Liste aller Nachfahren-Elemente enthält, die dem angegebenen [XmlElement::get_Name](./get_name/) entsprechen. |
-| virtual [GetElementsByTagName](./getelementsbytagname/)(String, String) | Gibt eine [XmlNodeList](../xmlnodelist/) zurück, die eine Liste aller Nachfahren-Elemente enthält, die den angegebenen [XmlElement::get_LocalName](./get_localname/) und [XmlElement::get_NamespaceURI](./get_namespaceuri/)-Werten entsprechen. |
+| virtual [GetElementsByTagName](./getelementsbytagname/)(String, String) | Gibt eine [XmlNodeList](../xmlnodelist/) zurück, die eine Liste aller Nachfahren-Elemente enthält, die den angegebenen [XmlElement::get_LocalName](./get_localname/)- und [XmlElement::get_NamespaceURI](./get_namespaceuri/)-Werten entsprechen. |
 | virtual [HasAttribute](./hasattribute/)(String) | Bestimmt, ob der aktuelle Knoten ein Attribut mit dem angegebenen Namen hat. |
-| virtual [HasAttribute](./hasattribute/)(String, String) | Bestimmt, ob der aktuelle Knoten ein Attribut mit dem angegebenen lokalen Namen und Namespace-URI hat. |
+| virtual [HasAttribute](./hasattribute/)(String, String) | Bestimmt, ob der aktuelle Knoten ein Attribut mit dem angegebenen lokalen Namen und der Namespace-URI hat. |
 | [RemoveAll](./removeall/)() override | Entfernt alle angegebenen Attribute und Kindknoten des aktuellen Knotens. Standardattribute werden nicht entfernt. |
-| virtual [RemoveAllAttributes](./removeallattributes/)() | Entfernt alle angegebenen Attribute vom Element. Standardattribute werden nicht entfernt. |
+| virtual [RemoveAllAttributes](./removeallattributes/)() | Entfernt alle angegebenen Attribute aus dem Element. Standardattribute werden nicht entfernt. |
 | virtual [RemoveAttribute](./removeattribute/)(String) | Entfernt ein Attribut nach Namen. |
-| virtual [RemoveAttribute](./removeattribute/)(String, String) | Entfernt ein Attribut mit dem angegebenen lokalen Namen und Namespace-URI. (Falls das entfernte Attribut einen Standardwert hat, wird dieser sofort ersetzt). |
-| virtual [RemoveAttributeAt](./removeattributeat/)(int32_t) | Entfernt den Attributknoten mit dem angegebenen Index vom Element. (Falls das entfernte Attribut einen Standardwert hat, wird dieser sofort ersetzt). |
+| virtual [RemoveAttribute](./removeattribute/)(String, String) | Entfernt ein Attribut mit dem angegebenen lokalen Namen und der Namespace-URI. (Falls das entfernte Attribut einen Standardwert hat, wird dieser sofort ersetzt). |
+| virtual [RemoveAttributeAt](./removeattributeat/)(int32_t) | Entfernt den Attributknoten mit dem angegebenen Index aus dem Element. (Falls das entfernte Attribut einen Standardwert hat, wird dieser sofort ersetzt). |
 | virtual [RemoveAttributeNode](./removeattributenode/)(SharedPtr\<XmlAttribute\>) | Entfernt das angegebene [XmlAttribute](../xmlattribute/). |
-| virtual [RemoveAttributeNode](./removeattributenode/)(String, String) | Entfernt das [XmlAttribute](../xmlattribute/), das durch den lokalen Namen und Namespace-URI angegeben ist. (Falls das entfernte Attribut einen Standardwert hat, wird dieser sofort ersetzt). |
+| virtual [RemoveAttributeNode](./removeattributenode/)(String, String) | Entfernt das [XmlAttribute](../xmlattribute/), das durch den lokalen Namen und die Namespace-URI angegeben ist. (Falls das entfernte Attribut einen Standardwert hat, wird dieser sofort ersetzt). |
 | [set_InnerText](./set_innertext/)(String) override | Setzt die verketteten Werte des Knotens und aller seiner Kindknoten. |
 | [set_InnerXml](./set_innerxml/)(String) override | Setzt das Markup, das nur die Kindknoten dieses Knotens darstellt. |
 | [set_IsEmpty](./set_isempty/)(bool) | Setzt das Tag-Format des Elements. |
@@ -59,14 +59,14 @@ class XmlElement : public System::Xml::XmlLinkedNode
 | [WriteTo](./writeto/)(const SharedPtr\<XmlWriter\>\&) override | Speichert den aktuellen Knoten in den angegebenen [XmlWriter](../xmlwriter/). |
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
 | [Ptr](./ptr/) | Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse. |
 ## Hinweise
 
 
 
-Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erstellen Sie niemals Instanzen dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/)‑Pointer und verwenden Sie diesen Pointer, um ihn als Argument an Funktionen zu übergeben.
+Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../../system/makeobject/) zugewiesen werden. Erstellen Sie niemals Instanzen dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse stets in einen [System::SmartPtr](../../system/smartptr/) Zeiger und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "Metodo Aspose::Font::CffDataProviders::TopDictDataProvider::SetBaseFontName"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetBaseFontName metodo"
 linktitle: "SetBaseFontName"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::CffDataProviders::TopDictDataProvider::SetBaseFontName. Imposta il valore stringa per il campo BaseFontName e restituisce il SID associato al nuovo valore stringa impostato in C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetBaseFontName metodo. Imposta il valore stringa per il campo BaseFontName e restituisce il SID associato al nuovo valore stringa impostato in C++."
 type: docs
 weight: 5300
 url: /it/cpp/aspose.font.cffdataproviders/topdictdataprovider/setbasefontname/
@@ -10,16 +10,16 @@ url: /it/cpp/aspose.font.cffdataproviders/topdictdataprovider/setbasefontname/
 ## TopDictDataProvider::SetBaseFontName method
 
 
-Imposta il valore stringa per il campo BaseFontName e restituisce il SID associato al nuovo valore stringa impostato.
+Imposta il valore della stringa per il campo BaseFontName e restituisce il SID associato al nuovo valore della stringa impostato.
 
 ```cpp
-int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetBaseFontName(System::String value)
+int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetBaseFontName(const System::String &value)
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | System::String | Valore per il campo BaseFontName |
+| valore | const System::String\& | Valore per il campo BaseFontName |
 
 ### ReturnValue
 

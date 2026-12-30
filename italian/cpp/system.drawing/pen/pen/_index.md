@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pen::Pen costruttore"
+title: "Costruttore System::Drawing::Pen::Pen"
 linktitle: "Pen"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pen::Pen costruttore. Crea un nuovo oggetto Pen che rappresenta il colore specificato in C++."
+description: "Costruttore System::Drawing::Pen::Pen. Crea un nuovo oggetto Pen che rappresenta il colore specificato in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.drawing/pen/pen/
@@ -19,7 +19,7 @@ System::Drawing::Pen::Pen(const Color &color)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| color | const Color\& | Il colore della penna rappresentata dall'oggetto in fase di costruzione |
+| colore | const Color\& | Il colore della penna rappresentata dall'oggetto in fase di costruzione |
 
 ## Vedi anche
 
@@ -39,7 +39,7 @@ System::Drawing::Pen::Pen(const Color &color, float width)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| color | const Color\& | Il colore della penna rappresentata dall'oggetto in fase di costruzione |
+| colore | const Color\& | Il colore della penna rappresentata dall'oggetto in fase di costruzione |
 | larghezza | float | La larghezza della penna rappresentata dall'oggetto in fase di costruzione |
 
 ## Vedi anche

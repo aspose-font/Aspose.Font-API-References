@@ -33,8 +33,8 @@ System::Net::Cookie::Cookie(String name, String value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя cookie. |
-| значение | String | Значение cookie. |
+| name | Строка | Имя cookie. |
+| value | Строка | Значение cookie. |
 
 ## См. также
 
@@ -54,9 +54,9 @@ System::Net::Cookie::Cookie(String name, String value, String path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя cookie. |
-| значение | String | Значение cookie. |
-| путь | String | Значение атрибута 'Path'. |
+| name | Строка | Имя cookie. |
+| value | Строка | Значение cookie. |
+| path | Строка | Значение атрибута 'Path'. |
 
 ## См. также
 
@@ -76,10 +76,10 @@ System::Net::Cookie::Cookie(String name, String value, String path, String domai
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя cookie. |
-| значение | String | Значение cookie. |
-| путь | String | Значение атрибута 'Path'. |
-| domain | String | Значение атрибута 'Domain'. |
+| name | Строка | Имя cookie. |
+| value | Строка | Значение cookie. |
+| path | Строка | Значение атрибута 'Path'. |
+| domain | Строка | Значение атрибута 'Domain'. |
 
 ## См. также
 

@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::ContentMD5 Feld"
 linktitle: "ContentMD5"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpKnownHeaderNames::ContentMD5 Feld. Der ''Content-MD5'' Header-Name in C++."
+description: "System::Net::HttpKnownHeaderNames::ContentMD5 Feld. Der ''Content-MD5''-Headername in C++."
 type: docs
 weight: 1700
 url: /de/cpp/system.net/httpknownheadernames/contentmd5/

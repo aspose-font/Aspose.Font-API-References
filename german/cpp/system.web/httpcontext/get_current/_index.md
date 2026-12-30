@@ -2,7 +2,7 @@
 title: "System::Web::HttpContext::get_Current Methode"
 linktitle: "get_Current"
 second_title: "Aspose.Font für C++"
-description: "System::Web::HttpContext::get_Current Methode. Nicht implementiert in C++."
+description: "System::Web::HttpContext::get_Current Methode. Nicht in C++ implementiert."
 type: docs
 weight: 100
 url: /de/cpp/system.web/httpcontext/get_current/

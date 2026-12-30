@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::TransitionTimeToDateTime method"
+title: "System::TimeZoneInfo::TransitionTimeToDateTime метод"
 linktitle: "TransitionTimeToDateTime"
 second_title: "Aspose.Font для C++"
-description: "System::TimeZoneInfo::TransitionTimeToDateTime метод. Вспомогательная функция, которая преобразует год и TransitionTime в DateTime в C++."
+description: "System::TimeZoneInfo::TransitionTimeToDateTime метод. Вспомогательная функция, преобразующая год и TransitionTime в DateTime в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system/timezoneinfo/transitiontimetodatetime/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/timezoneinfo/transitiontimetodatetime/
 ## TimeZoneInfo::TransitionTimeToDateTime method
 
 
-Вспомогательная функция, которая преобразует год и [TransitionTime](../transitiontime/) в [DateTime](../../datetime/).
+Вспомогательная функция, преобразующая год и [TransitionTime](../transitiontime/) в [DateTime](../../datetime/).
 
 ```cpp
 static DateTime System::TimeZoneInfo::TransitionTimeToDateTime(int32_t year, const TransitionTime &transitionTime)

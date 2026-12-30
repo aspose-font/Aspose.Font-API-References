@@ -2,9 +2,9 @@
 title: "Класс System::Threading::ThreadPoolImpl"
 linktitle: "ThreadPoolImpl"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Threading::ThreadPoolImpl. Внутренние данные пула потоков. Это тип‑одиночка, управление памятью осуществляется через функции доступа. Вы никогда не должны создавать его экземпляры напрямую в C++."
+description: "Класс System::Threading::ThreadPoolImpl. Внутренние данные пула потоков. Это тип‑синглтон, управление памятью которого осуществляется функциями доступа. Вы никогда не должны создавать его экземпляры напрямую в C++."
 type: docs
-weight: 1400
+weight: 1700
 url: /ru/cpp/system.threading/threadpoolimpl/
 ---
 ## ThreadPoolImpl class
@@ -21,11 +21,11 @@ class ThreadPoolImpl
 | Метод | Описание |
 | --- | --- |
 | [GetAvailableThreads](./getavailablethreads/)(int\&, int\&) | Получает количество доступных потоков. |
-| static [GetInitialized](./getinitialized/)() | Получает одиночку состояния инициализации. |
+| static [GetInitialized](./getinitialized/)() | Получает синглтон состояния инициализации. |
 | [GetMaxThreads](./getmaxthreads/)(int\&, int\&) | Получает максимальное количество одновременно работающих потоков. |
 | [GetMinThreads](./getminthreads/)(int\&, int\&) | Получает минимальное количество потоков, создаваемых пулом. |
-| [JoinAll](./joinall/)() | Ожидает завершения всех принадлежащих потоков. Ждёт бесконечно. |
-| [QueueUserWorkItem](./queueuserworkitem/)(WaitCallback, const System::SharedPtr\<System::Object\>\&) | Добавляет задачу в очередь. |
+| [JoinAll](./joinall/)() | Ожидает завершения всех принадлежащих потоков. Ожидает бесконечно. |
+| [QueueUserWorkItem](./queueuserworkitem/)(WaitCallback, const System::SharedPtr\<System::Object\>\&) | Добавляет элемент работы в очередь. |
 | [SetMaxThreads](./setmaxthreads/)(int, int) | Устанавливает количество потоков, принадлежащих пулу. |
 | [SetMinThreads](./setminthreads/)(int, int) | Устанавливает минимальное количество потоков, принадлежащих пулу. |
 | [ThreadPoolImpl](./threadpoolimpl/)() | Конструктор. |

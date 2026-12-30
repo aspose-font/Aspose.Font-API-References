@@ -1,8 +1,8 @@
 ---
-title: "System::Linq::IGrouping-Klasse"
+title: "System::Linq::IGrouping Klasse"
 linktitle: "IGrouping"
 second_title: "Aspose.Font für C++"
-description: "So verwenden Sie die System::Linq::IGrouping-Klasse in C++."
+description: "Wie man die Klasse System::Linq::IGrouping in C++ verwendet."
 type: docs
 weight: 200
 url: /de/cpp/system.linq/igrouping/

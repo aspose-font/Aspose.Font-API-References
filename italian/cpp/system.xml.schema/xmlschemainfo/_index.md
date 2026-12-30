@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Xml::Schema::XmlSchemaInfo"
+title: "System::Xml::Schema::XmlSchemaInfo classe"
 linktitle: "XmlSchemaInfo"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Xml::Schema::XmlSchemaInfo. Rappresenta l'infoset post-validazione dello schema di un nodo XML convalidato in C++."
+description: "System::Xml::Schema::XmlSchemaInfo classe. Rappresenta il infoset post-validazione dello schema di un nodo XML convalidato in C++."
 type: docs
 weight: 3800
 url: /it/cpp/system.xml.schema/xmlschemainfo/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemainfo/
 ## XmlSchemaInfo class
 
 
-Rappresenta l'infoset post-validazione dello schema di un nodo XML convalidato.
+Rappresenta il post-schema-validation infoset di un nodo XML convalidato.
 
 ```cpp
 class XmlSchemaInfo : public System::Xml::Schema::IXmlSchemaInfo
@@ -21,7 +21,7 @@ class XmlSchemaInfo : public System::Xml::Schema::IXmlSchemaInfo
 | Metodo | Descrizione |
 | --- | --- |
 | [get_ContentType](./get_contenttype/)() | Restituisce l'oggetto [XmlSchemaContentType](../xmlschemacontenttype/) che corrisponde al tipo di contenuto di questo nodo XML convalidato. |
-| [get_IsDefault](./get_isdefault/)() override | Restituisce un valore che indica se questo nodo XML convalidato è stato impostato come risultato di un valore predefinito applicato durante la convalida dello schema XML [Schema](../) Definition Language (XSD). |
+| [get_IsDefault](./get_isdefault/)() override | Restituisce un valore che indica se questo nodo XML convalidato è stato impostato come risultato di un valore predefinito applicato durante la validazione dello schema XML [Schema](../) Definition Language (XSD). |
 | [get_IsNil](./get_isnil/)() override | Restituisce un valore che indica se il valore per questo nodo XML convalidato è **nil**. |
 | [get_MemberType](./get_membertype/)() override | Restituisce il tipo di schema dinamico per questo nodo XML convalidato. |
 | [get_SchemaAttribute](./get_schemaattribute/)() override | Restituisce l'oggetto compilato [XmlSchemaAttribute](../xmlschemaattribute/) che corrisponde a questo nodo XML convalidato. |
@@ -39,14 +39,14 @@ class XmlSchemaInfo : public System::Xml::Schema::IXmlSchemaInfo
 | [XmlSchemaInfo](./xmlschemainfo/)() | Inizializza una nuova istanza della classe [XmlSchemaInfo](./). |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Ptr](./ptr/) | Un alias per un puntatore condiviso a un'istanza di questa classe. |
 ## Osservazioni
 
 
 
-Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ## Vedi anche
 

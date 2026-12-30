@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Http::Headers::HttpContentHeaders::set_ContentType méthode"
-linktitle: "définir_ContentType"
+linktitle: "set_ContentType"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::HttpContentHeaders::set_ContentType method. Définit une valeur de l'en-tête ''Content-Type'' en C++."
+description: "System::Net::Http::Headers::HttpContentHeaders::set_ContentType méthode. Définit une valeur de l'en-tête ''Content-Type'' en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system.net.http.headers/httpcontentheaders/set_contenttype/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/httpcontentheaders/set_contenttype/
 ## HttpContentHeaders::set_ContentType method
 
 
-Définit une valeur de l'en-tête 'Content-Type'.
+Définit une valeur pour l'en-tête 'Content-Type'.
 
 ```cpp
 void System::Net::Http::Headers::HttpContentHeaders::set_ContentType(System::SharedPtr<MediaTypeHeaderValue> value)

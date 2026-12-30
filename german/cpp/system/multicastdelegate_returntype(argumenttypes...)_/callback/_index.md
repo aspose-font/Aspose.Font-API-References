@@ -2,7 +2,7 @@
 title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::Callback typedef"
 linktitle: "Callback"
 second_title: "Aspose.Font für C++"
-description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::Callback typedef. Der Typ der von der MulticastDelegate‑Klasse in C++ dargestellten Delegaten."
+description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::Callback typedef. Der Typ der Delegaten, die durch die MulticastDelegate-Klasse in C++ repräsentiert werden."
 type: docs
 weight: 2300
 url: /de/cpp/system/multicastdelegate_returntype(argumenttypes...)_/callback/
@@ -10,10 +10,10 @@ url: /de/cpp/system/multicastdelegate_returntype(argumenttypes...)_/callback/
 ## Callback typedef
 
 
-Der Typ der von der MulticastDelegate‑Klasse repräsentierten Delegaten.
+Der Typ der von der MulticastDelegate-Klasse repräsentierten Delegaten.
 
 ```cpp
-using System::MulticastDelegate< ReturnType(ArgumentTypes...)>::Callback =  Delegate<ReturnType(ArgumentTypes...)>
+using System::MulticastDelegate< ReturnType(ArgumentTypes...)>::Callback = Delegate<ReturnType(ArgumentTypes...)>
 ```
 
 ## Siehe auch

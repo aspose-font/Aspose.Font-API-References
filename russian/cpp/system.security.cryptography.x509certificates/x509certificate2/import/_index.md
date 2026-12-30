@@ -1,10 +1,10 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2::Import метод"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2::Import method"
 linktitle: "Import"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::Import метод. Импортирует информацию из указанных данных сертификата в C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::Import method. Импортирует информацию из указанных данных сертификата в C++."
 type: docs
-weight: 2400
+weight: 1800
 url: /ru/cpp/system.security.cryptography.x509certificates/x509certificate2/import/
 ---
 ## X509Certificate2::Import(const ByteArrayPtr\&) method
@@ -40,7 +40,7 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::Import(
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | данные | const ByteArrayPtr\& | Данные сертификата X.509. |
-| password | const SecureStringPtr\& | Пароль, необходимый для доступа к данным сертификата. |
+| пароль | const SecureStringPtr\& | Пароль, необходимый для доступа к данным сертификата. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
 ## См. также
@@ -64,7 +64,7 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::Import(
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | данные | const ByteArrayPtr\& | Имя файла сертификата. |
-| password | const String\& | Пароль, необходимый для доступа к данным сертификата. |
+| пароль | const String\& | Пароль, необходимый для доступа к данным сертификата. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
 ## См. также
@@ -108,7 +108,7 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::Import(
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | filename | const String\& | Имя файла сертификата. |
-| password | const SecureStringPtr\& | Пароль, необходимый для доступа к данным сертификата. |
+| пароль | const SecureStringPtr\& | Пароль, необходимый для доступа к данным сертификата. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
 ## См. также
@@ -132,7 +132,7 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::Import(
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | filename | const String\& | Имя файла сертификата. |
-| password | const String\& | Пароль, необходимый для доступа к данным сертификата. |
+| пароль | const String\& | Пароль, необходимый для доступа к данным сертификата. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
 ## См. также

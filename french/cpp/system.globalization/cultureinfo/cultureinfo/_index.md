@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CultureInfo::CultureInfo constructeur"
+title: "Constructeur System::Globalization::CultureInfo::CultureInfo"
 linktitle: "CultureInfo"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::CultureInfo::CultureInfo constructeur. Constructeur en C++."
+description: "Constructeur System::Globalization::CultureInfo::CultureInfo. Constructeur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.globalization/cultureinfo/cultureinfo/
@@ -40,7 +40,7 @@ System::Globalization::CultureInfo::CultureInfo(const String &name, bool use_use
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | nom | const String\& | Nom de la culture. |
-| use_user_override | bool | Si vrai, utilisez les valeurs définies par l'utilisateur au lieu de celles du système ; PARAMÈTRE IGNORÉ. |
+| use_user_override | bool | Si vrai, utilise les valeurs définies par l'utilisateur au lieu de celles du système ; PARAMÈTRE IGNORÉ. |
 
 ## Voir aussi
 
@@ -83,7 +83,7 @@ System::Globalization::CultureInfo::CultureInfo(int culture, bool use_user_overr
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | culture | int | Identifiant de culture. |
-| use_user_override | bool | Si vrai, utilisez les valeurs définies par l'utilisateur au lieu de celles du système ; PARAMÈTRE IGNORÉ. |
+| use_user_override | bool | Si vrai, utilise les valeurs définies par l'utilisateur au lieu de celles du système ; PARAMÈTRE IGNORÉ. |
 
 ## Voir aussi
 

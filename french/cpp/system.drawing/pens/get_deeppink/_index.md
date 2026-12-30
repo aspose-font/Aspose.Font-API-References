@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Drawing::Pens::get_DeepPink"
-linktitle: "obtenir_RoseProfond"
+linktitle: "get_DeepPink"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Drawing::Pens::get_DeepPink. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFF1493 en C++."
 type: docs

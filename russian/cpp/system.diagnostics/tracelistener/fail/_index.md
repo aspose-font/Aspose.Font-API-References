@@ -2,7 +2,7 @@
 title: "Метод System::Diagnostics::TraceListener::Fail"
 linktitle: "Fail"
 second_title: "Aspose.Font для C++"
-description: "System::Diagnostics::TraceListener::Fail метод. Записывает сообщение об ошибке в отладчик в C++."
+description: "Метод System::Diagnostics::TraceListener::Fail. Записывает сообщение об ошибке в отладчик в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.diagnostics/tracelistener/fail/
@@ -19,7 +19,7 @@ virtual void System::Diagnostics::TraceListener::Fail(System::String message)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| message | System::String | Сообщение для записи. |
+| сообщение | System::String | Сообщение для записи. |
 
 ## См. также
 
@@ -39,7 +39,7 @@ virtual void System::Diagnostics::TraceListener::Fail(System::String message, Sy
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| message | System::String | Сообщение для записи. |
+| сообщение | System::String | Сообщение для записи. |
 | detailMessage | System::String | Подробное сообщение для записи. |
 
 ## См. также

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSystemIOStreamWrapper::operator= metodo"
+title: "metodo operator= di System::IO::BasicSystemIOStreamWrapper"
 linktitle: "operator="
 second_title: "Aspose.Font per C++"
-description: "System::IO::BasicSystemIOStreamWrapper::operator= metodo. Operatore di assegnazione di spostamento in C++."
+description: "metodo operator= di System::IO::BasicSystemIOStreamWrapper. Operatore di assegnazione di spostamento in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.io/basicsystemiostreamwrapper/operator=/
@@ -28,7 +28,6 @@ BasicSystemIOStreamWrapper & System::IO::BasicSystemIOStreamWrapper<Elem, Traits
 ## Vedi anche
 
 * Class [BasicSystemIOStreamWrapper](../)
-* Class [BasicSystemIOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSystemIOStreamWrapper::operator=(const BasicSystemIOStreamWrapper\&) method
@@ -42,7 +41,6 @@ BasicSystemIOStreamWrapper & System::IO::BasicSystemIOStreamWrapper<Elem, Traits
 
 ## Vedi anche
 
-* Class [BasicSystemIOStreamWrapper](../)
 * Class [BasicSystemIOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

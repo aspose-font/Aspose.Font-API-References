@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::TimeZoneInfo::IsDaylightSavingTime"
+title: "System::TimeZoneInfo::IsDaylightSavingTime طريقة"
 linktitle: "IsDaylightSavingTime"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::TimeZoneInfo::IsDaylightSavingTime. يتحقق مما إذا كان التاريخ والوقت المحددان يقعان ضمن فترة التوقيت الصيفي في C++."
+description: "System::TimeZoneInfo::IsDaylightSavingTime طريقة. يتحقق مما إذا كان التاريخ والوقت المحددان يقعان ضمن نطاق التوقيت الصيفي في C++."
 type: docs
 weight: 2800
 url: /ar/cpp/system/timezoneinfo/isdaylightsavingtime/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/timezoneinfo/isdaylightsavingtime/
 ## TimeZoneInfo::IsDaylightSavingTime(const DateTimeOffset\&) const method
 
 
-يتحقق مما إذا كان التاريخ والوقت المحددان يقعان ضمن فترة التوقيت الصيفي.
+يتحقق مما إذا كان التاريخ والوقت المحددان يقعان ضمن نطاق التوقيت الصيفي.
 
 ```cpp
 bool System::TimeZoneInfo::IsDaylightSavingTime(const DateTimeOffset &date_time_offset) const
@@ -23,7 +23,7 @@ bool System::TimeZoneInfo::IsDaylightSavingTime(const DateTimeOffset &date_time_
 
 ### ReturnValue
 
-صحيح إذا كان date_time في توقيت صيفي.
+صحيح إذا كان date_time في التوقيت الصيفي.
 
 ## انظر أيضًا
 
@@ -34,7 +34,7 @@ bool System::TimeZoneInfo::IsDaylightSavingTime(const DateTimeOffset &date_time_
 ## TimeZoneInfo::IsDaylightSavingTime(DateTime) const method
 
 
-يتحقق مما إذا كان التاريخ والوقت المحددان يقعان ضمن فترة التوقيت الصيفي.
+يتحقق مما إذا كان التاريخ والوقت المحددان يقعان ضمن نطاق التوقيت الصيفي.
 
 ```cpp
 bool System::TimeZoneInfo::IsDaylightSavingTime(DateTime date_time) const
@@ -47,7 +47,7 @@ bool System::TimeZoneInfo::IsDaylightSavingTime(DateTime date_time) const
 
 ### ReturnValue
 
-صحيح إذا كان date_time في توقيت صيفي.
+صحيح إذا كان date_time في التوقيت الصيفي.
 
 ## انظر أيضًا
 

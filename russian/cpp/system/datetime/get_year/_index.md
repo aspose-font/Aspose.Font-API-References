@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::get_Year метод"
+title: "System::DateTime::get_Year method"
 linktitle: "get_Year"
 second_title: "Aspose.Font для C++"
-description: "System::DateTime::get_Year метод. Возвращает год, представленный текущим объектом, в C++."
+description: "System::DateTime::get_Year method. Возвращает год, представленный текущим объектом, в C++."
 type: docs
 weight: 2500
 url: /ru/cpp/system/datetime/get_year/

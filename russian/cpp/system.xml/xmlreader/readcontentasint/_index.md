@@ -2,7 +2,7 @@
 title: "Метод System::Xml::XmlReader::ReadContentAsInt"
 linktitle: "ReadContentAsInt"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlReader::ReadContentAsInt. Считывает текстовое содержимое в текущей позиции как 32‑разрядное знаковое целое в C++."
+description: "Метод System::Xml::XmlReader::ReadContentAsInt. Считывает текстовое содержимое в текущей позиции как 32‑разрядное знаковое целое число в C++."
 type: docs
 weight: 4800
 url: /ru/cpp/system.xml/xmlreader/readcontentasint/
@@ -19,7 +19,7 @@ virtual int32_t System::Xml::XmlReader::ReadContentAsInt()
 
 ### ReturnValue
 
-Текстовое содержимое как 32‑разрядное знаковое целое.
+Текстовое содержимое как 32‑разрядное знаковое целое число.
 
 ## См. также
 

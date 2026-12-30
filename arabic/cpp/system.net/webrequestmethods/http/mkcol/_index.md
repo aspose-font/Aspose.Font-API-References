@@ -2,7 +2,7 @@
 title: "System::Net::WebRequestMethods::Http::MkCol حقل"
 linktitle: "MkCol"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebRequestMethods::Http::MkCol حقل. تمثيل السلسلة للطريقة ''MKCOL'' لبروتوكول HTTP في C++."
+description: "System::Net::WebRequestMethods::Http::MkCol حقل. تمثيل السلسلة للطريقة ''MKCOL'' في HTTP بلغة C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net/webrequestmethods/http/mkcol/

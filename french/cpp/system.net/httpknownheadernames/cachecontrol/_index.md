@@ -1,8 +1,8 @@
 ---
-title: "Champ System::Net::HttpKnownHeaderNames::CacheControl"
+title: "System::Net::HttpKnownHeaderNames::CacheControl champ"
 linktitle: "CacheControl"
 second_title: "Aspose.Font pour C++"
-description: "Champ System::Net::HttpKnownHeaderNames::CacheControl. Le nom d'en-tête ''Cache-Control'' en C++."
+description: "System::Net::HttpKnownHeaderNames::CacheControl champ. Le nom d'en-tête ''Cache-Control'' en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.net/httpknownheadernames/cachecontrol/

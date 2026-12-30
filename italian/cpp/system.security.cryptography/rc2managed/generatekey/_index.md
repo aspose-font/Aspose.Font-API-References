@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/rc2managed/generatekey/
 ## RC2Managed::GenerateKey method
 
 
-Crea una chiave casuale e la memorizza negli internali dell'algoritmo.
+Crea una chiave casuale e la memorizza negli interni dell'algoritmo.
 
 ```cpp
 void System::Security::Cryptography::RC2Managed::GenerateKey() override

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::KeySizes::get_MinSize"
+title: "System::Security::Cryptography::KeySizes::get_MinSize طريقة"
 linktitle: "get_MinSize"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::KeySizes::get_MinSize. يحصل على الحد الأدنى لحجم المفتاح الصالح في C++."
+description: "System::Security::Cryptography::KeySizes::get_MinSize طريقة. يحصل على الحد الأدنى لحجم المفتاح الصالح في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.security.cryptography/keysizes/get_minsize/

@@ -2,7 +2,7 @@
 title: "منشئ System::Func::Func"
 linktitle: "Func"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Func::Func. منشئ افتراضي ينشئ null-Func في C++."
+description: "منشئ System::Func::Func . منشئ افتراضي ينشئ null-Func في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system/func/func/
@@ -38,7 +38,6 @@ System::Func<Args>::Func(const Func &func)
 ## انظر أيضًا
 
 * Class [Func](../)
-* Class [Func](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Func::Func(Func\&&) constructor
@@ -58,13 +57,12 @@ System::Func<Args>::Func(Func &&func) noexcept
 ## انظر أيضًا
 
 * Class [Func](../)
-* Class [Func](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Func::Func(T\&&) constructor
 
 
-منشئ يُنشئ كائن [Func](../) ويُعيّن له قيمة (إما رد نداء فعلي أو nullptr).
+منشئ يُنشئ كائن [Func](../) ويُعيّن له قيمة (إما استدعاء فعلي أو nullptr).
 
 ```cpp
 template<typename T> System::Func<Args>::Func(T &&arg)

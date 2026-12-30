@@ -8,7 +8,7 @@ url: /zh/net/aspose.font.ttftables/ttfnametable/getallnamerecords/
 ---
 ## TtfNameTable.GetAllNameRecords method
 
-返回表中所有[`NameRecord`](../../ttfnametable.namerecord/) 结构
+返回表中所有 [`NameRecord`](../../ttfnametable.namerecord/) 结构
 
 ```csharp
 public NameRecord[] GetAllNameRecords()
@@ -18,7 +18,7 @@ public NameRecord[] GetAllNameRecords()
 
 [`NameRecord`](../../ttfnametable.namerecord/) 结构数组
 
-### 另见
+### 另请参阅
 
 * class [NameRecord](../../ttfnametable.namerecord/)
 * class [TtfNameTable](../)

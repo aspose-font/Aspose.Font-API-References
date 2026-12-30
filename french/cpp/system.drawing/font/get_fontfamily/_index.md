@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Font::get_FontFamily méthode"
-linktitle: "obtenir_FamilleDePolice"
+linktitle: "get_FontFamily"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Font::get_FontFamily méthode. Retourne la famille de police de la police représentée par l'objet actuel en C++."
+description: "System::Drawing::Font::get_FontFamily méthode. Renvoie la famille de police de la police représentée par l'objet actuel en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.drawing/font/get_fontfamily/

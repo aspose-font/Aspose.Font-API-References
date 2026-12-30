@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlElement::HasAttribute"
 linktitle: "HasAttribute"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlElement::HasAttribute. تحدد ما إذا كانت العقدة الحالية تحتوي على خاصية بالاسم المحلي ومساحة الاسم المحددين في C++."
+description: "طريقة System::Xml::XmlElement::HasAttribute. تحدد ما إذا كانت العقدة الحالية تحتوي على صفة بالاسم المحلي ومساحة الاسم المحددين في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.xml/xmlelement/hasattribute/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlelement/hasattribute/
 ## XmlElement::HasAttribute(String, String) method
 
 
-يحدد ما إذا كان العقدة الحالية تحتوي على خاصية بالاسم المحلي ومسار مساحة الاسم المحددين.
+يحدد ما إذا كانت العقدة الحالية تحتوي على سمة بالاسم المحلي المحدد وURI مساحة الاسم.
 
 ```cpp
 virtual bool System::Xml::XmlElement::HasAttribute(String localName, String namespaceURI)
@@ -19,8 +19,8 @@ virtual bool System::Xml::XmlElement::HasAttribute(String localName, String name
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| localName | String | الاسم المحلي للخاصية المراد العثور عليها. |
-| namespaceURI | String | URI مساحة الاسم للخاصية المراد العثور عليها. |
+| localName | سلسلة | الاسم المحلي للصفة المراد العثور عليها. |
+| namespaceURI | سلسلة | URI مساحة الاسم للصفة المراد العثور عليها. |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ virtual bool System::Xml::XmlElement::HasAttribute(String localName, String name
 ## XmlElement::HasAttribute(String) method
 
 
-يحدد ما إذا كان العقدة الحالية تحتوي على خاصية بالاسم المحدد.
+يحدد ما إذا كانت العقدة الحالية تحتوي على سمة بالاسم المحدد.
 
 ```cpp
 virtual bool System::Xml::XmlElement::HasAttribute(String name)
@@ -44,7 +44,7 @@ virtual bool System::Xml::XmlElement::HasAttribute(String name)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الخاصية المراد العثور عليها. هذا اسم مؤهل. يتم مطابقته مع قيمة **get_Name** للعقدة المطابقة. |
+| name | سلسلة | اسم الصفة المراد العثور عليها. هذا اسم مؤهل. يتم مطابقته مع قيمة **get_Name** للعنصر المطابق. |
 
 ### ReturnValue
 

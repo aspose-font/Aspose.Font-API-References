@@ -1,10 +1,10 @@
 ---
-title: "الفئة System::Collections::IEnumerable"
+title: "فئة System::Collections::IEnumerable"
 linktitle: "IEnumerable"
 second_title: "Aspose.Font لـ C++"
-description: "الفئة System::Collections::IEnumerable. IEnumerable هي الواجهة الأساسية لجميع المجموعات غير العامة التي يمكن تعدادها في C++."
+description: "فئة System::Collections::IEnumerable. IEnumerable هو الواجهة الأساسية لجميع المجموعات غير العامة التي يمكن تعدادها في C++."
 type: docs
-weight: 500
+weight: 600
 url: /ar/cpp/system.collections/ienumerable/
 ---
 ## IEnumerable class

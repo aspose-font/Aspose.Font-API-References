@@ -18,7 +18,7 @@ public object Clone()
 
 路径的副本。
 
-### 另见
+### 另请参阅
 
 * class [SegmentPath](../)
 * namespace [Aspose.Font.RenderingPath](../../../aspose.font.renderingpath/)

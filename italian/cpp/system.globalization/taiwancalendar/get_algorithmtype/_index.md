@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/taiwancalendar/get_algorithmtype/
 ## TaiwanCalendar::get_AlgorithmType method
 
 
-Restituisce il tipo di algoritmo.
+Ottiene il tipo di algoritmo.
 
 ```cpp
 CalendarAlgorithmType System::Globalization::TaiwanCalendar::get_AlgorithmType() const override

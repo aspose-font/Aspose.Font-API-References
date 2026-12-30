@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::Calendar::operator= metodo"
+title: "Metodo System::Globalization::Calendar::operator="
 linktitle: "operator="
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo operator= della classe System::Globalization::Calendar in C++."
@@ -18,7 +18,6 @@ Calendar & System::Globalization::Calendar::operator=(const Calendar &)=delete
 
 ## Vedi anche
 
-* Class [Calendar](../)
 * Class [Calendar](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

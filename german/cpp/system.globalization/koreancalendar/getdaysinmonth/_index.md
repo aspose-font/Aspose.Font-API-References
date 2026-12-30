@@ -2,7 +2,7 @@
 title: "System::Globalization::KoreanCalendar::GetDaysInMonth Methode"
 linktitle: "GetDaysInMonth"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::KoreanCalendar::GetDaysInMonth Methode. Gibt die Anzahl der Tage im angegebenen Monat zurück in C++."
+description: "System::Globalization::KoreanCalendar::GetDaysInMonth Methode. Gibt die Anzahl der Tage im angegebenen Monat in C++ zurück."
 type: docs
 weight: 1000
 url: /de/cpp/system.globalization/koreancalendar/getdaysinmonth/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/koreancalendar/getdaysinmonth/
 ## KoreanCalendar::GetDaysInMonth(int, int) const method
 
 
-Liefert die Anzahl der Tage in einem bestimmten Monat.
+Ermittelt die Anzahl der Tage in einem bestimmten Monat.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month) const
@@ -20,7 +20,7 @@ virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month)
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Jahr | int | Jahr. |
-| Monat | int | Monat, um die Anzahl der Tage zu erhalten. |
+| Monat | int | Monat, für den die Anzahl der Tage ermittelt wird. |
 
 ### ReturnValue
 
@@ -34,7 +34,7 @@ Anzahl der Tage im angegebenen Monat des angegebenen Jahres.
 ## KoreanCalendar::GetDaysInMonth(int, int, int) const method
 
 
-Liefert die Anzahl der Tage in einem bestimmten Monat.
+Ermittelt die Anzahl der Tage in einem bestimmten Monat.
 
 ```cpp
 int System::Globalization::KoreanCalendar::GetDaysInMonth(int year, int month, int era) const override
@@ -44,7 +44,7 @@ int System::Globalization::KoreanCalendar::GetDaysInMonth(int year, int month, i
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Jahr | int | Jahr. |
-| Monat | int | Monat, um die Anzahl der Tage zu erhalten. |
+| Monat | int | Monat, für den die Anzahl der Tage ermittelt wird. |
 | Ära | int | Ära. |
 
 ### ReturnValue

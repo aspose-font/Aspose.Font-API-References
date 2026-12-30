@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::FontStyle تعداد"
+title: "System::Drawing::FontStyle enum"
 linktitle: "FontStyle"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::FontStyle تعداد. يمثل نمط خط في C++."
+description: "System::Drawing::FontStyle enum. يمثل نمط خط في C++."
 type: docs
 weight: 3100
 url: /ar/cpp/system.drawing/fontstyle/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/fontstyle/
 ## FontStyle enum
 
 
-يمثل نمط خط.
+يمثل نمط الخط.
 
 ```cpp
 enum class FontStyle
@@ -20,8 +20,8 @@ enum class FontStyle
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| عادي | 0 | عادي. |
-| غامق | 1 | غامق. |
+| Regular | 0 | Normal. |
+| Bold | 1 | Bold. |
 | مائل | 2 | مائل. |
 | تحته خط | 4 | تحته خط. |
 | شطب | 8 | شطب. |

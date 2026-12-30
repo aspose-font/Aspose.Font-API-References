@@ -2,7 +2,7 @@
 title: "System::SmartPtr::SmartPtr_ typedef"
 linktitle: "SmartPtr_"
 second_title: "Aspose.Font für C++"
-description: "System::SmartPtr::SmartPtr_ typedef. Spezialisierter Smart-Pointer-Typ in C++."
+description: "System::SmartPtr::SmartPtr_ typedef. Spezialisierter Smart‑Pointer‑Typ in C++."
 type: docs
 weight: 4000
 url: /de/cpp/system/smartptr/smartptr_/

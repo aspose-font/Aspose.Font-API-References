@@ -19,7 +19,7 @@ bool System::Collections::BitArray::idx_get(int index) const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Index des zu extrahierenden Bits. |
+| index | int | [Index](../../../system/index/) des Bits zum Extrahieren. |
 
 ### ReturnValue
 

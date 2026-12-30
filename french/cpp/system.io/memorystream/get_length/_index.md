@@ -1,8 +1,8 @@
 ---
-title: "System::IO::MemoryStream::get_Length method"
+title: "System::IO::MemoryStream::get_Length méthode"
 linktitle: "get_Length"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::MemoryStream::get_Length method. Retourne la longueur du flux en octets en C++."
+description: "System::IO::MemoryStream::get_Length méthode. Retourne la longueur du flux en octets en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.io/memorystream/get_length/

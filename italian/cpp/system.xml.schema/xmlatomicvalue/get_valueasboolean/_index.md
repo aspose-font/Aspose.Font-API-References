@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlAtomicValue::get_ValueAsBoolean metodo"
 linktitle: "get_ValueAsBoolean"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlAtomicValue::get_ValueAsBoolean metodo. Restituisce il valore convalidato dell'elemento XML o dell'attributo come Boolean in C++."
+description: "System::Xml::Schema::XmlAtomicValue::get_ValueAsBoolean metodo. Restituisce il valore dell'elemento o attributo XML convalidato come Boolean in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.xml.schema/xmlatomicvalue/get_valueasboolean/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlatomicvalue/get_valueasboolean/
 ## XmlAtomicValue::get_ValueAsBoolean method
 
 
-Restituisce il valore convalidato dell'elemento XML o dell'attributo come un [Boolean](../../../system/boolean/).
+Restituisce il valore dell'elemento o attributo XML convalidato come [Boolean](../../../system/boolean/).
 
 ```cpp
 bool System::Xml::Schema::XmlAtomicValue::get_ValueAsBoolean() override
@@ -19,7 +19,7 @@ bool System::Xml::Schema::XmlAtomicValue::get_ValueAsBoolean() override
 
 ### ReturnValue
 
-Il valore convalidato dell'elemento XML o dell'attributo come un [Boolean](../../../system/boolean/).
+Il valore dell'elemento o attributo XML convalidato come [Boolean](../../../system/boolean/).
 
 ## Vedi anche
 

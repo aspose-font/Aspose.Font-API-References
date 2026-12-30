@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.imaging/colormatrix/get_matrix21/
 ## ColorMatrix::get_Matrix21 method
 
 
-Restituisce un valore nella seconda riga e nella seconda colonna.
+Restituisce un valore nella riga 2 e nella colonna 1.
 
 ```cpp
 float System::Drawing::Imaging::ColorMatrix::get_Matrix21() const

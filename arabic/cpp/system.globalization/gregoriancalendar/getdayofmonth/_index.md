@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::GregorianCalendar::GetDayOfMonth"
+title: "System::Globalization::GregorianCalendar::GetDayOfMonth طريقة"
 linktitle: "GetDayOfMonth"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::GregorianCalendar::GetDayOfMonth. يحصل على يوم الشهر للنقطة الزمنية المحددة في C++."
+description: "System::Globalization::GregorianCalendar::GetDayOfMonth طريقة. يحصل على يوم الشهر للنقطة الزمنية المحددة في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.globalization/gregoriancalendar/getdayofmonth/
@@ -23,7 +23,7 @@ int System::Globalization::GregorianCalendar::GetDayOfMonth(DateTime time) const
 
 ### ReturnValue
 
-يوم الشهر في النقطة الزمنية الممررة.
+يوم الشهر في نقطة الوقت الممررة.
 
 ## انظر أيضًا
 

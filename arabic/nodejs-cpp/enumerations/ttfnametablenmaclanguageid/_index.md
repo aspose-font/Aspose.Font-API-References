@@ -1,6 +1,6 @@
 ---
 title: "تعداد TtfNameTableMacLanguageId"
-second_title: "مرجع Aspose.Font لـ .NET API"
+second_title: "مرجع API لـ Aspose.Font لـ .NET"
 description: "تعداد Aspose.Font.TtfNameTableMacLanguageId. يحدد MacLanguageId"
 type: docs
 weight: 140
@@ -28,72 +28,72 @@ url: /ar/nodejs-cpp/enumerations/ttfnametablemaclanguageid/
 |  | Danish | `7` | قيمة LanguageId الدنماركية |
 |  | Portuguese | `8` | قيمة LanguageId البرتغالية |
 |  | Norwegian | `9` | قيمة LanguageId النرويجية |
-|  | Hebrew | `10` | العبرية LanguageId قيمة |
-|  | Japanese | `11` | اليابانية LanguageId قيمة |
-|  | Arabic | `12` | العربية LanguageId قيمة |
-|  | Finnish | `13` | الفنلندية LanguageId قيمة |
-|  | Greek | `14` | اليونانية LanguageId قيمة |
-|  | Icelandic | `15` | الآيسلندية LanguageId قيمة |
-|  | Maltese | `16` | المالطية LanguageId قيمة |
-|  | Turkish | `17` | التركية LanguageId قيمة |
-|  | Croatian | `18` | الكرواتية LanguageId قيمة |
-|  | Chinese_Traditional | `19` | الصينية (التقليدية) LanguageId قيمة |
-|  | Urdu | `20` | الأردية LanguageId قيمة |
-|  | Hindi | `21` | الهندية LanguageId قيمة |
-|  | Thai | `22` | التايلاندية LanguageId قيمة |
-|  | Korean | `23` | الكورية LanguageId قيمة |
-|  | Lithuanian | `24` | الليتوانية LanguageId قيمة |
-|  | Polish | `25` | البولندية LanguageId قيمة |
-|  | Hungarian | `26` | الهنغارية LanguageId قيمة |
-|  | Estonian | `27` | الإستونية LanguageId قيمة |
-|  | Latvian | `28` | اللاتفية LanguageId قيمة |
-|  | Sami | `29` | السامية LanguageId قيمة |
-|  | Faroese | `30` | الفاروية LanguageId قيمة |
-|  | Farsi_Persian | `31` | الفارسية/الفارسية LanguageId قيمة |
-|  | Russian | `32` | الروسية LanguageId قيمة |
-|  | Chinese_Simplified | `33` | الصينية (المبسطة) LanguageId قيمة |
-|  | Flemish | `34` | الفلمنكية LanguageId قيمة |
-|  | Irish_Gaelic | `35` | الغيلية الأيرلندية LanguageId قيمة |
-|  | Albanian | `36` | الألبانية LanguageId قيمة |
-|  | Romanian | `37` | الرومانية LanguageId قيمة |
-|  | Czech | `38` | التشيكية LanguageId قيمة |
-|  | Slovak | `39` | السلوفاكية LanguageId قيمة |
-|  | Slovenian | `40` | السلوفينية LanguageId قيمة |
-|  | Yiddish | `41` | الييديش LanguageId قيمة |
-|  | Serbian | `42` | الصربية LanguageId قيمة |
-|  | Macedonian | `43` | المقدونية LanguageId قيمة |
-|  | Bulgarian | `44` | البلغارية LanguageId قيمة |
-|  | Ukrainian | `45` | الأوكرانية LanguageId قيمة |
-|  | Byelorussian | `46` | البيلاروسية LanguageId قيمة |
-|  | Uzbek | `47` | الأوزبكية LanguageId قيمة |
-|  | Kazakh | `48` | الكازاخستانية LanguageId قيمة |
-|  | Azerbaijani_Cyrillic | `49` | الأذربيجانية (الخط السيريلي) LanguageId قيمة |
-|  | Azerbaijani_Arabic | `50` | الأذربيجانية (الخط العربي) LanguageId قيمة |
-|  | Armenian | `51` | الأرمنية LanguageId قيمة |
-|  | Georgian | `52` | الجورجية LanguageId قيمة |
-|  | Moldavian | `53` | المولدوفية LanguageId قيمة |
-|  | Kirghiz | `54` | القيرغيزية LanguageId قيمة |
-|  | Tajiki | `55` | الطاجيكية LanguageId قيمة |
-|  | Turkmen | `56` | التركمانية LanguageId قيمة |
-|  | Mongolian | `57` | المنغولية (الخط المنغولي) LanguageId قيمة |
-|  | Mongolian_Cyrillic | `58` | المنغولية (الخط السيريلي) LanguageId قيمة |
-|  | Pashto | `59` | البشتونية LanguageId قيمة |
-|  | Kurdish | `60` | البشتونية LanguageId قيمة |
-|  | Kashmiri | `61` | الكشميرية LanguageId قيمة |
-|  | Sindhi | `62` | السندية LanguageId قيمة |
-|  | Tibetan | `63` | التبتية LanguageId قيمة |
-|  | Nepali | `64` | النيبالية LanguageId قيمة |
-|  | Sanskrit | `65` | السنسكريتية LanguageId قيمة |
-|  | Marathi | `66` | الماراثية LanguageId قيمة |
-|  | Bengali | `67` | البنغالية LanguageId قيمة |
-|  | Assamese | `68` | الآسامية LanguageId قيمة |
-|  | Gujarati | `69` | الغوجاراتية LanguageId قيمة |
+|  | Hebrew | `10` | قيمة LanguageId العبرية |
+|  | Japanese | `11` | قيمة LanguageId اليابانية |
+|  | Arabic | `12` | قيمة LanguageId العربية |
+|  | Finnish | `13` | قيمة LanguageId الفنلندية |
+|  | Greek | `14` | قيمة LanguageId اليونانية |
+|  | Icelandic | `15` | قيمة LanguageId الآيسلندية |
+|  | Maltese | `16` | قيمة LanguageId المالطية |
+|  | Turkish | `17` | قيمة LanguageId التركية |
+|  | Croatian | `18` | قيمة LanguageId الكرواتية |
+|  | Chinese_Traditional | `19` | قيمة LanguageId الصينية (التقليدية) |
+|  | Urdu | `20` | قيمة LanguageId الأردية |
+|  | Hindi | `21` | قيمة LanguageId الهندية |
+|  | Thai | `22` | قيمة LanguageId التايلاندية |
+|  | Korean | `23` | قيمة LanguageId الكورية |
+|  | Lithuanian | `24` | قيمة LanguageId الليتوانية |
+|  | Polish | `25` | قيمة LanguageId البولندية |
+|  | Hungarian | `26` | قيمة LanguageId الهنغارية |
+|  | Estonian | `27` | قيمة LanguageId الإستونية |
+|  | Latvian | `28` | قيمة LanguageId اللاتفية |
+|  | Sami | `29` | قيمة LanguageId سامي |
+|  | Faroese | `30` | قيمة LanguageId الفاروية |
+|  | Farsi_Persian | `31` | قيمة LanguageId الفارسية/الفارسية |
+|  | Russian | `32` | قيمة LanguageId الروسية |
+|  | Chinese_Simplified | `33` | قيمة LanguageId الصينية (المبسطة) |
+|  | Flemish | `34` | قيمة LanguageId الفلمنكية |
+|  | Irish_Gaelic | `35` | قيمة LanguageId الغيلية الأيرلندية |
+|  | Albanian | `36` | قيمة LanguageId الألبانية |
+|  | Romanian | `37` | قيمة LanguageId الرومانية |
+|  | Czech | `38` | قيمة LanguageId التشيكية |
+|  | Slovak | `39` | قيمة LanguageId السلوفاكية |
+|  | Slovenian | `40` | قيمة LanguageId السلوفينية |
+|  | Yiddish | `41` | قيمة LanguageId اليديشية |
+|  | Serbian | `42` | قيمة LanguageId الصربية |
+|  | Macedonian | `43` | قيمة LanguageId المقدونية |
+|  | Bulgarian | `44` | البلغارية LanguageId value |
+|  | Ukrainian | `45` | الأوكرانية LanguageId value |
+|  | Byelorussian | `46` | البيلاروسية LanguageId value |
+|  | Uzbek | `47` | الأوزبكية LanguageId value |
+|  | Kazakh | `48` | الكازاخستانية LanguageId value |
+|  | Azerbaijani_Cyrillic | `49` | الأذربيجانية (النص السيريلي) LanguageId value |
+|  | Azerbaijani_Arabic | `50` | الأذربيجانية (النص العربي) LanguageId value |
+|  | Armenian | `51` | الأرمنية LanguageId value |
+|  | Georgian | `52` | الجورجية LanguageId value |
+|  | Moldavian | `53` | المولدوفية LanguageId value |
+|  | Kirghiz | `54` | القيرغيزية LanguageId value |
+|  | Tajiki | `55` | الطاجيكية LanguageId value |
+|  | Turkmen | `56` | التركمانية LanguageId value |
+|  | Mongolian | `57` | المغولية (النص المغولي) LanguageId value |
+|  | Mongolian_Cyrillic | `58` | المغولية (النص السيريلي) LanguageId value |
+|  | Pashto | `59` | البشتونية LanguageId value |
+|  | Kurdish | `60` | البشتونية LanguageId value |
+|  | Kashmiri | `61` | الكشميرية LanguageId value |
+|  | Sindhi | `62` | السندية LanguageId value |
+|  | Tibetan | `63` | التبتية LanguageId value |
+|  | Nepali | `64` | النيبالية LanguageId value |
+|  | Sanskrit | `65` | السنسكريتية LanguageId value |
+|  | Marathi | `66` | الماراثية LanguageId value |
+|  | Bengali | `67` | البنغالية LanguageId value |
+|  | Assamese | `68` | الأسامية LanguageId value |
+|  | Gujarati | `69` | الغوجاراتية LanguageId value |
 |  | Punjabi | `70` | البنجابية LanguageId قيمة |
-|  | Oriya | `71` | الأوريا LanguageId قيمة |
-|  | Malayalam | `72` | المالايالامية LanguageId قيمة |
+|  | Oriya | `71` | الأوريّة LanguageId قيمة |
+|  | Malayalam | `72` | المالايالام LanguageId قيمة |
 |  | Kannada | `73` | الكانادا LanguageId قيمة |
-|  | Tamil | `74` | التاميلية LanguageId قيمة |
-|  | Telugu | `75` | التيلوغوية LanguageId قيمة |
+|  | Tamil | `74` | التاميل LanguageId قيمة |
+|  | Telugu | `75` | التيلجو LanguageId قيمة |
 |  | Sinhalese | `76` | السنهالية LanguageId قيمة |
 |  | Burmese | `77` | البورمية LanguageId قيمة |
 |  | Khmer | `78` | الخميرية LanguageId قيمة |
@@ -101,38 +101,38 @@ url: /ar/nodejs-cpp/enumerations/ttfnametablemaclanguageid/
 |  | Vietnamese | `80` | الفيتنامية LanguageId قيمة |
 |  | Indonesian | `81` | الإندونيسية LanguageId قيمة |
 |  | Tagalog | `82` | التاغالوغية LanguageId قيمة |
-|  | Malay_Roman | `83` | الماليزية (النص الروماني) LanguageId قيمة |
-|  | Malay_Arabic | `84` | الماليزية (النص العربي) LanguageId قيمة |
+|  | Malay_Roman | `83` | الملايو (النص الروماني) LanguageId قيمة |
+|  | Malay_Arabic | `84` | الملايو (النص العربي) LanguageId قيمة |
 |  | Amharic | `85` | الأمهرية LanguageId قيمة |
-|  | Tigrinya | `86` | قيمة LanguageId Tigrinya |
-|  | Galla | `87` | قيمة LanguageId Galla |
-|  | Somali | `88` | قيمة LanguageId Somali |
-|  | Swahili | `89` | قيمة LanguageId Swahili |
-|  | Kinyarwanda_Ruanda | `90` | قيمة LanguageId Kinyarwanda/Ruanda |
-|  | Rundi | `91` | قيمة LanguageId Rundi |
-|  | Nyanja_Chewa | `92` | قيمة LanguageId Nyanja/Chewa |
-|  | Malagasy | `93` | قيمة LanguageId Malagasy |
-|  | Esperanto | `94` | قيمة LanguageId Esperanto |
-|  | Welsh | `128` | قيمة LanguageId Welsh |
-|  | Basque | `129` | قيمة LanguageId Basque |
-|  | Catalan | `130` | قيمة LanguageId Catalan |
-|  | Latin | `131` | قيمة LanguageId Latin |
-|  | Quechua | `132` | قيمة LanguageId Quechua |
-|  | Guarani | `133` | قيمة LanguageId Guarani |
-|  | Aymara | `134` | قيمة LanguageId Aymara |
-|  | Tatar | `135` | قيمة LanguageId Tatar |
-|  | Uighur | `136` | قيمة LanguageId Uighur |
-|  | Dzongkha | `137` | قيمة LanguageId Dzongkha |
-|  | Javanese | `138` | قيمة LanguageId Javanese (Roman script) |
-|  | Sundanese | `139` | قيمة LanguageId Sundanese (Roman script) |
-|  | Galician | `140` | قيمة LanguageId Galician |
-|  | Afrikaans | `141` | قيمة LanguageId Afrikaans |
-|  | Breton | `142` | قيمة LanguageId Breton |
-|  | Inuktitut | `143` | قيمة LanguageId Inuktitut |
-|  | Scottish_Gaelic | `144` | قيمة LanguageId للغة الغيلية الاسكتلندية |
-|  | Manx_Gaelic | `145` | قيمة LanguageId للغة الغيلية المانكسية |
-|  | Irish_Gaelic_WDA | `146` | قيمة LanguageId للغة الغيلية الأيرلندية (مع نقطة فوق) |
-|  | Tongan | `147` | قيمة LanguageId للغة التونغية |
-|  | Greek_Polytonic | `148` | قيمة LanguageId للغة اليونانية (متعددة النغمات) |
-|  | Greenlandic | `149` | قيمة LanguageId للغة الجرينلاندية |
-|  | Azerbaijani_Roman | `150` | قيمة LanguageId للغة الأذربيجانية (بخط رومان) |
+|  | Tigrinya | `86` | التيغرينية LanguageId قيمة |
+|  | Galla | `87` | غالا LanguageId قيمة |
+|  | Somali | `88` | الصومالية LanguageId قيمة |
+|  | Swahili | `89` | السواحلية LanguageId قيمة |
+|  | Kinyarwanda_Ruanda | `90` | الكينيارواندية/رواندا LanguageId قيمة |
+|  | Rundi | `91` | الروندي LanguageId قيمة |
+|  | Nyanja_Chewa | `92` | ننجا/تشوا LanguageId قيمة |
+|  | Malagasy | `93` | المالاجاشية LanguageId قيمة |
+|  | Esperanto | `94` | الإسبرانتو LanguageId قيمة |
+|  | Welsh | `128` | قيمة LanguageId للغة الويلزية |
+|  | Basque | `129` | قيمة LanguageId للباسكية |
+|  | Catalan | `130` | قيمة LanguageId للكاتالانية |
+|  | Latin | `131` | قيمة LanguageId للغة اللاتينية |
+|  | Quechua | `132` | قيمة LanguageId للكيتشوا |
+|  | Guarani | `133` | قيمة LanguageId للغوارانية |
+|  | Aymara | `134` | قيمة LanguageId للأيمارا |
+|  | Tatar | `135` | قيمة LanguageId للتترية |
+|  | Uighur | `136` | قيمة LanguageId للأويغورية |
+|  | Dzongkha | `137` | قيمة LanguageId للدزونغخية |
+|  | Javanese | `138` | قيمة LanguageId للجاوية (النص الروماني) |
+|  | Sundanese | `139` | قيمة LanguageId للسوندانية (النص الروماني) |
+|  | Galician | `140` | قيمة LanguageId للجاليكية |
+|  | Afrikaans | `141` | قيمة LanguageId للأفريكانية |
+|  | Breton | `142` | قيمة LanguageId للبريتونية |
+|  | Inuktitut | `143` | قيمة LanguageId للإينوكتيت |
+|  | Scottish_Gaelic | `144` | قيمة LanguageId للغيلية الاسكتلندية |
+|  | Manx_Gaelic | `145` | قيمة LanguageId للغيلية المانكسية |
+|  | Irish_Gaelic_WDA | `146` | قيمة LanguageId للغيلية الأيرلندية (مع نقطة فوق) |
+|  | Tongan | `147` | قيمة LanguageId للتونغية |
+|  | Greek_Polytonic | `148` | قيمة LanguageId لليونانية (متعددة النغمات) |
+|  | Greenlandic | `149` | قيمة LanguageId للجرينلاندية |
+|  | Azerbaijani_Roman | `150` | قيمة LanguageId للأذربيجانية (النص الروماني) |

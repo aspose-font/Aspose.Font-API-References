@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexContent::get_Content طريقة"
+title: "طريقة System::Xml::Schema::XmlSchemaComplexContent::get_Content"
 linktitle: "get_Content"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaComplexContent::get_Content طريقة. يرجع المحتوى في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaComplexContent::get_Content. إرجاع المحتوى في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.schema/xmlschemacomplexcontent/get_content/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemacomplexcontent/get_content/
 ## XmlSchemaComplexContent::get_Content method
 
 
-يعيد المحتوى.
+يرجع المحتوى.
 
 ```cpp
 SharedPtr<XmlSchemaContent> System::Xml::Schema::XmlSchemaComplexContent::get_Content() override

@@ -19,7 +19,7 @@ bool System::Net::Security::SslStream::get_IsAuthenticated() const override
 
 ### ReturnValue
 
-Une valeur qui indique si l'authentification est réussie.
+Une valeur qui indique si l'authentification a réussi.
 
 ## Voir aussi
 

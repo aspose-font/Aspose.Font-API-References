@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::PublicKey::get_EncodedParameters طريقة"
+title: "طريقة System::Security::Cryptography::X509Certificates::PublicKey::get_EncodedParameters"
 linktitle: "get_EncodedParameters"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::PublicKey::get_EncodedParameters طريقة. يحصل على معلمات المفتاح العام المشفرة بـ ASN.1 في C++."
+description: "طريقة System::Security::Cryptography::X509Certificates::PublicKey::get_EncodedParameters. يحصل على معلمات المفتاح العام المشفرة بتنسيق ASN.1 في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.security.cryptography.x509certificates/publickey/get_encodedparameters/
@@ -19,7 +19,7 @@ SharedPtr<AsnEncodedData> System::Security::Cryptography::X509Certificates::Publ
 
 ### ReturnValue
 
-معلمات المفتاح العام المشفرة بـ ASN.1.
+معلمات المفتاح العام المشفرة بتنسيق ASN.1.
 
 ## انظر أيضًا
 

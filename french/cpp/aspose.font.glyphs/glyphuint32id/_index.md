@@ -21,14 +21,14 @@ class GlyphUInt32Id : public Aspose::Font::Glyphs::GlyphId
 | Méthode | Description |
 | --- | --- |
 | [CompareTo](./compareto/)(System::SharedPtr\<GlyphId\>) override |  |
-| [Equals](./equals/)(System::SharedPtr\<System::Object\>) override | Renvoie vrai si les identifiants sont égaux. |
+| [Equals](./equals/)(System::SharedPtr\<System::Object\>) override | Renvoie true si les ID sont égaux. |
 | static [get_NotDefId](./get_notdefid/)() | Obtient une valeur non par défaut. |
 | [get_Value](./get_value/)() const | Obtient la valeur entière de l'ID. |
 | [GetHashCode](./gethashcode/)() const override | Implémentation de GetHashCode. |
-| [GlyphUInt32Id](./glyphuint32id/)(uint32_t) | Initialise un nouvel objet [GlyphUInt32Id](./). |
+| [GlyphUInt32Id](./glyphuint32id/)(uint32_t) | Initialise un nouvel objet [GlyphUInt32Id](./) object. |
 | [set_Value](./set_value/)(uint32_t) | Définit la valeur entière de l'ID. |
 | [ToGlyphUInt32Id](./toglyphuint32id/)() override | Convertit [GlyphId](../glyphid/) en [GlyphUInt32Id](./). |
-| [ToString](./tostring/)() const override | Obtient ou définit la représentation chaîne de la valeur entière. |
+| [ToString](./tostring/)() const override | Obtient ou définit la représentation sous forme de chaîne de la valeur entière. |
 ## Voir aussi
 
 * Class [GlyphId](../glyphid/)

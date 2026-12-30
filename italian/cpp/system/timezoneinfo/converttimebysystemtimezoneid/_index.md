@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::TimeZoneInfo::ConvertTimeBySystemTimeZoneId"
+title: "System::TimeZoneInfo::ConvertTimeBySystemTimeZoneId metodo"
 linktitle: "ConvertTimeBySystemTimeZoneId"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::TimeZoneInfo::ConvertTimeBySystemTimeZoneId. Converte l'ora nell'ora di una zona specificata in C++."
+description: "System::TimeZoneInfo::ConvertTimeBySystemTimeZoneId metodo. Converte l'ora nell'ora di un fuso orario specificato in C++."
 type: docs
 weight: 300
 url: /it/cpp/system/timezoneinfo/converttimebysystemtimezoneid/
@@ -20,7 +20,7 @@ static DateTimeOffset System::TimeZoneInfo::ConvertTimeBySystemTimeZoneId(const 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | date_time_offset | const DateTimeOffset\& | Data e ora da convertire. |
-| destination_time_zone_id | const String\& | Identificatore della zona oraria di destinazione. |
+| destination_time_zone_id | const String\\& | Identificatore del fuso orario di destinazione. |
 
 ### ReturnValue
 
@@ -46,7 +46,7 @@ static DateTime System::TimeZoneInfo::ConvertTimeBySystemTimeZoneId(DateTime dat
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | date_time | DateTime | Data e ora da convertire. |
-| destination_time_zone_id | const String\& | Identificatore della zona oraria di destinazione. |
+| destination_time_zone_id | const String\\& | Identificatore del fuso orario di destinazione. |
 
 ### ReturnValue
 
@@ -72,8 +72,8 @@ static DateTime System::TimeZoneInfo::ConvertTimeBySystemTimeZoneId(DateTime dat
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | date_time | DateTime | Data e ora da convertire. |
-| source_time_zone_id | const String\& | Identificatore del fuso orario di origine. |
-| destination_time_zone_id | const String\& | Identificatore della zona oraria di destinazione. |
+| source_time_zone_id | const String\\& | Identificatore del fuso orario di origine. |
+| destination_time_zone_id | const String\\& | Identificatore del fuso orario di destinazione. |
 
 ### ReturnValue
 

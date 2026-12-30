@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XPath::XPathNavigator::get_XmlType"
-linktitle: "obtenir_TypeXml"
+title: "System::Xml::XPath::XPathNavigator::get_XmlType méthode"
+linktitle: "get_XmlType"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XPath::XPathNavigator::get_XmlType. Retourne les informations XmlSchemaType du nœud actuel en C++."
+description: "System::Xml::XPath::XPathNavigator::get_XmlType méthode. Retourne les informations XmlSchemaType du nœud actuel en C++."
 type: docs
 weight: 3700
 url: /fr/cpp/system.xml.xpath/xpathnavigator/get_xmltype/
@@ -19,7 +19,7 @@ SharedPtr<System::Xml::Schema::XmlSchemaType> System::Xml::XPath::XPathNavigator
 
 ### ReturnValue
 
-Un objet XmlSchemaType; la valeur par défaut est **nullptr**.
+Un objet XmlSchemaType ; la valeur par défaut est **nullptr**.
 
 ## Voir aussi
 

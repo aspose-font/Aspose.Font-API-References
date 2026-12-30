@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::InvokeCompletedEventArgs::get_Results method"
+title: "System::Web::Services::Protocols::InvokeCompletedEventArgs::get_Results метод"
 linktitle: "get_Results"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Protocols::InvokeCompletedEventArgs::get_Results method. Возвращает коллекцию результатов асинхронных операций в C++."
+description: "System::Web::Services::Protocols::InvokeCompletedEventArgs::get_Results метод. Возвращает коллекцию результатов асинхронных операций в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.web.services.protocols/invokecompletedeventargs/get_results/
@@ -25,7 +25,6 @@ System::ArrayPtr<System::SharedPtr<Object>> System::Web::Services::Protocols::In
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [InvokeCompletedEventArgs](../)
 * Namespace [System::Web::Services::Protocols](../../)
 * Library [Aspose.Font for C++](../../../)

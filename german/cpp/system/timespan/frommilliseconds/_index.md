@@ -19,7 +19,7 @@ static TimeSpan System::TimeSpan::FromMilliseconds(double value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | double | Das Zeitintervall ausgedrückt in Millisekunden. |
+| Wert | double | Das Zeitintervall, ausgedrückt als Anzahl der Millisekunden. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Ein neues [TimeSpan](../)-Objekt, das das angegebene Intervall darstellt.
 
 ## Siehe auch
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

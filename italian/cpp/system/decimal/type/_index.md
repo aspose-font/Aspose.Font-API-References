@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Decimal::Type"
+title: "System::Decimal::Type metodo"
 linktitle: "Tipo"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Decimal::Type. Restituisce un riferimento all'oggetto TypeInfo che rappresenta le informazioni di tipo della classe Decimal in C++."
+description: "System::Decimal::Type metodo. Restituisce un riferimento all'oggetto TypeInfo che rappresenta le informazioni di tipo della classe Decimal in C++."
 type: docs
 weight: 5900
 url: /it/cpp/system/decimal/type/

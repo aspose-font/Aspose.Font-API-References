@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::Assembly::get_Location метод"
+title: "System::Reflection::Assembly::get_Location method"
 linktitle: "get_Location"
 second_title: "Aspose.Font для C++"
-description: "System::Reflection::Assembly::get_Location метод. Получает расположение сборки. Не реализовано в C++."
+description: "System::Reflection::Assembly::get_Location method. Получает расположение сборки. Не реализовано в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.reflection/assembly/get_location/

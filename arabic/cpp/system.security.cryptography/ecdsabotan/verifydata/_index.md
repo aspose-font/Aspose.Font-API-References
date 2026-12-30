@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::ECDsaBotan::VerifyData"
 linktitle: "VerifyData"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::ECDsaBotan::VerifyData. تتحقق من صحة توقيع البيانات المحددة في C++."
+description: "طريقة System::Security::Cryptography::ECDsaBotan::VerifyData. تتحقق من أن توقيع البيانات المحددة صالح في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.security.cryptography/ecdsabotan/verifydata/
@@ -19,8 +19,8 @@ bool System::Security::Cryptography::ECDsaBotan::VerifyData(const ByteArrayPtr &
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| البيانات | const ByteArrayPtr\& | بيانات موقعة. |
-| التوقيع | const ByteArrayPtr\& | بيانات التوقيع. تُعيد true إذا كان التوقيع صالحًا، وإلا - false. |
+| بيانات | const ByteArrayPtr\& | البيانات الموقعة. |
+| التوقيع | const ByteArrayPtr\& | بيانات التوقيع. إرجاع true إذا كان التوقيع صالحًا، وإلا - false. |
 
 ## انظر أيضًا
 
@@ -40,7 +40,7 @@ bool System::Security::Cryptography::ECDsa::VerifyData(const ByteArrayPtr &data,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| البيانات | const ByteArrayPtr\& | بيانات موقعة. |
+| بيانات | const ByteArrayPtr\& | البيانات الموقعة. |
 | التوقيع | const ByteArrayPtr\& | بيانات التوقيع. |
 | hash_algorithm | const HashAlgorithmName\& | خوارزمية التجزئة. إرجاع true إذا كان التوقيع صالحًا، وإلا - false. |
 
@@ -62,10 +62,10 @@ bool System::Security::Cryptography::ECDsaBotan::VerifyData(const ByteArrayPtr &
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| البيانات | const ByteArrayPtr\& | بيانات موقعة. |
-| إزاحة | int32_t | الإزاحة في **data**. |
-| count | int32_t | عدد البايتات لتجزئتها. |
-| التوقيع | const ByteArrayPtr\& | بيانات التوقيع. تُعيد true إذا كان التوقيع صالحًا، وإلا - false. |
+| بيانات | const ByteArrayPtr\& | البيانات الموقعة. |
+| الإزاحة | int32_t | الإزاحة في **data**. |
+| عدد | int32_t | عدد البايتات لتجزئتها. |
+| التوقيع | const ByteArrayPtr\& | بيانات التوقيع. إرجاع true إذا كان التوقيع صالحًا، وإلا - false. |
 
 ## انظر أيضًا
 
@@ -85,9 +85,9 @@ bool System::Security::Cryptography::ECDsa::VerifyData(const ByteArrayPtr &data,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| البيانات | const ByteArrayPtr\& | بيانات موقعة. |
-| إزاحة | int32_t | الإزاحة في **data**. |
-| count | int32_t | عدد البايتات لتجزئتها. |
+| بيانات | const ByteArrayPtr\& | البيانات الموقعة. |
+| الإزاحة | int32_t | الإزاحة في **data**. |
+| عدد | int32_t | عدد البايتات لتجزئتها. |
 | التوقيع | const ByteArrayPtr\& | بيانات التوقيع. |
 | hash_algorithm | const HashAlgorithmName\& | خوارزمية التجزئة. إرجاع true إذا كان التوقيع صالحًا، وإلا - false. |
 
@@ -100,7 +100,7 @@ bool System::Security::Cryptography::ECDsa::VerifyData(const ByteArrayPtr &data,
 ## ECDsaBotan::VerifyData(const StreamPtr\&, const ByteArrayPtr\&) method
 
 
-يتحقق من أن توقيع تدفق البيانات الثنائية المحدد صالح.
+يتحقق من أن توقيع تدفق الباينري المحدد صالح.
 
 ```cpp
 bool System::Security::Cryptography::ECDsaBotan::VerifyData(const StreamPtr &stream, const ByteArrayPtr &signature)
@@ -109,8 +109,8 @@ bool System::Security::Cryptography::ECDsaBotan::VerifyData(const StreamPtr &str
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | const StreamPtr\& | بيانات موقعة. |
-| التوقيع | const ByteArrayPtr\& | بيانات التوقيع. تُعيد true إذا كان التوقيع صالحًا، وإلا - false. |
+| دفق | const StreamPtr\& | البيانات الموقعة. |
+| التوقيع | const ByteArrayPtr\& | بيانات التوقيع. إرجاع true إذا كان التوقيع صالحًا، وإلا - false. |
 
 ## انظر أيضًا
 
@@ -122,7 +122,7 @@ bool System::Security::Cryptography::ECDsaBotan::VerifyData(const StreamPtr &str
 ## ECDsaBotan::VerifyData(const StreamPtr\&, const ByteArrayPtr\&, const HashAlgorithmName\&) method
 
 
-يتحقق من أن توقيع تدفق البيانات الثنائية المحدد صالح.
+يتحقق من أن توقيع تدفق الباينري المحدد صالح.
 
 ```cpp
 bool System::Security::Cryptography::ECDsa::VerifyData(const StreamPtr &stream, const ByteArrayPtr &signature, const HashAlgorithmName &hash_algorithm)
@@ -131,7 +131,7 @@ bool System::Security::Cryptography::ECDsa::VerifyData(const StreamPtr &stream, 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | const StreamPtr\& | بيانات موقعة. |
+| دفق | const StreamPtr\& | البيانات الموقعة. |
 | التوقيع | const ByteArrayPtr\& | بيانات التوقيع. |
 | hash_algorithm | const HashAlgorithmName\& | خوارزمية التجزئة. إرجاع true إذا كان التوقيع صالحًا، وإلا - false. |
 

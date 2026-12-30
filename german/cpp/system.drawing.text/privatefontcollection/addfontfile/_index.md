@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Text::PrivateFontCollection::AddFontFile method"
+title: "System::Drawing::Text::PrivateFontCollection::AddFontFile Methode"
 linktitle: "AddFontFile"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Text::PrivateFontCollection::AddFontFile‑Methode. Fügt eine Schriftart aus der angegebenen Datei zur Sammlung in C++ hinzu."
+description: "System::Drawing::Text::PrivateFontCollection::AddFontFile Methode. Fügt eine Schriftart aus der angegebenen Datei zur Sammlung in C++ hinzu."
 type: docs
 weight: 200
 url: /de/cpp/system.drawing.text/privatefontcollection/addfontfile/
@@ -19,7 +19,7 @@ void System::Drawing::Text::PrivateFontCollection::AddFontFile(const String &fil
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| filename | const String\& | Ein Pfad zur Datei, die die hinzuzufügende Schriftart enthält |
+| filename | const String\& | Ein Pfad zu der Datei, die die hinzuzufügende Schriftart enthält |
 
 ## Siehe auch
 

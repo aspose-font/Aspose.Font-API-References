@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XPath::XPathNavigator::SelectDescendants"
+title: "System::Xml::XPath::XPathNavigator::SelectDescendants метод"
 linktitle: "SelectDescendants"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XPath::XPathNavigator::SelectDescendants method. Выбирает все дочерние узлы текущего узла с локальным именем и URI пространства имён, указанными в C++."
+description: "System::Xml::XPath::XPathNavigator::SelectDescendants метод. Выбирает все узлы-потомки текущего узла с локальным именем и URI пространства имён, указанными в C++."
 type: docs
 weight: 7400
 url: /ru/cpp/system.xml.xpath/xpathnavigator/selectdescendants/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.xpath/xpathnavigator/selectdescendants/
 ## XPathNavigator::SelectDescendants(String, String, bool) method
 
 
-Выбирает все потомки текущего узла, имеющие указанные локальное имя и URI пространства имен.
+Выбирает все потомки текущего узла, имеющие указанные локальное имя и URI пространства имён.
 
 ```cpp
 virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectDescendants(String name, String namespaceURI, bool matchSelf)
@@ -19,13 +19,13 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectD
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Локальное имя дочерних узлов. |
-| namespaceURI | String | URI пространства имён дочерних узлов. |
-| matchSelf | bool | **true** чтобы включить контекстный узел в выборку; иначе **false**. |
+| name | Строка | Локальное имя узлов-потомков. |
+| namespaceURI | Строка | URI пространства имён узлов-потомков. |
+| matchSelf | bool | **true**, чтобы включить контекстный узел в выборку; иначе **false**. |
 
 ### ReturnValue
 
-Объект [XPathNodeIterator](../../xpathnodeiterator/), содержащий выбранные узлы.
+Экземпляр [XPathNodeIterator](../../xpathnodeiterator/), содержащий выбранные узлы.
 
 ## См. также
 
@@ -38,7 +38,7 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectD
 ## XPathNavigator::SelectDescendants(XPathNodeType, bool) method
 
 
-Выбирает все дочерние узлы текущего узла, которые имеют соответствующий [XPathNodeType](../../xpathnodetype/).
+Выбирает все узлы-потомки текущего узла, у которых совпадает [XPathNodeType](../../xpathnodetype/).
 
 ```cpp
 virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectDescendants(XPathNodeType type, bool matchSelf)
@@ -47,12 +47,12 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectD
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| type | XPathNodeType | Тип [XPathNodeType](../../xpathnodetype/) дочерних узлов. |
-| matchSelf | bool | **true** чтобы включить контекстный узел в выборку; иначе **false**. |
+| type | XPathNodeType | [XPathNodeType](../../xpathnodetype/) узлов-потомков. |
+| matchSelf | bool | **true**, чтобы включить контекстный узел в выборку; иначе **false**. |
 
 ### ReturnValue
 
-Объект [XPathNodeIterator](../../xpathnodeiterator/), содержащий выбранные узлы.
+Экземпляр [XPathNodeIterator](../../xpathnodeiterator/), содержащий выбранные узлы.
 
 ## См. также
 

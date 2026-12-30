@@ -2,20 +2,28 @@
 title: "System::Security::Cryptography::DSASignatureFormatter::CreateSignature метод"
 linktitle: "CreateSignature"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::DSASignatureFormatter::CreateSignature метод. НЕ РЕАЛИЗОВАН в C++."
+description: "System::Security::Cryptography::DSASignatureFormatter::CreateSignature метод. Создаёт подпись DSA для указанного хеша в C++."
 type: docs
-weight: 100
+weight: 200
 url: /ru/cpp/system.security.cryptography/dsasignatureformatter/createsignature/
 ---
 ## DSASignatureFormatter::CreateSignature method
 
 
-НЕ РЕАЛИЗОВАНО.
+Создаёт подпись [DSA](../../dsa/) для указанного хеша.
 
 ```cpp
 ArrayPtr<uint8_t> System::Security::Cryptography::DSASignatureFormatter::CreateSignature(ArrayPtr<uint8_t> rgbHash) override
 ```
 
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| rgbHash | ArrayPtr\<uint8_t\> | Хеш для данных, которые нужно подписать. |
+
+### ReturnValue
+
+Вычисленная подпись.
 
 ## См. также
 

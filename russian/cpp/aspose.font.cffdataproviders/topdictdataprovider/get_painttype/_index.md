@@ -1,8 +1,8 @@
 ---
-title: "Метод Aspose::Font::CffDataProviders::TopDictDataProvider::get_PaintType"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_PaintType метод"
 linktitle: "get_PaintType"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::CffDataProviders::TopDictDataProvider::get_PaintType. Получает/устанавливает PaintType в C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_PaintType метод. Получает/устанавливает PaintType в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_painttype/

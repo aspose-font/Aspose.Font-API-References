@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap::ArrayType حقل"
 linktitle: "ArrayType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Soap::ArrayType حقل. التمثيل النصي لللاحقة ''Array'' في C++."
+description: "System::Web::Services::Soap::ArrayType حقل. تمثيل السلسلة لللاحقة ''Array'' في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.web.services/soap/arraytype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services/soap/arraytype/
 ## ArrayType field
 
 
-التمثيل النصي لللاحقة '[Array](../../../system/array/)'.
+تمثيل السلسلة لللاحقة '[Array](../../../system/array/)' .
 
 ```cpp
 static const String System::Web::Services::Soap::ArrayType

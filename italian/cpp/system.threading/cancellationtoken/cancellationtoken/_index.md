@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::CancellationToken::CancellationToken costruttore"
+title: "Costruttore System::Threading::CancellationToken::CancellationToken"
 linktitle: "CancellationToken"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::CancellationToken::CancellationToken costruttore. Costruttore predefinito in C++."
+description: "Costruttore System::Threading::CancellationToken::CancellationToken. Costruttore predefinito in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.threading/cancellationtoken/cancellationtoken/
@@ -19,7 +19,7 @@ System::Threading::CancellationToken::CancellationToken()
 ## Osservazioni
 
 
-Crea un token che non verrà mai annullato (equivalente a None).
+Crea un token che non verrà mai cancellato (equivalente a None).
 ## Vedi anche
 
 * Class [CancellationToken](../)

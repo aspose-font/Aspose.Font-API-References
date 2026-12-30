@@ -1,6 +1,6 @@
 ---
 title: "System::Reflection::PropertyInfo::get_MemberType méthode"
-linktitle: "obtenir_MemberType"
+linktitle: "get_MemberType"
 second_title: "Aspose.Font pour C++"
 description: "System::Reflection::PropertyInfo::get_MemberType méthode. Obtient une valeur MemberTypes indiquant que ce membre est une propriété en C++."
 type: docs

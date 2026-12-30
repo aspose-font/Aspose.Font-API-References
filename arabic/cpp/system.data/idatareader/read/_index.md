@@ -1,6 +1,6 @@
 ---
-title: "System::Data::IDataReader::Read طريقة"
-linktitle: "Read"
+title: "طريقة System::Data::IDataReader::Read"
+linktitle: "قراءة"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Data::IDataReader::Read. معلومات RTTI في C++."
 type: docs
@@ -19,7 +19,7 @@ virtual bool System::Data::IDataReader::Read()=0
 
 ### ReturnValue
 
-صحيح إذا كان هناك المزيد من الصفوف، خطأ وإلا.
+صحيح إذا كان هناك المزيد من الصفوف، خطأ خلاف ذلك.
 ## ملاحظات
 
 

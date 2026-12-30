@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Font::Equals Methode"
-linktitle: "Gleich"
+title: "System::Drawing::Font::Equals-Methode"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Font::Equals Methode. Bestimmt, ob das aktuelle und das angegebene Objekt in C++ identisch sind."
+description: "System::Drawing::Font::Equals-Methode. Bestimmt, ob das aktuelle und das angegebene Objekt in C++ identisch sind."
 type: docs
 weight: 400
 url: /de/cpp/system.drawing/font/equals/
@@ -19,11 +19,11 @@ bool System::Drawing::Font::Equals(System::SharedPtr<System::Object> obj) overri
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| obj | System::SharedPtr\<System::Object\> | Ein Objekt, um das aktuelle Objekt zu vergleichen. |
+| obj | System::SharedPtr\<System::Object\> | Ein Objekt, mit dem das aktuelle Objekt verglichen wird |
 
 ### ReturnValue
 
-Wahr, wenn das aktuelle und das angegebene Objekt identisch sind, andernfalls – falsch.
+Wahr, wenn das aktuelle und das angegebene Objekt identisch sind, andernfalls – falsch
 
 ## Siehe auch
 

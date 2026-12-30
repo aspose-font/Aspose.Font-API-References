@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSimpleType فئة"
 linktitle: "XmlSchemaSimpleType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaSimpleType فئة. يمثل عنصر **simpleType** للمحتوى البسيط من مخطط XML كما هو محدد من قبل اتحاد الويب العالمي (W3C). هذه الفئة تعرف نوعًا بسيطًا. يمكن للأنواع البسيطة تحديد المعلومات والقيود لقيمة السمات أو العناصر ذات المحتوى النصي فقط في C++."
+description: "System::Xml::Schema::XmlSchemaSimpleType فئة. تمثل عنصر **simpleType** للمحتوى البسيط من مخطط XML كما هو محدد من قبل اتحاد الويب العالمي (W3C). تُعرّف هذه الفئة نوعًا بسيطًا. يمكن للأنواع البسيطة تحديد المعلومات والقيود لقيمة السمات أو العناصر ذات المحتوى النصي فقط في C++."
 type: docs
 weight: 6200
 url: /ar/cpp/system.xml.schema/xmlschemasimpletype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemasimpletype/
 ## XmlSchemaSimpleType class
 
 
-يمثل عنصر **simpleType** للمحتوى البسيط من XML [Schema](../) كما هو محدد من قبل اتحاد الويب العالمي [Web](../../system.web/) (W3C). هذه الفئة تعرف نوعًا بسيطًا. يمكن للأنواع البسيطة تحديد المعلومات والقيود لقيمة السمات أو العناصر ذات المحتوى النصي فقط.
+تمثل عنصر **simpleType** للمحتوى البسيط من XML [Schema](../) كما هو محدد من قبل اتحاد [Web](../../system.web/) العالمي (W3C). تُعرّف هذه الفئة نوعًا بسيطًا. يمكن للأنواع البسيطة تحديد المعلومات والقيود لقيمة السمات أو العناصر ذات المحتوى النصي فقط.
 
 ```cpp
 class XmlSchemaSimpleType : public System::Xml::Schema::XmlSchemaType
@@ -20,19 +20,19 @@ class XmlSchemaSimpleType : public System::Xml::Schema::XmlSchemaType
 
 | طريقة | الوصف |
 | --- | --- |
-| [get_Content](./get_content/)() | إرجاع أحد [XmlSchemaSimpleTypeUnion](../xmlschemasimpletypeunion/)، [XmlSchemaSimpleTypeList](../xmlschemasimpletypelist/)، أو [XmlSchemaSimpleTypeRestriction](../xmlschemasimpletyperestriction/). |
+| [get_Content](./get_content/)() | يعيد أحد [XmlSchemaSimpleTypeUnion](../xmlschemasimpletypeunion/)، [XmlSchemaSimpleTypeList](../xmlschemasimpletypelist/)، أو [XmlSchemaSimpleTypeRestriction](../xmlschemasimpletyperestriction/). |
 | [set_Content](./set_content/)(const SharedPtr\<XmlSchemaSimpleTypeContent\>\&) | يضبط أحد [XmlSchemaSimpleTypeUnion](../xmlschemasimpletypeunion/)، [XmlSchemaSimpleTypeList](../xmlschemasimpletypelist/)، أو [XmlSchemaSimpleTypeRestriction](../xmlschemasimpletyperestriction/). |
-| [XmlSchemaSimpleType](./xmlschemasimpletype/)() | ينشئ مثيلًا جديدًا للفئة [XmlSchemaSimpleType](./). |
+| [XmlSchemaSimpleType](./xmlschemasimpletype/)() | ينشئ مثيلاً جديدًا للفئة [XmlSchemaSimpleType](./). |
 ## Typedefs
 
 | تعريف نوع | الوصف |
 | --- | --- |
-| [Ptr](./ptr/) | اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة. |
+| [Ptr](./ptr/) | اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة. |
 ## ملاحظات
 
 
 
-يجب تخصيص كائنات هذه الفئة فقط باستخدام دالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء نسخ من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. قم دائمًا بلف هذه الفئة داخل مؤشر [System::SmartPtr](../../system/smartptr/) واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل.
+يجب تخصيص كائنات هذه الفئة فقط باستخدام دالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء مثيلات من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة داخل مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ## انظر أيضًا
 

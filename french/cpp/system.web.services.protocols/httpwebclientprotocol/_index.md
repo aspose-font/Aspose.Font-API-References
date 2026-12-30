@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::HttpWebClientProtocol classe"
+title: "Classe System::Web::Services::Protocols::HttpWebClientProtocol"
 linktitle: "HttpWebClientProtocol"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Web::Services::Protocols::HttpWebClientProtocol. Cette classe de base est utilisée dans tous les proxies client de services Web XML qui utilisent HTTP. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction `System::MakeObject()`. Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur `System::SmartPtr` et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
+description: "Classe System::Web::Services::Protocols::HttpWebClientProtocol. Cette classe de base est utilisée dans tous les proxies client de services Web XML qui utilisent HTTP. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.web.services.protocols/httpwebclientprotocol/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.web.services.protocols/httpwebclientprotocol/
 ## HttpWebClientProtocol class
 
 
-Cette classe de base est utilisée dans tous les proxies client de services XML [Web](../../system.web/) qui utilisent HTTP. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Cette classe de base est utilisée dans tous les proxies client de services XML [Web](../../system.web/) qui utilisent HTTP. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ```cpp
 class HttpWebClientProtocol : public System::Web::Services::Protocols::WebClientProtocol
@@ -35,6 +35,11 @@ class HttpWebClientProtocol : public System::Web::Services::Protocols::WebClient
 | [set_UnsafeAuthenticatedConnectionSharing](./set_unsafeauthenticatedconnectionsharing/)(bool) | Définit une valeur indiquant si le partage de connexion est activé lorsque le client utilise l'authentification NTLM. |
 | [set_UserAgent](./set_useragent/)(String) | Définit une valeur de l'en-tête 'User-Agent'. |
 | [UnregisterMapping](./unregistermapping/)(System::SharedPtr\<Object\>) |  |
+## Champs
+
+| Champ | Description |
+| --- | --- |
+| [uri](../webclientprotocol/uri/) | L'URI du service XML [Web](../../system.web/). |
 ## Voir aussi
 
 * Class [WebClientProtocol](../webclientprotocol/)

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlTextReader::get_WhitespaceHandling"
+title: "System::Xml::XmlTextReader::get_WhitespaceHandling method"
 linktitle: "get_WhitespaceHandling"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlTextReader::get_WhitespaceHandling. Retourne une valeur qui spécifie comment les espaces blancs sont gérés en C++."
+description: "System::Xml::XmlTextReader::get_WhitespaceHandling method. Retourne une valeur qui spécifie comment les espaces blancs sont gérés en C++."
 type: docs
 weight: 3000
 url: /fr/cpp/system.xml/xmltextreader/get_whitespacehandling/
@@ -19,7 +19,7 @@ System::Xml::WhitespaceHandling System::Xml::XmlTextReader::get_WhitespaceHandli
 
 ### ReturnValue
 
-Une des valeurs de [WhitespaceHandling](../../whitespacehandling/). La valeur par défaut est **[WhitespaceHandling.All](../../whitespacehandling/)** (renvoie les nœuds **Whitespace** et **SignificantWhitespace**).
+L'une des valeurs de [WhitespaceHandling](../../whitespacehandling/). La valeur par défaut est **[WhitespaceHandling.All](../../whitespacehandling/)** (renvoie les nœuds **Whitespace** et **SignificantWhitespace**).
 
 ## Voir aussi
 

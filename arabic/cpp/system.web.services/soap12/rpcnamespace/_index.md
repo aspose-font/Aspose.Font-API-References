@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Web::Services::Soap12::RpcNamespace"
+title: "System::Web::Services::Soap12::RpcNamespace حقل"
 linktitle: "RpcNamespace"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Web::Services::Soap12::RpcNamespace. قيمة السمة ''xmlns:rpc'' في C++."
+description: "System::Web::Services::Soap12::RpcNamespace حقل. قيمة السمة ''xmlns:rpc'' في C++"
 type: docs
 weight: 500
 url: /ar/cpp/system.web.services/soap12/rpcnamespace/

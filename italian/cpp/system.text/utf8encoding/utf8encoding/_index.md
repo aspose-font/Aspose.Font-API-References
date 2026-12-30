@@ -34,7 +34,7 @@ System::Text::UTF8Encoding::UTF8Encoding(bool encoder_should_emit_utf8_identifie
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | encoder_should_emit_utf8_identifier | bool | Indica se inserire il BOM. |
-| throw_on_invalid_bytes | bool | Indica se generare un'eccezione su byte non validi, anziché sostituirli. |
+| throw_on_invalid_bytes | bool | Indica se generare un'eccezione per byte non validi, al contrario di sostituirli. |
 
 ## Vedi anche
 

@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_NativeDigits(const ArrayPtr<St
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) di simboli di cifra. |
+| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) di simboli delle cifre. |
 
 ## Vedi anche
 

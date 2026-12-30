@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaValidator::get_LineInfoProvider"
+title: "System::Xml::Schema::XmlSchemaValidator::get_LineInfoProvider طريقة"
 linktitle: "get_LineInfoProvider"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaValidator::get_LineInfoProvider. تُرجع معلومات رقم السطر لعقدة XML التي يتم التحقق منها في C++."
+description: "System::Xml::Schema::XmlSchemaValidator::get_LineInfoProvider طريقة. تُرجع معلومات رقم السطر لعقدة XML التي يتم التحقق منها في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.schema/xmlschemavalidator/get_lineinfoprovider/

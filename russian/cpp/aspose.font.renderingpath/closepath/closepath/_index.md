@@ -1,8 +1,8 @@
 ---
-title: "Конструктор Aspose::Font::RenderingPath::ClosePath::ClosePath"
+title: "Aspose::Font::RenderingPath::ClosePath::ClosePath конструктор"
 linktitle: "ClosePath"
 second_title: "Aspose.Font для C++"
-description: "Конструктор Aspose::Font::RenderingPath::ClosePath::ClosePath. Инициализирует новый объект ClosePath в C++."
+description: "Aspose::Font::RenderingPath::ClosePath::ClosePath конструктор. Инициализирует новый объект ClosePath в C++."
 type: docs
 weight: 100
 url: /ru/cpp/aspose.font.renderingpath/closepath/closepath/

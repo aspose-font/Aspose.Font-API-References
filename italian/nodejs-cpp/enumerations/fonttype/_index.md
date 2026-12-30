@@ -1,14 +1,14 @@
 ---
 title: "Enum FontType"
-second_title: "Riferimento API di Aspose.Font per .NET"
-description: "Aspose.Font.FontType enum. Specifica il tipo di carattere"
+second_title: "Riferimento API Aspose.Font per .NET"
+description: "Enum Aspose.Font.FontType. Specifica il tipo di Font"
 type: docs
 weight: 100
 url: /it/nodejs-cpp/enumerations/fonttype/
 ---
 ## FontType enumeration
 
-Specifica il tipo di Font.
+Specifica il tipo di font.
 
 ```csharp
 public enum FontType
@@ -18,8 +18,8 @@ public enum FontType
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| TTF | `0` | Tipo di carattere TTF (TrueType) e correlati. |
-| Type1 | `1` | Tipo di carattere Type1. |
-| CFF | `2` | Tipo di carattere CFF (Compact font format). |
-| OTF | `3` | OpenType Font. Il formato di carattere OpenType è un'estensione del formato di carattere TrueType, aggiungendo il supporto per i dati dei caratteri PostScript. |
+| TTF | `0` | Tipo di Font TTF (TrueType) e correlati. |
+| Type1 | `1` | Tipo di Font Type1. |
+| CFF | `2` | Tipo di Font CFF (Compact font format). |
+| OTF | `3` | OpenType Font. Il formato OpenType Font è un'estensione del formato TrueType Font, aggiungendo il supporto per i dati PostScript Font. |
 

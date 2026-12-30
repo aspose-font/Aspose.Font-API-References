@@ -4,7 +4,7 @@ linktitle: "operator="
 second_title: "Aspose.Font für C++"
 description: "System::String::operator= Methode. Zuweisungsoperator in C++."
 type: docs
-weight: 3100
+weight: 3200
 url: /de/cpp/system/string/operator=/
 ---
 ## String::operator=(const String\&) method
@@ -28,13 +28,12 @@ Selbstreferenz.
 ## Siehe auch
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::operator=(String\&&) method
 
 
-Move-Zuweisungsoperator.
+Move‑Zuweisungsoperator.
 
 ```cpp
 String & System::String::operator=(String &&str) noexcept
@@ -43,7 +42,7 @@ String & System::String::operator=(String &&str) noexcept
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| str | String\&& | [String](../) zum Verschieben von Daten. |
+| str | String\&& | [String](../) zum Verschieben von Daten aus. |
 
 ### ReturnValue
 
@@ -51,7 +50,6 @@ Selbstreferenz.
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

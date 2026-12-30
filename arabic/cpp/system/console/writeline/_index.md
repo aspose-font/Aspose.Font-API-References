@@ -2,9 +2,9 @@
 title: "طريقة System::Console::WriteLine"
 linktitle: "WriteLine"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Console::WriteLine. تُخرج فاصل السطر الحالي إلى تدفق الإخراج القياسي في C++."
+description: "طريقة System::Console::WriteLine. تُخرج محدد السطر الحالي إلى تدفق الإخراج القياسي في C++."
 type: docs
-weight: 1100
+weight: 1200
 url: /ar/cpp/system/console/writeline/
 ---
 ## Console::WriteLine() method
@@ -24,7 +24,7 @@ static void System::Console::WriteLine()
 ## Console::WriteLine(bool) method
 
 
-يُخرج التمثيل النصي لقيمة منطقية (bool) متبوعًا بفاصل السطر الحالي إلى تدفق الإخراج القياسي.
+يُخرج تمثيل السلسلة للقيمة المنطقية (bool) متبوعًا بفاصل السطر الحالي إلى تدفق الإخراج القياسي.
 
 ```cpp
 static void System::Console::WriteLine(bool value)
@@ -33,7 +33,7 @@ static void System::Console::WriteLine(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة المراد إخراجها |
+| القيمة | bool | القيمة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -52,7 +52,7 @@ static void System::Console::WriteLine(char_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | char_t | القيمة المراد إخراجها |
+| القيمة | char_t | القيمة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -62,7 +62,7 @@ static void System::Console::WriteLine(char_t value)
 ## Console::WriteLine(const ArrayPtr\<char_t\>\&) method
 
 
-يُخرج التمثيل النصي للمصفوفة الحرفية المحددة متبوعًا بفاصل السطر الحالي إلى تدفق الإخراج القياسي.
+يُخرج تمثيل السلسلة لمصفوفة الأحرف المحددة متبوعًا بفاصل السطر الحالي إلى تدفق الإخراج القياسي.
 
 ```cpp
 static void System::Console::WriteLine(const ArrayPtr<char_t> &buffer)
@@ -71,7 +71,7 @@ static void System::Console::WriteLine(const ArrayPtr<char_t> &buffer)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | المصفوفة المراد إخراجها |
+| الذاكرة المؤقتة | const ArrayPtr\<char_t\>\& | المصفوفة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -91,9 +91,9 @@ static void System::Console::WriteLine(const ArrayPtr<char_t> &buffer, int index
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | مصفوفة الأحرف |
-| الفهرس | int | الفهرس في المصفوفة الذي يبدأ منه النطاق المراد إخراجه |
-| count | int | عدد العناصر في النطاق المراد إخراجه |
+| الذاكرة المؤقتة | const ArrayPtr\<char_t\>\& | مصفوفة الأحرف |
+| المؤشر | int | الفهرس في المصفوفة حيث يبدأ النطاق المراد إخراجه |
+| عدد | int | عدد العناصر في النطاق المراد إخراجه |
 
 ## انظر أيضًا
 
@@ -118,7 +118,7 @@ static void System::Console::WriteLine(const char *)=delete
 ## Console::WriteLine(const char_t *) method
 
 
-يُخرج الـ c-string المحدد متبوعًا بفاصل السطر الحالي إلى تدفق الإخراج القياسي.
+يُخرج السلسلة C المحددة متبوعًا بفاصل السطر الحالي إلى تدفق الإخراج القياسي.
 
 ```cpp
 static void System::Console::WriteLine(const char_t *value)
@@ -127,7 +127,7 @@ static void System::Console::WriteLine(const char_t *value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const char_t * | سلسلة c-string المراد إخراجها |
+| القيمة | const char_t * | سلسلة c-string المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -137,7 +137,7 @@ static void System::Console::WriteLine(const char_t *value)
 ## Console::WriteLine(const Decimal\&) method
 
 
-يُخرج تمثيل السلسلة لقيمة [Decimal](../../decimal/) متبوعًا بفاصل السطر الحالي إلى تدفق الإخراج القياسي.
+يُخرج تمثيل السلسلة لقيمة [Decimal](../../decimal/) متبوعًا بمحدد السطر الحالي إلى تدفق الإخراج القياسي.
 
 ```cpp
 static void System::Console::WriteLine(const Decimal &value)
@@ -146,7 +146,7 @@ static void System::Console::WriteLine(const Decimal &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const Decimal\& | القيمة المراد إخراجها |
+| القيمة | const Decimal\& | القيمة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -157,7 +157,7 @@ static void System::Console::WriteLine(const Decimal &value)
 ## Console::WriteLine(const Exception\&) method
 
 
-يُخرج تمثيل السلسلة للكائن [Exception](../../exception/) المحدد متبوعًا بفاصل السطر الحالي إلى تدفق الإخراج القياسي.
+يُخرج تمثيل السلسلة للكائن [Exception](../../exception/) المحدد متبوعًا بمحدد السطر الحالي إلى تدفق الإخراج القياسي.
 
 ```cpp
 static void System::Console::WriteLine(const Exception &e)
@@ -177,7 +177,7 @@ static void System::Console::WriteLine(const Exception &e)
 ## Console::WriteLine(const SharedPtr\<T\>\&) method
 
 
-يُخرج التمثيل النصي للكائن المحدد متبوعًا بفاصل السطر الحالي إلى تدفق الإخراج القياسي.
+يُخرج تمثيل السلسلة للكائن المحدد متبوعًا بفاصل السطر الحالي إلى تدفق الإخراج القياسي.
 
 ```cpp
 template<class T> static void System::Console::WriteLine(const SharedPtr<T> &object)
@@ -215,7 +215,7 @@ template<class...> static void System::Console::WriteLine(const String &format, 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | صيغة | const String\& | تنسيق السلسلة |
-| args | Args\\&&... | القيم المراد إخراجها |
+| args | Args\&&... | القيم المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -235,7 +235,7 @@ static void System::Console::WriteLine(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | كائن السلسلة المراد إخراجه |
+| القيمة | const String\& | كائن السلسلة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -246,7 +246,7 @@ static void System::Console::WriteLine(const String &value)
 ## Console::WriteLine(const TypeInfo\&) method
 
 
-يُخرج تمثيل السلسلة لقيمة [TypeInfo](../../typeinfo/) متبوعًا بفاصل السطر الحالي إلى تدفق الإخراج القياسي.
+يُخرج تمثيل السلسلة لقيمة [TypeInfo](../../typeinfo/) متبوعًا بمحدد السطر الحالي إلى تدفق الإخراج القياسي.
 
 ```cpp
 static void System::Console::WriteLine(const TypeInfo &value)
@@ -255,7 +255,7 @@ static void System::Console::WriteLine(const TypeInfo &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const TypeInfo\& | القيمة المراد إخراجها |
+| القيمة | const TypeInfo\& | القيمة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -266,7 +266,7 @@ static void System::Console::WriteLine(const TypeInfo &value)
 ## Console::WriteLine(double) method
 
 
-يُخرج التمثيل النصي لقيمة عدد عائم مزدوج الدقة متبوعًا بفاصل السطر الحالي إلى تدفق الإخراج القياسي.
+يُخرج تمثيل السلسلة لقيمة عدد عائم مزدوج الدقة متبوعًا بفاصل السطر الحالي إلى تدفق الإخراج القياسي.
 
 ```cpp
 static void System::Console::WriteLine(double value)
@@ -275,7 +275,7 @@ static void System::Console::WriteLine(double value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | double | القيمة المراد إخراجها |
+| القيمة | double | القيمة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -285,7 +285,7 @@ static void System::Console::WriteLine(double value)
 ## Console::WriteLine(float) method
 
 
-يُخرج التمثيل النصي لقيمة عدد عائم أحادي الدقة متبوعًا بفاصل السطر الحالي إلى تدفق الإخراج القياسي.
+يُخرج تمثيل السلسلة لقيمة عدد عائم أحادي الدقة متبوعًا بفاصل السطر الحالي إلى تدفق الإخراج القياسي.
 
 ```cpp
 static void System::Console::WriteLine(float value)
@@ -294,7 +294,7 @@ static void System::Console::WriteLine(float value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | float | القيمة المراد إخراجها |
+| القيمة | float | القيمة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -304,7 +304,7 @@ static void System::Console::WriteLine(float value)
 ## Console::WriteLine(int32_t) method
 
 
-يُخرج التمثيل النصي لقيمة عدد صحيح 32‑بت متبوعًا بفاصل السطر الحالي إلى تدفق الإخراج القياسي.
+يُخرج تمثيل السلسلة لقيمة عدد صحيح 32 بت متبوعًا بفاصل السطر الحالي إلى تدفق الإخراج القياسي.
 
 ```cpp
 static void System::Console::WriteLine(int32_t value)
@@ -313,7 +313,7 @@ static void System::Console::WriteLine(int32_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int32_t | القيمة المراد إخراجها |
+| القيمة | int32_t | القيمة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -323,7 +323,7 @@ static void System::Console::WriteLine(int32_t value)
 ## Console::WriteLine(int64_t) method
 
 
-يُخرج التمثيل النصي لقيمة عدد صحيح 64‑بت متبوعًا بفاصل السطر الحالي إلى تدفق الإخراج القياسي.
+يُخرج تمثيل السلسلة لقيمة عدد صحيح 64 بت متبوعًا بفاصل السطر الحالي إلى تدفق الإخراج القياسي.
 
 ```cpp
 static void System::Console::WriteLine(int64_t value)
@@ -332,7 +332,7 @@ static void System::Console::WriteLine(int64_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int64_t | القيمة المراد إخراجها |
+| القيمة | int64_t | القيمة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -342,7 +342,7 @@ static void System::Console::WriteLine(int64_t value)
 ## Console::WriteLine(uint32_t) method
 
 
-يُخرج تمثيل السلسلة لقيمة عدد صحيح غير موقع 32-بت متبوعًا بفاصل السطر الحالي إلى تدفق الإخراج القياسي.
+يُخرج تمثيل السلسلة للقيمة الصحيحة غير الموقعة ذات 32 بت متبوعًا بفاصل السطر الحالي إلى تدفق الإخراج القياسي.
 
 ```cpp
 static void System::Console::WriteLine(uint32_t value)
@@ -351,7 +351,7 @@ static void System::Console::WriteLine(uint32_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | uint32_t | القيمة المراد إخراجها |
+| القيمة | uint32_t | القيمة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -361,7 +361,7 @@ static void System::Console::WriteLine(uint32_t value)
 ## Console::WriteLine(uint64_t) method
 
 
-يُخرج تمثيل السلسلة لقيمة عدد صحيح غير موقع 64-بت متبوعًا بفاصل السطر الحالي إلى تدفق الإخراج القياسي.
+يُخرج تمثيل السلسلة للقيمة الصحيحة غير الموقعة ذات 64 بت متبوعًا بفاصل السطر الحالي إلى تدفق الإخراج القياسي.
 
 ```cpp
 static void System::Console::WriteLine(uint64_t value)
@@ -370,7 +370,7 @@ static void System::Console::WriteLine(uint64_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | uint64_t | القيمة المراد إخراجها |
+| القيمة | uint64_t | القيمة المراد إخراجها |
 
 ## انظر أيضًا
 

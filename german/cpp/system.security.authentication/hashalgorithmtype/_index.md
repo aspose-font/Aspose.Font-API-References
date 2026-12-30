@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Authentication::HashAlgorithmType enum"
+title: "System::Security::Authentication::HashAlgorithmType-Enum"
 linktitle: "HashAlgorithmType"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Authentication::HashAlgorithmType enum. Enumeriert die Hash-Algorithmen in C++."
+description: "System::Security::Authentication::HashAlgorithmType-Enum. Enumeriert die Hash-Algorithmen in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.security.authentication/hashalgorithmtype/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.authentication/hashalgorithmtype/
 ## HashAlgorithmType enum
 
 
-Enumeriert die Hash-Algorithmen.
+Enumeriert die Hash‑Algorithmen.
 
 ```cpp
 enum class HashAlgorithmType
@@ -20,9 +20,9 @@ enum class HashAlgorithmType
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Keine | 0 | Kein Hash-Algorithmus wird verwendet. |
+| None | 0 | Es wird kein Hash-Algorithmus verwendet. |
 | Md5 | 32771 | Der Message-Digest-5-Hash-Algorithmus. |
-| Sha1 | 32772 | Der Secure-Hash-Algorithmus 1. |
+| Sha1 | 32772 | Der Secure Hash Algorithm 1. |
 
 ## Siehe auch
 

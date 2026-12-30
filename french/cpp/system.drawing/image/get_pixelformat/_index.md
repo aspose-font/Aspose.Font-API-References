@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/image/get_pixelformat/
 ## Image::get_PixelFormat method
 
 
-Renvoie le format de pixel de l'image représentée par l'objet actuel.
+Renvoie le format de pixel de l’image représentée par l’objet actuel.
 
 ```cpp
 virtual Imaging::PixelFormat System::Drawing::Image::get_PixelFormat() const =0

@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlwritersettings/get_conformancelevel/
 ## XmlWriterSettings::get_ConformanceLevel method
 
 
-Renvoie le niveau de conformité que l’écrivain XML vérifie dans la sortie XML.
+Renvoie le niveau de conformité que l'écrivain XML vérifie dans la sortie XML.
 
 ```cpp
 System::Xml::ConformanceLevel System::Xml::XmlWriterSettings::get_ConformanceLevel()

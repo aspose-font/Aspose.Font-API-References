@@ -1,8 +1,8 @@
 ---
-title: "System::Resources::ResourceManager::GetObject__ метод"
+title: "Метод System::Resources::ResourceManager::GetObject__"
 linktitle: "GetObject__"
 second_title: "Aspose.Font для C++"
-description: "System::Resources::ResourceManager::GetObject__ метод. Получает объект из ресурса. Имя не GetObject(), чтобы обойти проблему с определением GetObjectA в C++."
+description: "Метод System::Resources::ResourceManager::GetObject__. Получает объект из ресурса. Имя не GetObject(), чтобы обойти проблему определения GetObjectA в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.resources/resourcemanager/getobject__/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.resources/resourcemanager/getobject__/
 ## ResourceManager::GetObject__(String) method
 
 
-Получает объект из ресурса. Имя не GetObject(), чтобы обойти проблему с определением GetObjectA.
+Получает объект из ресурса. Имя не GetObject(), чтобы обойти проблему определения GetObjectA.
 
 ```cpp
 virtual SharedPtr<Object> System::Resources::ResourceManager::GetObject__(String name)
@@ -19,7 +19,7 @@ virtual SharedPtr<Object> System::Resources::ResourceManager::GetObject__(String
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя ресурса. |
+| name | Строка | Имя ресурса. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ virtual SharedPtr<Object> System::Resources::ResourceManager::GetObject__(String
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [ResourceManager](../)
 * Namespace [System::Resources](../../)
@@ -36,7 +35,7 @@ virtual SharedPtr<Object> System::Resources::ResourceManager::GetObject__(String
 ## ResourceManager::GetObject__(String, SharedPtr\<System::Globalization::CultureInfo\>) method
 
 
-Получает объект из ресурса. Имя не GetObject(), чтобы обойти проблему с определением GetObjectA.
+Получает объект из ресурса. Имя не GetObject(), чтобы обойти проблему определения GetObjectA.
 
 ```cpp
 virtual SharedPtr<Object> System::Resources::ResourceManager::GetObject__(String name, SharedPtr<System::Globalization::CultureInfo> culture)
@@ -45,7 +44,7 @@ virtual SharedPtr<Object> System::Resources::ResourceManager::GetObject__(String
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя ресурса. |
+| name | Строка | Имя ресурса. |
 | культура | SharedPtr\<System::Globalization::CultureInfo\> | Культура, используемая при декодировании имён. |
 
 ### ReturnValue
@@ -55,7 +54,6 @@ virtual SharedPtr<Object> System::Resources::ResourceManager::GetObject__(String
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [ResourceManager](../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWriter::LookupPrefix Methode"
+title: "System::Xml::XmlWriter::LookupPrefix‑Methode"
 linktitle: "LookupPrefix"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlWriter::LookupPrefix Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, gibt sie das dem Namespace‑URI im aktuellen Namensbereich am nächsten kommende Präfix in C++ zurück."
+description: "System::Xml::XmlWriter::LookupPrefix‑Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, gibt sie das dem aktuellen Namespace‑Scope am nächsten liegende Präfix für den Namespace‑URI in C++ zurück."
 type: docs
 weight: 800
 url: /de/cpp/system.xml/xmlwriter/lookupprefix/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlwriter/lookupprefix/
 ## XmlWriter::LookupPrefix method
 
 
-Wenn in einer abgeleiteten Klasse überschrieben, gibt das dem aktuellen Namensraum‑Bereich für die Namensraum‑URI nächstgelegene Präfix zurück.
+Wenn in einer abgeleiteten Klasse überschrieben, gibt es das nächstgelegene Präfix zurück, das im aktuellen Namensraum‑Bereich für die Namespace‑URI definiert ist.
 
 ```cpp
 virtual String System::Xml::XmlWriter::LookupPrefix(String ns)=0
@@ -23,7 +23,7 @@ virtual String System::Xml::XmlWriter::LookupPrefix(String ns)=0
 
 ### ReturnValue
 
-Das passende Präfix oder **nullptr**, falls im aktuellen Gültigkeitsbereich kein passender Namespace‑URI gefunden wird.
+Das passende Präfix oder **nullptr**, falls im aktuellen Scope kein passender Namespace‑URI gefunden wird.
 
 ## Siehe auch
 

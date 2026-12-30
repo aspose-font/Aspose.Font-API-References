@@ -19,7 +19,7 @@ int32_t System::Net::HttpWebRequest::get_Timeout() override
 
 ### ReturnValue
 
-Una quantità di tempo in millisecondi dopo la quale la richiesta scadrà.
+Una quantità di tempo in millisecondi dopo il quale la richiesta scadrà.
 
 ## Vedi anche
 

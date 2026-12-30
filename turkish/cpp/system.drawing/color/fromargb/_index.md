@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::FromArgb metodu"
+title: "System::Drawing::Color::FromArgb yöntemi"
 linktitle: "FromArgb"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::FromArgb metodu. C++'da belirtilen rengi temsil eden bir Color sınıfı örneği oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::FromArgb yöntemi. Belirtilen rengi temsil eden Color sınıfının bir örneğini C++ içinde oluşturur."
 type: docs
 weight: 1900
 url: /tr/cpp/system.drawing/color/fromargb/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/color/fromargb/
 ## Color::FromArgb(int, Color) method
 
 
-Belirtilen rengi temsil eden bir [Color](../) sınıfı örneği oluşturur.
+Belirtilen rengi temsil eden [Color](../) sınıfının bir örneğini oluşturur.
 
 ```cpp
 static Color System::Drawing::Color::FromArgb(int alpha, Color base_color)
@@ -19,8 +19,8 @@ static Color System::Drawing::Color::FromArgb(int alpha, Color base_color)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| alpha | int | Rengin alfa bileşeninin bir değeri. |
-| base_color | Color | Oluşturulan nesnenin temsil edeceği rengin kırmızı, yeşil ve mavi bileşenlerini temsil eden bir [Color](../) nesnesi örneği. |
+| alpha | int | Rengin alfa bileşeninin bir değeri |
+| base_color | Color | Oluşturulan nesnenin temsil edeceği rengin kırmızı, yeşil ve mavi bileşenlerini temsil eden bir [Color](../) nesnesi örneği |
 
 ### ReturnValue
 
@@ -29,13 +29,12 @@ Belirtilen rengi temsil eden bir nesne.
 ## Ayrıca Bakınız
 
 * Class [Color](../)
-* Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Color::FromArgb(int, int, int, int) method
 
 
-Belirtilen rengi temsil eden bir [Color](../) sınıfı örneği oluşturur.
+Belirtilen rengi temsil eden [Color](../) sınıfının bir örneğini oluşturur.
 
 ```cpp
 static Color System::Drawing::Color::FromArgb(int alpha, int red, int green, int blue)
@@ -44,8 +43,8 @@ static Color System::Drawing::Color::FromArgb(int alpha, int red, int green, int
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| alpha | int | Rengin alfa bileşeninin bir değeri. |
-| kırmızı | int | Renkin kırmızı bileşeninin bir değeri |
+| alpha | int | Rengin alfa bileşeninin bir değeri |
+| red | int | Renkin kırmızı bileşeninin bir değeri |
 | yeşil | int | Renkin yeşil bileşeninin bir değeri |
 | mavi | int | Renkin mavi bileşeninin bir değeri |
 
@@ -56,13 +55,12 @@ Belirtilen rengi temsil eden bir nesne.
 ## Ayrıca Bakınız
 
 * Class [Color](../)
-* Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Color::FromArgb(int) method
 
 
-Belirtilen rengi temsil eden bir [Color](../) sınıfı örneği oluşturur.
+Belirtilen rengi temsil eden [Color](../) sınıfının bir örneğini oluşturur.
 
 ```cpp
 static Color System::Drawing::Color::FromArgb(int argb)
@@ -71,7 +69,7 @@ static Color System::Drawing::Color::FromArgb(int argb)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| argb | int | Oluşturulan nesne tarafından temsil edilecek rengin 32 bitlik ARGB değeri |
+| argb | int | Oluşturulan nesne tarafından temsil edilecek rengin 32 bit ARGB değeri |
 
 ### ReturnValue
 
@@ -79,7 +77,6 @@ Belirtilen rengi temsil eden bir nesne.
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -95,7 +92,7 @@ static Color System::Drawing::Color::FromArgb(int red, int green, int blue)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| kırmızı | int | Renkin kırmızı bileşeninin bir değeri |
+| red | int | Renkin kırmızı bileşeninin bir değeri |
 | yeşil | int | Renkin yeşil bileşeninin bir değeri |
 | mavi | int | Renkin mavi bileşeninin bir değeri |
 
@@ -105,7 +102,6 @@ Belirtilen rengi temsil eden bir nesne.
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

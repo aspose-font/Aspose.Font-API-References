@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::get_ValueAsDateTime Methode"
+title: "System::Xml::XPath::XPathNavigator::get_ValueAsDateTime-Methode"
 linktitle: "get_ValueAsDateTime"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::get_ValueAsDateTime Methode. Gibt den aktuellen Knotenwert als DateTime in C++ zurück."
+description: "System::Xml::XPath::XPathNavigator::get_ValueAsDateTime-Methode. Gibt den Wert des aktuellen Knoten''s als DateTime in C++ zurück."
 type: docs
 weight: 3100
 url: /de/cpp/system.xml.xpath/xpathnavigator/get_valueasdatetime/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathnavigator/get_valueasdatetime/
 ## XPathNavigator::get_ValueAsDateTime method
 
 
-Gibt den aktuellen Knotenwert als [DateTime](../../../system/datetime/) zurück.
+Gibt den Wert des aktuellen Knotens als [DateTime](../../../system/datetime/) zurück.
 
 ```cpp
 DateTime System::Xml::XPath::XPathNavigator::get_ValueAsDateTime() override
@@ -19,7 +19,7 @@ DateTime System::Xml::XPath::XPathNavigator::get_ValueAsDateTime() override
 
 ### ReturnValue
 
-Der aktuelle Knotenwert als [DateTime](../../../system/datetime/).
+Der Wert des aktuellen Knotens als [DateTime](../../../system/datetime/).
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::GetHashCode метод"
+title: "Метод System::TimeZoneInfo::GetHashCode"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font для C++"
-description: "Метод System::TimeZoneInfo::GetHashCode. Аналог метода C# Object.GetHashCode(). Позволяет хешировать пользовательские объекты в C++."
+description: "Метод System::TimeZoneInfo::GetHashCode. Аналог метода C# Object.GetHashCode(). Позволяет выполнять хеширование пользовательских объектов в C++."
 type: docs
 weight: 2300
 url: /ru/cpp/system/timezoneinfo/gethashcode/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/timezoneinfo/gethashcode/
 ## TimeZoneInfo::GetHashCode method
 
 
-Аналог метода C# [Object.GetHashCode()](../../object/gethashcode/). Позволяет хешировать пользовательские объекты.
+Аналог метода C# [Object.GetHashCode()](../../object/gethashcode/). Позволяет выполнять хеширование пользовательских объектов.
 
 ```cpp
 int System::TimeZoneInfo::GetHashCode() const override

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::AppendAllText method"
+title: "System::IO::File::AppendAllText méthode"
 linktitle: "AppendAllText"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::File::AppendAllText method. Ajoute la chaîne spécifiée au fichier spécifié en utilisant l'encodage spécifié en C++."
+description: "System::IO::File::AppendAllText méthode. Ajoute la chaîne spécifiée au fichier spécifié en utilisant le codage spécifié en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.io/file/appendalltext/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/file/appendalltext/
 ## File::AppendAllText method
 
 
-Ajoute la chaîne spécifiée au fichier spécifié en utilisant l'encodage spécifié.
+Ajoute la chaîne spécifiée au fichier spécifié en utilisant le codage spécifié.
 
 ```cpp
 static void System::IO::File::AppendAllText(const String &path, const String &contents, const EncodingPtr &encoding=Text::Encoding::get_UTF8Unmarked())
@@ -21,7 +21,7 @@ static void System::IO::File::AppendAllText(const String &path, const String &co
 | --- | --- | --- |
 | chemin | const String\& | Le chemin du fichier auquel ajouter la chaîne |
 | contenu | const String\& | La chaîne à écrire dans le fichier |
-| encoding | const EncodingPtr\& | L'encodage de caractères à utiliser |
+| encoding | const EncodingPtr\& | Le codage des caractères à utiliser |
 
 ## Voir aussi
 

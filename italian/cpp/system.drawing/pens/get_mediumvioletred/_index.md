@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Pens::get_MediumVioletRed"
+title: "System::Drawing::Pens::get_MediumVioletRed metodo"
 linktitle: "get_MediumVioletRed"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Pens::get_MediumVioletRed. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFC71585 in C++."
+description: "System::Drawing::Pens::get_MediumVioletRed metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFC71585 in C++."
 type: docs
 weight: 9000
 url: /it/cpp/system.drawing/pens/get_mediumvioletred/

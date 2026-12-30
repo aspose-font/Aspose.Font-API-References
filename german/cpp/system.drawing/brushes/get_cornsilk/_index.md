@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_cornsilk/
 ## Brushes::get_Cornsilk method
 
 
-Gibt die Volltonfarbe zurück, deren hexadezimaler Wert #FFFFF8DC ist.
+Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFFFF8DC ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Cornsilk()

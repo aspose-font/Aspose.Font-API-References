@@ -40,8 +40,8 @@ class TransformationMatrix : public System::ICloneable
 | [TransformationMatrix](./transformationmatrix/)() | Создаёт стандартную матрицу преобразования 1 к 1: [ A B C D TX TY ] = [ 1, 0, 0, 1, 0, 0]. |
 | [TransformationMatrix](./transformationmatrix/)(const System::ArrayPtr\<double\>\&) | Принимает матрицу преобразования со следующим представлением массива: [ A B C D TX TY ]. |
 | [TransformationMatrix](./transformationmatrix/)(double, double, double, double, double, double) | Создаёт матрицу преобразования [ A B C D TX TY ]. |
-| [UnScale](./unscale/)(double, double, double\&, double\&) | Обратно масштабирует x1 и y1 и возвращает x и y до матрицы преобразования. |
-| [UnTransform](./untransform/)(double, double, double\&, double\&) | Обратно преобразует x1 и y1 и возвращает x и y до матрицы преобразования. |
+| [UnScale](./unscale/)(double, double, double\&, double\&) | Обратно масштабирует x1 и y1 и возвращает x и y до применения матрицы преобразования. |
+| [UnTransform](./untransform/)(double, double, double\&, double\&) | Обратно преобразует x1 и y1 и возвращает x и y до применения матрицы преобразования. |
 ## Примечания
 
 

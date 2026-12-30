@@ -1,7 +1,7 @@
 ---
 title: "StringIndexDataProvider.RemoveString"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "StringIndexDataProvider طريقة. تزيل السلسلة من بنية CFF String Index في الفهرس المحدد"
+description: "طريقة StringIndexDataProvider. تزيل السلسلة من بنية CFF String Index في الفهرس المحدد"
 type: docs
 weight: 60
 url: /ar/net/aspose.font.cffdataproviders/stringindexdataprovider/removestring/
@@ -16,9 +16,9 @@ public abstract void RemoveString(int index)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| فهرس | Int32 | فهرس السلسلة، الفهرس يعني رقمًا ترتيبيًا في بنية CFF INDEX، وليس SID |
+| فهرس | Int32 | فهرس السلسلة، الفهرس يعني رقم ترتيبي في بنية CFF INDEX، وليس SID |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [StringIndexDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

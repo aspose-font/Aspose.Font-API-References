@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SymmetricAlgorithm::Create طريقة"
+title: "طريقة System::Security::Cryptography::SymmetricAlgorithm::Create"
 linktitle: "Create"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::Create طريقة. ينشئ مثيل الخوارزمية في C++."
+description: "طريقة System::Security::Cryptography::SymmetricAlgorithm::Create. ينشئ نسخة من الخوارزمية في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.security.cryptography/symmetricalgorithm/create/
@@ -19,7 +19,7 @@ static SharedPtr<SymmetricAlgorithm> System::Security::Cryptography::SymmetricAl
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| algName | const String\& | يجب أن يكون "Rijndael" أو "TripleDES" أو "RC2". |
+| algName | const String\& | يجب أن تكون "Rijndael" أو "TripleDES" أو "RC2". |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ static SharedPtr<SymmetricAlgorithm> System::Security::Cryptography::SymmetricAl
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SymmetricAlgorithm](../)
 * Class [String](../../../system/string/)
 * Class [SymmetricAlgorithm](../)
 * Namespace [System::Security::Cryptography](../../)

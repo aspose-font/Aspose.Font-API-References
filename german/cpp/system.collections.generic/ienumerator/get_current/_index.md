@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IEnumerator::get_Current Methode"
+title: "System::Collections::Generic::IEnumerator::get_Current-Methode"
 linktitle: "get_Current"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::IEnumerator::get_Current Methode. Gibt das aktuelle Element in C++ zurück."
+description: "System::Collections::Generic::IEnumerator::get_Current-Methode. Gibt das aktuelle Element in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/system.collections.generic/ienumerator/get_current/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/ienumerator/get_current/
 ## IEnumerator::get_Current method
 
 
-Gibt das aktuelle Element zurück.
+Liest das aktuelle Element.
 
 ```cpp
 virtual MakeConstRef_t<T> System::Collections::Generic::IEnumerator<T>::get_Current() const =0
@@ -19,7 +19,7 @@ virtual MakeConstRef_t<T> System::Collections::Generic::IEnumerator<T>::get_Curr
 
 ### ReturnValue
 
-Kopie des derzeit referenzierten Elements.
+Kopie des aktuell referenzierten Elements.
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::String::IsNull метод"
+title: "Метод System::String::IsNull"
 linktitle: "IsNull"
 second_title: "Aspose.Font для C++"
-description: "System::String::IsNull метод. Проверяет, считается ли строка null. Строка считается null только если она создана через конструктор String(), перемещена, скопирована или присвоена из null-строки, либо был вызван метод reset() в C++."
+description: "Метод System::String::IsNull. Проверяет, считается ли строка null. Строка считается null только если она создана через конструктор String(), перемещена, скопирована или присвоена из null‑строки, либо был вызван метод reset() в C++."
 type: docs
 weight: 2200
 url: /ru/cpp/system/string/isnull/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/string/isnull/
 ## String::IsNull method
 
 
-Проверяет, считается ли строка null. [String](../) считается null только если она создана через конструктор [String()](../string/), перемещена, скопирована или присвоена из null-строки, либо был вызван метод [reset()](../reset/).
+Проверяет, считается ли строка null. [String](../) считается null только если она создана через конструктор [String()](../string/), перемещена, скопирована или присвоена из null‑строки, либо был вызван метод [reset()](../reset/).
 
 ```cpp
 bool System::String::IsNull() const

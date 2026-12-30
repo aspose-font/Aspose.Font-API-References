@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::PathData::set_Points метод"
 linktitle: "set_Points"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Drawing2D::PathData::set_Points метод. Устанавливает массив, содержащий точки, образующие путь в C++."
+description: "System::Drawing::Drawing2D::PathData::set_Points метод. Устанавливает массив, содержащий точки, образующие путь, в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.drawing.drawing2d/pathdata/set_points/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/pathdata/set_points/
 ## PathData::set_Points method
 
 
-Устанавливает массив, содержащий точки, образующие путь.
+Устанавливает массив, содержащий точки, составляющие путь.
 
 ```cpp
 void System::Drawing::Drawing2D::PathData::set_Points(const ArrayPtr<PointF> &value)
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::PathData::set_Points(const ArrayPtr<PointF> &va
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const ArrayPtr\<PointF\>\& | Массив для установки |
+| value | const ArrayPtr\<PointF\>\& | Массив для установки |
 
 ## См. также
 

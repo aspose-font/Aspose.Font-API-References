@@ -4,7 +4,7 @@ linktitle: "EncodingPtr"
 second_title: "Aspose.Font per C++"
 description: "System::EncodingPtr typedef. Un alias per un puntatore intelligente che punta a un'istanza della classe System::Text::Encoding in C++."
 type: docs
-weight: 11200
+weight: 12400
 url: /it/cpp/system/encodingptr/
 ---
 ## EncodingPtr typedef

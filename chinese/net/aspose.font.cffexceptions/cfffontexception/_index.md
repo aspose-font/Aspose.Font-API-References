@@ -8,7 +8,7 @@ url: /zh/net/aspose.font.cffexceptions/cfffontexception/
 ---
 ## CffFontException class
 
-表示针对 CFF 格式字体的通用处理相关异常。
+表示 CFF 格式字体的通用处理相关异常。
 
 ```csharp
 public class CffFontException : FontException
@@ -23,7 +23,7 @@ public class CffFontException : FontException
 | [CffFontException](cfffontexception/#constructor_1)(SerializationInfo, StreamingContext) | 初始化新的 `CffFontException` 对象。 |
 | [CffFontException](cfffontexception/#constructor_3)(string, Exception) | 初始化新的 `CffFontException` 对象。 |
 
-### 另见
+### 另请参阅
 
 * class [FontException](../../aspose.font.exceptions/fontexception/)
 * namespace [Aspose.Font.CffExceptions](../../aspose.font.cffexceptions/)

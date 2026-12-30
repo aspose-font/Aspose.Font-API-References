@@ -20,7 +20,7 @@ virtual int System::Globalization::Calendar::GetWeekOfYear(DateTime time, Calend
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | tempo | DateTime | Tempo e data da cui estrarre i dati. |
-| regola | CalendarWeekRule | Determina come stabilire la prima settimana dell'anno. |
+| regola | CalendarWeekRule | Determina come determinare la prima settimana dell'anno. |
 | first_day_of_week | DayOfWeek | Determina il primo giorno della settimana. |
 
 ### ReturnValue

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Region::Region costruttore"
-linktitle: "Region"
+title: "Costruttore System::Drawing::Region::Region"
+linktitle: "Regione"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Region::Region costruttore. Crea una nuova istanza della classe Region in C++."
+description: "Costruttore System::Drawing::Region::Region. Crea una nuova istanza della classe Region in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.drawing/region/region/

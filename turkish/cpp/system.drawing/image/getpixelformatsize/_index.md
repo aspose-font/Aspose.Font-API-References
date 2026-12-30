@@ -1,10 +1,10 @@
 ---
-title: "System::Drawing::Image::GetPixelFormatSize yöntemi"
+title: "System::Drawing::Image::GetPixelFormatSize metodu"
 linktitle: "GetPixelFormatSize"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Image::GetPixelFormatSize yöntemi. Belirtilen piksel formatında renk derinliğini temsil etmek için kullanılan bit sayısını C++'da döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Image::GetPixelFormatSize metodu. Belirtilen piksel formatında renk derinliğini temsil etmek için kullanılan bit sayısını C++'da döndürür."
 type: docs
-weight: 3000
+weight: 3200
 url: /tr/cpp/system.drawing/image/getpixelformatsize/
 ---
 ## Image::GetPixelFormatSize method

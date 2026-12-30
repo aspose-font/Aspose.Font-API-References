@@ -19,7 +19,7 @@ System::Collections::Generic::ListPtr<T>::ListPtr(const SharedPtr<List<T>> &obj)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | const SharedPtr\<List\<T\>\>\& | [List](../../list/) для указания на. |
+| obj | const SharedPtr\<List\<T\>\>\& | [List](../../list/) для указания. |
 
 ## См. также
 

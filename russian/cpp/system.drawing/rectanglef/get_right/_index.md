@@ -2,7 +2,7 @@
 title: "System::Drawing::RectangleF::get_Right метод"
 linktitle: "get_Right"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::RectangleF::get_Right метод. Возвращает координату X правого края прямоугольника, представленного текущим объектом в C++."
+description: "System::Drawing::RectangleF::get_Right метод. Возвращает координату X правой границы прямоугольника, представленного текущим объектом, в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.drawing/rectanglef/get_right/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/rectanglef/get_right/
 ## RectangleF::get_Right method
 
 
-Возвращает координату X правой стороны прямоугольника, представленного текущим объектом.
+Возвращает координату X правой границы прямоугольника, представленного текущим объектом.
 
 ```cpp
 float System::Drawing::RectangleF::get_Right() const

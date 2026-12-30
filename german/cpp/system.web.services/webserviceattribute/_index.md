@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceAttribute Klasse"
+title: "System::Web::Services::WebServiceAttribute class"
 linktitle: "WebServiceAttribute"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::WebServiceAttribute Klasse. Fügt zusätzliche Informationen zum XML-Webdienst hinzu. Objekte dieser Klasse sollten nur mit der Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Web::Services::WebServiceAttribute class. Fügt zusätzliche Informationen zum XML-Webservice hinzu. Objekte dieser Klasse sollten nur mit der Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Umwickeln Sie diese Klasse stets mit einem System::SmartPtr-Zeiger und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
 weight: 300
 url: /de/cpp/system.web.services/webserviceattribute/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services/webserviceattribute/
 ## WebServiceAttribute class
 
 
-Fügt zusätzliche Informationen zum XML [Web](../../system.web/) Dienst hinzu. Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
+Fügt zusätzliche Informationen zum XML [Web](../../system.web/) Service hinzu. Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Umwickeln Sie diese Klasse stets mit einem [System::SmartPtr](../../system/smartptr/) Zeiger und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ```cpp
 class WebServiceAttribute : public System::Attribute
@@ -20,13 +20,13 @@ class WebServiceAttribute : public System::Attribute
 
 | Methode | Beschreibung |
 | --- | --- |
-| [get_Description](./get_description/)() | Gibt eine Nachricht zurück, die die XML [Web](../../system.web/) Dienstbeschreibung enthält. |
-| [get_Name](./get_name/)() | Gibt den Namen des XML [Web](../../system.web/) Dienstes zurück. |
-| [get_Namespace](./get_namespace/)() | Gibt den Standard-Namespace zurück, der für den XML [Web](../../system.web/) Dienst verwendet werden soll. |
-| [set_Description](./set_description/)(String) | Setzt eine Nachricht, die die XML [Web](../../system.web/) Dienstbeschreibung enthält. |
-| [set_Name](./set_name/)(String) | Setzt den Namen des XML [Web](../../system.web/) Dienstes. |
-| [set_Namespace](./set_namespace/)(String) | Setzt den Standard-Namespace, der für den XML [Web](../../system.web/) Dienst verwendet werden soll. |
-| [WebServiceAttribute](./webserviceattribute/)() | Erstellt eine neue Instanz. |
+| [get_Description](./get_description/)() | Ruft eine Nachricht ab, die die XML [Web](../../system.web/) Servicebeschreibung enthält. |
+| [get_Name](./get_name/)() | Ruft den Namen des XML [Web](../../system.web/) Services ab. |
+| [get_Namespace](./get_namespace/)() | Liefert den Standard-Namespace, der für den XML [Web](../../system.web/) Dienst verwendet wird. |
+| [set_Description](./set_description/)(String) | Legt eine Nachricht fest, die die Beschreibung des XML [Web](../../system.web/) Dienstes enthält. |
+| [set_Name](./set_name/)(String) | Legt den Namen des XML [Web](../../system.web/) Dienstes fest. |
+| [set_Namespace](./set_namespace/)(String) | Legt den Standard-Namespace fest, der für den XML [Web](../../system.web/) Dienst verwendet wird. |
+| [WebServiceAttribute](./webserviceattribute/)() | Konstruiert eine neue Instanz. |
 ## Felder
 
 | Feld | Beschreibung |

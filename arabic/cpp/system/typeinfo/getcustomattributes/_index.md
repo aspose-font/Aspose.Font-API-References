@@ -4,13 +4,13 @@ linktitle: "GetCustomAttributes"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::TypeInfo::GetCustomAttributes. تُرجع مصفوفة تحتوي على كائنات تمثل جميع السمات المخصصة المطبقة على النوع في C++."
 type: docs
-weight: 3100
+weight: 3300
 url: /ar/cpp/system/typeinfo/getcustomattributes/
 ---
 ## TypeInfo::GetCustomAttributes() const method
 
 
-يرجع مصفوفة تحتوي على كائنات تمثل جميع السمات المخصصة المطبقة على النوع.
+يعيد مصفوفة تحتوي على كائنات تمثل جميع السمات المخصصة المطبقة على النوع.
 
 ```cpp
 ArrayPtr<ObjectPtr> System::TypeInfo::GetCustomAttributes() const
@@ -19,14 +19,13 @@ ArrayPtr<ObjectPtr> System::TypeInfo::GetCustomAttributes() const
 ## انظر أيضًا
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [SmartPtr](../../smartptr/)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TypeInfo::GetCustomAttributes(const TypeInfo\&, bool) const method
 
 
-يرجع مصفوفة تحتوي على كائنات تمثل السمات المحددة المطبقة على النوع.
+يعيد مصفوفة تحتوي على كائنات تمثل السمات المحددة المطبقة على النوع.
 
 ```cpp
 ArrayPtr<ObjectPtr> System::TypeInfo::GetCustomAttributes(const TypeInfo &attributeType, bool inherit) const
@@ -41,8 +40,6 @@ ArrayPtr<ObjectPtr> System::TypeInfo::GetCustomAttributes(const TypeInfo &attrib
 ## انظر أيضًا
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [SmartPtr](../../smartptr/)
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

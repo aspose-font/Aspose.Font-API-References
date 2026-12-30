@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaPatternFacet::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaPatternFacet::Ptr typedef. Ein Alias für einen Shared-Pointer auf eine Instanz dieser Klasse in C++."
+description: "System::Xml::Schema::XmlSchemaPatternFacet::Ptr typedef. Ein Alias für einen Shared Pointer zu einer Instanz dieser Klasse in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.xml.schema/xmlschemapatternfacet/ptr/
@@ -13,7 +13,7 @@ url: /de/cpp/system.xml.schema/xmlschemapatternfacet/ptr/
 Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaPatternFacet::Ptr =  SharedPtr<XmlSchemaPatternFacet>
+using System::Xml::Schema::XmlSchemaPatternFacet::Ptr = SharedPtr<XmlSchemaPatternFacet>
 ```
 
 ## Siehe auch

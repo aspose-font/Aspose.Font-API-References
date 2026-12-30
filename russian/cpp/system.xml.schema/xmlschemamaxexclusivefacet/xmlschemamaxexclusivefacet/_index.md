@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaMaxExclusiveFacet::XmlSchemaMaxExclusiveFacet конструктор"
+title: "Конструктор System::Xml::Schema::XmlSchemaMaxExclusiveFacet::XmlSchemaMaxExclusiveFacet"
 linktitle: "XmlSchemaMaxExclusiveFacet"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaMaxExclusiveFacet::XmlSchemaMaxExclusiveFacet конструктор. Инициализирует новый экземпляр класса XmlSchemaMaxExclusiveFacet в C++."
+description: "Конструктор System::Xml::Schema::XmlSchemaMaxExclusiveFacet::XmlSchemaMaxExclusiveFacet. Инициализирует новый экземпляр класса XmlSchemaMaxExclusiveFacet в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml.schema/xmlschemamaxexclusivefacet/xmlschemamaxexclusivefacet/

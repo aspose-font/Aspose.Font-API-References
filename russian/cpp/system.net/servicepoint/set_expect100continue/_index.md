@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/servicepoint/set_expect100continue/
 ## ServicePoint::set_Expect100Continue method
 
 
-Устанавливает значение, указывающее, используется ли поведение 100‑Continue.
+Устанавливает значение, указывающее, используется ли поведение 100-Continue.
 
 ```cpp
 void System::Net::ServicePoint::set_Expect100Continue(bool value)
@@ -19,7 +19,7 @@ void System::Net::ServicePoint::set_Expect100Continue(bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение для установки. |
+| value | bool | Значение для установки. |
 
 ## См. также
 

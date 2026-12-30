@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::GetEnumerator Methode"
+title: "System::Collections::Generic::LinkedList::GetEnumerator-Methode"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::LinkedList::GetEnumerator-Methode. Gibt einen Enumerator zurück, um die aktuelle LinkedList in C++ zu durchlaufen."
+description: "System::Collections::Generic::LinkedList::GetEnumerator-Methode. Gibt einen Enumerator zurück, um durch die aktuelle LinkedList in C++ zu iterieren."
 type: docs
 weight: 2100
 url: /de/cpp/system.collections.generic/linkedlist/getenumerator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/linkedlist/getenumerator/
 ## LinkedList::GetEnumerator method
 
 
-Gibt einen Enumerator zurück, um die aktuelle [LinkedList](../) zu durchlaufen.
+Gibt einen Enumerator zurück, um durch die aktuelle [LinkedList](../) zu iterieren.
 
 ```cpp
 SharedPtr<IEnumerator<T>> System::Collections::Generic::LinkedList<T>::GetEnumerator() override

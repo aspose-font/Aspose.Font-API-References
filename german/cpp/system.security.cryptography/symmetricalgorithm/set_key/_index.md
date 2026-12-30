@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::SymmetricAlgorithm::set_Key Methode"
 linktitle: "set_Key"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::set_Key Methode. Setzt den Schlüssel der kryptografischen Operation in C++."
+description: "System::Security::Cryptography::SymmetricAlgorithm::set_Key Methode. Legt den Schlüssel der kryptografischen Operation in C++ fest."
 type: docs
 weight: 1500
 url: /de/cpp/system.security.cryptography/symmetricalgorithm/set_key/
@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::SymmetricAlgorithm::set_Key(System:
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | System::ArrayPtr\<uint8_t\> | Schlüssel zum Setzen. |
+| Wert | System::ArrayPtr\<uint8_t\> | Zu setzender Schlüssel. |
 
 ## Siehe auch
 

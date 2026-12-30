@@ -2,7 +2,7 @@
 title: "System::IO::TextWriter::WriteLine metodo"
 linktitle: "WriteLine"
 second_title: "Aspose.Font per C++"
-description: "System::IO::TextWriter::WriteLine metodo. Scrive i caratteri terminatore di riga nello stream in C++."
+description: "System::IO::TextWriter::WriteLine metodo. Scrive i caratteri di terminazione di riga nello stream in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.io/textwriter/writeline/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/textwriter/writeline/
 ## TextWriter::WriteLine() method
 
 
-Scrive i caratteri di terminazione di riga nel flusso.
+Scrive i caratteri terminatore di riga nello stream.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine()
@@ -24,7 +24,7 @@ virtual void System::IO::TextWriter::WriteLine()
 ## TextWriter::WriteLine(bool) method
 
 
-Scrive la rappresentazione stringa del valore booleano specificato seguita dai caratteri di terminazione di riga nel flusso.
+Scrive la rappresentazione stringa del valore booleano specificato seguita dai caratteri terminatore di riga nello stream.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(bool value)
@@ -43,7 +43,7 @@ virtual void System::IO::TextWriter::WriteLine(bool value)
 ## TextWriter::WriteLine(char_t) method
 
 
-Scrive il carattere specificato seguito dai caratteri di terminazione di riga nel flusso.
+Scrive il carattere specificato seguito dai caratteri terminatore di riga nello stream.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(char_t value)
@@ -62,7 +62,7 @@ virtual void System::IO::TextWriter::WriteLine(char_t value)
 ## TextWriter::WriteLine(const ArrayPtr\<char_t\>\&) method
 
 
-Scrive tutti i caratteri dall'array specificato, seguiti dai caratteri di terminazione di riga, nel flusso.
+Scrive tutti i caratteri dall'array specificato, seguiti dai caratteri di terminazione di riga, sullo stream.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(const ArrayPtr<char_t> &buffer)
@@ -82,7 +82,7 @@ virtual void System::IO::TextWriter::WriteLine(const ArrayPtr<char_t> &buffer)
 ## TextWriter::WriteLine(const ArrayPtr\<char_t\>\&, int32_t, int32_t) method
 
 
-Scrive l'intervallo specificato di caratteri UTF-16 dall'array di caratteri specificato, seguito dai caratteri di terminazione di riga, nel flusso.
+Scrive l'intervallo specificato di caratteri UTF-16 dall'array di caratteri specificato, seguiti dai caratteri di terminazione di riga, sullo stream.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(const ArrayPtr<char_t> &buffer, int32_t index, int32_t count)
@@ -92,7 +92,7 @@ virtual void System::IO::TextWriter::WriteLine(const ArrayPtr<char_t> &buffer, i
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | buffer | const ArrayPtr\<char_t\>\& | L'array contenente i caratteri da scrivere |
-| indice | int32_t | Un indice basato su zero dell'elemento in **buffer** al quale inizia il sottointervallo da scrivere |
+| indice | int32_t | Un indice basato su 0 dell'elemento in **buffer** al quale inizia il sottointervallo da scrivere |
 | count | int32_t | Il numero di caratteri nel sottointervallo da scrivere; -1 specifica che il sottointervallo termina dove termina l'array **buffer** |
 
 ## Vedi anche
@@ -104,7 +104,7 @@ virtual void System::IO::TextWriter::WriteLine(const ArrayPtr<char_t> &buffer, i
 ## TextWriter::WriteLine(const char_t *) method
 
 
-Scrive la c-string specificata, seguita dai caratteri di terminazione di riga, nel flusso.
+Scrive la c-string specificata, seguita dai caratteri di terminazione di riga, sullo stream.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(const char_t *value)
@@ -113,7 +113,7 @@ virtual void System::IO::TextWriter::WriteLine(const char_t *value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const char_t * | La c-string da scrivere |
+| valore | const char_t * | La c-stringa da scrivere |
 
 ## Vedi anche
 
@@ -123,7 +123,7 @@ virtual void System::IO::TextWriter::WriteLine(const char_t *value)
 ## TextWriter::WriteLine(const SharedPtr\<Object\>\&) method
 
 
-Scrive la rappresentazione stringa dell'oggetto specificato seguita dai caratteri di terminazione di riga nel flusso.
+Scrive la rappresentazione stringa dell'oggetto specificato seguita dai caratteri terminatore di riga nello stream.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(const SharedPtr<Object> &value)
@@ -137,14 +137,13 @@ virtual void System::IO::TextWriter::WriteLine(const SharedPtr<Object> &value)
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TextWriter](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TextWriter::WriteLine(const String\&, const TArgs\&...) method
 
 
-Scrive i valori specificati formattati secondo il formato specificato, seguiti dai caratteri nel flusso.
+Scrive i valori specificati formattati secondo il formato specificato, seguiti dai caratteri di terminazione di riga, sullo stream.
 
 ```cpp
 template<class...> void System::IO::TextWriter::WriteLine(const String &format, const TArgs &... args)
@@ -157,8 +156,8 @@ template<class...> void System::IO::TextWriter::WriteLine(const String &format, 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| formato | const String\& | Il formato della stringa |
-| argomenti | const TArgs\&... | I valori da scrivere |
+| formato | const String\\& | Il formato della stringa |
+| args | const TArgs\&... | I valori da scrivere |
 
 ## Vedi anche
 
@@ -169,7 +168,7 @@ template<class...> void System::IO::TextWriter::WriteLine(const String &format, 
 ## TextWriter::WriteLine(const String\&) method
 
 
-Scrive la stringa specificata seguita dai caratteri di terminazione di riga nel flusso.
+Scrive la stringa specificata, seguita dai caratteri di terminazione di riga, sullo stream.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(const String &value)
@@ -178,7 +177,7 @@ virtual void System::IO::TextWriter::WriteLine(const String &value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | La stringa da scrivere |
+| valore | const String\\& | La stringa da scrivere |
 
 ## Vedi anche
 
@@ -189,7 +188,7 @@ virtual void System::IO::TextWriter::WriteLine(const String &value)
 ## TextWriter::WriteLine(const TypeInfo\&) method
 
 
-Scrive la rappresentazione stringa dell'oggetto [TypeInfo](../../../system/typeinfo/) specificato seguita dai caratteri terminatore di riga nello stream.
+Scrive la rappresentazione stringa dell'oggetto [TypeInfo](../../../system/typeinfo/) specificato seguito dai caratteri di terminazione di riga nello stream.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(const TypeInfo &value)
@@ -209,7 +208,7 @@ virtual void System::IO::TextWriter::WriteLine(const TypeInfo &value)
 ## TextWriter::WriteLine(Decimal) method
 
 
-Scrive la rappresentazione stringa dell'oggetto [Decimal](../../../system/decimal/) specificato, seguita dai caratteri di terminazione della riga, sullo stream.
+Scrive la rappresentazione stringa dell'oggetto [Decimal](../../../system/decimal/) specificato seguito dai caratteri di terminazione di riga nello stream.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(Decimal value)
@@ -229,7 +228,7 @@ virtual void System::IO::TextWriter::WriteLine(Decimal value)
 ## TextWriter::WriteLine(double) method
 
 
-Scrive la rappresentazione stringa del valore a virgola mobile a doppia precisione specificato seguita dai caratteri di terminazione di riga nel flusso.
+Scrive la rappresentazione stringa del valore a virgola mobile a doppia precisione specificato, seguita dai caratteri di terminazione di riga, sullo stream.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(double value)
@@ -248,7 +247,7 @@ virtual void System::IO::TextWriter::WriteLine(double value)
 ## TextWriter::WriteLine(float) method
 
 
-Scrive la rappresentazione stringa del valore a virgola mobile a precisione singola specificato seguita dai caratteri di terminazione di riga nel flusso.
+Scrive la rappresentazione stringa del valore a virgola mobile a precisione singola specificato, seguita dai caratteri di terminazione di riga, sullo stream.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(float value)
@@ -267,7 +266,7 @@ virtual void System::IO::TextWriter::WriteLine(float value)
 ## TextWriter::WriteLine(int) method
 
 
-Scrive la rappresentazione stringa del valore intero a 32 bit specificato seguita dai caratteri di terminazione di riga nel flusso.
+Scrive la rappresentazione stringa del valore intero a 32 bit specificato, seguita dai caratteri di terminazione di riga, sullo stream.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(int value)
@@ -286,7 +285,7 @@ virtual void System::IO::TextWriter::WriteLine(int value)
 ## TextWriter::WriteLine(int64_t) method
 
 
-Scrive la rappresentazione stringa del valore intero a 64 bit specificato seguita dai caratteri di terminazione di riga nel flusso.
+Scrive la rappresentazione stringa del valore intero a 64 bit specificato, seguita dai caratteri di terminazione di riga, sullo stream.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(int64_t value)
@@ -305,7 +304,7 @@ virtual void System::IO::TextWriter::WriteLine(int64_t value)
 ## TextWriter::WriteLine(uint32_t) method
 
 
-Scrive la rappresentazione stringa del valore intero senza segno a 32 bit specificato seguita dai caratteri di terminazione di riga nel flusso.
+Scrive la rappresentazione stringa del valore intero senza segno a 32 bit specificato, seguita dai caratteri di terminazione di riga, sullo stream.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(uint32_t value)
@@ -324,7 +323,7 @@ virtual void System::IO::TextWriter::WriteLine(uint32_t value)
 ## TextWriter::WriteLine(uint64_t) method
 
 
-Scrive la rappresentazione stringa del valore intero senza segno a 64 bit specificato seguita dai caratteri di terminazione di riga nel flusso.
+Scrive la rappresentazione stringa del valore intero senza segno a 64 bit specificato, seguita dai caratteri di terminazione di riga, sullo stream.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(uint64_t value)

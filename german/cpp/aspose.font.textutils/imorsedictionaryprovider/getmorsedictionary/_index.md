@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TextUtils::IMorseDictionaryProvider::GetMorseDictionary method"
+title: "Aspose::Font::TextUtils::IMorseDictionaryProvider::GetMorseDictionary-Methode"
 linktitle: "GetMorseDictionary"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TextUtils::IMorseDictionaryProvider::GetMorseDictionary method. Stellt ein Morse-Wörterbuch für die ausgewählte Sprache in C++ bereit."
+description: "Aspose::Font::TextUtils::IMorseDictionaryProvider::GetMorseDictionary-Methode. Stellt ein Morse‑Wörterbuch für die ausgewählte Sprache in C++ bereit."
 type: docs
 weight: 100
 url: /de/cpp/aspose.font.textutils/imorsedictionaryprovider/getmorsedictionary/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.textutils/imorsedictionaryprovider/getmorsedictionary/
 ## IMorseDictionaryProvider::GetMorseDictionary method
 
 
-Stellt ein Morse-Wörterbuch für die ausgewählte Sprache bereit.
+Stellt ein Morse‑Wörterbuch für die ausgewählte Sprache bereit.
 
 ```cpp
 virtual System::SharedPtr<Utils::Morse::MorseTranslationDictionary> Aspose::Font::TextUtils::IMorseDictionaryProvider::GetMorseDictionary(MorseAlphabets alphabets)=0
@@ -19,7 +19,7 @@ virtual System::SharedPtr<Utils::Morse::MorseTranslationDictionary> Aspose::Font
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Alphabete | MorseAlphabets | Alphabet des Morsecodes |
+| Alphabeten | MorseAlphabets | Alphabet des Morsecodes |
 
 ### ReturnValue
 

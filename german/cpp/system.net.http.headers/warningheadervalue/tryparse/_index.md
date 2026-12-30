@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::WarningHeaderValue::TryParse Methode"
 linktitle: "TryParse"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::WarningHeaderValue::TryParse Methode. Versucht, einen übergebenen String in eine Instanz der Klasse WarningHeaderValue in C++ zu konvertieren."
+description: "System::Net::Http::Headers::WarningHeaderValue::TryParse Methode. Versucht, einen übergebenen String in eine Instanz der WarningHeaderValue Klasse in C++ zu konvertieren."
 type: docs
 weight: 1100
 url: /de/cpp/system.net.http.headers/warningheadervalue/tryparse/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/warningheadervalue/tryparse/
 ## WarningHeaderValue::TryParse method
 
 
-Versucht, einen übergebenen String in eine Instanz der [WarningHeaderValue](../)-Klasse zu konvertieren.
+Versucht, einen übergebenen String in eine Instanz der [WarningHeaderValue](../) Klasse zu konvertieren.
 
 ```cpp
 static bool System::Net::Http::Headers::WarningHeaderValue::TryParse(String input, System::SharedPtr<WarningHeaderValue> &parsedValue)
@@ -24,13 +24,12 @@ static bool System::Net::Http::Headers::WarningHeaderValue::TryParse(String inpu
 
 ### ReturnValue
 
-Wahr, wenn das Parsen erfolgreich abgeschlossen ist, andernfalls falsch.
+Wahr, wenn das Parsen erfolgreich abgeschlossen ist, sonst falsch.
 
 ## Siehe auch
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WarningHeaderValue](../)
 * Class [WarningHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

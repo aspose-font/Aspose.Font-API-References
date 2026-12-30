@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::PropertyItem::set_Value طريقة"
+title: "طريقة System::Drawing::Imaging::PropertyItem::set_Value"
 linktitle: "set_Value"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::PropertyItem::set_Value طريقة. تعيين نوع الخاصية التي يمثلها الكائن الحالي بالبايت في C++."
+description: "طريقة System::Drawing::Imaging::PropertyItem::set_Value. تُحدد نوع الخاصية التي يمثلها الكائن الحالي بالبايت في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.drawing.imaging/propertyitem/set_value/
@@ -19,7 +19,7 @@ void System::Drawing::Imaging::PropertyItem::set_Value(const System::ArrayPtr<ui
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const System::ArrayPtr\<uint8_t\>\& | القيمة المراد تعيينها |
+| القيمة | const System::ArrayPtr\<uint8_t\>\& | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

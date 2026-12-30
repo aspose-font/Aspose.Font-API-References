@@ -4,7 +4,7 @@ linktitle: "WriteByte"
 second_title: "Aspose.Font per C++"
 description: "System::Runtime::InteropServices::Marshal::WriteByte metodo. Scrive un byte in memoria in C++."
 type: docs
-weight: 1700
+weight: 1900
 url: /it/cpp/system.runtime.interopservices/marshal/writebyte/
 ---
 ## Marshal::WriteByte(IntPtr, int, uint8_t) method
@@ -19,7 +19,7 @@ static void System::Runtime::InteropServices::Marshal::WriteByte(IntPtr ptr, int
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| ptr | IntPtr | Buffer di memoria. |
+| ptr | IntPtr | [Memoria](../../../system/memory/) buffer. |
 | offset | int | Offset al buffer di memoria. |
 | valore | uint8_t | da scrivere. |
 
@@ -40,7 +40,7 @@ static void System::Runtime::InteropServices::Marshal::WriteByte(IntPtr ptr, uin
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| ptr | IntPtr | Buffer di memoria. |
+| ptr | IntPtr | [Memoria](../../../system/memory/) buffer. |
 | valore | uint8_t | da scrivere. |
 
 ## Vedi anche

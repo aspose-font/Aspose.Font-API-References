@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::SetClip Methode"
 linktitle: "SetClip"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::SetClip Methode. Setzt den Clipping‑Bereich der Zeichenfläche, die durch das aktuelle Graphics-Objekt dargestellt wird, auf das Ergebnis der angegebenen Operation, die den aktuellen Clip‑Bereich und den durch einen Grafikpfad angegebenen Bereich kombiniert, in C++."
+description: "System::Drawing::Graphics::SetClip Methode. Legt die Clipping-Region der Zeichenfläche, die durch das aktuelle Graphics-Objekt dargestellt wird, auf das Ergebnis der angegebenen Operation fest, die die aktuelle Clip-Region und die durch einen Grafikpfad angegebene Region kombiniert in C++."
 type: docs
 weight: 8600
 url: /de/cpp/system.drawing/graphics/setclip/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/graphics/setclip/
 ## Graphics::SetClip(const SharedPtr\<Drawing2D::GraphicsPath\>\&, Drawing2D::CombineMode) method
 
 
-Setzt den Clipping‑Bereich der Zeichenfläche, die durch das aktuelle [Graphics](../) Objekt dargestellt wird, auf das Ergebnis der angegebenen Operation, die den aktuellen Clip‑Bereich und den durch einen Grafikpfad angegebenen Bereich kombiniert.
+Legt die Clipping-Region der Zeichenfläche, die durch das aktuelle [Graphics](../)-Objekt dargestellt wird, auf das Ergebnis der angegebenen Operation fest, die die aktuelle Clip-Region und die durch einen Grafikpfad angegebene Region kombiniert.
 
 ```cpp
 void System::Drawing::Graphics::SetClip(const SharedPtr<Drawing2D::GraphicsPath> &path, Drawing2D::CombineMode combineMode=Drawing2D::CombineMode::Replace)
@@ -19,7 +19,7 @@ void System::Drawing::Graphics::SetClip(const SharedPtr<Drawing2D::GraphicsPath>
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Pfad | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Gibt einen zu kombinierenden Bereich an |
+| Pfad | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Gibt eine zu kombinierende Region an |
 | combineMode | Drawing2D::CombineMode | Gibt die Kombinationsoperation an |
 
 ## Siehe auch
@@ -43,7 +43,6 @@ void System::Drawing::Graphics::SetClip(const SharedPtr<Graphics> &graphics, Dra
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../)
 * Enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
@@ -51,7 +50,7 @@ void System::Drawing::Graphics::SetClip(const SharedPtr<Graphics> &graphics, Dra
 ## Graphics::SetClip(const SharedPtr\<Region\>\&, Drawing2D::CombineMode) method
 
 
-Setzt den Clipping‑Bereich der Zeichenfläche, die durch das aktuelle [Graphics](../)-Objekt dargestellt wird, auf das Ergebnis der angegebenen Operation, die den aktuellen Clip‑Bereich und den angegebenen Bereich kombiniert.
+Legt die Clipping-Region der Zeichenfläche, die durch das aktuelle [Graphics](../)-Objekt dargestellt wird, auf das Ergebnis der angegebenen Operation fest, die die aktuelle Clip-Region und die angegebene Region kombiniert.
 
 ```cpp
 void System::Drawing::Graphics::SetClip(const SharedPtr<Region> &region, Drawing2D::CombineMode combineMode=Drawing2D::CombineMode::Replace)
@@ -60,13 +59,12 @@ void System::Drawing::Graphics::SetClip(const SharedPtr<Region> &region, Drawing
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Region | const SharedPtr\<Region\>\& | Gibt einen zu kombinierenden Bereich an |
+| Region | const SharedPtr\<Region\>\& | Gibt eine zu kombinierende Region an |
 | combineMode | Drawing2D::CombineMode | Gibt die Kombinationsoperation an |
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../../region/)
 * Enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
@@ -74,7 +72,7 @@ void System::Drawing::Graphics::SetClip(const SharedPtr<Region> &region, Drawing
 ## Graphics::SetClip(Rectangle, Drawing2D::CombineMode) method
 
 
-Setzt den Clipping‑Bereich der Zeichenfläche, die durch das aktuelle [Graphics](../)-Objekt dargestellt wird, auf das Ergebnis der angegebenen Operation, die den aktuellen Clip‑Bereich und den angegebenen Bereich kombiniert.
+Legt die Clipping-Region der Zeichenfläche, die durch das aktuelle [Graphics](../)-Objekt dargestellt wird, auf das Ergebnis der angegebenen Operation fest, die die aktuelle Clip-Region und die angegebene Region kombiniert.
 
 ```cpp
 void System::Drawing::Graphics::SetClip(Rectangle rect, Drawing2D::CombineMode combineMode=Drawing2D::CombineMode::Replace)
@@ -83,7 +81,7 @@ void System::Drawing::Graphics::SetClip(Rectangle rect, Drawing2D::CombineMode c
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rect | Rechteck | Gibt einen zu kombinierenden Bereich an |
+| rect | Rectangle | Gibt eine zu kombinierende Region an |
 | combineMode | Drawing2D::CombineMode | Gibt die Kombinationsoperation an |
 
 ## Siehe auch
@@ -96,7 +94,7 @@ void System::Drawing::Graphics::SetClip(Rectangle rect, Drawing2D::CombineMode c
 ## Graphics::SetClip(RectangleF, Drawing2D::CombineMode) method
 
 
-Setzt den Clipping‑Bereich der Zeichenfläche, die durch das aktuelle [Graphics](../)-Objekt dargestellt wird, auf das Ergebnis der angegebenen Operation, die den aktuellen Clip‑Bereich und den angegebenen Bereich kombiniert.
+Legt die Clipping-Region der Zeichenfläche, die durch das aktuelle [Graphics](../)-Objekt dargestellt wird, auf das Ergebnis der angegebenen Operation fest, die die aktuelle Clip-Region und die angegebene Region kombiniert.
 
 ```cpp
 void System::Drawing::Graphics::SetClip(RectangleF rect, Drawing2D::CombineMode combineMode=Drawing2D::CombineMode::Replace)
@@ -105,7 +103,7 @@ void System::Drawing::Graphics::SetClip(RectangleF rect, Drawing2D::CombineMode 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rect | RectangleF | Gibt einen zu kombinierenden Bereich an |
+| rect | RectangleF | Gibt eine zu kombinierende Region an |
 | combineMode | Drawing2D::CombineMode | Gibt die Kombinationsoperation an |
 
 ## Siehe auch

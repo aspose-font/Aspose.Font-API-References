@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::ToString طريقة"
+title: "System::Decimal::ToString method"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Decimal::ToString. تُعيد تمثيل السلسلة للقيمة التي يمثلها الكائن في C++."
+description: "System::Decimal::ToString method. يُرجِع تمثيل السلسلة للقيمة التي يمثلها الكائن في C++."
 type: docs
 weight: 3000
 url: /ar/cpp/system/decimal/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/decimal/tostring/
 ## Decimal::ToString() const method
 
 
-يعيد تمثيل السلسلة للقيمة التي يمثلها الكائن.
+يعيد تمثيل السلسلة للقيمة الممثلة للكيان.
 
 ```cpp
 String System::Decimal::ToString() const
@@ -34,7 +34,6 @@ String System::Decimal::ToString(const Decimal &value, std::nullptr_t) const
 ## انظر أيضًا
 
 * Class [String](../../string/)
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -75,7 +74,7 @@ String System::Decimal::ToString(const SharedPtr<Globalization::NumberFormatInfo
 ## Decimal::ToString(const SharedPtr\<IFormatProvider\>\&) const method
 
 
-يحوّل الكائن الحالي إلى سلسلة باستخدام معلومات التنسيق الخاصة بالثقافة.
+يقوم بتحويل الكائن الحالي إلى سلسلة باستخدام معلومات التنسيق الخاصة بالثقافة.
 
 ```cpp
 String System::Decimal::ToString(const SharedPtr<IFormatProvider> &provider) const
@@ -84,7 +83,7 @@ String System::Decimal::ToString(const SharedPtr<IFormatProvider> &provider) con
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| provider | const SharedPtr\<IFormatProvider\>\& | كائن [IFormatProvider](../../iformatprovider/) الذي يوفر معلومات التنسيق الخاصة بالثقافة. |
+| provider | const SharedPtr\<IFormatProvider\>\& | الكائن [IFormatProvider](../../iformatprovider/) الذي يوفر معلومات التنسيق الخاصة بالثقافة. |
 
 ### ReturnValue
 
@@ -135,7 +134,7 @@ String System::Decimal::ToString(const String &format, const SharedPtr<Globaliza
 ## Decimal::ToString(const String\&, const SharedPtr\<IFormatProvider\>\&) const method
 
 
-يقوم بتحويل الكائن الحالي إلى تمثيله كسلسلة باستخدام تنسيق السلسلة المحدد ومعلومات التنسيق الخاصة بالثقافة التي يوفرها كائن [IFormatProvider](../../iformatprovider/) المحدد.
+يقوم بتحويل الكائن الحالي إلى تمثيله السلسلي باستخدام تنسيق السلسلة المحدد ومعلومات التنسيق الخاصة بالثقافة المقدمة من الكائن [IFormatProvider](../../iformatprovider/) المحدد.
 
 ```cpp
 String System::Decimal::ToString(const String &format, const SharedPtr<IFormatProvider> &provider) const
@@ -145,7 +144,7 @@ String System::Decimal::ToString(const String &format, const SharedPtr<IFormatPr
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | صيغة | const String\& | تنسيق السلسلة. |
-| provider | const SharedPtr\<IFormatProvider\>\& | كائن [IFormatProvider](../../iformatprovider/) الذي يوفر معلومات التنسيق الخاصة بالثقافة. |
+| provider | const SharedPtr\<IFormatProvider\>\& | الكائن [IFormatProvider](../../iformatprovider/) الذي يوفر معلومات التنسيق الخاصة بالثقافة. |
 
 ### ReturnValue
 

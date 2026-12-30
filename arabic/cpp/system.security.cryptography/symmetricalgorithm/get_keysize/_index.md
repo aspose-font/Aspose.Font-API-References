@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SymmetricAlgorithm::get_KeySize طريقة"
+title: "طريقة System::Security::Cryptography::SymmetricAlgorithm::get_KeySize"
 linktitle: "get_KeySize"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::get_KeySize طريقة. يحصل على حجم المفتاح لعملية التشفير في C++."
+description: "طريقة System::Security::Cryptography::SymmetricAlgorithm::get_KeySize. يحصل على حجم المفتاح لعملية التشفير في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.security.cryptography/symmetricalgorithm/get_keysize/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/symmetricalgorithm/get_keysize/
 ## SymmetricAlgorithm::get_KeySize method
 
 
-يحصل على حجم المفتاح للعملية التشفيرية.
+يحصل على حجم المفتاح لعملية التشفير.
 
 ```cpp
 virtual int System::Security::Cryptography::SymmetricAlgorithm::get_KeySize()

@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/pathgradientbrush/get_transform/
 ## PathGradientBrush::get_Transform method
 
 
-Возвращает копию объекта [Matrix](../../matrix/), который задает геометрические преобразования кисти, представленной текущим объектом.
+Возвращает копию объекта [Matrix](../../matrix/), который определяет геометрические преобразования кисти, представленной текущим объектом.
 
 ```cpp
 SharedPtr<Matrix> System::Drawing::Drawing2D::PathGradientBrush::get_Transform() const

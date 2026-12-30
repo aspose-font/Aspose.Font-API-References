@@ -1,10 +1,10 @@
 ---
-title: "Метод System::Array::SetTemplateWeakPtr"
+title: "System::Array::SetTemplateWeakPtr метод"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Array::SetTemplateWeakPtr. Делает так, что массив рассматривает хранимые указатели как слабые (если применимо) в C++."
+description: "System::Array::SetTemplateWeakPtr метод. Заставляет массив рассматривать хранимые указатели как слабые (если применимо) в C++."
 type: docs
-weight: 4000
+weight: 4100
 url: /ru/cpp/system/array/settemplateweakptr/
 ---
 ## Array::SetTemplateWeakPtr method

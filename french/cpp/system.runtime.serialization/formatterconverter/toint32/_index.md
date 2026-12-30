@@ -1,6 +1,6 @@
 ---
 title: "System::Runtime::Serialization::FormatterConverter::ToInt32 méthode"
-linktitle: "VersInt32"
+linktitle: "ToInt32"
 second_title: "Aspose.Font pour C++"
 description: "System::Runtime::Serialization::FormatterConverter::ToInt32 méthode. Convertit une valeur en int32_t en C++."
 type: docs
@@ -28,7 +28,6 @@ La valeur convertie.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

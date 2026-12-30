@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::Calendar::get_Eras-Methode"
+title: "System::Globalization::Calendar::get_Eras Methode"
 linktitle: "get_Eras"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::Calendar::get_Eras-Methode. Gibt die Liste der im Kalender vorhandenen Epochen zurück in C++."
+description: "System::Globalization::Calendar::get_Eras Methode. Ermittelt die Liste der im Kalender vorhandenen Epochen in C++."
 type: docs
 weight: 1300
 url: /de/cpp/system.globalization/calendar/get_eras/

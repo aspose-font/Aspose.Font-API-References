@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Http::Headers::AuthenticationHeaderValue::TryParse yöntemi"
 linktitle: "TryParse"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Http::Headers::AuthenticationHeaderValue::TryParse yöntemi. C++'da verilen bir dizeyi AuthenticationHeaderValue sınıfının bir örneğine dönüştürmeye çalışır."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Http::Headers::AuthenticationHeaderValue::TryParse yöntemi. Verilen bir dizeyi C++'ta AuthenticationHeaderValue sınıfının bir örneğine dönüştürmeye çalışır."
 type: docs
 weight: 1000
 url: /tr/cpp/system.net.http.headers/authenticationheadervalue/tryparse/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.net.http.headers/authenticationheadervalue/tryparse/
 ## AuthenticationHeaderValue::TryParse method
 
 
-Verilen bir dizeyi [AuthenticationHeaderValue](../) sınıfının bir örneğine dönüştürmeye çalışıyor.
+Verilen bir dizeyi [AuthenticationHeaderValue](../) sınıfının bir örneğine dönüştürmeye çalışır.
 
 ```cpp
 static bool System::Net::Http::Headers::AuthenticationHeaderValue::TryParse(String input, System::SharedPtr<AuthenticationHeaderValue> &parsedValue)
@@ -24,13 +24,12 @@ static bool System::Net::Http::Headers::AuthenticationHeaderValue::TryParse(Stri
 
 ### ReturnValue
 
-Ayrıştırma başarılı bir şekilde tamamlandığında doğru, aksi takdirde yanlış.
+Ayrıştırma başarıyla tamamlandığında doğru, aksi takdirde yanlış.
 
 ## Ayrıca Bakınız
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AuthenticationHeaderValue](../)
 * Class [AuthenticationHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

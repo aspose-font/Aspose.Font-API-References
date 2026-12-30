@@ -1,8 +1,8 @@
 ---
-title: "System::Net::FtpWebResponse::GetResponseStream metodo"
+title: "System::Net::FtpWebResponse::GetResponseStream method"
 linktitle: "GetResponseStream"
 second_title: "Aspose.Font per C++"
-description: "System::Net::FtpWebResponse::GetResponseStream metodo. Non implementato in C++."
+description: "System::Net::FtpWebResponse::GetResponseStream method. Non implementato in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.net/ftpwebresponse/getresponsestream/

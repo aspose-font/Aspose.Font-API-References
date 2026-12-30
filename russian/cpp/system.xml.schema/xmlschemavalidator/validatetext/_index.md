@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::Schema::XmlSchemaValidator::ValidateText"
+title: "System::Xml::Schema::XmlSchemaValidator::ValidateText метод"
 linktitle: "ValidateText"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Schema::XmlSchemaValidator::ValidateText. Проверяет, разрешена ли указанная строка текста в контексте текущего элемента, и собирает текст для проверки, если текущий элемент имеет простой тип содержимого, в C++."
+description: "System::Xml::Schema::XmlSchemaValidator::ValidateText метод. Проверяет, разрешена ли указанная строка текста в текущем контексте элемента, и собирает текст для проверки, если текущий элемент имеет простое содержимое в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system.xml.schema/xmlschemavalidator/validatetext/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemavalidator/validatetext/
 ## XmlSchemaValidator::ValidateText(const String\&) method
 
 
-Проверяет, разрешена ли указанная **string** текста в контексте текущего элемента, и собирает текст для проверки, если текущий элемент имеет простое содержимое.
+Проверяет, разрешена ли указанная **string** текста в текущем контексте элемента и собирает текст для проверки, если текущий элемент имеет простое содержимое.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaValidator::ValidateText(const String &elementValue)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaValidator::ValidateText(const String &element
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| elementValue | const String\& | Текстовая **string** для проверки в контексте текущего элемента. |
+| elementValue | const String\& | Текст **string** для проверки в текущем контексте элемента. |
 
 ## См. также
 
@@ -30,7 +30,7 @@ void System::Xml::Schema::XmlSchemaValidator::ValidateText(const String &element
 ## XmlSchemaValidator::ValidateText(XmlValueGetter) method
 
 
-Проверяет, разрешён ли текст, возвращаемый указанным объектом [XmlValueGetter](../../xmlvaluegetter/), в контексте текущего элемента, и собирает текст для проверки, если текущий элемент имеет простой тип содержимого.
+Проверяет, разрешён ли текст, возвращаемый объектом [XmlValueGetter](../../xmlvaluegetter/), в текущем контексте элемента, и собирает текст для проверки, если текущий элемент имеет простое содержимое.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaValidator::ValidateText(XmlValueGetter elementValue)
@@ -39,7 +39,7 @@ void System::Xml::Schema::XmlSchemaValidator::ValidateText(XmlValueGetter elemen
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| elementValue | XmlValueGetter | Обратный вызов [XmlValueGetter](../../xmlvaluegetter/), используемый для передачи текстового значения в виде типа, совместимого с типом языка определения XML [Schema](../../) (XSD) атрибута. |
+| elementValue | XmlValueGetter | Обратный вызов [XmlValueGetter](../../xmlvaluegetter/), используемый для передачи значения текста в виде типа, совместимого с типом XML [Schema](../../) Definition Language (XSD) атрибута. |
 
 ## См. также
 

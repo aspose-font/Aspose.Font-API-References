@@ -1,8 +1,8 @@
 ---
-title: "System::TypeInfo::AddDefaultConstructor метод"
+title: "Метод System::TypeInfo::AddDefaultConstructor"
 linktitle: "AddDefaultConstructor"
 second_title: "Aspose.Font для C++"
-description: "System::TypeInfo::AddDefaultConstructor метод. Устанавливает конструктор по умолчанию для типа T в C++."
+description: "Метод System::TypeInfo::AddDefaultConstructor. Устанавливает конструктор по умолчанию для типа T в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system/typeinfo/adddefaultconstructor/

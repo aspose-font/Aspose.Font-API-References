@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebRequest::get_Credentials Methode"
 linktitle: "get_Credentials"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpWebRequest::get_Credentials Methode. Gibt Authentifizierungsinformationen zurück, die mit der aktuellen Anforderung in C++ verknüpft sind."
+description: "System::Net::HttpWebRequest::get_Credentials-Methode. Ruft Authentifizierungsinformationen ab, die mit der aktuellen Anforderung verknüpft sind, in C++."
 type: docs
 weight: 1800
 url: /de/cpp/system.net/httpwebrequest/get_credentials/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpwebrequest/get_credentials/
 ## HttpWebRequest::get_Credentials method
 
 
-Liest Authentifizierungsinformationen, die mit der aktuellen Anforderung verknüpft sind.
+Gibt Authentifizierungsinformationen zurück, die mit der aktuellen Anforderung verknüpft sind.
 
 ```cpp
 System::SharedPtr<ICredentials> System::Net::HttpWebRequest::get_Credentials() override

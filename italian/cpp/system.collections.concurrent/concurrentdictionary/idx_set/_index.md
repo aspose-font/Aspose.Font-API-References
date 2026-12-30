@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Collections::Concurrent::ConcurrentDictionary::idx_set"
+title: "System::Collections::Concurrent::ConcurrentDictionary::idx_set metodo"
 linktitle: "idx_set"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Collections::Concurrent::ConcurrentDictionary::idx_set. Informazioni RTTI in C++."
+description: "System::Collections::Concurrent::ConcurrentDictionary::idx_set metodo. Informazioni RTTI in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.collections.concurrent/concurrentdictionary/idx_set/
@@ -19,7 +19,7 @@ virtual void System::Collections::Concurrent::ConcurrentDictionary<TKey, TValue>
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| chiave | const TKey\& | Posizione in cui impostare l'elemento. |
+| key | const TKey\& | Posizione in cui impostare l'elemento. |
 | valore | TValue | Valore da impostare in una posizione specifica. |
 ## Osservazioni
 

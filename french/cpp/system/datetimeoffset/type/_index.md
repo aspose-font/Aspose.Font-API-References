@@ -2,7 +2,7 @@
 title: "Méthode System::DateTimeOffset::Type"
 linktitle: "Type"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::DateTimeOffset::Type. Renvoie un objet TypeInfo qui représente la structure TimeSpan en C++."
+description: "Méthode System::DateTimeOffset::Type. Retourne un objet TypeInfo qui représente la structure TimeSpan en C++."
 type: docs
 weight: 5900
 url: /fr/cpp/system/datetimeoffset/type/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/datetimeoffset/type/
 ## DateTimeOffset::Type method
 
 
-Renvoie un objet [TypeInfo](../../typeinfo/) qui représente la structure [TimeSpan](../../timespan/).
+Retourne un objet [TypeInfo](../../typeinfo/) qui représente la structure [TimeSpan](../../timespan/).
 
 ```cpp
 static const TypeInfo & System::DateTimeOffset::Type()

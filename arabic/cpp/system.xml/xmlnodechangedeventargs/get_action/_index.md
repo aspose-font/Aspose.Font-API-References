@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNodeChangedEventArgs::get_Action method"
+title: "System::Xml::XmlNodeChangedEventArgs::get_Action طريقة"
 linktitle: "get_Action"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlNodeChangedEventArgs::get_Action method. يعيد قيمة تشير إلى نوع حدث تغيير العقدة الذي يحدث في C++."
+description: "System::Xml::XmlNodeChangedEventArgs::get_Action طريقة. تُعيد قيمة تشير إلى نوع حدث تغيير العقدة الذي يحدث في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml/xmlnodechangedeventargs/get_action/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnodechangedeventargs/get_action/
 ## XmlNodeChangedEventArgs::get_Action method
 
 
-يعيد قيمة تشير إلى نوع حدث تغيير العقدة الذي يحدث.
+يرجع قيمة تشير إلى نوع حدث تغيير العقدة الذي يحدث.
 
 ```cpp
 XmlNodeChangedAction System::Xml::XmlNodeChangedEventArgs::get_Action()
@@ -19,7 +19,7 @@ XmlNodeChangedAction System::Xml::XmlNodeChangedEventArgs::get_Action()
 
 ### ReturnValue
 
-إحدى قيم التعداد التي تصف حدث تغيير العقدة. قيمة **[Action](../../../system/action/)** لا تميز بين وقت حدوث الحدث (قبل أو بعد). يمكنك إنشاء معالجات حدث منفصلة للتعامل مع الحالتين.
+إحدى قيم التعداد التي تصف حدث تغيير العقدة. قيمة **[Action](../../../system/action/)** لا تميز بين وقت حدوث الحدث (قبل أو بعد). يمكنك إنشاء معالجات أحداث منفصلة للتعامل مع الحالتين.
 
 ## انظر أيضًا
 

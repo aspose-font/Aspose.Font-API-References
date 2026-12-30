@@ -13,13 +13,13 @@ url: /de/cpp/aspose.font/font/savetoformat/
 Speichert die [Font](../) im angegebenen Format.
 
 ```cpp
-void Aspose::Font::Font::SaveToFormat(System::SharedPtr<System::IO::Stream> stream, FontSavingFormats outFormat) override
+void Aspose::Font::Font::SaveToFormat(const System::SharedPtr<System::IO::Stream> &stream, FontSavingFormats outFormat) override
 ```
 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Stream | System::SharedPtr\<System::IO::Stream\> | Stream zum Speichern des Font |
+| Stream | const System::SharedPtr\<System::IO::Stream\>\& | Stream zum Speichern der Font |
 | outFormat | FontSavingFormats | gewünschtes Format |
 
 ## Siehe auch

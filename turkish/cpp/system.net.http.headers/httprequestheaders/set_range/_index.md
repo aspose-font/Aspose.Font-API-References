@@ -1,7 +1,7 @@
 ---
 title: "System::Net::Http::Headers::HttpRequestHeaders::set_Range metodu"
 linktitle: "set_Range"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Net::Http::Headers::HttpRequestHeaders::set_Range metodu. C++'da ''Range'' başlığının bir değerini ayarlar."
 type: docs
 weight: 4600
@@ -10,7 +10,7 @@ url: /tr/cpp/system.net.http.headers/httprequestheaders/set_range/
 ## HttpRequestHeaders::set_Range method
 
 
-‘Range’ başlığının bir değerini ayarlar.
+Ayarlar '[Range](../../../system/range/)' başlığının bir değerini.
 
 ```cpp
 void System::Net::Http::Headers::HttpRequestHeaders::set_Range(System::SharedPtr<RangeHeaderValue> value)
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpRequestHeaders::set_Range(System::SharedPtr
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | System::SharedPtr\<RangeHeaderValue\> | Ayarlanması gereken değer. |
+| value | System::SharedPtr\<RangeHeaderValue\> | Ayarlanması gereken değer. |
 
 ## Ayrıca Bakınız
 

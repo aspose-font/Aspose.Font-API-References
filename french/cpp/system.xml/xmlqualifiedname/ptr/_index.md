@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlQualifiedName::Ptr typedef"
+title: "Typedef System::Xml::XmlQualifiedName::Ptr"
 linktitle: "Ptr"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlQualifiedName::Ptr typedef. Un alias pour un pointeur partagé vers une instance de cette classe en C++."
+description: "Typedef System::Xml::XmlQualifiedName::Ptr. Un alias pour un pointeur partagé vers une instance de cette classe en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.xml/xmlqualifiedname/ptr/
@@ -13,7 +13,7 @@ url: /fr/cpp/system.xml/xmlqualifiedname/ptr/
 Un alias pour un pointeur partagé vers une instance de cette classe.
 
 ```cpp
-using System::Xml::XmlQualifiedName::Ptr =  SharedPtr<XmlQualifiedName>
+using System::Xml::XmlQualifiedName::Ptr = SharedPtr<XmlQualifiedName>
 ```
 
 ## Voir aussi

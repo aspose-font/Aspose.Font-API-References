@@ -10,7 +10,7 @@ url: /it/cpp/system.net.security/sslstream/get_checkcertrevocationstatus/
 ## SslStream::get_CheckCertRevocationStatus method
 
 
-Restituisce un valore che indica se la lista di revoca dei certificati viene controllata durante il processo di convalida del certificato.
+Restituisce un valore che indica se la lista di revoca dei certificati viene controllata durante il processo di validazione del certificato.
 
 ```cpp
 virtual bool System::Net::Security::SslStream::get_CheckCertRevocationStatus()

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Security::Cryptography::RSA::DecryptValue"
+title: "System::Security::Cryptography::RSA::DecryptValue method"
 linktitle: "DecryptValue"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::Cryptography::RSA::DecryptValue. Расшифровывает значение, используя закрытый ключ, в C++."
+description: "System::Security::Cryptography::RSA::DecryptValue method. Расшифровывает значение с использованием закрытого ключа в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.security.cryptography/rsa/decryptvalue/

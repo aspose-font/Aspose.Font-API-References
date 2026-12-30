@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNodeIterator::Clone yöntemi"
-linktitle: "Klonla"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::XPath::XPathNodeIterator::Clone yöntemi. Türetilmiş bir sınıfta geçersiz kılındığında, bu XPathNodeIterator nesnesinin bir kopyasını C++'ta döndürür."
+title: "System::Xml::XPath::XPathNodeIterator::Clone method"
+linktitle: "Clone"
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::XPath::XPathNodeIterator::Clone method. Türetilmiş bir sınıfta geçersiz kılındığında, C++'ta bu XPathNodeIterator nesnesinin bir kopyasını döndürür."
 type: docs
 weight: 200
 url: /tr/cpp/system.xml.xpath/xpathnodeiterator/clone/
@@ -19,12 +19,11 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNodeIterator::Clon
 
 ### ReturnValue
 
-Bu [XPathNodeIterator](../) nesnesinin yeni bir kopya [XPathNodeIterator](../) nesnesi.
+Bu [XPathNodeIterator](../) nesnesinin yeni bir [XPathNodeIterator](../) nesne kopyası.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XPathNodeIterator](../)
 * Class [XPathNodeIterator](../)
 * Namespace [System::Xml::XPath](../../)
 * Library [Aspose.Font for C++](../../../)

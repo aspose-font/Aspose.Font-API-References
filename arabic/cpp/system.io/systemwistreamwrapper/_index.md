@@ -1,8 +1,8 @@
 ---
-title: "System::IO::SystemWIStreamWrapper typedef"
+title: "System::IO::SystemWIStreamWrapper تعريف نوع"
 linktitle: "SystemWIStreamWrapper"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::SystemWIStreamWrapper typedef. تخصصات BasicSystemIStreamWrapper لأنواع الأحرف wchar_t في C++."
+description: "System::IO::SystemWIStreamWrapper تعريف نوع. تخصيصات BasicSystemIStreamWrapper لأنواع الأحرف wchar_t في C++."
 type: docs
 weight: 5200
 url: /ar/cpp/system.io/systemwistreamwrapper/
@@ -10,10 +10,10 @@ url: /ar/cpp/system.io/systemwistreamwrapper/
 ## SystemWIStreamWrapper typedef
 
 
-تخصصات [BasicSystemIStreamWrapper](../basicsystemistreamwrapper/) لأنواع الأحرف wchar_t.
+تخصيصات [BasicSystemIStreamWrapper](../basicsystemistreamwrapper/) لأنواع الأحرف wchar_t.
 
 ```cpp
-using System::IO::SystemWIStreamWrapper =  BasicSystemIStreamWrapper<wchar_t, std::char_traits<wchar_t>>
+using System::IO::SystemWIStreamWrapper = BasicSystemIStreamWrapper<wchar_t, std::char_traits<wchar_t>>
 ```
 
 ## انظر أيضًا

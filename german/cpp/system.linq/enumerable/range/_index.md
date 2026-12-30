@@ -20,7 +20,7 @@ static SharedPtr<Collections::Generic::IEnumerable<int32_t>> System::Linq::Enume
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Start | int32_t | Der Wert der ersten Ganzzahl in der Sequenz. |
-| count | int32_t | Die Anzahl der zu erzeugenden aufeinanderfolgenden Ganzzahlen. |
+| Anzahl | int32_t | Die Anzahl der zu erzeugenden aufeinanderfolgenden Ganzzahlen. |
 
 ### ReturnValue
 

@@ -1,14 +1,14 @@
 ---
 title: "TopDictDataProvider.SetFullName"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة TopDictDataProvider. تعيين قيمة نصية لحقل FullName وإرجاع SID المرتبط بقيمة النص التي تم تعيينها حديثًا"
+description: "طريقة TopDictDataProvider. تُعيّن قيمة نصية لحقل FullName وتُعيد SID المرتبط بالقيمة النصية التي تم تعيينها حديثًا"
 type: docs
 weight: 360
 url: /ar/net/aspose.font.cffdataproviders/topdictdataprovider/setfullname/
 ---
 ## TopDictDataProvider.SetFullName method
 
-يضبط قيمة سلسلة لحقل FullName ويعيد SID المرتبط بقيمة السلسلة التي تم ضبطها حديثًا.
+يضبط قيمة السلسلة لحقل FullName ويعيد SID المرتبط بقيمة السلسلة التي تم ضبطها حديثًا.
 
 ```csharp
 public int SetFullName(string value)
@@ -16,13 +16,13 @@ public int SetFullName(string value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| القيمة | String | قيمة لحقل FullName |
+| قيمة | سلسلة | قيمة لحقل FullName |
 
 ### قيمة الإرجاع
 
 FullName SID (معرف نصي)
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TopDictDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

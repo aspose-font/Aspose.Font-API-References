@@ -19,7 +19,7 @@ void System::Drawing::Graphics::set_PageScale(float scale)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| scale | float | La valeur à définir |
+| échelle | float | La valeur à définir |
 
 ## Voir aussi
 

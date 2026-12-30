@@ -1,8 +1,8 @@
 ---
-title: "System::TimeSpan::Type méthode"
+title: "Méthode System::TimeSpan::Type"
 linktitle: "Type"
 second_title: "Aspose.Font pour C++"
-description: "System::TimeSpan::Type méthode. Renvoie un objet TypeInfo qui représente la structure TimeSpan en C++."
+description: "Méthode System::TimeSpan::Type. Retourne un objet TypeInfo qui représente la structure TimeSpan en C++."
 type: docs
 weight: 4600
 url: /fr/cpp/system/timespan/type/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/timespan/type/
 ## TimeSpan::Type method
 
 
-Renvoie un objet [TypeInfo](../../typeinfo/) qui représente la structure [TimeSpan](../).
+Retourne un objet [TypeInfo](../../typeinfo/) qui représente la structure [TimeSpan](../).
 
 ```cpp
 static const TypeInfo & System::TimeSpan::Type()

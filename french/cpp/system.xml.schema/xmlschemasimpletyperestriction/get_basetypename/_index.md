@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::get_BaseTypeName méthode"
+title: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::get_BaseTypeName method"
 linktitle: "get_BaseTypeName"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::get_BaseTypeName méthode. Retourne le nom du type de base qualifié en C++."
+description: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::get_BaseTypeName method. Renvoie le nom du type de base qualifié en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml.schema/xmlschemasimpletyperestriction/get_basetypename/

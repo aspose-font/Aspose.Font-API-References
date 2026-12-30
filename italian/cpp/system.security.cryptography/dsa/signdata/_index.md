@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::DSA::SignData metodo"
+title: "Metodo System::Security::Cryptography::DSA::SignData"
 linktitle: "SignData"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::DSA::SignData metodo. Calcola il valore hash dell'array di dati specificato usando l'algoritmo hash specificato e firma il risultato in C++."
+description: "Metodo System::Security::Cryptography::DSA::SignData. Calcola il valore hash dell'array di dati specificato usando l'algoritmo hash specificato e firma il risultato in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.security.cryptography/dsa/signdata/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/dsa/signdata/
 ## DSA::SignData(const ByteArrayPtr\&, const HashAlgorithmName\&) method
 
 
-Calcola il valore hash dell'array di dati specificato utilizzando l'algoritmo hash specificato e firma il risultato.
+Calcola il valore hash dell'array di dati specificato usando l'algoritmo hash specificato e firma il risultato.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::DSA::SignData(const ByteArrayPtr &data, const HashAlgorithmName &hash_algorithm)
@@ -19,8 +19,8 @@ ByteArrayPtr System::Security::Cryptography::DSA::SignData(const ByteArrayPtr &d
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| dati | const ByteArrayPtr\& | Array di dati in input. |
-| hash_algorithm | const HashAlgorithmName\& | Algoritmo hash. restituisce la firma [DSA](../) per i dati di input. |
+| dati | const ByteArrayPtr\& | Array di dati in ingresso. |
+| hash_algorithm | const HashAlgorithmName\& | Algoritmo hash. Restituisce la firma [DSA](../) per i dati di input. |
 
 ## Vedi anche
 
@@ -31,7 +31,7 @@ ByteArrayPtr System::Security::Cryptography::DSA::SignData(const ByteArrayPtr &d
 ## DSA::SignData(const ByteArrayPtr\&, int32_t, int32_t, const HashAlgorithmName\&) method
 
 
-Calcola il valore hash dell'array di dati specificato utilizzando l'algoritmo hash specificato e firma il risultato.
+Calcola il valore hash dell'array di dati specificato usando l'algoritmo hash specificato e firma il risultato.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::DSA::SignData(const ByteArrayPtr &data, int32_t offset, int32_t count, const HashAlgorithmName &hash_algorithm)
@@ -40,10 +40,10 @@ ByteArrayPtr System::Security::Cryptography::DSA::SignData(const ByteArrayPtr &d
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| dati | const ByteArrayPtr\& | Array di dati in input. |
-| offset | int32_t | Scostamento in **data**. |
-| count | int32_t | Numero di byte da utilizzare come dati di input. |
-| hash_algorithm | const HashAlgorithmName\& | Algoritmo hash. restituisce la firma [DSA](../) per i dati di input. |
+| dati | const ByteArrayPtr\& | Array di dati in ingresso. |
+| offset | int32_t | Offset in **data**. |
+| count | int32_t | Numero di byte da utilizzare come dati in ingresso. |
+| hash_algorithm | const HashAlgorithmName\& | Algoritmo hash. Restituisce la firma [DSA](../) per i dati di input. |
 
 ## Vedi anche
 
@@ -54,7 +54,7 @@ ByteArrayPtr System::Security::Cryptography::DSA::SignData(const ByteArrayPtr &d
 ## DSA::SignData(const StreamPtr\&, const HashAlgorithmName\&) method
 
 
-Calcola il valore hash del flusso binario specificato utilizzando l'algoritmo hash specificato e firma il risultato.
+Calcola il valore hash del flusso binario specificato usando l'algoritmo hash specificato e firma il risultato.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::DSA::SignData(const StreamPtr &stream, const HashAlgorithmName &hash_algorithm)
@@ -63,8 +63,8 @@ ByteArrayPtr System::Security::Cryptography::DSA::SignData(const StreamPtr &stre
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | const StreamPtr\& | Flusso binario. |
-| hash_algorithm | const HashAlgorithmName\& | Algoritmo hash. restituisce la firma [DSA](../) per i dati di input. |
+| flusso | const StreamPtr\& | Flusso binario. |
+| hash_algorithm | const HashAlgorithmName\& | Algoritmo hash. Restituisce la firma [DSA](../) per i dati di input. |
 
 ## Vedi anche
 

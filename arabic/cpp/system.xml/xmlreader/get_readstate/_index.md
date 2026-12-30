@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlReader::get_ReadState"
+title: "System::Xml::XmlReader::get_ReadState طريقة"
 linktitle: "get_ReadState"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReader::get_ReadState. عند تجاوزها في فئة مشتقة، تحصل على حالة القارئ في C++."
+description: "System::Xml::XmlReader::get_ReadState طريقة. عند تجاوزها في فئة مشتقة، يحصل على حالة القارئ في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.xml/xmlreader/get_readstate/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/get_readstate/
 ## XmlReader::get_ReadState method
 
 
-عند تجاوزها في فئة مشتقة، تحصل على حالة القارئ.
+عند تجاوزها في فئة مشتقة، يحصل على حالة القارئ.
 
 ```cpp
 virtual System::Xml::ReadState System::Xml::XmlReader::get_ReadState()=0
@@ -19,7 +19,7 @@ virtual System::Xml::ReadState System::Xml::XmlReader::get_ReadState()=0
 
 ### ReturnValue
 
-إحدى قيم التعداد التي تحدد حالة القارئ.
+أحد قيم التعداد التي تحدد حالة القارئ.
 
 ## انظر أيضًا
 

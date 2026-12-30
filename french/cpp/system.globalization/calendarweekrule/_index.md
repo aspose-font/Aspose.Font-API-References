@@ -1,6 +1,6 @@
 ---
-title: "énumération System::Globalization::CalendarWeekRule"
-linktitle: "RègleSemaineCalendrier"
+title: "System::Globalization::CalendarWeekRule enum"
+linktitle: "CalendarWeekRule"
 second_title: "Aspose.Font pour C++"
 description: "System::Globalization::CalendarWeekRule enum. Comment déterminer la première semaine de l'année en C++."
 type: docs
@@ -20,9 +20,9 @@ enum class CalendarWeekRule : int32_t
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| PremierJour | 0 | Le premier jour de l'année commence la première semaine de l'année. |
-| PremièreSemaineComplète | 1 | La première semaine complète de l'année est la première. |
-| PremièreSemaineDeQuatreJours | 2 | La première semaine de l'année de quatre jours est la première. |
+| FirstDay | 0 | Le premier jour de l'année commence la première semaine de l'année. |
+| FirstFullWeek | 1 | La première semaine complète de l'année est la première. |
+| FirstFourDayWeek | 2 | La première semaine de quatre jours de l'année est la première. |
 
 ## Voir aussi
 

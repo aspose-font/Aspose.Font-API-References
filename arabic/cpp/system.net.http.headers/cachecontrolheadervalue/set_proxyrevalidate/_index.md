@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::CacheControlHeaderValue::set_ProxyRevalidate"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::set_ProxyRevalidate طريقة"
 linktitle: "set_ProxyRevalidate"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::CacheControlHeaderValue::set_ProxyRevalidate. تعيين القيمة التي تحدد ما إذا كان الخادم يتطلب إعادة التحقق من إدخال الذاكرة المؤقتة عندما يصبح قديمًا للذاكرات المشتركة لوكلاء المستخدم في C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::set_ProxyRevalidate طريقة. يحدد القيمة التي تحدد ما إذا كان الخادم يتطلب إعادة التحقق من إدخال الذاكرة المؤقتة عندما يصبح قديمًا للذاكرات المشتركة لوكيل المستخدم في C++."
 type: docs
 weight: 3000
 url: /ar/cpp/system.net.http.headers/cachecontrolheadervalue/set_proxyrevalidate/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/cachecontrolheadervalue/set_proxyrevalidate
 ## CacheControlHeaderValue::set_ProxyRevalidate method
 
 
-يضبط القيمة التي تحدد ما إذا كان الخادم يتطلب إعادة التحقق من صحة إدخال الذاكرة المؤقتة عندما يصبح قديمًا للذاكرات المؤقتة المشتركة لوكلاء المستخدم.
+يضبط القيمة التي تحدد ما إذا كان الخادم يتطلب إعادة التحقق من إدخال الذاكرة المؤقتة عندما يصبح قديمًا لذاكرات الوكيل المشتركة.
 
 ```cpp
 void System::Net::Http::Headers::CacheControlHeaderValue::set_ProxyRevalidate(bool value)
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::CacheControlHeaderValue::set_ProxyRevalidate(bo
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي يجب تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -24,7 +24,6 @@ Le contenu texte sous le type d'objet le plus approprié.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlReader](../)
 * Namespace [System::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

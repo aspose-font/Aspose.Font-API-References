@@ -3,7 +3,7 @@ title: "StreamSource"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Define una forma de obtener un flujo de archivo cuando se necesita."
 type: docs
-weight: 74
+weight: 82
 url: /es/java/com.aspose.font/streamsource/
 ---
 **Inheritance:**
@@ -22,13 +22,13 @@ Define una forma de obtener un flujo de archivo cuando se necesita.
 
 | Método | Descripción |
 | --- | --- |
-| [deepClone()](#deepClone--) | Clona el objeto de la fuente de flujo. |
+| [deepClone()](#deepClone--) | Clona el objeto fuente del flujo. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getFontStream()](#getFontStream--) | Devuelve el flujo de Font. |
 | [getOffset()](#getOffset--) | Obtiene el desplazamiento dentro de la fuente. |
 | [hashCode()](#hashCode--) |  |
-| [mustCloseAfterUse()](#mustCloseAfterUse--) | Los herederos pueden evitar que el flujo se cierre. |
+| [mustCloseAfterUse()](#mustCloseAfterUse--) | Los herederos pueden impedir que el flujo se cierre. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [setOffset(long value)](#setOffset-long-) | Establece el desplazamiento dentro de la fuente. |
@@ -50,10 +50,10 @@ public abstract Object deepClone()
 ```
 
 
-Clona el objeto de la fuente de flujo.
+Clona el objeto fuente del flujo.
 
 **Returns:**
-java.lang.Object - Copia del objeto de la fuente de flujo.
+java.lang.Object - Copia del objeto fuente del flujo.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)
@@ -115,10 +115,10 @@ public boolean mustCloseAfterUse()
 ```
 
 
-Los herederos pueden evitar que el flujo se cierre. Devuelve verdadero si la fuente de flujo desea que el flujo se cierre después de su uso. De lo contrario, devuelve falso.
+Los herederos pueden impedir que el flujo se cierre. Devuelve true si la fuente del flujo desea que el flujo se cierre después de su uso. De lo contrario, devuelve false.
 
 **Returns:**
-boolean - Verdadero si la fuente de flujo desea que el flujo se cierre después de su uso, de lo contrario falso.
+boolean - True si la fuente del flujo desea que el flujo se cierre después de su uso, de lo contrario false.
 ### notify() {#notify--}
 ```
 public final native void notify()

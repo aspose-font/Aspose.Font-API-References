@@ -1,16 +1,16 @@
 ---
-title: "Metodo System::Array::Sort"
+title: "System::Array::Sort metodo"
 linktitle: "Ordina"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Array::Sort. Ordina due array, uno contenente le chiavi e l'altro gli elementi corrispondenti, in base ai valori dell'array contenente le chiavi, i cui elementi sono confrontati usando l'operatore< in C++."
+description: "System::Array::Sort metodo. Ordina due array, uno contenente le chiavi e l'altro gli elementi corrispondenti, in base ai valori dell'array contenente le chiavi, i cui elementi sono confrontati usando l'operatore< in C++."
 type: docs
-weight: 5800
+weight: 6000
 url: /it/cpp/system/array/sort/
 ---
 ## Array::Sort(const ArrayPtr\<TKey\>\&, const ArrayPtr\<TValue\>\&) method
 
 
-Ordina due array, uno contenente le chiavi e l'altro gli elementi corrispondenti, in base ai valori dell'array contenente le chiavi, i cui elementi sono confrontati usando operator<.
+Ordina due array, uno contenente le chiavi e l'altro gli elementi corrispondenti, in base ai valori dell'array contenente le chiavi, i cui elementi sono confrontati usando l'operatore <.
 
 ```cpp
 template<typename TKey,typename TValue> static void System::Array<T>::Sort(const ArrayPtr<TKey> &keys, const ArrayPtr<TValue> &items)
@@ -20,7 +20,7 @@ template<typename TKey,typename TValue> static void System::Array<T>::Sort(const
 | Parametro | Descrizione |
 | --- | --- |
 | TKey | Il tipo degli elementi nell'array **keys** |
-| TValue | il tipo degli elementi nell'array **items** |
+| TValue | Il tipo degli elementi nell'array **items** |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
@@ -46,13 +46,13 @@ template<typename TKey,typename TValue> static void System::Array<T>::Sort(const
 | Parametro | Descrizione |
 | --- | --- |
 | TKey | Il tipo degli elementi nell'array **keys** |
-| TValue | il tipo degli elementi nell'array **items** |
+| TValue | Il tipo degli elementi nell'array **items** |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | keys | const ArrayPtr\<TKey\>\& | [Array](../) che contiene i valori delle chiavi |
 | items | const ArrayPtr\<TValue\>\& | [Array](../) che contiene gli elementi mappati ai valori delle chiavi nell'array **keys** |
-| indice | int | L'indice che designa l'inizio dell'intervallo da ordinare |
+| indice | int | L'indice che indica l'inizio dell'intervallo da ordinare |
 | lunghezza | int | Il numero di elementi nell'intervallo da ordinare |
 
 ## Vedi anche
@@ -119,6 +119,22 @@ template<typename Type,typename Y> static void System::Array<T>::Sort(const Arra
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IComparer](../../../system.collections.generic/icomparer/)
+* Class [Array](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## Array::Sort(const ArrayPtr\<Type\>\&, const System::Comparison\<T\>\&) method
+
+
+Ordina gli elementi nell'array specificato usando il confronto specificato.
+
+```cpp
+template<typename Type> static void System::Array<T>::Sort(const ArrayPtr<Type> &arr, const System::Comparison<T> &comparison)
+```
+
+## Vedi anche
+
+* Typedef [ArrayPtr](../../arrayptr/)
+* Class [Comparison](../../comparison/)
 * Class [Array](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

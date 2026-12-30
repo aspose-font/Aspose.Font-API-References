@@ -19,13 +19,12 @@ System::IO::BasicSTDIStreamWrapper<T, typename>::BasicSTDIStreamWrapper(const Ba
 ## Siehe auch
 
 * Class [BasicSTDIStreamWrapper](../)
-* Class [BasicSTDIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSTDIStreamWrapper::BasicSTDIStreamWrapper(std::basic_istream\<char_type, traits_type\>\&, STDIOStreamWrappingMode) constructor
 
 
-Erstellt eine neue Instanz von [BasicSTDIStreamWrapper](../).
+Konstruiert eine neue Instanz von [BasicSTDIStreamWrapper](../).
 
 ```cpp
 System::IO::BasicSTDIStreamWrapper<T, typename>::BasicSTDIStreamWrapper(std::basic_istream<char_type, traits_type> &str, STDIOStreamWrappingMode mode=STDIOStreamWrappingMode::Binary)
@@ -35,7 +34,7 @@ System::IO::BasicSTDIStreamWrapper<T, typename>::BasicSTDIStreamWrapper(std::bas
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | str | std::basic_istream\<char_type, traits_type\>\& | Die Referenz auf den Stream |
-| mode | STDIOStreamWrappingMode | Wrap‑Modus |
+| Modus | STDIOStreamWrappingMode | Wrapper-Modus |
 
 ## Siehe auch
 

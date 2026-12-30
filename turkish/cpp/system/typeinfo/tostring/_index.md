@@ -1,10 +1,10 @@
 ---
-title: "System::TypeInfo::ToString metodu"
+title: "System::TypeInfo::ToString yöntemi"
 linktitle: "ToString"
-second_title: "Aspose.Font için C++"
-description: "System::TypeInfo::ToString metodu. Geçerli nesnenin temsil ettiği türün adını içeren bir dize döndürür (C++ içinde)."
+second_title: "Aspose.Font C++ için"
+description: "System::TypeInfo::ToString yöntemi. Geçerli nesne tarafından temsil edilen türün adını içeren bir dize döndürür C++'ta."
 type: docs
-weight: 5300
+weight: 5700
 url: /tr/cpp/system/typeinfo/tostring/
 ---
 ## TypeInfo::ToString method

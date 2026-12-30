@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Sockets::Socket::get_Available méthode"
-linktitle: "obtenir_Disponible"
+linktitle: "get_Available"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Sockets::Socket::get_Available méthode. Obtient le nombre d'octets reçus du réseau et disponibles pour la lecture en C++."
 type: docs

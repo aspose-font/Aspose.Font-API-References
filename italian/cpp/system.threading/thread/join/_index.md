@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::Thread::Join"
+title: "System::Threading::Thread::Join metodo"
 linktitle: "Join"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::Thread::Join. Unisce il thread gestito. Esegue un'attesa illimitata se necessario in C++."
+description: "System::Threading::Thread::Join metodo. Unisce il thread gestito. Esegue attesa illimitata se necessario in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.threading/thread/join/
@@ -37,7 +37,7 @@ bool System::Threading::Thread::Join(int millisecondsTimeout)
 
 ### ReturnValue
 
-True se il thread è stato unito con successo, false se il timeout è stato superato.
+True se il thread è stato unito correttamente, false se il timeout è stato superato.
 
 ## Vedi anche
 
@@ -60,7 +60,7 @@ bool System::Threading::Thread::Join(TimeSpan timeout)
 
 ### ReturnValue
 
-True se il thread è stato unito con successo, false se il timeout è stato superato.
+True se il thread è stato unito correttamente, false se il timeout è stato superato.
 
 ## Vedi anche
 

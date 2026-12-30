@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAll::XmlSchemaAll constructor"
+title: "System::Xml::Schema::XmlSchemaAll::XmlSchemaAll Konstruktor"
 linktitle: "XmlSchemaAll"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaAll::XmlSchemaAll constructor. Initialisiert eine neue Instanz der XmlSchemaAll-Klasse in C++."
+description: "System::Xml::Schema::XmlSchemaAll::XmlSchemaAll Konstruktor. Initialisiert eine neue Instanz der XmlSchemaAll-Klasse in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.schema/xmlschemaall/xmlschemaall/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaall/xmlschemaall/
 ## XmlSchemaAll::XmlSchemaAll constructor
 
 
-Initialisiert eine neue Instanz der [XmlSchemaAll](../)-Klasse.
+Initialisiert eine neue Instanz der [XmlSchemaAll](../) Klasse.
 
 ```cpp
 System::Xml::Schema::XmlSchemaAll::XmlSchemaAll()

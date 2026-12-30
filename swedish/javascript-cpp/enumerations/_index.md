@@ -1,24 +1,24 @@
 ---
-title: "Enumerationer"
+title: "Uppräkningar"
 second_title: "Aspose.Font för JavaScript via C++"
-description: "Funktioner för att konvertera font till TrueType-format."
+description: "Funktioner för att konvertera fonter till TrueType‑format."
 type: docs
 url: /sv/javascript-cpp/enumerations/
 ---
 
-## Enumerationer
+## Uppräkningar
 
-| Enumeration | Beskrivning |
+| Uppräkning | Beskrivning |
 | ----------- | ----------- |
 | [FontSavingFormats](./fontsavingformats/) | Anger teckensnittstyp. |
 | [FontType](./fonttype/) | Anger teckensnittstyp. |
 | [TtfNameTableNameId](./ttfnametablenameid/) | Anger NameId. |
-| [TtfNameTablePlatformId](./ttfnametableplatformid/) | Representerar PlatformId-enumeration. |
-| [TtfNameTableMSPlatformSpecificId](./ttfnametableMSPlatformSpecificId/) | Representerar MSPlatformSpecificId-enumeration. |
-| [TtfNameTableMacPlatformSpecificId](./ttfnametableMacPlatformSpecificId/) | Representerar MacPlatformSpecificId-enumeration. |
-| [TtfNameTableUnicodePlatformSpecificId](./ttfnametableUnicodePlatformSpecificId/) | Representerar UnicodePlatformSpecificId-enumeration. |
-| [TtfNameTableMacLanguageId](./ttfnametablemaclanguageid/) | Macintosh-plattformens språk‑id‑uppräkning. |
-| [TtfNameTableMSLanguageId](./ttfnametablemslanguageid/) | Microsoft-plattformens språk‑id‑uppräkning. |
+| [TtfNameTablePlatformId](./ttfnametableplatformid/) | Representerar PlatformId‑enumerationen. |
+| [TtfNameTableMSPlatformSpecificId](./ttfnametableMSPlatformSpecificId/) | Representerar MSPlatformSpecificId‑enumerationen. |
+| [TtfNameTableMacPlatformSpecificId](./ttfnametableMacPlatformSpecificId/) | Representerar MacPlatformSpecificId‑enumerationen. |
+| [TtfNameTableUnicodePlatformSpecificId](./ttfnametableUnicodePlatformSpecificId/) | Representerar UnicodePlatformSpecificId‑enumerationen. |
+| [TtfNameTableMacLanguageId](./ttfnametablemaclanguageid/) | Macintosh-plattformsspråk‑id‑enumeration. |
+| [TtfNameTableMSLanguageId](./ttfnametablemslanguageid/) | Microsoft-plattformens språk-ID uppräkning. |
 
 ```js
 /* Web Worker*/

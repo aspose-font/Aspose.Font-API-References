@@ -2,9 +2,9 @@
 title: "طريقة System::Drawing::Image::set_Tag"
 linktitle: "set_Tag"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Image::set_Tag. تُعيّن كائنًا يوفر بيانات إضافية حول الصورة في C++."
+description: "طريقة System::Drawing::Image::set_Tag. يضبط كائنًا يوفر بيانات إضافية حول الصورة في C++."
 type: docs
-weight: 2600
+weight: 2700
 url: /ar/cpp/system.drawing/image/set_tag/
 ---
 ## Image::set_Tag method

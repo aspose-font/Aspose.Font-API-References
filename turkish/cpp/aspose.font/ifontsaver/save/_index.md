@@ -1,25 +1,25 @@
 ---
-title: "Aspose::Font::IFontSaver::Save yöntemi"
+title: "Aspose::Font::IFontSaver::Save metodu"
 linktitle: "Save"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::IFontSaver::Save yöntemi. Fontu C++'ta özgün formatta kaydeder."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::IFontSaver::Save metodu. Fontu C++'ta orijinal formatta kaydeder."
 type: docs
 weight: 100
 url: /tr/cpp/aspose.font/ifontsaver/save/
 ---
-## IFontSaver::Save(System::SharedPtr\<System::IO::Stream\>) method
+## IFontSaver::Save(const System::SharedPtr\<System::IO::Stream\>\&) method
 
 
-[Font](../../font/) özgün formatta kaydeder.
+[Font](../../font/) öğesini orijinal formatta kaydeder.
 
 ```cpp
-virtual void Aspose::Font::IFontSaver::Save(System::SharedPtr<System::IO::Stream> stream)=0
+virtual void Aspose::Font::IFontSaver::Save(const System::SharedPtr<System::IO::Stream> &stream)=0
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | System::SharedPtr\<System::IO::Stream\> | fontu kaydetmek için akış |
+| stream | const System::SharedPtr\<System::IO::Stream\>\& | fontu kaydetmek için akış |
 
 ## Ayrıca Bakınız
 
@@ -28,19 +28,19 @@ virtual void Aspose::Font::IFontSaver::Save(System::SharedPtr<System::IO::Stream
 * Class [IFontSaver](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)
-## IFontSaver::Save(System::String) method
+## IFontSaver::Save(const System::String\&) method
 
 
-[Font](../../font/) özgün formatta kaydeder.
+[Font](../../font/) öğesini orijinal formatta kaydeder.
 
 ```cpp
-virtual void Aspose::Font::IFontSaver::Save(System::String fileName)=0
+virtual void Aspose::Font::IFontSaver::Save(const System::String &fileName)=0
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| fileName | System::String | fontu kaydetmek için dosya |
+| fileName | const System::String\& | fontu kaydetmek için dosya |
 
 ## Ayrıca Bakınız
 

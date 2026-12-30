@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::ColorBlend class"
 linktitle: "ColorBlend"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::ColorBlend class. Contiene array di colori e posizioni usati per interpolare la fusione dei colori in un gradiente multicolore. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarla alle funzioni come argomento in C++."
+description: "System::Drawing::Drawing2D::ColorBlend class. Contiene array di colori e posizioni usati per interpolare la fusione dei colori in un gradiente multicolore. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarla alle funzioni come argomento in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.drawing.drawing2d/colorblend/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.drawing2d/colorblend/
 ## ColorBlend class
 
 
-Contiene array di colori e posizioni usati per interpolare la fusione dei colori in un gradiente multicolore. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarla alle funzioni come argomento.
+Contiene array di colori e posizioni usati per interpolare la fusione dei colori in un gradiente multicolore. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class ColorBlend : public System::Object

@@ -23,7 +23,7 @@ BitArrayPtr System::Collections::BitArray::Or(const BitArrayPtr &value)
 
 ### ReturnValue
 
-Résultat du 'or' binaire.
+Résultat du 'or' bit à bit.
 
 ## Voir aussi
 

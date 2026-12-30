@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ImageAttributes Klasse"
 linktitle: "ImageAttributes"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Imaging::ImageAttributes Klasse. Stellt Informationen darüber bereit, wie Bildfarben während des Renderns manipuliert werden. Objekte dieser Klasse sollten nur mit der System::MakeObject()-Funktion alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr-Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Drawing::Imaging::ImageAttributes Klasse. Stellt Informationen darüber bereit, wie Bildfarben während des Renderns manipuliert werden. Objekte dieser Klasse sollten nur mit der Funktion System::MakeObject() zugewiesen werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
 weight: 900
 url: /de/cpp/system.drawing.imaging/imageattributes/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/imageattributes/
 ## ImageAttributes class
 
 
-Stellt Informationen darüber bereit, wie Bildfarben beim Rendern manipuliert werden. Objekte dieser Klasse sollten nur über die Funktion [System::MakeObject()](../../system/makeobject/) zugewiesen werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
+Stellt Informationen darüber bereit, wie Bildfarben während des Renderns manipuliert werden. Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../../system/makeobject/) zugewiesen werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse immer in den [System::SmartPtr](../../system/smartptr/)‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ```cpp
 class ImageAttributes : public System::Object
@@ -21,7 +21,7 @@ class ImageAttributes : public System::Object
 | Methode | Beschreibung |
 | --- | --- |
 | [ClearBrushRemapTable](./clearbrushremaptable/)() | NICHT IMPLEMENTIERT. |
-| [ClearColorKey](./clearcolorkey/)(ColorAdjustType) | NICHT IMPLEMENTIERT. |
+| [ClearColorKey](./clearcolorkey/)(ColorAdjustType) | Löscht den Farbwert für die angegebene Kategorie. |
 | [ClearColorMatrix](./clearcolormatrix/)(ColorAdjustType) | NICHT IMPLEMENTIERT. |
 | [ClearGamma](./cleargamma/)(ColorAdjustType) | NICHT IMPLEMENTIERT. |
 | [ClearNoOp](./clearnoop/)(ColorAdjustType) | NICHT IMPLEMENTIERT. |
@@ -34,7 +34,7 @@ class ImageAttributes : public System::Object
 | [GetAdjustedPalette](./getadjustedpalette/)(const SharedPtr\<ColorPalette\>\&, ColorAdjustType) | NICHT IMPLEMENTIERT. |
 | [ImageAttributes](./imageattributes/)() | Standardkonstruktor. |
 | [SetBrushRemapTable](./setbrushremaptable/)(const ArrayPtr\<SharedPtr\<ColorMap\>\>\&) | NICHT IMPLEMENTIERT. |
-| [SetColorKey](./setcolorkey/)(Color, Color, ColorAdjustType) | NICHT IMPLEMENTIERT. |
+| [SetColorKey](./setcolorkey/)(Color, Color, ColorAdjustType) | Setzt den Farbbereich, der während des Renderns transparent gemacht wird. |
 | [SetColorMatrices](./setcolormatrices/)(const SharedPtr\<ColorMatrix\>\&, const SharedPtr\<ColorMatrix\>\&, ColorMatrixFlag, ColorAdjustType) | NICHT IMPLEMENTIERT. |
 | [SetColorMatrix](./setcolormatrix/)(const SharedPtr\<ColorMatrix\>\&, ColorMatrixFlag, ColorAdjustType) | Setzt die Farbkorrekturmatrix. |
 | [SetGamma](./setgamma/)(float, ColorAdjustType) | NICHT IMPLEMENTIERT. |
@@ -43,7 +43,7 @@ class ImageAttributes : public System::Object
 | [SetOutputChannelColorProfile](./setoutputchannelcolorprofile/)(const String\&, ColorAdjustType) | NICHT IMPLEMENTIERT. |
 | [SetRemapTable](./setremaptable/)(const ArrayPtr\<SharedPtr\<ColorMap\>\>\&, ColorAdjustType) | NICHT IMPLEMENTIERT. |
 | [SetThreshold](./setthreshold/)(float, ColorAdjustType) | NICHT IMPLEMENTIERT. |
-| [SetWrapMode](./setwrapmode/)(Drawing2D::WrapMode, Color, bool) | Setzt den Wrap-Modus und die Farbe, die verwendet werden, um zu bestimmen, wie eine Textur über einer Form gekachelt wird oder an Formgrenzen. |
+| [SetWrapMode](./setwrapmode/)(Drawing2D::WrapMode, Color, bool) | Setzt den Wrap‑Modus und die Farbe, die verwendet werden, um zu bestimmen, wie eine Textur über eine Form gekachelt wird oder an Formgrenzen. |
 ## Siehe auch
 
 * Class [Object](../../system/object/)

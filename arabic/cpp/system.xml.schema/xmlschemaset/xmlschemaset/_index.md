@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSet::XmlSchemaSet constructor"
 linktitle: "XmlSchemaSet"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaSet::XmlSchemaSet constructor. يهيئ مثيلاً جديداً من فئة XmlSchemaSet في C++."
+description: "System::Xml::Schema::XmlSchemaSet::XmlSchemaSet constructor. يقوم بتهيئة نسخة جديدة من فئة XmlSchemaSet في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.schema/xmlschemaset/xmlschemaset/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaset/xmlschemaset/
 ## XmlSchemaSet::XmlSchemaSet() constructor
 
 
-يهيئ مثيلاً جديداً من الفئة [XmlSchemaSet](../).
+يقوم بتهيئة نسخة جديدة من الفئة [XmlSchemaSet](../).
 
 ```cpp
 System::Xml::Schema::XmlSchemaSet::XmlSchemaSet()
@@ -24,7 +24,7 @@ System::Xml::Schema::XmlSchemaSet::XmlSchemaSet()
 ## XmlSchemaSet::XmlSchemaSet(const SharedPtr\<XmlNameTable\>\&) constructor
 
 
-يهيئ مثيلاً جديداً من الفئة [XmlSchemaSet](../) باستخدام [XmlNameTable](../../../system.xml/xmlnametable/) المحدد.
+يقوم بتهيئة نسخة جديدة من الفئة [XmlSchemaSet](../) باستخدام [XmlNameTable](../../../system.xml/xmlnametable/) المحدد.
 
 ```cpp
 System::Xml::Schema::XmlSchemaSet::XmlSchemaSet(const SharedPtr<XmlNameTable> &nameTable)

@@ -3,7 +3,7 @@ title: "TtfLtshTable"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa la tabla Linear Threshold del archivo de fuente TTF."
 type: docs
-weight: 103
+weight: 112
 url: /es/java/com.aspose.font/ttfltshtable/
 ---
 **Inheritance:**
@@ -20,11 +20,11 @@ Representa la tabla Linear Threshold del archivo de fuente TTF.
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getNumGlyphs()](#getNumGlyphs--) | Obtiene el número de glifos (de "numGlyphs" en la tabla 'maxp'). |
-| [getOffset()](#getOffset--) | Obtiene el desplazamiento desde el inicio de sfnt. |
+| [getOffset()](#getOffset--) | Obtiene el desplazamiento desde el comienzo de sfnt. |
 | [getTag()](#getTag--) | Obtiene la etiqueta de la tabla. |
 | [getTtfTables()](#getTtfTables--) | Referencia al repositorio de tabla TTF. |
-| [getVersion()](#getVersion--) | Obtiene la versión de la tabla. |
-| [getYPel(int glyphNum)](#getYPel-int-) | Devuelve la altura de píxel vertical para glyph/zero si el número de glifo es incorrecto. |
+| [getVersion()](#getVersion--) | Obtiene la \_version de la tabla. |
+| [getYPel(int glyphNum)](#getYPel-int-) | Devuelve la altura vertical del pel para el glifo/cero si el número de glifo es incorrecto. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -73,10 +73,10 @@ public long getOffset()
 ```
 
 
-Obtiene el desplazamiento desde el inicio de sfnt.
+Obtiene el desplazamiento desde el comienzo de sfnt.
 
 **Returns:**
-long - Desplazamiento desde el inicio de sfnt.
+long - Desplazamiento desde el comienzo de sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
@@ -103,17 +103,17 @@ public int getVersion()
 ```
 
 
-Obtiene la versión de la tabla.
+Obtiene la \_version de la tabla.
 
 **Returns:**
-int - La versión de la tabla.
+int - La \_version de la tabla.
 ### getYPel(int glyphNum) {#getYPel-int-}
 ```
 public byte getYPel(int glyphNum)
 ```
 
 
-Devuelve la altura de píxel vertical para glyph/zero si el número de glifo es incorrecto.
+Devuelve la altura vertical del pel para el glifo/cero si el número de glifo es incorrecto.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
@@ -121,7 +121,7 @@ Devuelve la altura de píxel vertical para glyph/zero si el número de glifo es 
 | glyphNum | int | Un número de glifo (índice). |
 
 **Returns:**
-byte - La altura de píxel vertical para glyph/zero si el número de glifo es incorrecto.
+byte - La altura vertical del pel para el glifo/cero si el número de glifo es incorrecto.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

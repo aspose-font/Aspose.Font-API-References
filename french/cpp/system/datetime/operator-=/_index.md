@@ -10,7 +10,7 @@ url: /fr/cpp/system/datetime/operator-=/
 ## DateTime::operator-= method
 
 
-Définit l'objet actuel sur la valeur de date et d'heure qui résulte de la soustraction de l'intervalle de temps spécifié de la valeur de date et d'heure représentée par l'objet actuel.
+Définit l'objet actuel sur la valeur de date et d'heure qui est le résultat de la soustraction de l'intervalle de temps spécifié de la valeur de date et d'heure représentée par l'objet actuel.
 
 ```cpp
 DateTime & System::DateTime::operator-=(TimeSpan value)
@@ -27,7 +27,6 @@ Une référence à l'objet lui-même
 
 ## Voir aussi
 
-* Class [DateTime](../)
 * Class [TimeSpan](../../timespan/)
 * Class [DateTime](../)
 * Namespace [System](../../)

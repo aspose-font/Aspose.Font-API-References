@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::get_PercentSymbol طريقة"
+title: "طريقة get_PercentSymbol في System::Globalization::NumberFormatInfo"
 linktitle: "get_PercentSymbol"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::NumberFormatInfo::get_PercentSymbol طريقة. يحصل على رمز النسبة المئوية في C++."
+description: "طريقة get_PercentSymbol في System::Globalization::NumberFormatInfo. يحصل على رمز النسبة المئوية في C++."
 type: docs
 weight: 2700
 url: /ar/cpp/system.globalization/numberformatinfo/get_percentsymbol/

@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.cffdataproviders/topdictdataprovider/uidbase/
 public int UidBase { get; set; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TopDictDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

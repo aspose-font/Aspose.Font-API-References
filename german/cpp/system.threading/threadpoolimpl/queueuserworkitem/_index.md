@@ -19,7 +19,7 @@ bool System::Threading::ThreadPoolImpl::QueueUserWorkItem(WaitCallback callback,
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Rückruf | WaitCallback | Callback-Funktion zum Ausführen. |
+| Callback | WaitCallback | Callback-Funktion zum Ausführen. |
 | Zustand | const System::SharedPtr\<System::Object\>\& | Argument der Callback-Funktion. |
 
 ### ReturnValue

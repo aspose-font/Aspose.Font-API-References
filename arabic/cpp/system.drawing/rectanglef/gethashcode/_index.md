@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::RectangleF::GetHashCode طريقة"
-linktitle: "احصل على رمز التجزئة"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::RectangleF::GetHashCode طريقة. تُرجع رمز تجزئة للكائن الحالي في C++."
+description: "System::Drawing::RectangleF::GetHashCode طريقة. تُرجع قيمة تجزئة (hash code) للكائن الحالي في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.drawing/rectanglef/gethashcode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/rectanglef/gethashcode/
 ## RectangleF::GetHashCode method
 
 
-يعيد رمز تجزئة (hash code) للكائن الحالي.
+يعيد رمز تجزئة للكائن الحالي.
 
 ```cpp
 int System::Drawing::RectangleF::GetHashCode() const

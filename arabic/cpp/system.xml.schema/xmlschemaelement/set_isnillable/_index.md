@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::Schema::XmlSchemaElement::set_IsNillable"
 linktitle: "set_IsNillable"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaElement::set_IsNillable. تُحدد معلومات تشير إلى ما إذا كان يمكن حدوث xsi:nil في بيانات المثال. تشير إلى ما إذا كان يمكن تعيين قيمة nil صريحة للعنصر في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaElement::set_IsNillable. تُعيّن معلومات تُظهر ما إذا كان يمكن حدوث xsi:nil في بيانات المثيل. تُظهر ما إذا كان يمكن تعيين قيمة nil صريحة للعنصر في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/system.xml.schema/xmlschemaelement/set_isnillable/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaelement/set_isnillable/
 ## XmlSchemaElement::set_IsNillable method
 
 
-يضبط معلومات تشير إلى ما إذا كان **xsi:nil** يمكن أن يظهر في بيانات المثال. يشير إلى ما إذا كان يمكن تعيين قيمة nil صريحة للعنصر.
+يضبط معلومات تشير إلى ما إذا كان **xsi:nil** يمكن أن يحدث في بيانات المثيل. يشير إلى ما إذا كان يمكن تعيين قيمة nil صريحة للعنصر.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaElement::set_IsNillable(bool value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaElement::set_IsNillable(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي سيتم تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

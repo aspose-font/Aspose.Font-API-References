@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaFacet::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaFacet::Ptr typedef. Псевдоним для shared pointer к экземпляру этого класса в C++."
+description: "System::Xml::Schema::XmlSchemaFacet::Ptr typedef. Псевдоним для умного указателя на экземпляр этого класса в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml.schema/xmlschemafacet/ptr/
@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml.schema/xmlschemafacet/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaFacet::Ptr =  SharedPtr<XmlSchemaFacet>
+using System::Xml::Schema::XmlSchemaFacet::Ptr = SharedPtr<XmlSchemaFacet>
 ```
 
 ## См. также

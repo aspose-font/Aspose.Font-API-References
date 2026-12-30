@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Collections::Generic::DictionaryPtr"
+title: "System::Collections::Generic::DictionaryPtr class"
 linktitle: "DictionaryPtr"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Collections::Generic::DictionaryPtr. فئة مؤشر القاموس مع عمليات التحميل الزائد للمشغلات. هذا النوع هو مؤشر لإدارة حذف الكائنات الأخرى. يجب تخصيصه على المكدس وتمريره إلى الدوال إما بالقيمة أو بالمرجع الثابت في C++."
+description: "System::Collections::Generic::DictionaryPtr class. فئة مؤشر القاموس مع تحميلات المشغل. هذا النوع هو مؤشر لإدارة حذف object''s. يجب تخصيصه على المكدس وتمريره إلى الدوال إما بالقيمة أو بالمرجع الثابت في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.collections.generic/dictionaryptr/
@@ -25,10 +25,10 @@ template<typename T,typename V>class DictionaryPtr : public System::SmartPtr<T0>
 
 | طريقة | الوصف |
 | --- | --- |
-| [DictionaryPtr](./dictionaryptr/)() | يُهيئ مؤشرًا فارغًا. |
+| [DictionaryPtr](./dictionaryptr/)() | يقوم بتهيئة المؤشر الفارغ. |
 | [DictionaryPtr](./dictionaryptr/)(const SharedPtr\<Dictionary\<T, V\>\>\&) | يحول نوع المؤشر. |
-| [operator[]](./operator[]/)(const X\&) const | مشغل الوصول للعمل مع تحويل نوع المفتاح. |
-| [operator[]](./operator[]/)(const T\&) const | مشغل الوصول. |
+| [operator[]](./operator[]/)(const X\&) const | عامل الوصول للعمل مع تحويل نوع المفتاح. |
+| [operator[]](./operator[]/)(const T\&) const | عامل الوصول. |
 
 ## انظر أيضًا
 

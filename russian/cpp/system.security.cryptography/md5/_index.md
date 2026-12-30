@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::MD5 класс"
+title: "System::Security::Cryptography::MD5 class"
 linktitle: "MD5"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::MD5 класс. Алгоритм хеширования MD5. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Security::Cryptography::MD5 class. Алгоритм хеширования MD5. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 2300
 url: /ru/cpp/system.security.cryptography/md5/
@@ -24,7 +24,7 @@ class MD5 : public System::Security::Cryptography::HashAlgorithm
 | static [Create](./create/)(const String\&) | Создаёт алгоритм [MD5](./). |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [ptr](./ptr/) | Информация RTTI. |
 ## См. также

@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Net::NetworkInformation::HostInformation"
+title: "classe System::Net::NetworkInformation::HostInformation"
 linktitle: "HostInformation"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::NetworkInformation::HostInformation classe. Représente les informations sur un hôte. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
+description: "classe System::Net::NetworkInformation::HostInformation. Représente des informations sur un hôte. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net.networkinformation/hostinformation/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.networkinformation/hostinformation/
 ## HostInformation class
 
 
-Représente les informations sur un hôte. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Représente des informations sur un hôte. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ```cpp
 class HostInformation : public System::Object

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::SmartPtr::~SmartPtr"
+title: "System::SmartPtr::~SmartPtr method"
 linktitle: "~SmartPtr"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::SmartPtr::~SmartPtr . يدمر كائن SmartPtr. إذا لزم الأمر، يقلل عداد الإشارة للكائن المشار إليه ويحذف الكائن في C++."
+description: "System::SmartPtr::~SmartPtr method. يدمر كائن SmartPtr. إذا لزم الأمر، يقلل عداد الإشارة للكائن المشار إليه ويحذف الكائن في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system/smartptr/~smartptr/

@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnotation/get_publicid/
 ## XmlNotation::get_PublicId method
 
 
-يعيد قيمة المعرف العام في إعلان التدوين.
+يعيد قيمة المعرف العام في إعلان الترميز.
 
 ```cpp
 String System::Xml::XmlNotation::get_PublicId()

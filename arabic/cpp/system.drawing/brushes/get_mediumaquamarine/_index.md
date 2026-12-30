@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Brushes::get_MediumAquamarine"
+title: "System::Drawing::Brushes::get_MediumAquamarine طريقة"
 linktitle: "get_MediumAquamarine"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Brushes::get_MediumAquamarine. تُعيد لون التعبئة الصلب الذي قيمته الست عشرية هي #FF66CDAA في C++."
+description: "System::Drawing::Brushes::get_MediumAquamarine طريقة. يرجع لون التعبئة الصلب الذي قيمته السداسية #FF66CDAA في C++."
 type: docs
 weight: 8200
 url: /ar/cpp/system.drawing/brushes/get_mediumaquamarine/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_mediumaquamarine/
 ## Brushes::get_MediumAquamarine method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية عشرية هي #FF66CDAA.
+يعيد لون التعبئة الصلب الذي قيمته الست عشرية #FF66CDAA.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_MediumAquamarine()

@@ -19,7 +19,7 @@ T System::Threading::Tasks::ResultTask<T>::get_Result()
 
 ### ReturnValue
 
-T Значение результата, произведённого задачей
+T Значение результата, полученное задачей
 ## Примечания
 
 

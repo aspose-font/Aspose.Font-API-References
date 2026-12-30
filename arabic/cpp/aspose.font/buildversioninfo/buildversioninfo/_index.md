@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::BuildVersionInfo::BuildVersionInfo constructor"
+title: "منشئ Aspose::Font::BuildVersionInfo::BuildVersionInfo"
 linktitle: "BuildVersionInfo"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام منشئ BuildVersionInfo من الفئة Aspose::Font::BuildVersionInfo في C++."
+description: "كيفية استخدام منشئ BuildVersionInfo لفئة Aspose::Font::BuildVersionInfo في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font/buildversioninfo/buildversioninfo/

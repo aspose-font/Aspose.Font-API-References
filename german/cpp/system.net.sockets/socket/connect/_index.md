@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::Connect-Methode"
+title: "System::Net::Sockets::Socket::Connect Methode"
 linktitle: "Connect"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::Socket::Connect-Methode. Stellt eine Verbindung zum angegebenen Remote-Endpunkt in C++ her."
+description: "System::Net::Sockets::Socket::Connect Methode. Stellt eine Verbindung zum angegebenen Remote-Endpunkt in C++ her."
 type: docs
 weight: 1200
 url: /de/cpp/system.net.sockets/socket/connect/
@@ -19,8 +19,8 @@ void System::Net::Sockets::Socket::Connect(String host, int32_t port)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| host | String | Der Name des entfernten Hosts. |
-| port | int32_t | Die Portnummer des entfernten Hosts. |
+| host | String | Der Remote-Host-Name. |
+| Port | int32_t | Die Portnummer des Remote-Hosts. |
 
 ## Siehe auch
 
@@ -40,8 +40,8 @@ void System::Net::Sockets::Socket::Connect(System::ArrayPtr<System::SharedPtr<IP
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| addresses | System::ArrayPtr\<System::SharedPtr\<IPAddress\>\> | Die IP-Adressen des entfernten Hosts. |
-| port | int32_t | Die Portnummer des entfernten Hosts. |
+| Adressen | System::ArrayPtr\<System::SharedPtr\<IPAddress\>\> | Die IP-Adressen des Remote-Hosts. |
+| Port | int32_t | Die Portnummer des Remote-Hosts. |
 
 ## Siehe auch
 
@@ -84,8 +84,8 @@ void System::Net::Sockets::Socket::Connect(System::SharedPtr<IPAddress> address,
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| address | System::SharedPtr\<IPAddress\> | Die IP-Adresse des entfernten Hosts. |
-| port | int32_t | Die Portnummer des entfernten Hosts. |
+| Adresse | System::SharedPtr\<IPAddress\> | Die IP-Adresse des Remote-Hosts. |
+| Port | int32_t | Die Portnummer des Remote-Hosts. |
 
 ## Siehe auch
 

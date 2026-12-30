@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_Sienna Methode"
 linktitle: "get_Sienna"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_Sienna Methode. Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFA0522D in C++ ist."
+description: "System::Drawing::Brushes::get_Sienna Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFA0522D ist, in C++."
 type: docs
 weight: 12200
 url: /de/cpp/system.drawing/brushes/get_sienna/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_sienna/
 ## Brushes::get_Sienna method
 
 
-Gibt die Vollton‑Füllfarbe zurück, deren hexadezimaler Wert #FFA0522D ist.
+Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFA0522D ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Sienna()

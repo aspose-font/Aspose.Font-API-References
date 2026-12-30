@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Resolvers::XmlPreloadedResolver::SupportsType Methode"
+title: "System::Xml::Resolvers::XmlPreloadedResolver::SupportsType-Methode"
 linktitle: "SupportsType"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Resolvers::XmlPreloadedResolver::SupportsType Methode. Bestimmt, ob der Resolver andere Typen als nur Stream in C++ unterstützt."
+description: "System::Xml::Resolvers::XmlPreloadedResolver::SupportsType-Methode. Bestimmt, ob der Resolver andere Typen als nur Stream in C++ unterstützt."
 type: docs
 weight: 800
 url: /de/cpp/system.xml.resolvers/xmlpreloadedresolver/supportstype/
@@ -19,7 +19,7 @@ bool System::Xml::Resolvers::XmlPreloadedResolver::SupportsType(SharedPtr<Uri> a
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| absoluteUri | SharedPtr\<Uri\> | Der absolute URI zum Überprüfen. |
+| absoluteUri | SharedPtr\<Uri\> | Die absolute URI zum Prüfen. |
 | Typ | const TypeInfo\& | Der zurückzugebende Typ. |
 
 ### ReturnValue

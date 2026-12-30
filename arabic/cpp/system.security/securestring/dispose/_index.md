@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::SecureString::Dispose"
+title: "طريقة Dispose في System::Security::SecureString"
 linktitle: "Dispose"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::SecureString::Dispose. إلغاء تخصيص جميع الموارد المستخدمة من قبل الكائن الحالي في C++."
+description: "طريقة Dispose في System::Security::SecureString. إلغاء جميع الموارد المستخدمة من قبل الكائن الحالي في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.security/securestring/dispose/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security/securestring/dispose/
 ## SecureString::Dispose method
 
 
-أطلق جميع الموارد المستخدمة من قبل الكائن الحالي.
+تحرير جميع الموارد المستخدمة بواسطة الكائن الحالي.
 
 ```cpp
 void System::Security::SecureString::Dispose() override

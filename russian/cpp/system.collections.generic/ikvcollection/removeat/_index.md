@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::IKVCollection::RemoveAt"
+title: "System::Collections::Generic::IKVCollection::RemoveAt метод"
 linktitle: "RemoveAt"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::IKVCollection::RemoveAt. Удаляет элемент в указанной позиции в C++."
+description: "System::Collections::Generic::IKVCollection::RemoveAt метод. Удаляет элемент в указанной позиции в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.collections.generic/ikvcollection/removeat/
@@ -19,7 +19,7 @@ virtual void System::Collections::Generic::IKVCollection<T>::RemoveAt(int index)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Индекс, из которого удаляется элемент. |
+| index | int | [Индекс](../../../system/index/) для удаления элемента из. |
 
 ## См. также
 

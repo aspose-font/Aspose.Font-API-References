@@ -1,8 +1,8 @@
 ---
-title: "énumération System::Globalization::GregorianCalendarTypes"
+title: "System::Globalization::GregorianCalendarTypes enum"
 linktitle: "GregorianCalendarTypes"
 second_title: "Aspose.Font pour C++"
-description: "énumération System::Globalization::GregorianCalendarTypes. Types de calendriers grégoriens en C++."
+description: "System::Globalization::GregorianCalendarTypes enum. Types de calendriers grégoriens en C++."
 type: docs
 weight: 3700
 url: /fr/cpp/system.globalization/gregoriancalendartypes/

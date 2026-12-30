@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemacollection/contains/
 ## XmlSchemaCollection::Contains(const SharedPtr\<XmlSchema\>\&) method
 
 
-Gibt einen Wert zurück, der angibt, ob das **targetNamespace** des angegebenen [XmlSchema](../../xmlschema/) in der Sammlung enthalten ist.
+Gibt einen Wert zurück, der angibt, ob das **targetNamespace** des angegebenen [XmlSchema](../../xmlschema/) in der Sammlung ist.
 
 ```cpp
 bool System::Xml::Schema::XmlSchemaCollection::Contains(const SharedPtr<XmlSchema> &schema)
@@ -19,7 +19,7 @@ bool System::Xml::Schema::XmlSchemaCollection::Contains(const SharedPtr<XmlSchem
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| schema | const SharedPtr\<XmlSchema\>\& | Das [XmlSchema](../../xmlschema/)-Objekt. |
+| schema | const SharedPtr\<XmlSchema\>\& | Das [XmlSchema](../../xmlschema/) Objekt. |
 
 ### ReturnValue
 
@@ -44,7 +44,7 @@ bool System::Xml::Schema::XmlSchemaCollection::Contains(const String &ns)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| ns | const String\& | Der Namespace-URI, der dem Schema zugeordnet ist. Für XML Schemas ist dies typischerweise das Ziel-Namespace. |
+| ns | const String\& | Der Namespace-URI, der dem Schema zugeordnet ist. Für XML-Schemas ist dies typischerweise das target namespace. |
 
 ### ReturnValue
 

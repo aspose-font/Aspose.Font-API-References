@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpContentHeaders::HttpContentHeaders مُنشئ"
+title: "System::Net::Http::Headers::HttpContentHeaders::HttpContentHeaders منشئ"
 linktitle: "HttpContentHeaders"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpContentHeaders::HttpContentHeaders مُنشئ. ينشئ نسخة جديدة في C++."
+description: "System::Net::Http::Headers::HttpContentHeaders::HttpContentHeaders منشئ. يقوم بإنشاء نسخة جديدة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.http.headers/httpcontentheaders/httpcontentheaders/
@@ -19,7 +19,7 @@ System::Net::Http::Headers::HttpContentHeaders::HttpContentHeaders(HeaderFunc<Nu
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| calculateLengthFunc | HeaderFunc\<Nullable\<int64_t\>\> | الدالة المستخدمة لحساب طول المحتوى. |
+| calculateLengthFunc | HeaderFunc\<Nullable\<int64_t\>\> | الدالة التي تُستخدم لحساب طول المحتوى. |
 
 ## انظر أيضًا
 

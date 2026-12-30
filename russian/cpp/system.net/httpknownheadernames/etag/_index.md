@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpknownheadernames/etag/
 ## ETag field
 
 
-Заголовок 'ETag'.
+Имя заголовка 'ETag'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::ETag

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::IXPathNavigable فئة"
+title: "فئة System::Xml::XPath::IXPathNavigable"
 linktitle: "IXPathNavigable"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::IXPathNavigable class. يوفر وصولًا إلى فئة XPathNavigator في C++."
+description: "فئة System::Xml::XPath::IXPathNavigable. توفر وصولًا إلى فئة XPathNavigator في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.xpath/ixpathnavigable/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/ixpathnavigable/
 ## IXPathNavigable class
 
 
-يوفر وصولًا إلى فئة [XPathNavigator](../xpathnavigator/).
+توفر وصولًا إلى فئة [XPathNavigator](../xpathnavigator/).
 
 ```cpp
 class IXPathNavigable : public virtual System::Object
@@ -20,7 +20,7 @@ class IXPathNavigable : public virtual System::Object
 
 | طريقة | الوصف |
 | --- | --- |
-| virtual [CreateNavigator](./createnavigator/)() | يعيد كائنًا جديدًا من [XPathNavigator](../xpathnavigator/). |
+| virtual [CreateNavigator](./createnavigator/)() | تُعيد كائنًا جديدًا من نوع [XPathNavigator](../xpathnavigator/). |
 ## انظر أيضًا
 
 * Class [Object](../../system/object/)

@@ -2,7 +2,7 @@
 title: "System::Xml::Serialization::XmlSerializerNamespaces::get_Namespaces Methode"
 linktitle: "get_Namespaces"
 second_title: "Aspose.Font für C++"
-description: "Wie man die Methode get_Namespaces der Klasse System::Xml::Serialization::XmlSerializerNamespaces in C++ verwendet."
+description: "Wie man die get_Namespaces Methode der Klasse System::Xml::Serialization::XmlSerializerNamespaces in C++ verwendet."
 type: docs
 weight: 500
 url: /de/cpp/system.xml.serialization/xmlserializernamespaces/get_namespaces/

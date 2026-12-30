@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::Read method"
-linktitle: "Read"
+title: "System::Xml::XmlValidatingReader::Read طريقة"
+linktitle: "قراءة"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlValidatingReader::Read method. يقرأ العقدة التالية من الدفق في C++."
+description: "System::Xml::XmlValidatingReader::Read طريقة. يقرأ العقدة التالية من الدفق في C++."
 type: docs
 weight: 3900
 url: /ar/cpp/system.xml/xmlvalidatingreader/read/

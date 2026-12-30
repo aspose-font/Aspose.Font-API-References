@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Drawing::Printing::PrinterSettings"
+title: "System::Drawing::Printing::PrinterSettings classe"
 linktitle: "PrinterSettings"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Drawing::Printing::PrinterSettings. Rappresenta le impostazioni di una stampante. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Drawing::Printing::PrinterSettings classe. Rappresenta le impostazioni di una stampante. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.drawing.printing/printersettings/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.printing/printersettings/
 ## PrinterSettings class
 
 
-Rappresenta le impostazioni di una stampante. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarlo alle funzioni come argomento.
+Rappresenta le impostazioni di una stampante. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/) . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class PrinterSettings : public System::Object
@@ -26,7 +26,7 @@ class PrinterSettings : public System::Object
 | [set_PrinterName](./set_printername/)(const String\&) | NON IMPLEMENTATO. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [ptr](./ptr/) | Un alias per un puntatore condiviso a un'istanza di questa classe. |
 ## Vedi anche

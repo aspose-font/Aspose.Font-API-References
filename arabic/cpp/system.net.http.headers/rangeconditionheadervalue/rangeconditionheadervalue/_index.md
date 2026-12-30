@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::RangeConditionHeaderValue::RangeConditionHeaderValue منشئ"
 linktitle: "RangeConditionHeaderValue"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::RangeConditionHeaderValue::RangeConditionHeaderValue منشئ. ينشئ نسخة جديدة في C++."
+description: "System::Net::Http::Headers::RangeConditionHeaderValue::RangeConditionHeaderValue منشئ. ينشئ مثلاً جديداً في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.http.headers/rangeconditionheadervalue/rangeconditionheadervalue/
@@ -39,7 +39,7 @@ System::Net::Http::Headers::RangeConditionHeaderValue::RangeConditionHeaderValue
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| entityTag | String | التمثيل النصي لقيمة رأس 'ETag'. |
+| entityTag | سلسلة | التمثيل النصي لقيمة رأس 'ETag'. |
 
 ## انظر أيضًا
 

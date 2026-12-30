@@ -24,7 +24,7 @@ System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver()
 ## XmlPreloadedResolver::XmlPreloadedResolver(const SharedPtr\<XmlResolver\>\&) constructor
 
 
-Inizializza una nuova istanza della classe [XmlPreloadedResolver](../) con il risolutore di fallback specificato.
+Inizializza una nuova istanza della classe [XmlPreloadedResolver](../) con il resolver di fallback specificato.
 
 ```cpp
 System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(const SharedPtr<XmlResolver> &fallbackResolver)
@@ -33,7 +33,7 @@ System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(const SharedP
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| fallbackResolver | const SharedPtr\<XmlResolver\>\& | Il [XmlResolver](../../../system.xml/xmlresolver/) o il tuo risolutore. |
+| fallbackResolver | const SharedPtr\<XmlResolver\>\& | Il [XmlResolver](../../../system.xml/xmlresolver/) o il tuo resolver. |
 
 ## Vedi anche
 
@@ -45,7 +45,7 @@ System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(const SharedP
 ## XmlPreloadedResolver::XmlPreloadedResolver(const SharedPtr\<XmlResolver\>\&, XmlKnownDtds) constructor
 
 
-Inizializza una nuova istanza della classe [XmlPreloadedResolver](../) con il risolutore di fallback specificato e i DTD noti precaricati.
+Inizializza una nuova istanza della classe [XmlPreloadedResolver](../) con il resolver di fallback specificato e i DTD noti precaricati.
 
 ```cpp
 System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(const SharedPtr<XmlResolver> &fallbackResolver, XmlKnownDtds preloadedDtds)
@@ -54,8 +54,8 @@ System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(const SharedP
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| fallbackResolver | const SharedPtr\<XmlResolver\>\& | Il [XmlResolver](../../../system.xml/xmlresolver/) o il tuo risolutore. |
-| preloadedDtds | XmlKnownDtds | I DTD noti che devono essere prepopolati nella cache. |
+| fallbackResolver | const SharedPtr\<XmlResolver\>\& | Il [XmlResolver](../../../system.xml/xmlresolver/) o il tuo resolver. |
+| preloadedDtds | XmlKnownDtds | I DTD noti che dovrebbero essere prepopolati nella cache. |
 
 ## Vedi anche
 
@@ -68,7 +68,7 @@ System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(const SharedP
 ## XmlPreloadedResolver::XmlPreloadedResolver(const SharedPtr\<XmlResolver\>\&, XmlKnownDtds, const SharedPtr\<Collections::Generic::IEqualityComparer\<SharedPtr\<Uri\>\>\>\&) constructor
 
 
-Inizializza una nuova istanza della classe [XmlPreloadedResolver](../) con il risolutore di fallback specificato, i DTD noti precaricati e il comparatore di uguaglianza degli URI.
+Inizializza una nuova istanza della classe [XmlPreloadedResolver](../) con il resolver di fallback specificato, i DTD noti precaricati e il comparatore di uguaglianza URI.
 
 ```cpp
 System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(const SharedPtr<XmlResolver> &fallbackResolver, XmlKnownDtds preloadedDtds, const SharedPtr<Collections::Generic::IEqualityComparer<SharedPtr<Uri>>> &uriComparer)
@@ -77,9 +77,9 @@ System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(const SharedP
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| fallbackResolver | const SharedPtr\<XmlResolver\>\& | Il [XmlResolver](../../../system.xml/xmlresolver/) o il tuo risolutore. |
-| preloadedDtds | XmlKnownDtds | I DTD noti che devono essere prepopolati nella cache. |
-| uriComparer | const SharedPtr\<Collections::Generic::IEqualityComparer\<SharedPtr\<Uri\>\>\>\& | L'implementazione dell'interfaccia IEqualityComparer da utilizzare quando si confrontano gli URI. |
+| fallbackResolver | const SharedPtr\<XmlResolver\>\& | Il [XmlResolver](../../../system.xml/xmlresolver/) o il tuo resolver. |
+| preloadedDtds | XmlKnownDtds | I DTD noti che dovrebbero essere prepopolati nella cache. |
+| uriComparer | const SharedPtr\<Collections::Generic::IEqualityComparer\<SharedPtr\<Uri\>\>\>\& | L'implementazione dell'interfaccia IEqualityComparer da utilizzare quando confronti gli URI. |
 
 ## Vedi anche
 
@@ -103,7 +103,7 @@ System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(XmlKnownDtds 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| preloadedDtds | XmlKnownDtds | I DTD noti che devono essere prepopolati nella cache. |
+| preloadedDtds | XmlKnownDtds | I DTD noti che dovrebbero essere prepopolati nella cache. |
 
 ## Vedi anche
 

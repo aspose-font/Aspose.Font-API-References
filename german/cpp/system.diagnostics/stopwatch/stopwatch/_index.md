@@ -19,7 +19,7 @@ System::Diagnostics::Stopwatch::Stopwatch()
 ## Hinweise
 
 
-Erzeugt ein [Stopwatch](../)-Objekt.
+Konstruiert ein [Stopwatch](../)-Objekt.
 ## Siehe auch
 
 * Class [Stopwatch](../)

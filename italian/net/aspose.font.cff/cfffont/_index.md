@@ -1,7 +1,7 @@
 ---
-title: CffFont
-second_title: Aspose.Font per Riferimento API .NET
-description: Rappresenta il Compact Font Format CFF.
+title: "Classe CffFont"
+second_title: "Riferimento API di Aspose.Font per .NET"
+description: "Classe Aspose.Font.Cff.CffFont. Rappresenta Compact Font Format CFF"
 type: docs
 weight: 30
 url: /it/net/aspose.font.cff/cfffont/
@@ -18,40 +18,44 @@ public class CffFont : Font
 
 | Nome | Descrizione |
 | --- | --- |
-| override [Encoding](../../aspose.font.cff/cfffont/encoding) { get; } | Ottiene la codifica dei caratteri. |
-| override [FontDefinition](../../aspose.font.cff/cfffont/fontdefinition) { get; } | Ottiene la definizione del carattere. |
-| override [FontFamily](../../aspose.font.cff/cfffont/fontfamily) { get; set; } | Ottiene la famiglia di caratteri. Il setter della famiglia di caratteri non è ancora implementato. |
-| override [FontName](../../aspose.font.cff/cfffont/fontname) { get; set; } | Ottiene il nome del carattere del carattere. Il setter del nome del carattere del carattere non è ancora implementato. |
-| override [FontNames](../../aspose.font.cff/cfffont/fontnames) { get; } | Ottieni nomi font. |
-| [FontSaver](../../aspose.font/font/fontsaver) { get; } | Ottiene la funzionalità di salvataggio dei caratteri. |
-| override [FontStyle](../../aspose.font.cff/cfffont/fontstyle) { get; } | Ottiene lo stile del carattere. Questo è un valore calcolato e rappresentato in tipo generalizzato. |
-| override [FontType](../../aspose.font.cff/cfffont/fonttype) { get; } | Ottiene il tipo di carattere. Restituisce il valore FontType.CFF. |
-| [GlyphAccessor](../../aspose.font/font/glyphaccessor) { get; } | Accessorio per glifo dei caratteri. Recupera glifi e identificatori di glifi. |
-| override [GlyphIdType](../../aspose.font.cff/cfffont/glyphidtype) { get; } | Ottiene la specifica del tipo di ID glifo. |
-| [IsCidKeyedFont](../../aspose.font.cff/cfffont/iscidkeyedfont) { get; } | Ottiene il valore che indica che il carattere è con chiave cid. |
-| override [Metrics](../../aspose.font.cff/cfffont/metrics) { get; } | Ottiene le metriche dei caratteri. |
-| override [NumGlyphs](../../aspose.font.cff/cfffont/numglyphs) { get; } | Ottiene il numero di glifi nel Font. |
-| override [PostscriptNames](../../aspose.font.cff/cfffont/postscriptnames) { get; } | Ottiene i nomi dei caratteri PostScript. |
-| override [Style](../../aspose.font.cff/cfffont/style) { get; set; } | Ottiene lo stile del carattere. Questo è un valore di stringa non elaborato fornito dal file del carattere. Il setter di stile non è ancora implementato. |
+| [CommonFontsSettings](../../aspose.font.cff/cfffont/commonfontssettings/) { get; set; } | Ottiene/imposta le impostazioni comuni ai font CFF. Queste impostazioni sono usate in diversi scenari e possono essere modificate per ogni singolo font. |
+| override [Encoding](../../aspose.font.cff/cfffont/encoding/) { get; } | Ottiene la codifica del font. |
+| override [FontDefinition](../../aspose.font.cff/cfffont/fontdefinition/) { get; } | Ottiene la definizione del font. |
+| override [FontFamily](../../aspose.font.cff/cfffont/fontfamily/) { get; set; } | Ottiene la famiglia del Font. Il setter della famiglia del Font non è ancora implementato. |
+| override [FontName](../../aspose.font.cff/cfffont/fontname/) { get; set; } | Ottiene o imposta il nome del Font face. |
+| override [FontNames](../../aspose.font.cff/cfffont/fontnames/) { get; } | Ottieni i nomi del Font. |
+| [FontSaver](../../aspose.font/font/fontsaver/) { get; } | Ottiene la funzionalità di salvataggio del font. |
+| override [FontStyle](../../aspose.font.cff/cfffont/fontstyle/) { get; } | Ottiene lo stile del font. Questo è un valore calcolato e rappresentato in tipo generalizzato. |
+| override [FontType](../../aspose.font.cff/cfffont/fonttype/) { get; } | Ottiene il tipo di Font. Restituisce il valore FontType.CFF. |
+| [GlyphAccessor](../../aspose.font/font/glyphaccessor/) { get; } | Accessorio di glifi del font. Recupera i glifi e gli identificatori dei glifi. |
+| override [GlyphIdType](../../aspose.font.cff/cfffont/glyphidtype/) { get; } | Ottiene la specifica del tipo di ID del glifo. |
+| [IsCidKeyedFont](../../aspose.font.cff/cfffont/iscidkeyedfont/) { get; } | Ottiene il valore che indica che il Font è cid-keyed. |
+| override [Metrics](../../aspose.font.cff/cfffont/metrics/) { get; } | Ottiene le metriche del font. |
+| override [NumGlyphs](../../aspose.font.cff/cfffont/numglyphs/) { get; } | Ottiene il numero di glifi nel font. |
+| override [PostscriptNames](../../aspose.font.cff/cfffont/postscriptnames/) { get; } | Ottiene i nomi postscript del Font. |
+| override [Style](../../aspose.font.cff/cfffont/style/) { get; set; } | Ottiene o imposta lo stile del Font. Questo è un valore stringa grezzo fornito dal file Font. |
+| [TopDictDataProvider](../../aspose.font.cff/cfffont/topdictdataprovider/) { get; } | Ottiene l'accessor per il primo DICT di livello superiore nella struttura Top DICT INDEX. |
 
 ## Metodi
 
 | Nome | Descrizione |
 | --- | --- |
-| override [Convert](../../aspose.font.cff/cfffont/convert)(FontType) | Converte il carattere in un altro formato. |
-| override [GetAllGlyphIds](../../aspose.font.cff/cfffont/getallglyphids)() | Restituisce l'array di tutti gli ID glifi, disponibili in Font. L'ID glifo è un numero univoco per un glifo, che dipende dal tipo di carattere. CFF L'ID glifo del carattere può essere un'istanza di ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid)) classe o ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id) classe. |
-| override [GetGlyphById](../../aspose.font.cff/cfffont/getglyphbyid#getglyphbyid)(GlyphId) | Restituisce glifo per id glifo. L'ID glifo è un numero univoco per un glifo, che dipende dal tipo di carattere. L'ID glifo del carattere CFF può essere un'istanza di ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid)) classe o ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id) classe. |
-| [GetGlyphById](../../aspose.font.cff/cfffont/getglyphbyid#getglyphbyid_1)(string) | Restituisce il glifo in base al nome del glifo. |
-| [GetGlyphById](../../aspose.font.cff/cfffont/getglyphbyid#getglyphbyid_2)(uint) | Restituisce glifo per id glifo. |
-| virtual [GetGlyphsForText](../../aspose.font/font/getglyphsfortext)(string) | Ottiene la rappresentazione dei glifi per il testo. |
-| virtual [Save](../../aspose.font/font/save)(Stream) | Salva il carattere nel formato originale. |
-| virtual [Save](../../aspose.font/font/save)(string) | Salva il carattere nel formato originale. |
-| [SaveToFormat](../../aspose.font/font/savetoformat)(Stream, FontSavingFormats) | Salva il carattere nel formato specificato. |
+| override [Convert](../../aspose.font.cff/cfffont/convert/#convert_1)(FontType) | Converte il Font in un altro formato. |
+| virtual [Convert](../../aspose.font/font/convert/)(FontType, ConversionOptions) | Converte il font in un altro formato utilizzando le opzioni di conversione specificate. |
+| override [GetAllGlyphIds](../../aspose.font.cff/cfffont/getallglyphids/)() | Restituisce un array di tutti gli ID glifo, disponibili nel Font. L'ID glifo è un numero unico per un glifo, dipendente dal tipo di font. L'ID glifo del Font CFF può essere un'istanza della classe ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid/)) o della classe ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id/)). |
+| override [GetGlyphById](../../aspose.font.cff/cfffont/getglyphbyid/#getglyphbyid)(GlyphId) | Restituisce il glifo per ID glifo. L'ID glifo è un numero unico per un glifo, dipendente dal tipo di font. L'ID glifo del Font CFF può essere un'istanza della classe ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid/)) o della classe ([`GlyphUInt32Id`](../../aspose.font/glyphs/glyphuint32id/)). |
+| [GetGlyphById](../../aspose.font.cff/cfffont/getglyphbyid/#getglyphbyid_1)(string) | Restituisce il glifo per nome glifo. |
+| [GetGlyphById](../../aspose.font.cff/cfffont/getglyphbyid/#getglyphbyid_2)(uint) | Restituisce il glifo per ID glifo. |
+| virtual [GetGlyphsForText](../../aspose.font/font/getglyphsfortext/)(string) | Ottiene la rappresentazione dei glifi per il testo. |
+| [GetIndexDataProvider](../../aspose.font.cff/cfffont/getindexdataprovider/)(CffIndexProviderType) | Ottiene il provider per il tipo di struttura CFF INDEX specificato. |
+| virtual [Save](../../aspose.font/font/save/)(Stream) | Salva il Font nel formato originale. |
+| virtual [Save](../../aspose.font/font/save/)(string) | Salva il Font nel formato originale. |
+| [SaveToFormat](../../aspose.font/font/savetoformat/)(Stream, FontSavingFormats) | Salva il Font nel formato specificato. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Font](../../aspose.font/font)
-* spazio dei nomi [Aspose.Font.Cff](../../aspose.font.cff)
-* assemblea [Aspose.Font](../../)
+* class [Font](../../aspose.font/font/)
+* namespace [Aspose.Font.Cff](../../aspose.font.cff/)
+* assembly [Aspose.Font](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+

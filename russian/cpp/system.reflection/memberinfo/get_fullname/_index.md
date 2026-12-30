@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::MemberInfo::get_FullName метод"
+title: "Метод System::Reflection::MemberInfo::get_FullName"
 linktitle: "get_FullName"
 second_title: "Aspose.Font для C++"
-description: "System::Reflection::MemberInfo::get_FullName метод. Получает полное имя члена. Может отличаться в вручную реализованных частях в C++."
+description: "Метод System::Reflection::MemberInfo::get_FullName. Получает полное имя члена. Может отличаться в вручную реализованных частях в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.reflection/memberinfo/get_fullname/

@@ -1,8 +1,8 @@
 ---
-title: "Metodo Aspose::Font::IFontMetrics::set_Ascender"
+title: "Aspose::Font::IFontMetrics::set_Ascender metodo"
 linktitle: "set_Ascender"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::IFontMetrics::set_Ascender. Ottiene il valore ascendente del Font in unità di font in C++."
+description: "Aspose::Font::IFontMetrics::set_Ascender metodo. Ottiene il valore ascendente del Font in unità di font in C++."
 type: docs
 weight: 2000
 url: /it/cpp/aspose.font/ifontmetrics/set_ascender/

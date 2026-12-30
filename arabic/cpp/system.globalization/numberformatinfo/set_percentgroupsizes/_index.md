@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::set_PercentGroupSizes طريقة"
+title: "طريقة System::Globalization::NumberFormatInfo::set_PercentGroupSizes"
 linktitle: "set_PercentGroupSizes"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::NumberFormatInfo::set_PercentGroupSizes طريقة. يحدد عدد الأرقام لكل مجموعة قيم النسبة المئوية في C++."
+description: "طريقة System::Globalization::NumberFormatInfo::set_PercentGroupSizes. تعيين عدد الأرقام لكل مجموعة قيمة نسبة مئوية في C++."
 type: docs
 weight: 5300
 url: /ar/cpp/system.globalization/numberformatinfo/set_percentgroupsizes/
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_PercentGroupSizes(const ArrayP
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| value | const ArrayPtr\<int\>\& | [Array](../../../system/array/) من الأرقام لكل مجموعة، من اليسار إلى اليمين؛ يجب أن يكون كل عنصر من 1 إلى 9، يمكن أن يكون الأخير 0 والذي يعني "combine all"؛ العنصر الأخير يتكرر. |
+| value | const ArrayPtr\<int\>\& | [Array](../../../system/array/) من الأرقام لكل مجموعة، من اليسار إلى اليمين؛ يجب أن يكون كل عنصر بين 1 إلى 9، يمكن أن يكون الأخير 0 مما يعني \"دمج الكل\"؛ العنصر الأخير يتكرر. |
 
 ## انظر أيضًا
 

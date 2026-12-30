@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/cookie/get_plain/
 ## Cookie::get_Plain method
 
 
-يعيد قيمة تشير إلى ما إذا كانت مواصفة ملف تعريف الارتباط هي 'Plain'.
+يعيد قيمة تشير إلى ما إذا كان مواصفة ملف تعريف الارتباط هي 'Plain'.
 
 ```cpp
 bool System::Net::Cookie::get_Plain() const

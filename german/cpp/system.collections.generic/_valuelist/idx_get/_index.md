@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::_ValueList::idx_get-Methode"
+title: "System::Collections::Generic::_ValueList::idx_get Methode"
 linktitle: "idx_get"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::_ValueList::idx_get-Methode. Gibt den Wert an der angegebenen Position in C++ zurück."
+description: "System::Collections::Generic::_ValueList::idx_get Methode. Gibt den Wert an der angegebenen Position zurück in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.collections.generic/_valuelist/idx_get/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/_valuelist/idx_get/
 ## _ValueList::idx_get method
 
 
-Erhält den Wert an der angegebenen Position.
+Liefert den Wert an der angegebenen Position.
 
 ```cpp
 virtual TValue System::Collections::Generic::_ValueList<Dict>::idx_get(int index) const
@@ -19,11 +19,11 @@ virtual TValue System::Collections::Generic::_ValueList<Dict>::idx_get(int index
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Index, von dem der Wert abgerufen wird. |
+| index | int | [Index](../../../system/index/) um den Wert zu erhalten. |
 
 ### ReturnValue
 
-Kopie des Werts an der angegebenen Position.
+Kopie des Wertes an der angegebenen Position.
 
 ## Siehe auch
 

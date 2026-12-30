@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfTableRepository::get_CMapTable"
+title: "Aspose::Font::TtfTables::TtfTableRepository::get_CMapTable طريقة"
 linktitle: "get_CMapTable"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfTableRepository::get_CMapTable. يحصل على جدول CMap في C++."
+description: "Aspose::Font::TtfTables::TtfTableRepository::get_CMapTable طريقة. يحصل على جدول CMap في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.ttftables/ttftablerepository/get_cmaptable/

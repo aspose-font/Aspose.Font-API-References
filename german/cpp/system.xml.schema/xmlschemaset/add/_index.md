@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlSchemaSet::Add Methode"
-linktitle: "Add"
+linktitle: "Addieren"
 second_title: "Aspose.Font für C++"
 description: "System::Xml::Schema::XmlSchemaSet::Add Methode. Fügt das angegebene XmlSchema dem XmlSchemaSet in C++ hinzu."
 type: docs
@@ -35,7 +35,7 @@ Ein [XmlSchema](../../xmlschema/) Objekt, wenn das Schema gültig ist. Wenn das 
 ## XmlSchemaSet::Add(const SharedPtr\<XmlSchemaSet\>\&) method
 
 
-Fügt alle XML [Schema](../../) Definitionssprache (XSD) Schemas im angegebenen [XmlSchemaSet](../) zum [XmlSchemaSet](../) hinzu.
+Fügt alle XML [Schema](../../) Definitionssprache (XSD)-Schemata im angegebenen [XmlSchemaSet](../) zum [XmlSchemaSet](../) hinzu.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaSet::Add(const SharedPtr<XmlSchemaSet> &schemas)
@@ -50,13 +50,12 @@ void System::Xml::Schema::XmlSchemaSet::Add(const SharedPtr<XmlSchemaSet> &schem
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaSet](../)
-* Class [XmlSchemaSet](../)
 * Namespace [System::Xml::Schema](../../)
 * Library [Aspose.Font for C++](../../../)
 ## XmlSchemaSet::Add(String, const SharedPtr\<XmlReader\>\&) method
 
 
-Fügt das im [XmlReader](../../../system.xml/xmlreader/) enthaltene XML [Schema](../../) der Definitionssprache (XSD) zum [XmlSchemaSet](../) hinzu.
+Fügt das im [XmlReader](../../../system.xml/xmlreader/) enthaltene XML [Schema](../../) Definitionssprache (XSD)-Schema dem [XmlSchemaSet](../) hinzu.
 
 ```cpp
 SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaSet::Add(String targetNamespace, const SharedPtr<XmlReader> &schemaDocument)
@@ -65,7 +64,7 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaSet::Add(String targetNamespa
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| targetNamespace | String | Der Wert des Schemas **targetNamespace**, oder **nullptr**, um das im Schema angegebene **targetNamespace** zu verwenden. |
+| targetNamespace | String | Der **targetNamespace**-Wert des Schemas oder **nullptr**, um den im Schema angegebenen **targetNamespace** zu verwenden. |
 | schemaDocument | const SharedPtr\<XmlReader\>\& | Das [XmlReader](../../../system.xml/xmlreader/) Objekt. |
 
 ### ReturnValue
@@ -84,7 +83,7 @@ Ein [XmlSchema](../../xmlschema/) Objekt, wenn das Schema gültig ist. Wenn das 
 ## XmlSchemaSet::Add(String, const String\&) method
 
 
-Fügt das XML [Schema](../../) der Definitionssprache (XSD) Schema, das unter der angegebenen URL liegt, zum [XmlSchemaSet](../) hinzu.
+Fügt das XML [Schema](../../) Definition Language (XSD)-Schema an der angegebenen URL zum [XmlSchemaSet](../) hinzu.
 
 ```cpp
 SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaSet::Add(String targetNamespace, const String &schemaUri)
@@ -93,7 +92,7 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaSet::Add(String targetNamespa
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| targetNamespace | String | Der Wert des Schemas **targetNamespace**, oder **nullptr**, um das im Schema angegebene **targetNamespace** zu verwenden. |
+| targetNamespace | String | Der **targetNamespace**-Wert des Schemas oder **nullptr**, um den im Schema angegebenen **targetNamespace** zu verwenden. |
 | schemaUri | const String\& | Die URL, die das zu ladende Schema angibt. |
 
 ### ReturnValue

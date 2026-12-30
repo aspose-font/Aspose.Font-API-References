@@ -4,7 +4,7 @@ linktitle: "get_IsGenericType"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo get_IsGenericType della classe System::TypeInfo in C++."
 type: docs
-weight: 2000
+weight: 2100
 url: /it/cpp/system/typeinfo/get_isgenerictype/
 ---
 ## TypeInfo::get_IsGenericType method

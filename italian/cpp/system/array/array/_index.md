@@ -10,7 +10,7 @@ url: /it/cpp/system/array/array/
 ## Array::Array() constructor
 
 
-Costruisce un array vuoto.
+Crea un array vuoto.
 
 ```cpp
 System::Array<T>::Array()
@@ -120,7 +120,7 @@ System::Array<T>::Array(int count, const T inits[])
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | count | int | Dimensione iniziale dell'array |
-| inizializza | const T | Valori con cui riempire l'array |
+| inizializzazioni | const T | Valori con cui riempire l'array |
 
 ## Vedi anche
 
@@ -169,7 +169,7 @@ System::Array<T>::Array(std::initializer_list<UnderlyingType> init)
 ## Array::Array(std::vector\<Q\>\&&) constructor
 
 
-Costruisce un oggetto [Array](../) e lo riempie con i valori spostati da un oggetto std::vector il cui tipo di valore è lo stesso di **T** ma diverso da **[UnderlyingType](../underlyingtype/)**.
+Costruisce un oggetto [Array](../) e lo riempie con valori spostati da un oggetto std::vector il cui tipo di valori è lo stesso di **T** ma diverso da **[UnderlyingType](../underlyingtype/)**.
 
 ```cpp
 template<typename Q,typename> System::Array<T>::Array(std::vector<Q> &&value)

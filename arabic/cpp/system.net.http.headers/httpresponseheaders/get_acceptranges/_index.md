@@ -23,7 +23,7 @@ System::SharedPtr<HttpHeaderValueCollection<String>> System::Net::Http::Headers:
 ## ملاحظات
 
 
-تُرجع قيمة رأس 'Accept-Ranges'.
+تُعيد قيمة رأس 'Accept-Ranges'.
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

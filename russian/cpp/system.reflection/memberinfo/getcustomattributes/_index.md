@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::MemberInfo::GetCustomAttributes метод"
+title: "Метод System::Reflection::MemberInfo::GetCustomAttributes"
 linktitle: "GetCustomAttributes"
 second_title: "Aspose.Font для C++"
-description: "System::Reflection::MemberInfo::GetCustomAttributes метод. Возвращает массив, содержащий объекты, представляющие все пользовательские атрибуты, применённые к типу, представляемому текущим объектом в C++."
+description: "Метод System::Reflection::MemberInfo::GetCustomAttributes. Возвращает массив, содержащий объекты, представляющие все пользовательские атрибуты, применённые к типу, представляемому текущим объектом, в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.reflection/memberinfo/getcustomattributes/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.reflection/memberinfo/getcustomattributes/
 ## MemberInfo::GetCustomAttributes(bool) const method
 
 
-Возвращает массив, содержащий объекты, представляющие все пользовательские атрибуты, применённые к типу, представленному текущим объектом.
+Возвращает массив, содержащий объекты, представляющие все пользовательские атрибуты, применённые к типу, представляемому текущим объектом.
 
 ```cpp
 ArrayPtr<SharedPtr<Object>> System::Reflection::MemberInfo::GetCustomAttributes(bool inherit=false) const
@@ -25,14 +25,13 @@ ArrayPtr<SharedPtr<Object>> System::Reflection::MemberInfo::GetCustomAttributes(
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [MemberInfo](../)
 * Namespace [System::Reflection](../../)
 * Library [Aspose.Font for C++](../../../)
 ## MemberInfo::GetCustomAttributes(const TypeInfo\&, bool) const method
 
 
-Возвращает массив, содержащий объекты, представляющие все пользовательские атрибуты, применённые к типу, представленному текущим объектом.
+Возвращает массив, содержащий объекты, представляющие все пользовательские атрибуты, применённые к типу, представляемому текущим объектом.
 
 ```cpp
 ArrayPtr<SharedPtr<Object>> System::Reflection::MemberInfo::GetCustomAttributes(const TypeInfo &attributeType, bool inherit=false) const
@@ -48,7 +47,6 @@ ArrayPtr<SharedPtr<Object>> System::Reflection::MemberInfo::GetCustomAttributes(
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [MemberInfo](../)
 * Namespace [System::Reflection](../../)

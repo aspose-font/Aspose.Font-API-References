@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::ObjectExt::Coalesce"
+title: "System::ObjectExt::Coalesce method"
 linktitle: "Coalesce"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::ObjectExt::Coalesce. Implementazione della traduzione dell'operatore ''??'' per i tipi nullable in C++."
+description: "System::ObjectExt::Coalesce method. Implementazione della traduzione dell'operatore ''??'' per tipi nullable in C++."
 type: docs
 weight: 500
 url: /it/cpp/system/objectext/coalesce/
@@ -10,7 +10,7 @@ url: /it/cpp/system/objectext/coalesce/
 ## ObjectExt::Coalesce(System::Nullable\<T0\>, T1) method
 
 
-Implementazione della traduzione dell'operatore '??' per i tipi nullable.
+Implementazione della traduzione dell'operatore '??' per tipi nullable.
 
 ```cpp
 template<typename T0,typename T1> static T0 System::ObjectExt::Coalesce(System::Nullable<T0> value, T1 func)
@@ -20,7 +20,7 @@ template<typename T0,typename T1> static T0 System::ObjectExt::Coalesce(System::
 | Parametro | Descrizione |
 | --- | --- |
 | T0 | Tipo di valore LHS. |
-| T1 | Tipo di lambda che incapsula l'espressione RHS. |
+| T1 | Tipo della lambda che incapsula l'espressione RHS. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
@@ -40,7 +40,7 @@ Se il valore LHS non è null, restituisce LHS, altrimenti calcola l'espressione 
 ## ObjectExt::Coalesce(T0, T1) method
 
 
-Implementazione della traduzione dell'operatore '??' per i tipi non nullable.
+Implementazione della traduzione dell'operatore '??' per tipi non nullable.
 
 ```cpp
 template<typename T0,typename T1> static auto System::ObjectExt::Coalesce(T0 value, T1 func)
@@ -50,7 +50,7 @@ template<typename T0,typename T1> static auto System::ObjectExt::Coalesce(T0 val
 | Parametro | Descrizione |
 | --- | --- |
 | T0 | Tipo di valore LHS. |
-| T1 | Tipo di lambda che incapsula l'espressione RHS. |
+| T1 | Tipo della lambda che incapsula l'espressione RHS. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |

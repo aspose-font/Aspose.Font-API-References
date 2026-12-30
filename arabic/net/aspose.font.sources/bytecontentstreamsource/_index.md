@@ -1,9 +1,9 @@
 ---
 title: "الفئة ByteContentStreamSource"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "الفئة Aspose.Font.Sources.ByteContentStreamSource. تمثل مصدر تدفق يعتمد على تدفق المحتوى"
+description: "فئة Aspose.Font.Sources.ByteContentStreamSource. تمثل مصدر تدفق يعتمد على تدفق المحتوى."
 type: docs
-weight: 710
+weight: 750
 url: /ar/net/aspose.font.sources/bytecontentstreamsource/
 ---
 ## ByteContentStreamSource class
@@ -24,17 +24,17 @@ public class ByteContentStreamSource : StreamSource
 
 | الاسم | الوصف |
 | --- | --- |
-| [Offset](../../aspose.font.sources/streamsource/offset/) { get; set; } | يحصل أو يضبط الإزاحة داخل المصدر. |
+| [Offset](../../aspose.font.sources/streamsource/offset/) { get; set; } | يحصل أو يعيّن الإزاحة داخل المصدر. |
 
 ## الطرق
 
 | الاسم | الوصف |
 | --- | --- |
 | override [Clone](../../aspose.font.sources/bytecontentstreamsource/clone/)() | ينسخ كائن ByteContentStreamSource. |
-| override [GetFontStream](../../aspose.font.sources/bytecontentstreamsource/getfontstream/)() | يرجع تدفق ملف الخط. لا تنس إغلاق التدفق بعد الاستخدام. |
-| virtual [MustCloseAfterUse](../../aspose.font.sources/streamsource/mustcloseafteruse/)() | قد يمنع الورثون إغلاق التدفق. يرجع true إذا كان مصدر التدفق يريد إغلاق التدفق بعد الاستخدام. وإلا يرجع false. |
+| override [GetFontStream](../../aspose.font.sources/bytecontentstreamsource/getfontstream/)() | يعيد تدفق ملف الخط. لا تنس إغلاق التدفق بعد الاستخدام. |
+| virtual [MustCloseAfterUse](../../aspose.font.sources/streamsource/mustcloseafteruse/)() | قد يمنع الورثة إغلاق التدفق. يعيد true إذا كان مصدر التدفق يرغب في إغلاق التدفق بعد الاستخدام. وإلا يعيد false. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [StreamSource](../streamsource/)
 * namespace [Aspose.Font.Sources](../../aspose.font.sources/)

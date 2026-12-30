@@ -1,8 +1,8 @@
 ---
 title: "System::Globalization::CompareInfo::LastIndexOf yöntemi"
 linktitle: "LastIndexOf"
-second_title: "Aspose.Font için C++"
-description: "System::Globalization::CompareInfo::LastIndexOf yöntemi. Belirtilen karakterin C++'deki son oluşumunu arar."
+second_title: "Aspose.Font C++ için"
+description: "System::Globalization::CompareInfo::LastIndexOf yöntemi. Belirtilen karakterin C++'ta son oluşumunu arar."
 type: docs
 weight: 1200
 url: /tr/cpp/system.globalization/compareinfo/lastindexof/
@@ -20,11 +20,11 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | kaynak | const String\& | Kaynak dize. |
-| değer | char16_t | Arama değeri. |
+| value | char16_t | Değeri ara. |
 
 ### ReturnValue
 
-Kaynak dizede arama değerinin indeksi veya bulunamazsa -1.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Ayrıca Bakınız
 
@@ -45,12 +45,12 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | kaynak | const String\& | Kaynak dize. |
-| değer | char16_t | Arama değeri. |
-| seçenekler | CompareOptions | Karşılaştırma seçenekleri. |
+| value | char16_t | Değeri ara. |
+| options | CompareOptions | Karşılaştırma seçenekleri. |
 
 ### ReturnValue
 
-Kaynak dizede arama değerinin indeksi veya bulunamazsa -1.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Ayrıca Bakınız
 
@@ -72,12 +72,12 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | kaynak | const String\& | Kaynak dize. |
-| değer | char16_t | Arama değeri. |
-| start_index | int | Kaynak dizede arama başlangıç indeksi. |
+| value | char16_t | Değeri ara. |
+| start_index | int | Kaynak dizede başlangıç indeksini ara. |
 
 ### ReturnValue
 
-Kaynak dizede arama değerinin indeksi veya bulunamazsa -1.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Ayrıca Bakınız
 
@@ -98,13 +98,13 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | kaynak | const String\& | Kaynak dize. |
-| değer | char16_t | Arama değeri. |
-| start_index | int | Kaynak dizede arama başlangıç indeksi. |
-| seçenekler | CompareOptions | Karşılaştırma seçenekleri. |
+| value | char16_t | Değeri ara. |
+| start_index | int | Kaynak dizede başlangıç indeksini ara. |
+| options | CompareOptions | Karşılaştırma seçenekleri. |
 
 ### ReturnValue
 
-Kaynak dizede arama değerinin indeksi veya bulunamazsa -1.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Ayrıca Bakınız
 
@@ -126,13 +126,13 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | kaynak | const String\& | Kaynak dize. |
-| değer | char16_t | Arama değeri. |
-| start_index | int | Kaynak dizede arama başlangıç indeksi. |
-| count | int | Kaynak dizedeki karakter sayısı. |
+| value | char16_t | Değeri ara. |
+| start_index | int | Kaynak dizede başlangıç indeksini ara. |
+| sayım | int | Kaynak dizedeki karakter sayısı. |
 
 ### ReturnValue
 
-Kaynak dizede arama değerinin indeksi veya bulunamazsa -1.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Ayrıca Bakınız
 
@@ -153,14 +153,14 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | kaynak | const String\& | Kaynak dize. |
-| değer | char16_t | Arama değeri. |
-| start_index | int | Kaynak dizede arama başlangıç indeksi. |
-| count | int | Kaynak dizedeki karakter sayısı. |
-| seçenekler | CompareOptions | Karşılaştırma seçenekleri. |
+| value | char16_t | Değeri ara. |
+| start_index | int | Kaynak dizede başlangıç indeksini ara. |
+| sayım | int | Kaynak dizedeki karakter sayısı. |
+| options | CompareOptions | Karşılaştırma seçenekleri. |
 
 ### ReturnValue
 
-Kaynak dizede arama değerinin indeksi veya bulunamazsa -1.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Ayrıca Bakınız
 
@@ -172,7 +172,7 @@ Kaynak dizede arama değerinin indeksi veya bulunamazsa -1.
 ## CompareInfo::LastIndexOf(const String\&, const String\&) const method
 
 
-Belirtilen alt dizeyin son oluşumunu arar.
+Belirtilen alt dizenin son oluşumunu arar.
 
 ```cpp
 virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source, const String &value) const
@@ -182,11 +182,11 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | kaynak | const String\& | Kaynak dize. |
-| değer | const String\& | Arama değeri. |
+| value | const String\& | Değeri ara. |
 
 ### ReturnValue
 
-Kaynak dizede arama değerinin indeksi veya bulunamazsa -1.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Ayrıca Bakınız
 
@@ -207,12 +207,12 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | kaynak | const String\& | Kaynak dize. |
-| değer | const String\& | Arama değeri. |
-| seçenekler | CompareOptions | Karşılaştırma seçenekleri. |
+| value | const String\& | Değeri ara. |
+| options | CompareOptions | Karşılaştırma seçenekleri. |
 
 ### ReturnValue
 
-Kaynak dizede arama değerinin indeksi veya bulunamazsa -1.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Ayrıca Bakınız
 
@@ -234,12 +234,12 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | kaynak | const String\& | Kaynak dize. |
-| değer | const String\& | Arama değeri. |
-| start_index | int | Kaynak dizede arama başlangıç indeksi. |
+| value | const String\& | Değeri ara. |
+| start_index | int | Kaynak dizede başlangıç indeksini ara. |
 
 ### ReturnValue
 
-Kaynak dizede arama değerinin indeksi veya bulunamazsa -1.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Ayrıca Bakınız
 
@@ -260,13 +260,13 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | kaynak | const String\& | Kaynak dize. |
-| değer | const String\& | Arama değeri. |
-| start_index | int | Kaynak dizede arama başlangıç indeksi. |
-| seçenekler | CompareOptions | Karşılaştırma seçenekleri. |
+| value | const String\& | Değeri ara. |
+| start_index | int | Kaynak dizede başlangıç indeksini ara. |
+| options | CompareOptions | Karşılaştırma seçenekleri. |
 
 ### ReturnValue
 
-Kaynak dizede arama değerinin indeksi veya bulunamazsa -1.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Ayrıca Bakınız
 
@@ -288,13 +288,13 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | kaynak | const String\& | Kaynak dize. |
-| değer | const String\& | Arama değeri. |
-| start_index | int | Kaynak dizede arama başlangıç indeksi. |
-| count | int | Kaynak dizedeki karakter sayısı. |
+| value | const String\& | Değeri ara. |
+| start_index | int | Kaynak dizede başlangıç indeksini ara. |
+| sayım | int | Kaynak dizedeki karakter sayısı. |
 
 ### ReturnValue
 
-Kaynak dizede arama değerinin indeksi veya bulunamazsa -1.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Ayrıca Bakınız
 
@@ -305,7 +305,7 @@ Kaynak dizede arama değerinin indeksi veya bulunamazsa -1.
 ## CompareInfo::LastIndexOf(const String\&, const String\&, int, int, CompareOptions) const method
 
 
-Belirtilen karşılaştırma seçeneklerini kullanarak belirtilen alt dizeyin son oluşumunu arar.
+Belirtilen karşılaştırma seçeneklerini kullanarak belirtilen alt dizenin son oluşumunu arar.
 
 ```cpp
 virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source, const String &value, int start_index, int count, CompareOptions options) const
@@ -315,14 +315,14 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | kaynak | const String\& | Kaynak dize. |
-| değer | const String\& | Arama değeri. |
-| start_index | int | Kaynak dizede arama başlangıç indeksi. |
-| count | int | Kaynak dizedeki karakter sayısı. |
-| seçenekler | CompareOptions | Karşılaştırma seçenekleri. |
+| value | const String\& | Değeri ara. |
+| start_index | int | Kaynak dizede başlangıç indeksini ara. |
+| sayım | int | Kaynak dizedeki karakter sayısı. |
+| options | CompareOptions | Karşılaştırma seçenekleri. |
 
 ### ReturnValue
 
-Kaynak dizede arama değerinin indeksi veya bulunamazsa -1.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Ayrıca Bakınız
 

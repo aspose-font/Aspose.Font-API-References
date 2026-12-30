@@ -2,7 +2,7 @@
 title: "System::Collections::IListImplRefType::UnboxValue metodo"
 linktitle: "UnboxValue"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::IListImplRefType::UnboxValue metodo. Converte il valore dell'oggetto in un riferimento di tipo specifico in C++."
+description: "System::Collections::IListImplRefType::UnboxValue metodo. Conversione del valore dell'oggetto in un riferimento di tipo particolare in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.collections/ilistimplreftype/unboxvalue/

@@ -1,8 +1,8 @@
 ---
-title: "Classe Aspose::Font::TtfTables::TtfMaxpTable"
+title: "Aspose::Font::TtfTables::TtfMaxpTable classe"
 linktitle: "TtfMaxpTable"
 second_title: "Aspose.Font per C++"
-description: "Classe Aspose::Font::TtfTables::TtfMaxpTable. Rappresenta la tabella \"maxp\" del file Font TTF in C++."
+description: "Aspose::Font::TtfTables::TtfMaxpTable classe. Rappresenta la tabella \"maxp\" del file Font TTF in C++."
 type: docs
 weight: 1200
 url: /it/cpp/aspose.font.ttftables/ttfmaxptable/
@@ -20,11 +20,11 @@ class TtfMaxpTable : public Aspose::Font::TtfTables::TtfTableBase
 
 | Metodo | Descrizione |
 | --- | --- |
-| [get_MaxComponentContours](./get_maxcomponentcontours/)() const | Ottiene uint16 maxComponentContours contorni in un glifo composto. |
-| [get_MaxComponentDepth](./get_maxcomponentdepth/)() const | Ottiene uint16 maxComponentDepth livelli di ricorsione, impostato a 0 se il font contiene solo glifi semplici. |
+| [get_MaxComponentContours](./get_maxcomponentcontours/)() const | Ottiene uint16 maxComponentContours contorni in glifo composto. |
+| [get_MaxComponentDepth](./get_maxcomponentdepth/)() const | Ottiene uint16 maxComponentDepth livelli di ricorsione, impostato a 0 se il font ha solo glifi semplici. |
 | [get_MaxComponentElements](./get_maxcomponentelements/)() const | Ottiene uint16 maxComponentElements numero di glifi referenziati al livello superiore. |
-| [get_MaxComponentPoints](./get_maxcomponentpoints/)() const | Ottiene uint16 maxComponentPoints punti in un glifo composto. |
-| [get_MaxContours](./get_maxcontours/)() const | Ottiene uint16 maxContours contorni in un glifo non composto. |
+| [get_MaxComponentPoints](./get_maxcomponentpoints/)() const | Ottiene uint16 maxComponentPoints punti in glifo composto. |
+| [get_MaxContours](./get_maxcontours/)() const | Ottiene uint16 maxContours contorni in glifo non composto. |
 | [get_MaxFunctionDefs](./get_maxfunctiondefs/)() const | Ottiene uint16 maxFunctionDefs numero di FDEF. |
 | [get_MaxInstructionDefs](./get_maxinstructiondefs/)() const | Ottiene uint16 maxInstructionDefs numero di IDEF. |
 | [get_MaxPoints](./get_maxpoints/)() const | Ottiene uint16 maxPoints punti in glifo non composto. |

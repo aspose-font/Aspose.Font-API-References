@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Image::get_PixelFormat"
+title: "System::Drawing::Image::get_PixelFormat метод"
 linktitle: "get_PixelFormat"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Image::get_PixelFormat. Возвращает формат пикселей изображения, представленного текущим объектом, в C++."
+description: "System::Drawing::Image::get_PixelFormat метод. Возвращает формат пикселей изображения, представленного текущим объектом, в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.drawing/image/get_pixelformat/

@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Web::Services::Soap::SoapContentType"
+title: "System::Web::Services::Soap::SoapContentType field"
 linktitle: "SoapContentType"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Web::Services::Soap::SoapContentType. التمثيل النصي لنوع محتوى SOAP في C++."
+description: "System::Web::Services::Soap::SoapContentType field. تمثيل النص لسمة محتوى SOAP في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.web.services/soap/soapcontenttype/

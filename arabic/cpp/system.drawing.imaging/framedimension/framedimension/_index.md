@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Drawing::Imaging::FrameDimension::FrameDimension"
+title: "System::Drawing::Imaging::FrameDimension::FrameDimension constructor"
 linktitle: "FrameDimension"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Drawing::Imaging::FrameDimension::FrameDimension. يُنشئ كائن FrameDimension جديد ويُهيئه بمعرف GUID المحدد في C++."
+description: "System::Drawing::Imaging::FrameDimension::FrameDimension constructor. ينشئ كائن FrameDimension جديدًا ويُهيئه باستخدام GUID المحدد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing.imaging/framedimension/framedimension/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/framedimension/framedimension/
 ## FrameDimension::FrameDimension constructor
 
 
-يُنشئ كائنًا جديدًا من [FrameDimension](../) ويُهيئه بمعرف GUID المحدد.
+ينشئ كائنًا جديدًا من [FrameDimension](../) ويُهيئه باستخدام GUID المحدد.
 
 ```cpp
 System::Drawing::Imaging::FrameDimension::FrameDimension(const System::Guid &guid)
@@ -19,7 +19,7 @@ System::Drawing::Imaging::FrameDimension::FrameDimension(const System::Guid &gui
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| معرف GUID | const System::Guid\& | معرف GUID ليُرتبط بالكائن الذي يتم إنشاؤه |
+| guid | const System::Guid\& | معرف GUID ليتم ربطه بالكائن الذي يتم إنشاؤه |
 
 ## انظر أيضًا
 

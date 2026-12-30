@@ -1,8 +1,8 @@
 ---
-title: "System::Array::data method"
+title: "System::Array::data méthode"
 linktitle: "données"
 second_title: "Aspose.Font pour C++"
-description: "System::Array::data method. Renvoie une référence à la structure de données interne utilisée pour stocker les éléments du tableau en C++."
+description: "System::Array::data méthode. Retourne une référence à la structure de données interne utilisée pour stocker les éléments du tableau en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system/array/data/

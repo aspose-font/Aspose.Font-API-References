@@ -19,7 +19,6 @@ void System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform::Lo
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlDsigEnvelopedSignatureTransform](../)
 * Namespace [System::Security::Cryptography::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

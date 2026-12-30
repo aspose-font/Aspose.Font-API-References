@@ -19,8 +19,8 @@ System::Runtime::Serialization::SerializationInfo::SerializationInfo(const Syste
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| type | const System::TypeInfo\& | الـ [System::TypeInfo](../../../system/typeinfo/) للكائن المراد تسلسله. |
-| converter | const System::SharedPtr\<IFormatterConverter\>\& | الـ [IFormatterConverter](../../iformatterconverter/) المستخدم أثناء فك التسلسل. |
+| type | const System::TypeInfo\& | الـ[System::TypeInfo](../../../system/typeinfo/) للكائن المراد تسلسله. |
+| converter | const System::SharedPtr\<IFormatterConverter\>\& | الـ[IFormatterConverter](../../iformatterconverter/) المستخدم أثناء فك التسلسل. |
 ## ملاحظات
 
 

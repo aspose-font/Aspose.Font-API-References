@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Brushes::get_Thistle"
+title: "System::Drawing::Brushes::get_Thistle طريقة"
 linktitle: "get_Thistle"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Brushes::get_Thistle. تُرجع لون التعبئة الصلبة الذي قيمته الست عشرية #FFD8BFD8 في C++."
+description: "System::Drawing::Brushes::get_Thistle طريقة. تُرجع لون التعبئة الصلب الذي قيمته السداسية #FFD8BFD8 في C++."
 type: docs
 weight: 13200
 url: /ar/cpp/system.drawing/brushes/get_thistle/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_thistle/
 ## Brushes::get_Thistle method
 
 
-يرجع لون التعبئة الصلب الذي قيمته السداسية #FFD8BFD8.
+يعيد لون التعبئة الصلب الذي قيمته السداسية #FFD8BFD8.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Thistle()

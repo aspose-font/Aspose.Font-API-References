@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::CharacterRange::get_Length méthode"
+title: "Méthode System::Drawing::CharacterRange::get_Length"
 linktitle: "get_Length"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::CharacterRange::get_Length méthode. Retourne le nombre de caractères dans la plage représentée par l'objet actuel en C++."
+description: "Méthode System::Drawing::CharacterRange::get_Length. Retourne le nombre de caractères dans la plage représentée par l'objet actuel en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.drawing/characterrange/get_length/

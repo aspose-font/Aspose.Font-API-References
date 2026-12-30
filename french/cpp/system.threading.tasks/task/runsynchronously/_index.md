@@ -1,16 +1,16 @@
 ---
-title: "System::Threading::Tasks::Task::RunSynchronously méthode"
+title: "Méthode RunSynchronously de System::Threading::Tasks::Task"
 linktitle: "RunSynchronously"
 second_title: "Aspose.Font pour C++"
-description: "System::Threading::Tasks::Task::RunSynchronously méthode. Exécute la tâche de façon synchrone sur le thread actuel en C++."
+description: "Méthode RunSynchronously de System::Threading::Tasks::Task. Exécute la tâche de manière synchrone sur le thread actuel en C++."
 type: docs
-weight: 2000
+weight: 2100
 url: /fr/cpp/system.threading.tasks/task/runsynchronously/
 ---
 ## Task::RunSynchronously() method
 
 
-Exécute la tâche de manière synchrone sur le thread actuel.
+Exécute la tâche de façon synchrone sur le thread actuel.
 
 ```cpp
 void System::Threading::Tasks::Task::RunSynchronously()

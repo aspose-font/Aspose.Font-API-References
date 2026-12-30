@@ -23,7 +23,7 @@ Algorithmusname.
 ## Hinweise
 
 
-Ruft den zu verwendenden Schlüsselaustauschalgorithmus ab.
+Liefert den zu verwendenden Schlüsselaustausch‑Algorithmus.
 ## Siehe auch
 
 * Class [String](../../../system/string/)

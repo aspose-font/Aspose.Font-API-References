@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlConvert::VerifyPublicId"
+title: "System::Xml::XmlConvert::VerifyPublicId method"
 linktitle: "VerifyPublicId"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlConvert::VerifyPublicId. تُعيد نسخة السلسلة المُمرَّرة إذا كان جميع الأحرف في معامل السلسلة صالحة كحروف معرف عام في C++."
+description: "System::Xml::XmlConvert::VerifyPublicId method. يُعيد نسخة السلسلة المُمرَّرة إذا كانت جميع الأحرف في معامل السلسلة صالحة كمعرفات عامة في C++."
 type: docs
 weight: 3200
 url: /ar/cpp/system.xml/xmlconvert/verifypublicid/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlconvert/verifypublicid/
 ## XmlConvert::VerifyPublicId method
 
 
-يعيد نسخة السلسلة المُمرَّرة إذا كانت جميع الأحرف في وسيط السلسلة صالحة كأحرف معرف عام.
+يعيد نسخة السلسلة المُمرَّرة إذا كانت جميع الأحرف في معامل السلسلة صالحة كأحرف معرف عام.
 
 ```cpp
 static String System::Xml::XmlConvert::VerifyPublicId(const String &publicId)
@@ -19,11 +19,11 @@ static String System::Xml::XmlConvert::VerifyPublicId(const String &publicId)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| publicId | const String\& | [String](../../../system/string/) التي تحتوي على المعرف للتحقق منه. |
+| publicId | const String\& | [String](../../../system/string/) الذي يحتوي على المعرف للتحقق منه. |
 
 ### ReturnValue
 
-السلسلة المُمرَّرة إذا كان جميع الأحرف في المعامل صالحة كحروف معرف عام.
+السلسلة المُمرَّرة إذا كانت جميع الأحرف في المعامل صالحة كمعرفات عامة.
 
 ## انظر أيضًا
 

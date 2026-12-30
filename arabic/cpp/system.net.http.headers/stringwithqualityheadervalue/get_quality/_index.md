@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::StringWithQualityHeaderValue::get_Quality"
+title: "System::Net::Http::Headers::StringWithQualityHeaderValue::get_Quality طريقة"
 linktitle: "get_Quality"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::StringWithQualityHeaderValue::get_Quality. تُعيد قيمة الجودة في C++."
+description: "System::Net::Http::Headers::StringWithQualityHeaderValue::get_Quality طريقة. يُعيد جودة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net.http.headers/stringwithqualityheadervalue/get_quality/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/stringwithqualityheadervalue/get_quality/
 ## StringWithQualityHeaderValue::get_Quality method
 
 
-إرجاع قيمة الجودة.
+يعيد جودة.
 
 ```cpp
 Nullable<double> System::Net::Http::Headers::StringWithQualityHeaderValue::get_Quality()

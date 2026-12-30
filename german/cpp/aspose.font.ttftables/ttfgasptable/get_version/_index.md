@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfgasptable/get_version/
 ## TtfGaspTable::get_Version method
 
 
-Ruft die Tabellenversion ab.
+Liefert die Tabellenversion.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfGaspTable::get_Version()

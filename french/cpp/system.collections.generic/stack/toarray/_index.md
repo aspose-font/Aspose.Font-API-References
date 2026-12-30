@@ -19,7 +19,7 @@ virtual ArrayPtr<T> System::Collections::Generic::Stack<T>::ToArray()
 
 ### ReturnValue
 
-Élément nouvellement créé avec des copies de tous les éléments de la pile.
+Nouvel élément créé avec des copies de tous les éléments de la pile.
 
 ## Voir aussi
 

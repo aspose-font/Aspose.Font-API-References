@@ -19,7 +19,7 @@ String System::Xml::XPath::XPathNavigator::ToString() const override
 
 ### ReturnValue
 
-Строка **string**, содержащая текстовое значение текущего узла.
+**string**, содержащая текстовое значение текущего узла.
 
 ## См. также
 

@@ -8,13 +8,13 @@ url: /ar/net/aspose.font/ifont/glyphaccessor/
 ---
 ## IFont.GlyphAccessor property
 
-يحصل على مُستخرج رموز الخط. يسترجع الرموز ومعرّفاتها.
+يحصل على موصل رموز الخط. يسترجع الرموز ومعرفات الرموز.
 
 ```csharp
 public IGlyphAccessor GlyphAccessor { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IGlyphAccessor](../../../aspose.font.glyphs/iglyphaccessor/)
 * interface [IFont](../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Data::Common::DbDataReader::Read طريقة"
-linktitle: "Read"
+title: "System::Data::Common::DbDataReader::Read method"
+linktitle: "قراءة"
 second_title: "Aspose.Font لـ C++"
-description: "System::Data::Common::DbDataReader::Read طريقة. يقرأ السجل التالي من قاعدة البيانات في C++."
+description: "System::Data::Common::DbDataReader::Read method. يقرأ السجل التالي من قاعدة البيانات في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.data.common/dbdatareader/read/
@@ -19,7 +19,7 @@ virtual bool System::Data::Common::DbDataReader::Read()=0
 
 ### ReturnValue
 
-صحيح إذا كان هناك المزيد من الصفوف، خطأ وإلا.
+صحيح إذا كان هناك المزيد من الصفوف، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

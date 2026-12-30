@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Reflection::ConstructorInfo::get_MemberType"
-linktitle: "obtenir_MemberType"
+title: "System::Reflection::ConstructorInfo::get_MemberType méthode"
+linktitle: "get_MemberType"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Reflection::ConstructorInfo::get_MemberType. Obtient une valeur MemberTypes indiquant que ce membre est un constructeur en C++."
+description: "System::Reflection::ConstructorInfo::get_MemberType méthode. Obtient une valeur MemberTypes indiquant que ce membre est un constructeur en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.reflection/constructorinfo/get_membertype/

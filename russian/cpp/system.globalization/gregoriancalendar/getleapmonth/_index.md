@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::GregorianCalendar::GetLeapMonth"
+title: "System::Globalization::GregorianCalendar::GetLeapMonth метод"
 linktitle: "GetLeapMonth"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::GregorianCalendar::GetLeapMonth. Получает високосный месяц для указанного года в C++."
+description: "System::Globalization::GregorianCalendar::GetLeapMonth метод. Получает високосный месяц для указанного года в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.globalization/gregoriancalendar/getleapmonth/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/gregoriancalendar/getleapmonth/
 ## GregorianCalendar::GetLeapMonth(int) const method
 
 
-Получает високосный месяц для указанного года.
+Возвращает високосный месяц для указанного года.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
@@ -33,7 +33,7 @@ virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
 ## GregorianCalendar::GetLeapMonth(int, int) const method
 
 
-Получает високосный месяц для указанного года.
+Возвращает високосный месяц для указанного года.
 
 ```cpp
 int System::Globalization::GregorianCalendar::GetLeapMonth(int year, int era) const override

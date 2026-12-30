@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::CreateWhitespace Methode"
+title: "System::Xml::XmlDocument::CreateWhitespace method"
 linktitle: "CreateWhitespace"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlDocument::CreateWhitespace Methode. Erstellt einen XmlWhitespace-Knoten in C++."
+description: "System::Xml::XmlDocument::CreateWhitespace method. Erstellt einen XmlWhitespace-Knoten in C++."
 type: docs
 weight: 1500
 url: /de/cpp/system.xml/xmldocument/createwhitespace/
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlWhitespace> System::Xml::XmlDocument::CreateWhitespace(cons
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Text | const String\& | Der String darf nur die folgenden Zeichen enthalten **'\x20'**, **'\x0d'**, **'\x0a'**, **'\x09'**. |
+| Text | const String\& | Die Zeichenkette darf nur die folgenden Zeichen enthalten **'\x20'**, **'\x0d'**, **'\x0a'**, **'\x09'**. |
 
 ### ReturnValue
 

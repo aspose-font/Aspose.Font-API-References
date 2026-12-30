@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_ForestGreen méthode"
 linktitle: "get_ForestGreen"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Brushes::get_ForestGreen méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FF228B22 en C++."
+description: "System::Drawing::Brushes::get_ForestGreen méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF228B22 en C++."
 type: docs
 weight: 4500
 url: /fr/cpp/system.drawing/brushes/get_forestgreen/

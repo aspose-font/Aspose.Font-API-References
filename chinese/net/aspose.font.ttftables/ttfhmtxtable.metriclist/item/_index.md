@@ -16,13 +16,13 @@ public LongHorMetric this[int glyphIndex] { get; }
 
 | 参数 | 描述 |
 | --- | --- |
-| glyphIndex | 用于获取度量的字形索引。 |
+| glyphIndex | 获取度量的字形索引。 |
 
 ### 返回值
 
 度量记录。
 
-### 另见
+### 另请参阅
 
 * struct [LongHorMetric](../../ttfhmtxtable.longhormetric/)
 * class [MetricList](../)

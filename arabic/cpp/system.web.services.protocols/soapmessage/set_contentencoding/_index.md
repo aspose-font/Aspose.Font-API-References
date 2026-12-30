@@ -2,7 +2,7 @@
 title: "طريقة System::Web::Services::Protocols::SoapMessage::set_ContentEncoding"
 linktitle: "set_ContentEncoding"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Web::Services::Protocols::SoapMessage::set_ContentEncoding. تعيين قيمة رأس ''Content-Encoding'' في C++."
+description: "طريقة System::Web::Services::Protocols::SoapMessage::set_ContentEncoding. يحدد قيمة رأس ''Content-Encoding'' في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.web.services.protocols/soapmessage/set_contentencoding/
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapMessage::set_ContentEncoding(String v
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي يجب تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

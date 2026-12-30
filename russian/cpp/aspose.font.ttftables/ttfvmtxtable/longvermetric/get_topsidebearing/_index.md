@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric::get_TopSideBearing метод"
+title: "метод Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric::get_TopSideBearing"
 linktitle: "get_TopSideBearing"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric::get_TopSideBearing. Получает значение верхнего бокового отступа в C++."
+description: "метод Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric::get_TopSideBearing. Получает значение верхнего бокового отступа в C++."
 type: docs
 weight: 300
 url: /ru/cpp/aspose.font.ttftables/ttfvmtxtable/longvermetric/get_topsidebearing/

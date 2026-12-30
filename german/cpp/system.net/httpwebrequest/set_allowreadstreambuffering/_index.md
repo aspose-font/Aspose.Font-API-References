@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebRequest::set_AllowReadStreamBuffering Methode"
 linktitle: "set_AllowReadStreamBuffering"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpWebRequest::set_AllowReadStreamBuffering Methode. Setzt einen Wert, der angibt, ob die vom Ressourcen empfangenen Daten in C++ gepuffert werden müssen."
+description: "System::Net::HttpWebRequest::set_AllowReadStreamBuffering Methode. Legt einen Wert fest, der angibt, ob die vom Ressourcen empfangenen Daten in C++ gepuffert werden müssen."
 type: docs
 weight: 3800
 url: /de/cpp/system.net/httpwebrequest/set_allowreadstreambuffering/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpwebrequest/set_allowreadstreambuffering/
 ## HttpWebRequest::set_AllowReadStreamBuffering method
 
 
-Setzt einen Wert, der angibt, ob die von der Ressource empfangenen Daten gepuffert werden müssen.
+Legt einen Wert fest, der angibt, ob die von der Ressource empfangenen Daten gepuffert werden müssen.
 
 ```cpp
 virtual void System::Net::HttpWebRequest::set_AllowReadStreamBuffering(bool value)

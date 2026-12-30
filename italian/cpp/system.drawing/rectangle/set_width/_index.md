@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Rectangle::set_Width metodo"
+title: "Metodo System::Drawing::Rectangle::set_Width"
 linktitle: "set_Width"
 second_title: "Aspose.Font per C++"
 description: "System::Drawing::Rectangle::set_Width metodo. Imposta la larghezza del rettangolo rappresentato dall'oggetto corrente in C++."

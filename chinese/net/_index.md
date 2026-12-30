@@ -4,18 +4,19 @@ type: docs
 weight: 10
 url: /zh/net/
 keywords: "Aspose.Font for .NET, Aspose Font, Aspose API Reference."
-description: "Aspose.Font 是一个 .NET 字体加载和字体库。它支持多种字体格式，例如 TrueType（带 TrueType 集合）、CFF、OpenType 和 Type1。"
+description: "Aspose.Font 是一个 .NET 字体加载和字体库。它支持多种字体格式，例如 TrueType（含 TrueType 集合）、CFF、OpenType 和 Type1。"
 is_root: true
 ---
 ## 命名空间
 
 | 命名空间 | 描述 |
 | --- | --- |
-| [Aspose.Font](./aspose.font/) | **Aspose.Font** 命名空间提供描述常见 Aspose.Font 对象的类。 |
+| [Aspose.Font](./aspose.font/) | **Aspose.Font** 命名空间提供描述通用 Aspose.Font 对象的类。 |
 | [Aspose.Font.Cff](./aspose.font.cff/) | **Aspose.Font.Cff** 命名空间提供描述与 CFF 字体格式相关对象的类。 |
 | [Aspose.Font.CffDataProviders](./aspose.font.cffdataproviders/) | **Aspose.Font.CffDataProviders** 命名空间提供用于从各种 CFF 结构检索和更新数据的类。 |
 | [Aspose.Font.CffExceptions](./aspose.font.cffexceptions/) | **Aspose.Font.CffExceptions** 命名空间提供描述与紧凑字体格式相关异常的类。 |
 | [Aspose.Font.Common_FontMerger](./aspose.font.common_fontmerger/) | **Aspose.Font.Common_FontMerger** 命名空间提供合并字体的功能。 |
+| [Aspose.Font.Conversion](./aspose.font.conversion/) | **Aspose.Font.Conversion** 命名空间提供用于指定字体转换选项并表示字体转换操作结果的类。 |
 | [Aspose.Font.Exceptions](./aspose.font.exceptions/) | **Aspose.Font.Exceptions** 命名空间提供描述在 Aspose.Font 中使用的异常的类。 |
 | [Aspose.Font.Factories](./aspose.font.factories/) | **Aspose.Font.Factories** 命名空间提供用于创建各种类型对象的一系列类。 |
 | [Aspose.Font.Glyphs](./aspose.font.glyphs/) | **Aspose.Font.Glyphs** 命名空间提供描述字形对象的类。 |
@@ -30,7 +31,7 @@ is_root: true
 | [Aspose.Font.TtfHelpers](./aspose.font.ttfhelpers/) | **Aspose.Font.TtfHelpers** 命名空间提供用于在 TTF 字体对象上扩展功能的类和接口。 |
 | [Aspose.Font.TtfTables](./aspose.font.ttftables/) | **Aspose.Font.TtfTables** 命名空间提供用于处理 TrueType 格式不同表的类。 |
 | [Aspose.Font.Type1](./aspose.font.type1/) | **Aspose.Font.Type1** 命名空间提供描述与 Type1 字体格式相关对象的类。 |
-| [Aspose.Font.Utils](./aspose.font.utils/) | 文档占位符，用于 `Aspose.Font.Utils` 命名空间。 |
-| [Aspose.Font.WoffExceptions](./aspose.font.woffexceptions/) | 该 **Aspose.Font.WoffExceptions** 命名空间提供与 WOFF 字体格式相关的异常类。 |
+| [Aspose.Font.Utils](./aspose.font.utils/) | 用于 `Aspose.Font.Utils` 命名空间的文档占位符。 |
+| [Aspose.Font.WoffExceptions](./aspose.font.woffexceptions/) | **Aspose.Font.WoffExceptions** 命名空间提供与 WOFF 字体格式相关的异常类。 |
 
 

@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/font/equals/
 ## Font::Equals method
 
 
-يحدد ما إذا كان الكائنان الحالي والمحدد متطابقان.
+يحدد ما إذا كان الكائنان الحالي والمحدد متطابقين.
 
 ```cpp
 bool System::Drawing::Font::Equals(System::SharedPtr<System::Object> obj) override
@@ -23,7 +23,7 @@ bool System::Drawing::Font::Equals(System::SharedPtr<System::Object> obj) overri
 
 ### ReturnValue
 
-صحيح إذا كان الكائن الحالي والكائن المحدد متطابقين، وإلا - خطأ
+صحيح إذا كان الكائنان الحالي والمحدد متطابقان، وإلا - خطأ
 
 ## انظر أيضًا
 

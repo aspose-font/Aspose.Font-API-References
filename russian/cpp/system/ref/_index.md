@@ -4,7 +4,7 @@ linktitle: "Ref"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Ref. Обёртка, обеспечивающая работу Ref(std::ref(DynamicWeakPtr)) в C++."
 type: docs
-weight: 36700
+weight: 38700
 url: /ru/cpp/system/ref/
 ---
 ## System::Ref(const std::reference_wrapper\<T\>\&) method
@@ -23,7 +23,7 @@ template<typename T> decltype(Ref(std::declval<T &>())) System::Ref(const std::r
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| обёртка | const std::reference_wrapper\<T\>\& | std-обёртка для развёртывания. |
+| обёртка | const std::reference_wrapper\<T\>\& | Обёртка std для развёртывания. |
 
 ### ReturnValue
 
@@ -36,7 +36,7 @@ template<typename T> decltype(Ref(std::declval<T &>())) System::Ref(const std::r
 ## System::Ref(DynamicWeakPtr\<T, trunkMode, weakLeafs...\>\&) method
 
 
-Создаёт ссылку на объект [DynamicWeakPtr](../dynamicweakptr/). Используется транслятором при передаче аргументов функции по ссылке.
+Создаёт ссылку на объект [DynamicWeakPtr](../dynamicweakptr/). Используется переводчиком при передаче аргументов функции по ссылке.
 
 ```cpp
 template<typename T,SmartPtrMode,unsigned int ...> DynamicWeakPtr<T, trunkMode, weakLeafs...>::Reference System::Ref(DynamicWeakPtr<T, trunkMode, weakLeafs...> &ptr)
@@ -45,17 +45,17 @@ template<typename T,SmartPtrMode,unsigned int ...> DynamicWeakPtr<T, trunkMode, 
 
 | Параметр | Описание |
 | --- | --- |
-| T | Тип указателя. |
-| trunkMode | Режим самого smart pointer. |
-| weakLeafs | Индексы параметров шаблона, для которых необходимо вызвать метод SetTemplateWeakPtr. |
+| T | Тип указываемого объекта. |
+| trunkMode | Режим самого умного указателя. |
+| weakLeafs | Индексы аргументов шаблона, для которых необходимо вызвать метод SetTemplateWeakPtr. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ptr | DynamicWeakPtr\<T, trunkMode, weakLeafs...\>\& | Smart pointer для создания ссылки на. |
+| ptr | DynamicWeakPtr\<T, trunkMode, weakLeafs...\>\& | Умный указатель для создания ссылки на. |
 
 ### ReturnValue
 
-Ссылка smart pointer.
+Ссылка умного указателя.
 
 ## См. также
 
@@ -78,7 +78,7 @@ template<typename T> T & System::Ref(T &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | T\& | Значение для создания ссылки на. |
+| value | T\& | Значение, к которому создаётся ссылка. |
 
 ### ReturnValue
 

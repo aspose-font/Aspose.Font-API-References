@@ -19,7 +19,7 @@ DateTimeOffset System::DateTimeOffset::AddMinutes(double minutes) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| minuti | double | Numero positivo o negativo di minuti. |
+| minuti | double | Numero di minuti positivo o negativo. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Risultato dell'operazione.
 
 ## Vedi anche
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

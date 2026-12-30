@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::set_TextContrast метод"
 linktitle: "set_TextContrast"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::set_TextContrast метод. НЕ РЕАЛИЗОВАН в C++."
+description: "System::Drawing::Graphics::set_TextContrast метод. НЕ РЕАЛИЗОВАНО в C++."
 type: docs
 weight: 8300
 url: /ru/cpp/system.drawing/graphics/set_textcontrast/

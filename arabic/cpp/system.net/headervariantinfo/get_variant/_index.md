@@ -2,7 +2,7 @@
 title: "طريقة System::Net::HeaderVariantInfo::get_Variant"
 linktitle: "get_Variant"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::HeaderVariantInfo::get_Variant. يرجع مواصفات ملف تعريف الارتباط في C++."
+description: "طريقة System::Net::HeaderVariantInfo::get_Variant. إرجاع مواصفات ملف تعريف الارتباط في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net/headervariantinfo/get_variant/
@@ -19,7 +19,7 @@ CookieVariant System::Net::HeaderVariantInfo::get_Variant()
 
 ### ReturnValue
 
-مواصفات ملف تعريف الارتباط.
+مواصفة ملف تعريف الارتباط.
 
 ## انظر أيضًا
 

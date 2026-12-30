@@ -1,9 +1,9 @@
 ---
 title: "StringIndexDataProvider"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Dichiara la funzionalità per accedere alla struttura CFF String INDEX."
 type: docs
-weight: 75
+weight: 83
 url: /it/java/com.aspose.font/stringindexdataprovider/
 ---
 **Inheritance:**
@@ -30,7 +30,7 @@ Dichiara la funzionalità per accedere alla struttura CFF String INDEX.
 | [get(int index)](#get-int-) | Ottiene/imposta la stringa all'indice specificato. |
 | [getClass()](#getClass--) |  |
 | [getCount()](#getCount--) | Il numero di oggetti nella struttura CFF INDEX. |
-| [getRawBytes()](#getRawBytes--) | Ottiene tutti i byte della struttura CFF INDEX. |
+| [getRawBytes()](#getRawBytes--) | Restituisce tutti i byte della struttura CFF INDEX. |
 | [getString(int index)](#getString-int-) | Ottiene la stringa all'indice specificato dalla struttura CFF String INDEX. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -59,7 +59,7 @@ Aggiunge la stringa nella struttura CFF String INDEX.
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | java.lang.String | Valore stringa |
+| valore | java.lang.String | Valore della stringa |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -90,7 +90,7 @@ Ottiene/imposta la stringa all'indice specificato.
 | indice | int | Indice della stringa, l'indice indica un numero ordinale nella struttura CFF INDEX, non SID |
 
 **Returns:**
-java.lang.String - String
+java.lang.String - Stringa
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -117,7 +117,7 @@ public abstract byte[] getRawBytes()
 ```
 
 
-Ottiene tutti i byte della struttura CFF INDEX.
+Restituisce tutti i byte della struttura CFF INDEX.
 
 **Returns:**
 byte[] - Byte della struttura CFF INDEX
@@ -135,7 +135,7 @@ Ottiene la stringa all'indice specificato dalla struttura CFF String INDEX.
 | indice | int | Indice della stringa, l'indice indica un numero ordinale nella struttura CFF INDEX, non SID |
 
 **Returns:**
-java.lang.String - String
+java.lang.String - Stringa
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -200,7 +200,7 @@ Imposta la stringa nella struttura CFF String Index all'indice specificato.
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | java.lang.String | Valore stringa |
+| valore | java.lang.String | Valore della stringa |
 | indice | int | Indice della stringa, l'indice indica un numero ordinale nella struttura CFF INDEX, non SID |
 
 ### toString() {#toString--}

@@ -1,19 +1,19 @@
 ---
 title: "System::ExceptionPtr typedef"
 linktitle: "ExceptionPtr"
-second_title: "Aspose.Font için C++"
-description: "System::ExceptionPtr typedef. C++'ta istisna sarmalayıcıları tarafından kullanılan tip takma adı."
+second_title: "Aspose.Font C++ için"
+description: "System::ExceptionPtr typedef. C++'daki istisna sarmalayıcıları tarafından kullanılan tip takma adı."
 type: docs
-weight: 11700
+weight: 12900
 url: /tr/cpp/system/exceptionptr/
 ---
 ## ExceptionPtr typedef
 
 
-İstisna sarmalayıcıları tarafından kullanılan tür takma adı.
+İstisna sarmalayıcıları tarafından kullanılan tip takma adı.
 
 ```cpp
-using System::ExceptionPtr =  System::SmartPtr<Details_Exception>
+using System::ExceptionPtr = System::SmartPtr<Details_Exception>
 ```
 
 ## Ayrıca Bakınız

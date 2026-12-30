@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslStream::get_CipherAlgorithm méthode"
 linktitle: "get_CipherAlgorithm"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Security::SslStream::get_CipherAlgorithm method. Retourne l'algorithme de chiffrement en C++."
+description: "System::Net::Security::SslStream::get_CipherAlgorithm méthode. Retourne l'algorithme de chiffrement en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.net.security/sslstream/get_cipheralgorithm/

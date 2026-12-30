@@ -1,8 +1,8 @@
 ---
-title: "System::Timers::ElapsedEventHandler Typedef"
+title: "System::Timers::ElapsedEventHandler typedef"
 linktitle: "ElapsedEventHandler"
 second_title: "Aspose.Font für C++"
-description: "System::Timers::ElapsedEventHandler Typedef. Delegatentyp zum Behandeln des Timer-Ereignisses in C++."
+description: "System::Timers::ElapsedEventHandler typedef. Delegatentyp zum Behandeln von Timer-Ereignissen in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.timers/elapsedeventhandler/
@@ -10,10 +10,10 @@ url: /de/cpp/system.timers/elapsedeventhandler/
 ## ElapsedEventHandler typedef
 
 
-Delegatentyp zum Behandeln des Timer‑Ereignisses.
+Delegatentyp zur Behandlung des Timer-Ereignisses.
 
 ```cpp
-using System::Timers::ElapsedEventHandler =  EventHandler<SharedPtr<ElapsedEventArgs>>
+using System::Timers::ElapsedEventHandler = EventHandler<SharedPtr<ElapsedEventArgs>>
 ```
 
 ## Siehe auch

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Printing::PrinterSettings::get_ToPage"
+title: "метод System::Drawing::Printing::PrinterSettings::get_ToPage"
 linktitle: "get_ToPage"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Printing::PrinterSettings::get_ToPage. НЕ РЕАЛИЗОВАН в C++."
+description: "метод System::Drawing::Printing::PrinterSettings::get_ToPage. НЕ РЕАЛИЗОВАН в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.drawing.printing/printersettings/get_topage/

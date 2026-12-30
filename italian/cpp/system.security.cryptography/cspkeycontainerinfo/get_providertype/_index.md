@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::CspKeyContainerInfo::get_ProviderType metodo"
 linktitle: "get_ProviderType"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::CspKeyContainerInfo::get_ProviderType metodo. Restituisce il tipo di provider in C++."
+description: "System::Security::Cryptography::CspKeyContainerInfo::get_ProviderType metodo. Ottiene il tipo di provider in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.security.cryptography/cspkeycontainerinfo/get_providertype/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/cspkeycontainerinfo/get_providertype/
 ## CspKeyContainerInfo::get_ProviderType method
 
 
-Ottiene il tipo del provider.
+Ottiene il tipo di provider.
 
 ```cpp
 int32_t System::Security::Cryptography::CspKeyContainerInfo::get_ProviderType() const

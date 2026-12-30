@@ -13,7 +13,7 @@ url: /it/cpp/system.io/systemwistreamwrapper/
 Specializzazioni di [BasicSystemIStreamWrapper](../basicsystemistreamwrapper/) per i tipi di carattere wchar_t.
 
 ```cpp
-using System::IO::SystemWIStreamWrapper =  BasicSystemIStreamWrapper<wchar_t, std::char_traits<wchar_t>>
+using System::IO::SystemWIStreamWrapper = BasicSystemIStreamWrapper<wchar_t, std::char_traits<wchar_t>>
 ```
 
 ## Vedi anche

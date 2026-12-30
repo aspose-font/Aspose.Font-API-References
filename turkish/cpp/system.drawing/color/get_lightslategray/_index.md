@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::get_LightSlateGray yöntemi"
+title: "System::Drawing::Color::get_LightSlateGray metodu"
 linktitle: "get_LightSlateGray"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_LightSlateGray yöntemi. C++'ta onaltılık gösterimde ARGB değeri #FF778899 olan bir renk döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_LightSlateGray metodu. ARGB değeri onaltılık gösterimde #FF778899 olan bir rengi C++'da döndürür."
 type: docs
 weight: 9500
 url: /tr/cpp/system.drawing/color/get_lightslategray/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_LightSlateGray()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

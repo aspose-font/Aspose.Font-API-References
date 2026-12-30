@@ -1,6 +1,6 @@
 ---
 title: "System::Runtime::Serialization::IFormatterConverter::Convert طريقة"
-linktitle: "Convert"
+linktitle: "تحويل"
 second_title: "Aspose.Font لـ C++"
 description: "System::Runtime::Serialization::IFormatterConverter::Convert طريقة. معلومات RTTI في C++."
 type: docs
@@ -19,7 +19,7 @@ virtual System::SharedPtr<Object> System::Runtime::Serialization::IFormatterConv
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<Object\> | الكائن الذي سيتم تحويله. |
+| القيمة | System::SharedPtr\<Object\> | الكائن المراد تحويله. |
 | type | const TypeInfo\& | الـ [System::TypeInfo](../../../system/typeinfo/) الذي سيتم تحويل القيمة إليه. |
 
 ### ReturnValue
@@ -28,11 +28,10 @@ virtual System::SharedPtr<Object> System::Runtime::Serialization::IFormatterConv
 ## ملاحظات
 
 
-يحول قيمة إلى الـ [System::TypeInfo](../../../system/typeinfo/) المحدد.
+يقوم بتحويل قيمة إلى [System::TypeInfo](../../../system/typeinfo/) المحدد.
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [IFormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
@@ -40,7 +39,7 @@ virtual System::SharedPtr<Object> System::Runtime::Serialization::IFormatterConv
 ## IFormatterConverter::Convert(System::SharedPtr\<Object\>, TypeCode) method
 
 
-يحول قيمة إلى الـ [System::TypeCode](../../../system/typecode/) المحدد.
+يقوم بتحويل قيمة إلى [System::TypeCode](../../../system/typecode/) المحدد.
 
 ```cpp
 virtual System::SharedPtr<Object> System::Runtime::Serialization::IFormatterConverter::Convert(System::SharedPtr<Object> value, TypeCode typeCode)=0
@@ -49,7 +48,7 @@ virtual System::SharedPtr<Object> System::Runtime::Serialization::IFormatterConv
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<Object\> | الكائن الذي سيتم تحويله. |
+| القيمة | System::SharedPtr\<Object\> | الكائن المراد تحويله. |
 | typeCode | TypeCode | الـ [System::TypeCode](../../../system/typecode/) الذي سيتم تحويل القيمة إليه. |
 
 ### ReturnValue
@@ -59,7 +58,6 @@ virtual System::SharedPtr<Object> System::Runtime::Serialization::IFormatterConv
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Enum [TypeCode](../../../system/typecode/)
 * Class [IFormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)

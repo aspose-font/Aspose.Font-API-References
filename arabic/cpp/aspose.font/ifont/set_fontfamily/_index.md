@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::IFont::set_FontFamily"
+title: "Aspose::Font::IFont::set_FontFamily method"
 linktitle: "set_FontFamily"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::IFont::set_FontFamily. يحدد عائلة الخط في C++."
+description: "Aspose::Font::IFont::set_FontFamily method. يضبط عائلة الخط في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/aspose.font/ifont/set_fontfamily/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/ifont/set_fontfamily/
 ## IFont::set_FontFamily method
 
 
-يحدد عائلة [Font](../../font/).
+يضبط عائلة [Font](../../font/).
 
 ```cpp
 virtual void Aspose::Font::IFont::set_FontFamily(System::String value)=0

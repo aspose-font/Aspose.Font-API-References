@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::Assembly::GetCallingAssembly metodu"
+title: "System::Reflection::Assembly::GetCallingAssembly yöntemi"
 linktitle: "GetCallingAssembly"
-second_title: "Aspose.Font için C++"
-description: "System::Reflection::Assembly::GetCallingAssembly metodu. C++'de çağıran derlemeyi alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Reflection::Assembly::GetCallingAssembly yöntemi. C++'ta çağıran derlemeyi alır."
 type: docs
 weight: 1000
 url: /tr/cpp/system.reflection/assembly/getcallingassembly/
@@ -24,7 +24,6 @@ static System::SharedPtr<Assembly> System::Reflection::Assembly::GetCallingAssem
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Assembly](../)
 * Class [Assembly](../)
 * Namespace [System::Reflection](../../)
 * Library [Aspose.Font for C++](../../../)

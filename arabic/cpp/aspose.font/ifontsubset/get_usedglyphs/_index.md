@@ -2,7 +2,7 @@
 title: "طريقة Aspose::Font::IFontSubset::get_UsedGlyphs"
 linktitle: "get_UsedGlyphs"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::IFontSubset::get_UsedGlyphs. يحصل على قائمة بمعرفات الرموز المستخدمة في C++."
+description: "طريقة Aspose::Font::IFontSubset::get_UsedGlyphs. يحصل على قائمة بمعرفات الحروف المستخدمة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font/ifontsubset/get_usedglyphs/

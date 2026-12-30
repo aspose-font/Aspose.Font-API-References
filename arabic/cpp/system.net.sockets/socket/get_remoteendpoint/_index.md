@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.sockets/socket/get_remoteendpoint/
 ## Socket::get_RemoteEndPoint method
 
 
-يرجع نقطة النهاية البعيدة.
+يعيد نقطة النهاية البعيدة.
 
 ```cpp
 System::SharedPtr<EndPoint> System::Net::Sockets::Socket::get_RemoteEndPoint()
@@ -19,7 +19,7 @@ System::SharedPtr<EndPoint> System::Net::Sockets::Socket::get_RemoteEndPoint()
 
 ### ReturnValue
 
-النقطة النهائية البعيدة.
+نقطة النهاية البعيدة.
 
 ## انظر أيضًا
 

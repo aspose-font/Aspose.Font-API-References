@@ -10,7 +10,7 @@ url: /de/cpp/system/datetime/isleapyear/
 ## DateTime::IsLeapYear method
 
 
-Ermittelt, ob das angegebene Jahr ein Schaltjahr ist.
+Bestimmt, ob das angegebene Jahr ein Schaltjahr ist.
 
 ```cpp
 static bool System::DateTime::IsLeapYear(int year)
@@ -23,7 +23,7 @@ static bool System::DateTime::IsLeapYear(int year)
 
 ### ReturnValue
 
-True, wenn das angegebene Jahr ein Schaltjahr ist, sonst - false
+Wahr, wenn das angegebene Jahr ein Schaltjahr ist, sonst – falsch
 
 ## Siehe auch
 

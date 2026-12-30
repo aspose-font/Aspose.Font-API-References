@@ -1,9 +1,9 @@
 ---
 title: "GlyphId"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Rappresenta gli ID glifo disponibili nel Font."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Rappresenta gli ID glifo disponibili nel carattere."
 type: docs
-weight: 50
+weight: 52
 url: /it/java/com.aspose.font/glyphid/
 ---
 **Inheritance:**
@@ -12,20 +12,20 @@ java.lang.Object
 public abstract class GlyphId
 ```
 
-Rappresenta gli ID glifo, disponibili nel Font. L'ID glifo è un numero unico per un glifo, dipendente dal tipo di font. Per esempio: l'ID di Type1 è un nome di glifo, istanza della classe ( GlyphStringId ). L'ID di TTF è un indice int, istanza della classe ( GlyphUInt32Id ).
+Rappresenta gli ID glifo disponibili nel carattere. L'ID glifo è un numero unico per un glifo, dipendente dal tipo di carattere. Per esempio: l'ID di Type1 è un nome di glifo, istanza della classe ( GlyphStringId ). L'ID di TTF è un indice intero, istanza della classe ( GlyphUInt32Id ).
 ## Metodi
 
 | Metodo | Descrizione |
 | --- | --- |
-| [equals(Object obj)](#equals-java.lang.Object-) | Restituisce true se due ID di glifo non sono uguali. |
+| [equals(Object obj)](#equals-java.lang.Object-) | Restituisce true se due ID glyph non sono uguali. |
 | [getClass()](#getClass--) |  |
 | [hashCode()](#hashCode--) | Restituisce il codice hash dell'oggetto. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [op_Equality(GlyphId obj1, Object obj2)](#op-Equality-com.aspose.font.GlyphId-java.lang.Object-) | Restituisce true se due ID di glifo sono uguali. |
-| [op_Inequality(GlyphId obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphId-java.lang.Object-) | Restituisce true se due ID di glifo non sono uguali. |
+| [op_Equality(GlyphId obj1, Object obj2)](#op-Equality-com.aspose.font.GlyphId-java.lang.Object-) | Restituisce true se due ID glyph sono uguali. |
+| [op_Inequality(GlyphId obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphId-java.lang.Object-) | Restituisce true se due ID glyph non sono uguali. |
 | [toGlyphStringId()](#toGlyphStringId--) | Cast virtuale a GlyphStringId. |
-| [toGlyphUInt32Id()](#toGlyphUInt32Id--) | Conversione virtuale a GlyphUInt32Id. |
+| [toGlyphUInt32Id()](#toGlyphUInt32Id--) | Cast virtuale a GlyphUInt32Id. |
 | [toString()](#toString--) | Restituisce la rappresentazione stringa dell'ID glifo. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -36,7 +36,7 @@ public boolean equals(Object obj)
 ```
 
 
-Restituisce true se due ID di glifo non sono uguali.
+Restituisce true se due ID glyph non sono uguali.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
@@ -87,13 +87,13 @@ public static boolean op_Equality(GlyphId obj1, Object obj2)
 ```
 
 
-Restituisce true se due ID di glifo sono uguali.
+Restituisce true se due ID glyph sono uguali.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj1 | [GlyphId](../../com.aspose.font/glyphid) | Primo identificatore del glifo da confrontare. |
-| obj2 | java.lang.Object | Secondo identificatore del glifo da confrontare. |
+| obj1 | [GlyphId](../../com.aspose.font/glyphid) | Primo identificatore di glyph da confrontare. |
+| obj2 | java.lang.Object | Secondo identificatore di glyph da confrontare. |
 
 **Returns:**
 boolean - Risultato del confronto.
@@ -103,13 +103,13 @@ public static boolean op_Inequality(GlyphId obj1, Object obj2)
 ```
 
 
-Restituisce true se due ID di glifo non sono uguali.
+Restituisce true se due ID glyph non sono uguali.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj1 | [GlyphId](../../com.aspose.font/glyphid) | Primo identificatore del glifo da confrontare. |
-| obj2 | java.lang.Object | Secondo identificatore del glifo da confrontare. |
+| obj1 | [GlyphId](../../com.aspose.font/glyphid) | Primo identificatore di glyph da confrontare. |
+| obj2 | java.lang.Object | Secondo identificatore di glyph da confrontare. |
 
 **Returns:**
 boolean - Risultato del confronto.
@@ -129,7 +129,7 @@ public GlyphUInt32Id toGlyphUInt32Id()
 ```
 
 
-Conversione virtuale a GlyphUInt32Id. GlyphUInt32Id sovrascrive per restituire l'istanza.
+Cast virtuale a GlyphUInt32Id. GlyphUInt32Id sovrascrive per restituire l'istanza.
 
 **Returns:**
 [GlyphUInt32Id](../../com.aspose.font/glyphuint32id) - null
@@ -142,7 +142,7 @@ public abstract String toString()
 Restituisce la rappresentazione stringa dell'ID glifo.
 
 **Returns:**
-java.lang.String - identificatore del glifo
+java.lang.String - identificatore di glifo
 ### wait() {#wait--}
 ```
 public final void wait()

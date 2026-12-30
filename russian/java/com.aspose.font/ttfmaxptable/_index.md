@@ -1,9 +1,9 @@
 ---
 title: "TtfMaxpTable"
-second_title: "Справочник API Aspose.Font for Java"
-description: "Представляет таблицу maxp файла шрифта TTF."
+second_title: "Справочник API Aspose.Font для Java"
+description: "Представляет таблицу maxp файла шрифта TTF"
 type: docs
-weight: 104
+weight: 113
 url: /ru/java/com.aspose.font/ttfmaxptable/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfMaxpTable extends TtfTableBase
 ```
 
-Представляет таблицу "maxp" файла шрифта TTF
+Представляет таблицу "maxp" файла TTF‑шрифта
 ## Методы
 
 | Метод | Описание |
@@ -21,23 +21,23 @@ public class TtfMaxpTable extends TtfTableBase
 | [getClass()](#getClass--) |  |
 | [getMaxComponentContours()](#getMaxComponentContours--) | Получает uint16 maxComponentContours контуров в составном глифе. |
 | [getMaxComponentDepth()](#getMaxComponentDepth--) | Получает uint16 maxComponentDepth уровней рекурсии, устанавливается в 0, если шрифт содержит только простые глифы. |
-| [getMaxComponentElements()](#getMaxComponentElements--) | Получает uint16 maxComponentElements количество глифов, ссылок на верхнем уровне. |
+| [getMaxComponentElements()](#getMaxComponentElements--) | Получает uint16 maxComponentElements количество глифов, на которые ссылаются на верхнем уровне. |
 | [getMaxComponentPoints()](#getMaxComponentPoints--) | Получает uint16 maxComponentPoints точек в составном глифе. |
 | [getMaxContours()](#getMaxContours--) | Получает uint16 maxContours контуров в несоставном глифе. |
-| [getMaxFunctionDefs()](#getMaxFunctionDefs--) | Получает uint16 maxFunctionDefs количество FDEF. |
-| [getMaxInstructionDefs()](#getMaxInstructionDefs--) | Получает uint16 maxInstructionDefs количество IDEF. |
+| [getMaxFunctionDefs()](#getMaxFunctionDefs--) | Получает uint16 maxFunctionDefs количество FDEFs. |
+| [getMaxInstructionDefs()](#getMaxInstructionDefs--) | Получает uint16 maxInstructionDefs количество IDEFs. |
 | [getMaxPoints()](#getMaxPoints--) | Получает uint16 maxPoints точек в несоставном глифе. |
 | [getMaxSizeOfInstructions()](#getMaxSizeOfInstructions--) | Получает uint16 maxSizeOfInstructions количество байтов для инструкций глифа. |
 | [getMaxStackElements()](#getMaxStackElements--) | Получает uint16 maxStackElements максимальную глубину стека. |
-| [getMaxStorage()](#getMaxStorage--) | Получает uint16 maxStorage количество ячеек области хранения. |
+| [getMaxStorage()](#getMaxStorage--) | Получает uint16 maxStorage количество мест в области хранения. |
 | [getMaxTwilightPoints()](#getMaxTwilightPoints--) | Получает uint16 maxTwilightPoints точек, используемых в зоне Twilight (Z0). |
 | [getMaxZones()](#getMaxZones--) | Получает uint16 maxZones, установленное в 2. |
 | [getNumGlyphs()](#getNumGlyphs--) | Получает uint16 numGlyphs количество глифов в шрифте. |
 | [getOffset()](#getOffset--) | Получает смещение от начала sfnt. |
-| [getTableVersion()](#getTableVersion--) | Получает версию формата. |
+| [getTableVersion()](#getTableVersion--) | Получает формат \_version. |
 | [getTag()](#getTag--) | Получает тег таблицы. |
-| [getTtfTables()](#getTtfTables--) | Ссылка на репозиторий таблицы TTF. |
-| [getVersion()](#getVersion--) | Получает фиксированную версию 0x00010000, если (версия 1.0). |
+| [getTtfTables()](#getTtfTables--) | Ссылка на репозиторий таблиц TTF. |
+| [getVersion()](#getVersion--) | Получает фиксированный \_version 0x00010000, если (\_version 1.0). |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -89,17 +89,17 @@ public int getMaxComponentDepth()
 Получает uint16 maxComponentDepth уровней рекурсии, устанавливается в 0, если шрифт содержит только простые глифы.
 
 **Returns:**
-int - Uint16 maxComponentDepth уровней рекурсии, установить 0, если шрифт содержит только простые глифы.
+int - Uint16 maxComponentDepth уровней рекурсии, установленное в 0, если шрифт содержит только простые глифы.
 ### getMaxComponentElements() {#getMaxComponentElements--}
 ```
 public int getMaxComponentElements()
 ```
 
 
-Получает uint16 maxComponentElements количество глифов, ссылок на верхнем уровне.
+Получает uint16 maxComponentElements количество глифов, на которые ссылаются на верхнем уровне.
 
 **Returns:**
-int - UInt16 maxComponentElements количество глифов, на которые есть ссылки на верхнем уровне.
+int - UInt16 maxComponentElements количество глифов, на которые ссылаются на верхнем уровне.
 ### getMaxComponentPoints() {#getMaxComponentPoints--}
 ```
 public int getMaxComponentPoints()
@@ -126,7 +126,7 @@ public int getMaxFunctionDefs()
 ```
 
 
-Получает uint16 maxFunctionDefs количество FDEF.
+Получает uint16 maxFunctionDefs количество FDEFs.
 
 **Returns:**
 int - UInt16 maxFunctionDefs количество FDEFs.
@@ -136,7 +136,7 @@ public int getMaxInstructionDefs()
 ```
 
 
-Получает uint16 maxInstructionDefs количество IDEF.
+Получает uint16 maxInstructionDefs количество IDEFs.
 
 **Returns:**
 int - UInt16 maxInstructionDefs количество IDEFs.
@@ -176,7 +176,7 @@ public int getMaxStorage()
 ```
 
 
-Получает uint16 maxStorage количество ячеек области хранения.
+Получает uint16 maxStorage количество мест в области хранения.
 
 **Returns:**
 int - UInt16 maxStorage количество мест в области хранения.
@@ -199,7 +199,7 @@ public int getMaxZones()
 Получает uint16 maxZones, установленное в 2.
 
 **Returns:**
-int - Uint16 maxZones установить значение 2.
+int - Uint16 maxZones установлено в 2.
 ### getNumGlyphs() {#getNumGlyphs--}
 ```
 public int getNumGlyphs()
@@ -219,17 +219,17 @@ public long getOffset()
 Получает смещение от начала sfnt.
 
 **Returns:**
-long — Смещение от начала sfnt.
+long - Смещение от начала sfnt.
 ### getTableVersion() {#getTableVersion--}
 ```
 public Version16Dot16 getTableVersion()
 ```
 
 
-Получает версию формата. Используйте свойства MajorNumber и MinorNUmber объекта Version16Dot16 в шестнадцатеричной нотации для определения используемой версии.
+Получает формат \_version. Используйте свойства MajorNumber и MinorNUmber объекта Version16Dot16 в шестнадцатеричной нотации для определения используемого \_version.
 
 **Returns:**
-[Version16Dot16](../../com.aspose.font/version16dot16) - Format version.
+[Version16Dot16](../../com.aspose.font/version16dot16) - Format \_version.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
@@ -239,14 +239,14 @@ public static String getTag()
 Получает тег таблицы.
 
 **Returns:**
-java.lang.String - Тег таблицы.
+java.lang.String - тег таблицы.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
 ```
 
 
-Ссылка на репозиторий таблицы TTF.
+Ссылка на репозиторий таблиц TTF.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - Reference to TTF table repository.
@@ -256,10 +256,10 @@ public float getVersion()
 ```
 
 
-Получает фиксированную версию 0x00010000, если (версия 1.0). Устарело, используйте свойство TableVersion вместо него.
+Получает фиксированный \_version 0x00010000, если (\_version 1.0). Устарело, используйте свойство TableVersion вместо этого.
 
 **Returns:**
-float - Фиксированная версия 0x00010000, если (версия 1.0).
+float - фиксированный \_version 0x00010000, если (\_version 1.0).
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

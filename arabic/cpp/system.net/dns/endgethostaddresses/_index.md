@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Dns::EndGetHostAddresses طريقة"
+title: "طريقة System::Net::Dns::EndGetHostAddresses"
 linktitle: "EndGetHostAddresses"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Dns::EndGetHostAddresses طريقة. ينتظر حتى تكتمل العملية غير المتزامنة المحددة لإنشاء كائن جديد من فئة IPHostEntry-class في C++."
+description: "طريقة System::Net::Dns::EndGetHostAddresses. ينتظر حتى تكتمل العملية غير المتزامنة المحددة لإنشاء نسخة جديدة من الفئة IPHostEntry في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net/dns/endgethostaddresses/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/dns/endgethostaddresses/
 ## Dns::EndGetHostAddresses method
 
 
-ينتظر حتى تكتمل العملية غير المتزامنة المحددة لإنشاء نسخة من IPHostEntry-class.
+ينتظر حتى تكتمل العملية غير المتزامنة المحددة لإنشاء نسخة من فئة IPHostEntry.
 
 ```cpp
 static System::ArrayPtr<System::SharedPtr<IPAddress>> System::Net::Dns::EndGetHostAddresses(System::SharedPtr<IAsyncResult> asyncResult)
@@ -19,11 +19,11 @@ static System::ArrayPtr<System::SharedPtr<IPAddress>> System::Net::Dns::EndGetHo
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| asyncResult | System::SharedPtr\<IAsyncResult\> | كائن [IAsyncResult](../../../system/iasyncresult/) الذي يمثل عملية غير متزامنة. |
+| asyncResult | System::SharedPtr\<IAsyncResult\> | كائن [IAsyncResult](../../../system/iasyncresult/) يمثل عملية غير متزامنة. |
 
 ### ReturnValue
 
-كائن جديد تم إنشاؤه من فئة IPHostEntry-class.
+مثيل جديد من فئة IPHostEntry.
 
 ## انظر أيضًا
 

@@ -1,7 +1,7 @@
 ---
 title: "类 CffFontsSettings"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Aspose.Font.Cff.CffFontsSettings 类。提供 CFF 字体通用的设置。"
+description: "Aspose.Font.Cff.CffFontsSettings 类。提供 CFF 字体的通用设置。"
 type: docs
 weight: 50
 url: /zh/net/aspose.font.cff/cfffontssettings/
@@ -26,7 +26,7 @@ public class CffFontsSettings
 | --- | --- |
 | [UpdateStringsStrategy](../../aspose.font.cff/cfffontssettings/updatestringsstrategy/) { get; set; } | 在 CFF String INDEX 结构中更新字符串的策略。默认使用 AddStringAsIs 选项。 |
 
-### 另见
+### 另请参阅
 
 * namespace [Aspose.Font.Cff](../../aspose.font.cff/)
 * assembly [Aspose.Font](../../)

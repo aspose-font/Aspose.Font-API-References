@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathItem::get_ValueAsDouble طريقة"
+title: "طريقة System::Xml::XPath::XPathItem::get_ValueAsDouble"
 linktitle: "get_ValueAsDouble"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathItem::get_ValueAsDouble طريقة. عندما يتم تجاوزها في فئة مشتقة، يحصل على قيمة العنصر كـ Double في C++."
+description: "طريقة System::Xml::XPath::XPathItem::get_ValueAsDouble. عند تجاوزها في فئة مشتقة، تحصل على قيمة العنصر كـ Double في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml.xpath/xpathitem/get_valueasdouble/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathitem/get_valueasdouble/
 ## XPathItem::get_ValueAsDouble method
 
 
-عند تجاوزها في فئة مشتقة، يحصل على قيمة العنصر كـ [Double](../../../system/double/).
+عند تجاوزها في فئة مشتقة، تحصل على قيمة العنصر كـ [Double](../../../system/double/).
 
 ```cpp
 virtual double System::Xml::XPath::XPathItem::get_ValueAsDouble()=0

@@ -1,16 +1,16 @@
 ---
 title: "System::String::operator+ yöntemi"
 linktitle: "operator+"
-second_title: "Aspose.Font için C++"
-description: "System::String::operator+ yöntemi. C++'da dizeye karakter ekler."
+second_title: "Aspose.Font C++ için"
+description: "System::String::operator+ yöntemi. C++ içinde dizeye karakter ekler."
 type: docs
-weight: 2800
+weight: 2900
 url: /tr/cpp/system/string/operator+/
 ---
 ## String::operator+(char_t) const method
 
 
-Dizgenin sonuna karakter ekler.
+Karakteri dizenin sonuna ekler.
 
 ```cpp
 String System::String::operator+(char_t x) const
@@ -27,7 +27,6 @@ String System::String::operator+(char_t x) const
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -52,7 +51,6 @@ Birleştirilmiş dize.
 ## Ayrıca Bakınız
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::operator+(const T\&) const method
@@ -71,7 +69,7 @@ template<typename T,std::enable_if_t< IsStringLiteral< T, char_t >::value > *> S
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| arg | const T\& | Geçerli dizeye eklenecek varlık. |
+| arg | const T\& | Mevcut dizeyle birleştirilecek varlık. |
 
 ### ReturnValue
 
@@ -80,13 +78,39 @@ Birleştirilmiş dize.
 ## Ayrıca Bakınız
 
 * Class [String](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## String::operator+(const T\&) const method
+
+
+Değer tipi nesnesinin dize temsilini dize sonuna ekler.
+
+```cpp
+template<typename T,std::enable_if_t<!IsSmartPtr< T >::value &&!std::is_scalar< T >::value &&!std::is_array< T >::value > *> String System::String::operator+(const T &value) const
+```
+
+
+| Parametre | Açıklama |
+| --- | --- |
+| T | [ToString()](../tostring/) çağrısı yapılacak değer tipi. |
+
+| Parametre | Tür | Açıklama |
+| --- | --- | --- |
+| value | const T\& | [Object](../../object/) dizeye dönüştürmek için [ToString()](../tostring/) çağrısını kullanmak ve mevcut dizeye eklemek için. |
+
+### ReturnValue
+
+[String](../) concatenation result.
+
+## Ayrıca Bakınız
+
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::operator+(const T\&) const method
 
 
-Dizgenin sonuna referans tipindeki nesnenin dize temsilini ekler.
+Referans türü nesnenin dize temsilini dize sonuna ekler.
 
 ```cpp
 template<typename T,std::enable_if_t< IsSmartPtr< T >::value > *> String System::String::operator+(const T &value) const
@@ -99,7 +123,7 @@ template<typename T,std::enable_if_t< IsSmartPtr< T >::value > *> String System:
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| value | const T\& | [Object](../../object/) dizeye dönüştürmek için [ToString()](../tostring/) çağrısını kullanarak ve geçerli dizeye eklemek için. |
+| value | const T\& | [Object](../../object/) dizeye dönüştürmek için [ToString()](../tostring/) çağrısını kullanmak ve mevcut dizeye eklemek için. |
 
 ### ReturnValue
 
@@ -107,42 +131,13 @@ template<typename T,std::enable_if_t< IsSmartPtr< T >::value > *> String System:
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
-* Class [String](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## String::operator+(const T\&) const method
-
-
-Değer türü nesnenin dize temsilini dize sonuna ekler.
-
-```cpp
-template<typename T,std::enable_if_t<!IsSmartPtr< T >::value &&!std::is_scalar< T >::value &&!std::is_array< T >::value > *> String System::String::operator+(const T &value) const
-```
-
-
-| Parametre | Açıklama |
-| --- | --- |
-| T | Değer türü, [ToString()](../tostring/) çağrısı yapılacak. |
-
-| Parametre | Tür | Açıklama |
-| --- | --- | --- |
-| value | const T\& | [Object](../../object/) dizeye dönüştürmek için [ToString()](../tostring/) çağrısını kullanarak ve geçerli dizeye eklemek için. |
-
-### ReturnValue
-
-[String](../) concatenation result.
-
-## Ayrıca Bakınız
-
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::operator+(double) const method
 
 
-Dizgenin sonuna kayan nokta değerinin dize temsilini ekler.
+Kayan nokta değerinin dize temsilini dize sonuna ekler.
 
 ```cpp
 String System::String::operator+(double d) const
@@ -160,13 +155,12 @@ String System::String::operator+(double d) const
 ## Ayrıca Bakınız
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::operator+(int) const method
 
 
-Dizgenin sonuna tamsayı değerinin dize temsilini ekler.
+Tam sayı değerinin dize temsilini dizenin sonuna ekler.
 
 ```cpp
 String System::String::operator+(int i) const
@@ -175,7 +169,7 @@ String System::String::operator+(int i) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| i | int | Dizeye dönüştürülüp eklenecek tamsayı değeri. |
+| i | int | Dizeye dönüştürülmek ve eklenmek için tam sayı değeri. |
 
 ### ReturnValue
 
@@ -184,13 +178,12 @@ String System::String::operator+(int i) const
 ## Ayrıca Bakınız
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::operator+(int64_t) const method
 
 
-Dizgenin sonuna tamsayı değerinin dize temsilini ekler.
+Tam sayı değerinin dize temsilini dizenin sonuna ekler.
 
 ```cpp
 String System::String::operator+(int64_t v) const
@@ -199,7 +192,7 @@ String System::String::operator+(int64_t v) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| v | int64_t | Dizeye dönüştürülüp eklenmek için eklenecek değer. |
+| v | int64_t | Dizeye dönüştürülmek ve eklenmek için değer. |
 
 ### ReturnValue
 
@@ -208,13 +201,12 @@ String System::String::operator+(int64_t v) const
 ## Ayrıca Bakınız
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::operator+(T) const method
 
 
-Dizgenin sonuna boolean değerinin dize temsilini ekler.
+Boolean değerinin dize temsilini dize sonuna ekler.
 
 ```cpp
 template<typename T,std::enable_if_t< std::is_same< T, bool >::value > *> String System::String::operator+(T arg) const
@@ -223,11 +215,11 @@ template<typename T,std::enable_if_t< std::is_same< T, bool >::value > *> String
 
 | Parametre | Açıklama |
 | --- | --- |
-| T | Dizeyle birleştirilecek değer tipi. Bool olmalıdır |
+| T | Dizeyle birleştirilecek değer tipi. Bool olmalıdır. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| arg | T | [Boolean](../../boolean/) dizeye dönüştürülüp eklenecek değer. |
+| arg | T | [Boolean](../../boolean/) değeri dizeye dönüştürülmek ve eklenmek için. |
 
 ### ReturnValue
 
@@ -236,13 +228,12 @@ template<typename T,std::enable_if_t< std::is_same< T, bool >::value > *> String
 ## Ayrıca Bakınız
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::operator+(uint32_t) const method
 
 
-Dizgenin sonuna işaretsiz tamsayı değerinin dize temsilini ekler.
+İşaretsiz tam sayı değerinin dize temsilini dize sonuna ekler.
 
 ```cpp
 String System::String::operator+(uint32_t i) const
@@ -259,7 +250,6 @@ String System::String::operator+(uint32_t i) const
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

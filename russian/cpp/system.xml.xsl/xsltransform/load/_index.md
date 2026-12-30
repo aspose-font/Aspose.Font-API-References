@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XslTransform::Load метод"
-linktitle: "Load"
+title: "Метод System::Xml::Xsl::XslTransform::Load"
+linktitle: "Загрузка"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Xsl::XslTransform::Load метод. Загружает XSLT‑таблицу стилей, содержащуюся в IXPathNavigable в C++."
+description: "Метод System::Xml::Xsl::XslTransform::Load. Загружает таблицу стилей XSLT, содержащуюся в IXPathNavigable, в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml.xsl/xsltransform/load/
@@ -19,7 +19,7 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<System::Xml::XPath::IX
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| stylesheet | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Объект, реализующий интерфейс IXPathNavigable. Он может быть либо [XmlNode](../../../system.xml/xmlnode/) (обычно [XmlDocument](../../../system.xml/xmldocument/)), либо XPathDocument, содержащим XSLT‑таблицу стилей. |
+| stylesheet | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Объект, реализующий интерфейс IXPathNavigable. Он может быть либо [XmlNode](../../../system.xml/xmlnode/) (обычно [XmlDocument](../../../system.xml/xmldocument/)), либо XPathDocument, содержащим таблицу стилей XSLT. |
 
 ## См. также
 
@@ -40,8 +40,8 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<System::Xml::XPath::IX
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| stylesheet | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Объект, реализующий интерфейс IXPathNavigable. Он может быть либо [XmlNode](../../../system.xml/xmlnode/) (обычно [XmlDocument](../../../system.xml/xmldocument/)), либо XPathDocument, содержащим XSLT‑таблицу стилей. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/) используется для загрузки любых таблиц стилей, указанных в элементах **xsl:import** и **xsl:include**. Если это **nullptr**, внешние ресурсы не разрешаются. [XmlResolver](../../../system.xml/xmlresolver/) не кэшируется после завершения этого метода. |
+| stylesheet | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Объект, реализующий интерфейс IXPathNavigable. Он может быть либо [XmlNode](../../../system.xml/xmlnode/) (обычно [XmlDocument](../../../system.xml/xmldocument/)), либо XPathDocument, содержащим таблицу стилей XSLT. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Этот [XmlResolver](../../../system.xml/xmlresolver/) используется для загрузки любых таблиц стилей, указанных в элементах **xsl:import** и **xsl:include**. Если это **nullptr**, внешние ресурсы не разрешаются. [XmlResolver](../../../system.xml/xmlresolver/) не кэшируется после завершения этого метода. |
 
 ## См. также
 
@@ -63,7 +63,7 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<System::Xml::XPath::XP
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| таблица стилей | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | Объект XPathNavigator, содержащий XSLT‑таблицу стилей. |
+| stylesheet | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | Объект XPathNavigator, содержащий таблицу стилей XSLT. |
 
 ## См. также
 
@@ -84,8 +84,8 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<System::Xml::XPath::XP
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| таблица стилей | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | Объект XPathNavigator, содержащий XSLT‑таблицу стилей. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/) используется для загрузки любых таблиц стилей, указанных в элементах **xsl:import** и **xsl:include**. Если это **nullptr**, внешние ресурсы не разрешаются. [XmlResolver](../../../system.xml/xmlresolver/) не кэшируется после завершения этого метода. |
+| stylesheet | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | Объект XPathNavigator, содержащий таблицу стилей XSLT. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Этот [XmlResolver](../../../system.xml/xmlresolver/) используется для загрузки любых таблиц стилей, указанных в элементах **xsl:import** и **xsl:include**. Если это **nullptr**, внешние ресурсы не разрешаются. [XmlResolver](../../../system.xml/xmlresolver/) не кэшируется после завершения этого метода. |
 
 ## См. также
 
@@ -98,7 +98,7 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<System::Xml::XPath::XP
 ## XslTransform::Load(const SharedPtr\<XmlReader\>\&) method
 
 
-Загружает XSLT‑таблицу стилей, содержащуюся в [XmlReader](../../../system.xml/xmlreader/).
+Загружает таблицу стилей XSLT, содержащуюся в [XmlReader](../../../system.xml/xmlreader/).
 
 ```cpp
 void System::Xml::Xsl::XslTransform::Load(const SharedPtr<XmlReader> &stylesheet)
@@ -107,7 +107,7 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<XmlReader> &stylesheet
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| stylesheet | const SharedPtr\<XmlReader\>\& | Объект [XmlReader](../../../system.xml/xmlreader/), содержащий XSLT‑таблицу стилей. |
+| stylesheet | const SharedPtr\<XmlReader\>\& | Объект [XmlReader](../../../system.xml/xmlreader/) содержащий таблицу стилей XSLT. |
 
 ## См. также
 
@@ -119,7 +119,7 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<XmlReader> &stylesheet
 ## XslTransform::Load(const SharedPtr\<XmlReader\>\&, const SharedPtr\<System::Xml::XmlResolver\>\&) method
 
 
-Загружает XSLT‑таблицу стилей, содержащуюся в [XmlReader](../../../system.xml/xmlreader/).
+Загружает таблицу стилей XSLT, содержащуюся в [XmlReader](../../../system.xml/xmlreader/).
 
 ```cpp
 void System::Xml::Xsl::XslTransform::Load(const SharedPtr<XmlReader> &stylesheet, const SharedPtr<System::Xml::XmlResolver> &resolver)
@@ -128,8 +128,8 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<XmlReader> &stylesheet
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| stylesheet | const SharedPtr\<XmlReader\>\& | Объект [XmlReader](../../../system.xml/xmlreader/), содержащий XSLT‑таблицу стилей. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/) используется для загрузки любых таблиц стилей, указанных в элементах **xsl:import** и **xsl:include**. Если это **nullptr**, внешние ресурсы не разрешаются. [XmlResolver](../../../system.xml/xmlresolver/) не кэшируется после завершения этого метода. |
+| stylesheet | const SharedPtr\<XmlReader\>\& | Объект [XmlReader](../../../system.xml/xmlreader/) содержащий таблицу стилей XSLT. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Этот [XmlResolver](../../../system.xml/xmlresolver/) используется для загрузки любых таблиц стилей, указанных в элементах **xsl:import** и **xsl:include**. Если это **nullptr**, внешние ресурсы не разрешаются. [XmlResolver](../../../system.xml/xmlresolver/) не кэшируется после завершения этого метода. |
 
 ## См. также
 
@@ -172,7 +172,7 @@ void System::Xml::Xsl::XslTransform::Load(const String &url, const SharedPtr<Sys
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | url | const String\& | URL, указывающий XSLT‑таблицу стилей для загрузки. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/) используется для загрузки таблицы стилей и любых таблиц стилей, указанных в элементах **xsl:import** и **xsl:include**. Если это **nullptr**, по умолчанию используется [XmlUrlResolver](../../../system.xml/xmlurlresolver/) без учётных данных пользователя для открытия таблицы стилей. По умолчанию [XmlUrlResolver](../../../system.xml/xmlurlresolver/) не используется для разрешения внешних ресурсов в таблице стилей, поэтому элементы **xsl:import** и **xsl:include** не разрешаются. [XmlResolver](../../../system.xml/xmlresolver/) не кэшируется после завершения этого метода. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Объект [XmlResolver](../../../system.xml/xmlresolver/) для загрузки таблицы стилей и любых таблиц стилей, на которые ссылаются элементы **xsl:import** и **xsl:include**. Если он равен **nullptr**, используется стандартный [XmlUrlResolver](../../../system.xml/xmlurlresolver/) без учётных данных пользователя для открытия таблицы стилей. Стандартный [XmlUrlResolver](../../../system.xml/xmlurlresolver/) не используется для разрешения внешних ресурсов в таблице стилей, поэтому элементы **xsl:import** и **xsl:include** не разрешаются. Объект [XmlResolver](../../../system.xml/xmlresolver/) не кэшируется после завершения этого метода. |
 
 ## См. также
 

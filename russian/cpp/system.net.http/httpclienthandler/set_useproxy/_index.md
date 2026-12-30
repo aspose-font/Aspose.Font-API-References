@@ -19,7 +19,7 @@ void System::Net::Http::HttpClientHandler::set_UseProxy(bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение, которое будет установлено. |
+| value | bool | Значение, которое будет установлено. |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Object::Type method"
+title: "Metodo System::Object::Type"
 linktitle: "Tipo"
 second_title: "Aspose.Font per C++"
-description: "System::Object::Type method. Implementa la costruzione C# typeof(System.Object) in C++."
+description: "Metodo System::Object::Type. Implementa il costrutto C# typeof(System.Object) in C++."
 type: docs
 weight: 2200
 url: /it/cpp/system/object/type/
@@ -10,7 +10,7 @@ url: /it/cpp/system/object/type/
 ## Object::Type method
 
 
-Implementa la costruzione C# typeof([System.Object](../)).
+Implementa il costrutto C# typeof([System.Object](../)).
 
 ```cpp
 static const TypeInfo & System::Object::Type()

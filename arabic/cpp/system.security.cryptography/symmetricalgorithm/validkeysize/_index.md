@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SymmetricAlgorithm::ValidKeySize طريقة"
+title: "طريقة System::Security::Cryptography::SymmetricAlgorithm::ValidKeySize"
 linktitle: "ValidKeySize"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::ValidKeySize طريقة. يتحقق مما إذا كان حجم المفتاح صالحًا في C++."
+description: "طريقة System::Security::Cryptography::SymmetricAlgorithm::ValidKeySize. يتحقق مما إذا كان حجم المفتاح صالحًا في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.security.cryptography/symmetricalgorithm/validkeysize/

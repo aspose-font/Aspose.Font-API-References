@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::HttpWebClientProtocol::get_ClientCertificates method"
+title: "System::Web::Services::Protocols::HttpWebClientProtocol::get_ClientCertificates طريقة"
 linktitle: "get_ClientCertificates"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Protocols::HttpWebClientProtocol::get_ClientCertificates method. يعيد مجموعة شهادات العميل في C++."
+description: "System::Web::Services::Protocols::HttpWebClientProtocol::get_ClientCertificates طريقة. تُرجع مجموعة شهادات العميل في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.web.services.protocols/httpwebclientprotocol/get_clientcertificates/

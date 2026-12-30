@@ -2,7 +2,7 @@
 title: "طريقة System::Diagnostics::Process::get_ExitCode"
 linktitle: "get_ExitCode"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Diagnostics::Process::get_ExitCode. يسترجع رمز خروج العملية في C++."
+description: "طريقة System::Diagnostics::Process::get_ExitCode. يحصل على رمز خروج العملية في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.diagnostics/process/get_exitcode/

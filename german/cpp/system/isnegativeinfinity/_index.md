@@ -1,10 +1,10 @@
 ---
-title: "System::IsNegativeInfinity method"
-linktitle: "IsNegativeInfinity"
+title: "System::IsNegativeInfinity‑Methode"
+linktitle: "IstNegativeUnendlich"
 second_title: "Aspose.Font für C++"
-description: "System::IsNegativeInfinity Methode. Bestimmt, ob der angegebene Wert in C++ negative Unendlichkeit darstellt."
+description: "System::IsNegativeInfinity‑Methode. Bestimmt, ob der angegebene Wert in C++ negative Unendlichkeit darstellt."
 type: docs
-weight: 22900
+weight: 24600
 url: /de/cpp/system/isnegativeinfinity/
 ---
 ## System::IsNegativeInfinity method
@@ -27,7 +27,7 @@ template<typename T> bool System::IsNegativeInfinity(const T &value)
 
 ### ReturnValue
 
-Wahr, wenn **value** negative Unendlichkeit darstellt, andernfalls – falsch
+Wahr, wenn **value** negative Unendlichkeit darstellt, sonst – falsch
 
 ## Siehe auch
 

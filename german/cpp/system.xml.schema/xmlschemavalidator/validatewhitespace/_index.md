@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaValidator::ValidateWhitespace Methode"
 linktitle: "ValidateWhitespace"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaValidator::ValidateWhitespace Methode. Validiert, ob das Leerzeichen im angegebenen string im aktuellen Elementkontext zulässig ist und sammelt das Leerzeichen zur Validierung, wenn das aktuelle Element einfachen Inhalt hat in C++."
+description: "System::Xml::Schema::XmlSchemaValidator::ValidateWhitespace Methode. Validiert, ob das Leerzeichen in der angegebenen Zeichenkette im aktuellen Elementkontext zulässig ist und sammelt das Leerzeichen zur Validierung, falls das aktuelle Element einfachen Inhalt hat, in C++."
 type: docs
 weight: 2100
 url: /de/cpp/system.xml.schema/xmlschemavalidator/validatewhitespace/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemavalidator/validatewhitespace/
 ## XmlSchemaValidator::ValidateWhitespace(const String\&) method
 
 
-Validiert, ob der im angegebenen **string** enthaltene Whitespace im Kontext des aktuellen Elements zulässig ist, und sammelt den Whitespace zur Validierung, wenn das aktuelle Element einfachen Inhalt hat.
+Validiert, ob das Leerzeichen in der angegebenen **string** im aktuellen Elementkontext zulässig ist und sammelt das Leerzeichen zur Validierung, wenn das aktuelle Element einfachen Inhalt hat.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaValidator::ValidateWhitespace(const String &elementValue)
@@ -30,7 +30,7 @@ void System::Xml::Schema::XmlSchemaValidator::ValidateWhitespace(const String &e
 ## XmlSchemaValidator::ValidateWhitespace(XmlValueGetter) method
 
 
-Validiert, ob das von dem angegebenen [XmlValueGetter](../../xmlvaluegetter/) Objekt zurückgegebene Leerzeichen im aktuellen Elementkontext zulässig ist und sammelt das Leerzeichen zur Validierung, wenn das aktuelle Element einfachen Inhalt hat.
+Validiert, ob das von dem angegebenen [XmlValueGetter](../../xmlvaluegetter/) Objekt zurückgegebene Leerzeichen im aktuellen Elementkontext zulässig ist und sammelt das Leerzeichen zur Validierung, falls das aktuelle Element einfachen Inhalt hat.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaValidator::ValidateWhitespace(XmlValueGetter elementValue)
@@ -39,7 +39,7 @@ void System::Xml::Schema::XmlSchemaValidator::ValidateWhitespace(XmlValueGetter 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| elementValue | XmlValueGetter | Ein [XmlValueGetter](../../xmlvaluegetter/) Callback, der verwendet wird, um den Leerzeichenwert als einen mit dem XML [Schema](../../) Definition Language (XSD) Typ des Attributs kompatiblen Typ zu übergeben. |
+| elementValue | XmlValueGetter | Ein [XmlValueGetter](../../xmlvaluegetter/) Callback, der verwendet wird, um den Leerzeichenwert als einen mit dem XML [Schema](../../) Definition Language (XSD)-Typ des Attributs kompatiblen Typ zu übergeben. |
 
 ## Siehe auch
 

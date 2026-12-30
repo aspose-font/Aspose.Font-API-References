@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::ServicePoint::set_Expect100Continue"
+title: "System::Net::ServicePoint::set_Expect100Continue method"
 linktitle: "set_Expect100Continue"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::ServicePoint::set_Expect100Continue. تعيين قيمة تشير إلى ما إذا كان سلوك 100-Continue مستخدمًا في C++."
+description: "طريقة System::Net::ServicePoint::set_Expect100Continue. تعيين قيمة تشير إلى ما إذا كان سلوك 100-Continue يُستخدم في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.net/servicepoint/set_expect100continue/
@@ -19,7 +19,7 @@ void System::Net::ServicePoint::set_Expect100Continue(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي سيتم تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

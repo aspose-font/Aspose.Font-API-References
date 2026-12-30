@@ -2,7 +2,7 @@
 title: "طريقة System::Threading::Thread::set_CurrentCulture"
 linktitle: "set_CurrentCulture"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Thread::set_CurrentCulture. يحدد ثقافة الخيط في C++."
+description: "طريقة System::Threading::Thread::set_CurrentCulture. تعيين ثقافة الخيط في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.threading/thread/set_currentculture/

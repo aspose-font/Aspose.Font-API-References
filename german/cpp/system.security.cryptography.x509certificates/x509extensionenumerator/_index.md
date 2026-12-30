@@ -2,15 +2,15 @@
 title: "System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator Klasse"
 linktitle: "X509ExtensionEnumerator"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator Klasse. Aufzählung zum Durchlaufen der Erweiterungssammlung. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() zugewiesen werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr-Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator Klasse. Aufzählung zum Durchlaufen der Erweiterungssammlung. Objekte dieser Klasse sollten nur mit der Funktion System::MakeObject() alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse stets in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
-weight: 1500
+weight: 1800
 url: /de/cpp/system.security.cryptography.x509certificates/x509extensionenumerator/
 ---
 ## X509ExtensionEnumerator class
 
 
-Aufzählung zum Durchlaufen der Erweiterungssammlung. Objekte dieser Klasse sollten nur über die Funktion [System::MakeObject()](../../system/makeobject/) zugewiesen werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
+Aufzählung zum Durchlaufen der Erweiterungssammlung. Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse stets in den [System::SmartPtr](../../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ```cpp
 class X509ExtensionEnumerator : public System::Collections::Generic::SimpleEnumerator<X509ExtensionCollection::vector_t>
@@ -23,7 +23,7 @@ class X509ExtensionEnumerator : public System::Collections::Generic::SimpleEnume
 | [X509ExtensionEnumerator](./x509extensionenumerator/)(const SharedPtr\<X509ExtensionCollection\>\&) | Erstellt Aufzählung. |
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
 | [BaseType](./basetype/) | Elterntyp. |
 | [ThisType](./thistype/) | Dieser Typ. |

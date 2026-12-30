@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedDictionary::rend méthode"
+title: "System::Collections::Generic::SortedDictionary::rend method"
 linktitle: "rend"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::SortedDictionary::rend méthode. Obtient un itérateur inverse pour un élément inexistant avant le début de la collection const‑qualifiée en C++."
+description: "System::Collections::Generic::SortedDictionary::rend method. Obtient un itérateur inverse pour un élément inexistant avant le début de la collection const‑qualifiée en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.collections.generic/sorteddictionary/rend/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/sorteddictionary/rend/
 ## SortedDictionary::rend() const method
 
 
-Obtient un itérateur inverse pour un élément inexistant avant le début de la collection const.
+Obtient un itérateur inverse pour un élément inexistant avant le début de la collection const-qualified.
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::SortedDictionary<TKey, TValue>::rend() const noexcept

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlAttribute::get_SchemaInfo metodo"
 linktitle: "get_SchemaInfo"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlAttribute::get_SchemaInfo metodo. Restituisce il post-schema-validation-infoset assegnato a questo nodo come risultato della convalida dello schema in C++."
+description: "Metodo System::Xml::XmlAttribute::get_SchemaInfo. Restituisce il post-schema-validation-infoset che è stato assegnato a questo nodo come risultato della validazione dello schema in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.xml/xmlattribute/get_schemainfo/
@@ -19,7 +19,7 @@ SharedPtr<Schema::IXmlSchemaInfo> System::Xml::XmlAttribute::get_SchemaInfo() ov
 
 ### ReturnValue
 
-Un IXmlSchemaInfo che contiene il post-schema-validation-infoset di questo nodo.
+Un IXmlSchemaInfo contenente il post-schema-validation-infoset di questo nodo.
 
 ## Vedi anche
 

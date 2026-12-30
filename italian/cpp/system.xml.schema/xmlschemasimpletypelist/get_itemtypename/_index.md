@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::Schema::XmlSchemaSimpleTypeList::get_ItemTypeName"
+title: "System::Xml::Schema::XmlSchemaSimpleTypeList::get_ItemTypeName metodo"
 linktitle: "get_ItemTypeName"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::Schema::XmlSchemaSimpleTypeList::get_ItemTypeName. Restituisce il nome di un tipo di dato incorporato o di un elemento simpleType definito in questo schema (o in un altro schema indicato dallo spazio dei nomi specificato) in C++."
+description: "System::Xml::Schema::XmlSchemaSimpleTypeList::get_ItemTypeName metodo. Restituisce il nome di un tipo di dati incorporato o di un elemento simpleType definito in questo schema (o in un altro schema indicato dallo spazio dei nomi specificato) in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.xml.schema/xmlschemasimpletypelist/get_itemtypename/

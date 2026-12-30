@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpContentHeaders::get_LastModified Methode"
+title: "System::Net::Http::Headers::HttpContentHeaders::get_LastModified method"
 linktitle: "get_LastModified"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpContentHeaders::get_LastModified Methode. Ermittelt einen Wert des ''Last-Modified''-Headers in C++."
+description: "System::Net::Http::Headers::HttpContentHeaders::get_LastModified method. Liest einen Wert des ''Last-Modified''-Headers in C++."
 type: docs
 weight: 1200
 url: /de/cpp/system.net.http.headers/httpcontentheaders/get_lastmodified/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/httpcontentheaders/get_lastmodified/
 ## HttpContentHeaders::get_LastModified method
 
 
-Liest einen Wert des 'Last-Modified'-Headers.
+Liest den Wert des 'Last-Modified'-Headers.
 
 ```cpp
 Nullable<DateTimeOffset> System::Net::Http::Headers::HttpContentHeaders::get_LastModified()

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pen::RotateTransform метод"
+title: "Метод System::Drawing::Pen::RotateTransform"
 linktitle: "RotateTransform"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pen::RotateTransform метод. Поворачивает локальное геометрическое преобразование на заданный угол в указанном порядке в C++."
+description: "Метод System::Drawing::Pen::RotateTransform. Поворачивает локальное геометрическое преобразование на указанный угол в указанном порядке в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system.drawing/pen/rotatetransform/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pen/rotatetransform/
 ## Pen::RotateTransform method
 
 
-Поворачивает локальное геометрическое преобразование на указанный угол в заданном порядке.
+Поворачивает локальное геометрическое преобразование на указанный угол в указанном порядке.
 
 ```cpp
 void System::Drawing::Pen::RotateTransform(float angle, Drawing2D::MatrixOrder order=Drawing2D::MatrixOrder::Prepend)
@@ -19,8 +19,8 @@ void System::Drawing::Pen::RotateTransform(float angle, Drawing2D::MatrixOrder o
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| angle | float | Угол вращения |
-| order | Drawing2D::MatrixOrder | Указывает порядок операции |
+| угол | float | Угол вращения |
+| порядок | Drawing2D::MatrixOrder | Указывает порядок операции |
 
 ## См. также
 

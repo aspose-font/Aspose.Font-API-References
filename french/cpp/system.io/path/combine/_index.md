@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::IO::Path::Combine"
+title: "System::IO::Path::Combine méthode"
 linktitle: "Combine"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::Path::Combine. Combine les segments de chemin spécifiés en un seul chemin en insérant les caractères séparateurs de répertoires entre les segments si nécessaire en C++."
+description: "System::IO::Path::Combine méthode. Combine les segments de chemin spécifiés en un seul chemin en insérant des caractères de séparateur de répertoire entre les segments si nécessaire en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.io/path/combine/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/path/combine/
 ## Path::Combine(const ArrayPtr\<String\>\&) method
 
 
-Combine les segments de chemin spécifiés en un seul chemin en insérant des caractères de séparateur de répertoire entre les segments si nécessaire.
+Combine les segments de chemin spécifiés en un seul chemin en insérant les caractères séparateurs de répertoires entre les segments si nécessaire.
 
 ```cpp
 static String System::IO::Path::Combine(const ArrayPtr<String> &paths)

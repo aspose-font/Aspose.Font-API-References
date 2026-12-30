@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpContentHeaders::get_LastModified طريقة"
 linktitle: "get_LastModified"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpContentHeaders::get_LastModified طريقة. يسترجع قيمة رأس ''Last-Modified'' في C++."
+description: "System::Net::Http::Headers::HttpContentHeaders::get_LastModified طريقة. يحصل على قيمة رأس ''Last-Modified'' في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.net.http.headers/httpcontentheaders/get_lastmodified/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httpcontentheaders/get_lastmodified/
 ## HttpContentHeaders::get_LastModified method
 
 
-يسترجع قيمة من رأس 'Last-Modified'.
+يحصل على قيمة رأس 'Last-Modified'.
 
 ```cpp
 Nullable<DateTimeOffset> System::Net::Http::Headers::HttpContentHeaders::get_LastModified()
@@ -19,7 +19,7 @@ Nullable<DateTimeOffset> System::Net::Http::Headers::HttpContentHeaders::get_Las
 
 ### ReturnValue
 
-قيمة لرأس 'Last-Modified'.
+قيمة من رأس 'Last-Modified'.
 
 ## انظر أيضًا
 

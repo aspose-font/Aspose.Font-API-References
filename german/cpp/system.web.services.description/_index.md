@@ -1,10 +1,10 @@
 ---
-title: "Namespace System::Web::Services::Description"
+title: "System::Web::Services::Description Namespace"
 linktitle: "System::Web::Services::Description"
 second_title: "Aspose.Font für C++"
-description: "So verwenden Sie den Namespace System::Web::Services::Description in C++."
+description: "Wie man den Namespace System::Web::Services::Description in C++ verwendet."
 type: docs
-weight: 7400
+weight: 8600
 url: /de/cpp/system.web.services.description/
 ---
 
@@ -14,5 +14,5 @@ url: /de/cpp/system.web.services.description/
 
 | Aufzählung | Beschreibung |
 | --- | --- |
-| [SoapBindingStyle](./soapbindingstyle/) | Gibt den Aktionstyp im XML-[Web](../system.web/)-Dienst auf der Klassenhierarchieebene an, auf die diese Aufzählung angewendet wird. |
-| [SoapBindingUse](./soapbindinguse/) | Gibt die Methode zur Nachrichtenkodierung an. |
+| [SoapBindingStyle](./soapbindingstyle/) | Gibt den Aktionstyp im XML [Web](../system.web/) Dienst auf der Klassenhierarchieebene an, auf die diese Aufzählung angewendet wird. |
+| [SoapBindingUse](./soapbindinguse/) | Gibt die Nachrichtenkodierungsmethode an. |

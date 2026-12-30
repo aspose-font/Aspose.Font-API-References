@@ -24,7 +24,7 @@ virtual int System::Globalization::Calendar::GetMonthsInYear(int year) const
 ## TaiwanLunisolarCalendar::GetMonthsInYear(int, int) const method
 
 
-Liefert die Anzahl der Monate im angegebenen Jahr.
+Ermittelt die Anzahl der Monate im angegebenen Jahr.
 
 ```cpp
 int System::Globalization::TaiwanLunisolarCalendar::GetMonthsInYear(int year, int era) const override
@@ -33,7 +33,7 @@ int System::Globalization::TaiwanLunisolarCalendar::GetMonthsInYear(int year, in
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Jahr | int | Jahr, um die Anzahl der Monate zu erhalten. |
+| Jahr | int | Jahr, für das die Anzahl der Monate ermittelt werden soll. |
 | Ära | int | Ära. |
 
 ### ReturnValue

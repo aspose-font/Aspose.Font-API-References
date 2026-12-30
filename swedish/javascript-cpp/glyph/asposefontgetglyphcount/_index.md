@@ -7,7 +7,7 @@ url: /sv/javascript-cpp/glyph/asposefontgetglyphcount/
 ---
 ## AsposeFontGetGlyphCount function
 
-_Hämta teckenantal för teckensnitt._
+_Hämta antalet tecken för teckensnitt._
 
 ```js
 function AsposeFontGetGlyphCount(
@@ -18,16 +18,16 @@ function AsposeFontGetGlyphCount(
 
 | Parameter | Typ | Beskrivning |
 | --------- | ---- | ----------- |
-| fileBlob | Blob-objekt | Innehåll i källfont för konvertering. |
-| fileName | string | Filnamn. |
+| fileBlob | Blob-objekt | Innehåll för källteckensnitt för konvertering. |
+| fileName | sträng | Filnamn. |
 
 ### Returvärde
 
-JSON‑objekt
+JSON-objekt
 | Fält | Beskrivning |
 | ----- | ----------- |
-|  | errorCode | kodfel (0 inget fel) |
-|  | errorText | textfel (\"\" inget fel) |
+|  | errorCode | felkod (0 inget fel) |
+|  | errorText | feltext ("" inget fel) |
 |  | glyphCount | antal tecken |
 
 ### Exempel

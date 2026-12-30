@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Imaging::Metafile::Clone"
-linktitle: "استنساخ"
+title: "System::Drawing::Imaging::Metafile::Clone طريقة"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Imaging::Metafile::Clone. تُرجع نسخة من الكائن الحالي في C++."
+description: "System::Drawing::Imaging::Metafile::Clone طريقة. يرجع نسخة من الكائن الحالي في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.drawing.imaging/metafile/clone/
@@ -19,7 +19,6 @@ virtual SharedPtr<Image> System::Drawing::Imaging::Metafile::Clone() override
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Image](../../../system.drawing/image/)
 * Class [Metafile](../)
 * Namespace [System::Drawing::Imaging](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -19,21 +19,20 @@ static int32_t System::Net::Http::Headers::NameValueHeaderValue::GetNameValueLen
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | String | Une chaîne à analyser. |
+| entrée | Chaîne | Une chaîne à analyser. |
 | startIndex | int32_t | Une position de départ pour l'analyse. |
-| nameValueCreator | HeaderFunc\<System::SharedPtr\<NameValueHeaderValue\>\> | Une fonction utilisée pour créer de nouvelles instances de la classe [NameValueHeaderValue](../). |
+| nameValueCreator | HeaderFunc\<System::SharedPtr\<NameValueHeaderValue\>\> | Une fonction qui est utilisée pour créer de nouvelles instances de la classe [NameValueHeaderValue](../). |
 | parsedValue | System::SharedPtr\<NameValueHeaderValue\>\& | Une instance où un objet analysé sera assigné. |
 
 ### ReturnValue
 
-Renvoie la longueur d'une sous-chaîne analysée, sinon 0.
+Retourne la longueur d'une sous-chaîne analysée, sinon 0.
 
 ## Voir aussi
 
 * Class [String](../../../system/string/)
 * Typedef [HeaderFunc](../../headerfunc/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NameValueHeaderValue](../)
 * Class [NameValueHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -49,19 +48,18 @@ static int32_t System::Net::Http::Headers::NameValueHeaderValue::GetNameValueLen
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | String | Une chaîne à analyser. |
+| entrée | Chaîne | Une chaîne à analyser. |
 | startIndex | int32_t | Une position de départ pour l'analyse. |
 | parsedValue | System::SharedPtr\<NameValueHeaderValue\>\& | Une instance où un objet analysé sera assigné. |
 
 ### ReturnValue
 
-Renvoie la longueur d'une sous-chaîne analysée, sinon 0.
+Retourne la longueur d'une sous-chaîne analysée, sinon 0.
 
 ## Voir aussi
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NameValueHeaderValue](../)
 * Class [NameValueHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

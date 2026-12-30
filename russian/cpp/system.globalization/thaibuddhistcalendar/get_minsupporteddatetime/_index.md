@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::ThaiBuddhistCalendar::get_MinSupportedDateTime метод"
+title: "Метод System::Globalization::ThaiBuddhistCalendar::get_MinSupportedDateTime"
 linktitle: "get_MinSupportedDateTime"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::ThaiBuddhistCalendar::get_MinSupportedDateTime метод. Минимальная точка времени, поддерживаемая календарем, в C++."
+description: "Метод System::Globalization::ThaiBuddhistCalendar::get_MinSupportedDateTime. Минимальная точка во времени, поддерживаемая календарем в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.globalization/thaibuddhistcalendar/get_minsupporteddatetime/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpVersion::Version20 champ"
+title: "Champ System::Net::HttpVersion::Version20"
 linktitle: "Version20"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::HttpVersion::Version20 champ. Représente la version HTTP 2.0 en C++."
+description: "Champ System::Net::HttpVersion::Version20. Représente la version HTTP 2.0 en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.net/httpversion/version20/

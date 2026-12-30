@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Uri::IsHexDigit"
+title: "System::Uri::IsHexDigit metodo"
 linktitle: "IsHexDigit"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Uri::IsHexDigit. Determina se il carattere specificato rappresenta una cifra esadecimale valida in C++."
+description: "System::Uri::IsHexDigit metodo. Determina se il carattere specificato rappresenta una cifra esadecimale valida in C++."
 type: docs
 weight: 4100
 url: /it/cpp/system/uri/ishexdigit/

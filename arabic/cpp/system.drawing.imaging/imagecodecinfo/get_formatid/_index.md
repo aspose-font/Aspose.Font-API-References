@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Imaging::ImageCodecInfo::get_FormatID"
+title: "System::Drawing::Imaging::ImageCodecInfo::get_FormatID method"
 linktitle: "get_FormatID"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Imaging::ImageCodecInfo::get_FormatID. تُرجع معرف GUID المرتبط بتنسيق الترميز الذي يمثله الكائن الحالي في C++."
+description: "System::Drawing::Imaging::ImageCodecInfo::get_FormatID method. يرجع GUID مرتبط بتنسيق الترميز الذي يمثله الكائن الحالي في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.drawing.imaging/imagecodecinfo/get_formatid/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/imagecodecinfo/get_formatid/
 ## ImageCodecInfo::get_FormatID method
 
 
-يعيد GUID المرتبط بتنسيق برنامج الترميز الذي تمثله الكائن الحالي.
+يرجع GUID مرتبط بتنسيق برنامج الترميز الذي يمثله الكائن الحالي.
 
 ```cpp
 Guid System::Drawing::Imaging::ImageCodecInfo::get_FormatID() const

@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::Array::Min"
+title: "System::Array::Min méthode"
 linktitle: "Min"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Array::Min. Trouve le plus petit élément du tableau en utilisant operator<() pour comparer les éléments en C++."

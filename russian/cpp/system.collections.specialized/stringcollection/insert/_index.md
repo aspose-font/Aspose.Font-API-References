@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Specialized::StringCollection::Insert метод"
-linktitle: "Вставить"
+linktitle: "Insert"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Specialized::StringCollection::Insert метод. Вставляет конкретное значение в контейнер в C++."
 type: docs
@@ -19,8 +19,8 @@ void System::Collections::Specialized::StringCollection::Insert(int index, const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Индекс, в который вставляется строка. |
-| значение | const System::String\& | Значение для вставки в указанную позицию. |
+| index | int | [Index](../../../system/index/) для вставки строки в. |
+| value | const System::String\& | Значение для вставки в указанную позицию. |
 
 ## См. также
 

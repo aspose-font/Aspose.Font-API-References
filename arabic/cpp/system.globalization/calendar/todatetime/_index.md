@@ -2,7 +2,7 @@
 title: "طريقة System::Globalization::Calendar::ToDateTime"
 linktitle: "ToDateTime"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::Calendar::ToDateTime. ينشئ كائن DateTime من المكونات في C++."
+description: "طريقة System::Globalization::Calendar::ToDateTime. تُنشئ كائن DateTime من المكوّنات في C++."
 type: docs
 weight: 4000
 url: /ar/cpp/system.globalization/calendar/todatetime/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/calendar/todatetime/
 ## Calendar::ToDateTime(int, int, int, int, int, int, int) const method
 
 
-يُنشئ كائن [DateTime](../../../system/datetime/) من المكونات.
+ينشئ كائن [DateTime](../../../system/datetime/) من المكونات.
 
 ```cpp
 virtual DateTime System::Globalization::Calendar::ToDateTime(int year, int month, int day, int hour, int minute, int second, int millisecond) const
@@ -21,11 +21,11 @@ virtual DateTime System::Globalization::Calendar::ToDateTime(int year, int month
 | --- | --- | --- |
 | السنة | int | السنة. |
 | الشهر | int | الشهر. |
-| اليوم | int | يوم. |
-| ساعة | int | ساعة. |
-| دقيقة | int | دقيقة. |
-| ثانية | int | ثانية. |
-| مللي ثانية | int | مللي ثانية. |
+| اليوم | int | اليوم. |
+| الساعة | int | الساعة. |
+| الدقيقة | int | الدقيقة. |
+| الثانية | int | الثانية. |
+| الميلي ثانية | int | الميلي ثانية. |
 
 ### ReturnValue
 
@@ -40,7 +40,7 @@ virtual DateTime System::Globalization::Calendar::ToDateTime(int year, int month
 ## Calendar::ToDateTime(int, int, int, int, int, int, int, int) const method
 
 
-يُنشئ كائن [DateTime](../../../system/datetime/) من المكونات.
+ينشئ كائن [DateTime](../../../system/datetime/) من المكونات.
 
 ```cpp
 virtual DateTime System::Globalization::Calendar::ToDateTime(int year, int month, int day, int hour, int minute, int second, int millisecond, int era) const
@@ -51,11 +51,11 @@ virtual DateTime System::Globalization::Calendar::ToDateTime(int year, int month
 | --- | --- | --- |
 | السنة | int | السنة. |
 | الشهر | int | الشهر. |
-| اليوم | int | يوم. |
-| ساعة | int | ساعة. |
-| دقيقة | int | دقيقة. |
-| ثانية | int | ثانية. |
-| مللي ثانية | int | مللي ثانية. |
+| اليوم | int | اليوم. |
+| الساعة | int | الساعة. |
+| الدقيقة | int | الدقيقة. |
+| الثانية | int | الثانية. |
+| الميلي ثانية | int | الميلي ثانية. |
 | العصر | int | العصر. |
 
 ### ReturnValue

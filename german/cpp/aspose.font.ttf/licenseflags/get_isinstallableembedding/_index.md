@@ -2,7 +2,7 @@
 title: "Aspose::Font::Ttf::LicenseFlags::get_IsInstallableEmbedding Methode"
 linktitle: "get_IsInstallableEmbedding"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Ttf::LicenseFlags::get_IsInstallableEmbedding Methode. Erkennt, ob fsType installierbare Einbettung in C++ ist."
+description: "Aspose::Font::Ttf::LicenseFlags::get_IsInstallableEmbedding Methode. Ermittelt, ob fsType installierbare Einbettung in C++ ist."
 type: docs
 weight: 500
 url: /de/cpp/aspose.font.ttf/licenseflags/get_isinstallableembedding/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttf/licenseflags/get_isinstallableembedding/
 ## LicenseFlags::get_IsInstallableEmbedding method
 
 
-Ermittelt, ob fsType ein installierbares Einbetten zulässt.
+Ermittelt, ob fsType ein Installable-Einbetten ist.
 
 ```cpp
 bool Aspose::Font::Ttf::LicenseFlags::get_IsInstallableEmbedding()

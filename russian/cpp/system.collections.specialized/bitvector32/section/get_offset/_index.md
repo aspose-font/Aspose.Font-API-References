@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::BitVector32::Section::get_Offset метод"
+title: "Метод System::Collections::Specialized::BitVector32::Section::get_Offset"
 linktitle: "get_Offset"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Specialized::BitVector32::Section::get_Offset метод. Получает смещение этого раздела от начала BitVector32 в C++."
+description: "Метод System::Collections::Specialized::BitVector32::Section::get_Offset. Возвращает смещение этой секции от начала BitVector32 в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.collections.specialized/bitvector32/section/get_offset/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.specialized/bitvector32/section/get_offset/
 ## Section::get_Offset method
 
 
-Получает смещение этого раздела от начала [BitVector32](../../).
+Возвращает смещение этой секции от начала [BitVector32](../../).
 
 ```cpp
 int16_t System::Collections::Specialized::BitVector32::Section::get_Offset()

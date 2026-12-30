@@ -7,7 +7,7 @@ url: /ar/nodejs-cpp/metadata/asposefontsetinfo/
 ---
 ## AsposeFontSetInfo function
 
-_تعيين المعلومات (البيانات الوصفية) في ملف الخط._
+_تعيين المعلومات (البيانات الوصفية) في ملف خط._
 
 ```js
 function AsposeFontSetInfo(
@@ -23,10 +23,10 @@ function AsposeFontSetInfo(
 | معامل | نوع | الوصف |
 | --------- | ---- | ----------- |
 | fileName | سلسلة | اسم الملف. |
-| nameId | TtfNameTableNameId | معرف الاسم، فئة السلسلة المنطقية، محدد بواسطة تعداد [`NameId`](../../enumerations/ttfnametablenameid/). |
+| nameId | TtfNameTableNameId | معرف الاسم، فئة السلسلة المنطقية، المحدد بواسطة [`NameId`](../../enumerations/ttfnametablenameid/) تعداد |
 |  | platformId | TtfNameTablePlatformId | معرف المنصة |
-| platformSpecificId | int | معرف الترميز الخاص بالمنصة. يرجى استخدام قيمة من أحد هذه التعدادات - [`UnicodePlatformSpecificId`](../../enumerations/ttfnametableunicodeplatformspecificid/), [`MacPlatformSpecificId`](../../ttfnametable.macplatformspecificid/), [`MSPlatformSpecificId`](../../enumerations/ttfnametablemsplatformspecificid/). التعداد الذي يجب استخدامه يُحدَّد حسب السياق (*platformId* parameter). |
-| languageId | int | معرف اللغة. يرجى استخدام قيمة من تعداد [`MSLanguageId`](../../enumerations/ttfnametablemslanguageid/) أو تعداد [`MacLanguageId`](../../enumerations/ttfnametablemaclanguageid/) حسب السياق، المحدد بواسطة معامل *platformId*. |
+| platformSpecificId | int | معرف الترميز الخاص بالمنصة. يرجى استخدام قيمة من أحد هذه التعدادات - [`UnicodePlatformSpecificId`](../../enumerations/ttfnametableunicodeplatformspecificid/), [`MacPlatformSpecificId`](../../ttfnametable.macplatformspecificid/), [`MSPlatformSpecificId`](../../enumerations/ttfnametablemsplatformspecificid/). ما هو التعداد الذي يجب استخدامه يُحدد حسب السياق (*platformId* معامل) |
+| languageId | int | معرف اللغة. يرجى استخدام قيمة من تعداد [`MSLanguageId`](../../enumerations/ttfnametablemslanguageid/) أو تعداد [`MacLanguageId`](../../enumerations/ttfnametablemaclanguageid/) حسب السياق، يُحدد بواسطة *platformId* معامل. |
 |  | نص | سلسلة | بيانات السلسلة الفعلية |
 
 ### قيمة الإرجاع
@@ -34,8 +34,8 @@ function AsposeFontSetInfo(
 كائن JSON
 | حقل | الوصف |
 | ----- | ----------- |
-|  | errorCode | خطأ الكود (0 لا يوجد خطأ) |
-|  | errorText | خطأ النص ("" لا يوجد خطأ) |
+|  | errorCode | رمز الخطأ (0 لا يوجد خطأ) |
+|  | errorText | نص الخطأ ("" لا يوجد خطأ) |
 |  | fileNameResult | اسم ملف النتيجة |
 
 ### أمثلة

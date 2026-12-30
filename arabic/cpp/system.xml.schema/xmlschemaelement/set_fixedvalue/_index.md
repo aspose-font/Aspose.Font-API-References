@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaElement::set_FixedValue"
+title: "System::Xml::Schema::XmlSchemaElement::set_FixedValue طريقة"
 linktitle: "set_FixedValue"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaElement::set_FixedValue. تُعيّن القيمة الثابتة في C++."
+description: "System::Xml::Schema::XmlSchemaElement::set_FixedValue طريقة. يحدد القيمة الثابتة في C++."
 type: docs
 weight: 2300
 url: /ar/cpp/system.xml.schema/xmlschemaelement/set_fixedvalue/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaElement::set_FixedValue(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | القيمة التي سيتم تعيينها. |
+| القيمة | const String\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

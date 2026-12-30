@@ -4,13 +4,13 @@ linktitle: "EnvironmentVariableTarget"
 second_title: "Aspose.Font pour C++"
 description: "Énumération System::EnvironmentVariableTarget. Spécifie l'emplacement de la variable d'environnement en C++."
 type: docs
-weight: 8200
+weight: 9100
 url: /fr/cpp/system/environmentvariabletarget/
 ---
 ## EnvironmentVariableTarget enum
 
 
-Spécifie l'emplacement de la variable d'environnement.
+Spécifie l’emplacement de la variable d’environnement.
 
 ```cpp
 enum class EnvironmentVariableTarget

@@ -10,7 +10,7 @@ url: /de/cpp/system/lockcontext/lockcontext/
 ## LockContext::LockContext constructor
 
 
-Objekt zum Sperren.
+Sperrt das Objekt.
 
 ```cpp
 System::LockContext::LockContext(Object *lockable)

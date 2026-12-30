@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaattributegroupref/xmlschemaattributegrou
 ## XmlSchemaAttributeGroupRef::XmlSchemaAttributeGroupRef constructor
 
 
-Инициализирует новый экземпляр класса [XmlSchemaAttributeGroupRef](../) class.
+Инициализирует новый экземпляр класса [XmlSchemaAttributeGroupRef](../).
 
 ```cpp
 System::Xml::Schema::XmlSchemaAttributeGroupRef::XmlSchemaAttributeGroupRef()

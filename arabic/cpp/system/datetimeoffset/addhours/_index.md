@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetimeoffset/addhours/
 ## DateTimeOffset::AddHours method
 
 
-تضيف عددًا محددًا من الساعات إلى كائن [DateTimeOffset](../).
+تضيف عددًا محددًا من الساعات إلى الكائن [DateTimeOffset](../).
 
 ```cpp
 DateTimeOffset System::DateTimeOffset::AddHours(double hours) const
@@ -27,7 +27,6 @@ DateTimeOffset System::DateTimeOffset::AddHours(double hours) const
 
 ## انظر أيضًا
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

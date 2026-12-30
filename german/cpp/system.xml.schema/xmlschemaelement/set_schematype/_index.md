@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaelement/set_schematype/
 ## XmlSchemaElement::set_SchemaType method
 
 
-Legt den Typ des Elements fest. Dies kann entweder ein komplexer Typ oder ein einfacher Typ sein.
+Setzt den Typ des Elements. Dies kann entweder ein komplexer Typ oder ein einfacher Typ sein.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaElement::set_SchemaType(const SharedPtr<XmlSchemaType> &value)

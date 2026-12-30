@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/lineargradientbrush/get_linearcolors/
 ## LinearGradientBrush::get_LinearColors method
 
 
-يعيد ألوان البدء والنهاية لهذا التدرج.
+يعيد الألوان الابتدائية والنهائية لهذا التدرج.
 
 ```cpp
 ArrayPtr<Color> System::Drawing::Drawing2D::LinearGradientBrush::get_LinearColors() const

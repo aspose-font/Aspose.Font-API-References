@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::AsymmetricAlgorithm::get_KeySize Methode"
 linktitle: "get_KeySize"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::AsymmetricAlgorithm::get_KeySize Methode. RTTI-Informationen in C++."
+description: "System::Security::Cryptography::AsymmetricAlgorithm::get_KeySize Methode. RTTI‑Informationen in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.security.cryptography/asymmetricalgorithm/get_keysize/

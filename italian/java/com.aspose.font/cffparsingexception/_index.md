@@ -1,6 +1,6 @@
 ---
 title: "CffParsingException"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta un'eccezione di parsing per i font in formato cff."
 type: docs
 weight: 23

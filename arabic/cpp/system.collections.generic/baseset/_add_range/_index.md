@@ -19,7 +19,7 @@ void System::Collections::Generic::BaseSet<T, SET_T>::_add_range(std::initialize
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قائمة | std::initializer_list\<T\> | النطاق لإدراجه في الحاوية. |
+| list | std::initializer_list\<T\> | [Range](../../../system/range/) للإدراج في الحاوية. |
 
 ## انظر أيضًا
 

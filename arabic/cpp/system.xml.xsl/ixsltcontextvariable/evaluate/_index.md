@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::IXsltContextVariable::Evaluate طريقة"
+title: "طريقة System::Xml::Xsl::IXsltContextVariable::Evaluate"
 linktitle: "Evaluate"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Xsl::IXsltContextVariable::Evaluate طريقة. يقيم المتغير أثناء التشغيل ويعيد كائنًا يمثل قيمة المتغير في C++."
+description: "طريقة System::Xml::Xsl::IXsltContextVariable::Evaluate. تُقَيِّم المتغيّر أثناء وقت التشغيل وتُرجع كائنًا يمثل قيمة المتغيّر في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.xsl/ixsltcontextvariable/evaluate/
@@ -19,16 +19,15 @@ virtual SharedPtr<Object> System::Xml::Xsl::IXsltContextVariable::Evaluate(Share
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| xsltContext | SharedPtr\<XsltContext\> | ‏[XsltContext](../../xsltcontext/) يمثل سياق التنفيذ للمتغير. |
+| xsltContext | SharedPtr\<XsltContext\> | [XsltContext](../../xsltcontext/) يمثل سياق تنفيذ المتغيّر. |
 
 ### ReturnValue
 
-‏[Object](../../../system/object/) يمثل قيمة المتغير. تشمل أنواع الإرجاع الممكنة العدد، السلسلة، [Boolean](../../../system/boolean/)، مقطع المستند، أو مجموعة العقد.
+[Object](../../../system/object/) يمثل قيمة المتغيّر. تشمل أنواع الإرجاع المحتملة الرقم، السلسلة، [Boolean](../../../system/boolean/)، شظية مستند، أو مجموعة عقد.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XsltContext](../../xsltcontext/)
 * Class [IXsltContextVariable](../)
 * Namespace [System::Xml::Xsl](../../)

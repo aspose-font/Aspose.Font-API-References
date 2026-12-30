@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::MemberInfo classe"
+title: "System::Reflection::MemberInfo class"
 linktitle: "MemberInfo"
 second_title: "Aspose.Font per C++"
-description: "System::Reflection::MemberInfo classe. Fornisce informazioni di riflessione sui membri. Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Reflection::MemberInfo class. Fornisce informazioni di riflessione sui membri. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.reflection/memberinfo/
@@ -10,7 +10,7 @@ url: /it/cpp/system.reflection/memberinfo/
 ## MemberInfo class
 
 
-Fornisce informazioni di riflessione sui membri. Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Fornisce informazioni di riflessione sui membri. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class MemberInfo : public System::Object
@@ -33,7 +33,7 @@ class MemberInfo : public System::Object
 | [GetCustomAttributes](./getcustomattributes/)(bool) const | Restituisce un array contenente oggetti che rappresentano tutti gli attributi personalizzati applicati al tipo rappresentato dall'oggetto corrente. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [ObjectPtr](./objectptr/) | Alias per un puntatore condiviso a [Object](../../system/object/). |
 ## Vedi anche

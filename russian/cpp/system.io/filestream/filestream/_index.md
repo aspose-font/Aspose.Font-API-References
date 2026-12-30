@@ -1,5 +1,5 @@
 ---
-title: "Конструктор System::IO::FileStream::FileStream"
+title: "System::IO::FileStream::FileStream конструктор"
 linktitle: "FileStream"
 second_title: "Aspose.Font для C++"
 description: "Как использовать конструктор FileStream класса System::IO::FileStream в C++."
@@ -19,7 +19,6 @@ System::IO::FileStream::FileStream(const FileStream &)=delete
 ## См. также
 
 * Class [FileStream](../)
-* Class [FileStream](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## FileStream::FileStream(const String\&, FileMode) constructor
@@ -34,7 +33,7 @@ System::IO::FileStream::FileStream(const String &path, FileMode mode)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь к файлу, который нужно открыть. |
+| path | const String\& | Путь к файлу, который нужно открыть. |
 | режим | FileMode | Указывает режим, в котором открывать файл. |
 
 ## См. также
@@ -56,17 +55,17 @@ System::IO::FileStream::FileStream(const String &path, FileMode mode, FileAccess
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь к файлу, который нужно открыть. |
+| path | const String\& | Путь к файлу, который нужно открыть. |
 | режим | FileMode | Указывает режим, в котором открывать файл. |
-| access | FileAccess | Запрашиваемый тип доступа. |
+| доступ | FileAccess | Запрашиваемый тип доступа. |
 | share | FileShare | Тип доступа, который другие объекты [FileStream](../) имеют к открытому файлу. |
-| buffer_size | int32_t | Количество байтов, буферизованных во время операций чтения и записи. |
-| useAsync | bool | Указывает, использовать ли асинхронный ввод-вывод или синхронный ввод-вывод. |
+| buffer_size | int32_t | Количество байтов, буферизуемых во время операций чтения и записи. |
+| useAsync | bool | Указывает, использовать асинхронный ввод-вывод или синхронный ввод-вывод. |
 ## Примечания
 
 
 
-Базовая операционная система может не поддерживать асинхронный ввод-вывод.
+Подлежащая операционная система может не поддерживать асинхронный ввод-вывод.
 
 ## См. также
 
@@ -89,12 +88,12 @@ System::IO::FileStream::FileStream(const String &path, FileMode mode, FileAccess
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь к файлу, который нужно открыть. |
+| path | const String\& | Путь к файлу, который нужно открыть. |
 | режим | FileMode | Указывает режим, в котором открывать файл. |
-| access | FileAccess | Запрашиваемый тип доступа. |
+| доступ | FileAccess | Запрашиваемый тип доступа. |
 | share | FileShare | Тип доступа, который другие объекты [FileStream](../) имеют к открытому файлу. |
-| buffer_size | int32_t | Количество байтов, буферизованных во время операций чтения и записи. |
-| опции | FileOptions | Дополнительные параметры. |
+| buffer_size | int32_t | Количество байтов, буферизуемых во время операций чтения и записи. |
+| options | FileOptions | Дополнительные параметры. |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontSaver::SaveToFormat yöntemi"
+title: "Aspose::Font::IFontSaver::SaveToFormat metodu"
 linktitle: "SaveToFormat"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::IFontSaver::SaveToFormat yöntemi. Fontu C++'ta belirtilen formata kaydeder."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::IFontSaver::SaveToFormat metodu. Fontu C++'ta belirtilen formata kaydeder."
 type: docs
 weight: 200
 url: /tr/cpp/aspose.font/ifontsaver/savetoformat/
@@ -13,13 +13,13 @@ url: /tr/cpp/aspose.font/ifontsaver/savetoformat/
 Belirtilen formata [Font](../../font/) kaydeder.
 
 ```cpp
-virtual void Aspose::Font::IFontSaver::SaveToFormat(System::SharedPtr<System::IO::Stream> stream, FontSavingFormats outFormat)=0
+virtual void Aspose::Font::IFontSaver::SaveToFormat(const System::SharedPtr<System::IO::Stream> &stream, FontSavingFormats outFormat)=0
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | System::SharedPtr\<System::IO::Stream\> | fontu kaydetmek için akış |
+| stream | const System::SharedPtr\<System::IO::Stream\>\& | fontu kaydetmek için akış |
 | outFormat | FontSavingFormats | istenen format |
 
 ## Ayrıca Bakınız

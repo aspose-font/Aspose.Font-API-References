@@ -1,8 +1,8 @@
 ---
-title: "Methode System::Data::DataView::get_Count"
+title: "System::Data::DataView::get_Count Methode"
 linktitle: "get_Count"
 second_title: "Aspose.Font für C++"
-description: "Methode System::Data::DataView::get_Count. RTTI-Information in C++."
+description: "System::Data::DataView::get_Count Methode. RTTI-Informationen in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.data/dataview/get_count/

@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::EventWaitHandle::EventWaitHandle конструктор"
+title: "Конструктор System::Threading::EventWaitHandle::EventWaitHandle"
 linktitle: "EventWaitHandle"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::EventWaitHandle::EventWaitHandle конструктор. Информация RTTI в C++."
+description: "Конструктор System::Threading::EventWaitHandle::EventWaitHandle. Информация RTTI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.threading/eventwaithandle/eventwaithandle/
@@ -19,7 +19,7 @@ System::Threading::EventWaitHandle::EventWaitHandle(bool initialState, EventRese
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| initialState | bool | True для сигнального состояния, false для несигнального. |
+| initialState | bool | True означает сигнализировано, false — не сигнализировано. |
 | режим | EventResetMode | Сбросить поток события. |
 ## Примечания
 

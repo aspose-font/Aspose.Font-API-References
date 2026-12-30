@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileInfo::set_IsReadOnly method"
+title: "System::IO::FileInfo::set_IsReadOnly-Methode"
 linktitle: "set_IsReadOnly"
 second_title: "Aspose.Font für C++"
-description: "System::IO::FileInfo::set_IsReadOnly method. Setzt oder entfernt das ReadOnly-Attribut der Datei in C++."
+description: "System::IO::FileInfo::set_IsReadOnly-Methode. Setzt oder entfernt das ReadOnly-Attribut der Datei in C++."
 type: docs
 weight: 2100
 url: /de/cpp/system.io/fileinfo/set_isreadonly/

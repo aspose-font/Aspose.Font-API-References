@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::Control::ControlCollection::ControlCollection constructeur"
+title: "Constructeur System::Windows::Forms::Control::ControlCollection::ControlCollection"
 linktitle: "ControlCollection"
 second_title: "Aspose.Font pour C++"
-description: "System::Windows::Forms::Control::ControlCollection::ControlCollection constructor. Constructeur en C++."
+description: "Constructeur System::Windows::Forms::Control::ControlCollection::ControlCollection. Constructeur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.windows.forms/control/controlcollection/controlcollection/

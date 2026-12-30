@@ -10,7 +10,7 @@ url: /ar/cpp/system/uri/get_hostnametype/
 ## Uri::get_HostNameType method
 
 
-يعيد نوع اسم المضيف.
+يرجع نوع اسم المضيف.
 
 ```cpp
 UriHostNameType System::Uri::get_HostNameType() const

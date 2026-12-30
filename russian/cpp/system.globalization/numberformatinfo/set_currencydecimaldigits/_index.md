@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_CurrencyDecimalDigits(int valu
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int | Количество десятичных знаков валюты. |
+| value | int | Количество десятичных знаков валюты. |
 
 ## См. также
 

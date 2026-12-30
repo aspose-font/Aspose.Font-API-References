@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::X509IssuerSerial::set_IssuerName méthode"
+title: "Méthode System::Security::Cryptography::Xml::X509IssuerSerial::set_IssuerName"
 linktitle: "set_IssuerName"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode set_IssuerName de la classe System::Security::Cryptography::Xml::X509IssuerSerial en C++."

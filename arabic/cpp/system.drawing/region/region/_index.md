@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Drawing::Region::Region"
-linktitle: "Region"
+title: "System::Drawing::Region::Region مُنشئ"
+linktitle: "منطقة"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Drawing::Region::Region. ينشئ نسخة جديدة من فئة Region في C++."
+description: "System::Drawing::Region::Region مُنشئ. ينشئ نسخة جديدة من فئة Region في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing/region/region/
@@ -85,7 +85,7 @@ System::Drawing::Region::Region(const SharedPtr<Drawing2D::GraphicsPath> &path)
 ## Region::Region(const SharedPtr\<Drawing2D::RegionData\>\&) constructor
 
 
-ينشئ نسخة جديدة من الفئة [Region](../) التي تمثل منطقة محددة بكائن RegionData المحدد.
+ينشئ نسخة جديدة من الفئة [Region](../) التي تمثل منطقة محددة بواسطة كائن RegionData المحدد.
 
 ```cpp
 System::Drawing::Region::Region(const SharedPtr<Drawing2D::RegionData> &region_data)

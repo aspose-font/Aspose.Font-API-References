@@ -2,7 +2,7 @@
 title: "System::Xml::XmlSignificantWhitespace::get_NodeType méthode"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlSignificantWhitespace::get_NodeType méthode. Retourne le type du nœud actuel en C++."
+description: "System::Xml::XmlSignificantWhitespace::get_NodeType méthode. Renvoie le type du nœud actuel en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.xml/xmlsignificantwhitespace/get_nodetype/

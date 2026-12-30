@@ -1,7 +1,7 @@
 ---
 title: "TtfFontMetrics.GetKerningValue"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfFontMetrics 方法。返回 字形对 的 kerning 值"
+description: "TtfFontMetrics 方法。返回字形对的字距值"
 type: docs
 weight: 110
 url: /zh/net/aspose.font.ttf/ttffontmetrics/getkerningvalue/
@@ -21,9 +21,9 @@ public override double GetKerningValue(GlyphId prevGlyphId, GlyphId nextGlyphId)
 
 ### 返回值
 
-Kerning 值。
+字距值。
 
-### 另见
+### 另请参阅
 
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
 * class [TtfFontMetrics](../)

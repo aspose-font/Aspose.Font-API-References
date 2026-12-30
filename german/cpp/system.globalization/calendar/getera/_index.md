@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/calendar/getera/
 ## Calendar::GetEra method
 
 
-Liefert die Ära für den angegebenen Zeitpunkt.
+Ermittelt die Ära für den angegebenen Zeitpunkt.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetEra(DateTime time) const

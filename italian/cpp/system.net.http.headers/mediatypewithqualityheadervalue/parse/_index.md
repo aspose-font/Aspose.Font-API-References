@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::Parse"
+title: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::Parse metodo"
 linktitle: "Analizza"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::Parse. Converte una stringa fornita in un'istanza della classe MediaTypeWithQualityHeaderValue in C++."
+description: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::Parse metodo. Converte una stringa passata in un'istanza della classe MediaTypeWithQualityHeaderValue in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.net.http.headers/mediatypewithqualityheadervalue/parse/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/mediatypewithqualityheadervalue/parse/
 ## MediaTypeWithQualityHeaderValue::Parse method
 
 
-Converte una stringa fornita in un'istanza della classe [MediaTypeWithQualityHeaderValue](../).
+Converte una stringa passata in un'istanza della classe [MediaTypeWithQualityHeaderValue](../).
 
 ```cpp
 static System::SharedPtr<MediaTypeWithQualityHeaderValue> System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::Parse(String input)
@@ -28,7 +28,6 @@ Un'istanza della classe [MediaTypeWithQualityHeaderValue](../).
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [MediaTypeWithQualityHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [MediaTypeWithQualityHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebRequest::set_UserAgent Methode"
+title: "System::Net::HttpWebRequest::set_UserAgent‑Methode"
 linktitle: "set_UserAgent"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpWebRequest::set_UserAgent Methode. Legt einen Wert des ''User-Agent''-Headers in C++ fest."
+description: "System::Net::HttpWebRequest::set_UserAgent‑Methode. Setzt einen Wert des ''User-Agent''‑Headers in C++."
 type: docs
 weight: 5800
 url: /de/cpp/system.net/httpwebrequest/set_useragent/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpwebrequest/set_useragent/
 ## HttpWebRequest::set_UserAgent method
 
 
-Legt einen Wert des 'User-Agent'-Headers fest.
+Legt einen Wert des Headers 'User-Agent' fest.
 
 ```cpp
 virtual void System::Net::HttpWebRequest::set_UserAgent(System::String value)

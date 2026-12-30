@@ -1,14 +1,14 @@
 ---
-title: "الفئة NameToCodeMap"
+title: "فئة NameToCodeMap"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "الفئة Aspose.Font.NameToCodeMap. تمثل خريطة الاسم إلى الرمز."
+description: "فئة Aspose.Font.NameToCodeMap. تمثل خريطة الاسم إلى الرمز."
 type: docs
-weight: 560
+weight: 600
 url: /ar/net/aspose.font/nametocodemap/
 ---
 ## NameToCodeMap class
 
-يمثل خريطة الاسم إلى الشيفرة.
+يمثل خريطة الاسم إلى الرمز.
 
 ```csharp
 public class NameToCodeMap
@@ -20,15 +20,15 @@ public class NameToCodeMap
 | --- | --- |
 | [Count](../../aspose.font/nametocodemap/count/) { get; } | يحصل على عدد أزواج الاسم-الرمز في الخريطة. |
 | [Item](../../aspose.font/nametocodemap/item/) { get; } | يحصل على الرمز بالاسم. |
-| [Keys](../../aspose.font/nametocodemap/keys/) { get; } | يعيد مجموعة أسماء السلاسل. |
+| [Keys](../../aspose.font/nametocodemap/keys/) { get; } | يرجع مجموعة من أسماء السلاسل. |
 
 ## الطرق
 
 | الاسم | الوصف |
 | --- | --- |
-| [ContainsKey](../../aspose.font/nametocodemap/containskey/)(string) | يعيد true في حال كان المفتاح موجودًا بالفعل في الخريطة. |
+| [ContainsKey](../../aspose.font/nametocodemap/containskey/)(string) | يرجع true إذا كان المفتاح موجودًا بالفعل في الخريطة. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * namespace [Aspose.Font](../../aspose.font/)
 * assembly [Aspose.Font](../../)

@@ -1,8 +1,8 @@
 ---
 title: "System::Globalization::DateTimeFormatInfo::GetFormat yöntemi"
 linktitle: "GetFormat"
-second_title: "Aspose.Font için C++"
-description: "System::Globalization::DateTimeFormatInfo::GetFormat yöntemi. Belirli bir tipteki biçimlendiriciyi C++'ta alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Globalization::DateTimeFormatInfo::GetFormat yöntemi. C++'de belirli türde biçimlendiriciyi alır."
 type: docs
 weight: 3600
 url: /tr/cpp/system.globalization/datetimeformatinfo/getformat/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.globalization/datetimeformatinfo/getformat/
 ## DateTimeFormatInfo::GetFormat method
 
 
-Belirli türdeki biçimleyiciyi alır.
+Belirli türde biçimlendiriciyi alır.
 
 ```cpp
 SharedPtr<Object> System::Globalization::DateTimeFormatInfo::GetFormat(const TypeInfo &format_type) override
@@ -19,7 +19,7 @@ SharedPtr<Object> System::Globalization::DateTimeFormatInfo::GetFormat(const Typ
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| format_type | const TypeInfo\& | Alınacak biçimlendiricinin tipi; yalnızca [DateTimeFormatInfo](../) tipi desteklenir. |
+| format_type | const TypeInfo\& | Alınacak biçimlendiricinin türü; yalnızca [DateTimeFormatInfo](../) türü desteklenir. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ Biçimlendirici veya mevcut değilse null.
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [DateTimeFormatInfo](../)
 * Namespace [System::Globalization](../../)

@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::UriParser::UriParser"
+title: "System::UriParser::UriParser منشئ"
 linktitle: "UriParser"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام منشئ UriParser من فئة System::UriParser في C++."
+description: "كيفية استخدام منشئ UriParser لفئة System::UriParser في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system/uriparser/uriparser/

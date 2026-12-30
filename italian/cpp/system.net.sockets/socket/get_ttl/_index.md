@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::get_Ttl method"
+title: "System::Net::Sockets::Socket::get_Ttl metodo"
 linktitle: "get_Ttl"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::Socket::get_Ttl method. Ottiene il valore TTL in C++."
+description: "System::Net::Sockets::Socket::get_Ttl metodo. Ottiene il valore TTL in C++."
 type: docs
 weight: 3700
 url: /it/cpp/system.net.sockets/socket/get_ttl/

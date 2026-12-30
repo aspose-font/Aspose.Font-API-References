@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapClientMessage::get_SoapVersion Methode"
 linktitle: "get_SoapVersion"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::SoapClientMessage::get_SoapVersion Methode. Gibt die SOAP-Version zurück, die in C++ verwendet wird."
+description: "System::Web::Services::Protocols::SoapClientMessage::get_SoapVersion Methode. Gibt die in C++ verwendete SOAP‑Version zurück."
 type: docs
 weight: 500
 url: /de/cpp/system.web.services.protocols/soapclientmessage/get_soapversion/

@@ -2,7 +2,7 @@
 title: "Метод System::Drawing::RectangleF::FromLTRB"
 linktitle: "FromLTRB"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::RectangleF::FromLTRB. Создает новый объект RectangleF, который представляет прямоугольник с указанными позициями сторон в C++."
+description: "Метод System::Drawing::RectangleF::FromLTRB. Создаёт новый объект RectangleF, представляющий прямоугольник с указанными позициями краёв в C++."
 type: docs
 weight: 2900
 url: /ru/cpp/system.drawing/rectanglef/fromltrb/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/rectanglef/fromltrb/
 ## RectangleF::FromLTRB method
 
 
-Создает новый объект [RectangleF](../), который представляет прямоугольник с указанными позициями сторон.
+Создаёт новый объект [RectangleF](../), представляющий прямоугольник с указанными позициями краёв.
 
 ```cpp
 static RectangleF System::Drawing::RectangleF::FromLTRB(float left, float top, float right, float bottom)
@@ -19,18 +19,17 @@ static RectangleF System::Drawing::RectangleF::FromLTRB(float left, float top, f
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| лево | float | Координата X левой грани прямоугольника |
+| левый | float | Координата X левой грани прямоугольника |
 | верх | float | Координата Y верхней грани прямоугольника |
 | право | float | Координата X правой грани прямоугольника |
 | низ | float | Координата Y нижней грани прямоугольника |
 
 ### ReturnValue
 
-Экземпляр класса [RectangleF](../), который представляет указанный прямоугольник
+Экземпляр класса [RectangleF](../), представляющий указанный прямоугольник
 
 ## См. также
 
-* Class [RectangleF](../)
 * Class [RectangleF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

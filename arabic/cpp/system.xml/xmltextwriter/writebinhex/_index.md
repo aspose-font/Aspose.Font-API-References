@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextWriter::WriteBinHex method"
+title: "System::Xml::XmlTextWriter::WriteBinHex طريقة"
 linktitle: "WriteBinHex"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlTextWriter::WriteBinHex. تُشفّر البايتات الثنائية المحددة كـ binhex وتكتب النص الناتج في C++."
+description: "System::Xml::XmlTextWriter::WriteBinHex طريقة. يشفّر البايتات الثنائية المحددة كـ binhex ويكتب النص الناتج في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.xml/xmltextwriter/writebinhex/
@@ -19,9 +19,9 @@ void System::Xml::XmlTextWriter::WriteBinHex(ArrayPtr<uint8_t> buffer, int32_t i
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | ArrayPtr\<uint8_t\> | [Byte](../../../system/byte/) مصفوفة للتشفير. |
-| الفهرس | int32_t | الموضع في المخزن المؤقت الذي يشير إلى بداية البايتات التي سيتم كتابتها. |
-| count | int32_t | عدد البايتات التي سيتم كتابتها. |
+| buffer | ArrayPtr\<uint8_t\> | مصفوفة [Byte](../../../system/byte/) للترميز. |
+| المؤشر | int32_t | الموضع في المخزن المؤقت الذي يشير إلى بداية البايتات المراد كتابتها. |
+| عدد | int32_t | عدد البايتات للكتابة. |
 
 ## انظر أيضًا
 

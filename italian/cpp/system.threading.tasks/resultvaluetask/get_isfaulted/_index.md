@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::ResultValueTask::get_IsFaulted metodo"
+title: "System::Threading::Tasks::ResultValueTask::get_IsFaulted method"
 linktitle: "get_IsFaulted"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::Tasks::ResultValueTask::get_IsFaulted metodo. Restituisce un valore che indica se l'attività è terminata a causa di un'eccezione non gestita in C++."
+description: "System::Threading::Tasks::ResultValueTask::get_IsFaulted method. Restituisce un valore che indica se il task è stato completato a causa di un'eccezione non gestita in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.threading.tasks/resultvaluetask/get_isfaulted/
@@ -10,7 +10,7 @@ url: /it/cpp/system.threading.tasks/resultvaluetask/get_isfaulted/
 ## ResultValueTask::get_IsFaulted method
 
 
-Ottiene un valore che indica se il task è terminato a causa di un'eccezione non gestita.
+Ottiene un valore che indica se il task è stato completato a causa di un'eccezione non gestita.
 
 ```cpp
 bool System::Threading::Tasks::ResultValueTask<T>::get_IsFaulted() const
@@ -19,12 +19,12 @@ bool System::Threading::Tasks::ResultValueTask<T>::get_IsFaulted() const
 
 ### ReturnValue
 
-bool True se l'attività è faulted; altrimenti, false.
+bool True se l'operazione è faulted; altrimenti, false.
 ## Osservazioni
 
 
 
-Restituisce false se l'attività contiene un valore di risultato diretto.
+Restituisce false se il task contiene un valore di risultato diretto.
 
 ## Vedi anche
 

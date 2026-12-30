@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::TaiwanLunisolarCalendar::get_Eras"
+title: "System::Globalization::TaiwanLunisolarCalendar::get_Eras طريقة"
 linktitle: "get_Eras"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::TaiwanLunisolarCalendar::get_Eras. يحصل على قائمة الفترات الموجودة في التقويم في C++."
+description: "System::Globalization::TaiwanLunisolarCalendar::get_Eras طريقة. يحصل على قائمة الفترات الموجودة في التقويم في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.globalization/taiwanlunisolarcalendar/get_eras/

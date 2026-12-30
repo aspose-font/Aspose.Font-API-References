@@ -1,8 +1,8 @@
 ---
 title: "Méthode System::Security::Cryptography::RSA::Create"
-linktitle: "Créer"
+linktitle: "Create"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Security::Cryptography::RSA::Create. Crée une implémentation d'algorithme RSA par défaut en C++."
+description: "Méthode System::Security::Cryptography::RSA::Create. Crée l'implémentation par défaut de l'algorithme RSA en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.security.cryptography/rsa/create/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/rsa/create/
 ## RSA::Create() method
 
 
-Crée une implémentation d'algorithme [RSA](../) par défaut.
+Crée l'implémentation par défaut de l'algorithme [RSA](../).
 
 ```cpp
 static SharedPtr<RSA> System::Security::Cryptography::RSA::Create()
@@ -20,13 +20,12 @@ static SharedPtr<RSA> System::Security::Cryptography::RSA::Create()
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [RSA](../)
-* Class [RSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## RSA::Create(const RSAParameters\&) method
 
 
-Crée une implémentation d'algorithme [RSA](../) par défaut avec les paramètres spécifiés.
+Crée l'implémentation par défaut de l'algorithme [RSA](../) avec des paramètres spécifiés.
 
 ```cpp
 static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(const RSAParameters &parameters)
@@ -41,13 +40,12 @@ static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(const RSAParam
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [RSA](../)
-* Class [RSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## RSA::Create(const String\&) method
 
 
-Crée une implémentation d'algorithme [RSA](../) par défaut.
+Crée l'implémentation par défaut de l'algorithme [RSA](../).
 
 ```cpp
 static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(const String &alg_name)
@@ -61,7 +59,6 @@ static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(const String &
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RSA](../)
 * Class [String](../../../system/string/)
 * Class [RSA](../)
 * Namespace [System::Security::Cryptography](../../)
@@ -69,7 +66,7 @@ static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(const String &
 ## RSA::Create(int32_t) method
 
 
-Crée une implémentation d'algorithme [RSA](../) par défaut avec la taille de clé spécifiée.
+Crée l'implémentation par défaut de l'algorithme [RSA](../) avec une taille de clé spécifiée.
 
 ```cpp
 static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(int32_t key_size_in_bits)
@@ -83,7 +80,6 @@ static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(int32_t key_si
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RSA](../)
 * Class [RSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

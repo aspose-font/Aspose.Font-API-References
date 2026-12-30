@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Timers::ElapsedEventArgs"
+title: "الفئة System::Timers::ElapsedEventArgs"
 linktitle: "ElapsedEventArgs"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Timers::ElapsedEventArgs. معطيات حدث المؤقت في C++."
+description: "الفئة System::Timers::ElapsedEventArgs. معطيات حدث المؤقت في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.timers/elapsedeventargs/
@@ -26,7 +26,7 @@ class ElapsedEventArgs : public System::EventArgs
 
 | حقل | الوصف |
 | --- | --- |
-| static [Empty](../../system/eventargs/empty/) | عضو ثابت يمثل مؤشرًا مشتركًا "فارغ" [EventArgs](../../system/eventargs/) (مؤشر فارغ). |
+| static [Empty](../../system/eventargs/empty/) | عضو ثابت يمثل مؤشرًا مشتركًا "فارغًا" لـ [EventArgs](../../system/eventargs/) (مؤشر فارغ). |
 ## انظر أيضًا
 
 * Class [EventArgs](../../system/eventargs/)

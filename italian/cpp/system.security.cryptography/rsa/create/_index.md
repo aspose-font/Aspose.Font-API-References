@@ -20,7 +20,6 @@ static SharedPtr<RSA> System::Security::Cryptography::RSA::Create()
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [RSA](../)
-* Class [RSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## RSA::Create(const RSAParameters\&) method
@@ -41,7 +40,6 @@ static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(const RSAParam
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [RSA](../)
-* Class [RSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## RSA::Create(const String\&) method
@@ -56,12 +54,11 @@ static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(const String &
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| alg_name | const String\& | Deve essere "System.Security.Cryptography.RSACryptoServiceProvider". |
+| alg_name | const String\\& | Deve essere "System.Security.Cryptography.RSACryptoServiceProvider". |
 
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RSA](../)
 * Class [String](../../../system/string/)
 * Class [RSA](../)
 * Namespace [System::Security::Cryptography](../../)
@@ -83,7 +80,6 @@ static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(int32_t key_si
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RSA](../)
 * Class [RSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

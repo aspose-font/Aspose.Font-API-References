@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Group::Group costruttore"
+title: "Costruttore System::Text::RegularExpressions::Group::Group"
 linktitle: "Group"
 second_title: "Aspose.Font per C++"
-description: "System::Text::RegularExpressions::Group::Group costruttore. Costruttore di un gruppo vuoto in C++."
+description: "System::Text::RegularExpressions::Group::Group costruttore. Costruttore di gruppo vuoto in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.text.regularexpressions/group/group/
@@ -10,7 +10,7 @@ url: /it/cpp/system.text.regularexpressions/group/group/
 ## Group::Group() constructor
 
 
-Costruttore di gruppo vuoto.
+Costruttore di un gruppo vuoto.
 
 ```cpp
 System::Text::RegularExpressions::Group::Group()

@@ -1,8 +1,8 @@
 ---
 title: "System::IO::BasicSTDIStreamWrapper::ThisType typedef"
 linktitle: "ThisType"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::IO::BasicSTDIStreamWrapper sınıfının System::IO::BasicSTDIStreamWrapper::ThisType typedef'ını nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'ta System::IO::BasicSTDIStreamWrapper sınıfının System::IO::BasicSTDIStreamWrapper::ThisType typedef'ını nasıl kullanılır."
 type: docs
 weight: 1100
 url: /tr/cpp/system.io/basicstdistreamwrapper/thistype/
@@ -13,7 +13,7 @@ url: /tr/cpp/system.io/basicstdistreamwrapper/thistype/
 
 
 ```cpp
-using System::IO::BasicSTDIStreamWrapper< T, typename >::ThisType =  BasicSTDIStreamWrapper<T>
+using System::IO::BasicSTDIStreamWrapper< T, typename >::ThisType = BasicSTDIStreamWrapper<T>
 ```
 
 ## Ayrıca Bakınız

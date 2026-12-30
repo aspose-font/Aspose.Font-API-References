@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/lineargradientbrush/translatetransform/
 ## LinearGradientBrush::TranslateTransform method
 
 
-Applique une translation à la matrice de transformation de l'objet actuel.
+Translater la matrice de transformation de l'objet actuel.
 
 ```cpp
 void System::Drawing::Drawing2D::LinearGradientBrush::TranslateTransform(float dx, float dy, Drawing2D::MatrixOrder order=Drawing2D::MatrixOrder::Prepend)

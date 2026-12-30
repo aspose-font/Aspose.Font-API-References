@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextWriter::WriteEndAttribute طريقة"
+title: "System::Xml::XmlTextWriter::WriteEndAttribute method"
 linktitle: "WriteEndAttribute"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlTextWriter::WriteEndAttribute طريقة. يغلق الاستدعاء السابق XmlTextWriter::WriteStartAttribute في C++."
+description: "System::Xml::XmlTextWriter::WriteEndAttribute method. يغلق الاستدعاء السابق XmlTextWriter::WriteStartAttribute في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/system.xml/xmltextwriter/writeendattribute/

@@ -1,8 +1,8 @@
 ---
-title: "System::WeakPtr::operator== méthode"
+title: "Méthode System::WeakPtr::operator=="
 linktitle: "operator=="
 second_title: "Aspose.Font pour C++"
-description: "System::WeakPtr::operator== méthode. Vérifie si le pointeur faible est nul en C++."
+description: "Méthode System::WeakPtr::operator==. Vérifie si le pointeur faible est nul en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system/weakptr/operator==/

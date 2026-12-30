@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfOs2Table::get_STypoDescender Methode"
 linktitle: "get_STypoDescender"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfOs2Table::get_STypoDescender Methode. Ruft den STypoDescender-Wert in C++ ab."
+description: "Aspose::Font::TtfTables::TtfOs2Table::get_STypoDescender Methode. Gibt den STypoDescender-Wert in C++ zurück."
 type: docs
 weight: 900
 url: /de/cpp/aspose.font.ttftables/ttfos2table/get_stypodescender/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfos2table/get_stypodescender/
 ## TtfOs2Table::get_STypoDescender method
 
 
-Liefert den STypoDescender-Wert.
+Liest den STypoDescender-Wert.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfOs2Table::get_STypoDescender() const

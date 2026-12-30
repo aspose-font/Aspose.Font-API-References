@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CompareInfo::CompareInfo constructor"
+title: "System::Globalization::CompareInfo::CompareInfo yapıcı"
 linktitle: "CompareInfo"
-second_title: "Aspose.Font için C++"
-description: "System::Globalization::CompareInfo::CompareInfo constructor. C++'de RTTI bilgisi."
+second_title: "Aspose.Font C++ için"
+description: "System::Globalization::CompareInfo::CompareInfo yapıcı. C++'da RTTI bilgisi."
 type: docs
 weight: 100
 url: /tr/cpp/system.globalization/compareinfo/compareinfo/
@@ -18,7 +18,6 @@ System::Globalization::CompareInfo::CompareInfo(const CompareInfo &)=delete
 
 ## Ayrıca Bakınız
 
-* Class [CompareInfo](../)
 * Class [CompareInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

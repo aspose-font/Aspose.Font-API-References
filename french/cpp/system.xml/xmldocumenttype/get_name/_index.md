@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlDocumentType::get_Name"
+title: "System::Xml::XmlDocumentType::get_Name méthode"
 linktitle: "get_Name"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlDocumentType::get_Name. Retourne le nom qualifié du nœud en C++."
+description: "System::Xml::XmlDocumentType::get_Name méthode. Renvoie le nom qualifié du nœud en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.xml/xmldocumenttype/get_name/
@@ -19,7 +19,7 @@ String System::Xml::XmlDocumentType::get_Name() override
 
 ### ReturnValue
 
-Pour les nœuds DocumentType, cette méthode retourne le nom du type de document.
+Pour les nœuds DocumentType, cette méthode renvoie le nom du type de document.
 
 ## Voir aussi
 

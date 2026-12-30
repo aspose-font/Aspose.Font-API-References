@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::TryParse метод"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::TryParse method"
 linktitle: "TryParse"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::TryParse метод. Пытается преобразовать переданную строку в экземпляр класса CacheControlHeaderValue в C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::TryParse method. Пытается преобразовать переданную строку в экземпляр класса CacheControlHeaderValue в C++."
 type: docs
 weight: 3600
 url: /ru/cpp/system.net.http.headers/cachecontrolheadervalue/tryparse/
@@ -19,18 +19,17 @@ static bool System::Net::Http::Headers::CacheControlHeaderValue::TryParse(String
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строка для разбора. |
+| ввод | Строка | Строка для разбора. |
 | parsedValue | System::SharedPtr\<CacheControlHeaderValue\>\& | Экземпляр, в который будет присвоен разобранный объект. |
 
 ### ReturnValue
 
-True, когда разбор выполнен успешно, иначе false.
+Истина, когда разбор выполнен успешно, иначе ложь.
 
 ## См. также
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [CacheControlHeaderValue](../)
 * Class [CacheControlHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

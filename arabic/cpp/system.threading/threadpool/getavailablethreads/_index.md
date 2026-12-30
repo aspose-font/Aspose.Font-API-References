@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::ThreadPool::GetAvailableThreads طريقة"
+title: "طريقة System::Threading::ThreadPool::GetAvailableThreads"
 linktitle: "GetAvailableThreads"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::ThreadPool::GetAvailableThreads طريقة. يحصل على عدد الخيوط المتاحة في C++."
+description: "طريقة System::Threading::ThreadPool::GetAvailableThreads. يحصل على عدد الخيوط المتاحة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.threading/threadpool/getavailablethreads/
@@ -19,8 +19,8 @@ static void System::Threading::ThreadPool::GetAvailableThreads(int &wt, int &cpt
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| wt | int\& | مرجع إلى المتغير لتخزين عدد خيوط العامل المتاحة. |
-| cpt | int\& | مرجع إلى المتغير لتخزين عدد خيوط [IO](../../../system.io/) المتاحة. |
+| wt | int\& | إشارة إلى المتغيّر لتخزين عدد خيوط العامل المتاحة. |
+| cpt | int\& | إشارة إلى المتغيّر لتخزين عدد خيوط [IO](../../../system.io/) المتاحة. |
 
 ## انظر أيضًا
 

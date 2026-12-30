@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.http/httpclient/get_maxresponsecontentbuffersize/
 ## HttpClient::get_MaxResponseContentBufferSize method
 
 
-Получает максимальное количество байт содержимого ответа.
+Получает максимальное количество байтов содержимого ответа.
 
 ```cpp
 int64_t System::Net::Http::HttpClient::get_MaxResponseContentBufferSize()

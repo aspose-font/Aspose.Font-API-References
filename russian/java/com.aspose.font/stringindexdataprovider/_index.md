@@ -1,9 +1,9 @@
 ---
 title: "StringIndexDataProvider"
-second_title: "Справочник API Aspose.Font for Java"
-description: "Объявляет функциональность для доступа к структуре CFF String INDEX."
+second_title: "Справочник API Aspose.Font для Java"
+description: "Объявляет функциональность доступа к структуре CFF String INDEX."
 type: docs
-weight: 75
+weight: 83
 url: /ru/java/com.aspose.font/stringindexdataprovider/
 ---
 **Inheritance:**
@@ -15,7 +15,7 @@ java.lang.Object
 public abstract class StringIndexDataProvider implements ICffIndexDataProvider
 ```
 
-Объявляет функциональность для доступа к структуре CFF String INDEX.
+Объявляет функциональность доступа к структуре CFF String INDEX.
 ## Конструкторы
 
 | Конструктор | Описание |
@@ -90,7 +90,7 @@ public abstract String get(int index)
 | индекс | int | Индекс строки, индекс означает порядковый номер в структуре CFF INDEX, а не SID |
 
 **Returns:**
-java.lang.String - Строка
+java.lang.String — String
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -120,7 +120,7 @@ public abstract byte[] getRawBytes()
 Получает все байты структуры CFF INDEX.
 
 **Returns:**
-byte[] - Байты структуры CFF INDEX
+byte[] — байты структуры CFF INDEX
 ### getString(int index) {#getString-int-}
 ```
 public abstract String getString(int index)
@@ -135,7 +135,7 @@ public abstract String getString(int index)
 | индекс | int | Индекс строки, индекс означает порядковый номер в структуре CFF INDEX, а не SID |
 
 **Returns:**
-java.lang.String - Строка
+java.lang.String — String
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

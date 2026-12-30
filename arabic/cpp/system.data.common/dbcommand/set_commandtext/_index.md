@@ -1,8 +1,8 @@
 ---
-title: "System::Data::Common::DbCommand::set_CommandText طريقة"
+title: "طريقة System::Data::Common::DbCommand::set_CommandText"
 linktitle: "set_CommandText"
 second_title: "Aspose.Font لـ C++"
-description: "System::Data::Common::DbCommand::set_CommandText طريقة. يضبط نص أمر قاعدة البيانات في C++."
+description: "طريقة System::Data::Common::DbCommand::set_CommandText. تقوم بتعيين نص أمر قاعدة البيانات في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.data.common/dbcommand/set_commandtext/
@@ -19,7 +19,7 @@ virtual void System::Data::Common::DbCommand::set_CommandText(String value) cons
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | نص الأمر. |
+| القيمة | سلسلة | نص الأمر. |
 
 ## انظر أيضًا
 

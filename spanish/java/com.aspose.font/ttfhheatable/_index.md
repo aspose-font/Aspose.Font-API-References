@@ -3,7 +3,7 @@ title: "TtfHheaTable"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa la tabla hhea del archivo de fuente TTF."
 type: docs
-weight: 100
+weight: 109
 url: /es/java/com.aspose.font/ttfhheatable/
 ---
 **Inheritance:**
@@ -19,21 +19,21 @@ Representa la tabla "hhea" del archivo de fuente TTF.
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getAdvanceWidthMax()](#getAdvanceWidthMax--) | Obtiene uFWord advanceWidthMax debe ser consistente con las métricas horizontales. |
-| [getAscent()](#getAscent--) | Obtiene la ascensión. |
-| [getCaretOffset()](#getCaretOffset--) | Obtiene el desplazamiento del caret. |
-| [getCaretSlopeRise()](#getCaretSlopeRise--) | Obtiene la elevación del deslizamiento del caret. |
-| [getCaretSlopeRun()](#getCaretSlopeRun--) | Obtiene la ejecución del deslizamiento del caret. |
+| [getAscent()](#getAscent--) | Obtiene el ascent. |
+| [getCaretOffset()](#getCaretOffset--) | Obtiene el offset del caret. |
+| [getCaretSlopeRise()](#getCaretSlopeRise--) | Obtiene el rise del slop del caret. |
+| [getCaretSlopeRun()](#getCaretSlopeRun--) | Obtiene el run del slop del caret. |
 | [getClass()](#getClass--) |  |
-| [getDescent()](#getDescent--) | Obtiene la caída. |
-| [getLineGap()](#getLineGap--) | Obtiene el espacio entre líneas. |
+| [getDescent()](#getDescent--) | Obtiene el descenso. |
+| [getLineGap()](#getLineGap--) | Obtiene el lineGap. |
 | [getMetricDataFormat()](#getMetricDataFormat--) | Obtiene el formato de los datos de métricas. |
 | [getMinLeftSideBearing()](#getMinLeftSideBearing--) | Obtiene el valor MinLeftSideBearing. |
 | [getMinRightSideBearing()](#getMinRightSideBearing--) | Obtiene el valor MinRightSideBearing. |
 | [getNumOfLongHorMetrics()](#getNumOfLongHorMetrics--) | Obtiene uint16 numOfLongHorMetrics número de anchos de avance en la tabla de métricas. |
-| [getOffset()](#getOffset--) | Obtiene el desplazamiento desde el inicio de sfnt. |
-| [getTag()](#getTag--) | Obtiene la etiqueta de la tabla. |
+| [getOffset()](#getOffset--) | Obtiene el desplazamiento desde el comienzo de sfnt. |
+| [getTag()](#getTag--) | Obtiene la etiqueta de tabla. |
 | [getTtfTables()](#getTtfTables--) | Referencia al repositorio de tabla TTF. |
-| [getVersion()](#getVersion--) | Obtiene la versión. |
+| [getVersion()](#getVersion--) | Obtiene \_version. |
 | [getXMaxExtent()](#getXMaxExtent--) | Obtiene el valor XMaxExtent. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -66,47 +66,47 @@ public int getAdvanceWidthMax()
 Obtiene uFWord advanceWidthMax debe ser consistente con las métricas horizontales.
 
 **Returns:**
-int - uFWord advanceWidthMax debe ser consistente con las métricas horizontales.
+int - uFWord advanceWidthMax debe ser coherente con las métricas horizontales.
 ### getAscent() {#getAscent--}
 ```
 public short getAscent()
 ```
 
 
-Obtiene la ascensión.
+Obtiene el ascent.
 
 **Returns:**
-short - La ascensión.
+short - El ascenso.
 ### getCaretOffset() {#getCaretOffset--}
 ```
 public short getCaretOffset()
 ```
 
 
-Obtiene el desplazamiento del caret.
+Obtiene el offset del caret.
 
 **Returns:**
-short - El desplazamiento del caret.
+short - El desplazamiento del cursor.
 ### getCaretSlopeRise() {#getCaretSlopeRise--}
 ```
 public short getCaretSlopeRise()
 ```
 
 
-Obtiene la elevación del deslizamiento del caret.
+Obtiene el rise del slop del caret.
 
 **Returns:**
-short - La elevación del deslizamiento del caret.
+short - La elevación de la inclinación del cursor.
 ### getCaretSlopeRun() {#getCaretSlopeRun--}
 ```
 public short getCaretSlopeRun()
 ```
 
 
-Obtiene la ejecución del deslizamiento del caret.
+Obtiene el run del slop del caret.
 
 **Returns:**
-short - La ejecución del deslizamiento del caret.
+short - La carrera de la inclinación del cursor.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -123,7 +123,7 @@ public short getDescent()
 ```
 
 
-Obtiene la caída.
+Obtiene el descenso.
 
 **Returns:**
 short - El descenso.
@@ -133,10 +133,10 @@ public short getLineGap()
 ```
 
 
-Obtiene el espacio entre líneas.
+Obtiene el lineGap.
 
 **Returns:**
-short - El interlineado.
+short - El lineGap.
 ### getMetricDataFormat() {#getMetricDataFormat--}
 ```
 public short getMetricDataFormat()
@@ -183,20 +183,20 @@ public long getOffset()
 ```
 
 
-Obtiene el desplazamiento desde el inicio de sfnt.
+Obtiene el desplazamiento desde el comienzo de sfnt.
 
 **Returns:**
-long - Desplazamiento desde el inicio de sfnt.
+long - Desplazamiento desde el comienzo de sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
 ```
 
 
-Obtiene la etiqueta de la tabla.
+Obtiene la etiqueta de tabla.
 
 **Returns:**
-java.lang.String - Etiqueta de tabla.
+java.lang.String - etiqueta de tabla.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
@@ -213,10 +213,10 @@ public float getVersion()
 ```
 
 
-Obtiene la versión.
+Obtiene \_version.
 
 **Returns:**
-float - Versión del formato de tabla.
+float - Formato de tabla \_version.
 ### getXMaxExtent() {#getXMaxExtent--}
 ```
 public short getXMaxExtent()

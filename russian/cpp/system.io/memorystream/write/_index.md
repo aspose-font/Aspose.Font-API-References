@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::MemoryStream::Write"
+title: "System::IO::MemoryStream::Write метод"
 linktitle: "Write"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::MemoryStream::Write. Записывает указанный поддиапазон байтов из заданного массива байтов в поток в C++."
+description: "System::IO::MemoryStream::Write метод. Записывает указанный поддиапазон байтов из указанного массива байтов в поток в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system.io/memorystream/write/
@@ -19,8 +19,8 @@ void System::IO::MemoryStream::Write(const ArrayPtr<uint8_t> &buffer, int32_t of
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Массив, содержащий байты для записи |
-| смещение | int32_t | Нулевой индекс элемента в **buffer**, с которого начинается поддиапазон для записи |
+| буфер | const ArrayPtr\<uint8_t\>\& | Массив, содержащий байты для записи |
+| смещение | int32_t | 0-базовый индекс элемента в **buffer**, с которого начинается поддиапазон для записи |
 | count | int32_t | Количество элементов в поддиапазоне для записи |
 
 ## См. также
@@ -41,8 +41,8 @@ void System::IO::MemoryStream::Write(const System::Details::ArrayView<uint8_t> &
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const System::Details::ArrayView\<uint8_t\>\& | Представление массива, содержащее байты для записи |
-| смещение | int32_t | Нулевой индекс элемента в **buffer**, с которого начинается поддиапазон для записи |
+| буфер | const System::Details::ArrayView\<uint8_t\>\& | Представление массива, содержащее байты для записи |
+| смещение | int32_t | 0-базовый индекс элемента в **buffer**, с которого начинается поддиапазон для записи |
 | count | int32_t | Количество элементов в поддиапазоне для записи |
 
 ## См. также

@@ -2,7 +2,7 @@
 title: "طريقة Aspose::Font::Glyphs::GlyphStringId::set_Value"
 linktitle: "set_Value"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Glyphs::GlyphStringId::set_Value. يضبط قيمة السلسلة في C++."
+description: "طريقة Aspose::Font::Glyphs::GlyphStringId::set_Value. يحدد قيمة السلسلة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/aspose.font.glyphs/glyphstringid/set_value/
@@ -13,7 +13,7 @@ url: /ar/cpp/aspose.font.glyphs/glyphstringid/set_value/
 يضبط قيمة السلسلة.
 
 ```cpp
-void Aspose::Font::Glyphs::GlyphStringId::set_Value(System::String value)
+void Aspose::Font::Glyphs::GlyphStringId::set_Value(const System::String &value)
 ```
 
 ## انظر أيضًا

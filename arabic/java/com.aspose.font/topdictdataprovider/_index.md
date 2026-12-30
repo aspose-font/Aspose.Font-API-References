@@ -1,9 +1,9 @@
 ---
 title: "TopDictDataProvider"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يعلن عن وظيفة لقراءة/تحديث بنية القاموس العلوي CFF."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يعلن عن وظيفة لقراءة/تحديث بنية CFF Top DICT."
 type: docs
-weight: 77
+weight: 85
 url: /ar/java/com.aspose.font/topdictdataprovider/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public abstract class TopDictDataProvider
 ```
 
-يعلن عن وظيفة لقراءة/تحديث بنية القاموس العلوي CFF.
+يعلن عن وظيفة لقراءة/تحديث بنية CFF Top DICT.
 ## الطرق
 
 | طريقة | الوصف |
@@ -301,8 +301,8 @@ public void getRos(String[] registry, String[] ordering, int[] supplement)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| سجل | java.lang.String[] |  |
-| ترتيب | java.lang.String[] |  |
+| السجل | java.lang.String[] |  |
+| الترتيب | java.lang.String[] |  |
 | ملحق | int[] |  |
 
 ### getStrokeWidth() {#getStrokeWidth--}
@@ -755,8 +755,8 @@ public void setRos(int registry, int ordering, int supplement)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| سجل | int |  |
-| ترتيب | int |  |
+| السجل | int |  |
+| الترتيب | int |  |
 | ملحق | int |  |
 
 ### setRos(String registry, String ordering, int supplement) {#setRos-java.lang.String-java.lang.String-int-}
@@ -770,8 +770,8 @@ public void setRos(String registry, String ordering, int supplement)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| سجل | java.lang.String |  |
-| ترتيب | java.lang.String |  |
+| السجل | java.lang.String |  |
+| الترتيب | java.lang.String |  |
 | ملحق | int |  |
 
 ### setStrokeWidth(int value) {#setStrokeWidth-int-}

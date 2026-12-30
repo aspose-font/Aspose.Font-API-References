@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaContent> System::Xml::Schema::XmlSchemaSimpleContent::get_Con
 
 ### ReturnValue
 
-Il contenuto contenuto nella classe [XmlSchemaSimpleContentRestriction](../../xmlschemasimplecontentrestriction/) o [XmlSchemaSimpleContentExtension](../../xmlschemasimplecontentextension/).
+Il contenuto presente all'interno della classe [XmlSchemaSimpleContentRestriction](../../xmlschemasimplecontentrestriction/) o [XmlSchemaSimpleContentExtension](../../xmlschemasimplecontentextension/).
 
 ## Vedi anche
 

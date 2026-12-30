@@ -1,7 +1,7 @@
 ---
 title: "CffParsingException"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar parse-undantag för typsnitt i cff-format."
+description: "Representerar parsning-undantag för teckensnitt i cff-format."
 type: docs
 weight: 23
 url: /sv/java/com.aspose.font/cffparsingexception/
@@ -12,14 +12,14 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class CffParsingException extends CffFontException
 ```
 
-Representerar parse‑undantag för teckensnitt i cff-format. Undantaget kan kastas vid fel under teckensnittsparsningsprocessen.
+Representerar ett parsningsexception för teckensnitt i cff-format. Undantaget kan kastas vid fel under teckensnittsparsningsprocessen
 ## Konstruktörer
 
 | Konstruktor | Beskrivning |
 | --- | --- |
-| [CffParsingException()](#CffParsingException--) | Initierar ett nytt  CffParsingException  -objekt. |
-| [CffParsingException(String message)](#CffParsingException-java.lang.String-) | Initierar ett nytt  CffParsingException  -objekt. |
-| [CffParsingException(String message, RuntimeException innerException)](#CffParsingException-java.lang.String-java.lang.RuntimeException-) | Initierar ett nytt  CffParsingException  -objekt. |
+| [CffParsingException()](#CffParsingException--) | Initierar ett nytt  CffParsingException  objekt. |
+| [CffParsingException(String message)](#CffParsingException-java.lang.String-) | Initierar ett nytt  CffParsingException  objekt. |
+| [CffParsingException(String message, RuntimeException innerException)](#CffParsingException-java.lang.String-java.lang.RuntimeException-) | Initierar ett nytt  CffParsingException  objekt. |
 ## Metoder
 
 | Metod | Beskrivning |
@@ -51,7 +51,7 @@ public CffParsingException()
 ```
 
 
-Initierar ett nytt  CffParsingException  -objekt.
+Initierar ett nytt  CffParsingException  objekt.
 
 ### CffParsingException(String message) {#CffParsingException-java.lang.String-}
 ```
@@ -59,7 +59,7 @@ public CffParsingException(String message)
 ```
 
 
-Initierar ett nytt  CffParsingException  -objekt.
+Initierar ett nytt  CffParsingException  objekt.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
@@ -72,7 +72,7 @@ public CffParsingException(String message, RuntimeException innerException)
 ```
 
 
-Initierar ett nytt  CffParsingException  -objekt.
+Initierar ett nytt  CffParsingException  objekt.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |

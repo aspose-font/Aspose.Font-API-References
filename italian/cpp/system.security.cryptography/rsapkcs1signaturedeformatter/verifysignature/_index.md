@@ -24,7 +24,7 @@ virtual bool System::Security::Cryptography::RSAPKCS1SignatureDeformatter::Verif
 
 ### ReturnValue
 
-True se la firma è valida, false altrimenti.
+Vero se la firma è valida, falso altrimenti.
 
 ## Vedi anche
 

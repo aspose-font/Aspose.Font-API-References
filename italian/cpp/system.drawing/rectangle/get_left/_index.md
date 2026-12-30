@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Rectangle::get_Left metodo"
+title: "Metodo System::Drawing::Rectangle::get_Left"
 linktitle: "get_Left"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Rectangle::get_Left metodo. Restituisce la coordinata X del bordo sinistro del rettangolo rappresentato dall'oggetto corrente in C++."
+description: "Metodo System::Drawing::Rectangle::get_Left. Restituisce la coordinata X del bordo sinistro del rettangolo rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.drawing/rectangle/get_left/

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfLocaTable::OffsetsList::get_Count метод"
+title: "метод Aspose::Font::TtfTables::TtfLocaTable::OffsetsList::get_Count"
 linktitle: "get_Count"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfLocaTable::OffsetsList::get_Count метод. Получает количество смещений глифов в C++."
+description: "метод Aspose::Font::TtfTables::TtfLocaTable::OffsetsList::get_Count. Получает количество смещений глифов в C++."
 type: docs
 weight: 100
 url: /ru/cpp/aspose.font.ttftables/ttflocatable/offsetslist/get_count/

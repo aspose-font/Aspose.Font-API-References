@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::AsymmetricAlgorithm::get_SignatureAlgorithm metodo"
+title: "Metodo get_SignatureAlgorithm di System::Security::Cryptography::AsymmetricAlgorithm"
 linktitle: "get_SignatureAlgorithm"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::AsymmetricAlgorithm::get_SignatureAlgorithm metodo. Ottiene l'algoritmo di firma da utilizzare in C++."
+description: "Metodo get_SignatureAlgorithm di System::Security::Cryptography::AsymmetricAlgorithm. Ottiene l'algoritmo di firma da utilizzare in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.security.cryptography/asymmetricalgorithm/get_signaturealgorithm/
@@ -19,7 +19,7 @@ virtual String System::Security::Cryptography::AsymmetricAlgorithm::get_Signatur
 
 ### ReturnValue
 
-Nome algoritmo.
+Nome dell'algoritmo.
 
 ## Vedi anche
 

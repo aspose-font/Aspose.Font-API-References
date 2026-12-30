@@ -2,7 +2,7 @@
 title: "System::Collections::ObjectModel::KeyedCollection::idx_get Methode"
 linktitle: "idx_get"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::ObjectModel::KeyedCollection::idx_get Methode. Ruft das Element an einem bestimmten Index in C++ ab."
+description: "System::Collections::ObjectModel::KeyedCollection::idx_get Methode. Gibt das Element an einem bestimmten Index in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/system.collections.objectmodel/keyedcollection/idx_get/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.objectmodel/keyedcollection/idx_get/
 ## KeyedCollection::idx_get method
 
 
-Gibt das Element an einem bestimmten Index zurück.
+Ruft das Element an einem bestimmten Index ab.
 
 ```cpp
 TItem System::Collections::ObjectModel::KeyedCollection<TKey, TItem>::idx_get(TKey key)
@@ -19,11 +19,11 @@ TItem System::Collections::ObjectModel::KeyedCollection<TKey, TItem>::idx_get(TK
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Schlüssel | TKey | Schlüssel zum Suchen. |
+| Schlüssel | TKey | Schlüssel, nach dem gesucht wird. |
 
 ### ReturnValue
 
-Kopie des Schlüsselwerts.
+Kopie des indizierten Werts.
 
 ## Siehe auch
 

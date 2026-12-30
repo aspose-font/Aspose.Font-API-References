@@ -2,7 +2,7 @@
 title: "System::IO::Directory::SetLastAccessTime method"
 linktitle: "SetLastAccessTime"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::Directory::SetLastAccessTime method. Définit la dernière heure d'accès de l'entité spécifiée en heure locale en C++."
+description: "System::IO::Directory::SetLastAccessTime method. Définit la dernière heure d'accès de l'entité spécifiée en heure locale en C++"
 type: docs
 weight: 2400
 url: /fr/cpp/system.io/directory/setlastaccesstime/
@@ -20,7 +20,7 @@ static void System::IO::Directory::SetLastAccessTime(const String &path, DateTim
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | chemin | const String\& | L'entité dont la dernière heure d'accès doit être définie |
-| date | DateTime | Un objet [DateTime](../../../system/datetime/) représentant le temps à définir en heure locale |
+| date | DateTime | Un objet [DateTime](../../../system/datetime/) représentant le temps à définir comme heure locale |
 
 ## Voir aussi
 

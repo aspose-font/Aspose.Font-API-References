@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlReader::ReadToDescendant"
+title: "System::Xml::XmlReader::ReadToDescendant метод"
 linktitle: "ReadToDescendant"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlReader::ReadToDescendant. Перемещает XmlReader к следующему дочернему элементу с указанным локальным именем и URI пространства имён в C++."
+description: "System::Xml::XmlReader::ReadToDescendant метод. Перемещает XmlReader к следующему дочернему элементу с указанным локальным именем и URI пространства имён в C++."
 type: docs
 weight: 7100
 url: /ru/cpp/system.xml/xmlreader/readtodescendant/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlreader/readtodescendant/
 ## XmlReader::ReadToDescendant(String, String) method
 
 
-Перемещает [XmlReader](../) к следующему дочернему элементу с указанным локальным именем и URI пространства имён.
+Перемещает [XmlReader](../) к следующему элементу-потомку с указанным локальным именем и URI пространства имён.
 
 ```cpp
 virtual bool System::Xml::XmlReader::ReadToDescendant(String localName, String namespaceURI)
@@ -19,8 +19,8 @@ virtual bool System::Xml::XmlReader::ReadToDescendant(String localName, String n
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| localName | String | Локальное имя элемента, к которому вы хотите переместиться. |
-| namespaceURI | String | URI пространства имён элемента, к которому вы хотите переместиться. |
+| localName | Строка | Локальное имя элемента, к которому вы хотите перейти. |
+| namespaceURI | Строка | URI пространства имён элемента, к которому вы хотите перейти. |
 
 ### ReturnValue
 
@@ -44,7 +44,7 @@ virtual bool System::Xml::XmlReader::ReadToDescendant(String name)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Квалифицированное имя элемента, к которому вы хотите переместиться. |
+| name | Строка | Квалифицированное имя элемента, к которому вы хотите переместиться. |
 
 ### ReturnValue
 

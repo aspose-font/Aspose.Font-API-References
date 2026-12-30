@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemacomplexcontent/set_ismixed/
 ## XmlSchemaComplexContent::set_IsMixed method
 
 
-Imposta informazioni che determinano se il tipo ha un modello di contenuto misto.
+Imposta le informazioni che determinano se il tipo ha un modello di contenuto misto.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaComplexContent::set_IsMixed(bool value)

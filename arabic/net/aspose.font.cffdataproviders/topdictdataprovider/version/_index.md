@@ -1,7 +1,7 @@
 ---
 title: "TopDictDataProvider.Version"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TopDictDataProvider. الحصول/التعيين version"
+description: "خاصية TopDictDataProvider. الحصول/التعيين للإصدار"
 type: docs
 weight: 240
 url: /ar/net/aspose.font.cffdataproviders/topdictdataprovider/version/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.cffdataproviders/topdictdataprovider/version/
 public string Version { get; set; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TopDictDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

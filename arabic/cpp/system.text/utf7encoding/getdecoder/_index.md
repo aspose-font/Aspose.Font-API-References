@@ -2,7 +2,7 @@
 title: "طريقة System::Text::UTF7Encoding::GetDecoder"
 linktitle: "GetDecoder"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::UTF7Encoding::GetDecoder. احصل على مفكّك ترميز يوجه الطلبات إلى هذا الكائن في C++."
+description: "طريقة System::Text::UTF7Encoding::GetDecoder. احصل على مفكّك يوجه الطلبات إلى هذا الكائن في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.text/utf7encoding/getdecoder/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/utf7encoding/getdecoder/
 ## UTF7Encoding::GetDecoder method
 
 
-احصل على مفكك ترميز يوجه الطلبات إلى هذا الكائن.
+احصل على مفكك تشفير يوجه الطلبات إلى هذا الكائن.
 
 ```cpp
 DecoderPtr System::Text::UTF7Encoding::GetDecoder() override
@@ -19,7 +19,7 @@ DecoderPtr System::Text::UTF7Encoding::GetDecoder() override
 
 ### ReturnValue
 
-مفكك شيفرات تم إنشاؤه حديثًا.
+المحول الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

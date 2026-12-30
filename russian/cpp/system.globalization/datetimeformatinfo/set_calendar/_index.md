@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::set_Calendar метод"
 linktitle: "set_Calendar"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::DateTimeFormatInfo::set_Calendar метод. Устанавливает календарь, связанный с форматировщиком, в C++."
+description: "Метод System::Globalization::DateTimeFormatInfo::set_Calendar. Устанавливает календарь, связанный с форматировщиком, в C++."
 type: docs
 weight: 4600
 url: /ru/cpp/system.globalization/datetimeformatinfo/set_calendar/
@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_Calendar(const SharedPtr<Cal
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| value | const SharedPtr\<Calendar\>\& | [Calendar](../../calendar/) объект. |
+| value | const SharedPtr\<Calendar\>\& | Объект [Calendar](../../calendar/). |
 
 ## См. также
 

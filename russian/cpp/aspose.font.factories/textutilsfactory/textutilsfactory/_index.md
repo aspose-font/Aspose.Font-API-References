@@ -1,5 +1,5 @@
 ---
-title: "Конструктор Aspose::Font::Factories::TextUtilsFactory::TextUtilsFactory"
+title: "Aspose::Font::Factories::TextUtilsFactory::TextUtilsFactory конструктор"
 linktitle: "TextUtilsFactory"
 second_title: "Aspose.Font для C++"
 description: "Как использовать конструктор TextUtilsFactory класса Aspose::Font::Factories::TextUtilsFactory в C++."

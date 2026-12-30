@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::PointF::Add metodo"
-linktitle: "Add"
+title: "System::Drawing::PointF::Add method"
+linktitle: "Aggiungi"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::PointF::Add metodo. Aggiunge i valori di larghezza e altezza dell'oggetto Size specificato ai valori delle coordinate X e Y dell'oggetto PointF specificato corrispondentemente in C++."
+description: "System::Drawing::PointF::Add method. Aggiunge i valori di larghezza e altezza dell'oggetto Size specificato ai valori delle coordinate X e Y dell'oggetto PointF specificato corrispondentemente in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.drawing/pointf/add/
@@ -24,11 +24,10 @@ static PointF System::Drawing::PointF::Add(const PointF &point, const Size &size
 
 ### ReturnValue
 
-Un nuovo oggetto [PointF](../) il cui valore della coordinata X è uguale alla somma del valore della coordinata X del **point** e del valore di larghezza del **size**, e il valore della coordinata Y è uguale alla somma del valore della coordinata Y del **point** e del valore di altezza del **size**
+Un nuovo oggetto [PointF](../) il cui valore della coordinata X è uguale alla somma del valore della coordinata X del **point** e del valore della larghezza del **size**, e il valore della coordinata Y è uguale alla somma del valore della coordinata Y del **point** e del valore dell'altezza del **size**
 
 ## Vedi anche
 
-* Class [PointF](../)
 * Class [Size](../../size/)
 * Class [PointF](../)
 * Namespace [System::Drawing](../../)
@@ -50,11 +49,10 @@ static PointF System::Drawing::PointF::Add(const PointF &point, const SizeF &siz
 
 ### ReturnValue
 
-Un nuovo oggetto [PointF](../) il cui valore della coordinata X è uguale alla somma del valore della coordinata X del **point** e del valore di larghezza del **size**, e il valore della coordinata Y è uguale alla somma del valore della coordinata Y del **point** e del valore di altezza del **size**
+Un nuovo oggetto [PointF](../) il cui valore della coordinata X è uguale alla somma del valore della coordinata X del **point** e del valore della larghezza del **size**, e il valore della coordinata Y è uguale alla somma del valore della coordinata Y del **point** e del valore dell'altezza del **size**
 
 ## Vedi anche
 
-* Class [PointF](../)
 * Class [SizeF](../../sizef/)
 * Class [PointF](../)
 * Namespace [System::Drawing](../../)

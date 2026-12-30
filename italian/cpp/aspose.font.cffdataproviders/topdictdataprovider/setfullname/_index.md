@@ -10,20 +10,20 @@ url: /it/cpp/aspose.font.cffdataproviders/topdictdataprovider/setfullname/
 ## TopDictDataProvider::SetFullName method
 
 
-Imposta il valore stringa per il campo FullName e restituisce il SID associato al nuovo valore stringa impostato.
+Imposta il valore della stringa per il campo FullName e restituisce il SID associato al nuovo valore della stringa impostato.
 
 ```cpp
-int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetFullName(System::String value)
+int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetFullName(const System::String &value)
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | System::String | Valore per il campo FullName |
+| valore | const System::String\& | Valore per il campo FullName |
 
 ### ReturnValue
 
-FullName SID(identificatore stringa)
+FullName SID(string identifier)
 
 ## Vedi anche
 

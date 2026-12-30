@@ -1,6 +1,6 @@
 ---
 title: "System::DateTime::AddHours méthode"
-linktitle: "AjouterHeures"
+linktitle: "AddHours"
 second_title: "Aspose.Font pour C++"
 description: "System::DateTime::AddHours méthode. Retourne une nouvelle instance de la classe DateTime représentant la valeur de date et d'heure qui est la somme de la valeur représentée par l'objet actuel et du nombre d'heures spécifié en C++."
 type: docs
@@ -27,7 +27,6 @@ Une nouvelle instance de la classe [DateTime](../) représentant la valeur de da
 
 ## Voir aussi
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

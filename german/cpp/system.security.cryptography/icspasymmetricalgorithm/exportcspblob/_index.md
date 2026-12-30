@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ICspAsymmetricAlgorithm::ExportCspBlob Methode"
 linktitle: "ExportCspBlob"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::ICspAsymmetricAlgorithm::ExportCspBlob Methode. Exportiert einen Blob mit Schlüssel­informationen in C++."
+description: "System::Security::Cryptography::ICspAsymmetricAlgorithm::ExportCspBlob Methode. Exportiert einen Blob mit Schlüsselinformationen in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.security.cryptography/icspasymmetricalgorithm/exportcspblob/
@@ -23,7 +23,7 @@ virtual ByteArrayPtr System::Security::Cryptography::ICspAsymmetricAlgorithm::Ex
 
 ### ReturnValue
 
-Exportierter Daten‑Blob.
+Exportierter Daten-Blob.
 
 ## Siehe auch
 

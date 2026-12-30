@@ -1,9 +1,9 @@
 ---
 title: "TtfNameTable"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta la tabella dei nomi del file di font TTF."
 type: docs
-weight: 105
+weight: 114
 url: /it/java/com.aspose.font/ttfnametable/
 ---
 **Inheritance:**
@@ -12,34 +12,34 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfNameTable extends TtfTableBase
 ```
 
-Rappresenta la tabella "name" del file di font TTF.
+Rappresenta la tabella "name" del file TTF Font.
 ## Metodi
 
 | Metodo | Descrizione |
 | --- | --- |
-| [addMultiLanguageNames(MultiLanguageString mlNames, PlatformId platformId, int platformSpecificId, NameId nameId)](#addMultiLanguageNames-com.aspose.font.MultiLanguageString-com.aspose.font.PlatformId-int-com.aspose.font.NameId-) | Estrae tutte le stringhe multilingue dall'oggetto mlNames passato e crea la struttura NameRecord corrispondente per ogni stringa estratta utilizzando i parametri passati platformId, platformSpecificId e nameId. |
+| [addMultiLanguageNames(MultiLanguageString mlNames, PlatformId platformId, int platformSpecificId, NameId nameId)](#addMultiLanguageNames-com.aspose.font.MultiLanguageString-com.aspose.font.PlatformId-int-com.aspose.font.NameId-) | Estrae tutte le stringhe multilingue dall'oggetto  mlNames  passato e crea la struttura NameRecord corrispondente per ogni stringa estratta utilizzando i parametri passati  platformId ,  platformSpecificId  e  nameId . |
 | [addName(NameId nameId, PlatformId platformId, int platformSpecificId, int languageId, String name)](#addName-com.aspose.font.NameId-com.aspose.font.PlatformId-int-int-java.lang.String-) | Aggiunge una voce nella tabella. |
 | [deleteRecords(PlatformId platformId, int platformSpecificId)](#deleteRecords-com.aspose.font.PlatformId-int-) | Elimina tutti i record relativi alla piattaforma specificata |
 | [deleteRecords(PlatformId platformId, int platformSpecificId, NameId nameId)](#deleteRecords-com.aspose.font.PlatformId-int-com.aspose.font.NameId-) | Elimina tutti i record relativi ai parametri passati |
 | [deleteRecords(PlatformId platformId, int platformSpecificId, NameId nameId, int languageId)](#deleteRecords-com.aspose.font.PlatformId-int-com.aspose.font.NameId-int-) | Elimina i record relativi ai parametri specificati |
 | [deleteRecordsByNameId(NameId nameId)](#deleteRecordsByNameId-com.aspose.font.NameId-) |  |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAllNameRecords()](#getAllNameRecords--) | Restituisce tutte le strutture NameRecord dalla tabella. |
+| [getAllNameRecords()](#getAllNameRecords--) | Restituisce tutte le strutture  NameRecord  dalla tabella. |
 | [getClass()](#getClass--) |  |
 | [getMultiLanguageNameById(NameId nameId)](#getMultiLanguageNameById-com.aspose.font.NameId-) | restituisce un nome per nameId |
 | [getMultiLanguageNameById(NameId nameId, PlatformId platformId)](#getMultiLanguageNameById-com.aspose.font.NameId-com.aspose.font.PlatformId-) | Restituisce un nome per nameId utilizzando l'identificatore di piattaforma passato. |
-| [getMultiLanguageNameById(NameId nameId, PlatformId platformId, int platformSpecificId)](#getMultiLanguageNameById-com.aspose.font.NameId-com.aspose.font.PlatformId-int-) | Restituisce un nome come oggetto di tipo MultiLanguageString. |
-| [getNameById(NameId nameId)](#getNameById-com.aspose.font.NameId-) | Restituisce un nome per nameId se trovato, null altrimenti. |
-| [getNameRecordsByNameId(NameId nameId)](#getNameRecordsByNameId-com.aspose.font.NameId-) | Restituisce tutte le strutture NameRecord il cui campo NameId è uguale al valore nameId passato. |
+| [getMultiLanguageNameById(NameId nameId, PlatformId platformId, int platformSpecificId)](#getMultiLanguageNameById-com.aspose.font.NameId-com.aspose.font.PlatformId-int-) | Restituisce un nome come oggetto di tipo  MultiLanguageString . |
+| [getNameById(NameId nameId)](#getNameById-com.aspose.font.NameId-) | Restituisce un nome per nameId se trovato, altrimenti null. |
+| [getNameRecordsByNameId(NameId nameId)](#getNameRecordsByNameId-com.aspose.font.NameId-) | Restituisce tutte le strutture  NameRecord  il cui campo NameId è uguale al valore  nameId  passato. |
 | [getOffset()](#getOffset--) | Ottiene l'offset dall'inizio di sfnt. |
-| [getTag()](#getTag--) | Ottiene l'etichetta della tabella. |
+| [getTag()](#getTag--) | Ottiene il tag della tabella. |
 | [getTtfTables()](#getTtfTables--) | Riferimento al repository della tabella TTF. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
-| [updateName(PlatformId platformId, int platformSpecificId, NameId nameId, int languageId, String newName)](#updateName-com.aspose.font.PlatformId-int-com.aspose.font.NameId-int-java.lang.String-) | Aggiorna il nome nei record relativi alla piattaforma specificata (combinazione di platformId e platformSpecificId), categoria (nameId) e lingua (languageId). |
-| [updateNamesByNameId(NameId nameId, String newName)](#updateNamesByNameId-com.aspose.font.NameId-java.lang.String-) | Seleziona tutti i record relativi alla categoria logica della stringa, specificata dal parametro nameId, e aggiorna il campo nome (dati della stringa) in questi record. |
+| [updateName(PlatformId platformId, int platformSpecificId, NameId nameId, int languageId, String newName)](#updateName-com.aspose.font.PlatformId-int-com.aspose.font.NameId-int-java.lang.String-) | Aggiorna il nome nei record che sono relativi alla piattaforma specificata (combinazione di platformId e platformSpecificId), categoria (nameId) e lingua (languageId). |
+| [updateNamesByNameId(NameId nameId, String newName)](#updateNamesByNameId-com.aspose.font.NameId-java.lang.String-) | Seleziona tutti i record relativi alla categoria di stringa logica, specificata dal parametro nameId, e aggiorna il campo name (dati della stringa) in questi record. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
 | [wait(long arg0, int arg1)](#wait-long-int-) |  |
@@ -49,15 +49,15 @@ public void addMultiLanguageNames(MultiLanguageString mlNames, PlatformId platfo
 ```
 
 
-Estrae tutte le stringhe multilingue dall'oggetto mlNames passato e crea la struttura NameRecord corrispondente per ogni stringa estratta utilizzando i parametri passati platformId, platformSpecificId e nameId. Il valore per il campo languageID è estratto dall'oggetto mlNames. Il nuovo record appena creato viene aggiunto alla tabella. Se viene trovato un record che coincide con quello appena creato per i campi platformID, platformSpecificID, nameID e languageId, il nuovo record non verrà aggiunto e solo i dati della stringa verranno aggiornati per il record esistente.
+Estrae tutte le stringhe multilingue dall'oggetto  mlNames  passato e crea la struttura NameRecord corrispondente per ogni stringa estratta utilizzando i parametri passati  platformId ,  platformSpecificId  e  nameId . Il valore per il campo languageID viene estratto dall'oggetto  mlNames . Il nuovo record appena creato viene aggiunto alla tabella. Se viene trovato un record che coincide con quello appena creato per i campi platformID, platformSpecificID, nameID e, langugeId, allora il nuovo record non verrà aggiunto e solo i dati della stringa verranno aggiornati per il record esistente.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | mlNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | Stringa multilingue |
-| platformId | [PlatformId](../../com.aspose.font/platformid) | Identificatore di piattaforma |
-| platformSpecificId | int | Identificatore di codifica specifico per la piattaforma |
-| nameId | [NameId](../../com.aspose.font/nameid) | Identificatore di nome, categoria logica della stringa, specificato dall'enumerazione NameId |
+| platformId | [PlatformId](../../com.aspose.font/platformid) | Identificatore della piattaforma |
+| platformSpecificId | int | Identificatore della codifica specifica della piattaforma |
+| nameId | [NameId](../../com.aspose.font/nameid) | Identificatore del nome, categoria di stringa logica, specificato dall'enumerazione  NameId  |
 
 ### addName(NameId nameId, PlatformId platformId, int platformSpecificId, int languageId, String name) {#addName-com.aspose.font.NameId-com.aspose.font.PlatformId-int-int-java.lang.String-}
 ```
@@ -65,16 +65,16 @@ public void addName(NameId nameId, PlatformId platformId, int platformSpecificId
 ```
 
 
-Aggiunge una voce nella tabella. La categoria dei dati stringa da aggiungere è specificata dal parametro  name .
+Aggiunge una voce nella tabella. La categoria dei dati della stringa da aggiungere è specificata dal parametro  name .
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nameId | [NameId](../../com.aspose.font/nameid) | Identificatore del nome, categoria logica della stringa, specificata dall'enumerazione [NameId](../../com.aspose.font/nameid). |
+| nameId | [NameId](../../com.aspose.font/nameid) | Identificatore del nome, categoria di stringa logica, specificato dall'enumerazione [NameId](../../com.aspose.font/nameid). |
 | platformId | [PlatformId](../../com.aspose.font/platformid) | Identificatore della piattaforma. |
-| platformSpecificId | int | Identificatore della codifica specifica della piattaforma. Per favore, utilizza un valore da una di queste enumerazioni -  UnicodePlatformSpecificId ,  MacPlatformSpecificId ,  MSPlatformSpecificId . L'enumerazione da utilizzare è definita dal contesto ( parametro  platformId ). |
+| platformSpecificId | int | Identificatore della codifica specifica della piattaforma. Per favore, utilizza un valore da una di queste enumerazioni -  UnicodePlatformSpecificId ,  MacPlatformSpecificId ,  MSPlatformSpecificId . L'enumerazione da utilizzare è definita dal contesto (parametro  platformId ). |
 | languageId | int | Identificatore della lingua. Per favore, utilizza un valore dalle enumerazioni  MSLanguageId  o  MacLanguageId  a seconda del contesto, definito dal parametro  platformId . |
-| nome | java.lang.String | Dati stringa effettivi. |
+| nome | java.lang.String | Dati effettivi della stringa. |
 
 ### deleteRecords(PlatformId platformId, int platformSpecificId) {#deleteRecords-com.aspose.font.PlatformId-int-}
 ```
@@ -87,8 +87,8 @@ Elimina tutti i record relativi alla piattaforma specificata
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| platformId | [PlatformId](../../com.aspose.font/platformid) | Identificatore di piattaforma |
-| platformSpecificId | int | Identificatore di codifica specifico per la piattaforma |
+| platformId | [PlatformId](../../com.aspose.font/platformid) | Identificatore della piattaforma |
+| platformSpecificId | int | Identificatore della codifica specifica della piattaforma |
 
 ### deleteRecords(PlatformId platformId, int platformSpecificId, NameId nameId) {#deleteRecords-com.aspose.font.PlatformId-int-com.aspose.font.NameId-}
 ```
@@ -101,9 +101,9 @@ Elimina tutti i record relativi ai parametri passati
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| platformId | [PlatformId](../../com.aspose.font/platformid) | Identificatore di piattaforma |
-| platformSpecificId | int | Identificatore di codifica specifico per la piattaforma |
-| nameId | [NameId](../../com.aspose.font/nameid) | Identificatore di nome, categoria logica della stringa, specificato dall'enumerazione NameId |
+| platformId | [PlatformId](../../com.aspose.font/platformid) | Identificatore della piattaforma |
+| platformSpecificId | int | Identificatore della codifica specifica della piattaforma |
+| nameId | [NameId](../../com.aspose.font/nameid) | Identificatore del nome, categoria di stringa logica, specificato dall'enumerazione  NameId  |
 
 ### deleteRecords(PlatformId platformId, int platformSpecificId, NameId nameId, int languageId) {#deleteRecords-com.aspose.font.PlatformId-int-com.aspose.font.NameId-int-}
 ```
@@ -116,10 +116,10 @@ Elimina i record relativi ai parametri specificati
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| platformId | [PlatformId](../../com.aspose.font/platformid) | Identificatore di piattaforma |
-| platformSpecificId | int | Identificatore di codifica specifico per la piattaforma |
-| nameId | [NameId](../../com.aspose.font/nameid) | Identificatore di nome, categoria logica della stringa, specificato dall'enumerazione NameId |
-| languageId | int | Identificatore della lingua |
+| platformId | [PlatformId](../../com.aspose.font/platformid) | Identificatore della piattaforma |
+| platformSpecificId | int | Identificatore della codifica specifica della piattaforma |
+| nameId | [NameId](../../com.aspose.font/nameid) | Identificatore del nome, categoria di stringa logica, specificato dall'enumerazione  NameId  |
+| languageId | int | Identificatore di lingua |
 
 ### deleteRecordsByNameId(NameId nameId) {#deleteRecordsByNameId-com.aspose.font.NameId-}
 ```
@@ -155,7 +155,7 @@ public NameRecord[] getAllNameRecords()
 ```
 
 
-Restituisce tutte le strutture NameRecord dalla tabella.
+Restituisce tutte le strutture  NameRecord  dalla tabella.
 
 **Returns:**
 com.aspose.font.NameRecord[] - Tutte le strutture  NameRecord  dalla tabella.
@@ -206,7 +206,7 @@ public MultiLanguageString getMultiLanguageNameById(NameId nameId, PlatformId pl
 ```
 
 
-Restituisce un nome come oggetto di tipo  MultiLanguageString . Il metodo raccoglie tutte le strutture NameRecord che coincidono con i parametri passati nameId, platformId e platformSpecificId e quindi costruisce l'oggetto risultante basandosi su questa lista di strutture.
+Restituisce un nome come oggetto di tipo  MultiLanguageString . Il metodo raccoglie tutte le strutture NameRecord che coincidono con i parametri passati nameId, platformId e platformSpecificId e poi costruisce l'oggetto risultante basandosi su questa lista di strutture.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
@@ -223,7 +223,7 @@ public String getNameById(NameId nameId)
 ```
 
 
-Restituisce un nome per nameId se trovato, null altrimenti.
+Restituisce un nome per nameId se trovato, altrimenti null.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
@@ -263,10 +263,10 @@ public static String getTag()
 ```
 
 
-Ottiene l'etichetta della tabella.
+Ottiene il tag della tabella.
 
 **Returns:**
-java.lang.String - Etichetta della tabella.
+java.lang.String - Tag della tabella.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
@@ -319,16 +319,16 @@ public void updateName(PlatformId platformId, int platformSpecificId, NameId nam
 ```
 
 
-Aggiorna il nome nei record relativi alla piattaforma specificata (combinazione di platformId e platformSpecificId), categoria (nameId) e lingua (languageId).
+Aggiorna il nome nei record che sono relativi alla piattaforma specificata (combinazione di platformId e platformSpecificId), categoria (nameId) e lingua (languageId).
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| platformId | [PlatformId](../../com.aspose.font/platformid) | Identificatore di piattaforma |
-| platformSpecificId | int | Identificatore di codifica specifico per la piattaforma |
-| nameId | [NameId](../../com.aspose.font/nameid) | Identificatore di nome, categoria logica della stringa, specificato dall'enumerazione NameId |
-| languageId | int | Identificatore della lingua |
-| newName | java.lang.String | Nuovo nome o nuovi dati stringa |
+| platformId | [PlatformId](../../com.aspose.font/platformid) | Identificatore della piattaforma |
+| platformSpecificId | int | Identificatore della codifica specifica della piattaforma |
+| nameId | [NameId](../../com.aspose.font/nameid) | Identificatore del nome, categoria di stringa logica, specificato dall'enumerazione  NameId  |
+| languageId | int | Identificatore di lingua |
+| newName | java.lang.String | Nuovo nome o nuovi dati della stringa |
 
 ### updateNamesByNameId(NameId nameId, String newName) {#updateNamesByNameId-com.aspose.font.NameId-java.lang.String-}
 ```
@@ -336,13 +336,13 @@ public void updateNamesByNameId(NameId nameId, String newName)
 ```
 
 
-Seleziona tutti i record relativi alla categoria logica della stringa, specificata dal parametro nameId, e aggiorna il campo name (dati stringa) in questi record. I campi relativi alla piattaforma (platformID, Platform-specific encoding ID) e alla lingua (Language ID) non sono influenzati da questo metodo. Solo i dati stringa del nome vengono sostituiti con un nuovo nome. Usa questo metodo con cautela, poiché sostituirà i nomi originali per tutte le piattaforme e lingue correlate a nameId. Può creare conflitti nei casi in cui i nomi originali avevano valori diversi, poiché l'operazione di sostituzione cambia tutti questi valori con un unico nuovo valore. E questo nuovo valore può presentare un'incoerenza logica con alcune piattaforme e lingue. Questo metodo è utile nei casi in cui il nome originale ha una rappresentazione unica per tutte le piattaforme e lingue, ad esempio quando i dati stringa del nome sono in lingua inglese.
+Seleziona tutti i record relativi alla categoria di stringa logica, specificata dal parametro nameId, e aggiorna il campo name (dati della stringa) in questi record. I campi relativi alla piattaforma (platformID, Platform-specific encoding ID) e alla lingua (Language ID) non sono influenzati da questo metodo. Solo i dati della stringa name vengono sostituiti con un nuovo nome. Usa questo metodo con cautela, poiché sostituirà i nomi originali per tutte le piattaforme e lingue associate a nameId. Può creare conflitti nei casi in cui i nomi originali avevano valori diversi, poiché l'operazione di sostituzione cambia tutti questi valori con un unico nuovo valore. E questo nuovo valore può avere un'incoerenza logica con alcune piattaforme e lingue. Questo metodo è utile nei casi in cui il nome originale ha una rappresentazione unica per tutte le piattaforme e lingue, ad esempio quando i dati della stringa name sono in lingua inglese.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nameId | [NameId](../../com.aspose.font/nameid) | Identificatore di nome, categoria logica della stringa, specificato dall'enumerazione NameId |
-| newName | java.lang.String | Nuovo nome o nuovi dati stringa |
+| nameId | [NameId](../../com.aspose.font/nameid) | Identificatore del nome, categoria di stringa logica, specificato dall'enumerazione  NameId  |
+| newName | java.lang.String | Nuovo nome o nuovi dati della stringa |
 
 ### wait() {#wait--}
 ```

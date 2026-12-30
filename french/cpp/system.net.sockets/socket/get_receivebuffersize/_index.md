@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::get_ReceiveBufferSize méthode"
+title: "Méthode System::Net::Sockets::Socket::get_ReceiveBufferSize"
 linktitle: "get_ReceiveBufferSize"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::Socket::get_ReceiveBufferSize méthode. Obtient la taille du tampon de réception en C++."
+description: "Méthode System::Net::Sockets::Socket::get_ReceiveBufferSize. Obtient la taille du tampon de réception en C++."
 type: docs
 weight: 3100
 url: /fr/cpp/system.net.sockets/socket/get_receivebuffersize/

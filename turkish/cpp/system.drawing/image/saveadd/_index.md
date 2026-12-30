@@ -1,16 +1,16 @@
 ---
-title: "System::Drawing::Image::SaveAdd metodu"
+title: "System::Drawing::Image::SaveAdd yöntemi"
 linktitle: "SaveAdd"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Image::SaveAdd metodu. C++'de Save() metoduna önceki bir çağrıda belirtilen dosya veya akışa bir çerçeve ekler."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Image::SaveAdd yöntemi. C++'da Save() yöntemine önceki bir çağrıda belirtilen dosya veya akışa bir çerçeve ekler."
 type: docs
-weight: 2300
+weight: 2400
 url: /tr/cpp/system.drawing/image/saveadd/
 ---
 ## Image::SaveAdd(const Imaging::EncoderParametersPtr\&) method
 
 
-Önceki bir [Save()](../save/) metod çağrısında belirtilen dosya veya akışa bir çerçeve ekler.
+Bir önceki [Save()](../save/) yöntemi çağrısında belirtilen dosya veya akışa bir çerçeve ekler.
 
 ```cpp
 void System::Drawing::Image::SaveAdd(const Imaging::EncoderParametersPtr &encoder_params)
@@ -30,7 +30,7 @@ void System::Drawing::Image::SaveAdd(const Imaging::EncoderParametersPtr &encode
 ## Image::SaveAdd(const SharedPtr\<Image\>\&, const Imaging::EncoderParametersPtr\&) method
 
 
-Önceki bir [Save()](../save/) metod çağrısında belirtilen dosya veya akışa bir çerçeve ekler.
+Bir önceki [Save()](../save/) yöntemi çağrısında belirtilen dosya veya akışa bir çerçeve ekler.
 
 ```cpp
 void System::Drawing::Image::SaveAdd(const SharedPtr<Image> &image, const Imaging::EncoderParametersPtr &encoder_params)

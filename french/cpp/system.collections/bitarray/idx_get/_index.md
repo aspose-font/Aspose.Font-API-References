@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections/bitarray/idx_get/
 ## BitArray::idx_get method
 
 
-Fonction d'accès (getter).
+Fonction d'accès.
 
 ```cpp
 bool System::Collections::BitArray::idx_get(int index) const
@@ -19,7 +19,7 @@ bool System::Collections::BitArray::idx_get(int index) const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | int | Indice du bit à extraire. |
+| index | int | [Index](../../../system/index/) du bit à extraire. |
 
 ### ReturnValue
 

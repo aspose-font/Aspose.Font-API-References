@@ -1,10 +1,10 @@
 ---
-title: "System::ConstCast Methode"
+title: "System::ConstCast-Methode"
 linktitle: "ConstCast"
 second_title: "Aspose.Font für C++"
 description: "System::ConstCast-Methode. Ende veralteter Casts in C++."
 type: docs
-weight: 16200
+weight: 17600
 url: /de/cpp/system/constcast/
 ---
 ## System::ConstCast method
@@ -28,11 +28,11 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::ConstCast(co
 
 ### ReturnValue
 
-Cast-Ergebnis, wenn der Cast erlaubt ist, sonst nullptr.
+Gibt das Cast‑Ergebnis zurück, wenn der Cast erlaubt ist, sonst nullptr.
 ## Hinweise
 
 
-Führt const cast auf [SmartPtr](../smartptr/) Objekten aus.
+Führt einen const-Cast auf [SmartPtr](../smartptr/)-Objekten aus.
 ## Siehe auch
 
 * Class [SmartPtr](../smartptr/)

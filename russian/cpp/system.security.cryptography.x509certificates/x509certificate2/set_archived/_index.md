@@ -1,16 +1,16 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_Archived метод"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_Archived method"
 linktitle: "set_Archived"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_Archived метод. Устанавливает значение, указывающее, что сертификат архивирован в C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_Archived method. Устанавливает значение, указывающее, что сертификат архивирован, в C++."
 type: docs
-weight: 2600
+weight: 2000
 url: /ru/cpp/system.security.cryptography.x509certificates/x509certificate2/set_archived/
 ---
 ## X509Certificate2::set_Archived method
 
 
-Устанавливает значение, указывающее, что сертификат заархивирован.
+Устанавливает значение, указывающее, что сертификат архивирован.
 
 ```cpp
 void System::Security::Cryptography::X509Certificates::X509Certificate2::set_Archived(bool value) const
@@ -19,7 +19,7 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::set_Arc
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | true, если сертификат заархивирован, иначе false. |
+| value | bool | Истина, если сертификат заархивирован, иначе — ложь. |
 
 ## См. также
 

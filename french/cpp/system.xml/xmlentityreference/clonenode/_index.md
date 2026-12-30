@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlEntityReference::CloneNode méthode"
+title: "Méthode System::Xml::XmlEntityReference::CloneNode"
 linktitle: "CloneNode"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlEntityReference::CloneNode méthode. Crée un duplicata de ce nœud en C++."
+description: "Méthode System::Xml::XmlEntityReference::CloneNode. Crée un duplicata de ce nœud en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml/xmlentityreference/clonenode/
@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlEntityReference::CloneNode(bool deep) overrid
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| deep | bool | **true** pour cloner récursivement le sous‑arbre sous le nœud spécifié ; **false** pour cloner uniquement le nœud lui‑-même. Pour les nœuds [XmlEntityReference](../), cette méthode renvoie toujours un nœud de référence d'entité sans enfants. Le texte de remplacement est défini lorsque le nœud est inséré dans un parent. |
+| deep | bool | **true** pour cloner récursivement le sous‑arbre sous le nœud spécifié ; **false** pour cloner uniquement le nœud lui‑même. Pour les nœuds [XmlEntityReference](../), cette méthode renvoie toujours un nœud de référence d’entité sans enfants. Le texte de remplacement est défini lorsque le nœud est inséré dans un parent. |
 
 ### ReturnValue
 

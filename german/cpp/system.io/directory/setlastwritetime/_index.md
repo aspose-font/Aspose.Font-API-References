@@ -2,7 +2,7 @@
 title: "System::IO::Directory::SetLastWriteTime Methode"
 linktitle: "SetLastWriteTime"
 second_title: "Aspose.Font für C++"
-description: "System::IO::Directory::SetLastWriteTime Methode. Setzt die letzte Schreibzeit des angegebenen Elements als lokale Zeit in C++."
+description: "System::IO::Directory::SetLastWriteTime Methode. Legt die letzte Schreibzeit der angegebenen Entität als lokale Zeit in C++ fest."
 type: docs
 weight: 2600
 url: /de/cpp/system.io/directory/setlastwritetime/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/directory/setlastwritetime/
 ## Directory::SetLastWriteTime method
 
 
-Setzt die letzte Schreibzeit des angegebenen Elements als lokale Zeit.
+Setzt die letzte Schreibzeit der angegebenen Entität als lokale Zeit.
 
 ```cpp
 static void System::IO::Directory::SetLastWriteTime(const String &path, DateTime date)
@@ -19,8 +19,8 @@ static void System::IO::Directory::SetLastWriteTime(const String &path, DateTime
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Pfad | const String\& | Das Element, dessen letzte Schreibzeit gesetzt werden soll |
-| date | DateTime | Ein [DateTime](../../../system/datetime/)‑Objekt, das die als lokale Zeit festzulegende Zeit darstellt |
+| Pfad | const String\& | Die Entität, deren letzte Schreibzeit gesetzt werden soll |
+| date | DateTime | Ein [DateTime](../../../system/datetime/) Objekt, das die als lokale Zeit festzulegende Zeit darstellt |
 
 ## Siehe auch
 

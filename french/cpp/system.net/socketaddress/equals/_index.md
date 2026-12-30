@@ -1,5 +1,5 @@
 ---
-title: "méthode System::Net::SocketAddress::Equals"
+title: "Méthode System::Net::SocketAddress::Equals"
 linktitle: "Equals"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Net::SocketAddress::Equals. Compare les objets en utilisant la sémantique C# Object.Equals en C++."
@@ -19,16 +19,15 @@ bool System::Net::SocketAddress::Equals(System::SharedPtr<Object> comparand) ove
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| comparand | System::SharedPtr\<Object\> | [Object](../../../system/object/) à comparer avec l'actuel. |
+| comparand | System::SharedPtr\<Object\> | [Object](../../../system/object/) pour comparer à l'actuel. |
 
 ### ReturnValue
 
-Vrai si les objets sont considérés égaux et faux sinon.
+Vrai si les objets sont considérés comme égaux et faux sinon.
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [SocketAddress](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

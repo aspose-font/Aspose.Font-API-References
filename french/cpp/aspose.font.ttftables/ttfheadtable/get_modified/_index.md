@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::TtfTables::TtfHeadTable::get_Modified"
+title: "Aspose::Font::TtfTables::TtfHeadTable::get_Modified méthode"
 linktitle: "get_Modified"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::TtfTables::TtfHeadTable::get_Modified. Obtient la date internationale modifiée longDateTime en C++."
+description: "Aspose::Font::TtfTables::TtfHeadTable::get_Modified méthode. Obtient la date internationale longDateTime modifiée en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/aspose.font.ttftables/ttfheadtable/get_modified/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttftables/ttfheadtable/get_modified/
 ## TtfHeadTable::get_Modified method
 
 
-Obtient longDateTime date internationale de modification.
+Obtient longDateTime modifié, date internationale.
 
 ```cpp
 System::DateTime Aspose::Font::TtfTables::TtfHeadTable::get_Modified() const

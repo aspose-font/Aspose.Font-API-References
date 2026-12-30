@@ -19,7 +19,7 @@ void System::Text::RegularExpressions::Match::AddGroup(const GroupPtr &item)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const GroupPtr\& | Элемент для добавления. |
+| item | const GroupPtr\& | Элемент для добавления. |
 
 ## См. также
 

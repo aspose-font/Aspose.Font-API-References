@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Cache::HttpRequestCachePolicy::get_Level"
+title: "System::Net::Cache::HttpRequestCachePolicy::get_Level طريقة"
 linktitle: "get_Level"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Cache::HttpRequestCachePolicy::get_Level. معلومات RTTI في C++."
+description: "System::Net::Cache::HttpRequestCachePolicy::get_Level طريقة. معلومات RTTI في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net.cache/httprequestcachepolicy/get_level/
@@ -19,11 +19,11 @@ HttpRequestCacheLevel System::Net::Cache::HttpRequestCachePolicy::get_Level() co
 
 ### ReturnValue
 
-القيمة المحددة لـ [HttpRequestCacheLevel](../../httprequestcachelevel/).
+القيمة المحددة [HttpRequestCacheLevel](../../httprequestcachelevel/).
 ## ملاحظات
 
 
-يحصل على القيمة المحددة لـ [HttpRequestCacheLevel](../../httprequestcachelevel/).
+يحصل على القيمة المحددة [HttpRequestCacheLevel](../../httprequestcachelevel/).
 ## انظر أيضًا
 
 * Enum [HttpRequestCacheLevel](../../httprequestcachelevel/)

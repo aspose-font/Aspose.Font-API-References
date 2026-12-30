@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::DSA::CreateFromXmlString"
+title: "System::Security::Cryptography::DSA::CreateFromXmlString طريقة"
 linktitle: "CreateFromXmlString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::DSA::CreateFromXmlString. تنشئ تنفيذًا افتراضيًا لخوارزمية DSA مع معلمات مشفرة بصيغة XML في C++."
+description: "System::Security::Cryptography::DSA::CreateFromXmlString طريقة. ينشئ تنفيذ خوارزمية DSA الافتراضية مع معلمات مشفرة بصيغة XML في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.security.cryptography/dsa/createfromxmlstring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/dsa/createfromxmlstring/
 ## DSA::CreateFromXmlString method
 
 
-ينشئ تنفيذًا افتراضيًا لخوارزمية [DSA](../) مع معلمات مشفرة بصيغة XML.
+ينشئ تنفيذ خوارزمية [DSA](../) الافتراضية مع معلمات مشفرة بصيغة XML.
 
 ```cpp
 static SharedPtr<DSA> System::Security::Cryptography::DSA::CreateFromXmlString(const String &xml_string)
@@ -24,7 +24,6 @@ static SharedPtr<DSA> System::Security::Cryptography::DSA::CreateFromXmlString(c
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [DSA](../)
 * Class [String](../../../system/string/)
 * Class [DSA](../)
 * Namespace [System::Security::Cryptography](../../)

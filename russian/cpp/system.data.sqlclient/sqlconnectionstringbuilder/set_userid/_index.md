@@ -19,7 +19,7 @@ void System::Data::SqlClient::SqlConnectionStringBuilder::set_UserID(const Strin
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Строка идентификатора пользователя. |
+| value | const String\& | Строка идентификатора пользователя. |
 
 ## См. также
 

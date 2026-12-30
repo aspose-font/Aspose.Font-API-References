@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/idictionary/idx_get/
 ## IDictionary::idx_get method
 
 
-Fonction d'accès (getter).
+Fonction d'accès.
 
 ```cpp
 virtual TValue System::Collections::Generic::IDictionary<TKey, TValue>::idx_get(const TKey &key) const =0
@@ -19,7 +19,7 @@ virtual TValue System::Collections::Generic::IDictionary<TKey, TValue>::idx_get(
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| clé | const TKey\& | Clé à rechercher. |
+| key | const TKey\& | Clé à rechercher. |
 
 ### ReturnValue
 

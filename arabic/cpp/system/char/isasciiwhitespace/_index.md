@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Char::IsAsciiWhiteSpace"
+title: "System::Char::IsAsciiWhiteSpace method"
 linktitle: "IsAsciiWhiteSpace"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Char::IsAsciiWhiteSpace. تحدد ما إذا كان الحرف المحدد مصنفًا كحرف مساحة بيضاء ASCII في C++."
+description: "System::Char::IsAsciiWhiteSpace method. يحدد ما إذا كان الحرف المحدد مصنفًا كحرف مساحة بيضاء ASCII في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system/char/isasciiwhitespace/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/char/isasciiwhitespace/
 ## Char::IsAsciiWhiteSpace method
 
 
-يحدد ما إذا كان الحرف المحدد مصنفًا كحرف مسافة بيضاء ASCII.
+يحدد ما إذا كان الحرف المحدد مصنفًا كحرف مسافة أبيض ASCII.
 
 ```cpp
 static constexpr bool System::Char::IsAsciiWhiteSpace(char_t c)

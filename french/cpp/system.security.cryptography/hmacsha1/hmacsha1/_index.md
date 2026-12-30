@@ -19,7 +19,7 @@ System::Security::Cryptography::HMACSHA1::HMACSHA1(const System::ArrayPtr<uint8_
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| clé | const System::ArrayPtr\<uint8_t\>\& | Clé du hachage. |
+| key | const System::ArrayPtr\<uint8_t\>\& | Clé du hachage. |
 
 ## Voir aussi
 

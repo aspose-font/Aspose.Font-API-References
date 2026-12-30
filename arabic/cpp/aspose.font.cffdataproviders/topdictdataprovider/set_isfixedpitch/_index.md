@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_IsFixedPitch طريقة"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_IsFixedPitch method"
 linktitle: "set_IsFixedPitch"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_IsFixedPitch طريقة. يحصل على/يضبط قيمة لحقل isFixedPitch في C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_IsFixedPitch method. يحصل/يضبط القيمة لحقل isFixedPitch في C++."
 type: docs
 weight: 3900
 url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_isfixedpitch/

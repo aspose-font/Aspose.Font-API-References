@@ -19,11 +19,11 @@ System::SharedPtr<Socket> System::Net::Sockets::TcpListener::get_Server()
 
 ### ReturnValue
 
-مقبس الشبكة الأساسي.
+المقبس الشبكي الأساسي.
 ## ملاحظات
 
 
-يعيد مقبس الشبكة الأساسي.
+يرجع المقبس الشبكي الأساسي.
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

@@ -2,7 +2,7 @@
 title: "Метод System::Collections::Generic::KeyValuePair::IsNull"
 linktitle: "IsNull"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::KeyValuePair::IsNull. Всегда возвращает false в C++."
+description: "System::Collections::Generic::KeyValuePair::IsNull метод. Всегда возвращает false в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.collections.generic/keyvaluepair/isnull/

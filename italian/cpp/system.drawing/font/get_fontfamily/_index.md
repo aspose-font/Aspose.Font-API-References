@@ -2,7 +2,7 @@
 title: "System::Drawing::Font::get_FontFamily metodo"
 linktitle: "get_FontFamily"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Font::get_FontFamily metodo. Restituisce la famiglia del carattere rappresentato dall'oggetto corrente in C++."
+description: "System::Drawing::Font::get_FontFamily metodo. Restituisce la famiglia del carattere del carattere rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.drawing/font/get_fontfamily/

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::StringComparer::Compare"
+title: "System::StringComparer::Compare method"
 linktitle: "Compare"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::StringComparer::Compare. Compare deux chaînes en utilisant les paramètres actuels en C++."
+description: "System::StringComparer::Compare method. Compare deux chaînes en utilisant les paramètres actuels en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system/stringcomparer/compare/

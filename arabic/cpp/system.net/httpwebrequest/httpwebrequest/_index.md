@@ -19,7 +19,7 @@ System::Net::HttpWebRequest::HttpWebRequest(System::SharedPtr<Uri> uri)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| uri | System::SharedPtr\<Uri\> | URI الخاص بالمورد. |
+| uri | System::SharedPtr\<Uri\> | معرف URI للمورد. |
 
 ## انظر أيضًا
 

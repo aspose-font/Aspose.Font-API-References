@@ -2,7 +2,7 @@
 title: "System::Text::ICUEncoding::GetBytes méthode"
 linktitle: "GetBytes"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::ICUEncoding::GetBytes méthode. Obtenez les octets résultant du codage d'un tampon de caractères en C++."
+description: "Méthode System::Text::ICUEncoding::GetBytes. Obtenez les octets résultant du codage d'un tampon de caractères en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.text/icuencoding/getbytes/

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Text::UTF8Encoding::Clone"
-linktitle: "Клонировать"
+title: "System::Text::UTF8Encoding::Clone метод"
+linktitle: "Clone"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Text::UTF8Encoding::Clone. Клонирует объект кодировки в C++."
+description: "System::Text::UTF8Encoding::Clone метод. Клонирует объект кодировки в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.text/utf8encoding/clone/
@@ -24,7 +24,6 @@ SharedPtr<Object> System::Text::UTF8Encoding::Clone() override
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [UTF8Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

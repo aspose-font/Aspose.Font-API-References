@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::DeleteRange Methode"
+title: "System::Xml::XPath::XPathNavigator::DeleteRange-Methode"
 linktitle: "DeleteRange"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::DeleteRange Methode. Löscht einen Bereich von Geschwisterknoten vom aktuellen Knoten bis zum angegebenen Knoten in C++."
+description: "System::Xml::XPath::XPathNavigator::DeleteRange-Methode. Löscht einen Bereich von Geschwisterknoten vom aktuellen Knoten bis zum angegebenen Knoten in C++."
 type: docs
 weight: 1000
 url: /de/cpp/system.xml.xpath/xpathnavigator/deleterange/
@@ -19,7 +19,7 @@ virtual void System::Xml::XPath::XPathNavigator::DeleteRange(SharedPtr<XPathNavi
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| lastSiblingToDelete | SharedPtr\<XPathNavigator\> | Ein [XPathNavigator](../) positioniert auf dem letzten Geschwisterknoten im zu löschenden Bereich. |
+| lastSiblingToDelete | SharedPtr\<XPathNavigator\> | Ein [XPathNavigator](../), der auf dem letzten Geschwisterknoten im zu löschenden Bereich positioniert ist. |
 
 ## Siehe auch
 

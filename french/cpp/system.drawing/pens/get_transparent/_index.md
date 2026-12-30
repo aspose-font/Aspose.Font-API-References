@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_Transparent méthode"
-linktitle: "obtenir_Transparent"
+title: "Méthode System::Drawing::Pens::get_Transparent"
+linktitle: "get_Transparent"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Pens::get_Transparent method. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #00FFFFFF en C++."
+description: "Méthode System::Drawing::Pens::get_Transparent. Renvoie un objet Pen d'une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #00FFFFFF en C++."
 type: docs
 weight: 13400
 url: /fr/cpp/system.drawing/pens/get_transparent/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pens/get_transparent/
 ## Pens::get_Transparent method
 
 
-Renvoie un objet [Pen](../../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #00FFFFFF.
+Renvoie un objet [Pen](../../pen/) d'une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #00FFFFFF.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Transparent()

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::Runtime::StringConcat::set_Delimiter Methode"
+title: "System::Xml::Xsl::Runtime::StringConcat::set_Delimiter-Methode"
 linktitle: "set_Delimiter"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Xsl::Runtime::StringConcat::set_Delimiter Methode. Setzt den String, der zusammengefügte Strings in C++ abgrenzt."
+description: "System::Xml::Xsl::Runtime::StringConcat::set_Delimiter-Methode. Legt die Zeichenkette fest, die verkettete Zeichenketten in C++ begrenzt."
 type: docs
 weight: 600
 url: /de/cpp/system.xml.xsl.runtime/stringconcat/set_delimiter/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xsl.runtime/stringconcat/set_delimiter/
 ## StringConcat::set_Delimiter method
 
 
-Setzt den String, der zusammengefügte Strings abgrenzt.
+Setzt die Zeichenkette, die verkettete Zeichenketten begrenzt.
 
 ```cpp
 void System::Xml::Xsl::Runtime::StringConcat::set_Delimiter(const String &value)

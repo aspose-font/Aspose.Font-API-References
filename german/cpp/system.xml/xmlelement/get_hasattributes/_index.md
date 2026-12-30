@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlElement::get_HasAttributes Methode"
+title: "System::Xml::XmlElement::get_HasAttributes‑Methode"
 linktitle: "get_HasAttributes"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlElement::get_HasAttributes Methode. Gibt einen booleschen Wert zurück, der angibt, ob der aktuelle Knoten in C++ Attribute besitzt."
+description: "System::Xml::XmlElement::get_HasAttributes‑Methode. Gibt einen bool‑Wert zurück, der angibt, ob der aktuelle Knoten in C++ Attribute besitzt."
 type: docs
 weight: 200
 url: /de/cpp/system.xml/xmlelement/get_hasattributes/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlelement/get_hasattributes/
 ## XmlElement::get_HasAttributes method
 
 
-Gibt einen **bool** Wert zurück, der angibt, ob der aktuelle Knoten Attribute hat.
+Gibt einen **bool**-Wert zurück, der angibt, ob der aktuelle Knoten Attribute hat.
 
 ```cpp
 virtual bool System::Xml::XmlElement::get_HasAttributes()

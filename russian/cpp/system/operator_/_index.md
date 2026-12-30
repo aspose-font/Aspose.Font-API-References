@@ -1,10 +1,10 @@
 ---
-title: "Метод System::operator*"
+title: "System::operator* метод"
 linktitle: "operator*"
 second_title: "Aspose.Font для C++"
-description: "Метод System::operator*. Возвращает новый экземпляр класса Decimal, представляющий значение, полученное в результате умножения указанного значения и значения, представленного указанным объектом Decimal в C++."
+description: "System::operator* метод. Возвращает новый экземпляр класса Decimal, представляющий значение, полученное в результате умножения указанного значения и значения, представленного указанным объектом Decimal в C++."
 type: docs
-weight: 27500
+weight: 29500
 url: /ru/cpp/system/operator_/
 ---
 ## System::operator* method
@@ -20,7 +20,7 @@ template<typename T,typename _> Decimal System::operator*(const T &x, const Deci
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | x | const T\& | Первый множитель |
-| d | const Decimal\& | Объект [Decimal](../decimal/), представляющий второй множитель |
+| d | const Decimal\& | Объект [Decimal](../decimal/) представляет второй множитель |
 
 ### ReturnValue
 
@@ -32,12 +32,12 @@ template<typename T,typename _> Decimal System::operator*(const T &x, const Deci
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ---
-title: Метод System::operator<
+title: System::operator< метод
 linktitle: operator<
 второй_заголовок: Aspose.Font для C++
 description: 'System::operator< метод. Определяет, меньше ли указанное значение, чем значение, представленное указанным объектом Nullable, применяя operator<() к этим значениям в C++.'
-тип: docs
-weight: 28700
+тип: документы
+weight: 30700
 url: /cpp/system/operator_/
 ---
 ## System::operator<(const T1\&, const Nullable\<T2\>\&) method
@@ -52,8 +52,8 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 
 | Параметр | Описание |
 | --- | --- |
-| T1 | Тип первого сравниваемого значения |
-| T2 | Базовый тип объекта [Nullable](../nullable/), представляющего второе сравниваемое значение |
+| T1 | Тип первого сравниваемого значения. |
+| T2 | Внутренний тип объекта [Nullable](../nullable/), представляющего значение второго сравниваемого |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -127,11 +127,11 @@ bool System::operator<(std::nullptr_t, TimeSpan)
 * Library [Aspose.Font for C++](../../)
 ---
 title: System::operator> метод
-linktitle: operator>
+заголовок ссылки: operator>
 второй_заголовок: Aspose.Font для C++
 description: 'System::operator> метод. Определяет, больше ли указанное значение, чем значение, представленное указанным объектом Nullable, применяя operator>() к этим значениям в C++.'
-тип: docs
-weight: 34200
+тип: документы
+weight: 36200
 url: /cpp/system/operator_/
 ---
 ## System::operator>(const T1\&, const Nullable\<T2\>\&) method
@@ -146,8 +146,8 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 
 | Параметр | Описание |
 | --- | --- |
-| T1 | Тип первого сравниваемого значения |
-| T2 | Базовый тип объекта [Nullable](../nullable/), представляющего второе сравниваемое значение |
+| T1 | Тип первого сравниваемого значения. |
+| T2 | Внутренний тип объекта [Nullable](../nullable/), представляющего значение второго сравниваемого |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |

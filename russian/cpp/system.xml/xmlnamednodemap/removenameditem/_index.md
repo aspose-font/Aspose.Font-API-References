@@ -19,12 +19,12 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNamedNodeMap::RemoveNamedItem(String 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| localName | String | Локальное имя удаляемого узла. |
-| namespaceURI | String | URI пространства имён удаляемого узла. |
+| localName | Строка | Локальное имя удаляемого узла. |
+| namespaceURI | Строка | URI пространства имён удаляемого узла. |
 
 ### ReturnValue
 
-[XmlNode](../../xmlnode/) удалённый или **nullptr**, если совпадающий узел не найден.
+Удалённый [XmlNode](../../xmlnode/) или **nullptr**, если совпадающий узел не найден.
 
 ## См. также
 
@@ -50,7 +50,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNamedNodeMap::RemoveNamedItem(String 
 
 ### ReturnValue
 
-[XmlNode](../../xmlnode/) удалённый из этого [XmlNamedNodeMap](../) или **nullptr**, если совпадающий узел не найден.
+Удалённый [XmlNode](../../xmlnode/) из этого [XmlNamedNodeMap](../) или **nullptr**, если совпадающий узел не найден.
 
 ## См. также
 

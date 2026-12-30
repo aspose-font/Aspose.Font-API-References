@@ -1,8 +1,8 @@
 ---
-title: "System::Char::ToUpper méthode"
-linktitle: "EnMajuscule"
+title: "System::Char::ToUpper method"
+linktitle: "ToUpper"
 second_title: "Aspose.Font pour C++"
-description: "System::Char::ToUpper méthode. Convertit le caractère spécifié en majuscule en C++."
+description: "System::Char::ToUpper method. Convertit le caractère spécifié en majuscule en C++."
 type: docs
 weight: 2400
 url: /fr/cpp/system/char/toupper/
@@ -23,7 +23,7 @@ static char_t System::Char::ToUpper(char_t c)
 
 ### ReturnValue
 
-Le caractère spécifié en majuscules si le caractère spécifié est une lettre minuscule, sinon - le caractère spécifié
+Le caractère spécifié en majuscule si le caractère spécifié est une lettre minuscule, sinon - le caractère spécifié
 
 ## Voir aussi
 
@@ -47,7 +47,7 @@ static char_t System::Char::ToUpper(char_t c, const SharedPtr<Globalization::Cul
 
 ### ReturnValue
 
-Le caractère spécifié en majuscules si le caractère spécifié est une lettre minuscule, sinon - le caractère spécifié
+Le caractère spécifié en majuscule si le caractère spécifié est une lettre minuscule, sinon - le caractère spécifié
 
 ## Voir aussi
 

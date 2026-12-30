@@ -2,7 +2,7 @@
 title: "System::Char::IsDigit Methode"
 linktitle: "IsDigit"
 second_title: "Aspose.Font für C++"
-description: "System::Char::IsDigit Methode. Bestimmt, ob das angegebene Zeichen als Dezimalziffer in C++ klassifiziert wird."
+description: "System::Char::IsDigit Methode. Bestimmt, ob das angegebene Zeichen als Dezimalziffer klassifiziert wird in C++."
 type: docs
 weight: 700
 url: /de/cpp/system/char/isdigit/
@@ -57,7 +57,7 @@ True, wenn das Zeichen am angegebenen Index eine Dezimalziffer ist, sonst - fals
 ## Char::IsDigit(const String\&, const int32_t) method
 
 
-Bestimmt, ob das Zeichen am angegebenen Index im angegebenen String als Dezimalziffer klassifiziert ist.
+Bestimmt, ob das Zeichen am angegebenen Index in der angegebenen Zeichenkette als Dezimalziffer klassifiziert ist.
 
 ```cpp
 static bool System::Char::IsDigit(const String &str, const int32_t idx)

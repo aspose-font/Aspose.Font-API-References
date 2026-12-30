@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ContentDispositionHeaderValue::Parse Methode"
 linktitle: "Parsen"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::Parse Methode. Konvertiert einen übergebenen String in eine Instanz der ContentDispositionHeaderValue‑Klasse in C++."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::Parse Methode. Konvertiert einen übergebenen String in eine Instanz der ContentDispositionHeaderValue-Klasse in C++."
 type: docs
 weight: 2300
 url: /de/cpp/system.net.http.headers/contentdispositionheadervalue/parse/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/contentdispositionheadervalue/parse/
 ## ContentDispositionHeaderValue::Parse method
 
 
-Konvertiert einen übergebenen String in eine Instanz der [ContentDispositionHeaderValue](../) Klasse.
+Konvertiert einen übergebenen String in eine Instanz der [ContentDispositionHeaderValue](../)-Klasse.
 
 ```cpp
 static System::SharedPtr<ContentDispositionHeaderValue> System::Net::Http::Headers::ContentDispositionHeaderValue::Parse(String input)
@@ -23,12 +23,11 @@ static System::SharedPtr<ContentDispositionHeaderValue> System::Net::Http::Heade
 
 ### ReturnValue
 
-Eine Instanz der [ContentDispositionHeaderValue](../) Klasse.
+Eine Instanz der [ContentDispositionHeaderValue](../)-Klasse.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ContentDispositionHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [ContentDispositionHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

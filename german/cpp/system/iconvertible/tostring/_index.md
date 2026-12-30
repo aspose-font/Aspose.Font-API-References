@@ -1,8 +1,8 @@
 ---
-title: "System::IConvertible::ToString Methode"
+title: "System::IConvertible::ToString-Methode"
 linktitle: "ToString"
 second_title: "Aspose.Font für C++"
-description: "System::IConvertible::ToString Methode. Analog zur C# Object.ToString()-Methode. Ermöglicht die Konvertierung benutzerdefinierter Objekte in einen String in C++."
+description: "System::IConvertible::ToString-Methode. Analog zur C#-Methode Object.ToString(). Ermöglicht die Konvertierung benutzerdefinierter Objekte in einen String in C++."
 type: docs
 weight: 1300
 url: /de/cpp/system/iconvertible/tostring/
@@ -10,7 +10,7 @@ url: /de/cpp/system/iconvertible/tostring/
 ## IConvertible::ToString() const method
 
 
-Analogie zur C# [Object.ToString()](../../object/tostring/)-Methode. Ermöglicht die Umwandlung benutzerdefinierter Objekte in einen String.
+Analog zur C# [Object.ToString()](../../object/tostring/)-Methode. Ermöglicht das Konvertieren benutzerdefinierter Objekte in einen String.
 
 ```cpp
 virtual String System::Object::ToString() const
@@ -30,7 +30,7 @@ virtual String System::Object::ToString() const
 ## IConvertible::ToString(System::SharedPtr\<System::IFormatProvider\>) method
 
 
-Konvertiert den Wert dieser Instanz in ein äquivalentes [System::String](../../string/) unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen.
+Konvertiert den Wert dieser Instanz in ein entsprechendes [System::String](../../string/) unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen.
 
 ```cpp
 virtual System::String System::IConvertible::ToString(System::SharedPtr<System::IFormatProvider> provider)=0
@@ -43,7 +43,7 @@ virtual System::String System::IConvertible::ToString(System::SharedPtr<System::
 
 ### ReturnValue
 
-Eine [System::String](../../string/) Instanz, die dem Wert dieser Instanz entspricht.
+Eine [System::String](../../string/)-Instanz, die dem Wert dieser Instanz entspricht.
 
 ## Siehe auch
 

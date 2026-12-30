@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextReader::GetNamespacesInScope méthode"
 linktitle: "GetNamespacesInScope"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlTextReader::GetNamespacesInScope méthode. Retourne une collection qui contient tous les espaces de noms actuellement en portée en C++."
+description: "System::Xml::XmlTextReader::GetNamespacesInScope méthode. Renvoie une collection contenant tous les espaces de noms actuellement en portée en C++."
 type: docs
 weight: 3400
 url: /fr/cpp/system.xml/xmltextreader/getnamespacesinscope/
@@ -19,7 +19,7 @@ SharedPtr<Collections::Generic::IDictionary<String, String>> System::Xml::XmlTex
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| scope | XmlNamespaceScope | Une valeur [XmlNamespaceScope](../../xmlnamespacescope/) qui spécifie le type de nœuds d'espace de noms à retourner. |
+| scope | XmlNamespaceScope | Une valeur [XmlNamespaceScope](../../xmlnamespacescope/) qui spécifie le type de nœuds d'espace de noms à renvoyer. |
 
 ### ReturnValue
 

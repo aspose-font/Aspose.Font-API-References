@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services/soap12/element/faultnode/
 ## FaultNode field
 
 
-التمثيل النصي لاسم العنصر 'Node'.
+التمثيل النصي لاسم العنصر 'Node'
 
 ```cpp
 static const String System::Web::Services::Soap12::Element::FaultNode

@@ -2,7 +2,7 @@
 title: "System::Drawing::Font::get_Strikeout метод"
 linktitle: "get_Strikeout"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Font::get_Strikeout метод. Определяет, применён ли к шрифту, представленного текущим объектом, стиль зачеркивания в C++."
+description: "System::Drawing::Font::get_Strikeout метод. Определяет, применяется ли стиль зачеркивания к шрифту, представленному текущим объектом, в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.drawing/font/get_strikeout/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/font/get_strikeout/
 ## Font::get_Strikeout method
 
 
-Определяет, применён ли стиль зачеркивания к шрифту, представленного текущим объектом.
+Определяет, применён ли к шрифту, представленному текущим объектом, стиль зачеркивания.
 
 ```cpp
 bool System::Drawing::Font::get_Strikeout()

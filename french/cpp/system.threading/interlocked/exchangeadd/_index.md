@@ -2,7 +2,7 @@
 title: "System::Threading::Interlocked::ExchangeAdd méthode"
 linktitle: "ExchangeAdd"
 second_title: "Aspose.Font pour C++"
-description: "System::Threading::Interlocked::ExchangeAdd méthode. Augmente la valeur de façon atomique via la procédure d'échange-add en C++."
+description: "System::Threading::Interlocked::ExchangeAdd méthode. Augmente la valeur de façon atomique via la procédure exchange-add en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.threading/interlocked/exchangeadd/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading/interlocked/exchangeadd/
 ## Interlocked::ExchangeAdd(int32_t\&, int32_t) method
 
 
-Augmente la valeur de façon atomique via la procédure d'échange-add.
+Augmente la valeur de manière atomique via la procédure d'échange-add.
 
 ```cpp
 static int32_t System::Threading::Interlocked::ExchangeAdd(int32_t &location1, int32_t value)
@@ -34,7 +34,7 @@ Valeur de la variable immédiatement après son incrémentation.
 ## Interlocked::ExchangeAdd(int64_t\&, int64_t) method
 
 
-Augmente la valeur de façon atomique via la procédure d'échange-add.
+Augmente la valeur de manière atomique via la procédure d'échange-add.
 
 ```cpp
 static int64_t System::Threading::Interlocked::ExchangeAdd(int64_t &location1, int64_t value)

@@ -19,7 +19,7 @@ SmartPtrMode System::SmartPtr<T>::get_Mode() const
 
 ### ReturnValue
 
-Mode de l’objet pointeur.
+Mode de l'objet pointeur.
 
 ## Voir aussi
 

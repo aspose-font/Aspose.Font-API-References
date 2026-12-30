@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSACryptoServiceProvider::SignHash طريقة"
+title: "طريقة System::Security::Cryptography::RSACryptoServiceProvider::SignHash"
 linktitle: "SignHash"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::SignHash طريقة. يحسب التوقيع للقيمة التجزئة المحددة في C++."
+description: "طريقة System::Security::Cryptography::RSACryptoServiceProvider::SignHash. تحسب التوقيع للقيمة التجزئة المحددة في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.security.cryptography/rsacryptoserviceprovider/signhash/
@@ -19,9 +19,9 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::SignHash(
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الهاش | ByteArrayPtr | قيمة التجزئة. |
+| تجزئة | ByteArrayPtr | قيمة التجزئة. |
 | hash_algorithm | HashAlgorithmName | خوارزمية التجزئة. |
-| padding | SharedPtr\<RSASignaturePadding\> | وضع الحشو. إرجاع توقيع [RSA](../../rsa/) للهاش المحدد. |
+| padding | SharedPtr\<RSASignaturePadding\> | وضع الحشو. إرجاع توقيع [RSA](../../rsa/) للقيمة التجزئة المحددة. |
 
 ## انظر أيضًا
 
@@ -34,7 +34,7 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::SignHash(
 ## RSACryptoServiceProvider::SignHash(const ByteArrayPtr\&, const String\&) method
 
 
-يحسب التوقيع للقيمة المدخلة المحددة. غير مُنفّذ.
+يحسب التوقيع للقيمة المدخلة المحددة. غير مُطبق.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::SignHash(const ByteArrayPtr &rgb_hash, const String &str)
@@ -44,7 +44,7 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::SignHash(
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | rgb_hash | const ByteArrayPtr\& | قيمة التجزئة للبيانات التي سيتم توقيعها. |
-| str | const String\& | معرف خوارزمية التجزئة المستخدمة لإنشاء التجزئة. |
+| str | const String\& | معرّف خوارزمية التجزئة المستخدمة لإنشاء التجزئة. |
 
 ### ReturnValue
 

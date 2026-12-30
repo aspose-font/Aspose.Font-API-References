@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_ResponseNamespace метод"
 linktitle: "get_ResponseNamespace"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_ResponseNamespace метод. Возвращает пространство имён, связанное с SOAP‑ответом в C++."
+description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_ResponseNamespace метод. Получает пространство имён, связанное с SOAP‑ответом в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.web.services.protocols/soapdocumentmethodattribute/get_responsenamespace/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services.protocols/soapdocumentmethodattribute/get_respo
 ## SoapDocumentMethodAttribute::get_ResponseNamespace method
 
 
-Получает пространство имён, связанное с ответом SOAP.
+Получает пространство имён, связанное с SOAP‑ответом.
 
 ```cpp
 String System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_ResponseNamespace()

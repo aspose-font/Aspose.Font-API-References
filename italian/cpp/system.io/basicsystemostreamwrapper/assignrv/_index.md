@@ -1,8 +1,8 @@
 ---
-title: "metodo System::IO::BasicSystemOStreamWrapper::AssignRV"
+title: "System::IO::BasicSystemOStreamWrapper::AssignRV metodo"
 linktitle: "AssignRV"
 second_title: "Aspose.Font per C++"
-description: "metodo System::IO::BasicSystemOStreamWrapper::AssignRV. Utilizzato nel costruttore di spostamento e nell'operatore di assegnazione di spostamento per reimpostare i puntatori e chiamare swap() in C++."
+description: "System::IO::BasicSystemOStreamWrapper::AssignRV metodo. Utilizzato nel costruttore di spostamento e nell'operatore di assegnazione di spostamento per reimpostare i puntatori e chiamare swap() in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.io/basicsystemostreamwrapper/assignrv/
@@ -23,7 +23,6 @@ void System::IO::BasicSystemOStreamWrapper<Elem, Traits>::AssignRV(BasicSystemOS
 
 ## Vedi anche
 
-* Class [BasicSystemOStreamWrapper](../)
 * Class [BasicSystemOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

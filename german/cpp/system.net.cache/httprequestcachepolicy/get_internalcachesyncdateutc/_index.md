@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cache::HttpRequestCachePolicy::get_InternalCacheSyncDateUtc Methode"
+title: "System::Net::Cache::HttpRequestCachePolicy::get_InternalCacheSyncDateUtc method"
 linktitle: "get_InternalCacheSyncDateUtc"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Cache::HttpRequestCachePolicy::get_InternalCacheSyncDateUtc method. Gibt die Zeit im UTC-Format zurück, zu dem im Cache gespeicherte Ressourcen neu validiert werden müssen. Nur für den internen Gebrauch in C++."
+description: "System::Net::Cache::HttpRequestCachePolicy::get_InternalCacheSyncDateUtc method. Gibt den Zeitpunkt im UTC-Format zurück, zu dem im Cache gespeicherte Ressourcen neu validiert werden müssen. Nur für den internen Gebrauch in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.net.cache/httprequestcachepolicy/get_internalcachesyncdateutc/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.cache/httprequestcachepolicy/get_internalcachesyncdateut
 ## HttpRequestCachePolicy::get_InternalCacheSyncDateUtc method
 
 
-Gibt die Zeit im UTC-Format zurück, zu der im Cache gespeicherte Ressourcen neu validiert werden müssen. Nur für den internen Gebrauch.
+Gibt die Zeit im UTC-Format zurück, zu der im Cache gespeicherte Ressourcen erneut validiert werden müssen. Nur für den internen Gebrauch.
 
 ```cpp
 DateTime System::Net::Cache::HttpRequestCachePolicy::get_InternalCacheSyncDateUtc() const
@@ -19,7 +19,7 @@ DateTime System::Net::Cache::HttpRequestCachePolicy::get_InternalCacheSyncDateUt
 
 ### ReturnValue
 
-Die Zeit im UTC-Format, zu dem im Cache gespeicherte Ressourcen neu validiert werden müssen.
+Die Zeit im UTC-Format, zu der Ressourcen, die im Cache gespeichert sind, erneut validiert werden müssen.
 
 ## Siehe auch
 

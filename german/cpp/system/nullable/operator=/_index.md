@@ -2,7 +2,7 @@
 title: "System::Nullable::operator= Methode"
 linktitle: "operator="
 second_title: "Aspose.Font für C++"
-description: "System::Nullable::operator= Methode. Ersetzt den derzeit vom Objekt dargestellten Wert durch den angegebenen in C++."
+description: "System::Nullable::operator= Methode. Ersetzt den aktuell vom Objekt dargestellten Wert durch den angegebenen Wert in C++."
 type: docs
 weight: 1800
 url: /de/cpp/system/nullable/operator=/
@@ -19,7 +19,7 @@ template<typename T1> Nullable<T> & System::Nullable<T>::operator=(const Nullabl
 
 | Parameter | Beschreibung |
 | --- | --- |
-| Der | Typ des neuen Wertes, der vom aktuellen Objekt dargestellt werden soll |
+| Der | Typ des neuen Werts, der vom aktuellen Objekt dargestellt werden soll |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
@@ -31,7 +31,6 @@ Eine Referenz auf das aktuelle Objekt
 
 ## Siehe auch
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -47,7 +46,7 @@ template<typename T1> std::enable_if<!IsNullable<T1>::value &&!std::is_null_poin
 
 | Parameter | Beschreibung |
 | --- | --- |
-| Der | Typ des neuen Wertes, der vom aktuellen Objekt dargestellt werden soll |
+| Der | Typ des neuen Werts, der vom aktuellen Objekt dargestellt werden soll |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
@@ -59,7 +58,6 @@ Eine Referenz auf das aktuelle Objekt
 
 ## Siehe auch
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -75,11 +73,10 @@ template<typename T1,typename> Nullable<T> System::Nullable<T>::operator=(std::n
 
 ### ReturnValue
 
-Ein [Nullable](../) Objekt, das einen Nullwert darstellt.
+Ein [Nullable](../)-Objekt, das einen Nullwert darstellt.
 
 ## Siehe auch
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

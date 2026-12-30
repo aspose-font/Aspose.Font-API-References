@@ -1,9 +1,9 @@
 ---
 title: "FontBBox"
 second_title: "Referencia de API de Aspose.Font para Java"
-description: "Representa el cuadro delimitador de la fuente."
+description: "representa el cuadro delimitador de la fuente."
 type: docs
-weight: 34
+weight: 35
 url: /es/java/com.aspose.font/fontbbox/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public class FontBBox
 ```
 
-Representa el cuadro delimitador de la fuente.
+representa el cuadro delimitador de la fuente.
 ## Métodos
 
 | Método | Descripción |

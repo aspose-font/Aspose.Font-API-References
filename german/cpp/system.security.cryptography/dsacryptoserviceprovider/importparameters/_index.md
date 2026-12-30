@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::DSACryptoServiceProvider::ImportParameters Methode"
+title: "System::Security::Cryptography::DSACryptoServiceProvider::ImportParameters-Methode"
 linktitle: "ImportParameters"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::DSACryptoServiceProvider::ImportParameters Methode. Importiert alle Parameter aus einer Datenstruktur in C++."
+description: "System::Security::Cryptography::DSACryptoServiceProvider::ImportParameters-Methode. Importiert alle Parameter aus der Datenstruktur in C++."
 type: docs
 weight: 1300
 url: /de/cpp/system.security.cryptography/dsacryptoserviceprovider/importparameters/
@@ -19,7 +19,7 @@ void System::Security::Cryptography::DSACryptoServiceProvider::ImportParameters(
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Parameter | DSAParameters | Struktur, aus der Parameter importiert werden. |
+| Parameter | DSAParameters | Struktur zum Importieren von Parametern aus. |
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::CredentialCache::GetCredential"
+title: "System::Net::CredentialCache::GetCredential metodo"
 linktitle: "GetCredential"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::CredentialCache::GetCredential. Restituisce le credenziali per il nome host, la porta e il tipo di autenticazione specificati in C++."
+description: "System::Net::CredentialCache::GetCredential metodo. Restituisce le credenziali per il nome host, la porta e il tipo di autenticazione specificati in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.net/credentialcache/getcredential/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net/credentialcache/getcredential/
 ## CredentialCache::GetCredential(String, int32_t, String) method
 
 
-Restituisce le credenziali per il nome host specificato, la porta e il tipo di autenticazione.
+Restituisce le credenziali per il nome host, la porta e il tipo di autenticazione specificati.
 
 ```cpp
 System::SharedPtr<NetworkCredential> System::Net::CredentialCache::GetCredential(String host, int32_t port, String authenticationType) override

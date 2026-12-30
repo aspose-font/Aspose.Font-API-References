@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::WriteNmToken Methode"
 linktitle: "WriteNmToken"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlTextWriter::WriteNmToken Methode. Gibt den angegebenen Namen aus und stellt sicher, dass er ein gültiges NmToken gemäß den Vorgaben in C++ ist."
+description: "System::Xml::XmlTextWriter::WriteNmToken Methode. Schreibt den angegebenen Namen und stellt sicher, dass er ein gültiges NmToken gemäß  in C++ ist."
 type: docs
 weight: 3200
 url: /de/cpp/system.xml/xmltextwriter/writenmtoken/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmltextwriter/writenmtoken/
 ## XmlTextWriter::WriteNmToken method
 
 
-Schreibt den angegebenen Namen und stellt sicher, dass er ein gültiges **NmToken** gemäß der [W3C XML 1.0-Empfehlung](https://www.w3.org/TR/1998/REC-xml-19980210#NT-Name) ist.
+Gibt den angegebenen Namen aus und stellt sicher, dass er ein gültiges **NmToken** gemäß der [W3C XML 1.0 Empfehlung](https://www.w3.org/TR/1998/REC-xml-19980210#NT-Name) ist.
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteNmToken(const String &name) override

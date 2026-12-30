@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TaiwanLunisolarCalendar::GetLeapMonth метод"
+title: "Метод System::Globalization::TaiwanLunisolarCalendar::GetLeapMonth"
 linktitle: "GetLeapMonth"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::TaiwanLunisolarCalendar::GetLeapMonth метод. Получает високосный месяц для указанного года в C++."
+description: "Метод System::Globalization::TaiwanLunisolarCalendar::GetLeapMonth. Получает високосный месяц для указанного года в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.globalization/taiwanlunisolarcalendar/getleapmonth/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/taiwanlunisolarcalendar/getleapmonth/
 ## TaiwanLunisolarCalendar::GetLeapMonth(int) const method
 
 
-Получает високосный месяц для указанного года.
+Возвращает високосный месяц для указанного года.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
@@ -33,7 +33,7 @@ virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
 ## TaiwanLunisolarCalendar::GetLeapMonth(int, int) const method
 
 
-Получает високосный месяц для указанного года.
+Возвращает високосный месяц для указанного года.
 
 ```cpp
 int System::Globalization::TaiwanLunisolarCalendar::GetLeapMonth(int year, int era) const override

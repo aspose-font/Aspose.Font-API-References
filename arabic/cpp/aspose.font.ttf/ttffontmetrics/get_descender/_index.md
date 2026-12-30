@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttf/ttffontmetrics/get_descender/
 ## TtfFontMetrics::get_Descender method
 
 
-يحصل على قيمة النازل.
+يحصل على قيمة النزول.
 
 ```cpp
 double Aspose::Font::Ttf::TtfFontMetrics::get_Descender() override

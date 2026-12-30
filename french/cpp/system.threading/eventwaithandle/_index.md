@@ -1,10 +1,10 @@
 ---
-title: "Classe System::Threading::EventWaitHandle"
+title: "System::Threading::EventWaitHandle classe"
 linktitle: "EventWaitHandle"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Threading::EventWaitHandle. Événement qui peut être envoyé à un thread en attente. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument en C++."
+description: "System::Threading::EventWaitHandle classe. Événement qui peut être envoyé à un thread en attente. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
 type: docs
-weight: 500
+weight: 700
 url: /fr/cpp/system.threading/eventwaithandle/
 ---
 ## EventWaitHandle class
@@ -21,14 +21,14 @@ class EventWaitHandle : public System::Threading::WaitHandle
 | Méthode | Description |
 | --- | --- |
 | [EventWaitHandle](./eventwaithandle/)(bool, EventResetMode) | Informations RTTI. |
-| virtual [Reset](./reset/)() | Met l'événement à l'état non signalé. |
-| virtual [Set](./set/)() | Met l'événement à l'état signalé. |
+| virtual [Reset](./reset/)() | Met l'événement en état non signalé. |
+| virtual [Set](./set/)() | Met l'événement en état signalé. |
 | [~EventWaitHandle](./~eventwaithandle/)() | Destructeur. |
 ## Champs
 
 | Champ | Description |
 | --- | --- |
-| static [WaitTimeout](../waithandle/waittimeout/) | Valeur spéciale à renvoyer par la fonction, sinon renvoie l’indice de l’objet signalé dans le tableau, si le délai d’attente dépasse et qu’aucun signal n’est reçu. |
+| static [WaitTimeout](../waithandle/waittimeout/) | Valeur spéciale à renvoyer par la fonction sinon renvoie l'index de l'objet signalé dans le tableau, si le délai d'attente dépasse et rien ne signale. |
 ## Voir aussi
 
 * Class [WaitHandle](../waithandle/)

@@ -27,11 +27,11 @@ Le nom qualifié du nœud actuel. Par exemple, **Name** est **bk:book** pour l'�
 Le nom retourné dépend de la valeur [XmlTextReader::get_NodeType](../get_nodetype/) du nœud. Les types de nœuds suivants retournent les valeurs indiquées. Tous les autres types de nœuds retournent une chaîne vide. |||
 |-|-|
 | Type de nœud | Nom |
-| Attribut | Le nom de l'attribut. |
-| Type de document | Le nom du type de document. |
-| Élément | Le nom de la balise. |
-| Référence d'entité | Le nom de l'entité référencée. |
-| Instruction de traitement | La cible de l'instruction de traitement. |
+| Attribute | Le nom de l'attribut. |
+| DocumentType | Le nom du type de document. |
+| Element | Le nom de la balise. |
+| EntityReference | Le nom de l'entité référencée. |
+| ProcessingInstruction | La cible de l'instruction de traitement. |
 | XmlDeclaration | La chaîne littérale xml. |
 
 ## Voir aussi

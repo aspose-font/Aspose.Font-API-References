@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.cff/cfffont/set_fontfamily/
 ## CffFont::set_FontFamily method
 
 
-يحصل على عائلة [Font](../../../aspose.font/font/) . لم يتم تنفيذ محدد عائلة [Font](../../../aspose.font/font/) بعد.
+يحصل على عائلة [Font](../../../aspose.font/font/). لم يتم تنفيذ محدد عائلة [Font](../../../aspose.font/font/) بعد.
 
 ```cpp
 void Aspose::Font::Cff::CffFont::set_FontFamily(System::String value) override

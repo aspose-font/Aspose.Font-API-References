@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_MediumSpringGreen Methode"
 linktitle: "get_MediumSpringGreen"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Color::get_MediumSpringGreen Methode. Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Schreibweise #FF00FA9A in C++ ist."
+description: "System::Drawing::Color::get_MediumSpringGreen Methode. Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Notation #FF00FA9A in C++ ist."
 type: docs
 weight: 10900
 url: /de/cpp/system.drawing/color/get_mediumspringgreen/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_MediumSpringGreen()
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

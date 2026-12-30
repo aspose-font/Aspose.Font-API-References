@@ -1,16 +1,16 @@
 ---
-title: "Метод System::operator/"
+title: "Метод System::operator/."
 linktitle: "operator/"
 second_title: "Aspose.Font для C++"
-description: "Метод System::operator/. Возвращает новый экземпляр класса Decimal, который представляет значение, являющееся результатом деления указанного значения и значения, представленного указанным объектом Decimal в C++."
+description: "Метод System::operator/. Возвращает новый экземпляр класса Decimal, представляющий значение, которое является результатом деления указанного значения и значения, представленного указанным объектом Decimal в C++."
 type: docs
-weight: 28600
+weight: 30600
 url: /ru/cpp/system/operator/
 ---
 ## System::operator/ method
 
 
-Возвращает новый экземпляр класса [Decimal](../decimal/), который представляет значение, являющееся результатом деления указанного значения и значения, представленного указанным объектом [Decimal](../decimal/).
+Возвращает новый экземпляр класса [Decimal](../decimal/), представляющий значение, которое является результатом деления указанного значения и значения, представленного указанным объектом [Decimal](../decimal/).
 
 ```cpp
 template<typename T,typename _> Decimal System::operator/(const T &x, const Decimal &d)
@@ -24,7 +24,7 @@ template<typename T,typename _> Decimal System::operator/(const T &x, const Deci
 
 ### ReturnValue
 
-Новый экземпляр класса [Decimal](../decimal/), который представляет значение, являющееся результатом деления **x** на значение, представленное **d**.
+Новый экземпляр класса [Decimal](../decimal/), представляющий значение, которое является результатом деления **x** на значение, представленное **d**.
 
 ## См. также
 

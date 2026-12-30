@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfMaxpTable::get_TableVersion метод"
+title: "Метод Aspose::Font::TtfTables::TtfMaxpTable::get_TableVersion"
 linktitle: "get_TableVersion"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfMaxpTable::get_TableVersion метод. Получает версию формата. Используйте свойства MajorNumber и MinorNUmber объекта Version16Dot16 в hexademical нотации для определения версии, используемой в C++."
+description: "Метод Aspose::Font::TtfTables::TtfMaxpTable::get_TableVersion. Возвращает версию формата. Используйте свойства MajorNumber и MinorNUmber объекта Version16Dot16 в шестнадцатеричной нотации для определения используемой версии в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/aspose.font.ttftables/ttfmaxptable/get_tableversion/

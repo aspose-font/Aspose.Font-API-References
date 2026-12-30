@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.glyphs/glyphidlist/
 ## GlyphIdList class
 
 
-Représente la liste des identifiants de glyphes.
+Représente la liste des identifiants de glyphe.
 
 ```cpp
 class GlyphIdList : public System::Collections::Generic::List<System::SharedPtr<GlyphId>>
@@ -21,8 +21,8 @@ class GlyphIdList : public System::Collections::Generic::List<System::SharedPtr<
 | Méthode | Description |
 | --- | --- |
 | [Add](./add/)(const System::SharedPtr\<GlyphId\>\&) override | Ajoute l'identifiant du glyphe à la liste. |
-| [Clear](./clear/)() override | Vide la liste. |
-| [Contains](./contains/)(const System::SharedPtr\<GlyphId\>\&) const override | Renvoie vrai si l'identifiant du glyphe est dans la liste. |
+| [Clear](./clear/)() override | Efface la liste. |
+| [Contains](./contains/)(const System::SharedPtr\<GlyphId\>\&) const override | Renvoie true si l'identifiant du glyphe est dans la liste. |
 | [idx_get](./idx_get/)(int32_t) const override | Renvoie l'identifiant du glyphe par l'index. |
 | [Remove](./remove/)(const System::SharedPtr\<GlyphId\>\&) override | Supprime l'identifiant du glyphe de la liste. |
 | [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | Définir le n-ième argument de modèle comme un pointeur faible (plutôt que partagé). Permet de basculer les pointeurs dans les conteneurs en mode faible. |

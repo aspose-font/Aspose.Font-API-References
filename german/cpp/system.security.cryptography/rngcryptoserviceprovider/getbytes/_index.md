@@ -19,7 +19,7 @@ void System::Security::Cryptography::RNGCryptoServiceProvider::GetBytes(ArrayPtr
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Bytes | ArrayPtr\<uint8_t\> | Byte-Array zum Füllen. |
+| Bytes | ArrayPtr\<uint8_t\> | Byte-Array zum Befüllen. |
 
 ## Siehe auch
 
@@ -39,7 +39,7 @@ void System::Security::Cryptography::RNGCryptoServiceProvider::GetBytes(System::
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Bytes | System::Details::ArrayView\<uint8_t\> | Byte-Array-Ansicht zum Füllen. |
+| Bytes | System::Details::ArrayView\<uint8_t\> | Byte-Array-Ansicht zum Befüllen. |
 
 ## Siehe auch
 

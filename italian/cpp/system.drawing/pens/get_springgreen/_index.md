@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_SpringGreen metodo"
+title: "Metodo System::Drawing::Pens::get_SpringGreen"
 linktitle: "get_SpringGreen"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pens::get_SpringGreen metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF00FF7F in C++."
+description: "Metodo System::Drawing::Pens::get_SpringGreen. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF00FF7F in C++."
 type: docs
 weight: 12800
 url: /it/cpp/system.drawing/pens/get_springgreen/

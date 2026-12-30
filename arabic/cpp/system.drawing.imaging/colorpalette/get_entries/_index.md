@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ColorPalette::get_Entries طريقة"
+title: "طريقة System::Drawing::Imaging::ColorPalette::get_Entries"
 linktitle: "get_Entries"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::ColorPalette::get_Entries طريقة. تُرجع مصفوفة من كائنات Color التي يمثلها الكائن الحالي في C++."
+description: "طريقة System::Drawing::Imaging::ColorPalette::get_Entries. تُرجع مصفوفة من كائنات Color التي يمثلها الكائن الحالي في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing.imaging/colorpalette/get_entries/

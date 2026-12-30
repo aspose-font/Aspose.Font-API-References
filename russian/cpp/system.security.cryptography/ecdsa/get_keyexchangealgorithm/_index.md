@@ -23,7 +23,7 @@ String System::Security::Cryptography::ECDsa::get_KeyExchangeAlgorithm() overrid
 ## Примечания
 
 
-Получает алгоритм обмена ключами для использования.
+Получает используемый алгоритм обмена ключами.
 ## См. также
 
 * Class [String](../../../system/string/)

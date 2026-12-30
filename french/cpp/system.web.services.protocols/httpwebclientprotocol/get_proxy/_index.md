@@ -1,6 +1,6 @@
 ---
 title: "System::Web::Services::Protocols::HttpWebClientProtocol::get_Proxy méthode"
-linktitle: "obtenir_Proxy"
+linktitle: "get_Proxy"
 second_title: "Aspose.Font pour C++"
 description: "System::Web::Services::Protocols::HttpWebClientProtocol::get_Proxy méthode. Obtient les informations du proxy en C++."
 type: docs

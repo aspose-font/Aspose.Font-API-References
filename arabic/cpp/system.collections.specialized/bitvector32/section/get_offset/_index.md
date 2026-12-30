@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::BitVector32::Section::get_Offset طريقة"
+title: "طريقة System::Collections::Specialized::BitVector32::Section::get_Offset"
 linktitle: "get_Offset"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Specialized::BitVector32::Section::get_Offset طريقة. يحصل على الإزاحة لهذا القسم من بداية BitVector32 في C++."
+description: "طريقة System::Collections::Specialized::BitVector32::Section::get_Offset. يحصل على الإزاحة لهذا القسم من بداية BitVector32 في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.collections.specialized/bitvector32/section/get_offset/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.specialized/bitvector32/section/get_offset/
 ## Section::get_Offset method
 
 
-يحصل على الإزاحة لهذا القسم من بداية [BitVector32](../../).
+يحصل على إزاحة هذا القسم من بداية [BitVector32](../../).
 
 ```cpp
 int16_t System::Collections::Specialized::BitVector32::Section::get_Offset()

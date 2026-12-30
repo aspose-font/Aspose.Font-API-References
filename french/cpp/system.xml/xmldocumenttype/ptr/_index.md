@@ -1,8 +1,8 @@
 ---
-title: "Typedef System::Xml::XmlDocumentType::Ptr"
+title: "System::Xml::XmlDocumentType::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font pour C++"
-description: "Typedef System::Xml::XmlDocumentType::Ptr. Un alias pour un pointeur partagé vers une instance de cette classe en C++."
+description: "System::Xml::XmlDocumentType::Ptr typedef. Un alias pour un pointeur partagé vers une instance de cette classe en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.xml/xmldocumenttype/ptr/
@@ -13,7 +13,7 @@ url: /fr/cpp/system.xml/xmldocumenttype/ptr/
 Un alias pour un pointeur partagé vers une instance de cette classe.
 
 ```cpp
-using System::Xml::XmlDocumentType::Ptr =  SharedPtr<XmlDocumentType>
+using System::Xml::XmlDocumentType::Ptr = SharedPtr<XmlDocumentType>
 ```
 
 ## Voir aussi

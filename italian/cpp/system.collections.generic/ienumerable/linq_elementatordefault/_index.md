@@ -4,7 +4,7 @@ linktitle: "LINQ_ElementAtOrDefault"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::Generic::IEnumerable::LINQ_ElementAtOrDefault metodo. Restituisce l'elemento a un indice specificato in una sequenza in C++."
 type: docs
-weight: 1400
+weight: 1600
 url: /it/cpp/system.collections.generic/ienumerable/linq_elementatordefault/
 ---
 ## IEnumerable::LINQ_ElementAtOrDefault method
@@ -19,7 +19,7 @@ T System::Collections::Generic::IEnumerable<T>::LINQ_ElementAtOrDefault(int inde
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice per ottenere l'elemento. |
+| index | int | [Index](../../../system/index/) per ottenere l'elemento a. |
 
 ### ReturnValue
 

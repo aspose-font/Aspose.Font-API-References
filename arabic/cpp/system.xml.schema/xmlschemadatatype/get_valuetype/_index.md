@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::Schema::XmlSchemaDatatype::get_ValueType"
 linktitle: "get_ValueType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaDatatype::get_ValueType. عند تجاوزها في فئة مشتقة، تُحصل على نوع العنصر في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaDatatype::get_ValueType. عند تجاوزها في فئة مشتقة، تحصل على نوع العنصر في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.schema/xmlschemadatatype/get_valuetype/

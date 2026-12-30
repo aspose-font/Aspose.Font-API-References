@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Concurrent::ConcurrentDictionary::Clear"
-linktitle: "Clear"
+title: "System::Collections::Concurrent::ConcurrentDictionary::Clear method"
+linktitle: "Очистить"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Concurrent::ConcurrentDictionary::Clear. Удаляет все элементы в контейнере в C++."
+description: "System::Collections::Concurrent::ConcurrentDictionary::Clear method. Удаляет все элементы в контейнере в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.collections.concurrent/concurrentdictionary/clear/

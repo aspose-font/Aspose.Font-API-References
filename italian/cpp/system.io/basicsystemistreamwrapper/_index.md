@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSystemIStreamWrapper classe"
+title: "System::IO::BasicSystemIStreamWrapper class"
 linktitle: "BasicSystemIStreamWrapper"
 second_title: "Aspose.Font per C++"
-description: "System::IO::BasicSystemIStreamWrapper classe. Rappresenta un wrapper simile a std::istream che utilizza BasicSystemIOStreamBuf come buffer interno in C++."
+description: "System::IO::BasicSystemIStreamWrapper class. Rappresenta un wrapper simile a std::istream che utilizza BasicSystemIOStreamBuf come buffer interno in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.io/basicsystemistreamwrapper/
@@ -20,16 +20,16 @@ template<typename Elem,typename Traits>class BasicSystemIStreamWrapper : public 
 
 | Metodo | Descrizione |
 | --- | --- |
-| [AssignRV](./assignrv/)(BasicSystemIStreamWrapper\&&) | Usato nel costruttore di spostamento e nell'operatore di assegnazione di spostamento per reimpostare i puntatori e chiamare [swap()](./swap/). |
+| [AssignRV](./assignrv/)(BasicSystemIStreamWrapper\&&) | Utilizzato nel costruttore di spostamento e nell'operatore di assegnazione di spostamento per reimpostare i puntatori e chiamare [swap()](./swap/). |
 | [BasicSystemIStreamWrapper](./basicsystemistreamwrapper/)(SharedPtr\<Stream\>, SystemIOStreamWrappingMode) | Costruisce una nuova istanza di [BasicSystemIStreamWrapper](./). |
 | [BasicSystemIStreamWrapper](./basicsystemistreamwrapper/)(const BasicSystemIStreamWrapper\&) | Costruttore di copia. Eliminato. |
 | [BasicSystemIStreamWrapper](./basicsystemistreamwrapper/)(BasicSystemIStreamWrapper\&&) | Costruttore di spostamento. |
 | [operator=](./operator=/)(const BasicSystemIStreamWrapper\&) | Operatore di assegnazione di copia. Eliminato. |
 | [operator=](./operator=/)(BasicSystemIStreamWrapper\&&) | Operatore di assegnazione di spostamento. |
-| [swap](./swap/)(BasicSystemIStreamWrapper\&) | Chiamata per scambiare *this e **right**, se non sono uguali. |
+| [swap](./swap/)(BasicSystemIStreamWrapper\&) | Chiamata a swap *this e **right**, se non sono uguali. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [char_type](./char_type/) |  |
 | [Mybase](./mybase/) |  |

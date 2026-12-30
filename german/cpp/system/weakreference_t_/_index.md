@@ -4,7 +4,7 @@ linktitle: "WeakReference< T >"
 second_title: "Aspose.Font für C++"
 description: "System::WeakReference< T > Klasse. Stellt eine schwache Referenz dar, die ein Objekt referenziert, während das Objekt in C++ weiterhin gelöscht werden kann."
 type: docs
-weight: 7700
+weight: 8600
 url: /de/cpp/system/weakreference_t_/
 ---
 ## WeakReference< T > class
@@ -24,13 +24,13 @@ template<typename T>class WeakReference< T > : public System::Object
 
 | Methode | Beschreibung |
 | --- | --- |
-| [operator!=](./operator!=/)(std::nullptr_t) const | Prüft, ob das referenzierte Objekt nicht null ist. |
+| [operator!=](./operator!=/)(std::nullptr_t) const | Überprüft, ob das referenzierte Objekt nicht null ist. |
 | [operator!=](./operator!=/)(const WeakReference\<T\>\&) const | Vergleicht das referenzierte Objekt mit einer anderen Instanz der Klasse [WeakReference](../weakreference/). |
-| [operator==](./operator==/)(std::nullptr_t) const | Prüft, ob das referenzierte Objekt null ist. |
+| [operator==](./operator==/)(std::nullptr_t) const | Überprüft, ob das referenzierte Objekt null ist. |
 | [operator==](./operator==/)(const WeakReference\<T\>\&) const | Vergleicht das referenzierte Objekt mit einer anderen Instanz der Klasse [WeakReference](../weakreference/). |
 | [reset](./reset/)() |  |
-| [SetTarget](./settarget/)(const SmartPtr\<T\>\&) | Setzt das Objekt (das Ziel), das vom aktuellen [WeakReference](../weakreference/) Objekt referenziert wird. |
-| [TryGetTarget](./trygettarget/)(const SmartPtr\<T\>\&) const | Gibt das Objekt (das Ziel) zurück, das vom aktuellen [WeakReference](../weakreference/) Objekt referenziert wird. |
+| [SetTarget](./settarget/)(const SmartPtr\<T\>\&) | Setzt das vom aktuellen [WeakReference](../weakreference/) Objekt referenzierte Objekt (das Ziel). |
+| [TryGetTarget](./trygettarget/)(SmartPtr\<T\>\&) const | Gibt das vom aktuellen [WeakReference](../weakreference/) Objekt referenzierte Objekt (das Ziel) zurück. |
 | [WeakReference](./weakreference/)() | Standardkonstruktor. |
 | [WeakReference](./weakreference/)(std::nullptr_t) | Konstruktor von nullptr. |
 | [WeakReference](./weakreference/)(const SmartPtr\<T\>\&) | Initialisiert eine neue Instanz der [WeakReference](../weakreference/) Klasse, die das angegebene Objekt referenziert. |

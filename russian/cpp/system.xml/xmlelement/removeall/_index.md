@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlElement::RemoveAll метод"
+title: "System::Xml::XmlElement::RemoveAll method"
 linktitle: "RemoveAll"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlElement::RemoveAll метод. Удаляет все указанные атрибуты и дочерние элементы текущего узла. Атрибуты по умолчанию не удаляются в C++."
+description: "System::Xml::XmlElement::RemoveAll method. Удаляет все указанные атрибуты и дочерние элементы текущего узла. Атрибуты по умолчанию не удаляются в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.xml/xmlelement/removeall/

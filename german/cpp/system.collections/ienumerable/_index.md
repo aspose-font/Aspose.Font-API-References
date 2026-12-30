@@ -4,7 +4,7 @@ linktitle: "IEnumerable"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::IEnumerable Klasse. IEnumerable ist die Basisschnittstelle für alle nicht-generischen Sammlungen, die in C++ enumerierbar sind."
 type: docs
-weight: 500
+weight: 600
 url: /de/cpp/system.collections/ienumerable/
 ---
 ## IEnumerable class

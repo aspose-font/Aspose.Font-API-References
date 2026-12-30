@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::RectangleF::Equals metodo"
-linktitle: "Uguali"
+title: "Metodo System::Drawing::RectangleF::Equals"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::RectangleF::Equals metodo. Determina se i rettangoli rappresentati dall'oggetto corrente e da quello specificato sono identici in C++."
+description: "Metodo System::Drawing::RectangleF::Equals. Determina se i rettangoli rappresentati dall'oggetto corrente e da quello specificato sono identici in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.drawing/rectanglef/equals/
@@ -27,7 +27,6 @@ Vero se i rettangoli rappresentati dall'oggetto corrente e da quello specificato
 
 ## Vedi anche
 
-* Class [RectangleF](../)
 * Class [RectangleF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

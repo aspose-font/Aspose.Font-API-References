@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpRequestMessage::get_Method metodo"
 linktitle: "get_Method"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::HttpRequestMessage::get_Method method. Ottiene il metodo di richiesta HTTP in C++."
+description: "System::Net::Http::HttpRequestMessage::get_Method metodo. Ottiene il metodo della richiesta HTTP in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.net.http/httprequestmessage/get_method/
@@ -19,7 +19,7 @@ System::SharedPtr<HttpMethod> System::Net::Http::HttpRequestMessage::get_Method(
 
 ### ReturnValue
 
-Il metodo di richiesta HTTP.
+Il metodo della richiesta HTTP.
 
 ## Vedi anche
 

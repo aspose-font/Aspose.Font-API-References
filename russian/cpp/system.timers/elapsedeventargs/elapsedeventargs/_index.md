@@ -1,8 +1,8 @@
 ---
-title: "System::Timers::ElapsedEventArgs::ElapsedEventArgs конструктор"
+title: "System::Timers::ElapsedEventArgs::ElapsedEventArgs constructor"
 linktitle: "ElapsedEventArgs"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Timers::ElapsedEventArgs::ElapsedEventArgs. Информация RTTI в C++."
+description: "System::Timers::ElapsedEventArgs::ElapsedEventArgs constructor. Информация RTTI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.timers/elapsedeventargs/elapsedeventargs/
@@ -19,8 +19,8 @@ System::Timers::ElapsedEventArgs::ElapsedEventArgs(int32_t low, int32_t high)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| низкий | int32_t | Нижняя часть времени сигнала в формате файлового времени. |
-| высокий | int32_t | Верхняя часть времени сигнала в формате файлового времени. |
+| низкий | int32_t | Нижняя часть времени сигнала в формате file time. |
+| высокий | int32_t | Верхняя часть времени сигнала в формате file time. |
 ## Примечания
 
 

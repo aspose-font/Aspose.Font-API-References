@@ -19,7 +19,7 @@ System::String System::Collections::Specialized::StringCollection::idx_get(int i
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Индекс, из которого получить строку. |
+| index | int | [Index](../../../system/index/) для получения строки из. |
 
 ### ReturnValue
 

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaExternal::set_Id Methode"
 linktitle: "set_Id"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaExternal::set_Id Methode. Setzt die Zeichenketten-ID in C++."
+description: "System::Xml::Schema::XmlSchemaExternal::set_Id Methode. Legt die Zeichenketten‑ID in C++ fest."
 type: docs
 weight: 600
 url: /de/cpp/system.xml.schema/xmlschemaexternal/set_id/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaexternal/set_id/
 ## XmlSchemaExternal::set_Id method
 
 
-Setzt die Zeichenketten-ID.
+Setzt die String-ID.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaExternal::set_Id(const String &value)

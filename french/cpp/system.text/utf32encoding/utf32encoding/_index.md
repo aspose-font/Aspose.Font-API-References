@@ -1,8 +1,8 @@
 ---
-title: "System::Text::UTF32Encoding::UTF32Encoding constructeur"
+title: "Constructeur System::Text::UTF32Encoding::UTF32Encoding"
 linktitle: "UTF32Encoding"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::UTF32Encoding::UTF32Encoding constructeur. Constructeur en C++."
+description: "Constructeur System::Text::UTF32Encoding::UTF32Encoding. Constructeur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.text/utf32encoding/utf32encoding/
@@ -33,7 +33,7 @@ System::Text::UTF32Encoding::UTF32Encoding(bool big_endian, bool byte_order_mark
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| big_endian | bool | Indique si le jeu de caractères est en big endian par opposition au little endian. |
+| big_endian | bool | Indique si le jeu de caractères est big endian par opposition à little endian. |
 | byte_order_mark | bool | Indique s'il faut insérer le BOM. |
 
 ## Voir aussi
@@ -53,7 +53,7 @@ System::Text::UTF32Encoding::UTF32Encoding(bool big_endian, bool byte_order_mark
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| big_endian | bool | Indique si le jeu de caractères est en big endian par opposition au little endian. |
+| big_endian | bool | Indique si le jeu de caractères est big endian par opposition à little endian. |
 | byte_order_mark | bool | Indique s'il faut insérer le BOM. |
 | throw_on_invalid_characters | bool | Indique s'il faut lever une exception sur les octets invalides au lieu de les remplacer. |
 

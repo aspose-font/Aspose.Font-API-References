@@ -3,7 +3,7 @@ title: "GlyphStringId"
 second_title: "Aspose.Font för Java API-referens"
 description: "Representerar strängglyfid."
 type: docs
-weight: 54
+weight: 56
 url: /sv/java/com.aspose.font/glyphstringid/
 ---
 **Inheritance:**
@@ -34,7 +34,7 @@ Representerar strängglyfid.
 | [setValue(String value)](#setValue-java.lang.String-) | Sätter strängvärde. |
 | [toGlyphStringId()](#toGlyphStringId--) | Kasta GlyphId till GlyphStringId |
 | [toGlyphUInt32Id()](#toGlyphUInt32Id--) | Virtuell kastning till GlyphUInt32Id. |
-| [toString()](#toString--) | Returnerar strängvärde för glyph-id:t. |
+| [toString()](#toString--) | Returnerar strängvärdet för glyph-id:t. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
 | [wait(long arg0, int arg1)](#wait-long-int-) |  |
@@ -49,7 +49,7 @@ Initierar nytt  GlyphStringID  objekt.
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| värde | java.lang.String | Glyfidentifierare. |
+| värde | java.lang.String | Glyfid‑identifierare. |
 
 ### equals(Object obj) {#equals-java.lang.Object-}
 ```
@@ -133,8 +133,8 @@ Returnerar sant om två glyph-id:n är lika.
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| obj1 | [GlyphId](../../com.aspose.font/glyphid) | Första glyph-identifierare att jämföra. |
-| obj2 | java.lang.Object | Andra glyph-identifierare att jämföra. |
+| obj1 | [GlyphId](../../com.aspose.font/glyphid) | Första glyph-identifieraren att jämföra. |
+| obj2 | java.lang.Object | Andra glyph-identifieraren att jämföra. |
 
 **Returns:**
 boolean - Jämförelseresultat.
@@ -149,8 +149,8 @@ Returnerar sant om två glyph-id:n inte är lika.
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| obj1 | [GlyphId](../../com.aspose.font/glyphid) | Första glyph-identifierare att jämföra. |
-| obj2 | java.lang.Object | Andra glyph-identifierare att jämföra. |
+| obj1 | [GlyphId](../../com.aspose.font/glyphid) | Första glyph-identifieraren att jämföra. |
+| obj2 | java.lang.Object | Andra glyph-identifieraren att jämföra. |
 
 **Returns:**
 boolean - Jämförelseresultat.
@@ -183,7 +183,7 @@ public GlyphUInt32Id toGlyphUInt32Id()
 ```
 
 
-Virtuell kastning till GlyphUInt32Id. GlyphUInt32Id åsidosätter för att returnera en instans.
+Virtuell kastning till GlyphUInt32Id. GlyphUInt32Id åsidosätter för att returnera instans.
 
 **Returns:**
 [GlyphUInt32Id](../../com.aspose.font/glyphuint32id) - null
@@ -193,7 +193,7 @@ public String toString()
 ```
 
 
-Returnerar strängvärde för glyph-id:t.
+Returnerar strängvärdet för glyph-id:t.
 
 **Returns:**
 java.lang.String - Glyph-identifierare.

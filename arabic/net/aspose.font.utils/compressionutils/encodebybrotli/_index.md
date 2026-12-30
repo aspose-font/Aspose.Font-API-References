@@ -1,7 +1,7 @@
 ---
 title: "CompressionUtils.EncodeByBrotli"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة CompressionUtils. تقوم بضغط مصفوفة البايت المعطاة باستخدام خوارزمية Brotli"
+description: "طريقة CompressionUtils. تضغط مصفوفة البايتات المعطاة باستخدام خوارزمية Brotli"
 type: docs
 weight: 30
 url: /ar/net/aspose.font.utils/compressionutils/encodebybrotli/
@@ -16,13 +16,13 @@ public static byte[] EncodeByBrotli(byte[] buff)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buff | Byte[] | المخزن المؤقت للمدخلات للضغط. |
+| buff | Byte[] | المخزن المؤقت المدخل للضغط. |
 
 ### قيمة الإرجاع
 
-مصفوفة البايت المضغوطة.
+مصفوفة البايتات المضغوطة.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [CompressionUtils](../)
 * namespace [Aspose.Font.Utils](../../../aspose.font.utils/)

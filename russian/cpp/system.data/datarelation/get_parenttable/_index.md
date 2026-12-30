@@ -2,7 +2,7 @@
 title: "System::Data::DataRelation::get_ParentTable метод"
 linktitle: "get_ParentTable"
 second_title: "Aspose.Font для C++"
-description: "System::Data::DataRelation::get_ParentTable метод. RTTI информация в C++."
+description: "System::Data::DataRelation::get_ParentTable метод. Информация RTTI в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.data/datarelation/get_parenttable/
@@ -19,7 +19,7 @@ System::SharedPtr<System::Data::DataTable> System::Data::DataRelation::get_Paren
 
 ### ReturnValue
 
-Объект Table.
+Объект таблицы.
 ## Примечания
 
 

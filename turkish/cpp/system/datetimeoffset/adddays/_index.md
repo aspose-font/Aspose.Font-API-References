@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::AddDays yöntemi"
+title: "System::DateTimeOffset::AddDays metodu"
 linktitle: "AddDays"
-second_title: "Aspose.Font için C++"
-description: "System::DateTimeOffset::AddDays yöntemi. Belirtilen sayıda günü C++'ta DateTimeOffset nesnesine ekler."
+second_title: "Aspose.Font C++ için"
+description: "System::DateTimeOffset::AddDays metodu. C++'ta DateTimeOffset nesnesine belirtilen sayıda gün ekler."
 type: docs
 weight: 300
 url: /tr/cpp/system/datetimeoffset/adddays/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/datetimeoffset/adddays/
 ## DateTimeOffset::AddDays method
 
 
-Belirtilen sayıda günü [DateTimeOffset](../) nesnesine ekler.
+[DateTimeOffset](../) nesnesine belirtilen sayıda gün ekler.
 
 ```cpp
 DateTimeOffset System::DateTimeOffset::AddDays(double days) const
@@ -19,7 +19,7 @@ DateTimeOffset System::DateTimeOffset::AddDays(double days) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| günler | double | Pozitif veya negatif gün sayısı. |
+| gün | double | Pozitif veya negatif gün sayısı. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ DateTimeOffset System::DateTimeOffset::AddDays(double days) const
 
 ## Ayrıca Bakınız
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

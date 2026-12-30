@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.glyphs/glyph/get_glyphbbox/
 ## Glyph::get_GlyphBBox method
 
 
-Obtient la boîte englobante du glyphe.
+Obtient le BBox du glyphe.
 
 ```cpp
 System::SharedPtr<FontBBox> Aspose::Font::Glyphs::Glyph::get_GlyphBBox()

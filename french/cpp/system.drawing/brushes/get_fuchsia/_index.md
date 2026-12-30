@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_Fuchsia méthode"
-linktitle: "obtenir_Fuchsia"
+title: "Méthode System::Drawing::Brushes::get_Fuchsia"
+linktitle: "get_Fuchsia"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Brushes::get_Fuchsia méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFFF00FF en C++."
+description: "Méthode System::Drawing::Brushes::get_Fuchsia. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFFF00FF en C++."
 type: docs
 weight: 4600
 url: /fr/cpp/system.drawing/brushes/get_fuchsia/

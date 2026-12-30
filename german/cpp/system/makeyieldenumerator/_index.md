@@ -1,10 +1,10 @@
 ---
-title: "System::MakeYieldEnumerator Methode"
-linktitle: "MakeYieldEnumerator"
+title: "System::MakeYieldEnumerator-Methode"
+linktitle: "ErstelleYieldEnumerator"
 second_title: "Aspose.Font für C++"
-description: "System::MakeYieldEnumerator Methode. Erstellt einen IEnumerator aus einer Yield-Funktion in C++."
+description: "System::MakeYieldEnumerator-Methode. Erstellt einen IEnumerator aus einer Yield-Funktion in C++."
 type: docs
-weight: 25500
+weight: 27500
 url: /de/cpp/system/makeyieldenumerator/
 ---
 ## System::MakeYieldEnumerator method
@@ -23,7 +23,7 @@ template<typename T> SharedPtr<Collections::Generic::IEnumerator<T>> System::Mak
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| fnc | const Details::YieldFunction\<T\>\& | Die auszuführende Yield‑Funktion |
+| fnc | const Details::YieldFunction\<T\>\& | Die auszuführende Yield-Funktion |
 
 ### ReturnValue
 

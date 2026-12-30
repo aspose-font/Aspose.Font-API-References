@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathItem::ValueAs method"
+title: "System::Xml::XPath::XPathItem::ValueAs metodo"
 linktitle: "ValueAs"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XPath::XPathItem::ValueAs method. Restituisce il valore dell'elemento come il tipo specificato in C++."
+description: "System::Xml::XPath::XPathItem::ValueAs metodo. Restituisce il valore dell'item''s come il tipo specificato in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.xml.xpath/xpathitem/valueas/
@@ -19,7 +19,7 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathItem::ValueAs(const TypeInfo 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| returnType | const TypeInfo\& | Il tipo con cui restituire il valore dell'elemento. |
+| returnType | const TypeInfo\& | Il tipo in cui restituire il valore dell'elemento. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ Il valore dell'elemento come il tipo richiesto.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [XPathItem](../)
 * Namespace [System::Xml::XPath](../../)
@@ -36,7 +35,7 @@ Il valore dell'elemento come il tipo richiesto.
 ## XPathItem::ValueAs(const TypeInfo\&, SharedPtr\<IXmlNamespaceResolver\>) method
 
 
-Quando viene sovrascritto in una classe derivata, restituisce il valore dell'elemento come il tipo specificato utilizzando l'oggetto [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) specificato per risolvere i prefissi di namespace.
+Quando sovrascritto in una classe derivata, restituisce il valore dell'elemento come il tipo specificato utilizzando l'oggetto [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) specificato per risolvere i prefissi di spazio dei nomi.
 
 ```cpp
 virtual SharedPtr<Object> System::Xml::XPath::XPathItem::ValueAs(const TypeInfo &returnType, SharedPtr<IXmlNamespaceResolver> nsResolver)=0
@@ -45,8 +44,8 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathItem::ValueAs(const TypeInfo 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| returnType | const TypeInfo\& | Il tipo con cui restituire il valore dell'elemento. |
-| nsResolver | SharedPtr\<IXmlNamespaceResolver\> | L'oggetto [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) utilizzato per risolvere i prefissi di namespace. |
+| returnType | const TypeInfo\& | Il tipo in cui restituire il valore dell'elemento. |
+| nsResolver | SharedPtr\<IXmlNamespaceResolver\> | L'oggetto [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) usato per risolvere i prefissi di namespace. |
 
 ### ReturnValue
 
@@ -55,7 +54,6 @@ Il valore dell'elemento come il tipo richiesto.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/)
 * Class [XPathItem](../)

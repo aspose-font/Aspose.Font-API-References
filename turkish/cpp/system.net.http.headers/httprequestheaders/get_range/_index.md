@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::get_Range yöntemi"
+title: "System::Net::Http::Headers::HttpRequestHeaders::get_Range metodu"
 linktitle: "get_Range"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_Range yöntemi. C++'ta ''Range'' başlığının değerini alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_Range metodu. C++'da ''Range'' başlığının bir değerini alır."
 type: docs
 weight: 2400
 url: /tr/cpp/system.net.http.headers/httprequestheaders/get_range/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.net.http.headers/httprequestheaders/get_range/
 ## HttpRequestHeaders::get_Range method
 
 
-'Range' başlığının değerini alır.
+Alır '[Range](../../../system/range/)' başlığının bir değerini.
 
 ```cpp
 System::SharedPtr<RangeHeaderValue> System::Net::Http::Headers::HttpRequestHeaders::get_Range()
@@ -19,7 +19,7 @@ System::SharedPtr<RangeHeaderValue> System::Net::Http::Headers::HttpRequestHeade
 
 ### ReturnValue
 
-'Range' başlığının bir değeri.
+'[Range](../../../system/range/)' başlığının bir değeri.
 
 ## Ayrıca Bakınız
 

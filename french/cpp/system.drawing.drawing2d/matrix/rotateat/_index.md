@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::RotateAt méthode"
+title: "System::Drawing::Drawing2D::Matrix::RotateAt method"
 linktitle: "RotateAt"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::Matrix::RotateAt method. Fait pivoter la matrice représentée par l'objet actuel dans le sens horaire autour du point spécifié selon l'angle indiqué en C++."
+description: "System::Drawing::Drawing2D::Matrix::RotateAt method. Fait pivoter la matrice représentée par l'objet actuel dans le sens des aiguilles d'une montre autour du point spécifié selon l'angle indiqué en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.drawing.drawing2d/matrix/rotateat/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/matrix/rotateat/
 ## Matrix::RotateAt(float, const PointF\&) method
 
 
-Fait pivoter la matrice représentée par l’objet actuel dans le sens horaire autour du point spécifié de l’angle spécifié.
+Fait pivoter la matrice représentée par l'objet actuel dans le sens des aiguilles d'une montre autour du point spécifié selon l'angle spécifié.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::RotateAt(float angle, const PointF &point)
@@ -31,7 +31,7 @@ void System::Drawing::Drawing2D::Matrix::RotateAt(float angle, const PointF &poi
 ## Matrix::RotateAt(float, const PointF\&, MatrixOrder) method
 
 
-Fait pivoter la matrice représentée par l’objet actuel dans le sens horaire autour du point spécifié de l’angle spécifié.
+Fait pivoter la matrice représentée par l'objet actuel dans le sens des aiguilles d'une montre autour du point spécifié selon l'angle spécifié.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::RotateAt(float angle, const PointF &point, MatrixOrder order)

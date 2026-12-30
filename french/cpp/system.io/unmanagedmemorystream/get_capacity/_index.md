@@ -1,5 +1,5 @@
 ---
-title: "System::IO::UnmanagedMemoryStream::get_Capacity méthode"
+title: "System::IO::UnmanagedMemoryStream::get_Capacity method"
 linktitle: "get_Capacity"
 second_title: "Aspose.Font pour C++"
 description: "System::IO::UnmanagedMemoryStream::get_Capacity méthode. Renvoie la capacité actuelle du tampon mémoire sous-jacent en C++."

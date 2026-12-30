@@ -1,10 +1,10 @@
 ---
 title: "System::Security::Cryptography::X509Certificates::X509VerificationFlags enum"
 linktitle: "X509VerificationFlags"
-second_title: "Aspose.Font için C++"
-description: "System::Security::Cryptography::X509Certificates::X509VerificationFlags enum'ı C++'ta nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'ta System::Security::Cryptography::X509Certificates::X509VerificationFlags enum'ını nasıl kullanılır?"
 type: docs
-weight: 2500
+weight: 2800
 url: /tr/cpp/system.security.cryptography.x509certificates/x509verificationflags/
 ---
 ## X509VerificationFlags enum
@@ -16,9 +16,9 @@ url: /tr/cpp/system.security.cryptography.x509certificates/x509verificationflags
 enum class X509VerificationFlags
 ```
 
-### Değerler
+### Values
 
-| Ad | Değer | Açıklama |
+| Name | Value | Açıklama |
 | --- | --- | --- |
 | NoFlag | 0 |  |
 | IgnoreNotTimeValid | 1 |  |

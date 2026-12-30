@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Threading::TimerQueue::JoinWorkerThread"
+title: "System::Threading::TimerQueue::JoinWorkerThread метод"
 linktitle: "JoinWorkerThread"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::TimerQueue::JoinWorkerThread. Присоединяет рабочий поток. Ожидает бесконечно, если требуется, в C++."
+description: "System::Threading::TimerQueue::JoinWorkerThread метод. Присоединяет рабочий поток. Ожидает бесконечно, если требуется, в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.threading/timerqueue/joinworkerthread/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.threading/timerqueue/joinworkerthread/
 ## TimerQueue::JoinWorkerThread method
 
 
-Присоединяется к рабочему потоку. Ожидает бесконечно, если требуется.
+Присоединяется к рабочему потоку. При необходимости ждёт бесконечно.
 
 ```cpp
 static void System::Threading::TimerQueue::JoinWorkerThread()

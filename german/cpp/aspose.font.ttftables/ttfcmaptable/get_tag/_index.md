@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfCMapTable::get_Tag Methode"
+title: "Aspose::Font::TtfTables::TtfCMapTable::get_Tag-Methode"
 linktitle: "get_Tag"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfCMapTable::get_Tag Methode. Ruft das Tabellen-Tag in C++ ab."
+description: "Aspose::Font::TtfTables::TtfCMapTable::get_Tag-Methode. Ruft das Tabellentag in C++ ab."
 type: docs
 weight: 100
 url: /de/cpp/aspose.font.ttftables/ttfcmaptable/get_tag/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfcmaptable/get_tag/
 ## TtfCMapTable::get_Tag method
 
 
-Liefert das Tabellentag.
+Ermittelt das Tabellentag.
 
 ```cpp
 static System::String Aspose::Font::TtfTables::TtfCMapTable::get_Tag()

@@ -2,9 +2,9 @@
 title: "طريقة System::Collections::Generic::IEnumerable::LINQ_ToArray"
 linktitle: "LINQ_ToArray"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::IEnumerable::LINQ_ToArray. تنشئ مصفوفة من تسلسل في C++."
+description: "طريقة System::Collections::Generic::IEnumerable::LINQ_ToArray. تُنشئ مصفوفة من تسلسل في C++."
 type: docs
-weight: 2900
+weight: 3600
 url: /ar/cpp/system.collections.generic/ienumerable/linq_toarray/
 ---
 ## IEnumerable::LINQ_ToArray method

@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_Action метод"
+title: "System::Web::Services::Protocols::SoapHeaderCollection::SoapHeaderCollection конструктор"
 linktitle: "get_Action"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_Action метод. Информация RTTI в C++."
+description: "System::Web::Services::Protocols::SoapHeaderCollection::SoapHeaderCollection конструктор. Инициализирует новый экземпляр класса SoapHeaderCollection в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.web.services.protocols/soapdocumentmethodattribute/get_action/
@@ -23,7 +23,7 @@ String System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_Action
 ## Примечания
 
 
-Получает значение атрибута 'SOAPAction'.
+Инициализирует новый экземпляр класса [SoapHeaderCollection](../).
 ## См. также
 
 * Class [String](../../../system/string/)

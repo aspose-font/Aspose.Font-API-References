@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soapdocumentserviceattribute/set_para
 ## SoapDocumentServiceAttribute::set_ParameterStyle method
 
 
-Legt einen Wert fest, der angibt, ob Parameter innerhalb eines einzelnen XML-Elements unter dem 'Body'-Element gekapselt sind.
+Setzt einen Wert, der angibt, ob Parameter innerhalb eines einzelnen XML-Elements unter dem 'Body'-Element gekapselt sind.
 
 ```cpp
 void System::Web::Services::Protocols::SoapDocumentServiceAttribute::set_ParameterStyle(SoapParameterStyle value)

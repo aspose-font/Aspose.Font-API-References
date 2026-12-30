@@ -1,20 +1,20 @@
 ---
 title: "CffFont.FontName"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية CffFont. يحصل على أو يضبط اسم وجه الخط"
+description: "خاصية CffFont. الحصول على أو تعيين اسم الخط"
 type: docs
 weight: 50
 url: /ar/net/aspose.font.cff/cfffont/fontname/
 ---
 ## CffFont.FontName property
 
-الحصول أو التعيين لاسم واجهة الخط.
+يحصل أو يضبط اسم واجهة الخط.
 
 ```csharp
 public override string FontName { get; set; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [CffFont](../)
 * namespace [Aspose.Font.Cff](../../../aspose.font.cff/)

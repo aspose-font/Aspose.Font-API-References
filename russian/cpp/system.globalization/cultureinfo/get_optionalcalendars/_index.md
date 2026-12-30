@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::CultureInfo::get_OptionalCalendars"
+title: "System::Globalization::CultureInfo::get_OptionalCalendars метод"
 linktitle: "get_OptionalCalendars"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::CultureInfo::get_OptionalCalendars. Список календарей, которые могут использоваться с культурой в C++."
+description: "System::Globalization::CultureInfo::get_OptionalCalendars метод. Список календарей, которые можно использовать с культурой в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system.globalization/cultureinfo/get_optionalcalendars/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/cultureinfo/get_optionalcalendars/
 ## CultureInfo::get_OptionalCalendars method
 
 
-Список календарей, которые можно использовать с этой культурой.
+Список календарей, которые можно использовать с культурой.
 
 ```cpp
 virtual ArrayPtr<CalendarPtr> System::Globalization::CultureInfo::get_OptionalCalendars() const

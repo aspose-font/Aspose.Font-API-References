@@ -1,9 +1,9 @@
 ---
 title: "TtfCMapFormatBaseTable"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta la classe base della sottotabella CMap."
 type: docs
-weight: 88
+weight: 96
 url: /it/java/com.aspose.font/ttfcmapformatbasetable/
 ---
 **Inheritance:**
@@ -18,9 +18,9 @@ Rappresenta la classe base della sottotabella CMap.
 | Metodo | Descrizione |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAllCodes()](#getAllCodes--) | Ottiene tutti i codici dalla sottotabella CMap corrente. |
+| [getAllCodes()](#getAllCodes--) | Ottiene tutti i codici dalla sotto-tabella CMap corrente. |
 | [getClass()](#getClass--) |  |
-| [getGlyphIndex(long charCode)](#getGlyphIndex-long-) | Ottiene un indice di glifo per un dato codice carattere |
+| [getGlyphIndex(long charCode)](#getGlyphIndex-long-) | Ottiene l'indice del glifo per un dato codice carattere |
 | [getPlatformId()](#getPlatformId--) | Ottiene PlatformId. |
 | [getPlatformSpecificId()](#getPlatformSpecificId--) | Ottiene PlatformSpecificId. |
 | [hashCode()](#hashCode--) |  |
@@ -51,7 +51,7 @@ public ArrayList<Long> getAllCodes()
 ```
 
 
-Ottiene tutti i codici dalla sottotabella CMap corrente.
+Ottiene tutti i codici dalla sotto-tabella CMap corrente.
 
 **Returns:**
 java.util.ArrayList<java.lang.Long> - Tutti i codici dalla sottotabella CMap corrente.
@@ -71,7 +71,7 @@ public long getGlyphIndex(long charCode)
 ```
 
 
-Ottiene un indice di glifo per un dato codice carattere
+Ottiene l'indice del glifo per un dato codice carattere
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
@@ -79,7 +79,7 @@ Ottiene un indice di glifo per un dato codice carattere
 | charCode | long | codice carattere |
 
 **Returns:**
-long - indice Glyph.
+long - Indice glifo.
 ### getPlatformId() {#getPlatformId--}
 ```
 public int getPlatformId()

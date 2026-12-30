@@ -19,7 +19,7 @@ static Version System::Net::Http::HttpUtilities::DefaultRequestVersion
 ## Hinweise
 
 
-Die Standard-HTTP-Version zum Senden von Anfragen.
+Die Standard‑HTTP‑Version zum Senden von Anfragen.
 ## Siehe auch
 
 * Class [HttpUtilities](../)

@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/umalquracalendar/umalquraera/
 ## UmAlQuraEra field
 
 
-Era corrente di UmAlQura.
+Era UmAlQura corrente.
 
 ```cpp
 static int System::Globalization::UmAlQuraCalendar::UmAlQuraEra

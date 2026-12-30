@@ -1,16 +1,16 @@
 ---
-title: "طريقة System::Runtime::InteropServices::Marshal::PtrToStringUni"
+title: "System::Runtime::InteropServices::Marshal::PtrToStringUni طريقة"
 linktitle: "PtrToStringUni"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Runtime::InteropServices::Marshal::PtrToStringUni. ينشئ String مُدارًا من سلسلة يونيكود غير مُدارة منتهية بصفر في C++."
+description: "طريقة System::Runtime::InteropServices::Marshal::PtrToStringUni. تنشئ سلسلة مُدارة من سلسلة يونيكود غير مُدارة منتهية بصفر في C++."
 type: docs
-weight: 700
+weight: 800
 url: /ar/cpp/system.runtime.interopservices/marshal/ptrtostringuni/
 ---
 ## Marshal::PtrToStringUni(IntPtr) method
 
 
-ينشئ [String](../../../system/string/) مُدارًا من سلسلة يونيكود غير مُدارة منتهية بصفر.
+ينشئ سلسلة مُدارة [String](../../../system/string/) من سلسلة يونيكود غير مُدارة منتهية بصفر.
 
 ```cpp
 static String System::Runtime::InteropServices::Marshal::PtrToStringUni(IntPtr ptr)
@@ -34,7 +34,7 @@ static String System::Runtime::InteropServices::Marshal::PtrToStringUni(IntPtr p
 ## Marshal::PtrToStringUni(IntPtr, int) method
 
 
-ينشئ [String](../../../system/string/) مُدارًا من سلسلة يونيكود غير مُدارة.
+ينشئ سلسلة مُدارة [String](../../../system/string/) من سلسلة يونيكود غير مُدارة.
 
 ```cpp
 static String System::Runtime::InteropServices::Marshal::PtrToStringUni(IntPtr ptr, int length)

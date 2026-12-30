@@ -2,7 +2,7 @@
 title: "System::IO::BinaryReader::PeekChar метод"
 linktitle: "PeekChar"
 second_title: "Aspose.Font для C++"
-description: "System::IO::BinaryReader::PeekChar метод. Считывает один символ из входного потока, не изменяя курсор чтения потока, в C++."
+description: "System::IO::BinaryReader::PeekChar метод. Считывает один символ из входного потока без изменения курсора чтения потока в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.io/binaryreader/peekchar/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/binaryreader/peekchar/
 ## BinaryReader::PeekChar method
 
 
-Считывает один символ из входного потока, не изменяя позицию чтения потока.
+Считывает один символ из входного потока, не изменяя курсор чтения потока.
 
 ```cpp
 virtual int System::IO::BinaryReader::PeekChar()
@@ -19,7 +19,7 @@ virtual int System::IO::BinaryReader::PeekChar()
 
 ### ReturnValue
 
-Считать символ, закодированный в UTF-16; если считанный символ представлен двумя кодовыми точками в кодировке UTF-16, то возвращается только старший суррогат; если символ не считан, возвращается -1.
+Считывает символ, закодированный в UTF-16; если считанный символ представлен двумя кодовыми точками в кодировке UTF-16, то возвращается только старший суррогат; если символ не считан, возвращается -1
 
 ## См. также
 

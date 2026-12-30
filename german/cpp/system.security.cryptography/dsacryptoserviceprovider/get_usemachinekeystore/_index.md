@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::DSACryptoServiceProvider::get_UseMachineKeyStore method"
+title: "System::Security::Cryptography::DSACryptoServiceProvider::get_UseMachineKeyStore Methode"
 linktitle: "get_UseMachineKeyStore"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::DSACryptoServiceProvider::get_UseMachineKeyStore method. Überprüft, ob der Schlüssel im Maschinen-Store anstelle des Benutzer-Stores in C++ gespeichert wird."
+description: "System::Security::Cryptography::DSACryptoServiceProvider::get_UseMachineKeyStore Methode. Prüft, ob der Schlüssel im Maschinen‑Speicher statt im Benutzerspeicher in C++ gespeichert wird."
 type: docs
 weight: 2000
 url: /de/cpp/system.security.cryptography/dsacryptoserviceprovider/get_usemachinekeystore/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/dsacryptoserviceprovider/get_usemachin
 ## DSACryptoServiceProvider::get_UseMachineKeyStore method
 
 
-Prüft, ob der Schlüssel im Maschinen‑Store anstelle des Benutzer‑Stores persistiert.
+Prüft, ob der Schlüssel im Maschinen‑Speicher statt im Benutzerspeicher gespeichert wird.
 
 ```cpp
 static bool System::Security::Cryptography::DSACryptoServiceProvider::get_UseMachineKeyStore()

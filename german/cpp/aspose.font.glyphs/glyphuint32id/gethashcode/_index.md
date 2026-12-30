@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::Glyphs::GlyphUInt32Id::GetHashCode Methode"
-linktitle: "HashCodeAbrufen"
+linktitle: "GetHashCode"
 second_title: "Aspose.Font für C++"
 description: "Aspose::Font::Glyphs::GlyphUInt32Id::GetHashCode Methode. GetHashCode-Implementierung in C++."
 type: docs

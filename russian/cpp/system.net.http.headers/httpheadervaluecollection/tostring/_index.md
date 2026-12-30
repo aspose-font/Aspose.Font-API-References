@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaderValueCollection::ToString метод"
+title: "Метод System::Net::Http::Headers::HttpHeaderValueCollection::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection::ToString метод. Аналог метода C# Object.ToString(). Позволяет преобразовывать пользовательские объекты в строку в C++."
+description: "Метод System::Net::Http::Headers::HttpHeaderValueCollection::ToString. Аналог метода C# Object.ToString(). Позволяет преобразовывать пользовательские объекты в строку в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.net.http.headers/httpheadervaluecollection/tostring/

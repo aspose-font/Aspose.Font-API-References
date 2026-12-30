@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::SHA1::Create method"
 linktitle: "Create"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::SHA1::Create method. Создаёт экземпляр алгоритма хеширования в C++."
+description: "Метод System::Security::Cryptography::SHA1::Create. Создает экземпляр алгоритма хеширования в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography/sha1/create/
@@ -25,7 +25,6 @@ static SharedPtr<SHA1> System::Security::Cryptography::SHA1::Create()
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [SHA1](../)
-* Class [SHA1](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## SHA1::Create(const String\&) method
@@ -40,7 +39,7 @@ static SharedPtr<SHA1> System::Security::Cryptography::SHA1::Create(const String
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| algName | const String\& | Должно быть "System.Security.Cryptography.SHA1". |
+| algName | const String\& | Must be \"System.Security.Cryptography.SHA1\". |
 
 ### ReturnValue
 
@@ -49,7 +48,6 @@ static SharedPtr<SHA1> System::Security::Cryptography::SHA1::Create(const String
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SHA1](../)
 * Class [String](../../../system/string/)
 * Class [SHA1](../)
 * Namespace [System::Security::Cryptography](../../)

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlUrlResolver::set_Credentials"
+title: "System::Xml::XmlUrlResolver::set_Credentials طريقة"
 linktitle: "set_Credentials"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlUrlResolver::set_Credentials. تحدد بيانات الاعتماد المستخدمة لمصادقة طلبات الويب في C++."
+description: "System::Xml::XmlUrlResolver::set_Credentials طريقة. يضبط بيانات الاعتماد المستخدمة لمصادقة طلبات الويب في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml/xmlurlresolver/set_credentials/
@@ -19,7 +19,7 @@ void System::Xml::XmlUrlResolver::set_Credentials(SharedPtr<Net::ICredentials> v
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | SharedPtr\<Net::ICredentials\> | القيمة التي سيتم تعيينها. |
+| القيمة | SharedPtr\<Net::ICredentials\> | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaobjectcollection/xmlschemaobjectcollecti
 ## XmlSchemaObjectCollection::XmlSchemaObjectCollection() constructor
 
 
-Initialisiert eine neue Instanz der Klasse [XmlSchemaObjectCollection](../).
+Initialisiert eine neue Instanz der [XmlSchemaObjectCollection](../)-Klasse.
 
 ```cpp
 System::Xml::Schema::XmlSchemaObjectCollection::XmlSchemaObjectCollection()
@@ -24,7 +24,7 @@ System::Xml::Schema::XmlSchemaObjectCollection::XmlSchemaObjectCollection()
 ## XmlSchemaObjectCollection::XmlSchemaObjectCollection(const SharedPtr\<XmlSchemaObject\>\&) constructor
 
 
-Initialisiert eine neue Instanz der Klasse [XmlSchemaObjectCollection](../), die ein [XmlSchemaObject](../../xmlschemaobject/) entgegennimmt.
+Initialisiert eine neue Instanz der [XmlSchemaObjectCollection](../)-Klasse, die ein [XmlSchemaObject](../../xmlschemaobject/) entgegennimmt.
 
 ```cpp
 System::Xml::Schema::XmlSchemaObjectCollection::XmlSchemaObjectCollection(const SharedPtr<XmlSchemaObject> &parent)

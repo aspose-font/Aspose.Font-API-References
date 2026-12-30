@@ -19,11 +19,11 @@ int System::Text::UTF7Encoding::GetMaxCharCount(int byte_count) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| byte_count | int | عدد البايتات المطلوب فك تشفيرها. |
+| byte_count | int | عدد البايتات للفك. |
 
 ### ReturnValue
 
-عدد البايتات الكافي لفك تشفير أي سلسلة بطول حرفي معين.
+عدد البايتات الكافية لفك تشفير أي سلسلة بطول حرف معين.
 
 ## انظر أيضًا
 

@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::WarningHeaderValue::get_Agent méthode"
-linktitle: "obtenir_Agent"
+linktitle: "get_Agent"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::Headers::WarningHeaderValue::get_Agent méthode. Renvoie l'hôte attaché à l'avertissement en C++."
 type: docs

@@ -10,7 +10,7 @@ url: /de/cpp/system/version/version/
 ## Version::Version() constructor
 
 
-Konstruiert eine Instanz, die die Versionsnummer 0.0.-1.-1 darstellt.
+Erstellt eine Instanz, die die Versionsnummer 0.0.-1.-1 darstellt.
 
 ```cpp
 System::Version::Version()
@@ -24,7 +24,7 @@ System::Version::Version()
 ## Version::Version(const String\&) constructor
 
 
-Konstruiert eine Instanz, die die als String dargestellte Versionsnummer repräsentiert.
+Erstellt eine Instanz, die die als Zeichenkette dargestellte Versionsnummer darstellt.
 
 ```cpp
 System::Version::Version(const String &version)
@@ -33,7 +33,7 @@ System::Version::Version(const String &version)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Version | const String\& | Die Zeichenkette, die eine Versionsnummer enthält |
+| Version | const String\& | Der String, der eine Versionsnummer enthält. |
 
 ## Siehe auch
 
@@ -44,7 +44,7 @@ System::Version::Version(const String &version)
 ## Version::Version(int, int) constructor
 
 
-Konstruiert eine Instanz, die die angegebenen Haupt- und Werte darstellt.
+Erstellt eine Instanz, die die angegebenen Haupt‑ und Werte darstellt.
 
 ```cpp
 System::Version::Version(int major, int minor)
@@ -64,7 +64,7 @@ System::Version::Version(int major, int minor)
 ## Version::Version(int, int, int) constructor
 
 
-Konstruiert eine Instanz, die die angegebenen Haupt-, Neben- und Build-Werte darstellt.
+Erstellt eine Instanz, die die angegebenen Haupt‑, Neben‑ und Build‑Werte darstellt.
 
 ```cpp
 System::Version::Version(int major, int minor, int build)
@@ -85,7 +85,7 @@ System::Version::Version(int major, int minor, int build)
 ## Version::Version(int, int, int, int) constructor
 
 
-Konstruiert eine Instanz, die die angegebenen Haupt-, Neben-, Build- und Revisionswerte darstellt.
+Erstellt eine Instanz, die die angegebenen Haupt‑, Neben‑, Build‑ und Revisionswerte darstellt.
 
 ```cpp
 System::Version::Version(int major, int minor, int build, int revision)

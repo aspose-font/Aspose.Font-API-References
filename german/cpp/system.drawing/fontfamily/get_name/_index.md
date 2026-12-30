@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::FontFamily::get_Name Methode"
+title: "System::Drawing::FontFamily::get_Name method"
 linktitle: "get_Name"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::FontFamily::get_Name Methode. Gibt den Namen der Schriftfamilie zurück, die vom aktuellen Objekt in C++ repräsentiert wird."
+description: "System::Drawing::FontFamily::get_Name method. Gibt den Namen der Schriftfamilie zurück, die vom aktuellen Objekt in C++ repräsentiert wird."
 type: docs
 weight: 600
 url: /de/cpp/system.drawing/fontfamily/get_name/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/fontfamily/get_name/
 ## FontFamily::get_Name method
 
 
-Gibt den Namen der vom aktuellen Objekt dargestellten Schriftfamilie zurück.
+Gibt den Namen der Schriftfamilie zurück, die vom aktuellen Objekt repräsentiert wird.
 
 ```cpp
 String System::Drawing::FontFamily::get_Name() const

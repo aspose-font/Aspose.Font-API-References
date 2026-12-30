@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_Pink метод"
 linktitle: "get_Pink"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_Pink метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FFFFC0CB в C++."
+description: "System::Drawing::Pens::get_Pink метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FFFFC0CB в C++."
 type: docs
 weight: 11000
 url: /ru/cpp/system.drawing/pens/get_pink/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_pink/
 ## Pens::get_Pink method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FFFFC0CB.
+Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FFFFC0CB.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Pink()

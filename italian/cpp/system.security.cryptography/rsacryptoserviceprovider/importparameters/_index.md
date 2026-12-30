@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::Cryptography::RSACryptoServiceProvider::ImportParameters"
+title: "System::Security::Cryptography::RSACryptoServiceProvider::ImportParameters metodo"
 linktitle: "ImportParameters"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::RSACryptoServiceProvider::ImportParameters. Importa i parametri CSP in C++."
+description: "System::Security::Cryptography::RSACryptoServiceProvider::ImportParameters method. Importa i parametri CSP in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.security.cryptography/rsacryptoserviceprovider/importparameters/
@@ -19,7 +19,7 @@ void System::Security::Cryptography::RSACryptoServiceProvider::ImportParameters(
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| parameters | RSAParameters | [Data](../../../system.data/) struttura con parametri CSP. |
+| parameters | RSAParameters | Struttura [Data](../../../system.data/) con parametri CSP. |
 
 ## Vedi anche
 

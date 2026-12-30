@@ -10,7 +10,7 @@ url: /de/cpp/system/defaultboxedvalue/unbox/
 ## DefaultBoxedValue::unbox method
 
 
-Entpackt den verpackten Wert.
+Entpackt den boxed-Wert.
 
 ```cpp
 const T & System::DefaultBoxedValue<T>::unbox() const
@@ -19,7 +19,7 @@ const T & System::DefaultBoxedValue<T>::unbox() const
 
 ### ReturnValue
 
-Eine konstante Referenz auf den verpackten Wert, der vom aktuellen Objekt repräsentiert wird.
+Eine konstante Referenz auf den verpackten Wert, der vom aktuellen Objekt dargestellt wird.
 
 ## Siehe auch
 

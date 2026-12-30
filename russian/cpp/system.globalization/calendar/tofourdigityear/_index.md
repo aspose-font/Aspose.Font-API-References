@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::Calendar::ToFourDigitYear"
+title: "System::Globalization::Calendar::ToFourDigitYear метод"
 linktitle: "ToFourDigitYear"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::Calendar::ToFourDigitYear. Преобразует год в четырехзначный, используя свойство TwoDigitYearMax, в C++."
+description: "System::Globalization::Calendar::ToFourDigitYear метод. Преобразует год в 4-значный год, используя свойство TwoDigitYearMax в C++."
 type: docs
 weight: 4100
 url: /ru/cpp/system.globalization/calendar/tofourdigityear/
@@ -19,7 +19,7 @@ virtual int System::Globalization::Calendar::ToFourDigitYear(int year) const
 
 ### ReturnValue
 
-Четырехзначное представление года.
+4-значное представление года.
 
 ## См. также
 

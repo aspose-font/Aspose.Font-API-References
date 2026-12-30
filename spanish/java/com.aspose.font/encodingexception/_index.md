@@ -3,7 +3,7 @@ title: "EncodingException"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa una excepción de codificación."
 type: docs
-weight: 30
+weight: 31
 url: /es/java/com.aspose.font/encodingexception/
 ---
 **Inheritance:**
@@ -17,9 +17,9 @@ Representa una excepción de codificación. La excepción puede lanzarse en caso
 
 | Constructor | Descripción |
 | --- | --- |
-| [EncodingException()](#EncodingException--) | Inicializa un nuevo objeto EncodingException. |
-| [EncodingException(String message)](#EncodingException-java.lang.String-) | Inicializa un nuevo objeto EncodingException. |
-| [EncodingException(String message, RuntimeException innerException)](#EncodingException-java.lang.String-java.lang.RuntimeException-) | Inicializa un nuevo objeto EncodingException. |
+| [EncodingException()](#EncodingException--) | Inicializa un nuevo objeto  EncodingException . |
+| [EncodingException(String message)](#EncodingException-java.lang.String-) | Inicializa un nuevo objeto  EncodingException . |
+| [EncodingException(String message, RuntimeException innerException)](#EncodingException-java.lang.String-java.lang.RuntimeException-) | Inicializa un nuevo objeto  EncodingException . |
 ## Métodos
 
 | Método | Descripción |
@@ -51,7 +51,7 @@ public EncodingException()
 ```
 
 
-Inicializa un nuevo objeto EncodingException.
+Inicializa un nuevo objeto  EncodingException .
 
 ### EncodingException(String message) {#EncodingException-java.lang.String-}
 ```
@@ -59,7 +59,7 @@ public EncodingException(String message)
 ```
 
 
-Inicializa un nuevo objeto EncodingException.
+Inicializa un nuevo objeto  EncodingException .
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
@@ -72,7 +72,7 @@ public EncodingException(String message, RuntimeException innerException)
 ```
 
 
-Inicializa un nuevo objeto EncodingException.
+Inicializa un nuevo objeto  EncodingException .
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |

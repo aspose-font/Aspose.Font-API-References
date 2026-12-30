@@ -1,7 +1,7 @@
 ---
 title: "ByteContentStreamSource.Clone"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة ByteContentStreamSource. تستنسخ كائن ByteContentStreamSource"
+description: "طريقة ByteContentStreamSource. تنسخ كائن ByteContentStreamSource"
 type: docs
 weight: 20
 url: /ar/net/aspose.font.sources/bytecontentstreamsource/clone/
@@ -18,7 +18,7 @@ public override object Clone()
 
 نسخة من الكائن.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [ByteContentStreamSource](../)
 * namespace [Aspose.Font.Sources](../../../aspose.font.sources/)

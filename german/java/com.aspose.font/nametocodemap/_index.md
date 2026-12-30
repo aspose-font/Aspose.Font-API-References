@@ -1,9 +1,9 @@
 ---
 title: "NameToCodeMap"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt die Namens-zu-Code-Zuordnung dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt die Namens‑zu‑Code‑Zuordnung dar."
 type: docs
-weight: 70
+weight: 73
 url: /de/java/com.aspose.font/nametocodemap/
 ---
 **Inheritance:**
@@ -12,20 +12,20 @@ java.lang.Object
 public class NameToCodeMap
 ```
 
-Stellt die Namens-zu-Code-Zuordnung dar.
+Stellt die Namens‑zu‑Code‑Zuordnung dar.
 ## Methoden
 
 | Methode | Beschreibung |
 | --- | --- |
 | [containsKey(String name)](#containsKey-java.lang.String-) | Gibt true zurück, falls der Schlüssel bereits in der Map ist. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [get(String name)](#get-java.lang.String-) | Liefert den Code nach Namen. |
+| [get(String name)](#get-java.lang.String-) | Liest den Code nach Namen. |
 | [getClass()](#getClass--) |  |
 | [getKeys()](#getKeys--) | Gibt die Sammlung von Zeichenkettennamen zurück. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [size()](#size--) | Liefert die Anzahl der Namens‑Code‑Paare in der Map. |
+| [size()](#size--) | Liest die Anzahl der Namens‑Code‑Paare in der Map. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -41,10 +41,10 @@ Gibt true zurück, falls der Schlüssel bereits in der Map ist.
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Name | java.lang.String | Glyph-Name. |
+| Name | java.lang.String | Glyph‑Name. |
 
 **Returns:**
-boolean - Wahr oder falsch.
+boolean - True oder false.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)
@@ -66,15 +66,15 @@ public int get(String name)
 ```
 
 
-Liefert den Code nach Namen.
+Liest den Code nach Namen.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Name | java.lang.String | Glyph-Name. |
+| Name | java.lang.String | Glyph‑Name. |
 
 **Returns:**
-int - Glyph-Code.
+int - Glyphen‑Code.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -94,7 +94,7 @@ public Collection<String> getKeys()
 Gibt die Sammlung von Zeichenkettennamen zurück.
 
 **Returns:**
-java.util.Collection<java.lang.String> - Sammlung von String-Namen.
+java.util.Collection<java.lang.String> - Sammlung von Zeichenkettennamen.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -127,7 +127,7 @@ public int size()
 ```
 
 
-Liefert die Anzahl der Namens‑Code‑Paare in der Map.
+Liest die Anzahl der Namens‑Code‑Paare in der Map.
 
 **Returns:**
 int - Anzahl der Namens‑Code‑Paare in der Map.

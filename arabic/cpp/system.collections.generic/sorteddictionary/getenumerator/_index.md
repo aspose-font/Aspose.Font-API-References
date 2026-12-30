@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedDictionary::GetEnumerator طريقة"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::SortedDictionary::GetEnumerator طريقة. يحصل على المُعدِّ لتكرار القاموس الحالي في C++."
+description: "System::Collections::Generic::SortedDictionary::GetEnumerator طريقة. يحصل على المُعدِّد للتنقل عبر القاموس الحالي في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.collections.generic/sorteddictionary/getenumerator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/sorteddictionary/getenumerator/
 ## SortedDictionary::GetEnumerator method
 
 
-يحصل على المُعدِّد للتنقل عبر القاموس الحالي.
+يحصل على المُعدِّد للتنقل عبر القاموس الحالي.
 
 ```cpp
 IEnumeratorPtr System::Collections::Generic::SortedDictionary<TKey, TValue>::GetEnumerator() override
@@ -19,7 +19,7 @@ IEnumeratorPtr System::Collections::Generic::SortedDictionary<TKey, TValue>::Get
 
 ### ReturnValue
 
-مؤشر إلى المُعدد الذي تم إنشاؤه حديثًا.
+مؤشر إلى المُعدِّد الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

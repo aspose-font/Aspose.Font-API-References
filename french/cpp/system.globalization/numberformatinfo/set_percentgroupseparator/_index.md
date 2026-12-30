@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::set_PercentGroupSeparator méthode"
+title: "Méthode System::Globalization::NumberFormatInfo::set_PercentGroupSeparator"
 linktitle: "set_PercentGroupSeparator"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::NumberFormatInfo::set_PercentGroupSeparator méthode. Définit le séparateur de groupe dans les valeurs en pourcentage en C++."
+description: "Méthode System::Globalization::NumberFormatInfo::set_PercentGroupSeparator. Définit le séparateur de groupe dans les valeurs en pourcentage en C++."
 type: docs
 weight: 5200
 url: /fr/cpp/system.globalization/numberformatinfo/set_percentgroupseparator/

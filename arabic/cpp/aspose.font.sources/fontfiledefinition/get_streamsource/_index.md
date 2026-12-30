@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::FontFileDefinition::get_StreamSource طريقة"
+title: "طريقة Aspose::Font::Sources::FontFileDefinition::get_StreamSource"
 linktitle: "get_StreamSource"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Sources::FontFileDefinition::get_StreamSource طريقة. يحصل على مصدر الدفق في C++."
+description: "طريقة Aspose::Font::Sources::FontFileDefinition::get_StreamSource. يحصل على مصدر الدفق في C++."
 type: docs
 weight: 500
 url: /ar/cpp/aspose.font.sources/fontfiledefinition/get_streamsource/

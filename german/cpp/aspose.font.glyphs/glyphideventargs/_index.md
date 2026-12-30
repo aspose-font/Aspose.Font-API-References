@@ -20,12 +20,13 @@ class GlyphIdEventArgs : public System::EventArgs
 
 | Methode | Beschreibung |
 | --- | --- |
-| [GlyphIdEventArgs](./glyphideventargs/)(System::SharedPtr\<Aspose::Font::Glyphs::GlyphId\>) |  |
+| [GlyphIdEventArgs](./glyphideventargs/)(const System::SharedPtr\<Aspose::Font::Glyphs::GlyphId\>\&) |  |
 ## Felder
 
 | Feld | Beschreibung |
 | --- | --- |
-| static [Empty](../../system/eventargs/empty/) | Ein statisches Mitglied, das einen "leeren" [EventArgs](../../system/eventargs/) Shared Pointer (Nullzeiger) darstellt. |
+| static [Empty](../../system/eventargs/empty/) | Ein statisches Mitglied, das einen "leeren" [EventArgs](../../system/eventargs/) Shared-Pointer (Null-Pointer) darstellt. |
+| [GlyphId](./glyphid/) |  |
 ## Siehe auch
 
 * Class [EventArgs](../../system/eventargs/)

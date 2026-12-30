@@ -2,9 +2,9 @@
 title: "System::Action typedef"
 linktitle: "Action"
 second_title: "Aspose.Font für C++"
-description: "System::Action typedef. Delegatentyp, der Methoden referenziert, die keinen Rückgabewert haben, in C++."
+description: "System::Action typedef. Delegatentyp, der Methoden referenziert, die keinen Rückgabewert in C++ haben."
 type: docs
-weight: 9400
+weight: 10400
 url: /de/cpp/system/action/
 ---
 ## Action typedef
@@ -13,7 +13,7 @@ url: /de/cpp/system/action/
 Delegattyp, der Methoden referenziert, die keinen Rückgabewert haben.
 
 ```cpp
-using System::Action =  MulticastDelegate<void(Args...)>
+using System::Action = MulticastDelegate<void(Args...)>
 ```
 
 ## Hinweise
@@ -25,7 +25,7 @@ using System::Action =  MulticastDelegate<void(Args...)>
 
 using namespace System;
 
-// Die Funktion, die den übergebenen String ausgibt.
+// Die Funktion, die die übergebene Zeichenkette ausgibt.
 void PrintString(const String &string)
 {
   using namespace std;
@@ -37,7 +37,7 @@ int main()
   // Erstelle eine Instanz von Action.
   auto action = Action<String>(std::bind(&PrintString, std::placeholders::_1));
 
-  // Rufe die Aktion auf.
+  // Rufe die Action auf.
   action(u"Hello, world!");
 
   return 0;

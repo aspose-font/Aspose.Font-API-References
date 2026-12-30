@@ -1,8 +1,8 @@
 ---
-title: "تعريف نوع System::Net::EndPoint::ImplPtr"
+title: "System::Net::EndPoint::ImplPtr typedef"
 linktitle: "ImplPtr"
 second_title: "Aspose.Font لـ C++"
-description: "تعريف نوع System::Net::EndPoint::ImplPtr. مؤشر إلى التنفيذ في C++."
+description: "System::Net::EndPoint::ImplPtr typedef. مؤشر إلى التنفيذ في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net/endpoint/implptr/

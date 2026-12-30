@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaDatatype::ChangeType metodo"
+title: "Metodo System::Xml::Schema::XmlSchemaDatatype::ChangeType"
 linktitle: "ChangeType"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaDatatype::ChangeType metodo. Converte il valore specificato, il cui tipo è una delle rappresentazioni valide del tipo di schema XML rappresentato da XmlSchemaDatatype, al tipo di runtime specificato in C++."
+description: "Metodo System::Xml::Schema::XmlSchemaDatatype::ChangeType. Converte il valore specificato, il cui tipo è una delle rappresentazioni valide del tipo di schema XML rappresentato da XmlSchemaDatatype, al tipo di runtime specificato in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.xml.schema/xmlschemadatatype/changetype/
@@ -20,7 +20,7 @@ virtual SharedPtr<Object> System::Xml::Schema::XmlSchemaDatatype::ChangeType(Sha
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | valore | SharedPtr\<Object\> | Il valore di input da convertire al tipo specificato. |
-| targetType | const TypeInfo\& | Il tipo di destinazione a cui convertire il valore di input. |
+| targetType | const TypeInfo\& | Il tipo di destinazione al quale convertire il valore di input. |
 
 ### ReturnValue
 
@@ -29,7 +29,6 @@ Il valore di input convertito.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [XmlSchemaDatatype](../)
 * Namespace [System::Xml::Schema](../../)
@@ -47,8 +46,8 @@ virtual SharedPtr<Object> System::Xml::Schema::XmlSchemaDatatype::ChangeType(Sha
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | valore | SharedPtr\<Object\> | Il valore di input da convertire al tipo specificato. |
-| targetType | const TypeInfo\& | Il tipo di destinazione a cui convertire il valore di input. |
-| namespaceResolver | SharedPtr\<IXmlNamespaceResolver\> | Un [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) utilizzato per risolvere i prefissi di namespace. È utile solo se [XmlSchemaDatatype](../) rappresenta il tipo **xs:QName** o un tipo derivato da esso. |
+| targetType | const TypeInfo\& | Il tipo di destinazione al quale convertire il valore di input. |
+| namespaceResolver | SharedPtr\<IXmlNamespaceResolver\> | Un [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) usato per risolvere i prefissi di namespace. È utile solo se [XmlSchemaDatatype](../) rappresenta il tipo **xs:QName** o un tipo derivato da esso. |
 
 ### ReturnValue
 
@@ -57,7 +56,6 @@ Il valore di input convertito.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/)
 * Class [XmlSchemaDatatype](../)

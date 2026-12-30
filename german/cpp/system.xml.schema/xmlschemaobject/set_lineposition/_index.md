@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaobject/set_lineposition/
 ## XmlSchemaObject::set_LinePosition method
 
 
-Setzt die Zeilenposition in der Datei, auf die das **schema**-Element verweist.
+Setzt die Zeilenposition in der Datei, auf die das **schema**‑Element verweist.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaObject::set_LinePosition(int32_t value)

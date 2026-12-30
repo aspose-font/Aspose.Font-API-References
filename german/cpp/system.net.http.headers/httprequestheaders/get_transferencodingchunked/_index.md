@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::get_TransferEncodingChunked Methode"
+title: "System::Net::Http::Headers::HttpRequestHeaders::get_TransferEncodingChunked method"
 linktitle: "get_TransferEncodingChunked"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_TransferEncodingChunked Methode. Gibt einen Wert zurück, der angibt, ob der ''Transfer-Encoding''-Headerwert ''Chunked'' enthält in C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_TransferEncodingChunked method. Ruft einen Wert ab, der angibt, ob der Wert des ''Transfer-Encoding''-Headers ''Chunked'' enthält, in C++."
 type: docs
 weight: 2900
 url: /de/cpp/system.net.http.headers/httprequestheaders/get_transferencodingchunked/
@@ -19,7 +19,7 @@ Nullable<bool> System::Net::Http::Headers::HttpRequestHeaders::get_TransferEncod
 
 ### ReturnValue
 
-Wahr, wenn der 'Transfer-Encoding'-Headerwert 'Chunked' enthält, andernfalls falsch.
+Wahr, wenn der Wert des 'Transfer-Encoding'-Headers 'Chunked' enthält, andernfalls falsch.
 
 ## Siehe auch
 

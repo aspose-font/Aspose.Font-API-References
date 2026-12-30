@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::GetAbbreviatedDayName metodo"
 linktitle: "GetAbbreviatedDayName"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::DateTimeFormatInfo::GetAbbreviatedDayName method. Ottiene il nome abbreviato del giorno della settimana in C++."
+description: "System::Globalization::DateTimeFormatInfo::GetAbbreviatedDayName metodo. Ottiene il nome abbreviato del giorno della settimana in C++."
 type: docs
 weight: 2900
 url: /it/cpp/system.globalization/datetimeformatinfo/getabbreviateddayname/

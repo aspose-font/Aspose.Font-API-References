@@ -1,16 +1,16 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509NameType enum"
+title: "System::Security::Cryptography::X509Certificates::X509NameType Aufzählung"
 linktitle: "X509NameType"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509NameType enum. Typ eines im X.509-Zertifikat enthaltenen Namens, der entweder dem Aussteller oder dem Subjekt des Zertifikats in C++ zugeordnet ist."
+description: "System::Security::Cryptography::X509Certificates::X509NameType Aufzählung. Typ des im X.509-Zertifikat enthaltenen Namens, der entweder dem Aussteller oder dem Subjekt des Zertifikats in C++ zugeordnet ist."
 type: docs
-weight: 2300
+weight: 2600
 url: /de/cpp/system.security.cryptography.x509certificates/x509nametype/
 ---
 ## X509NameType enum
 
 
-Typ des im X.509-Zertifikat enthaltenen Namens, der sich entweder auf den Aussteller oder den Betreff des Zertifikats bezieht.
+Typ des im X.509-Zertifikat enthaltenen Namens, der sich entweder auf den Aussteller oder den Inhaber des Zertifikats bezieht.
 
 ```cpp
 enum class X509NameType
@@ -24,7 +24,7 @@ enum class X509NameType
 | EmailName | 1 | E-Mail-Adresse. |
 | UpnName | 2 | UPN-Name. |
 | DnsName | 3 | DNS-Name. |
-| DnsFromAlternativeName | 4 | Alternativer DNS-Name, äquivalent zum DNS-Name. |
+| DnsFromAlternativeName | 4 | Alternativer DNS-Name, der dem DNS-Namen entspricht. |
 | UrlName | 5 | URL. |
 
 ## Siehe auch

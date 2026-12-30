@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::HttpWebClientProtocol::get_Proxy method"
+title: "System::Web::Services::Protocols::HttpWebClientProtocol::get_Proxy طريقة"
 linktitle: "get_Proxy"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Protocols::HttpWebClientProtocol::get_Proxy method. يحصل على معلومات الوكيل في C++."
+description: "System::Web::Services::Protocols::HttpWebClientProtocol::get_Proxy طريقة. يحصل على معلومات الوكيل في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.web.services.protocols/httpwebclientprotocol/get_proxy/

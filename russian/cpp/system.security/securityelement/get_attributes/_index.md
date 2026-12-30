@@ -10,7 +10,7 @@ url: /ru/cpp/system.security/securityelement/get_attributes/
 ## SecurityElement::get_Attributes method
 
 
-Возвращает атрибуты тега.
+Получает атрибуты тега.
 
 ```cpp
 System::Collections::Generic::Dictionary<String, String> System::Security::SecurityElement::get_Attributes()

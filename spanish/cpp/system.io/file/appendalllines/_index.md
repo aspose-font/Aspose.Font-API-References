@@ -1,0 +1,34 @@
+---
+title: "Método System::IO::File::AppendAllLines"
+linktitle: "AppendAllLines"
+second_title: "Aspose.Font para C++"
+description: "Método System::IO::File::AppendAllLines. Añade cadenas de la colección de cadenas especificada al archivo especificado usando la codificación especificada, escribiendo cada cadena en una nueva línea. Si el archivo especificado no existe, se crea. El archivo se cierra después de escribir todas las cadenas en C++."
+type: docs
+weight: 100
+url: /es/cpp/system.io/file/appendalllines/
+---
+## File::AppendAllLines method
+
+
+Añade cadenas de la colección de cadenas especificada al archivo especificado usando la codificación especificada, escribiendo cada cadena en una nueva línea. Si el archivo especificado no existe, se crea. El archivo se cierra después de escribir todas las cadenas.
+
+```cpp
+static void System::IO::File::AppendAllLines(const String &path, const SharedPtr<Collections::Generic::IEnumerable<String>> &contents, const EncodingPtr &encoding=Text::Encoding::get_UTF8Unmarked())
+```
+
+
+| Parámetro | Tipo | Descripción |
+| --- | --- | --- |
+| path | const String\& | La ruta del archivo al que se añadirán las cadenas |
+| contenido | const SharedPtr\<Collections::Generic::IEnumerable\<String\>\>\& | Las cadenas a escribir en el archivo |
+| encoding | const EncodingPtr\& | La codificación de caracteres a usar |
+
+## Ver también
+
+* Class [String](../../../system/string/)
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [IEnumerable](../../../system.collections.generic/ienumerable/)
+* Typedef [EncodingPtr](../../../system/encodingptr/)
+* Class [File](../)
+* Namespace [System::IO](../../)
+* Library [Aspose.Font for C++](../../../)

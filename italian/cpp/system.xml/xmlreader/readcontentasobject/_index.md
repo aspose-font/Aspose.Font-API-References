@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadContentAsObject metodo"
+title: "Metodo System::Xml::XmlReader::ReadContentAsObject"
 linktitle: "ReadContentAsObject"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlReader::ReadContentAsObject metodo. Legge il contenuto testuale nella posizione corrente come un Object in C++."
+description: "Metodo System::Xml::XmlReader::ReadContentAsObject. Legge il contenuto testuale nella posizione corrente come un Object in C++."
 type: docs
 weight: 5000
 url: /it/cpp/system.xml/xmlreader/readcontentasobject/
@@ -24,7 +24,6 @@ Il contenuto testuale come il tipo di oggetto più appropriato.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlReader](../)
 * Namespace [System::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

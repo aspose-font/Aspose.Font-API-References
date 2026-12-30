@@ -1,16 +1,16 @@
 ---
-title: "System::ObjectExt::Equals Methode"
-linktitle: "Gleich"
+title: "System::ObjectExt::Equals-Methode"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
-description: "System::ObjectExt::Equals Methode. Ersatz für C# Object.Equals‑Aufrufe, die für jeden Typ in C++ funktionieren. Überladung für String‑Literal mit String‑Vergleich in C++."
+description: "System::ObjectExt::Equals-Methode. Ersatz für C# Object.Equals-Aufrufe, die für jeden Typ in C++ funktionieren. Überladung für String-Literal mit String-Vergleich in C++."
 type: docs
-weight: 800
+weight: 900
 url: /de/cpp/system/objectext/equals/
 ---
 ## ObjectExt::Equals(const char_t(&), String) method
 
 
-Ersatz für C# [Object.Equals](../../object/equals/) Aufrufe, die für jeden Typ in C++ funktionieren. Überladung für String‑Literal mit String‑Vergleich.
+Ersatz für C# [Object.Equals](../../object/equals/) Aufrufe, die für jeden Typ in C++ funktionieren. Überladung für String-Literal mit Zeichenkettenvergleich.
 
 ```cpp
 template<size_t> static bool System::ObjectExt::Equals(const char_t(&obj)[N], String another)
@@ -19,7 +19,7 @@ template<size_t> static bool System::ObjectExt::Equals(const char_t(&obj)[N], St
 
 | Parameter | Beschreibung |
 | --- | --- |
-| N | [String](../../string/) Literalgröße. |
+| N | Größe des [String](../../string/) Literals. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
@@ -39,7 +39,7 @@ Wahr, wenn die Zeichenketten übereinstimmen, sonst falsch.
 ## ObjectExt::Equals(const double\&, const double\&) method
 
 
-Emuliert den C#‑artigen Gleitkomma‑Vergleich, bei dem zwei NaNs als gleich betrachtet werden, obwohl NaN gemäß IEC 60559:1989 zu keinem Wert, einschließlich NaN, gleich ist.
+Emuliert den C#‑artigen Gleitkommavergleich, bei dem zwei NaNs als gleich betrachtet werden, obwohl nach IEC 60559:1989 NaN zu keinem Wert, einschließlich NaN, gleich ist.
 
 ```cpp
 bool System::ObjectExt::Equals(const double &obj, const double &another)
@@ -48,8 +48,8 @@ bool System::ObjectExt::Equals(const double &obj, const double &another)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| obj | const double\& | LHS Fließkommawert. |
-| ein weiteres | const double\& | RHS Fließkommawert. |
+| obj | const double\& | LHS Gleitkommawert. |
+| ein weiteres | const double\& | RHS Gleitkommawert. |
 
 ### ReturnValue
 
@@ -63,7 +63,7 @@ Wahr, wenn **obj** und **another** beide NaN oder gleich sind, sonst falsch.
 ## ObjectExt::Equals(const float\&, const float\&) method
 
 
-Emuliert den C#‑artigen Gleitkomma‑Vergleich, bei dem zwei NaNs als gleich betrachtet werden, obwohl NaN gemäß IEC 60559:1989 zu keinem Wert, einschließlich NaN, gleich ist.
+Emuliert den C#‑artigen Gleitkommavergleich, bei dem zwei NaNs als gleich betrachtet werden, obwohl nach IEC 60559:1989 NaN zu keinem Wert, einschließlich NaN, gleich ist.
 
 ```cpp
 bool System::ObjectExt::Equals(const float &obj, const float &another)
@@ -72,8 +72,8 @@ bool System::ObjectExt::Equals(const float &obj, const float &another)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| obj | const float\& | LHS Fließkommawert. |
-| ein weiteres | const float\& | RHS Fließkommawert. |
+| obj | const float\& | LHS Gleitkommawert. |
+| ein weiteres | const float\& | RHS Gleitkommawert. |
 
 ### ReturnValue
 
@@ -84,14 +84,44 @@ Wahr, wenn **obj** und **another** beide NaN oder gleich sind, sonst falsch.
 * Class [ObjectExt](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
+## ObjectExt::Equals(const System::String\&, const System::String\&) method
+
+
+[Object.Equals](../../object/equals/) for [System.String](../../string/).
+
+```cpp
+static bool System::ObjectExt::Equals(const System::String &obj, const System::String &another)
+```
+
+## Siehe auch
+
+* Class [String](../../string/)
+* Class [ObjectExt](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
 ## ObjectExt::Equals(const T\&, const T2\&) method
 
 
-
+Ersatz für C# [Object.Equals](../../object/equals/) Aufrufe, die für jeden Typ in C++ funktionieren. Überladung für skalare Typen.
 
 ```cpp
-template<typename T,typename T2> static std::enable_if<IsExceptionWrapper<T>::value, bool>::type System::ObjectExt::Equals(const T &obj, const T2 &another)
+template<typename T,typename T2> static std::enable_if<!IsSmartPtr<T>::value &&std::is_scalar<T>::value, bool>::type System::ObjectExt::Equals(const T &obj, const T2 &another)
 ```
+
+
+| Parameter | Beschreibung |
+| --- | --- |
+| T | Erster Objekttyp. |
+| T2 | Zweiter Objekttyp. |
+
+| Parameter | Typ | Beschreibung |
+| --- | --- | --- |
+| obj | const T\& | Erstes Objekt. |
+| ein weiteres | const T2\& | Zweites Objekt. |
+
+### ReturnValue
+
+Wahr, wenn Objekte als gleich betrachtet werden, sonst falsch.
 
 ## Siehe auch
 
@@ -130,26 +160,11 @@ Wahr, wenn Objekte als gleich betrachtet werden, sonst falsch.
 ## ObjectExt::Equals(const T\&, const T2\&) method
 
 
-Ersatz für C# [Object.Equals](../../object/equals/) Aufrufe, die für jeden Typ in C++ funktionieren. Überladung für skalare Typen.
+
 
 ```cpp
-template<typename T,typename T2> static std::enable_if<!IsSmartPtr<T>::value &&std::is_scalar<T>::value, bool>::type System::ObjectExt::Equals(const T &obj, const T2 &another)
+template<typename T,typename T2> static std::enable_if<IsExceptionWrapper<T>::value, bool>::type System::ObjectExt::Equals(const T &obj, const T2 &another)
 ```
-
-
-| Parameter | Beschreibung |
-| --- | --- |
-| T | Erster Objekttyp. |
-| T2 | Zweiter Objekttyp. |
-
-| Parameter | Typ | Beschreibung |
-| --- | --- | --- |
-| obj | const T\& | Erstes Objekt. |
-| ein weiteres | const T2\& | Zweites Objekt. |
-
-### ReturnValue
-
-Wahr, wenn Objekte als gleich betrachtet werden, sonst falsch.
 
 ## Siehe auch
 

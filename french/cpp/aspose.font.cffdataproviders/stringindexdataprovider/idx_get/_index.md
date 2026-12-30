@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_get méthode"
 linktitle: "idx_get"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_get method. Obtient/definit la chaîne à l'index spécifié en C++."
+description: "Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_get méthode. Obtient/definit la chaîne à l'index spécifié en C++."
 type: docs
 weight: 500
 url: /fr/cpp/aspose.font.cffdataproviders/stringindexdataprovider/idx_get/
@@ -19,11 +19,11 @@ virtual System::String Aspose::Font::CffDataProviders::StringIndexDataProvider::
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | int32_t | Index de la chaîne, l'index représente un numéro ordinal dans la structure CFF INDEX, pas le SID. |
+| indice | int32_t | Index de la chaîne, l'index représente un numéro ordinal dans la structure CFF INDEX, pas le SID |
 
 ### ReturnValue
 
-String
+Chaîne
 
 ## Voir aussi
 

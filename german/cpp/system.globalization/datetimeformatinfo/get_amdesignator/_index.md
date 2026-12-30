@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::get_AMDesignator Methode"
 linktitle: "get_AMDesignator"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::DateTimeFormatInfo::get_AMDesignator Methode. Gibt den AM-Designator in C++ zurück."
+description: "System::Globalization::DateTimeFormatInfo::get_AMDesignator Methode. Ruft den AM‑Bezeichner in C++ ab."
 type: docs
 weight: 600
 url: /de/cpp/system.globalization/datetimeformatinfo/get_amdesignator/
@@ -19,7 +19,7 @@ String System::Globalization::DateTimeFormatInfo::get_AMDesignator() const
 
 ### ReturnValue
 
-AM-Designator-Zeichenkette.
+AM‑Bezeichnerzeichenfolge.
 
 ## Siehe auch
 

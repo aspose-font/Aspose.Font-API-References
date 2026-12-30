@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaappinfo/get_markup/
 ## XmlSchemaAppInfo::get_Markup method
 
 
-Возвращает массив объектов [XmlNode](../../../system.xml/xmlnode/), представляющих дочерние узлы **appinfo**.
+Возвращает массив [XmlNode](../../../system.xml/xmlnode/) объектов, представляющих дочерние узлы **appinfo**.
 
 ```cpp
 ArrayPtr<SharedPtr<XmlNode>> System::Xml::Schema::XmlSchemaAppInfo::get_Markup()
@@ -19,7 +19,7 @@ ArrayPtr<SharedPtr<XmlNode>> System::Xml::Schema::XmlSchemaAppInfo::get_Markup()
 
 ### ReturnValue
 
-Массив объектов [XmlNode](../../../system.xml/xmlnode/), представляющих дочерние узлы **appinfo**.
+Массив [XmlNode](../../../system.xml/xmlnode/) объектов, представляющих дочерние узлы **appinfo**.
 
 ## См. также
 

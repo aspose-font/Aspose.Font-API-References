@@ -2,7 +2,7 @@
 title: "System::Globalization::CultureInfo::set_DateTimeFormat metodo"
 linktitle: "set_DateTimeFormat"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::CultureInfo::set_DateTimeFormat metodo. Imposta le informazioni sul formato della data in C++."
+description: "System::Globalization::CultureInfo::set_DateTimeFormat method. Imposta le informazioni sul formato della data in C++."
 type: docs
 weight: 3200
 url: /it/cpp/system.globalization/cultureinfo/set_datetimeformat/

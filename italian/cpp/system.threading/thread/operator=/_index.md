@@ -28,6 +28,5 @@ Riferimento a se stesso.
 ## Vedi anche
 
 * Class [Thread](../)
-* Class [Thread](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

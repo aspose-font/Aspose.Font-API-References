@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::RectangleF::get_X"
 linktitle: "get_X"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::RectangleF::get_X. تُرجع إحداثي X للزاوية العلوية اليسرى للمستطيل الممثل بالكائن الحالي في C++."
+description: "طريقة System::Drawing::RectangleF::get_X. تُعيد إحداثي X للزاوية العلوية اليسرى للمستطيل المُمَثَّل بالكيان الحالي في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.drawing/rectanglef/get_x/

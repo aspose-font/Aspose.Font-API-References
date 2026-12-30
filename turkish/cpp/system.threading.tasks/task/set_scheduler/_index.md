@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::Tasks::Task::set_Scheduler metodu"
+title: "System::Threading::Tasks::Task::set_Scheduler yöntemi"
 linktitle: "set_Scheduler"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::Tasks::Task::set_Scheduler metodu. Bu görevle ilişkili zamanlayıcıyı C++'ta ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::Tasks::Task::set_Scheduler yöntemi. Bu görevle ilişkili zamanlayıcıyı C++'da ayarlar."
 type: docs
-weight: 2200
+weight: 2300
 url: /tr/cpp/system.threading.tasks/task/set_scheduler/
 ---
 ## Task::set_Scheduler method

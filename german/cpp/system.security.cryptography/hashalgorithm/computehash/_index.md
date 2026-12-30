@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/hashalgorithm/computehash/
 ## HashAlgorithm::ComputeHash(const ArrayPtr\<uint8_t\>\&) method
 
 
-Hasht den Puffer.
+Hasht Puffer.
 
 ```cpp
 ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(const ArrayPtr<uint8_t> &buffer)
@@ -19,7 +19,7 @@ ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(con
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Quellpuffer. |
+| Puffer | const ArrayPtr\<uint8_t\>\& | Quellpuffer. |
 
 ### ReturnValue
 
@@ -34,7 +34,7 @@ Berechneter Hash-Wert.
 ## HashAlgorithm::ComputeHash(const ArrayPtr\<uint8_t\>\&, int, int) method
 
 
-Hasht einen Pufferabschnitt.
+Hasht Pufferabschnitt.
 
 ```cpp
 ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(const ArrayPtr<uint8_t> &buffer, int offset, int count)
@@ -43,9 +43,9 @@ ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(con
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Quellpuffer. |
-| Offset | int | Versatz im Quellpuffer. |
-| count | int | Anzahl der Bytes, die aus dem Quellpuffer verwendet werden sollen. |
+| Puffer | const ArrayPtr\<uint8_t\>\& | Quellpuffer. |
+| Versatz | int | Offset im Quellpuffer. |
+| Anzahl | int | Anzahl der Bytes, die aus dem Quellpuffer verwendet werden sollen. |
 
 ### ReturnValue
 
@@ -73,7 +73,7 @@ ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(Sha
 
 ### ReturnValue
 
-Berechneter Hashwert für die gesamten Stream-Daten.
+Berechneter Hash-Wert für die gesamten Stream-Daten.
 
 ## Siehe auch
 

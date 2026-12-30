@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Http::Headers::HttpHeaderValueCollection::get_IsReadOnly"
+title: "System::Net::Http::Headers::HttpHeaderValueCollection::get_IsReadOnly méthode"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Http::Headers::HttpHeaderValueCollection::get_IsReadOnly. Obtient une valeur indiquant si la collection actuelle est en lecture seule en C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection::get_IsReadOnly méthode. Obtient une valeur qui indique si la collection actuelle est en lecture seule en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.net.http.headers/httpheadervaluecollection/get_isreadonly/
@@ -19,7 +19,7 @@ bool System::Net::Http::Headers::HttpHeaderValueCollection<T>::get_IsReadOnly()
 
 ### ReturnValue
 
-Une valeur indiquant si la collection actuelle est en lecture seule.
+Une valeur qui indique si la collection actuelle est en lecture seule.
 
 ## Voir aussi
 

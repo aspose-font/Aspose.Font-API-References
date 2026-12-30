@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::ImageConverter::ConvertTo"
+title: "System::Drawing::ImageConverter::ConvertTo طريقة"
 linktitle: "ConvertTo"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::ImageConverter::ConvertTo. يُحوِّل الكائن إلى نوع محدد في C++."
+description: "System::Drawing::ImageConverter::ConvertTo طريقة. يحول الكائن إلى نوع محدد في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.drawing/imageconverter/convertto/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/imageconverter/convertto/
 ## ImageConverter::ConvertTo(const System::SharedPtr\<System::ComponentModel::ITypeDescriptorContext\>\&, const System::SharedPtr\<System::Globalization::CultureInfo\>\&, const System::SharedPtr\<System::Object\>\&, const System::TypeInfo\&) method
 
 
-يحول الكائن إلى نوع محدد.
+يقوم بتحويل الكائن إلى نوع محدد.
 
 ```cpp
 System::SharedPtr<System::Object> System::Drawing::ImageConverter::ConvertTo(const System::SharedPtr<System::ComponentModel::ITypeDescriptorContext> &context, const System::SharedPtr<System::Globalization::CultureInfo> &culture, const System::SharedPtr<System::Object> &value, const System::TypeInfo &destinationType) override
@@ -19,14 +19,14 @@ System::SharedPtr<System::Object> System::Drawing::ImageConverter::ConvertTo(con
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| context | const System::SharedPtr\<System::ComponentModel::ITypeDescriptorContext\>\& | معلومات سياق تحويل [Object](../../../system/object/) |
-| الثقافة | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | الثقافة المستخدمة عند تحويل الكائنات |
-| قيمة | const System::SharedPtr\<System::Object\>\& | كائن للتحويل. |
+| context | const System::SharedPtr\<System::ComponentModel::ITypeDescriptorContext\>\& | [Object](../../../system/object/) معلومات سياق التحويل |
+| الثقافة | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | الثقافة التي تُستخدم عند تحويل الكائنات |
+| القيمة | const System::SharedPtr\<System::Object\>\& | كائن للتحويل. |
 | destinationType | const System::TypeInfo\& | نوع للتحويل إليه. |
 
 ### ReturnValue
 
-الكائن المحول.
+الكائن المحوَّل.
 
 ## انظر أيضًا
 
@@ -41,7 +41,7 @@ System::SharedPtr<System::Object> System::Drawing::ImageConverter::ConvertTo(con
 ## ImageConverter::ConvertTo(const System::SharedPtr\<System::Object\>\&, const System::TypeInfo\&) method
 
 
-يحول الكائن إلى نوع محدد.
+يقوم بتحويل الكائن إلى نوع محدد.
 
 ```cpp
 System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::ConvertTo(const System::SharedPtr<System::Object> &value, const System::TypeInfo &destinationType)
@@ -55,7 +55,7 @@ System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::Convert
 
 ### ReturnValue
 
-الكائن المحول.
+الكائن المحوَّل.
 
 ## انظر أيضًا
 

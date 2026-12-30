@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::~Graphics Methode"
+title: "System::Drawing::Graphics::~Graphics-Methode"
 linktitle: "~Graphics"
 second_title: "Aspose.Font für C++"
-description: "Wie man die ~Graphics Methode der System::Drawing::Graphics Klasse in C++ verwendet."
+description: "Wie man die ~Graphics-Methode der Klasse System::Drawing::Graphics in C++ verwendet."
 type: docs
 weight: 400
 url: /de/cpp/system.drawing/graphics/~graphics/

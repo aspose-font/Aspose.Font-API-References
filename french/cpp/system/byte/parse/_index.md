@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Byte::Parse"
+title: "System::Byte::Parse méthode"
 linktitle: "Analyser"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Byte::Parse. Convertit la chaîne spécifiée contenant la représentation sous forme de chaîne d'un nombre en l'entier non signé de 8 bits équivalent en C++."
+description: "System::Byte::Parse méthode. Convertit la chaîne spécifiée contenant la représentation sous forme de chaîne d'un nombre en l'entier non signé de 8 bits équivalent en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/byte/parse/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/byte/parse/
 ## Byte::Parse(const String\&) method
 
 
-Convertit la chaîne spécifiée contenant la représentation sous forme de chaîne d'un nombre en l'entier non signé équivalent de 8 bits.
+Convertit la chaîne spécifiée contenant la représentation sous forme de chaîne d’un nombre en l’entier non signé équivalent de 8 bits.
 
 ```cpp
 static uint8_t System::Byte::Parse(const String &value)
@@ -68,7 +68,7 @@ static uint8_t System::Byte::Parse(const String &value, const SharedPtr<Globaliz
 ## Byte::Parse(const String\&, const SharedPtr\<IFormatProvider\>\&) method
 
 
-Convertit la chaîne spécifiée contenant la représentation sous forme de chaîne d'un nombre en l'entier non signé équivalent de 8 bits en utilisant les informations de formatage fournies.
+Convertit la chaîne spécifiée contenant la représentation sous forme de chaîne d’un nombre en l’entier non signé équivalent de 8 bits en utilisant les informations de formatage fournies.
 
 ```cpp
 static uint8_t System::Byte::Parse(const String &value, const SharedPtr<IFormatProvider> &provider)
@@ -131,7 +131,7 @@ static uint8_t System::Byte::Parse(const String &value, Globalization::NumberSty
 ## Byte::Parse(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&) method
 
 
-Convertit la chaîne spécifiée contenant la représentation sous forme de chaîne d'un nombre en l'entier non signé équivalent de 8 bits en utilisant les informations de formatage fournies et le style numérique.
+Convertit la chaîne spécifiée contenant la représentation sous forme de chaîne d’un nombre en l’entier non signé équivalent de 8 bits en utilisant les informations de formatage fournies et le style numérique.
 
 ```cpp
 static uint8_t System::Byte::Parse(const String &value, Globalization::NumberStyles styles, const SharedPtr<IFormatProvider> &provider)
@@ -141,7 +141,7 @@ static uint8_t System::Byte::Parse(const String &value, Globalization::NumberSty
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | valeur | const String\& | La chaîne à convertir. |
-| styles | Globalization::NumberStyles | Une combinaison bit à bit des valeurs de l'énumération NumberStyles qui spécifie le style autorisé de la représentation sous forme de chaîne d'un nombre. |
+| styles | Globalization::NumberStyles | Une combinaison binaire des valeurs de l'énumération NumberStyles qui spécifie le style autorisé de la représentation sous forme de chaîne d'un nombre. |
 | fournisseur | const SharedPtr\<IFormatProvider\>\& | Un pointeur vers un objet qui contient les informations de format de chaîne. |
 
 ### ReturnValue

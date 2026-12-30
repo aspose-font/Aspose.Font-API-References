@@ -29,7 +29,7 @@ bool System::Xml::XPath::XPathNavigator::MoveToFirstNamespace()
 ## XPathNavigator::MoveToFirstNamespace(XPathNamespaceScope) method
 
 
-Lorsqu'elle est remplacée dans une classe dérivée, déplace le [XPathNavigator](../) vers le premier nœud d'espace de noms qui correspond à la [XPathNamespaceScope](../../xpathnamespacescope/) spécifiée.
+Lorsqu'elle est remplacée dans une classe dérivée, déplace le [XPathNavigator](../) vers le premier nœud d'espace de noms qui correspond au [XPathNamespaceScope](../../xpathnamespacescope/) spécifié.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToFirstNamespace(XPathNamespaceScope namespaceScope)=0
@@ -38,7 +38,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToFirstNamespace(XPathNames
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| namespaceScope | XPathNamespaceScope | Une valeur [XPathNamespaceScope](../../xpathnamespacescope/) décrivant la portée d'espace de noms. |
+| namespaceScope | XPathNamespaceScope | Une valeur [XPathNamespaceScope](../../xpathnamespacescope/) décrivant la portée de l'espace de noms. |
 
 ### ReturnValue
 

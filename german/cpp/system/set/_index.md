@@ -4,7 +4,7 @@ linktitle: "Set"
 second_title: "Aspose.Font für C++"
 description: "System::Set-Methode. Implementiert die ''var''-Musterübersetzung in C++."
 type: docs
-weight: 37100
+weight: 39100
 url: /de/cpp/system/set/
 ---
 ## System::Set method
@@ -24,7 +24,7 @@ template<class ExpressionT> bool System::Set(ExpressionT &var, const ExpressionT
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | var | ExpressionT\& | Referenz auf die zu initialisierende Variable. |
-| Wert | const ExpressionT\& | Wert, der der Variable zugewiesen werden soll. |
+| Wert | const ExpressionT\& | Wert, der einer Variable zugewiesen werden soll. |
 
 ### ReturnValue
 

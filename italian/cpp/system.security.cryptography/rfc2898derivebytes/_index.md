@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Rfc2898DeriveBytes class"
+title: "System::Security::Cryptography::Rfc2898DeriveBytes classe"
 linktitle: "Rfc2898DeriveBytes"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Security::Cryptography::Rfc2898DeriveBytes. Implementa la derivazione di chiavi basata su password, PBKDF2. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject() . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "Classe System::Security::Cryptography::Rfc2898DeriveBytes. Implementa la derivazione di chiavi basata su password, PBKDF2. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarla alle funzioni come argomento in C++."
 type: docs
 weight: 2900
 url: /it/cpp/system.security.cryptography/rfc2898derivebytes/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/rfc2898derivebytes/
 ## Rfc2898DeriveBytes class
 
 
-Implementa la derivazione di chiavi basata su password, PBKDF2. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
+Implementa la derivazione di chiavi basata su password, PBKDF2. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/) funzione. Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class Rfc2898DeriveBytes : public System::Security::Cryptography::DeriveBytes

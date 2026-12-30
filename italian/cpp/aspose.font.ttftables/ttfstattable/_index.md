@@ -1,8 +1,8 @@
 ---
-title: "Classe Aspose::Font::TtfTables::TtfStatTable"
+title: "Aspose::Font::TtfTables::TtfStatTable classe"
 linktitle: "TtfStatTable"
 second_title: "Aspose.Font per C++"
-description: "Classe Aspose::Font::TtfTables::TtfStatTable. Rappresenta la Style Attributes Table (STAT) del font OpenType in C++."
+description: "Aspose::Font::TtfTables::TtfStatTable classe. Rappresenta la Style Attributes Table (STAT) del font OpenType in C++."
 type: docs
 weight: 1700
 url: /it/cpp/aspose.font.ttftables/ttfstattable/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfstattable/
 ## TtfStatTable class
 
 
-Rappresenta la Style Attributes Table (STAT) del font OpenType.
+Rappresenta la Style Attributes Table(STAT) del font OpenType.
 
 ```cpp
 class TtfStatTable : public Aspose::Font::TtfTables::TtfTableBase
@@ -27,23 +27,23 @@ class TtfStatTable : public Aspose::Font::TtfTables::TtfTableBase
 * Class [AxisValueTableFormat4](./axisvaluetableformat4/)
 ## Enums
 
-| Enumerazione | Descrizione |
+| Enum | Descrizione |
 | --- | --- |
 | [AxisValueTableFlags](./axisvaluetableflags/) | Specifica i flag della tabella dei valori dell'asse. |
 ## Metodi
 
 | Metodo | Descrizione |
 | --- | --- |
-| [AddAxisRecord](./addaxisrecord/)(System::SharedPtr\<TtfStatTable::AxisRecord\>) | Aggiunge una struttura Axis Record alla tabella. |
-| [AddAxisValueTable](./addaxisvaluetable/)(System::SharedPtr\<TtfStatTable::AxisValueTableBase\>) | Aggiunge una struttura Axis Value Table alla tabella. |
-| [ClearAxisRecords](./clearaxisrecords/)() | Rimuove tutti i record degli assi dalla tabella. |
+| [AddAxisRecord](./addaxisrecord/)(const System::SharedPtr\<TtfStatTable::AxisRecord\>\&) | Aggiunge una struttura Axis Record alla tabella. |
+| [AddAxisValueTable](./addaxisvaluetable/)(const System::SharedPtr\<TtfStatTable::AxisValueTableBase\>\&) | Aggiunge una struttura Axis Value Table alla tabella. |
+| [ClearAxisRecords](./clearaxisrecords/)() | Rimuove tutti i record dell'asse dalla tabella. |
 | [ClearAxisValueTables](./clearaxisvaluetables/)() | Rimuove tutte le tabelle dei valori degli assi dalla tabella. |
 | [get_AxisRecords](./get_axisrecords/)() | Restituisce l'array degli assi di design. L'array degli assi è un array di strutture di tipo Axis Record. Specifica: il record dell'asse fornisce informazioni su un singolo asse di design. |
 | [get_AxisValueCount](./get_axisvaluecount/)() | Restituisce il numero di tabelle dei valori degli assi. |
-| [get_AxisValueTables](./get_axisvaluetables/)() | Restituisce un array di Axis Value Tables. Specifica: le Axis Value Tables forniscono dettagli su un valore specifico di attributo di stile su un asse specifico di variazione di design, o su una combinazione di valori di assi di variazione di design, e la relazione di tali valori con le etichette usate come elementi nei nomi di sottogruppo. |
+| [get_AxisValueTables](./get_axisvaluetables/)() | Restituisce l'array delle tabelle dei valori degli assi. Specifica: le tabelle dei valori degli assi forniscono dettagli riguardo a un valore specifico di attributo di stile su un certo asse di variazione di design, o una combinazione di valori di assi di variazione di design, e la relazione di tali valori con le etichette usate come elementi nei nomi di sottogruppo. |
 | [get_DesignAxisCount](./get_designaxiscount/)() | Restituisce il numero di record degli assi. Specifica: in un font con una tabella 'fvar', questo valore deve essere maggiore o uguale al valore axisCount nella tabella 'fvar'. In tutti i font, deve essere maggiore di zero se axisValueCount è maggiore di zero. |
-| [get_ElidedFallbackName](./get_elidedfallbackname/)() | Spec: Nome usato come fallback quando la proiezione dei nomi in un modello di font specifico produce un nome di sottogruppo contenente solo elementi elidibili. |
-| [get_ElidedFallbackNameId](./get_elidedfallbacknameid/)() | Spec: ID nome usato come fallback quando la proiezione dei nomi in un modello di font specifico produce un nome di sottogruppo contenente solo elementi elidibili. |
+| [get_ElidedFallbackName](./get_elidedfallbackname/)() | Specificazione: Nome usato come fallback quando la proiezione dei nomi in un modello di font particolare produce un nome di sottogruppo contenente solo elementi elidibili. |
+| [get_ElidedFallbackNameId](./get_elidedfallbacknameid/)() | Specificazione: ID nome usato come fallback quando la proiezione dei nomi in un modello di font particolare produce un nome di sottogruppo contenente solo elementi elidibili. |
 | static [get_Tag](./get_tag/)() | Ottiene il tag della tabella. |
 ## Vedi anche
 

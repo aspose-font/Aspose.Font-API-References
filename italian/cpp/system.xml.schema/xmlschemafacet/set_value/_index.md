@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemafacet/set_value/
 ## XmlSchemaFacet::set_Value method
 
 
-Imposta l'attributo **value** della facet.
+Imposta l'attributo **value** del facet.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaFacet::set_Value(const String &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaFacet::set_Value(const String &value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Il valore da impostare. |
+| valore | const String\\& | Il valore da impostare. |
 
 ## Vedi anche
 

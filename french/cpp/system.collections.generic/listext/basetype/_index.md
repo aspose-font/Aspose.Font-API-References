@@ -1,5 +1,5 @@
 ---
-title: "typedef System::Collections::Generic::ListExt::BaseType"
+title: "System::Collections::Generic::ListExt::BaseType typedef"
 linktitle: "BaseType"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser le typedef System::Collections::Generic::ListExt::BaseType de la classe System::Collections::Generic::ListExt en C++."

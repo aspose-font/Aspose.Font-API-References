@@ -1,9 +1,9 @@
 ---
 title: "TtfPrepTable"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل جدول prep لملف الخط TTF."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل جدول التحضير (prep) لملف الخط TTF."
 type: docs
-weight: 108
+weight: 117
 url: /ar/java/com.aspose.font/ttfpreptable/
 ---
 **Inheritance:**
@@ -64,7 +64,7 @@ public long getOffset()
 يحصل على الإزاحة من بداية sfnt.
 
 **Returns:**
-long - إزاحة من بداية sfnt.
+long - الإزاحة من بداية sfnt.
 ### getProgram() {#getProgram--}
 ```
 public byte[] getProgram()

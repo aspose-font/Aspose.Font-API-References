@@ -2,9 +2,9 @@
 title: "System::Threading::Timer Klasse"
 linktitle: "Timer"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Timer Klasse. Timer‑Klasse, die ein Arbeitselement nach einer Verzögerung in einem separaten Thread ausführt. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse stets in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um sie als Argument an Funktionen in C++ zu übergeben."
+description: "System::Threading::Timer Klasse. Timer‑Klasse, die ein Arbeitselement nach einer Verzögerung in einem separaten Thread ausführt. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse stets in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
-weight: 1500
+weight: 1800
 url: /de/cpp/system.threading/timer/
 ---
 ## Timer class
@@ -20,8 +20,8 @@ class Timer : public System::Object
 
 | Methode | Beschreibung |
 | --- | --- |
-| [Change](./change/)(int64_t, int64_t) | Plant den Timer neu oder bricht ihn ab. |
-| [Change](./change/)(System::TimeSpan, System::TimeSpan) | Plant den Timer neu oder bricht ihn ab. |
+| [Change](./change/)(int64_t, int64_t) | Plant den Timer neu ein oder bricht ihn ab. |
+| [Change](./change/)(System::TimeSpan, System::TimeSpan) | Plant den Timer neu ein oder bricht ihn ab. |
 | [Dispose](./dispose/)() | Entfernt den Timer aus dem Zeitplan. |
 | [Timer](./timer/)(TimerCallback) | Konstruktor. |
 | [Timer](./timer/)(TimerCallback, const System::SharedPtr\<System::Object\>\&, int64_t, int64_t) | Konstruktor. |

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Brushes::get_Gray"
+title: "System::Drawing::Brushes::get_Gray طريقة"
 linktitle: "get_Gray"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Brushes::get_Gray. تُعيد لون التعبئة الصلب الذي قيمته الست عشرية هي #FF808080 في C++."
+description: "طريقة System::Drawing::Brushes::get_Gray. تُرجع لون التعبئة الصلب الذي قيمته السداسية #FF808080 في C++."
 type: docs
 weight: 5100
 url: /ar/cpp/system.drawing/brushes/get_gray/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_gray/
 ## Brushes::get_Gray method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية العشرية هو #FF808080.
+يعيد لون التعبئة الصلب الذي قيمته الست عشرية هو #FF808080.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Gray()

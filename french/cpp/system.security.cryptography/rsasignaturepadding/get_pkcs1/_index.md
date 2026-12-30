@@ -24,6 +24,5 @@ Obtient le mode PKCS #1 v1.5.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [RSASignaturePadding](../)
-* Class [RSASignaturePadding](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

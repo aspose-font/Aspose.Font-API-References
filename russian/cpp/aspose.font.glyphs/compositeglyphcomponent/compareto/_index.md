@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::Glyphs::CompositeGlyphComponent::CompareTo метод"
+title: "Метод Aspose::Font::Glyphs::CompositeGlyphComponent::CompareTo"
 linktitle: "CompareTo"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод CompareTo класса Aspose::Font::Glyphs::CompositeGlyphComponent в C++."
@@ -13,13 +13,12 @@ url: /ru/cpp/aspose.font.glyphs/compositeglyphcomponent/compareto/
 
 
 ```cpp
-int32_t Aspose::Font::Glyphs::CompositeGlyphComponent::CompareTo(System::SharedPtr<CompositeGlyphComponent> other)
+int32_t Aspose::Font::Glyphs::CompositeGlyphComponent::CompareTo(const System::SharedPtr<CompositeGlyphComponent> &other)
 ```
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [CompositeGlyphComponent](../)
 * Class [CompositeGlyphComponent](../)
 * Namespace [Aspose::Font::Glyphs](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::WaitAny Methode"
+title: "System::Threading::Tasks::WaitAny method"
 linktitle: "WaitAny"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::WaitAny Methode. Wartet darauf, dass eines der bereitgestellten Task‑Objekte in C++ die Ausführung abschließt."
+description: "System::Threading::Tasks::WaitAny-Methode. Wartet darauf, dass eines der bereitgestellten Task‑Objekte die Ausführung in C++ beendet."
 type: docs
 weight: 2200
 url: /de/cpp/system.threading.tasks/waitany/
@@ -10,7 +10,7 @@ url: /de/cpp/system.threading.tasks/waitany/
 ## System::Threading::Tasks::WaitAny(const ArrayPtr\<TaskPtr\>\&) method
 
 
-Wartet darauf, dass eines der bereitgestellten [Task](../task/)‑Objekte die Ausführung abschließt.
+Wartet darauf, dass eines der bereitgestellten [Task](../task/)-Objekte die Ausführung beendet.
 
 ```cpp
 int32_t System::Threading::Tasks::WaitAny(const ArrayPtr<TaskPtr> &tasks)
@@ -23,7 +23,7 @@ int32_t System::Threading::Tasks::WaitAny(const ArrayPtr<TaskPtr> &tasks)
 
 ### ReturnValue
 
-Der Index des abgeschlossenen Tasks im Task‑Array.
+Der Index des abgeschlossenen Tasks im tasks‑Array.
 
 ## Siehe auch
 
@@ -34,7 +34,7 @@ Der Index des abgeschlossenen Tasks im Task‑Array.
 ## System::Threading::Tasks::WaitAny(const ArrayPtr\<TaskPtr\>\&, const CancellationToken\&) method
 
 
-Wartet darauf, dass eines der bereitgestellten [Task](../task/)‑Objekte die Ausführung abschließt.
+Wartet darauf, dass eines der bereitgestellten [Task](../task/)-Objekte die Ausführung beendet.
 
 ```cpp
 int32_t System::Threading::Tasks::WaitAny(const ArrayPtr<TaskPtr> &tasks, const CancellationToken &cancellationToken)
@@ -48,7 +48,7 @@ int32_t System::Threading::Tasks::WaitAny(const ArrayPtr<TaskPtr> &tasks, const 
 
 ### ReturnValue
 
-Der Index des abgeschlossenen Tasks im Task‑Array.
+Der Index des abgeschlossenen Tasks im tasks‑Array.
 
 ## Siehe auch
 

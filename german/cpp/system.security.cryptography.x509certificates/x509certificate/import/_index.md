@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::Import Methode"
-linktitle: "Import"
+linktitle: "Importieren"
 second_title: "Aspose.Font für C++"
 description: "System::Security::Cryptography::X509Certificates::X509Certificate::Import Methode. Importiert Informationen aus den angegebenen Zertifikatsdaten. NICHT IMPLEMENTIERT in C++."
 type: docs
@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::X509Certificates::X509Certificate::
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Daten | const ByteArrayPtr\& | Der Zertifikatsdateiname. |
+| Daten | const ByteArrayPtr\& | Der Dateiname des Zertifikats. |
 
 ## Siehe auch
 
@@ -63,7 +63,7 @@ virtual void System::Security::Cryptography::X509Certificates::X509Certificate::
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Daten | const ByteArrayPtr\& | Der Zertifikatsdateiname. |
+| Daten | const ByteArrayPtr\& | Der Dateiname des Zertifikats. |
 | password | const String\& | Das Passwort, das zum Zugriff auf die Zertifikatsdaten erforderlich ist. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
@@ -87,7 +87,7 @@ virtual void System::Security::Cryptography::X509Certificates::X509Certificate::
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| filename | const String\& | Der Zertifikatsdateiname. |
+| filename | const String\& | Der Dateiname des Zertifikats. |
 
 ## Siehe auch
 
@@ -107,7 +107,7 @@ virtual void System::Security::Cryptography::X509Certificates::X509Certificate::
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| filename | const String\& | Der Zertifikatsdateiname. |
+| filename | const String\& | Der Dateiname des Zertifikats. |
 | password | const SecureStringPtr\& | Das Passwort, das zum Zugriff auf die Zertifikatsdaten erforderlich ist. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
@@ -131,7 +131,7 @@ virtual void System::Security::Cryptography::X509Certificates::X509Certificate::
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| filename | const String\& | Der Zertifikatsdateiname. |
+| filename | const String\& | Der Dateiname des Zertifikats. |
 | password | const String\& | Das Passwort, das zum Zugriff auf die Zertifikatsdaten erforderlich ist. |
 | key_storage_flags | X509KeyStorageFlags |  |
 

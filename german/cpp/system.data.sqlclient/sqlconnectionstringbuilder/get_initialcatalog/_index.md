@@ -10,7 +10,7 @@ url: /de/cpp/system.data.sqlclient/sqlconnectionstringbuilder/get_initialcatalog
 ## SqlConnectionStringBuilder::get_InitialCatalog method
 
 
-Ruft den Namen der mit der Verbindung verbundenen Datenbank ab.
+Liest den Namen der mit der Verbindung verbundenen Datenbank.
 
 ```cpp
 String System::Data::SqlClient::SqlConnectionStringBuilder::get_InitialCatalog() const

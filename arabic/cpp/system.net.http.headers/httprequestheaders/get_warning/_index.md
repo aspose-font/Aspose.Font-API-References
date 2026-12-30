@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::get_Warning method"
+title: "System::Net::Http::Headers::HttpRequestHeaders::get_Warning طريقة"
 linktitle: "get_Warning"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_Warning method. يُرجِع قيمة رأس ''Warning'' في C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_Warning طريقة. إرجاع قيمة من رأس ''Warning'' في C++."
 type: docs
 weight: 3300
 url: /ar/cpp/system.net.http.headers/httprequestheaders/get_warning/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httprequestheaders/get_warning/
 ## HttpRequestHeaders::get_Warning method
 
 
-يعيد قيمة رأس 'Warning'.
+يرجع قيمة من رأس 'Warning'.
 
 ```cpp
 System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<WarningHeaderValue>>> System::Net::Http::Headers::HttpRequestHeaders::get_Warning()
@@ -19,7 +19,7 @@ System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<WarningHeaderValue
 
 ### ReturnValue
 
-قيمة رأس 'Warning'.
+قيمة من رأس 'Warning'.
 
 ## انظر أيضًا
 

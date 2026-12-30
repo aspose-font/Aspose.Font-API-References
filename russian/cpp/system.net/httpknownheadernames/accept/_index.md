@@ -1,8 +1,8 @@
 ---
-title: "Поле System::Net::HttpKnownHeaderNames::Accept"
+title: "System::Net::HttpKnownHeaderNames::Accept поле"
 linktitle: "Accept"
 second_title: "Aspose.Font для C++"
-description: "Поле System::Net::HttpKnownHeaderNames::Accept. Имя заголовка ''Accept'' в C++."
+description: "System::Net::HttpKnownHeaderNames::Accept поле. Имя заголовка ''Accept'' в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.net/httpknownheadernames/accept/

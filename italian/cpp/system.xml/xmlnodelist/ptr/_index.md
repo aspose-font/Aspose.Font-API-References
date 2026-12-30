@@ -1,8 +1,8 @@
 ---
-title: "Typedef System::Xml::XmlNodeList::Ptr"
+title: "System::Xml::XmlNodeList::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font per C++"
-description: "Typedef System::Xml::XmlNodeList::Ptr. Un alias per un puntatore condiviso a un'istanza di questa classe in C++."
+description: "System::Xml::XmlNodeList::Ptr typedef. Un alias per shared pointer a un'istanza di questa classe in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.xml/xmlnodelist/ptr/
@@ -13,7 +13,7 @@ url: /it/cpp/system.xml/xmlnodelist/ptr/
 Un alias per un puntatore condiviso a un'istanza di questa classe.
 
 ```cpp
-using System::Xml::XmlNodeList::Ptr =  SharedPtr<XmlNodeList>
+using System::Xml::XmlNodeList::Ptr = SharedPtr<XmlNodeList>
 ```
 
 ## Vedi anche

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::ThaiBuddhistCalendar::get_Eras metodo"
+title: "Metodo System::Globalization::ThaiBuddhistCalendar::get_Eras"
 linktitle: "get_Eras"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::ThaiBuddhistCalendar::get_Eras metodo. Restituisce l'elenco delle ere esistenti nel calendario in C++."
+description: "Metodo System::Globalization::ThaiBuddhistCalendar::get_Eras. Ottiene l'elenco delle ere esistenti nel calendario in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.globalization/thaibuddhistcalendar/get_eras/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/thaibuddhistcalendar/get_eras/
 ## ThaiBuddhistCalendar::get_Eras method
 
 
-Restituisce l'elenco delle ere presenti nel calendario.
+Ottiene l'elenco delle ere presenti nel calendario.
 
 ```cpp
 ArrayPtr<int> System::Globalization::ThaiBuddhistCalendar::get_Eras() const override

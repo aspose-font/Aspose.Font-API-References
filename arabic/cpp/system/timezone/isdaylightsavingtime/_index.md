@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::TimeZone::IsDaylightSavingTime"
+title: "System::TimeZone::IsDaylightSavingTime طريقة"
 linktitle: "IsDaylightSavingTime"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::TimeZone::IsDaylightSavingTime. تحدد ما إذا كانت قيمة التاريخ والوقت التي يمثلها كائن DateTime المحدد تقع ضمن نطاق التوقيت الصيفي للمنطقة الزمنية التي يمثلها كائن TimeZone الحالي في C++."

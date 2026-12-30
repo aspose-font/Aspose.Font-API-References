@@ -28,6 +28,5 @@ Une référence à l'objet lui-même
 ## Voir aussi
 
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

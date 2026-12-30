@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_HotPink метод"
 linktitle: "get_HotPink"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_HotPink метод. Возвращает объект Pen шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FFFF69B4 в C++."
+description: "System::Drawing::Pens::get_HotPink метод. Возвращает объект Pen шириной 1 и у которого ARGB‑цвет в шестнадцатеричной нотации имеет значение #FFFF69B4 в C++."
 type: docs
 weight: 5500
 url: /ru/cpp/system.drawing/pens/get_hotpink/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_hotpink/
 ## Pens::get_HotPink method
 
 
-Возвращает объект [Pen](../../pen/) шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FFFF69B4.
+Возвращает объект [Pen](../../pen/) шириной 1 и у которого ARGB‑цвет в шестнадцатеричной нотации имеет значение #FFFF69B4.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_HotPink()

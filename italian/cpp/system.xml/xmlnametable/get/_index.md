@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XmlNameTable::Get metodo"
-linktitle: "Ottieni"
+linktitle: "Get"
 second_title: "Aspose.Font per C++"
 description: "System::Xml::XmlNameTable::Get metodo. Quando sovrascritto in una classe derivata, restituisce la stringa atomizzata contenente gli stessi caratteri dell'intervallo specificato di caratteri nell'array fornito in C++."
 type: docs
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlnametable/get/
 ## XmlNameTable::Get(const ArrayPtr\<char16_t\>\&, int32_t, int32_t) method
 
 
-Quando sovrascritto in una classe derivata, ottiene la stringa atomizzata contenente gli stessi caratteri dell'intervallo di caratteri specificato nell'array fornito.
+Quando sovrascritto in una classe derivata, restituisce la stringa atomizzata contenente gli stessi caratteri dell'intervallo di caratteri specificato nell'array fornito.
 
 ```cpp
 virtual const String & System::Xml::XmlNameTable::Get(const ArrayPtr<char16_t> &array, int32_t offset, int32_t length)=0
@@ -37,7 +37,7 @@ La stringa atomizzata o **nullptr** se la stringa non è già stata atomizzata. 
 ## XmlNameTable::Get(const String\&) method
 
 
-Quando sovrascritto in una classe derivata, ottiene la stringa atomizzata contenente lo stesso valore della stringa specificata.
+Quando sovrascritto in una classe derivata, restituisce la stringa atomizzata contenente lo stesso valore della stringa specificata.
 
 ```cpp
 virtual const String & System::Xml::XmlNameTable::Get(const String &array)=0
@@ -46,7 +46,7 @@ virtual const String & System::Xml::XmlNameTable::Get(const String &array)=0
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| array | const String\& | Il nome da cercare. |
+| array | const String\\& | Il nome da cercare. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::PropertyInfo::PropertyInfo مُنشئ"
+title: "منشئ System::Reflection::PropertyInfo::PropertyInfo"
 linktitle: "PropertyInfo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Reflection::PropertyInfo::PropertyInfo مُنشئ. المُنشئ. خاصية ذات مُستخرج ثابت فقط في C++."
+description: "System::Reflection::PropertyInfo::PropertyInfo منشئ. المنشئ. خاصية ذات getter ثابت فقط في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.reflection/propertyinfo/propertyinfo/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.reflection/propertyinfo/propertyinfo/
 ## PropertyInfo::PropertyInfo(String, System::SharedPtr\<PropertyType\>(ClassType::*)() const) constructor
 
 
-منشئ. خاصية ذات getter ثابت فقط.
+منشئ. خاصية ذات دالة الحصول الثابتة فقط.
 
 ```cpp
 template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, System::SharedPtr<PropertyType>(ClassType::*get_prop_method)() const)
@@ -24,8 +24,8 @@ template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الخاصية. |
-| get_prop_method | System::SharedPtr\<PropertyType\>(ClassType::*)() const | طريقة المستخرج. |
+| name | سلسلة | اسم الخاصية. |
+| get_prop_method | System::SharedPtr\<PropertyType\>(ClassType::*)() const | طريقة getter. |
 
 ## انظر أيضًا
 
@@ -37,7 +37,7 @@ template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo
 ## PropertyInfo::PropertyInfo(String, System::SharedPtr\<PropertyType\>(ClassType::*)()) constructor
 
 
-منشئ. خاصية ذات getter غير ثابت فقط.
+منشئ. خاصية ذات دالة الحصول غير الثابتة فقط.
 
 ```cpp
 template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, System::SharedPtr<PropertyType>(ClassType::*get_prop_method)())
@@ -51,8 +51,8 @@ template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الخاصية. |
-| get_prop_method | System::SharedPtr\<PropertyType\>(ClassType::*)() | طريقة المستخرج. |
+| name | سلسلة | اسم الخاصية. |
+| get_prop_method | System::SharedPtr\<PropertyType\>(ClassType::*)() | طريقة getter. |
 
 ## انظر أيضًا
 
@@ -64,7 +64,7 @@ template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(bool), bool(ClassType::*)() const) constructor
 
 
-يبني معلومات خاصية منطقية من الفئة باستخدام getter ثابت.
+يبني معلومات خاصية منطقية من فئة ذات دالة الحصول الثابتة.
 
 ```cpp
 template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(bool), bool(ClassType::*get_prop_method)() const)
@@ -77,9 +77,9 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الخاصية. |
-| set_prop_method | void(ClassType::*)(bool) | طريقة الضبط. |
-| get_prop_method | bool(ClassType::*)() const | طريقة المستخرج. |
+| name | سلسلة | اسم الخاصية. |
+| set_prop_method | void(ClassType::*)(bool) | طريقة setter. |
+| get_prop_method | bool(ClassType::*)() const | طريقة getter. |
 
 ## انظر أيضًا
 
@@ -103,9 +103,9 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الخاصية. |
-| set_prop_method | void(ClassType::*)(bool) | طريقة الضبط. |
-| get_prop_method | bool(ClassType::*)() | طريقة المستخرج. |
+| name | سلسلة | اسم الخاصية. |
+| set_prop_method | void(ClassType::*)(bool) | طريقة setter. |
+| get_prop_method | bool(ClassType::*)() | طريقة getter. |
 
 ## انظر أيضًا
 
@@ -116,7 +116,7 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(int64_t), int64_t(ClassType::*)() const) constructor
 
 
-يبني معلومات خاصية int64_t من الفئة باستخدام getter ثابت.
+يُنشئ معلومات الخاصية int64_t من الفئة باستخدام getter ثابت.
 
 ```cpp
 template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(int64_t), int64_t(ClassType::*get_prop_method)() const)
@@ -129,9 +129,9 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الخاصية. |
-| set_prop_method | void(ClassType::*)(int64_t) | طريقة الضبط. |
-| get_prop_method | int64_t(ClassType::*)() const | طريقة المستخرج. |
+| name | سلسلة | اسم الخاصية. |
+| set_prop_method | void(ClassType::*)(int64_t) | طريقة setter. |
+| get_prop_method | int64_t(ClassType::*)() const | طريقة getter. |
 
 ## انظر أيضًا
 
@@ -155,9 +155,9 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الخاصية. |
-| set_prop_method | void(ClassType::*)(int64_t) | طريقة الضبط. |
-| get_prop_method | int64_t(ClassType::*)() | طريقة المستخرج. |
+| name | سلسلة | اسم الخاصية. |
+| set_prop_method | void(ClassType::*)(int64_t) | طريقة setter. |
+| get_prop_method | int64_t(ClassType::*)() | طريقة getter. |
 
 ## انظر أيضًا
 
@@ -168,7 +168,7 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(System::Decimal), System::Decimal(ClassType::*)() const) constructor
 
 
-يبني معلومات خاصية [Decimal](../../../system/decimal/) من الفئة مع مُستخرج ثابت.
+يبني معلومات الخاصية [Decimal](../../../system/decimal/) من الفئة ذات getter ثابت.
 
 ```cpp
 template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(System::Decimal), System::Decimal(ClassType::*get_prop_method)() const)
@@ -181,9 +181,9 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الخاصية. |
-| set_prop_method | void(ClassType::*)(System::Decimal) | طريقة الضبط. |
-| get_prop_method | System::Decimal(ClassType::*)() const | طريقة المستخرج. |
+| name | سلسلة | اسم الخاصية. |
+| set_prop_method | void(ClassType::*)(System::Decimal) | طريقة setter. |
+| get_prop_method | System::Decimal(ClassType::*)() const | طريقة getter. |
 
 ## انظر أيضًا
 
@@ -195,7 +195,7 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(System::Decimal), System::Decimal(ClassType::*)()) constructor
 
 
-يبني معلومات خاصية [Decimal](../../../system/decimal/).
+يبني معلومات الخاصية [Decimal](../../../system/decimal/).
 
 ```cpp
 template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(System::Decimal), System::Decimal(ClassType::*get_prop_method)())
@@ -208,9 +208,9 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الخاصية. |
-| set_prop_method | void(ClassType::*)(System::Decimal) | طريقة الضبط. |
-| get_prop_method | System::Decimal(ClassType::*)() | طريقة المستخرج. |
+| name | سلسلة | اسم الخاصية. |
+| set_prop_method | void(ClassType::*)(System::Decimal) | طريقة setter. |
+| get_prop_method | System::Decimal(ClassType::*)() | طريقة getter. |
 
 ## انظر أيضًا
 
@@ -222,7 +222,7 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(System::Nullable\<NullableType\>), System::Nullable\<NullableType\>(ClassType::*)() const) constructor
 
 
-منشئ. خاصية [Nullable](../../../system/nullable/) مع مُستخرج ثابت فقط.
+المنشئ. خاصية [Nullable](../../../system/nullable/) ذات getter ثابت فقط.
 
 ```cpp
 template<class NullableType,typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(System::Nullable<NullableType>), System::Nullable<NullableType>(ClassType::*get_prop_method)() const)
@@ -236,9 +236,9 @@ template<class NullableType,typename ClassType> System::Reflection::PropertyInfo
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الخاصية. |
-| set_prop_method | void(ClassType::*)(System::Nullable\<NullableType\>) | طريقة الضبط. |
-| get_prop_method | System::Nullable\<NullableType\>(ClassType::*)() const | طريقة المستخرج. |
+| name | سلسلة | اسم الخاصية. |
+| set_prop_method | void(ClassType::*)(System::Nullable\<NullableType\>) | طريقة setter. |
+| get_prop_method | System::Nullable\<NullableType\>(ClassType::*)() const | طريقة getter. |
 
 ## انظر أيضًا
 
@@ -250,7 +250,7 @@ template<class NullableType,typename ClassType> System::Reflection::PropertyInfo
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(System::Nullable\<NullableType\>), System::Nullable\<NullableType\>(ClassType::*)()) constructor
 
 
-منشئ. خاصية [Nullable](../../../system/nullable/) مع مُحدد ومُستخرج.
+المنشئ. خاصية [Nullable](../../../system/nullable/) ذات setter و getter.
 
 ```cpp
 template<class NullableType,typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(System::Nullable<NullableType>), System::Nullable<NullableType>(ClassType::*get_prop_method)())
@@ -264,9 +264,9 @@ template<class NullableType,typename ClassType> System::Reflection::PropertyInfo
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الخاصية. |
-| set_prop_method | void(ClassType::*)(System::Nullable\<NullableType\>) | طريقة الضبط. |
-| get_prop_method | System::Nullable\<NullableType\>(ClassType::*)() | طريقة المستخرج. |
+| name | سلسلة | اسم الخاصية. |
+| set_prop_method | void(ClassType::*)(System::Nullable\<NullableType\>) | طريقة setter. |
+| get_prop_method | System::Nullable\<NullableType\>(ClassType::*)() | طريقة getter. |
 
 ## انظر أيضًا
 
@@ -278,7 +278,7 @@ template<class NullableType,typename ClassType> System::Reflection::PropertyInfo
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(System::SharedPtr\<PropertyType\>), System::SharedPtr\<PropertyType\>(ClassType::*)() const) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(System::SharedPtr<PropertyType>), System::SharedPtr<PropertyType>(ClassType::*get_prop_method)() const)
@@ -292,9 +292,9 @@ template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الخاصية. |
-| set_prop_method | void(ClassType::*)(System::SharedPtr\<PropertyType\>) | طريقة الضبط. |
-| get_prop_method | System::SharedPtr\<PropertyType\>(ClassType::*)() const | طريقة المستخرج. |
+| name | سلسلة | اسم الخاصية. |
+| set_prop_method | void(ClassType::*)(System::SharedPtr\<PropertyType\>) | طريقة setter. |
+| get_prop_method | System::SharedPtr\<PropertyType\>(ClassType::*)() const | طريقة getter. |
 
 ## انظر أيضًا
 
@@ -306,7 +306,7 @@ template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(System::SharedPtr\<PropertyType\>), System::SharedPtr\<PropertyType\>(ClassType::*)()) constructor
 
 
-منشئ. خاصية [Object](../../../system/object/) مع مُستخرج فقط.
+المُنشئ. [Object](../../../system/object/) خاصية مع مُستخرج فقط.
 
 ```cpp
 template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(System::SharedPtr<PropertyType>), System::SharedPtr<PropertyType>(ClassType::*get_prop_method)())
@@ -320,9 +320,9 @@ template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الخاصية. |
-| set_prop_method | void(ClassType::*)(System::SharedPtr\<PropertyType\>) | طريقة الضبط. |
-| get_prop_method | System::SharedPtr\<PropertyType\>(ClassType::*)() | طريقة المستخرج. |
+| name | سلسلة | اسم الخاصية. |
+| set_prop_method | void(ClassType::*)(System::SharedPtr\<PropertyType\>) | طريقة setter. |
+| get_prop_method | System::SharedPtr\<PropertyType\>(ClassType::*)() | طريقة getter. |
 
 ## انظر أيضًا
 
@@ -334,7 +334,7 @@ template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(System::String), System::String(ClassType::*)() const) constructor
 
 
-يبني معلومات خاصية السلسلة من فئة ذات getter ثابت.
+يبني معلومات خاصية السلسلة من فئة ذات دالة الحصول الثابتة.
 
 ```cpp
 template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(System::String), System::String(ClassType::*get_prop_method)() const)
@@ -347,9 +347,9 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الخاصية. |
-| set_prop_method | void(ClassType::*)(System::String) | طريقة الضبط. |
-| get_prop_method | System::String(ClassType::*)() const | طريقة المستخرج. |
+| name | سلسلة | اسم الخاصية. |
+| set_prop_method | void(ClassType::*)(System::String) | طريقة setter. |
+| get_prop_method | System::String(ClassType::*)() const | طريقة getter. |
 
 ## انظر أيضًا
 
@@ -373,9 +373,9 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الخاصية. |
-| set_prop_method | void(ClassType::*)(System::String) | طريقة الضبط. |
-| get_prop_method | System::String(ClassType::*)() | طريقة المستخرج. |
+| name | سلسلة | اسم الخاصية. |
+| set_prop_method | void(ClassType::*)(System::String) | طريقة setter. |
+| get_prop_method | System::String(ClassType::*)() | طريقة getter. |
 
 ## انظر أيضًا
 

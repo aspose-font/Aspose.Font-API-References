@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::ImageConverter::ConvertTo метод"
+title: "Метод System::Drawing::ImageConverter::ConvertTo"
 linktitle: "ConvertTo"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::ImageConverter::ConvertTo метод. Преобразует объект в конкретный тип в C++."
@@ -21,8 +21,8 @@ System::SharedPtr<System::Object> System::Drawing::ImageConverter::ConvertTo(con
 | --- | --- | --- |
 | context | const System::SharedPtr\<System::ComponentModel::ITypeDescriptorContext\>\& | [Object](../../../system/object/) информация о контексте преобразования |
 | культура | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | Культура, используемая при преобразовании объектов |
-| значение | const System::SharedPtr\<System::Object\>\& | Объект для преобразования. |
-| destinationType | const System::TypeInfo\& | Тип, в который нужно преобразовать. |
+| value | const System::SharedPtr\<System::Object\>\& | Объект для преобразования. |
+| destinationType | const System::TypeInfo\& | Тип для преобразования. |
 
 ### ReturnValue
 

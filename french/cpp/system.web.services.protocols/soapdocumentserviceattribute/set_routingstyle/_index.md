@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::set_RoutingStyle method"
+title: "Méthode System::Web::Services::Protocols::SoapDocumentServiceAttribute::set_RoutingStyle"
 linktitle: "set_RoutingStyle"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::set_RoutingStyle method. Définit une valeur qui indique comment les messages SOAP sont acheminés vers le service en C++."
+description: "Méthode System::Web::Services::Protocols::SoapDocumentServiceAttribute::set_RoutingStyle. Définit une valeur indiquant comment les messages SOAP sont acheminés vers le service en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.web.services.protocols/soapdocumentserviceattribute/set_routingstyle/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.web.services.protocols/soapdocumentserviceattribute/set_rout
 ## SoapDocumentServiceAttribute::set_RoutingStyle method
 
 
-Définit une valeur indiquant comment les messages SOAP sont routés vers le service.
+Définit une valeur qui indique comment les messages SOAP sont acheminés vers le service.
 
 ```cpp
 void System::Web::Services::Protocols::SoapDocumentServiceAttribute::set_RoutingStyle(SoapServiceRoutingStyle value)

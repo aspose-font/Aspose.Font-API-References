@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpWebRequest::EndGetRequestStream méthode"
-linktitle: "TerminerObtenirFluxDeRequête"
+linktitle: "EndGetRequestStream"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpWebRequest::EndGetRequestStream méthode. Attend que l'opération asynchrone spécifiée pour obtenir un flux se termine en C++."
 type: docs

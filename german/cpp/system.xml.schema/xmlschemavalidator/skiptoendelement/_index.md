@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaValidator::SkipToEndElement Methode"
+title: "System::Xml::Schema::XmlSchemaValidator::SkipToEndElement method"
 linktitle: "SkipToEndElement"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaValidator::SkipToEndElement-Methode. Überspringt die Validierung des aktuellen Elementinhalts und bereitet das XmlSchemaValidator-Objekt darauf vor, den Inhalt im Kontext des übergeordneten Elements zu validieren in C++."
+description: "System::Xml::Schema::XmlSchemaValidator::SkipToEndElement method. Überspringt die Validierung des aktuellen Elementinhalts und bereitet das XmlSchemaValidator-Objekt vor, Inhalte im Kontext des übergeordneten Elements in C++ zu validieren."
 type: docs
 weight: 1500
 url: /de/cpp/system.xml.schema/xmlschemavalidator/skiptoendelement/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemavalidator/skiptoendelement/
 ## XmlSchemaValidator::SkipToEndElement method
 
 
-Überspringt die Validierung des aktuellen Elementinhalts und bereitet das [XmlSchemaValidator](../)-Objekt vor, den Inhalt im Kontext des übergeordneten Elements zu validieren.
+Überspringt die Validierung des aktuellen Elementinhalts und bereitet das [XmlSchemaValidator](../)-Objekt vor, um Inhalte im Kontext des übergeordneten Elements zu validieren.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaValidator::SkipToEndElement(const SharedPtr<XmlSchemaInfo> &schemaInfo)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaValidator::SkipToEndElement(const SharedPtr<X
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| schemaInfo | const SharedPtr\<XmlSchemaInfo\>\& | Ein [XmlSchemaInfo](../../xmlschemainfo/)-Objekt, dessen Eigenschaften gesetzt werden, wenn der aktuelle Elementinhalt erfolgreich übersprungen wurde. Dieser Parameter kann **nullptr** sein. |
+| schemaInfo | const SharedPtr\<XmlSchemaInfo\>\& | Ein [XmlSchemaInfo](../../xmlschemainfo/)-Objekt, dessen Eigenschaften gesetzt werden, wenn der aktuelle Elementinhalt erfolgreich übersprungen wird. Dieser Parameter kann **nullptr** sein. |
 
 ## Siehe auch
 

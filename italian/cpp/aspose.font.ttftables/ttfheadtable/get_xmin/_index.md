@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHeadTable::get_XMin metodo"
+title: "Aspose::Font::TtfTables::TtfHeadTable::get_XMin method"
 linktitle: "get_XMin"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfHeadTable::get_XMin metodo. Restituisce FWord xMin per tutti i riquadri di delimitazione dei glifi in C++."
+description: "Aspose::Font::TtfTables::TtfHeadTable::get_XMin method. Ottiene FWord xMin per tutti i riquadri di delimitazione dei glifi in C++."
 type: docs
 weight: 1600
 url: /it/cpp/aspose.font.ttftables/ttfheadtable/get_xmin/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfheadtable/get_xmin/
 ## TtfHeadTable::get_XMin method
 
 
-Restituisce FWord xMin per tutti i riquadri di delimitazione dei glifi.
+Ottiene FWord xMin per tutti i riquadri di delimitazione dei glifi.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfHeadTable::get_XMin() const

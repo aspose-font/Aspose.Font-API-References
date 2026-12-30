@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchema::get_Include
 
 ### ReturnValue
 
-مجموعة [XmlSchemaObjectCollection](../../xmlschemaobjectcollection/) للمخططات المتضمنة والمستوردة.
+مجموعة [XmlSchemaObjectCollection](../../xmlschemaobjectcollection/) من المخططات المتضمنة والمستوردة.
 
 ## انظر أيضًا
 

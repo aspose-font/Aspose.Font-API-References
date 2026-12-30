@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::GetCreationTimeUtc метод"
+title: "метод System::IO::File::GetCreationTimeUtc"
 linktitle: "GetCreationTimeUtc"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::File::GetCreationTimeUtc. Возвращает время создания указанного объекта в формате UTC в C++."
+description: "метод System::IO::File::GetCreationTimeUtc. Возвращает время создания указанного объекта в виде UTC времени в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.io/file/getcreationtimeutc/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/file/getcreationtimeutc/
 ## File::GetCreationTimeUtc method
 
 
-Возвращает время создания указанной сущности в UTC.
+Возвращает время создания указанной сущности в формате UTC.
 
 ```cpp
 static DateTime System::IO::File::GetCreationTimeUtc(const String &path)
@@ -19,11 +19,11 @@ static DateTime System::IO::File::GetCreationTimeUtc(const String &path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Объект, время создания которого нужно получить |
+| path | const String\& | Объект, время создания которого нужно получить |
 
 ### ReturnValue
 
-Объект [DateTime](../../../system/datetime/) представляющий время создания указанного объекта в формате UTC
+Объект [DateTime](../../../system/datetime/), представляющий время создания указанного объекта в виде UTC времени
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedDictionary::Enumerator::EnumeratorType typedef"
+title: "Typedef System::Collections::Generic::SortedDictionary::Enumerator::EnumeratorType"
 linktitle: "EnumeratorType"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::SortedDictionary::Enumerator::EnumeratorType typedef. Alias de type d'énumérateur en C++."
+description: "Typedef System::Collections::Generic::SortedDictionary::Enumerator::EnumeratorType. Alias de type d'énumérateur en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.collections.generic/sorteddictionary/enumerator/enumeratortype/

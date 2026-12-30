@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ListExt::CreateIListWrapperImpl yöntemi"
+title: "System::Collections::Generic::ListExt::CreateIListWrapperImpl metodu"
 linktitle: "CreateIListWrapperImpl"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::ListExt::CreateIListWrapperImpl yöntemi. C++'ta referans tipleri için IListWrapper uygulama yardımcı programı."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::ListExt::CreateIListWrapperImpl metodu. C++'da diğer tipler için IListWrapper uygulama yardımcı programı."
 type: docs
 weight: 200
 url: /tr/cpp/system.collections.generic/listext/createilistwrapperimpl/
@@ -10,10 +10,10 @@ url: /tr/cpp/system.collections.generic/listext/createilistwrapperimpl/
 ## ListExt::CreateIListWrapperImpl() method
 
 
-[IListWrapper](../../../system.collections/ilistwrapper/) implementation helper for reference types.
+[IListWrapper](../../../system.collections/ilistwrapper/) implementation helper for other types.
 
 ```cpp
-template<typename T1> std::enable_if<System::IsSmartPtr<T1>::value, System::SharedPtr<System::Collections::IList>>::type System::Collections::Generic::ListExt<T>::CreateIListWrapperImpl()
+template<typename T1> std::enable_if<!System::IsSmartPtr<T1>::value &&!System::IsBoxable<T>::value, System::SharedPtr<System::Collections::IList>>::type System::Collections::Generic::ListExt<T>::CreateIListWrapperImpl()
 ```
 
 ## Ayrıca Bakınız
@@ -42,10 +42,10 @@ template<typename T1> std::enable_if<!System::IsSmartPtr<T1>::value &&System::Is
 ## ListExt::CreateIListWrapperImpl() method
 
 
-[IListWrapper](../../../system.collections/ilistwrapper/) implementation helper for other types.
+[IListWrapper](../../../system.collections/ilistwrapper/) implementation helper for reference types.
 
 ```cpp
-template<typename T1> std::enable_if<!System::IsSmartPtr<T1>::value &&!System::IsBoxable<T>::value, System::SharedPtr<System::Collections::IList>>::type System::Collections::Generic::ListExt<T>::CreateIListWrapperImpl()
+template<typename T1> std::enable_if<System::IsSmartPtr<T1>::value, System::SharedPtr<System::Collections::IList>>::type System::Collections::Generic::ListExt<T>::CreateIListWrapperImpl()
 ```
 
 ## Ayrıca Bakınız

@@ -10,7 +10,7 @@ url: /de/cpp/system.net/webheadercollection/isrestricted/
 ## WebHeaderCollection::IsRestricted method
 
 
-Prüft, ob der angegebene HTTP-Header für die Anforderung gesetzt werden kann.
+Prüft, ob der angegebene HTTP-Header für die Anfrage gesetzt werden kann.
 
 ```cpp
 static bool System::Net::WebHeaderCollection::IsRestricted(const String &headerName)
@@ -19,7 +19,7 @@ static bool System::Net::WebHeaderCollection::IsRestricted(const String &headerN
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| headerName | const String\& | Der zu testende Headername. |
+| headerName | const String\& | Der Header-Name zum Testen. |
 
 ### ReturnValue
 

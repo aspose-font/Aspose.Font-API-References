@@ -1,8 +1,8 @@
 ---
-title: "System::Array::Count method"
+title: "Метод System::Array::Count"
 linktitle: "Количество"
 second_title: "Aspose.Font для C++"
-description: "System::Array::Count method. Возвращает число, представляющее общее количество всех элементов во всех измерениях массива в C++."
+description: "Метод System::Array::Count. Возвращает число, представляющее общее количество всех элементов во всех измерениях массива в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system/array/count/

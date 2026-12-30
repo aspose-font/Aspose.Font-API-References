@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexContent::set_Content طريقة"
+title: "System::Xml::Schema::XmlSchemaComplexContent::set_Content method"
 linktitle: "set_Content"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaComplexContent::set_Content طريقة. يضبط المحتوى في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaComplexContent::set_Content. تعيين المحتوى في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.schema/xmlschemacomplexcontent/set_content/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemacomplexcontent/set_content/
 ## XmlSchemaComplexContent::set_Content method
 
 
-يضبط المحتوى.
+يعيّن المحتوى.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaComplexContent::set_Content(SharedPtr<XmlSchemaContent> value) override
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaComplexContent::set_Content(SharedPtr<XmlSche
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | SharedPtr\<XmlSchemaContent\> | القيمة التي سيتم تعيينها. |
+| القيمة | SharedPtr\<XmlSchemaContent\> | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

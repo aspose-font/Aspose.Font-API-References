@@ -1,8 +1,8 @@
 ---
-title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::connect yöntemi"
-linktitle: "bağla"
-second_title: "Aspose.Font için C++"
-description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::connect yöntemi. Belirtilen delegeyi C++'ta koleksiyona ekler."
+title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::connect yöntemi. Belirtilen temsilciyi C++'ta koleksiyona ekler."
+linktitle: "bağlan"
+second_title: "Aspose.Font C++ için"
+description: "Koleksiyona eklenecek temsilci"
 type: docs
 weight: 400
 url: /tr/cpp/system/multicastdelegate_returntype(argumenttypes...)_/connect/
@@ -19,7 +19,7 @@ MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::con
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| geri arama | Callback | Koleksiyona eklenecek delege |
+| geri arama | Callback | Temsilci koleksiyonuna eklenecek statik olmayan yöntemin türü |
 
 ### ReturnValue
 
@@ -43,13 +43,13 @@ template<class MemberType,class ClassType> MulticastDelegate & System::Multicast
 
 | Parametre | Açıklama |
 | --- | --- |
-| MemberType | Delege koleksiyonuna eklenecek statik olmayan yöntemin türü |
-| ClassType | Delegeye eklenecek nesne yönteminin türü |
+| MemberType | Temsilciye eklenecek nesne yönteminin türü |
+| ClassType | Temsilci koleksiyonuna eklenecek nesne üye yöntemine bir işaretçi |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | üye | MemberType ClassType::* | Belirtilen nesnenin statik olmayan yöntemine bir işaretçi |
-| obj | ClassType * | Delege koleksiyonuna eklenecek nesne üye yöntemine bir işaretçi |
+| obj | ClassType * | Temsilci koleksiyonuna eklenecek nesne yönteminin türü |
 
 ### ReturnValue
 
@@ -72,13 +72,13 @@ template<class MemberType,class ClassType> MulticastDelegate & System::Multicast
 
 | Parametre | Açıklama |
 | --- | --- |
-| MemberType | Delege koleksiyonuna eklenecek statik olmayan yöntemin türü |
-| ClassType | Delege koleksiyonuna eklenecek nesne yönteminin türü |
+| MemberType | Temsilciye eklenecek nesne yönteminin türü |
+| ClassType | Temsilci koleksiyonuna eklenecek nesne üye yöntemine bir paylaşımlı işaretçi |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | üye | MemberType ClassType::* | Belirtilen nesnenin statik olmayan yöntemine bir işaretçi |
-| obj | const SharedPtr\<ClassType\>\& | Delege koleksiyonuna eklenecek nesne üye yöntemine bir paylaşımlı işaretçi |
+| obj | const SharedPtr\<ClassType\>\& | Temsilci koleksiyonuna eklemek için MulticastDelegate sınıfının bir örneği |
 
 ### ReturnValue
 
@@ -102,7 +102,7 @@ MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::con
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| diğer | MulticastDelegate\& | Delege koleksiyonuna eklenecek MulticastDelegate sınıfının bir örneği |
+| diğer | MulticastDelegate\& | Belirtilen fonksiyon nesnesini temsilci koleksiyonuna ekler. Fonksiyon nesnesi, koleksiyona eklenmeden önce [Callback](../callback/) temsilci türüne dönüştürülür. |
 
 ### ReturnValue
 
@@ -116,7 +116,7 @@ Kendine bir referans
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::connect(std::function\<R(Args...)>) method
 
 
-Belirtilen fonksiyon nesnesini delege koleksiyonuna ekler. Fonksiyon nesnesi, koleksiyona eklenmeden önce [Callback](../callback/) delege türüne dönüştürülür.
+R
 
 ```cpp
 template<class R,class...> MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::connect(std::function<R(Args...)> f)
@@ -125,12 +125,39 @@ template<class R,class...> MulticastDelegate & System::MulticastDelegate<ReturnT
 
 | Parametre | Açıklama |
 | --- | --- |
-| R | Koleksiyona eklenecek fonksiyon nesnesinin dönüş türü |
-| Args | Koleksiyona eklenecek fonksiyon nesnesinin argüman listesi |
+| Koleksiyona eklenecek fonksiyon nesnesinin dönüş türü | Koleksiyona eklenecek fonksiyon nesnesinin argüman listesi |
+| Argümanlar | std::function\<R(Args...)> |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| f | std::function\<R(Args...)\> | Koleksiyona eklenecek fonksiyon nesnesi |
+| f | Koleksiyona eklenecek fonksiyon nesnesi | Koleksiyona eklemek için fonksiyon nesnesi |
+
+### ReturnValue
+
+Kendine bir referans
+
+## Ayrıca Bakınız
+
+* Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## MulticastDelegate< ReturnType(ArgumentTypes...)>::connect(T\&&) method
+
+
+Belirtilen geçici MulticastDelegate nesnesinin delegelerini delegeler koleksiyonuna ekler. Bir dönüşümün sonucunu olayın delegesi tipine bağlamaya izin verir, ör. connect(static_cast<Handler>(lambda)), bu da 'event += ((a, b) => ...)' gibi C# kodunun çevrildiği şeklidir.
+
+```cpp
+template<class T,typename std::enable_if< std::is_same< T, MulticastDelegate >::value, int >::type> MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::connect(T &&other)
+```
+
+
+| Parametre | Açıklama |
+| --- | --- |
+| T | Tam olarak MulticastDelegate (yalnızca rvalue) olmalıdır; diğer çağrılabilirlerin hâlâ [connect(Callback)](./) adresine çözülmesi için kısıtlanmıştır |
+
+| Parametre | Tür | Açıklama |
+| --- | --- | --- |
+| diğer | T\&& | Delege koleksiyonuna eklemek için MulticastDelegate sınıfının geçici bir örneği |
 
 ### ReturnValue
 

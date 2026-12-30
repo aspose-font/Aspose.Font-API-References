@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlReader::get_CanReadValueChunk"
 linktitle: "get_CanReadValueChunk"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReader::get_CanReadValueChunk. تُرجع قيمة تُشير إلى ما إذا كان XmlReader يُنفّذ طريقة XmlReader::ReadValueChunk في C++."
+description: "طريقة System::Xml::XmlReader::get_CanReadValueChunk. تُعيد قيمة تُشير إلى ما إذا كان XmlReader يُنفّذ طريقة XmlReader::ReadValueChunk في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml/xmlreader/get_canreadvaluechunk/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/get_canreadvaluechunk/
 ## XmlReader::get_CanReadValueChunk method
 
 
-تُرجع قيمة تُشير إلى ما إذا كان [XmlReader](../) يُنفّذ طريقة [XmlReader::ReadValueChunk](../readvaluechunk/).
+تُعيد قيمة تُشير إلى ما إذا كان [XmlReader](../) يُنفّذ طريقة [XmlReader::ReadValueChunk](../readvaluechunk/).
 
 ```cpp
 virtual bool System::Xml::XmlReader::get_CanReadValueChunk()

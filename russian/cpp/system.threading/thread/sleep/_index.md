@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Threading::Thread::Sleep"
-linktitle: "Sleep"
+title: "System::Threading::Thread::Sleep метод"
+linktitle: "Сон"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::Thread::Sleep. Останавливает текущий поток на указанный тайм-аут в C++."
+description: "System::Threading::Thread::Sleep метод. Останавливает текущий поток на указанный тайм-аут в C++."
 type: docs
 weight: 2400
 url: /ru/cpp/system.threading/thread/sleep/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.threading/thread/sleep/
 ## Thread::Sleep(int) method
 
 
-Останавливает текущий поток на указанный тайм-аут.
+Останавливает текущий поток на указанное время.
 
 ```cpp
 static void System::Threading::Thread::Sleep(int millisecondsTimeout)
@@ -29,7 +29,7 @@ static void System::Threading::Thread::Sleep(int millisecondsTimeout)
 ## Thread::Sleep(TimeSpan) method
 
 
-Останавливает текущий поток на указанный тайм-аут.
+Останавливает текущий поток на указанное время.
 
 ```cpp
 static void System::Threading::Thread::Sleep(TimeSpan timeout)

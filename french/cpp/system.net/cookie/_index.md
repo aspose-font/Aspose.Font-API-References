@@ -2,15 +2,15 @@
 title: "System::Net::Cookie classe"
 linktitle: "Cookie"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Cookie classe. Représente un cookie HTTP. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject() fonction. Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
+description: "Classe System::Net::Cookie. Représente un cookie HTTP. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject() . Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
 type: docs
-weight: 100
+weight: 200
 url: /fr/cpp/system.net/cookie/
 ---
 ## Cookie class
 
 
-Représente un cookie HTTP. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/) . Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Représente un cookie HTTP. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans le pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
 
 ```cpp
 class Cookie : public System::Object
@@ -45,7 +45,7 @@ class Cookie : public System::Object
 | [get_Value](./get_value/)() const | Obtient la valeur du cookie. |
 | [get_Variant](./get_variant/)() const | Obtient la spécification du cookie. |
 | [get_Version](./get_version/)() const | Obtient la valeur de l'attribut '[Version](../../system/version/)'. |
-| [GetHashCode](./gethashcode/)() const override | Analogue de la méthode C# [Object.GetHashCode()](../../system/object/gethashcode/) . Permet le hachage d'objets personnalisés. |
+| [GetHashCode](./gethashcode/)() const override | Analogue de la méthode C# [Object.GetHashCode()](../../system/object/gethashcode/). Permet le hachage d'objets personnalisés. |
 | [InternalSetName](./internalsetname/)(String) | Cette méthode est appelée par d'autres méthodes pour définir un nom de méthode. |
 | [set_Comment](./set_comment/)(String) | Définit la valeur de l'attribut 'Comment'. |
 | [set_CommentUri](./set_commenturi/)(System::SharedPtr\<Uri\>) | Définit la valeur de l'attribut 'CommentURL'. |
@@ -64,7 +64,7 @@ class Cookie : public System::Object
 | [set_Version](./set_version/)(int32_t) | Définit la valeur de l'attribut '[Version](../../system/version/)'. |
 | [ToServerString](./toserverstring/)() | Sérialise l'instance actuelle en représentation sous forme de chaîne. |
 | [ToString](./tostring/)() const override | Analogue de la méthode C# [Object.ToString()](../../system/object/tostring/). Permet de convertir des objets personnalisés en chaîne. |
-| [VerifySetDefaults](./verifysetdefaults/)(CookieVariant, System::SharedPtr\<Uri\>, bool, String, bool, bool) | Vérifie et définit les valeurs par défaut de l'attribut. |
+| [VerifySetDefaults](./verifysetdefaults/)(CookieVariant, System::SharedPtr\<Uri\>, bool, String, bool, bool) | Vérifie et définit les valeurs par défaut des attributs. |
 ## Champs
 
 | Champ | Description |
@@ -73,9 +73,11 @@ class Cookie : public System::Object
 | static [CommentUrlAttributeName](./commenturlattributename/) | Le nom de l'attribut 'CommentURL'. |
 | static [DiscardAttributeName](./discardattributename/) | Le nom de l'attribut 'Discard'. |
 | static [DomainAttributeName](./domainattributename/) | Le nom de l'attribut 'Domain'. |
-| static [EqualsLiteral](./equalsliteral/) | Le séparateur utilisé pour séparer le nom et la valeur d'un attribut. |
+| static [EqualsLiteral](./equalsliteral/) | Le séparateur qui est utilisé pour séparer le nom et la valeur d'un attribut. |
 | static [ExpiresAttributeName](./expiresattributename/) | Le nom de l'attribut 'Expires'. |
 | static [HttpOnlyAttributeName](./httponlyattributename/) | Le nom de l'attribut 'HttpOnly'. |
+| [IsQuotedDomain](./isquoteddomain/) | Une valeur qui indique si le domaine est entouré de guillemets. |
+| [IsQuotedVersion](./isquotedversion/) | Une valeur qui indique si la version est entourée de guillemets. |
 | static [MaxAgeAttributeName](./maxageattributename/) | Le nom de l'attribut 'Max-Age'. |
 | static [MaxSupportedVersion](./maxsupportedversion/) | Informations RTTI. |
 | static [MaxSupportedVersionString](./maxsupportedversionstring/) | La représentation sous forme de chaîne de la version maximale prise en charge. |
@@ -88,7 +90,7 @@ class Cookie : public System::Object
 | static [SecureAttributeName](./secureattributename/) | Le nom de l'attribut 'Secure'. |
 | static [SeparatorLiteral](./separatorliteral/) | Le séparateur d'attribut. |
 | static [SpecialAttributeLiteral](./specialattributeliteral/) | Le préfixe des noms des attributs spéciaux. |
-| static [VersionAttributeName](./versionattributename/) | Le nom de l'attribut '[Version](../../system/version/)' |
+| static [VersionAttributeName](./versionattributename/) | Le nom de l'attribut '[Version](../../system/version/)'. |
 ## Voir aussi
 
 * Class [Object](../../system/object/)

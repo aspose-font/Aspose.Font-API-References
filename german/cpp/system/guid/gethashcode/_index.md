@@ -1,6 +1,6 @@
 ---
 title: "System::Guid::GetHashCode Methode"
-linktitle: "HashCodeAbrufen"
+linktitle: "GetHashCode"
 second_title: "Aspose.Font für C++"
 description: "System::Guid::GetHashCode Methode. Gibt einen Hashcode für das aktuelle Objekt in C++ zurück."
 type: docs

@@ -1,8 +1,8 @@
 ---
-title: "typedef System::Collections::Generic::Queue::ValueType"
+title: "System::Collections::Generic::Queue::ValueType typedef"
 linktitle: "ValueType"
 second_title: "Aspose.Font для C++"
-description: "typedef System::Collections::Generic::Queue::ValueType. Этот тип в C++."
+description: "System::Collections::Generic::Queue::ValueType typedef. Этот тип в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.collections.generic/queue/valuetype/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/queue/valuetype/
 ## ValueType typedef
 
 
-Этот тип.
+Текущий тип.
 
 ```cpp
 typedef T System::Collections::Generic::Queue< T >::ValueType

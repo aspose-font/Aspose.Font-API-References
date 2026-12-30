@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlParserContext::set_Encoding"
+title: "System::Xml::XmlParserContext::set_Encoding method"
 linktitle: "set_Encoding"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlParserContext::set_Encoding. تحدد نوع الترميز في C++."
+description: "System::Xml::XmlParserContext::set_Encoding method. يحدد نوع الترميز في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.xml/xmlparsercontext/set_encoding/
@@ -19,7 +19,7 @@ void System::Xml::XmlParserContext::set_Encoding(const SharedPtr<System::Text::E
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<System::Text::Encoding\>\& | القيمة التي سيتم تعيينها. |
+| القيمة | const SharedPtr\<System::Text::Encoding\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

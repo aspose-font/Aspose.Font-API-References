@@ -2,7 +2,7 @@
 title: "System::Globalization::UmAlQuraCalendar::get_MinSupportedDateTime metodo"
 linktitle: "get_MinSupportedDateTime"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::UmAlQuraCalendar::get_MinSupportedDateTime metodo. Punto minimo nel tempo supportato dal calendario in C++."
+description: "System::Globalization::UmAlQuraCalendar::get_MinSupportedDateTime metodo. Punto temporale minimo supportato dal calendario in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.globalization/umalquracalendar/get_minsupporteddatetime/

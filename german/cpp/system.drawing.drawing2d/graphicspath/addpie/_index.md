@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::AddPie Methode"
+title: "System::Drawing::Drawing2D::GraphicsPath::AddPie method"
 linktitle: "AddPie"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::AddPie Methode. Fügt die angegebene Kontur der Kuchenform zum Pfad hinzu, der vom aktuellen Objekt in C++ repräsentiert wird."
+description: "System::Drawing::Drawing2D::GraphicsPath::AddPie method. Fügt die angegebene Kontur der Kuchenform zum Pfad hinzu, der vom aktuellen Objekt in C++ dargestellt wird."
 type: docs
 weight: 1200
 url: /de/cpp/system.drawing.drawing2d/graphicspath/addpie/
@@ -20,8 +20,8 @@ void System::Drawing::Drawing2D::GraphicsPath::AddPie(const Rectangle &rect, flo
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | rect | const Rectangle\& | Das Rechteck, das die Ellipse begrenzt, aus der der Kuchen gezeichnet wird |
-| startAngle | float | Gibt den Startwinkel des Kuchens in Grad an, gemessen im Uhrzeigersinn von der X-Achse. |
-| sweepAngle | float | Gibt den Winkel zwischen dem Startwinkel und dem Endwinkel des Kuchens an. |
+| startAngle | float | Gibt den Startwinkel des Kuchens in Grad an, gemessen im Uhrzeigersinn von der X-Achse |
+| sweepAngle | float | Gibt den Winkel zwischen dem Startwinkel und dem Endwinkel des Kuchens an |
 
 ## Siehe auch
 
@@ -41,12 +41,12 @@ void System::Drawing::Drawing2D::GraphicsPath::AddPie(float x, float y, float wi
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x | float | Die X‑Koordinate der oberen linken Ecke des Rechtecks, das die Ellipse begrenzt, aus der der Kuchen gezeichnet wird |
-| y | float | Die Y‑Koordinate der oberen linken Ecke des Rechtecks, das die Ellipse begrenzt, aus der der Kuchen gezeichnet wird |
-| width | float | Die Breite der oberen linken Ecke des Rechtecks, das die Ellipse begrenzt, aus der der Kuchen gezeichnet wird |
-| height | float | Die Höhe der oberen linken Ecke des Rechtecks, das die Ellipse begrenzt, aus der der Kuchen gezeichnet wird |
-| startAngle | float | Gibt den Startwinkel des Kuchens in Grad an, gemessen im Uhrzeigersinn von der X-Achse. |
-| sweepAngle | float | Gibt den Winkel zwischen dem Startwinkel und dem Endwinkel des Kuchens an. |
+| x | float | Die X-Koordinate der oberen linken Ecke des Rechtecks, das die Ellipse begrenzt, aus der der Kuchen gezeichnet wird |
+| y | float | Die Y-Koordinate der oberen linken Ecke des Rechtecks, das die Ellipse begrenzt, aus der der Kuchen gezeichnet wird |
+| Breite | float | Die Breite der oberen linken Ecke des Rechtecks, das die Ellipse begrenzt, aus der der Kuchen gezeichnet wird |
+| Höhe | float | Die Höhe der oberen linken Ecke des Rechtecks, das die Ellipse begrenzt, aus der der Kuchen gezeichnet wird |
+| startAngle | float | Gibt den Startwinkel des Kuchens in Grad an, gemessen im Uhrzeigersinn von der X-Achse |
+| sweepAngle | float | Gibt den Winkel zwischen dem Startwinkel und dem Endwinkel des Kuchens an |
 
 ## Siehe auch
 
@@ -65,12 +65,12 @@ void System::Drawing::Drawing2D::GraphicsPath::AddPie(int x, int y, int width, i
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x | int | Die X‑Koordinate der oberen linken Ecke des Rechtecks, das die Ellipse begrenzt, aus der der Kuchen gezeichnet wird |
-| y | int | Die Y‑Koordinate der oberen linken Ecke des Rechtecks, das die Ellipse begrenzt, aus der der Kuchen gezeichnet wird |
-| width | int | Die Breite der oberen linken Ecke des Rechtecks, das die Ellipse begrenzt, aus der der Kuchen gezeichnet wird |
-| height | int | Die Höhe der oberen linken Ecke des Rechtecks, das die Ellipse begrenzt, aus der der Kuchen gezeichnet wird |
-| startAngle | float | Gibt den Startwinkel des Kuchens in Grad an, gemessen im Uhrzeigersinn von der X-Achse. |
-| sweepAngle | float | Gibt den Winkel zwischen dem Startwinkel und dem Endwinkel des Kuchens an. |
+| x | int | Die X-Koordinate der oberen linken Ecke des Rechtecks, das die Ellipse begrenzt, aus der der Kuchen gezeichnet wird |
+| y | int | Die Y-Koordinate der oberen linken Ecke des Rechtecks, das die Ellipse begrenzt, aus der der Kuchen gezeichnet wird |
+| Breite | int | Die Breite der oberen linken Ecke des Rechtecks, das die Ellipse begrenzt, aus der der Kuchen gezeichnet wird |
+| Höhe | int | Die Höhe der oberen linken Ecke des Rechtecks, das die Ellipse begrenzt, aus der der Kuchen gezeichnet wird |
+| startAngle | float | Gibt den Startwinkel des Kuchens in Grad an, gemessen im Uhrzeigersinn von der X-Achse |
+| sweepAngle | float | Gibt den Winkel zwischen dem Startwinkel und dem Endwinkel des Kuchens an |
 
 ## Siehe auch
 

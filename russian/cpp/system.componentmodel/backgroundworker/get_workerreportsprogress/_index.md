@@ -1,8 +1,8 @@
 ---
-title: "System::ComponentModel::BackgroundWorker::get_WorkerReportsProgress метод"
+title: "Метод System::ComponentModel::BackgroundWorker::get_WorkerReportsProgress"
 linktitle: "get_WorkerReportsProgress"
 second_title: "Aspose.Font для C++"
-description: "System::ComponentModel::BackgroundWorker::get_WorkerReportsProgress метод. Получает значение, указывающее, может ли System::ComponentModel::BackgroundWorker сообщать об обновлениях прогресса в C++."
+description: "Метод System::ComponentModel::BackgroundWorker::get_WorkerReportsProgress. Получает значение, указывающее, может ли System::ComponentModel::BackgroundWorker сообщать об обновлениях прогресса в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.componentmodel/backgroundworker/get_workerreportsprogress/

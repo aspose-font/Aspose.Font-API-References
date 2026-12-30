@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::IO::FileStream::Flush"
+title: "Méthode Flush de System::IO::FileStream"
 linktitle: "Flush"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::FileStream::Flush. Vide les tampons de ce flux et écrit toutes les données tamponnées dans le fichier sous-jacent en C++."
+description: "Méthode Flush de System::IO::FileStream. Vide les tampons de ce flux'' et écrit toutes les données tamponnées dans le fichier sous-jacent en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.io/filestream/flush/

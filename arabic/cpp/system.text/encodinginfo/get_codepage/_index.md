@@ -1,8 +1,8 @@
 ---
-title: "System::Text::EncodingInfo::get_CodePage طريقة"
+title: "طريقة System::Text::EncodingInfo::get_CodePage"
 linktitle: "get_CodePage"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::EncodingInfo::get_CodePage طريقة. يحصل على معرف صفحة الترميز في C++."
+description: "طريقة System::Text::EncodingInfo::get_CodePage. يحصل على معرف صفحة الترميز في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.text/encodinginfo/get_codepage/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/encodinginfo/get_codepage/
 ## EncodingInfo::get_CodePage method
 
 
-يحصل على معرف صفحة الترميز.
+يحصل على معرف صفحة الشيفرة.
 
 ```cpp
 int System::Text::EncodingInfo::get_CodePage() const
@@ -19,7 +19,7 @@ int System::Text::EncodingInfo::get_CodePage() const
 
 ### ReturnValue
 
-معرّف صفحة الترميز.
+معرف صفحة الترميز.
 
 ## انظر أيضًا
 

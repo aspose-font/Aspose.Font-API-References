@@ -4,7 +4,7 @@ linktitle: "operator[]"
 second_title: "Aspose.Font pour C++"
 description: "System::Text::StringBuilder::operator[] méthode. Obtient le caractère à la position spécifiée en C++."
 type: docs
-weight: 1300
+weight: 1400
 url: /fr/cpp/system.text/stringbuilder/operator[]/
 ---
 ## StringBuilder::operator[] method
@@ -19,7 +19,7 @@ char_t System::Text::StringBuilder::operator[](int index) const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | int | Position dans le builder. |
+| indice | int | Position dans le StringBuilder. |
 
 ### ReturnValue
 

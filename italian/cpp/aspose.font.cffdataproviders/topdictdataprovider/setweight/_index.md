@@ -10,16 +10,16 @@ url: /it/cpp/aspose.font.cffdataproviders/topdictdataprovider/setweight/
 ## TopDictDataProvider::SetWeight method
 
 
-Imposta il valore stringa per il campo Weight e restituisce il SID associato al valore stringa appena impostato.
+Imposta il valore stringa per il campo Weight e restituisce il SID associato al nuovo valore stringa impostato.
 
 ```cpp
-int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetWeight(System::String value)
+int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetWeight(const System::String &value)
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | System::String | Valore per il campo Weight |
+| valore | const System::String\& | Valore per il campo Weight |
 
 ### ReturnValue
 

@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpResponseHeaders::set_Location(System::Share
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<Uri\> | Значение, которое должно быть установлено. |
+| value | System::SharedPtr\<Uri\> | Значение, которое должно быть установлено. |
 
 ## См. также
 

@@ -1,7 +1,7 @@
 ---
 title: "IFont.FontSaver"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية IFont. يحصل على وظيفة حفظ الخط"
+description: "IFont خاصية. يحصل على وظيفة حفظ الخط"
 type: docs
 weight: 60
 url: /ar/net/aspose.font/ifont/fontsaver/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font/ifont/fontsaver/
 public IFontSaver FontSaver { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFontSaver](../../ifontsaver/)
 * interface [IFont](../)

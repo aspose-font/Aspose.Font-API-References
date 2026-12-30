@@ -1,7 +1,7 @@
 ---
 title: "Font.Metrics"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية الخط. تحصل على مقاييس الخط."
+description: "خاصية الخط. تحصل على مقاييس الخط"
 type: docs
 weight: 120
 url: /ar/net/aspose.font/font/metrics/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font/font/metrics/
 public abstract IFontMetrics Metrics { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFontMetrics](../../ifontmetrics/)
 * class [Font](../)

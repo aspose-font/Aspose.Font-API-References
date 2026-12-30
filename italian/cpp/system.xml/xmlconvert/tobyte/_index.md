@@ -19,11 +19,11 @@ static uint8_t System::Xml::XmlConvert::ToByte(const String &s)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| s | const String\& | La stringa da convertire. |
+| s | const String\\& | La stringa da convertire. |
 
 ### ReturnValue
 
-Un equivalente **[Byte](../../../system/byte/)** della stringa.
+Un **[Byte](../../../system/byte/)** equivalente della stringa.
 
 ## Vedi anche
 

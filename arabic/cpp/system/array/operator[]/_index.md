@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Array::operator[]"
+title: "System::Array::operator[] method"
 linktitle: "operator[]"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Array::operator[] . تُرجع عنصرًا في الفهرس المحدد في C++."
+description: "System::Array::operator[] method. تُرجِع عنصرًا عند الفهرس المحدد في C++."
 type: docs
 weight: 3500
 url: /ar/cpp/system/array/operator[]/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/array/operator[]/
 ## Array::operator[](int) method
 
 
-يرجع عنصرًا عند الفهرس المحدد.
+يعيد عنصرًا عند الفهرس المحدد.
 
 ```cpp
 UnderlyingType & System::Array<T>::operator[](int index)
@@ -19,7 +19,7 @@ UnderlyingType & System::Array<T>::operator[](int index)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | فهرس العنصر المراد إرجاعه |
+| index | int | [Index](../../index/) للعنصر المراد إرجاعه |
 
 ### ReturnValue
 
@@ -34,7 +34,7 @@ UnderlyingType & System::Array<T>::operator[](int index)
 ## Array::operator[](int) const method
 
 
-يرجع عنصرًا عند الفهرس المحدد.
+يعيد عنصرًا عند الفهرس المحدد.
 
 ```cpp
 UnderlyingType const  & System::Array<T>::operator[](int index) const
@@ -43,11 +43,11 @@ UnderlyingType const  & System::Array<T>::operator[](int index) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | فهرس العنصر المراد إرجاعه |
+| index | int | [Index](../../index/) للعنصر المراد إرجاعه |
 
 ### ReturnValue
 
-مرجع ثابت إلى عنصر في الموضع المحدد
+مرجع const إلى عنصر في الموضع المحدد
 
 ## انظر أيضًا
 

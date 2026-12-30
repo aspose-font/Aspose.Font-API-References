@@ -1,14 +1,14 @@
 ---
 title: "AsposeFontConvertToTTF"
 second_title: "Aspose.Font für Node.js via C++"
-description: "Konvertiert die Schrift in das ttf-Format"
+description: "Konvertiert die Schriftart in das TTF-Format"
 type: docs
 weight: 10
 url: /de/nodejs-cpp/convert/asposefontconverttottf/
 ---
 ## AsposeFontConvertToTTF function
 
-Konvertiert die Schrift in das TTF-Format.
+Konvertiert die Schriftart in das TTF-Format.
 
 ```js
 function AsposeFontConvertToTTF(
@@ -20,7 +20,7 @@ function AsposeFontConvertToTTF(
 | Parameter | Typ | Beschreibung |
 | --------- | ---- | ----------- |
 | fileName | string | Dateiname. |
-| fontType | FontType | Schrifttyp zum Konvertieren. |
+| fontType | FontType | Schriftarttyp zum Konvertieren. |
 
 ### Rückgabewert
 
@@ -28,7 +28,7 @@ JSON-Objekt
 | Feld | Beschreibung |
 | ----- | ----------- |
 |  | errorCode | Fehlercode (0 kein Fehler) |
-|  | errorText | Textfehler ("" kein Fehler) |
+|  | errorText | Fehlertext ("" kein Fehler) |
 |  | fileNameResult | Ergebnisdateiname |
 
 ### Beispiele

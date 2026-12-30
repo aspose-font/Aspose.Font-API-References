@@ -18,7 +18,7 @@ public override object Clone()
 
 نسخة من كائن FileSystemStreamSource.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FileSystemStreamSource](../)
 * namespace [Aspose.Font.Sources](../../../aspose.font.sources/)

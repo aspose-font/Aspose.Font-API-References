@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Uri::get_Authority"
+title: "System::Uri::get_Authority metodo"
 linktitle: "get_Authority"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Uri::get_Authority. Restituisce il nome host e il numero di porta per un server in C++."
+description: "System::Uri::get_Authority metodo. Restituisce il nome host e il numero di porta per un server in C++."
 type: docs
 weight: 500
 url: /it/cpp/system/uri/get_authority/

@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::Glyphs::GlyphIdList::Add метод"
-linktitle: "Add"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
 description: "Aspose::Font::Glyphs::GlyphIdList::Add метод. Добавляет идентификатор глифа в список в C++."
 type: docs

@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.cff/cfffontmetrics/fontbbox/
 public override FontBBox FontBBox { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [FontBBox](../../../aspose.font/fontbbox/)
 * class [CffFontMetrics](../)

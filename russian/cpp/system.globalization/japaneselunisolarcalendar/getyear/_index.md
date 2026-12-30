@@ -2,7 +2,7 @@
 title: "System::Globalization::JapaneseLunisolarCalendar::GetYear метод"
 linktitle: "GetYear"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::JapaneseLunisolarCalendar::GetYear метод. Получает год для указанного момента времени в C++."
+description: "System::Globalization::JapaneseLunisolarCalendar::GetYear метод. Получает год для указанной точки времени в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.globalization/japaneselunisolarcalendar/getyear/
@@ -23,7 +23,7 @@ int System::Globalization::JapaneseLunisolarCalendar::GetYear(DateTime time) con
 
 ### ReturnValue
 
-Год в переданном моменте времени.
+Год в переданной точке времени.
 
 ## См. также
 

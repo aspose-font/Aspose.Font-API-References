@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::DSA::ExportParameters method"
+title: "Метод System::Security::Cryptography::DSA::ExportParameters"
 linktitle: "ExportParameters"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::DSA::ExportParameters method. Экспортирует все параметры в C++."
+description: "Метод System::Security::Cryptography::DSA::ExportParameters. Экспортирует все параметры в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.security.cryptography/dsa/exportparameters/
@@ -19,7 +19,7 @@ virtual DSAParameters System::Security::Cryptography::DSA::ExportParameters(bool
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| include_private_parameters | bool | True, чтобы экспортировать как приватные, так и публичные параметры, false — чтобы экспортировать только публичные параметры. |
+| include_private_parameters | bool | True, чтобы экспортировать как закрытые, так и открытые параметры, false — экспортировать только открытые параметры. |
 
 ### ReturnValue
 

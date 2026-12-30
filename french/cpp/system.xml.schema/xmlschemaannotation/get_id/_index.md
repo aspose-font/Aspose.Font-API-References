@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchemaAnnotation::get_Id"
+title: "System::Xml::Schema::XmlSchemaAnnotation::get_Id méthode"
 linktitle: "get_Id"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchemaAnnotation::get_Id. Retourne l'identifiant de type chaîne en C++."
+description: "System::Xml::Schema::XmlSchemaAnnotation::get_Id méthode. Retourne l'identifiant de chaîne en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml.schema/xmlschemaannotation/get_id/

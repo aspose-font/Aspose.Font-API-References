@@ -1,9 +1,9 @@
 ---
 title: "TtfStatTable"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: 
 type: docs
-weight: 109
+weight: 118
 url: /ar/java/com.aspose.font/ttfstattable/
 ---
 **Inheritance:**
@@ -15,18 +15,18 @@ public class TtfStatTable extends TtfTableBase
 
 | طريقة | الوصف |
 | --- | --- |
-| [addAxisRecord(AxisRecord axisRecord)](#addAxisRecord-com.aspose.font.AxisRecord-) | يضيف بنية سجل المحور إلى الجدول. |
-| [addAxisValueTable(AxisValueTableBase axisValueTable)](#addAxisValueTable-com.aspose.font.AxisValueTableBase-) | يضيف بنية جدول قيمة المحور إلى الجدول. |
+| [addAxisRecord(AxisRecord axisRecord)](#addAxisRecord-com.aspose.font.AxisRecord-) | يضيف بنية Axis Record إلى الجدول. |
+| [addAxisValueTable(AxisValueTableBase axisValueTable)](#addAxisValueTable-com.aspose.font.AxisValueTableBase-) | يضيف بنية Axis Value Table إلى الجدول. |
 | [clearAxisRecords()](#clearAxisRecords--) | يزيل جميع سجلات المحور من الجدول. |
 | [clearAxisValueTables()](#clearAxisValueTables--) | يزيل جميع جداول قيم المحور من الجدول. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAxisRecords()](#getAxisRecords--) | يعيد مصفوفة محاور التصميم. |
-| [getAxisValueCount()](#getAxisValueCount--) | يعيد عدد جداول قيم المحور. |
-| [getAxisValueTables()](#getAxisValueTables--) | يعيد مصفوفة من جداول قيم المحور. |
+| [getAxisRecords()](#getAxisRecords--) | يرجع مصفوفة محاور التصميم. |
+| [getAxisValueCount()](#getAxisValueCount--) | يرجع عدد جداول قيم المحور. |
+| [getAxisValueTables()](#getAxisValueTables--) | يرجع مصفوفة من جداول قيم المحور. |
 | [getClass()](#getClass--) |  |
-| [getDesignAxisCount()](#getDesignAxisCount--) | يعيد عدد سجلات المحور. |
-| [getElidedFallbackName()](#getElidedFallbackName--) | المواصفة: الاسم المستخدم كبديل عندما ينتج إسقاط الأسماء إلى نموذج خط معين اسمًا فرعيًا يحتوي فقط على عناصر يمكن حذفها. |
-| [getElidedFallbackNameId()](#getElidedFallbackNameId--) | المواصفة: معرّف الاسم المستخدم كبديل عندما ينتج إسقاط الأسماء إلى نموذج خط معين اسمًا فرعيًا يحتوي فقط على عناصر يمكن حذفها. |
+| [getDesignAxisCount()](#getDesignAxisCount--) | يرجع عدد سجلات المحور. |
+| [getElidedFallbackName()](#getElidedFallbackName--) | Spec: الاسم المستخدم كبديل عندما ينتج إسقاط الأسماء في نموذج خط معين اسم عائلة فرعية يحتوي فقط على عناصر يمكن حذفها. |
+| [getElidedFallbackNameId()](#getElidedFallbackNameId--) | Spec: معرف الاسم المستخدم كبديل عندما ينتج إسقاط الأسماء في نموذج خط معين اسم عائلة فرعية يحتوي فقط على عناصر يمكن حذفها. |
 | [getOffset()](#getOffset--) | يحصل على الإزاحة من بداية sfnt. |
 | [getTag()](#getTag--) | يحصل على علامة الجدول. |
 | [getTtfTables()](#getTtfTables--) | مرجع إلى مستودع جدول TTF. |
@@ -43,12 +43,12 @@ public void addAxisRecord(AxisRecord axisRecord)
 ```
 
 
-يضيف بنية سجل المحور إلى الجدول.
+يضيف بنية Axis Record إلى الجدول.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| axisRecord | [AxisRecord](../../com.aspose.font/axisrecord) | بنية AxisRecord |
+| axisRecord | [AxisRecord](../../com.aspose.font/axisrecord) | هيكل AxisRecord |
 
 ### addAxisValueTable(AxisValueTableBase axisValueTable) {#addAxisValueTable-com.aspose.font.AxisValueTableBase-}
 ```
@@ -56,12 +56,12 @@ public void addAxisValueTable(AxisValueTableBase axisValueTable)
 ```
 
 
-يضيف بنية جدول قيمة المحور إلى الجدول.
+يضيف بنية Axis Value Table إلى الجدول.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| axisValueTable | [AxisValueTableBase](../../com.aspose.font/axisvaluetablebase) | بنية جدول قيمة المحور |
+| axisValueTable | [AxisValueTableBase](../../com.aspose.font/axisvaluetablebase) | هيكل جدول قيم المحور |
 
 ### clearAxisRecords() {#clearAxisRecords--}
 ```
@@ -100,7 +100,7 @@ public AxisRecord[] getAxisRecords()
 ```
 
 
-يعيد مصفوفة محاور التصميم. مصفوفة المحاور هي مصفوفة من البنى من نوع سجل المحور. المواصفة: سجل المحور يوفر معلومات حول محور تصميم واحد.
+يعيد مصفوفة محاور التصميم. مصفوفة المحاور هي مصفوفة من الهياكل من النوع Axis Record. المواصفات: سجل المحور يوفر معلومات حول محور تصميم واحد.
 
 **Returns:**
 com.aspose.font.AxisRecord[] - مصفوفة محاور التصميم.
@@ -110,7 +110,7 @@ public int getAxisValueCount()
 ```
 
 
-يعيد عدد جداول قيم المحور.
+يرجع عدد جداول قيم المحور.
 
 **Returns:**
 int - عدد جداول قيم المحور.
@@ -120,10 +120,10 @@ public AxisValueTableBase[] getAxisValueTables()
 ```
 
 
-يعيد مصفوفة من جداول قيم المحور. المواصفة: جداول قيم المحور توفر تفاصيل حول قيمة سمة نمطية محددة على محور معين من تباين التصميم، أو مزيج من قيم محاور تباين التصميم، والعلاقة بين تلك القيم والملصقات المستخدمة كعناصر في الأسماء الفرعية.
+يعيد مصفوفة من Axis Value Tables. المواصفات: Axis Value Tables توفر تفاصيل حول قيمة سمة نمط معينة على محور محدد من تنوع التصميم، أو مجموعة من قيم محاور تنوع التصميم، والعلاقة بين تلك القيم والملصقات المستخدمة كعناصر في أسماء الفروع.
 
 **Returns:**
-com.aspose.font.AxisValueTableBase[] - مصفوفة جداول قيم المحور.
+com.aspose.font.AxisValueTableBase[] - مصفوفة من Axis Value Tables.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -140,7 +140,7 @@ public int getDesignAxisCount()
 ```
 
 
-يعيد عدد سجلات المحور. المواصفة: في خط يحتوي على جدول 'fvar'، يجب أن تكون هذه القيمة أكبر من أو تساوي قيمة axisCount في جدول 'fvar'. في جميع الخطوط، يجب أن تكون أكبر من الصفر إذا كان axisValueCount أكبر من الصفر.
+يعيد عدد سجلات المحور. المواصفات: في خط يحتوي على جدول 'fvar'، يجب أن تكون هذه القيمة أكبر من أو تساوي قيمة axisCount في جدول 'fvar'. في جميع الخطوط، يجب أن تكون أكبر من الصفر إذا كان axisValueCount أكبر من الصفر.
 
 **Returns:**
 int - عدد سجلات المحور.
@@ -150,20 +150,20 @@ public String getElidedFallbackName()
 ```
 
 
-المواصفة: الاسم المستخدم كبديل عندما ينتج إسقاط الأسماء إلى نموذج خط معين اسمًا فرعيًا يحتوي فقط على عناصر يمكن حذفها.
+Spec: الاسم المستخدم كبديل عندما ينتج إسقاط الأسماء في نموذج خط معين اسم عائلة فرعية يحتوي فقط على عناصر يمكن حذفها.
 
 **Returns:**
-java.lang.String - الاسم المستخدم كاحتياطي عندما ينتج إسقاط الأسماء إلى نموذج خط معين اسمًا فرعيًا يحتوي فقط على عناصر قابلة للحذف.
+java.lang.String - الاسم المستخدم كاحتياطي عندما ينتج إسقاط الأسماء في نموذج خط معين اسم فرعي يحتوي فقط على عناصر يمكن حذفها.
 ### getElidedFallbackNameId() {#getElidedFallbackNameId--}
 ```
 public int getElidedFallbackNameId()
 ```
 
 
-المواصفة: معرّف الاسم المستخدم كبديل عندما ينتج إسقاط الأسماء إلى نموذج خط معين اسمًا فرعيًا يحتوي فقط على عناصر يمكن حذفها.
+Spec: معرف الاسم المستخدم كبديل عندما ينتج إسقاط الأسماء في نموذج خط معين اسم عائلة فرعية يحتوي فقط على عناصر يمكن حذفها.
 
 **Returns:**
-int - معرّف الاسم.
+int - معرف الاسم.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
@@ -173,7 +173,7 @@ public long getOffset()
 يحصل على الإزاحة من بداية sfnt.
 
 **Returns:**
-long - إزاحة من بداية sfnt.
+long - الإزاحة من بداية sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()

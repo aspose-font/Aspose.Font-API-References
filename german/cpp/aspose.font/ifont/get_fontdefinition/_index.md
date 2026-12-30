@@ -1,5 +1,5 @@
 ---
-title: "Methode Aspose::Font::IFont::get_FontDefinition"
+title: "Aspose::Font::IFont::get_FontDefinition Methode"
 linktitle: "get_FontDefinition"
 second_title: "Aspose.Font für C++"
 description: "Aspose::Font::IFont::get_FontDefinition Methode. Ruft die Font-Definition in C++ ab."

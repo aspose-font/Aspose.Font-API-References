@@ -1,8 +1,8 @@
 ---
-title: "System::IConvertible::ToSByte method"
+title: "Метод System::IConvertible::ToSByte"
 linktitle: "ToSByte"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IConvertible::ToSByte. Преобразует значение этого экземпляра в эквивалентное 8‑битное знаковое целое, используя указанные сведения о форматировании, зависящие от культуры, в C++."
+description: "Метод System::IConvertible::ToSByte. Преобразует значение этого экземпляра в эквивалентное 8-битное знаковое целое число с использованием указанной информации о форматировании, зависящей от культуры, в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system/iconvertible/tosbyte/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/iconvertible/tosbyte/
 ## IConvertible::ToSByte method
 
 
-Преобразует значение этого экземпляра в эквивалентное 8-битное знаковое целое число, используя указанные культурно-специфические сведения о форматировании.
+Преобразует значение этого экземпляра в эквивалентное 8-битное знаковое целое число, используя указанные сведения о форматировании, зависящие от культуры.
 
 ```cpp
 virtual int8_t System::IConvertible::ToSByte(System::SharedPtr<System::IFormatProvider> provider)=0
@@ -23,7 +23,7 @@ virtual int8_t System::IConvertible::ToSByte(System::SharedPtr<System::IFormatPr
 
 ### ReturnValue
 
-8‑битное знаковое целое, эквивалентное значению этого экземпляра.
+8-битное знаковое целое число, эквивалентное значению этого экземпляра.
 
 ## См. также
 

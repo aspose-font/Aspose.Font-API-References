@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::Stopwatch::StartNew метод"
+title: "Метод System::Diagnostics::Stopwatch::StartNew"
 linktitle: "StartNew"
 second_title: "Aspose.Font для C++"
-description: "System::Diagnostics::Stopwatch::StartNew метод. Создаёт новый объект Stopwatch и начинает измерение в C++."
+description: "Метод System::Diagnostics::Stopwatch::StartNew. Создаёт новый объект Stopwatch и начинает измерение в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.diagnostics/stopwatch/startnew/
@@ -24,7 +24,6 @@ static SharedPtr<Stopwatch> System::Diagnostics::Stopwatch::StartNew()
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Stopwatch](../)
 * Class [Stopwatch](../)
 * Namespace [System::Diagnostics](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,10 +1,10 @@
 ---
-title: "طريقة System::operator=="
+title: "System::operator== طريقة"
 linktitle: "operator=="
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة operator== للصف في C++."
 type: docs
-weight: 32500
+weight: 34500
 url: /ar/cpp/system/operator==/
 ---
 ## System::operator==(ArraySegment\<T\>, ArraySegment\<T\>) method
@@ -33,7 +33,7 @@ template<class Chars,typename std::enable_if< IsStringLiteral< Chars, char_t >::
 
 | معامل | الوصف |
 | --- | --- |
-| Chars | [String](../string/) نوع حرفي. |
+| Chars | [String](../string/) نوع الحرفي. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
@@ -42,7 +42,7 @@ template<class Chars,typename std::enable_if< IsStringLiteral< Chars, char_t >::
 
 ### ReturnValue
 
-صحيح إذا تطابقت السلاسل، خطأ خلاف ذلك.
+true إذا تطابقت السلاسل، false خلاف ذلك.
 
 ## انظر أيضًا
 
@@ -61,12 +61,12 @@ bool System::operator==(const SharedPtr<Object> &left, const String &right)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| left | const SharedPtr\<Object\>\& | [Object](../object/) للتحويل إلى سلسلة ومقارنة. |
+| left | const SharedPtr\<Object\>\& | [Object](../object/) لتحويل إلى سلسلة ومقارنة. |
 | right | const String\& | [String](../string/) للمقارنة. |
 
 ### ReturnValue
 
-صحيح إذا كان تمثيل الكائن كسلسلة يساوي السلسلة، خطأ خلاف ذلك.
+true إذا كان تمثيل السلسلة للكائن يساوي السلسلة، false خلاف ذلك.
 
 ## انظر أيضًا
 
@@ -92,7 +92,7 @@ bool System::operator==(const SharedPtr<Uri> &uri1, const SharedPtr<Uri> &uri2)
 
 ### ReturnValue
 
-صحيح إذا كانت عناوين URI متساوية، وإلا - خطأ
+True إذا كانت عناوين URI متساوية، وإلا - false
 
 ## انظر أيضًا
 
@@ -112,8 +112,8 @@ template<class X,class Y> bool System::operator==(const SmartPtr<X> &x, const Sm
 
 | معامل | الوصف |
 | --- | --- |
-| X | نوع الكائن المشار إليه للمؤشر الأول. |
-| Y | نوع الكائن المشار إليه للمؤشر الثاني. |
+| X | نوع العنصر المشار إليه للمؤشر الأول. |
+| Y | نوع العنصر المشار إليه للمؤشر الثاني. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
@@ -122,7 +122,7 @@ template<class X,class Y> bool System::operator==(const SmartPtr<X> &x, const Sm
 
 ### ReturnValue
 
-صحيح إذا تطابقت المؤشرات، خطأ خلاف ذلك.
+True إذا تطابقت المؤشرات، false خلاف ذلك.
 
 ## انظر أيضًا
 
@@ -132,7 +132,7 @@ template<class X,class Y> bool System::operator==(const SmartPtr<X> &x, const Sm
 ## System::operator==(const SmartPtr\<X\>\&, const Y *) method
 
 
-مقارنة مساواة للمؤشر الذكي مقابل المؤشر البسيط (C).
+مقارنة المساواة للمؤشر الذكي مقابل مؤشر بسيط (C).
 
 ```cpp
 template<class X,class Y> std::enable_if<std::is_base_of<Object, Y>::value &&detail::has_no_operator_equal<X, Y>::value, bool>::type System::operator==(const SmartPtr<X> &x, const Y *y)
@@ -151,7 +151,7 @@ template<class X,class Y> std::enable_if<std::is_base_of<Object, Y>::value &&det
 
 ### ReturnValue
 
-صحيح إذا تطابقت المؤشرات، خطأ خلاف ذلك.
+True إذا تطابقت المؤشرات، false خلاف ذلك.
 
 ## انظر أيضًا
 
@@ -172,16 +172,16 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 | معامل | الوصف |
 | --- | --- |
 | T1 | نوع القيمة المقارنة الأولى |
-| T2 | النوع الأساسي لكائن [Nullable](../nullable/) الذي يمثل القيمة المقارنة الثانية |
+| T2 | النوع الأساسي للكائن [Nullable](../nullable/) الذي يمثل القيمة المقارنة الثانية |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| بعض | const T1\& | إشارة ثابتة إلى القيمة التي ستُستخدم كالمقارنة الأولى |
-| other | const Nullable\<T2\>\& | إشارة ثابتة إلى كائن [Nullable](../nullable/) التي تُستخدم قيمته الممثلة كالمقارنة الثانية |
+| بعض | const T1\& | مرجع ثابت إلى القيمة التي ستُستخدم كمقارنة أولى |
+| other | const Nullable\<T2\>\& | مرجع ثابت إلى الكائن [Nullable](../nullable/) الذي تم تمثيل قيمته لاستخدامها كمقارنة ثانية |
 
 ### ReturnValue
 
-صحيح إذا كانت القيم المقارنة متساوية، وإلا - خطأ
+True إذا كانت القيم المقارنة متساوية، وإلا - false
 
 ## انظر أيضًا
 
@@ -191,7 +191,7 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 ## System::operator==(const X *, const SmartPtr\<Y\>\&) method
 
 
-مقارنة مساواة للمؤشر الذكي مقابل المؤشر البسيط (C).
+مقارنة المساواة للمؤشر الذكي مقابل مؤشر بسيط (C).
 
 ```cpp
 template<class X,class Y> std::enable_if<std::is_base_of<Object, X>::value &&detail::has_no_operator_equal<X, Y>::value, bool>::type System::operator==(const X *x, const SmartPtr<Y> &y)
@@ -210,7 +210,7 @@ template<class X,class Y> std::enable_if<std::is_base_of<Object, X>::value &&det
 
 ### ReturnValue
 
-صحيح إذا تطابقت المؤشرات، خطأ خلاف ذلك.
+True إذا تطابقت المؤشرات، false خلاف ذلك.
 
 ## انظر أيضًا
 
@@ -244,11 +244,11 @@ template<typename T> bool System::operator==(std::nullptr_t, const Nullable<T> &
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| other | std::nullptr_t | إشارة ثابتة إلى كائن [Nullable](../nullable/) للاختبار |
+| other | std::nullptr_t | مرجع ثابت إلى كائن [Nullable](../nullable/) للاختبار |
 
 ### ReturnValue
 
-صحيح إذا كان الكائن المحدد يمثل قيمة null، خطأ خلاف ذلك
+True إذا كان الكائن المحدد يمثل قيمة null، false خلاف ذلك
 
 ## انظر أيضًا
 
@@ -258,7 +258,7 @@ template<typename T> bool System::operator==(std::nullptr_t, const Nullable<T> &
 ## System::operator==(std::nullptr_t, const String\&) method
 
 
-يتحقق مما إذا كانت السلسلة null.
+يتحقق مما إذا كانت السلسلة فارغة.
 
 ```cpp
 bool System::operator==(std::nullptr_t, const String &str)
@@ -271,7 +271,7 @@ bool System::operator==(std::nullptr_t, const String &str)
 
 ### ReturnValue
 
-صحيح إذا كانت السلسلة null، خطأ خلاف ذلك.
+true إذا كانت السلسلة null، false خلاف ذلك.
 
 ## انظر أيضًا
 
@@ -304,7 +304,7 @@ template<class X> bool System::operator==(std::nullptr_t, SmartPtr<X> const &x)
 
 | معامل | الوصف |
 | --- | --- |
-| X | نوع العنصر المشار إليه للمؤشر. |
+| X | نوع الكائن المشار إليه للمؤشر. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
@@ -312,7 +312,7 @@ template<class X> bool System::operator==(std::nullptr_t, SmartPtr<X> const &x)
 
 ### ReturnValue
 
-صحيح إذا كان المؤشر null، خطأ خلاف ذلك.
+True إذا كان المؤشر null، false خلاف ذلك.
 
 ## انظر أيضًا
 
@@ -339,7 +339,7 @@ template<class T> std::enable_if<!std::is_scalar<T>::value &&!std::is_pointer<T>
 
 ### ReturnValue
 
-صحيح إذا كان الكائن null، خطأ خلاف ذلك.
+True إذا كان الكائن null، false خلاف ذلك.
 
 ## انظر أيضًا
 
@@ -371,16 +371,16 @@ template<class T,typename std::enable_if< IsStringPointer< T, char_t >::value >:
 
 | معامل | الوصف |
 | --- | --- |
-| T | نوع مؤشر [String](../string/). |
+| T | [String](../string/) نوع المؤشر. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| left | T\& | مؤشر [String](../string/) للمقارنة. |
+| left | T\& | [String](../string/) مؤشر للمقارنة. |
 | right | const String\& | [String](../string/) للمقارنة. |
 
 ### ReturnValue
 
-صحيح إذا تطابقت السلاسل، خطأ خلاف ذلك.
+true إذا تطابقت السلاسل، false خلاف ذلك.
 
 ## انظر أيضًا
 
@@ -407,7 +407,7 @@ template<class T> std::enable_if<!std::is_scalar<T>::value &&!std::is_pointer<T>
 
 ### ReturnValue
 
-صحيح إذا كان الكائن null، خطأ خلاف ذلك.
+True إذا كان الكائن null، false خلاف ذلك.
 
 ## انظر أيضًا
 

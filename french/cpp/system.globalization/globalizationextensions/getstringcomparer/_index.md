@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::GlobalizationExtensions::GetStringComparer méthode"
-linktitle: "ObtenirComparateurDeChaîne"
+title: "Méthode System::Globalization::GlobalizationExtensions::GetStringComparer"
+linktitle: "GetStringComparer"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::GlobalizationExtensions::GetStringComparer méthode. Récupère l'objet StringComparer pour l'objet CompareInfo spécifié et les règles de comparaison de chaînes spécifiées en C++."
+description: "Méthode System::Globalization::GlobalizationExtensions::GetStringComparer. Obtient l'objet StringComparer pour l'objet CompareInfo spécifié et les règles de comparaison de chaînes spécifiées en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.globalization/globalizationextensions/getstringcomparer/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/globalizationextensions/getstringcomparer/
 ## GlobalizationExtensions::GetStringComparer method
 
 
-Récupère l'objet [StringComparer](../../../system/stringcomparer/) pour l'objet [CompareInfo](../../compareinfo/) spécifié et les règles de comparaison de chaînes spécifiées.
+Obtient l'objet [StringComparer](../../../system/stringcomparer/) pour l'objet [CompareInfo](../../compareinfo/) spécifié et les règles de comparaison de chaînes spécifiées.
 
 ```cpp
 static StringComparerPtr System::Globalization::GlobalizationExtensions::GetStringComparer(const CompareInfoPtr &compare_info, CompareOptions options)
@@ -19,7 +19,7 @@ static StringComparerPtr System::Globalization::GlobalizationExtensions::GetStri
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| compare_info | const CompareInfoPtr\& | [CompareInfo](../../compareinfo/) objet. |
+| compare_info | const CompareInfoPtr\& | Objet [CompareInfo](../../compareinfo/). |
 | options | CompareOptions | Options de comparaison de [String](../../../system/string/). |
 
 ### ReturnValue

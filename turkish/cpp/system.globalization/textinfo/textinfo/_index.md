@@ -1,7 +1,7 @@
 ---
 title: "System::Globalization::TextInfo::TextInfo yapıcı"
 linktitle: "TextInfo"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Globalization::TextInfo::TextInfo yapıcı. C++'ta RTTI bilgisi."
 type: docs
 weight: 100
@@ -18,7 +18,6 @@ System::Globalization::TextInfo::TextInfo(const TextInfo &)=delete
 
 ## Ayrıca Bakınız
 
-* Class [TextInfo](../)
 * Class [TextInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -19,7 +19,7 @@ virtual T System::Array<T>::idx_get(int index) const override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Индекс возвращаемого элемента |
+| index | int | [Index](../../index/) элемента, который нужно вернуть |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat2::get_RangeMinValue method"
+title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat2::get_RangeMinValue طريقة"
 linktitle: "get_RangeMinValue"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat2::get_RangeMinValue method. القيمة الدنيا للنطاق المرتبط بمعرف الاسم المحدد في C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat2::get_RangeMinValue طريقة. القيمة الدنيا لنطاق مرتبط بمعرف الاسم المحدد في C++."
 type: docs
 weight: 500
 url: /ar/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat2/get_rangeminvalue/

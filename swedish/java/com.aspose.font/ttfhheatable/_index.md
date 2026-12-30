@@ -1,9 +1,9 @@
 ---
 title: "TtfHheaTable"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar hhea-tabell i TTF-teckensnittfilen."
+description: "Representerar hhea-tabellen i TTF-teckensnittsfilen."
 type: docs
-weight: 100
+weight: 109
 url: /sv/java/com.aspose.font/ttfhheatable/
 ---
 **Inheritance:**
@@ -18,22 +18,22 @@ Representerar "hhea"-tabellen i TTF-typsnittsfilen.
 | Metod | Beskrivning |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAdvanceWidthMax()](#getAdvanceWidthMax--) | Hämtar uFWord advanceWidthMax måste vara konsekvent med horisontella metriker. |
-| [getAscent()](#getAscent--) | Hämtar ascenten. |
+| [getAdvanceWidthMax()](#getAdvanceWidthMax--) | Hämtar uFWord advanceWidthMax måste vara konsekvent med horisontella metrik. |
+| [getAscent()](#getAscent--) | Hämtar höjden. |
 | [getCaretOffset()](#getCaretOffset--) | Hämtar markörens offset. |
 | [getCaretSlopeRise()](#getCaretSlopeRise--) | Hämtar markörens slop rise. |
 | [getCaretSlopeRun()](#getCaretSlopeRun--) | Hämtar markörens slop run. |
 | [getClass()](#getClass--) |  |
-| [getDescent()](#getDescent--) | Hämtar descenten. |
+| [getDescent()](#getDescent--) | Hämtar nedstigningen. |
 | [getLineGap()](#getLineGap--) | Hämtar lineGap. |
-| [getMetricDataFormat()](#getMetricDataFormat--) | Hämtar formatet för metrisk data. |
+| [getMetricDataFormat()](#getMetricDataFormat--) | Hämtar formatet för metriksdata. |
 | [getMinLeftSideBearing()](#getMinLeftSideBearing--) | Hämtar värdet för MinLeftSideBearing. |
 | [getMinRightSideBearing()](#getMinRightSideBearing--) | Hämtar värdet för MinRightSideBearing. |
-| [getNumOfLongHorMetrics()](#getNumOfLongHorMetrics--) | Hämtar uint16 numOfLongHorMetrics antal framstegsbredder i metriktabellen. |
+| [getNumOfLongHorMetrics()](#getNumOfLongHorMetrics--) | Hämtar uint16 numOfLongHorMetrics antal advance widths i metriktabellen. |
 | [getOffset()](#getOffset--) | Hämtar förskjutning från början av sfnt. |
-| [getTag()](#getTag--) | Hämtar tabellens tagg. |
-| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellarkivet. |
-| [getVersion()](#getVersion--) | Hämtar versionen. |
+| [getTag()](#getTag--) | Hämtar tabelltagg. |
+| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellens lagringsplats. |
+| [getVersion()](#getVersion--) | Hämtar \_version. |
 | [getXMaxExtent()](#getXMaxExtent--) | Hämtar värdet för XMaxExtent. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -63,20 +63,20 @@ public int getAdvanceWidthMax()
 ```
 
 
-Hämtar uFWord advanceWidthMax måste vara konsekvent med horisontella metriker.
+Hämtar uFWord advanceWidthMax måste vara konsekvent med horisontella metrik.
 
 **Returns:**
-int - uFWord advanceWidthMax måste vara konsekvent med horisontella metriker.
+int - uFWord advanceWidthMax måste vara konsekvent med horisontella metrik.
 ### getAscent() {#getAscent--}
 ```
 public short getAscent()
 ```
 
 
-Hämtar ascenten.
+Hämtar höjden.
 
 **Returns:**
-short - Ascenten.
+short - Höjden.
 ### getCaretOffset() {#getCaretOffset--}
 ```
 public short getCaretOffset()
@@ -123,7 +123,7 @@ public short getDescent()
 ```
 
 
-Hämtar descenten.
+Hämtar nedstigningen.
 
 **Returns:**
 short - Nedstigningen.
@@ -143,7 +143,7 @@ public short getMetricDataFormat()
 ```
 
 
-Hämtar formatet för metrisk data.
+Hämtar formatet för metriksdata.
 
 **Returns:**
 short - Formatet för metriskdata.
@@ -173,10 +173,10 @@ public int getNumOfLongHorMetrics()
 ```
 
 
-Hämtar uint16 numOfLongHorMetrics antal framstegsbredder i metriktabellen.
+Hämtar uint16 numOfLongHorMetrics antal advance widths i metriktabellen.
 
 **Returns:**
-int - UInt16 numOfLongHorMetrics antal framstegsbredder i metrisk tabell.
+int - UInt16 numOfLongHorMetrics antal av förskjutningsbredder i metriktabellen.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
@@ -193,17 +193,17 @@ public static String getTag()
 ```
 
 
-Hämtar tabellens tagg.
+Hämtar tabelltagg.
 
 **Returns:**
-java.lang.String - Tabellens tagg.
+java.lang.String - Tabelltagg.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
 ```
 
 
-Referens till TTF-tabellarkivet.
+Referens till TTF-tabellens lagringsplats.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - Reference to TTF table repository.
@@ -213,10 +213,10 @@ public float getVersion()
 ```
 
 
-Hämtar versionen.
+Hämtar \_version.
 
 **Returns:**
-float - Tabellformatversion.
+float - Tabellformat \_version.
 ### getXMaxExtent() {#getXMaxExtent--}
 ```
 public short getXMaxExtent()

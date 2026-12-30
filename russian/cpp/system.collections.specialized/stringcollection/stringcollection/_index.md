@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::StringCollection::StringCollection constructor"
+title: "System::Collections::Specialized::StringCollection::StringCollection конструктор"
 linktitle: "StringCollection"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Specialized::StringCollection::StringCollection constructor. Создаёт пустую коллекцию строк в C++."
+description: "System::Collections::Specialized::StringCollection::StringCollection конструктор. Создаёт пустую коллекцию строк в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.specialized/stringcollection/stringcollection/

@@ -19,7 +19,7 @@ int32_t System::Xml::XmlValidatingReader::get_AttributeCount() override
 
 ### ReturnValue
 
-Die Anzahl der Attribute im aktuellen Knoten. Diese Zahl beinhaltet Standardattribute.
+Die Anzahl der Attribute des aktuellen Knotens. Diese Zahl beinhaltet Standardattribute.
 
 ## Siehe auch
 

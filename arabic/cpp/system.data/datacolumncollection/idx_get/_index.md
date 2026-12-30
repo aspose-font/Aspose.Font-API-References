@@ -19,7 +19,7 @@ System::SharedPtr<DataColumn> System::Data::DataColumnCollection::idx_get(const 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | const int32_t | فهرس العمود المراد استرجاعه. |
+| index | const int32_t | [Index](../../../system/index/) للعمود المراد استرجاعه. |
 
 ### ReturnValue
 

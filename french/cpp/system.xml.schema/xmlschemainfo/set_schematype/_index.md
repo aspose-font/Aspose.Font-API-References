@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaInfo::set_SchemaType méthode"
+title: "Méthode System::Xml::Schema::XmlSchemaInfo::set_SchemaType"
 linktitle: "set_SchemaType"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaInfo::set_SchemaType méthode. Définit le type de schéma statique du langage de définition XML Schema (XSD) de ce nœud XML validé en C++."
+description: "Méthode System::Xml::Schema::XmlSchemaInfo::set_SchemaType. Définit le type de schéma statique du langage de définition de schéma XML (XSD) pour ce nœud XML validé en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.xml.schema/xmlschemainfo/set_schematype/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemainfo/set_schematype/
 ## XmlSchemaInfo::set_SchemaType method
 
 
-Définit le type de schéma statique du XML [Schema](../../) Definition Language (XSD) de ce nœud XML validé.
+Définit le type de schéma du langage de définition XML [Schema](../../) (XSD) statique pour ce nœud XML validé.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaInfo::set_SchemaType(const SharedPtr<XmlSchemaType> &value)

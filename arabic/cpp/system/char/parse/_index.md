@@ -1,8 +1,8 @@
 ---
-title: "System::Char::Parse طريقة"
+title: "System::Char::Parse method"
 linktitle: "تحليل"
 second_title: "Aspose.Font لـ C++"
-description: "System::Char::Parse طريقة. يحول الحرف الأول والوحيد في السلسلة المحددة إلى قيمة char_t في C++."
+description: "System::Char::Parse method. يحول أول حرف وحيد في السلسلة المحددة إلى قيمة char_t في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system/char/parse/
@@ -19,11 +19,11 @@ static char_t System::Char::Parse(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | السلسلة للتحويل. |
+| القيمة | const String\& | السلسلة للتحويل. |
 
 ### ReturnValue
 
-الحرف الأول والوحيد في السلسلة المحددة إذا كان بطول حرف واحد بالضبط.
+أول حرف وحيد في السلسلة المحددة إذا كان طولها حرفًا واحدًا بالضبط.
 
 ## انظر أيضًا
 

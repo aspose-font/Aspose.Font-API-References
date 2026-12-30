@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Net::Http::Headers::EntityTagHeaderValue::EntityTagHeaderValue"
+title: "System::Net::Http::Headers::EntityTagHeaderValue::EntityTagHeaderValue costruttore"
 linktitle: "EntityTagHeaderValue"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Net::Http::Headers::EntityTagHeaderValue::EntityTagHeaderValue. Crea una nuova istanza in C++."
+description: "System::Net::Http::Headers::EntityTagHeaderValue::EntityTagHeaderValue costruttore. Costruisce una nuova istanza in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net.http.headers/entitytagheadervalue/entitytagheadervalue/

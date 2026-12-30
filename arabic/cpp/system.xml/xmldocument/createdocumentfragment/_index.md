@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlDocument::CreateDocumentFragment"
 linktitle: "CreateDocumentFragment"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlDocument::CreateDocumentFragment. تُنشئ XmlDocumentFragment في C++."
+description: "طريقة System::Xml::XmlDocument::CreateDocumentFragment. تقوم بإنشاء XmlDocumentFragment في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml/xmldocument/createdocumentfragment/
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlDocumentFragment> System::Xml::XmlDocument::CreateDocumentF
 
 ### ReturnValue
 
-[XmlDocumentFragment](../../xmldocumentfragment/) الجديد.
+الـ[XmlDocumentFragment](../../xmldocumentfragment/) الجديد.
 
 ## انظر أيضًا
 

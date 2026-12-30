@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::DefaultComparer::Compare метод"
+title: "Метод System::Collections::Generic::DefaultComparer::Compare"
 linktitle: "Compare"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::DefaultComparer::Compare метод. Информация RTTI в C++."
+description: "Метод System::Collections::Generic::DefaultComparer::Compare. Информация RTTI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.generic/defaultcomparer/compare/
@@ -13,14 +13,14 @@ url: /ru/cpp/system.collections.generic/defaultcomparer/compare/
 Информация RTTI.
 
 ```cpp
-virtual int System::Collections::Generic::DefaultComparer<T>::Compare(typename ThisType::args_type x, typename ThisType::args_type y) const override
+virtual int System::Collections::Generic::DefaultComparer<T, typename>::Compare(typename ThisType::args_type x, typename ThisType::args_type y) const override
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| x | typename ThisType::args_type | Операнд LHS. |
-| y | typename ThisType::args_type | Операнд RHS. |
+| x | typename ThisType::args_type | Операнд слева. |
+| y | typename ThisType::args_type | Операнд справа. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Int32::MinValue-Feld"
+title: "System::Int32::MinValue‑Feld"
 linktitle: "MinValue"
 second_title: "Aspose.Font für C++"
-description: "System::Int32::MinValue-Feld. Kleinster möglicher Wert in C++."
+description: "System::Int32::MinValue‑Feld. Kleinstmöglicher Wert in C++."
 type: docs
 weight: 400
 url: /de/cpp/system/int32/minvalue/

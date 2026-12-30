@@ -1,7 +1,7 @@
 ---
 title: "System::Net::IPAddress::MapToIPv4 yöntemi"
 linktitle: "MapToIPv4"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Net::IPAddress::MapToIPv4 yöntemi. Adresi C++'ta IPv4 adresine eşler."
 type: docs
 weight: 1300
@@ -24,7 +24,6 @@ System::SharedPtr<IPAddress> System::Net::IPAddress::MapToIPv4()
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IPAddress](../)
 * Class [IPAddress](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Directory::SetCreationTime méthode"
+title: "Méthode System::IO::Directory::SetCreationTime"
 linktitle: "SetCreationTime"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::Directory::SetCreationTime méthode. Définit l'heure de création de l'entité spécifiée en heure locale en C++."
+description: "Méthode System::IO::Directory::SetCreationTime. Définit l'heure de création de l'entité spécifiée en heure locale en C++."
 type: docs
 weight: 2100
 url: /fr/cpp/system.io/directory/setcreationtime/
@@ -20,7 +20,7 @@ static void System::IO::Directory::SetCreationTime(const String &path, DateTime 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | chemin | const String\& | L'entité dont l'heure de création doit être définie |
-| date | DateTime | Un objet [DateTime](../../../system/datetime/) représentant le temps à définir en heure locale |
+| date | DateTime | Un objet [DateTime](../../../system/datetime/) représentant le temps à définir comme heure locale |
 
 ## Voir aussi
 

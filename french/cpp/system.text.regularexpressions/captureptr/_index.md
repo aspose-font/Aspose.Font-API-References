@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::CapturePtr typedef"
+title: "typedef System::Text::RegularExpressions::CapturePtr"
 linktitle: "CapturePtr"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::RegularExpressions::CapturePtr typedef. Pointeur vers un objet capture unique en C++."
+description: "typedef System::Text::RegularExpressions::CapturePtr. Pointeur vers un objet capture unique en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.text.regularexpressions/captureptr/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.text.regularexpressions/captureptr/
 ## CapturePtr typedef
 
 
-Pointeur vers l'objet de capture unique.
+Pointeur vers un objet de capture unique.
 
 ```cpp
 typedef SharedPtr<Capture> System::Text::RegularExpressions::CapturePtr

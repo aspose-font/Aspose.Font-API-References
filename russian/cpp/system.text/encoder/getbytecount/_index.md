@@ -1,8 +1,8 @@
 ---
-title: "Метод GetByteCount класса System::Text::Encoder"
+title: "System::Text::Encoder::GetByteCount метод"
 linktitle: "GetByteCount"
 second_title: "Aspose.Font для C++"
-description: "Метод GetByteCount класса System::Text::Encoder. Получает количество байтов, необходимых для кодирования буфера в C++."
+description: "System::Text::Encoder::GetByteCount метод. Получает количество байтов, необходимое для кодирования буфера в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.text/encoder/getbytecount/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/encoder/getbytecount/
 ## Encoder::GetByteCount(ArrayPtr\<char_t\>, int, int, bool) method
 
 
-Возвращает количество байтов, необходимое для кодирования буфера.
+Получает количество байтов, необходимых для кодирования буфера.
 
 ```cpp
 virtual int System::Text::Encoder::GetByteCount(ArrayPtr<char_t> chars, int index, int count, bool flush)
@@ -22,7 +22,7 @@ virtual int System::Text::Encoder::GetByteCount(ArrayPtr<char_t> chars, int inde
 | chars | ArrayPtr\<char_t\> | Символы для кодирования. |
 | index | int | [Buffer](../../../system/buffer/) смещение. |
 | count | int | Количество символов для кодирования. |
-| сброс | bool | Если true, очищает внутреннее состояние кодировщика после вычисления. |
+| flush | bool | Если true, очищает внутреннее состояние кодировщика после вычисления. |
 
 ### ReturnValue
 
@@ -37,7 +37,7 @@ virtual int System::Text::Encoder::GetByteCount(ArrayPtr<char_t> chars, int inde
 ## Encoder::GetByteCount(const char_t *, int, bool) method
 
 
-Возвращает количество байтов, необходимое для кодирования буфера.
+Получает количество байтов, необходимых для кодирования буфера.
 
 ```cpp
 virtual int System::Text::Encoder::GetByteCount(const char_t *chars, int count, bool flush)
@@ -48,7 +48,7 @@ virtual int System::Text::Encoder::GetByteCount(const char_t *chars, int count, 
 | --- | --- | --- |
 | chars | const char_t * | Символы для кодирования. |
 | count | int | Количество символов для кодирования. |
-| сброс | bool | Если true, очищает внутреннее состояние кодировщика после вычисления. |
+| flush | bool | Если true, очищает внутреннее состояние кодировщика после вычисления. |
 
 ### ReturnValue
 

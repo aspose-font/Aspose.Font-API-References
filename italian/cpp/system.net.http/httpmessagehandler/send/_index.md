@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpMessageHandler::Send method"
+title: "Metodo System::Net::Http::HttpMessageHandler::Send"
 linktitle: "Send"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::HttpMessageHandler::Send method. Informazioni RTTI in C++."
+description: "Metodo System::Net::Http::HttpMessageHandler::Send. Informazioni RTTI in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.net.http/httpmessagehandler/send/

@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Oid::FromOidValue طريقة"
 linktitle: "FromOidValue"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::Oid::FromOidValue طريقة. إنشاء كائن OID من قيمة OID المحددة في C++."
+description: "System::Security::Cryptography::Oid::FromOidValue طريقة. إنشاء كائن OID من القيمة المحددة لـ OID في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.security.cryptography/oid/fromoidvalue/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/oid/fromoidvalue/
 ## Oid::FromOidValue method
 
 
-إنشاء كائن OID من القيمة المحددة للـ OID.
+إنشاء كائن OID من القيمة المحددة لـ OID.
 
 ```cpp
 static SharedPtr<Oid> System::Security::Cryptography::Oid::FromOidValue(const String &oid_value, OidGroup group)
@@ -25,7 +25,6 @@ static SharedPtr<Oid> System::Security::Cryptography::Oid::FromOidValue(const St
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Oid](../)
 * Class [String](../../../system/string/)
 * Enum [OidGroup](../../oidgroup/)
 * Class [Oid](../)

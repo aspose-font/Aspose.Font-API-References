@@ -2,7 +2,7 @@
 title: "System::Net::EndPoint::Create метод"
 linktitle: "Create"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::EndPoint::Create. Создайте новый экземпляр класса EndPoint, используя указанный адрес сокета в C++."
+description: "System::Net::EndPoint::Create method. Создаёт новый экземпляр класса EndPoint, используя указанный адрес сокета в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net/endpoint/create/
@@ -23,7 +23,7 @@ virtual System::SharedPtr<EndPoint> System::Net::EndPoint::Create(System::Shared
 
 ### ReturnValue
 
-Новосозданный экземпляр класса EndPoint.
+Новый созданный экземпляр класса EndPoint.
 
 ## См. также
 

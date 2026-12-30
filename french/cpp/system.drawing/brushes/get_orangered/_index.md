@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_OrangeRed méthode"
-linktitle: "get_OrangeRouge"
+linktitle: "get_OrangeRed"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_OrangeRed méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFFF4500 en C++."
 type: docs

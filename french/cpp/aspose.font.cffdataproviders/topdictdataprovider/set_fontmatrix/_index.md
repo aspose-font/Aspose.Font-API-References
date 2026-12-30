@@ -10,10 +10,10 @@ url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_fontmatrix/
 ## TopDictDataProvider::set_FontMatrix method
 
 
-Obtient/Définit FontMatrix.
+Obtient/definit FontMatrix.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontMatrix(System::SharedPtr<TransformationMatrix> value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontMatrix(const System::SharedPtr<TransformationMatrix> &value)
 ```
 
 ## Voir aussi

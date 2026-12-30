@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IEnumerable::virtualizeEndConstIterator method"
+title: "System::Collections::Generic::IEnumerable::virtualizeEndConstIterator yöntemi"
 linktitle: "virtualizeEndConstIterator"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::IEnumerable::virtualizeEndConstIterator yöntemi. C++'da geçerli kapsayıcı için son sabit yineleyicinin uygulamasını alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::IEnumerable::virtualizeEndConstIterator yöntemi. Mevcut konteyner için end const iterator'ın uygulamasını alır C++'da."
 type: docs
-weight: 3400
+weight: 4200
 url: /tr/cpp/system.collections.generic/ienumerable/virtualizeendconstiterator/
 ---
 ## IEnumerable::virtualizeEndConstIterator method

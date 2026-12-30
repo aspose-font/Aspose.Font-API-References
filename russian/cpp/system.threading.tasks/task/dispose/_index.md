@@ -4,7 +4,7 @@ linktitle: "Dispose"
 second_title: "Aspose.Font для C++"
 description: "System::Threading::Tasks::Task::Dispose метод. Освобождает ресурсы, связанные с задачей, в C++."
 type: docs
-weight: 900
+weight: 1000
 url: /ru/cpp/system.threading.tasks/task/dispose/
 ---
 ## Task::Dispose method

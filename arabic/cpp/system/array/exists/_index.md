@@ -1,16 +1,16 @@
 ---
-title: "System::Array::Exists طريقة"
+title: "طريقة System::Array::Exists"
 linktitle: "Exists"
 second_title: "Aspose.Font لـ C++"
-description: "System::Array::Exists طريقة. يحدد ما إذا كان كائن Array المحدد يحتوي على عنصر يفي بمتطلبات الدالة الشرطية المحددة في C++."
+description: "طريقة System::Array::Exists. تحدد ما إذا كان كائن Array المحدد يحتوي على عنصر يفي بمتطلبات التابع المحدد في C++."
 type: docs
-weight: 5000
+weight: 5200
 url: /ar/cpp/system/array/exists/
 ---
 ## Array::Exists method
 
 
-يحدد ما إذا كان كائن [Array](../) المحدد يحتوي على عنصر يفي بمتطلبات الدالة الشرطية المحددة.
+تحدد ما إذا كان كائن [Array](../) المحدد يحتوي على عنصر يفي بمتطلبات التابع المحدد.
 
 ```cpp
 static bool System::Array<T>::Exists(ArrayPtr<T> arr, std::function<bool(T)> match)
@@ -20,7 +20,7 @@ static bool System::Array<T>::Exists(ArrayPtr<T> arr, std::function<bool(T)> mat
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | arr | ArrayPtr\<T\> | المصفوفة للبحث عن العنصر فيها |
-| مطابقة | std::function\<bool(T)> | كائن الدالة الذي يحدد المتطلبات ويتحقق مما إذا كان العنصر يفي بها |
+| دالة شرطية تحدد الشروط لمطابقة عناصر المصفوفة ضدها | std::function\<bool(T)> | كائن دالة يحدد المتطلبات ويتحقق مما إذا كان العنصر يفي بها |
 
 ### ReturnValue
 

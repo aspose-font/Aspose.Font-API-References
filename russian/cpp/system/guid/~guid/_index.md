@@ -1,8 +1,8 @@
 ---
-title: "System::Guid::~Guid метод"
+title: "Метод System::Guid::~Guid"
 linktitle: "~Guid"
 second_title: "Aspose.Font для C++"
-description: "System::Guid::~Guid метод. Деструктор в C++."
+description: "Метод System::Guid::~Guid. Деструктор в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system/guid/~guid/

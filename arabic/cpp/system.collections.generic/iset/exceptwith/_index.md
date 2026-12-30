@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ISet::ExceptWith طريقة"
+title: "System::Collections::Generic::ISet::ExceptWith method"
 linktitle: "ExceptWith"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::ISet::ExceptWith طريقة. يزيل مجموعة من العناصر في C++."
+description: "System::Collections::Generic::ISet::ExceptWith method. يزيل مجموعة من العناصر في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections.generic/iset/exceptwith/
@@ -19,7 +19,7 @@ virtual void System::Collections::Generic::ISet<T>::ExceptWith(IEnumerablePtr ot
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| أخرى | IEnumerablePtr | العناصر التي يجب إزالتها. |
+| أخرى | IEnumerablePtr | العناصر لإزالتها. |
 
 ## انظر أيضًا
 

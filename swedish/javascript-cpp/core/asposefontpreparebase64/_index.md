@@ -1,12 +1,12 @@
 ---
 title: "AsposeFontPrepareBase64"
 second_title: "Aspose.Font för JavaScript via C++"
-description: "Spara BLOB:en med strängrepresentation i minnes‑FS för bearbetning."
+description: "Spara BLOB:en med strängrepresentation i minnes-FS för bearbetning."
 type: docs
 url: /sv/javascript-cpp/core/asposefontpreparebase64/
 ---
 ## AsposeFontPrepareBase64 function
-_Spara strängrepresentationen BLOB i Memory FS för bearbetning._
+_Spara strängrepresentationen BLOB i minnes-FS för bearbetning._
 
 ```js
 function AsposeFontPrepareBase64(

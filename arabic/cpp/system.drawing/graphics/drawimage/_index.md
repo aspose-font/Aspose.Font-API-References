@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Graphics::DrawImage"
+title: "System::Drawing::Graphics::DrawImage method"
 linktitle: "DrawImage"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Graphics::DrawImage. غير مُنفَّذة في C++."
+description: "طريقة System::Drawing::Graphics::DrawImage. غير مُنفّذ في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.drawing/graphics/drawimage/
@@ -41,10 +41,15 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const A
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | صورة | const SharedPtr\<Image\>\& | الصورة المراد رسمها |
-| destPoints | const ArrayPtr\<Point\>\& | مصفوفة تحتوي على ثلاث نقاط تُحدد متوازي أضلاع على سطح الرسم لرسم الصورة إليه |
-| srcRect | مستطيل | مستطيل يُحدد منطقة الصورة المحددة التي سيتم رسمها |
+| destPoints | const ArrayPtr\<Point\>\& | مصفوفة تحتوي على ثلاث نقاط تُحدِّد متوازي أضلاع على سطح الرسم لرسم الصورة إليه |
+| srcRect | مستطيل | مستطيل يحدِّد منطقة الصورة المحددة للرسم |
 | srcUnit | GraphicsUnit | وحدات القياس المستخدمة بواسطة معامل **srcRect** |
-| imageAttr | const SharedPtr\<Imaging::ImageAttributes\>\& | يحدد معلومات التلوين والجاما للصورة |
+| imageAttr | const SharedPtr\<Imaging::ImageAttributes\>\& | يحدد معلومات التلوين ومعامل غاما للصورة |
+## ملاحظات
+
+
+
+حاليًا، يتم تطبيق إعدادات مفتاح اللون الافتراضية و[Bitmap](../../bitmap/) فقط.
 
 ## انظر أيضًا
 
@@ -181,10 +186,15 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const S
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | صورة | const SharedPtr\<Image\>\& | الصورة المراد رسمها |
-| destPoints | const System::ArrayPtr\<PointF\>\& | مصفوفة تحتوي على ثلاث نقاط تُحدد متوازي أضلاع على سطح الرسم لرسم الصورة إليه |
-| srcRect | const RectangleF\& | مستطيل يُحدد منطقة الصورة المحددة التي سيتم رسمها |
+| destPoints | const System::ArrayPtr\<PointF\>\& | مصفوفة تحتوي على ثلاث نقاط تُحدِّد متوازي أضلاع على سطح الرسم لرسم الصورة إليه |
+| srcRect | const RectangleF\& | مستطيل يحدِّد منطقة الصورة المحددة للرسم |
 | srcUnit | GraphicsUnit | وحدات القياس المستخدمة بواسطة معامل **srcRect** |
-| imgAttributes | const Imaging::ImageAttributesPtr\& | يحدد معلومات التلوين والجاما للصورة |
+| imgAttributes | const Imaging::ImageAttributesPtr\& | يحدد معلومات التلوين ومعامل غاما للصورة |
+## ملاحظات
+
+
+
+حاليًا، يتم تطبيق إعدادات مفتاح اللون الافتراضية و[Bitmap](../../bitmap/) فقط.
 
 ## انظر أيضًا
 
@@ -211,10 +221,15 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const S
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | صورة | const SharedPtr\<Image\>\& | الصورة المراد رسمها |
-| destPoints | const System::Details::ArrayView\<PointF\>\& | عرض مصفوفة يحتوي على ثلاث نقاط تُحدد متوازي أضلاع على سطح الرسم لرسم الصورة إليه |
-| srcRect | const RectangleF\& | مستطيل يُحدد منطقة الصورة المحددة التي سيتم رسمها |
+| destPoints | const System::Details::ArrayView\<PointF\>\& | عرض مصفوفة يحتوي على ثلاث نقاط تُحدِّد متوازي أضلاع على سطح الرسم لرسم الصورة إليه |
+| srcRect | const RectangleF\& | مستطيل يحدِّد منطقة الصورة المحددة للرسم |
 | srcUnit | GraphicsUnit | وحدات القياس المستخدمة بواسطة معامل **srcRect** |
-| imgAttributes | const Imaging::ImageAttributesPtr\& | يحدد معلومات التلوين والجاما للصورة |
+| imgAttributes | const Imaging::ImageAttributesPtr\& | يحدد معلومات التلوين ومعامل غاما للصورة |
+## ملاحظات
+
+
+
+حاليًا، يتم تطبيق إعدادات مفتاح اللون الافتراضية و[Bitmap](../../bitmap/) فقط.
 
 ## انظر أيضًا
 
@@ -240,10 +255,15 @@ template<std::size_t> void System::Drawing::Graphics::DrawImage(const SharedPtr<
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | صورة | const SharedPtr\<Image\>\& | الصورة المراد رسمها |
-| destPoints | const System::Details::StackArray\<PointF, N\>\& | مصفوفة مكدس تحتوي على ثلاث نقاط تُحدد متوازي أضلاع على سطح الرسم لرسم الصورة إليه |
-| srcRect | const RectangleF\& | مستطيل يُحدد منطقة الصورة المحددة التي سيتم رسمها |
+| destPoints | const System::Details::StackArray\<PointF, N\>\& | مصفوفة مكدسة تحتوي على ثلاث نقاط تُحدِّد متوازي أضلاع على سطح الرسم لرسم الصورة إليه |
+| srcRect | const RectangleF\& | مستطيل يحدِّد منطقة الصورة المحددة للرسم |
 | srcUnit | GraphicsUnit | وحدات القياس المستخدمة بواسطة معامل **srcRect** |
-| imgAttributes | const Imaging::ImageAttributesPtr\& | يحدد معلومات التلوين والجاما للصورة |
+| imgAttributes | const Imaging::ImageAttributesPtr\& | يحدد معلومات التلوين ومعامل غاما للصورة |
+## ملاحظات
+
+
+
+حاليًا، يتم تطبيق إعدادات مفتاح اللون الافتراضية و[Bitmap](../../bitmap/) فقط.
 
 ## انظر أيضًا
 
@@ -269,8 +289,8 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, float x
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | صورة | const SharedPtr\<Image\>\& | الصورة المراد رسمها |
-| x | float | الإحداثي X للزاوية العليا اليسرى للصورة المرسومة |
-| y | float | الإحداثي Y للزاوية العليا اليسرى للصورة المرسومة |
+| x | float | إحداثي X للزاوية العلوية اليسرى للصورة المرسومة |
+| y | float | إحداثي Y للزاوية العلوية اليسرى للصورة المرسومة |
 
 ## انظر أيضًا
 
@@ -292,10 +312,10 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, float x
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | صورة | const SharedPtr\<Image\>\& | الصورة المراد رسمها |
-| x | float | الإحداثي X للزاوية العليا اليسرى للمستطيل الذي يُرسم إليه الصورة |
-| y | float | الإحداثي Y للزاوية العليا اليسرى للمستطيل الذي يُرسم إليه الصورة |
-| العرض | float | عرض الزاوية العليا اليسرى للمستطيل الذي يُرسم إليه الصورة |
-| الارتفاع | float | ارتفاع الزاوية العليا اليسرى للمستطيل الذي يُرسم إليه الصورة |
+| x | float | الإحداثي X للزاوية العلوية اليسرى للمستطيل الذي يُرسم إليه الصورة |
+| y | float | الإحداثي Y للزاوية العلوية اليسرى للمستطيل الذي يُرسم إليه الصورة |
+| العرض | float | عرض الزاوية العلوية اليسرى للمستطيل الذي يُرسم إليه الصورة |
+| الارتفاع | float | ارتفاع الزاوية العلوية اليسرى للمستطيل الذي يُرسم إليه الصورة |
 
 ## انظر أيضًا
 
@@ -317,9 +337,9 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, float x
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | صورة | const SharedPtr\<Image\>\& | الصورة المراد رسمها |
-| x | float | الإحداثي X للزاوية العليا اليسرى للمستطيل الذي يُرسم إليه الصورة |
-| y | float | الإحداثي Y للزاوية العليا اليسرى للمستطيل الذي يُرسم إليه الصورة |
-| srcRect | RectangleF | مستطيل يُحدد منطقة الصورة المحددة التي سيتم رسمها |
+| x | float | الإحداثي X للزاوية العلوية اليسرى للمستطيل الذي يُرسم إليه الصورة |
+| y | float | الإحداثي Y للزاوية العلوية اليسرى للمستطيل الذي يُرسم إليه الصورة |
+| srcRect | RectangleF | مستطيل يحدِّد منطقة الصورة المحددة للرسم |
 | srcUnit | GraphicsUnit | وحدات القياس المستخدمة بواسطة معامل **srcRect** |
 
 ## انظر أيضًا
@@ -344,8 +364,8 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, int x, 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | صورة | const SharedPtr\<Image\>\& | الصورة المراد رسمها |
-| x | int | الإحداثي X للزاوية العليا اليسرى للصورة المرسومة |
-| y | int | الإحداثي Y للزاوية العليا اليسرى للصورة المرسومة |
+| x | int | إحداثي X للزاوية العلوية اليسرى للصورة المرسومة |
+| y | int | إحداثي Y للزاوية العلوية اليسرى للصورة المرسومة |
 
 ## انظر أيضًا
 
@@ -367,10 +387,10 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, int x, 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | صورة | const SharedPtr\<Image\>\& | الصورة المراد رسمها |
-| x | int | الإحداثي X للزاوية العليا اليسرى للمستطيل الذي يُرسم إليه الصورة |
-| y | int | الإحداثي Y للزاوية العليا اليسرى للمستطيل الذي يُرسم إليه الصورة |
-| العرض | int | عرض الزاوية العليا اليسرى للمستطيل الذي يُرسم إليه الصورة |
-| الارتفاع | int | ارتفاع الزاوية العليا اليسرى للمستطيل الذي يُرسم إليه الصورة |
+| x | int | الإحداثي X للزاوية العلوية اليسرى للمستطيل الذي يُرسم إليه الصورة |
+| y | int | الإحداثي Y للزاوية العلوية اليسرى للمستطيل الذي يُرسم إليه الصورة |
+| العرض | int | عرض الزاوية العلوية اليسرى للمستطيل الذي يُرسم إليه الصورة |
+| الارتفاع | int | ارتفاع الزاوية العلوية اليسرى للمستطيل الذي يُرسم إليه الصورة |
 
 ## انظر أيضًا
 
@@ -392,9 +412,9 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, int x, 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | صورة | const SharedPtr\<Image\>\& | الصورة المراد رسمها |
-| x | int | الإحداثي X للزاوية العليا اليسرى للمستطيل الذي يُرسم إليه الصورة |
-| y | int | الإحداثي Y للزاوية العليا اليسرى للمستطيل الذي يُرسم إليه الصورة |
-| srcRect | مستطيل | مستطيل يُحدد منطقة الصورة المحددة التي سيتم رسمها |
+| x | int | الإحداثي X للزاوية العلوية اليسرى للمستطيل الذي يُرسم إليه الصورة |
+| y | int | الإحداثي Y للزاوية العلوية اليسرى للمستطيل الذي يُرسم إليه الصورة |
+| srcRect | مستطيل | مستطيل يحدِّد منطقة الصورة المحددة للرسم |
 | srcUnit | GraphicsUnit | وحدات القياس المستخدمة بواسطة معامل **srcRect** |
 
 ## انظر أيضًا
@@ -466,11 +486,11 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 | --- | --- | --- |
 | صورة | const SharedPtr\<Image\>\& | الصورة المراد رسمها |
 | destRect | مستطيل | مستطيل لرسم الصورة إليه |
-| srcX | float | الإحداثي X للزاوية العلوية اليسرى للمستطيل الذي يحدد الجزء من الصورة المراد رسمه |
-| srcY | float | الإحداثي Y للزاوية العلوية اليسرى للمستطيل الذي يحدد الجزء من الصورة المراد رسمه |
+| srcX | float | إحداثي X للزاوية العلوية اليسرى للمستطيل الذي يحدد الجزء من الصورة المراد رسمه |
+| srcY | float | إحداثي Y للزاوية العلوية اليسرى للمستطيل الذي يحدد الجزء من الصورة المراد رسمه |
 | srcWidth | float | عرض الزاوية العلوية اليسرى للمستطيل الذي يحدد الجزء من الصورة المراد رسمه |
 | srcHeight | float | ارتفاع الزاوية العلوية اليسرى للمستطيل الذي يحدد الجزء من الصورة المراد رسمه |
-| srcUnit | GraphicsUnit | وحدات القياس التي يتم فيها تحديد المعلمات **srcX**، **srcY**، **srcWidth** و **srcHeight** |
+| srcUnit | GraphicsUnit | وحدات القياس التي يتم فيها تحديد المعلمات **srcX**, **srcY**, **srcWidth** و **srcHeight** |
 
 ## انظر أيضًا
 
@@ -495,12 +515,17 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 | --- | --- | --- |
 | صورة | const SharedPtr\<Image\>\& | الصورة المراد رسمها |
 | destRect | مستطيل | مستطيل لرسم الصورة إليه |
-| srcX | float | الإحداثي X للزاوية العلوية اليسرى للمستطيل الذي يحدد الجزء من الصورة المراد رسمه |
-| srcY | float | الإحداثي Y للزاوية العلوية اليسرى للمستطيل الذي يحدد الجزء من الصورة المراد رسمه |
+| srcX | float | إحداثي X للزاوية العلوية اليسرى للمستطيل الذي يحدد الجزء من الصورة المراد رسمه |
+| srcY | float | إحداثي Y للزاوية العلوية اليسرى للمستطيل الذي يحدد الجزء من الصورة المراد رسمه |
 | srcWidth | float | عرض الزاوية العلوية اليسرى للمستطيل الذي يحدد الجزء من الصورة المراد رسمه |
 | srcHeight | float | ارتفاع الزاوية العلوية اليسرى للمستطيل الذي يحدد الجزء من الصورة المراد رسمه |
-| srcUnit | GraphicsUnit | وحدات القياس التي يتم فيها تحديد المعلمات **srcX**، **srcY**، **srcWidth** و **srcHeight** |
-| imgAttributes | const Imaging::ImageAttributesPtr\& | يحدد معلومات التلوين والجاما للصورة |
+| srcUnit | GraphicsUnit | وحدات القياس التي يتم فيها تحديد المعلمات **srcX**, **srcY**, **srcWidth** و **srcHeight** |
+| imgAttributes | const Imaging::ImageAttributesPtr\& | يحدد معلومات التلوين ومعامل غاما للصورة |
+## ملاحظات
+
+
+
+حاليًا، يتم تطبيق إعدادات مفتاح اللون الافتراضية و[Bitmap](../../bitmap/) فقط.
 
 ## انظر أيضًا
 
@@ -568,11 +593,11 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 | --- | --- | --- |
 | صورة | const SharedPtr\<Image\>\& | الصورة المراد رسمها |
 | destRect | مستطيل | مستطيل لرسم الصورة إليه |
-| srcX | int | الإحداثي X للزاوية العلوية اليسرى للمستطيل الذي يحدد الجزء من الصورة المراد رسمه |
-| srcY | int | الإحداثي Y للزاوية العلوية اليسرى للمستطيل الذي يحدد الجزء من الصورة المراد رسمه |
+| srcX | int | إحداثي X للزاوية العلوية اليسرى للمستطيل الذي يحدد الجزء من الصورة المراد رسمه |
+| srcY | int | إحداثي Y للزاوية العلوية اليسرى للمستطيل الذي يحدد الجزء من الصورة المراد رسمه |
 | srcWidth | int | عرض الزاوية العلوية اليسرى للمستطيل الذي يحدد الجزء من الصورة المراد رسمه |
 | srcHeight | int | ارتفاع الزاوية العلوية اليسرى للمستطيل الذي يحدد الجزء من الصورة المراد رسمه |
-| srcUnit | GraphicsUnit | وحدات القياس التي يتم فيها تحديد المعلمات **srcX**، **srcY**، **srcWidth** و **srcHeight** |
+| srcUnit | GraphicsUnit | وحدات القياس التي يتم فيها تحديد المعلمات **srcX**, **srcY**, **srcWidth** و **srcHeight** |
 
 ## انظر أيضًا
 
@@ -597,12 +622,17 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 | --- | --- | --- |
 | صورة | const SharedPtr\<Image\>\& | الصورة المراد رسمها |
 | destRect | مستطيل | مستطيل لرسم الصورة إليه |
-| srcX | int | الإحداثي X للزاوية العلوية اليسرى للمستطيل الذي يحدد الجزء من الصورة المراد رسمه |
-| srcY | int | الإحداثي Y للزاوية العلوية اليسرى للمستطيل الذي يحدد الجزء من الصورة المراد رسمه |
+| srcX | int | إحداثي X للزاوية العلوية اليسرى للمستطيل الذي يحدد الجزء من الصورة المراد رسمه |
+| srcY | int | إحداثي Y للزاوية العلوية اليسرى للمستطيل الذي يحدد الجزء من الصورة المراد رسمه |
 | srcWidth | int | عرض الزاوية العلوية اليسرى للمستطيل الذي يحدد الجزء من الصورة المراد رسمه |
 | srcHeight | int | ارتفاع الزاوية العلوية اليسرى للمستطيل الذي يحدد الجزء من الصورة المراد رسمه |
-| srcUnit | GraphicsUnit | وحدات القياس التي يتم فيها تحديد المعلمات **srcX**، **srcY**، **srcWidth** و **srcHeight** |
-| imgAttributes | const Imaging::ImageAttributesPtr\& | يحدد معلومات التلوين والجاما للصورة |
+| srcUnit | GraphicsUnit | وحدات القياس التي يتم فيها تحديد المعلمات **srcX**, **srcY**, **srcWidth** و **srcHeight** |
+| imgAttributes | const Imaging::ImageAttributesPtr\& | يحدد معلومات التلوين ومعامل غاما للصورة |
+## ملاحظات
+
+
+
+حاليًا، يتم تطبيق إعدادات مفتاح اللون الافتراضية و[Bitmap](../../bitmap/) فقط.
 
 ## انظر أيضًا
 
@@ -670,7 +700,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 | --- | --- | --- |
 | صورة | const SharedPtr\<Image\>\& | الصورة المراد رسمها |
 | destRect | مستطيل | مستطيل لرسم الصورة إليه |
-| srcRect | مستطيل | مستطيل يُحدد منطقة الصورة المحددة التي سيتم رسمها |
+| srcRect | مستطيل | مستطيل يحدِّد منطقة الصورة المحددة للرسم |
 | srcUnit | GraphicsUnit | وحدات القياس المستخدمة بواسطة معامل **srcRect** |
 
 ## انظر أيضًا
@@ -696,7 +726,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 | --- | --- | --- |
 | صورة | const SharedPtr\<Image\>\& | الصورة المراد رسمها |
 | destRect | RectangleF | مستطيل لرسم الصورة إليه |
-| srcRect | RectangleF | مستطيل يُحدد منطقة الصورة المحددة التي سيتم رسمها |
+| srcRect | RectangleF | مستطيل يحدِّد منطقة الصورة المحددة للرسم |
 | srcUnit | GraphicsUnit | وحدات القياس المستخدمة بواسطة معامل **srcRect** |
 
 ## انظر أيضًا

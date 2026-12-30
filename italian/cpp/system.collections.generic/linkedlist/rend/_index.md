@@ -1,8 +1,8 @@
 ---
-title: "Metodo rend di System::Collections::Generic::LinkedList"
+title: "System::Collections::Generic::LinkedList::rend metodo"
 linktitle: "rend"
 second_title: "Aspose.Font per C++"
-description: "Metodo rend di System::Collections::Generic::LinkedList. Restituisce un iteratore inverso per un elemento non esistente prima dell'inizio della collezione qualificata const in C++."
+description: "System::Collections::Generic::LinkedList::rend metodo. Ottiene un iteratore inverso per un elemento non esistente prima dell'inizio della collezione const-qualificata in C++."
 type: docs
 weight: 2600
 url: /it/cpp/system.collections.generic/linkedlist/rend/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/linkedlist/rend/
 ## LinkedList::rend() const method
 
 
-Ottiene un iteratore inverso per un elemento non esistente prima dell'inizio della raccolta qualificata const.
+Ottiene un iteratore inverso per un elemento non esistente prima dell'inizio della collezione qualificata come const.
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::LinkedList<T>::rend() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Generic::LinkedList<T>::rend() const
 
 ### ReturnValue
 
-Un iteratore inverso che punta all'elemento teorico precedente il primo elemento nella lista collegata qualificata const (ultimo in ordine inverso).
+Un iteratore inverso che punta all'elemento teorico precedente al primo elemento nella lista collegata const-qualificata (ultimo in ordine inverso).
 
 ## Vedi anche
 
@@ -30,7 +30,7 @@ Un iteratore inverso che punta all'elemento teorico precedente il primo elemento
 ## LinkedList::rend() method
 
 
-Ottiene un iteratore inverso per un elemento non esistente prima dell'inizio della raccolta.
+Ottiene un iteratore inverso per un elemento non esistente prima dell'inizio della collezione.
 
 ```cpp
 reverse_iterator System::Collections::Generic::LinkedList<T>::rend() noexcept
@@ -39,7 +39,7 @@ reverse_iterator System::Collections::Generic::LinkedList<T>::rend() noexcept
 
 ### ReturnValue
 
-Un iteratore inverso che punta all'elemento teorico precedente il primo elemento nella lista collegata (ultimo in ordine inverso).
+Un iteratore inverso che punta all'elemento teorico precedente al primo elemento nella lista collegata (ultimo in ordine inverso).
 
 ## Vedi anche
 

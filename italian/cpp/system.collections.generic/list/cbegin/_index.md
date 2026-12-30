@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/list/cbegin/
 ## List::cbegin method
 
 
-Ottiene l'iteratore al primo elemento qualificato come const della collezione.
+Ottiene l'iteratore al primo elemento qualificato const della collezione.
 
 ```cpp
 const_iterator System::Collections::Generic::List<T>::cbegin() const noexcept

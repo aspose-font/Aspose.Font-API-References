@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexContent::XmlSchemaComplexContent конструктор"
+title: "Конструктор System::Xml::Schema::XmlSchemaComplexContent::XmlSchemaComplexContent"
 linktitle: "XmlSchemaComplexContent"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaComplexContent::XmlSchemaComplexContent конструктор. Инициализирует новый экземпляр класса XmlSchemaComplexContent на C++."
+description: "Конструктор System::Xml::Schema::XmlSchemaComplexContent::XmlSchemaComplexContent. Инициализирует новый экземпляр класса XmlSchemaComplexContent в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml.schema/xmlschemacomplexcontent/xmlschemacomplexcontent/

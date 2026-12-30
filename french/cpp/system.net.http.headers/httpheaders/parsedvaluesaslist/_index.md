@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::HttpHeaders::ParsedValuesAsList méthode"
-linktitle: "ValeursAnalyséesEnListe"
+linktitle: "ParsedValuesAsList"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::Headers::HttpHeaders::ParsedValuesAsList méthode. Convertit les valeurs analysées en liste en C++."
 type: docs
@@ -19,7 +19,7 @@ static System::SharedPtr<System::Collections::Generic::List<System::SharedPtr<Sy
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeursAnalysées | const System::SharedPtr\<Object\> | Objet Values à convertir. |
+| parsedValues | const System::SharedPtr\<Object\> | Objet Values à convertir. |
 
 ### ReturnValue
 

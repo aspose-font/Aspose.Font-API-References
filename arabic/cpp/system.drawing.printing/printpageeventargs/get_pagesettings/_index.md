@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Printing::PrintPageEventArgs::get_PageSettings"
+title: "System::Drawing::Printing::PrintPageEventArgs::get_PageSettings طريقة"
 linktitle: "get_PageSettings"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Printing::PrintPageEventArgs::get_PageSettings. غير مُنفَّذة في C++."
+description: "System::Drawing::Printing::PrintPageEventArgs::get_PageSettings طريقة. غير مُنفَّذ في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.drawing.printing/printpageeventargs/get_pagesettings/

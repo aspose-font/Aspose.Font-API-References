@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapHeader::get_MustUnderstand method"
+title: "System::Web::Services::Protocols::SoapHeader::get_MustUnderstand metodo"
 linktitle: "get_MustUnderstand"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Protocols::SoapHeader::get_MustUnderstand method. Ottiene un valore che indica se l'intestazione SOAP deve essere compresa in C++."
+description: "System::Web::Services::Protocols::SoapHeader::get_MustUnderstand metodo. Ottiene un valore che indica se l'intestazione SOAP deve essere compresa in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.web.services.protocols/soapheader/get_mustunderstand/
@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services.protocols/soapheader/get_mustunderstand/
 ## SoapHeader::get_MustUnderstand method
 
 
-Ottiene un valore che indica se l'intestazione SOAP deve essere compresa.
+Restituisce un valore che indica se l'intestazione SOAP deve essere compresa.
 
 ```cpp
 bool System::Web::Services::Protocols::SoapHeader::get_MustUnderstand()

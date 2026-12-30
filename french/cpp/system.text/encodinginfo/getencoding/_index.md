@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Text::EncodingInfo::GetEncoding"
+title: "System::Text::EncodingInfo::GetEncoding méthode"
 linktitle: "GetEncoding"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Text::EncodingInfo::GetEncoding. Obtient le codage décrit par les informations en C++."
+description: "System::Text::EncodingInfo::GetEncoding méthode. Obtient l'encodage décrit par les informations en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.text/encodinginfo/getencoding/

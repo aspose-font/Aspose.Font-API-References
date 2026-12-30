@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Security::Cryptography::RSAPKCS1SignatureFormatter::RSAPKCS1SignatureFormatter"
+title: "System::Security::Cryptography::RSAPKCS1SignatureFormatter::RSAPKCS1SignatureFormatter costruttore"
 linktitle: "RSAPKCS1SignatureFormatter"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Security::Cryptography::RSAPKCS1SignatureFormatter::RSAPKCS1SignatureFormatter. Informazioni RTTI in C++."
+description: "System::Security::Cryptography::RSAPKCS1SignatureFormatter::RSAPKCS1SignatureFormatter costruttore. Informazioni RTTI in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.security.cryptography/rsapkcs1signatureformatter/rsapkcs1signatureformatter/
@@ -37,7 +37,7 @@ System::Security::Cryptography::RSAPKCS1SignatureFormatter::RSAPKCS1SignatureFor
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| chiave | const System::SharedPtr\<AsymmetricAlgorithm\>\& | Algoritmo da cui estrarre la chiave. |
+| key | const System::SharedPtr\<AsymmetricAlgorithm\>\& | Algoritmo da cui estrarre la chiave. |
 
 ## Vedi anche
 

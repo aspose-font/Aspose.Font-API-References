@@ -1,8 +1,8 @@
 ---
-title: "System::Array::data Methode"
+title: "System::Array::data method"
 linktitle: "Daten"
 second_title: "Aspose.Font für C++"
-description: "System::Array::data Methode. Gibt eine Referenz auf die interne Datenstruktur zurück, die zur Speicherung der Array-Elemente in C++ verwendet wird."
+description: "System::Array::data method. Gibt eine Referenz auf die interne Datenstruktur zurück, die zum Speichern der Array-Elemente in C++ verwendet wird."
 type: docs
 weight: 1300
 url: /de/cpp/system/array/data/
@@ -10,7 +10,7 @@ url: /de/cpp/system/array/data/
 ## Array::data() method
 
 
-Gibt eine Referenz auf die interne Datenstruktur zurück, die zum Speichern der Array-Elemente verwendet wird.
+Gibt eine Referenz auf die interne Datenstruktur zurück, die zur Speicherung der Array-Elemente verwendet wird.
 
 ```cpp
 vector_t & System::Array<T>::data()
@@ -24,7 +24,7 @@ vector_t & System::Array<T>::data()
 ## Array::data() const method
 
 
-Gibt eine konstante Referenz auf die interne Datenstruktur zurück, die zum Speichern der Array-Elemente verwendet wird.
+Gibt eine konstante Referenz auf die interne Datenstruktur zurück, die zur Speicherung der Array-Elemente verwendet wird.
 
 ```cpp
 const vector_t & System::Array<T>::data() const

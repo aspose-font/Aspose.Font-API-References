@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlQualifiedName::XmlQualifiedName constructeur"
+title: "Constructeur System::Xml::XmlQualifiedName::XmlQualifiedName"
 linktitle: "XmlQualifiedName"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlQualifiedName::XmlQualifiedName constructeur. Initialise une nouvelle instance de la classe XmlQualifiedName en C++."
+description: "Constructeur System::Xml::XmlQualifiedName::XmlQualifiedName. Initialise une nouvelle instance de la classe XmlQualifiedName en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml/xmlqualifiedname/xmlqualifiedname/
@@ -54,7 +54,7 @@ System::Xml::XmlQualifiedName::XmlQualifiedName(const String &name, const String
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | name | const String\& | Le nom local à utiliser comme nom de l'objet [XmlQualifiedName](../). |
-| ns | const String\& | L'espace de noms de l'objet [XmlQualifiedName](../). |
+| ns | const String\& | L'espace de noms pour l'objet [XmlQualifiedName](../). |
 
 ## Voir aussi
 

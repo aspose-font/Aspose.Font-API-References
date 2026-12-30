@@ -24,7 +24,7 @@ System::IO::MemoryStream::MemoryStream()
 ## MemoryStream::MemoryStream(const ArrayPtr\<uint8_t\>\&, bool) constructor
 
 
-Costruisce una nuova istanza della classe [MemoryStream](../) che rappresenta uno stream di memoria collegato al buffer di memoria specificato. Un parametro specifica se lo stream è scrivibile.
+Costruisce una nuova istanza della classe [MemoryStream](../) che rappresenta uno stream di memoria collegato al buffer di memoria specificato. Un parametro indica se lo stream è scrivibile.
 
 ```cpp
 System::IO::MemoryStream::MemoryStream(const ArrayPtr<uint8_t> &content, bool writable=true)
@@ -33,7 +33,7 @@ System::IO::MemoryStream::MemoryStream(const ArrayPtr<uint8_t> &content, bool wr
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| contenuto | const ArrayPtr\<uint8_t\>\& | Un array di byte da utilizzare come buffer di memoria su cui sarà basato lo stream rappresentato dall'oggetto in fase di creazione |
+| content | const ArrayPtr\<uint8_t\>\& | Un array di byte da utilizzare come buffer di memoria su cui sarà basato lo stream rappresentato dall'oggetto in fase di creazione |
 | scrivibile | bool | Specifica se lo stream deve essere scrivibile |
 
 ## Vedi anche
@@ -54,7 +54,7 @@ System::IO::MemoryStream::MemoryStream(const ArrayPtr<uint8_t> &content, int ind
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| contenuto | const ArrayPtr\<uint8_t\>\& | Un array di byte, di cui un segmento sarà utilizzato come buffer di memoria su cui sarà basato lo stream rappresentato dall'oggetto in fase di creazione |
+| content | const ArrayPtr\<uint8_t\>\& | Un array di byte di cui un segmento sarà utilizzato come buffer di memoria su cui sarà basato lo stream rappresentato dall'oggetto in fase di creazione |
 | indice | int | Un indice basato su 0 dell'elemento in **content** al quale inizia il segmento |
 | count | int | Il numero di elementi di **content** inclusi nel segmento |
 | scrivibile | bool | Specifica se lo stream deve essere scrivibile |

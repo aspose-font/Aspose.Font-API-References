@@ -2,7 +2,7 @@
 title: "طريقة System::Net::Sockets::TcpListener::get_ExclusiveAddressUse"
 linktitle: "get_ExclusiveAddressUse"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Sockets::TcpListener::get_ExclusiveAddressUse. يحصل على قيمة تشير إلى ما إذا كانت المثيلة الحالية تسمح لعميل واحد فقط باستخدام منفذ في C++."
+description: "طريقة System::Net::Sockets::TcpListener::get_ExclusiveAddressUse. يحصل على قيمة تشير إلى ما إذا كانت المثيل الحالي يسمح لعميل واحد فقط باستخدام منفذ في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.net.sockets/tcplistener/get_exclusiveaddressuse/
@@ -19,7 +19,7 @@ bool System::Net::Sockets::TcpListener::get_ExclusiveAddressUse()
 
 ### ReturnValue
 
-قيمة تشير إلى ما إذا كانت المثيلة الحالية تسمح لعميل واحد فقط باستخدام منفذ.
+قيمة تشير إلى ما إذا كان المثيل الحالي يسمح لعميل واحد فقط باستخدام منفذ.
 
 ## انظر أيضًا
 

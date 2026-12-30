@@ -1,10 +1,10 @@
 ---
 title: "System::Runtime::InteropServices::Marshal::ReadInt16 yöntemi"
 linktitle: "ReadInt16"
-second_title: "Aspose.Font için C++"
-description: "System::Runtime::InteropServices::Marshal::ReadInt16 yöntemi. C++'ta bellekten short okur."
+second_title: "Aspose.Font C++ için"
+description: "System::Runtime::InteropServices::Marshal::ReadInt16 yöntemi. C++'ta belleğinden short okur."
 type: docs
-weight: 1000
+weight: 1100
 url: /tr/cpp/system.runtime.interopservices/marshal/readint16/
 ---
 ## Marshal::ReadInt16 method
@@ -19,8 +19,8 @@ static int16_t System::Runtime::InteropServices::Marshal::ReadInt16(IntPtr ptr, 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| ptr | IntPtr | Bellek tamponu. |
-| offset | int | Bellek tamponu için ofset. |
+| ptr | IntPtr | [Memory](../../../system/memory/) tamponu. |
+| ofset | int | Bellek tamponu için ofset. |
 
 ### ReturnValue
 

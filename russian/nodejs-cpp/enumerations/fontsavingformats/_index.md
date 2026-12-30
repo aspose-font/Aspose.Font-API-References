@@ -1,7 +1,7 @@
 ---
 title: "Перечисление FontSavingFormats"
-second_title: "Справочник API Aspose.Font для .NET"
-description: "Перечисление Aspose.Font.FontSavingFormats. Указывает тип шрифта"
+second_title: "Aspose.Font для .NET справки API"
+description: "Перечисление Aspose.Font.FontSavingFormats. Указывает тип шрифта."
 type: docs
 weight: 110
 url: /ru/nodejs-cpp/enumerations/fontsavingformats/
@@ -18,8 +18,8 @@ public enum FontSavingFormats
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| TTF | `0` | Формат шрифта TTF (TrueType). |
+| TTF | `0` | TTF (TrueType) формат шрифта. |
 | WOFF | `1` | WOFF (Web Open Font Format). |
 | WOFF2 | `2` | Формат файла WOFF 2.0 |
-| SVG | `3` | Формат шрифта SVG (Scalable Vector Graphics) |
-| OTF | `4` | Формат шрифта OTF (OpenType) |
+| SVG | `3` | SVG (Scalable Vector Graphics) формат шрифта |
+| OTF | `4` | OTF (OpenType) формат шрифта |

@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Xml::Schema::XmlSchemaAnnotation::XmlSchemaAnnotation"
+title: "System::Xml::Schema::XmlSchemaAnnotation::XmlSchemaAnnotation constructeur"
 linktitle: "XmlSchemaAnnotation"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Xml::Schema::XmlSchemaAnnotation::XmlSchemaAnnotation. Initialise une nouvelle instance de la classe XmlSchemaAnnotation en C++."
+description: "System::Xml::Schema::XmlSchemaAnnotation::XmlSchemaAnnotation constructeur. Initialise une nouvelle instance de la classe XmlSchemaAnnotation en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml.schema/xmlschemaannotation/xmlschemaannotation/

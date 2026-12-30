@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::FtpWebResponse::Close"
+title: "System::Net::FtpWebResponse::Close طريقة"
 linktitle: "Close"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::FtpWebResponse::Close. غير مُنفّذة في C++."
+description: "System::Net::FtpWebResponse::Close طريقة. غير مُنفّذ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net/ftpwebresponse/close/

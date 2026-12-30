@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::FileStream::get_CanSeek"
+title: "System::IO::FileStream::get_CanSeek метод"
 linktitle: "get_CanSeek"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::FileStream::get_CanSeek. Определяет, поддерживает ли поток перемещение (seek) в C++."
+description: "System::IO::FileStream::get_CanSeek метод. Определяет, поддерживает ли поток перемещение (seek) в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.io/filestream/get_canseek/
@@ -19,7 +19,7 @@ bool System::IO::FileStream::get_CanSeek() const override
 
 ### ReturnValue
 
-True если поток поддерживает перемещение; иначе — false.
+Истина, если поток поддерживает перемещение; иначе — ложь.
 
 ## См. также
 

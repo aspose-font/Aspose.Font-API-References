@@ -1,12 +1,42 @@
 ---
-title: "System::StaticCast metodu"
+title: "System::StaticCast yöntemi"
 linktitle: "StaticCast"
-second_title: "Aspose.Font için C++"
-description: "System::StaticCast metodu. C++'ta işaretçi olmayan nesneler üzerinde statik dönüşüm gerçekleştirir."
+second_title: "Aspose.Font C++ için"
+description: "System::StaticCast yöntemi. C++'ta Exception nesneleri üzerinde statik dönüşüm gerçekleştirir."
 type: docs
-weight: 38600
+weight: 40600
 url: /tr/cpp/system/staticcast/
 ---
+## System::StaticCast(const TFrom\&) method
+
+
+[Exception](../exception/) nesneleri üzerinde statik dönüşüm gerçekleştirir.
+
+```cpp
+template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::value &&IsExceptionWrapper<TTo>::value &&(std::is_convertible<TTo, TFrom>::value||std::is_base_of<TTo, TFrom>::value), TTo>::type System::StaticCast(const TFrom &obj)
+```
+
+
+| Parametre | Açıklama |
+| --- | --- |
+| TTo | Hedef [Exception](../exception/) türü. |
+| TFrom | Kaynak [Exception](../exception/) türü. |
+
+| Parametre | Tür | Açıklama |
+| --- | --- | --- |
+| obj | const TFrom\& | Kaynak gösterici. |
+
+### ReturnValue
+
+Dönüşüm izinliyse dönüşüm sonucunu al.
+
+## Deprecated
+Geriye dönük uyumluluk için bırakıldı. Bunun yerine ExplicitCast kullanın.
+
+## Ayrıca Bakınız
+
+* Namespace [System](../)
+* Library [Aspose.Font for C++](../../)
 ## System::StaticCast(const TFrom\&) method
 
 
@@ -28,7 +58,7 @@ template<typename TTo,typename TFrom> std::enable_if<!std::is_same<TFrom, System
 
 ### ReturnValue
 
-Dönüşüm izinliyse dönüşüm sonucu.
+Dönüşüm izinliyse dönüşüm sonucunu al.
 
 ## Deprecated
 Geriye dönük uyumluluk için bırakıldı. Bunun yerine ExplicitCast kullanın.
@@ -36,36 +66,6 @@ Geriye dönük uyumluluk için bırakıldı. Bunun yerine ExplicitCast kullanın
 ## Ayrıca Bakınız
 
 * Class [String](../string/)
-* Namespace [System](../)
-* Library [Aspose.Font for C++](../../)
-## System::StaticCast(const TFrom\&) method
-
-
-[Exception](../exception/) nesneleri üzerinde statik dönüşüm gerçekleştirir.
-
-```cpp
-template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::value &&IsExceptionWrapper<TTo>::value &&(std::is_convertible<TTo, TFrom>::value||std::is_base_of<TTo, TFrom>::value), TTo>::type System::StaticCast(const TFrom &obj)
-```
-
-
-| Parametre | Açıklama |
-| --- | --- |
-| TTo | Hedef [Exception](../exception/) türü. |
-| TFrom | Kaynak [İstisna](../exception/) türü. |
-
-| Parametre | Tür | Açıklama |
-| --- | --- | --- |
-| obj | const TFrom\& | Kaynak işaretçisi. |
-
-### ReturnValue
-
-Dönüşüm izinliyse dönüşüm sonucu.
-
-## Deprecated
-Geriye dönük uyumluluk için bırakıldı. Bunun yerine ExplicitCast kullanın.
-
-## Ayrıca Bakınız
-
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ## System::StaticCast(const TFrom *) method
@@ -77,6 +77,10 @@ Aritmetik tipler için özelleştirme.
 template<typename TTo,typename TFrom> std::enable_if<std::is_arithmetic<TFrom>::value, TTo>::type System::StaticCast(const TFrom *value)
 ```
 
+
+## Deprecated
+
+
 ## Ayrıca Bakınız
 
 * Namespace [System](../)
@@ -84,7 +88,7 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_arithmetic<TFrom>::
 ## System::StaticCast(SmartPtr\<TFrom\> const\&) method
 
 
-Statik dönüşüm [SmartPtr](../smartptr/) nesneleri üzerinde gerçekleştirilir.
+[SmartPtr](../smartptr/) nesneleri üzerinde statik dönüşüm gerçekleştirir.
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::value, typenameCastResult<TTo>::type>::type System::StaticCast(SmartPtr<TFrom> const &obj)
@@ -93,16 +97,16 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 
 | Parametre | Açıklama |
 | --- | --- |
-| TTo | Hedef işaretlenen tür. |
-| TFrom | Kaynak işaretlenen tür. |
+| TTo | Hedef işaret edilen tür. |
+| TFrom | Kaynak işaret edilen tür. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| obj | SmartPtr\<TFrom\> const\& | Kaynak işaretçisi. |
+| obj | SmartPtr\<TFrom\> const\& | Kaynak gösterici. |
 
 ### ReturnValue
 
-Dönüşüm izinliyse dönüşüm sonucu.
+Dönüşüm izinliyse dönüşüm sonucunu al.
 
 ## Deprecated
 Geriye dönük uyumluluk için bırakıldı. Bunun yerine ExplicitCast kullanın.
@@ -115,7 +119,7 @@ Geriye dönük uyumluluk için bırakıldı. Bunun yerine ExplicitCast kullanın
 ## System::StaticCast(SmartPtr\<TFrom\>) method
 
 
-Statik dönüşüm Nesnelerden [İstisna](../exception/) nesnelerine gerçekleştirilir.
+Objects üzerinde statik dönüşüm gerçekleştirir ve [Exception](../exception/) nesnelerine dönüştürür.
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object, TFrom>::value &&IsExceptionWrapper<TTo>::value, TTo>::type System::StaticCast(SmartPtr<TFrom> obj) noexcept
@@ -125,15 +129,15 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object
 | Parametre | Açıklama |
 | --- | --- |
 | TTo | Hedef [Exception](../exception/) türü. |
-| TFrom | [Nesne](../object/) türü. |
+| TFrom | [Object](../object/) türü. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| obj | SmartPtr\<TFrom\> | Kaynak işaretçisi. |
+| obj | SmartPtr\<TFrom\> | Kaynak gösterici. |
 
 ### ReturnValue
 
-Dönüşüm izinliyse dönüşüm sonucu.
+Dönüşüm izinliyse dönüşüm sonucunu al.
 
 ## Deprecated
 Geriye dönük uyumluluk için bırakıldı. Bunun yerine ExplicitCast kullanın.
@@ -156,7 +160,7 @@ template<typename TTo> CastResult<TTo>::type System::StaticCast(std::nullptr_t)
 
 | Parametre | Açıklama |
 | --- | --- |
-| TTo | Hedef işaretlenen tür. |
+| TTo | Hedef işaret edilen tür. |
 
 ### ReturnValue
 
@@ -178,6 +182,10 @@ Aritmetik tipler için özelleştirme.
 template<typename TTo,typename TFrom> std::enable_if<std::is_arithmetic<TFrom>::value, TTo>::type System::StaticCast(TFrom value)
 ```
 
+
+## Deprecated
+
+
 ## Ayrıca Bakınız
 
 * Namespace [System](../)
@@ -185,11 +193,15 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_arithmetic<TFrom>::
 ## System::StaticCast(TTo) method
 
 
-Cast işlemini [String](../string/) tipinden [String](../string/) tipine gerçekleştir.
+[String](../string/) tipinden [String](../string/) tipine dönüşümü işle.
 
 ```cpp
 template<typename TTo> std::enable_if<std::is_same<TTo, System::String>::value, TTo>::type System::StaticCast(TTo value)
 ```
+
+
+## Deprecated
+
 
 ## Ayrıca Bakınız
 
@@ -199,7 +211,7 @@ template<typename TTo> std::enable_if<std::is_same<TTo, System::String>::value, 
 ## System::StaticCast(WeakPtr\<TFrom\> const\&) method
 
 
-Statik dönüşüm [WeakPtr](../weakptr/) nesneleri üzerinde gerçekleştirilir.
+[WeakPtr](../weakptr/) nesneleri üzerinde statik dönüşüm gerçekleştirir.
 
 ```cpp
 template<typename TTo,typename TFrom> CastResult<TTo>::type System::StaticCast(WeakPtr<TFrom> const &obj)
@@ -208,16 +220,16 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::StaticCast(W
 
 | Parametre | Açıklama |
 | --- | --- |
-| TTo | Hedef işaretlenen tür. |
-| TFrom | Kaynak işaretlenen tür. |
+| TTo | Hedef işaret edilen tür. |
+| TFrom | Kaynak işaret edilen tür. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| obj | WeakPtr\<TFrom\> const\& | Kaynak işaretçisi. |
+| obj | WeakPtr\<TFrom\> const\& | Kaynak gösterici. |
 
 ### ReturnValue
 
-Dönüşüm izinliyse dönüşüm sonucu.
+Dönüşüm izinliyse dönüşüm sonucunu al.
 
 ## Deprecated
 Geriye dönük uyumluluk için bırakıldı. Bunun yerine ExplicitCast kullanın.

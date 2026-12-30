@@ -1,10 +1,10 @@
 ---
-title: "System::String::ToAsciiString طريقة"
+title: "طريقة System::String::ToAsciiString"
 linktitle: "ToAsciiString"
 second_title: "Aspose.Font لـ C++"
-description: "System::String::ToAsciiString طريقة. يحول السلسلة إلى std::string. يستخدم ترميز ASCII في C++."
+description: "طريقة System::String::ToAsciiString. يحول السلسلة إلى std::string. يستخدم ترميز ASCII في C++."
 type: docs
-weight: 4600
+weight: 4700
 url: /ar/cpp/system/string/toasciistring/
 ---
 ## String::ToAsciiString method

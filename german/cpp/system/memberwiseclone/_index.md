@@ -1,16 +1,16 @@
 ---
-title: "System::MemberwiseClone method"
-linktitle: "MemberwiseClone"
+title: "System::MemberwiseClone-Methode"
+linktitle: "MemberweiseKlonen"
 second_title: "Aspose.Font für C++"
-description: "System::MemberwiseClone-Methode. Führt eine memberweise Kopie mithilfe des Kopierkonstruktors in C++ durch."
+description: "System::MemberwiseClone-Methode. Führt eine Memberwise-Klonung mittels Kopierkonstruktor in C++ durch."
 type: docs
-weight: 25600
+weight: 27600
 url: /de/cpp/system/memberwiseclone/
 ---
 ## System::MemberwiseClone method
 
 
-Führt eine memberweise Kopie mithilfe des Kopierkonstruktors durch.
+Führt eine Memberwise-Klonung mittels Kopierkonstruktor durch.
 
 ```cpp
 template<typename T> SmartPtr<Object> System::MemberwiseClone(T *ptr)

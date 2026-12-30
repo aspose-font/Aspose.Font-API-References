@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfOs2Table::get_YSubscriptXOffset метод"
+title: "Метод Aspose::Font::TtfTables::TtfOs2Table::get_YSubscriptXOffset"
 linktitle: "get_YSubscriptXOffset"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfOs2Table::get_YSubscriptXOffset метод. Получает значение YSubscriptXOffset в C++."
+description: "Метод Aspose::Font::TtfTables::TtfOs2Table::get_YSubscriptXOffset. Получает значение YSubscriptXOffset в C++."
 type: docs
 weight: 3000
 url: /ru/cpp/aspose.font.ttftables/ttfos2table/get_ysubscriptxoffset/

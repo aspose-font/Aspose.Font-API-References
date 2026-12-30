@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::get_NavigatorComparer метод"
 linktitle: "get_NavigatorComparer"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XPath::XPathNavigator::get_NavigatorComparer метод. Возвращает объект Collections::IEqualityComparer, используемый для сравнения на равенство объектов XPathNavigator в C++."
+description: "System::Xml::XPath::XPathNavigator::get_NavigatorComparer метод. Возвращает Collections::IEqualityComparer, используемый для сравнения на равенство объектов XPathNavigator в C++."
 type: docs
 weight: 8300
 url: /ru/cpp/system.xml.xpath/xpathnavigator/get_navigatorcomparer/
@@ -19,7 +19,7 @@ static SharedPtr<Collections::Generic::IEqualityComparer<SharedPtr<XPathNavigato
 
 ### ReturnValue
 
-Объект [Collections::IEqualityComparer](../../../system.collections/iequalitycomparer/) используется для сравнения на равенство объектов [XPathNavigator](../).
+[Collections::IEqualityComparer](../../../system.collections/iequalitycomparer/) используется для сравнения на равенство объектов [XPathNavigator](../).
 
 ## См. также
 

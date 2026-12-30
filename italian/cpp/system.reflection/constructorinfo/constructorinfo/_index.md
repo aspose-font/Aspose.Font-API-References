@@ -19,7 +19,7 @@ System::Reflection::ConstructorInfo::ConstructorInfo(const String &full_name, st
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| full_name | const String\& | nome del costruttore |
+| full_name | const String\\& | nome del costruttore |
 | default_constructor | std::function\<System::Object::ptr()> | puntatore a funzione al costruttore |
 
 ## Vedi anche

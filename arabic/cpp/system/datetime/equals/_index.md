@@ -2,7 +2,7 @@
 title: "طريقة System::DateTime::Equals"
 linktitle: "يساوي"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::DateTime::Equals. تحدد ما إذا كانت المثيلة المحددة من فئة DateTime تمثل نفس قيمة التاريخ والوقت كما في الكائن الحالي في C++."
+description: "طريقة System::DateTime::Equals. تحدد ما إذا كانت نسخة الفئة DateTime المحددة تمثل نفس قيمة التاريخ والوقت مثل الكائن الحالي في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system/datetime/equals/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetime/equals/
 ## DateTime::Equals(DateTime) const method
 
 
-تحدد ما إذا كانت المثيلة المحددة من فئة [DateTime](../) تمثل نفس قيمة التاريخ والوقت كما في الكائن الحالي.
+تحدد ما إذا كانت نسخة الفئة [DateTime](../) المحددة تمثل نفس قيمة التاريخ والوقت مثل الكائن الحالي.
 
 ```cpp
 bool System::DateTime::Equals(DateTime other) const
@@ -19,7 +19,7 @@ bool System::DateTime::Equals(DateTime other) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| other | DateTime | المثيلة من فئة [DateTime](../) للمقارنة مع الكائن الحالي |
+| other | DateTime | نسخة الفئة [DateTime](../) للمقارنة مع الكائن الحالي |
 
 ### ReturnValue
 
@@ -28,13 +28,12 @@ bool System::DateTime::Equals(DateTime other) const
 ## انظر أيضًا
 
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::Equals(DateTime, DateTime) method
 
 
-تحدد ما إذا كانت المثيلات المحددة من فئة [DateTime](../) تمثل نفس قيمة التاريخ والوقت.
+تحدد ما إذا كانت نسخ الفئة [DateTime](../) المحددة تمثل نفس قيمة التاريخ والوقت.
 
 ```cpp
 static constexpr bool System::DateTime::Equals(DateTime t1, DateTime t2)
@@ -52,7 +51,6 @@ static constexpr bool System::DateTime::Equals(DateTime t1, DateTime t2)
 
 ## انظر أيضًا
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

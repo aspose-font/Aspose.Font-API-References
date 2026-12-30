@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_Pink method"
+title: "System::Drawing::Brushes::get_Pink metodo"
 linktitle: "get_Pink"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Brushes::get_Pink method. Restituisce il colore di riempimento solido il cui valore esadecimale è #FFFFC0CB in C++."
+description: "System::Drawing::Brushes::get_Pink metodo. Restituisce il colore di riempimento solido il cui valore esadecimale è #FFFFC0CB in C++."
 type: docs
 weight: 11000
 url: /it/cpp/system.drawing/brushes/get_pink/

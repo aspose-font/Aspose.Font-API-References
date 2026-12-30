@@ -1,16 +1,16 @@
 ---
-title: "méthode System::IsTuple"
-linktitle: "EstTuple"
+title: "Méthode System::IsTuple"
+linktitle: "IsTuple"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::IsTuple. Vérifie si l’objet est un tuple (implémente l’interface ITuple). Utilisée dans l’implémentation du motif positionnel en C++."
+description: "Méthode System::IsTuple. Vérifie si l'objet est un tuple (implémente l'interface ITuple). Utilisée dans l'implémentation de motifs positionnels en C++."
 type: docs
-weight: 23100
+weight: 24900
 url: /fr/cpp/system/istuple/
 ---
 ## System::IsTuple method
 
 
-Vérifie si l’objet est un tuple (implémente l’interface ITuple). Utilisée dans l’implémentation du motif positionnel.
+Vérifie si l'objet est un tuple (implémente l'interface ITuple). Utilisé dans l'implémentation de motifs positionnels.
 
 ```cpp
 bool System::IsTuple(const SharedPtr<Object> &object, int32_t length)
@@ -24,7 +24,7 @@ bool System::IsTuple(const SharedPtr<Object> &object, int32_t length)
 
 ### ReturnValue
 
-l’objet est un tuple et sa longueur est égale à celle attendue
+l'objet est un tuple et sa longueur est égale à celle attendue
 
 ## Voir aussi
 

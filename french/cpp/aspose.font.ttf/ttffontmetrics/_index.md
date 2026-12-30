@@ -1,8 +1,8 @@
 ---
-title: "classe Aspose::Font::Ttf::TtfFontMetrics"
+title: "Aspose::Font::Ttf::TtfFontMetrics class"
 linktitle: "TtfFontMetrics"
 second_title: "Aspose.Font pour C++"
-description: "classe Aspose::Font::Ttf::TtfFontMetrics. Représente les métriques de police TTF en C++."
+description: "Aspose::Font::Ttf::TtfFontMetrics class. Représente les métriques de police TTF en C++."
 type: docs
 weight: 700
 url: /fr/cpp/aspose.font.ttf/ttffontmetrics/
@@ -29,16 +29,16 @@ class TtfFontMetrics : public Aspose::Font::FontMetrics
 | [get_TypoDescender](./get_typodescender/)() override | Obtient la valeur de TypoDescender. |
 | [get_TypoLineGap](./get_typolinegap/)() override | Obtient la valeur de TypoLineGap. |
 | [get_UnitsPerEM](./get_unitsperem/)() override | Obtient la valeur de UnitsPerEM. |
-| [GetGlyphWidth](./getglyphwidth/)(System::SharedPtr\<Glyphs::GlyphId\>) override | Renvoie la largeur des glyphes par identifiant de glyphe. |
-| [GetKerningValue](./getkerningvalue/)(System::SharedPtr\<Glyphs::GlyphId\>, System::SharedPtr\<Glyphs::GlyphId\>) override | Renvoie la valeur du crénage pour la paire de glyphes. |
-| [MeasureString](./measurestring/)(System::String, double) override | Mesure la chaîne et renvoie la largeur de la chaîne. |
-| [MeasureString](./measurestring/)(System::ArrayPtr\<uint32_t\>, double) | Mesure le texte représenté sous forme de tableau de codes de caractères et renvoie la largeur de la chaîne. |
+| [GetGlyphWidth](./getglyphwidth/)(const System::SharedPtr\<Glyphs::GlyphId\>\&) override | Renvoie la largeur du glyphe par identifiant de glyphe. |
+| [GetKerningValue](./getkerningvalue/)(const System::SharedPtr\<Glyphs::GlyphId\>\&, const System::SharedPtr\<Glyphs::GlyphId\>\&) override | Renvoie la valeur du crénage pour la paire de glyphes. |
+| [MeasureString](./measurestring/)(const System::String\&, double) override | Mesure la chaîne et renvoie la largeur de la chaîne. |
+| [MeasureString](./measurestring/)(const System::ArrayPtr\<uint32_t\>\&, double) | Mesure le texte représenté sous forme de tableau de codes de caractères et renvoie la largeur de la chaîne. |
 | [set_Ascender](./set_ascender/)(double) override | Obtient la valeur de l'ascendant. |
 | [set_Descender](./set_descender/)(double) override | Obtient la valeur du descendant. |
 | [set_TypoAscender](./set_typoascender/)(double) override | Obtient la valeur de TypoAscender. |
 | [set_TypoDescender](./set_typodescender/)(double) override | Obtient la valeur de TypoDescender. |
 | [set_UnitsPerEM](./set_unitsperem/)(uint32_t) override | Obtient la valeur de UnitsPerEM. |
-| [SetGlyphWidth](./setglyphwidth/)(System::SharedPtr\<Glyphs::GlyphId\>, double) override | Définit la largeur du glyphe. |
+| [SetGlyphWidth](./setglyphwidth/)(const System::SharedPtr\<Glyphs::GlyphId\>\&, double) override | Définit la largeur du glyphe. |
 ## Voir aussi
 
 * Class [FontMetrics](../../aspose.font/fontmetrics/)

@@ -2,7 +2,7 @@
 title: "System::IO::StringWriter::StringWriter конструктор"
 linktitle: "StringWriter"
 second_title: "Aspose.Font для C++"
-description: "System::IO::StringWriter::StringWriter конструктор. Создаёт новый экземпляр StringWriter, используя IFormatProvider из текущей культуры в C++."
+description: "System::IO::StringWriter::StringWriter конструктор. Создаёт новый экземпляр StringWriter, используя IFormatProvider из текущей культуры, в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.io/stringwriter/stringwriter/

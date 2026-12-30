@@ -2,7 +2,7 @@
 title: "Метод System::Security::Cryptography::RSA::CreateFromXmlString"
 linktitle: "CreateFromXmlString"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::Cryptography::RSA::CreateFromXmlString. Создаёт реализацию алгоритма RSA по умолчанию с указанными параметрами в XML в C++."
+description: "Метод System::Security::Cryptography::RSA::CreateFromXmlString. Создает реализацию алгоритма RSA по умолчанию с указанными параметрами, закодированными в XML, в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.security.cryptography/rsa/createfromxmlstring/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography/rsa/createfromxmlstring/
 ## RSA::CreateFromXmlString method
 
 
-Создаёт реализацию алгоритма [RSA](../) по умолчанию с указанными параметрами в XML.
+Создает реализацию алгоритма [RSA](../) по умолчанию с указанными параметрами, закодированными в XML.
 
 ```cpp
 static SharedPtr<RSA> System::Security::Cryptography::RSA::CreateFromXmlString(const String &xml_string)
@@ -19,12 +19,11 @@ static SharedPtr<RSA> System::Security::Cryptography::RSA::CreateFromXmlString(c
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| xml_string | const String\& | Параметры алгоритма [RSA](../). |
+| xml_string | const String\& | Параметры для алгоритма [RSA](../). |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RSA](../)
 * Class [String](../../../system/string/)
 * Class [RSA](../)
 * Namespace [System::Security::Cryptography](../../)

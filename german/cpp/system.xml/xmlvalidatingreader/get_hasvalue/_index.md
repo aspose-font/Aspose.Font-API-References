@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::get_HasValue Methode"
+title: "System::Xml::XmlValidatingReader::get_HasValue-Methode"
 linktitle: "get_HasValue"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlValidatingReader::get_HasValue Methode. Gibt einen Wert zurück, der angibt, ob der aktuelle Knoten einen XmlValidatingReader::get_Value haben kann, der von String::Empty in C++ abweicht."
+description: "System::Xml::XmlValidatingReader::get_HasValue-Methode. Gibt einen Wert zurück, der angibt, ob der aktuelle Knoten in C++ einen XmlValidatingReader::get_Value haben kann, der nicht String::Empty ist."
 type: docs
 weight: 1100
 url: /de/cpp/system.xml/xmlvalidatingreader/get_hasvalue/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlvalidatingreader/get_hasvalue/
 ## XmlValidatingReader::get_HasValue method
 
 
-Gibt einen Wert zurück, der angibt, ob der aktuelle Knoten einen [XmlValidatingReader::get_Value](../get_value/) haben kann, der von [String::Empty](../../../system/string/empty/) abweicht.
+Gibt einen Wert zurück, der angibt, ob der aktuelle Knoten einen [XmlValidatingReader::get_Value](../get_value/) haben kann, der nicht [String::Empty](../../../system/string/empty/) ist.
 
 ```cpp
 bool System::Xml::XmlValidatingReader::get_HasValue() override

@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::StringCollection::virtualizeEndIterator طريقة"
 linktitle: "virtualizeEndIterator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Specialized::StringCollection::virtualizeEndIterator طريقة. يحصل على تنفيذ مكرّر النهاية للحاوية الحالية في C++."
+description: "System::Collections::Specialized::StringCollection::virtualizeEndIterator طريقة. يحصل على تنفيذ مؤشّر النهاية للحاوية الحالية في C++."
 type: docs
 weight: 2800
 url: /ar/cpp/system.collections.specialized/stringcollection/virtualizeenditerator/
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<System::String> * System::Collections::
 
 ### ReturnValue
 
-مؤشر إلى كائن نواة المؤشر الذي تم إنشاؤه حديثًا.
+مؤشر إلى كائن نواة المكرّر (iterator) الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

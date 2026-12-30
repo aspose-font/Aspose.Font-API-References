@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::set_PerMilleSymbol طريقة"
+title: "System::Globalization::NumberFormatInfo::set_PerMilleSymbol method"
 linktitle: "set_PerMilleSymbol"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::NumberFormatInfo::set_PerMilleSymbol طريقة. يضبط رمز الألف في C++."
+description: "System::Globalization::NumberFormatInfo::set_PerMilleSymbol method. يحدد رمز الألف في C++."
 type: docs
 weight: 5700
 url: /ar/cpp/system.globalization/numberformatinfo/set_permillesymbol/
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_PerMilleSymbol(const String &v
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | رمز الألف. |
+| القيمة | const String\& | رمز الألفية. |
 
 ## انظر أيضًا
 

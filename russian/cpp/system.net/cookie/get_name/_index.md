@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::get_Name метод"
 linktitle: "get_Name"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Cookie::get_Name метод. Получает имя cookie''s в C++."
+description: "System::Net::Cookie::get_Name метод. Получает имя cookie в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.net/cookie/get_name/

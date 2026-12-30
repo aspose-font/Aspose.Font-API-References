@@ -8,13 +8,13 @@ url: /ar/net/aspose.font.ttfcommon/version16dot16/version16dot16/
 ---
 ## Version16Dot16() {#constructor}
 
-الباني
+منشئ
 
 ```csharp
 public Version16Dot16()
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Version16Dot16](../)
 * namespace [Aspose.Font.TtfCommon](../../../aspose.font.ttfcommon/)
@@ -24,7 +24,7 @@ public Version16Dot16()
 
 ## Version16Dot16(ushort, ushort) {#constructor_1}
 
-الباني
+منشئ
 
 ```csharp
 public Version16Dot16(ushort majorNumber, ushort minorNumber)
@@ -35,7 +35,7 @@ public Version16Dot16(ushort majorNumber, ushort minorNumber)
 | majorNumber | UInt16 | رقم الإصدار الرئيسي |
 | minorNumber | UInt16 | رقم الإصدار الفرعي |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Version16Dot16](../)
 * namespace [Aspose.Font.TtfCommon](../../../aspose.font.ttfcommon/)

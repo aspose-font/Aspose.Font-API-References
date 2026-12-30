@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::PublicKey::get_EncodedKeyValue метод"
+title: "Метод System::Security::Cryptography::X509Certificates::PublicKey::get_EncodedKeyValue"
 linktitle: "get_EncodedKeyValue"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::X509Certificates::PublicKey::get_EncodedKeyValue метод. Получает ASN.1-закодированное значение открытого ключа в C++."
+description: "Метод System::Security::Cryptography::X509Certificates::PublicKey::get_EncodedKeyValue. Получает ASN.1‑закодированное значение открытого ключа в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.security.cryptography.x509certificates/publickey/get_encodedkeyvalue/
@@ -19,7 +19,7 @@ SharedPtr<AsnEncodedData> System::Security::Cryptography::X509Certificates::Publ
 
 ### ReturnValue
 
-ASN.1-закодированное значение открытого ключа.
+ASN.1‑закодированное значение открытого ключа.
 
 ## См. также
 

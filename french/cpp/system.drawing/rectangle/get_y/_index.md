@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Rectangle::get_Y"
+title: "System::Drawing::Rectangle::get_Y méthode"
 linktitle: "get_Y"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Rectangle::get_Y. Retourne la coordonnée Y du coin supérieur gauche du rectangle représenté par l'objet actuel en C++."
+description: "System::Drawing::Rectangle::get_Y méthode. Retourne la coordonnée Y du coin supérieur gauche du rectangle représenté par l'objet actuel en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.drawing/rectangle/get_y/

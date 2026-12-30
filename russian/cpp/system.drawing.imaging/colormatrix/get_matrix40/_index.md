@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ColorMatrix::get_Matrix40 метод"
+title: "System::Drawing::Imaging::ColorMatrix::get_Matrix40 method"
 linktitle: "get_Matrix40"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::ColorMatrix::get_Matrix40 метод. Возвращает значение из 4‑й строки и 0‑го столбца в C++."
+description: "System::Drawing::Imaging::ColorMatrix::get_Matrix40 method. Возвращает значение из 4‑й строки и 0‑го столбца в C++."
 type: docs
 weight: 2200
 url: /ru/cpp/system.drawing.imaging/colormatrix/get_matrix40/

@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/colormatrix/get_matrix43/
 ## ColorMatrix::get_Matrix43 method
 
 
-إرجاع قيمة في الصف الرابع والعمود الثالث.
+يعيد قيمة في الصف 4 والعمود 3.
 
 ```cpp
 float System::Drawing::Imaging::ColorMatrix::get_Matrix43() const

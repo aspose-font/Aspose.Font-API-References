@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XmlNamedNodeMap::end méthode"
-linktitle: "fin"
+linktitle: "end"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::XmlNamedNodeMap::end méthode. Obtient un itérateur pour un élément inexistant situé après le dernier élément de la collection en C++."
 type: docs

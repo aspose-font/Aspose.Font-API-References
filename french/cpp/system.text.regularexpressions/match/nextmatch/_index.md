@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Match::NextMatch méthode"
-linktitle: "CorrespondanceSuivante"
+title: "Méthode System::Text::RegularExpressions::Match::NextMatch"
+linktitle: "NextMatch"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::RegularExpressions::Match::NextMatch méthode. Itération sur les correspondances en C++."
+description: "Méthode System::Text::RegularExpressions::Match::NextMatch. Itération sur les correspondances en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.text.regularexpressions/match/nextmatch/

@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Drawing2D::RegionData::set_Data"
 linktitle: "set_Data"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Drawing2D::RegionData::set_Data. تعيين بيانات منطقة للكائن الحالي في C++."
+description: "طريقة System::Drawing::Drawing2D::RegionData::set_Data. يحدد بيانات منطقة للكائن الحالي في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.drawing.drawing2d/regiondata/set_data/
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::RegionData::set_Data(const ArrayPtr<uint8_t> &v
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const ArrayPtr\<uint8_t\>\& | البيانات المراد تعيينها |
+| القيمة | const ArrayPtr\<uint8_t\>\& | البيانات المراد تعيينها |
 
 ## انظر أيضًا
 

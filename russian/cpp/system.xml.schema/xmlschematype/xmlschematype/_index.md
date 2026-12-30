@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaType::XmlSchemaType конструктор"
+title: "Конструктор System::Xml::Schema::XmlSchemaType::XmlSchemaType"
 linktitle: "XmlSchemaType"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaType::XmlSchemaType конструктор. Инициализирует новый экземпляр класса XmlSchemaType в C++."
+description: "Конструктор System::Xml::Schema::XmlSchemaType::XmlSchemaType. Инициализирует новый экземпляр класса XmlSchemaType в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml.schema/xmlschematype/xmlschematype/

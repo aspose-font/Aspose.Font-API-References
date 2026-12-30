@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::Parallel Klasse"
+title: "System::Threading::Tasks::Parallel class"
 linktitle: "Parallel"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::Parallel Klasse. Bietet Unterstützung für parallele Schleifen und Regionen in C++."
+description: "System::Threading::Tasks::Parallel-Klasse. Bietet Unterstützung für parallele Schleifen und Regionen in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.threading.tasks/parallel/
@@ -20,12 +20,12 @@ class Parallel
 
 | Methode | Beschreibung |
 | --- | --- |
-| static [ForEach](./foreach/)(const SharedPtr\<Collections::Generic::IEnumerable\<TSource\>\>\&, const SharedPtr\<ParallelOptions\>\&, const Action\<TSource\>\&) | Führt eine foreach-Operation auf einem IEnumerable aus, bei der die Iterationen parallel ausgeführt werden können. |
-| static [ForEach](./foreach/)(const SharedPtr\<Collections::Generic::IEnumerable\<TSource\>\>\&, const Action\<TSource\>\&) | Führt eine foreach-Operation auf einem IEnumerable aus, bei der die Iterationen parallel ausgeführt werden können. |
+| static [ForEach](./foreach/)(const SharedPtr\<Collections::Generic::IEnumerable\<TSource\>\>\&, const SharedPtr\<ParallelOptions\>\&, const Action\<TSource\>\&) | Führt eine foreach‑Operation auf einem IEnumerable aus, bei der die Iterationen parallel ausgeführt werden können. |
+| static [ForEach](./foreach/)(const SharedPtr\<Collections::Generic::IEnumerable\<TSource\>\>\&, const Action\<TSource\>\&) | Führt eine foreach‑Operation auf einem IEnumerable aus, bei der die Iterationen parallel ausgeführt werden können. |
 ## Hinweise
 
 
-Diese Klasse stellt Methoden für die parallele Ausführung von Schleifen und Vorgängen bereit.
+Diese Klasse bietet Methoden für die parallele Ausführung von Schleifen und Vorgängen.
 ## Siehe auch
 
 * Namespace [System::Threading::Tasks](../)

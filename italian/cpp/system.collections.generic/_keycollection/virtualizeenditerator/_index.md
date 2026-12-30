@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::_KeyCollection::virtualizeEndIterator metodo"
+title: "Metodo System::Collections::Generic::_KeyCollection::virtualizeEndIterator"
 linktitle: "virtualizeEndIterator"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::_KeyCollection::virtualizeEndIterator metodo. Ottiene l'implementazione dell'iteratore di fine per il contenitore corrente in C++."
+description: "Metodo System::Collections::Generic::_KeyCollection::virtualizeEndIterator. Ottiene l'implementazione dell'iteratore di fine per il contenitore corrente in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.collections.generic/_keycollection/virtualizeenditerator/

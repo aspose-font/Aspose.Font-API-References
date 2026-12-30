@@ -1,16 +1,16 @@
 ---
-title: "System::TypeInfo::get_IsArray yöntemi"
+title: "System::TypeInfo::get_IsArray metodu"
 linktitle: "get_IsArray"
-second_title: "Aspose.Font için C++"
-description: "System::TypeInfo::get_IsArray yöntemi. Tipin C++'ta bir dizi olup olmadığını gösteren bir değer alır."
+second_title: "Aspose.Font C++ için"
+description: "System::TypeInfo::get_IsArray metodu. Tipin C++'de bir dizi olup olmadığını gösteren bir değer alır."
 type: docs
-weight: 1700
+weight: 1800
 url: /tr/cpp/system/typeinfo/get_isarray/
 ---
 ## TypeInfo::get_IsArray method
 
 
-Türün bir dizi olup olmadığını gösteren bir değer alır.
+Tipin bir dizi olup olmadığını gösteren bir değer alır.
 
 ```cpp
 bool System::TypeInfo::get_IsArray() const

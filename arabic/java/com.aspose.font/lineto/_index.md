@@ -1,9 +1,9 @@
 ---
 title: "LineTo"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل عملية LineTo."
 type: docs
-weight: 61
+weight: 64
 url: /ar/java/com.aspose.font/lineto/
 ---
 **Inheritance:**
@@ -20,16 +20,16 @@ public class LineTo implements IPathSegment
 
 | طريقة | الوصف |
 | --- | --- |
-| [clone()](#clone--) | ينشئ كائنًا جديدًا هو نسخة من المثيل الحالي. |
+| [clone()](#clone--) | ينشئ كائنًا جديدًا نسخة من المثيل الحالي. |
 | [copy()](#copy--) | ينشئ نسخة من كائن الجزء. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getX()](#getX--) | يحصل على إحداثي x. |
-| [getY()](#getY--) | يحصل على إحداثي y. |
+| [getX()](#getX--) | يحصل على الإحداثي x. |
+| [getY()](#getY--) | يحصل على الإحداثي y. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [shift(double dx, double dy)](#shift-double-double-) | ينفّذ إزاحة باستخدام إحداثيات x و y. |
+| [shift(double dx, double dy)](#shift-double-double-) | ينفذ إزاحة بواسطة إحداثيات x و y. |
 | [toString()](#toString--) |  |
 | [transform(TransformationMatrix matrix)](#transform-com.aspose.font.TransformationMatrix-) | يحوّل الإحداثيات باستخدام مصفوفة التحويل. |
 | [wait()](#wait--) |  |
@@ -41,10 +41,10 @@ public Object clone()
 ```
 
 
-ينشئ كائنًا جديدًا هو نسخة من المثيل الحالي.
+ينشئ كائنًا جديدًا نسخة من المثيل الحالي.
 
 **Returns:**
-java.lang.Object - كائن جديد هو نسخة من هذه المثيلة.
+java.lang.Object - كائن جديد هو نسخة من هذه الحالة.
 ### copy() {#copy--}
 ```
 public IPathSegment copy()
@@ -86,20 +86,20 @@ public double getX()
 ```
 
 
-يحصل على إحداثي x.
+يحصل على الإحداثي x.
 
 **Returns:**
-double - إحداثي x.
+double - الإحداثي x.
 ### getY() {#getY--}
 ```
 public double getY()
 ```
 
 
-يحصل على إحداثي y.
+يحصل على الإحداثي y.
 
 **Returns:**
-double - إحداثي y.
+double - الإحداثي y.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -132,13 +132,13 @@ public void shift(double dx, double dy)
 ```
 
 
-ينفّذ إزاحة باستخدام إحداثيات x و y.
+ينفذ إزاحة بواسطة إحداثيات x و y.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| dx | double | قيمة dx. |
-| dy | double | قيمة dy. |
+| dx | double | القيمة dx. |
+| dy | double | القيمة dy. |
 
 ### toString() {#toString--}
 ```

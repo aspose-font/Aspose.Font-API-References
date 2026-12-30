@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::AsymmetricAlgorithm Klasse"
 linktitle: "AsymmetricAlgorithm"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::AsymmetricAlgorithm Klasse. Abstrakte Basisklasse für asymmetrische Verschlüsselungsalgorithmen. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse stets in einen System::SmartPtr-Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Security::Cryptography::AsymmetricAlgorithm Klasse. Abstrakte Basisklasse für asymmetrische Verschlüsselungsalgorithmen. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse stets in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um sie als Argument an Funktionen in C++ zu übergeben."
 type: docs
 weight: 200
 url: /de/cpp/system.security.cryptography/asymmetricalgorithm/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/asymmetricalgorithm/
 ## AsymmetricAlgorithm class
 
 
-Abstrakte Basisklasse für asymmetrische Verschlüsselungsalgorithmen. Objekte dieser Klasse sollten nur über die Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse stets in einen [System::SmartPtr](../../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
+Abstrakte Basisklasse für asymmetrische Verschlüsselungsalgorithmen. Objekte dieser Klasse sollten nur über die Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse stets in einen [System::SmartPtr](../../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ```cpp
 class AsymmetricAlgorithm : public virtual System::Object,
@@ -22,16 +22,16 @@ class AsymmetricAlgorithm : public virtual System::Object,
 | Methode | Beschreibung |
 | --- | --- |
 | [Clear](./clear/)() | Gibt alle Ressourcen frei. |
-| static [Create](./create/)() | Erstellt einen Standardalgorithmus. Nicht implementiert. |
+| static [Create](./create/)() | Erstellt einen Standard‑Algorithmus. Nicht implementiert. |
 | static [Create](./create/)(const String\&) | Erstellt einen Algorithmus anhand des Namens. Nicht implementiert. |
 | [Dispose](./dispose/)() override | Gibt Ressourcen frei, die dem aktuellen Objekt gehören. |
-| virtual [FromXmlString](./fromxmlstring/)(String) | Liest Algorithmusparameter aus einer XML-Zeichenkette. |
-| virtual [get_KeyExchangeAlgorithm](./get_keyexchangealgorithm/)() | Ruft den zu verwendenden Schlüsselaustauschalgorithmus ab. |
+| virtual [FromXmlString](./fromxmlstring/)(String) | Liest Algorithmus‑Parameter aus einem XML‑String. |
+| virtual [get_KeyExchangeAlgorithm](./get_keyexchangealgorithm/)() | Liefert den zu verwendenden Schlüsselaustausch‑Algorithmus. |
 | virtual [get_KeySize](./get_keysize/)() | RTTI-Informationen. |
-| virtual [get_LegalKeySizes](./get_legalkeysizes/)() | Ruft ein Array der zulässigen Schlüssellängen ab. |
-| virtual [get_SignatureAlgorithm](./get_signaturealgorithm/)() | Ruft den zu verwendenden Signaturalgorithmus ab. |
+| virtual [get_LegalKeySizes](./get_legalkeysizes/)() | Liefert ein Array zulässiger Schlüssellängen. |
+| virtual [get_SignatureAlgorithm](./get_signaturealgorithm/)() | Liefert den zu verwendenden Signatur‑Algorithmus. |
 | virtual [set_KeySize](./set_keysize/)(int32_t) | Setzt die Schlüssellänge. |
-| virtual [ToXmlString](./toxmlstring/)(bool) | Schreibt Algorithmusparameter in eine XML-Zeichenkette. |
+| virtual [ToXmlString](./toxmlstring/)(bool) | Schreibt Algorithmus‑Parameter in einen XML‑String. |
 ## Siehe auch
 
 * Class [Object](../../system/object/)

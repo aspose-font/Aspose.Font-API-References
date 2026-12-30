@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::operator++-Methode"
+title: "System::Decimal::operator++ Methode"
 linktitle: "operator++"
 second_title: "Aspose.Font für C++"
-description: "System::Decimal::operator++-Methode. Erhöht den vom aktuellen Objekt in C++ dargestellten Wert."
+description: "System::Decimal::operator++ Methode. Erhöht den vom aktuellen Objekt dargestellten Wert in C++."
 type: docs
 weight: 1600
 url: /de/cpp/system/decimal/operator++/
@@ -23,7 +23,6 @@ Die Referenz auf das eigene Objekt
 
 ## Siehe auch
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

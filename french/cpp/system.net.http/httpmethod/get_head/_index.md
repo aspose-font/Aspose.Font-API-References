@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::HttpMethod::get_Head méthode"
-linktitle: "obtenir_Head"
+linktitle: "get_Head"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::HttpMethod::get_Head méthode. Retourne la méthode HTTP ''HEAD'' en C++."
 type: docs
@@ -24,7 +24,6 @@ La méthode HTTP 'HEAD'.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [HttpMethod](../)
 * Class [HttpMethod](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)

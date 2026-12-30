@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::NameValueCollection::Contains метод"
+title: "Метод System::Collections::Specialized::NameValueCollection::Contains"
 linktitle: "Contains"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Specialized::NameValueCollection::Contains метод. Проверяет, присутствует ли элемент в коллекции в C++."
+description: "Метод System::Collections::Specialized::NameValueCollection::Contains. Проверяет, присутствует ли элемент в коллекции в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.collections.specialized/namevaluecollection/contains/
@@ -19,11 +19,11 @@ virtual bool System::Collections::Specialized::NameValueCollection::Contains(con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const String\& | для поиска. |
+| item | const String\& | для поиска. |
 
 ### ReturnValue
 
-Истина, если элемент присутствует, иначе ложь.
+True, если элемент присутствует, false в противном случае.
 
 ## См. также
 

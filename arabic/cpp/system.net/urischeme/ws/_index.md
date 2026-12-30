@@ -1,8 +1,8 @@
 ---
-title: "System::Net::UriScheme::Ws حقل"
+title: "System::Net::UriScheme::Ws field"
 linktitle: "Ws"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::UriScheme::Ws حقل. تمثيل سلسلة WS في C++."
+description: "System::Net::UriScheme::Ws field. تمثيل سلسلة WS في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net/urischeme/ws/

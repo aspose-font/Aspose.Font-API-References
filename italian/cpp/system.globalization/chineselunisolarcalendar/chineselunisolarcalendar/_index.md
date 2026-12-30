@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::ChineseLunisolarCalendar::ChineseLunisolarCalendar costruttore"
+title: "Costruttore System::Globalization::ChineseLunisolarCalendar::ChineseLunisolarCalendar"
 linktitle: "ChineseLunisolarCalendar"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::ChineseLunisolarCalendar::ChineseLunisolarCalendar costruttore. Costruttore predefinito in C++."
+description: "Costruttore System::Globalization::ChineseLunisolarCalendar::ChineseLunisolarCalendar. Costruttore predefinito in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.globalization/chineselunisolarcalendar/chineselunisolarcalendar/

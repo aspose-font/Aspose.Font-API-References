@@ -2,7 +2,7 @@
 title: "System::Drawing::Pen::set_Brush méthode"
 linktitle: "set_Brush"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Pen::set_Brush méthode. Définit l'objet Brush de ce pen en C++."
+description: "System::Drawing::Pen::set_Brush méthode. Définit l'objet Brush de ce stylo en C++."
 type: docs
 weight: 2400
 url: /fr/cpp/system.drawing/pen/set_brush/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pen/set_brush/
 ## Pen::set_Brush method
 
 
-Définit l'objet [Brush](../../brush/) de ce pen.
+Définit l'objet [Brush](../../brush/) de ce stylo.
 
 ```cpp
 void System::Drawing::Pen::set_Brush(const SharedPtr<Brush> &brush)

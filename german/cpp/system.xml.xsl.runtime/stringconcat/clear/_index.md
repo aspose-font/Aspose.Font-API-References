@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::Runtime::StringConcat::Clear Methode"
-linktitle: "Clear"
+title: "System::Xml::Xsl::Runtime::StringConcat::Clear-Methode"
+linktitle: "Löschen"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Xsl::Runtime::StringConcat::Clear Methode. Löscht die Ergebniszeichenkette in C++."
+description: "System::Xml::Xsl::Runtime::StringConcat::Clear-Methode. Löscht die Ergebniszeichenkette in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.xml.xsl.runtime/stringconcat/clear/

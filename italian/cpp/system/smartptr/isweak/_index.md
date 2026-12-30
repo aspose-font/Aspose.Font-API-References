@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::IsWeak method"
+title: "Metodo System::SmartPtr::IsWeak"
 linktitle: "IsWeak"
 second_title: "Aspose.Font per C++"
-description: "System::SmartPtr::IsWeak method. Verifica se il puntatore è in modalità debole in C++."
+description: "Metodo System::SmartPtr::IsWeak. Verifica se il puntatore è in modalità debole in C++."
 type: docs
 weight: 2200
 url: /it/cpp/system/smartptr/isweak/

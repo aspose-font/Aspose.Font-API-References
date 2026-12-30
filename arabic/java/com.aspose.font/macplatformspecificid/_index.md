@@ -1,9 +1,9 @@
 ---
 title: "MacPlatformSpecificId"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "تمثل تعداد PlatformSpecificId لمنصة ماك."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل تعداد PlatformSpecificId لمنصة ماك."
 type: docs
-weight: 140
+weight: 151
 url: /ar/java/com.aspose.font/macplatformspecificid/
 ---
 **Inheritance:**
@@ -12,44 +12,44 @@ java.lang.Object, java.lang.Enum
 public enum MacPlatformSpecificId extends Enum<MacPlatformSpecificId>
 ```
 
-تمثل تعداد PlatformSpecificId لمنصة ماك.
+يمثل تعداد PlatformSpecificId لمنصة ماك.
 ## الحقول
 
 | حقل | الوصف |
 | --- | --- |
-| [Arabic](#Arabic) | قيمة خاصة بمنصة العربية. |
-| [Armenian](#Armenian) | قيمة خاصة بمنصة الأرمنية. |
-| [Bengali](#Bengali) | قيمة خاصة بمنصة البنغالية. |
-| [Burmese](#Burmese) | قيمة خاصة بمنصة البورمية. |
-| [Devanagari](#Devanagari) | قيمة خاصة بمنصة الديفاناغاري. |
-| [Geez](#Geez) | قيمة خاصة بمنصة الجيز. |
-| [Georgian](#Georgian) | قيمة خاصة بمنصة الجورجية. |
-| [Greek](#Greek) | قيمة خاصة بمنصة اليونانية. |
-| [Gujarati](#Gujarati) | قيمة خاصة بمنصة الغوجاراتية. |
-| [Gurmukhi](#Gurmukhi) | قيمة خاصة بمنصة الغورموخي. |
-| [Hebrew](#Hebrew) | قيمة خاصة بمنصة العبرية. |
-| [Japanese](#Japanese) | قيمة خاصة بمنصة اليابانية. |
-| [Kannada](#Kannada) | قيمة خاصة بمنصة الكانادا. |
-| [Khmer](#Khmer) | قيمة خاصة بمنصة الخميرية. |
-| [Korean](#Korean) | قيمة خاصة بمنصة الكورية. |
-| [Laotian](#Laotian) | قيمة خاصة بمنصة اللاوية. |
-| [Malayalam](#Malayalam) | قيمة خاصة بمنصة المالايالامية. |
-| [Mongolian](#Mongolian) | قيمة خاصة بمنصة المنغولية. |
-| [Oriya](#Oriya) | قيمة خاصة بمنصة الأوريا. |
+| [Arabic](#Arabic) | قيمة خاصة بالمنصة العربية. |
+| [Armenian](#Armenian) | قيمة خاصة بالمنصة الأرمنية. |
+| [Bengali](#Bengali) | قيمة خاصة بالمنصة البنغالية. |
+| [Burmese](#Burmese) | قيمة خاصة بالمنصة البورمية. |
+| [Devanagari](#Devanagari) | قيمة خاصة بالمنصة الديفاناغارية. |
+| [Geez](#Geez) | قيمة خاصة بالمنصة الجيز. |
+| [Georgian](#Georgian) | قيمة خاصة بالمنصة الجورجية. |
+| [Greek](#Greek) | قيمة خاصة بالمنصة اليونانية. |
+| [Gujarati](#Gujarati) | قيمة خاصة بالمنصة الغوجاراتية. |
+| [Gurmukhi](#Gurmukhi) | قيمة خاصة بالمنصة الغورموخية. |
+| [Hebrew](#Hebrew) | قيمة خاصة بالمنصة العبرية. |
+| [Japanese](#Japanese) | قيمة خاصة بالمنصة اليابانية. |
+| [Kannada](#Kannada) | قيمة خاصة بالمنصة الكانادا. |
+| [Khmer](#Khmer) | قيمة خاصة بالمنصة الخميرية. |
+| [Korean](#Korean) | قيمة خاصة بمنصة كورية. |
+| [Laotian](#Laotian) | قيمة خاصة بمنصة لاوسية. |
+| [Malayalam](#Malayalam) | قيمة خاصة بمنصة مالايالامية. |
+| [Mongolian](#Mongolian) | قيمة خاصة بمنصة منغولية. |
+| [Oriya](#Oriya) | قيمة خاصة بمنصة أوريا. |
 | [RSymbol](#RSymbol) | قيمة خاصة بمنصة RSymbol. |
-| [Roman](#Roman) | قيمة خاصة بمنصة الرومانية. |
-| [Russian](#Russian) | قيمة خاصة بمنصة الروسية. |
-| [Simplified_Chinese](#Simplified-Chinese) | قيمة خاصة بمنصة الصينية المبسطة. |
-| [Sindhi](#Sindhi) | قيمة مخصصة لمنصة Sindhi. |
-| [Sinhalese](#Sinhalese) | قيمة مخصصة لمنصة Sinhalese. |
-| [Slavic](#Slavic) | قيمة مخصصة لمنصة Slavic. |
-| [Tamil](#Tamil) | قيمة مخصصة لمنصة Tamil. |
-| [Telugu](#Telugu) | قيمة مخصصة لمنصة Telugu. |
-| [Thai](#Thai) | قيمة مخصصة لمنصة Thai. |
-| [Tibetan](#Tibetan) | قيمة مخصصة لمنصة Tibetan. |
-| [Traditional_Chinese](#Traditional-Chinese) | قيمة مخصصة لمنصة Traditional Chinese. |
-| [Uninterpreted](#Uninterpreted) | قيمة مخصصة لمنصة Uninterpreted. |
-| [Vietnamese](#Vietnamese) | قيمة مخصصة لمنصة Vietnamese. |
+| [Roman](#Roman) | قيمة خاصة بمنصة رومانية. |
+| [Russian](#Russian) | قيمة خاصة بمنصة روسية. |
+| [Simplified_Chinese](#Simplified-Chinese) | قيمة خاصة بمنصة صينية مبسطة. |
+| [Sindhi](#Sindhi) | قيمة خاصة بمنصة سندية. |
+| [Sinhalese](#Sinhalese) | قيمة خاصة بمنصة سِنْهالية. |
+| [Slavic](#Slavic) | قيمة خاصة بمنصة سلافية. |
+| [Tamil](#Tamil) | قيمة خاصة بمنصة تاميلية. |
+| [Telugu](#Telugu) | قيمة خاصة بمنصة تيلوغوية. |
+| [Thai](#Thai) | قيمة خاصة بمنصة تايلاندية. |
+| [Tibetan](#Tibetan) | قيمة خاصة بمنصة تبتية. |
+| [Traditional_Chinese](#Traditional-Chinese) | قيمة خاصة بمنصة صينية تقليدية. |
+| [Uninterpreted](#Uninterpreted) | قيمة خاصة بمنصة غير مفسرة. |
+| [Vietnamese](#Vietnamese) | قيمة خاصة بمنصة فيتنامية. |
 ## الطرق
 
 | طريقة | الوصف |
@@ -77,7 +77,7 @@ public static final MacPlatformSpecificId Arabic
 ```
 
 
-قيمة خاصة بمنصة العربية.
+قيمة خاصة بالمنصة العربية.
 
 ### Armenian {#Armenian}
 ```
@@ -85,7 +85,7 @@ public static final MacPlatformSpecificId Armenian
 ```
 
 
-قيمة خاصة بمنصة الأرمنية.
+قيمة خاصة بالمنصة الأرمنية.
 
 ### Bengali {#Bengali}
 ```
@@ -93,7 +93,7 @@ public static final MacPlatformSpecificId Bengali
 ```
 
 
-قيمة خاصة بمنصة البنغالية.
+قيمة خاصة بالمنصة البنغالية.
 
 ### Burmese {#Burmese}
 ```
@@ -101,7 +101,7 @@ public static final MacPlatformSpecificId Burmese
 ```
 
 
-قيمة خاصة بمنصة البورمية.
+قيمة خاصة بالمنصة البورمية.
 
 ### Devanagari {#Devanagari}
 ```
@@ -109,7 +109,7 @@ public static final MacPlatformSpecificId Devanagari
 ```
 
 
-قيمة خاصة بمنصة الديفاناغاري.
+قيمة خاصة بالمنصة الديفاناغارية.
 
 ### Geez {#Geez}
 ```
@@ -117,7 +117,7 @@ public static final MacPlatformSpecificId Geez
 ```
 
 
-قيمة خاصة بمنصة الجيز.
+قيمة خاصة بالمنصة الجيز.
 
 ### Georgian {#Georgian}
 ```
@@ -125,7 +125,7 @@ public static final MacPlatformSpecificId Georgian
 ```
 
 
-قيمة خاصة بمنصة الجورجية.
+قيمة خاصة بالمنصة الجورجية.
 
 ### Greek {#Greek}
 ```
@@ -133,7 +133,7 @@ public static final MacPlatformSpecificId Greek
 ```
 
 
-قيمة خاصة بمنصة اليونانية.
+قيمة خاصة بالمنصة اليونانية.
 
 ### Gujarati {#Gujarati}
 ```
@@ -141,7 +141,7 @@ public static final MacPlatformSpecificId Gujarati
 ```
 
 
-قيمة خاصة بمنصة الغوجاراتية.
+قيمة خاصة بالمنصة الغوجاراتية.
 
 ### Gurmukhi {#Gurmukhi}
 ```
@@ -149,7 +149,7 @@ public static final MacPlatformSpecificId Gurmukhi
 ```
 
 
-قيمة خاصة بمنصة الغورموخي.
+قيمة خاصة بالمنصة الغورموخية.
 
 ### Hebrew {#Hebrew}
 ```
@@ -157,7 +157,7 @@ public static final MacPlatformSpecificId Hebrew
 ```
 
 
-قيمة خاصة بمنصة العبرية.
+قيمة خاصة بالمنصة العبرية.
 
 ### Japanese {#Japanese}
 ```
@@ -165,7 +165,7 @@ public static final MacPlatformSpecificId Japanese
 ```
 
 
-قيمة خاصة بمنصة اليابانية.
+قيمة خاصة بالمنصة اليابانية.
 
 ### Kannada {#Kannada}
 ```
@@ -173,7 +173,7 @@ public static final MacPlatformSpecificId Kannada
 ```
 
 
-قيمة خاصة بمنصة الكانادا.
+قيمة خاصة بالمنصة الكانادا.
 
 ### Khmer {#Khmer}
 ```
@@ -181,7 +181,7 @@ public static final MacPlatformSpecificId Khmer
 ```
 
 
-قيمة خاصة بمنصة الخميرية.
+قيمة خاصة بالمنصة الخميرية.
 
 ### Korean {#Korean}
 ```
@@ -189,7 +189,7 @@ public static final MacPlatformSpecificId Korean
 ```
 
 
-قيمة خاصة بمنصة الكورية.
+قيمة خاصة بمنصة كورية.
 
 ### Laotian {#Laotian}
 ```
@@ -197,7 +197,7 @@ public static final MacPlatformSpecificId Laotian
 ```
 
 
-قيمة خاصة بمنصة اللاوية.
+قيمة خاصة بمنصة لاوسية.
 
 ### Malayalam {#Malayalam}
 ```
@@ -205,7 +205,7 @@ public static final MacPlatformSpecificId Malayalam
 ```
 
 
-قيمة خاصة بمنصة المالايالامية.
+قيمة خاصة بمنصة مالايالامية.
 
 ### Mongolian {#Mongolian}
 ```
@@ -213,7 +213,7 @@ public static final MacPlatformSpecificId Mongolian
 ```
 
 
-قيمة خاصة بمنصة المنغولية.
+قيمة خاصة بمنصة منغولية.
 
 ### Oriya {#Oriya}
 ```
@@ -221,7 +221,7 @@ public static final MacPlatformSpecificId Oriya
 ```
 
 
-قيمة خاصة بمنصة الأوريا.
+قيمة خاصة بمنصة أوريا.
 
 ### RSymbol {#RSymbol}
 ```
@@ -237,7 +237,7 @@ public static final MacPlatformSpecificId Roman
 ```
 
 
-قيمة خاصة بمنصة الرومانية.
+قيمة خاصة بمنصة رومانية.
 
 ### Russian {#Russian}
 ```
@@ -245,7 +245,7 @@ public static final MacPlatformSpecificId Russian
 ```
 
 
-قيمة خاصة بمنصة الروسية.
+قيمة خاصة بمنصة روسية.
 
 ### Simplified_Chinese {#Simplified-Chinese}
 ```
@@ -253,7 +253,7 @@ public static final MacPlatformSpecificId Simplified_Chinese
 ```
 
 
-قيمة خاصة بمنصة الصينية المبسطة.
+قيمة خاصة بمنصة صينية مبسطة.
 
 ### Sindhi {#Sindhi}
 ```
@@ -261,7 +261,7 @@ public static final MacPlatformSpecificId Sindhi
 ```
 
 
-قيمة مخصصة لمنصة Sindhi.
+قيمة خاصة بمنصة سندية.
 
 ### Sinhalese {#Sinhalese}
 ```
@@ -269,7 +269,7 @@ public static final MacPlatformSpecificId Sinhalese
 ```
 
 
-قيمة مخصصة لمنصة Sinhalese.
+قيمة خاصة بمنصة سِنْهالية.
 
 ### Slavic {#Slavic}
 ```
@@ -277,7 +277,7 @@ public static final MacPlatformSpecificId Slavic
 ```
 
 
-قيمة مخصصة لمنصة Slavic.
+قيمة خاصة بمنصة سلافية.
 
 ### Tamil {#Tamil}
 ```
@@ -285,7 +285,7 @@ public static final MacPlatformSpecificId Tamil
 ```
 
 
-قيمة مخصصة لمنصة Tamil.
+قيمة خاصة بمنصة تاميلية.
 
 ### Telugu {#Telugu}
 ```
@@ -293,7 +293,7 @@ public static final MacPlatformSpecificId Telugu
 ```
 
 
-قيمة مخصصة لمنصة Telugu.
+قيمة خاصة بمنصة تيلوغوية.
 
 ### Thai {#Thai}
 ```
@@ -301,7 +301,7 @@ public static final MacPlatformSpecificId Thai
 ```
 
 
-قيمة مخصصة لمنصة Thai.
+قيمة خاصة بمنصة تايلاندية.
 
 ### Tibetan {#Tibetan}
 ```
@@ -309,7 +309,7 @@ public static final MacPlatformSpecificId Tibetan
 ```
 
 
-قيمة مخصصة لمنصة Tibetan.
+قيمة خاصة بمنصة تبتية.
 
 ### Traditional_Chinese {#Traditional-Chinese}
 ```
@@ -317,7 +317,7 @@ public static final MacPlatformSpecificId Traditional_Chinese
 ```
 
 
-قيمة مخصصة لمنصة Traditional Chinese.
+قيمة خاصة بمنصة صينية تقليدية.
 
 ### Uninterpreted {#Uninterpreted}
 ```
@@ -325,7 +325,7 @@ public static final MacPlatformSpecificId Uninterpreted
 ```
 
 
-قيمة مخصصة لمنصة Uninterpreted.
+قيمة خاصة بمنصة غير مفسرة.
 
 ### Vietnamese {#Vietnamese}
 ```
@@ -333,7 +333,7 @@ public static final MacPlatformSpecificId Vietnamese
 ```
 
 
-قيمة مخصصة لمنصة Vietnamese.
+قيمة خاصة بمنصة فيتنامية.
 
 ### <T>valueOf(Class<T> arg0, String arg1) {#-T-valueOf-java.lang.Class-T--java.lang.String-}
 ```

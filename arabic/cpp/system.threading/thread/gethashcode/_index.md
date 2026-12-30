@@ -1,6 +1,6 @@
 ---
-title: "System::Threading::Thread::GetHashCode طريقة"
-linktitle: "احصل على رمز التجزئة"
+title: "طريقة System::Threading::Thread::GetHashCode"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة GetHashCode لفئة System::Threading::Thread في C++."
 type: docs

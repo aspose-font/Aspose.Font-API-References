@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlConvert::ToDecimal"
+title: "System::Xml::XmlConvert::ToDecimal метод"
 linktitle: "ToDecimal"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlConvert::ToDecimal. Преобразует String в эквивалент Decimal в C++."
+description: "System::Xml::XmlConvert::ToDecimal метод. Преобразует String в эквивалент Decimal в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.xml/xmlconvert/todecimal/

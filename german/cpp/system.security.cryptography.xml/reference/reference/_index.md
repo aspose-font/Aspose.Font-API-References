@@ -1,6 +1,6 @@
 ---
-title: "System::Security::Cryptography::Xml::Reference::Reference-Konstruktor"
-linktitle: "Reference"
+title: "System::Security::Cryptography::Xml::Reference::Reference Konstruktor"
+linktitle: "Referenz"
 second_title: "Aspose.Font für C++"
 description: "Wie man den Reference-Konstruktor der Klasse System::Security::Cryptography::Xml::Reference in C++ verwendet."
 type: docs

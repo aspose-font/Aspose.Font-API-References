@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::UmAlQuraCalendar::IsLeapDay"
+title: "System::Globalization::UmAlQuraCalendar::IsLeapDay metodo"
 linktitle: "IsLeapDay"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::UmAlQuraCalendar::IsLeapDay. Verifica se il giorno è bisestile in C++."
+description: "System::Globalization::UmAlQuraCalendar::IsLeapDay metodo. Verifica se il giorno è bisestile in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.globalization/umalquracalendar/isleapday/

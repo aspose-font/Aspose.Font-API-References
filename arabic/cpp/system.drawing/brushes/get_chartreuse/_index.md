@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_Chartreuse طريقة"
 linktitle: "get_Chartreuse"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Brushes::get_Chartreuse طريقة. يرجع لون التعبئة الصلب الذي قيمته الست عشرية هي #FF7FFF00 في C++."
+description: "System::Drawing::Brushes::get_Chartreuse طريقة. يرجع لون التعبئة الصلب الذي قيمته السداسية عشرية هي #FF7FFF00 في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.drawing/brushes/get_chartreuse/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_chartreuse/
 ## Brushes::get_Chartreuse method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية #FF7FFF00.
+يعيد لون التعبئة الصلب الذي قيمته الست عشرية هو #FF7FFF00.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Chartreuse()

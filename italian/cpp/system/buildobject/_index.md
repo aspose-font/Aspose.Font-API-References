@@ -4,7 +4,7 @@ linktitle: "BuildObject"
 second_title: "Aspose.Font per C++"
 description: "metodo System::BuildObject. Crea un oggetto con proprietà condivisa in C++."
 type: docs
-weight: 15300
+weight: 16600
 url: /it/cpp/system/buildobject/
 ---
 ## System::BuildObject method
@@ -19,12 +19,12 @@ template<typename T,typename...> Details::ObjectBuilder<T, SharedPtr<T>> System:
 
 | Parametro | Descrizione |
 | --- | --- |
-| T | Tipo di oggetto da costruire |
+| T | Tipo di oggetto da creare |
 | Argomenti | Tipi di argomento per la costruzione dell'oggetto |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| argomenti | Args\&&... | Argomenti da inoltrare al costruttore dell'oggetto |
+| args | Args\&&... | Argomenti da inoltrare al costruttore dell'oggetto |
 
 ### ReturnValue
 

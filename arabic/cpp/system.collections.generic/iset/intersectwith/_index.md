@@ -19,7 +19,7 @@ virtual void System::Collections::Generic::ISet<T>::IntersectWith(IEnumerablePtr
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| أخرى | IEnumerablePtr | العناصر التي يجب الاحتفاظ بها (إن وجدت). |
+| أخرى | IEnumerablePtr | العناصر التي يجب الاحتفاظ بها (إذا كانت موجودة). |
 
 ## انظر أيضًا
 

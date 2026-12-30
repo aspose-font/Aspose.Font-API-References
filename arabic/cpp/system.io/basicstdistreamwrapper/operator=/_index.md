@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::BasicSTDIStreamWrapper::operator="
+title: "System::IO::BasicSTDIStreamWrapper::operator= طريقة"
 linktitle: "operator="
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::BasicSTDIStreamWrapper::operator= . مشغل النسخ بالتعيين. تم حذفها في C++."
+description: "System::IO::BasicSTDIStreamWrapper::operator= طريقة. عامل إسناد نسخة. محذوف في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.io/basicstdistreamwrapper/operator=/
@@ -18,7 +18,6 @@ BasicSTDIStreamWrapper & System::IO::BasicSTDIStreamWrapper<T, typename>::operat
 
 ## انظر أيضًا
 
-* Class [BasicSTDIStreamWrapper](../)
 * Class [BasicSTDIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

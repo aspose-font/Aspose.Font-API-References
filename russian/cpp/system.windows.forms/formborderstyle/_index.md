@@ -2,7 +2,7 @@
 title: "System::Windows::Forms::FormBorderStyle enum"
 linktitle: "FormBorderStyle"
 second_title: "Aspose.Font для C++"
-description: "System::Windows::Forms::FormBorderStyle enum. Определяет, как рисуется граница в C++."
+description: "System::Windows::Forms::FormBorderStyle enum. Определяет, как отрисовывается граница в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.windows.forms/formborderstyle/
@@ -20,12 +20,12 @@ enum class FormBorderStyle
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| Нет | 0 | Нет границы вовсе. |
+| None | 0 | Без границы вообще. |
 | FixedSingle | 1 | [Single](../../system/single/) граница. |
-| Fixed3D | 2 | Граница, похожая на 3D. |
+| Fixed3D | 2 | Граница в стиле 3D. |
 | FixedDialog | 3 | Граница в стиле диалога. |
 | Sizable | 4 | Изменяемая граница. |
-| FixedToolWindow | 5 | Граница неподвижного окна инструмента. |
+| FixedToolWindow | 5 | Неизменяемая граница окна инструмента. |
 | SizableToolWindow | 6 | Изменяемая граница окна инструмента. |
 
 ## См. также

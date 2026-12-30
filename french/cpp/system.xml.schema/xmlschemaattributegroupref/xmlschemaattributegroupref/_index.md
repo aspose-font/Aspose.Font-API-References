@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttributeGroupRef::XmlSchemaAttributeGroupRef constructeur"
+title: "System::Xml::Schema::XmlSchemaAttributeGroupRef::XmlSchemaAttributeGroupRef constructor"
 linktitle: "XmlSchemaAttributeGroupRef"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::Schema::XmlSchemaAttributeGroupRef::XmlSchemaAttributeGroupRef constructor. Initialise une nouvelle instance de la classe XmlSchemaAttributeGroupRef en C++."

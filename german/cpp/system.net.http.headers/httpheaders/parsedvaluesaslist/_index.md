@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpHeaders::ParsedValuesAsList Methode"
 linktitle: "ParsedValuesAsList"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpHeaders::ParsedValuesAsList Methode. Konvertiert analysierte Werte in eine Liste in C++."
+description: "System::Net::Http::Headers::HttpHeaders::ParsedValuesAsList Methode. Konvertiert geparste Werte in eine Liste in C++."
 type: docs
 weight: 2100
 url: /de/cpp/system.net.http.headers/httpheaders/parsedvaluesaslist/
@@ -23,7 +23,7 @@ static System::SharedPtr<System::Collections::Generic::List<System::SharedPtr<Sy
 
 ### ReturnValue
 
-Wenn der übergebene Wert eine List‑Instanz ist, wird sie zurückgegeben; andernfalls wird nullptr zurückgegeben.
+Wenn der übergebene Wert eine List‑Instanz ist, wird er zurückgegeben; andernfalls wird nullptr zurückgegeben.
 
 ## Siehe auch
 

@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Authentication::HashAlgorithmType énum"
+title: "System::Security::Authentication::HashAlgorithmType enum"
 linktitle: "HashAlgorithmType"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Authentication::HashAlgorithmType enum. Énumère les algorithmes de hachage en C++."
@@ -20,9 +20,9 @@ enum class HashAlgorithmType
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Aucun | 0 | Aucun algorithme de hachage n'est utilisé. |
+| None | 0 | Aucun algorithme de hachage n'est utilisé. |
 | Md5 | 32771 | L'algorithme de hachage Message Digest 5. |
-| Sha1 | 32772 | L'algorithme Secure Hash 1. |
+| Sha1 | 32772 | L'algorithme Secure Hash Algorithm 1. |
 
 ## Voir aussi
 

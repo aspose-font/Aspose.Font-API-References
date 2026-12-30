@@ -10,7 +10,7 @@ url: /ru/cpp/system/version/gethashcode/
 ## Version::GetHashCode method
 
 
-Возвращает хеш‑код текущего объекта.
+Возвращает хеш-код текущего объекта.
 
 ```cpp
 int System::Version::GetHashCode() const

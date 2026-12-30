@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Net::Security::SslStream::SslStream"
+title: "System::Net::Security::SslStream::SslStream constructeur"
 linktitle: "SslStream"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Net::Security::SslStream::SslStream. Crée une nouvelle instance en C++."
+description: "System::Net::Security::SslStream::SslStream constructeur. Crée une nouvelle instance en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net.security/sslstream/sslstream/
@@ -41,7 +41,7 @@ System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerS
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | innerStream | System::SharedPtr\<IO::Stream\> | Le flux utilisé pour l'envoi et la réception de données. |
-| leaveInnerStreamOpen | bool | Si vrai, la fermeture de l'instance actuelle n'a aucun effet sur 'InnerStream'. |
+| leaveInnerStreamOpen | bool | Si true, la fermeture de l'instance actuelle n'a aucun effet sur 'InnerStream'. |
 
 ## Voir aussi
 
@@ -63,8 +63,8 @@ System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerS
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | innerStream | System::SharedPtr\<IO::Stream\> | Le flux utilisé pour l'envoi et la réception de données. |
-| leaveInnerStreamOpen | bool | Si vrai, la fermeture de l'instance actuelle n'a aucun effet sur 'InnerStream'. |
-| userCertificateValidationCallback | RappelValidationCertificatDistant | Le délégué utilisé pour valider le certificat fourni par la partie distante. |
+| leaveInnerStreamOpen | bool | Si true, la fermeture de l'instance actuelle n'a aucun effet sur 'InnerStream'. |
+| userCertificateValidationCallback | RemoteCertificateValidationCallback | Le délégué utilisé pour valider le certificat fourni par la partie distante. |
 
 ## Voir aussi
 
@@ -87,9 +87,9 @@ System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerS
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | innerStream | System::SharedPtr\<IO::Stream\> | Le flux utilisé pour l'envoi et la réception de données. |
-| leaveInnerStreamOpen | bool | Si vrai, la fermeture de l'instance actuelle n'a aucun effet sur 'InnerStream'. |
-| userCertificateValidationCallback | RappelValidationCertificatDistant | Le délégué utilisé pour valider le certificat fourni par la partie distante. |
-| userCertificateSelectionCallback | RappelSélectionCertificatLocal | Le délégué qui est utilisé pour sélectionner le certificat utilisé pour l'authentification. |
+| leaveInnerStreamOpen | bool | Si true, la fermeture de l'instance actuelle n'a aucun effet sur 'InnerStream'. |
+| userCertificateValidationCallback | RemoteCertificateValidationCallback | Le délégué utilisé pour valider le certificat fourni par la partie distante. |
+| userCertificateSelectionCallback | LocalCertificateSelectionCallback | Le délégué utilisé pour sélectionner le certificat utilisé pour l'authentification. |
 
 ## Voir aussi
 
@@ -113,10 +113,10 @@ System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerS
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | innerStream | System::SharedPtr\<IO::Stream\> | Le flux utilisé pour l'envoi et la réception de données. |
-| leaveInnerStreamOpen | bool | Si vrai, la fermeture de l'instance actuelle n'a aucun effet sur 'InnerStream'. |
-| userCertificateValidationCallback | RappelValidationCertificatDistant | Le délégué utilisé pour valider le certificat fourni par la partie distante. |
-| userCertificateSelectionCallback | RappelSélectionCertificatLocal | Le délégué qui est utilisé pour sélectionner le certificat utilisé pour l'authentification. |
-| encryptionPolicy | PolitiqueChiffrement | La politique de chiffrement. |
+| leaveInnerStreamOpen | bool | Si true, la fermeture de l'instance actuelle n'a aucun effet sur 'InnerStream'. |
+| userCertificateValidationCallback | RemoteCertificateValidationCallback | Le délégué utilisé pour valider le certificat fourni par la partie distante. |
+| userCertificateSelectionCallback | LocalCertificateSelectionCallback | Le délégué utilisé pour sélectionner le certificat utilisé pour l'authentification. |
+| encryptionPolicy | EncryptionPolicy | La politique de chiffrement. |
 
 ## Voir aussi
 

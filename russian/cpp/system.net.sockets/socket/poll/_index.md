@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::Poll метод"
 linktitle: "Poll"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::Socket::Poll метод. Возвращает статус сокета в зависимости от указанного режима опроса в C++."
+description: "System::Net::Sockets::Socket::Poll метод. Возвращает статус сокета на основе указанного режима опроса в C++."
 type: docs
 weight: 4200
 url: /ru/cpp/system.net.sockets/socket/poll/
@@ -19,12 +19,12 @@ bool System::Net::Sockets::Socket::Poll(int32_t microSeconds, SelectMode mode)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| microSeconds | int32_t | Количество времени в миллисекундах, которое следует ждать ответа. |
+| microSeconds | int32_t | Количество времени в миллисекундах, которое нужно ждать ответа. |
 | режим | SelectMode | Режим опроса. |
 
 ### ReturnValue
 
-Состояние сокета в зависимости от указанного режима опроса.
+Статус сокета на основе указанного режима опроса.
 
 ## См. также
 

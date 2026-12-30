@@ -1,7 +1,7 @@
 ---
 title: "ICffIndexDataProvider.Count"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "ICffIndexDataProvider خاصية. عدد الكائنات في بنية CFF INDEX"
+description: "خاصية ICffIndexDataProvider. عدد الكائنات في بنية CFF INDEX"
 type: docs
 weight: 10
 url: /ar/net/aspose.font.cffdataproviders/icffindexdataprovider/count/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.cffdataproviders/icffindexdataprovider/count/
 public int Count { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [ICffIndexDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

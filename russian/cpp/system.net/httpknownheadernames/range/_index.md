@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpknownheadernames/range/
 ## Range field
 
 
-Имя заголовка 'Range'.
+Имя заголовка '[Range](../../../system/range/)'
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::Range

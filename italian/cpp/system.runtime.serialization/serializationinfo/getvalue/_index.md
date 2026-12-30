@@ -1,8 +1,8 @@
 ---
-title: "System::Runtime::Serialization::SerializationInfo::GetValue metodo"
+title: "System::Runtime::Serialization::SerializationInfo::GetValue method"
 linktitle: "GetValue"
 second_title: "Aspose.Font per C++"
-description: "System::Runtime::Serialization::SerializationInfo::GetValue metodo. Recupera un valore dall'archivio SerializationInfo. Non implementato in C++."
+description: "System::Runtime::Serialization::SerializationInfo::GetValue method. Recupera un valore dall'archivio SerializationInfo. Non implementato in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.runtime.serialization/serializationinfo/getvalue/
@@ -20,7 +20,7 @@ System::SharedPtr<System::Object> System::Runtime::Serialization::SerializationI
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | nome | const System::String\& | Il nome associato al valore da recuperare. |
-| tipo | const System::TypeInfo\& | Il tipo del valore da recuperare. |
+| tipo | const System::TypeInfo\& | Il Tipo del valore da recuperare. |
 
 ## Vedi anche
 

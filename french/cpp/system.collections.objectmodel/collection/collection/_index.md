@@ -1,8 +1,8 @@
 ---
-title: "Constructeur Collection de System::Collections::ObjectModel::Collection"
+title: "System::Collections::ObjectModel::Collection::Collection constructeur"
 linktitle: "Collection"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur Collection de System::Collections::ObjectModel::Collection. Crée une collection vide en C++."
+description: "System::Collections::ObjectModel::Collection::Collection constructeur. Crée une collection vide en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections.objectmodel/collection/collection/

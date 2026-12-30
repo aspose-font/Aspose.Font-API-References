@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Xml::Schema::XmlSchemaFacet::XmlSchemaFacet"
+title: "System::Xml::Schema::XmlSchemaFacet::XmlSchemaFacet constructeur"
 linktitle: "XmlSchemaFacet"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Xml::Schema::XmlSchemaFacet::XmlSchemaFacet. Initialise une nouvelle instance de la classe XmlSchemaFacet en C++."
+description: "System::Xml::Schema::XmlSchemaFacet::XmlSchemaFacet constructeur. Initialise une nouvelle instance de la classe XmlSchemaFacet en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml.schema/xmlschemafacet/xmlschemafacet/

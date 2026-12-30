@@ -1,16 +1,16 @@
 ---
 title: "System::EventArgsPtr typedef"
 linktitle: "EventArgsPtr"
-second_title: "Aspose.Font için C++"
-description: "System::EventArgsPtr typedef. C++'da EventArgs sınıfının bir örneğine ortak gösterici."
+second_title: "Aspose.Font C++ için"
+description: "System::EventArgsPtr typedef. C++'da EventArgs sınıfının bir örneğine paylaşımlı gösterici."
 type: docs
-weight: 11400
+weight: 12600
 url: /tr/cpp/system/eventargsptr/
 ---
 ## EventArgsPtr typedef
 
 
-[EventArgs](../eventargs/) sınıfının bir örneğine ortak gösterici.
+Paylaşımlı gösterici, [EventArgs](../eventargs/) sınıfının bir örneğine.
 
 ```cpp
 typedef SharedPtr<EventArgs> System::EventArgsPtr

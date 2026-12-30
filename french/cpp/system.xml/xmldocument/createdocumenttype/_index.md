@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocument::CreateDocumentType méthode"
 linktitle: "CreateDocumentType"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlDocument::CreateDocumentType méthode. Renvoie un nouvel objet XmlDocumentType en C++."
+description: "System::Xml::XmlDocument::CreateDocumentType méthode. Retourne un nouvel objet XmlDocumentType en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.xml/xmldocument/createdocumenttype/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmldocument/createdocumenttype/
 ## XmlDocument::CreateDocumentType method
 
 
-Renvoie un nouvel objet [XmlDocumentType](../../xmldocumenttype/).
+Retourne un nouvel objet [XmlDocumentType](../../xmldocumenttype/).
 
 ```cpp
 virtual SharedPtr<XmlDocumentType> System::Xml::XmlDocument::CreateDocumentType(const String &name, const String &publicId, const String &systemId, const String &internalSubset)

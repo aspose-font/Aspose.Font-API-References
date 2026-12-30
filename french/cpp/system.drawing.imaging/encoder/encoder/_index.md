@@ -19,7 +19,7 @@ System::Drawing::Imaging::Encoder::Encoder(const Guid &guid)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| guid | const Guid\\& | Un GUID qui spécifie un ensemble de paramètres d'encodeur d'image que l'objet en cours de construction doit représenter. |
+| guid | const Guid\& | Un GUID qui spécifie un ensemble de paramètres d'encodeur d'image que l'objet en cours de construction doit représenter. |
 
 ## Voir aussi
 

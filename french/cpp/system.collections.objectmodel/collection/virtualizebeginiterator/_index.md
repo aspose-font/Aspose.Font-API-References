@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Collections::ObjectModel::Collection::virtualizeBeginIterator"
+title: "System::Collections::ObjectModel::Collection::virtualizeBeginIterator méthode"
 linktitle: "virtualizeBeginIterator"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::ObjectModel::Collection::virtualizeBeginIterator. Obtient l'implémentation de l'itérateur begin pour le conteneur actuel en C++."
+description: "System::Collections::ObjectModel::Collection::virtualizeBeginIterator méthode. Obtient l’implémentation de l’itérateur begin pour le conteneur actuel en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.collections.objectmodel/collection/virtualizebeginiterator/
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<T> * System::Collections::ObjectModel::
 
 ### ReturnValue
 
-Pointeur vers l'objet noyau d'itérateur nouvellement créé.
+Pointeur vers l’objet noyau d’itérateur nouvellement créé.
 
 ## Voir aussi
 

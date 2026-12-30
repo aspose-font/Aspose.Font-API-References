@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Collections::Concurrent::ConcurrentDictionary::TryAdd"
+title: "System::Collections::Concurrent::ConcurrentDictionary::TryAdd metodo"
 linktitle: "TryAdd"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Collections::Concurrent::ConcurrentDictionary::TryAdd. Prova ad aggiungere una coppia chiave/valore nel dizionario in C++."
+description: "System::Collections::Concurrent::ConcurrentDictionary::TryAdd metodo. Prova ad aggiungere una coppia chiave/valore nel dizionario in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.collections.concurrent/concurrentdictionary/tryadd/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.concurrent/concurrentdictionary/tryadd/
 ## ConcurrentDictionary::TryAdd method
 
 
-Prova ad aggiungere una coppia chiave/valore nel dizionario.
+Prova ad aggiungere una coppia chiave/valore al dizionario.
 
 ```cpp
 bool System::Collections::Concurrent::ConcurrentDictionary<TKey, TValue>::TryAdd(const TKey &key, const TValue &value)
@@ -19,12 +19,12 @@ bool System::Collections::Concurrent::ConcurrentDictionary<TKey, TValue>::TryAdd
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| chiave | const TKey\& | Chiave da aggiungere. |
+| key | const TKey\& | Chiave da aggiungere. |
 | valore | const TValue\& | Valore da aggiungere. |
 
 ### ReturnValue
 
-True se la coppia chiave/valore è stata aggiunta con successo, false altrimenti.
+Vero se la coppia chiave/valore è stata aggiunta con successo, falso altrimenti.
 
 ## Vedi anche
 

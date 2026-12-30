@@ -1,8 +1,8 @@
 ---
-title: "Classe Aspose::Font::TtfTables::TtfCffTable"
+title: "classe Aspose::Font::TtfTables::TtfCffTable"
 linktitle: "TtfCffTable"
 second_title: "Aspose.Font pour C++"
-description: "Classe Aspose::Font::TtfTables::TtfCffTable. Représente la table \\\"cff\\\" du fichier de police TTF en C++."
+description: "classe Aspose::Font::TtfTables::TtfCffTable. Représente la table \\\"cff\\\" du fichier de police TTF en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font.ttftables/ttfcfftable/

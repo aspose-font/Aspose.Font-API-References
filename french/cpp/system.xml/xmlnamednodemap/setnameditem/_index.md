@@ -2,7 +2,7 @@
 title: "Méthode System::Xml::XmlNamedNodeMap::SetNamedItem"
 linktitle: "SetNamedItem"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlNamedNodeMap::SetNamedItem. Ajoute un XmlNode en utilisant sa valeur XmlNode::get_Name en C++."
+description: "Méthode System::Xml::XmlNamedItem::SetNamedItem. Ajoute un XmlNode en utilisant sa valeur XmlNode::get_Name en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.xml/xmlnamednodemap/setnameditem/
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNamedNodeMap::SetNamedItem(SharedPtr<
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| node | SharedPtr\<XmlNode\> | Un [XmlNode](../../xmlnode/) à stocker dans le [XmlNamedNodeMap](../). Si un nœud portant ce nom est déjà présent dans la map, il est remplacé par le nouveau. |
+| node | SharedPtr\<XmlNode\> | Un [XmlNode](../../xmlnode/) à stocker dans le [XmlNamedNodeMap](../). Si un nœud avec ce nom est déjà présent dans la map, il est remplacé par le nouveau. |
 
 ### ReturnValue
 

@@ -2,9 +2,9 @@
 title: "System::String::operator+= метод"
 linktitle: "operator+="
 second_title: "Aspose.Font для C++"
-description: "System::String::operator+= метод. Оператор присваивания конкатенации в C++."
+description: "System::String::operator+= метод. Оператор присваивания с конкатенацией в C++."
 type: docs
-weight: 2900
+weight: 3000
 url: /ru/cpp/system/string/operator+=/
 ---
 ## String::operator+=(char_t) method
@@ -27,7 +27,6 @@ String & System::String::operator+=(char_t c)
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -52,7 +51,6 @@ String & System::String::operator+=(const String &str)
 ## См. также
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::operator+=(double) method
@@ -76,7 +74,6 @@ String & System::String::operator+=(double value)
 ## См. также
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::operator+=(int16_t) method
@@ -91,7 +88,7 @@ String & System::String::operator+=(int16_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int16_t | Short для добавления в конец текущей строки. |
+| value | int16_t | Short для добавления в конец текущей строки. |
 
 ### ReturnValue
 
@@ -99,7 +96,6 @@ String & System::String::operator+=(int16_t value)
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -115,7 +111,7 @@ String & System::String::operator+=(int32_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int32_t | Int для добавления в конец текущей строки. |
+| value | int32_t | Int для добавления в конец текущей строки. |
 
 ### ReturnValue
 
@@ -123,7 +119,6 @@ String & System::String::operator+=(int32_t value)
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -139,7 +134,7 @@ String & System::String::operator+=(int64_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int64_t | Long для добавления в конец текущей строки. |
+| value | int64_t | Long для добавления в конец текущей строки. |
 
 ### ReturnValue
 
@@ -147,7 +142,6 @@ String & System::String::operator+=(int64_t value)
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -176,7 +170,6 @@ template<typename T,std::enable_if_t< std::is_same< T, bool >::value > *> String
 ## См. также
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::operator+=(uint16_t) method
@@ -191,7 +184,7 @@ String & System::String::operator+=(uint16_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | uint16_t | Unsigned short для добавления в конец текущей строки. |
+| value | uint16_t | Unsigned short для добавления в конец текущей строки. |
 
 ### ReturnValue
 
@@ -199,7 +192,6 @@ String & System::String::operator+=(uint16_t value)
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -215,7 +207,7 @@ String & System::String::operator+=(uint32_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | uint32_t | Unsigned int для добавления в конец текущей строки. |
+| value | uint32_t | Unsigned int для добавления в конец текущей строки. |
 
 ### ReturnValue
 
@@ -223,7 +215,6 @@ String & System::String::operator+=(uint32_t value)
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -239,7 +230,7 @@ String & System::String::operator+=(uint64_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | uint64_t | Unsigned long для добавления в конец текущей строки. |
+| value | uint64_t | Unsigned long для добавления в конец текущей строки. |
 
 ### ReturnValue
 
@@ -247,7 +238,6 @@ String & System::String::operator+=(uint64_t value)
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -263,7 +253,7 @@ String & System::String::operator+=(uint8_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| value | uint8_t | [Byte](../../byte/) для добавления в конец текущей строки. |
+| value | uint8_t | [Byte](../../byte/) добавить в конец текущей строки. |
 
 ### ReturnValue
 
@@ -271,7 +261,6 @@ String & System::String::operator+=(uint8_t value)
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

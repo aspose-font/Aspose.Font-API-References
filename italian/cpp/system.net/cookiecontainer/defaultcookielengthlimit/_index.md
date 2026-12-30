@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieContainer::DefaultCookieLengthLimit campo"
+title: "campo System::Net::CookieContainer::DefaultCookieLengthLimit"
 linktitle: "DefaultCookieLengthLimit"
 second_title: "Aspose.Font per C++"
-description: "System::Net::CookieContainer::DefaultCookieLengthLimit campo. La dimensione massima del cookie in C++."
+description: "campo System::Net::CookieContainer::DefaultCookieLengthLimit. La dimensione massima del cookie in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.net/cookiecontainer/defaultcookielengthlimit/

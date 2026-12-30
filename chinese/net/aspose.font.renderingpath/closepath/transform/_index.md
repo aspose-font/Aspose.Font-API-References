@@ -18,7 +18,7 @@ public void Transform(TransformationMatrix matrix)
 | --- | --- | --- |
 | 矩阵 | TransformationMatrix | Transformation 变换矩阵。 |
 
-### 另见
+### 另请参阅
 
 * class [TransformationMatrix](../../../aspose.font/transformationmatrix/)
 * class [ClosePath](../)

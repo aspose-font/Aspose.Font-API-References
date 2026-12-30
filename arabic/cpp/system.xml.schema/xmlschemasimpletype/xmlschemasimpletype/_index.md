@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Xml::Schema::XmlSchemaSimpleType::XmlSchemaSimpleType"
+title: "System::Xml::Schema::XmlSchemaSimpleType::XmlSchemaSimpleType منشئ"
 linktitle: "XmlSchemaSimpleType"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Xml::Schema::XmlSchemaSimpleType::XmlSchemaSimpleType. يُنشئ مثلاً جديداً من الفئة XmlSchemaSimpleType في C++."
+description: "System::Xml::Schema::XmlSchemaSimpleType::XmlSchemaSimpleType منشئ. يهيئ نسخة جديدة من فئة XmlSchemaSimpleType في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.schema/xmlschemasimpletype/xmlschemasimpletype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemasimpletype/xmlschemasimpletype/
 ## XmlSchemaSimpleType::XmlSchemaSimpleType constructor
 
 
-يُنشئ مثلاً جديداً من الفئة [XmlSchemaSimpleType](../).
+يهيئ نسخة جديدة من الفئة [XmlSchemaSimpleType](../).
 
 ```cpp
 System::Xml::Schema::XmlSchemaSimpleType::XmlSchemaSimpleType()

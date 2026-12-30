@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ECDsaBotan::ExportExplicitParameters метод"
+title: "Метод System::Security::Cryptography::ECDsaBotan::ExportExplicitParameters"
 linktitle: "ExportExplicitParameters"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::ECDsaBotan::ExportExplicitParameters метод. Экспортирует явные параметры в C++."
+description: "Метод System::Security::Cryptography::ECDsaBotan::ExportExplicitParameters. Экспортирует явные параметры в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.security.cryptography/ecdsabotan/exportexplicitparameters/
@@ -19,7 +19,7 @@ ECParameters System::Security::Cryptography::ECDsaBotan::ExportExplicitParameter
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| include_private_parameters | bool | True, чтобы экспортировать как приватные, так и публичные параметры, false — чтобы экспортировать только публичные параметры. |
+| include_private_parameters | bool | True, чтобы экспортировать как закрытые, так и открытые параметры, false — экспортировать только открытые параметры. |
 
 ### ReturnValue
 

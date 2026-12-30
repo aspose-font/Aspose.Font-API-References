@@ -19,9 +19,9 @@ System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::Convert
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) information de contexte de conversion. |
-| culture | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | Culture à utiliser lors de la conversion d'objets. |
-| texte | const System::String\& | Valeur à convertir. |
+| context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) informations de contexte de conversion. |
+| culture | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | Culture à utiliser lors de la conversion des objets. |
+| text | const System::String\& | Valeur à convertir. |
 
 ### ReturnValue
 
@@ -49,8 +49,8 @@ System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::Convert
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) information de contexte de conversion. |
-| texte | const System::String\& | Valeur à convertir. |
+| context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) informations de contexte de conversion. |
+| text | const System::String\& | Valeur à convertir. |
 
 ### ReturnValue
 
@@ -77,7 +77,7 @@ System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::Convert
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| texte | const System::String\& | Valeur à convertir. |
+| text | const System::String\& | Valeur à convertir. |
 
 ### ReturnValue
 

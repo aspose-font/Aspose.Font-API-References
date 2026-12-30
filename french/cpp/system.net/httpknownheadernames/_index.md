@@ -1,16 +1,16 @@
 ---
-title: "System::Net::HttpKnownHeaderNames classe"
+title: "classe System::Net::HttpKnownHeaderNames"
 linktitle: "HttpKnownHeaderNames"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::HttpKnownHeaderNames classe. Contient les valeurs de chaîne des noms d'en-tête connus en C++."
+description: "classe System::Net::HttpKnownHeaderNames. Contient les valeurs de chaîne des noms d'en-tête connus en C++."
 type: docs
-weight: 1500
+weight: 1600
 url: /fr/cpp/system.net/httpknownheadernames/
 ---
 ## HttpKnownHeaderNames class
 
 
-Contient les valeurs de chaîne des noms d'en-tête connus.
+Contient les valeurs de chaîne des noms d’en-tête connus.
 
 ```cpp
 class HttpKnownHeaderNames
@@ -66,7 +66,7 @@ class HttpKnownHeaderNames
 | static [ProxyAuthenticate](./proxyauthenticate/) | Le nom d'en-tête 'Proxy-Authenticate'. |
 | static [ProxyAuthorization](./proxyauthorization/) | Le nom d'en-tête 'Proxy-Authorization'. |
 | static [ProxyConnection](./proxyconnection/) | Le nom d'en-tête 'Proxy-Connection'. |
-| static [Range](./range/) | Le nom d'en-tête 'Range'. |
+| static [Range](./range/) | Le nom d'en-tête '[Range](../../system/range/)' . |
 | static [Referer](./referer/) | Le nom d'en-tête 'Referer'. |
 | static [RetryAfter](./retryafter/) | Le nom d'en-tête 'Retry-After'. |
 | static [SecWebSocketAccept](./secwebsocketaccept/) | Le nom d'en-tête 'Sec-WebSocket-Accept'. |

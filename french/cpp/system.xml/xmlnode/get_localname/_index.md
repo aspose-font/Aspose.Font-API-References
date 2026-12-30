@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNode::get_LocalName méthode"
 linktitle: "get_LocalName"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNode::get_LocalName méthode. Retourne le nom local du nœud, lorsqu'il est remplacé dans une classe dérivée en C++."
+description: "System::Xml::XmlNode::get_LocalName méthode. Retourne le nom local du nœud, lorsqu'il est redéfini dans une classe dérivée en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.xml/xmlnode/get_localname/
@@ -27,21 +27,21 @@ Le nom du nœud sans le préfixe. Par exemple, **LocalName** est **book** pour l
 Le nom retourné dépend du [XmlNode::get_NodeType](../get_nodetype/) du nœud : |||
 |-|-|
 | Type | Nom |
-| Attribut | Le nom local de l'attribut. |
-| CDATA | #section-cdata |
-| Commentaire | #commentaire |
+| Attribute | Le nom local de l'attribut. |
+| CDATA | #cdata-section |
+| Comment | #comment |
 | Document | #document |
-| Fragment de document | #fragment-document |
-| Type de document | Le nom du type de document. |
-| Élément | Le nom local de l’élément. |
-| Entité | Le nom de l'entité. |
-| Référence d'entité | Le nom de l'entité référencée. |
+| DocumentFragment | #document-fragment |
+| DocumentType | Le nom du type de document. |
+| Element | Le nom local de l'élément. |
+| Entity | Le nom de l'entité. |
+| EntityReference | Le nom de l'entité référencée. |
 | Notation | Le nom de la notation. |
-| Instruction de traitement | La cible de l'instruction de traitement. |
-| Texte | #texte |
-| Espacement | #espace-blanc |
-| Espacement significatif | #espace-blanc-significatif |
-| XmlDeclaration | #déclaration-xml |
+| ProcessingInstruction | La cible de l'instruction de traitement. |
+| Text | #text |
+| Whitespace | #whitespace |
+| SignificantWhitespace | #significant-whitespace |
+| XmlDeclaration | #xml-declaration |
 
 ## Voir aussi
 

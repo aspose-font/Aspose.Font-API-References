@@ -1,8 +1,8 @@
 ---
-title: "System::Net::NetworkCredential::set_UserName метод"
+title: "Метод System::Net::NetworkCredential::set_UserName"
 linktitle: "set_UserName"
 second_title: "Aspose.Font для C++"
-description: "System::Net::NetworkCredential::set_UserName метод. Устанавливает имя пользователя в C++."
+description: "Метод System::Net::NetworkCredential::set_UserName. Устанавливает имя пользователя в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.net/networkcredential/set_username/
@@ -19,7 +19,7 @@ void System::Net::NetworkCredential::set_UserName(String value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Имя пользователя для установки. |
+| value | Строка | Имя пользователя, которое нужно установить. |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::FromOADate метод"
+title: "Метод System::DateTime::FromOADate"
 linktitle: "FromOADate"
 second_title: "Aspose.Font для C++"
-description: "System::DateTime::FromOADate метод. Возвращает экземпляр класса DateTime, представляющий дату и время, эквивалентные указанной дате OLE Automation, в C++."
+description: "Метод System::DateTime::FromOADate. Возвращает экземпляр класса DateTime, представляющий дату и время, эквивалентные указанной дате OLE Automation, в C++."
 type: docs
 weight: 6000
 url: /ru/cpp/system/datetime/fromoadate/
@@ -27,7 +27,6 @@ static DateTime System::DateTime::FromOADate(double date)
 
 ## См. также
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

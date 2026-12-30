@@ -10,7 +10,7 @@ url: /de/cpp/system.text/encoding/get_isreadonly/
 ## Encoding::get_IsReadOnly method
 
 
-Prüft, ob die Kodierung schreibgeschützt ist.
+Überprüft, ob die Codierung schreibgeschützt ist.
 
 ```cpp
 bool System::Text::Encoding::get_IsReadOnly()
@@ -19,7 +19,7 @@ bool System::Text::Encoding::get_IsReadOnly()
 
 ### ReturnValue
 
-Wahr, wenn die Codierung schreibgeschützt ist, andernfalls falsch.
+True, wenn die Codierung schreibgeschützt ist, false andernfalls.
 
 ## Siehe auch
 

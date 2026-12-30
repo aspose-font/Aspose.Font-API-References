@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapClientMessage::get_Url method"
+title: "System::Web::Services::Protocols::SoapClientMessage::get_Url طريقة"
 linktitle: "get_Url"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Protocols::SoapClientMessage::get_Url method. يعيد عنوان URL لخدمة الويب XML في C++."
+description: "System::Web::Services::Protocols::SoapClientMessage::get_Url طريقة. تُرجع عنوان URL لخدمة الويب XML في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.web.services.protocols/soapclientmessage/get_url/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services.protocols/soapclientmessage/get_url/
 ## SoapClientMessage::get_Url method
 
 
-تُعيد عنوان URL لخدمة [Web](../../../system.web/) XML.
+يعيد عنوان URL لخدمة XML [الويب](../../../system.web/).
 
 ```cpp
 String System::Web::Services::Protocols::SoapClientMessage::get_Url() override
@@ -19,7 +19,7 @@ String System::Web::Services::Protocols::SoapClientMessage::get_Url() override
 
 ### ReturnValue
 
-عنوان URL لخدمة [Web](../../../system.web/) XML.
+عنوان URL لخدمة XML [الويب](../../../system.web/).
 
 ## انظر أيضًا
 

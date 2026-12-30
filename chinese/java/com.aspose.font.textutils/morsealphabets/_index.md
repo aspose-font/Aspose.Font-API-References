@@ -1,7 +1,7 @@
 ---
 title: "MorseAlphabets"
-second_title: "Aspose.Font 适用于 Java API 参考"
-description: "表示支持莫尔斯电码的字母集合"
+second_title: "Aspose.Font for Java API 参考"
+description: "表示莫尔斯电码支持的字母集合"
 type: docs
 weight: 15
 url: /zh/java/com.aspose.font.textutils/morsealphabets/
@@ -12,19 +12,19 @@ java.lang.Object, java.lang.Enum
 public enum MorseAlphabets extends Enum<MorseAlphabets>
 ```
 
-表示支持莫尔斯电码的字母集合
+表示莫尔斯电码支持的字母集合
 ## 字段
 
 | 字段 | 描述 |
 | --- | --- |
-| [Arabic](#Arabic) | 阿拉伯代码字母表。 |
-| [Cyrillic](#Cyrillic) | 西里尔代码字母表。 |
+| [Arabic](#Arabic) | 阿拉伯语代码字母表。 |
+| [Cyrillic](#Cyrillic) | 西里尔语代码字母表。 |
 | [Greek](#Greek) | 希腊摩尔斯代码字母表。 |
-| [Hebrew](#Hebrew) | 希伯来代码字母表。 |
-| [Kurdish](#Kurdish) | 库尔德代码字母表。 |
+| [Hebrew](#Hebrew) | 希伯来语代码字母表。 |
+| [Kurdish](#Kurdish) | 库尔德语代码字母表。 |
 | [Latin](#Latin) | 拉丁摩尔斯代码字母表。 |
 | [Persian](#Persian) | 波斯（法尔西）代码字母表。 |
-| [Portuguese](#Portuguese) | 葡萄牙代码字母表。 |
+| [Portuguese](#Portuguese) | 葡萄牙语代码字母表。 |
 ## 方法
 
 | 方法 | 描述 |
@@ -52,7 +52,7 @@ public static final MorseAlphabets Arabic
 ```
 
 
-阿拉伯代码字母表。
+阿拉伯语代码字母表。
 
 ### Cyrillic {#Cyrillic}
 ```
@@ -60,7 +60,7 @@ public static final MorseAlphabets Cyrillic
 ```
 
 
-西里尔代码字母表。
+西里尔语代码字母表。
 
 ### Greek {#Greek}
 ```
@@ -76,7 +76,7 @@ public static final MorseAlphabets Hebrew
 ```
 
 
-希伯来代码字母表。
+希伯来语代码字母表。
 
 ### Kurdish {#Kurdish}
 ```
@@ -84,7 +84,7 @@ public static final MorseAlphabets Kurdish
 ```
 
 
-库尔德代码字母表。
+库尔德语代码字母表。
 
 ### Latin {#Latin}
 ```
@@ -108,7 +108,7 @@ public static final MorseAlphabets Portuguese
 ```
 
 
-葡萄牙代码字母表。
+葡萄牙语代码字母表。
 
 ### <T>valueOf(Class<T> arg0, String arg1) {#-T-valueOf-java.lang.Class-T--java.lang.String-}
 ```

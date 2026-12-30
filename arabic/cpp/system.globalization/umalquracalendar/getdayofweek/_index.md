@@ -23,7 +23,7 @@ DayOfWeek System::Globalization::UmAlQuraCalendar::GetDayOfWeek(DateTime time) c
 
 ### ReturnValue
 
-يوم الأسبوع في النقطة الزمنية الممررة.
+اليوم من الأسبوع في النقطة الزمنية الممررة.
 
 ## انظر أيضًا
 

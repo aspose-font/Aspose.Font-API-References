@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Xml::XmlDocumentFragment"
+title: "classe System::Xml::XmlDocumentFragment"
 linktitle: "XmlDocumentFragment"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Xml::XmlDocumentFragment. Rappresenta un oggetto leggero utile per operazioni di inserimento dell'albero in C++."
+description: "classe System::Xml::XmlDocumentFragment. Rappresenta un oggetto leggero utile per operazioni di inserimento ad albero in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.xml/xmldocumentfragment/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmldocumentfragment/
 ## XmlDocumentFragment class
 
 
-Rappresenta un oggetto leggero utile per le operazioni di inserimento nell'albero.
+Rappresenta un oggetto leggero utile per le operazioni di inserimento ad albero.
 
 ```cpp
 class XmlDocumentFragment : public System::Xml::XmlNode
@@ -31,14 +31,14 @@ class XmlDocumentFragment : public System::Xml::XmlNode
 | [WriteTo](./writeto/)(const SharedPtr\<XmlWriter\>\&) override | Salva il nodo nello [XmlWriter](../xmlwriter/) specificato. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Ptr](./ptr/) | Un alias per un puntatore condiviso a un'istanza di questa classe. |
 ## Osservazioni
 
 
 
-Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ## Vedi anche
 

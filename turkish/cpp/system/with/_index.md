@@ -1,16 +1,16 @@
 ---
 title: "System::With yöntemi"
 linktitle: "With"
-second_title: "Aspose.Font için C++"
-description: "System::With yöntemi. C++'ta referans kaydını kopyalar ve başlatıcı fonktörü ona uygular."
+second_title: "Aspose.Font C++ için"
+description: "System::With yöntemi. C++'de referans kaydını kopyalar ve ona başlatıcı fonktör uygular."
 type: docs
-weight: 40200
+weight: 42200
 url: /tr/cpp/system/with/
 ---
 ## System::With(const SharedPtr\<T\>\&, const A\&) method
 
 
-Referans kaydını kopyalar ve başlatıcı fonktörü ona uygular.
+Referans kaydını kopyalar ve ona başlatıcı fonktör uygular.
 
 ```cpp
 template<typename T,typename A> SharedPtr<T> System::With(const SharedPtr<T> &record, const A &initializer)
@@ -20,16 +20,16 @@ template<typename T,typename A> SharedPtr<T> System::With(const SharedPtr<T> &re
 | Parametre | Açıklama |
 | --- | --- |
 | T | Kopyalanacak kayıt tipi. |
-| A | Başlatıcı fonktör tipi. |
+| A | Başlatma fonktör tipi. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| kayıt | const SharedPtr\<T\>\& | Klonlanacak ve başlatılacak nesneye ait paylaşımlı gösterici. |
-| başlatıcı | const A\\& | Kayıt klonuna uygulanan başlatma fonktörü. |
+| kayıt | const SharedPtr\<T\>\& | Kopyalanıp başlatılacak nesneye paylaşımlı gösterici. |
+| başlatıcı | const A\\& | Kayıt kopyasına uygulanan başlatma fonktörü. |
 
 ### ReturnValue
 
-Klonlanmış kayda ait paylaşımlı gösterici.
+Kopyalanmış kayda paylaşımlı gösterici.
 
 ## Ayrıca Bakınız
 
@@ -39,7 +39,7 @@ Klonlanmış kayda ait paylaşımlı gösterici.
 ## System::With(const T\&, const A\&) method
 
 
-Yapı kaydını kopyalar ve ona başlatıcı fonktörü uygular.
+Yapı kaydını kopyalar ve ona başlatıcı fonktörünü uygular.
 
 ```cpp
 template<typename T,typename A> T System::With(const T &record, const A &initializer)
@@ -48,12 +48,12 @@ template<typename T,typename A> T System::With(const T &record, const A &initial
 
 | Parametre | Açıklama |
 | --- | --- |
-| T | Kopyalanacak kayıt türü. |
-| A | Başlatıcı fonktör tipi. |
+| T | Kopyalanacak kayıt tipi. |
+| A | Başlatma fonktör tipi. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| kayıt | const T\& | Kopyalanacak ve başlatılacak kayıt. |
+| kayıt | const T\& | Kopyalanıp başlatılacak kayıt. |
 | başlatıcı | const A\\& | Kayıt kopyasına uygulanan başlatma fonktörü. |
 
 ### ReturnValue

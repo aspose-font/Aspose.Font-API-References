@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::Xml::DataObject::set_Id méthode"
-linktitle: "définir_Id"
+linktitle: "set_Id"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode set_Id de la classe System::Security::Cryptography::Xml::DataObject en C++."
 type: docs

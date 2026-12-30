@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::Http::Headers::HttpHeaderValueCollection::Remove"
-linktitle: "Удалить"
+title: "System::Net::Http::Headers::HttpHeaderValueCollection::Remove метод"
+linktitle: "Remove"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Http::Headers::HttpHeaderValueCollection::Remove. Удаляет элемент из коллекции в C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection::Remove метод. Удаляет элемент из коллекции в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.net.http.headers/httpheadervaluecollection/remove/
@@ -19,7 +19,7 @@ bool System::Net::Http::Headers::HttpHeaderValueCollection<T>::Remove(const T &i
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const T\& | Элемент для удаления. |
+| item | const T\& | Элемент для удаления. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::IList::idx_get"
+title: "System::Collections::IList::idx_get метод"
 linktitle: "idx_get"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::IList::idx_get. Информация RTTI в C++."
+description: "System::Collections::IList::idx_get метод. Информация RTTI в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.collections/ilist/idx_get/
@@ -20,7 +20,7 @@ virtual SharedPtr<System::Object> System::Collections::IList::idx_get(int index,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | индекс | int | Индекс элемента. |
-| заглушка | int | Фиктивный параметр, используемый для разъяснения. |
+| заглушка | int | Фиктивный параметр, используемый для устранения неоднозначности. |
 
 ### ReturnValue
 

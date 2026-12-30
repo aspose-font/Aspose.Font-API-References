@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::MoveToId Methode"
+title: "System::Xml::XPath::XPathNavigator::MoveToId-Methode"
 linktitle: "MoveToId"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::MoveToId Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, bewegt sie zu dem Knoten, der ein Attribut vom Typ ID hat, dessen Wert mit der angegebenen String übereinstimmt, in C++."
+description: "System::Xml::XPath::XPathNavigator::MoveToId-Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, bewegt sie zu dem Knoten, der ein Attribut vom Typ **ID** besitzt, dessen Wert mit dem angegebenen String in C++ übereinstimmt."
 type: docs
 weight: 5800
 url: /de/cpp/system.xml.xpath/xpathnavigator/movetoid/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathnavigator/movetoid/
 ## XPathNavigator::MoveToId method
 
 
-Wenn sie in einer abgeleiteten Klasse überschrieben wird, bewegt sie zu dem Knoten, der ein Attribut vom Typ **ID** hat, dessen Wert mit der angegebenen [String](../../../system/string/) übereinstimmt.
+Wenn sie in einer abgeleiteten Klasse überschrieben wird, bewegt sie zu dem Knoten, der ein Attribut vom Typ **ID** besitzt, dessen Wert mit dem angegebenen [String](../../../system/string/) übereinstimmt.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToId(String id)=0
@@ -19,7 +19,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToId(String id)=0
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| id | String | Ein [String](../../../system/string/) der den **ID**‑Wert des Knotens darstellt, zu dem Sie sich bewegen möchten. |
+| id | String | Ein [String](../../../system/string/), der den **ID**‑Wert des Knotens darstellt, zu dem Sie springen möchten. |
 
 ### ReturnValue
 

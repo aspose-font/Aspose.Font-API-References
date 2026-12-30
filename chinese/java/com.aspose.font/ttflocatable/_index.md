@@ -1,9 +1,9 @@
 ---
 title: "TtfLocaTable"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 TTF 字体文件的 loca 表。"
 type: docs
-weight: 102
+weight: 111
 url: /zh/java/com.aspose.font/ttflocatable/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfLocaTable extends TtfTableBase
 ```
 
-表示 "loca" 表的 TTF 字体文件。
+表示 TTF 字体文件的 "loca" 表。
 ## 方法
 
 | 方法 | 描述 |

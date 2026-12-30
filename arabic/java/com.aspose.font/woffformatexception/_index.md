@@ -1,9 +1,9 @@
 ---
 title: "WoffFormatException"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل استثناء متعلق بمعالجة خط WOFF."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل استثناء متعلق بمعالجة خطوط WOFF."
 type: docs
-weight: 119
+weight: 130
 url: /ar/java/com.aspose.font/woffformatexception/
 ---
 **Inheritance:**
@@ -12,14 +12,14 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class WoffFormatException extends IllegalStateException
 ```
 
-يمثل استثناء متعلق بمعالجة خط WOFF.
-## المنشئات
+يمثل استثناء متعلق بمعالجة خطوط WOFF.
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
-| [WoffFormatException()](#WoffFormatException--) | يقوم بتهيئة كائن  WoffFormatException  جديد. |
-| [WoffFormatException(String message)](#WoffFormatException-java.lang.String-) | يقوم بتهيئة كائن  WoffFormatException  جديد. |
-| [WoffFormatException(String message, RuntimeException innerException)](#WoffFormatException-java.lang.String-java.lang.RuntimeException-) | يقوم بتهيئة كائن  WoffFormatException  جديد. |
+| [WoffFormatException()](#WoffFormatException--) | ينشئ كائن WoffFormatException جديد. |
+| [WoffFormatException(String message)](#WoffFormatException-java.lang.String-) | ينشئ كائن WoffFormatException جديد. |
+| [WoffFormatException(String message, RuntimeException innerException)](#WoffFormatException-java.lang.String-java.lang.RuntimeException-) | ينشئ كائن WoffFormatException جديد. |
 ## الطرق
 
 | طريقة | الوصف |
@@ -51,7 +51,7 @@ public WoffFormatException()
 ```
 
 
-يقوم بتهيئة كائن  WoffFormatException  جديد.
+ينشئ كائن WoffFormatException جديد.
 
 ### WoffFormatException(String message) {#WoffFormatException-java.lang.String-}
 ```
@@ -59,12 +59,12 @@ public WoffFormatException(String message)
 ```
 
 
-يقوم بتهيئة كائن  WoffFormatException  جديد.
+ينشئ كائن WoffFormatException جديد.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رسالة | java.lang.String | رسالة تصف الخطأ. |
+| الرسالة | java.lang.String | رسالة تصف الخطأ. |
 
 ### WoffFormatException(String message, RuntimeException innerException) {#WoffFormatException-java.lang.String-java.lang.RuntimeException-}
 ```
@@ -72,13 +72,13 @@ public WoffFormatException(String message, RuntimeException innerException)
 ```
 
 
-يقوم بتهيئة كائن  WoffFormatException  جديد.
+ينشئ كائن WoffFormatException جديد.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رسالة | java.lang.String | رسالة تصف الخطأ. |
-| innerException | java.lang.RuntimeException | الاستثناء الذي هو سبب الاستثناء الحالي. |
+| الرسالة | java.lang.String | رسالة تصف الخطأ. |
+| الاستثناء الداخلي | java.lang.RuntimeException | الاستثناء الذي هو سبب الاستثناء الحالي. |
 
 ### addSuppressed(Throwable arg0) {#addSuppressed-java.lang.Throwable-}
 ```

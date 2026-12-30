@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/httprequestheaders/set_range/
 ## HttpRequestHeaders::set_Range method
 
 
-Setzt einen Wert des 'Range'-Headers.
+Setzt einen Wert des '[Range](../../../system/range/)'-Headers.
 
 ```cpp
 void System::Net::Http::Headers::HttpRequestHeaders::set_Range(System::SharedPtr<RangeHeaderValue> value)

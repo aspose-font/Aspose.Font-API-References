@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHeader::get_Role méthode"
 linktitle: "get_Role"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Protocols::SoapHeader::get_Role méthode. Obtient l'URI du destinataire de l'en-tête SOAP lorsque la version SOAP 1.2 est utilisée en C++."
+description: "System::Web::Services::Protocols::SoapHeader::get_Role method. Obtient l'URI du destinataire de l'en-tête SOAP lorsque la version 1.2 de SOAP est utilisée en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.web.services.protocols/soapheader/get_role/
@@ -19,7 +19,7 @@ String System::Web::Services::Protocols::SoapHeader::get_Role()
 
 ### ReturnValue
 
-L'URI du destinataire de l'en-tête SOAP lorsque la version SOAP 1.2 est utilisée.
+L'URI du destinataire de l'en-tête SOAP lorsque la version 1.2 de SOAP est utilisée.
 
 ## Voir aussi
 

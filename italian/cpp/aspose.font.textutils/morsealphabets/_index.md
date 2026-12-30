@@ -2,7 +2,7 @@
 title: "Aspose::Font::TextUtils::MorseAlphabets enum"
 linktitle: "MorseAlphabets"
 second_title: "Aspose.Font per C++"
-description: "Enumerazione Aspose::Font::TextUtils::MorseAlphabets. Rappresenta l'insieme di alfabeti supportati per il codice Morse in C++."
+description: "Aspose::Font::TextUtils::MorseAlphabets enum. Rappresenta l'insieme di alfabeti supportati per il codice Morse in C++."
 type: docs
 weight: 700
 url: /it/cpp/aspose.font.textutils/morsealphabets/
@@ -20,14 +20,14 @@ enum class MorseAlphabets : uint8_t
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| Latino | 0 | L'alfabeto Morse latino. |
+| Latin | 0 | L'alfabeto Morse latino. |
 | Greek | 1 | L'alfabeto Morse greco. |
-| Cirillico | 2 | L'alfabeto codificato cirillico. |
-| Ebraico | 3 | L'alfabeto codificato ebraico. |
-| Arabic | 4 | L'alfabeto codificato arabo. |
-| Portoghese | 5 | L'alfabeto codificato portoghese. |
-| Curdo | 6 | L'alfabeto codificato curdo. |
-| Persiano | 7 | L'alfabeto codificato persiano (Farsi). |
+| Cyrillic | 2 | L'alfabeto cirillico. |
+| Hebrew | 3 | L'alfabeto ebraico. |
+| Arabic | 4 | L'alfabeto arabo. |
+| Portuguese | 5 | L'alfabeto portoghese. |
+| Kurdish | 6 | L'alfabeto curdo. |
+| Persiano | 7 | L'alfabeto di codice persiano (Farsi). |
 
 ## Vedi anche
 

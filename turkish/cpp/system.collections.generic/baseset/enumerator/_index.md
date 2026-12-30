@@ -1,10 +1,10 @@
 ---
 title: "System::Collections::Generic::BaseSet::Enumerator class"
-linktitle: "İteratör"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::BaseSet::Enumerator class. Enumerator sınıfı. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tipin örneğini asla yığıt üzerinde veya operator new kullanarak oluşturmayın, çünkü bu çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'de fonksiyonlara argüman olarak geçmek için kullanın."
+linktitle: "Enumerator"
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::BaseSet::Enumerator class. Enumerator sınıfı. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tipin örneği yığına (stack) veya new operatörüyle asla oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'de fonksiyonlara argüman olarak geçirin."
 type: docs
-weight: 2800
+weight: 2900
 url: /tr/cpp/system.collections.generic/baseset/enumerator/
 ---
 ## Enumerator class

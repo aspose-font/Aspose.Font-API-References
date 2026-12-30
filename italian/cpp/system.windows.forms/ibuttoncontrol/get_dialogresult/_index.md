@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Windows::Forms::IButtonControl::get_DialogResult"
+title: "System::Windows::Forms::IButtonControl::get_DialogResult metodo"
 linktitle: "get_DialogResult"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Windows::Forms::IButtonControl::get_DialogResult. Informazioni RTTI in C++."
+description: "System::Windows::Forms::IButtonControl::get_DialogResult metodo. Informazioni RTTI in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.windows.forms/ibuttoncontrol/get_dialogresult/

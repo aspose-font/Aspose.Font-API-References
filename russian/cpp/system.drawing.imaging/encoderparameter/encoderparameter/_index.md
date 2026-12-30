@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::EncoderParameter::EncoderParameter конструктор"
+title: "Конструктор System::Drawing::Imaging::EncoderParameter::EncoderParameter"
 linktitle: "EncoderParameter"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::EncoderParameter::EncoderParameter конструктор. Создаёт новый экземпляр класса EncoderParameter в C++."
+description: "Конструктор System::Drawing::Imaging::EncoderParameter::EncoderParameter. Создаёт новый экземпляр класса EncoderParameter в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.drawing.imaging/encoderparameter/encoderparameter/
@@ -33,8 +33,8 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| encoder | const SharedPtr\<Encoder\>\& | Указывает категорию параметра |
-| значение | const ArrayPtr\<int16_t\>\& | Массив 16‑битных целочисленных значений, представляемых создаваемым объектом |
+| кодировщик | const SharedPtr\<Encoder\>\& | Указывает категорию параметра |
+| value | const ArrayPtr\<int16_t\>\& | Массив 16‑битных целочисленных значений, представляемых создаваемым объектом |
 
 ## См. также
 
@@ -56,7 +56,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| encoder | const SharedPtr\<Encoder\>\& | Указывает категорию параметра |
+| кодировщик | const SharedPtr\<Encoder\>\& | Указывает категорию параметра |
 | числитель | const ArrayPtr\<int32_t\>\& | Массив числителей дробей, представляемых создаваемым объектом |
 | знаменатель | const ArrayPtr\<int32_t\>\& | Массив знаменателей дробей, представляемых создаваемым объектом |
 
@@ -80,9 +80,9 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| encoder | const SharedPtr\<Encoder\>\& | Указывает категорию параметра |
+| кодировщик | const SharedPtr\<Encoder\>\& | Указывает категорию параметра |
 | числитель1 | const ArrayPtr\<int32_t\>\& | Массив, содержащий числители наименьших дробей каждого диапазона |
-| числитель2 | const ArrayPtr\<int32_t\>\& | Массив, содержащий числители fractions fractions каждого диапазона |
+| числитель2 | const ArrayPtr\<int32_t\>\& | Массив, содержащий числители дробей каждого диапазона |
 | denominator1 | const ArrayPtr\<int32_t\>\& | Массив, содержащий знаменатели наименьших дробей каждого диапазона |
 | denominator2 | const ArrayPtr\<int32_t\>\& | Массив, содержащий знаменатели наибольших дробей каждого диапазона |
 
@@ -106,7 +106,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| encoder | const SharedPtr\<Encoder\>\& | Указывает категорию параметра |
+| кодировщик | const SharedPtr\<Encoder\>\& | Указывает категорию параметра |
 | rangebegin | const ArrayPtr\<int64_t\>\& | Массив, содержащий наименьшие значения каждого диапазона |
 | rangeend | const ArrayPtr\<int64_t\>\& | Массив, содержащий наибольшие значения каждого диапазона |
 
@@ -130,8 +130,8 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| encoder | const SharedPtr\<Encoder\>\& | Указывает категорию параметра |
-| значение | const ArrayPtr\<int64_t\>\& | Массив 64‑битных целочисленных значений, представляющих объект, который создаётся |
+| кодировщик | const SharedPtr\<Encoder\>\& | Указывает категорию параметра |
+| value | const ArrayPtr\<int64_t\>\& | Массив 64‑битных целочисленных значений, представляемых создаваемым объектом |
 
 ## См. также
 
@@ -153,8 +153,8 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| encoder | const SharedPtr\<Encoder\>\& | Указывает категорию параметра |
-| значение | const ArrayPtr\<uint8_t\>\& | Массив беззнаковых 8‑битных целочисленных значений, представляющих объект, который создаётся |
+| кодировщик | const SharedPtr\<Encoder\>\& | Указывает категорию параметра |
+| value | const ArrayPtr\<uint8_t\>\& | Массив беззнаковых 8‑битных целочисленных значений, представляемых создаваемым объектом |
 | undefined | bool | Истина, если значения в массиве **value** следует рассматривать как имеющие неопределённый тип, иначе — ложь |
 
 ## См. также
@@ -177,8 +177,8 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| encoder | const SharedPtr\<Encoder\>\& | Указывает категорию параметра |
-| значение | const String\& | Строка, представляющая объект, который создаётся |
+| кодировщик | const SharedPtr\<Encoder\>\& | Указывает категорию параметра |
+| value | const String\& | Строка, представляющаяся создаваемым объектом |
 
 ## См. также
 
@@ -200,10 +200,10 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| encoder | const SharedPtr\<Encoder\>\& | Указывает категорию параметра |
+| кодировщик | const SharedPtr\<Encoder\>\& | Указывает категорию параметра |
 | numberValues | int | Указывает количество значений |
 | тип | EncoderParameterValueType | Указывает тип значений |
-| значение | void * | Указатель на буфер, из которого считывать значения |
+| value | void * | Указатель на буфер, из которого считывать значения |
 
 ## См. также
 
@@ -225,8 +225,8 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| encoder | const SharedPtr\<Encoder\>\& | Указывает категорию параметра |
-| значение | int16_t | 16‑битное целочисленное значение, представляющее объект, который создаётся |
+| кодировщик | const SharedPtr\<Encoder\>\& | Указывает категорию параметра |
+| value | int16_t | 16‑битное целочисленное значение, представляющееся создаваемым объектом |
 
 ## См. также
 
@@ -247,9 +247,9 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| encoder | const SharedPtr\<Encoder\>\& | Указывает категорию параметра |
-| числитель | int32_t | Числитель дроби, представляющий объект, который создаётся |
-| знаменатель | int32_t | Знаменатель дроби, представляющий объект, который создаётся |
+| кодировщик | const SharedPtr\<Encoder\>\& | Указывает категорию параметра |
+| числитель | int32_t | Числитель дроби, представляющийся создаваемым объектом |
+| знаменатель | int32_t | Знаменатель дроби, представляющийся создаваемым объектом |
 
 ## См. также
 
@@ -261,7 +261,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 ## EncoderParameter::EncoderParameter(const SharedPtr\<Encoder\>\&, int32_t, int32_t, int32_t, int32_t) constructor
 
 
-Создает новый экземпляр класса [EncoderParameter](../), представляющий диапазон дробей.
+Создаёт новый экземпляр класса [EncoderParameter](../), представляющий диапазон дробей.
 
 ```cpp
 System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Encoder> &encoder, int32_t numerator1, int32_t demoninator1, int32_t numerator2, int32_t demoninator2)
@@ -270,7 +270,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| encoder | const SharedPtr\<Encoder\>\& | Указывает категорию параметра |
+| кодировщик | const SharedPtr\<Encoder\>\& | Указывает категорию параметра |
 | числитель1 | int32_t | Числитель наименьшей дроби в диапазоне |
 | числитель2 | int32_t | Числитель наибольшей дроби в диапазоне |
 | demoninator1 | int32_t | Знаменатель наименьшей дроби в диапазоне |
@@ -295,8 +295,8 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| encoder | const SharedPtr\<Encoder\>\& | Указывает категорию параметра |
-| значение | int32_t | 32-битное целочисленное значение, представляемое создаваемым объектом |
+| кодировщик | const SharedPtr\<Encoder\>\& | Указывает категорию параметра |
+| value | int32_t | 32‑битное целое значение, которое будет представлять создаваемый объект |
 
 ## См. также
 
@@ -308,7 +308,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 ## EncoderParameter::EncoderParameter(const SharedPtr\<Encoder\>\&, int64_t, int64_t) constructor
 
 
-Создает новый экземпляр класса [EncoderParameter](../), представляющий диапазон целочисленных значений.
+Создаёт новый экземпляр класса [EncoderParameter](../), представляющего диапазон целочисленных значений.
 
 ```cpp
 System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Encoder> &encoder, int64_t rangebegin, int64_t rangeend)
@@ -317,7 +317,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| encoder | const SharedPtr\<Encoder\>\& | Указывает категорию параметра |
+| кодировщик | const SharedPtr\<Encoder\>\& | Указывает категорию параметра |
 | rangebegin | int64_t | Наименьшее значение в диапазоне |
 | rangeend | int64_t | Наибольшее значение в диапазоне |
 
@@ -340,8 +340,8 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| encoder | const SharedPtr\<Encoder\>\& | Указывает категорию параметра |
-| значение | int64_t | 64-битное целочисленное значение, представляемое создаваемым объектом |
+| кодировщик | const SharedPtr\<Encoder\>\& | Указывает категорию параметра |
+| value | int64_t | 64‑битное целое значение, которое будет представлять создаваемый объект |
 
 ## См. также
 
@@ -362,9 +362,9 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| encoder | const SharedPtr\<Encoder\>\& | Указывает категорию параметра |
-| значение | uint8_t | Беззнаковое 8-битное целочисленное значение, представляемое создаваемым объектом |
-| undefined | bool | True, если **value** следует рассматривать как имеющий неопределенный тип, иначе — false |
+| кодировщик | const SharedPtr\<Encoder\>\& | Указывает категорию параметра |
+| value | uint8_t | 8‑битное беззнаковое целое значение, которое будет представлять создаваемый объект |
+| undefined | bool | True если **value** следует рассматривать как имеющий неопределённый тип, иначе — false |
 
 ## См. также
 

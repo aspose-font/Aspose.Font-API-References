@@ -1,5 +1,5 @@
 ---
-title: "пространство имён Aspose::Font::CffDataProviders"
+title: "Пространство имён Aspose::Font::CffDataProviders"
 linktitle: "Aspose::Font::CffDataProviders"
 second_title: "Aspose.Font для C++"
 description: "Как использовать пространство имён Aspose::Font::CffDataProviders в C++."
@@ -26,5 +26,5 @@ url: /ru/cpp/aspose.font.cffdataproviders/
 
 | Перечисление | Описание |
 | --- | --- |
-| [CffIndexProviderType](./cffindexprovidertype/) | Указывает структуры INDEX, поддерживаемые семейством интерфейсов поставщика индекса. |
-| [CffUpdateStringIndexStrategy](./cffupdatestringindexstrategy/) | Указывает, как добавлять строки в хранилище CFF String INDEX. Когда мы пытаемся добавить какую-то строку в CFF String INDEX, может возникнуть ситуация, когда эта строка уже присутствует в String INDEX. Используя параметр [SearchForDuplicates](./cffupdatestringindexstrategy/), мы можем принудительно выполнить поиск по String INDEX, чтобы определить, присутствует ли эта строка уже или нет. Этот подход экономит место в структуре String INDEX, но требует больше времени для добавления строки. |
+| [CffIndexProviderType](./cffindexprovidertype/) | Указывает структуры INDEX, поддерживаемые семейством интерфейсов поставщика индексов. |
+| [CffUpdateStringIndexStrategy](./cffupdatestringindexstrategy/) | Указывает, как добавлять строки в хранилище CFF String INDEX. При попытке добавить строку в CFF String INDEX может возникнуть ситуация, когда эта строка уже присутствует в String INDEX. Используя параметр [SearchForDuplicates](../) можно принудительно выполнить поиск по String INDEX, чтобы определить, присутствует ли строка уже. Такой подход экономит место в структуре String INDEX, но требует больше времени для добавления строки. |

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::IConvertible::ToSByte"
+title: "System::IConvertible::ToSByte metodo"
 linktitle: "ToSByte"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::IConvertible::ToSByte. Converte il valore di questa istanza in un intero con segno a 8 bit equivalente utilizzando le informazioni di formattazione specifiche della cultura specificata in C++."
+description: "System::IConvertible::ToSByte metodo. Converte il valore di questa istanza in un intero con segno a 8 bit equivalente utilizzando le informazioni di formattazione specifiche per la cultura specificate in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system/iconvertible/tosbyte/
@@ -10,7 +10,7 @@ url: /it/cpp/system/iconvertible/tosbyte/
 ## IConvertible::ToSByte method
 
 
-Converte il valore di questa istanza in un intero con segno a 8 bit equivalente usando le informazioni di formattazione specifiche della cultura specificata.
+Converte il valore di questa istanza in un intero con segno a 8 bit equivalente utilizzando le informazioni di formattazione specifiche della cultura specificata.
 
 ```cpp
 virtual int8_t System::IConvertible::ToSByte(System::SharedPtr<System::IFormatProvider> provider)=0
@@ -19,7 +19,7 @@ virtual int8_t System::IConvertible::ToSByte(System::SharedPtr<System::IFormatPr
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| provider | System::SharedPtr\<System::IFormatProvider\> | Una implementazione dell'interfaccia [System::IFormatProvider](../../iformatprovider/) che fornisce informazioni di formattazione specifiche della cultura. |
+| provider | System::SharedPtr\<System::IFormatProvider\> | Un'implementazione dell'interfaccia [System::IFormatProvider](../../iformatprovider/) che fornisce informazioni di formattazione specifiche della cultura. |
 
 ### ReturnValue
 

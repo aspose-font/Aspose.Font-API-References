@@ -2,7 +2,7 @@
 title: "Метод System::Drawing::Drawing2D::LinearGradientBrush::TranslateTransform"
 linktitle: "TranslateTransform"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Drawing2D::LinearGradientBrush::TranslateTransform. Перемещает матрицу преобразования текущего объекта в C++."
+description: "Метод System::Drawing::Drawing2D::LinearGradientBrush::TranslateTransform. Смещает матрицу преобразования текущего объекта в C++."
 type: docs
 weight: 2200
 url: /ru/cpp/system.drawing.drawing2d/lineargradientbrush/translatetransform/
@@ -19,9 +19,9 @@ void System::Drawing::Drawing2D::LinearGradientBrush::TranslateTransform(float d
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| dx | float | Значение X, на которое происходит трансляция матрицы |
-| dy | float | Значение Y, на которое происходит трансляция матрицы |
-| order | Drawing2D::MatrixOrder | Указывает порядок операции |
+| dx | float | Значение X, на которое матрица переводится |
+| dy | float | Значение Y, на которое матрица переводится |
+| порядок | Drawing2D::MatrixOrder | Указывает порядок операции |
 
 ## См. также
 

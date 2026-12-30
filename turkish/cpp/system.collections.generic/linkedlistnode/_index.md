@@ -1,16 +1,16 @@
 ---
-title: "System::Collections::Generic::LinkedListNode class"
+title: "System::Collections::Generic::LinkedListNode sınıfı"
 linktitle: "LinkedListNode"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::LinkedListNode sınıfı. Bağlı listenin düğümü. Bağlı listede sarılmış std::list yineleyicisi üzerine bir sarmalayıcı uygular. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak tahsis edilmelidir. Bu türün bir örneğini yığına (stack) ya da operator new ile oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirmek için kullanın."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::LinkedListNode sınıfı. Bağlı listenin düğümü. Bağlı listede sarılmış std::list yineleyicisi üzerine bir sarmalayıcı uygular. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tipin bir örneğini yığına (stack) veya new operatörüyle oluşturmaktan kaçının, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'ta işlevlere argüman olarak geçirin."
 type: docs
-weight: 3200
+weight: 3600
 url: /tr/cpp/system.collections.generic/linkedlistnode/
 ---
 ## LinkedListNode class
 
 
-Bağlı listenin düğümü. Bağlı listede sarılmış std::list yineleyicisi üzerine bir sarmalayıcı uygular. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) işlevi kullanılarak tahsis edilmelidir. Bu türün bir örneğini yığına (stack) ya da operator new ile oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../../system/smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirmek için kullanın.
+Bağlı listenin düğümü. Bağlı listede sarılmış std::list yineleyicisi üzerine bir sarmalayıcı uygular. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tipin bir örneğini yığına (stack) veya new operatörüyle oluşturmaktan kaçının, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../../system/smartptr/) işaretçisine sarın ve bu işaretçiyi işlevlere argüman olarak geçirin.
 
 ```cpp
 template<typename T>class LinkedListNode : public System::Object
@@ -19,7 +19,7 @@ template<typename T>class LinkedListNode : public System::Object
 
 | Parametre | Açıklama |
 | --- | --- |
-| T | Depolanan değer türü. |
+| T | Depolanan değer tipi. |
 ## Yöntemler
 
 | Yöntem | Açıklama |

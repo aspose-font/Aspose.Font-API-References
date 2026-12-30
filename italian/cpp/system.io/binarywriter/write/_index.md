@@ -1,6 +1,6 @@
 ---
 title: "System::IO::BinaryWriter::Write metodo"
-linktitle: "Write"
+linktitle: "Scrivi"
 second_title: "Aspose.Font per C++"
 description: "System::IO::BinaryWriter::Write metodo. Scrive un singolo byte con valore 0 se il valore è ''true'' e 1 se il valore è ''false'' nel flusso di output in C++."
 type: docs
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/binarywriter/write/
 ## BinaryWriter::Write(bool) method
 
 
-Scrive un byte singolo con valore 0 se **value** è 'true' e 1 se **value** è 'false' nello stream di output.
+Scrive un singolo byte con valore 0 se **value** è 'true' e 1 se **value** è 'false' nello stream di output.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(bool value)
@@ -29,7 +29,7 @@ virtual void System::IO::BinaryWriter::Write(bool value)
 ## BinaryWriter::Write(char16_t) method
 
 
-Scrive il valore del carattere a larghezza 16 bit specificato nello stream di output.
+Scrive il valore del carattere a 16 bit specificato nello stream di output.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(char16_t value)
@@ -58,7 +58,7 @@ virtual void System::IO::BinaryWriter::Write(const ArrayPtr<char_t> &buffer, int
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | buffer | const ArrayPtr\<char_t\>\& | L'array contenente i caratteri da scrivere |
-| indice | int | Un indice basato su zero dell'elemento in **buffer** al quale inizia il sottointervallo da scrivere |
+| indice | int | Un indice basato su 0 dell'elemento in **buffer** al quale inizia il sottointervallo da scrivere |
 | count | int | Il numero di caratteri nel sottointervallo da scrivere; -1 specifica che il sottointervallo termina dove termina l'array **buffer** |
 
 ## Vedi anche
@@ -80,7 +80,7 @@ virtual void System::IO::BinaryWriter::Write(const ArrayPtr<uint8_t> &buffer, in
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | buffer | const ArrayPtr\<uint8_t\>\& | L'array contenente i byte da scrivere |
-| indice | int | Un indice basato su zero dell'elemento in **buffer** al quale inizia il sottointervallo da scrivere |
+| indice | int | Un indice basato su 0 dell'elemento in **buffer** al quale inizia il sottointervallo da scrivere |
 | count | int | Il numero di elementi nella sottointervallo da scrivere; -1 specifica che la sottointervallo termina dove termina l'array **buffer** |
 
 ## Vedi anche
@@ -92,7 +92,7 @@ virtual void System::IO::BinaryWriter::Write(const ArrayPtr<uint8_t> &buffer, in
 ## BinaryWriter::Write(const char_t *) method
 
 
-Scrive una stringa con prefisso di lunghezza nella codifica corrente nello stream di output.
+Scrive una stringa con prefisso di lunghezza nella codifica corrente sullo stream di output.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(const char_t *value)
@@ -101,7 +101,7 @@ virtual void System::IO::BinaryWriter::Write(const char_t *value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const char_t * | La c-string da scrivere |
+| valore | const char_t * | La c-stringa da scrivere |
 
 ## Vedi anche
 
@@ -131,7 +131,7 @@ virtual void System::IO::BinaryWriter::Write(const Decimal &value)
 ## BinaryWriter::Write(const String\&) method
 
 
-Scrive una stringa con prefisso di lunghezza nella codifica corrente nello stream di output.
+Scrive una stringa con prefisso di lunghezza nella codifica corrente sullo stream di output.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(const String &value)
@@ -140,7 +140,7 @@ virtual void System::IO::BinaryWriter::Write(const String &value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | La stringa da scrivere |
+| valore | const String\\& | La stringa da scrivere |
 
 ## Vedi anche
 
@@ -151,7 +151,7 @@ virtual void System::IO::BinaryWriter::Write(const String &value)
 ## BinaryWriter::Write(double) method
 
 
-Scrive il valore in virgola mobile a doppia precisione specificato nello stream di output.
+Scrive il valore a virgola mobile a doppia precisione specificato nello stream di output.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(double value)
@@ -170,7 +170,7 @@ virtual void System::IO::BinaryWriter::Write(double value)
 ## BinaryWriter::Write(float) method
 
 
-Scrive il valore in virgola mobile a precisione singola specificato nello stream di output.
+Scrive il valore a virgola mobile a precisione singola specificato nello stream di output.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(float value)
@@ -237,6 +237,25 @@ virtual void System::IO::BinaryWriter::Write(int64_t value)
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | valore | int64_t | Il valore da scrivere |
+
+## Vedi anche
+
+* Class [BinaryWriter](../)
+* Namespace [System::IO](../../)
+* Library [Aspose.Font for C++](../../../)
+## BinaryWriter::Write(int8_t) method
+
+
+Scrive il valore intero con segno a 8 bit specificato nello stream di output.
+
+```cpp
+virtual void System::IO::BinaryWriter::Write(int8_t value)
+```
+
+
+| Parametro | Tipo | Descrizione |
+| --- | --- | --- |
+| valore | int8_t | Il valore da scrivere |
 
 ## Vedi anche
 

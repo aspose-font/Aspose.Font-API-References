@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Diagnostics::Stopwatch::Start"
-linktitle: "ابدأ"
+title: "System::Diagnostics::Stopwatch::Start طريقة"
+linktitle: "Start"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Diagnostics::Stopwatch::Start. يبدأ قياس الوقت في C++."
+description: "System::Diagnostics::Stopwatch::Start طريقة. يبدأ قياس الوقت في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.diagnostics/stopwatch/start/

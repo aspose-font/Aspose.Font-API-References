@@ -2,7 +2,7 @@
 title: "System::IO::BufferedStream::get_CanRead metodo"
 linktitle: "get_CanRead"
 second_title: "Aspose.Font per C++"
-description: "System::IO::BufferedStream::get_CanRead metodo. Determina se lo stream è leggibile in C++."
+description: "System::IO::BufferedStream::get_CanRead metodo. Determina se il flusso è leggibile in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.io/bufferedstream/get_canread/

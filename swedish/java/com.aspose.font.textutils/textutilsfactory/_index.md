@@ -1,7 +1,7 @@
 ---
 title: "TextUtilsFactory"
 second_title: "Aspose.Font för Java API-referens"
-description: "Tillhandahåller funktionalitet för att hämta skapare av texttjänstobjekt"
+description: "Tillhandahåller funktionalitet för att hämta skapare av texttjänstobjekt."
 type: docs
 weight: 10
 url: /sv/java/com.aspose.font.textutils/textutilsfactory/
@@ -12,7 +12,7 @@ java.lang.Object
 public class TextUtilsFactory
 ```
 
-Tillhandahåller funktionalitet för att hämta skapare av texttjänstobjekt
+Tillhandahåller funktionalitet för att hämta skapare av texttjänstobjekt.
 ## Konstruktörer
 
 | Konstruktor | Beskrivning |
@@ -25,10 +25,10 @@ Tillhandahåller funktionalitet för att hämta skapare av texttjänstobjekt
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getFontCharactersMerger(Font primaryFont, Font secondaryFont, FontType outType)](#getFontCharactersMerger-com.aspose.font.Font-com.aspose.font.Font-com.aspose.font.FontType-) |  |
-| [getFontMorseDecoder()](#getFontMorseDecoder--) | Hämtar  IFontMorseDecoder  instansen. |
-| [getFontMorseEncoder()](#getFontMorseEncoder--) | Hämtar  IFontMorseEncoder  instansen. |
-| [getMorseDecoder()](#getMorseDecoder--) | Hämtar  IMorseDecoder  instansen. |
-| [getMorseEncoder()](#getMorseEncoder--) | Hämtar  IMorseEncoder  instansen. |
+| [getFontMorseDecoder()](#getFontMorseDecoder--) | Hämtar IFontMorseDecoder-instansen. |
+| [getFontMorseEncoder()](#getFontMorseEncoder--) | Hämtar IFontMorseEncoder-instansen. |
+| [getMorseDecoder()](#getMorseDecoder--) | Hämtar IMorseDecoder-instansen. |
+| [getMorseEncoder()](#getMorseEncoder--) | Hämtar IMorseEncoder-instansen. |
 | [hashCode()](#hashCode--) |  |
 | [isCffSimpleFontMerging(Font primaryFont, Font secondaryFont, FontType outType)](#isCffSimpleFontMerging-com.aspose.font.Font-com.aspose.font.Font-com.aspose.font.FontType-) |  |
 | [notify()](#notify--) |  |
@@ -91,7 +91,7 @@ public IFontMorseDecoder getFontMorseDecoder()
 ```
 
 
-Hämtar  IFontMorseDecoder  instansen.
+Hämtar IFontMorseDecoder-instansen.
 
 **Returns:**
 [IFontMorseDecoder](../../com.aspose.font.textutils/ifontmorsedecoder) - The  IFontMorseDecoder  instance.
@@ -101,7 +101,7 @@ public IFontMorseEncoder getFontMorseEncoder()
 ```
 
 
-Hämtar  IFontMorseEncoder  instansen.
+Hämtar IFontMorseEncoder-instansen.
 
 **Returns:**
 [IFontMorseEncoder](../../com.aspose.font.textutils/ifontmorseencoder) - The  IFontMorseEncoder  instance.
@@ -111,7 +111,7 @@ public IMorseDecoder getMorseDecoder()
 ```
 
 
-Hämtar  IMorseDecoder  instansen.
+Hämtar IMorseDecoder-instansen.
 
 **Returns:**
 [IMorseDecoder](../../com.aspose.font.textutils/imorsedecoder) - The  IMorseDecoder  instance.
@@ -121,7 +121,7 @@ public IMorseEncoder getMorseEncoder()
 ```
 
 
-Hämtar  IMorseEncoder  instansen.
+Hämtar IMorseEncoder-instansen.
 
 **Returns:**
 [IMorseEncoder](../../com.aspose.font.textutils/imorseencoder) - The  IMorseEncoder  instance.

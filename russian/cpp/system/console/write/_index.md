@@ -4,13 +4,13 @@ linktitle: "Write"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Console::Write. Выводит строковое представление значения bool в стандартный поток вывода в C++."
 type: docs
-weight: 1000
+weight: 1100
 url: /ru/cpp/system/console/write/
 ---
 ## Console::Write(bool) method
 
 
-Выводит строковое представление логического значения в стандартный поток вывода.
+Выводит строковое представление значения типа bool в стандартный поток вывода.
 
 ```cpp
 static void System::Console::Write(bool value)
@@ -19,7 +19,7 @@ static void System::Console::Write(bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение для вывода |
+| value | bool | Значение для вывода |
 
 ## См. также
 
@@ -38,7 +38,7 @@ static void System::Console::Write(char_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | char_t | Значение для вывода |
+| value | char_t | Значение для вывода |
 
 ## См. также
 
@@ -57,7 +57,7 @@ static void System::Console::Write(const ArrayPtr<char_t> &buffer)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Массив для вывода |
+| буфер | const ArrayPtr\<char_t\>\& | Массив для вывода |
 
 ## См. также
 
@@ -77,7 +77,7 @@ static void System::Console::Write(const ArrayPtr<char_t> &buffer, int32_t index
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Массив символов |
+| буфер | const ArrayPtr\<char_t\>\& | Массив символов |
 | индекс | int32_t | Индекс в массиве, с которого начинается диапазон вывода |
 | count | int32_t | Количество элементов в диапазоне вывода |
 
@@ -104,7 +104,7 @@ static void System::Console::Write(const char *)=delete
 ## Console::Write(const char_t *) method
 
 
-Выводит указанную c-строку в стандартный поток вывода.
+Выводит указанную C-строку в стандартный поток вывода.
 
 ```cpp
 static void System::Console::Write(const char_t *value)
@@ -113,7 +113,7 @@ static void System::Console::Write(const char_t *value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const char_t * | C-строка для вывода |
+| value | const char_t * | C-строка для вывода |
 
 ## См. также
 
@@ -132,7 +132,7 @@ static void System::Console::Write(const Decimal &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const Decimal\& | Значение для вывода |
+| value | const Decimal\& | Значение для вывода |
 
 ## См. также
 
@@ -152,7 +152,7 @@ template<class T> static void System::Console::Write(const SharedPtr<T> &object)
 
 | Параметр | Описание |
 | --- | --- |
-| T | Тип объекта для вывода |
+| T | Тип выводимого объекта |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -176,7 +176,7 @@ template<class...> static void System::Console::Write(const String &format, Args
 
 | Параметр | Описание |
 | --- | --- |
-| Эта | Типы значений для вывода |
+| Эта | типы значений для вывода |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -192,7 +192,7 @@ template<class...> static void System::Console::Write(const String &format, Args
 ## Console::Write(const String\&) method
 
 
-Выводит указанный объект строки в стандартный поток вывода.
+Выводит указанный строковый объект в стандартный поток вывода.
 
 ```cpp
 static void System::Console::Write(const String &value)
@@ -201,7 +201,7 @@ static void System::Console::Write(const String &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Объект строки для вывода |
+| value | const String\& | Объект строки для вывода |
 
 ## См. также
 
@@ -221,7 +221,7 @@ static void System::Console::Write(const TypeInfo &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const TypeInfo\& | Значение для вывода |
+| value | const TypeInfo\& | Значение для вывода |
 
 ## См. также
 
@@ -241,7 +241,7 @@ static void System::Console::Write(double value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | double | Значение для вывода |
+| value | double | Значение для вывода |
 
 ## См. также
 
@@ -260,7 +260,7 @@ static void System::Console::Write(float value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | float | Значение для вывода |
+| value | float | Значение для вывода |
 
 ## См. также
 
@@ -279,7 +279,7 @@ static void System::Console::Write(int32_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int32_t | Значение для вывода |
+| value | int32_t | Значение для вывода |
 
 ## См. также
 
@@ -298,7 +298,7 @@ static void System::Console::Write(int64_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int64_t | Значение для вывода |
+| value | int64_t | Значение для вывода |
 
 ## См. также
 
@@ -317,7 +317,7 @@ static void System::Console::Write(uint32_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | uint32_t | Значение для вывода |
+| value | uint32_t | Значение для вывода |
 
 ## См. также
 
@@ -336,7 +336,7 @@ static void System::Console::Write(uint64_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | uint64_t | Значение для вывода |
+| value | uint64_t | Значение для вывода |
 
 ## См. также
 

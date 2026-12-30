@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/get_xmllang/
 ## XPathNavigator::get_XmlLang method
 
 
-يعيد نطاق **xml:lang** للعقدة الحالية.
+يرجع نطاق **xml:lang** للعقدة الحالية.
 
 ```cpp
 virtual String System::Xml::XPath::XPathNavigator::get_XmlLang()

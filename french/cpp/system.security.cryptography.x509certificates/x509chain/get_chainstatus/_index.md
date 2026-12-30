@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Chain::get_ChainStatus méthode"
 linktitle: "get_ChainStatus"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::X509Certificates::X509Chain::get_ChainStatus method. NON IMPLEMENTÉE en C++."
+description: "System::Security::Cryptography::X509Certificates::X509Chain::get_ChainStatus méthode. NON IMPLEMENTÉ en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.security.cryptography.x509certificates/x509chain/get_chainstatus/

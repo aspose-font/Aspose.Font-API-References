@@ -2,7 +2,7 @@
 title: "System::Text::StringBuilder::AppendLine Methode"
 linktitle: "AppendLine"
 second_title: "Aspose.Font für C++"
-description: "System::Text::StringBuilder::AppendLine Methode. Fügt dem Builder ein Zeilenumbruchzeichen in C++ hinzu."
+description: "System::Text::StringBuilder::AppendLine-Methode. Fügt dem Builder in C++ ein Zeilenumbruchzeichen hinzu."
 type: docs
 weight: 500
 url: /de/cpp/system.text/stringbuilder/appendline/
@@ -23,7 +23,6 @@ Dieser Zeiger.
 
 ## Siehe auch
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -47,7 +46,6 @@ Dieser Zeiger.
 
 ## Siehe auch
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)

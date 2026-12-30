@@ -19,12 +19,12 @@ virtual bool System::Globalization::CompareInfo::IsPrefix(const String &source, 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| источник | const String\& | Строка источника. |
-| префикс | const String\& | Строка префикса. |
+| source | const String\& | Строка-источник. |
+| prefix | const String\& | Строка префикса. |
 
 ### ReturnValue
 
-Истина, если строка начинается с префикса; иначе ложь.
+True, если строка начинается с префикса; иначе false.
 
 ## См. также
 
@@ -44,13 +44,13 @@ virtual bool System::Globalization::CompareInfo::IsPrefix(const String &source, 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| источник | const String\& | Строка источника. |
-| префикс | const String\& | Строка префикса. |
-| опции | CompareOptions | Параметры сравнения. |
+| source | const String\& | Строка-источник. |
+| prefix | const String\& | Строка префикса. |
+| options | CompareOptions | Параметры сравнения. |
 
 ### ReturnValue
 
-Истина, если строка начинается с префикса; иначе ложь.
+True, если строка начинается с префикса; иначе false.
 
 ## См. также
 

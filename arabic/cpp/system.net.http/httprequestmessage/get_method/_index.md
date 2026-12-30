@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpRequestMessage::get_Method طريقة"
 linktitle: "get_Method"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::HttpRequestMessage::get_Method method. يحصل على طريقة طلب HTTP في C++."
+description: "System::Net::Http::HttpRequestMessage::get_Method طريقة. يحصل على طريقة طلب HTTP في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net.http/httprequestmessage/get_method/

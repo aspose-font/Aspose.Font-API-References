@@ -1,8 +1,8 @@
 ---
-title: "System::DynamicWeakPtr::SmartPtr_ typedef"
+title: "typedef SmartPtr_ di System::DynamicWeakPtr"
 linktitle: "SmartPtr_"
 second_title: "Aspose.Font per C++"
-description: "System::DynamicWeakPtr::SmartPtr_ typedef. Alias della classe base SmartPtr in C++."
+description: "typedef SmartPtr_ di System::DynamicWeakPtr. Alias della classe base SmartPtr in C++."
 type: docs
 weight: 600
 url: /it/cpp/system/dynamicweakptr/smartptr_/

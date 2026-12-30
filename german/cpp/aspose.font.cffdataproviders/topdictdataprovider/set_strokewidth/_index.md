@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_StrokeWidth Methode"
 linktitle: "set_StrokeWidth"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_StrokeWidth Methode. Liest/Setzt StrokeWidth in C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_StrokeWidth Methode. Liest/Schreibt StrokeWidth in C++."
 type: docs
 weight: 4400
 url: /de/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_strokewidth/

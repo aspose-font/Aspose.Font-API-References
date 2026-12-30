@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/keysizes/get_minsize/
 ## KeySizes::get_MinSize method
 
 
-Ermittelt die minimal gültige Schlüssellänge.
+Ermittelt die minimal zulässige Schlüssellänge.
 
 ```cpp
 int System::Security::Cryptography::KeySizes::get_MinSize() const

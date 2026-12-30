@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::IXmlLineInfo::HasLineInfo"
 linktitle: "HasLineInfo"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::IXmlLineInfo::HasLineInfo. تُعيد قيمة تشير إلى ما إذا كانت الفئة يمكنها إرجاع معلومات السطر في C++."
+description: "طريقة System::Xml::IXmlLineInfo::HasLineInfo. تُرجع قيمة تشير إلى ما إذا كانت الفئة يمكنها إرجاع معلومات السطر في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml/ixmllineinfo/haslineinfo/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/ixmllineinfo/haslineinfo/
 ## IXmlLineInfo::HasLineInfo method
 
 
-يرجع قيمة تشير إلى ما إذا كانت الفئة يمكنها إرجاع معلومات السطر.
+يرجع قيمة تشير إلى ما إذا كان الصنف يمكنه إرجاع معلومات السطر.
 
 ```cpp
 virtual bool System::Xml::IXmlLineInfo::HasLineInfo()=0

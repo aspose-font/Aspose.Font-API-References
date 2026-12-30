@@ -1,7 +1,7 @@
 ---
 title: "LineTo.Transform"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة LineTo. تحول الإحداثيات باستخدام مصفوفة التحويل"
+description: "طريقة LineTo. يحول الإحداثيات باستخدام مصفوفة التحويل"
 type: docs
 weight: 60
 url: /ar/net/aspose.font.renderingpath/lineto/transform/
@@ -18,7 +18,7 @@ public void Transform(TransformationMatrix matrix)
 | --- | --- | --- |
 | مصفوفة | TransformationMatrix | مصفوفة التحويل. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TransformationMatrix](../../../aspose.font/transformationmatrix/)
 * class [LineTo](../)

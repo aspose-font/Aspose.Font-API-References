@@ -1,6 +1,6 @@
 ---
 title: "System::Globalization::Calendar::ToFourDigitYear méthode"
-linktitle: "ConvertirEnAnnéeQuatreChiffres"
+linktitle: "ToFourDigitYear"
 second_title: "Aspose.Font pour C++"
 description: "System::Globalization::Calendar::ToFourDigitYear méthode. Convertit l'année en année à 4 chiffres en utilisant la propriété TwoDigitYearMax en C++."
 type: docs

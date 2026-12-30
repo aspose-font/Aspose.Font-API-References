@@ -1,10 +1,10 @@
 ---
-title: "مساحة الأسماء Aspose::Font::TextUtils"
+title: "Aspose::Font::TextUtils namespace"
 linktitle: "Aspose::Font::TextUtils"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام مساحة الأسماء Aspose::Font::TextUtils في C++."
+description: "كيفية استخدام مساحة الاسم Aspose::Font::TextUtils في C++."
 type: docs
-weight: 1600
+weight: 1800
 url: /ar/cpp/aspose.font.textutils/
 ---
 
@@ -14,7 +14,7 @@ url: /ar/cpp/aspose.font.textutils/
 
 | الفئة | الوصف |
 | --- | --- |
-| [IFontMorseDecoder](./ifontmorsedecoder/) | يعلن عن وظيفة لتفكيك شفرة مورس إلى رموز الخط المحدد. |
+| [IFontMorseDecoder](./ifontmorsedecoder/) | يعلن عن وظيفة لفك شفرة مورس إلى رموز الخط المحدد. |
 | [IFontMorseEncoder](./ifontmorseencoder/) | يعلن عن وظيفة لتشفير النص بشفرة مورس والحصول على النتيجة كرموز الخط. |
 | [IMorseDecoder](./imorsedecoder/) | يعلن عن وظيفة لفك شفرة مورس. |
 | [IMorseDictionaryProvider](./imorsedictionaryprovider/) | يعلن عن وظيفة للحصول على قواميس مورس. |

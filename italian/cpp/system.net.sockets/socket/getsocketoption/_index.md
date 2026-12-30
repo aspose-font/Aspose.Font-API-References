@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Sockets::Socket::GetSocketOption"
+title: "System::Net::Sockets::Socket::GetSocketOption metodo"
 linktitle: "GetSocketOption"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Sockets::Socket::GetSocketOption. Restituisce il valore corrispondente al nome dell'opzione specificata in C++."
+description: "System::Net::Sockets::Socket::GetSocketOption metodo. Restituisce il valore che corrisponde al nome dell'opzione specificata in C++."
 type: docs
 weight: 3900
 url: /it/cpp/system.net.sockets/socket/getsocketoption/
@@ -19,7 +19,7 @@ System::SharedPtr<Object> System::Net::Sockets::Socket::GetSocketOption(SocketOp
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| optionLevel | SocketOptionLevel | Il livello dell'opzione del socket. |
+| optionLevel | SocketOptionLevel | Il livello dell'opzione socket. |
 | optionName | SocketOptionName | Il nome dell'opzione. |
 
 ### ReturnValue
@@ -29,7 +29,6 @@ Il valore che corrisponde al nome dell'opzione specificata.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Enum [SocketOptionLevel](../../socketoptionlevel/)
 * Enum [SocketOptionName](../../socketoptionname/)
 * Class [Socket](../)
@@ -47,7 +46,7 @@ System::ArrayPtr<uint8_t> System::Net::Sockets::Socket::GetSocketOption(SocketOp
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| optionLevel | SocketOptionLevel | Il livello dell'opzione del socket. |
+| optionLevel | SocketOptionLevel | Il livello dell'opzione socket. |
 | optionName | SocketOptionName | Il nome dell'opzione. |
 | optionLength | int32_t | La lunghezza dell'opzione. |
 
@@ -75,7 +74,7 @@ void System::Net::Sockets::Socket::GetSocketOption(SocketOptionLevel optionLevel
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| optionLevel | SocketOptionLevel | Il livello dell'opzione del socket. |
+| optionLevel | SocketOptionLevel | Il livello dell'opzione socket. |
 | optionName | SocketOptionName | Il nome dell'opzione. |
 | optionValue | System::ArrayPtr\<uint8_t\> | Il parametro di output dove verrà assegnato il valore corrispondente. |
 

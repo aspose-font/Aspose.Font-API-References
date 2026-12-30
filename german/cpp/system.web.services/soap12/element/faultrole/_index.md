@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap12::Element::FaultRole Feld"
 linktitle: "FaultRole"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Soap12::Element::FaultRole Feld. Die Zeichenkettenrepräsentation des ''Role''-Elementsnamens in C++."
+description: "System::Web::Services::Soap12::Element::FaultRole Feld. Die Zeichenkettenrepräsentation des ''Role''-Elementnamens in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.web.services/soap12/element/faultrole/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services/soap12/element/faultrole/
 ## FaultRole field
 
 
-Die Zeichenkettenrepräsentation des Elementnamens 'Role'.
+Die Zeichenkettenrepräsentation des 'Role'-Elementnamens.
 
 ```cpp
 static const String System::Web::Services::Soap12::Element::FaultRole

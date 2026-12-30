@@ -1,8 +1,8 @@
 ---
-title: "Метод System::StringComparer::get_Ordinal"
+title: "System::StringComparer::get_Ordinal метод"
 linktitle: "get_Ordinal"
 second_title: "Aspose.Font для C++"
-description: "Метод System::StringComparer::get_Ordinal. Синглтон сравнивателя по порядковому значению в C++."
+description: "System::StringComparer::get_Ordinal метод. Синглтон порядкового сравнивателя в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system/stringcomparer/get_ordinal/
@@ -19,7 +19,7 @@ static StringComparerPtr System::StringComparer::get_Ordinal()
 
 ### ReturnValue
 
-Указатель на сравниватель по порядковому значению.
+Указатель на порядковый сравниватель.
 
 ## См. также
 

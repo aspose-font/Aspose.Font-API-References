@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpwebrequest/get_connectiongroupname/
 ## HttpWebRequest::get_ConnectionGroupName method
 
 
-Liest den Namen der Verbindungsgruppe.
+Gibt den Namen der Verbindungsgruppe zurück.
 
 ```cpp
 System::String System::Net::HttpWebRequest::get_ConnectionGroupName() override

@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Xml::XmlResolver"
+title: "System::Xml::XmlResolver classe"
 linktitle: "XmlResolver"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Xml::XmlResolver. Résout les ressources XML externes nommées par un Uniform Resource Identifier (URI) en C++."
+description: "System::Xml::XmlResolver classe. Résout les ressources XML externes nommées par un Uniform Resource Identifier (URI) en C++."
 type: docs
 weight: 3500
 url: /fr/cpp/system.xml/xmlresolver/
@@ -21,8 +21,8 @@ class XmlResolver : public System::Object
 | Méthode | Description |
 | --- | --- |
 | virtual [GetEntity](./getentity/)(SharedPtr\<Uri\>, String, const TypeInfo\&) | Lorsqu'elle est remplacée dans une classe dérivée, associe un URI à un objet contenant la ressource réelle. |
-| virtual [ResolveUri](./resolveuri/)(SharedPtr\<Uri\>, String) | Lorsqu'elle est remplacée dans une classe dérivée, résout l'URI absolu à partir des URI de base et relatifs. |
-| virtual [set_Credentials](./set_credentials/)(SharedPtr\<Net::ICredentials\>) | Lorsqu'elle est remplacée dans une classe dérivée, définit les informations d'identification utilisées pour authentifier les requêtes web. |
+| virtual [ResolveUri](./resolveuri/)(SharedPtr\<Uri\>, String) | Lorsqu'elle est remplacée dans une classe dérivée, résout l'URI absolu à partir de l'URI de base et des URI relatifs. |
+| virtual [set_Credentials](./set_credentials/)(SharedPtr\<Net::ICredentials\>) | Lorsqu'elle est remplacée dans une classe dérivée, définit les informations d'identification utilisées pour authentifier les requêtes Web. |
 | virtual [SupportsType](./supportstype/)(SharedPtr\<Uri\>, const TypeInfo\&) | Permet au résolveur de retourner des types autres que Stream. |
 ## Typedefs
 

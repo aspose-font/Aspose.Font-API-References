@@ -1,8 +1,8 @@
 ---
-title: "System::IO::UnmanagedMemoryStream::SetLength-Methode"
+title: "System::IO::UnmanagedMemoryStream::SetLength method"
 linktitle: "SetLength"
 second_title: "Aspose.Font für C++"
-description: "System::IO::UnmanagedMemoryStream::SetLength-Methode. NICHT IMPLEMENTIERT in C++."
+description: "System::IO::UnmanagedMemoryStream::SetLength method. NICHT IMPLEMENTIERT in C++."
 type: docs
 weight: 1400
 url: /de/cpp/system.io/unmanagedmemorystream/setlength/

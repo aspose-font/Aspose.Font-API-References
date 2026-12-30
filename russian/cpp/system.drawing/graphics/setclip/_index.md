@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::SetClip метод"
 linktitle: "SetClip"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::SetClip метод. Устанавливает область отсечения поверхности рисования, представленной текущим объектом Graphics, в результат указанной операции, которая объединяет текущую область отсечения и область, заданную графическим путем, в C++."
+description: "System::Drawing::Graphics::SetClip метод. Устанавливает область отсечения поверхности рисования, представленной текущим объектом Graphics, в результат указанной операции, которая объединяет текущую область отсечения и область, указанную графическим путем, в C++."
 type: docs
 weight: 8600
 url: /ru/cpp/system.drawing/graphics/setclip/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/graphics/setclip/
 ## Graphics::SetClip(const SharedPtr\<Drawing2D::GraphicsPath\>\&, Drawing2D::CombineMode) method
 
 
-Устанавливает область отсечения поверхности рисования, представленной текущим объектом [Graphics](../), в результат указанной операции, которая объединяет текущую область отсечения и область, заданную графическим путем.
+Устанавливает область отсечения поверхности рисования, представленной текущим объектом [Graphics](../), в результат указанной операции, которая объединяет текущую область отсечения и область, указанную графическим путем.
 
 ```cpp
 void System::Drawing::Graphics::SetClip(const SharedPtr<Drawing2D::GraphicsPath> &path, Drawing2D::CombineMode combineMode=Drawing2D::CombineMode::Replace)
@@ -19,7 +19,7 @@ void System::Drawing::Graphics::SetClip(const SharedPtr<Drawing2D::GraphicsPath>
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Указывает область для объединения |
+| path | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Указывает область для объединения |
 | combineMode | Drawing2D::CombineMode | Указывает операцию объединения |
 
 ## См. также
@@ -43,7 +43,6 @@ void System::Drawing::Graphics::SetClip(const SharedPtr<Graphics> &graphics, Dra
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../)
 * Enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
@@ -60,13 +59,12 @@ void System::Drawing::Graphics::SetClip(const SharedPtr<Region> &region, Drawing
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| регион | const SharedPtr\<Region\>\& | Указывает область для объединения |
+| region | const SharedPtr\<Region\>\& | Указывает область для объединения |
 | combineMode | Drawing2D::CombineMode | Указывает операцию объединения |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../../region/)
 * Enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)

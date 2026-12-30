@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Threading::Thread::Abort"
-linktitle: "Abort"
+linktitle: "إلغاء"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Thread::Abort. يُجهض الخيط. غير مُطبق في C++."
+description: "طريقة System::Threading::Thread::Abort. إلغاء الخيط. غير مُنفّذ في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.threading/thread/abort/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading/thread/abort/
 ## Thread::Abort method
 
 
-يوقف الخيط. غير مُنفّذ.
+يُوقف الخيط. غير مُنفَّذ.
 
 ```cpp
 void System::Threading::Thread::Abort()

@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_DarkViolet Methode"
 linktitle: "get_DarkViolet"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_DarkViolet Methode. Gibt die feste Füllfarbe zurück, deren hexadezimaler Wert #FF9400D3 in C++ ist."
+description: "System::Drawing::Brushes::get_DarkViolet Methode. Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FF9400D3 in C++ ist."
 type: docs
 weight: 3800
 url: /de/cpp/system.drawing/brushes/get_darkviolet/

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfTableRepository::get_LocaTable metod"
+title: "Aspose::Font::TtfTables::TtfTableRepository::get_LocaTable metodu"
 linktitle: "get_LocaTable"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::TtfTables::TtfTableRepository::get_LocaTable metod. C++'de loca tablosunu alır."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::TtfTables::TtfTableRepository::get_LocaTable metodu. C++'ta loca tablosunu alır."
 type: docs
 weight: 1000
 url: /tr/cpp/aspose.font.ttftables/ttftablerepository/get_locatable/
@@ -19,7 +19,6 @@ System::SharedPtr<TtfLocaTable> Aspose::Font::TtfTables::TtfTableRepository::get
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TtfLocaTable](../../ttflocatable/)
 * Class [TtfTableRepository](../)
 * Namespace [Aspose::Font::TtfTables](../../)
 * Library [Aspose.Font for C++](../../../)

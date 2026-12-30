@@ -3,7 +3,7 @@ title: RangeGaspBehaviorFlags
 second_title: Aspose.Font for Java API Reference
 description: Flags describing desired rasterizer behavior.
 type: docs
-weight: 142
+weight: 153
 url: /java/com.aspose.font/rangegaspbehaviorflags/
 ---
 **Inheritance:**
@@ -68,7 +68,7 @@ public static final RangeGaspBehaviorFlags GASP_SYMMETRIC_GRIDFIT
 ```
 
 
-Use gridfitting with ClearType symmetric smoothing (0x0004). Only supported in version 1 'gasp'.
+Use gridfitting with ClearType symmetric smoothing (0x0004). Only supported in \_version 1 'gasp'.
 
 ### GASP_SYMMETRIC_SMOOTHING {#GASP-SYMMETRIC-SMOOTHING}
 ```
@@ -76,7 +76,7 @@ public static final RangeGaspBehaviorFlags GASP_SYMMETRIC_SMOOTHING
 ```
 
 
-Use smoothing along multiple axes with ClearType® (0x0008). Only supported in version 1 'gasp'.
+Use smoothing along multiple axes with ClearType® (0x0008). Only supported in \_version 1 'gasp'.
 
 ### Reserved {#Reserved}
 ```

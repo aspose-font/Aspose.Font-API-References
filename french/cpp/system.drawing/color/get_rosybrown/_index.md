@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Color::get_RosyBrown méthode"
-linktitle: "obtenir_RosyBrown"
+linktitle: "get_RosyBrown"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Color::get_RosyBrown méthode. Renvoie une couleur dont la valeur ARGB en notation hexadécimale est #FFBC8F8F en C++."
 type: docs
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_RosyBrown()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

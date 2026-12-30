@@ -1,6 +1,6 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchemaExternal::set_Schema"
-linktitle: "définir_Schema"
+title: "System::Xml::Schema::XmlSchemaExternal::set_Schema méthode"
+linktitle: "set_Schema"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::Schema::XmlSchemaExternal::set_Schema méthode. Définit le XmlSchema pour le schéma référencé en C++."
 type: docs

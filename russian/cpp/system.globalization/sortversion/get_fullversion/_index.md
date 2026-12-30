@@ -2,7 +2,7 @@
 title: "Метод System::Globalization::SortVersion::get_FullVersion"
 linktitle: "get_FullVersion"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::SortVersion::get_FullVersion. Возвращает полный номер версии в C++."
+description: "Метод System::Globalization::SortVersion::get_FullVersion. Получает полный номер версии в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.globalization/sortversion/get_fullversion/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/sortversion/get_fullversion/
 ## SortVersion::get_FullVersion method
 
 
-Возвращает полный номер версии.
+Получает полный номер версии.
 
 ```cpp
 int System::Globalization::SortVersion::get_FullVersion()

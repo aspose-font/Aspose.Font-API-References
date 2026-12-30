@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::Glyph::get_LeftSidebearingY метод"
+title: "Метод Aspose::Font::Glyphs::Glyph::get_LeftSidebearingY"
 linktitle: "get_LeftSidebearingY"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Glyphs::Glyph::get_LeftSidebearingY метод. Получает координату y бокового отступа глифа в C++."
+description: "Метод Aspose::Font::Glyphs::Glyph::get_LeftSidebearingY. Получает координату y бокового отступа глифа в C++."
 type: docs
 weight: 500
 url: /ru/cpp/aspose.font.glyphs/glyph/get_leftsidebearingy/

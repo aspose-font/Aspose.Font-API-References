@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaders::RemoveParsedValue yöntemi"
+title: "System::Net::Http::Headers::HttpHeaders::RemoveParsedValue metodu"
 linktitle: "RemoveParsedValue"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Http::Headers::HttpHeaders::RemoveParsedValue yöntemi. Belirtilen adla bir başlık alır ve C++'ta başlıktan ayrıştırılmış bir değeri kaldırır."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Http::Headers::HttpHeaders::RemoveParsedValue metodu. Belirtilen adla bir başlık alır ve başlıktaki ayrıştırılmış bir değeri C++'ta kaldırır."
 type: docs
 weight: 1300
 url: /tr/cpp/system.net.http.headers/httpheaders/removeparsedvalue/
@@ -19,8 +19,8 @@ bool System::Net::Http::Headers::HttpHeaders::RemoveParsedValue(String name, Sys
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| ad | Dize | Başlık adı. |
-| değer | System::SharedPtr\<Object\> | Kaldırılması gereken değer. |
+| name | Dize | Başlık adı. |
+| value | System::SharedPtr\<Object\> | Kaldırılması gereken değer. |
 
 ### ReturnValue
 
@@ -30,7 +30,6 @@ Değer başarıyla kaldırıldığında doğru, aksi takdirde yanlış.
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HttpHeaders](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

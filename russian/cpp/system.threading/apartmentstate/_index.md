@@ -1,16 +1,16 @@
 ---
-title: "System::Threading::ApartmentState enum"
+title: "enum System::Threading::ApartmentState"
 linktitle: "ApartmentState"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::ApartmentState enum. Устанавливает состояние апартамента потока в C++."
+description: "enum System::Threading::ApartmentState. Устанавливает состояние апартамента потока в C++."
 type: docs
-weight: 1800
+weight: 2100
 url: /ru/cpp/system.threading/apartmentstate/
 ---
 ## ApartmentState enum
 
 
-Устанавливает состояние апартамента потока.
+Устанавливает состояние апартаментов потока.
 
 ```cpp
 enum class ApartmentState
@@ -22,7 +22,7 @@ enum class ApartmentState
 | --- | --- | --- |
 | STA | 0 | [Thread](../thread/) будет создан в однопоточном апартаменте. |
 | MTA | 1 | [Thread](../thread/) будет создан в однопоточном апартаменте. |
-| Unknown | 2 | [Thread](../thread/) состояние апартамента не указано. |
+| Unknown | 2 | Состояние апартамента [Thread](../thread/) не указано. |
 
 ## См. также
 

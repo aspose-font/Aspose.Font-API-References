@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::ManualResetEvent класс"
+title: "Класс System::Threading::ManualResetEvent"
 linktitle: "ManualResetEvent"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::ManualResetEvent класс. Событие, уведомляющее ожидающий поток и не сбрасывающееся автоматически. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "Класс System::Threading::ManualResetEvent. Событие, уведомляющее ожидающий поток и не сбрасывающееся автоматически. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
-weight: 700
+weight: 900
 url: /ru/cpp/system.threading/manualresetevent/
 ---
 ## ManualResetEvent class
@@ -25,7 +25,7 @@ class ManualResetEvent : public System::Threading::EventWaitHandle
 
 | Поле | Описание |
 | --- | --- |
-| static [WaitTimeout](../waithandle/waittimeout/) | Особое значение, которое возвращается функцией, иначе возвращается индекс сигнального объекта в массиве, если тайм‑аут превышен и ничего не сигнализирует. |
+| static [WaitTimeout](../waithandle/waittimeout/) | Особое значение, возвращаемое функцией, иначе возвращается индекс сигнального объекта в массиве, если тайм‑аут превышен и ничего не сигнализирует. |
 ## См. также
 
 * Class [EventWaitHandle](../eventwaithandle/)

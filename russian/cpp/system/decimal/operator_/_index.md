@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Decimal::operator*"
+title: "System::Decimal::operator* метод"
 linktitle: "operator*"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Decimal::operator*. Возвращает новый экземпляр класса Decimal, представляющий значение, полученное в результате умножения значений, представленных текущим и указанным объектами, в C++."
+description: "System::Decimal::operator* метод. Возвращает новый экземпляр класса Decimal, представляющий значение, полученное в результате умножения значений, представленных текущим и указанным объектами в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system/decimal/operator_/
@@ -23,11 +23,10 @@ Decimal System::Decimal::operator*(const Decimal &d) const
 
 ### ReturnValue
 
-Новый экземпляр класса [Decimal](../), представляющий значение, полученное в результате умножения значений, представленных текущим и указанным объектами
+Новый экземпляр класса [Decimal](../) , представляющий значение, полученное в результате умножения значений, представленных текущим и указанным объектами
 
 ## См. также
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -35,8 +34,8 @@ Decimal System::Decimal::operator*(const Decimal &d) const
 заголовок: System::Decimal::operator< метод
 linktitle: operator<
 второй_заголовок: Aspose.Font для C++
-описание: 'Метод System::Decimal::operator<. Определяет, меньше ли значение, представленное текущим объектом, чем значение, представленное указанным объектом в C++.'
-тип: docs
+описание: 'System::Decimal::operator< метод. Определяет, меньше ли значение, представленное текущим объектом, чем значение, представленное указанным объектом, в C++.'
+тип: документы
 вес: 2300
 url: /cpp/system/decimal/operator_/
 ---
@@ -61,15 +60,14 @@ bool System::Decimal::operator<(const Decimal &d) const
 ## См. также
 
 * Class [Decimal](../)
-* Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
 заголовок: System::Decimal::operator> метод
-linktitle: operator>
+заголовок ссылки: operator>
 второй_заголовок: Aspose.Font для C++
-описание: 'Метод System::Decimal::operator>. Определяет, больше ли значение, представленное текущим объектом, чем значение, представленное указанным объектом в C++.'
-тип: docs
+описание: 'System::Decimal::operator> метод. Определяет, больше ли значение, представленное текущим объектом, чем значение, представленное указанным объектом, в C++.'
+тип: документы
 вес: 2700
 url: /cpp/system/decimal/operator_/
 ---
@@ -93,7 +91,6 @@ bool System::Decimal::operator>(const Decimal &d) const
 
 ## См. также
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

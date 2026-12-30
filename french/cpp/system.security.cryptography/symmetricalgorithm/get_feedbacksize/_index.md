@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/symmetricalgorithm/get_feedbacksize/
 ## SymmetricAlgorithm::get_FeedbackSize method
 
 
-Obtient la taille de rétroaction de l'opération cryptographique.
+Obtient la taille du retour d'information de l'opération cryptographique.
 
 ```cpp
 virtual int System::Security::Cryptography::SymmetricAlgorithm::get_FeedbackSize()

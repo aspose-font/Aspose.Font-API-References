@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::GetRange method"
+title: "System::Collections::Generic::List::GetRange méthode"
 linktitle: "GetRange"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::List::GetRange method. Crée une tranche de la liste en C++."
+description: "System::Collections::Generic::List::GetRange méthode. Crée une tranche de la liste en C++."
 type: docs
 weight: 2800
 url: /fr/cpp/system.collections.generic/list/getrange/
@@ -19,8 +19,8 @@ ThisPtr System::Collections::Generic::List<T>::GetRange(int index, int count)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | int | Indice de début de la plage. |
-| count | int | Taille de la plage. |
+| index | int | [Range](../../../system/range/) indice de début. |
+| count | int | [Range](../../../system/range/) taille. |
 
 ### ReturnValue
 

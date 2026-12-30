@@ -2,7 +2,7 @@
 title: "classe System::Collections::Generic::DictionaryIterator"
 linktitle: "DictionaryIterator"
 second_title: "Aspose.Font per C++"
-description: "classe System::Collections::Generic::DictionaryIterator. Iteratore di dizionario che fornisce la notazione KeyValuePair in C++."
+description: "classe System::Collections::Generic::DictionaryIterator. Iteratore del dizionario che fornisce la notazione KeyValuePair in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.collections.generic/dictionaryiterator/

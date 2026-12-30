@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::Glyphs::IGlyphAccessor::get_GlyphIdType méthode"
-linktitle: "obtenir_TypeIdGlyph"
+linktitle: "get_GlyphIdType"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::Glyphs::IGlyphAccessor::get_GlyphIdType méthode. Spécification du type d'identifiant de glyphe en C++."
 type: docs

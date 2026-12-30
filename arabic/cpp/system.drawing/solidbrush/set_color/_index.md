@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::SolidBrush::set_Color"
+title: "System::Drawing::SolidBrush::set_Color طريقة"
 linktitle: "set_Color"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::SolidBrush::set_Color. تُعيّن لون هذه الفرشاة في C++."
+description: "طريقة System::Drawing::SolidBrush::set_Color. تحدد لون هذه الفرشاة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.drawing/solidbrush/set_color/
@@ -19,7 +19,7 @@ void System::Drawing::SolidBrush::set_Color(Color color)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| لون | Color | لون لتعيينه |
+| لون | اللون | لون لتعيينه |
 
 ## انظر أيضًا
 

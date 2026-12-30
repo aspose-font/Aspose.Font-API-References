@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfos2table/get_usdefaultchar/
 ## TtfOs2Table::get_USDefaultChar method
 
 
-Ottiene il valore di USDefaultChar.
+Ottiene il valore USDefaultChar.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfOs2Table::get_USDefaultChar() const

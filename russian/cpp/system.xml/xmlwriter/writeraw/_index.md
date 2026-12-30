@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlwriter/writeraw/
 ## XmlWriter::WriteRaw(ArrayPtr\<char16_t\>, int32_t, int32_t) method
 
 
-При переопределении в производном классе, вручную записывает необработанную разметку из буфера символов.
+При переопределении в производном классе вручную записывает необработанную разметку из буфера символов.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteRaw(ArrayPtr<char16_t> buffer, int32_t index, int32_t count)=0
@@ -19,7 +19,7 @@ virtual void System::Xml::XmlWriter::WriteRaw(ArrayPtr<char16_t> buffer, int32_t
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | ArrayPtr\<char16_t\> | Массив символов, содержащий текст для записи. |
+| буфер | ArrayPtr\<char16_t\> | Массив символов, содержащий текст для записи. |
 | индекс | int32_t | Позиция в буфере, указывающая начало текста для записи. |
 | count | int32_t | Количество символов для записи. |
 
@@ -32,7 +32,7 @@ virtual void System::Xml::XmlWriter::WriteRaw(ArrayPtr<char16_t> buffer, int32_t
 ## XmlWriter::WriteRaw(const String\&) method
 
 
-При переопределении в производном классе, вручную записывает необработанную разметку из строки.
+При переопределении в производном классе вручную записывает необработанную разметку из строки.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteRaw(const String &data)=0
@@ -41,7 +41,7 @@ virtual void System::Xml::XmlWriter::WriteRaw(const String &data)=0
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| data | const String\& | [String](../../../system/string/) содержащий текст для записи. |
+| data | const String\& | [String](../../../system/string/) содержащая текст для записи. |
 
 ## См. также
 

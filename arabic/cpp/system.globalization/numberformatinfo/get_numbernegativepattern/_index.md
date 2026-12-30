@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::NumberFormatInfo::get_NumberNegativePattern"
+title: "System::Globalization::NumberFormatInfo::get_NumberNegativePattern طريقة"
 linktitle: "get_NumberNegativePattern"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::NumberFormatInfo::get_NumberNegativePattern. يسترجع نمط السالب للرقم في C++."
+description: "System::Globalization::NumberFormatInfo::get_NumberNegativePattern طريقة. يحصل على نمط الرقم السالب في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.globalization/numberformatinfo/get_numbernegativepattern/
@@ -19,7 +19,7 @@ int System::Globalization::NumberFormatInfo::get_NumberNegativePattern() const
 
 ### ReturnValue
 
-فهرس النمط في المصفوفة {"(n)", "-n", "- n", "n-", "n -"}، حيث "n" هو الرقم و"-" هو علامة الطرح.
+[Index](../../../system/index/) of the pattern in array {"(n)", "-n", "- n", "n-", "n -"}, where "n" is number and "-" is minus sign.
 
 ## انظر أيضًا
 

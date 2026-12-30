@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttf/licenseflags/get_ispreviewandprintembedding/
 ## LicenseFlags::get_IsPreviewAndPrintEmbedding method
 
 
-Определяет, разрешает ли fsType встраивание Preview и Print.
+Определяет, разрешает ли fsType внедрение Preview и Print.
 
 ```cpp
 bool Aspose::Font::Ttf::LicenseFlags::get_IsPreviewAndPrintEmbedding()

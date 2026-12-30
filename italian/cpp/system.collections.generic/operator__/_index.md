@@ -4,13 +4,13 @@ linktitle: "operator<<"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Collections::Generic::operator<<. Inserisce dati nello stream usando la codifica UTF-8 in C++."
 type: docs
-weight: 5400
+weight: 5900
 url: /it/cpp/system.collections.generic/operator__/
 ---
 ## System::Collections::Generic::operator<<(std::ostream\&, const KeyValuePair\<TKey, TValue\>\&) method
 
 
-Inserisci dati nello stream usando la codifica UTF-8.
+Inserisci dati nel flusso usando la codifica UTF-8.
 
 ```cpp
 template<typename TKey,typename TValue> std::ostream & System::Collections::Generic::operator<<(std::ostream &stream, const KeyValuePair<TKey, TValue> &pair)
@@ -24,7 +24,7 @@ template<typename TKey,typename TValue> std::ostream & System::Collections::Gene
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | std::ostream\& | Stream di output in cui inserire i dati. |
+| flusso | std::ostream\& | Flusso di output in cui inserire i dati. |
 | pair | const KeyValuePair\<TKey, TValue\>\& | [Data](../../system.data/) da inserire. |
 
 ### ReturnValue
@@ -39,7 +39,7 @@ template<typename TKey,typename TValue> std::ostream & System::Collections::Gene
 ## System::Collections::Generic::operator<<(std::wostream\&, const KeyValuePair\<TKey, TValue\>\&) method
 
 
-Inserisci dati nello stream.
+Inserisci i dati nel flusso.
 
 ```cpp
 template<typename TKey,typename TValue> std::wostream & System::Collections::Generic::operator<<(std::wostream &stream, const KeyValuePair<TKey, TValue> &pair)
@@ -53,7 +53,7 @@ template<typename TKey,typename TValue> std::wostream & System::Collections::Gen
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | std::wostream\& | Stream di output in cui inserire i dati. |
+| flusso | std::wostream\& | Flusso di output in cui inserire i dati. |
 | pair | const KeyValuePair\<TKey, TValue\>\& | [Data](../../system.data/) da inserire. |
 
 ### ReturnValue

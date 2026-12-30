@@ -10,10 +10,10 @@ url: /fr/cpp/system.collections.generic/hashset/thistype/
 ## ThisType typedef
 
 
-Type auto.
+Type lui-même.
 
 ```cpp
-using System::Collections::Generic::HashSet< T >::ThisType =  System::Collections::Generic::HashSet<T>
+using System::Collections::Generic::HashSet< T >::ThisType = System::Collections::Generic::HashSet<T>
 ```
 
 ## Voir aussi

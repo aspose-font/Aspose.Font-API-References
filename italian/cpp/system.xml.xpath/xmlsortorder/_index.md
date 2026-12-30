@@ -21,7 +21,7 @@ enum class XmlSortOrder
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
 | Crescente | 1 | I nodi sono ordinati in ordine crescente. Ad esempio, se i numeri 1,2,3 e 4 sono ordinati in ordine crescente, appaiono come 1,2,3,4. |
-| Decrescente | 2 | I nodi sono ordinati in ordine decrescente. Per esempio, se i numeri 1,2,3 e 4 sono ordinati in ordine decrescente, appaiono come 4,3,2,1. |
+| Decrescente | 2 | I nodi sono ordinati in ordine decrescente. Ad esempio, se i numeri 1,2,3 e 4 sono ordinati in ordine decrescente, appaiono come, 4,3,2,1. |
 
 ## Vedi anche
 

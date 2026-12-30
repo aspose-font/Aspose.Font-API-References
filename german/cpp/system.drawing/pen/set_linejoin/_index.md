@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pen::set_LineJoin Methode"
+title: "System::Drawing::Pen::set_LineJoin-Methode"
 linktitle: "set_LineJoin"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Pen::set_LineJoin Methode. Legt einen Wert fest, der bestimmt, wie die von diesem Pen-Objekt gezeichneten Linien verbunden werden in C++."
+description: "System::Drawing::Pen::set_LineJoin-Methode. Setzt einen Wert, der angibt, wie die von diesem Pen-Objekt gezeichneten Linien in C++ verbunden werden."
 type: docs
 weight: 3400
 url: /de/cpp/system.drawing/pen/set_linejoin/

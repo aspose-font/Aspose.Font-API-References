@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::XmlWriter::WriteValue yöntemi"
 linktitle: "WriteValue"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::XmlWriter::WriteValue yöntemi. C++'ta bir Boolean değeri yazar."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::XmlWriter::WriteValue yöntemi. C++'da bir Boolean değeri yazar."
 type: docs
 weight: 3500
 url: /tr/cpp/system.xml/xmlwriter/writevalue/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.xml/xmlwriter/writevalue/
 ## XmlWriter::WriteValue(bool) method
 
 
-[Boolean](../../../system/boolean/) değeri yazar.
+Bir [Boolean](../../../system/boolean/) değeri yazar.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteValue(bool value)
@@ -29,7 +29,7 @@ virtual void System::Xml::XmlWriter::WriteValue(bool value)
 ## XmlWriter::WriteValue(const String\&) method
 
 
-[String](../../../system/string/) değeri yazar.
+Bir [String](../../../system/string/) değeri yazar.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteValue(const String &value)
@@ -49,7 +49,7 @@ virtual void System::Xml::XmlWriter::WriteValue(const String &value)
 ## XmlWriter::WriteValue(DateTime) method
 
 
-[DateTime](../../../system/datetime/) değeri yazar.
+Bir [DateTime](../../../system/datetime/) değeri yazar.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteValue(DateTime value)
@@ -69,7 +69,7 @@ virtual void System::Xml::XmlWriter::WriteValue(DateTime value)
 ## XmlWriter::WriteValue(DateTimeOffset) method
 
 
-[DateTimeOffset](../../../system/datetimeoffset/) değeri yazar.
+Bir [DateTimeOffset](../../../system/datetimeoffset/) değeri yazar.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteValue(DateTimeOffset value)
@@ -89,7 +89,7 @@ virtual void System::Xml::XmlWriter::WriteValue(DateTimeOffset value)
 ## XmlWriter::WriteValue(Decimal) method
 
 
-[Decimal](../../../system/decimal/) değeri yazar.
+Bir [Decimal](../../../system/decimal/) değeri yazar.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteValue(Decimal value)
@@ -109,7 +109,7 @@ virtual void System::Xml::XmlWriter::WriteValue(Decimal value)
 ## XmlWriter::WriteValue(double) method
 
 
-[Double](../../../system/double/) değeri yazar.
+Bir [Double](../../../system/double/) değeri yazar.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteValue(double value)
@@ -128,7 +128,7 @@ virtual void System::Xml::XmlWriter::WriteValue(double value)
 ## XmlWriter::WriteValue(float) method
 
 
-Tek duyarlıklı kayan nokta sayısını yazar.
+Tek duyarlıklı kayan nokta sayısı yazar.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteValue(float value)
@@ -137,7 +137,7 @@ virtual void System::Xml::XmlWriter::WriteValue(float value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | float | Yazılacak tek duyarlıklı kayan nokta sayısı. |
+| value | float | Yazılacak tek duyarlıklı kayan nokta sayısı. |
 
 ## Ayrıca Bakınız
 
@@ -147,7 +147,7 @@ virtual void System::Xml::XmlWriter::WriteValue(float value)
 ## XmlWriter::WriteValue(int32_t) method
 
 
-[Int32](../../../system/int32/) değeri yazar.
+Bir [Int32](../../../system/int32/) değeri yazar.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteValue(int32_t value)
@@ -194,12 +194,11 @@ virtual void System::Xml::XmlWriter::WriteValue(SharedPtr<Object> value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | SharedPtr\<Object\> | Yazılacak nesne değeri. |
+| value | SharedPtr\<Object\> | Yazılacak nesne değeri. |
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlWriter](../)
 * Namespace [System::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

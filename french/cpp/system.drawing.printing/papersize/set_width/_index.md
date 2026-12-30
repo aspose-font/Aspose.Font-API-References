@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Printing::PaperSize::set_Width"
+title: "System::Drawing::Printing::PaperSize::set_Width méthode"
 linktitle: "set_Width"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Printing::PaperSize::set_Width. Définit la largeur du papier, en centièmes de pouce en C++."
+description: "System::Drawing::Printing::PaperSize::set_Width méthode. Définit la largeur du papier, en centièmes de pouce en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.drawing.printing/papersize/set_width/

@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_FontName méthode"
-linktitle: "obtenir_NomDePolice"
+linktitle: "get_FontName"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_FontName méthode. Obtient/definit FontName en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_fontname/
 ## TopDictDataProvider::get_FontName method
 
 
-Obtient/Définit FontName.
+Obtient/definit FontName.
 
 ```cpp
 System::String Aspose::Font::CffDataProviders::TopDictDataProvider::get_FontName()

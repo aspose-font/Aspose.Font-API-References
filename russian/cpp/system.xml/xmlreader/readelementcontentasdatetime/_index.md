@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::ReadElementContentAsDateTime метод"
 linktitle: "ReadElementContentAsDateTime"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlReader::ReadElementContentAsDateTime метод. Считывает текущий элемент и возвращает содержимое как объект DateTime в C++."
+description: "System::Xml::XmlReader::ReadElementContentAsDateTime метод. Считывает текущий элемент и возвращает содержимое в виде объекта DateTime в C++."
 type: docs
 weight: 5600
 url: /ru/cpp/system.xml/xmlreader/readelementcontentasdatetime/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlreader/readelementcontentasdatetime/
 ## XmlReader::ReadElementContentAsDateTime() method
 
 
-Считывает текущий элемент и возвращает содержимое как объект [DateTime](../../../system/datetime/).
+Считывает текущий элемент и возвращает содержимое в виде объекта [DateTime](../../../system/datetime/).
 
 ```cpp
 virtual DateTime System::Xml::XmlReader::ReadElementContentAsDateTime()
@@ -19,7 +19,7 @@ virtual DateTime System::Xml::XmlReader::ReadElementContentAsDateTime()
 
 ### ReturnValue
 
-Содержимое элемента как объект [DateTime](../../../system/datetime/).
+Содержимое элемента в виде объекта [DateTime](../../../system/datetime/).
 
 ## См. также
 
@@ -30,7 +30,7 @@ virtual DateTime System::Xml::XmlReader::ReadElementContentAsDateTime()
 ## XmlReader::ReadElementContentAsDateTime(String, String) method
 
 
-Проверяет, что указанные локальное имя и URI пространства имён соответствуют текущему элементу, затем считывает текущий элемент и возвращает содержимое как объект [DateTime](../../../system/datetime/).
+Проверяет, что указанные локальное имя и URI пространства имён соответствуют текущему элементу, затем считывает текущий элемент и возвращает содержимое в виде объекта [DateTime](../../../system/datetime/).
 
 ```cpp
 virtual DateTime System::Xml::XmlReader::ReadElementContentAsDateTime(String localName, String namespaceURI)
@@ -39,12 +39,12 @@ virtual DateTime System::Xml::XmlReader::ReadElementContentAsDateTime(String loc
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| localName | String | Локальное имя элемента. |
-| namespaceURI | String | URI пространства имён элемента. |
+| localName | Строка | Локальное имя элемента. |
+| namespaceURI | Строка | URI пространства имён элемента. |
 
 ### ReturnValue
 
-Содержимое элемента как объект [DateTime](../../../system/datetime/).
+Содержимое элемента в виде объекта [DateTime](../../../system/datetime/).
 
 ## См. также
 

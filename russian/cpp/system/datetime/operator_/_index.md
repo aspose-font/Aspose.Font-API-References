@@ -1,8 +1,8 @@
 ---
-title: "Метод System::DateTime::operator<"
+title: "System::DateTime::operator< метод"
 linktitle: "operator<"
 second_title: "Aspose.Font для C++"
-description: "Метод System::DateTime::operator<. Определяет, представляет ли текущий объект значение даты и времени, которое предшествует значению, представленному указанным объектом DateTime, в C++."
+description: "System::DateTime::operator< метод. Определяет, представляет ли текущий объект значение даты и времени, которое ранее, чем значение, представленное указанным объектом DateTime, в C++."
 type: docs
 weight: 3600
 url: /ru/cpp/system/datetime/operator_/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/datetime/operator_/
 ## DateTime::operator<(DateTime) const method
 
 
-Определяет, представляет ли текущий объект значение даты и времени, которое предшествует значению, представленному указанным объектом [DateTime](../).
+Определяет, представляет ли текущий объект значение даты и времени, которое ранее, чем значение, представленное указанным объектом [DateTime](../).
 
 ```cpp
 bool System::DateTime::operator<(DateTime other) const
@@ -19,15 +19,14 @@ bool System::DateTime::operator<(DateTime other) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | DateTime | Объект [DateTime](../) для сравнения с текущим объектом |
+| other | DateTime | [DateTime](../) объект для сравнения с текущим объектом |
 
 ### ReturnValue
 
-Истина, если значение даты и времени, представленное текущим объектом, раньше, чем значение, представленное **other**, иначе — false
+Истина, если значение даты и времени, представленное текущим объектом, ранее, чем значение, представленное **other**, иначе — false
 
 ## См. также
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -46,12 +45,12 @@ bool System::DateTime::operator<(std::nullptr_t) const
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
-title: Метод System::DateTime::operator>
-linktitle: operator>
+заголовок: System::DateTime::operator> метод
+заголовок ссылки: operator>
 второй_заголовок: Aspose.Font для C++
-description: 'Метод System::DateTime::operator> определяет, представляет ли текущий объект значение даты и времени, которое позже значения, представленного указанным объектом DateTime, в C++.'
-тип: docs
-вес: 4000
+description: 'System::DateTime::operator> method. Определяет, представляет ли текущий объект значение даты и времени, которое позже значения, представленного указанным объектом DateTime в C++.'
+тип: документы
+weight: 4000
 url: /cpp/system/datetime/operator_/
 ---
 ## DateTime::operator>(DateTime) const method
@@ -66,7 +65,7 @@ bool System::DateTime::operator>(DateTime other) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | DateTime | Объект [DateTime](../) для сравнения с текущим объектом |
+| other | DateTime | [DateTime](../) объект для сравнения с текущим объектом |
 
 ### ReturnValue
 
@@ -74,7 +73,6 @@ bool System::DateTime::operator>(DateTime other) const
 
 ## См. также
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

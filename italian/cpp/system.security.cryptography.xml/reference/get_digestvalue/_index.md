@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::Reference::get_DigestValue metodo"
+title: "Metodo get_DigestValue della classe System::Security::Cryptography::Xml::Reference"
 linktitle: "get_DigestValue"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo get_DigestValue della classe System::Security::Cryptography::Xml::Reference in C++."

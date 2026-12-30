@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Color::get_AntiqueWhite méthode"
-linktitle: "obtenir_BlancAntique"
+linktitle: "get_AntiqueWhite"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Color::get_AntiqueWhite méthode. Retourne une couleur dont la valeur ARGB en notation hexadécimale est #FFFAEBD7 en C++."
+description: "System::Drawing::Color::get_AntiqueWhite méthode. Renvoie une couleur dont la valeur ARGB en notation hexadécimale est #FFFAEBD7 en C++."
 type: docs
 weight: 2300
 url: /fr/cpp/system.drawing/color/get_antiquewhite/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_AntiqueWhite()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

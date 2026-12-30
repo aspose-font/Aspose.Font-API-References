@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::StreamSource::Clone method"
-linktitle: "استنساخ"
+title: "طريقة Aspose::Font::Sources::StreamSource::Clone"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Sources::StreamSource::Clone method. ينسخ كائن مصدر الدفق في C++."
+description: "طريقة Aspose::Font::Sources::StreamSource::Clone. تنسخ كائن مصدر الدفق في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.sources/streamsource/clone/

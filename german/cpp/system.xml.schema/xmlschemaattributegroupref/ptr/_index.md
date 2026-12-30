@@ -13,7 +13,7 @@ url: /de/cpp/system.xml.schema/xmlschemaattributegroupref/ptr/
 Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaAttributeGroupRef::Ptr =  SharedPtr<XmlSchemaAttributeGroupRef>
+using System::Xml::Schema::XmlSchemaAttributeGroupRef::Ptr = SharedPtr<XmlSchemaAttributeGroupRef>
 ```
 
 ## Siehe auch

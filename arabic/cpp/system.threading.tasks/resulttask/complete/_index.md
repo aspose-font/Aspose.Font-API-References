@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Threading::Tasks::ResultTask::Complete"
+title: "System::Threading::Tasks::ResultTask::Complete method"
 linktitle: "Complete"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Tasks::ResultTask::Complete. تُعيّن قيمة النتيجة للمهمة وتكملها في C++."
+description: "System::Threading::Tasks::ResultTask::Complete method. يحدد قيمة النتيجة للمهمة ويكملها في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.threading.tasks/resulttask/complete/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading.tasks/resulttask/complete/
 ## ResultTask::Complete method
 
 
-يضبط قيمة النتيجة للمهمة ويكملها.
+يحدد قيمة النتيجة للمهمة ويكملها.
 
 ```cpp
 void System::Threading::Tasks::ResultTask<T>::Complete(const T &result)

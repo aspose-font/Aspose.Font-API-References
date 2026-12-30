@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Xml::XmlReader::ReadElementContentAsBinHex"
+title: "Méthode System::Xml::XmlReader::ReadElementContentAsBinHex"
 linktitle: "ReadElementContentAsBinHex"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Xml::XmlReader::ReadElementContentAsBinHex. Lit l'élément et décode le contenu BinHex en C++."
+description: "Méthode System::Xml::XmlReader::ReadElementContentAsBinHex. Lit l'élément et décode le contenu BinHex en C++."
 type: docs
 weight: 5400
 url: /fr/cpp/system.xml/xmlreader/readelementcontentasbinhex/

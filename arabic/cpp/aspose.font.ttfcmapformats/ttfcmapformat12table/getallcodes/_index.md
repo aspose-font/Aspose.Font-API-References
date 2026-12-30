@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfCMapFormats::TtfCMapFormat12Table::GetAllCodes"
+title: "Aspose::Font::TtfCMapFormats::TtfCMapFormat12Table::GetAllCodes method"
 linktitle: "GetAllCodes"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfCMapFormats::TtfCMapFormat12Table::GetAllCodes. تحصل على جميع الرموز من جدول فرعي CMap الحالي في C++."
+description: "Aspose::Font::TtfCMapFormats::TtfCMapFormat12Table::GetAllCodes method. يحصل على جميع الرموز من جدول فرعي CMap''s في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.ttfcmapformats/ttfcmapformat12table/getallcodes/

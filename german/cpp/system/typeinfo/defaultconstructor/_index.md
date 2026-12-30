@@ -1,10 +1,10 @@
 ---
-title: "System::TypeInfo::DefaultConstructor typedef"
+title: "System::TypeInfo::DefaultConstructor-Typedef"
 linktitle: "DefaultConstructor"
 second_title: "Aspose.Font für C++"
-description: "System::TypeInfo::DefaultConstructor typedef. Funktionszeiger zum Erzeugen des Typs in C++."
+description: "System::TypeInfo::DefaultConstructor-Typedef. Funktionszeiger zum Erzeugen des Typs in C++."
 type: docs
-weight: 5600
+weight: 6000
 url: /de/cpp/system/typeinfo/defaultconstructor/
 ---
 ## DefaultConstructor typedef

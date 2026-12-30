@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::X509IssuerSerial Klasse"
 linktitle: "X509IssuerSerial"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::Xml::X509IssuerSerial Klasse. Stellt das ''X509IssuerSerial''-Element der XML-Signatur dar. Objekte dieser Klasse sollten ausschließlich über die System::MakeObject() Funktion alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führen kann. Wickeln Sie diese Klasse immer in einen System::SmartPtr Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Security::Cryptography::Xml::X509IssuerSerial Klasse. Stellt das ''X509IssuerSerial''-Element der XML-Signatur dar. Objekte dieser Klasse sollten nur über die System::MakeObject()-Funktion alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben in C++."
 type: docs
 weight: 1300
 url: /de/cpp/system.security.cryptography.xml/x509issuerserial/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography.xml/x509issuerserial/
 ## X509IssuerSerial class
 
 
-Stellt das '[X509IssuerSerial](./)'-Element der XML-Signatur dar. Objekte dieser Klasse sollten ausschließlich über die [System::MakeObject()](../../system/makeobject/) Funktion alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führen kann. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
+Stellt das '[X509IssuerSerial](./)'-Element der XML-Signatur dar. Objekte dieser Klasse sollten nur über die [System::MakeObject()](../../system/makeobject/)‑Funktion alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/)‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ```cpp
 class X509IssuerSerial : public System::Object

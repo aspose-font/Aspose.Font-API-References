@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::get_IsBound-Methode"
+title: "System::Net::Sockets::Socket::get_IsBound Methode"
 linktitle: "get_IsBound"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::Socket::get_IsBound-Methode. Gibt einen Wert zurück, der angibt, ob der Socket an einen bestimmten lokalen Port in C++ gebunden ist."
+description: "System::Net::Sockets::Socket::get_IsBound Methode. Gibt einen Wert zurück, der angibt, ob der Socket an einen bestimmten lokalen Port gebunden ist, in C++."
 type: docs
 weight: 2500
 url: /de/cpp/system.net.sockets/socket/get_isbound/

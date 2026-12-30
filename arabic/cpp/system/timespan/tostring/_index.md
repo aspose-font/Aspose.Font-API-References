@@ -1,8 +1,8 @@
 ---
-title: "System::TimeSpan::ToString طريقة"
+title: "System::TimeSpan::ToString طريقة. تُرجع تمثيل النص للفاصل الزمني الممثل بواسطة الكائن الحالي في C++."
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "System::TimeSpan::ToString طريقة. تُرجع تمثيل السلسلة للفاصل الزمني الممثل بواسطة الكائن الحالي في C++."
+description: "System::TimeSpan::FromMilliseconds طريقة"
 type: docs
 weight: 3400
 url: /ar/cpp/system/timespan/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/timespan/tostring/
 ## TimeSpan::ToString() const method
 
 
-يعيد تمثيل السلسلة للفاصل الزمني الممثل بواسطة الكائن الحالي.
+يعيد تمثيل السلسلة للفترة الزمنية التي يمثلها الكائن الحالي.
 
 ```cpp
 String System::TimeSpan::ToString() const
@@ -25,7 +25,7 @@ String System::TimeSpan::ToString() const
 ## TimeSpan::ToString(const String\&) const method
 
 
-يحوّل قيمة الكائن الحالي إلى تمثيل سلسلة مكافئ، باستخدام الصيغة المحددة.
+يقوم بتحويل قيمة الكائن الحالي إلى تمثيل سلسلة مكافئ، باستخدام الصيغة المحددة.
 
 ```cpp
 String System::TimeSpan::ToString(const String &format) const
@@ -74,7 +74,7 @@ String System::TimeSpan::ToString(const String &format, const SharedPtr<Globaliz
 ## TimeSpan::ToString(const String\&, const SharedPtr\<IFormatProvider\>\&) const method
 
 
-يحوّل قيمة الكائن الحالي إلى تمثيل سلسلة مكافئ، باستخدام الصيغة المحددة وموفر الصيغة.
+يقوم بتحويل قيمة الكائن الحالي إلى تمثيل سلسلة مكافئ، باستخدام الصيغة المحددة وموفر الصيغة.
 
 ```cpp
 String System::TimeSpan::ToString(const String &format, const SharedPtr<IFormatProvider> &provider) const

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Cookie::GetHashCode"
-linktitle: "احصل على رمز التجزئة"
+title: "System::Net::Cookie::GetHashCode طريقة"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Cookie::GetHashCode. نظير طريقة C# Object.GetHashCode(). يتيح تجزئة الكائنات المخصصة في C++."
+description: "طريقة System::Net::Cookie::GetHashCode. تماثل طريقة C# Object.GetHashCode(). تمكّن من تجزئة الكائنات المخصصة في C++."
 type: docs
 weight: 2300
 url: /ar/cpp/system.net/cookie/gethashcode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/cookie/gethashcode/
 ## Cookie::GetHashCode method
 
 
-نظير طريقة C# [Object.GetHashCode()](../../../system/object/gethashcode/) . يتيح تجزئة الكائنات المخصصة.
+تماثل طريقة C# [Object.GetHashCode()](../../../system/object/gethashcode/). تمكّن من تجزئة الكائنات المخصصة.
 
 ```cpp
 int32_t System::Net::Cookie::GetHashCode() const override
@@ -19,7 +19,7 @@ int32_t System::Net::Cookie::GetHashCode() const override
 
 ### ReturnValue
 
-قيمة رمز التجزئة كما يحسبها الفئة المقابلة.
+قيمة رمز التجزئة كما تم حسابها بواسطة الفئة المقابلة.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::get_AddressFamily méthode"
+title: "Méthode System::Net::Sockets::Socket::get_AddressFamily"
 linktitle: "get_AddressFamily"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::Socket::get_AddressFamily méthode. Retourne la famille d'adresses en C++."
+description: "Méthode System::Net::Sockets::Socket::get_AddressFamily. Retourne la famille d'adresses en C++."
 type: docs
 weight: 1700
 url: /fr/cpp/system.net.sockets/socket/get_addressfamily/

@@ -1,6 +1,6 @@
 ---
 title: "RenderingUtils.LineSpacingType"
-second_title: "Aspose.Font für Java API-Referenz"
+second_title: "Aspose.Font für Java API‑Referenz"
 description: "Zeilenabstandstyp."
 type: docs
 weight: 10
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Enum
 public enum RenderingUtils.LineSpacingType extends Enum<RenderingUtils.LineSpacingType>
 ```
 
-Zeilenabstandstyp. Anzahl von Pixeln oder Prozentsatz der Schriftgröße.
+Zeilenabstandstyp. Anzahl der Pixel oder Prozentsatz der Schriftgröße.
 ## Felder
 
 | Feld | Beschreibung |

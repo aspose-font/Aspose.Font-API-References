@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlElement::WriteContentTo metodo"
+title: "Metodo System::Xml::XmlElement::WriteContentTo"
 linktitle: "WriteContentTo"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlElement::WriteContentTo metodo. Salva tutti i figli del nodo nello XmlWriter specificato in C++."
+description: "Metodo System::Xml::XmlElement::WriteContentTo. Salva tutti i figli del nodo nello XmlWriter specificato in C++."
 type: docs
 weight: 2800
 url: /it/cpp/system.xml/xmlelement/writecontentto/
@@ -19,7 +19,7 @@ void System::Xml::XmlElement::WriteContentTo(const SharedPtr<XmlWriter> &w) over
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| w | const SharedPtr\<XmlWriter\>\& | Il [XmlWriter](../../xmlwriter/) a cui vuoi salvare. |
+| w | const SharedPtr\<XmlWriter\>\& | Lo [XmlWriter](../../xmlwriter/) in cui desideri salvare. |
 
 ## Vedi anche
 

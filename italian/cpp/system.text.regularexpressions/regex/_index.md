@@ -1,8 +1,8 @@
 ---
-title: "classe System::Text::RegularExpressions::Regex"
+title: "System::Text::RegularExpressions::Regex classe"
 linktitle: "Regex"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Text::RegularExpressions::Regex. Espressione regolare che segue una sintassi simile a C#. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject() function. Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Text::RegularExpressions::Regex classe. Espressione regolare che segue una sintassi simile a C#. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o violazioni di asserzioni. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.text.regularexpressions/regex/
@@ -10,7 +10,7 @@ url: /it/cpp/system.text.regularexpressions/regex/
 ## Regex class
 
 
-Espressione regolare che segue una sintassi simile a C#. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/) function. Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Espressione regolare che segue una sintassi simile a C#. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o violazioni di asserzioni. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class Regex : public System::Object
@@ -20,7 +20,7 @@ class Regex : public System::Object
 
 | Metodo | Descrizione |
 | --- | --- |
-| static [Escape](./escape/)(const String\&) | Escapa i caratteri speciali per utilizzare la stringa come parte del modello. |
+| static [Escape](./escape/)(const String\&) | Esegue l'escape dei caratteri speciali per utilizzare la stringa come parte del modello. |
 | [get_MatchTimeout](./get_matchtimeout/)() | Restituisce il timeout di corrispondenza. |
 | [get_Options](./get_options/)() | Restituisce le opzioni della regex. |
 | [get_RightToLeft](./get_righttoleft/)() | Verifica se la corrispondenza è eseguita in modalità da destra a sinistra. |
@@ -44,16 +44,16 @@ class Regex : public System::Object
 | [Replace](./replace/)(const String\&, const MatchEvaluator\&, int, int) | Sostituisce tutte le corrispondenze nella stringa con stringhe di sostituzione generate dal delegato. |
 | static [Replace](./replace/)(const String\&, const String\&, const MatchEvaluator\&, RegexOptions) | Sostituisce tutte le corrispondenze nella stringa con stringhe di sostituzione generate dal delegato (funzione statica). |
 | static [Replace](./replace/)(const String\&, const String\&, const String\&, RegexOptions) | Sostituisce tutte le corrispondenze della regex nella stringa con la stringa di sostituzione. |
-| [Replace](./replace/)(const String\&, const String\&, int) | Sostituisce le sottostringhe nella stringa. Non implementato. |
-| [Replace](./replace/)(const String\&, const String\&, int, int) | Sostituisce le sottostringhe nella stringa. Non implementato. |
-| static [Replace](./replace/)(const String\&, const String\&, const String\&) | Sostituisce le corrispondenze regex. |
-| static [Replace](./replace/)(const String\&, const String\&, const MatchEvaluator\&) | Sostituisce le corrispondenze regex. |
-| [Split](./split/)(const String\&) | Dividi la stringa per corrispondenze regex. |
-| [Split](./split/)(const String\&, int) | Dividi la stringa per corrispondenze regex. |
+| [Replace](./replace/)(const String\&, const String\&, int) | Sostituisce sottostringhe nella stringa. Non implementato. |
+| [Replace](./replace/)(const String\&, const String\&, int, int) | Sostituisce sottostringhe nella stringa. Non implementato. |
+| static [Replace](./replace/)(const String\&, const String\&, const String\&) | Sostituisce le corrispondenze della regex. |
+| static [Replace](./replace/)(const String\&, const String\&, const MatchEvaluator\&) | Sostituisce le corrispondenze della regex. |
+| [Split](./split/)(const String\&) | Divide la stringa in base alle corrispondenze della regex. |
+| [Split](./split/)(const String\&, int) | Divide la stringa in base alle corrispondenze della regex. |
 | [Split](./split/)(const String\&, int, int) | Divide una stringa di input un numero massimo specificato di volte in un array di sottostringhe, nelle posizioni definite da un'espressione regolare specificata nel costruttore [Regex](./). La ricerca del modello di espressione regolare inizia da una posizione di carattere specificata nella stringa di input. |
-| static [Split](./split/)(const String\&, const String\&, RegexOptions, TimeSpan) | Dividi la stringa per regexp. |
-| static [Split](./split/)(const String\&, const String\&, int, RegexOptions, TimeSpan) | Dividi la stringa per regexp. |
-| [ToString](./tostring/)() const override | Converte regex in stringa. |
+| static [Split](./split/)(const String\&, const String\&, RegexOptions, TimeSpan) | Divide la stringa per espressione regolare. |
+| static [Split](./split/)(const String\&, const String\&, int, RegexOptions, TimeSpan) | Divide la stringa per espressione regolare. |
+| [ToString](./tostring/)() const override | Converte l'espressione regolare in stringa. |
 | static [Unescape](./unescape/)(const String\&) | Rimuove le sequenze di escape dei caratteri speciali nella stringa usata come parte del modello. |
 ## Campi
 

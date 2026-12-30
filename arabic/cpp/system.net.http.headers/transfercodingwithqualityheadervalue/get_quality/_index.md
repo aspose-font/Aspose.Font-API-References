@@ -19,11 +19,11 @@ Nullable<double> System::Net::Http::Headers::TransferCodingWithQualityHeaderValu
 
 ### ReturnValue
 
-قيمة الجودة لرأس 'Accept-Encoding'.
+قيمة الجودة لعنوان 'Accept-Encoding'.
 ## ملاحظات
 
 
-يسترجع قيمة الجودة لرأس 'Accept-Encoding'.
+يحصل على قيمة الجودة لعنوان 'Accept-Encoding'.
 ## انظر أيضًا
 
 * Class [Nullable](../../../system/nullable/)

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::KoreanCalendar::get_AlgorithmType"
+title: "System::Globalization::KoreanCalendar::get_AlgorithmType طريقة"
 linktitle: "get_AlgorithmType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::KoreanCalendar::get_AlgorithmType. تحصل على نوع الخوارزمية في C++."
+description: "System::Globalization::KoreanCalendar::get_AlgorithmType طريقة. يسترجع نوع الخوارزمية في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.globalization/koreancalendar/get_algorithmtype/

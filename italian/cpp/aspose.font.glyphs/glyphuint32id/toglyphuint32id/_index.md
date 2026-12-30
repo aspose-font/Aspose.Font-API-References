@@ -1,8 +1,8 @@
 ---
-title: "Metodo Aspose::Font::Glyphs::GlyphUInt32Id::ToGlyphUInt32Id"
+title: "Aspose::Font::Glyphs::GlyphUInt32Id::ToGlyphUInt32Id metodo"
 linktitle: "ToGlyphUInt32Id"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::Glyphs::GlyphUInt32Id::ToGlyphUInt32Id. Converte GlyphId in GlyphUInt32Id in C++."
+description: "Aspose::Font::Glyphs::GlyphUInt32Id::ToGlyphUInt32Id metodo. Converte GlyphId in GlyphUInt32Id in C++."
 type: docs
 weight: 800
 url: /it/cpp/aspose.font.glyphs/glyphuint32id/toglyphuint32id/
@@ -24,7 +24,6 @@ this
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [GlyphUInt32Id](../)
 * Class [GlyphUInt32Id](../)
 * Namespace [Aspose::Font::Glyphs](../../)
 * Library [Aspose.Font for C++](../../../)

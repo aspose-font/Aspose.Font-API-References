@@ -2,7 +2,7 @@
 title: "Aspose::Font::FontMetrics::get_FontMatrix Methode"
 linktitle: "get_FontMatrix"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::FontMetrics::get_FontMatrix Methode. Ermittelt den FontMatrix-Wert in C++."
+description: "Aspose::Font::FontMetrics::get_FontMatrix Methode. Gibt den FontMatrix-Wert in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/aspose.font/fontmetrics/get_fontmatrix/

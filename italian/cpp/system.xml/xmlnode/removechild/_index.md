@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::RemoveChild method"
+title: "System::Xml::XmlNode::RemoveChild metodo"
 linktitle: "RemoveChild"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNode::RemoveChild method. Rimuove il nodo figlio specificato in C++."
+description: "System::Xml::XmlNode::RemoveChild metodo. Rimuove il nodo figlio specificato in C++."
 type: docs
 weight: 3600
 url: /it/cpp/system.xml/xmlnode/removechild/
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNode::RemoveChild(SharedPtr<XmlNode> 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| oldChild | SharedPtr\<XmlNode\> | Il nodo in fase di rimozione. |
+| oldChild | SharedPtr\<XmlNode\> | Il nodo che viene rimosso. |
 
 ### ReturnValue
 

@@ -20,8 +20,8 @@ virtual bool System::Security::Cryptography::RSA::VerifyHash(ByteArrayPtr hash, 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | hash | ByteArrayPtr | Valore hash dei dati firmati. |
-| signature | ByteArrayPtr | Dati della firma. |
-| hash_algorithm | const HashAlgorithmName\& | Algoritmo hash. |
+| firma | ByteArrayPtr | Dati della firma. |
+| hash_algorithm | const HashAlgorithmName\& | Algoritmo di hash. |
 | padding | SharedPtr\<RSASignaturePadding\> | Modalità di padding. restituisce true se la firma è valida, altrimenti - false. |
 
 ## Vedi anche

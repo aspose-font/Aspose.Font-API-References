@@ -1,6 +1,6 @@
 ---
 title: "System::Linq::Enumerable::Empty-Methode"
-linktitle: "Empty"
+linktitle: "Leer"
 second_title: "Aspose.Font für C++"
 description: "System::Linq::Enumerable::Empty-Methode. Gibt ein leeres IEnumerable-Objekt in C++ zurück."
 type: docs

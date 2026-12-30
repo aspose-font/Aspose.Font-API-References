@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::set_Name metodo"
 linktitle: "set_Name"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Cookie::set_Name metodo. Imposta il nome del cookie''s in C++."
+description: "System::Net::Cookie::set_Name metodo. Imposta il nome del cookie in C++."
 type: docs
 weight: 3300
 url: /it/cpp/system.net/cookie/set_name/

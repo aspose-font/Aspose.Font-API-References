@@ -2,7 +2,7 @@
 title: "System::Net::Http::ByteArrayContent::TryComputeLength metodo"
 linktitle: "TryComputeLength"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::ByteArrayContent::TryComputeLength. Prova a calcolare la lunghezza dell'array di byte in C++."
+description: "System::Net::Http::ByteArrayContent::TryComputeLength metodo. Tenta di calcolare la lunghezza dell'array di byte in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.net.http/bytearraycontent/trycomputelength/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http/bytearraycontent/trycomputelength/
 ## ByteArrayContent::TryComputeLength method
 
 
-Prova a calcolare la lunghezza dell'array di byte.
+Cerca di calcolare la lunghezza dell'array di byte.
 
 ```cpp
 bool System::Net::Http::ByteArrayContent::TryComputeLength(int64_t &length) override
@@ -23,7 +23,7 @@ bool System::Net::Http::ByteArrayContent::TryComputeLength(int64_t &length) over
 
 ### ReturnValue
 
-True quando la lunghezza è calcolata con successo, altrimenti false.
+True quando la lunghezza è calcolata correttamente, altrimenti false.
 
 ## Vedi anche
 

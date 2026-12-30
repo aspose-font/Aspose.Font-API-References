@@ -2,7 +2,7 @@
 title: "System::Xml::XmlAttribute::get_Specified méthode"
 linktitle: "get_Specified"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlAttribute::get_Specified method. Retourne une valeur indiquant si la valeur de l’attribut a été définie explicitement en C++."
+description: "System::Xml::XmlAttribute::get_Specified méthode. Renvoie une valeur indiquant si la valeur de l'attribut a été explicitement définie en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.xml/xmlattribute/get_specified/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlattribute/get_specified/
 ## XmlAttribute::get_Specified method
 
 
-Renvoie une valeur indiquant si la valeur de l’attribut a été explicitement définie.
+Renvoie une valeur indiquant si la valeur de l'attribut a été définie explicitement.
 
 ```cpp
 virtual bool System::Xml::XmlAttribute::get_Specified()

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::UTF7Encoding::GetChars"
+title: "System::Text::UTF7Encoding::GetChars طريقة"
 linktitle: "GetChars"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::UTF7Encoding::GetChars. احصل على الأحرف الناتجة عن فك تشفير مخزن بايتات في C++."
+description: "System::Text::UTF7Encoding::GetChars طريقة. احصل على الأحرف الناتجة عن فك تشفير مخزن بايتات في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.text/utf7encoding/getchars/
@@ -19,7 +19,7 @@ virtual ArrayPtr<char_t> System::Text::Encoding::GetChars(ArrayPtr<uint8_t> byte
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) لقراءة البايتات من. |
+| bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) لقراءة البايتات منه. |
 
 ### ReturnValue
 
@@ -43,11 +43,11 @@ int System::Text::UTF7Encoding::GetChars(ArrayPtr<uint8_t> bytes, int byte_index
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) لقراءة البايتات من. |
+| bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) لقراءة البايتات منه. |
 | byte_index | int | إزاحة مخزن الإدخال. |
-| byte_count | int | حجم المخزن المؤقت للإدخال. |
+| byte_count | int | حجم مخزن الإدخال. |
 | chars | ArrayPtr\<char_t\> | [Buffer](../../../system/buffer/) لوضع الأحرف فيه. |
-| char_index | int | إزاحة المخزن المؤقت للإخراج. |
+| char_index | int | إزاحة مخزن الإخراج. |
 
 ### ReturnValue
 
@@ -71,9 +71,9 @@ virtual ArrayPtr<char_t> System::Text::Encoding::GetChars(ArrayPtr<uint8_t> byte
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) لقراءة البايتات من. |
-| الفهرس | int | إزاحة مخزن الإدخال. |
-| count | int | حجم المخزن المؤقت للإدخال. |
+| bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) لقراءة البايتات منه. |
+| المؤشر | int | إزاحة مخزن الإدخال. |
+| عدد | int | حجم مخزن الإدخال. |
 
 ### ReturnValue
 
@@ -97,8 +97,8 @@ int System::Text::UTF7Encoding::GetChars(const uint8_t *bytes, int byte_count, c
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| bytes | const uint8_t * | [Buffer](../../../system/buffer/) لقراءة البايتات من. |
-| byte_count | int | حجم المخزن المؤقت للإدخال. |
+| bytes | const uint8_t * | [Buffer](../../../system/buffer/) لقراءة البايتات منه. |
+| byte_count | int | حجم مخزن الإدخال. |
 | chars | char_t * | [Buffer](../../../system/buffer/) لوضع الأحرف فيه. |
 | char_count | int | حجم مخزن الإخراج. |
 

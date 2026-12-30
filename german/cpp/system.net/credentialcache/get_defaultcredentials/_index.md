@@ -19,7 +19,7 @@ static System::SharedPtr<ICredentials> System::Net::CredentialCache::get_Default
 ## Hinweise
 
 
-Gibt die Systemanmeldeinformationen der Anwendung zurück.
+Gibt die System-Anmeldeinformationen der Anwendung zurück.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

@@ -19,8 +19,8 @@ bool System::Net::Http::Headers::HttpHeaders::TryGetValues(String name, System::
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя заголовка. |
-| значения | System::SharedPtr\<Collections::Generic::IEnumerable\<String\>\>\& | Экземпляр, в котором будут присвоены соответствующие значения. |
+| name | Строка | Имя заголовка. |
+| значения | System::SharedPtr\<Collections::Generic::IEnumerable\<String\>\>\& | Экземпляр, в который будут присвоены соответствующие значения. |
 
 ### ReturnValue
 

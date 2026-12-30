@@ -2,7 +2,7 @@
 title: "System::Security::SecurityElement::SearchForTextOfTag méthode"
 linktitle: "SearchForTextOfTag"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::SecurityElement::SearchForTextOfTag méthode. Obtient le texte interne du tag enfant par le nom du tag en C++."
+description: "System::Security::SecurityElement::SearchForTextOfTag méthode. Obtient le texte interne de la balise enfant par le nom de la balise en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.security/securityelement/searchfortextoftag/
@@ -19,7 +19,7 @@ String System::Security::SecurityElement::SearchForTextOfTag(const String &tag)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| étiquette | const String\& | Nom de la balise à rechercher. |
+| balise | const String\& | Nom de balise à rechercher. |
 
 ### ReturnValue
 

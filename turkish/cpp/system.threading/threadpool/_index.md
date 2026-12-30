@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::ThreadPool sınıfı"
+title: "System::Threading::ThreadPool class"
 linktitle: "ThreadPool"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::ThreadPool sınıfı. İşleri kuyruğa iterek işçi thread havuzu tarafından okunmasını sağlayan thread havuzu API'si. Bu, örnek hizmeti olmayan statik bir türdür. C++'de hiçbir şekilde onun örneklerini oluşturmamalısınız."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::ThreadPool sınıfı. İşleri işçi iş parçacığı havuzu tarafından okunacak kuyruğa itmeye izin veren iş havuzu API'si. Bu, örnek hizmetleri olmayan statik bir türdür. C++'da hiçbir şekilde onun örneklerini oluşturmayınız."
 type: docs
-weight: 1300
+weight: 1600
 url: /tr/cpp/system.threading/threadpool/
 ---
 ## ThreadPool class
@@ -22,14 +22,14 @@ class ThreadPool : public System::Object
 | --- | --- |
 | static [GetAvailableThreads](./getavailablethreads/)(int\&, int\&) | Kullanılabilir iş parçacığı sayısını alır. |
 | static [GetInstance](./getinstance/)() | RTTI bilgisi. |
-| static [GetMaxThreads](./getmaxthreads/)(int\&, int\&) | Eşzamanlı iş parçacıklarının azami sayısını alır. |
-| static [GetMinThreads](./getminthreads/)(int\&, int\&) | Havuz tarafından oluşturulan iş parçacıklarının asgari sayısını alır. |
+| static [GetMaxThreads](./getmaxthreads/)(int\&, int\&) | Maksimum eşzamanlı iş parçacığı sayısını alır. |
+| static [GetMinThreads](./getminthreads/)(int\&, int\&) | Havuz tarafından oluşturulan minimum iş parçacığı sayısını alır. |
 | static [JoinAllThreads](./joinallthreads/)() | Tüm sahip olunan iş parçacıklarına katılır. Sonsuz bekler. |
 | [operator=](./operator=/)(const ThreadPool\&) | Kopyalama yok. |
-| static [QueueUserWorkItem](./queueuserworkitem/)(WaitCallback) | Parametresiz geri arama ile mevcut olan iş öğesini kuyruğa ekler. |
-| static [QueueUserWorkItem](./queueuserworkitem/)(WaitCallback, const System::SharedPtr\<System::Object\>\&) | Parametresiz geri arama ile mevcut olan iş öğesini kuyruğa ekler. |
+| static [QueueUserWorkItem](./queueuserworkitem/)(WaitCallback) | Parametresiz bir geri çağırma içeren iş öğesini kuyruğa ekler. |
+| static [QueueUserWorkItem](./queueuserworkitem/)(WaitCallback, const System::SharedPtr\<System::Object\>\&) | Parametresiz bir geri çağırma içeren iş öğesini kuyruğa ekler. |
 | static [SetMaxThreads](./setmaxthreads/)(int, int) | Havuzun sahip olduğu iş parçacığı sayısını ayarlar. |
-| static [SetMinThreads](./setminthreads/)(int, int) | Havuzun sahip olduğu iş parçacıklarının asgari sayısını ayarlar. |
+| static [SetMinThreads](./setminthreads/)(int, int) | Havuzun sahip olduğu minimum iş parçacığı sayısını ayarlar. |
 | [ThreadPool](./threadpool/)(const ThreadPool\&) | Kopyalama yok. |
 ## Açıklamalar
 

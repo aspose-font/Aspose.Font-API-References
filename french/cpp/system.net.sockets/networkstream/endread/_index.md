@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::NetworkStream::EndRead méthode"
+title: "Méthode System::Net::Sockets::NetworkStream::EndRead"
 linktitle: "EndRead"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::NetworkStream::EndRead méthode. Attend que l'opération de lecture asynchrone spécifiée se termine en C++."
+description: "Méthode System::Net::Sockets::NetworkStream::EndRead. Attend que l'opération de lecture asynchrone spécifiée se termine en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.net.sockets/networkstream/endread/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.sockets/networkstream/endread/
 ## NetworkStream::EndRead method
 
 
-Attends jusqu'à ce que l'opération de lecture asynchrone spécifiée soit terminée.
+Attend que l'opération de lecture asynchrone spécifiée se termine.
 
 ```cpp
 int32_t System::Net::Sockets::NetworkStream::EndRead(System::SharedPtr<IAsyncResult> asyncResult) override

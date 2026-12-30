@@ -2,7 +2,7 @@
 title: "System::Globalization::UmAlQuraCalendar::UmAlQuraEra поле"
 linktitle: "UmAlQuraEra"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::UmAlQuraCalendar::UmAlQuraEra поле. Текущая эра UmAlQura в C++."
+description: "System::Globalization::UmAlQuraCalendar::UmAlQuraEra поле. Текущая эпоха UmAlQura в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.globalization/umalquracalendar/umalquraera/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/umalquracalendar/umalquraera/
 ## UmAlQuraEra field
 
 
-Текущая эпоха UmAlQura.
+Текущая эра UmAlQura.
 
 ```cpp
 static int System::Globalization::UmAlQuraCalendar::UmAlQuraEra

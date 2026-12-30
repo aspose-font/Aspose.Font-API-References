@@ -1,8 +1,8 @@
 ---
-title: "System::Text::EncoderFallbackBuffer::Fallback yöntemi"
-linktitle: "Fallback"
-second_title: "Aspose.Font için C++"
-description: "System::Text::EncoderFallbackBuffer::Fallback yöntemi. C++'ta gerçek geri dönüş prosedürünü uygular."
+title: "System::Text::EncoderFallbackBuffer::Fallback metod"
+linktitle: "Geri Dönüş"
+second_title: "Aspose.Font C++ için"
+description: "System::Text::EncoderFallbackBuffer::Fallback metod. C++'de gerçek geri dönüş prosedürünü uygular."
 type: docs
 weight: 100
 url: /tr/cpp/system.text/encoderfallbackbuffer/fallback/
@@ -19,8 +19,8 @@ virtual bool System::Text::EncoderFallbackBuffer::Fallback(char_t charUnknown, i
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| charUnknown | char_t | Karakter kodlayıcı kodlamayı başaramadı. |
-| indeks | int | Hata oluşturan karakterin indeksi. |
+| charUnknown | char_t | Karakter kodlayıcı kodlamada başarısız olur. |
+| index | int | [Index](../../../system/index/) hataya neden olan karakterin indeksi. |
 
 ### ReturnValue
 
@@ -45,7 +45,7 @@ virtual bool System::Text::EncoderFallbackBuffer::Fallback(char_t charUnknownHig
 | --- | --- | --- |
 | charUnknownHigh | char_t | Hata oluşturan surrogate çiftinin yüksek kısmı. |
 | charUnknownLow | char_t | Hata oluşturan surrogate çiftinin düşük kısmı. |
-| indeks | int | Hata oluşturan karakterin indeksi. |
+| index | int | [Index](../../../system/index/) hataya neden olan karakterin indeksi. |
 
 ### ReturnValue
 

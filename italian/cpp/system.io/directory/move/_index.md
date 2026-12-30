@@ -1,6 +1,6 @@
 ---
 title: "System::IO::Directory::Move metodo"
-linktitle: "Sposta"
+linktitle: "Move"
 second_title: "Aspose.Font per C++"
 description: "System::IO::Directory::Move metodo. Sposta l'entità specificata nella nuova posizione. Se l'entità da spostare è una directory, viene spostata con tutto il suo contenuto in C++."
 type: docs
@@ -19,8 +19,8 @@ static void System::IO::Directory::Move(const String &sourceDirName, const Strin
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| sourceDirName | const String\& | Una directory o un file da spostare |
-| destDirName | const String\& | La nuova posizione di **sourceDirName** |
+| sourceDirName | const String\\& | Una directory o un file da spostare |
+| destDirName | const String\\& | La nuova posizione di **sourceDirName** |
 
 ## Vedi anche
 

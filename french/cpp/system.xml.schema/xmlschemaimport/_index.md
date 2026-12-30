@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Xml::Schema::XmlSchemaImport"
+title: "classe System::Xml::Schema::XmlSchemaImport"
 linktitle: "XmlSchemaImport"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Xml::Schema::XmlSchemaImport. Représente l'élément **import** du XML Schema tel que spécifié par le World Wide Web Consortium (W3C). Cette classe est utilisée pour importer des composants de schéma provenant d'autres schémas en C++."
+description: "classe System::Xml::Schema::XmlSchemaImport. Représente l'élément import du XML Schema tel que spécifié par le World Wide Web Consortium (W3C). Cette classe est utilisée pour importer des composants de schéma provenant d'autres schémas en C++."
 type: docs
 weight: 3500
 url: /fr/cpp/system.xml.schema/xmlschemaimport/
@@ -20,10 +20,10 @@ class XmlSchemaImport : public System::Xml::Schema::XmlSchemaExternal
 
 | Méthode | Description |
 | --- | --- |
-| [get_Annotation](./get_annotation/)() | Renvoie la valeur **annotation**. |
-| [get_Namespace](./get_namespace/)() | Renvoie l'espace de noms cible du schéma importé sous forme de référence Uniform Resource Identifier (URI). |
-| [set_Annotation](./set_annotation/)(const SharedPtr\<XmlSchemaAnnotation\>\&) | Définit la valeur **annotation**. |
-| [set_Namespace](./set_namespace/)(const String\&) | Définit l'espace de noms cible du schéma importé sous forme de référence Uniform Resource Identifier (URI). |
+| [get_Annotation](./get_annotation/)() | Renvoie la valeur de **annotation**. |
+| [get_Namespace](./get_namespace/)() | Renvoie l'espace de noms cible du schéma importé sous forme de référence d'Uniform Resource Identifier (URI). |
+| [set_Annotation](./set_annotation/)(const SharedPtr\<XmlSchemaAnnotation\>\&) | Définit la valeur de **annotation**. |
+| [set_Namespace](./set_namespace/)(const String\&) | Définit l'espace de noms cible du schéma importé sous forme de référence d'Uniform Resource Identifier (URI). |
 | [XmlSchemaImport](./xmlschemaimport/)() | Initialise une nouvelle instance de la classe [XmlSchemaImport](./). |
 ## Typedefs
 
@@ -34,7 +34,7 @@ class XmlSchemaImport : public System::Xml::Schema::XmlSchemaExternal
 
 
 
-Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ## Voir aussi
 

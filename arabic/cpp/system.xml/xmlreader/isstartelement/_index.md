@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlReader::IsStartElement"
+title: "System::Xml::XmlReader::IsStartElement طريقة"
 linktitle: "IsStartElement"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReader::IsStartElement. تستدعي XmlReader::MoveToContent وتختبر ما إذا كانت عقدة المحتوى الحالية علامة بداية أو علامة عنصر فارغ في C++."
+description: "System::Xml::XmlReader::IsStartElement طريقة. تستدعي XmlReader::MoveToContent وتختبر ما إذا كانت عقدة المحتوى الحالية علامة بداية أو علامة عنصر فارغ في C++."
 type: docs
 weight: 3000
 url: /ar/cpp/system.xml/xmlreader/isstartelement/
@@ -38,8 +38,8 @@ virtual bool System::Xml::XmlReader::IsStartElement(String localname, String ns)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الاسم المحلي | String | السلسلة لمطابقتها مع قيمة **LocalName** للعنصر الموجود. |
-| ns | String | السلسلة لمطابقتها مع قيمة **NamespaceURI** للعنصر الموجود. |
+| الاسم المحلي | سلسلة | السلسلة لمطابقتها مع قيمة **LocalName** للعنصر الموجود. |
+| ns | سلسلة | السلسلة لمطابقتها مع قيمة **NamespaceURI** للعنصر الموجود. |
 
 ### ReturnValue
 
@@ -63,7 +63,7 @@ virtual bool System::Xml::XmlReader::IsStartElement(String name)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | السلسلة المتطابقة مع قيمة **Name** للعنصر الموجود. |
+| name | سلسلة | السلسلة المطابقة لقيمة **Name** للعنصر الموجود. |
 
 ### ReturnValue
 

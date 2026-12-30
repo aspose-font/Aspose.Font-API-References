@@ -19,7 +19,7 @@ static TimeSpan System::TimeSpan::FromMinutes(double value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | double | Интервал времени, выраженный в количестве минут. |
+| value | double | Временной интервал, выраженный в количестве минут. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ static TimeSpan System::TimeSpan::FromMinutes(double value)
 
 ## См. также
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

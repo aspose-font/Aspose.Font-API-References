@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetWeightSid méthode"
-linktitle: "DéfinirWeightSid"
+linktitle: "SetWeightSid"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetWeightSid méthode. Met à jour la valeur SID (identifiant de chaîne) pour le champ Weight dans les données CFF Top DICT en C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetWeightSid méthode. Met à jour la valeur SID(string identifier) pour le champ Weight dans les données CFF Top DICT en C++."
 type: docs
 weight: 7100
 url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/setweightsid/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/setweightsid/
 ## TopDictDataProvider::SetWeightSid method
 
 
-Met à jour la valeur du SID (identifiant de chaîne) pour le champ Weight dans les données CFF Top DICT.
+Met à jour la valeur SID (identifiant de chaîne) pour le champ Weight dans les données CFF Top DICT.
 
 ```cpp
 void Aspose::Font::CffDataProviders::TopDictDataProvider::SetWeightSid(int32_t sid)

@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap12::Code::EncodingUntypedValueFaultSubcode حقل"
+title: "حقل System::Web::Services::Soap12::Code::EncodingUntypedValueFaultSubcode"
 linktitle: "EncodingUntypedValueFaultSubcode"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Soap12::Code::EncodingUntypedValueFaultSubcode حقل. التمثيل النصي لـ ''UntypedValue'' رمز SOAP الإصدار 1.2 في C++."
+description: "System::Web::Services::Soap12::Code::EncodingUntypedValueFaultSubcode حقل. التمثيل النصي للرمز ''UntypedValue'' من SOAP الإصدار 1.2 في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.web.services/soap12/code/encodinguntypedvaluefaultsubcode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services/soap12/code/encodinguntypedvaluefaultsubcode/
 ## EncodingUntypedValueFaultSubcode field
 
 
-التمثيل النصي للرمز 'UntypedValue' في نسخة SOAP 1.2.
+التمثيل النصي لرمز SOAP الإصدار 1.2 'UntypedValue'
 
 ```cpp
 static const String System::Web::Services::Soap12::Code::EncodingUntypedValueFaultSubcode

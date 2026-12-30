@@ -1,8 +1,8 @@
 ---
-title: "System::Runtime::CompilerServices::ITuple::get_Length-Methode"
+title: "System::Runtime::CompilerServices::ITuple::get_Length‑Methode"
 linktitle: "get_Length"
 second_title: "Aspose.Font für C++"
-description: "System::Runtime::CompilerServices::ITuple::get_Length-Methode. Gibt die Anzahl der Positionen in dieser Datenstruktur in C++ zurück."
+description: "System::Runtime::CompilerServices::ITuple::get_Length‑Methode. Gibt die Anzahl der Positionen in dieser Datenstruktur in C++ zurück."
 type: docs
 weight: 100
 url: /de/cpp/system.runtime.compilerservices/ituple/get_length/

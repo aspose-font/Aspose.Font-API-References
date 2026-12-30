@@ -1,9 +1,9 @@
 ---
 title: "IFontEncoding"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يحدد واجهة لترميز الخط."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يحدد واجهة لتشفير الخط."
 type: docs
-weight: 124
+weight: 135
 url: /ar/java/com.aspose.font/ifontencoding/
 ---```
 public interface IFontEncoding

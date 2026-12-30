@@ -1,9 +1,9 @@
 ---
 title: "NameRecord"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt die NameRecord-Struktur der Namens­tabelle dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt die NameRecord-Struktur der Namens-Tabelle dar."
 type: docs
-weight: 69
+weight: 72
 url: /de/java/com.aspose.font/namerecord/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public class NameRecord
 ```
 
-Stellt die NameRecord-Struktur der 'name'-Tabelle dar
+Stellt die NameRecord‑Struktur der 'name'-Tabelle dar
 ## Konstruktoren
 
 | Konstruktor | Beschreibung |
@@ -24,11 +24,11 @@ Stellt die NameRecord-Struktur der 'name'-Tabelle dar
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getLanguageId()](#getLanguageId--) | Liest den Sprachidentifikator. |
-| [getNameId()](#getNameId--) | Liest den Namensidentifikator. |
-| [getPlatformId()](#getPlatformId--) | Liest den Plattform‑Identifikationscode. |
-| [getPlatformSpecificId()](#getPlatformSpecificId--) | Liest den plattformspezifischen Kodierungsidentifikator. |
-| [getString()](#getString--) | Liest die Zeichenkette im Zeichenketten‑Speicher, die zu diesem NameRecord gehört. |
+| [getLanguageId()](#getLanguageId--) | Liefert den Sprachbezeichner. |
+| [getNameId()](#getNameId--) | Liefert den Namensbezeichner. |
+| [getPlatformId()](#getPlatformId--) | Liefert den Plattformbezeichnercode. |
+| [getPlatformSpecificId()](#getPlatformSpecificId--) | Liefert den plattformspezifischen Codierungsbezeichner. |
+| [getString()](#getString--) | Liefert die Zeichenkette im Zeichenketten-Speicher, die zu diesem NameRecord gehört. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -73,50 +73,50 @@ public int getLanguageId()
 ```
 
 
-Liest den Sprachidentifikator.
+Liefert den Sprachbezeichner.
 
 **Returns:**
-int – Sprachidentifikator.
+int - Sprachbezeichner.
 ### getNameId() {#getNameId--}
 ```
 public int getNameId()
 ```
 
 
-Liest den Namensidentifikator.
+Liefert den Namensbezeichner.
 
 **Returns:**
-int – Namensidentifikator.
+int - Namensbezeichner.
 ### getPlatformId() {#getPlatformId--}
 ```
 public int getPlatformId()
 ```
 
 
-Liest den Plattform‑Identifikationscode.
+Liefert den Plattformbezeichnercode.
 
 **Returns:**
-int – Plattform‑Identifikationscode.
+int - Plattformbezeichnercode.
 ### getPlatformSpecificId() {#getPlatformSpecificId--}
 ```
 public int getPlatformSpecificId()
 ```
 
 
-Liest den plattformspezifischen Kodierungsidentifikator.
+Liefert den plattformspezifischen Codierungsbezeichner.
 
 **Returns:**
-int – plattformspezifischer Kodierungsidentifikator.
+int - Plattformspezifischer Codierungsbezeichner.
 ### getString() {#getString--}
 ```
 public String getString()
 ```
 
 
-Liest die Zeichenkette im Zeichenketten‑Speicher, die zu diesem NameRecord gehört.
+Liefert die Zeichenkette im Zeichenketten-Speicher, die zu diesem NameRecord gehört.
 
 **Returns:**
-java.lang.String – Zeichenkette im Zeichenketten‑Speicher, die zu diesem NameRecord gehört.
+java.lang.String - Zeichenkette im Zeichenketten-Speicher, die zu diesem NameRecord gehört.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

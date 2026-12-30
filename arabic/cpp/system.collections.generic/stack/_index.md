@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::Stack فئة"
-linktitle: "المكدس"
+title: "System::Collections::Generic::Stack class"
+linktitle: "Stack"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::Stack فئة. إعلان مسبق لفئة المكدس في C++."
+description: "فئة System::Collections::Generic::Stack. إعلان مسبق لفئة Stack في C++."
 type: docs
-weight: 4600
+weight: 5100
 url: /ar/cpp/system.collections.generic/stack/
 ---
 ## Stack class
@@ -30,15 +30,15 @@ template<typename T>class Stack : public System::Collections::Generic::IEnumerab
 | [AddRange](./addrange/)(IEnumerablePtr) | يضع العناصر في المكدس. |
 | virtual [Clear](./clear/)() | يحذف جميع العناصر من المكدس. |
 | virtual [Contains](./contains/)(const T\&) const | يتحقق مما إذا كان العنصر المحدد موجودًا في الحاوية؛ يستخدم العامل == للمقارنة. |
-| [data](./data/)() | مُستَخدِم بنية البيانات الداخلية. |
-| [data](./data/)() const | مُستَخدِم بنية البيانات الداخلية. |
+| [data](./data/)() | مستخرج بنية البيانات الداخلية. |
+| [data](./data/)() const | مستخرج بنية البيانات الداخلية. |
 | virtual [get_Count](./get_count/)() const | يحصل على عدد العناصر في المكدس. |
-| [GetEnumerator](./getenumerator/)() override | يحصل على المُعدِّد للتنقل عبر المكدس الحالي. |
+| [GetEnumerator](./getenumerator/)() override | يحصل على المُعدد للتنقل عبر المكدس الحالي. |
 | [Peek](./peek/)() | يحصل على العنصر من قمة المكدس، لكنه يبقى في المكدس. |
 | [Pop](./pop/)() | يحصل على العنصر من أعلى المكدس. |
-| [Push](./push/)(const T\&) | يضع عنصرًا في أعلى المكدس. |
-| [Stack](./stack/)() | يبني مكدسًا فارغًا. |
-| [Stack](./stack/)(int) | يبني مكدسًا فارغًا. |
+| [Push](./push/)(const T\&) | يضع العنصر في أعلى المكدس. |
+| [Stack](./stack/)() | ينشئ مكدسًا فارغًا. |
+| [Stack](./stack/)(int) | ينشئ مكدسًا فارغًا. |
 | [Stack](./stack/)(IEnumerablePtr) | منشئ النسخ. |
 | virtual [ToArray](./toarray/)() | يحوّل المكدس إلى مصفوفة. |
 | [virtualizeBeginConstIterator](./virtualizebeginconstiterator/)() const override | يحصل على تنفيذ begin const iterator للحاوية الحالية. |
@@ -77,7 +77,7 @@ void PrintItems(const SmartPtr<IEnumerable<int>> &stack)
 
 int main()
 {
-  // أنشئ نسخة من فئة Stack.
+  // أنشئ مثيل فئة Stack.
   auto stack = MakeObject<Stack<int>>();
 
   // املأ المكدس.
@@ -85,11 +85,11 @@ int main()
   stack->Push(2);
   stack->Push(3);
 
-  // اطبع العنصر الأخير من المكدس. طريقة Peek لا تُزيل العنصر من المكدس.
+  // اطبع العنصر الأخير من المكدس. طريقة Peek لا تُزيل عنصرًا من المكدس.
   std::cout << stack->Peek() << std::endl;
   PrintItems(stack);
 
-  // اطبع العنصر الأخير من المكدس. طريقة Pop تُزيل العنصر من المكدس.
+  // اطبع العنصر الأخير من المكدس. طريقة Pop تُزيل عنصرًا من المكدس.
   std::cout << stack->Pop() << std::endl;
   PrintItems(stack);
 

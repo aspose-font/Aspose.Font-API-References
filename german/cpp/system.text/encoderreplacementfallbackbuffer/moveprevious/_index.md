@@ -19,7 +19,7 @@ virtual bool System::Text::EncoderReplacementFallbackBuffer::MovePrevious() over
 
 ### ReturnValue
 
-Wahr, wenn ein vorheriges Zeichen in der Ersetzungszeichenfolge vorhanden ist und ein Zurückschritt erfolgreich war, andernfalls falsch.
+True, wenn ein vorheriges Zeichen in der Ersetzungszeichenkette vorhanden ist und ein Zurückschritt erfolgreich war, sonst false.
 
 ## Siehe auch
 

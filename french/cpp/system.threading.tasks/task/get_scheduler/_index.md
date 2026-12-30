@@ -4,7 +4,7 @@ linktitle: "get_Scheduler"
 second_title: "Aspose.Font pour C++"
 description: "System::Threading::Tasks::Task::get_Scheduler méthode. Obtient le planificateur associé à cette tâche en C++."
 type: docs
-weight: 1700
+weight: 1800
 url: /fr/cpp/system.threading.tasks/task/get_scheduler/
 ---
 ## Task::get_Scheduler method

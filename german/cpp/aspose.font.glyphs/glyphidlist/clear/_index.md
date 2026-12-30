@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::Glyphs::GlyphIdList::Clear-Methode"
-linktitle: "Clear"
+linktitle: "Löschen"
 second_title: "Aspose.Font für C++"
 description: "Aspose::Font::Glyphs::GlyphIdList::Clear-Methode. Löscht die Liste in C++."
 type: docs

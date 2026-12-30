@@ -1,8 +1,8 @@
 ---
-title: "System::Text::ICUDecoder::Base‑Typedef"
+title: "System::Text::ICUDecoder::Base typedef"
 linktitle: "Base"
 second_title: "Aspose.Font für C++"
-description: "System::Text::ICUDecoder::Base‑Typedef. Basistyp in C++."
+description: "System::Text::ICUDecoder::Base typedef. Basistyp in C++."
 type: docs
 weight: 700
 url: /de/cpp/system.text/icudecoder/base/

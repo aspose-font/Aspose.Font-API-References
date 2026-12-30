@@ -4,7 +4,7 @@ linktitle: "virtualizeEndIterator"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::Generic::BaseSet::virtualizeEndIterator method. Ottiene l'implementazione dell'iteratore di fine per il contenitore corrente in C++."
 type: docs
-weight: 1800
+weight: 1900
 url: /it/cpp/system.collections.generic/baseset/virtualizeenditerator/
 ---
 ## BaseSet::virtualizeEndIterator method

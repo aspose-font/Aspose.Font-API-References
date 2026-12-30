@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReaderSettings::set_CloseInput метод"
+title: "Метод System::Xml::XmlReaderSettings::set_CloseInput"
 linktitle: "set_CloseInput"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlReaderSettings::set_CloseInput метод. Устанавливает значение, указывающее, следует ли закрывать базовый поток или TextReader при закрытии считывателя в C++."
+description: "Метод System::Xml::XmlReaderSettings::set_CloseInput. Устанавливает значение, указывающее, следует ли закрывать базовый поток или TextReader при закрытии считывателя в C++."
 type: docs
 weight: 2200
 url: /ru/cpp/system.xml/xmlreadersettings/set_closeinput/
@@ -19,7 +19,7 @@ void System::Xml::XmlReaderSettings::set_CloseInput(bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение для установки. |
+| value | bool | Значение для установки. |
 
 ## См. также
 

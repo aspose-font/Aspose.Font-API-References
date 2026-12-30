@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Uri::GetComponents"
+title: "System::Uri::GetComponents méthode"
 linktitle: "GetComponents"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Uri::GetComponents. Retourne les composants spécifiés de l'URI représenté par l'objet actuel en utilisant l'échappement spécifié en C++."
+description: "System::Uri::GetComponents méthode. Retourne les composants spécifiés de l'URI représenté par l'objet actuel en utilisant l'échappement spécifié en C++."
 type: docs
 weight: 2500
 url: /fr/cpp/system/uri/getcomponents/
@@ -19,7 +19,7 @@ String System::Uri::GetComponents(UriComponents components, UriFormat format) co
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| components | UriComponents | Une combinaison binaire des valeurs de [UriComponents](../../uricomponents/) qui spécifie quelles parties de l'URI retourner |
+| components | UriComponents | Une combinaison binaire des valeurs [UriComponents](../../uricomponents/) qui spécifie quelles parties de l'URI retourner |
 | format | UriFormat | Spécifie comment les caractères spéciaux sont échappés |
 
 ### ReturnValue

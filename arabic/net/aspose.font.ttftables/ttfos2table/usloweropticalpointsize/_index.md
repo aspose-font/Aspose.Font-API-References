@@ -1,7 +1,7 @@
 ---
 title: "TtfOs2Table.USLowerOpticalPointSize"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "TtfOs2Table خاصية. يحصل على قيمة USLowerOpticalPointSize"
+description: "خاصية TtfOs2Table. يحصل على قيمة USLowerOpticalPointSize"
 type: docs
 weight: 180
 url: /ar/net/aspose.font.ttftables/ttfos2table/usloweropticalpointsize/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfos2table/usloweropticalpointsize/
 public ushort USLowerOpticalPointSize { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfOs2Table](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::RenderingPath::SegmentPath::get_Segments"
+title: "Aspose::Font::RenderingPath::SegmentPath::get_Segments طريقة"
 linktitle: "get_Segments"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::RenderingPath::SegmentPath::get_Segments. تحصّل على مقاطع المسار في C++."
+description: "Aspose::Font::RenderingPath::SegmentPath::get_Segments طريقة. يحصل على مقاطع المسار في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.renderingpath/segmentpath/get_segments/

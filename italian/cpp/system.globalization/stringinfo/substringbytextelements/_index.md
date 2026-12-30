@@ -1,8 +1,8 @@
 ---
-title: "metodo System::Globalization::StringInfo::SubstringByTextElements"
+title: "System::Globalization::StringInfo::SubstringByTextElements metodo"
 linktitle: "SubstringByTextElements"
 second_title: "Aspose.Font per C++"
-description: "metodo System::Globalization::StringInfo::SubstringByTextElements. Ottiene la sottostringa di elementi di testo dall'elemento di testo specificato fino all'ultimo elemento di testo in C++."
+description: "System::Globalization::StringInfo::SubstringByTextElements metodo. Ottiene la sottostringa di elementi di testo dall'elemento di testo specificato fino all'ultimo elemento di testo in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.globalization/stringinfo/substringbytextelements/
@@ -19,7 +19,7 @@ String System::Globalization::StringInfo::SubstringByTextElements(int starting_t
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| starting_text_element | int | Indice di un elemento di testo. |
+| starting_text_element | int | Indice [Index](../../../system/index/) di un elemento di testo. |
 
 ### ReturnValue
 
@@ -43,7 +43,7 @@ String System::Globalization::StringInfo::SubstringByTextElements(int starting_t
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| starting_text_element | int | Indice di un elemento di testo. |
+| starting_text_element | int | Indice [Index](../../../system/index/) di un elemento di testo. |
 | length_in_text_elements | int | Numero di elementi di testo. |
 
 ### ReturnValue

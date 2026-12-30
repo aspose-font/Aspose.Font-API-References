@@ -1,9 +1,9 @@
 ---
 title: "TtfOs2Table"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 TTF 字体文件的 OS/2 表。"
 type: docs
-weight: 106
+weight: 115
 url: /zh/java/com.aspose.font/ttfos2table/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfOs2Table extends TtfTableBase
 ```
 
-表示 "OS/2" 表的 TTF 字体文件。
+表示 TTF 字体文件的 "OS/2" 表。
 ## 方法
 
 | 方法 | 描述 |
@@ -24,7 +24,7 @@ public class TtfOs2Table extends TtfTableBase
 | [getFSType()](#getFSType--) | 获取 FSType 值。 |
 | [getLicenseFlags()](#getLicenseFlags--) | 获取对象表示中的嵌入标志（fsType）。 |
 | [getOffset()](#getOffset--) | 获取自 sfnt 开始的偏移量。 |
-| [getPanose()](#getPanose--) | 这串 10 字节的数字用于描述给定字体的视觉特性。 |
+| [getPanose()](#getPanose--) | 此 10 字节数字序列用于描述给定字体的视觉特性。 |
 | [getSCapHeight()](#getSCapHeight--) | 获取 SCapHeight 值。 |
 | [getSFamilyClass()](#getSFamilyClass--) | 此参数是字体族设计的分类。 |
 | [getSTypoAscender()](#getSTypoAscender--) | 获取 STypoAscender 值。 |
@@ -43,8 +43,8 @@ public class TtfOs2Table extends TtfTableBase
 | [getUSLowerOpticalPointSize()](#getUSLowerOpticalPointSize--) | 获取 USLowerOpticalPointSize 值。 |
 | [getUSMaxContext()](#getUSMaxContext--) | 获取 USMaxContext 值。 |
 | [getUSUpperOpticalPointSize()](#getUSUpperOpticalPointSize--) | 获取 USUpperOpticalPointSize 值。 |
-| [getUSWeightClass()](#getUSWeightClass--) | 指示字体中字符的视觉粗细（黑度或笔画粗细的程度）。 |
-| [getUSWidthClass()](#getUSWidthClass--) | 指示相对于正常宽高比（宽度与高度的比例）的相对变化，该比例由字体设计师为字体中的字形指定。 |
+| [getUSWeightClass()](#getUSWeightClass--) | 指示 Font 中字符的视觉粗细（黑度或笔画粗细程度）。 |
+| [getUSWidthClass()](#getUSWidthClass--) | 指示相对于正常宽高比（宽度与高度的比例）的相对变化，该比例由字体设计师为 Font 中的字形指定。 |
 | [getUSWinAscent()](#getUSWinAscent--) | 获取 USWinAscent 值。 |
 | [getUSWinDescent()](#getUSWinDescent--) | 获取 USWinDescent 值。 |
 | [getVersion()](#getVersion--) | 获取 Version 值。 |
@@ -131,7 +131,7 @@ public int getFSType()
 
 --------------------
 
-指示 Font 的嵌入许可权。
+指示 Font 的字体嵌入许可权利。
 
 **Returns:**
 int - FSType 值。
@@ -181,10 +181,10 @@ public short getSFamilyClass()
 ```
 
 
-此参数是字体系列设计的分类。字体类和字体子类是 IBM 为每个字体系列分配的注册值。此参数旨在在请求的字体不可用时用于选择替代字体。
+此参数是字体族设计的分类。当字体类和字体子类是 IBM 为每个字体族分配的注册值。此参数用于在请求的字体不可用时选择替代字体。
 
 **Returns:**
-short - 字体系列设计的分类。
+short - 字体族设计的分类。
 ### getSTypoAscender() {#getSTypoAscender--}
 ```
 public short getSTypoAscender()
@@ -234,7 +234,7 @@ public int[] getSupportedTableVersions()
 获取 OS/2 表的受支持版本。
 
 **Returns:**
-int[] - OS/2 表的受支持版本。
+int[] - 支持的 OS/2 表版本。
 ### getTag() {#getTag--}
 ```
 public static String getTag()
@@ -351,7 +351,7 @@ public int getUSWeightClass()
 ```
 
 
-指示字体中字符的视觉粗细（黑度或笔画粗细的程度）。
+指示 Font 中字符的视觉粗细（黑度或笔画粗细程度）。
 
 **Returns:**
 int - 字体中字符的视觉粗细（黑度或笔画厚度的程度）。
@@ -361,7 +361,7 @@ public int getUSWidthClass()
 ```
 
 
-指示相对于正常宽高比（宽度与高度的比例）的相对变化，该比例由字体设计师为字体中的字形指定。
+指示相对于正常宽高比（宽度与高度的比例）的相对变化，该比例由字体设计师为 Font 中的字形指定。
 
 **Returns:**
 int - 字体设计师为字体中的字形指定的相对于正常宽高比（宽度与高度比例）的相对变化。
@@ -394,7 +394,7 @@ public int getVersion()
 获取 Version 值。
 
 **Returns:**
-int - 版本 值。
+int - Version 值。
 ### getXAvgCharWidth() {#getXAvgCharWidth--}
 ```
 public short getXAvgCharWidth()

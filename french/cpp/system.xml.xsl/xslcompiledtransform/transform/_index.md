@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Xsl::XslCompiledTransform::Transform méthode"
-linktitle: "Transformation"
+linktitle: "Transform"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::Xsl::XslCompiledTransform::Transform méthode. Exécute la transformation en utilisant le document d'entrée spécifié par l'objet IXPathNavigable et écrit les résultats dans un XmlWriter en C++."
 type: docs
@@ -43,7 +43,7 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const SharedPtr<System::X
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Un objet implémentant l'interface IXPathNavigable. Il peut s'agir soit d'un [XmlNode](../../../system.xml/xmlnode/) (généralement un [XmlDocument](../../../system.xml/xmldocument/)), soit d'un XPathDocument contenant les données à transformer. |
-| arguments | const SharedPtr\<XsltArgumentList\>\& | Un [XsltArgumentList](../../xsltargumentlist/) contenant les arguments qualifiés par l'espace de noms utilisés comme entrée de la transformation. Cette valeur peut être **nullptr**. |
+| arguments | const SharedPtr\<XsltArgumentList\>\& | Un [XsltArgumentList](../../xsltargumentlist/) contenant les arguments qualifiés par l'espace de noms utilisés comme entrée pour la transformation. Cette valeur peut être **nullptr**. |
 | résultats | const SharedPtr\<IO::Stream\>\& | Le flux vers lequel vous souhaitez écrire. |
 
 ## Voir aussi
@@ -68,7 +68,7 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const SharedPtr<System::X
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Un objet implémentant l'interface IXPathNavigable. Il peut s'agir soit d'un [XmlNode](../../../system.xml/xmlnode/) (généralement un [XmlDocument](../../../system.xml/xmldocument/)), soit d'un XPathDocument contenant les données à transformer. |
-| arguments | const SharedPtr\<XsltArgumentList\>\& | Un [XsltArgumentList](../../xsltargumentlist/) contenant les arguments qualifiés par l'espace de noms utilisés comme entrée de la transformation. Cette valeur peut être **nullptr**. |
+| arguments | const SharedPtr\<XsltArgumentList\>\& | Un [XsltArgumentList](../../xsltargumentlist/) contenant les arguments qualifiés par l'espace de noms utilisés comme entrée pour la transformation. Cette valeur peut être **nullptr**. |
 | résultats | const SharedPtr\<IO::TextWriter\>\& | Le TextWriter vers lequel vous souhaitez écrire. |
 
 ## Voir aussi
@@ -93,7 +93,7 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const SharedPtr<System::X
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Un objet implémentant l'interface IXPathNavigable. Il peut s'agir soit d'un [XmlNode](../../../system.xml/xmlnode/) (généralement un [XmlDocument](../../../system.xml/xmldocument/)), soit d'un XPathDocument contenant les données à transformer. |
-| arguments | const SharedPtr\<XsltArgumentList\>\& | Un [XsltArgumentList](../../xsltargumentlist/) contenant les arguments qualifiés par l'espace de noms utilisés comme entrée de la transformation. Cette valeur peut être **nullptr**. |
+| arguments | const SharedPtr\<XsltArgumentList\>\& | Un [XsltArgumentList](../../xsltargumentlist/) contenant les arguments qualifiés par l'espace de noms utilisés comme entrée pour la transformation. Cette valeur peut être **nullptr**. |
 | results | const SharedPtr\<XmlWriter\>\& | Le [XmlWriter](../../../system.xml/xmlwriter/) vers lequel vous souhaitez écrire. Si la feuille de style contient un élément **xsl:output**, vous devez créer le [XmlWriter](../../../system.xml/xmlwriter/) en utilisant l'objet [XmlWriterSettings](../../../system.xml/xmlwritersettings/) retourné par la valeur [XslCompiledTransform::get_OutputSettings](../get_outputsettings/). Cela garantit que le [XmlWriter](../../../system.xml/xmlwriter/) possède les paramètres de sortie corrects. |
 
 ## Voir aussi
@@ -117,7 +117,7 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const SharedPtr<System::X
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Le document à transformer qui est spécifié par l'objet IXPathNavigable. |
+| entrée | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Le document à transformer spécifié par l'objet IXPathNavigable. |
 | arguments | const SharedPtr\<XsltArgumentList\>\& | Liste d'arguments sous forme de [XsltArgumentList](../../xsltargumentlist/). |
 | results | const SharedPtr\<XmlWriter\>\& | Le [XmlWriter](../../../system.xml/xmlwriter/) vers lequel vous souhaitez écrire. Si la feuille de style contient un élément **xsl:output**, vous devez créer le [XmlWriter](../../../system.xml/xmlwriter/) en utilisant l'objet [XmlWriterSettings](../../../system.xml/xmlwritersettings/) retourné par la valeur [XslCompiledTransform::get_OutputSettings](../get_outputsettings/). Cela garantit que le [XmlWriter](../../../system.xml/xmlwriter/) possède les paramètres de sortie corrects. |
 | documentResolver | const SharedPtr\<XmlResolver\>\& | Le [XmlResolver](../../../system.xml/xmlresolver/) utilisé pour résoudre la fonction XSLT **document()**. Si celui-ci est **nullptr**, la fonction **document()** n'est pas résolue. |
@@ -168,7 +168,7 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const SharedPtr<XmlReader
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | input | const SharedPtr\<XmlReader\>\& | Un [XmlReader](../../../system.xml/xmlreader/) contenant le document d'entrée. |
-| arguments | const SharedPtr\<XsltArgumentList\>\& | Un [XsltArgumentList](../../xsltargumentlist/) contenant les arguments qualifiés par l'espace de noms utilisés comme entrée de la transformation. Cette valeur peut être **nullptr**. |
+| arguments | const SharedPtr\<XsltArgumentList\>\& | Un [XsltArgumentList](../../xsltargumentlist/) contenant les arguments qualifiés par l'espace de noms utilisés comme entrée pour la transformation. Cette valeur peut être **nullptr**. |
 | résultats | const SharedPtr\<IO::Stream\>\& | Le flux vers lequel vous souhaitez écrire. |
 
 ## Voir aussi
@@ -193,7 +193,7 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const SharedPtr<XmlReader
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | input | const SharedPtr\<XmlReader\>\& | Un [XmlReader](../../../system.xml/xmlreader/) contenant le document d'entrée. |
-| arguments | const SharedPtr\<XsltArgumentList\>\& | Un [XsltArgumentList](../../xsltargumentlist/) contenant les arguments qualifiés par l'espace de noms utilisés comme entrée de la transformation. Cette valeur peut être **nullptr**. |
+| arguments | const SharedPtr\<XsltArgumentList\>\& | Un [XsltArgumentList](../../xsltargumentlist/) contenant les arguments qualifiés par l'espace de noms utilisés comme entrée pour la transformation. Cette valeur peut être **nullptr**. |
 | résultats | const SharedPtr\<IO::TextWriter\>\& | Le TextWriter vers lequel vous souhaitez écrire. |
 
 ## Voir aussi
@@ -218,7 +218,7 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const SharedPtr<XmlReader
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | input | const SharedPtr\<XmlReader\>\& | Un [XmlReader](../../../system.xml/xmlreader/) contenant le document d'entrée. |
-| arguments | const SharedPtr\<XsltArgumentList\>\& | Un [XsltArgumentList](../../xsltargumentlist/) contenant les arguments qualifiés par l'espace de noms utilisés comme entrée de la transformation. Cette valeur peut être **nullptr**. |
+| arguments | const SharedPtr\<XsltArgumentList\>\& | Un [XsltArgumentList](../../xsltargumentlist/) contenant les arguments qualifiés par l'espace de noms utilisés comme entrée pour la transformation. Cette valeur peut être **nullptr**. |
 | results | const SharedPtr\<XmlWriter\>\& | Le [XmlWriter](../../../system.xml/xmlwriter/) vers lequel vous souhaitez écrire. Si la feuille de style contient un élément **xsl:output**, vous devez créer le [XmlWriter](../../../system.xml/xmlwriter/) en utilisant l'objet [XmlWriterSettings](../../../system.xml/xmlwritersettings/) retourné par la valeur [XslCompiledTransform::get_OutputSettings](../get_outputsettings/). Cela garantit que le [XmlWriter](../../../system.xml/xmlwriter/) possède les paramètres de sortie corrects. |
 
 ## Voir aussi
@@ -243,7 +243,7 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const SharedPtr<XmlReader
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | input | const SharedPtr\<XmlReader\>\& | Un [XmlReader](../../../system.xml/xmlreader/) contenant le document d'entrée. |
-| arguments | const SharedPtr\<XsltArgumentList\>\& | Un [XsltArgumentList](../../xsltargumentlist/) contenant les arguments qualifiés par l'espace de noms utilisés comme entrée de la transformation. Cette valeur peut être **nullptr**. |
+| arguments | const SharedPtr\<XsltArgumentList\>\& | Un [XsltArgumentList](../../xsltargumentlist/) contenant les arguments qualifiés par l'espace de noms utilisés comme entrée pour la transformation. Cette valeur peut être **nullptr**. |
 | results | const SharedPtr\<XmlWriter\>\& | Le [XmlWriter](../../../system.xml/xmlwriter/) vers lequel vous souhaitez écrire. Si la feuille de style contient un élément **xsl:output**, vous devez créer le [XmlWriter](../../../system.xml/xmlwriter/) en utilisant l'objet [XmlWriterSettings](../../../system.xml/xmlwritersettings/) retourné par la valeur [XslCompiledTransform::get_OutputSettings](../get_outputsettings/). Cela garantit que le [XmlWriter](../../../system.xml/xmlwriter/) possède les paramètres de sortie corrects. |
 | documentResolver | const SharedPtr\<XmlResolver\>\& | Le [XmlResolver](../../../system.xml/xmlresolver/) utilisé pour résoudre la fonction XSLT **document()**. Si celui-ci est **nullptr**, la fonction **document()** n'est pas résolue. |
 
@@ -283,7 +283,7 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const String &inputUri, c
 ## XslCompiledTransform::Transform(const String\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::Stream\>\&) method
 
 
-Exécute la transformation en utilisant le document d'entrée spécifié par l'URI et écrit les résultats dans le flux. Le [XsltArgumentList](../../xsltargumentlist/) fournit des arguments d'exécution supplémentaires.
+Exécute la transformation en utilisant le document d'entrée spécifié par l'URI et écrit les résultats dans un flux. Le [XsltArgumentList](../../xsltargumentlist/) fournit des arguments d'exécution supplémentaires.
 
 ```cpp
 void System::Xml::Xsl::XslCompiledTransform::Transform(const String &inputUri, const SharedPtr<XsltArgumentList> &arguments, const SharedPtr<IO::Stream> &results)
@@ -293,7 +293,7 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const String &inputUri, c
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | inputUri | const String\& | L'URI du document d'entrée. |
-| arguments | const SharedPtr\<XsltArgumentList\>\& | Un [XsltArgumentList](../../xsltargumentlist/) contenant les arguments qualifiés par l'espace de noms utilisés comme entrée de la transformation. Cette valeur peut être **nullptr**. |
+| arguments | const SharedPtr\<XsltArgumentList\>\& | Un [XsltArgumentList](../../xsltargumentlist/) contenant les arguments qualifiés par l'espace de noms utilisés comme entrée pour la transformation. Cette valeur peut être **nullptr**. |
 | résultats | const SharedPtr\<IO::Stream\>\& | Le flux vers lequel vous souhaitez écrire. |
 
 ## Voir aussi
@@ -318,7 +318,7 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const String &inputUri, c
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | inputUri | const String\& | L'URI du document d'entrée. |
-| arguments | const SharedPtr\<XsltArgumentList\>\& | Un [XsltArgumentList](../../xsltargumentlist/) contenant les arguments qualifiés par l'espace de noms utilisés comme entrée de la transformation. Cette valeur peut être **nullptr**. |
+| arguments | const SharedPtr\<XsltArgumentList\>\& | Un [XsltArgumentList](../../xsltargumentlist/) contenant les arguments qualifiés par l'espace de noms utilisés comme entrée pour la transformation. Cette valeur peut être **nullptr**. |
 | résultats | const SharedPtr\<IO::TextWriter\>\& | Le TextWriter vers lequel vous souhaitez écrire. |
 
 ## Voir aussi
@@ -343,7 +343,7 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const String &inputUri, c
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | inputUri | const String\& | L'URI du document d'entrée. |
-| arguments | const SharedPtr\<XsltArgumentList\>\& | Un [XsltArgumentList](../../xsltargumentlist/) contenant les arguments qualifiés par l'espace de noms utilisés comme entrée de la transformation. Cette valeur peut être **nullptr**. |
+| arguments | const SharedPtr\<XsltArgumentList\>\& | Un [XsltArgumentList](../../xsltargumentlist/) contenant les arguments qualifiés par l'espace de noms utilisés comme entrée pour la transformation. Cette valeur peut être **nullptr**. |
 | results | const SharedPtr\<XmlWriter\>\& | Le [XmlWriter](../../../system.xml/xmlwriter/) vers lequel vous souhaitez écrire. Si la feuille de style contient un élément **xsl:output**, vous devez créer le [XmlWriter](../../../system.xml/xmlwriter/) en utilisant l'objet [XmlWriterSettings](../../../system.xml/xmlwritersettings/) retourné par la valeur [XslCompiledTransform::get_OutputSettings](../get_outputsettings/). Cela garantit que le [XmlWriter](../../../system.xml/xmlwriter/) possède les paramètres de sortie corrects. |
 
 ## Voir aussi

@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Drawing2D::CustomLineCap::Clone طريقة"
-linktitle: "استنساخ"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
 description: "System::Drawing::Drawing2D::CustomLineCap::Clone طريقة. تُرجع نسخة من الكائن الحالي في C++."
 type: docs
@@ -19,7 +19,6 @@ virtual SharedPtr<CustomLineCap> System::Drawing::Drawing2D::CustomLineCap::Clon
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [CustomLineCap](../)
 * Class [CustomLineCap](../)
 * Namespace [System::Drawing::Drawing2D](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Char::Parse"
+title: "System::Char::Parse method"
 linktitle: "Разбор"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Char::Parse. Преобразует первый и единственный символ указанной строки в значение char_t в C++."
+description: "System::Char::Parse method. Преобразует первый и единственный символ указанной строки в значение типа char_t в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system/char/parse/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/char/parse/
 ## Char::Parse method
 
 
-Преобразует первый и единственный символ указанной строки в значение типа char_t.
+Преобразует первый и единственный символ указанной строки в значение char_t.
 
 ```cpp
 static char_t System::Char::Parse(const String &value)
@@ -19,7 +19,7 @@ static char_t System::Char::Parse(const String &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Строка для преобразования. |
+| value | const String\& | Строка для преобразования. |
 
 ### ReturnValue
 

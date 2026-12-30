@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::get_Domain طريقة"
 linktitle: "get_Domain"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Cookie::get_Domain طريقة. يحصل على قيمة السمة ''Domain'' في C++."
+description: "System::Net::Cookie::get_Domain طريقة. يحصل على قيمة سمة ''Domain'' في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.net/cookie/get_domain/

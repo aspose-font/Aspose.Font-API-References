@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Pkcs::CmsSigner::get_IncludeOption طريقة"
+title: "طريقة System::Security::Cryptography::Pkcs::CmsSigner::get_IncludeOption"
 linktitle: "get_IncludeOption"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::Pkcs::CmsSigner::get_IncludeOption طريقة. يتحقق من الشهادات التي سيتم تضمينها من السلسلة في التوقيع في C++."
+description: "طريقة System::Security::Cryptography::Pkcs::CmsSigner::get_IncludeOption. يتحقق من الشهادات التي سيتم تضمينها من السلسلة في التوقيع في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.security.cryptography.pkcs/cmssigner/get_includeoption/
@@ -19,7 +19,7 @@ X509Certificates::X509IncludeOption System::Security::Cryptography::Pkcs::CmsSig
 
 ### ReturnValue
 
-قيمة تعداد تشير إلى الشهادات التي سيتم تضمينها.
+قيمة تعداد تشير إلى الشهادات التي يجب تضمينها.
 
 ## انظر أيضًا
 

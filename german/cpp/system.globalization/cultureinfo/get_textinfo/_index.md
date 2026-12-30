@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CultureInfo::get_TextInfo-Methode"
+title: "System::Globalization::CultureInfo::get_TextInfo Methode"
 linktitle: "get_TextInfo"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::CultureInfo::get_TextInfo-Methode. Ruft Textparameter ab, die von der Kultur in C++ verwendet werden."
+description: "System::Globalization::CultureInfo::get_TextInfo Methode. Gibt die von der Kultur verwendeten Textparameter in C++ zurück."
 type: docs
 weight: 2100
 url: /de/cpp/system.globalization/cultureinfo/get_textinfo/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/cultureinfo/get_textinfo/
 ## CultureInfo::get_TextInfo method
 
 
-Liefert die von der Kultur verwendeten Textparameter.
+Ermittelt die von der Kultur verwendeten Textparameter.
 
 ```cpp
 virtual TextInfoPtr System::Globalization::CultureInfo::get_TextInfo() const

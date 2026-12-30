@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::Reference::get_Type metodo"
+title: "Metodo get_Type della classe System::Security::Cryptography::Xml::Reference"
 linktitle: "get_Type"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo get_Type della classe System::Security::Cryptography::Xml::Reference in C++."

@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::CompareTo metodu"
+title: "System::DateTimeOffset::CompareTo yöntemi"
 linktitle: "CompareTo"
-second_title: "Aspose.Font için C++"
-description: "System::DateTimeOffset::CompareTo metodu. C++'ta iki DateTimeOffset nesnesini karşılaştırır."
+second_title: "Aspose.Font C++ için"
+description: "System::DateTimeOffset::CompareTo yöntemi. İki DateTimeOffset nesnesini C++'ta karşılaştırır."
 type: docs
 weight: 1100
 url: /tr/cpp/system/datetimeoffset/compareto/
@@ -19,7 +19,7 @@ int System::DateTimeOffset::CompareTo(const DateTimeOffset &other) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | const DateTimeOffset\& | [Object](../../object/) karşılaştırma için. |
+| other | const DateTimeOffset\& | Karşılaştırma için [Object](../../object/). |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ int System::DateTimeOffset::CompareTo(const DateTimeOffset &other) const
 
 ## Ayrıca Bakınız
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,7 +42,7 @@ int System::DateTimeOffset::CompareTo(const SharedPtr<Object> &obj) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| obj | const SharedPtr\<Object\>\& | [Object](../../object/) karşılaştırma için. |
+| obj | const SharedPtr\<Object\>\& | Karşılaştırma için [Object](../../object/). |
 
 ### ReturnValue
 

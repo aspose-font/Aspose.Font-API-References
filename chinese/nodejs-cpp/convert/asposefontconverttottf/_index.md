@@ -1,6 +1,6 @@
 ---
 title: "AsposeFontConvertToTTF"
-second_title: "Aspose.Font 用于 Node.js，通过 C++"
+second_title: "Aspose.Font for Node.js via C++"
 description: "将字体转换为 ttf 格式"
 type: docs
 weight: 10
@@ -19,7 +19,7 @@ function AsposeFontConvertToTTF(
 
 | 参数 | 类型 | 描述 |
 | --------- | ---- | ----------- |
-| fileName | string | 文件名。 |
+| fileName | 字符串 | 文件名。 |
 | fontType | FontType | 要转换的字体类型。 |
 
 ### 返回值
@@ -27,8 +27,8 @@ function AsposeFontConvertToTTF(
 JSON 对象
 | 字段 | 描述 |
 | ----- | ----------- |
-|  | errorCode | 代码错误 (0 无错误) |
-|  | errorText | 文本错误 (\"\" 无错误) |
+|  | errorCode | 错误代码（0 表示无错误） |
+|  | errorText | 错误文本（"" 表示无错误） |
 |  | fileNameResult | 结果文件名 |
 
 ### 示例
@@ -54,7 +54,7 @@ const json = AsposeFontModule.AsposeFontConvertToTTF(font_file,AsposeFontModule.
 console.log("AsposeFontConvert => %O",  json.errorCode == 0 ? json.fileNameResult : json.errorText);
 ```
 
-### 另请参见
+### 另请参阅
 
 * function [AsposeFontConvert](../asposefontconvert/)
 * enum [FontType](../../enumerations/fonttype/)

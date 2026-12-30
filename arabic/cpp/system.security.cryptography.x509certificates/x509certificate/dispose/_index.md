@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::X509Certificates::X509Certificate::Dispose"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::Dispose طريقة"
 linktitle: "Dispose"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::X509Certificates::X509Certificate::Dispose. لا يفعل شيئًا في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::Dispose طريقة. لا يقوم بأي شيء في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/dispose/

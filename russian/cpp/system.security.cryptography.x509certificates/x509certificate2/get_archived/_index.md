@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Archived метод"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Archived method"
 linktitle: "get_Archived"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Archived метод. Получает значение, указывающее, что сертификат заархивирован в C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Archived method. Получает значение, указывающее, что сертификат заархивирован в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.security.cryptography.x509certificates/x509certificate2/get_archived/
@@ -19,7 +19,7 @@ bool System::Security::Cryptography::X509Certificates::X509Certificate2::get_Arc
 
 ### ReturnValue
 
-true, если сертификат заархивирован, иначе false.
+Истина, если сертификат заархивирован, иначе — ложь.
 
 ## См. также
 

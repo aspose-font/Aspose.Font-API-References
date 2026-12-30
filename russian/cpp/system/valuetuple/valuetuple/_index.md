@@ -1,5 +1,5 @@
 ---
-title: "Конструктор System::ValueTuple::ValueTuple"
+title: "System::ValueTuple::ValueTuple конструктор"
 linktitle: "ValueTuple"
 second_title: "Aspose.Font для C++"
 description: "Как использовать конструктор ValueTuple класса System::ValueTuple в C++."
@@ -27,13 +27,13 @@ System::ValueTuple<Args>::ValueTuple()
 Создаёт объект кортежа.
 
 ```cpp
-template<typename> System::ValueTuple<Args>::ValueTuple(Args... args)
+template<std::size_t,typename> System::ValueTuple<Args>::ValueTuple(Args... args)
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| args | Args... | Аргументы, передаваемые конструктору создаваемого объекта [ValueTuple](../) |
+| args | Args... | Аргументы, передаваемые конструктору создаваемого объекта [ValueTuple](../). |
 
 ## См. также
 

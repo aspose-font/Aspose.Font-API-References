@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/encoderparameter/get_numberofvalues/
 ## EncoderParameter::get_NumberOfValues method
 
 
-Gibt die Anzahl des vom aktuellen Objekt dargestellten Werts zurück.
+Gibt die Anzahl der vom aktuellen Objekt dargestellten Werte zurück.
 
 ```cpp
 int System::Drawing::Imaging::EncoderParameter::get_NumberOfValues() const

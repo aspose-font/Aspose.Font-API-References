@@ -19,7 +19,7 @@ static System::SharedPtr<IPAddress> System::Net::IPAddress::Parse(String ipStrin
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| ipString | String | Une chaîne à analyser. |
+| ipString | Chaîne | Une chaîne à analyser. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ Une instance de la classe [IPAddress](../).
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IPAddress](../)
 * Class [String](../../../system/string/)
 * Class [IPAddress](../)
 * Namespace [System::Net](../../)

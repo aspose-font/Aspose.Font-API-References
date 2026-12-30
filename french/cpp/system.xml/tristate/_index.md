@@ -1,6 +1,6 @@
 ---
-title: "Énumération System::Xml::TriState"
-linktitle: "TriÉtat"
+title: "System::Xml::TriState enum"
+linktitle: "TriState"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser l'énumération System::Xml::TriState en C++."
 type: docs
@@ -21,8 +21,8 @@ enum class TriState
 | Nom | Valeur | Description |
 | --- | --- | --- |
 | Inconnu | -1 |  |
-| Faux | 0 |  |
-| Vrai | 1 |  |
+| False | 0 |  |
+| True | 1 |  |
 
 ## Voir aussi
 

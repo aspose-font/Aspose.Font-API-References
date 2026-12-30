@@ -1,8 +1,8 @@
 ---
-title: "Метод get_Eras класса System::Globalization::PersianCalendar"
+title: "System::Globalization::PersianCalendar::get_Eras метод"
 linktitle: "get_Eras"
 second_title: "Aspose.Font для C++"
-description: "Метод get_Eras класса System::Globalization::PersianCalendar. Получает список эпох, существующих в календаре, в C++."
+description: "System::Globalization::PersianCalendar::get_Eras метод. Получает список эпох, существующих в календаре, в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.globalization/persiancalendar/get_eras/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/persiancalendar/get_eras/
 ## PersianCalendar::get_Eras method
 
 
-Получает список эпох, существующих в календаре.
+Возвращает список эпох, существующих в календаре.
 
 ```cpp
 ArrayPtr<int> System::Globalization::PersianCalendar::get_Eras() const override

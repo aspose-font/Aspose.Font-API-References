@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWriter::WriteComment Methode"
+title: "System::Xml::XmlWriter::WriteComment‑Methode"
 linktitle: "WriteComment"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlWriter::WriteComment Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, schreibt sie einen Kommentar, der den angegebenen Text enthält, in C++."
+description: "System::Xml::XmlWriter::WriteComment‑Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, schreibt sie einen Kommentar, der den angegebenen Text enthält, in C++."
 type: docs
 weight: 1600
 url: /de/cpp/system.xml/xmlwriter/writecomment/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlwriter/writecomment/
 ## XmlWriter::WriteComment method
 
 
-Wenn in einer abgeleiteten Klasse überschrieben, schreibt einen Kommentar ****, der den angegebenen Text enthält, aus.
+Wenn in einer abgeleiteten Klasse überschrieben, schreibt es einen Kommentar ****, der den angegebenen Text enthält, aus.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteComment(String text)=0

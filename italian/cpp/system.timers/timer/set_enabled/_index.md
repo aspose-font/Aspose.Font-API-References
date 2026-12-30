@@ -2,7 +2,7 @@
 title: "System::Timers::Timer::set_Enabled metodo"
 linktitle: "set_Enabled"
 second_title: "Aspose.Font per C++"
-description: "System::Timers::Timer::set_Enabled metodo. Avvia o ferma il timer. L'avvio del timer non ricomincia il conteggio del tempo se il timer è già in esecuzione in C++."
+description: "System::Timers::Timer::set_Enabled method. Avvia o arresta il timer. L'avvio del timer non ripristina il conteggio del tempo se il timer è già in esecuzione in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.timers/timer/set_enabled/
@@ -19,7 +19,7 @@ void System::Timers::Timer::set_Enabled(bool value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | bool | true per avviare il timer, false per fermarlo. |
+| valore | bool | true per avviare il timer, false per arrestarlo. |
 
 ## Vedi anche
 

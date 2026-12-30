@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Handle Methode"
 linktitle: "get_Handle"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Handle Methode. Gibt einen Handle zum Microsoft Cryptographic API-Zertifikatskontext in C++ zurück."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Handle Methode. Ruft einen Handle zum Microsoft Cryptographic API‑Zertifikatskontext in C++ ab."
 type: docs
 weight: 500
 url: /de/cpp/system.security.cryptography.x509certificates/x509certificate/get_handle/

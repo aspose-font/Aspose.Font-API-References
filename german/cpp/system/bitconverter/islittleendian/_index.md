@@ -2,7 +2,7 @@
 title: "System::BitConverter::IsLittleEndian Feld"
 linktitle: "IsLittleEndian"
 second_title: "Aspose.Font für C++"
-description: "System::BitConverter::IsLittleEndian Feld. Gibt die Endianness der aktuellen Architektur an. true, wenn die Architektur little endian ist, sonst false in C++."
+description: "System::BitConverter::IsLittleEndian-Feld. Gibt die Endianness der aktuellen Architektur an. true, wenn die Architektur little endian ist, sonst false in C++."
 type: docs
 weight: 1600
 url: /de/cpp/system/bitconverter/islittleendian/
@@ -10,7 +10,7 @@ url: /de/cpp/system/bitconverter/islittleendian/
 ## IsLittleEndian field
 
 
-Gibt die Endianness der aktuellen Architektur an. true, wenn die Architektur little endian ist, sonst false.
+Gibt die Endianness der aktuellen Architektur an. true, wenn die Architektur little endian ist, false sonst.
 
 ```cpp
 static const bool System::BitConverter::IsLittleEndian

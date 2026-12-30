@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Runtime::Serialization::FormatterConverter::Convert"
-linktitle: "Convert"
+title: "System::Runtime::Serialization::FormatterConverter::Convert метод"
+linktitle: "Конвертировать"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Runtime::Serialization::FormatterConverter::Convert. Информация RTTI в C++."
+description: "System::Runtime::Serialization::FormatterConverter::Convert метод. Информация RTTI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.runtime.serialization/formatterconverter/convert/
@@ -19,7 +19,7 @@ System::SharedPtr<Object> System::Runtime::Serialization::FormatterConverter::Co
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<Object\> | Объект, который нужно преобразовать. |
+| value | System::SharedPtr\<Object\> | Объект, который будет преобразован. |
 | type | const TypeInfo\& | Тип [System::TypeInfo](../../../system/typeinfo/), в который должно быть преобразовано значение. |
 
 ### ReturnValue
@@ -32,7 +32,6 @@ System::SharedPtr<Object> System::Runtime::Serialization::FormatterConverter::Co
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
@@ -49,7 +48,7 @@ System::SharedPtr<Object> System::Runtime::Serialization::FormatterConverter::Co
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<Object\> | Объект, который нужно преобразовать. |
+| value | System::SharedPtr\<Object\> | Объект, который будет преобразован. |
 | typeCode | TypeCode | Тип [System::TypeCode](../../../system/typecode/), в который должно быть преобразовано значение. |
 
 ### ReturnValue
@@ -59,7 +58,6 @@ System::SharedPtr<Object> System::Runtime::Serialization::FormatterConverter::Co
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Enum [TypeCode](../../../system/typecode/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)

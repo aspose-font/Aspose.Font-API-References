@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::set_PositiveInfinitySymbol طريقة"
+title: "طريقة System::Globalization::NumberFormatInfo::set_PositiveInfinitySymbol"
 linktitle: "set_PositiveInfinitySymbol"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::NumberFormatInfo::set_PositiveInfinitySymbol طريقة. يحدد رمز اللانهاية الموجبة في C++."
+description: "طريقة System::Globalization::NumberFormatInfo::set_PositiveInfinitySymbol. تقوم بتعيين رمز اللانهاية الموجبة في C++."
 type: docs
 weight: 5800
 url: /ar/cpp/system.globalization/numberformatinfo/set_positiveinfinitysymbol/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/numberformatinfo/set_positiveinfinitysymbol/
 ## NumberFormatInfo::set_PositiveInfinitySymbol method
 
 
-يضبط رمز اللانهاية الموجبة.
+يضبط رمز اللانهاية الإيجابية.
 
 ```cpp
 void System::Globalization::NumberFormatInfo::set_PositiveInfinitySymbol(const String &value)
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_PositiveInfinitySymbol(const S
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | رمز اللانهاية الموجبة. |
+| القيمة | const String\& | رمز اللانهاية الموجبة. |
 
 ## انظر أيضًا
 

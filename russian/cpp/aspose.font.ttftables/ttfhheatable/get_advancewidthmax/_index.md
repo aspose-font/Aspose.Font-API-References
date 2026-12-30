@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfHheaTable::get_AdvanceWidthMax метод"
 linktitle: "get_AdvanceWidthMax"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfHheaTable::get_AdvanceWidthMax метод. Получает uFWord advanceWidthMax, который должен соответствовать горизонтальным метрикам в C++."
+description: "Aspose::Font::TtfTables::TtfHheaTable::get_AdvanceWidthMax метод. Получает uFWord advanceWidthMax, который должен быть согласован с горизонтальными метриками в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font.ttftables/ttfhheatable/get_advancewidthmax/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttftables/ttfhheatable/get_advancewidthmax/
 ## TtfHheaTable::get_AdvanceWidthMax method
 
 
-Получает uFWord advanceWidthMax, который должен соответствовать горизонтальным метрикам.
+Получает uFWord advanceWidthMax, который должен быть согласован с горизонтальными метриками.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfHheaTable::get_AdvanceWidthMax() const

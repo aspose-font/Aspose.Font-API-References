@@ -10,10 +10,10 @@ url: /fr/cpp/system.xml.schema/validationeventhandler/
 ## ValidationEventHandler typedef
 
 
-Représente la méthode de rappel qui gérera les événements de validation du schéma XML et les [ValidationEventArgs](../validationeventargs/).
+Représente la méthode de rappel qui gérera les événements de validation du schéma XML et le [ValidationEventArgs](../validationeventargs/).
 
 ```cpp
-using System::Xml::Schema::ValidationEventHandler =  System::MulticastDelegate<void(SharedPtr<Object> , SharedPtr<ValidationEventArgs> )>
+using System::Xml::Schema::ValidationEventHandler = System::MulticastDelegate<void(SharedPtr<Object> , SharedPtr<ValidationEventArgs> )>
 ```
 
 

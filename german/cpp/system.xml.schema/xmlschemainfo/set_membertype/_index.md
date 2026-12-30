@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaInfo::set_MemberType Methode"
+title: "System::Xml::Schema::XmlSchemaInfo::set_MemberType method"
 linktitle: "set_MemberType"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaInfo::set_MemberType Methode. Legt den dynamischen Schema-Typ für diesen validierten XML-Knoten in C++ fest."
+description: "System::Xml::Schema::XmlSchemaInfo::set_MemberType method. Setzt den dynamischen Schematyp für diesen validierten XML-Knoten in C++."
 type: docs
 weight: 1300
 url: /de/cpp/system.xml.schema/xmlschemainfo/set_membertype/

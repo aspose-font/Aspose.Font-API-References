@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/datetimeformatinfo/set_monthdaypattern/
 ## DateTimeFormatInfo::set_MonthDayPattern method
 
 
-Устанавливает шаблон месяца и дня.
+Устанавливает шаблон дня месяца.
 
 ```cpp
 void System::Globalization::DateTimeFormatInfo::set_MonthDayPattern(const String &value)
@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_MonthDayPattern(const String
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Строка формата. |
+| value | const String\& | Строка формата. |
 
 ## См. также
 

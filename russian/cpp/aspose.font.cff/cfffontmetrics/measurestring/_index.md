@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffFontMetrics::MeasureString метод"
+title: "Метод Aspose::Font::Cff::CffFontMetrics::MeasureString"
 linktitle: "MeasureString"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Cff::CffFontMetrics::MeasureString метод. Измеряет строку и возвращает её ширину в C++."
+description: "Метод Aspose::Font::Cff::CffFontMetrics::MeasureString. Измеряет строку и возвращает её ширину в C++."
 type: docs
 weight: 800
 url: /ru/cpp/aspose.font.cff/cfffontmetrics/measurestring/
@@ -13,13 +13,13 @@ url: /ru/cpp/aspose.font.cff/cfffontmetrics/measurestring/
 Измеряет строку и возвращает её ширину.
 
 ```cpp
-double Aspose::Font::Cff::CffFontMetrics::MeasureString(System::String unicode, double fontSize) override
+double Aspose::Font::Cff::CffFontMetrics::MeasureString(const System::String &unicode, double fontSize) override
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| unicode | System::String | Unicode строка. |
+| unicode | const System::String\& | Unicode-строка. |
 | fontSize | double | [Font](../../../aspose.font/font/) размер. |
 
 ### ReturnValue

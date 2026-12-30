@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::get_AlgorithmType metodo"
 linktitle: "get_AlgorithmType"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::Calendar::get_AlgorithmType metodo. Ottiene il tipo di algoritmo in C++."
+description: "System::Globalization::Calendar::get_AlgorithmType metodo. Restituisce il tipo di algoritmo in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.globalization/calendar/get_algorithmtype/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/calendar/get_algorithmtype/
 ## Calendar::get_AlgorithmType method
 
 
-Restituisce il tipo di algoritmo.
+Ottiene il tipo di algoritmo.
 
 ```cpp
 virtual CalendarAlgorithmType System::Globalization::Calendar::get_AlgorithmType() const =0

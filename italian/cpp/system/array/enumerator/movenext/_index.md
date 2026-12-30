@@ -10,7 +10,7 @@ url: /it/cpp/system/array/enumerator/movenext/
 ## Enumerator::MoveNext method
 
 
-Verifica se l'indice dell'elemento corrente non punta all'ultimo elemento dell'array e lo avanza se non lo fa.
+Controlla se l'indice dell'elemento corrente non punta all'ultimo elemento dell'array e lo avanza se non lo fa.
 
 ```cpp
 virtual bool System::Array<T>::Enumerator::MoveNext() override

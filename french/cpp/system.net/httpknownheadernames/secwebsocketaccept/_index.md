@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpKnownHeaderNames::SecWebSocketAccept champ"
-linktitle: "AccepterWebSocketSécurisé"
+linktitle: "SecWebSocketAccept"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpKnownHeaderNames::SecWebSocketAccept champ. Le nom d'en-tête ''Sec-WebSocket-Accept'' en C++."
 type: docs

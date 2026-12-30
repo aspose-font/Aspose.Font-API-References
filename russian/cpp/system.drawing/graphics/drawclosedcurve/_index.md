@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::DrawClosedCurve метод"
+title: "Метод System::Drawing::Graphics::DrawClosedCurve"
 linktitle: "DrawClosedCurve"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::DrawClosedCurve метод. Рисует замкнутую сплайн-кривую с использованием указанного пера в C++."
+description: "Метод System::Drawing::Graphics::DrawClosedCurve. Рисует замкнутую сплайн-кривую с использованием указанного пера в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.drawing/graphics/drawclosedcurve/
@@ -19,9 +19,9 @@ void System::Drawing::Graphics::DrawClosedCurve(const SharedPtr<Pen> &pen, const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| перо | const SharedPtr\<Pen\>\& | Ручка, используемая при рисовании сплайна |
-| points | const ArrayPtr\<Point\>\& | [Array](../../../system/array/) массив точек, определяющих сплайн |
-| tension | float | Значение, определяющее натяжение сплайна |
+| перо | const SharedPtr\<Pen\>\& | pen, используемая при рисовании сплайна |
+| points | const ArrayPtr\<Point\>\& | [Array](../../../system/array/) точек, определяющих сплайн |
+| натяжение | float | Значение, указывающее натяжение сплайна |
 | fillmode | Drawing2D::FillMode | IGNORED |
 
 ## См. также
@@ -46,9 +46,9 @@ void System::Drawing::Graphics::DrawClosedCurve(const SharedPtr<Pen> &pen, const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| перо | const SharedPtr\<Pen\>\& | Ручка, используемая при рисовании сплайна |
-| points | const ArrayPtr\<PointF\>\& | [Array](../../../system/array/) массив точек, определяющих сплайн |
-| tension | float | Значение, определяющее натяжение сплайна |
+| перо | const SharedPtr\<Pen\>\& | pen, используемая при рисовании сплайна |
+| points | const ArrayPtr\<PointF\>\& | [Array](../../../system/array/) точек, определяющих сплайн |
+| натяжение | float | Значение, указывающее натяжение сплайна |
 | fillmode | Drawing2D::FillMode | IGNORED |
 
 ## См. также

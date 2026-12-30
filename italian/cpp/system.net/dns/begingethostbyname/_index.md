@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Dns::BeginGetHostByName metodo"
+title: "Metodo System::Net::Dns::BeginGetHostByName"
 linktitle: "BeginGetHostByName"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Dns::BeginGetHostByName metodo. Avvia un'operazione asincrona per creare una nuova istanza della classe IPHostEntry utilizzando il nome host specificato in C++."
+description: "Metodo System::Net::Dns::BeginGetHostByName. Avvia un'operazione asincrona per creare una nuova istanza della classe IPHostEntry utilizzando il nome host specificato in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.net/dns/begingethostbyname/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net/dns/begingethostbyname/
 ## Dns::BeginGetHostByName method
 
 
-Avvia un'operazione asincrona per creare una nuova istanza della classe IPHostEntry utilizzando il nome host specificato.
+Avvia un'operazione asincrona per creare una nuova istanza IPHostEntry-class utilizzando il nome host specificato.
 
 ```cpp
 static System::SharedPtr<IAsyncResult> System::Net::Dns::BeginGetHostByName(String hostName, AsyncCallback requestCallback, System::SharedPtr<Object> stateObject)
@@ -20,8 +20,8 @@ static System::SharedPtr<IAsyncResult> System::Net::Dns::BeginGetHostByName(Stri
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | hostName | Stringa | Un nome host. |
-| requestCallback | AsyncCallback | Una callback da chiamare al completamento dell'operazione. |
-| stateObject | System::SharedPtr\<Object\> | Dati forniti dall'utente utilizzati per identificare in modo univoco ogni operazione asincrona. |
+| requestCallback | AsyncCallback | Una callback da chiamare quando l'operazione è completata. |
+| stateObject | System::SharedPtr\<Object\> | Dati forniti dall'utente usati per identificare in modo univoco ogni operazione asincrona. |
 
 ### ReturnValue
 
@@ -33,7 +33,6 @@ Un oggetto [IAsyncResult](../../../system/iasyncresult/) che rappresenta l'opera
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Class [String](../../../system/string/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [Dns](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

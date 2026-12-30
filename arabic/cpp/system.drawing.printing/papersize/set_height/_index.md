@@ -2,7 +2,7 @@
 title: "System::Drawing::Printing::PaperSize::set_Height طريقة"
 linktitle: "set_Height"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Printing::PaperSize::set_Height طريقة. يضبط ارتفاع الورق، بوحدات مئة من البوصة في C++."
+description: "System::Drawing::Printing::PaperSize::set_Height طريقة. يحدد ارتفاع الورق، بوحدات مئة من البوصة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.drawing.printing/papersize/set_height/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.printing/papersize/set_height/
 ## PaperSize::set_Height method
 
 
-يضبط ارتفاع الورق، بوحدات مئة من البوصة.
+يضبط ارتفاع الورق، بوحدات مئوية من البوصة.
 
 ```cpp
 void System::Drawing::Printing::PaperSize::set_Height(int32_t value)

@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/color/get_lavender/
 ## Color::get_Lavender method
 
 
-Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FFE6E6FA.
+Возвращает цвет, значение ARGB которого в шестнадцатеричной записи равно #FFE6E6FA.
 
 ```cpp
 static Color System::Drawing::Color::get_Lavender()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Lavender()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

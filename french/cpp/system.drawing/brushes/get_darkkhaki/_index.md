@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_DarkKhaki méthode"
-linktitle: "obtenir_KakiFoncé"
+linktitle: "get_DarkKhaki"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_DarkKhaki méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFBDB76B en C++."
 type: docs

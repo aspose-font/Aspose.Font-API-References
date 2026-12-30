@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::DateTimeFormatInfo::GetLeapYearMonthName"
+title: "System::Globalization::DateTimeFormatInfo::GetLeapYearMonthName méthode"
 linktitle: "GetLeapYearMonthName"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::DateTimeFormatInfo::GetLeapYearMonthName. Obtient le nom du mois d'année bissextile en C++."
+description: "System::Globalization::DateTimeFormatInfo::GetLeapYearMonthName method. Obtient le nom du mois d'année bissextile en C++."
 type: docs
 weight: 3700
 url: /fr/cpp/system.globalization/datetimeformatinfo/getleapyearmonthname/
@@ -19,7 +19,7 @@ String System::Globalization::DateTimeFormatInfo::GetLeapYearMonthName(int month
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| mois | int | Mois dont le nom doit être obtenu. |
+| mois | int | Mois dont on veut obtenir le nom. |
 
 ### ReturnValue
 

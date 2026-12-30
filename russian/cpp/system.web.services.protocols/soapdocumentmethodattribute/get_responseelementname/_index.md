@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services.protocols/soapdocumentmethodattribute/get_respo
 ## SoapDocumentMethodAttribute::get_ResponseElementName method
 
 
-Получает имя XML‑элемента, связанного с ответом SOAP.
+Получает имя XML‑элемента, связанного с SOAP‑ответом.
 
 ```cpp
 String System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_ResponseElementName()

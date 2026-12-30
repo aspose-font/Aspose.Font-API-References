@@ -1,10 +1,10 @@
 ---
-title: "System::ConstCast طريقة"
-linktitle: "تحويل ثابت"
+title: "طريقة System::ConstCast"
+linktitle: "تحويل_ثابت"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::ConstCast. نهاية التحويلات المهجورة في C++."
 type: docs
-weight: 16200
+weight: 17600
 url: /ar/cpp/system/constcast/
 ---
 ## System::ConstCast method
@@ -19,7 +19,7 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::ConstCast(co
 
 | معامل | الوصف |
 | --- | --- |
-| TTo | نوع العنصر المستهدف. |
+| TTo | نوع العنصر المشار إليه. |
 | TFrom | نوع العنصر المصدر. |
 
 | معامل | نوع | الوصف |
@@ -28,11 +28,11 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::ConstCast(co
 
 ### ReturnValue
 
-نتيجة التحويل إذا كان التحويل مسموحًا أو nullptr وإلا.
+نتيجة التحويل إذا كان التحويل مسموحًا أو nullptr خلاف ذلك.
 ## ملاحظات
 
 
-يُجري تحويل const على كائنات [SmartPtr](../smartptr/).
+ينفّذ تحويل const على كائنات [SmartPtr](../smartptr/).
 ## انظر أيضًا
 
 * Class [SmartPtr](../smartptr/)

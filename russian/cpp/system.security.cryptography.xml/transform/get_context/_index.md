@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::Transform::get_Context метод"
+title: "Метод System::Security::Cryptography::Xml::Transform::get_Context"
 linktitle: "get_Context"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод get_Context класса System::Security::Cryptography::Xml::Transform в C++."

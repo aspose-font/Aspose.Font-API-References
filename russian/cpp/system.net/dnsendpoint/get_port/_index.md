@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::DnsEndPoint::get_Port"
+title: "System::Net::DnsEndPoint::get_Port метод"
 linktitle: "get_Port"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::DnsEndPoint::get_Port. Возвращает номер порта в C++."
+description: "System::Net::DnsEndPoint::get_Port метод. Возвращает номер порта в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.net/dnsendpoint/get_port/

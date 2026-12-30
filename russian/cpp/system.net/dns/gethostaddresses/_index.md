@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/dns/gethostaddresses/
 ## Dns::GetHostAddresses method
 
 
-Возвращает коллекцию IP-адресов указанного имени хоста или IP-адреса.
+Возвращает коллекцию IP‑адресов указанного имени хоста или IP‑адреса.
 
 ```cpp
 static System::ArrayPtr<System::SharedPtr<IPAddress>> System::Net::Dns::GetHostAddresses(String hostNameOrAddress)
@@ -19,7 +19,7 @@ static System::ArrayPtr<System::SharedPtr<IPAddress>> System::Net::Dns::GetHostA
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| hostNameOrAddress | String | Строка, содержащая имя хоста или IP‑адрес. |
+| hostNameOrAddress | Строка | Строка, содержащая имя хоста или IP‑адрес. |
 
 ### ReturnValue
 

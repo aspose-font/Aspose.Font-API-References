@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::AddTicks metodu"
+title: "System::DateTimeOffset::AddTicks yöntemi"
 linktitle: "AddTicks"
-second_title: "Aspose.Font için C++"
-description: "System::DateTimeOffset::AddTicks metodu. Belirtilen sayıda tik'i DateTimeOffset nesnesine C++'ta ekler."
+second_title: "Aspose.Font C++ için"
+description: "System::DateTimeOffset::AddTicks yöntemi. Belirtilen sayıda tik'i C++'da DateTimeOffset nesnesine ekler."
 type: docs
 weight: 900
 url: /tr/cpp/system/datetimeoffset/addticks/
@@ -19,7 +19,7 @@ DateTimeOffset System::DateTimeOffset::AddTicks(int64_t ticks) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| ticks | int64_t | Pozitif veya negatif tik sayısı. |
+| ticks | int64_t | Pozitif ya da negatif tik sayısı. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ DateTimeOffset System::DateTimeOffset::AddTicks(int64_t ticks) const
 
 ## Ayrıca Bakınız
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

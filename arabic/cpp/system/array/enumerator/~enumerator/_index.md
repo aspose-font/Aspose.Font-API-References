@@ -1,8 +1,8 @@
 ---
-title: "System::Array::Enumerator::~Enumerator طريقة"
+title: "طريقة System::Array::Enumerator::~Enumerator"
 linktitle: "~Enumerator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Array::Enumerator::~Enumerator طريقة. المُدمّر في C++."
+description: "طريقة System::Array::Enumerator::~Enumerator. المُدمّر في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system/array/enumerator/~enumerator/

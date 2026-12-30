@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::CompareInfo::GetSortKey"
+title: "System::Globalization::CompareInfo::GetSortKey method"
 linktitle: "GetSortKey"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::CompareInfo::GetSortKey. يحصل على كائن SortKey للسلسلة المحددة في C++."
+description: "System::Globalization::CompareInfo::GetSortKey method. يحصل على كائن SortKey للسلسلة المحددة في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.globalization/compareinfo/getsortkey/
@@ -19,7 +19,7 @@ virtual SortKeyPtr System::Globalization::CompareInfo::GetSortKey(const String &
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | سلسلة الإدخال. |
+| القيمة | const String\& | السلسلة المدخلة. |
 
 ### ReturnValue
 
@@ -44,8 +44,8 @@ virtual SortKeyPtr System::Globalization::CompareInfo::GetSortKey(const String &
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | سلسلة الإدخال. |
-| الخيارات | CompareOptions | خيارات المقارنة. |
+| القيمة | const String\& | السلسلة المدخلة. |
+| خيارات | CompareOptions | خيارات المقارنة. |
 
 ### ReturnValue
 

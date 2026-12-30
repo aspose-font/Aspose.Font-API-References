@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/decoderreplacementfallbackbuffer/reset/
 ## DecoderReplacementFallbackBuffer::Reset method
 
 
-Сбрасывает буфер в исходное состояние (до вызова [Fallback()](../fallback/)).
+Сбрасывает буфер в исходное состояние (до вызова [Fallback()](../fallback/) ).
 
 ```cpp
 virtual void System::Text::DecoderReplacementFallbackBuffer::Reset() override

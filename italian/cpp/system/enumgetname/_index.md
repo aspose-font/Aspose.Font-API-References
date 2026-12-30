@@ -1,10 +1,10 @@
 ---
-title: "metodo System::EnumGetName"
-linktitle: "EnumOttieniNome"
+title: "Metodo System::EnumGetName"
+linktitle: "EnumGetName"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo EnumGetName della classe in C++."
 type: docs
-weight: 18100
+weight: 19600
 url: /it/cpp/system/enumgetname/
 ---
 ## System::EnumGetName(T) method

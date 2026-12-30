@@ -2,7 +2,7 @@
 title: "System::Globalization::CultureInfo::ReadOnly метод"
 linktitle: "ReadOnly"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::CultureInfo::ReadOnly метод. Получает только‑читаемую версию культуры в C++."
+description: "System::Globalization::CultureInfo::ReadOnly метод. Получает только для чтения версию культуры в C++."
 type: docs
 weight: 4500
 url: /ru/cpp/system.globalization/cultureinfo/readonly/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/cultureinfo/readonly/
 ## CultureInfo::ReadOnly method
 
 
-Возвращает только‑читаемую версию культуры.
+Получает только читаемую версию культуры.
 
 ```cpp
 static CultureInfoPtr System::Globalization::CultureInfo::ReadOnly(const CultureInfoPtr &culture_info)
@@ -19,11 +19,11 @@ static CultureInfoPtr System::Globalization::CultureInfo::ReadOnly(const Culture
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| culture_info | const CultureInfoPtr\& | Культура, которую нужно обернуть как только‑читаемую. |
+| culture_info | const CultureInfoPtr\& | Культура, которую следует обернуть как только для чтения. |
 
 ### ReturnValue
 
-Если **culture_info** только‑читаема, возвращает тот же объект, иначе создаёт только‑читаемую копию.
+Если **culture_info** только для чтения, возвращает тот же объект, иначе создаёт копию только для чтения.
 
 ## См. также
 

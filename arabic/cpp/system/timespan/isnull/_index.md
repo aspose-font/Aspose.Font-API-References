@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::TimeSpan::IsNull"
+title: "System::TimeSpan::IsNull طريقة"
 linktitle: "IsNull"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة IsNull من فئة System::TimeSpan في C++."

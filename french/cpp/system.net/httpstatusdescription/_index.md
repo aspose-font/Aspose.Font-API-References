@@ -2,15 +2,15 @@
 title: "Classe System::Net::HttpStatusDescription"
 linktitle: "HttpStatusDescription"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Net::HttpStatusDescription. Contient les méthodes utilitaires pour obtenir la représentation sous forme de chaîne du statut HTTP en C++."
+description: "Classe System::Net::HttpStatusDescription. Contient les méthodes utilitaires permettant d'obtenir la représentation sous forme de chaîne du statut HTTP en C++."
 type: docs
-weight: 1800
+weight: 1900
 url: /fr/cpp/system.net/httpstatusdescription/
 ---
 ## HttpStatusDescription class
 
 
-Contient les méthodes utilitaires pour obtenir la représentation sous forme de chaîne du statut HTTP.
+Contient les méthodes utilitaires permettant d’obtenir la représentation sous forme de chaîne du statut HTTP.
 
 ```cpp
 class HttpStatusDescription : public System::Object

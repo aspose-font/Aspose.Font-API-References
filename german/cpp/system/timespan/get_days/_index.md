@@ -2,7 +2,7 @@
 title: "System::TimeSpan::get_Days Methode"
 linktitle: "get_Days"
 second_title: "Aspose.Font für C++"
-description: "System::TimeSpan::get_Days Methode. Gibt die Tageskomponente des Zeitintervalls zurück, das vom aktuellen TimeSpan-Objekt in C++ dargestellt wird."
+description: "System::TimeSpan::get_Days Methode. Gibt die Tageskomponente des Zeitintervalls zurück, das vom aktuellen TimeSpan‑Objekt in C++ dargestellt wird."
 type: docs
 weight: 600
 url: /de/cpp/system/timespan/get_days/

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::set_PercentDecimalSeparator метод"
+title: "Метод System::Globalization::NumberFormatInfo::set_PercentDecimalSeparator"
 linktitle: "set_PercentDecimalSeparator"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::NumberFormatInfo::set_PercentDecimalSeparator метод. Устанавливает десятичный разделитель в значениях процентов в C++."
+description: "Метод System::Globalization::NumberFormatInfo::set_PercentDecimalSeparator. Устанавливает десятичный разделитель в значениях процентов в C++."
 type: docs
 weight: 5100
 url: /ru/cpp/system.globalization/numberformatinfo/set_percentdecimalseparator/

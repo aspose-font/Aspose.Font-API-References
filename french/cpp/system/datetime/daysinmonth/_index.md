@@ -24,7 +24,7 @@ static int System::DateTime::DaysInMonth(int year, int month)
 
 ### ReturnValue
 
-Le nombre de jours correspond au mois spécifié de l'année spécifiée
+Le nombre de jours dans le mois spécifié de l'année spécifiée
 
 ## Voir aussi
 

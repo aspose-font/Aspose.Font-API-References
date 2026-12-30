@@ -2,7 +2,7 @@
 title: "طريقة System::Net::FileWebRequest::get_ContentType"
 linktitle: "get_ContentType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::FileWebRequest::get_ContentType. تحصل على نوع MIME للطلب في C++."
+description: "طريقة System::Net::FileWebRequest::get_ContentType. يحصل على نوع MIME للطلب في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.net/filewebrequest/get_contenttype/

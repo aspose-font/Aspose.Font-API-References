@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IEnumerator::Current طريقة"
+title: "طريقة System::Collections::IEnumerator::Current"
 linktitle: "الحالي"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::IEnumerator::Current طريقة. يحصل على العنصر الحالي في C++."
+description: "طريقة System::Collections::IEnumerator::Current. يحصل على العنصر الحالي في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections/ienumerator/current/

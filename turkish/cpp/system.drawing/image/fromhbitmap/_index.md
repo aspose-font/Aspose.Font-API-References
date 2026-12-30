@@ -1,10 +1,10 @@
 ---
-title: "System::Drawing::Image::FromHbitmap yöntemi"
+title: "System::Drawing::Image::FromHbitmap metodu"
 linktitle: "FromHbitmap"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Image::FromHbitmap yöntemi. C++'ta belirtilen GDI bitmap'inden bir Bitmap nesnesi oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Image::FromHbitmap metodu. C++'da belirtilen GDI bitmap'inden bir Bitmap nesnesi oluşturur."
 type: docs
-weight: 2800
+weight: 3000
 url: /tr/cpp/system.drawing/image/fromhbitmap/
 ---
 ## Image::FromHbitmap method
@@ -19,7 +19,7 @@ static SharedPtr<Bitmap> System::Drawing::Image::FromHbitmap(IntPtr hbitmap)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| hbitmap | IntPtr | Bir [Bitmap](../../bitmap/) nesnesi oluşturmak için kullanılacak GDI bitmap'ine bir tutamaç |
+| hbitmap | IntPtr | Bir [Bitmap](../../bitmap/) nesnesi oluşturmak için GDI bitmap'ine bir tutamaç |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ Oluşturulan [Bitmap](../../bitmap/) nesnesine bir paylaşımlı işaretçi
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Bitmap](../../bitmap/)
 * Class [Image](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

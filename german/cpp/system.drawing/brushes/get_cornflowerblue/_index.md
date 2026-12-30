@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_CornflowerBlue Methode"
 linktitle: "get_CornflowerBlue"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_CornflowerBlue Methode. Gibt die feste Füllfarbe zurück, deren hexadezimaler Wert #FF6495ED in C++ ist."
+description: "System::Drawing::Brushes::get_CornflowerBlue Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FF6495ED in C++ ist."
 type: docs
 weight: 1800
 url: /de/cpp/system.drawing/brushes/get_cornflowerblue/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_cornflowerblue/
 ## Brushes::get_CornflowerBlue method
 
 
-Gibt die Volltonfarbe zurück, deren hexadezimaler Wert #FF6495ED ist.
+Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FF6495ED ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_CornflowerBlue()

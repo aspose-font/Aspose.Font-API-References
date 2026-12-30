@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedDictionary::GetDefaultKeyComparer Methode"
+title: "System::Collections::Generic::SortedDictionary::GetDefaultKeyComparer-Methode"
 linktitle: "GetDefaultKeyComparer"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::SortedDictionary::GetDefaultKeyComparer Methode. Singleton-Zugriffs-Funktion in C++."
+description: "System::Collections::Generic::SortedDictionary::GetDefaultKeyComparer-Methode. Singleton-Zugriffsfunktion in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.collections.generic/sorteddictionary/getdefaultkeycomparer/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/sorteddictionary/getdefaultkeycomparer/
 ## SortedDictionary::GetDefaultKeyComparer method
 
 
-Singleton‑Zugriffsfunktion.
+Singleton-Zugriffsfunktion.
 
 ```cpp
 static SharedPtr<IComparer<typename BasePointerType<TKey>::type>> System::Collections::Generic::SortedDictionary<TKey, TValue>::GetDefaultKeyComparer()
@@ -19,7 +19,7 @@ static SharedPtr<IComparer<typename BasePointerType<TKey>::type>> System::Collec
 
 ### ReturnValue
 
-Standard-Vergleicher für Schlüssel.
+Standardvergleich für Schlüssel.
 
 ## Siehe auch
 

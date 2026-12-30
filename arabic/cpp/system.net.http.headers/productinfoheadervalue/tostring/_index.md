@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/productinfoheadervalue/tostring/
 ## ProductInfoHeaderValue::ToString method
 
 
-تمثيل لطريقة C# [Object.ToString()](../../../system/object/tostring/) . يتيح تحويل الكائنات المخصصة إلى سلسلة.
+نظير طريقة C# [Object.ToString()](../../../system/object/tostring/). يتيح تحويل الكائنات المخصصة إلى سلسلة.
 
 ```cpp
 String System::Net::Http::Headers::ProductInfoHeaderValue::ToString() const override

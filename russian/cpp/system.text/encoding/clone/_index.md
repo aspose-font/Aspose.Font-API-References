@@ -1,6 +1,6 @@
 ---
 title: "System::Text::Encoding::Clone метод"
-linktitle: "Клонировать"
+linktitle: "Clone"
 second_title: "Aspose.Font для C++"
 description: "System::Text::Encoding::Clone метод. Клонирует объект кодировки в C++."
 type: docs
@@ -24,7 +24,6 @@ virtual SharedPtr<Object> System::Text::Encoding::Clone()
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

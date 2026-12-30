@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_LightSlateGray méthode"
-linktitle: "obtenir_GrisArdoiseClair"
+linktitle: "get_LightSlateGray"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_LightSlateGray méthode. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF778899 en C++."
 type: docs

@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/juliancalendar/isleapmonth/
 ## JulianCalendar::IsLeapMonth(int, int) const method
 
 
-Vérifie si le mois est intercalaire.
+Vérifie si le mois est bissextile.
 
 ```cpp
 virtual bool System::Globalization::Calendar::IsLeapMonth(int year, int month) const
@@ -34,7 +34,7 @@ Vrai si le mois spécifié est bissextile, faux sinon.
 ## JulianCalendar::IsLeapMonth(int, int, int) const method
 
 
-Vérifie si le mois est intercalaire.
+Vérifie si le mois est bissextile.
 
 ```cpp
 bool System::Globalization::JulianCalendar::IsLeapMonth(int year, int month, int era) const override

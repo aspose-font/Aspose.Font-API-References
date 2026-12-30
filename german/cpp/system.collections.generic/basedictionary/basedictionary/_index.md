@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseDictionary::BaseDictionary-Konstruktor"
+title: "System::Collections::Generic::BaseDictionary::BaseDictionary Konstruktor"
 linktitle: "BaseDictionary"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::BaseDictionary::BaseDictionary-Konstruktor. Erstellt eine leere Datenstruktur in C++."
+description: "System::Collections::Generic::BaseDictionary::BaseDictionary Konstruktor. Erstellt eine leere Datenstruktur in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.collections.generic/basedictionary/basedictionary/
@@ -33,7 +33,7 @@ System::Collections::Generic::BaseDictionary<Map>::BaseDictionary(BaseType *src)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| src | BaseType * | [Object](../../../system/object/) zum Kopieren von Daten. |
+| src | BaseType * | [Object](../../../system/object/) zum Kopieren von Daten aus. |
 
 ## Siehe auch
 
@@ -53,12 +53,12 @@ template<class...> System::Collections::Generic::BaseDictionary<Map>::BaseDictio
 
 | Parameter | Beschreibung |
 | --- | --- |
-| Argumente | Typen der Map‑Konstruktor‑Argumente. |
+| Args | Typen von map‑Konstruktorargumenten. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| src | BaseType * | [Object](../../../system/object/) zum Kopieren von Daten. |
-| args | const Args\&... | Argumente, die an den zugrunde liegenden Map‑Konstruktor weitergeleitet werden. |
+| src | BaseType * | [Object](../../../system/object/) zum Kopieren von Daten aus. |
+| args | const Args\&... | Argumente, die an den zugrunde liegenden map‑Konstruktor weitergeleitet werden. |
 
 ## Siehe auch
 
@@ -78,11 +78,11 @@ template<class...> System::Collections::Generic::BaseDictionary<Map>::BaseDictio
 
 | Parameter | Beschreibung |
 | --- | --- |
-| Argumente | Typen der Argumente, die an die Map weitergeleitet werden. |
+| Args | Typen von Argumenten, die an map weitergeleitet werden. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| args | int | Argumente, die an die zugrunde liegende Map weitergeleitet werden. |
+| args | int | Argumente, die an die zugrunde liegende map weitergeleitet werden. |
 
 ## Siehe auch
 

@@ -1,60 +1,61 @@
 ---
-title: Font
-second_title: Aspose.Font for .NET API Referansı
-description: Temel Yazı Tipi sınıfını temsil eder.
+title: "Sınıf Font"
+second_title: "Aspose.Font for .NET API Referansı"
+description: "Aspose.Font.Font sınıfı. Temel Font sınıfını temsil eder"
 type: docs
-weight: 120
+weight: 310
 url: /tr/net/aspose.font/font/
 ---
 ## Font class
 
-Temel Yazı Tipi sınıfını temsil eder.
+Temel Font sınıfını temsil eder.
 
 ```csharp
 public abstract class Font : IFont, IFontSaver, IGlyphAccessor
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| abstract [Encoding](../../aspose.font/font/encoding) { get; } | Yazı Tipi kodlamasını alır. |
-| abstract [FontDefinition](../../aspose.font/font/fontdefinition) { get; } | Yazı Tipi tanımını alır. |
-| abstract [FontFamily](../../aspose.font/font/fontfamily) { get; set; } | Yazı Tipi ailesini alır veya ayarlar. |
-| abstract [FontName](../../aspose.font/font/fontname) { get; set; } | Yazı tipi yüz adını alır veya ayarlar. |
-| abstract [FontNames](../../aspose.font/font/fontnames) { get; } | Yazı tipi adlarını alır. |
-| [FontSaver](../../aspose.font/font/fontsaver) { get; } | Yazı Tipi kaydetme işlevini alır. |
-| abstract [FontStyle](../../aspose.font/font/fontstyle) { get; } | Yazı tipi stilini alır. Bu, genelleştirilmiş türde hesaplanan ve temsil edilen bir değerdir. |
-| abstract [FontType](../../aspose.font/font/fonttype) { get; } | Yazı Tipi türünü alır. Type1, TrueType vb. |
-| [GlyphAccessor](../../aspose.font/font/glyphaccessor) { get; } | Yazı tipi glif erişimcisi. Glifleri ve glif tanımlayıcılarını alır. |
-| abstract [GlyphIdType](../../aspose.font/font/glyphidtype) { get; } | Glif kimliği türü belirtimi. 'bayt[]' gerçek türünü bilmesi gereken tüketiciler için. |
-| abstract [Metrics](../../aspose.font/font/metrics) { get; } | Yazı Tipi metriklerini alır. |
-| abstract [NumGlyphs](../../aspose.font/font/numglyphs) { get; } | Font. içindeki gliflerin sayısını alır |
-| abstract [PostscriptNames](../../aspose.font/font/postscriptnames) { get; } | Postscript Yazı tipi adlarını alır. |
-| abstract [Style](../../aspose.font/font/style) { get; set; } | Yazı Tipi stilini alır veya ayarlar. Bu, Yazı Tipi dosyası tarafından sağlanan ham bir dize değeridir. |
+| abstract [Encoding](../../aspose.font/font/encoding/) { get; } | Font kodlamasını alır. |
+| abstract [FontDefinition](../../aspose.font/font/fontdefinition/) { get; } | Font tanımını alır. |
+| abstract [FontFamily](../../aspose.font/font/fontfamily/) { get; set; } | Font ailesini alır veya ayarlar. |
+| abstract [FontName](../../aspose.font/font/fontname/) { get; set; } | Font yüz adı alır veya ayarlar. |
+| abstract [FontNames](../../aspose.font/font/fontnames/) { get; } | Font adlarını alır. |
+| [FontSaver](../../aspose.font/font/fontsaver/) { get; } | Font kaydetme işlevselliğini alır. |
+| abstract [FontStyle](../../aspose.font/font/fontstyle/) { get; } | Font stilini alır. Bu, genelleştirilmiş bir türde hesaplanan ve temsil edilen bir değerdir. |
+| abstract [FontType](../../aspose.font/font/fonttype/) { get; } | Font tipini alır. Type1, TrueType vb. |
+| [GlyphAccessor](../../aspose.font/font/glyphaccessor/) { get; } | Font glif erişicisi. Glifleri ve glif tanımlayıcılarını alır. |
+| abstract [GlyphIdType](../../aspose.font/font/glyphidtype/) { get; } | Glyph kimliği türü belirtimi. 'bytes[]' gerçek tipini bilmesi gereken tüketiciler için. |
+| abstract [Metrics](../../aspose.font/font/metrics/) { get; } | Font metriklerini alır. |
+| abstract [NumGlyphs](../../aspose.font/font/numglyphs/) { get; } | Fonttaki glif sayısını alır. |
+| abstract [PostscriptNames](../../aspose.font/font/postscriptnames/) { get; } | postscript Yazı tipi adlarını alır. |
+| abstract [Style](../../aspose.font/font/style/) { get; set; } | Font stilini alır veya ayarlar. Bu, Font dosyası tarafından sağlanan ham bir dize değeridir. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| static [Open](../../aspose.font/font/open#open_3)(FontDefinition) | FontDefinition nesnesini kullanarak bir yazı tipi açar. |
-| static [Open](../../aspose.font/font/open#open_1)(FontType, byte[]) | Yazı tipi tipini ve yazı tipi veri bayt dizisini kullanarak bir yazı tipi açar. |
-| static [Open](../../aspose.font/font/open#open)(FontType, StreamSource) | Yazı tipi türünü ve akış kaynağını kullanarak bir yazı tipi açar. |
-| static [Open](../../aspose.font/font/open#open_2)(FontType, string) | Yazı tipi tipini ve yazı tipi dosya adını kullanarak bir yazı tipi açar. |
-| abstract [Convert](../../aspose.font/font/convert)(FontType) | Yazı Tipini başka bir biçime dönüştürür. |
-| abstract [GetAllGlyphIds](../../aspose.font/font/getallglyphids)() | Font'ta bulunan tüm glif kimliklerini döndürür. Glif kimliği, font tipine bağlı olan bir glif için benzersiz bir sayıdır. Örneğin: Type1'in kimliği bir glif adıdır, örneğin ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid)) class. TTF'nin kimliği bir int dizinidir, örneğin ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id) sınıf. |
-| abstract [GetGlyphById](../../aspose.font/font/getglyphbyid)(GlyphId) | Glif kimliğine göre glif döndürür. Glif kimliği, yazı tipi türüne bağlı olan bir glif için benzersiz bir sayıdır. GlyphId - türetilmiş nesne. Örneğin: Type1'in kimliği bir glif adıdır, örneğin ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid)) class. TTF'nin kimliği bir int dizinidir, örneğin ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id) sınıf. |
-| virtual [GetGlyphsForText](../../aspose.font/font/getglyphsfortext)(string) | Metin için glif gösterimini alır. |
-| virtual [Save](../../aspose.font/font/save#save)(Stream) | Yazı Tipini orijinal biçime kaydeder. |
-| virtual [Save](../../aspose.font/font/save#save_1)(string) | Yazı Tipini orijinal biçime kaydeder. |
-| [SaveToFormat](../../aspose.font/font/savetoformat)(Stream, FontSavingFormats) | Yazı Tipini belirtilen biçimde kaydeder. |
+| static [Open](../../aspose.font/font/open/#open_3)(FontDefinition) | FontDefinition nesnesi kullanılarak bir font açar. |
+| static [Open](../../aspose.font/font/open/#open_1)(FontType, byte[]) | Font tipi ve font veri bayt dizisi kullanılarak bir font açar. |
+| static [Open](../../aspose.font/font/open/#open)(FontType, StreamSource) | Font tipi ve akış kaynağı kullanılarak bir font açar. |
+| static [Open](../../aspose.font/font/open/#open_2)(FontType, string) | Font tipi ve font dosya adı kullanılarak bir font açar. |
+| abstract [Convert](../../aspose.font/font/convert/#convert_1)(FontType) | Fontu başka bir formata dönüştürür. |
+| virtual [Convert](../../aspose.font/font/convert/#convert)(FontType, ConversionOptions) | Fontu belirtilen dönüşüm seçeneklerini kullanarak başka bir formata dönüştürür. |
+| abstract [GetAllGlyphIds](../../aspose.font/font/getallglyphids/)() | Font içinde mevcut olan tüm glyph kimliklerini döndürür. Glyph kimliği, font tipine bağlı olarak bir glyph için benzersiz bir sayıdır. Örneğin: Type1'in kimliği bir glyph adı, ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid/)) sınıfının bir örneğidir. TTF'nin kimliği bir int dizini, ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id/)) sınıfının bir örneğidir. |
+| abstract [GetGlyphById](../../aspose.font/font/getglyphbyid/)(GlyphId) | Glyph kimliğine göre glyph döndürür. Glyph kimliği, font tipine bağlı olarak bir glyph için benzersiz bir sayıdır. GlyphId - türetilmiş nesne. Örneğin: Type1'in kimliği bir glyph adı, ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid/)) sınıfının bir örneğidir. TTF'nin kimliği bir int dizini, ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id/)) sınıfının bir örneğidir. |
+| virtual [GetGlyphsForText](../../aspose.font/font/getglyphsfortext/)(string) | Metin için glif temsili alır. |
+| virtual [Save](../../aspose.font/font/save/#save)(Stream) | Fontu orijinal formatta kaydeder. |
+| virtual [Save](../../aspose.font/font/save/#save_1)(string) | Fontu orijinal formatta kaydeder. |
+| [SaveToFormat](../../aspose.font/font/savetoformat/)(Stream, FontSavingFormats) | Fontu belirtilen formatta kaydeder. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* interface [IFont](../ifont)
-* interface [IFontSaver](../ifontsaver)
-* interface [IGlyphAccessor](../../aspose.font.glyphs/iglyphaccessor)
-* ad alanı [Aspose.Font](../../aspose.font)
-* toplantı [Aspose.Font](../../)
+* interface [IFont](../ifont/)
+* interface [IFontSaver](../ifontsaver/)
+* interface [IGlyphAccessor](../../aspose.font.glyphs/iglyphaccessor/)
+* namespace [Aspose.Font](../../aspose.font/)
+* assembly [Aspose.Font](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+

@@ -1,9 +1,9 @@
 ---
 title: "IFontMetrics"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "定义用于字体度量工具的接口。"
 type: docs
-weight: 125
+weight: 136
 url: /zh/java/com.aspose.font/ifontmetrics/
 ---```
 public interface IFontMetrics

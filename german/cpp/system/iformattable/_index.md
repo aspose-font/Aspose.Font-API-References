@@ -2,15 +2,15 @@
 title: "System::IFormattable Klasse"
 linktitle: "IFormattable"
 second_title: "Aspose.Font für C++"
-description: "System::IFormattable Klasse. Definiert eine Methode, die den Wert des aktuellen Objekts mithilfe des angegebenen Formatstrings und Formatproviders in C++ formatiert."
+description: "System::IFormattable Klasse. Definiert eine Methode, die den Wert des aktuellen Objekts unter Verwendung der angegebenen Formatzeichenfolge und des Formatproviders in C++ formatiert."
 type: docs
-weight: 3900
+weight: 4200
 url: /de/cpp/system/iformattable/
 ---
 ## IFormattable class
 
 
-Definiert eine Methode, die den Wert des aktuellen Objekts mithilfe der angegebenen Formatzeichenfolge und des Formatproviders formatiert.
+Definiert eine Methode, die den Wert des aktuellen Objekts mithilfe des angegebenen Formatstrings und Formatproviders formatiert.
 
 ```cpp
 class IFormattable : public virtual System::Object

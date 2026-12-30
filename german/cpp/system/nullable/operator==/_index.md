@@ -2,7 +2,7 @@
 title: "System::Nullable::operator== Methode"
 linktitle: "operator=="
 second_title: "Aspose.Font für C++"
-description: "System::Nullable::operator== method. Bestimmt, ob der von dem aktuellen Objekt dargestellte Wert gleich dem von dem angegebenen Nullable-Objekt dargestellten Wert in C++ ist."
+description: "System::Nullable::operator== Methode. Bestimmt, ob der von dem aktuellen Objekt dargestellte Wert gleich dem von dem angegebenen Nullable-Objekt dargestellten Wert in C++ ist."
 type: docs
 weight: 1900
 url: /de/cpp/system/nullable/operator==/
@@ -10,7 +10,7 @@ url: /de/cpp/system/nullable/operator==/
 ## Nullable::operator==(const Nullable\<T1\>\&) const method
 
 
-Bestimmt, ob der von dem aktuellen Objekt dargestellte Wert gleich dem von dem angegebenen [Nullable](../)-Objekt dargestellten Wert ist.
+Bestimmt, ob der von dem aktuellen Objekt dargestellte Wert gleich dem von dem angegebenen [Nullable](../)-Objekt ist.
 
 ```cpp
 template<typename T1> bool System::Nullable<T>::operator==(const Nullable<T1> &other) const
@@ -19,19 +19,18 @@ template<typename T1> bool System::Nullable<T>::operator==(const Nullable<T1> &o
 
 | Parameter | Beschreibung |
 | --- | --- |
-| T1 | Der zugrunde liegende Typ des [Nullable](../) Objekts, mit dem verglichen werden soll |
+| T1 | Der zugrunde liegende Typ des [Nullable](../)-Objekts, mit dem verglichen wird |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| other | const Nullable\<T1\>\& | Eine konstante Referenz auf das [Nullable](../) Objekt, mit dem verglichen wird |
+| other | const Nullable\<T1\>\& | Eine konstante Referenz auf das [Nullable](../)-Objekt, mit dem verglichen wird |
 
 ### ReturnValue
 
-Wahr, wenn der von dem aktuellen Objekt dargestellte Wert gleich dem von dem angegebenen [Nullable](../)-Objekt dargestellten Wert ist, andernfalls - falsch
+Wahr, wenn der vom aktuellen Objekt dargestellte Wert dem vom angegebenen [Nullable](../)-Objekt dargestellten Wert entspricht, andernfalls - falsch
 
 ## Siehe auch
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -51,11 +50,11 @@ template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System:
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| andere | const T1\& | Eine konstante Referenz auf den zu vergleichenden Wert |
+| anderes | const T1\& | Eine konstante Referenz auf den zu vergleichenden Wert |
 
 ### ReturnValue
 
-Wahr, wenn der von dem aktuellen Objekt dargestellte Wert gleich dem angegebenen Wert ist, andernfalls - falsch
+Wahr, wenn der vom aktuellen Objekt dargestellte Wert dem angegebenen Wert entspricht, andernfalls - falsch
 
 ## Siehe auch
 
@@ -65,7 +64,7 @@ Wahr, wenn der von dem aktuellen Objekt dargestellte Wert gleich dem angegebenen
 ## Nullable::operator==(std::nullptr_t) const method
 
 
-Bestimmt, ob der von dem aktuellen Objekt dargestellte Wert null ist.
+Bestimmt, ob der von dem aktuellen Objekt dargestellte Wert Null ist.
 
 ```cpp
 bool System::Nullable<T>::operator==(std::nullptr_t) const
@@ -74,7 +73,7 @@ bool System::Nullable<T>::operator==(std::nullptr_t) const
 
 ### ReturnValue
 
-Wahr, wenn der von dem aktuellen Objekt dargestellte Wert null ist, andernfalls - falsch
+Wahr, wenn der vom aktuellen Objekt dargestellte Wert null ist, andernfalls - falsch
 
 ## Siehe auch
 

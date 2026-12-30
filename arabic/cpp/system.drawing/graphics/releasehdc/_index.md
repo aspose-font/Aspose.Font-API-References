@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Graphics::ReleaseHdc"
 linktitle: "ReleaseHdc"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Graphics::ReleaseHdc. غير مُنفذة في C++."
+description: "طريقة System::Drawing::Graphics::ReleaseHdc. غير مُنفَّذة في C++."
 type: docs
 weight: 6700
 url: /ar/cpp/system.drawing/graphics/releasehdc/

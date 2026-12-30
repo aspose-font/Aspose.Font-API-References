@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Ttf::TtfFont::get_FontDefinition method"
+title: "Aspose::Font::Ttf::TtfFont::get_FontDefinition طريقة"
 linktitle: "get_FontDefinition"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Ttf::TtfFont::get_FontDefinition method. يحصل على تعريف الخط في C++."
+description: "Aspose::Font::Ttf::TtfFont::get_FontDefinition طريقة. يحصل على تعريف الخط في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font.ttf/ttffont/get_fontdefinition/

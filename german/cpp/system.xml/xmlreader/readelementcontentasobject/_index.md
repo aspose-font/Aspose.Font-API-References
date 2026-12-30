@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadElementContentAsObject-Methode"
+title: "System::Xml::XmlReader::ReadElementContentAsObject Methode"
 linktitle: "ReadElementContentAsObject"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlReader::ReadElementContentAsObject-Methode. Liest das aktuelle Element und gibt den Inhalt als Objekt in C++ zurück."
+description: "System::Xml::XmlReader::ReadElementContentAsObject Methode. Liest das aktuelle Element und gibt den Inhalt als Objekt in C++ zurück."
 type: docs
 weight: 6200
 url: /de/cpp/system.xml/xmlreader/readelementcontentasobject/
@@ -24,14 +24,13 @@ Ein verpacktes Objekt des am besten geeigneten Typs. Der Wert von [XmlReader::ge
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlReader](../)
 * Namespace [System::Xml](../../)
 * Library [Aspose.Font for C++](../../../)
 ## XmlReader::ReadElementContentAsObject(String, String) method
 
 
-Prüft, ob der angegebene lokale Name und die Namespace-URI mit denen des aktuellen Elements übereinstimmen, liest dann das aktuelle Element und gibt den Inhalt als [Object](../../../system/object/) zurück.
+Prüft, ob der angegebene lokale Name und der Namespace-URI mit denen des aktuellen Elements übereinstimmen, liest dann das aktuelle Element und gibt den Inhalt als [Object](../../../system/object/) zurück.
 
 ```cpp
 virtual SharedPtr<Object> System::Xml::XmlReader::ReadElementContentAsObject(String localName, String namespaceURI)
@@ -50,7 +49,6 @@ Ein verpacktes Objekt des am besten geeigneten Typs. Der Wert von [XmlReader::ge
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [XmlReader](../)
 * Namespace [System::Xml](../../)

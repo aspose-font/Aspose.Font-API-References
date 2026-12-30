@@ -1,8 +1,8 @@
 ---
-title: "System::Data::Common::DbProviderFactory::CreateConnection metodo"
+title: "Metodo System::Data::Common::DbProviderFactory::CreateConnection"
 linktitle: "CreateConnection"
 second_title: "Aspose.Font per C++"
-description: "System::Data::Common::DbProviderFactory::CreateConnection metodo. Crea una connessione al database in C++."
+description: "Metodo System::Data::Common::DbProviderFactory::CreateConnection. Crea una connessione al database in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.data.common/dbproviderfactory/createconnection/

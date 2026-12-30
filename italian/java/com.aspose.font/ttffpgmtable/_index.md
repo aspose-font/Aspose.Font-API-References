@@ -1,9 +1,9 @@
 ---
 title: "TtfFpgmTable"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Rappresenta la tabella fpgm del file Font TTF."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Rappresenta la tabella fpgm del file di font TTF."
 type: docs
-weight: 96
+weight: 105
 url: /it/java/com.aspose.font/ttffpgmtable/
 ---
 **Inheritance:**
@@ -21,7 +21,7 @@ Rappresenta la tabella "fpgm" del file TTF Font.
 | [getClass()](#getClass--) |  |
 | [getOffset()](#getOffset--) | Ottiene l'offset dall'inizio di sfnt. |
 | [getProgram()](#getProgram--) | Ottiene il programma fpgm. |
-| [getTag()](#getTag--) | Ottiene l'etichetta della tabella. |
+| [getTag()](#getTag--) | Ottiene il tag della tabella. |
 | [getTtfTables()](#getTtfTables--) | Riferimento al repository della tabella TTF. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -81,10 +81,10 @@ public static String getTag()
 ```
 
 
-Ottiene l'etichetta della tabella.
+Ottiene il tag della tabella.
 
 **Returns:**
-java.lang.String - Etichetta della tabella.
+java.lang.String - Tag della tabella.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()

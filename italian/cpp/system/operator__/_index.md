@@ -1,16 +1,16 @@
 ---
-title: "System::operator<< metodo"
+title: "metodo System::operator<<"
 linktitle: "operator<<"
 second_title: "Aspose.Font per C++"
-description: "System::operator<< metodo. Scrive una stringa sullo stream di output usando la codifica UTF-8 in C++."
+description: "metodo System::operator<<. Emette una stringa sullo stream di output usando la codifica UTF-8 in C++."
 type: docs
-weight: 29200
+weight: 31200
 url: /it/cpp/system/operator__/
 ---
 ## System::operator<<(std::ostream\&, const String\&) method
 
 
-Scrive una stringa sullo stream di output usando la codifica UTF-8.
+Emette una stringa sullo stream di output usando la codifica UTF-8.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &os, const String &str)
@@ -20,11 +20,11 @@ std::ostream & System::operator<<(std::ostream &os, const String &str)
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | os | std::ostream\& | Un oggetto stream di output (instanziazione di **basic_ostream** con **char**). |
-| str | const String\& | Una stringa da inviare allo stream di output. |
+| str | const String\\& | Una stringa da inviare al flusso di output. |
 
 ### ReturnValue
 
-Uno stream di output a cui è stata aggiunta la stringa.
+Un flusso di output al quale è stata aggiunta la stringa.
 
 ## Vedi anche
 
@@ -34,7 +34,7 @@ Uno stream di output a cui è stata aggiunta la stringa.
 ## System::operator<<(std::ostream\&, const Decimal\&) method
 
 
-Inserisci dati nello stream usando la codifica UTF-8.
+Inserisci dati nel flusso usando la codifica UTF-8.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, const Decimal &decimal)
@@ -43,7 +43,7 @@ std::ostream & System::operator<<(std::ostream &stream, const Decimal &decimal)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | std::ostream\& | Stream di output in cui inserire i dati. |
+| flusso | std::ostream\& | Flusso di output in cui inserire i dati. |
 | decimal | const Decimal\& | [Data](../../system.data/) da inserire. |
 
 ### ReturnValue
@@ -58,7 +58,7 @@ std::ostream & System::operator<<(std::ostream &stream, const Decimal &decimal)
 ## System::operator<<(std::ostream\&, const Exception\&) method
 
 
-Inserisci dati nello stream usando la codifica UTF-8.
+Inserisci dati nel flusso usando la codifica UTF-8.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, const Exception &exception)
@@ -67,7 +67,7 @@ std::ostream & System::operator<<(std::ostream &stream, const Exception &excepti
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | std::ostream\& | Stream di output in cui inserire i dati. |
+| flusso | std::ostream\& | Flusso di output in cui inserire i dati. |
 | exception | const Exception\& | [Data](../../system.data/) da inserire. |
 
 ### ReturnValue
@@ -82,7 +82,7 @@ std::ostream & System::operator<<(std::ostream &stream, const Exception &excepti
 ## System::operator<<(std::ostream\&, const Guid\&) method
 
 
-Inserisci dati nello stream usando la codifica UTF-8.
+Inserisci dati nel flusso usando la codifica UTF-8.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, const Guid &guid)
@@ -91,7 +91,7 @@ std::ostream & System::operator<<(std::ostream &stream, const Guid &guid)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | std::ostream\& | Stream di output in cui inserire i dati. |
+| flusso | std::ostream\& | Flusso di output in cui inserire i dati. |
 | guid | const Guid\& | [Data](../../system.data/) da inserire. |
 
 ### ReturnValue
@@ -106,7 +106,7 @@ std::ostream & System::operator<<(std::ostream &stream, const Guid &guid)
 ## System::operator<<(std::ostream\&, const Nullable\<T\>\&) method
 
 
-Inserisci dati nello stream usando la codifica UTF-8.
+Inserisci dati nel flusso usando la codifica UTF-8.
 
 ```cpp
 template<typename T> std::ostream & System::operator<<(std::ostream &stream, const Nullable<T> &value)
@@ -115,7 +115,7 @@ template<typename T> std::ostream & System::operator<<(std::ostream &stream, con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | std::ostream\& | Stream di output in cui inserire i dati. |
+| flusso | std::ostream\& | Flusso di output in cui inserire i dati. |
 | value | const Nullable\<T\>\& | [Data](../../system.data/) da inserire. |
 
 ### ReturnValue
@@ -130,7 +130,7 @@ template<typename T> std::ostream & System::operator<<(std::ostream &stream, con
 ## System::operator<<(std::ostream\&, const OperatingSystem\&) method
 
 
-Inserisci dati nello stream usando la codifica UTF-8.
+Inserisci dati nel flusso usando la codifica UTF-8.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, const OperatingSystem &os)
@@ -139,7 +139,7 @@ std::ostream & System::operator<<(std::ostream &stream, const OperatingSystem &o
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | std::ostream\& | Stream di output in cui inserire i dati. |
+| flusso | std::ostream\& | Flusso di output in cui inserire i dati. |
 | os | const OperatingSystem\& | [Data](../../system.data/) da inserire. |
 
 ### ReturnValue
@@ -154,7 +154,7 @@ std::ostream & System::operator<<(std::ostream &stream, const OperatingSystem &o
 ## System::operator<<(std::ostream\&, const SharedPtr\<T\>\&) method
 
 
-Inserisci dati nello stream usando la codifica UTF-8.
+Inserisci dati nel flusso usando la codifica UTF-8.
 
 ```cpp
 template<typename T> std::ostream & System::operator<<(std::ostream &stream, const SharedPtr<T> &object_ptr)
@@ -163,7 +163,7 @@ template<typename T> std::ostream & System::operator<<(std::ostream &stream, con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | std::ostream\& | Stream di output in cui inserire i dati. |
+| flusso | std::ostream\& | Flusso di output in cui inserire i dati. |
 | object_ptr | const SharedPtr\<T\>\& | [Data](../../system.data/) da inserire. |
 
 ### ReturnValue
@@ -178,7 +178,7 @@ template<typename T> std::ostream & System::operator<<(std::ostream &stream, con
 ## System::operator<<(std::ostream\&, const System::Object\&) method
 
 
-Inserisci dati nello stream usando la codifica UTF-8.
+Inserisci dati nel flusso usando la codifica UTF-8.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, const System::Object &object)
@@ -187,7 +187,7 @@ std::ostream & System::operator<<(std::ostream &stream, const System::Object &ob
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | std::ostream\& | Stream di output in cui inserire i dati. |
+| flusso | std::ostream\& | Flusso di output in cui inserire i dati. |
 | object | const System::Object\& | [Data](../../system.data/) da inserire. |
 
 ### ReturnValue
@@ -202,7 +202,7 @@ std::ostream & System::operator<<(std::ostream &stream, const System::Object &ob
 ## System::operator<<(std::ostream\&, const TypeInfo\&) method
 
 
-Inserisci dati nello stream usando la codifica UTF-8.
+Inserisci dati nel flusso usando la codifica UTF-8.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, const TypeInfo &type_info)
@@ -211,7 +211,7 @@ std::ostream & System::operator<<(std::ostream &stream, const TypeInfo &type_inf
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | std::ostream\& | Stream di output in cui inserire i dati. |
+| flusso | std::ostream\& | Flusso di output in cui inserire i dati. |
 | type_info | const TypeInfo\& | [Data](../../system.data/) da inserire. |
 
 ### ReturnValue
@@ -226,7 +226,7 @@ std::ostream & System::operator<<(std::ostream &stream, const TypeInfo &type_inf
 ## System::operator<<(std::ostream\&, const Version\&) method
 
 
-Inserisci dati nello stream usando la codifica UTF-8.
+Inserisci dati nel flusso usando la codifica UTF-8.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, const Version &version)
@@ -235,7 +235,7 @@ std::ostream & System::operator<<(std::ostream &stream, const Version &version)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | std::ostream\& | Stream di output in cui inserire i dati. |
+| flusso | std::ostream\& | Flusso di output in cui inserire i dati. |
 | version | const Version\& | [Data](../../system.data/) da inserire. |
 
 ### ReturnValue
@@ -250,7 +250,7 @@ std::ostream & System::operator<<(std::ostream &stream, const Version &version)
 ## System::operator<<(std::ostream\&, const WeakPtr\<T\>\&) method
 
 
-Inserisci dati nello stream usando la codifica UTF-8.
+Inserisci dati nel flusso usando la codifica UTF-8.
 
 ```cpp
 template<typename T> std::ostream & System::operator<<(std::ostream &stream, const WeakPtr<T> &object_ptr)
@@ -259,7 +259,7 @@ template<typename T> std::ostream & System::operator<<(std::ostream &stream, con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | std::ostream\& | Stream di output in cui inserire i dati. |
+| flusso | std::ostream\& | Flusso di output in cui inserire i dati. |
 | object_ptr | const WeakPtr\<T\>\& | [Data](../../system.data/) da inserire. |
 
 ### ReturnValue
@@ -274,7 +274,7 @@ template<typename T> std::ostream & System::operator<<(std::ostream &stream, con
 ## System::operator<<(std::ostream\&, DateTime) method
 
 
-Inserisci dati nello stream usando la codifica UTF-8.
+Inserisci dati nel flusso usando la codifica UTF-8.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, DateTime date_time)
@@ -283,7 +283,7 @@ std::ostream & System::operator<<(std::ostream &stream, DateTime date_time)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | std::ostream\& | Stream di output in cui inserire i dati. |
+| flusso | std::ostream\& | Flusso di output in cui inserire i dati. |
 | date_time | DateTime | [Data](../../system.data/) da inserire. |
 
 ### ReturnValue
@@ -298,7 +298,7 @@ std::ostream & System::operator<<(std::ostream &stream, DateTime date_time)
 ## System::operator<<(std::ostream\&, DateTimeOffset) method
 
 
-Inserisci dati nello stream usando la codifica UTF-8.
+Inserisci dati nel flusso usando la codifica UTF-8.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, DateTimeOffset value)
@@ -307,7 +307,7 @@ std::ostream & System::operator<<(std::ostream &stream, DateTimeOffset value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | std::ostream\& | Stream di output in cui inserire i dati. |
+| flusso | std::ostream\& | Flusso di output in cui inserire i dati. |
 | value | DateTimeOffset | [Data](../../system.data/) da inserire. |
 
 ### ReturnValue
@@ -322,7 +322,7 @@ std::ostream & System::operator<<(std::ostream &stream, DateTimeOffset value)
 ## System::operator<<(std::ostream\&, TimeSpan) method
 
 
-Inserisci dati nello stream usando la codifica UTF-8.
+Inserisci dati nel flusso usando la codifica UTF-8.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, TimeSpan time_span)
@@ -331,7 +331,7 @@ std::ostream & System::operator<<(std::ostream &stream, TimeSpan time_span)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | std::ostream\& | Stream di output in cui inserire i dati. |
+| flusso | std::ostream\& | Flusso di output in cui inserire i dati. |
 | time_span | TimeSpan | [Data](../../system.data/) da inserire. |
 
 ### ReturnValue
@@ -346,7 +346,7 @@ std::ostream & System::operator<<(std::ostream &stream, TimeSpan time_span)
 ## System::operator<<(std::wostream\&, const String\&) method
 
 
-Scrive una stringa sullo stream di output.
+Invia una stringa al flusso di output.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &os, const String &str)
@@ -355,12 +355,12 @@ std::wostream & System::operator<<(std::wostream &os, const String &str)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| os | std::wostream\& | Un oggetto stream di output (instanziazione di **basic_ostream** con **wchar_t**). |
-| str | const String\& | Una stringa da inviare allo stream di output. |
+| os | std::wostream\& | Un oggetto flusso di output (istanziazione di **basic_ostream** con **wchar_t**). |
+| str | const String\\& | Una stringa da inviare al flusso di output. |
 
 ### ReturnValue
 
-Uno stream di output a cui è stata aggiunta la stringa.
+Un flusso di output al quale è stata aggiunta la stringa.
 
 ## Vedi anche
 
@@ -370,7 +370,7 @@ Uno stream di output a cui è stata aggiunta la stringa.
 ## System::operator<<(std::wostream\&, const Decimal\&) method
 
 
-Inserisci dati nello stream.
+Inserisci i dati nel flusso.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, const Decimal &decimal)
@@ -379,7 +379,7 @@ std::wostream & System::operator<<(std::wostream &stream, const Decimal &decimal
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | std::wostream\& | Stream di output in cui inserire i dati. |
+| flusso | std::wostream\& | Flusso di output in cui inserire i dati. |
 | decimal | const Decimal\& | [Data](../../system.data/) da inserire. |
 
 ### ReturnValue
@@ -394,7 +394,7 @@ std::wostream & System::operator<<(std::wostream &stream, const Decimal &decimal
 ## System::operator<<(std::wostream\&, const Exception\&) method
 
 
-Inserisci dati nello stream.
+Inserisci i dati nel flusso.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, const Exception &exception)
@@ -403,7 +403,7 @@ std::wostream & System::operator<<(std::wostream &stream, const Exception &excep
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | std::wostream\& | Stream di output in cui inserire i dati. |
+| flusso | std::wostream\& | Flusso di output in cui inserire i dati. |
 | exception | const Exception\& | [Data](../../system.data/) da inserire. |
 
 ### ReturnValue
@@ -418,7 +418,7 @@ std::wostream & System::operator<<(std::wostream &stream, const Exception &excep
 ## System::operator<<(std::wostream\&, const Guid\&) method
 
 
-Inserisci dati nello stream.
+Inserisci i dati nel flusso.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, const Guid &guid)
@@ -427,7 +427,7 @@ std::wostream & System::operator<<(std::wostream &stream, const Guid &guid)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | std::wostream\& | Stream di output in cui inserire i dati. |
+| flusso | std::wostream\& | Flusso di output in cui inserire i dati. |
 | guid | const Guid\& | [Data](../../system.data/) da inserire. |
 
 ### ReturnValue
@@ -442,7 +442,7 @@ std::wostream & System::operator<<(std::wostream &stream, const Guid &guid)
 ## System::operator<<(std::wostream\&, const Nullable\<T\>\&) method
 
 
-Inserisci dati nello stream.
+Inserisci i dati nel flusso.
 
 ```cpp
 template<typename T> std::wostream & System::operator<<(std::wostream &stream, const Nullable<T> &value)
@@ -451,7 +451,7 @@ template<typename T> std::wostream & System::operator<<(std::wostream &stream, c
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | std::wostream\& | Stream di output in cui inserire i dati. |
+| flusso | std::wostream\& | Flusso di output in cui inserire i dati. |
 | value | const Nullable\<T\>\& | [Data](../../system.data/) da inserire. |
 
 ### ReturnValue
@@ -466,7 +466,7 @@ template<typename T> std::wostream & System::operator<<(std::wostream &stream, c
 ## System::operator<<(std::wostream\&, const OperatingSystem\&) method
 
 
-Inserisci dati nello stream.
+Inserisci i dati nel flusso.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, const OperatingSystem &os)
@@ -475,7 +475,7 @@ std::wostream & System::operator<<(std::wostream &stream, const OperatingSystem 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | std::wostream\& | Stream di output in cui inserire i dati. |
+| flusso | std::wostream\& | Flusso di output in cui inserire i dati. |
 | os | const OperatingSystem\& | [Data](../../system.data/) da inserire. |
 
 ### ReturnValue
@@ -490,7 +490,7 @@ std::wostream & System::operator<<(std::wostream &stream, const OperatingSystem 
 ## System::operator<<(std::wostream\&, const SharedPtr\<T\>\&) method
 
 
-Inserisci dati nello stream.
+Inserisci i dati nel flusso.
 
 ```cpp
 template<typename T> std::wostream & System::operator<<(std::wostream &stream, const SharedPtr<T> &object_ptr)
@@ -499,7 +499,7 @@ template<typename T> std::wostream & System::operator<<(std::wostream &stream, c
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | std::wostream\& | Stream di output in cui inserire i dati. |
+| flusso | std::wostream\& | Flusso di output in cui inserire i dati. |
 | object_ptr | const SharedPtr\<T\>\& | [Data](../../system.data/) da inserire. |
 
 ### ReturnValue
@@ -514,7 +514,7 @@ template<typename T> std::wostream & System::operator<<(std::wostream &stream, c
 ## System::operator<<(std::wostream\&, const System::Object\&) method
 
 
-Inserisci dati nello stream.
+Inserisci i dati nel flusso.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, const System::Object &object)
@@ -523,7 +523,7 @@ std::wostream & System::operator<<(std::wostream &stream, const System::Object &
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | std::wostream\& | Stream di output in cui inserire i dati. |
+| flusso | std::wostream\& | Flusso di output in cui inserire i dati. |
 | object | const System::Object\& | [Data](../../system.data/) da inserire. |
 
 ### ReturnValue
@@ -538,7 +538,7 @@ std::wostream & System::operator<<(std::wostream &stream, const System::Object &
 ## System::operator<<(std::wostream\&, const TypeInfo\&) method
 
 
-Inserisci dati nello stream.
+Inserisci i dati nel flusso.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, const TypeInfo &type_info)
@@ -547,7 +547,7 @@ std::wostream & System::operator<<(std::wostream &stream, const TypeInfo &type_i
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | std::wostream\& | Stream di output in cui inserire i dati. |
+| flusso | std::wostream\& | Flusso di output in cui inserire i dati. |
 | type_info | const TypeInfo\& | [Data](../../system.data/) da inserire. |
 
 ### ReturnValue
@@ -562,7 +562,7 @@ std::wostream & System::operator<<(std::wostream &stream, const TypeInfo &type_i
 ## System::operator<<(std::wostream\&, const Version\&) method
 
 
-Inserisci dati nello stream.
+Inserisci i dati nel flusso.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, const Version &version)
@@ -571,7 +571,7 @@ std::wostream & System::operator<<(std::wostream &stream, const Version &version
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | std::wostream\& | Stream di output in cui inserire i dati. |
+| flusso | std::wostream\& | Flusso di output in cui inserire i dati. |
 | version | const Version\& | [Data](../../system.data/) da inserire. |
 
 ### ReturnValue
@@ -586,7 +586,7 @@ std::wostream & System::operator<<(std::wostream &stream, const Version &version
 ## System::operator<<(std::wostream\&, const WeakPtr\<T\>\&) method
 
 
-Inserisci dati nello stream.
+Inserisci i dati nel flusso.
 
 ```cpp
 template<typename T> std::wostream & System::operator<<(std::wostream &stream, const WeakPtr<T> &object_ptr)
@@ -595,7 +595,7 @@ template<typename T> std::wostream & System::operator<<(std::wostream &stream, c
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | std::wostream\& | Stream di output in cui inserire i dati. |
+| flusso | std::wostream\& | Flusso di output in cui inserire i dati. |
 | object_ptr | const WeakPtr\<T\>\& | [Data](../../system.data/) da inserire. |
 
 ### ReturnValue
@@ -610,7 +610,7 @@ template<typename T> std::wostream & System::operator<<(std::wostream &stream, c
 ## System::operator<<(std::wostream\&, DateTime) method
 
 
-Inserisci dati nello stream.
+Inserisci i dati nel flusso.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, DateTime date_time)
@@ -619,7 +619,7 @@ std::wostream & System::operator<<(std::wostream &stream, DateTime date_time)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | std::wostream\& | Stream di output in cui inserire i dati. |
+| flusso | std::wostream\& | Flusso di output in cui inserire i dati. |
 | date_time | DateTime | [Data](../../system.data/) da inserire. |
 
 ### ReturnValue
@@ -634,7 +634,7 @@ std::wostream & System::operator<<(std::wostream &stream, DateTime date_time)
 ## System::operator<<(std::wostream\&, DateTimeOffset) method
 
 
-Inserisci dati nello stream.
+Inserisci i dati nel flusso.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, DateTimeOffset value)
@@ -643,7 +643,7 @@ std::wostream & System::operator<<(std::wostream &stream, DateTimeOffset value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | std::wostream\& | Stream di output in cui inserire i dati. |
+| flusso | std::wostream\& | Flusso di output in cui inserire i dati. |
 | value | DateTimeOffset | [Data](../../system.data/) da inserire. |
 
 ### ReturnValue
@@ -658,7 +658,7 @@ std::wostream & System::operator<<(std::wostream &stream, DateTimeOffset value)
 ## System::operator<<(std::wostream\&, TimeSpan) method
 
 
-Inserisci dati nello stream.
+Inserisci i dati nel flusso.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, TimeSpan time_span)
@@ -667,7 +667,7 @@ std::wostream & System::operator<<(std::wostream &stream, TimeSpan time_span)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | std::wostream\& | Stream di output in cui inserire i dati. |
+| flusso | std::wostream\& | Flusso di output in cui inserire i dati. |
 | time_span | TimeSpan | [Data](../../system.data/) da inserire. |
 
 ### ReturnValue
@@ -680,18 +680,18 @@ std::wostream & System::operator<<(std::wostream &stream, TimeSpan time_span)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ---
-title: System::operator>> metodo
+title: metodo System::operator>>
 linktitle: operator>>
-second_title: Aspose.Font for C++
-description: 'System::operator>> metodo. Ottiene una stringa dallo stream di input usando la codifica UTF-8 in C++.'
-type: docs
-peso: 35200
+secondo_titolo: Aspose.Font per C++
+description: 'metodo System::operator>>. Ottiene una stringa dal input streamusing codifica UTF-8 in C++.'
+tipo: docs
+weight: 37200
 url: /cpp/system/operator__/
 ---
 ## System::operator>>(std::istream\&, String\&) method
 
 
-Ottiene una stringa dallo stream di input usando la codifica UTF-8.
+Ottiene una stringa dal input streamusing codifica UTF-8.
 
 ```cpp
 std::istream & System::operator>>(std::istream &in, String &str)
@@ -700,12 +700,12 @@ std::istream & System::operator>>(std::istream &in, String &str)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| in | std::istream\& | Un oggetto stream di input (instanziazione di **basic_ostream** con **char**). |
-| str | String\& | Una stringa da leggere dallo stream di input. |
+| in | std::istream\\& | Un oggetto flusso di input (istanziazione di **basic_ostream** con **char**). |
+| str | String\\& | Una stringa da leggere dal flusso di input. |
 
 ### ReturnValue
 
-Uno stream di input da cui è stata estratta la stringa.
+Un flusso di input dal quale è stata estratta la stringa.
 
 ## Vedi anche
 
@@ -715,7 +715,7 @@ Uno stream di input da cui è stata estratta la stringa.
 ## System::operator>>(std::wistream\&, String\&) method
 
 
-Ottiene una stringa dallo stream di input.
+Ottiene una stringa dal flusso di input.
 
 ```cpp
 std::wistream & System::operator>>(std::wistream &in, String &str)
@@ -724,12 +724,12 @@ std::wistream & System::operator>>(std::wistream &in, String &str)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| in | std::wistream\& | Un oggetto stream di input (instanziazione di **basic_ostream** con **wchar_t**). |
-| str | String\& | Una stringa da leggere dallo stream di input. |
+| in | std::wistream\\& | Un oggetto flusso di input (istanziazione di **basic_ostream** con **wchar_t**). |
+| str | String\\& | Una stringa da leggere dal flusso di input. |
 
 ### ReturnValue
 
-Uno stream di input da cui è stata estratta la stringa.
+Un flusso di input dal quale è stata estratta la stringa.
 
 ## Vedi anche
 

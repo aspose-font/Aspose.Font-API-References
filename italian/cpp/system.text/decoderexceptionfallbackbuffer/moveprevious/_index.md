@@ -1,8 +1,8 @@
 ---
-title: "Metodo MovePrevious di System::Text::DecoderExceptionFallbackBuffer"
+title: "System::Text::DecoderExceptionFallbackBuffer::MovePrevious metodo"
 linktitle: "MovePrevious"
 second_title: "Aspose.Font per C++"
-description: "Metodo MovePrevious di System::Text::DecoderExceptionFallbackBuffer. Si sposta al carattere precedente in C++."
+description: "System::Text::DecoderExceptionFallbackBuffer::MovePrevious metodo. Sposta al carattere precedente in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.text/decoderexceptionfallbackbuffer/moveprevious/
@@ -10,7 +10,7 @@ url: /it/cpp/system.text/decoderexceptionfallbackbuffer/moveprevious/
 ## DecoderExceptionFallbackBuffer::MovePrevious method
 
 
-Sposta al carattere precedente.
+Si sposta al carattere precedente.
 
 ```cpp
 virtual bool System::Text::DecoderExceptionFallbackBuffer::MovePrevious() override
@@ -19,7 +19,7 @@ virtual bool System::Text::DecoderExceptionFallbackBuffer::MovePrevious() overri
 
 ### ReturnValue
 
-Restituisce sempre false poiché non sono memorizzati caratteri.
+Restituisce sempre false poiché nessun carattere è memorizzato.
 
 ## Vedi anche
 

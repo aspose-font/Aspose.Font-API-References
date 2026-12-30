@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Runtime::CompilerServices::ValueTaskAwaiter::GetResult"
+title: "System::Runtime::CompilerServices::ValueTaskAwaiter::GetResult طريقة"
 linktitle: "GetResult"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة GetResult في فئة System::Runtime::CompilerServices::ValueTaskAwaiter بلغة C++."
+description: "كيفية استخدام طريقة GetResult في فئة System::Runtime::CompilerServices::ValueTaskAwaiter في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.runtime.compilerservices/valuetaskawaiter/getresult/

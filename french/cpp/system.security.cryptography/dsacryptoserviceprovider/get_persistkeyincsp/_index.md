@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::DSACryptoServiceProvider::get_PersistKeyInCsp méthode"
-linktitle: "obtenir_PersistKeyInCsp"
+title: "System::Security::Cryptography::DSACryptoServiceProvider::get_PersistKeyInCsp method"
+linktitle: "get_PersistKeyInCsp"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::DSACryptoServiceProvider::get_PersistKeyInCsp méthode. Vérifie si la clé est persistée dans l'objet CSP en C++."
+description: "System::Security::Cryptography::DSACryptoServiceProvider::get_PersistKeyInCsp method. Vérifie si la clé est persistée dans l'objet CSP en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.security.cryptography/dsacryptoserviceprovider/get_persistkeyincsp/

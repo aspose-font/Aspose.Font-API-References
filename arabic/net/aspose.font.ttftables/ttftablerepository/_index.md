@@ -1,9 +1,9 @@
 ---
 title: "فئة TtfTableRepository"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "فئة Aspose.Font.TtfTables.TtfTableRepository. تمثّل مستودع جداول TTF"
+description: "Aspose.Font.TtfTables.TtfTableRepository فئة. يمثل مستودع جداول TTF"
 type: docs
-weight: 1400
+weight: 1440
 url: /ar/net/aspose.font.ttftables/ttftablerepository/
 ---
 ## TtfTableRepository class
@@ -38,7 +38,7 @@ public class TtfTableRepository
 | [VheaTable](../../aspose.font.ttftables/ttftablerepository/vheatable/) { get; } | يحصل على جدول vhea. |
 | [VmtxTable](../../aspose.font.ttftables/ttftablerepository/vmtxtable/) { get; } | يحصل على جدول vmtx. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * namespace [Aspose.Font.TtfTables](../../aspose.font.ttftables/)
 * assembly [Aspose.Font](../../)

@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfGlyfTable::get_Tag"
+title: "Aspose::Font::TtfTables::TtfGlyfTable::get_Tag method"
 linktitle: "get_Tag"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfGlyfTable::get_Tag. يحصل على علامة الجدول (tag) في C++."
+description: "Aspose::Font::TtfTables::TtfGlyfTable::get_Tag method. يحصل على علامة الجدول في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.ttftables/ttfglyftable/get_tag/

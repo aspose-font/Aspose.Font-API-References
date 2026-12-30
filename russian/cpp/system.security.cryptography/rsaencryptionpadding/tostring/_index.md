@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RSAEncryptionPadding::ToString метод"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::RSAEncryptionPadding::ToString method. Аналог метода C# Object.ToString(). Позволяет преобразовывать пользовательские объекты в строку в C++."
+description: "System::Security::Cryptography::RSAEncryptionPadding::ToString метод. Аналог метода C# Object.ToString(). Позволяет преобразовывать пользовательские объекты в строку в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.security.cryptography/rsaencryptionpadding/tostring/

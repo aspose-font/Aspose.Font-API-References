@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::Cryptography::Pkcs::CmsSigner::get_IncludeOption"
+title: "System::Security::Cryptography::Pkcs::CmsSigner::get_IncludeOption metodo"
 linktitle: "get_IncludeOption"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::Pkcs::CmsSigner::get_IncludeOption. Verifica quali certificati della catena saranno inclusi nella firma in C++."
+description: "System::Security::Cryptography::Pkcs::CmsSigner::get_IncludeOption metodo. Verifica quali certificati della catena saranno inclusi nella firma in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.security.cryptography.pkcs/cmssigner/get_includeoption/

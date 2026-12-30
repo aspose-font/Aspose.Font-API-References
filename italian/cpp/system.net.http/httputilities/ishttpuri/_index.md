@@ -23,7 +23,7 @@ static bool System::Net::Http::HttpUtilities::IsHttpUri(System::SharedPtr<Uri> u
 
 ### ReturnValue
 
-True quando l'URI specificato è l'URI HTTP, altrimenti false.
+Vero quando l'URI specificato è l'URI HTTP, altrimenti falso.
 
 ## Vedi anche
 

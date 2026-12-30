@@ -1,16 +1,16 @@
 ---
 title: "System::Text::StringBuilder::Remove yöntemi"
-linktitle: "Kaldır"
-second_title: "Aspose.Font için C++"
-description: "System::Text::StringBuilder::Remove yöntemi. C++'ta oluşturucudan bir parçayı kaldırır."
+linktitle: "Remove"
+second_title: "Aspose.Font C++ için"
+description: "System::Text::StringBuilder::Remove yöntemi. C++'ta oluşturucudan parçayı kaldırır."
 type: docs
-weight: 1400
+weight: 1500
 url: /tr/cpp/system.text/stringbuilder/remove/
 ---
 ## StringBuilder::Remove method
 
 
-Builder'dan parçayı kaldırır.
+Yapıcıdan parçayı kaldırır.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Remove(int startIndex, int length)
@@ -24,11 +24,10 @@ StringBuilder * System::Text::StringBuilder::Remove(int startIndex, int length)
 
 ### ReturnValue
 
-Bu gösterici.
+Bu işaretçi.
 
 ## Ayrıca Bakınız
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

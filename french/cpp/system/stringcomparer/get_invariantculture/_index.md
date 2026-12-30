@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::StringComparer::get_InvariantCulture"
+title: "System::StringComparer::get_InvariantCulture method"
 linktitle: "get_InvariantCulture"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::StringComparer::get_InvariantCulture. Comparateur de culture invariante singleton en C++."
+description: "System::StringComparer::get_InvariantCulture method. Comparateur singleton de culture invariante en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system/stringcomparer/get_invariantculture/

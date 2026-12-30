@@ -4,7 +4,7 @@ linktitle: "X509Certificate"
 second_title: "Aspose.Font per C++"
 description: "System::Security::Cryptography::X509Certificates::X509Certificate class. Certificato X.509 v.3. I certificati crittografati non sono supportati. È supportata solo la flag X509KeyStorageFlags::DefaultKeySet. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
-weight: 300
+weight: 600
 url: /it/cpp/system.security.cryptography.x509certificates/x509certificate/
 ---
 ## X509Certificate class
@@ -25,16 +25,16 @@ class X509Certificate : public virtual System::Object,
 | static [CreateFromSignedFile](./createfromsignedfile/)(const String\&) | Crea un certificato dal file firmato specificato. |
 | [Dispose](./dispose/)() override | Non fa nulla. |
 | [Equals](./equals/)(SharedPtr\<Object\>) override | Confronta due certificati. |
-| virtual [Export](./export/)(X509ContentType) const | Esporta l'oggetto corrente in un array di byte usando il formato specificato. NON IMPLEMENTATO. |
-| virtual [Export](./export/)(X509ContentType, const SecureStringPtr\&) const | Esporta l'oggetto corrente in un array di byte usando il formato specificato. NON IMPLEMENTATO. |
-| virtual [Export](./export/)(X509ContentType, const String\&) const | Esporta l'oggetto corrente in un array di byte usando il formato specificato. NON IMPLEMENTATO. |
+| virtual [Export](./export/)(X509ContentType) const | Esporta l'oggetto corrente in un array di byte utilizzando il formato specificato. NON IMPLEMENTATO. |
+| virtual [Export](./export/)(X509ContentType, const SecureStringPtr\&) const | Esporta l'oggetto corrente in un array di byte utilizzando il formato specificato. NON IMPLEMENTATO. |
+| virtual [Export](./export/)(X509ContentType, const String\&) const | Esporta l'oggetto corrente in un array di byte utilizzando il formato specificato. NON IMPLEMENTATO. |
 | [get_Handle](./get_handle/)() const | Ottiene un handle al contesto del certificato Microsoft Cryptographic API. |
-| [get_Issuer](./get_issuer/)() const | Ottiene il nome dell'autorità di certificazione che ha emesso il certificato X-509v3. |
+| [get_Issuer](./get_issuer/)() const | Ottiene il nome dell'autorità di certificazione che ha emesso il certificato X.509v3. |
 | [get_Subject](./get_subject/)() const | Ottiene il nome distinto del soggetto dal certificato. |
-| virtual [GetCertHash](./getcerthash/)() const | Ottiene l'hash dell'oggetto corrente come array di byte. |
-| virtual [GetCertHash](./getcerthash/)(const HashAlgorithmName\&) const | Ottiene l'hash dell'oggetto corrente come array di byte. |
-| virtual [GetCertHashString](./getcerthashstring/)() const | Ottiene l'hash [SHA1](../../system.security.cryptography/sha1/) dell'oggetto corrente come stringa esadecimale. |
-| virtual [GetCertHashString](./getcerthashstring/)(const HashAlgorithmName\&) const | Ottiene l'hash [SHA1](../../system.security.cryptography/sha1/) dell'oggetto corrente come stringa esadecimale. |
+| virtual [GetCertHash](./getcerthash/)() const | Ottiene l'hash per l'oggetto corrente come array di byte. |
+| virtual [GetCertHash](./getcerthash/)(const HashAlgorithmName\&) const | Ottiene l'hash per l'oggetto corrente come array di byte. |
+| virtual [GetCertHashString](./getcerthashstring/)() const | Ottiene l'hash [SHA1](../../system.security.cryptography/sha1/) per l'oggetto corrente come stringa esadecimale. |
+| virtual [GetCertHashString](./getcerthashstring/)(const HashAlgorithmName\&) const | Ottiene l'hash [SHA1](../../system.security.cryptography/sha1/) per l'oggetto corrente come stringa esadecimale. |
 | virtual [GetEffectiveDateString](./geteffectivedatestring/)() const | Ottiene la data di validità del certificato corrente. |
 | virtual [GetExpirationDateString](./getexpirationdatestring/)() const | Ottiene la data di scadenza del certificato corrente. |
 | virtual [GetFormat](./getformat/)() const | Ottiene il nome del formato del certificato. |
@@ -43,7 +43,7 @@ class X509Certificate : public virtual System::Object,
 | virtual [GetKeyAlgorithm](./getkeyalgorithm/)() const | Ottiene le informazioni chiave per il certificato corrente come stringa. |
 | virtual [GetKeyAlgorithmParameters](./getkeyalgorithmparameters/)() const | Ottiene le informazioni chiave per il certificato corrente come array di byte. |
 | virtual [GetKeyAlgorithmParametersString](./getkeyalgorithmparametersstring/)() const | Ottiene le informazioni chiave per il certificato corrente come stringa esadecimale. |
-| virtual [GetName](./getname/)() const | Ottiene il nome del principal a cui è stato emesso il certificato corrente. |
+| virtual [GetName](./getname/)() const | Ottiene il nome del principale a cui è stato emesso il certificato corrente. |
 | virtual [GetPublicKey](./getpublickey/)() const | Ottiene la chiave pubblica dal certificato come array di byte. |
 | virtual [GetPublicKeyString](./getpublickeystring/)() const | Ottiene la chiave pubblica dal certificato come stringa esadecimale. |
 | virtual [GetRawCertData](./getrawcertdata/)() const | Ottiene i dati grezzi dal certificato come array di byte. |
@@ -76,7 +76,7 @@ class X509Certificate : public virtual System::Object,
 | [X509Certificate](./x509certificate/)(const ByteArrayPtr\&, const ByteArrayPtr\&, X509KeyStorageFlags) | Costruttore. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Ptr](./ptr/) | Tipo puntatore. |
 ## Vedi anche

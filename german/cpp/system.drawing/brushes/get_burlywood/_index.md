@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_burlywood/
 ## Brushes::get_BurlyWood method
 
 
-Gibt die Volltonfarbe zurück, deren hexadezimaler Wert #FFDEB887 ist.
+Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFDEB887 ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_BurlyWood()

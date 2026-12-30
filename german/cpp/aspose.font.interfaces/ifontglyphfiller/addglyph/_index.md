@@ -2,7 +2,7 @@
 title: "Aspose::Font::Interfaces::IFontGlyphFiller::AddGlyph Methode"
 linktitle: "AddGlyph"
 second_title: "Aspose.Font für C++"
-description: "Wie man die AddGlyph-Methode der Klasse Aspose::Font::Interfaces::IFontGlyphFiller in C++ verwendet."
+description: "Wie man die AddGlyph‑Methode der Klasse Aspose::Font::Interfaces::IFontGlyphFiller in C++ verwendet."
 type: docs
 weight: 100
 url: /de/cpp/aspose.font.interfaces/ifontglyphfiller/addglyph/
@@ -13,7 +13,7 @@ url: /de/cpp/aspose.font.interfaces/ifontglyphfiller/addglyph/
 
 
 ```cpp
-virtual System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Interfaces::IFontGlyphFiller::AddGlyph(System::SharedPtr<Glyphs::Glyph> glyph)=0
+virtual System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Interfaces::IFontGlyphFiller::AddGlyph(const System::SharedPtr<Glyphs::Glyph> &glyph)=0
 ```
 
 ## Siehe auch

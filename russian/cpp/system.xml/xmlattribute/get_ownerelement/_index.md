@@ -19,7 +19,7 @@ virtual SharedPtr<XmlElement> System::Xml::XmlAttribute::get_OwnerElement()
 
 ### ReturnValue
 
-Элемент [XmlElement](../../xmlelement/), к которому принадлежит атрибут, или **nullptr**, если этот атрибут не является частью [XmlElement](../../xmlelement/).
+[XmlElement](../../xmlelement/), к которому принадлежит атрибут, или **nullptr**, если этот атрибут не является частью [XmlElement](../../xmlelement/).
 
 ## См. также
 

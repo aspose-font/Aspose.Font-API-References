@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlProcessingInstruction::get_InnerText метод"
+title: "Метод System::Xml::XmlProcessingInstruction::get_InnerText"
 linktitle: "get_InnerText"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlProcessingInstruction::get_InnerText метод. Возвращает конкатенированные значения узла и всех его дочерних элементов в C++."
+description: "Метод System::Xml::XmlProcessingInstruction::get_InnerText. Возвращает конкатенированные значения узла и всех его дочерних элементов в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml/xmlprocessinginstruction/get_innertext/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlprocessinginstruction/get_innertext/
 ## XmlProcessingInstruction::get_InnerText method
 
 
-Возвращает конкатенированные значения узла и всех его дочерних узлов.
+Возвращает объединённые значения узла и всех его дочерних элементов.
 
 ```cpp
 String System::Xml::XmlProcessingInstruction::get_InnerText() override
@@ -19,7 +19,7 @@ String System::Xml::XmlProcessingInstruction::get_InnerText() override
 
 ### ReturnValue
 
-Объединённые значения узла и всех его дочерних элементов.
+Конкатенированные значения узла и всех его дочерних элементов.
 
 ## См. также
 

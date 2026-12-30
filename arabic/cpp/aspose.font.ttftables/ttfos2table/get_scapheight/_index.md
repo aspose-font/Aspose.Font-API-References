@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfOs2Table::get_SCapHeight طريقة"
+title: "طريقة Aspose::Font::TtfTables::TtfOs2Table::get_SCapHeight"
 linktitle: "get_SCapHeight"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfOs2Table::get_SCapHeight طريقة. يحصل على قيمة SCapHeight في C++."
+description: "طريقة Aspose::Font::TtfTables::TtfOs2Table::get_SCapHeight. يحصل على قيمة SCapHeight في C++."
 type: docs
 weight: 600
 url: /ar/cpp/aspose.font.ttftables/ttfos2table/get_scapheight/

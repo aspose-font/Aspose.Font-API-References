@@ -1,8 +1,8 @@
 ---
-title: "System::DynamicWeakPtr::Reference::operator DynamicWeakPtr_ & method"
+title: "System::DynamicWeakPtr::Reference::operator DynamicWeakPtr_ & Methode"
 linktitle: "operator DynamicWeakPtr_ &"
 second_title: "Aspose.Font für C++"
-description: "System::DynamicWeakPtr::Reference::operator DynamicWeakPtr_ & method. Konvertierungsoperator. Ermöglicht die Verwendung von Reference in Kontexten, in denen DynamicWeakPtr_ in C++ benötigt wird."
+description: "System::DynamicWeakPtr::Reference::operator DynamicWeakPtr_ & Methode. Konvertierungsoperator. Ermöglicht die Verwendung von Reference in Kontexten, in denen DynamicWeakPtr_ in C++ benötigt wird."
 type: docs
 weight: 300
 url: /de/cpp/system/dynamicweakptr/reference/operatordynamicweakptr_&/
@@ -19,7 +19,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::Reference::operator DynamicWeak
 
 ### ReturnValue
 
-Rohreferenz auf den referenzierten Smart-Pointer.
+Rohreferenz auf den referenzierten Smart‑Pointer.
 
 ## Siehe auch
 

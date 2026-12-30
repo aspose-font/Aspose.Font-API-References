@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::MoveToNextNamespace Methode"
+title: "System::Xml::XPath::XPathNavigator::MoveToNextNamespace-Methode"
 linktitle: "MoveToNextNamespace"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::MoveToNextNamespace Methode. Verschiebt den XPathNavigator zum nächsten Namespace-Knoten in C++."
+description: "System::Xml::XPath::XPathNavigator::MoveToNextNamespace-Methode. Bewegt den XPathNavigator zum nächsten Namespace-Knoten in C++."
 type: docs
 weight: 6200
 url: /de/cpp/system.xml.xpath/xpathnavigator/movetonextnamespace/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathnavigator/movetonextnamespace/
 ## XPathNavigator::MoveToNextNamespace() method
 
 
-Verschiebt den [XPathNavigator](../) zum nächsten Namespace-Knoten.
+Bewegt den [XPathNavigator](../) zum nächsten Namespace-Knoten.
 
 ```cpp
 bool System::Xml::XPath::XPathNavigator::MoveToNextNamespace()
@@ -29,7 +29,7 @@ bool System::Xml::XPath::XPathNavigator::MoveToNextNamespace()
 ## XPathNavigator::MoveToNextNamespace(XPathNamespaceScope) method
 
 
-Wenn sie in einer abgeleiteten Klasse überschrieben wird, verschiebt sie den [XPathNavigator](../) zum nächsten Namespace-Knoten, der dem angegebenen [XPathNamespaceScope](../../xpathnamespacescope/) entspricht.
+Wenn sie in einer abgeleiteten Klasse überschrieben wird, bewegt sie den [XPathNavigator](../) zum nächsten Namespace-Knoten, der dem angegebenen [XPathNamespaceScope](../../xpathnamespacescope/) entspricht.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToNextNamespace(XPathNamespaceScope namespaceScope)=0
@@ -38,7 +38,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToNextNamespace(XPathNamesp
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| namespaceScope | XPathNamespaceScope | Ein [XPathNamespaceScope](../../xpathnamespacescope/) Wert, der den Namensbereich beschreibt. |
+| namespaceScope | XPathNamespaceScope | Ein [XPathNamespaceScope](../../xpathnamespacescope/)-Wert, der den Namensraumumfang beschreibt. |
 
 ### ReturnValue
 

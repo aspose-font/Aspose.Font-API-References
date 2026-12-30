@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Icon::~Icon-Methode"
+title: "System::Drawing::Icon::~Icon Methode"
 linktitle: "~Icon"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Icon::~Icon-Methode. Destruktor in C++."
+description: "System::Drawing::Icon::~Icon Methode. Destruktor in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.drawing/icon/~icon/

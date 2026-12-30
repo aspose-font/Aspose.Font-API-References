@@ -19,7 +19,7 @@ System::Xml::ConformanceLevel System::Xml::XmlReaderSettings::get_ConformanceLev
 
 ### ReturnValue
 
-Uno dei valori di enumerazione che specifica il livello di conformità che il lettore XML imporrà. Il valore predefinito è [ConformanceLevel::Document](../../conformancelevel/).
+Uno dei valori dell'enumerazione che specifica il livello di conformità che il lettore XML imporrà. Il valore predefinito è [ConformanceLevel::Document](../../conformancelevel/).
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::MediaTypeWithQualityHeaderValue منشئ"
+title: "منشئ System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::MediaTypeWithQualityHeaderValue"
 linktitle: "MediaTypeWithQualityHeaderValue"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::MediaTypeWithQualityHeaderValue منشئ. ينشئ كائنًا جديدًا في C++."
+description: "منشئ System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::MediaTypeWithQualityHeaderValue. ينشئ نسخة جديدة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.http.headers/mediatypewithqualityheadervalue/mediatypewithqualityheadervalue/
@@ -33,7 +33,7 @@ System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::MediaTypeWithQualit
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| mediaType | String | تمثيل نصي لقيمة رأس نوع الوسائط. |
+| mediaType | سلسلة | تمثيل نصي لقيمة رأس نوع الوسائط. |
 
 ## انظر أيضًا
 
@@ -53,8 +53,8 @@ System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::MediaTypeWithQualit
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| mediaType | String | تمثيل نصي لقيمة رأس نوع الوسائط. |
-| الجودة | double | قيمة جودة. |
+| mediaType | سلسلة | تمثيل نصي لقيمة رأس نوع الوسائط. |
+| جودة | double | قيمة جودة. |
 
 ## انظر أيضًا
 

@@ -19,11 +19,11 @@ int System::Collections::Generic::List<T>::BinarySearch(const T &item) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const T\& | Элемент для поиска. |
+| item | const T\& | Элемент для поиска. |
 
 ### ReturnValue
 
-Индекс элемента в отсортированном списке или дополнение к ближайшему индексу.
+[Index](../../../system/index/) of the item in sorted list or complement of closest index.
 
 ## См. также
 
@@ -42,12 +42,12 @@ int System::Collections::Generic::List<T>::BinarySearch(const T &item, const Sha
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const T\& | Элемент для поиска. |
+| item | const T\& | Элемент для поиска. |
 | comparer | const SharedPtr\<System::Collections::Generic::IComparer\<T\>\>\& | [Comparer](../../comparer/) для использования. |
 
 ### ReturnValue
 
-Индекс элемента в отсортированном списке или дополнение к ближайшему индексу.
+[Index](../../../system/index/) of the item in sorted list or complement of closest index.
 
 ## См. также
 
@@ -68,14 +68,14 @@ int System::Collections::Generic::List<T>::BinarySearch(int index, int count, co
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Начало диапазона. |
-| count | int | Размер диапазона. |
-| элемент | const T\& | Элемент для поиска. |
+| index | int | [Range](../../../system/range/) начало. |
+| count | int | [Range](../../../system/range/) размер. |
+| item | const T\& | Элемент для поиска. |
 | comparer | const SharedPtr\<System::Collections::Generic::IComparer\<T\>\>\& | [Comparer](../../comparer/) для использования. |
 
 ### ReturnValue
 
-Индекс элемента в отсортированном списке или дополнение к ближайшему индексу.
+[Index](../../../system/index/) of the item in sorted list or complement of closest index.
 
 ## См. также
 

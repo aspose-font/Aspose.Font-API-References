@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphIdList::Remove metodo"
+title: "Metodo Remove di Aspose::Font::Glyphs::GlyphIdList"
 linktitle: "Rimuovi"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Glyphs::GlyphIdList::Remove metodo. Rimuove l'ID glifo dall'elenco in C++."
+description: "Metodo Remove di Aspose::Font::Glyphs::GlyphIdList. Rimuove l'ID del glifo dalla lista in C++."
 type: docs
 weight: 500
 url: /it/cpp/aspose.font.glyphs/glyphidlist/remove/

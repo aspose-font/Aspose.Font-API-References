@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::ToArgb метод"
 linktitle: "ToArgb"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Color::ToArgb метод. Возвращает 32-битное значение ARGB цвета, представленного текущим объектом, в C++."
+description: "System::Drawing::Color::ToArgb метод. Возвращает 32‑битное значение ARGB цвета, представленного текущим объектом, в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.drawing/color/toargb/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/color/toargb/
 ## Color::ToArgb method
 
 
-Возвращает 32‑битное значение ARGB цвета, представленного текущим объектом.
+Возвращает 32-битное значение ARGB цвета, представленного текущим объектом.
 
 ```cpp
 int System::Drawing::Color::ToArgb() const

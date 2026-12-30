@@ -2,7 +2,7 @@
 title: "System::Diagnostics::ProcessStartInfo::get_WorkingDirectory Methode"
 linktitle: "get_WorkingDirectory"
 second_title: "Aspose.Font für C++"
-description: "System::Diagnostics::ProcessStartInfo::get_WorkingDirectory Methode. Gibt das Arbeitsverzeichnis des Prozesses in C++ zurück."
+description: "System::Diagnostics::ProcessStartInfo::get_WorkingDirectory Methode. Ruft das Arbeitsverzeichnis des Prozesses in C++ ab."
 type: docs
 weight: 1100
 url: /de/cpp/system.diagnostics/processstartinfo/get_workingdirectory/
@@ -10,7 +10,7 @@ url: /de/cpp/system.diagnostics/processstartinfo/get_workingdirectory/
 ## ProcessStartInfo::get_WorkingDirectory method
 
 
-Liest das Arbeitsverzeichnis des Prozesses.
+Liest Arbeitsverzeichnis des Prozesses.
 
 ```cpp
 String System::Diagnostics::ProcessStartInfo::get_WorkingDirectory() const

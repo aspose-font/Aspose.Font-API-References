@@ -1,10 +1,10 @@
 ---
-title: "Méthode System::String::Join"
+title: "méthode System::String::Join"
 linktitle: "Join"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::String::Join. Joint un tableau en utilisant la chaîne comme séparateur en C++."
+description: "méthode System::String::Join. Joint un tableau en utilisant la chaîne comme séparateur en C++."
 type: docs
-weight: 7300
+weight: 7400
 url: /fr/cpp/system/string/join/
 ---
 ## String::Join(const String\&, const ArrayPtr\<SharedPtr\<Object\>\>\&) method
@@ -20,7 +20,7 @@ static String System::String::Join(const String &separator, const ArrayPtr<Share
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | separator | const String\& | [String](../) à placer entre les éléments du tableau lors de la jointure. |
-| parts | const ArrayPtr\<SharedPtr\<Object\>\>\& | [Array](../../array/) des parties à joindre. |
+| parts | const ArrayPtr\<SharedPtr\<Object\>\>\& | [Array](../../array/) de parties à joindre. |
 
 ### ReturnValue
 
@@ -28,10 +28,8 @@ static String System::String::Join(const String &separator, const ArrayPtr<Share
 
 ## Voir aussi
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Object](../../object/)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -48,7 +46,7 @@ static String System::String::Join(const String &separator, const ArrayPtr<Strin
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | separator | const String\& | [String](../) à placer entre les éléments du tableau lors de la jointure. |
-| parts | const ArrayPtr\<String\>\& | [Array](../../array/) des parties à joindre. |
+| parts | const ArrayPtr\<String\>\& | [Array](../../array/) de parties à joindre. |
 | startIndex | int | Premier indice du tableau à partir duquel commencer la jointure. |
 | count | int | Nombre d'éléments du tableau à joindre. -1 signifie « jusqu'à la fin du tableau ». |
 
@@ -58,7 +56,6 @@ static String System::String::Join(const String &separator, const ArrayPtr<Strin
 
 ## Voir aussi
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -84,7 +81,6 @@ static String System::String::Join(const String &separator, const SharedPtr<Syst
 
 ## Voir aussi
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Class [String](../)
@@ -113,7 +109,6 @@ static String System::String::Join(const String &separator, const System::Detail
 
 ## Voir aussi
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

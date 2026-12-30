@@ -1,8 +1,8 @@
 ---
-title: "طريقة GetDaysInYear في System::Globalization::PersianCalendar"
+title: "طريقة System::Globalization::PersianCalendar::GetDaysInYear"
 linktitle: "GetDaysInYear"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة GetDaysInYear في System::Globalization::PersianCalendar. يحصل على عدد الأيام في سنة معينة في C++."
+description: "طريقة System::Globalization::PersianCalendar::GetDaysInYear. يحصل على عدد الأيام في سنة محددة في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.globalization/persiancalendar/getdaysinyear/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/persiancalendar/getdaysinyear/
 ## PersianCalendar::GetDaysInYear(int) const method
 
 
-يحصل على عدد الأيام في سنة محددة.
+يحصل على عدد الأيام في سنة معينة.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDaysInYear(int year) const
@@ -19,7 +19,7 @@ virtual int System::Globalization::Calendar::GetDaysInYear(int year) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| السنة | int | السنة للحصول على عدد الأيام فيها. |
+| السنة | int | السنة التي يتم الحصول على عدد الأيام فيها. |
 
 ### ReturnValue
 
@@ -33,7 +33,7 @@ virtual int System::Globalization::Calendar::GetDaysInYear(int year) const
 ## PersianCalendar::GetDaysInYear(int, int) const method
 
 
-يحصل على عدد الأيام في سنة محددة.
+يحصل على عدد الأيام في سنة معينة.
 
 ```cpp
 int System::Globalization::PersianCalendar::GetDaysInYear(int year, int era) const override
@@ -42,7 +42,7 @@ int System::Globalization::PersianCalendar::GetDaysInYear(int year, int era) con
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| السنة | int | السنة للحصول على عدد الأيام فيها. |
+| السنة | int | السنة التي يتم الحصول على عدد الأيام فيها. |
 | العصر | int | العصر. |
 
 ### ReturnValue

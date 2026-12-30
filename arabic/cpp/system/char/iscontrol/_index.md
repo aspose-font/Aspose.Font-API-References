@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Char::IsControl"
+title: "System::Char::IsControl method"
 linktitle: "IsControl"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Char::IsControl. تحدد ما إذا كان الحرف المحدد مصنفًا كحرف تحكم Unicode في C++."
+description: "System::Char::IsControl method. يحدد ما إذا كان الحرف المحدد مصنفًا كحرف تحكم Unicode في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system/char/iscontrol/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/char/iscontrol/
 ## Char::IsControl(char_t) method
 
 
-يحدد ما إذا كان الحرف المحدد مصنفًا كحرف تحكم Unicode.
+يحدد ما إذا كان الحرف المحدد يُصنّف كحرف تحكم Unicode.
 
 ```cpp
 static bool System::Char::IsControl(char_t c)
@@ -33,7 +33,7 @@ static bool System::Char::IsControl(char_t c)
 ## Char::IsControl(const char_t *, int) method
 
 
-يحدد ما إذا كان الحرف في الفهرس المحدد داخل المخزن المؤقت للحروف المحدد مصنفًا كحرف تحكم Unicode.
+يحدد ما إذا كان الحرف في الفهرس المحدد داخل مخزن الأحرف المحدد يُصنّف كحرف تحكم Unicode.
 
 ```cpp
 static bool System::Char::IsControl(const char_t *str, int idx)

@@ -1,8 +1,8 @@
 ---
 title: "System::IO::Stream::Seek طريقة"
-linktitle: "تحريك"
+linktitle: "Seek"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::Stream::Seek طريقة. يحدد موضع الدفق الممثل بالكائن الحالي في C++."
+description: "System::IO::Stream::Seek طريقة. يحدد موضع الـ stream الممثل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.io/stream/seek/
@@ -19,8 +19,8 @@ virtual int64_t System::IO::Stream::Seek(int64_t offset, SeekOrigin origin)=0
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| إزاحة | int64_t | الإزاحة بالبايت بالنسبة إلى موضع محدد بواسطة **origin** |
-| origin | SeekOrigin | يحدد الموضع الذي تُحسب منه الإزاحة والاتجاه الذي تُحسب إليه. |
+| الإزاحة | int64_t | الإزاحة بالبايت نسبةً إلى موضع محدد بواسطة **origin** |
+| origin | SeekOrigin | يحدد الموضع الذي يُحسب منه الإزاحة والاتجاه الذي تُحسب نحوه الإزاحة |
 
 ### ReturnValue
 

@@ -1,5 +1,5 @@
 ---
-title: "Metodo Aspose::Font::Interfaces::IFontGlyphFiller::EncodeGlyph"
+title: "Aspose::Font::Interfaces::IFontGlyphFiller::EncodeGlyph metodo"
 linktitle: "EncodeGlyph"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo EncodeGlyph della classe Aspose::Font::Interfaces::IFontGlyphFiller in C++."
@@ -7,13 +7,13 @@ type: docs
 weight: 200
 url: /it/cpp/aspose.font.interfaces/ifontglyphfiller/encodeglyph/
 ---
-## IFontGlyphFiller::EncodeGlyph(System::SharedPtr\<Glyphs::GlyphId\>, uint32_t) method
+## IFontGlyphFiller::EncodeGlyph(const System::SharedPtr\<Glyphs::GlyphId\>\&, uint32_t) method
 
 
 
 
 ```cpp
-virtual void Aspose::Font::Interfaces::IFontGlyphFiller::EncodeGlyph(System::SharedPtr<Glyphs::GlyphId> glyphId, uint32_t unicode)=0
+virtual void Aspose::Font::Interfaces::IFontGlyphFiller::EncodeGlyph(const System::SharedPtr<Glyphs::GlyphId> &glyphId, uint32_t unicode)=0
 ```
 
 ## Vedi anche
@@ -23,13 +23,13 @@ virtual void Aspose::Font::Interfaces::IFontGlyphFiller::EncodeGlyph(System::Sha
 * Class [IFontGlyphFiller](../)
 * Namespace [Aspose::Font::Interfaces](../../)
 * Library [Aspose.Font for C++](../../../)
-## IFontGlyphFiller::EncodeGlyph(System::SharedPtr\<Glyphs::GlyphId\>, uint32_t, System::String) method
+## IFontGlyphFiller::EncodeGlyph(const System::SharedPtr\<Glyphs::GlyphId\>\&, uint32_t, const System::String\&) method
 
 
 
 
 ```cpp
-virtual void Aspose::Font::Interfaces::IFontGlyphFiller::EncodeGlyph(System::SharedPtr<Glyphs::GlyphId> glyphId, uint32_t unicode, System::String glyphName)=0
+virtual void Aspose::Font::Interfaces::IFontGlyphFiller::EncodeGlyph(const System::SharedPtr<Glyphs::GlyphId> &glyphId, uint32_t unicode, const System::String &glyphName)=0
 ```
 
 ## Vedi anche

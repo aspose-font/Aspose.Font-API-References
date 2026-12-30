@@ -2,7 +2,7 @@
 title: "System::Nullable::Nullable Konstruktor"
 linktitle: "Nullable"
 second_title: "Aspose.Font für C++"
-description: "System::Nullable::Nullable constructor. Erstellt eine Instanz, die einen Nullwert in C++ darstellt."
+description: "System::Nullable::Nullable Konstruktor. Erstellt eine Instanz, die einen Nullwert in C++ darstellt."
 type: docs
 weight: 100
 url: /de/cpp/system/nullable/nullable/
@@ -24,7 +24,7 @@ System::Nullable<T>::Nullable()
 ## Nullable::Nullable(const Nullable\<T1\>\&) constructor
 
 
-Konstruiert eine Instanz, die einen Wert darstellt, der durch das angegebene [Nullable](../)-Objekt repräsentiert wird. Das angegebene Nullable-Objekt kann einen Wert eines anderen Typs als den zugrunde liegenden Typ der konstruierten Instanz repräsentieren; in diesem Fall wird der dargestellte Wert in einen Wert des Typs T konvertiert.
+Erstellt eine Instanz, die einen Wert darstellt, der vom angegebenen [Nullable](../)-Objekt repräsentiert wird. Das angegebene Nullable-Objekt kann einen Wert eines anderen Typs als den zugrunde liegenden Typ der erstellten Instanz darstellen; in diesem Fall wird der dargestellte Wert in einen Wert des Typs T konvertiert.
 
 ```cpp
 template<typename T1> System::Nullable<T>::Nullable(const Nullable<T1> &value)
@@ -33,18 +33,17 @@ template<typename T1> System::Nullable<T>::Nullable(const Nullable<T1> &value)
 
 | Parameter | Beschreibung |
 | --- | --- |
-| T1 | Der Typ des von dem angegebenen [Nullable](../)-Objekt dargestellten Wertes |
+| T1 | Der Typ des vom angegebenen [Nullable](../)-Objekt dargestellten Wertes |
 
 ## Siehe auch
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Nullable::Nullable(const T1\&) constructor
 
 
-Konstruiert eine Instanz der Klasse [Nullable](../), die den angegebenen Wert darstellt, der (falls nötig) in den Wert des zugrunde liegenden Typs T konvertiert wurde.
+Erstellt eine Instanz der [Nullable](../)-Klasse, die den angegebenen Wert darstellt, der (falls erforderlich) in den Wert des zugrunde liegenden Typs T konvertiert wird.
 
 ```cpp
 template<typename T1> System::Nullable<T>::Nullable(const T1 &value)
@@ -57,7 +56,7 @@ template<typename T1> System::Nullable<T>::Nullable(const T1 &value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| value | const T1\& | Eine konstante Referenz auf den Wert, der durch das neu konstruierte [Nullable](../)-Objekt dargestellt werden soll |
+| value | const T1\& | Eine konstante Referenz auf den Wert, der vom neu erstellten [Nullable](../)-Objekt dargestellt werden soll |
 
 ## Siehe auch
 

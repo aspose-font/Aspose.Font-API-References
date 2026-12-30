@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ViaHeaderValue::get_Comment метод"
 linktitle: "get_Comment"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::ViaHeaderValue::get_Comment метод. Возвращает комментарий из значения заголовка ''Via'' на C++."
+description: "System::Net::Http::Headers::ViaHeaderValue::get_Comment метод. Возвращает комментарий из заголовка ''Via'' в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.net.http.headers/viaheadervalue/get_comment/
@@ -19,7 +19,7 @@ String System::Net::Http::Headers::ViaHeaderValue::get_Comment()
 
 ### ReturnValue
 
-Комментарий из значения заголовка 'Via'.
+Комментарий из заголовка 'Via'.
 
 ## См. также
 

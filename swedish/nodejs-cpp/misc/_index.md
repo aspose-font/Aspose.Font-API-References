@@ -1,7 +1,7 @@
 ---
-title: "Diverse funktioner"
+title: "Övriga funktioner"
 second_title: "Aspose.Font för Node.js via C++"
-description: "Sekundära funktioner för att arbeta med fontfiler."
+description: "Sekundära funktioner för att arbeta med Font-filer."
 type: docs
 url: /sv/nodejs-cpp/misc/
 ---
@@ -9,9 +9,9 @@ url: /sv/nodejs-cpp/misc/
 
 | Namn | Beskrivning |
 | -------------- | -------------- |
-| [AsposeFontAbout](./asposefontabout/) | Hämta information om produkten. |
+| [AsposeFontAbout](./asposefontabout/) | Hämta information om Product. |
 
 ## Detailed Description
 
-Sekundära funktioner för att arbeta med fontfiler.
+Sekundära funktioner för att arbeta med Font-filer.
 

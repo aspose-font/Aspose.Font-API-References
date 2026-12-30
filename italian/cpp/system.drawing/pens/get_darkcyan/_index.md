@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_DarkCyan metodo"
+title: "Metodo System::Drawing::Pens::get_DarkCyan"
 linktitle: "get_DarkCyan"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pens::get_DarkCyan metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF008B8B in C++."
+description: "Metodo System::Drawing::Pens::get_DarkCyan. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF008B8B in C++."
 type: docs
 weight: 2300
 url: /it/cpp/system.drawing/pens/get_darkcyan/

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::Queue::Peek"
+title: "System::Collections::Generic::Queue::Peek метод"
 linktitle: "Peek"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::Queue::Peek. Получает элемент из начала очереди, но не удаляет его из очереди в C++."
+description: "System::Collections::Generic::Queue::Peek метод. Получает элемент из начала очереди, но не удаляет его из очереди в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.collections.generic/queue/peek/

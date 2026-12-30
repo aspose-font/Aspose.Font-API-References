@@ -4,7 +4,7 @@ linktitle: "GetMember"
 second_title: "Aspose.Font für C++"
 description: "System::TypeInfo::GetMember-Methode. Gibt eine Liste der Mitglieder mit dem angegebenen Namen in C++ zurück."
 type: docs
-weight: 3800
+weight: 4000
 url: /de/cpp/system/typeinfo/getmember/
 ---
 ## TypeInfo::GetMember method

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::AddPie طريقة"
+title: "System::Drawing::Drawing2D::GraphicsPath::AddPie method"
 linktitle: "AddPie"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::AddPie طريقة. يضيف المخطط المحدد لشكل الفطيرة إلى المسار الممثل بواسطة الكائن الحالي في C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::AddPie method. يضيف المخطط المحدد لشكل الفطيرة إلى المسار الممثل بالكائن الحالي في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.drawing.drawing2d/graphicspath/addpie/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/graphicspath/addpie/
 ## GraphicsPath::AddPie(const Rectangle\&, float, float) method
 
 
-يضيف المخطط الخارجي لشكل الفطيرة المحدد إلى المسار الممثل بواسطة الكائن الحالي.
+يضيف المخطط المحدد لشكل الفطيرة إلى المسار الممثل بواسطة الكائن الحالي.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddPie(const Rectangle &rect, float startAngle, float sweepAngle)
@@ -19,9 +19,9 @@ void System::Drawing::Drawing2D::GraphicsPath::AddPie(const Rectangle &rect, flo
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| rect | const Rectangle\& | المستطيل الذي يحد القطع الناقص الذي تُرسم منه الفطيرة |
-| startAngle | float | يحدد الزاوية الابتدائية للفطيرة بالدرجات، تُقاس باتجاه عقارب الساعة من محور X. |
-| sweepAngle | float | يحدد الزاوية بين الزاوية الابتدائية ونهاية الفطيرة. |
+| rect | const Rectangle\& | المستطيل الذي يحد الإهليلج الذي تُرسم منه الفطيرة |
+| startAngle | float | يحدد الزاوية الابتدائية للفطيرة بالدرجات، مقاسة باتجاه عقارب الساعة من المحور X |
+| sweepAngle | float | يحدد الزاوية بين الزاوية الابتدائية ونهاية الفطيرة |
 
 ## انظر أيضًا
 
@@ -32,7 +32,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddPie(const Rectangle &rect, flo
 ## GraphicsPath::AddPie(float, float, float, float, float, float) method
 
 
-يضيف المخطط الخارجي لشكل الفطيرة المحدد إلى المسار الممثل بواسطة الكائن الحالي.
+يضيف المخطط المحدد لشكل الفطيرة إلى المسار الممثل بواسطة الكائن الحالي.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddPie(float x, float y, float width, float height, float startAngle, float sweepAngle)
@@ -41,12 +41,12 @@ void System::Drawing::Drawing2D::GraphicsPath::AddPie(float x, float y, float wi
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| x | float | الإحداثي X للزاوية العلوية اليسرى للمستطيل الذي يحد القطع الناقص الذي تُرسم منه الفطيرة. |
-| y | float | الإحداثي Y للزاوية العلوية اليسرى للمستطيل الذي يحد القطع الناقص الذي تُرسم منه الفطيرة. |
-| العرض | float | العرض للزاوية العلوية اليسرى للمستطيل الذي يحد القطع الناقص الذي تُرسم منه الفطيرة. |
-| الارتفاع | float | الارتفاع للزاوية العلوية اليسرى للمستطيل الذي يحد القطع الناقص الذي تُرسم منه الفطيرة. |
-| startAngle | float | يحدد الزاوية الابتدائية للفطيرة بالدرجات، تُقاس باتجاه عقارب الساعة من محور X. |
-| sweepAngle | float | يحدد الزاوية بين الزاوية الابتدائية ونهاية الفطيرة. |
+| x | float | الإحداثي X للزاوية العلوية اليسرى للمستطيل الذي يحد الإهليلج الذي تُرسم منه الفطيرة |
+| y | float | الإحداثي Y للزاوية العلوية اليسرى للمستطيل الذي يحد الإهليلج الذي تُرسم منه الفطيرة |
+| العرض | float | عرض المستطيل الذي يحد الإهليلج الذي تُرسم منه الفطيرة |
+| الارتفاع | float | ارتفاع المستطيل الذي يحد الإهليلج الذي تُرسم منه الفطيرة |
+| startAngle | float | يحدد الزاوية الابتدائية للفطيرة بالدرجات، مقاسة باتجاه عقارب الساعة من المحور X |
+| sweepAngle | float | يحدد الزاوية بين الزاوية الابتدائية ونهاية الفطيرة |
 
 ## انظر أيضًا
 
@@ -56,7 +56,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddPie(float x, float y, float wi
 ## GraphicsPath::AddPie(int, int, int, int, float, float) method
 
 
-يضيف المخطط الخارجي لشكل الفطيرة المحدد إلى المسار الممثل بواسطة الكائن الحالي.
+يضيف المخطط المحدد لشكل الفطيرة إلى المسار الممثل بواسطة الكائن الحالي.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddPie(int x, int y, int width, int height, float startAngle, float sweepAngle)
@@ -65,12 +65,12 @@ void System::Drawing::Drawing2D::GraphicsPath::AddPie(int x, int y, int width, i
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| x | int | الإحداثي X للزاوية العلوية اليسرى للمستطيل الذي يحد القطع الناقص الذي تُرسم منه الفطيرة. |
-| y | int | الإحداثي Y للزاوية العلوية اليسرى للمستطيل الذي يحد القطع الناقص الذي تُرسم منه الفطيرة. |
-| العرض | int | العرض للزاوية العلوية اليسرى للمستطيل الذي يحد القطع الناقص الذي تُرسم منه الفطيرة. |
-| الارتفاع | int | الارتفاع للزاوية العلوية اليسرى للمستطيل الذي يحد القطع الناقص الذي تُرسم منه الفطيرة. |
-| startAngle | float | يحدد الزاوية الابتدائية للفطيرة بالدرجات، تُقاس باتجاه عقارب الساعة من محور X. |
-| sweepAngle | float | يحدد الزاوية بين الزاوية الابتدائية ونهاية الفطيرة. |
+| x | int | الإحداثي X للزاوية العلوية اليسرى للمستطيل الذي يحد الإهليلج الذي تُرسم منه الفطيرة |
+| y | int | الإحداثي Y للزاوية العلوية اليسرى للمستطيل الذي يحد الإهليلج الذي تُرسم منه الفطيرة |
+| العرض | int | عرض المستطيل الذي يحد الإهليلج الذي تُرسم منه الفطيرة |
+| الارتفاع | int | ارتفاع المستطيل الذي يحد الإهليلج الذي تُرسم منه الفطيرة |
+| startAngle | float | يحدد الزاوية الابتدائية للفطيرة بالدرجات، مقاسة باتجاه عقارب الساعة من المحور X |
+| sweepAngle | float | يحدد الزاوية بين الزاوية الابتدائية ونهاية الفطيرة |
 
 ## انظر أيضًا
 

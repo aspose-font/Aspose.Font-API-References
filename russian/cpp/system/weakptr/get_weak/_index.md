@@ -2,7 +2,7 @@
 title: "Метод System::WeakPtr::get_weak"
 linktitle: "get_weak"
 second_title: "Aspose.Font для C++"
-description: "Метод System::WeakPtr::get_weak. Получает ссылочный объект. Утверждает, что указатель находится в слабом режиме в C++."
+description: "Метод System::WeakPtr::get_weak. Получает объект по ссылке. Утверждает, что указатель находится в слабом режиме в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system/weakptr/get_weak/
@@ -19,7 +19,7 @@ Object * System::WeakPtr<T>::get_weak() const
 
 ### ReturnValue
 
-Необработанный указатель на ссылочный объект (если назначен и не истёк) или nullptr.
+Необработанный указатель на объект по ссылке (если назначен и не истёк) или nullptr.
 
 ## См. также
 

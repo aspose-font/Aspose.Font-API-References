@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ToBase64Transform::TransformFinalBlock metodo"
+title: "Metodo System::Security::Cryptography::ToBase64Transform::TransformFinalBlock"
 linktitle: "TransformFinalBlock"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::ToBase64Transform::TransformFinalBlock metodo. Elabora l'ultimo blocco di dati e calcola il valore di output in C++."
+description: "Metodo System::Security::Cryptography::ToBase64Transform::TransformFinalBlock. Elabora l'ultimo blocco di dati e calcola il valore di output in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.security.cryptography/tobase64transform/transformfinalblock/

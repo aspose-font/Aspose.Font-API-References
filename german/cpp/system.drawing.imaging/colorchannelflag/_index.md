@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ColorChannelFlag enum"
+title: "System::Drawing::Imaging::ColorChannelFlag Enum"
 linktitle: "ColorChannelFlag"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Imaging::ColorChannelFlag-Enum. Gibt einen Farbkanal im CMYK-Farbraum in C++ an."
+description: "System::Drawing::Imaging::ColorChannelFlag Enum. Gibt einen Farbkanal im CMYK-Farbraum in C++ an."
 type: docs
 weight: 1600
 url: /de/cpp/system.drawing.imaging/colorchannelflag/
@@ -20,10 +20,10 @@ enum class ColorChannelFlag
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| ColorChannelC | 0 | Der cyanfarbene Farbkanal. |
+| ColorChannelC | 0 | Der Cyan-Farbkanal. |
 | ColorChannelM | 1 | Der Magenta-Farbkanal. |
-| ColorChannelY | 2 | Der gelbe Farbkanal. |
-| ColorChannelK | 3 | Der schwarze Farbkanal. |
+| ColorChannelY | 2 | Der Gelb-Farbkanal. |
+| ColorChannelK | 3 | Der Schwarz-Farbkanal. |
 | ColorChannelLast | 4 | Der zuletzt ausgewählte Kanal sollte verwendet werden. |
 
 ## Siehe auch

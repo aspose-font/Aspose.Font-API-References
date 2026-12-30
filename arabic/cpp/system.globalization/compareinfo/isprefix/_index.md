@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CompareInfo::IsPrefix طريقة"
+title: "طريقة System::Globalization::CompareInfo::IsPrefix"
 linktitle: "IsPrefix"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::CompareInfo::IsPrefix طريقة. يتحقق مما إذا كانت السلسلة المحددة تبدأ بالبادئة المحددة في C++."
+description: "طريقة System::Globalization::CompareInfo::IsPrefix. تتحقق مما إذا كانت السلسلة المحددة تبدأ بالبادئة المحددة في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.globalization/compareinfo/isprefix/
@@ -46,7 +46,7 @@ virtual bool System::Globalization::CompareInfo::IsPrefix(const String &source, 
 | --- | --- | --- |
 | المصدر | const String\& | سلسلة المصدر. |
 | البادئة | const String\& | سلسلة البادئة. |
-| الخيارات | CompareOptions | خيارات المقارنة. |
+| خيارات | CompareOptions | خيارات المقارنة. |
 
 ### ReturnValue
 

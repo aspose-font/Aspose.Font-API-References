@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IEnumerable::end метод"
+title: "System::Collections::Generic::IEnumerable::end method"
 linktitle: "end"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::IEnumerable::end метод. Получает итератор, указывающий сразу после последнего элемента (если он есть) коллекции. Этот итератор нельзя использовать для изменения ссылочного объекта, потому что GetEnumerator() возвращает копию объекта T в C++."
+description: "System::Collections::Generic::IEnumerable::end method. Получает итератор, указывающий сразу после последнего элемента (если он есть) в коллекции. Этот итератор нельзя использовать для изменения ссылочного объекта, потому что GetEnumerator() возвращает копию‑объект типа T в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.collections.generic/ienumerable/end/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/ienumerable/end/
 ## IEnumerable::end() method
 
 
-Получает итератор, указывающий сразу после последнего элемента (если он есть) коллекции. Этот итератор нельзя использовать для изменения ссылочного объекта, потому что [GetEnumerator()](../getenumerator/) возвращает копию объекта T.
+Получает итератор, указывающий сразу после последнего элемента (если он есть) в коллекции. Этот итератор нельзя использовать для изменения ссылочного объекта, потому что [GetEnumerator()](../getenumerator/) возвращает копию‑объект типа T.
 
 ```cpp
 iterator System::Collections::Generic::IEnumerable<T>::end()
@@ -19,7 +19,7 @@ iterator System::Collections::Generic::IEnumerable<T>::end()
 
 ### ReturnValue
 
-Итератор, указывающий сразу после последнего элемента (если он есть) коллекции
+Итератор, указывающий сразу после последнего элемента (если он есть) коллекции.
 
 ## См. также
 
@@ -30,7 +30,7 @@ iterator System::Collections::Generic::IEnumerable<T>::end()
 ## IEnumerable::end() const method
 
 
-Получает итератор, указывающий сразу после последнего элемента (если он есть) константно-квалифицированного экземпляра коллекции.
+Получает итератор, указывающий сразу после последнего элемента (если он есть) константно‑квалифицированного экземпляра коллекции.
 
 ```cpp
 const_iterator System::Collections::Generic::IEnumerable<T>::end() const
@@ -39,7 +39,7 @@ const_iterator System::Collections::Generic::IEnumerable<T>::end() const
 
 ### ReturnValue
 
-Итератор, указывающий сразу после последнего элемента (если он есть) const‑квалифицированного экземпляра коллекции
+Итератор, указывающий сразу после последнего элемента (если он есть) константно-квалифицированного экземпляра коллекции.
 
 ## См. также
 

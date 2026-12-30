@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Security::Cryptography::HashAlgorithm::TransformFinalBlock"
+title: "System::Security::Cryptography::HashAlgorithm::TransformFinalBlock méthode"
 linktitle: "TransformFinalBlock"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Security::Cryptography::HashAlgorithm::TransformFinalBlock. Traite le dernier bloc de données et calcule le hachage en C++."
+description: "System::Security::Cryptography::HashAlgorithm::TransformFinalBlock méthode. Traite le dernier bloc de données et calcule le hachage en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.security.cryptography/hashalgorithm/transformfinalblock/
@@ -20,7 +20,7 @@ ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::TransformFinalB
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | inputBuffer | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) pour lire les données depuis. |
-| inputOffset | int | Décalage du tampon d'entrée. |
+| inputOffset | int | Offset du tampon d'entrée. |
 | inputCount | int | Nombre d'octets à traiter. |
 
 ### ReturnValue

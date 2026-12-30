@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaDatatype::get_ValueType Methode"
 linktitle: "get_ValueType"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaDatatype::get_ValueType Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, ermittelt sie den Typ des Elements in C++."
+description: "System::Xml::Schema::XmlSchemaDatatype::get_ValueType Methode. Wird sie in einer abgeleiteten Klasse überschrieben, liefert sie den Typ des Elements in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.xml.schema/xmlschemadatatype/get_valuetype/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemadatatype/get_valuetype/
 ## XmlSchemaDatatype::get_ValueType method
 
 
-Wird in einer abgeleiteten Klasse überschrieben, gibt den Typ des Elements zurück.
+Wird in einer abgeleiteten Klasse überschrieben, ermittelt den Typ des Elements.
 
 ```cpp
 virtual TypeInfo System::Xml::Schema::XmlSchemaDatatype::get_ValueType()=0

@@ -2,7 +2,7 @@
 title: "طريقة System::BoxedValue::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::BoxedValue::ToString. تُحوِّل القيمة المعبأة الممثلة بواسطة الكائن الحالي إلى سلسلة نصية في C++."
+description: "طريقة System::BoxedValue::ToString. تُحوِّل القيمة المعبأة التي يمثلها الكائن الحالي إلى سلسلة نصية في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system/boxedvalue/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/boxedvalue/tostring/
 ## BoxedValue::ToString method
 
 
-يحوِّل القيمة المُغَلَّفة التي يمثلها الكائن الحالي إلى سلسلة.
+يحوّل القيمة المُغَلَّفة التي يمثلها الكائن الحالي إلى سلسلة.
 
 ```cpp
 String System::BoxedValue<T>::ToString() const override

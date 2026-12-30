@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography/asymmetricalgorithm/get_keyexchangealg
 ## AsymmetricAlgorithm::get_KeyExchangeAlgorithm method
 
 
-Получает алгоритм обмена ключами для использования.
+Получает используемый алгоритм обмена ключами.
 
 ```cpp
 virtual String System::Security::Cryptography::AsymmetricAlgorithm::get_KeyExchangeAlgorithm()

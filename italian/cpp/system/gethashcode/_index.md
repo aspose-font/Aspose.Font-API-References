@@ -1,10 +1,10 @@
 ---
-title: "System::GetHashCode metodo"
-linktitle: "OttieniCodiceHash"
+title: "Metodo System::GetHashCode"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
-description: "System::GetHashCode metodo. Specializzazione per std::thread::id; Restituisce il codice hash per l'oggetto thread specificato in C++."
+description: "Metodo System::GetHashCode. Specializzazione per std::thread::id; Restituisce il codice hash per l'oggetto thread specificato in C++."
 type: docs
-weight: 21300
+weight: 23000
 url: /it/cpp/system/gethashcode/
 ---
 ## System::GetHashCode(const std::thread::id\&) method
@@ -23,36 +23,10 @@ int System::GetHashCode(const std::thread::id &id)
 ## System::GetHashCode(const T\&) method
 
 
-Restituisce un codice hash per il valore scalare specificato.
+Restituisce un codice hash per l'oggetto specificato che non è né un puntatore intelligente né un'eccezione.
 
 ```cpp
-template<typename T> std::enable_if<std::is_scalar<T>::value, int>::type System::GetHashCode(const T &obj)
-```
-
-
-| Parametro | Descrizione |
-| --- | --- |
-| T | Il tipo del valore per il quale la funzione genera il codice hash |
-
-| Parametro | Tipo | Descrizione |
-| --- | --- | --- |
-| obj | const T\& | Il valore per cui generare il codice hash |
-
-### ReturnValue
-
-Il codice hash generato per il valore specificato
-
-## Vedi anche
-
-* Namespace [System](../)
-* Library [Aspose.Font for C++](../../)
-## System::GetHashCode(const T\&) method
-
-
-Restituisce un codice hash per l'oggetto specificato.
-
-```cpp
-template<typename T> std::enable_if<!std::is_scalar<T>::value &&System::IsSmartPtr<T>::value, int>::type System::GetHashCode(const T &obj)
+template<typename T> std::enable_if<!std::is_scalar<T>::value &&!System::IsSmartPtr<T>::value &&!System::IsExceptionWrapper<T>::value, int>::type System::GetHashCode(const T &obj)
 ```
 
 
@@ -62,7 +36,7 @@ template<typename T> std::enable_if<!std::is_scalar<T>::value &&System::IsSmartP
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj | const T\& | Il [SmartPtr](../smartptr/) che punta all'oggetto per cui generare il codice hash |
+| obj | const T\& | Una referenza const all'oggetto per cui generare il codice hash |
 
 ### ReturnValue
 
@@ -101,10 +75,10 @@ Il codice hash generato per l'oggetto specificato
 ## System::GetHashCode(const T\&) method
 
 
-Restituisce un codice hash per l'oggetto specificato che non è né un puntatore intelligente né un'eccezione.
+Restituisce un codice hash per l'oggetto specificato.
 
 ```cpp
-template<typename T> std::enable_if<!std::is_scalar<T>::value &&!System::IsSmartPtr<T>::value &&!System::IsExceptionWrapper<T>::value, int>::type System::GetHashCode(const T &obj)
+template<typename T> std::enable_if<!std::is_scalar<T>::value &&System::IsSmartPtr<T>::value, int>::type System::GetHashCode(const T &obj)
 ```
 
 
@@ -114,11 +88,37 @@ template<typename T> std::enable_if<!std::is_scalar<T>::value &&!System::IsSmart
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj | const T\& | Un riferimento const all'oggetto per cui generare il codice hash |
+| obj | const T\& | Il [SmartPtr](../smartptr/) che punta all'oggetto per cui generare il codice hash |
 
 ### ReturnValue
 
 Il codice hash generato per l'oggetto specificato
+
+## Vedi anche
+
+* Namespace [System](../)
+* Library [Aspose.Font for C++](../../)
+## System::GetHashCode(const T\&) method
+
+
+Restituisce un codice hash per il valore scalare specificato.
+
+```cpp
+template<typename T> std::enable_if<std::is_scalar<T>::value, int>::type System::GetHashCode(const T &obj)
+```
+
+
+| Parametro | Descrizione |
+| --- | --- |
+| T | Il tipo del valore per il quale la funzione genera il codice hash |
+
+| Parametro | Tipo | Descrizione |
+| --- | --- | --- |
+| obj | const T\& | Il valore per il quale generare il codice hash |
+
+### ReturnValue
+
+Il codice hash generato per il valore specificato
 
 ## Vedi anche
 

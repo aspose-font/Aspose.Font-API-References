@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ISet::IsProperSupersetOf method"
-linktitle: "IsProperSupersetOf"
+title: "Метод System::Collections::Generic::ISet::IsProperSupersetOf"
+linktitle: "ЯвляетсяСтрогимНадмножеством"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::ISet::IsProperSupersetOf method. Проверяет, является ли текущий набор строгим надмножеством другого контейнера в C++."
+description: "Метод System::Collections::Generic::ISet::IsProperSupersetOf. Проверяет, является ли текущий набор строгим надмножеством другого контейнера в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.collections.generic/iset/ispropersupersetof/
@@ -23,7 +23,7 @@ virtual bool System::Collections::Generic::ISet<T>::IsProperSupersetOf(IEnumerab
 
 ### ReturnValue
 
-Истина, если все элементы в **other** присутствуют в наборе, и набор содержит больше элементов, чем **other**, иначе ложь.
+Истина, если все элементы в **other** присутствуют в наборе и набор содержит больше элементов, чем **other**, иначе ложь.
 
 ## См. также
 

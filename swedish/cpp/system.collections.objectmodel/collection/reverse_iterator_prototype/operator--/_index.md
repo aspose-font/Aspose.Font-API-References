@@ -1,0 +1,24 @@
+---
+title: "System::Collections::ObjectModel::Collection::reverse_iterator_prototype::operator--‑metod"
+linktitle: "operator--"
+second_title: "Aspose.Font för C++"
+description: "Hur man använder operator--‑metoden för klassen System::Collections::ObjectModel::Collection::reverse_iterator_prototype i C++."
+type: docs
+weight: 500
+url: /sv/cpp/system.collections.objectmodel/collection/reverse_iterator_prototype/operator--/
+---
+## reverse_iterator_prototype::operator-- method
+
+
+
+
+```cpp
+reverse_iterator_prototype & System::Collections::ObjectModel::Collection<T>::reverse_iterator_prototype<U>::operator--()
+```
+
+## Se även
+
+* Class [reverse_iterator_prototype](../)
+* Class [Collection](../../)
+* Namespace [System::Collections::ObjectModel](../../../)
+* Library [Aspose.Font for C++](../../../../)

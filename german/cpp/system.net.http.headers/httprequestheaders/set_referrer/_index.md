@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::set_Referrer Methode"
+title: "System::Net::Http::Headers::HttpRequestHeaders::set_Referrer-Methode"
 linktitle: "set_Referrer"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::set_Referrer Methode. Setzt einen Wert des ''Referer''-Headers in C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::set_Referrer-Methode. Setzt einen Wert des ''Referer''-Headers in C++."
 type: docs
 weight: 4700
 url: /de/cpp/system.net.http.headers/httprequestheaders/set_referrer/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/httprequestheaders/set_referrer/
 ## HttpRequestHeaders::set_Referrer method
 
 
-Legt einen Wert des 'Referer'-Headers fest.
+Legt einen Wert des Headers 'Referer' fest.
 
 ```cpp
 void System::Net::Http::Headers::HttpRequestHeaders::set_Referrer(System::SharedPtr<Uri> value)

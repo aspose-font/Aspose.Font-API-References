@@ -1,9 +1,9 @@
 ---
 title: "FontDefinition"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt die Definition einer Font-Datei-Sammlung dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt die Definition eines Font‑Dateisatzes dar."
 type: docs
-weight: 38
+weight: 40
 url: /de/java/com.aspose.font/fontdefinition/
 ---
 **Inheritance:**
@@ -12,38 +12,38 @@ java.lang.Object
 public class FontDefinition
 ```
 
-Stellt die Definition eines Font-Dateisatzes dar. Diese Klasse enthält Felder, die nicht mit internen Font-Daten zusammenhängen. Diese Felder beschreiben die Font-Platzierung und weitere Daten, die zum Laden einer Font aus einer Font-Quelle (Datei, Speicher usw.) erforderlich sind.
+Stellt die Definition eines Font-Dateisatzes dar. Diese Klasse enthält Felder, die nicht mit internen Font-Daten zusammenhängen. Diese Felder beschreiben die Font-Platzierung und weitere Daten, die zum Laden der Font aus einer Font-Quelle (Datei, Speicher usw.) erforderlich sind.
 ## Konstruktoren
 
 | Konstruktor | Beschreibung |
 | --- | --- |
-| [FontDefinition(FontType fontType, String fileExtension, StreamSource streamSource)](#FontDefinition-com.aspose.font.FontType-java.lang.String-com.aspose.font.StreamSource-) | Erstellt eine Einzeldatei-Font-Definition. |
-| [FontDefinition(FontType fontType, StreamSource streamSource)](#FontDefinition-com.aspose.font.FontType-com.aspose.font.StreamSource-) | Erstellt eine Einzeldatei-Font-Definition. |
-| [FontDefinition(String fontName, FontType fontType, String fileExtension, StreamSource streamSource)](#FontDefinition-java.lang.String-com.aspose.font.FontType-java.lang.String-com.aspose.font.StreamSource-) | Erstellt eine Einzeldatei-Font-Definition. |
-| [FontDefinition(FontType fontType, FontFileDefinition fileDefinition)](#FontDefinition-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-) | Erstellt eine Einzeldatei-Font-Definition. |
-| [FontDefinition(String fontName, FontType fontType, FontFileDefinition fileDefinition)](#FontDefinition-java.lang.String-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-) | Erstellt eine Einzeldatei-Font-Definition. |
-| [FontDefinition(String fontName, String postscriptName, FontType fontType, FontFileDefinition fileDefinition)](#FontDefinition-java.lang.String-java.lang.String-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-) | Erstellt eine Einzeldatei-Font-Definition. |
-| [FontDefinition(FontType fontType, FontFileDefinition[] fileDefinitions)](#FontDefinition-com.aspose.font.FontType-com.aspose.font.FontFileDefinition---) | Erstellt eine Mehrdatei-Font-Definition. |
-| [FontDefinition(String fontName, String postscriptName, FontType fontType, FontFileDefinition[] fileDefinitions)](#FontDefinition-java.lang.String-java.lang.String-com.aspose.font.FontType-com.aspose.font.FontFileDefinition---) | Erstellt eine Mehrdatei-Font-Definition. |
-| [FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscriptNames, FontType fontType, FontFileDefinition fileDefinition)](#FontDefinition-com.aspose.font.MultiLanguageString-com.aspose.font.MultiLanguageString-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-) | Erstellt eine Mehrdatei-Font-Definition. |
-| [FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscriptNames, FontType fontType, FontFileDefinition[] fileDefinitions)](#FontDefinition-com.aspose.font.MultiLanguageString-com.aspose.font.MultiLanguageString-com.aspose.font.FontType-com.aspose.font.FontFileDefinition---) | Erstellt eine Mehrdatei-Font-Definition. |
+| [FontDefinition(FontType fontType, String fileExtension, StreamSource streamSource)](#FontDefinition-com.aspose.font.FontType-java.lang.String-com.aspose.font.StreamSource-) | Erstellt eine eindateige Font-Definition. |
+| [FontDefinition(FontType fontType, StreamSource streamSource)](#FontDefinition-com.aspose.font.FontType-com.aspose.font.StreamSource-) | Erstellt eine eindateige Font-Definition. |
+| [FontDefinition(String fontName, FontType fontType, String fileExtension, StreamSource streamSource)](#FontDefinition-java.lang.String-com.aspose.font.FontType-java.lang.String-com.aspose.font.StreamSource-) | Erstellt eine eindateige Font-Definition. |
+| [FontDefinition(FontType fontType, FontFileDefinition fileDefinition)](#FontDefinition-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-) | Erstellt eine eindateige Font-Definition. |
+| [FontDefinition(String fontName, FontType fontType, FontFileDefinition fileDefinition)](#FontDefinition-java.lang.String-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-) | Erstellt eine eindateige Font-Definition. |
+| [FontDefinition(String fontName, String postscriptName, FontType fontType, FontFileDefinition fileDefinition)](#FontDefinition-java.lang.String-java.lang.String-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-) | Erstellt eine eindateige Font-Definition. |
+| [FontDefinition(FontType fontType, FontFileDefinition[] fileDefinitions)](#FontDefinition-com.aspose.font.FontType-com.aspose.font.FontFileDefinition---) | Erstellt eine mehrdateige Font-Definition. |
+| [FontDefinition(String fontName, String postscriptName, FontType fontType, FontFileDefinition[] fileDefinitions)](#FontDefinition-java.lang.String-java.lang.String-com.aspose.font.FontType-com.aspose.font.FontFileDefinition---) | Erstellt eine mehrdateige Font-Definition. |
+| [FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscriptNames, FontType fontType, FontFileDefinition fileDefinition)](#FontDefinition-com.aspose.font.MultiLanguageString-com.aspose.font.MultiLanguageString-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-) | Erstellt eine mehrdateige Font-Definition. |
+| [FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscriptNames, FontType fontType, FontFileDefinition[] fileDefinitions)](#FontDefinition-com.aspose.font.MultiLanguageString-com.aspose.font.MultiLanguageString-com.aspose.font.FontType-com.aspose.font.FontFileDefinition---) | Erstellt eine mehrdateige Font-Definition. |
 ## Methoden
 
 | Methode | Beschreibung |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getFileDefinitions()](#getFileDefinitions--) | Ruft die Sammlung von Dateidefinitionen ab. |
-| [getFontName()](#getFontName--) | Gibt den Font-Namen zurück. |
-| [getFontNames()](#getFontNames--) | Ruft Font-Namen als ein  MultiLanguageString  ab. |
-| [getFontType()](#getFontType--) | Liefert Font‑Typ. |
-| [getPostscriptName()](#getPostscriptName--) | Ruft den Postscript-Font-Namen ab. |
-| [getPostscriptNames()](#getPostscriptNames--) | Ruft Postscript-Font-Namen als ein  MultiLanguageString  ab. |
+| [getFileDefinitions()](#getFileDefinitions--) | Ruft Dateidefinitionen‑Sammlung ab. |
+| [getFontName()](#getFontName--) | Gibt Font‑Name zurück. |
+| [getFontNames()](#getFontNames--) | Ruft Font‑Namen als MultiLanguageString ab. |
+| [getFontType()](#getFontType--) | Ruft den Schrifttyp ab. |
+| [getPostscriptName()](#getPostscriptName--) | Ruft Postscript‑Font‑Name ab. |
+| [getPostscriptNames()](#getPostscriptNames--) | Ruft Postscript‑Font‑Namen als MultiLanguageString ab. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [open(StreamSource source, FontType fontType)](#open-com.aspose.font.StreamSource-com.aspose.font.FontType-) | Gibt die FontDefinition für die Font-Stream-Quelle und den Font-Typ zurück. |
-| [open(String fileName, FontType fontType)](#open-java.lang.String-com.aspose.font.FontType-) | Gibt die FontDefinition für die Font-Datei und den Font-Typ zurück. |
+| [open(StreamSource source, FontType fontType)](#open-com.aspose.font.StreamSource-com.aspose.font.FontType-) | Gibt FontDefinition für Font‑Stream‑Quelle und Font‑Typ zurück. |
+| [open(String fileName, FontType fontType)](#open-java.lang.String-com.aspose.font.FontType-) | Gibt FontDefinition für Font‑Datei und Font‑Typ zurück. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -54,14 +54,14 @@ public FontDefinition(FontType fontType, String fileExtension, StreamSource stre
 ```
 
 
-Erstellt eine Einzeldatei-Font-Definition.
+Erstellt eine eindateige Font-Definition.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | fontType | [FontType](../../com.aspose.font/fonttype) | Schrifttyp. |
 | fileExtension | java.lang.String | Font-Dateierweiterung. |
-| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Font-Stream-Quelle. |
+| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Quelle des Schriftstroms. |
 
 ### FontDefinition(FontType fontType, StreamSource streamSource) {#FontDefinition-com.aspose.font.FontType-com.aspose.font.StreamSource-}
 ```
@@ -69,13 +69,13 @@ public FontDefinition(FontType fontType, StreamSource streamSource)
 ```
 
 
-Erstellt eine Einzeldatei-Font-Definition.
+Erstellt eine eindateige Font-Definition.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | fontType | [FontType](../../com.aspose.font/fonttype) | Schrifttyp. |
-| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Font-Stream-Quelle. |
+| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Quelle des Schriftstroms. |
 
 ### FontDefinition(String fontName, FontType fontType, String fileExtension, StreamSource streamSource) {#FontDefinition-java.lang.String-com.aspose.font.FontType-java.lang.String-com.aspose.font.StreamSource-}
 ```
@@ -83,7 +83,7 @@ public FontDefinition(String fontName, FontType fontType, String fileExtension, 
 ```
 
 
-Erstellt eine Einzeldatei-Font-Definition.
+Erstellt eine eindateige Font-Definition.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -91,7 +91,7 @@ Erstellt eine Einzeldatei-Font-Definition.
 | fontName | java.lang.String | Schriftartname. |
 | fontType | [FontType](../../com.aspose.font/fonttype) | Schrifttyp. |
 | fileExtension | java.lang.String | Font-Dateierweiterung. |
-| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Font-Stream-Quelle. |
+| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Quelle des Schriftstroms. |
 
 ### FontDefinition(FontType fontType, FontFileDefinition fileDefinition) {#FontDefinition-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-}
 ```
@@ -99,7 +99,7 @@ public FontDefinition(FontType fontType, FontFileDefinition fileDefinition)
 ```
 
 
-Erstellt eine Einzeldatei-Font-Definition.
+Erstellt eine eindateige Font-Definition.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -113,7 +113,7 @@ public FontDefinition(String fontName, FontType fontType, FontFileDefinition fil
 ```
 
 
-Erstellt eine Einzeldatei-Font-Definition.
+Erstellt eine eindateige Font-Definition.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -128,13 +128,13 @@ public FontDefinition(String fontName, String postscriptName, FontType fontType,
 ```
 
 
-Erstellt eine Einzeldatei-Font-Definition.
+Erstellt eine eindateige Font-Definition.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | fontName | java.lang.String | Schriftartname. |
-| postscriptName | java.lang.String | Postscript-Font-Name. |
+| postscriptName | java.lang.String | Postscript-Fontname. |
 | fontType | [FontType](../../com.aspose.font/fonttype) | Schrifttyp. |
 | fileDefinition | [FontFileDefinition](../../com.aspose.font/fontfiledefinition) | FontFileDefinition. |
 
@@ -144,7 +144,7 @@ public FontDefinition(FontType fontType, FontFileDefinition[] fileDefinitions)
 ```
 
 
-Erstellt eine Mehrdatei-Font-Definition.
+Erstellt eine mehrdateige Font-Definition.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -158,13 +158,13 @@ public FontDefinition(String fontName, String postscriptName, FontType fontType,
 ```
 
 
-Erstellt eine Mehrdatei-Font-Definition.
+Erstellt eine mehrdateige Font-Definition.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | fontName | java.lang.String | Schriftartname. |
-| postscriptName | java.lang.String | Postscript-Font-Name. |
+| postscriptName | java.lang.String | Postscript-Fontname. |
 | fontType | [FontType](../../com.aspose.font/fonttype) | Schrifttyp. |
 | fileDefinitions | [FontFileDefinition\[\]](../../com.aspose.font/fontfiledefinition) | Array von FontFileDefinition-Objekten. |
 
@@ -174,13 +174,13 @@ public FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscr
 ```
 
 
-Erstellt eine Mehrdatei-Font-Definition.
+Erstellt eine mehrdateige Font-Definition.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| fontNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | Font-Namen. |
-| postscriptNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | Postscript-Font-Namen. |
+| fontNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | Fontnamen. |
+| postscriptNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | Postscript-Fontnamen. |
 | fontType | [FontType](../../com.aspose.font/fonttype) | Schrifttyp. |
 | fileDefinition | [FontFileDefinition](../../com.aspose.font/fontfiledefinition) | FontFileDefinition. |
 
@@ -190,13 +190,13 @@ public FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscr
 ```
 
 
-Erstellt eine Mehrdatei-Font-Definition.
+Erstellt eine mehrdateige Font-Definition.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| fontNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | Font-Namen. |
-| postscriptNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | Postscript-Font-Namen. |
+| fontNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | Fontnamen. |
+| postscriptNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | Postscript-Fontnamen. |
 | fontType | [FontType](../../com.aspose.font/fonttype) | Schrifttyp. |
 | fileDefinitions | [FontFileDefinition\[\]](../../com.aspose.font/fontfiledefinition) | Array von FontFileDefinition-Objekten. |
 
@@ -231,27 +231,27 @@ public FontFileDefinition[] getFileDefinitions()
 ```
 
 
-Ruft die Sammlung von Dateidefinitionen ab.
+Ruft Dateidefinitionen‑Sammlung ab.
 
 **Returns:**
-com.aspose.font.FontFileDefinition[] - Sammlung von Dateidefinitionen.
+com.aspose.font.FontFileDefinition[] - Dateidefinitionen‑Sammlung.
 ### getFontName() {#getFontName--}
 ```
 public String getFontName()
 ```
 
 
-Gibt den Font-Namen zurück.
+Gibt Font‑Name zurück.
 
 **Returns:**
-java.lang.String - Schriftartname.
+java.lang.String - Font‑Name.
 ### getFontNames() {#getFontNames--}
 ```
 public MultiLanguageString getFontNames()
 ```
 
 
-Ruft Font-Namen als ein  MultiLanguageString  ab.
+Ruft Font‑Namen als MultiLanguageString ab.
 
 **Returns:**
 [MultiLanguageString](../../com.aspose.font/multilanguagestring) - Font names as a  MultiLanguageString .
@@ -261,7 +261,7 @@ public FontType getFontType()
 ```
 
 
-Liefert Font‑Typ.
+Ruft den Schrifttyp ab.
 
 **Returns:**
 [FontType](../../com.aspose.font/fonttype) - Font type.
@@ -271,17 +271,17 @@ public String getPostscriptName()
 ```
 
 
-Ruft den Postscript-Font-Namen ab.
+Ruft Postscript‑Font‑Name ab.
 
 **Returns:**
-java.lang.String - Postscript-Font-Name.
+java.lang.String – Postscript‑Schriftname.
 ### getPostscriptNames() {#getPostscriptNames--}
 ```
 public MultiLanguageString getPostscriptNames()
 ```
 
 
-Ruft Postscript-Font-Namen als ein  MultiLanguageString  ab.
+Ruft Postscript‑Font‑Namen als MultiLanguageString ab.
 
 **Returns:**
 [MultiLanguageString](../../com.aspose.font/multilanguagestring) - Postscript Font names as a  MultiLanguageString .
@@ -317,12 +317,12 @@ public static FontDefinition open(StreamSource source, FontType fontType)
 ```
 
 
-Gibt die FontDefinition für die Font-Stream-Quelle und den Font-Typ zurück.
+Gibt FontDefinition für Font‑Stream‑Quelle und Font‑Typ zurück.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| source | [StreamSource](../../com.aspose.font/streamsource) | Font-Stream-Quelle. |
+| source | [StreamSource](../../com.aspose.font/streamsource) | Quelle des Schriftstroms. |
 | fontType | [FontType](../../com.aspose.font/fonttype) | Schrifttyp. |
 
 **Returns:**
@@ -333,7 +333,7 @@ public static FontDefinition open(String fileName, FontType fontType)
 ```
 
 
-Gibt die FontDefinition für die Font-Datei und den Font-Typ zurück.
+Gibt FontDefinition für Font‑Datei und Font‑Typ zurück.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |

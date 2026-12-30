@@ -1,8 +1,8 @@
 ---
-title: "System::Data::DataTable::get_DataSet metodo"
+title: "System::Data::DataTable::get_DataSet method"
 linktitle: "get_DataSet"
 second_title: "Aspose.Font per C++"
-description: "System::Data::DataTable::get_DataSet metodo. Ottiene il data set a cui appartiene la tabella in C++."
+description: "System::Data::DataTable::get_DataSet method. Restituisce il data set a cui appartiene la tabella in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.data/datatable/get_dataset/
@@ -19,7 +19,7 @@ System::SharedPtr<DataSet> System::Data::DataTable::get_DataSet()
 
 ### ReturnValue
 
-Oggetto data set genitore.
+Oggetto del data set padre.
 
 ## Vedi anche
 

@@ -1,16 +1,16 @@
 ---
-title: "Classe System::StringHashCompiletime"
+title: "System::StringHashCompiletime classe"
 linktitle: "StringHashCompiletime"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::StringHashCompiletime. Une classe d'aide qui génère une valeur de hachage à partir d'une c-string en C++."
+description: "System::StringHashCompiletime classe. Une classe d'assistance qui génère une valeur de hachage à partir d'une c-string en C++."
 type: docs
-weight: 6000
+weight: 6900
 url: /fr/cpp/system/stringhashcompiletime/
 ---
 ## StringHashCompiletime class
 
 
-Classe d'aide qui génère une valeur de hachage à partir d'une chaîne C.
+Classe d’assistance qui génère une valeur de hachage à partir d’une chaîne C.
 
 ```cpp
 template<unsigned>class StringHashCompiletime

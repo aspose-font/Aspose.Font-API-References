@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::BaseSet::ValueType typedef"
 linktitle: "ValueType"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::BaseSet::ValueType typedef. Tipo valore in C++."
+description: "System::Collections::Generic::BaseSet::ValueType typedef. Tipo di valore in C++."
 type: docs
-weight: 2700
+weight: 2800
 url: /it/cpp/system.collections.generic/baseset/valuetype/
 ---
 ## ValueType typedef
@@ -13,7 +13,7 @@ url: /it/cpp/system.collections.generic/baseset/valuetype/
 Tipo valore.
 
 ```cpp
-using System::Collections::Generic::BaseSet< T, SET_T >::ValueType =  T
+using System::Collections::Generic::BaseSet< T, SET_T >::ValueType = T
 ```
 
 ## Vedi anche

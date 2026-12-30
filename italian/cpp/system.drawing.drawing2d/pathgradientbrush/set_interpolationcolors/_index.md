@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.drawing2d/pathgradientbrush/set_interpolationcolors/
 ## PathGradientBrush::set_InterpolationColors method
 
 
-Imposta un valore che definisce una sfumatura lineare multicolore.
+Imposta un valore che definisce un gradiente lineare multicolore.
 
 ```cpp
 void System::Drawing::Drawing2D::PathGradientBrush::set_InterpolationColors(const SharedPtr<ColorBlend> &value)

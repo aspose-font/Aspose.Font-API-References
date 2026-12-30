@@ -19,11 +19,11 @@ bool System::Net::Sockets::NetworkStream::get_CanRead() const override
 
 ### ReturnValue
 
-True, если поток читаем; иначе — false
+True если поток читаем; иначе - false
 ## Примечания
 
 
-Определяет, читаем ли поток.
+Определяет, доступен ли поток для чтения.
 
 ## См. также
 

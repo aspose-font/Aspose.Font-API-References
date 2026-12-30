@@ -1,8 +1,8 @@
 ---
-title: "Classe Aspose::Font::Sources::ByteContentStreamSource"
+title: "Aspose::Font::Sources::ByteContentStreamSource classe"
 linktitle: "ByteContentStreamSource"
 second_title: "Aspose.Font pour C++"
-description: "Classe Aspose::Font::Sources::ByteContentStreamSource. Représente une source de flux basée sur un flux de contenu en C++."
+description: "Aspose::Font::Sources::ByteContentStreamSource classe. Représente une source de flux basée sur un flux de contenu en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font.sources/bytecontentstreamsource/
@@ -20,7 +20,7 @@ class ByteContentStreamSource : public Aspose::Font::Sources::StreamSource
 
 | Méthode | Description |
 | --- | --- |
-| [ByteContentStreamSource](./bytecontentstreamsource/)(System::ArrayPtr\<uint8_t\>) | Initialise un nouvel objet [ByteContentStreamSource](./). |
+| [ByteContentStreamSource](./bytecontentstreamsource/)(const System::ArrayPtr\<uint8_t\>\&) | Initialise un nouvel objet [ByteContentStreamSource](./). |
 | [Clone](./clone/)() override | Clone l'objet [ByteContentStreamSource](./). |
 | [GetFontStream](./getfontstream/)() override | Renvoie le flux du fichier de police. N'oubliez pas de fermer le flux après utilisation. |
 ## Voir aussi

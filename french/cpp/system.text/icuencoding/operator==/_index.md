@@ -1,8 +1,8 @@
 ---
-title: "System::Text::ICUEncoding::operator== méthode"
+title: "Méthode System::Text::ICUEncoding::operator=="
 linktitle: "operator=="
 second_title: "Aspose.Font pour C++"
-description: "System::Text::ICUEncoding::operator== méthode. Compare les encodages en utilisant les pages de codes en C++."
+description: "Méthode System::Text::ICUEncoding::operator==. Compare les encodages en utilisant les pages de code en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.text/icuencoding/operator==/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.text/icuencoding/operator==/
 ## ICUEncoding::operator== method
 
 
-Compare les encodages en utilisant les pages de code.
+Compare les encodages en utilisant les pages de codes.
 
 ```cpp
 bool System::Text::ICUEncoding::operator==(const ICUEncoding &other) const
@@ -23,11 +23,10 @@ bool System::Text::ICUEncoding::operator==(const ICUEncoding &other) const
 
 ### ReturnValue
 
-Vrai si les pages de codes correspondent, faux sinon.
+Vrai si les pages de code correspondent, faux sinon.
 
 ## Voir aussi
 
-* Class [ICUEncoding](../)
 * Class [ICUEncoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

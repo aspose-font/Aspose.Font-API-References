@@ -2,7 +2,7 @@
 title: "طريقة System::ComponentModel::BackgroundWorker::ReportProgress"
 linktitle: "ReportProgress"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::ComponentModel::BackgroundWorker::ReportProgress. يرفع حدث System::ComponentModel::BackgroundWorker::ProgressChanged في C++."
+description: "طريقة System::ComponentModel::BackgroundWorker::ReportProgress. يثير حدث System::ComponentModel::BackgroundWorker::ProgressChanged في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.componentmodel/backgroundworker/reportprogress/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.componentmodel/backgroundworker/reportprogress/
 ## BackgroundWorker::ReportProgress(int) method
 
 
-يطلق حدث **System::ComponentModel::BackgroundWorker::ProgressChanged**.
+يثير حدث [System::ComponentModel::BackgroundWorker::ProgressChanged](../progresschanged/).
 
 ```cpp
 void System::ComponentModel::BackgroundWorker::ReportProgress(int percentProgress)
@@ -29,7 +29,7 @@ void System::ComponentModel::BackgroundWorker::ReportProgress(int percentProgres
 ## BackgroundWorker::ReportProgress(int, const System::SharedPtr\<System::Object\>\&) method
 
 
-يطلق حدث **System::ComponentModel::BackgroundWorker::ProgressChanged** مع كائن userState.
+يثير حدث [System::ComponentModel::BackgroundWorker::ProgressChanged](../progresschanged/) مع كائن userState.
 
 ```cpp
 void System::ComponentModel::BackgroundWorker::ReportProgress(int percentProgress, const System::SharedPtr<System::Object> &userState)
@@ -39,7 +39,7 @@ void System::ComponentModel::BackgroundWorker::ReportProgress(int percentProgres
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | percentProgress | int | النسبة المئوية، من 0 إلى 100، للعملية الخلفية التي اكتملت. |
-| userState | const System::SharedPtr\<System::Object\>\& | كائن الحالة الممرّر إلى System::ComponentModel::BackgroundWorker::RunWorkerAsync(System::Object). |
+| userState | const System::SharedPtr\<System::Object\>\& | كائن الحالة الممرَّر إلى System::ComponentModel::BackgroundWorker::RunWorkerAsync(System::Object). |
 
 ## انظر أيضًا
 

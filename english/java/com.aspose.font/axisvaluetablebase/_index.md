@@ -20,7 +20,7 @@ Base class for Axis Value Table structure. Spec: Axis Value Tables provide detai
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getFlags()](#getFlags--) | Gets axis value table flags field. |
-| [getFormat()](#getFormat--) | Gets format identifier (version number). |
+| [getFormat()](#getFormat--) | Gets format identifier (\_version number). |
 | [getValueName()](#getValueName--) | Gets the name from the 'name' table that provide a display string for this attribute value. |
 | [getValueNameId()](#getValueNameId--) | Gets the name ID for entries in the 'name' table that provide a display string for this attribute value. |
 | [hashCode()](#hashCode--) |  |
@@ -71,10 +71,10 @@ public int getFormat()
 ```
 
 
-Gets format identifier (version number).
+Gets format identifier (\_version number).
 
 **Returns:**
-int - The format identifier (version number).
+int - The format identifier (\_version number).
 ### getValueName() {#getValueName--}
 ```
 public String getValueName()

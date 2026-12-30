@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::NameValueHeaderValue::Equals метод"
+title: "Метод System::Net::Http::Headers::NameValueHeaderValue::Equals"
 linktitle: "Equals"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::NameValueHeaderValue::Equals метод. Сравнивает объекты, используя семантику C# Object.Equals, в C++."
+description: "Метод System::Net::Http::Headers::NameValueHeaderValue::Equals. Сравнивает объекты, используя семантику C# Object.Equals в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.net.http.headers/namevalueheadervalue/equals/
@@ -19,16 +19,15 @@ bool System::Net::Http::Headers::NameValueHeaderValue::Equals(System::SharedPtr<
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | System::SharedPtr\<Object\> | [Object](../../../system/object/) для сравнения с текущим объектом. |
+| obj | System::SharedPtr\<Object\> | [Object](../../../system/object/) для сравнения с текущим. |
 
 ### ReturnValue
 
-Истина, если объекты считаются равными, и ложь в противном случае.
+True, если объекты считаются равными, и false в противном случае.
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [NameValueHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

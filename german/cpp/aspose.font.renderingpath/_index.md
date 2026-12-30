@@ -1,10 +1,10 @@
 ---
-title: "Aspose::Font::RenderingPath Namespace"
+title: "Aspose::Font::RenderingPath Namensraum"
 linktitle: "Aspose::Font::RenderingPath"
 second_title: "Aspose.Font für C++"
-description: "So verwenden Sie das Aspose::Font::RenderingPath Namespace in C++."
+description: "So verwenden Sie den Aspose::Font::RenderingPath Namensraum in C++."
 type: docs
-weight: 1300
+weight: 1500
 url: /de/cpp/aspose.font.renderingpath/
 ---
 
@@ -14,8 +14,8 @@ url: /de/cpp/aspose.font.renderingpath/
 
 | Klasse | Beschreibung |
 | --- | --- |
-| [ClosePath](./closepath/) | Stellt die Operation [ClosePath](./closepath/) dar. |
-| [CurveTo](./curveto/) | Stellt die Operation [CurveTo](./curveto/) dar. |
+| [ClosePath](./closepath/) | Stellt die [ClosePath](./closepath/) Operation dar. |
+| [CurveTo](./curveto/) | Stellt die [CurveTo](./curveto/) Operation dar. |
 | [IPathSegment](./ipathsegment/) | Stellt die Schnittstelle eines beliebigen Pfadsegments dar. |
 | [LineTo](./lineto/) | Stellt die [LineTo](./lineto/) Operation dar. |
 | [MoveTo](./moveto/) | Stellt die [MoveTo](./moveto/) Operation dar. |

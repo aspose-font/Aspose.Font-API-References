@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/queue/queue/
 ## Queue::Queue() constructor
 
 
-Construit une queue vide.
+Construit une file d'attente vide.
 
 ```cpp
 System::Collections::Generic::Queue<T>::Queue()
@@ -33,7 +33,7 @@ System::Collections::Generic::Queue<T>::Queue(const SharedPtr<IEnumerable<T>> &i
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| éléments | const SharedPtr\<IEnumerable\<T\>\>\& | Conteneur depuis lequel copier les données. |
+| éléments | const SharedPtr\<IEnumerable\<T\>\>\& | Conteneur d'où copier les données. |
 
 ## Voir aussi
 
@@ -45,7 +45,7 @@ System::Collections::Generic::Queue<T>::Queue(const SharedPtr<IEnumerable<T>> &i
 ## Queue::Queue(int) constructor
 
 
-Construit une queue vide.
+Construit une file d'attente vide.
 
 ```cpp
 System::Collections::Generic::Queue<T>::Queue(int capacity)

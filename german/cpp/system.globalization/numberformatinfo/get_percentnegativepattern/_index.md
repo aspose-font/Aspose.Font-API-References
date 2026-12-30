@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::get_PercentNegativePattern-Methode"
+title: "System::Globalization::NumberFormatInfo::get_PercentNegativePattern Methode"
 linktitle: "get_PercentNegativePattern"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::NumberFormatInfo::get_PercentNegativePattern-Methode. Gibt das negative Prozentformat in C++ zurück."
+description: "System::Globalization::NumberFormatInfo::get_PercentNegativePattern Methode. Ermittelt das Prozent‑Negativmuster in C++."
 type: docs
 weight: 2500
 url: /de/cpp/system.globalization/numberformatinfo/get_percentnegativepattern/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/get_percentnegativepattern/
 ## NumberFormatInfo::get_PercentNegativePattern method
 
 
-Gibt das negative Prozentmuster zurück.
+Ermittelt das negative Prozentmuster.
 
 ```cpp
 int System::Globalization::NumberFormatInfo::get_PercentNegativePattern() const
@@ -19,7 +19,7 @@ int System::Globalization::NumberFormatInfo::get_PercentNegativePattern() const
 
 ### ReturnValue
 
-Index des Musters im Array {"-n %", "-n%", "-%n", "%-n", "%n-", "n-%", "n%-", "-% n", "n %-", "% n-", "% -n", "n- %"}, wobei "n" die Zahl, "%" das Prozentzeichen und "-" das Minuszeichen ist.
+[Index](../../../system/index/) of the pattern in array {"-n %", "-n%", "-%n", "%-n", "%n-", "n-%", "n%-", "-% n", "n %-", "% n-", "% -n", "n- %"}, where "n" is number, "%" is percent sign and "-" is minus sign.
 
 ## Siehe auch
 

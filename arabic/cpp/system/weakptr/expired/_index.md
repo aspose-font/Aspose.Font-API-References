@@ -1,8 +1,8 @@
 ---
-title: "System::WeakPtr::expired طريقة"
+title: "System::WeakPtr::expired method"
 linktitle: "expired"
 second_title: "Aspose.Font لـ C++"
-description: "System::WeakPtr::expired طريقة. يتحقق مما إذا كان الكائن المشار إليه قد تم حذفه بالفعل في C++."
+description: "System::WeakPtr::expired method. يتحقق مما إذا كان الكائن المشار إليه قد تم حذفه بالفعل في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system/weakptr/expired/

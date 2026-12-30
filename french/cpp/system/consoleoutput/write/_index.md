@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::ConsoleOutput::Write"
-linktitle: "Write"
+title: "System::ConsoleOutput::Write méthode"
+linktitle: "Écrire"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::ConsoleOutput::Write. Produit la représentation sous forme de chaîne de la valeur bool spécifiée vers le flux de sortie représenté par l'objet actuel en C++."
+description: "System::ConsoleOutput::Write méthode. Produit la représentation sous forme de chaîne de la valeur bool spécifiée vers le flux de sortie représenté par l'objet actuel en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system/consoleoutput/write/
@@ -78,7 +78,7 @@ void System::ConsoleOutput::Write(const ArrayPtr<char_t> &buffer, int32_t index,
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | tampon | const ArrayPtr\<char_t\>\& | Le tableau contenant les valeurs à afficher |
-| indice | int32_t | L'index auquel commence la plage d'éléments à afficher |
+| indice | int32_t | L'index où commence la plage d'éléments à afficher |
 | count | int32_t | Le nombre d'éléments dans la plage d'éléments à afficher |
 
 ## Voir aussi
@@ -113,7 +113,7 @@ void System::ConsoleOutput::Write(const char_t *value) override
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | const char_t * | La c-string à afficher |
+| valeur | const char_t * | La chaîne C à afficher |
 
 ## Voir aussi
 
@@ -153,7 +153,7 @@ void System::ConsoleOutput::Write(const String &value) override
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | const String\& | L'objet string à afficher |
+| valeur | const String\& | L'objet chaîne à afficher |
 
 ## Voir aussi
 
@@ -193,7 +193,7 @@ void System::ConsoleOutput::Write(Decimal value) override
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | Décimal | La valeur à afficher |
+| valeur | Decimal | La valeur à afficher |
 
 ## Voir aussi
 

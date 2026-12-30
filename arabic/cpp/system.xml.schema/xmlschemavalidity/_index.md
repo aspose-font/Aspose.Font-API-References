@@ -1,8 +1,8 @@
 ---
-title: "التعداد System::Xml::Schema::XmlSchemaValidity"
+title: "System::Xml::Schema::XmlSchemaValidity تعداد"
 linktitle: "XmlSchemaValidity"
 second_title: "Aspose.Font لـ C++"
-description: "التعداد System::Xml::Schema::XmlSchemaValidity. يمثل صلاحية عنصر XML تم التحقق منه بواسطة الفئة XmlSchemaValidator في C++."
+description: "System::Xml::Schema::XmlSchemaValidity تعداد. يمثل صلاحية عنصر XML تم التحقق منه بواسطة فئة XmlSchemaValidator في C++."
 type: docs
 weight: 8000
 url: /ar/cpp/system.xml.schema/xmlschemavalidity/

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Font::GetGlyphsForText метод"
+title: "Метод Aspose::Font::Font::GetGlyphsForText"
 linktitle: "GetGlyphsForText"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Font::GetGlyphsForText метод. Получает представление глифов для текста в C++."
+description: "Метод Aspose::Font::Font::GetGlyphsForText. Получает представление глифов для текста в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/aspose.font/font/getglyphsfortext/
@@ -13,13 +13,13 @@ url: /ru/cpp/aspose.font/font/getglyphsfortext/
 Получает представление глифов для текста.
 
 ```cpp
-System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Font::GetGlyphsForText(System::String text) override
+System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Font::GetGlyphsForText(const System::String &text) override
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| текст | System::String | Ввод текста. |
+| text | const System::String\& | Входной текст. |
 
 ### ReturnValue
 

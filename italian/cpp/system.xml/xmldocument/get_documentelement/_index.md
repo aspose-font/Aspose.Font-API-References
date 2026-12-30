@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlDocument::get_DocumentElement"
+title: "System::Xml::XmlDocument::get_DocumentElement metodo"
 linktitle: "get_DocumentElement"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlDocument::get_DocumentElement. Restituisce l'XmlElement radice del documento in C++."
+description: "System::Xml::XmlDocument::get_DocumentElement metodo. Restituisce l'XmlElement radice per il documento in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system.xml/xmldocument/get_documentelement/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmldocument/get_documentelement/
 ## XmlDocument::get_DocumentElement method
 
 
-Restituisce l'[XmlElement](../../xmlelement/) radice del documento.
+Restituisce l'[XmlElement](../../xmlelement/) radice per il documento.
 
 ```cpp
 SharedPtr<XmlElement> System::Xml::XmlDocument::get_DocumentElement()

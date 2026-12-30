@@ -2,15 +2,15 @@
 title: "System::Array::Sort-Methode"
 linktitle: "Sortieren"
 second_title: "Aspose.Font für C++"
-description: "System::Array::Sort-Methode. Sortiert zwei Arrays, eines mit Schlüsseln und das andere mit den zugehörigen Elementen, basierend auf den Werten des Schlüssel-Arrays, dessen Elemente in C++ mit operator< verglichen werden."
+description: "System::Array::Sort-Methode. Sortiert zwei Arrays, eines mit Schlüsseln und das andere mit den zugehörigen Elementen, basierend auf den Werten des Schlüssel‑Arrays, deren Elemente in C++ mit operator< verglichen werden."
 type: docs
-weight: 5800
+weight: 6000
 url: /de/cpp/system/array/sort/
 ---
 ## Array::Sort(const ArrayPtr\<TKey\>\&, const ArrayPtr\<TValue\>\&) method
 
 
-Sortiert zwei Arrays, eines mit Schlüsseln und das andere - zugehörige Elemente, basierend auf den Werten des Schlüssel‑Arrays, dessen Elemente mit operator< verglichen werden.
+Sortiert zwei Arrays, eines mit Schlüsseln und das andere mit den zugehörigen Elementen, basierend auf den Werten des Schlüssel‑Arrays, dessen Elemente mit operator< verglichen werden.
 
 ```cpp
 template<typename TKey,typename TValue> static void System::Array<T>::Sort(const ArrayPtr<TKey> &keys, const ArrayPtr<TValue> &items)
@@ -19,13 +19,13 @@ template<typename TKey,typename TValue> static void System::Array<T>::Sort(const
 
 | Parameter | Beschreibung |
 | --- | --- |
-| TKey | Der Typ der Elemente im **keys**-Array |
-| TValue | der Typ der Elemente im **items**-Array |
+| TKey | Der Typ der Elemente im **keys**‑Array |
+| TValue | der Typ der Elemente im **items**‑Array |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| keys | const ArrayPtr\<TKey\>\& | [Array](../), das Schlüsselwerte enthält |
-| items | const ArrayPtr\<TValue\>\& | [Array](../), das Elemente enthält, die den Schlüsselwerten im **keys**-Array zugeordnet sind |
+| keys | const ArrayPtr\<TKey\>\& | [Array](../) das Schlüsselwerte enthält |
+| items | const ArrayPtr\<TValue\>\& | [Array](../) das Elemente enthält, die den Schlüsselwerten im **keys**‑Array zugeordnet sind |
 
 ## Siehe auch
 
@@ -36,7 +36,7 @@ template<typename TKey,typename TValue> static void System::Array<T>::Sort(const
 ## Array::Sort(const ArrayPtr\<TKey\>\&, const ArrayPtr\<TValue\>\&, int, int) method
 
 
-Sortiert zwei Arrays, eines mit Schlüsseln und das andere - zugehörige Elemente, basierend auf den Werten des Schlüssel‑Arrays, dessen Elemente mit dem Standardvergleich verglichen werden.
+Sortiert zwei Arrays, eines mit Schlüsseln und das andere mit den zugehörigen Elementen, basierend auf den Werten des Schlüssel‑Arrays, dessen Elemente mit dem Standard‑Comparer verglichen werden.
 
 ```cpp
 template<typename TKey,typename TValue> static void System::Array<T>::Sort(const ArrayPtr<TKey> &keys, const ArrayPtr<TValue> &items, int index, int length)
@@ -45,13 +45,13 @@ template<typename TKey,typename TValue> static void System::Array<T>::Sort(const
 
 | Parameter | Beschreibung |
 | --- | --- |
-| TKey | Der Typ der Elemente im **keys**-Array |
-| TValue | der Typ der Elemente im **items**-Array |
+| TKey | Der Typ der Elemente im **keys**‑Array |
+| TValue | der Typ der Elemente im **items**‑Array |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| keys | const ArrayPtr\<TKey\>\& | [Array](../), das Schlüsselwerte enthält |
-| items | const ArrayPtr\<TValue\>\& | [Array](../), das Elemente enthält, die den Schlüsselwerten im **keys**-Array zugeordnet sind |
+| keys | const ArrayPtr\<TKey\>\& | [Array](../) das Schlüsselwerte enthält |
+| items | const ArrayPtr\<TValue\>\& | [Array](../) das Elemente enthält, die den Schlüsselwerten im **keys**‑Array zugeordnet sind |
 | Index | int | Der Index, der den Beginn des zu sortierenden Bereichs bezeichnet |
 | Länge | int | Die Anzahl der Elemente im zu sortierenden Bereich |
 
@@ -64,7 +64,7 @@ template<typename TKey,typename TValue> static void System::Array<T>::Sort(const
 ## Array::Sort(const ArrayPtr\<Type\>\&) method
 
 
-Sortiert die Elemente im angegebenen Array mit dem Standardvergleich.
+Sortiert die Elemente im angegebenen Array mithilfe des Standardvergleichs.
 
 ```cpp
 template<typename Type> static void System::Array<T>::Sort(const ArrayPtr<Type> &arr)
@@ -73,7 +73,7 @@ template<typename Type> static void System::Array<T>::Sort(const ArrayPtr<Type> 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| arr | const ArrayPtr\<Type\>\& | Ziel-Array |
+| arr | const ArrayPtr\<Type\>\& | Ziel‑Array |
 
 ## Siehe auch
 
@@ -84,7 +84,7 @@ template<typename Type> static void System::Array<T>::Sort(const ArrayPtr<Type> 
 ## Array::Sort(const ArrayPtr\<Type\>\&, const SharedPtr\<System::Collections::Generic::IComparer\<T\>\>\&) method
 
 
-Sortiert die Elemente im angegebenen Array mit dem angegebenen Vergleich.
+Sortiert die Elemente im angegebenen Array mithilfe des angegebenen Comparers.
 
 ```cpp
 template<typename Type> static void System::Array<T>::Sort(const ArrayPtr<Type> &arr, const SharedPtr<System::Collections::Generic::IComparer<T>> &comparator)
@@ -93,8 +93,8 @@ template<typename Type> static void System::Array<T>::Sort(const ArrayPtr<Type> 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| arr | const ArrayPtr\<Type\>\& | Ziel-Array |
-| Vergleichsfunktion | const SharedPtr\<System::Collections::Generic::IComparer\<T\>\>\& | IComparer<T>-Objekt, das zum Vergleichen der Elemente des Arrays verwendet wird |
+| arr | const ArrayPtr\<Type\>\& | Ziel‑Array |
+| Vergleichsfunktion | const SharedPtr\<System::Collections::Generic::IComparer\<T\>\>\& | IComparer<T>-Objekt, das zum Vergleichen von Elementen des Arrays verwendet wird |
 
 ## Siehe auch
 
@@ -122,10 +122,26 @@ template<typename Type,typename Y> static void System::Array<T>::Sort(const Arra
 * Class [Array](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
+## Array::Sort(const ArrayPtr\<Type\>\&, const System::Comparison\<T\>\&) method
+
+
+Sortiert die Elemente im angegebenen Array mithilfe des angegebenen Vergleichs.
+
+```cpp
+template<typename Type> static void System::Array<T>::Sort(const ArrayPtr<Type> &arr, const System::Comparison<T> &comparison)
+```
+
+## Siehe auch
+
+* Typedef [ArrayPtr](../../arrayptr/)
+* Class [Comparison](../../comparison/)
+* Class [Array](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
 ## Array::Sort(const ArrayPtr\<Type\>\&, int, int) method
 
 
-Sortiert einen Bereich von Elementen im angegebenen Array mit dem Standardvergleich.
+Sortiert einen Bereich von Elementen im angegebenen Array mithilfe des Standardvergleichs.
 
 ```cpp
 template<typename Type> static void System::Array<T>::Sort(const ArrayPtr<Type> &arr, int startIndex, int count)
@@ -134,9 +150,9 @@ template<typename Type> static void System::Array<T>::Sort(const ArrayPtr<Type> 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| arr | const ArrayPtr\<Type\>\& | Ziel-Array |
+| arr | const ArrayPtr\<Type\>\& | Ziel‑Array |
 | startIndex | int | Der Index, der den Beginn des zu sortierenden Elementbereichs bezeichnet |
-| count | int | Die Größe des zu sortierenden Elementbereichs |
+| Anzahl | int | Die Größe des zu sortierenden Elementbereichs |
 
 ## Siehe auch
 

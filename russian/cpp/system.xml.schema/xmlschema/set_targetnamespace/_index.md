@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschema/set_targetnamespace/
 ## XmlSchema::set_TargetNamespace method
 
 
-Устанавливает унифицированный идентификатор ресурса (URI) целевого пространства имён схемы.
+Устанавливает Унифицированный идентификатор ресурса (URI) целевого пространства имён схемы.
 
 ```cpp
 void System::Xml::Schema::XmlSchema::set_TargetNamespace(const String &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchema::set_TargetNamespace(const String &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Значение для установки. |
+| value | const String\& | Значение для установки. |
 
 ## См. также
 

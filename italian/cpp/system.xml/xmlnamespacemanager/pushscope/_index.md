@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNamespaceManager::PushScope metodo"
 linktitle: "PushScope"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlNamespaceManager::PushScope. Inserisce un ambito di namespace nello stack in C++."
+description: "System::Xml::XmlNamespaceManager::PushScope metodo. Inserisce uno scope di spazio dei nomi nello stack in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.xml/xmlnamespacemanager/pushscope/

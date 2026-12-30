@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::InsertBefore طريقة"
+title: "طريقة System::Xml::XPath::XPathNavigator::InsertBefore"
 linktitle: "InsertBefore"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathNavigator::InsertBefore طريقة. تُرجع كائن XmlWriter يُستخدم لإنشاء عقدة شقيقة جديدة قبل العقدة المحددة حاليًا في C++."
+description: "طريقة System::Xml::XPath::XPathNavigator::InsertBefore. تُرجع كائن XmlWriter يُستخدم لإنشاء عقدة شقيقة جديدة قبل العقدة المحددة حاليًا في C++."
 type: docs
 weight: 4200
 url: /ar/cpp/system.xml.xpath/xpathnavigator/insertbefore/
@@ -40,7 +40,7 @@ virtual void System::Xml::XPath::XPathNavigator::InsertBefore(SharedPtr<XmlReade
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| newSibling | SharedPtr\<XmlReader\> | كائن [XmlReader](../../../system.xml/xmlreader/) موضّح على بيانات XML للعقدة الشقيقة الجديدة. |
+| newSibling | SharedPtr\<XmlReader\> | كائن [XmlReader](../../../system.xml/xmlreader/) موضع على بيانات XML للعقدة الشقيقة الجديدة. |
 
 ## انظر أيضًا
 
@@ -61,7 +61,7 @@ virtual void System::Xml::XPath::XPathNavigator::InsertBefore(SharedPtr<XPathNav
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| newSibling | SharedPtr\<XPathNavigator\> | كائن [XPathNavigator](../) موضّح على العقدة التي ستُضاف كعقدة شقيقة جديدة. |
+| newSibling | SharedPtr\<XPathNavigator\> | كائن [XPathNavigator](../) موضع على العقدة التي ستُضاف كعقدة شقيقة جديدة. |
 
 ## انظر أيضًا
 
@@ -82,7 +82,7 @@ virtual void System::Xml::XPath::XPathNavigator::InsertBefore(String newSibling)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| newSibling | String | سلسلة بيانات XML للعقدة الشقيقة الجديدة. |
+| newSibling | سلسلة | سلسلة بيانات XML للعقدة الشقيقة الجديدة. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebProxy::get_Credentials metodo"
+title: "Metodo System::Net::WebProxy::get_Credentials"
 linktitle: "get_Credentials"
 second_title: "Aspose.Font per C++"
-description: "System::Net::WebProxy::get_Credentials metodo. Ottiene le credenziali che vengono inviate al server proxy per l'autenticazione in C++."
+description: "Metodo System::Net::WebProxy::get_Credentials. Ottiene le credenziali che vengono inviate al server proxy per l'autenticazione in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.net/webproxy/get_credentials/
@@ -19,7 +19,7 @@ System::SharedPtr<ICredentials> System::Net::WebProxy::get_Credentials()
 
 ### ReturnValue
 
-Le credenziali che vengono inviate al server proxy per l'autenticazione.
+Le credenziali inviate al server proxy per l'autenticazione.
 
 ## Vedi anche
 

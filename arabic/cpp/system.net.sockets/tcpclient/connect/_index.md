@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpClient::Connect طريقة"
-linktitle: "Connect"
+title: "طريقة System::Net::Sockets::TcpClient::Connect"
+linktitle: "الاتصال"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::TcpClient::Connect طريقة. ينشئ اتصالاً بالمضيف البعيد المحدد في C++."
+description: "طريقة System::Net::Sockets::TcpClient::Connect. تُنشئ اتصالًا بالمضيف البعيد المحدد في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net.sockets/tcpclient/connect/
@@ -19,8 +19,8 @@ void System::Net::Sockets::TcpClient::Connect(String hostname, int32_t port)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| اسم المضيف | String | اسم مضيف بعيد للاتصال. |
-| منفذ | int32_t | منفذ المضيف البعيد للاتصال. |
+| اسم المضيف | سلسلة | اسم مضيف بعيد للاتصال. |
+| المنفذ | int32_t | منفذ المضيف البعيد للاتصال. |
 
 ## انظر أيضًا
 
@@ -40,8 +40,8 @@ void System::Net::Sockets::TcpClient::Connect(System::ArrayPtr<System::SharedPtr
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| عناوين IP | System::ArrayPtr\<System::SharedPtr\<IPAddress\>\> | عناوين IP للمضيف البعيد. |
-| منفذ | int32_t | منفذ المضيف البعيد للاتصال. |
+| ipAddresses | System::ArrayPtr\<System::SharedPtr\<IPAddress\>\> | عناوين IP لمضيف بعيد. |
+| المنفذ | int32_t | منفذ المضيف البعيد للاتصال. |
 
 ## انظر أيضًا
 
@@ -63,8 +63,8 @@ void System::Net::Sockets::TcpClient::Connect(System::SharedPtr<IPAddress> addre
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العنوان | System::SharedPtr\<IPAddress\> | عنوان IP للمضيف البعيد. |
-| منفذ | int32_t | منفذ المضيف البعيد للاتصال. |
+| address | System::SharedPtr\<IPAddress\> | عنوان IP لمضيف بعيد. |
+| المنفذ | int32_t | منفذ المضيف البعيد للاتصال. |
 
 ## انظر أيضًا
 

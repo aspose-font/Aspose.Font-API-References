@@ -1,8 +1,8 @@
 ---
 title: "System::Globalization::Calendar::IsValidDay méthode"
-linktitle: "EstJourValide"
+linktitle: "IsValidDay"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::Calendar::IsValidDay méthode. Vérifie les valeurs d'année, de mois, de jour et d'ère en C++."
+description: "Méthode System::Globalization::Calendar::IsValidDay. Vérifie les valeurs d'année, de mois, de jour et d'ère en C++."
 type: docs
 weight: 3700
 url: /fr/cpp/system.globalization/calendar/isvalidday/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/calendar/isvalidday/
 ## Calendar::IsValidDay method
 
 
-Vérifie les valeurs de l'année, du mois, du jour et de l'ère.
+Vérifie les valeurs d'année, de mois, de jour et d'ère.
 
 ```cpp
 bool System::Globalization::Calendar::IsValidDay(int year, int month, int day, int era) const

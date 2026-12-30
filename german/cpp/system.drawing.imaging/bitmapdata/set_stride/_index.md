@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/bitmapdata/set_stride/
 ## BitmapData::set_Stride method
 
 
-Setzt die Stride‑Breite des Bildes in Bytes.
+Setzt die Stride-Breite des Bildes in Bytes.
 
 ```cpp
 void System::Drawing::Imaging::BitmapData::set_Stride(int value)

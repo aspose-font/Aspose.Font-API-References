@@ -4,7 +4,7 @@ linktitle: "ValueTaskAwaiter"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام الفئة System::Runtime::CompilerServices::ValueTaskAwaiter في C++."
 type: docs
-weight: 1000
+weight: 1200
 url: /ar/cpp/system.runtime.compilerservices/valuetaskawaiter/
 ---
 ## ValueTaskAwaiter class
@@ -24,6 +24,11 @@ class ValueTaskAwaiter
 | [GetResult](./getresult/)() const |  |
 | [OnCompleted](./oncompleted/)(const Action<>\&) |  |
 | [ValueTaskAwaiter](./valuetaskawaiter/)(Threading::Tasks::ValueTask) |  |
+## الحقول
+
+| حقل | الوصف |
+| --- | --- |
+| [continueOnCapturedContext](./continueoncapturedcontext/) |  |
 ## انظر أيضًا
 
 * Namespace [System::Runtime::CompilerServices](../)

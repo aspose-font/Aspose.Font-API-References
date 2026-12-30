@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::DateTime::AddMinutes"
-linktitle: "AjouterMinutes"
+linktitle: "AddMinutes"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::DateTime::AddMinutes. Retourne une nouvelle instance de la classe DateTime représentant la valeur de date et d'heure qui est la somme de la valeur représentée par l'objet actuel et du nombre de minutes spécifié en C++."
 type: docs
@@ -19,7 +19,7 @@ DateTime System::DateTime::AddMinutes(double value) const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | double | Le nombre de minutes à ajouter ; la valeur peut être positive ou négative |
+| valeur | double | Le nombre de minutes à ajouter ; la valeur peut être positive ou négative |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Une nouvelle instance de la classe [DateTime](../) représentant la valeur de da
 
 ## Voir aussi
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAnnotation::get_Items طريقة"
 linktitle: "get_Items"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaAnnotation::get_Items. تُرجِع مجموعة Items التي تُستخدم لتخزين عناصر الطفل appinfo و documentation في C++."
+description: "System::Xml::Schema::XmlSchemaAnnotation::get_Items طريقة. يُعيد مجموعة Items التي تُستخدم لتخزين عناصر appinfo و documentation الفرعية في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.schema/xmlschemaannotation/get_items/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaannotation/get_items/
 ## XmlSchemaAnnotation::get_Items method
 
 
-يعيد مجموعة **Items** التي تُستخدم لتخزين العناصر الفرعية **appinfo** و **documentation**.
+يعيد مجموعة **Items** المستخدمة لتخزين العناصر الفرعية **appinfo** و **documentation**.
 
 ```cpp
 SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaAnnotation::get_Items()
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaAnnotation::g
 
 ### ReturnValue
 
-مجموعة من نوع [XmlSchemaObjectCollection](../../xmlschemaobjectcollection/) لعناصر الطفل **appinfo** و **documentation**.
+مجموعة [XmlSchemaObjectCollection](../../xmlschemaobjectcollection/) من عناصر الطفل **appinfo** و **documentation**.
 
 ## انظر أيضًا
 

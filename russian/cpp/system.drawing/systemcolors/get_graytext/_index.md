@@ -2,7 +2,7 @@
 title: "System::Drawing::SystemColors::get_GrayText метод"
 linktitle: "get_GrayText"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::SystemColors::get_GrayText метод. Возвращает объект Color, который представляет цвет приглушенного текста в C++."
+description: "System::Drawing::SystemColors::get_GrayText метод. Возвращает объект Color, представляющий цвет приглушённого текста в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.drawing/systemcolors/get_graytext/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/systemcolors/get_graytext/
 ## SystemColors::get_GrayText method
 
 
-Возвращает объект [Color](../../color/), который представляет цвет затемнённого текста.
+Возвращает объект [Color](../../color/) объект, представляющий цвет приглушённого текста.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_GrayText()

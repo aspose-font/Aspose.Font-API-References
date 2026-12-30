@@ -13,7 +13,7 @@ url: /it/cpp/system.xml/xmldocumenttype/ptr/
 Un alias per un puntatore condiviso a un'istanza di questa classe.
 
 ```cpp
-using System::Xml::XmlDocumentType::Ptr =  SharedPtr<XmlDocumentType>
+using System::Xml::XmlDocumentType::Ptr = SharedPtr<XmlDocumentType>
 ```
 
 ## Vedi anche

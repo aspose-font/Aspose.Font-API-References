@@ -1,8 +1,8 @@
 ---
-title: "عدد System::Web::Services::Description::SoapBindingUse"
+title: "System::Web::Services::Description::SoapBindingUse تعداد"
 linktitle: "SoapBindingUse"
 second_title: "Aspose.Font لـ C++"
-description: "عدد System::Web::Services::Description::SoapBindingUse. يحدد طريقة ترميز الرسالة في C++."
+description: "System::Web::Services::Description::SoapBindingUse تعداد. يحدد طريقة ترميز الرسالة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.web.services.description/soapbindinguse/
@@ -20,9 +20,9 @@ enum class SoapBindingUse
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| الافتراضي | 0 | يحدد قيمة سلسلة فارغة للخاصية XML 'use' المقابلة. |
-| مشفّر | 1 | يتم تشفير أجزاء الرسالة باستخدام قواعد الترميز المعطاة. |
-| حرفي | 2 | تمثل أجزاء الرسالة مخططًا محددًا. |
+| افتراضي | 0 | يحدد قيمة سلسلة فارغة للخاصية XML 'use' المقابلة. |
+| مشفّر | 1 | أجزاء الرسالة مشفرة باستخدام قواعد الترميز المحددة. |
+| حرفي | 2 | أجزاء الرسالة تمثل مخططًا محددًا. |
 
 ## انظر أيضًا
 

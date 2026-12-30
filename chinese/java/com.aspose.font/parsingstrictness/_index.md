@@ -1,6 +1,6 @@
 ---
 title: "FontEnvironment.ParsingStrictness"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: 
 type: docs
 weight: 10

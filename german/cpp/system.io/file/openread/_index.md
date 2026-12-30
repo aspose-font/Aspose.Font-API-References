@@ -2,7 +2,7 @@
 title: "System::IO::File::OpenRead-Methode"
 linktitle: "OpenRead"
 second_title: "Aspose.Font für C++"
-description: "System::IO::File::OpenRead-Methode. Öffnet die angegebene Datei ausschließlich zum Lesen, im ''Open''-Modus mit gemeinsamem Lesezugriff in C++."
+description: "System::IO::File::OpenRead-Methode. Öffnet die angegebene Datei nur zum Lesen, im ''Open''-Modus mit gemeinsamem Lesezugriff in C++."
 type: docs
 weight: 2000
 url: /de/cpp/system.io/file/openread/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/file/openread/
 ## File::OpenRead method
 
 
-Öffnet die angegebene Datei nur zum Lesen im Modus 'Open' mit gemeinsamem Lesezugriff.
+Öffnet die angegebene Datei nur zum Lesen, im Modus 'Open' mit gemeinsamem Lesezugriff.
 
 ```cpp
 static FileStreamPtr System::IO::File::OpenRead(const String &path)
@@ -23,7 +23,7 @@ static FileStreamPtr System::IO::File::OpenRead(const String &path)
 
 ### ReturnValue
 
-Ein [FileStream](../../filestream/) Objekt, das mit der geöffneten Datei verknüpft ist
+Ein [FileStream](../../filestream/)-Objekt, das mit der geöffneten Datei verknüpft ist
 
 ## Siehe auch
 

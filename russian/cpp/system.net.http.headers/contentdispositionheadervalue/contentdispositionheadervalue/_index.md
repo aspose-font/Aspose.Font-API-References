@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ContentDispositionHeaderValue::ContentDispositionHeaderValue конструктор"
 linktitle: "ContentDispositionHeaderValue"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::ContentDispositionHeaderValue конструктор. Создаёт новый экземпляр в C++."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::ContentDispositionHeaderValue конструктор. Создаёт новый экземпляр на C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net.http.headers/contentdispositionheadervalue/contentdispositionheadervalue/
@@ -33,7 +33,7 @@ System::Net::Http::Headers::ContentDispositionHeaderValue::ContentDispositionHea
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| dispositionType | String | Тип диспозиции. |
+| dispositionType | Строка | Тип диспозиции. |
 
 ## См. также
 

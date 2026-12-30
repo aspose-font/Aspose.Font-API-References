@@ -2,7 +2,7 @@
 title: "System::Xml::XmlConvert::DecodeName Methode"
 linktitle: "DecodeName"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlConvert::DecodeName-Methode. Decodiert einen Namen. Diese Methode führt das Gegenteil der Methoden XmlConvert::EncodeName(String) und XmlConvert::EncodeLocalName(String) in C++ aus."
+description: "System::Xml::XmlConvert::DecodeName Methode. Dekodiert einen Namen. Diese Methode führt das Gegenteil der Methoden XmlConvert::EncodeName(String) und XmlConvert::EncodeLocalName(String) in C++ aus."
 type: docs
 weight: 100
 url: /de/cpp/system.xml/xmlconvert/decodename/
@@ -23,7 +23,7 @@ static String System::Xml::XmlConvert::DecodeName(const String &name)
 
 ### ReturnValue
 
-Der decodierte Name.
+Der dekodierte Name.
 
 ## Siehe auch
 

@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/x500distinguishedname
 ## X500DistinguishedName::X500DistinguishedName(const ByteArrayPtr\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::X509Certificates::X500DistinguishedName::X500DistinguishedName(const ByteArrayPtr &encoded_distinguished_name)
@@ -43,11 +43,10 @@ System::Security::Cryptography::X509Certificates::X500DistinguishedName::X500Dis
 ## ملاحظات
 
 
-المُنشئ.
+منشئ.
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AsnEncodedData](../../../system.security.cryptography/asnencodeddata/)
 * Class [X500DistinguishedName](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -69,13 +68,12 @@ System::Security::Cryptography::X509Certificates::X500DistinguishedName::X500Dis
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [X500DistinguishedName](../)
-* Class [X500DistinguishedName](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)
 ## X500DistinguishedName::X500DistinguishedName(const String\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::X509Certificates::X500DistinguishedName::X500DistinguishedName(const String &distinguished_name)
@@ -95,7 +93,7 @@ System::Security::Cryptography::X509Certificates::X500DistinguishedName::X500Dis
 ## X500DistinguishedName::X500DistinguishedName(const String\&, X500DistinguishedNameFlags) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::X509Certificates::X500DistinguishedName::X500DistinguishedName(const String &distinguished_name, X500DistinguishedNameFlags flags)
@@ -105,7 +103,7 @@ System::Security::Cryptography::X509Certificates::X500DistinguishedName::X500Dis
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | distinguished_name | const String\& | اسم مميز. |
-| الأعلام | X500DistinguishedNameFlags | العلامات المدمجة بتقنية البت التي تحدد خصائص بناء الاسم. |
+| الأعلام | X500DistinguishedNameFlags | علامات مدمجة بتقنية البت تحدد خصائص بناء الاسم. |
 
 ## انظر أيضًا
 

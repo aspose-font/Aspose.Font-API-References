@@ -2,7 +2,7 @@
 title: "System::IO::BasicSystemIOStreamBuf::BasicSystemIOStreamBuf costruttore"
 linktitle: "BasicSystemIOStreamBuf"
 second_title: "Aspose.Font per C++"
-description: "System::IO::BasicSystemIOStreamBuf::BasicSystemIOStreamBuf costruttore. Crea una nuova istanza di BasicSystemIOStreamBuf in C++."
+description: "System::IO::BasicSystemIOStreamBuf::BasicSystemIOStreamBuf costruttore. Costruisce una nuova istanza di BasicSystemIOStreamBuf in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.io/basicsystemiostreambuf/basicsystemiostreambuf/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/basicsystemiostreambuf/basicsystemiostreambuf/
 ## BasicSystemIOStreamBuf::BasicSystemIOStreamBuf() constructor
 
 
-Crea una nuova istanza di [BasicSystemIOStreamBuf](../).
+Costruisce una nuova istanza di [BasicSystemIOStreamBuf](../).
 
 ```cpp
 System::IO::BasicSystemIOStreamBuf<Elem, Traits>::BasicSystemIOStreamBuf()
@@ -38,7 +38,6 @@ System::IO::BasicSystemIOStreamBuf<Elem, Traits>::BasicSystemIOStreamBuf(BasicSy
 ## Vedi anche
 
 * Class [BasicSystemIOStreamBuf](../)
-* Class [BasicSystemIOStreamBuf](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSystemIOStreamBuf::BasicSystemIOStreamBuf(const BasicSystemIOStreamBuf\&) constructor
@@ -53,13 +52,12 @@ System::IO::BasicSystemIOStreamBuf<Elem, Traits>::BasicSystemIOStreamBuf(const B
 ## Vedi anche
 
 * Class [BasicSystemIOStreamBuf](../)
-* Class [BasicSystemIOStreamBuf](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSystemIOStreamBuf::BasicSystemIOStreamBuf(const SharedPtr\<Stream\>\&, SystemIOStreamWrappingMode, const std::locale\&) constructor
 
 
-Crea una nuova istanza di [BasicSystemIOStreamBuf](../).
+Costruisce una nuova istanza di [BasicSystemIOStreamBuf](../).
 
 ```cpp
 System::IO::BasicSystemIOStreamBuf<Elem, Traits>::BasicSystemIOStreamBuf(const SharedPtr<Stream> &str, SystemIOStreamWrappingMode mode=SystemIOStreamWrappingMode::Binary, const std::locale &locale=std::locale())
@@ -68,9 +66,9 @@ System::IO::BasicSystemIOStreamBuf<Elem, Traits>::BasicSystemIOStreamBuf(const S
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const SharedPtr\<Stream\>\& | Smart pointer allo stream |
-| mode | SystemIOStreamWrappingMode | Modalità di wrapping |
-| locale | const std::locale\& | locale di [Stream](../../stream/) |
+| str | const SharedPtr\<Stream\>\& | Puntatore intelligente allo stream |
+| modalità | SystemIOStreamWrappingMode | Modalità di wrapping |
+| locale | const std::locale\& | Locale di [Stream](../../stream/) |
 
 ## Vedi anche
 

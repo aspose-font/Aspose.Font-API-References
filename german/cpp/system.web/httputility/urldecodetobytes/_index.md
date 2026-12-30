@@ -2,7 +2,7 @@
 title: "System::Web::HttpUtility::UrlDecodeToBytes Methode"
 linktitle: "UrlDecodeToBytes"
 second_title: "Aspose.Font für C++"
-description: "System::Web::HttpUtility::UrlDecodeToBytes Methode. Dekodiert URI-Fragment aus Byte-String in C++."
+description: "System::Web::HttpUtility::UrlDecodeToBytes Methode. Dekodiert URI‑Fragment aus einem Byte‑String in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.web/httputility/urldecodetobytes/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web/httputility/urldecodetobytes/
 ## HttpUtility::UrlDecodeToBytes(const String\&) method
 
 
-Dekodiert URI-Fragment aus einem Byte-String.
+Dekodiert URI‑Fragment aus Byte‑Zeichenkette.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlDecodeToBytes(const String &str)
@@ -23,7 +23,7 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlDecodeToBytes(cons
 
 ### ReturnValue
 
-Dekodiertes URI-Fragment.
+Dekodiertes URI‑Fragment.
 
 ## Siehe auch
 
@@ -35,7 +35,7 @@ Dekodiertes URI-Fragment.
 ## HttpUtility::UrlDecodeToBytes(const String\&, const System::SharedPtr\<Text::Encoding\>\&) method
 
 
-Dekodiert URI‑Fragment aus einem String.
+Dekodiert URI‑Fragment aus Zeichenkette.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlDecodeToBytes(const String &str, const System::SharedPtr<Text::Encoding> &e)
@@ -45,11 +45,11 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlDecodeToBytes(cons
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | str | const String\& | Kodiertes URI-Fragment. |
-| e | const System::SharedPtr\<Text::Encoding\>\& | Kodierung zu verwenden. |
+| e | const System::SharedPtr\\<Text::Encoding\\>\\& | Zu verwendende Kodierung. |
 
 ### ReturnValue
 
-Dekodiertes URI-Fragment.
+Dekodiertes URI‑Fragment.
 
 ## Siehe auch
 
@@ -63,7 +63,7 @@ Dekodiertes URI-Fragment.
 ## HttpUtility::UrlDecodeToBytes(const System::ArrayPtr\<uint8_t\>\&) method
 
 
-Dekodiert URI-Fragment aus einem Byte-Array.
+Dekodiert URI‑Fragment aus Byte‑Array.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlDecodeToBytes(const System::ArrayPtr<uint8_t> &bytes)
@@ -76,7 +76,7 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlDecodeToBytes(cons
 
 ### ReturnValue
 
-Dekodiertes URI-Fragment.
+Dekodiertes URI‑Fragment.
 
 ## Siehe auch
 
@@ -87,7 +87,7 @@ Dekodiertes URI-Fragment.
 ## HttpUtility::UrlDecodeToBytes(const System::ArrayPtr\<uint8_t\>\&, int32_t, int32_t) method
 
 
-Dekodiert URI-Fragment aus einem Byte-Array.
+Dekodiert URI‑Fragment aus Byte‑Array.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlDecodeToBytes(const System::ArrayPtr<uint8_t> &bytes, int32_t offset, int32_t count)
@@ -97,12 +97,12 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlDecodeToBytes(cons
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bytes | const System::ArrayPtr\<uint8_t\>\& | Kodiertes URI-Fragment. |
-| Offset | int32_t | Versatz im angegebenen Byte-Array. |
-| count | int32_t | Anzahl der zu lesenden Bytes. |
+| Versatz | int32_t | Versatz im angegebenen Byte-Array. |
+| Anzahl | int32_t | Anzahl der Bytes, die gelesen werden sollen. |
 
 ### ReturnValue
 
-Dekodiertes URI-Fragment.
+Dekodiertes URI‑Fragment.
 
 ## Siehe auch
 

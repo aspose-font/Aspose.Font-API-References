@@ -19,8 +19,8 @@ static constexpr int System::TimeSpan::Compare(TimeSpan t1, TimeSpan t2)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| t1 | TimeSpan | Первый операнд |
-| t2 | TimeSpan | Второй операнд |
+| t1 | TimeSpan | Первый сравниваемый операнд |
+| t2 | TimeSpan | Второй сравниваемый операнд |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ static constexpr int System::TimeSpan::Compare(TimeSpan t1, TimeSpan t2)
 
 ## См. также
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

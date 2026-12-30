@@ -2,15 +2,15 @@
 title: "System::Random Klasse"
 linktitle: "Random"
 second_title: "Aspose.Font für C++"
-description: "System::Random Klasse. Stellt einen Pseudo-Zufallszahlengenerator dar. Objekte dieser Klasse sollten nur mit der Funktion System::MakeObject() alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Random Klasse. Stellt einen pseudo‑zufälligen Zahlengenerator dar. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse stets in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
-weight: 5200
+weight: 5800
 url: /de/cpp/system/random/
 ---
 ## Random class
 
 
-Stellt einen Pseudo-Zufallszahlengenerator dar. Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../makeobject/) alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
+Stellt einen pseudo‑zufälligen Zahlengenerator dar. Objekte dieser Klasse sollten nur über die Funktion [System::MakeObject()](../makeobject/) alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse stets in einen [System::SmartPtr](../smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ```cpp
 class Random : public System::Object
@@ -21,13 +21,13 @@ class Random : public System::Object
 | Methode | Beschreibung |
 | --- | --- |
 | [IsNull](./isnull/)() const | Gibt immer false zurück. |
-| virtual [Next](./next/)() | Gibt eine nichtnegative Zufallszahl zurück, die kleiner als der maximale int32-Wert ist. |
+| virtual [Next](./next/)() | Gibt eine nichtnegative Zufallszahl zurück, die kleiner als der maximale int32‑Wert ist. |
 | virtual [Next](./next/)(int32_t) | Gibt eine nichtnegative Zufallszahl zurück, die kleiner als das angegebene Maximum ist. |
 | virtual [Next](./next/)(int32_t, int32_t) | Gibt eine Zufallszahl innerhalb des angegebenen Bereichs zurück. |
-| virtual [NextBytes](./nextbytes/)(const ArrayPtr\<uint8_t\>\&) | Füllt die Elemente des angegebenen Byte-Arrays mit Zufallszahlen. |
+| virtual [NextBytes](./nextbytes/)(const ArrayPtr\<uint8_t\>\&) | Füllt die Elemente des angegebenen Byte‑Arrays mit Zufallszahlen. |
 | virtual [NextDouble](./nextdouble/)() | Gibt eine Zufallszahl zwischen 0,0 und 1,0 zurück. |
-| [Random](./random/)() | Initialisiert eine neue Instanz unter Verwendung eines zeitabhängigen Standard-Seed-Werts. |
-| [Random](./random/)(int32_t) | Initialisiert eine neue Instanz der [System.Random](./) Klasse unter Verwendung des angegebenen Seed-Werts. |
+| [Random](./random/)() | Initialisiert eine neue Instanz unter Verwendung eines zeitabhängigen Standard‑Seed‑Werts. |
+| [Random](./random/)(int32_t) | Initialisiert eine neue Instanz der [System.Random](./) Klasse unter Verwendung des angegebenen Seed‑Werts. |
 ## Hinweise
 
 

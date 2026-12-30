@@ -1,8 +1,8 @@
 ---
-title: "méthode System::ArraySegment::GetHashCode"
+title: "System::ArraySegment::GetHashCode méthode"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::ArraySegment::GetHashCode. Analogue de la méthode C# Object.GetHashCode(). Permet le hachage d'objets personnalisés en C++."
+description: "System::ArraySegment::GetHashCode méthode. Analogue de la méthode C# Object.GetHashCode(). Permet le hachage d'objets personnalisés en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system/arraysegment/gethashcode/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/arraysegment/gethashcode/
 ## ArraySegment::GetHashCode method
 
 
-Analogue de la méthode C# [Object.GetHashCode()](../../object/gethashcode/) . Permet le hachage d'objets personnalisés.
+Analogue de la méthode C# [Object.GetHashCode()](../../object/gethashcode/). Permet le hachage d'objets personnalisés.
 
 ```cpp
 int32_t System::ArraySegment<T>::GetHashCode() const override

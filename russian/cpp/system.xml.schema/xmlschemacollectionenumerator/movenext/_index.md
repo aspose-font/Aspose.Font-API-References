@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaCollectionEnumerator::MoveNext метод"
 linktitle: "MoveNext"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaCollectionEnumerator::MoveNext method. Перемещает перечислитель к следующей схеме в коллекции в C++."
+description: "System::Xml::Schema::XmlSchemaCollectionEnumerator::MoveNext метод. Перемещает перечислитель к следующей схеме в коллекции в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.xml.schema/xmlschemacollectionenumerator/movenext/

@@ -4,7 +4,7 @@ linktitle: "IsMultiImage"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::Image::IsMultiImage метод. Возвращает, является ли исходный формат мультиизображением в C++."
 type: docs
-weight: 2000
+weight: 2100
 url: /ru/cpp/system.drawing/image/ismultiimage/
 ---
 ## Image::IsMultiImage method

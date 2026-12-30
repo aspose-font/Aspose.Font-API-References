@@ -2,7 +2,7 @@
 title: "System::Data::DataRow::get_Table метод"
 linktitle: "get_Table"
 second_title: "Aspose.Font для C++"
-description: "System::Data::DataRow::get_Table метод. Получает таблицу, к которой принадлежит строка в C++."
+description: "System::Data::DataRow::get_Table метод. Получает таблицу, к которой принадлежит строка, в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.data/datarow/get_table/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.data/datarow/get_table/
 ## DataRow::get_Table method
 
 
-Получает строку таблицы, к которой она принадлежит.
+Получает таблицу, к которой принадлежит строка.
 
 ```cpp
 System::SharedPtr<System::Data::DataTable> System::Data::DataRow::get_Table()
@@ -19,7 +19,7 @@ System::SharedPtr<System::Data::DataTable> System::Data::DataRow::get_Table()
 
 ### ReturnValue
 
-Объект Table.
+Объект таблицы.
 
 ## См. также
 

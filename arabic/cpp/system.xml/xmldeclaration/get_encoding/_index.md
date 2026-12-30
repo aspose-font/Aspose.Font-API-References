@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDeclaration::get_Encoding طريقة"
+title: "طريقة System::Xml::XmlDeclaration::get_Encoding"
 linktitle: "get_Encoding"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlDeclaration::get_Encoding طريقة. تُرجع مستوى الترميز لمستند XML في C++."
+description: "طريقة System::Xml::XmlDeclaration::get_Encoding. تُرجع مستوى الترميز لمستند XML في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml/xmldeclaration/get_encoding/
@@ -19,12 +19,12 @@ String System::Xml::XmlDeclaration::get_Encoding()
 
 ### ReturnValue
 
-اسم الترميز الحرفي الصالح.
+اسم ترميز الأحرف الصالح.
 ## ملاحظات
 
 
 
-أكثر أسماء ترميز الحروف المدعومة شيوعًا لـ XML هي التالية: |||
+أكثر أسماء ترميز الأحرف المدعومة شيوعًا في XML هي كما يلي: |||
 |-|-|
 | الفئة | أسماء الترميز |
 | Unicode | UTF-8, UTF-16 |
@@ -32,7 +32,7 @@ String System::Xml::XmlDeclaration::get_Encoding()
 | ISO 8859 | ISO-8859-n (حيث "n" هو رقم من 1 إلى 9) |
 | JIS X-0208-1997 | ISO-2022-JP, Shift_JIS, EUC-JP |
 
-هذه القيمة اختيارية. إذا لم يتم تعيين قيمة، تُعيد هذه الطريقة [String::Empty](../../../system/string/empty/). إذا لم يتم تضمين سمة الترميز، يُفترض ترميز UTF-8 عند كتابة المستند أو حفظه.
+هذه القيمة اختيارية. إذا لم يتم تعيين قيمة، فإن هذه الطريقة تُرجع [String::Empty](../../../system/string/empty/). إذا لم يُدرج سمة الترميز، يُفترض ترميز UTF-8 عند كتابة المستند أو حفظه.
 ## انظر أيضًا
 
 * Class [String](../../../system/string/)

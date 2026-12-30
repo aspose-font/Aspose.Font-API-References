@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReaderSettings::get_IgnoreProcessingInstructions-Methode"
+title: "System::Xml::XmlReaderSettings::get_IgnoreProcessingInstructions Methode"
 linktitle: "get_IgnoreProcessingInstructions"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlReaderSettings::get_IgnoreProcessingInstructions-Methode. Gibt einen Wert zurück, der angibt, ob Verarbeitungsanweisungen in C++ ignoriert werden sollen."
+description: "System::Xml::XmlReaderSettings::get_IgnoreProcessingInstructions Methode. Gibt einen Wert zurück, der angibt, ob Verarbeitungsanweisungen in C++ ignoriert werden sollen."
 type: docs
 weight: 900
 url: /de/cpp/system.xml/xmlreadersettings/get_ignoreprocessinginstructions/

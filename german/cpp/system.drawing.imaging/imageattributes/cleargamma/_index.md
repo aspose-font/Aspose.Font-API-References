@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ImageAttributes::ClearGamma Methode"
 linktitle: "ClearGamma"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Imaging::ImageAttributes::ClearGamma Methode. NICHT IMPLEMENTIERT in C++."
+description: "System::Drawing::Imaging::ImageAttributes::ClearGamma-Methode. NICHT IMPLEMENTIERT in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.drawing.imaging/imageattributes/cleargamma/

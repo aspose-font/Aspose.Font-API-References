@@ -1,10 +1,10 @@
 ---
-title: "فئة System::Text::EncodingEncoder"
+title: "System::Text::EncodingEncoder فئة"
 linktitle: "EncodingEncoder"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Text::EncodingEncoder. مشفر يستخدم كائن الترميز للتشفير. يجب تخصيص كائنات هذه الفئة فقط باستخدام دالة System::MakeObject() function. لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام عامل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "System::Text::EncodingEncoder class. المشفر الذي يستخدم كائن الترميز للترميز. يجب تخصيص كائنات هذه الفئة فقط باستخدام دالة System::MakeObject(). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. دائمًا قم بلف هذه الفئة في مؤشر System::SmartPtr واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
-weight: 1800
+weight: 1900
 url: /ar/cpp/system.text/encodingencoder/
 ---
 ## EncodingEncoder class

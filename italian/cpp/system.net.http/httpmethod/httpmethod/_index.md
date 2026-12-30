@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpMethod::HttpMethod costruttore"
 linktitle: "HttpMethod"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::HttpMethod::HttpMethod costruttore. Crea una nuova istanza in C++."
+description: "System::Net::Http::HttpMethod::HttpMethod costruttore. Costruisce una nuova istanza in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.net.http/httpmethod/httpmethod/

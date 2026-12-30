@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::SizeF::Equals طريقة"
+title: "طريقة System::Drawing::SizeF::Equals"
 linktitle: "يساوي"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::SizeF::Equals طريقة. يحدد ما إذا كان الكائن الحالي والكائن المحدد متساويين، أي يمثلان نفس زوج قيم العرض والارتفاع في C++."
+description: "طريقة System::Drawing::SizeF::Equals. تحدد ما إذا كان الكائن الحالي والكائن المحدد متساويين، أي يمثلان نفس زوج قيم العرض والارتفاع في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.drawing/sizef/equals/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/sizef/equals/
 ## SizeF::Equals method
 
 
-يحدد ما إذا كان الكائن الحالي والكائن المحدد متساويين، أي يمثلان نفس زوج قيم العرض والارتفاع.
+يحدد ما إذا كان الكائن الحالي والكائن المحدد متساويين، أي أنهما يمثلان نفس زوج قيم العرض والارتفاع.
 
 ```cpp
 bool System::Drawing::SizeF::Equals(const SizeF &size) const
@@ -19,7 +19,7 @@ bool System::Drawing::SizeF::Equals(const SizeF &size) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| size | const SizeF\& | الكائن الذي يُقارن به الكائن الحالي |
+| الحجم | const SizeF\& | الكائن للمقارنة مع الكائن الحالي |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ bool System::Drawing::SizeF::Equals(const SizeF &size) const
 
 ## انظر أيضًا
 
-* Class [SizeF](../)
 * Class [SizeF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -19,11 +19,11 @@ String System::Security::Cryptography::RSA::ToXmlString(bool include_private_par
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| include_private_parameters | bool | True per esportare sia i parametri privati che quelli pubblici, false per esportare solo i parametri pubblici. |
+| include_private_parameters | bool | True per esportare sia i parametri privati che pubblici, false per esportare solo i parametri pubblici. |
 
 ### ReturnValue
 
-Parametri codificati in XML.
+Parametri codificati XML.
 
 ## Vedi anche
 

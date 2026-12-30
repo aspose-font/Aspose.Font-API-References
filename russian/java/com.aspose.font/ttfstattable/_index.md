@@ -1,9 +1,9 @@
 ---
 title: "TtfStatTable"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: 
 type: docs
-weight: 109
+weight: 118
 url: /ru/java/com.aspose.font/ttfstattable/
 ---
 **Inheritance:**
@@ -25,11 +25,11 @@ public class TtfStatTable extends TtfTableBase
 | [getAxisValueTables()](#getAxisValueTables--) | Возвращает массив таблиц значений осей. |
 | [getClass()](#getClass--) |  |
 | [getDesignAxisCount()](#getDesignAxisCount--) | Возвращает количество записей осей. |
-| [getElidedFallbackName()](#getElidedFallbackName--) | Spec: Имя, используемое в качестве резервного, когда проекция имён в конкретную модель шрифта приводит к подсемейному имени, содержащему только опускаемые элементы. |
-| [getElidedFallbackNameId()](#getElidedFallbackNameId--) | Spec: Идентификатор имени, используемый в качестве резервного, когда проекция имён в конкретную модель шрифта приводит к подсемейному имени, содержащему только опускаемые элементы. |
+| [getElidedFallbackName()](#getElidedFallbackName--) | Spec: Имя, используемое как запасной вариант, когда проекция имён в конкретную модель шрифта приводит к подсемейному имени, содержащему только опускаемые элементы. |
+| [getElidedFallbackNameId()](#getElidedFallbackNameId--) | Spec: Идентификатор имени, используемый как запасной вариант, когда проекция имён в конкретную модель шрифта приводит к подсемейному имени, содержащему только опускаемые элементы. |
 | [getOffset()](#getOffset--) | Получает смещение от начала sfnt. |
 | [getTag()](#getTag--) | Получает тег таблицы. |
-| [getTtfTables()](#getTtfTables--) | Ссылка на репозиторий таблицы TTF. |
+| [getTtfTables()](#getTtfTables--) | Ссылка на репозиторий таблиц TTF. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -48,7 +48,7 @@ public void addAxisRecord(AxisRecord axisRecord)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| axisRecord | [AxisRecord](../../com.aspose.font/axisrecord) | структура AxisRecord |
+| axisRecord | [AxisRecord](../../com.aspose.font/axisrecord) | Структура AxisRecord |
 
 ### addAxisValueTable(AxisValueTableBase axisValueTable) {#addAxisValueTable-com.aspose.font.AxisValueTableBase-}
 ```
@@ -61,7 +61,7 @@ public void addAxisValueTable(AxisValueTableBase axisValueTable)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| axisValueTable | [AxisValueTableBase](../../com.aspose.font/axisvaluetablebase) | структура таблицы значений оси |
+| axisValueTable | [AxisValueTableBase](../../com.aspose.font/axisvaluetablebase) | Структура таблицы значений оси |
 
 ### clearAxisRecords() {#clearAxisRecords--}
 ```
@@ -120,10 +120,10 @@ public AxisValueTableBase[] getAxisValueTables()
 ```
 
 
-Возвращает массив таблиц значений осей. Spec: Таблицы значений осей предоставляют детали относительно конкретного значения атрибута стиля на определённой оси вариации дизайна, либо комбинации значений осей вариации дизайна, и отношения этих значений к меткам, используемым как элементы в подсемейных именах.
+Возвращает массив таблиц значений осей. Spec: Таблицы значений осей предоставляют детали относительно конкретного значения атрибута стиля на определённой оси вариаций дизайна, либо комбинации значений осей вариаций дизайна, а также связь этих значений с метками, используемыми как элементы в подсемейных именах.
 
 **Returns:**
-com.aspose.font.AxisValueTableBase[] - Массив таблиц значений осей.
+com.aspose.font.AxisValueTableBase[] — массив таблиц значений осей.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -140,27 +140,27 @@ public int getDesignAxisCount()
 ```
 
 
-Возвращает количество записей осей. Спецификация: в шрифте с таблицей 'fvar' это значение должно быть больше или равно значению axisCount в таблице 'fvar'. Во всех шрифтах должно быть больше нуля, если axisValueCount больше нуля.
+Возвращает количество записей осей. Spec: в шрифте с таблицей 'fvar' это значение должно быть больше или равно значению axisCount в таблице 'fvar'. Во всех шрифтах должно быть больше нуля, если axisValueCount больше нуля.
 
 **Returns:**
-int - Количество записей осей.
+int — количество записей осей.
 ### getElidedFallbackName() {#getElidedFallbackName--}
 ```
 public String getElidedFallbackName()
 ```
 
 
-Spec: Имя, используемое в качестве резервного, когда проекция имён в конкретную модель шрифта приводит к подсемейному имени, содержащему только опускаемые элементы.
+Spec: Имя, используемое как запасной вариант, когда проекция имён в конкретную модель шрифта приводит к подсемейному имени, содержащему только опускаемые элементы.
 
 **Returns:**
-java.lang.String - Имя, используемое как запасное, когда проекция имён в конкретную модель шрифта приводит к названию подсемейства, содержащему только опускаемые элементы.
+java.lang.String - Имя, используемое в качестве резервного, когда проекция имён в конкретную модель шрифта приводит к получению подсемейного имени, содержащего только опускаемые элементы.
 ### getElidedFallbackNameId() {#getElidedFallbackNameId--}
 ```
 public int getElidedFallbackNameId()
 ```
 
 
-Spec: Идентификатор имени, используемый в качестве резервного, когда проекция имён в конкретную модель шрифта приводит к подсемейному имени, содержащему только опускаемые элементы.
+Spec: Идентификатор имени, используемый как запасной вариант, когда проекция имён в конкретную модель шрифта приводит к подсемейному имени, содержащему только опускаемые элементы.
 
 **Returns:**
 int - Идентификатор имени.
@@ -173,7 +173,7 @@ public long getOffset()
 Получает смещение от начала sfnt.
 
 **Returns:**
-long — Смещение от начала sfnt.
+long - Смещение от начала sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
@@ -183,14 +183,14 @@ public static String getTag()
 Получает тег таблицы.
 
 **Returns:**
-java.lang.String - Тег таблицы.
+java.lang.String - тег таблицы.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
 ```
 
 
-Ссылка на репозиторий таблицы TTF.
+Ссылка на репозиторий таблиц TTF.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - Reference to TTF table repository.

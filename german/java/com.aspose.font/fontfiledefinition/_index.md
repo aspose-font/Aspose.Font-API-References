@@ -1,9 +1,9 @@
 ---
 title: "FontFileDefinition"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt die Definition einer Font-Datei dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt die Definition einer Font‑Datei dar."
 type: docs
-weight: 42
+weight: 44
 url: /de/java/com.aspose.font/fontfiledefinition/
 ---
 **Inheritance:**
@@ -12,14 +12,14 @@ java.lang.Object
 public class FontFileDefinition
 ```
 
-Stellt die Definition einer Font-Datei dar.
+Stellt die Definition einer Font‑Datei dar.
 ## Konstruktoren
 
 | Konstruktor | Beschreibung |
 | --- | --- |
-| [FontFileDefinition(StreamSource streamSource)](#FontFileDefinition-com.aspose.font.StreamSource-) | Erstellt eine Dateidefinition, die ausschließlich den Dateiinhalt verwendet. |
-| [FontFileDefinition(String fileExtension, StreamSource streamSource)](#FontFileDefinition-java.lang.String-com.aspose.font.StreamSource-) | Erstellt eine Dateidefinition, die ausschließlich den Dateiinhalt verwendet. |
-| [FontFileDefinition(String fileExtension, StreamSource streamSource, long offset)](#FontFileDefinition-java.lang.String-com.aspose.font.StreamSource-long-) | Erstellt eine Dateidefinition, die ausschließlich den Dateiinhalt verwendet. |
+| [FontFileDefinition(StreamSource streamSource)](#FontFileDefinition-com.aspose.font.StreamSource-) | Erstellt eine Dateidefinition, die nur den Dateiinhalt verwendet. |
+| [FontFileDefinition(String fileExtension, StreamSource streamSource)](#FontFileDefinition-java.lang.String-com.aspose.font.StreamSource-) | Erstellt eine Dateidefinition, die nur den Dateiinhalt verwendet. |
+| [FontFileDefinition(String fileExtension, StreamSource streamSource, long offset)](#FontFileDefinition-java.lang.String-com.aspose.font.StreamSource-long-) | Erstellt eine Dateidefinition, die nur den Dateiinhalt verwendet. |
 | [FontFileDefinition(File fontFile)](#FontFileDefinition-java.io.File-) | Erstellt eine Dateidefinition unter Verwendung der Schriftdatei (repräsentiert durch File) und des Dateiinhalts. |
 ## Methoden
 
@@ -30,7 +30,7 @@ Stellt die Definition einer Font-Datei dar.
 | [getFileExtension()](#getFileExtension--) | Liefert Dateierweiterung. |
 | [getFileName()](#getFileName--) | Liefert Dateinamen. |
 | [getOffset()](#getOffset--) | Liefert Offset innerhalb des Streams. |
-| [getStreamSource()](#getStreamSource--) | Liefert die Stream-Quelle. |
+| [getStreamSource()](#getStreamSource--) | Liefert die Streamquelle. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -44,12 +44,12 @@ public FontFileDefinition(StreamSource streamSource)
 ```
 
 
-Erstellt eine Dateidefinition, die ausschließlich den Dateiinhalt verwendet.
+Erstellt eine Dateidefinition, die nur den Dateiinhalt verwendet.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Font-Stream-Quelle. |
+| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Quelle des Schriftstroms. |
 
 ### FontFileDefinition(String fileExtension, StreamSource streamSource) {#FontFileDefinition-java.lang.String-com.aspose.font.StreamSource-}
 ```
@@ -57,13 +57,13 @@ public FontFileDefinition(String fileExtension, StreamSource streamSource)
 ```
 
 
-Erstellt eine Dateidefinition, die ausschließlich den Dateiinhalt verwendet.
+Erstellt eine Dateidefinition, die nur den Dateiinhalt verwendet.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | fileExtension | java.lang.String | Font-Dateierweiterung. |
-| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Font-Stream-Quelle. |
+| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Quelle des Schriftstroms. |
 
 ### FontFileDefinition(String fileExtension, StreamSource streamSource, long offset) {#FontFileDefinition-java.lang.String-com.aspose.font.StreamSource-long-}
 ```
@@ -71,14 +71,14 @@ public FontFileDefinition(String fileExtension, StreamSource streamSource, long 
 ```
 
 
-Erstellt eine Dateidefinition, die ausschließlich den Dateiinhalt verwendet.
+Erstellt eine Dateidefinition, die nur den Dateiinhalt verwendet.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | fileExtension | java.lang.String | Font-Dateierweiterung. |
-| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Font-Stream-Quelle. |
-| Versatz | long | Versatz zu den Schriftartdaten in der Stream-Quelle. |
+| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Quelle des Schriftstroms. |
+| offset | long | Versatz zu den Schriftartdaten in der Stream-Quelle. |
 
 ### FontFileDefinition(File fontFile) {#FontFileDefinition-java.io.File-}
 ```
@@ -147,14 +147,14 @@ public long getOffset()
 Liefert Offset innerhalb des Streams.
 
 **Returns:**
-long - Versatz innerhalb des Streams.
+long - Offset innerhalb des Streams.
 ### getStreamSource() {#getStreamSource--}
 ```
 public StreamSource getStreamSource()
 ```
 
 
-Liefert die Stream-Quelle.
+Liefert die Streamquelle.
 
 **Returns:**
 [StreamSource](../../com.aspose.font/streamsource) - The stream source.

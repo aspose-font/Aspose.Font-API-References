@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlAtomicValue::get_Value Methode"
+title: "System::Xml::Schema::XmlAtomicValue::get_Value-Methode"
 linktitle: "get_Value"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlAtomicValue::get_Value Methode. Gibt den String-Wert des validierten XML-Elements oder Attributs in C++ zurück."
+description: "System::Xml::Schema::XmlAtomicValue::get_Value-Methode. Gibt den String-Wert des validierten XML-Elements oder Attributs in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/system.xml.schema/xmlatomicvalue/get_value/

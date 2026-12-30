@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::IHasXmlNode::GetNode"
+title: "System::Xml::IHasXmlNode::GetNode metodo"
 linktitle: "GetNode"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::IHasXmlNode::GetNode. Restituisce l'XmlNode per la posizione corrente in C++."
+description: "System::Xml::IHasXmlNode::GetNode metodo. Restituisce l'XmlNode per la posizione corrente in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.xml/ihasxmlnode/getnode/

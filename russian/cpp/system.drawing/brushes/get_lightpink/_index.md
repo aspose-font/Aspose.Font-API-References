@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/brushes/get_lightpink/
 ## Brushes::get_LightPink method
 
 
-Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFFFB6C1.
+Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFFB6C1.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_LightPink()

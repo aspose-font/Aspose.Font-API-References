@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::IUnicodeList::CodesCount metodo"
+title: "Metodo Aspose::Font::IUnicodeList::CodesCount"
 linktitle: "CodesCount"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo CodesCount della classe Aspose::Font::IUnicodeList in C++."
@@ -13,7 +13,7 @@ url: /it/cpp/aspose.font/iunicodelist/codescount/
 
 
 ```cpp
-virtual int32_t Aspose::Font::IUnicodeList::CodesCount(System::String name)=0
+virtual int32_t Aspose::Font::IUnicodeList::CodesCount(const System::String &name)=0
 ```
 
 ## Vedi anche

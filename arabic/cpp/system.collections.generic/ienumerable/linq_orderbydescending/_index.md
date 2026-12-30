@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_OrderByDescending طريقة"
+title: "طريقة System::Collections::Generic::IEnumerable::LINQ_OrderByDescending"
 linktitle: "LINQ_OrderByDescending"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة LINQ_OrderByDescending لفئة System::Collections::Generic::IEnumerable في C++."
+description: "كيفية استخدام طريقة LINQ_OrderByDescending من فئة System::Collections::Generic::IEnumerable في C++."
 type: docs
-weight: 2400
+weight: 2600
 url: /ar/cpp/system.collections.generic/ienumerable/linq_orderbydescending/
 ---
 ## IEnumerable::LINQ_OrderByDescending(const Func\<Source, Key\>\&) method
@@ -27,7 +27,7 @@ template<typename Key> SharedPtr<Linq::IOrderedEnumerable<Source>> System::Colle
 ## IEnumerable::LINQ_OrderByDescending(const Func\<T, Key\>\&) method
 
 
-يرتب عناصر التسلسل بترتيب تنازلي وفقًا لقيم المفاتيح التي يختارها keySelector.
+يرتب عناصر التسلسل بترتيب تنازلي وفقًا لقيم المفاتيح التي يحددها keySelector.
 
 ```cpp
 template<typename Key> SharedPtr<Linq::IOrderedEnumerable<T>> System::Collections::Generic::IEnumerable<T>::LINQ_OrderByDescending(const Func<T, Key> &keySelector)
@@ -36,11 +36,11 @@ template<typename Key> SharedPtr<Linq::IOrderedEnumerable<T>> System::Collection
 
 | معامل | الوصف |
 | --- | --- |
-| keySelector | دالة لاستخراج المفتاح من عنصر. |
+| keySelector | دالة لاستخراج مفتاح من عنصر. |
 
 ### ReturnValue
 
-IOrderedEnumerable التي تحتوي على عناصر مرتبة بترتيب تنازلي حسب المفتاح
+IOrderedEnumerable الذي تكون عناصره مرتبة بترتيب تنازلي حسب المفتاح
 
 ## انظر أيضًا
 

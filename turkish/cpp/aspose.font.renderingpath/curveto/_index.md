@@ -1,7 +1,7 @@
 ---
 title: "Aspose::Font::RenderingPath::CurveTo sınıfı"
 linktitle: "CurveTo"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "Aspose::Font::RenderingPath::CurveTo sınıfı. C++'da CurveTo işlemini temsil eder."
 type: docs
 weight: 200
@@ -20,7 +20,7 @@ class CurveTo : public Aspose::Font::RenderingPath::IPathSegment
 
 | Yöntem | Açıklama |
 | --- | --- |
-| [Clone](./clone/)() override | Geçerli örneğin bir kopyası olan yeni bir nesne oluşturur. |
+| [Clone](./clone/)() override | Mevcut örneğin bir kopyası olan yeni bir nesne oluşturur. |
 | [CompareTo](./compareto/)(System::SharedPtr\<IPathSegment\>) override |  |
 | [Copy](./copy/)() override | Segment nesnesinin bir kopyasını oluşturur. |
 | [CurveTo](./curveto/)(double, double, double, double, double, double) | Yeni bir [CurveTo](./) nesnesi başlatır. |
@@ -31,7 +31,7 @@ class CurveTo : public Aspose::Font::RenderingPath::IPathSegment
 | [get_Y2](./get_y2/)() const | y2 koordinatını alır. |
 | [get_Y3](./get_y3/)() const | y3 koordinatını alır. |
 | [Shift](./shift/)(double, double) override | x ve y koordinatlarıyla kaydırma gerçekleştirir. |
-| [Transform](./transform/)(System::SharedPtr\<TransformationMatrix\>) override | Koordinatları dönüşüm matrisiyle dönüştürür. |
+| [Transform](./transform/)(const System::SharedPtr\<TransformationMatrix\>\&) override | Koordinatları dönüşüm matrisiyle dönüştürür. |
 ## Ayrıca Bakınız
 
 * Class [IPathSegment](../ipathsegment/)

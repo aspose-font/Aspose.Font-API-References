@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RSA::Decrypt Methode"
 linktitle: "Decrypt"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::RSA::Decrypt Methode. Entschlüsselt Eingabedaten mit dem angegebenen Padding-Modus in C++."
+description: "System::Security::Cryptography::RSA::Decrypt Methode. Entschlüsselt Eingabedaten mit dem angegebenen Auffüllmodus in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.security.cryptography/rsa/decrypt/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/rsa/decrypt/
 ## RSA::Decrypt method
 
 
-Entschlüsselt Eingabedaten mit dem angegebenen Auffüllmodus.
+Entschlüsselt Eingabedaten unter Verwendung des angegebenen Auffüllmodus.
 
 ```cpp
 virtual ByteArrayPtr System::Security::Cryptography::RSA::Decrypt(ByteArrayPtr data, SharedPtr<RSAEncryptionPadding> padding)
@@ -20,7 +20,7 @@ virtual ByteArrayPtr System::Security::Cryptography::RSA::Decrypt(ByteArrayPtr d
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | data | ByteArrayPtr | [Byte](../../../system/byte/) Array zum Entschlüsseln. |
-| Padding | SharedPtr\<RSAEncryptionPadding\> | Padding-Modus. |
+| Auffüllung | SharedPtr\<RSAEncryptionPadding\> | Padding-Modus. |
 
 ### ReturnValue
 

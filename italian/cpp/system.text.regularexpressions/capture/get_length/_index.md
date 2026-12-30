@@ -1,5 +1,5 @@
 ---
-title: "System::Text::RegularExpressions::Capture::get_Length method"
+title: "Metodo System::Text::RegularExpressions::Capture::get_Length"
 linktitle: "get_Length"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Text::RegularExpressions::Capture::get_Length. Ottiene la lunghezza della sottostringa catturata in C++."
@@ -10,7 +10,7 @@ url: /it/cpp/system.text.regularexpressions/capture/get_length/
 ## Capture::get_Length method
 
 
-Ottiene la lunghezza della sottostringa catturata.
+Restituisce la lunghezza della sottostringa catturata.
 
 ```cpp
 int System::Text::RegularExpressions::Capture::get_Length() const

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHeadTable::get_Modified طريقة"
+title: "طريقة Aspose::Font::TtfTables::TtfHeadTable::get_Modified"
 linktitle: "get_Modified"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfHeadTable::get_Modified طريقة. يحصل على تاريخ longDateTime المعدل الدولي في C++."
+description: "طريقة Aspose::Font::TtfTables::TtfHeadTable::get_Modified. يحصل على تاريخ longDateTime المعدل الدولي في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/aspose.font.ttftables/ttfheadtable/get_modified/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfheadtable/get_modified/
 ## TtfHeadTable::get_Modified method
 
 
-يحصل على longDateTime تاريخ دولي معدل.
+يحصل على longDateTime المعدل للتاريخ الدولي.
 
 ```cpp
 System::DateTime Aspose::Font::TtfTables::TtfHeadTable::get_Modified() const

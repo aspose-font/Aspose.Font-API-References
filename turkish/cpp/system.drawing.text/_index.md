@@ -1,10 +1,10 @@
 ---
-title: "System::Drawing::Text namespace"
+title: "System::Drawing::Text ad alanı"
 linktitle: "System::Drawing::Text"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::Drawing::Text ad alanını nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "C++'ta System::Drawing::Text ad alanının nasıl kullanılacağı."
 type: docs
-weight: 4100
+weight: 4500
 url: /tr/cpp/system.drawing.text/
 ---
 
@@ -14,13 +14,13 @@ url: /tr/cpp/system.drawing.text/
 
 | Sınıf | Açıklama |
 | --- | --- |
-| [FontCollection](./fontcollection/) | Yüklü ve özel yazı tipi koleksiyonları için bir temel sınıf. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tür bir örnek, yığına (stack) veya new operatörüyle oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../system/smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirin. |
-| [InstalledFontCollection](./installedfontcollection/) | Sistemde yüklü yazı tiplerinin koleksiyonunu temsil eder. IMPLEMENTED DEĞİL. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tür bir örnek, yığına veya new operatörüyle oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../system/smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirin. |
-| [PrivateFontCollection](./privatefontcollection/) | İstemci uygulaması tarafından sağlanan yazı tipi ailelerinin bir koleksiyonunu temsil eder. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tür bir örnek, yığına veya new operatörüyle oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../system/smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirin. |
+| [FontCollection](./fontcollection/) | Yüklü ve özel yazı tipi koleksiyonları için temel sınıf. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../system/makeobject/) işleviyle ayrılmalıdır. Bu türün örneğini yığına (stack) ya da new operatörüyle oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../system/smartptr/) işaretçisine sarın ve bu işaretçiyi işlevlere argüman olarak geçirin. |
+| [InstalledFontCollection](./installedfontcollection/) | Sistemde yüklü yazı tiplerinin koleksiyonunu temsil eder. NOT IMPLEMENTED. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../system/makeobject/) işleviyle ayrılmalıdır. Bu türün örneğini yığına (stack) ya da new operatörüyle oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../system/smartptr/) işaretçisine sarın ve bu işaretçiyi işlevlere argüman olarak geçirin. |
+| [PrivateFontCollection](./privatefontcollection/) | İstemci uygulaması tarafından sağlanan yazı tipi ailelerinin bir koleksiyonunu temsil eder. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../system/makeobject/) işleviyle ayrılmalıdır. Bu türün örneğini yığına (stack) ya da new operatörüyle oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../system/smartptr/) işaretçisine sarın ve bu işaretçiyi işlevlere argüman olarak geçirin. |
 ## Enums
 
 | Enum | Açıklama |
 | --- | --- |
 | [GenericFontFamilies](./genericfontfamilies/) | Genel bir yazı tipi ailesini temsil eder. |
-| [HotkeyPrefix](./hotkeyprefix/) | Metinle ilişkili kısayol ön eklerinin görüntüleme türünü belirtir. |
+| [HotkeyPrefix](./hotkeyprefix/) | Metne ilişkin hot-key ön eklerinin görüntüleme türünü belirtir. |
 | [TextRenderingHint](./textrenderinghint/) | Metin renderleme kalitesini belirtir. |

@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Imaging::ColorMatrix::get_Matrix31"
 linktitle: "get_Matrix31"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Imaging::ColorMatrix::get_Matrix31. إرجاع قيمة في الصف الثالث والعمود الأول في C++."
+description: "طريقة System::Drawing::Imaging::ColorMatrix::get_Matrix31. تُرجع قيمة في الصف الثالث والعمود الأول في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.drawing.imaging/colormatrix/get_matrix31/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/colormatrix/get_matrix31/
 ## ColorMatrix::get_Matrix31 method
 
 
-إرجاع قيمة في الصف الثالث والعمود الأول.
+يعيد قيمة في الصف 3 والعمود 1.
 
 ```cpp
 float System::Drawing::Imaging::ColorMatrix::get_Matrix31() const

@@ -1,10 +1,10 @@
 ---
-title: "System::SafeInvoke yöntemi"
+title: "System::SafeInvoke method"
 linktitle: "SafeInvoke"
-second_title: "Aspose.Font için C++"
-description: "System::SafeInvoke yöntemi. C++'da ''?.'' operatörünün çevirisinin uygulanması."
+second_title: "Aspose.Font C++ için"
+description: "System::SafeInvoke method. C++'ta ''?.'' operatörünün çevirisinin uygulanması."
 type: docs
-weight: 37000
+weight: 39000
 url: /tr/cpp/system/safeinvoke/
 ---
 ## System::SafeInvoke method
@@ -25,11 +25,11 @@ template<typename T0,typename T1> static auto System::SafeInvoke(T0 &&expr, T1 &
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | expr | T0\&& | ifade değeri. |
-| func | T1\&& | 'WhenTrue' ifadesi fonktöre bağlanmıştır. |
+| func | T1\&& | 'WhenTrue' ifadesi fonktöre bağlandı. |
 
 ### ReturnValue
 
-Eğer expr değeri null değilse, değeri ilk argüman olarak çağrılan func'ı döndürür, aksi takdirde null döndürür.
+Eğer expr değeri null değilse, değeri ilk argüman olarak alarak çağrılan func'ı döndürür, aksi takdirde null döndürür.
 
 ## Ayrıca Bakınız
 

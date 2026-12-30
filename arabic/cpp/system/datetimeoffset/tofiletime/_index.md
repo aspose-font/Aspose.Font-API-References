@@ -19,7 +19,7 @@ int64_t System::DateTimeOffset::ToFileTime() const
 
 ### ReturnValue
 
-الكائن الحالي [DateTimeOffset](../) معبر عنه كوقت ملف Windows.
+الكائن الحالي [DateTimeOffset](../) معبرًا عنه كوقت ملف Windows.
 
 ## انظر أيضًا
 

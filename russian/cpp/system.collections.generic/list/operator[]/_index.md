@@ -19,7 +19,7 @@ vector_t::reference System::Collections::Generic::List<T>::operator[](int index)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Индекс, из которого получить элемент. |
+| index | int | [Index](../../../system/index/) для получения элемента из. |
 
 ### ReturnValue
 
@@ -42,7 +42,7 @@ vector_t::const_reference System::Collections::Generic::List<T>::operator[](int 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Индекс, из которого получить элемент. |
+| index | int | [Index](../../../system/index/) для получения элемента из. |
 
 ### ReturnValue
 

@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/pathgradientbrush/set_interpolationcolors/
 ## PathGradientBrush::set_InterpolationColors method
 
 
-Устанавливает значение, определяющее многокрасный линейный градиент.
+Устанавливает значение, определяющее многокрасочный линейный градиент.
 
 ```cpp
 void System::Drawing::Drawing2D::PathGradientBrush::set_InterpolationColors(const SharedPtr<ColorBlend> &value)
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::PathGradientBrush::set_InterpolationColors(cons
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<ColorBlend\>\& | Значение для установки |
+| value | const SharedPtr\<ColorBlend\>\& | Значение для установки |
 
 ## См. также
 

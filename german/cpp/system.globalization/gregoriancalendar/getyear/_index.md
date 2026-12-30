@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/gregoriancalendar/getyear/
 ## GregorianCalendar::GetYear method
 
 
-Ermittelt das Jahr für den angegebenen Zeitpunkt.
+Liefert das Jahr für den angegebenen Zeitpunkt.
 
 ```cpp
 int System::Globalization::GregorianCalendar::GetYear(DateTime time) const override

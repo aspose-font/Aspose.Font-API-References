@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/adjustablearrowcap/get_middleinset/
 ## AdjustableArrowCap::get_MiddleInset method
 
 
-Устанавливает расстояние между линией и концом, представляемым текущим объектом.
+Устанавливает расстояние между линией и головкой, представляемой текущим объектом.
 
 ```cpp
 float System::Drawing::Drawing2D::AdjustableArrowCap::get_MiddleInset() const

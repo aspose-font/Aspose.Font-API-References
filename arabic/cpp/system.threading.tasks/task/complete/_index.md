@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::Task::Complete method"
+title: "طريقة System::Threading::Tasks::Task::Complete"
 linktitle: "Complete"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Tasks::Task::Complete method. يعلِّم المهمة كمكتملة وينهي المهمة في C++."
+description: "طريقة System::Threading::Tasks::Task::Complete. تُعلِّم المهمة بأنها مكتملة وتُنهي المهمة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.threading.tasks/task/complete/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading.tasks/task/complete/
 ## Task::Complete method
 
 
-يُعلِّم المهمة بأنها مكتملة وينهي المهمة.
+يُعلِّم المهمة كمنجزة وينهي المهمة.
 
 ```cpp
 void System::Threading::Tasks::Task::Complete()

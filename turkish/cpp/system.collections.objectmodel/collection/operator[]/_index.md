@@ -1,7 +1,7 @@
 ---
 title: "System::Collections::ObjectModel::Collection::operator[] yöntemi"
 linktitle: "operator[]"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Collections::ObjectModel::Collection::operator[] yöntemi. Belirtilen indeksteki değeri C++'ta alır."
 type: docs
 weight: 1500
@@ -19,7 +19,7 @@ T & System::Collections::ObjectModel::Collection<T>::operator[](int index)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Değerin alınacağı indeks. |
+| index | int | [Index](../../../system/index/) değeri almak için. |
 
 ### ReturnValue
 
@@ -42,11 +42,11 @@ const T & System::Collections::ObjectModel::Collection<T>::operator[](int index)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Değerin alınacağı indeks. |
+| index | int | [Index](../../../system/index/) değeri almak için. |
 
 ### ReturnValue
 
-Belirtilen indeksteki mevcut değere const referans.
+Belirtilen indeksteki mevcut değere sabit referans.
 
 ## Ayrıca Bakınız
 

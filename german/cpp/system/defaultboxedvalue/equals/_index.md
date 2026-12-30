@@ -1,8 +1,8 @@
 ---
 title: "System::DefaultBoxedValue::Equals Methode"
-linktitle: "Gleich"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
-description: "System::DefaultBoxedValue::Equals Methode. Bestimmt die Gleichheit der verpackten Werte, die vom aktuellen und angegebenen Objekt in C++ repräsentiert werden."
+description: "System::DefaultBoxedValue::Equals Methode. Bestimmt die Gleichheit der verpackten Werte, die vom aktuellen und dem angegebenen Objekt in C++ dargestellt werden."
 type: docs
 weight: 200
 url: /de/cpp/system/defaultboxedvalue/equals/
@@ -19,11 +19,11 @@ bool System::DefaultBoxedValue<T>::Equals(ptr obj) override
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| obj | ptr | Das Objekt, das den verpackten Wert darstellt, der mit dem vom aktuellen Objekt repräsentierten verpackten Wert verglichen werden soll. |
+| obj | ptr | Das Objekt, das den zu vergleichenden verpackten Wert darstellt, der mit dem vom aktuellen Objekt dargestellten verpackten Wert verglichen wird. |
 
 ### ReturnValue
 
-Wahr, wenn der vom aktuellen Objekt repräsentierte verpackte Wert und **obj** gleich sind, andernfalls - falsch
+Wahr, wenn der vom aktuellen Objekt dargestellte verpackte Wert und **obj** gleich sind, andernfalls - falsch
 
 ## Siehe auch
 

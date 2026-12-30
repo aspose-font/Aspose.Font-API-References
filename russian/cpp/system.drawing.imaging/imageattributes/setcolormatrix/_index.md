@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.imaging/imageattributes/setcolormatrix/
 ## ImageAttributes::SetColorMatrix method
 
 
-Устанавливает матрицу коррекции цвета.
+Устанавливает матрицу коррекции цветов.
 
 ```cpp
 void System::Drawing::Imaging::ImageAttributes::SetColorMatrix(const SharedPtr<ColorMatrix> &newColorMatrix, ColorMatrixFlag mode=ColorMatrixFlag::Default, ColorAdjustType type=ColorAdjustType::Default)
@@ -21,7 +21,7 @@ void System::Drawing::Imaging::ImageAttributes::SetColorMatrix(const SharedPtr<C
 | --- | --- | --- |
 | newColorMatrix | const SharedPtr\<ColorMatrix\>\& | Матрица коррекции цвета для установки |
 | режим | ColorMatrixFlag | Указывает тип изображения и цвета, которые будут затронуты матрицей коррекции цвета |
-| тип | ColorAdjustType | Указывает тип объектов, для которых задается матрица коррекции цвета |
+| тип | ColorAdjustType | Указывает тип объектов, для которых задаётся матрица коррекции цвета |
 
 ## См. также
 

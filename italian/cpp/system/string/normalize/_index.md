@@ -2,12 +2,31 @@
 title: "System::String::Normalize metodo"
 linktitle: "Normalize"
 second_title: "Aspose.Font per C++"
-description: "System::String::Normalize metodo. Normalizza la stringa Unicode usando la forma di normalizzazione specificata in C++."
+description: "System::String::Normalize metodo. Normalizza la stringa Unicode usando la forma di normalizzazione Unicode C in C++."
 type: docs
 weight: 2600
 url: /it/cpp/system/string/normalize/
 ---
-## String::Normalize method
+## String::Normalize() const method
+
+
+Normalizza la stringa Unicode usando la forma di normalizzazione Unicode C.
+
+```cpp
+String System::String::Normalize() const
+```
+
+
+### ReturnValue
+
+Stringa normalizzata.
+
+## Vedi anche
+
+* Class [String](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## String::Normalize(System::Text::NormalizationForm) const method
 
 
 Normalizza la stringa Unicode usando la forma di normalizzazione specificata.
@@ -27,7 +46,6 @@ Stringa normalizzata.
 
 ## Vedi anche
 
-* Class [String](../)
 * Enum [NormalizationForm](../../../system.text/normalizationform/)
 * Class [String](../)
 * Namespace [System](../../)

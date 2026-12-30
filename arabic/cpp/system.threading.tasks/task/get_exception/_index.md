@@ -1,10 +1,10 @@
 ---
-title: "طريقة System::Threading::Tasks::Task::get_Exception"
+title: "System::Threading::Tasks::Task::get_Exception طريقة"
 linktitle: "get_Exception"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Tasks::Task::get_Exception. يحصل على المعرف للمهمة في C++."
+description: "System::Threading::Tasks::Task::get_Exception طريقة. يحصل على المعرف للمهمة في C++."
 type: docs
-weight: 1200
+weight: 1300
 url: /ar/cpp/system.threading.tasks/task/get_exception/
 ---
 ## Task::get_Exception method

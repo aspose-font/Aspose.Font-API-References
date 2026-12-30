@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlWriter::Dispose"
+title: "System::Xml::XmlWriter::Dispose метод"
 linktitle: "Dispose"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlWriter::Dispose. Освобождает все ресурсы, используемые текущим экземпляром класса XmlWriter в C++."
+description: "System::Xml::XmlWriter::Dispose метод. Освобождает все ресурсы, используемые текущим экземпляром класса XmlWriter в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml/xmlwriter/dispose/

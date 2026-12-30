@@ -2,7 +2,7 @@
 title: "Metodo System::SmartPtr::GetObjectOrNull"
 linktitle: "GetObjectOrNull"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::SmartPtr::GetObjectOrNull. Ottiene l'oggetto puntato (se presente) o nullptr. Stesso di get() in C++."
+description: "Metodo System::SmartPtr::GetObjectOrNull. Ottiene l'oggetto puntato (se presente) o nullptr. Identico a get() in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system/smartptr/getobjectornull/
@@ -10,7 +10,7 @@ url: /it/cpp/system/smartptr/getobjectornull/
 ## SmartPtr::GetObjectOrNull method
 
 
-Ottiene l'oggetto puntato (se presente) o nullptr. Stesso di [get()](../get/).
+Ottiene l'oggetto puntato (se presente) o nullptr. Uguale a [get()](../get/).
 
 ```cpp
 Object * System::SmartPtr<T>::GetObjectOrNull() const

@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::TtfCommon::Version16Dot16::Clone method"
-linktitle: "Клонировать"
+linktitle: "Clone"
 second_title: "Aspose.Font для C++"
 description: "Aspose::Font::TtfCommon::Version16Dot16::Clone method. Создаёт копию объекта Version16Dot16 в C++."
 type: docs

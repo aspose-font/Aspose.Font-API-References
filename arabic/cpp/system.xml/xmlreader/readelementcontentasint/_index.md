@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlReader::ReadElementContentAsInt"
+title: "System::Xml::XmlReader::ReadElementContentAsInt طريقة"
 linktitle: "ReadElementContentAsInt"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReader::ReadElementContentAsInt. تقرأ العنصر الحالي وتعيد المحتويات كعدد صحيح موقع 32‑بت في C++."
+description: "System::Xml::XmlReader::ReadElementContentAsInt طريقة. يقرأ العنصر الحالي ويعيد المحتويات كعدد صحيح موقع 32‑بت في C++."
 type: docs
 weight: 6000
 url: /ar/cpp/system.xml/xmlreader/readelementcontentasint/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/readelementcontentasint/
 ## XmlReader::ReadElementContentAsInt() method
 
 
-يقرأ العنصر الحالي ويعيد المحتويات كعدد صحيح موقّع 32-بت.
+يقرأ العنصر الحالي ويعيد المحتويات كعدد صحيح موقع 32 بت.
 
 ```cpp
 virtual int32_t System::Xml::XmlReader::ReadElementContentAsInt()
@@ -29,7 +29,7 @@ virtual int32_t System::Xml::XmlReader::ReadElementContentAsInt()
 ## XmlReader::ReadElementContentAsInt(String, String) method
 
 
-يتحقق من أن الاسم المحلي المحدد ومسار URI للمساحة الاسمية يطابقان العنصر الحالي، ثم يقرأ العنصر الحالي ويعيد المحتويات كعدد صحيح موقّع 32-بت.
+يتحقق من أن الاسم المحلي المحدد ومسار URI للمساحة الاسمية يطابقان ما للعنصر الحالي، ثم يقرأ العنصر الحالي ويعيد المحتويات كعدد صحيح موقع 32 بت.
 
 ```cpp
 virtual int32_t System::Xml::XmlReader::ReadElementContentAsInt(String localName, String namespaceURI)
@@ -38,8 +38,8 @@ virtual int32_t System::Xml::XmlReader::ReadElementContentAsInt(String localName
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| localName | String | الاسم المحلي للعنصر. |
-| namespaceURI | String | معرف مساحة الاسم (URI) للعنصر. |
+| localName | سلسلة | الاسم المحلي للعنصر. |
+| namespaceURI | سلسلة | معرف URI للمساحة الاسمية للعنصر. |
 
 ### ReturnValue
 

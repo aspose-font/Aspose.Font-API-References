@@ -2,7 +2,7 @@
 title: "System::Uri::get_LocalPath Methode"
 linktitle: "get_LocalPath"
 second_title: "Aspose.Font für C++"
-description: "System::Uri::get_LocalPath Methode. Gibt die vom Betriebssystem verwendete Darstellung des Dateinamens zurück, auf den der vom aktuellen Objekt repräsentierte URI verweist, in C++."
+description: "System::Uri::get_LocalPath Methode. Gibt die Betriebssystemdarstellung des Dateinamens zurück, auf den die durch das aktuelle Objekt dargestellte URI verweist, in C++."
 type: docs
 weight: 1600
 url: /de/cpp/system/uri/get_localpath/
@@ -10,7 +10,7 @@ url: /de/cpp/system/uri/get_localpath/
 ## Uri::get_LocalPath method
 
 
-Gibt die vom Betriebssystem bereitgestellte Darstellung des Dateinamens zurück, auf den die vom aktuellen Objekt dargestellte URI verweist.
+Gibt die Betriebssystemdarstellung des Dateinamens zurück, auf den die von dem aktuellen Objekt dargestellte URI verweist.
 
 ```cpp
 String System::Uri::get_LocalPath() const

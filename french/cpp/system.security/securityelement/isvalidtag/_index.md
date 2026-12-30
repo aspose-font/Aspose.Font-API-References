@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecurityElement::IsValidTag méthode"
+title: "Méthode System::Security::SecurityElement::IsValidTag"
 linktitle: "IsValidTag"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::SecurityElement::IsValidTag méthode. Vérifie si la balise est valide en C++."
+description: "Méthode System::Security::SecurityElement::IsValidTag. Vérifie si la balise est valide en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.security/securityelement/isvalidtag/
@@ -19,7 +19,7 @@ static bool System::Security::SecurityElement::IsValidTag(const String &tag)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| étiquette | const String\& | Balise à tester. |
+| balise | const String\& | Balise à tester. |
 
 ### ReturnValue
 

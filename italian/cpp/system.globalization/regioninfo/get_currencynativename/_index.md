@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::RegionInfo::get_CurrencyNativeName"
+title: "System::Globalization::RegionInfo::get_CurrencyNativeName metodo"
 linktitle: "get_CurrencyNativeName"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::RegionInfo::get_CurrencyNativeName. Ottiene il nome nativo della valuta in C++."
+description: "System::Globalization::RegionInfo::get_CurrencyNativeName metodo. Ottiene il nome nativo della valuta in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.globalization/regioninfo/get_currencynativename/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/regioninfo/get_currencynativename/
 ## RegionInfo::get_CurrencyNativeName method
 
 
-Restituisce il nome nativo della valuta.
+Ottiene il nome nativo della valuta.
 
 ```cpp
 virtual String System::Globalization::RegionInfo::get_CurrencyNativeName() const

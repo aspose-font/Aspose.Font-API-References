@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlConvert::EncodeName-Methode"
+title: "System::Xml::XmlConvert::EncodeName Methode"
 linktitle: "EncodeName"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlConvert::EncodeName-Methode. Konvertiert den Namen in einen gültigen XML-Namen in C++."
+description: "System::Xml::XmlConvert::EncodeName Methode. Konvertiert den Namen in einen gültigen XML-Namen in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.xml/xmlconvert/encodename/
@@ -19,7 +19,7 @@ static String System::Xml::XmlConvert::EncodeName(const String &name)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Name | const String\& | Ein Name, der übersetzt werden soll. |
+| Name | const String\& | Ein zu übersetzender Name. |
 
 ### ReturnValue
 

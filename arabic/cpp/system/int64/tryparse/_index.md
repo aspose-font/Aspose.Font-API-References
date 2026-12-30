@@ -2,7 +2,7 @@
 title: "System::Int64::TryParse طريقة"
 linktitle: "TryParse"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة TryParse لفئة System::Int64 في C++."
+description: "كيفية استخدام طريقة TryParse من فئة System::Int64 في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system/int64/tryparse/
@@ -46,7 +46,7 @@ static bool System::Int64::TryParse(const String &value, Globalization::NumberSt
 ## Int64::TryParse(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&, int64_t\&) method
 
 
-يقوم بتحويل السلسلة المحددة التي تحتوي على تمثيل نصي لعدد إلى عدد صحيح موقع 64‑بت مكافئ باستخدام معلومات التنسيق المقدمة ونمط الرقم.
+يحوّل السلسلة المحددة التي تحتوي على تمثيل نصي لعدد إلى عدد صحيح موقع 64-بت مكافئ باستخدام معلومات التنسيق المقدمة ونمط الرقم.
 
 ```cpp
 static bool System::Int64::TryParse(const String &value, Globalization::NumberStyles styles, const SharedPtr<IFormatProvider> &provider, int64_t &result)
@@ -55,8 +55,8 @@ static bool System::Int64::TryParse(const String &value, Globalization::NumberSt
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | السلسلة للتحويل. |
-| الأنماط | Globalization::NumberStyles | تركيبة بتية من قيم تعداد NumberStyles تحدد النمط المسموح به لتمثيل السلسلة للعدد. |
+| القيمة | const String\& | السلسلة للتحويل. |
+| styles | Globalization::NumberStyles | تركيبة بتية من قيم تعداد NumberStyles التي تحدد النمط المسموح به لتمثيل العدد على شكل نص. |
 | المزود | const SharedPtr\<IFormatProvider\>\& | مؤشر إلى كائن يحتوي على معلومات تنسيق السلسلة. |
 | result | int64_t\& | المرجع إلى متغير عدد صحيح موقع 64-بت حيث يتم وضع نتيجة التحويل. |
 
@@ -92,7 +92,7 @@ static bool System::Int64::TryParse(const String &value, Globalization::NumberSt
 ## Int64::TryParse(const String\&, int64_t\&) method
 
 
-يقوم بتحويل السلسلة المحددة التي تحتوي على تمثيل نصي لعدد إلى عدد صحيح موقع 64‑بت مكافئ.
+يحوّل السلسلة المحددة التي تحتوي على تمثيل نصي لعدد إلى عدد صحيح موقع 64-بت مكافئ.
 
 ```cpp
 static bool System::Int64::TryParse(const String &value, int64_t &result)
@@ -101,7 +101,7 @@ static bool System::Int64::TryParse(const String &value, int64_t &result)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | السلسلة للتحويل. |
+| القيمة | const String\& | السلسلة للتحويل. |
 | result | int64_t\& | المرجع إلى متغير عدد صحيح موقع 64-بت حيث يتم وضع نتيجة التحويل. |
 
 ### ReturnValue

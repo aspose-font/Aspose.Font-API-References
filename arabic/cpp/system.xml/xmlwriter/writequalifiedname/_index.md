@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlwriter/writequalifiedname/
 ## XmlWriter::WriteQualifiedName method
 
 
-عند تجاوزها في فئة مشتقة، تكتب الاسم المؤهل بالمساحة الاسمية. تبحث هذه الطريقة عن البادئة المتاحة للمساحة الاسمية المعطاة.
+عند تجاوزها في فئة مشتقة، تكتب الاسم المؤهل بالمساحة الاسمية. تبحث هذه الطريقة عن البادئة الموجودة في النطاق للمساحة الاسمية المعطاة.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteQualifiedName(const String &localName, const String &ns)
@@ -19,7 +19,7 @@ virtual void System::Xml::XmlWriter::WriteQualifiedName(const String &localName,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| localName | const String\& | الاسم المحلي المراد كتابته. |
+| localName | const String\& | الاسم المحلي للكتابة. |
 | ns | const String\& | معرف URI للمساحة الاسمية للاسم. |
 
 ## انظر أيضًا

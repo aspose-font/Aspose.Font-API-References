@@ -3,7 +3,7 @@ title: FontBBox
 second_title: Aspose.Font for Java API Reference
 description: represents font bounding box.
 type: docs
-weight: 34
+weight: 35
 url: /java/com.aspose.font/fontbbox/
 ---
 **Inheritance:**

@@ -4,13 +4,13 @@ linktitle: "NormalizationForm"
 second_title: "Aspose.Font لـ C++"
 description: "System::Text::NormalizationForm تعداد. يحدد كيفية تطبيع سلسلة Unicode في C++."
 type: docs
-weight: 2900
+weight: 3200
 url: /ar/cpp/system.text/normalizationform/
 ---
 ## NormalizationForm enum
 
 
-يحدد كيفية تطبيع سلسلة Unicode.
+يحدد كيفية تطبيع سلسلة [Unicode](../../system.text.unicode/).
 
 ```cpp
 enum class NormalizationForm
@@ -20,10 +20,10 @@ enum class NormalizationForm
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| FormC | 1 | استخدم التحليل القنوني الكامل، ثم استبدل السلاسل المتتابعة بالمركبات الأساسية لها. |
+| FormC | 1 | استخدم التحليل القنوني الكامل، ثم استبدل السلاسل بالمركبات الأساسية الخاصة بها. |
 | FormD | 2 | استخدم التحليل القنوني الكامل. |
-| FormKC | 5 | استخدم التحليل التوافق الكامل، ثم استبدل السلاسل المتتابعة بالمركبات الأساسية لها. |
-| FormKD | 6 | استخدم التحليل التوافق الكامل. |
+| FormKC | 5 | استخدم التحليل التوافقي الكامل، ثم استبدل السلاسل بالمركبات الأساسية الخاصة بها. |
+| FormKD | 6 | استخدم تفكيك التوافق الكامل. |
 
 ## انظر أيضًا
 

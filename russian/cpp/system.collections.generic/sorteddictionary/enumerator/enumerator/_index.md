@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedDictionary::Enumerator::Enumerator конструктор"
-linktitle: "Перечислитель"
+title: "Конструктор System::Collections::Generic::SortedDictionary::Enumerator::Enumerator"
+linktitle: "Enumerator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::SortedDictionary::Enumerator::Enumerator конструктор. Создает перечислитель для конкретного словаря в C++."
+description: "Конструктор System::Collections::Generic::SortedDictionary::Enumerator::Enumerator. Создаёт перечислитель над конкретным словарём в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.generic/sorteddictionary/enumerator/enumerator/

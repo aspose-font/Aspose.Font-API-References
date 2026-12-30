@@ -2,7 +2,7 @@
 title: "Metodo System::Xml::XPath::XPathNavigator::Select"
 linktitle: "Seleziona"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XPath::XPathNavigator::Select. Seleziona un insieme di nodi usando la XPathExpression specificata in C++."
+description: "Metodo System::Xml::XPath::XPathNavigator::Select. Seleziona un insieme di nodi utilizzando l'XPathExpression specificato in C++."
 type: docs
 weight: 7100
 url: /it/cpp/system.xml.xpath/xpathnavigator/select/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.xpath/xpathnavigator/select/
 ## XPathNavigator::Select(SharedPtr\<XPathExpression\>) method
 
 
-Seleziona un insieme di nodi usando la [XPathExpression](../../xpathexpression/) specificata.
+Seleziona un insieme di nodi utilizzando l'[XPathExpression](../../xpathexpression/) specificato.
 
 ```cpp
 virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::Select(SharedPtr<XPathExpression> expr)
@@ -36,7 +36,7 @@ Un [XPathNodeIterator](../../xpathnodeiterator/) che punta all'insieme di nodi s
 ## XPathNavigator::Select(String) method
 
 
-Seleziona un insieme di nodi, usando l'espressione [XPath](../../) specificata.
+Seleziona un insieme di nodi, utilizzando l'espressione [XPath](../../) specificata.
 
 ```cpp
 virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::Select(String xpath)
@@ -62,7 +62,7 @@ Un [XPathNodeIterator](../../xpathnodeiterator/) che punta all'insieme di nodi s
 ## XPathNavigator::Select(String, SharedPtr\<IXmlNamespaceResolver\>) method
 
 
-Seleziona un insieme di nodi usando l'espressione [XPath](../../) specificata con l'oggetto [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) indicato per risolvere i prefissi degli spazi dei nomi.
+Seleziona un insieme di nodi utilizzando l'espressione [XPath](../../) specificata con l'oggetto [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) specificato per risolvere i prefissi di spazio dei nomi.
 
 ```cpp
 virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::Select(String xpath, SharedPtr<IXmlNamespaceResolver> resolver)
@@ -72,7 +72,7 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::Select(
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | xpath | String | Una [String](../../../system/string/) che rappresenta un'espressione [XPath](../../). |
-| resolver | SharedPtr\<IXmlNamespaceResolver\> | L'oggetto [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) utilizzato per risolvere i prefissi di namespace. |
+| resolver | SharedPtr\<IXmlNamespaceResolver\> | L'oggetto [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) usato per risolvere i prefissi di namespace. |
 
 ### ReturnValue
 

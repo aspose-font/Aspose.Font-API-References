@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Thread::get_Name method"
+title: "Метод System::Threading::Thread::get_Name"
 linktitle: "get_Name"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Thread::get_Name method. Получает имя потока в C++."
+description: "Метод System::Threading::Thread::get_Name. Получает имя потока в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.threading/thread/get_name/

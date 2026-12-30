@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::MeasureString طريقة"
 linktitle: "MeasureString"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Graphics::MeasureString طريقة. تُرجِع حجم السلسلة المحددة عند رسمها بالخط المحدد وبالصيغة المحددة في C++."
+description: "System::Drawing::Graphics::MeasureString طريقة. تُرجع حجم السلسلة المحددة عند رسمها بالخط المحدد وبالتنسيق المحدد في C++."
 type: docs
 weight: 6500
 url: /ar/cpp/system.drawing/graphics/measurestring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/graphics/measurestring/
 ## Graphics::MeasureString(String const\&, System::SharedPtr\<Font\> const\&, int, System::SharedPtr\<StringFormat\> const\&) const method
 
 
-إرجاع حجم السلسلة المحددة عند رسمها بالخط المحدد وبالصيغة المحددة.
+يعيد حجم السلسلة المحددة عند رسمها بالخط المحدد وبالتنسيق المحدد.
 
 ```cpp
 SizeF System::Drawing::Graphics::MeasureString(String const &str, System::SharedPtr<Font> const &font, int width, System::SharedPtr<StringFormat> const &stringFormat=nullptr) const
@@ -20,7 +20,7 @@ SizeF System::Drawing::Graphics::MeasureString(String const &str, System::Shared
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | str | String const\& | السلسلة التي يُراد حساب حجمها |
-| font | System::SharedPtr\<Font\> const\& | الخط المستخدم لرسم السلسلة |
+| خط | System::SharedPtr\<Font\> const\& | الخط المستخدم لرسم السلسلة |
 | العرض | int | العرض الأقصى للسلسلة |
 | stringFormat | System::SharedPtr\<StringFormat\> const\& | يحدد تنسيق السلسلة |
 
@@ -33,7 +33,6 @@ SizeF System::Drawing::Graphics::MeasureString(String const &str, System::Shared
 * Class [SizeF](../../sizef/)
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../font/)
 * Class [StringFormat](../../stringformat/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
@@ -41,7 +40,7 @@ SizeF System::Drawing::Graphics::MeasureString(String const &str, System::Shared
 ## Graphics::MeasureString(String const\&, System::SharedPtr\<Font\> const\&, PointF const\&, System::SharedPtr\<StringFormat\> const\&) const method
 
 
-إرجاع حجم السلسلة المحددة عند رسمها بالخط المحدد وبالصيغة المحددة.
+يعيد حجم السلسلة المحددة عند رسمها بالخط المحدد وبالتنسيق المحدد.
 
 ```cpp
 SizeF System::Drawing::Graphics::MeasureString(String const &str, System::SharedPtr<Font> const &font, PointF const &origin=PointF(0, 0), System::SharedPtr<StringFormat> const &stringFormat=nullptr) const
@@ -51,7 +50,7 @@ SizeF System::Drawing::Graphics::MeasureString(String const &str, System::Shared
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | str | String const\& | السلسلة التي يُراد حساب حجمها |
-| font | System::SharedPtr\<Font\> const\& | الخط المستخدم لرسم السلسلة |
+| خط | System::SharedPtr\<Font\> const\& | الخط المستخدم لرسم السلسلة |
 | origin | PointF const\& | يحدد موقع الزاوية العلوية اليسرى للسلسلة |
 | stringFormat | System::SharedPtr\<StringFormat\> const\& | يحدد تنسيق السلسلة |
 
@@ -64,7 +63,6 @@ SizeF System::Drawing::Graphics::MeasureString(String const &str, System::Shared
 * Class [SizeF](../../sizef/)
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../font/)
 * Class [PointF](../../pointf/)
 * Class [StringFormat](../../stringformat/)
 * Class [Graphics](../)
@@ -85,7 +83,6 @@ SizeF System::Drawing::Graphics::MeasureString(String const &str, System::Shared
 * Class [SizeF](../../sizef/)
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../font/)
 * Class [StringFormat](../../stringformat/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
@@ -93,7 +90,7 @@ SizeF System::Drawing::Graphics::MeasureString(String const &str, System::Shared
 ## Graphics::MeasureString(String const\&, System::SharedPtr\<Font\> const\&, SizeF const\&, System::SharedPtr\<StringFormat\> const\&) const method
 
 
-إرجاع حجم السلسلة المحددة عند رسمها بالخط المحدد وبالصيغة المحددة.
+يعيد حجم السلسلة المحددة عند رسمها بالخط المحدد وبالتنسيق المحدد.
 
 ```cpp
 SizeF System::Drawing::Graphics::MeasureString(String const &str, System::SharedPtr<Font> const &font, SizeF const &layoutArea, System::SharedPtr<StringFormat> const &stringFormat=nullptr) const
@@ -103,8 +100,8 @@ SizeF System::Drawing::Graphics::MeasureString(String const &str, System::Shared
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | str | String const\& | السلسلة التي يُراد حساب حجمها |
-| font | System::SharedPtr\<Font\> const\& | الخط المستخدم لرسم السلسلة |
-| layoutArea | SizeF const\& | الحد الأقصى لمنطقة التخطيط للسلسلة |
+| خط | System::SharedPtr\<Font\> const\& | الخط المستخدم لرسم السلسلة |
+| layoutArea | SizeF const\& | أقصى مساحة تخطيط للسلسلة |
 | stringFormat | System::SharedPtr\<StringFormat\> const\& | يحدد تنسيق السلسلة |
 
 ### ReturnValue
@@ -116,7 +113,6 @@ SizeF System::Drawing::Graphics::MeasureString(String const &str, System::Shared
 * Class [SizeF](../../sizef/)
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../font/)
 * Class [StringFormat](../../stringformat/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)

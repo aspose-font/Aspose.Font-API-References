@@ -1,10 +1,10 @@
 ---
-title: "فئة System::Text::DecoderReplacementFallbackBuffer"
+title: "System::Text::DecoderReplacementFallbackBuffer فئة"
 linktitle: "DecoderReplacementFallbackBuffer"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Text::DecoderReplacementFallbackBuffer. مخزن لاستبدال استراتيجية التراجع عن فك الترميز في C++."
+description: "System::Text::DecoderReplacementFallbackBuffer فئة. مخزن لاستبدال استراتيجية الاحتياطي في فك الترميز في C++."
 type: docs
-weight: 800
+weight: 900
 url: /ar/cpp/system.text/decoderreplacementfallbackbuffer/
 ---
 ## DecoderReplacementFallbackBuffer class
@@ -20,12 +20,12 @@ class DecoderReplacementFallbackBuffer : public System::Text::DecoderFallbackBuf
 
 | طريقة | الوصف |
 | --- | --- |
-| [DecoderReplacementFallbackBuffer](./decoderreplacementfallbackbuffer/)(const DecoderReplacementFallbackPtr\&) | المُنشئ. |
+| [DecoderReplacementFallbackBuffer](./decoderreplacementfallbackbuffer/)(const DecoderReplacementFallbackPtr\&) | منشئ. |
 | [Fallback](./fallback/)(ArrayPtr\<uint8_t\>, int) override | يتعامل مع فشل فك الترميز. |
 | [get_Remaining](./get_remaining/)() const override | يحصل على عدد الأحرف المتبقية في المخزن. |
 | [GetNextChar](./getnextchar/)() override | يحصل على الحرف التالي المتاح. |
 | [MovePrevious](./moveprevious/)() override | ينتقل إلى الحرف السابق. |
-| [Reset](./reset/)() override | يعيد تعيين المخزن إلى الحالة الأولية (قبل استدعاء [Fallback()](./fallback/)). |
+| [Reset](./reset/)() override | يعيد ضبط المخزن إلى الحالة الأولية (قبل استدعاء [Fallback()](./fallback/)). |
 ## انظر أيضًا
 
 * Class [DecoderFallbackBuffer](../decoderfallbackbuffer/)

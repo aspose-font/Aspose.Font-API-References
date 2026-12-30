@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebHeaderCollection::GetValues-Methode"
+title: "System::Net::WebHeaderCollection::GetValues Methode"
 linktitle: "GetValues"
 second_title: "Aspose.Font für C++"
-description: "System::Net::WebHeaderCollection::GetValues-Methode. Gibt die Sammlung der Headerwerte in C++ zurück."
+description: "System::Net::WebHeaderCollection::GetValues Methode. Gibt die Sammlung der Headerwerte in C++ zurück."
 type: docs
 weight: 700
 url: /de/cpp/system.net/webheadercollection/getvalues/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/webheadercollection/getvalues/
 ## WebHeaderCollection::GetValues method
 
 
-Gibt die Sammlung der Header‑Werte zurück.
+Gibt die Sammlung der Headerwerte zurück.
 
 ```cpp
 System::ArrayPtr<System::String> System::Net::WebHeaderCollection::GetValues(String header)

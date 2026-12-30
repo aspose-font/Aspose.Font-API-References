@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IListImplRefType::get_Count طريقة"
+title: "طريقة System::Collections::IListImplRefType::get_Count"
 linktitle: "get_Count"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::IListImplRefType::get_Count طريقة. تنفيذ طرق ICollection.get_Count() يحصل على عدد العناصر في المجموعة في C++."
+description: "طريقة System::Collections::IListImplRefType::get_Count. تنفيذ طرق ICollection.get_Count() يحصل على عدد العناصر في المجموعة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.collections/ilistimplreftype/get_count/

@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetKeyAlgorithm méthode"
 linktitle: "GetKeyAlgorithm"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetKeyAlgorithm method. Obtient les informations de clé du certificat actuel sous forme de chaîne en C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetKeyAlgorithm méthode. Obtient les informations de clé du certificat actuel sous forme de chaîne en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.security.cryptography.x509certificates/x509certificate/getkeyalgorithm/

@@ -23,7 +23,7 @@ static bool System::Char::IsUpper(char_t c)
 
 ### ReturnValue
 
-Vrai si le caractère spécifié est une lettre majuscule, sinon - false
+Vrai si le caractère spécifié est une lettre majuscule, sinon - faux
 
 ## Voir aussi
 
@@ -47,7 +47,7 @@ static bool System::Char::IsUpper(const char_t *str, int idx)
 
 ### ReturnValue
 
-Vrai si le caractère à l'index spécifié est une lettre majuscule, sinon - false
+Vrai si le caractère à l'indice spécifié est une lettre majuscule, sinon - faux
 
 ## Voir aussi
 
@@ -67,11 +67,11 @@ static bool System::Char::IsUpper(const String &str, int idx)
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | str | const String\& | La chaîne contenant un caractère. |
-| idx | int | Un index basé sur zéro dans la chaîne spécifiée à tester |
+| idx | int | Un indice basé sur zéro dans la chaîne spécifiée à tester |
 
 ### ReturnValue
 
-Vrai si le caractère à l'index spécifié est une lettre majuscule, sinon - false
+Vrai si le caractère à l'indice spécifié est une lettre majuscule, sinon - faux
 
 ## Voir aussi
 

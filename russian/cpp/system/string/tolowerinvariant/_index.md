@@ -1,10 +1,10 @@
 ---
-title: "System::String::ToLowerInvariant метод"
+title: "Метод System::String::ToLowerInvariant"
 linktitle: "ToLowerInvariant"
 second_title: "Aspose.Font для C++"
-description: "System::String::ToLowerInvariant метод. Преобразует все символы string'' в нижний регистр, используя инвариантную культуру в C++."
+description: "Метод System::String::ToLowerInvariant. Преобразует все символы строки в нижний регистр, используя инвариантную культуру в C++."
 type: docs
-weight: 5000
+weight: 5100
 url: /ru/cpp/system/string/tolowerinvariant/
 ---
 ## String::ToLowerInvariant method
@@ -23,7 +23,6 @@ String System::String::ToLowerInvariant() const
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

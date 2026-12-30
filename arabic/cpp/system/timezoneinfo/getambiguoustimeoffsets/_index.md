@@ -2,7 +2,7 @@
 title: "طريقة System::TimeZoneInfo::GetAmbiguousTimeOffsets"
 linktitle: "GetAmbiguousTimeOffsets"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::TimeZoneInfo::GetAmbiguousTimeOffsets. تحصل على تواريخ وأوقات UTC التي يمكن ربط تاريخ ووقت محدد بها في C++."
+description: "طريقة System::TimeZoneInfo::GetAmbiguousTimeOffsets. يحصل على تواريخ وأوقات UTC التي يمكن ربط تاريخ ووقت محدد بها في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system/timezoneinfo/getambiguoustimeoffsets/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/timezoneinfo/getambiguoustimeoffsets/
 ## TimeZoneInfo::GetAmbiguousTimeOffsets(const DateTimeOffset\&) const method
 
 
-يحصل على تواريخ وأوقات UTC التي يمكن ربط تاريخ ووقت محددين بها.
+يحصل على تواريخ وأوقات UTC التي يمكن ربطها بتاريخ ووقت محددين.
 
 ```cpp
 ArrayPtr<TimeSpan> System::TimeZoneInfo::GetAmbiguousTimeOffsets(const DateTimeOffset &date_time_offset) const
@@ -36,7 +36,7 @@ ArrayPtr<TimeSpan> System::TimeZoneInfo::GetAmbiguousTimeOffsets(const DateTimeO
 ## TimeZoneInfo::GetAmbiguousTimeOffsets(DateTime) const method
 
 
-يحصل على تواريخ وأوقات UTC التي يمكن ربط تاريخ ووقت محددين بها.
+يحصل على تواريخ وأوقات UTC التي يمكن ربطها بتاريخ ووقت محددين.
 
 ```cpp
 ArrayPtr<TimeSpan> System::TimeZoneInfo::GetAmbiguousTimeOffsets(DateTime date_time) const

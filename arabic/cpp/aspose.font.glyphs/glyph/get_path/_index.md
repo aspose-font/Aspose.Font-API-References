@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::Glyphs::Glyph::get_Path"
+title: "Aspose::Font::Glyphs::Glyph::get_Path طريقة"
 linktitle: "get_Path"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Glyphs::Glyph::get_Path. يحصل على مسار الشكل في C++."
+description: "Aspose::Font::Glyphs::Glyph::get_Path طريقة. يحصل على مسار الرمز في C++."
 type: docs
 weight: 600
 url: /ar/cpp/aspose.font.glyphs/glyph/get_path/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.glyphs/glyph/get_path/
 ## Glyph::get_Path method
 
 
-يحصل على مسار glyph.
+يحصل على مسار الشكل.
 
 ```cpp
 virtual System::SharedPtr<RenderingPath::SegmentPath> Aspose::Font::Glyphs::Glyph::get_Path()

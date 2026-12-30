@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextReader::ReadChars méthode"
+title: "Méthode System::Xml::XmlTextReader::ReadChars"
 linktitle: "ReadChars"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlTextReader::ReadChars méthode. Lit le contenu texte d'un élément dans un tampon de caractères. Cette méthode est conçue pour lire de grands flux de texte intégré en l'appelant successivement en C++."
+description: "Méthode System::Xml::XmlTextReader::ReadChars. Lit le contenu texte d'un élément dans un tampon de caractères. Cette méthode est conçue pour lire de grands flux de texte incorporé en l'appelant successivement en C++."
 type: docs
 weight: 4600
 url: /fr/cpp/system.xml/xmltextreader/readchars/
@@ -25,7 +25,7 @@ int32_t System::Xml::XmlTextReader::ReadChars(const ArrayPtr<char16_t> &buffer, 
 
 ### ReturnValue
 
-Le nombre de caractères lus. Cela peut être 0 si le lecteur n'est pas positionné sur un élément ou s'il n'y a plus de contenu texte à retourner dans le contexte actuel.
+Le nombre de caractères lus. Cela peut être 0 si le lecteur n'est pas positionné sur un élément ou s'il n'y a plus de contenu texte à renvoyer dans le contexte actuel.
 
 ## Voir aussi
 

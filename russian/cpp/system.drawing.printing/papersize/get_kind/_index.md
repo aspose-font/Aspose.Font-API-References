@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.printing/papersize/get_kind/
 ## PaperSize::get_Kind method
 
 
-Возвращает тип бумаги.
+Получает тип бумаги.
 
 ```cpp
 PaperKind System::Drawing::Printing::PaperSize::get_Kind() const

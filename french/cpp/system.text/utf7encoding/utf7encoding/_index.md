@@ -1,8 +1,8 @@
 ---
-title: "Constructeur UTF7Encoding de System::Text::UTF7Encoding"
+title: "System::Text::UTF7Encoding::UTF7Encoding constructeur"
 linktitle: "UTF7Encoding"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur UTF7Encoding de System::Text::UTF7Encoding. Constructeur en C++."
+description: "System::Text::UTF7Encoding::UTF7Encoding constructeur. Constructeur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.text/utf7encoding/utf7encoding/

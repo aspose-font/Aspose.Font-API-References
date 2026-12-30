@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::GetAmbiguousTimeOffsets метод"
+title: "метод System::TimeZoneInfo::GetAmbiguousTimeOffsets"
 linktitle: "GetAmbiguousTimeOffsets"
 second_title: "Aspose.Font для C++"
-description: "System::TimeZoneInfo::GetAmbiguousTimeOffsets метод. Получает UTC‑даты и‑время, к которым может быть сопоставлена указанная дата и время в C++."
+description: "метод System::TimeZoneInfo::GetAmbiguousTimeOffsets. Получает даты и времена UTC, к которым может быть сопоставлена указанная дата и время в C++."
 type: docs
 weight: 2200
 url: /ru/cpp/system/timezoneinfo/getambiguoustimeoffsets/

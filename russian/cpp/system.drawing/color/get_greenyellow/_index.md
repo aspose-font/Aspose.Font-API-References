@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_GreenYellow метод"
 linktitle: "get_GreenYellow"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Color::get_GreenYellow метод. Возвращает цвет, ARGB‑значение которого в шестнадцатеричной нотации равно #FFADFF2F в C++."
+description: "System::Drawing::Color::get_GreenYellow метод. Возвращает цвет, чье ARGB‑значение в шестнадцатеричной нотации равно #FFADFF2F в C++."
 type: docs
 weight: 7400
 url: /ru/cpp/system.drawing/color/get_greenyellow/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_GreenYellow()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

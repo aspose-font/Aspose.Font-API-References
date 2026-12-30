@@ -2,7 +2,7 @@
 title: "System::Xml::XmlValidatingReader::get_Prefix méthode"
 linktitle: "get_Prefix"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlValidatingReader::get_Prefix method. Retourne le préfixe d'espace de noms associé au nœud actuel en C++."
+description: "System::Xml::XmlValidatingReader::get_Prefix méthode. Renvoie le préfixe d'espace de noms associé au nœud actuel en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.xml/xmlvalidatingreader/get_prefix/

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::IEnumerablePtr تعريف نوع"
+title: "System::Collections::Generic::List::IEnumerablePtr typedef"
 linktitle: "IEnumerablePtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::List::IEnumerablePtr تعريف نوع. حاوية تحتفظ بالعناصر من نفس النوع الذي نستخدمه في C++."
+description: "System::Collections::Generic::List::IEnumerablePtr typedef. حاوية تحتفظ بالعناصر من نفس النوع الذي نملكه في C++."
 type: docs
 weight: 5500
 url: /ar/cpp/system.collections.generic/list/ienumerableptr/

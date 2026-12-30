@@ -1,16 +1,16 @@
 ---
-title: "classe System::Net::WebRequest"
+title: "System::Net::WebRequest classe"
 linktitle: "WebRequest"
 second_title: "Aspose.Font per C++"
-description: "System::Net::WebRequest class. Rappresenta una richiesta web. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Net::WebRequest classe. Rappresenta una richiesta web. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
-weight: 3800
+weight: 3900
 url: /it/cpp/system.net/webrequest/
 ---
 ## WebRequest class
 
 
-Rappresenta una richiesta web. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/) . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarlo alle funzioni come argomento.
+Rappresenta una richiesta web. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class WebRequest : public virtual System::Object
@@ -25,15 +25,15 @@ class WebRequest : public virtual System::Object
 | Metodo | Descrizione |
 | --- | --- |
 | virtual [Abort](./abort/)() | Interrompe la richiesta corrente. |
-| virtual [BeginGetRequestStream](./begingetrequeststream/)(AsyncCallback, System::SharedPtr\<Object\>) | Avvia un'operazione asincrona per ottenere un flusso per scrivere dati nella risorsa. |
+| virtual [BeginGetRequestStream](./begingetrequeststream/)(AsyncCallback, System::SharedPtr\<Object\>) | Avvia un'operazione asincrona per ottenere uno stream per scrivere dati sulla risorsa. |
 | virtual [BeginGetResponse](./begingetresponse/)(AsyncCallback, System::SharedPtr\<Object\>) | Avvia una richiesta asincrona per la risorsa. |
-| static [Create](./create/)(String) | Crea una nuova istanza della classe [WebRequest](./) usando l'URI specificato. |
-| static [Create](./create/)(System::SharedPtr\<Uri\>) | Crea una nuova istanza della classe [WebRequest](./) usando l'URI specificato. |
+| static [Create](./create/)(String) | Crea una nuova istanza della classe [WebRequest](./) utilizzando l'URI specificato. |
+| static [Create](./create/)(System::SharedPtr\<Uri\>) | Crea una nuova istanza della classe [WebRequest](./) utilizzando l'URI specificato. |
 | static [CreateDefault](./createdefault/)(System::SharedPtr\<Uri\>) | Crea un discendente [WebRequest](./) per lo schema URI specificato. |
-| static [CreateHttp](./createhttp/)(String) | Crea una nuova istanza della classe [WebRequest](./) usando l'URI specificato. |
-| static [CreateHttp](./createhttp/)(System::SharedPtr\<Uri\>) | Crea una nuova istanza della classe [WebRequest](./) usando l'URI specificato. |
-| virtual [EndGetRequestStream](./endgetrequeststream/)(System::SharedPtr\<IAsyncResult\>) | Attende finché l'operazione asincrona specificata per ottenere un flusso non termina. |
-| virtual [EndGetResponse](./endgetresponse/)(System::SharedPtr\<IAsyncResult\>) | Attende finché la richiesta asincrona specificata per la risorsa non termina. |
+| static [CreateHttp](./createhttp/)(String) | Crea una nuova istanza della classe [WebRequest](./) utilizzando l'URI specificato. |
+| static [CreateHttp](./createhttp/)(System::SharedPtr\<Uri\>) | Crea una nuova istanza della classe [WebRequest](./) utilizzando l'URI specificato. |
+| virtual [EndGetRequestStream](./endgetrequeststream/)(System::SharedPtr\<IAsyncResult\>) | Attende fino al completamento dell'operazione asincrona specificata per ottenere lo stream. |
+| virtual [EndGetResponse](./endgetresponse/)(System::SharedPtr\<IAsyncResult\>) | Attende fino al completamento della richiesta asincrona specificata per la risorsa. |
 | virtual [get_CachePolicy](./get_cachepolicy/)() | Ottiene la politica della cache. |
 | virtual [get_ConnectionGroupName](./get_connectiongroupname/)() | Ottiene il nome del gruppo di connessione. |
 | virtual [get_ContentLength](./get_contentlength/)() | Ottiene il numero di byte dei dati della richiesta da inviare. |
@@ -42,7 +42,7 @@ class WebRequest : public virtual System::Object
 | static [get_DefaultWebProxy](./get_defaultwebproxy/)() | Ottiene il proxy HTTP globale. |
 | virtual [get_Headers](./get_headers/)() | Ottiene la raccolta delle intestazioni HTTP. |
 | virtual [get_Method](./get_method/)() | Ottiene il metodo HTTP. |
-| virtual [get_PreAuthenticate](./get_preauthenticate/)() | Ottiene un valore che indica se la richiesta deve essere pre‑autenticata. |
+| virtual [get_PreAuthenticate](./get_preauthenticate/)() | Ottiene un valore che indica se la richiesta deve essere pre-autenticata. |
 | static [get_PrefixList](./get_prefixlist/)() | Ottiene l'elenco dei prefissi. |
 | virtual [get_Proxy](./get_proxy/)() | Ottiene il proxy HTTP. |
 | virtual [get_RequestUri](./get_requesturi/)() | Restituisce l'URI della richiesta. |

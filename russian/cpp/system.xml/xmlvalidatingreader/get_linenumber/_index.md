@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::get_LineNumber метод"
+title: "System::Xml::XmlValidatingReader::get_LineNumber method"
 linktitle: "get_LineNumber"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlValidatingReader::get_LineNumber метод. Возвращает текущий номер строки в C++."
+description: "System::Xml::XmlValidatingReader::get_LineNumber method. Возвращает текущий номер строки в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.xml/xmlvalidatingreader/get_linenumber/
@@ -19,7 +19,7 @@ int32_t System::Xml::XmlValidatingReader::get_LineNumber() override
 
 ### ReturnValue
 
-Текущий номер строки. Начальное значение — 1.
+Текущий номер строки. Начальное значение равно 1.
 
 ## См. также
 

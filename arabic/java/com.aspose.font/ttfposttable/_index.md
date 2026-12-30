@@ -1,9 +1,9 @@
 ---
 title: "TtfPostTable"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل جدول post لملف خط TTF."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل جدول post لملف الخط TTF"
 type: docs
-weight: 107
+weight: 116
 url: /ar/java/com.aspose.font/ttfposttable/
 ---
 **Inheritance:**
@@ -18,25 +18,25 @@ public class TtfPostTable extends TtfTableBase
 | طريقة | الوصف |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAllGlyphIndexesForGlyphName(String glyphName)](#getAllGlyphIndexesForGlyphName-java.lang.String-) | يحصل على مصفوفة فهارس الرموز حسب اسم الرمز. |
+| [getAllGlyphIndexesForGlyphName(String glyphName)](#getAllGlyphIndexesForGlyphName-java.lang.String-) | يحصل على مصفوفة من فهارس الرموز حسب اسم الرمز. |
 | [getClass()](#getClass--) |  |
-| [getFormat()](#getFormat--) | يحصل على التنسيق الثابت (الإصدار) لهذا الجدول. |
+| [getFormat()](#getFormat--) | يحصل على تنسيق ثابت (\_version) لهذا الجدول. |
 | [getGlyphIndex(String glyphName)](#getGlyphIndex-java.lang.String-) | يحصل على فهرس الرمز حسب اسم الرمز. |
 | [getGlyphName(long glyphIndex)](#getGlyphName-long-) | يحصل على اسم الرمز حسب فهرس الرمز. |
-| [getItalicAngle()](#getItalicAngle--) | يحصل على fixed italicAngle الزاوية المائلة بالدرجات. |
+| [getItalicAngle()](#getItalicAngle--) | يحصل على زاوية مائلة ثابتة italicAngle بالدرجات. |
 | [getMaxMemType1()](#getMaxMemType1--) | يحصل على uint32 maxMemType1 الحد الأقصى لاستخدام الذاكرة عندما يتم تنزيل خط TrueType كخط Type 1. |
 | [getMaxMemType42()](#getMaxMemType42--) | يحصل على uint32 maxMemType42 الحد الأقصى لاستخدام الذاكرة عندما يتم تنزيل خط TrueType كخط Type 42. |
 | [getMinMemType1()](#getMinMemType1--) | يحصل على uint32 minMemType1 الحد الأدنى لاستخدام الذاكرة عندما يتم تنزيل خط TrueType كخط Type 1. |
 | [getMinMemType42()](#getMinMemType42--) | يحصل على uint32 minMemType42 الحد الأدنى لاستخدام الذاكرة عندما يتم تنزيل خط TrueType كخط Type 42. |
 | [getOffset()](#getOffset--) | يحصل على الإزاحة من بداية sfnt. |
-| [getTableFormat()](#getTableFormat--) | يحصل على fixed format (الإصدار) لهذا الجدول. |
+| [getTableFormat()](#getTableFormat--) | يحصل على تنسيق ثابت (\_version) لهذا الجدول. |
 | [getTag()](#getTag--) | يحصل على علامة الجدول. |
 | [getTtfTables()](#getTtfTables--) | مرجع إلى مستودع جدول TTF. |
 | [getUnderlinePosition()](#getUnderlinePosition--) | يحصل على FWord underlinePosition موضع الخط السفلي. |
 | [getUnderlineThickness()](#getUnderlineThickness--) | يحصل على FWord underlineThickness سمك الخط السفلي. |
 | [hasNoPostScriptNames()](#hasNoPostScriptNames--) | يشير إلى عدم توفير معلومات اسم PostScript للرموز في ملف الخط هذا. |
 | [hashCode()](#hashCode--) |  |
-| [isFixedPitch()](#isFixedPitch--) | يحصل على uint32 isFixedPitch. 0 إذا كان الخط متباعدًا بنسبية، غير صفر إذا كان الخط غير متباعد بنسبية (أي ثابت العرض). |
+| [isFixedPitch()](#isFixedPitch--) | يحصل على uint32 isFixedPitch. 0 إذا كان الخط متباعدًا نسبيًا، غير صفر إذا كان الخط غير متباعد نسبيًا (أي ثابت العرض). |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
@@ -64,7 +64,7 @@ public long[] getAllGlyphIndexesForGlyphName(String glyphName)
 ```
 
 
-يحصل على مصفوفة فهارس الرموز حسب اسم الرمز.
+يحصل على مصفوفة من فهارس الرموز حسب اسم الرمز.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -89,10 +89,10 @@ public float getFormat()
 ```
 
 
-يحصل على التنسيق الثابت (الإصدار) لهذا الجدول.
+يحصل على تنسيق ثابت (\_version) لهذا الجدول.
 
 **Returns:**
-float - Fixed format (الإصدار) لهذا الجدول.
+float - تنسيق ثابت (\_version) لهذا الجدول.
 ### getGlyphIndex(String glyphName) {#getGlyphIndex-java.lang.String-}
 ```
 public long getGlyphIndex(String glyphName)
@@ -104,10 +104,10 @@ public long getGlyphIndex(String glyphName)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphName | java.lang.String | اسم الرمز. |
+| glyphName | java.lang.String | اسم Glyph. |
 
 **Returns:**
-long - فهرس الرمز. عندما لا يتم توفير معلومات اسم PostScript للرموز في ملف الخط هذا، يُرجع الفهرس 0، وهو الرمز غير المعرف أو الرمز \".notdef\".
+long - فهرس الرمز. عندما لا يتم توفير معلومات اسم PostScript للرموز في ملف الخط هذا، يُرجع الفهرس 0، وهو الرمز غير المعرف أو الرمز ".notdef".
 ### getGlyphName(long glyphIndex) {#getGlyphName-long-}
 ```
 public String getGlyphName(long glyphIndex)
@@ -119,7 +119,7 @@ public String getGlyphName(long glyphIndex)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphIndex | long | فهرس الرمز. |
+| glyphIndex | long | فهرس Glyph. |
 
 **Returns:**
 java.lang.String - اسم الرمز. عندما لا يتم توفير معلومات اسم PostScript للرموز في ملف الخط هذا، يُرجع null.
@@ -129,10 +129,10 @@ public float getItalicAngle()
 ```
 
 
-يحصل على fixed italicAngle الزاوية المائلة بالدرجات.
+يحصل على زاوية مائلة ثابتة italicAngle بالدرجات.
 
 **Returns:**
-float - Fixed italicAngle الزاوية المائلة بالدرجات.
+float - تنسيق ثابت italicAngle زاوية مائلة بالدرجات.
 ### getMaxMemType1() {#getMaxMemType1--}
 ```
 public long getMaxMemType1()
@@ -182,17 +182,17 @@ public long getOffset()
 يحصل على الإزاحة من بداية sfnt.
 
 **Returns:**
-long - إزاحة من بداية sfnt.
+long - الإزاحة من بداية sfnt.
 ### getTableFormat() {#getTableFormat--}
 ```
 public Version16Dot16 getTableFormat()
 ```
 
 
-يحصل على fixed format (الإصدار) لهذا الجدول. استخدم الخصائص MajorNumber و MinorNUmber للكائن Version16Dot16 في التدوين السداسي عشري لتحديد الإصدار المستخدم.
+يحصل على تنسيق ثابت (\_version) لهذا الجدول. استخدم الخصائص MajorNumber و MinorNUmber لكائن Version16Dot16 في التدوين الست عشري لاكتشاف \_version المستخدم.
 
 **Returns:**
-[Version16Dot16](../../com.aspose.font/version16dot16) - Fixed format (version) of this table.
+[Version16Dot16](../../com.aspose.font/version16dot16) - Fixed format (\_version) of this table.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
@@ -242,7 +242,7 @@ public boolean hasNoPostScriptNames()
 يشير إلى عدم توفير معلومات اسم PostScript للرموز في ملف الخط هذا.
 
 **Returns:**
-boolean - True إذا لم يتم توفير معلومات اسم PostScript للرموز في ملف الخط هذا. False خلاف ذلك.
+boolean - True إذا لم يتم توفير معلومات اسم PostScript للرموز في ملف الخط هذا. False، وإلا.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -259,7 +259,7 @@ public long isFixedPitch()
 ```
 
 
-يحصل على uint32 isFixedPitch. 0 إذا كان الخط متباعدًا بنسبية، غير صفر إذا كان الخط غير متباعد بنسبية (أي ثابت العرض).
+يحصل على uint32 isFixedPitch. 0 إذا كان الخط متباعدًا نسبيًا، غير صفر إذا كان الخط غير متباعد نسبيًا (أي ثابت العرض).
 
 **Returns:**
 long - UInt32 isFixedPitch. 0 إذا كان الخط متباعدًا بنسبية، غير صفر إذا كان الخط غير متباعد بنسبية (أي ثابت العرض).

@@ -19,13 +19,13 @@ System::Drawing::Drawing2D::HatchBrush::HatchBrush(HatchStyle hatch_style, Color
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| hatch_style | HatchStyle | يحدد نمط التهشير للفرشاة |
-| fore_color | Color | لون المقدمة للفرشاة |
-| back_color | Color | لون الخلفية للفرشاة |
+| hatch_style | HatchStyle | يحدد hatch style للفرشاة |
+| fore_color | اللون | لون foreground للفرشاة |
+| back_color | اللون | لون background للفرشاة |
 ## ملاحظات
 
 
-يُنشئ نسخة جديدة من الفئة [HatchBrush](../) التي تمثّل فرشاة ذات نمط تهشير محدد، ولون مقدمة ولون خلفية محددين.
+ينشئ مثيلاً جديدًا من الفئة [HatchBrush](../) التي تمثل فرشاة بالـ hatch style المحدد، ولون foreground ولون background.
 ## انظر أيضًا
 
 * Enum [HatchStyle](../../hatchstyle/)

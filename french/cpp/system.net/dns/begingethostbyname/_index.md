@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Dns::BeginGetHostByName méthode"
+title: "Méthode System::Net::Dns::BeginGetHostByName"
 linktitle: "BeginGetHostByName"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Dns::BeginGetHostByName méthode. Initie une opération asynchrone pour créer une nouvelle instance IPHostEntry-class en utilisant le nom d'hôte spécifié en C++."
+description: "Méthode System::Net::Dns::BeginGetHostByName. Lance une opération asynchrone pour créer une nouvelle instance de classe IPHostEntry en utilisant le nom d'hôte spécifié en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.net/dns/begingethostbyname/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/dns/begingethostbyname/
 ## Dns::BeginGetHostByName method
 
 
-Initie une opération asynchrone pour créer une nouvelle instance IPHostEntry-class en utilisant le nom d'hôte spécifié.
+Initie une opération asynchrone pour créer une nouvelle instance de la classe IPHostEntry-class en utilisant le nom d'hôte spécifié.
 
 ```cpp
 static System::SharedPtr<IAsyncResult> System::Net::Dns::BeginGetHostByName(String hostName, AsyncCallback requestCallback, System::SharedPtr<Object> stateObject)
@@ -19,8 +19,8 @@ static System::SharedPtr<IAsyncResult> System::Net::Dns::BeginGetHostByName(Stri
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| hostName | String | Un nom d'hôte. |
-| rappelRequête | AsyncCallback | Un rappel à appeler lorsque l'opération se termine. |
+| hostName | Chaîne | Un nom d'hôte. |
+| requestCallback | AsyncCallback | Un rappel à appeler lorsque l'opération se termine. |
 | stateObject | System::SharedPtr\<Object\> | Données fournies par l'utilisateur utilisées pour identifier de manière unique chaque opération asynchrone. |
 
 ### ReturnValue
@@ -33,7 +33,6 @@ Un objet [IAsyncResult](../../../system/iasyncresult/) représentant l'opératio
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Class [String](../../../system/string/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [Dns](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

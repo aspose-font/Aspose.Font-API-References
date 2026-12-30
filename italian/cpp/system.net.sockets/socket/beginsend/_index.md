@@ -23,8 +23,8 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::Socket::BeginSend(System::
 | offset | int32_t | L'offset in byte nell'array specificato. |
 | size | int32_t | Il numero di byte nell'array specificato a partire dal parametro 'offset'. |
 | socketFlags | SocketFlags | Il comportamento di invio. |
-| callback | AsyncCallback | Una callback che verrà chiamata quando l'operazione è completata. |
-| stato | System::SharedPtr\<Object\> | Dati forniti dall'utente utilizzati per identificare in modo univoco ogni operazione di invio asincrona. |
+| callback | AsyncCallback | Un callback che verrà chiamato al completamento dell'operazione. |
+| state | System::SharedPtr\<Object\> | Dati forniti dall'utente usati per identificare in modo univoco ogni operazione di invio asincrona. |
 
 ### ReturnValue
 
@@ -37,7 +37,6 @@ Un oggetto [IAsyncResult](../../../system/iasyncresult/) che rappresenta l'opera
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Enum [SocketFlags](../../socketflags/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)

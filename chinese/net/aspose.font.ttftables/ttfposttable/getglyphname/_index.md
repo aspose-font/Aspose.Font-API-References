@@ -22,7 +22,7 @@ public string GetGlyphName(uint glyphIndex)
 
 字形名称。当此字体文件的字形未提供 PostScript 名称信息时，返回 null。
 
-### 另见
+### 另请参阅
 
 * class [TtfPostTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Version::get_Minor"
+title: "System::Version::get_Minor metodo"
 linktitle: "get_Minor"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Version::get_Minor. Restituisce la versione minore in C++."
+description: "System::Version::get_Minor metodo. Restituisce la versione minore in C++."
 type: docs
 weight: 700
 url: /it/cpp/system/version/get_minor/

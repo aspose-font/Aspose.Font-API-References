@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/insertafter/
 ## XPathNavigator::InsertAfter() method
 
 
-تُرجع كائنًا من نوع [XmlWriter](../../../system.xml/xmlwriter/) يُستخدم لإنشاء عقدة شقيقة جديدة بعد العقدة المحددة حاليًا.
+تُرجع كائن [XmlWriter](../../../system.xml/xmlwriter/) يُستخدم لإنشاء عقدة شقيقة جديدة بعد العقدة المحددة حاليًا.
 
 ```cpp
 virtual SharedPtr<XmlWriter> System::Xml::XPath::XPathNavigator::InsertAfter()
@@ -40,7 +40,7 @@ virtual void System::Xml::XPath::XPathNavigator::InsertAfter(SharedPtr<XmlReader
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| newSibling | SharedPtr\<XmlReader\> | كائن [XmlReader](../../../system.xml/xmlreader/) موضّح على بيانات XML للعقدة الشقيقة الجديدة. |
+| newSibling | SharedPtr\<XmlReader\> | كائن [XmlReader](../../../system.xml/xmlreader/) موضع على بيانات XML للعقدة الشقيقة الجديدة. |
 
 ## انظر أيضًا
 
@@ -52,7 +52,7 @@ virtual void System::Xml::XPath::XPathNavigator::InsertAfter(SharedPtr<XmlReader
 ## XPathNavigator::InsertAfter(SharedPtr\<XPathNavigator\>) method
 
 
-ينشئ عقدة شقيقة جديدة بعد العقدة المحددة حاليًا باستخدام العقد الموجودة في كائن [XPathNavigator](../) المحدد.
+ينشئ عقدة شقيقة جديدة بعد العقدة المحددة حاليًا باستخدام العقد في كائن [XPathNavigator](../) المحدد.
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::InsertAfter(SharedPtr<XPathNavigator> newSibling)
@@ -61,7 +61,7 @@ virtual void System::Xml::XPath::XPathNavigator::InsertAfter(SharedPtr<XPathNavi
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| newSibling | SharedPtr\<XPathNavigator\> | كائن [XPathNavigator](../) موضّح على العقدة التي ستُضاف كعقدة شقيقة جديدة. |
+| newSibling | SharedPtr\<XPathNavigator\> | كائن [XPathNavigator](../) موضع على العقدة التي ستُضاف كعقدة شقيقة جديدة. |
 
 ## انظر أيضًا
 
@@ -82,7 +82,7 @@ virtual void System::Xml::XPath::XPathNavigator::InsertAfter(String newSibling)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| newSibling | String | سلسلة بيانات XML للعقدة الشقيقة الجديدة. |
+| newSibling | سلسلة | سلسلة بيانات XML للعقدة الشقيقة الجديدة. |
 
 ## انظر أيضًا
 

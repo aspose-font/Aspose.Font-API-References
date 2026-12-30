@@ -1,8 +1,8 @@
 ---
 title: "Méthode System::Xml::XmlNamespaceManager::PushScope"
-linktitle: "AjouterPortée"
+linktitle: "PushScope"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNamespaceManager::PushScope méthode. Ajoute une portée de namespace à la pile en C++."
+description: "Méthode System::Xml::XmlNamespaceManager::PushScope. Ajoute une portée d'espace de noms à la pile en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.xml/xmlnamespacemanager/pushscope/

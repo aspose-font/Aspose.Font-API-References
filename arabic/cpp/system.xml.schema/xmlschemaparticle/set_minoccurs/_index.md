@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaParticle::set_MinOccurs"
+title: "System::Xml::Schema::XmlSchemaParticle::set_MinOccurs method"
 linktitle: "set_MinOccurs"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaParticle::set_MinOccurs. تُحدد الحد الأدنى لعدد مرات حدوث الجسيم في C++."
+description: "System::Xml::Schema::XmlSchemaParticle::set_MinOccurs method. يحدد الحد الأدنى لعدد المرات التي يمكن أن يحدث فيها الجسيم في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.xml.schema/xmlschemaparticle/set_minoccurs/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaparticle/set_minoccurs/
 ## XmlSchemaParticle::set_MinOccurs method
 
 
-يضبط الحد الأدنى لعدد مرات حدوث الجسيم.
+يضبط الحد الأدنى لعدد المرات التي يمكن أن يحدث فيها الجسيم.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaParticle::set_MinOccurs(Decimal value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaParticle::set_MinOccurs(Decimal value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | Decimal | القيمة التي سيتم تعيينها. |
+| القيمة | Decimal | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -1,7 +1,7 @@
 ---
 title: "Aspose::Font::CffDataProviders ad alanı"
 linktitle: "Aspose::Font::CffDataProviders"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "C++'ta Aspose::Font::CffDataProviders ad alanını nasıl kullanılır."
 type: docs
 weight: 300
@@ -26,5 +26,5 @@ url: /tr/cpp/aspose.font.cffdataproviders/
 
 | Enum | Açıklama |
 | --- | --- |
-| [CffIndexProviderType](./cffindexprovidertype/) | Dizin sağlayıcı arayüz ailesi tarafından desteklenen INDEX yapıları belirtir. |
-| [CffUpdateStringIndexStrategy](./cffupdatestringindexstrategy/) | CFF String INDEX depolamasına dize ekleme yöntemini belirtir. CFF String INDEX'e bir dize eklemeye çalıştığımızda, bu dizenin zaten String INDEX'te bulunabileceği bir durum olabilir. [SearchForDuplicates](./cffupdatestringindexstrategy/) seçeneğini kullanarak, dizenin zaten mevcut olup olmadığını tespit etmek için String INDEX üzerinde zorunlu arama yapabiliriz. Bu yaklaşım String INDEX yapısında yer tasarrufu sağlar, ancak dize eklemek için daha fazla zaman gerektirir. |
+| [CffIndexProviderType](./cffindexprovidertype/) | İndeks sağlayıcı arayüz ailesi tarafından desteklenen INDEX yapılarını belirtir. |
+| [CffUpdateStringIndexStrategy](./cffupdatestringindexstrategy/) | String'leri CFF String INDEX depolamasına nasıl ekleyeceğinizi belirtir. CFF String INDEX'e bir string eklemeye çalıştığımızda, bu string'in zaten String INDEX'te mevcut olabileceği bir durum ortaya çıkabilir. [SearchForDuplicates](../) seçeneğini kullanarak, String INDEX'te bu string'in zaten mevcut olup olmadığını tespit etmek için aramayı zorlayabiliriz. Bu yaklaşım, String INDEX yapısındaki alanı tasarruf sağlar, ancak string eklemek için daha fazla zaman gerektirir. |

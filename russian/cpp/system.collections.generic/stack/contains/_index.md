@@ -19,11 +19,11 @@ virtual bool System::Collections::Generic::Stack<T>::Contains(const T &item) con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const T\& | Элемент для поиска. |
+| item | const T\& | Элемент для поиска. |
 
 ### ReturnValue
 
-True, если элемент найден, иначе false.
+True если элемент найден, иначе false.
 
 ## См. также
 

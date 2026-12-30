@@ -1,8 +1,8 @@
 ---
-title: "System::IConvertible::ToDateTime méthode"
+title: "Méthode System::IConvertible::ToDateTime"
 linktitle: "ToDateTime"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IConvertible::ToDateTime. Convertit la valeur de cette instance en un System::DateTime équivalent en utilisant les informations de formatage spécifiques à la culture spécifiées en C++."
+description: "Méthode System::IConvertible::ToDateTime. Convertit la valeur de cette instance en un System::DateTime équivalent en utilisant les informations de formatage spécifiques à la culture indiquées en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system/iconvertible/todatetime/

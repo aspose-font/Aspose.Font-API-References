@@ -1,10 +1,10 @@
 ---
-title: "Metodo System::Array::FindIndex"
+title: "System::Array::FindIndex method"
 linktitle: "FindIndex"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Array::FindIndex. Cerca il primo elemento nell'array specificato che soddisfa le condizioni del predicato specificato in C++."
+description: "System::Array::FindIndex method. Cerca il primo elemento nell'array specificato che soddisfa le condizioni del predicato specificato in C++."
 type: docs
-weight: 5300
+weight: 5500
 url: /it/cpp/system/array/findindex/
 ---
 ## Array::FindIndex method

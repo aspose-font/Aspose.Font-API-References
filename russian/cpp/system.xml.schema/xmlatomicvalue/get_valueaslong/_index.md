@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlAtomicValue::get_ValueAsLong метод"
 linktitle: "get_ValueAsLong"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlAtomicValue::get_ValueAsLong метод. Возвращает проверенное значение XML-элемента или атрибута'' как Int64 в C++."
+description: "System::Xml::Schema::XmlAtomicValue::get_ValueAsLong метод. Возвращает проверенное значение XML‑элемента или атрибута как Int64 в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.xml.schema/xmlatomicvalue/get_valueaslong/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlatomicvalue/get_valueaslong/
 ## XmlAtomicValue::get_ValueAsLong method
 
 
-Возвращает проверенное значение XML-элемента или атрибута как [Int64](../../../system/int64/).
+Возвращает проверенное значение XML‑элемента или атрибута как [Int64](../../../system/int64/).
 
 ```cpp
 int64_t System::Xml::Schema::XmlAtomicValue::get_ValueAsLong() override
@@ -19,7 +19,7 @@ int64_t System::Xml::Schema::XmlAtomicValue::get_ValueAsLong() override
 
 ### ReturnValue
 
-Проверенное значение XML-элемента или атрибута как [Int64](../../../system/int64/).
+Проверенное значение XML‑элемента или атрибута как [Int64](../../../system/int64/).
 
 ## См. также
 

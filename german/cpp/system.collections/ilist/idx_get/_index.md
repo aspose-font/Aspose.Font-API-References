@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IList::idx_get-Methode"
+title: "System::Collections::IList::idx_get Methode"
 linktitle: "idx_get"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::IList::idx_get-Methode. RTTI-Informationen in C++."
+description: "System::Collections::IList::idx_get Methode. RTTI-Informationen in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.collections/ilist/idx_get/
@@ -20,7 +20,7 @@ virtual SharedPtr<System::Object> System::Collections::IList::idx_get(int index,
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Index | int | Der Elementindex. |
-| Platzhalter | int | Der Scheinparameter, der zur Disambiguierung verwendet wird. |
+| Platzhalter | int | Der gefälschte Parameter, der zur Unterscheidung verwendet wird. |
 
 ### ReturnValue
 
@@ -28,7 +28,7 @@ Das Element am angegebenen Index.
 ## Hinweise
 
 
-Gibt das Element am angegebenen Index zurück.
+Liefert das Element am angegebenen Index.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

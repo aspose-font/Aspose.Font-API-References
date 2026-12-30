@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::set_FillMode method"
+title: "System::Drawing::Drawing2D::GraphicsPath::set_FillMode طريقة"
 linktitle: "set_FillMode"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Drawing2D::GraphicsPath::set_FillMode. تحدد وضع التعبئة للكائن الحالي في C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::set_FillMode طريقة. يضبط وضع التعبئة للكائن الحالي في C++."
 type: docs
 weight: 3400
 url: /ar/cpp/system.drawing.drawing2d/graphicspath/set_fillmode/

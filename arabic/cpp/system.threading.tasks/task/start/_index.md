@@ -1,10 +1,10 @@
 ---
-title: "طريقة System::Threading::Tasks::Task::Start"
-linktitle: "ابدأ"
+title: "System::Threading::Tasks::Task::Start method"
+linktitle: "Start"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Threading::Tasks::Task::Start. تبدأ تنفيذ المهمة باستخدام المجدول الافتراضي في C++."
 type: docs
-weight: 2400
+weight: 2500
 url: /ar/cpp/system.threading.tasks/task/start/
 ---
 ## Task::Start() method
@@ -34,7 +34,7 @@ void System::Threading::Tasks::Task::Start(const SharedPtr<TaskScheduler> &sched
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| scheduler | const SharedPtr\<TaskScheduler\>\& | المجدول (scheduler) المراد استخدامه للتنفيذ. |
+| scheduler | const SharedPtr\<TaskScheduler\>\& | المجدول الذي يُستخدم للتنفيذ. |
 
 ## انظر أيضًا
 

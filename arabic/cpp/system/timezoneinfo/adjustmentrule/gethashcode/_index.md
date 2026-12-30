@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::TimeZoneInfo::AdjustmentRule::GetHashCode"
-linktitle: "احصل على رمز التجزئة"
+title: "طريقة System::Array::Enumerator::MoveNext"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::TimeZoneInfo::AdjustmentRule::GetHashCode. نظير طريقة C# Object.GetHashCode(). تمكّن من تجزئة الكائنات المخصصة في C++."
+description: "طريقة System::Array::Enumerator::MoveNext. تتحقق مما إذا كان فهرس العنصر الحالي لا يشير إلى العنصر الأخير في المصفوفة وتقدمه إذا لم يكن كذلك في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system/timezoneinfo/adjustmentrule/gethashcode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/timezoneinfo/adjustmentrule/gethashcode/
 ## AdjustmentRule::GetHashCode method
 
 
-نظير طريقة C# [Object.GetHashCode()](../../../object/gethashcode/) يتيح تجزئة الكائنات المخصصة.
+صحيح إذا لم يكن فهرس العنصر الحالي يشير إلى العنصر الأخير في المصفوفة قبل التقدم، وإلا - خطأ
 
 ```cpp
 int System::TimeZoneInfo::AdjustmentRule::GetHashCode() const override
@@ -19,7 +19,7 @@ int System::TimeZoneInfo::AdjustmentRule::GetHashCode() const override
 
 ### ReturnValue
 
-قيمة رمز التجزئة كما يحسبها الفئة المقابلة.
+قيمة رمز التجزئة كما تم حسابها بواسطة الفئة المقابلة.
 
 ## انظر أيضًا
 

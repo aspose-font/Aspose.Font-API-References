@@ -21,9 +21,9 @@ enum class FontSavingFormats
 | Nom | Valeur | Description |
 | --- | --- | --- |
 | TTF | 0 | TTF (TrueType) [Font](../font/) format. |
-| WOFF | 1 | [WOFF(Web Open Font Format)](./). |
+| WOFF | 1 | WOFF (Web Open Font Format). |
 | WOFF2 | 2 | Format de fichier WOFF 2.0. |
-| SVG | 3 | [SVG(Scalable Vector Graphics)](./)[Font](../font/) format. |
+| SVG | 3 | SVG (Scalable Vector Graphics) [Font](../font/) format. |
 | OTF | 4 | OpenType [Font](../font/). Le format OpenType [Font](../font/) est une extension du format TrueType [Font](../font/), ajoutant la prise en charge des données PostScript [Font](../font/). |
 
 ## Voir aussi

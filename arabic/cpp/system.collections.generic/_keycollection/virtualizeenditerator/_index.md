@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::_KeyCollection::virtualizeEndIterator طريقة"
 linktitle: "virtualizeEndIterator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::_KeyCollection::virtualizeEndIterator طريقة. يحصل على تنفيذ end iterator للحاوية الحالية في C++."
+description: "System::Collections::Generic::_KeyCollection::virtualizeEndIterator طريقة. يحصل على تنفيذ مؤشر النهاية للحاوية الحالية في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.collections.generic/_keycollection/virtualizeenditerator/
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<TKey> * System::Collections::Generic::_
 
 ### ReturnValue
 
-مؤشر إلى كائن نواة المؤشر الذي تم إنشاؤه حديثًا.
+مؤشر إلى كائن نواة المكرّر (iterator) الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

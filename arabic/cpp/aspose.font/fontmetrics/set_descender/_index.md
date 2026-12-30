@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::FontMetrics::set_Descender"
+title: "Aspose::Font::FontMetrics::set_Descender طريقة"
 linktitle: "set_Descender"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::FontMetrics::set_Descender. يحصل على قيمة Descender في C++."
+description: "Aspose::Font::FontMetrics::set_Descender طريقة. يحصل على قيمة Descender في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/aspose.font/fontmetrics/set_descender/

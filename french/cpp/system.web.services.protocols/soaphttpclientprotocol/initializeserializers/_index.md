@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapHttpClientProtocol::InitializeSerializers méthode"
+title: "System::Web::Services::Protocols::SoapHttpClientProtocol::InitializeSerializers method"
 linktitle: "InitializeSerializers"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Protocols::SoapHttpClientProtocol::InitializeSerializers méthode. Initialise les champs internes en C++."
+description: "System::Web::Services::Protocols::SoapHttpClientProtocol::InitializeSerializers method. Initialise les champs internes en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.web.services.protocols/soaphttpclientprotocol/initializeserializers/

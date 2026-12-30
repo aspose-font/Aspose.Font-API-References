@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Semaphore::Semaphore constructor"
-linktitle: "Semaphor"
+title: "System::Threading::Semaphore::Semaphore Konstruktor"
+linktitle: "Semaphore"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Semaphore::Semaphore constructor. RTTI-Informationen in C++."
+description: "System::Threading::Semaphore::Semaphore Konstruktor. RTTI-Informationen in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.threading/semaphore/semaphore/
@@ -19,12 +19,12 @@ System::Threading::Semaphore::Semaphore(int initialCount, int maximumCount)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| initialCount | int | Anfangszähler der aktiven Einträge. |
+| initialCount | int | Anfängliche Anzahl aktiver Einträge. |
 | maximumCount | int | Maximale zulässige Eintragsanzahl. |
 ## Hinweise
 
 
-Erstellt ein unbenanntes Semaphore.
+Erstellt ein unbenanntes Semaphor.
 ## Siehe auch
 
 * Class [Semaphore](../)
@@ -33,7 +33,7 @@ Erstellt ein unbenanntes Semaphore.
 ## Semaphore::Semaphore(int, int, const String\&) constructor
 
 
-Erstellt einen benannten Semaphor.
+Erstellt einen benannten Semaphore.
 
 ```cpp
 System::Threading::Semaphore::Semaphore(int initialCount, int maximumCount, const String &name)
@@ -42,7 +42,7 @@ System::Threading::Semaphore::Semaphore(int initialCount, int maximumCount, cons
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| initialCount | int | Anfangszähler der aktiven Einträge. |
+| initialCount | int | Anfängliche Anzahl aktiver Einträge. |
 | maximumCount | int | Maximale zulässige Eintragsanzahl. |
 | name | const String\& | [Semaphore](../) Name. |
 
@@ -55,7 +55,7 @@ System::Threading::Semaphore::Semaphore(int initialCount, int maximumCount, cons
 ## Semaphore::Semaphore(int, int, const String\&, bool\&) constructor
 
 
-Erstellt einen benannten Semaphor.
+Erstellt einen benannten Semaphore.
 
 ```cpp
 System::Threading::Semaphore::Semaphore(int initialCount, int maximumCount, const String &name, bool &createdNew)
@@ -64,10 +64,10 @@ System::Threading::Semaphore::Semaphore(int initialCount, int maximumCount, cons
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| initialCount | int | Anfangszähler der aktiven Einträge. |
+| initialCount | int | Anfängliche Anzahl aktiver Einträge. |
 | maximumCount | int | Maximale zulässige Eintragsanzahl. |
 | name | const String\& | [Semaphore](../) Name. |
-| createdNew | bool\& | Referenz auf die Variable, die auf true gesetzt wird, wenn das Semaphore erstellt wurde, und auf false, wenn ein bereits vorhandenes Semaphore mit demselben Namen wiederverwendet wurde. |
+| createdNew | bool\& | Referenz auf die Variable, die auf true gesetzt wird, wenn das Semaphor erstellt wurde, und auf false, wenn ein bereits vorhandenes mit demselben Namen wiederverwendet wurde. |
 
 ## Siehe auch
 

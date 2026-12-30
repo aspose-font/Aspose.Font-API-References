@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::NetworkStream::get_CanRead méthode"
+title: "méthode System::Net::Sockets::NetworkStream::get_CanRead"
 linktitle: "get_CanRead"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::NetworkStream::get_CanRead method. Informations RTTI en C++."
+description: "Méthode System::Net::Sockets::NetworkStream::get_CanRead. Informations RTTI en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.net.sockets/networkstream/get_canread/

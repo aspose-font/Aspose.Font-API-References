@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_Turquoise méthode"
-linktitle: "obtenir_Turquoise"
+linktitle: "get_Turquoise"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_Turquoise méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FF40E0D0 en C++."
 type: docs

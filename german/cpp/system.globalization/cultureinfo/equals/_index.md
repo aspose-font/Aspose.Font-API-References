@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CultureInfo::Equals-Methode"
-linktitle: "Gleich"
+title: "System::Globalization::CultureInfo::Equals Methode"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::CultureInfo::Equals-Methode. Vergleicht Objekte in C++."
+description: "System::Globalization::CultureInfo::Equals Methode. Vergleicht Objekte in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.globalization/cultureinfo/equals/
@@ -19,16 +19,15 @@ bool System::Globalization::CultureInfo::Equals(SharedPtr<Object> obj) override
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| obj | SharedPtr\<Object\> | [Object](../../../system/object/) zum Vergleichen. |
+| obj | SharedPtr\<Object\> | [Object](../../../system/object/) zum Vergleich. |
 
 ### ReturnValue
 
-Wahr, wenn **obj** eine [CultureInfo](../) ist und dieselben Parameter wie dieses Objekt hat, andernfalls falsch.
+Wahr, wenn **obj** ein [CultureInfo](../) ist und dieselben Parameter wie dieses Objekt hat, andernfalls falsch.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [CultureInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

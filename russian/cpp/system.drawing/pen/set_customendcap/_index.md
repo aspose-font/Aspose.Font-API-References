@@ -2,7 +2,7 @@
 title: "System::Drawing::Pen::set_CustomEndCap метод"
 linktitle: "set_CustomEndCap"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pen::set_CustomEndCap method. Устанавливает пользовательскую конечную крышку линии в C++."
+description: "System::Drawing::Pen::set_CustomEndCap метод. Устанавливает пользовательскую конечную заглушку линии в C++."
 type: docs
 weight: 2700
 url: /ru/cpp/system.drawing/pen/set_customendcap/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pen/set_customendcap/
 ## Pen::set_CustomEndCap method
 
 
-Устанавливает пользовательскую конечную форму линии.
+Устанавливает пользовательскую конечную заглушку линии.
 
 ```cpp
 void System::Drawing::Pen::set_CustomEndCap(const SharedPtr<Drawing2D::CustomLineCap> &value)
@@ -19,7 +19,7 @@ void System::Drawing::Pen::set_CustomEndCap(const SharedPtr<Drawing2D::CustomLin
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<Drawing2D::CustomLineCap\>\& | Значение для установки |
+| value | const SharedPtr\<Drawing2D::CustomLineCap\>\& | Значение для установки |
 
 ## См. также
 

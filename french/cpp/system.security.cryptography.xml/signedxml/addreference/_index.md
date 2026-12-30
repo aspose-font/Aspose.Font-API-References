@@ -19,7 +19,6 @@ void System::Security::Cryptography::Xml::SignedXml::AddReference(SharedPtr<Refe
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Reference](../../reference/)
 * Class [SignedXml](../)
 * Namespace [System::Security::Cryptography::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Exceptions::FontCreationException تعريف نوع"
+title: "Aspose::Font::Exceptions::FontCreationException typedef"
 linktitle: "FontCreationException"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام Aspose::Font::Exceptions::FontCreationException تعريف نوع في C++."
+description: "كيفية استخدام Aspose::Font::Exceptions::FontCreationException typedef في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font.exceptions/fontcreationexception/
@@ -13,7 +13,7 @@ url: /ar/cpp/aspose.font.exceptions/fontcreationexception/
 
 
 ```cpp
-using Aspose::Font::Exceptions::FontCreationException =  System::ExceptionWrapper<Details_FontCreationException>
+using Aspose::Font::Exceptions::FontCreationException = System::ExceptionWrapper<Details_FontCreationException>
 ```
 
 ## انظر أيضًا

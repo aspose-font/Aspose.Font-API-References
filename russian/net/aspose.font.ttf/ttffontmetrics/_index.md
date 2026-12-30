@@ -1,9 +1,9 @@
 ---
-title: TtfFontMetrics
-second_title: Справочник по API Aspose.Font для .NET
-description: Представляет метрики шрифта TTF.
+title: "Класс TtfFontMetrics"
+second_title: "Справочник API Aspose.Font для .NET"
+description: "Класс Aspose.Font.Ttf.TtfFontMetrics. Представляет метрики шрифта TTF"
 type: docs
-weight: 640
+weight: 920
 url: /ru/net/aspose.font.ttf/ttffontmetrics/
 ---
 ## TtfFontMetrics class
@@ -14,39 +14,41 @@ url: /ru/net/aspose.font.ttf/ttffontmetrics/
 public class TtfFontMetrics : FontMetrics
 ```
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| override [Ascender](../../aspose.font.ttf/ttffontmetrics/ascender) { get; set; } | Получает значение по возрастанию. |
-| override [Descender](../../aspose.font.ttf/ttffontmetrics/descender) { get; set; } | Получает значение нижнего выносного элемента. |
-| override [FontBBox](../../aspose.font.ttf/ttffontmetrics/fontbbox) { get; } | Получает значение FontBBox. |
-| override [FontMatrix](../../aspose.font.ttf/ttffontmetrics/fontmatrix) { get; } | Получает значение FontBBox. |
-| [IsFixedPitch](../../aspose.font/fontmetrics/isfixedpitch) { get; } | Получает значение IsFixedPitch. |
-| override [LineGap](../../aspose.font.ttf/ttffontmetrics/linegap) { get; } | Получает значение LineGap. |
-| override [TypoAscender](../../aspose.font.ttf/ttffontmetrics/typoascender) { get; set; } | Получает значение TypoAscender. |
-| override [TypoDescender](../../aspose.font.ttf/ttffontmetrics/typodescender) { get; set; } | Получает значение TypoDescender. |
-| override [TypoLineGap](../../aspose.font.ttf/ttffontmetrics/typolinegap) { get; } | Получает значение TypoLineGap. |
-| override [UnitsPerEM](../../aspose.font.ttf/ttffontmetrics/unitsperem) { get; set; } | Получает значение UnitsPerEM. |
+| override [Ascender](../../aspose.font.ttf/ttffontmetrics/ascender/) { get; set; } | Получает значение ascender. |
+| override [Descender](../../aspose.font.ttf/ttffontmetrics/descender/) { get; set; } | Получает значение descender. |
+| override [FontBBox](../../aspose.font.ttf/ttffontmetrics/fontbbox/) { get; } | Получает значение FontBBox. |
+| override [FontMatrix](../../aspose.font.ttf/ttffontmetrics/fontmatrix/) { get; } | Получает значение FontBBox. |
+| [IsFixedPitch](../../aspose.font/fontmetrics/isfixedpitch/) { get; } | Получает значение IsFixedPitch. |
+| override [LineGap](../../aspose.font.ttf/ttffontmetrics/linegap/) { get; } | Получает значение LineGap. |
+| override [TypoAscender](../../aspose.font.ttf/ttffontmetrics/typoascender/) { get; set; } | Получает значение TypoAscender. |
+| override [TypoDescender](../../aspose.font.ttf/ttffontmetrics/typodescender/) { get; set; } | Получает значение TypoDescender. |
+| override [TypoLineGap](../../aspose.font.ttf/ttffontmetrics/typolinegap/) { get; } | Получает значение TypoLineGap. |
+| override [UnitsPerEM](../../aspose.font.ttf/ttffontmetrics/unitsperem/) { get; set; } | Получает значение UnitsPerEM. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| virtual [GetAscender](../../aspose.font/fontmetrics/getascender)(double) | Возвращает верхний элемент для определенного размера шрифта. |
-| virtual [GetDescender](../../aspose.font/fontmetrics/getdescender)(double) | Возвращает выносной элемент для определенного размера шрифта. |
-| virtual [GetGlyphBBox](../../aspose.font/fontmetrics/getglyphbbox)(GlyphId) | Возвращает глиф BBox. Возвращает FontBBox, если BBox не был определен для глифа. Может быть переопределен определенными наследниками кодировки шрифта. |
-| override [GetGlyphWidth](../../aspose.font.ttf/ttffontmetrics/getglyphwidth)(GlyphId) | Возвращает ширину глифов по идентификатору глифа. |
-| override [GetKerningValue](../../aspose.font.ttf/ttffontmetrics/getkerningvalue)(GlyphId, GlyphId) | Возвращает значение кернинга для пары глифов. |
-| virtual [GetTypoAscender](../../aspose.font/fontmetrics/gettypoascender)(double) | Возвращает выносной элемент для определенного размера шрифта. |
-| virtual [GetTypoDescender](../../aspose.font/fontmetrics/gettypodescender)(double) | Возвращает выносной элемент для определенного размера шрифта. |
-| virtual [GetTypoLineGap](../../aspose.font/fontmetrics/gettypolinegap)(double) | Возвращает межстрочный интервал для определенного размера шрифта. |
-| override [MeasureString](../../aspose.font.ttf/ttffontmetrics/measurestring)(string, double) | Измеряет строку и возвращает ширину строки. |
+| virtual [GetAscender](../../aspose.font/fontmetrics/getascender/)(double) | Возвращает ascender для конкретного размера шрифта. |
+| virtual [GetDescender](../../aspose.font/fontmetrics/getdescender/)(double) | Возвращает descender для конкретного размера шрифта. |
+| virtual [GetGlyphBBox](../../aspose.font/fontmetrics/getglyphbbox/)(GlyphId) | Возвращает BBox глифа. Возвращает FontBBox, если BBox не был определён для глифа. Может быть переопределено конкретными наследниками кодировки шрифта. |
+| override [GetGlyphWidth](../../aspose.font.ttf/ttffontmetrics/getglyphwidth/)(GlyphId) | Возвращает ширину глифа по его идентификатору. |
+| override [GetKerningValue](../../aspose.font.ttf/ttffontmetrics/getkerningvalue/)(GlyphId, GlyphId) | Возвращает значение кернинга для пары глифов. |
+| virtual [GetTypoAscender](../../aspose.font/fontmetrics/gettypoascender/)(double) | Возвращает descender для конкретного размера шрифта. |
+| virtual [GetTypoDescender](../../aspose.font/fontmetrics/gettypodescender/)(double) | Возвращает descender для конкретного размера шрифта. |
+| virtual [GetTypoLineGap](../../aspose.font/fontmetrics/gettypolinegap/)(double) | Возвращает line gap для конкретного размера шрифта. |
+| override [MeasureString](../../aspose.font.ttf/ttffontmetrics/measurestring/#measurestring)(string, double) | Измеряет строку и возвращает её ширину. |
+| [MeasureString](../../aspose.font.ttf/ttffontmetrics/measurestring/#measurestring_1)(uint[], double) | Измеряет текст, представленный массивом кодов символов, и возвращает ширину строки. |
+| override [SetGlyphWidth](../../aspose.font.ttf/ttffontmetrics/setglyphwidth/)(GlyphId, double) | Устанавливает ширину глифа. |
 
-### Смотрите также
+### См. также
 
-* class [FontMetrics](../../aspose.font/fontmetrics)
-* пространство имен [Aspose.Font.Ttf](../../aspose.font.ttf)
-* сборка [Aspose.Font](../../)
+* class [FontMetrics](../../aspose.font/fontmetrics/)
+* namespace [Aspose.Font.Ttf](../../aspose.font.ttf/)
+* assembly [Aspose.Font](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+

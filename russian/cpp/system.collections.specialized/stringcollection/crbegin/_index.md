@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::StringCollection::crbegin method"
+title: "System::Collections::Specialized::StringCollection::crbegin метод"
 linktitle: "crbegin"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Specialized::StringCollection::crbegin method. Возвращает обратный итератор на первый элемент перевёрнутого контейнера. Он соответствует последнему элементу неперевёрнутого контейнера. Если контейнер пуст, возвращённый итератор равен crend() в C++."
+description: "System::Collections::Specialized::StringCollection::crbegin метод. Возвращает обратный итератор на первый элемент перевёрнутого контейнера. Он соответствует последнему элементу неперевёрнутого контейнера. Если контейнер пуст, возвращаемый итератор равен crend() в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.collections.specialized/stringcollection/crbegin/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.specialized/stringcollection/crbegin/
 ## StringCollection::crbegin method
 
 
-Возвращает обратный итератор к первому элементу перевёрнутого контейнера. Он соответствует последнему элементу неперевёрнутого контейнера. Если контейнер пуст, возвращаемый итератор равен [crend()](../crend/).
+Возвращает обратный итератор на первый элемент перевёрнутого контейнера. Он соответствует последнему элементу неперевёрнутого контейнера. Если контейнер пуст, возвращаемый итератор равен [crend()](../crend/).
 
 ```cpp
 const_reverse_iterator System::Collections::Specialized::StringCollection::crbegin() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Specialized::StringCollection::crbeg
 
 ### ReturnValue
 
-Итератор, указывающий на последний const‑квалифицированный элемент контейнера.
+Итератор, указывающий на последний элемент, объявленный как const, в контейнере.
 
 ## См. также
 

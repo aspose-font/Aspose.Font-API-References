@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IListImplRefType::IndexOf method"
+title: "Metodo System::Collections::IListImplRefType::IndexOf"
 linktitle: "IndexOf"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::IListImplRefType::IndexOf method. Ottiene l'indice della prima occorrenza dell'elemento nel contenitore in C++."
+description: "Metodo System::Collections::IListImplRefType::IndexOf. Ottiene l'indice della prima occorrenza dell'elemento nel contenitore in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.collections/ilistimplreftype/indexof/
@@ -23,7 +23,7 @@ virtual int System::Collections::IListImplRefType<T>::IndexOf(System::SharedPtr<
 
 ### ReturnValue
 
-Indice della prima occorrenza dell'elemento nel contenitore o -1 se non trovato.
+[Index](../../../system/index/) of first appearance of item in container or -1 if not found.
 
 ## Vedi anche
 

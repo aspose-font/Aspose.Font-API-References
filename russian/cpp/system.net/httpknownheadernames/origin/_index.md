@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::Origin поле"
 linktitle: "Origin"
 second_title: "Aspose.Font для C++"
-description: "System::Net::HttpKnownHeaderNames::Origin поле. Имя заголовка ''Origin'' в C++."
+description: "System::Net::HttpKnownHeaderNames::Origin поле. ''Origin'' заголовок в C++."
 type: docs
 weight: 3700
 url: /ru/cpp/system.net/httpknownheadernames/origin/

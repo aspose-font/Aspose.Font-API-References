@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Color::get_CornflowerBlue"
+title: "System::Drawing::Color::get_CornflowerBlue طريقة"
 linktitle: "get_CornflowerBlue"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Color::get_CornflowerBlue طريقة. تُرجع لونًا تكون قيمته ARGB في التدوين السداسي هو #FF6495ED في C++."
+description: "System::Drawing::Color::get_CornflowerBlue طريقة. يرجع لونًا تكون قيمة ARGB له في الصيغة السداسية عشرية هي #FF6495ED في C++."
 type: docs
 weight: 3900
 url: /ar/cpp/system.drawing/color/get_cornflowerblue/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/color/get_cornflowerblue/
 ## Color::get_CornflowerBlue method
 
 
-إرجاع لون تكون قيمة ARGB الخاصة به في الصيغة السداسية عشرية هي #FF6495ED.
+يعيد لونًا تكون قيمته ARGB في الصيغة السداسية العشرية #FF6495ED.
 
 ```cpp
 static Color System::Drawing::Color::get_CornflowerBlue()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_CornflowerBlue()
 
 ## انظر أيضًا
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

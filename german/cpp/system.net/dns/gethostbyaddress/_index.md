@@ -2,7 +2,7 @@
 title: "System::Net::Dns::GetHostByAddress-Methode"
 linktitle: "GetHostByAddress"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Dns::GetHostByAddress-Methode. Erstellt eine neue IPHostEntry-class-Instanz unter Verwendung der angegebenen Zeichenkettenrepräsentation einer IP-Adresse in C++."
+description: "System::Net::Dns::GetHostByAddress-Methode. Erstellt eine neue IPHostEntry-Klasseninstanz unter Verwendung der angegebenen Zeichenkettenrepräsentation einer IP-Adresse in C++."
 type: docs
 weight: 1000
 url: /de/cpp/system.net/dns/gethostbyaddress/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/dns/gethostbyaddress/
 ## Dns::GetHostByAddress(String) method
 
 
-Erstellt eine neue IPHostEntry-class-Instanz mithilfe der angegebenen String-Darstellung einer IP-Adresse.
+Erstellt eine neue IPHostEntry-Klasse-Instanz unter Verwendung der angegebenen Zeichenkettenrepräsentation einer IP-Adresse.
 
 ```cpp
 static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostByAddress(String address)
@@ -19,7 +19,7 @@ static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostByAddress(String 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| address | String | Die Zeichenkettenrepräsentation einer IP-Adresse. |
+| Adresse | String | Die Zeichenkettenrepräsentation einer IP-Adresse. |
 
 ### ReturnValue
 
@@ -36,7 +36,7 @@ Eine neu erstellte Instanz der IPHostEntry-Klasse.
 ## Dns::GetHostByAddress(System::SharedPtr\<IPAddress\>) method
 
 
-Erstellt eine neue IPHostEntry-class-Instanz mit der angegebenen IP-Adresse.
+Erstellt eine neue IPHostEntry-Klasse-Instanz unter Verwendung der angegebenen IP-Adresse.
 
 ```cpp
 static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostByAddress(System::SharedPtr<IPAddress> address)
@@ -45,7 +45,7 @@ static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostByAddress(System:
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| address | System::SharedPtr\<IPAddress\> | Die IP-Adresse. |
+| Adresse | System::SharedPtr\<IPAddress\> | Die IP-Adresse. |
 
 ### ReturnValue
 

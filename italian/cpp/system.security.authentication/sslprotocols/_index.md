@@ -10,7 +10,7 @@ url: /it/cpp/system.security.authentication/sslprotocols/
 ## SslProtocols enum
 
 
-Elenca i protocolli crittografici.
+Enumera i protocolli crittografici.
 
 ```cpp
 enum class SslProtocols
@@ -20,11 +20,11 @@ enum class SslProtocols
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| None | 0 | Il sistema operativo sceglie un protocollo da utilizzare. |
+| Nessuno | 0 | Il sistema operativo sceglie un protocollo da utilizzare. |
 | Ssl2 | 12 | Il protocollo SSL 2.0. |
 | Ssl3 | 48 | Il protocollo SSL 3.0. |
 | Tls | 192 | Il protocollo TLS 1.0. |
-| Predefinito | 240 | Consente solo l'uso dei protocolli SSL 3.0 o TLS 1.0. |
+| Default | 240 | Consente l'uso solo dei protocolli SSL 3.0 o TLS 1.0. |
 | Tls11 | 768 | Il protocollo TLS 1.1. |
 | Tls12 | 3072 | Il protocollo TLS 1.2. |
 

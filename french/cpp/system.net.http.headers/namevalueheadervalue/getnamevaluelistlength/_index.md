@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/namevalueheadervalue/getnamevaluelistlength
 ## NameValueHeaderValue::GetNameValueListLength method
 
 
-Convertit une chaîne passée à partir de l'index spécifié en la collection d'instances de la classe NameValueHeaderValue‑class et renvoie la longueur d'une sous‑chaîne analysée.
+Convertit une chaîne passée à partir de l'index spécifié en une collection d'instances de la classe NameValueHeaderValue et renvoie la longueur d'une sous‑chaîne analysée.
 
 ```cpp
 static int32_t System::Net::Http::Headers::NameValueHeaderValue::GetNameValueListLength(String input, int32_t startIndex, char16_t delimiter, System::SharedPtr<ObjectCollection<System::SharedPtr<NameValueHeaderValue>>> nameValueCollection)
@@ -19,9 +19,9 @@ static int32_t System::Net::Http::Headers::NameValueHeaderValue::GetNameValueLis
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | String | Une chaîne à analyser. |
+| entrée | Chaîne | Une chaîne à analyser. |
 | startIndex | int32_t | Une position de départ pour l'analyse. |
-| délimiteur | char16_t | Une chaîne utilisée pour délimiter les éléments dans la chaîne spécifiée. |
+| délimiteur | char16_t | Une chaîne qui est utilisée pour délimiter les éléments dans la chaîne spécifiée. |
 | nameValueCollection | System::SharedPtr\<ObjectCollection\<System::SharedPtr\<NameValueHeaderValue\>\>\> | Le paramètre de sortie où une collection analysée sera assignée. |
 
 ### ReturnValue
@@ -33,7 +33,6 @@ La longueur d'une sous-chaîne analysée.
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ObjectCollection](../../objectcollection/)
-* Class [NameValueHeaderValue](../)
 * Class [NameValueHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

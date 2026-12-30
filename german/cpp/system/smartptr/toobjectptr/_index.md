@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::ToObjectPtr Methode"
+title: "System::SmartPtr::ToObjectPtr method"
 linktitle: "ToObjectPtr"
 second_title: "Aspose.Font für C++"
-description: "System::SmartPtr::ToObjectPtr Methode. Konvertiert jeden Zeigertyp zu einem Zeiger auf Object. Erfordert nicht, dass der Pointee_-Typ in C++ vollständig ist."
+description: "System::SmartPtr::ToObjectPtr method. Konvertiert jeden Zeigertyp zu einem Zeiger auf Object. Erfordert nicht, dass der Pointee_-Typ in C++ vollständig ist."
 type: docs
 weight: 3600
 url: /de/cpp/system/smartptr/toobjectptr/
@@ -27,7 +27,6 @@ Implementierung.
 
 ## Siehe auch
 
-* Class [SmartPtr](../)
 * Class [Object](../../object/)
 * Class [SmartPtr](../)
 * Namespace [System](../../)

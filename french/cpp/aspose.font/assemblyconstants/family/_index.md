@@ -1,6 +1,6 @@
 ---
-title: "Champ Aspose::Font::AssemblyConstants::Family"
-linktitle: "Famille"
+title: "Aspose::Font::AssemblyConstants::Family champ"
+linktitle: "Family"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser le champ Family de la classe Aspose::Font::AssemblyConstants en C++."
 type: docs

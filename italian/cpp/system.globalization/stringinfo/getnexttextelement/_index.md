@@ -19,7 +19,7 @@ static String System::Globalization::StringInfo::GetNextTextElement(const String
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | Stringa di input. |
+| str | const String\\& | Stringa di input. |
 
 ### ReturnValue
 
@@ -43,8 +43,8 @@ static String System::Globalization::StringInfo::GetNextTextElement(const String
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | Stringa di input. |
-| indice | int | Indice di inizio. |
+| str | const String\\& | Stringa di input. |
+| indice | int | Indice di partenza. |
 
 ### ReturnValue
 

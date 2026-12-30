@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpClientHandler::set_Proxy Methode"
+title: "System::Net::Http::HttpClientHandler::set_Proxy method"
 linktitle: "set_Proxy"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::HttpClientHandler::set_Proxy Methode. Legt die Proxy-Informationen in C++ fest."
+description: "System::Net::Http::HttpClientHandler::set_Proxy method. Legt die Proxy-Informationen in C++ fest."
 type: docs
 weight: 800
 url: /de/cpp/system.net.http/httpclienthandler/set_proxy/

@@ -19,7 +19,7 @@ virtual String System::Reflection::Assembly::get_CodeBase() const
 
 ### ReturnValue
 
-المسار إلى الدليل الذي يحتوي على التجميع.
+مسار الدليل الذي يحتوي على التجميع.
 
 ## انظر أيضًا
 

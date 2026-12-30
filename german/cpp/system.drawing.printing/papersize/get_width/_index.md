@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.printing/papersize/get_width/
 ## PaperSize::get_Width method
 
 
-Ruft die Breite des Papiers in Hundertstel Zoll ab.
+Ermittelt die Breite des Papiers in Hundertstel Zoll.
 
 ```cpp
 int32_t System::Drawing::Printing::PaperSize::get_Width() const

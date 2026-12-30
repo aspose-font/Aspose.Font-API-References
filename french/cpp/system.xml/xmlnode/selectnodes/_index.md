@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlNode::SelectNodes"
+title: "System::Xml::XmlNode::SelectNodes method"
 linktitle: "SelectNodes"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlNode::SelectNodes. Sélectionne une liste de nœuds correspondant à l'expression XPath en C++."
+description: "System::Xml::XmlNode::SelectNodes method. Sélectionne une liste de nœuds correspondant à l'expression XPath en C++."
 type: docs
 weight: 3800
 url: /fr/cpp/system.xml/xmlnode/selectnodes/
@@ -19,7 +19,7 @@ SharedPtr<XmlNodeList> System::Xml::XmlNode::SelectNodes(const String &xpath)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| xpath | const String\& | L’expression [XPath](../../../system.xml.xpath/). |
+| xpath | const String\& | L'expression [XPath](../../../system.xml.xpath/). |
 
 ### ReturnValue
 
@@ -45,8 +45,8 @@ SharedPtr<XmlNodeList> System::Xml::XmlNode::SelectNodes(const String &xpath, co
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| xpath | const String\& | L’expression [XPath](../../../system.xml.xpath/). |
-| nsmgr | const SharedPtr\<XmlNamespaceManager\>\& | Un [XmlNamespaceManager](../../xmlnamespacemanager/) à utiliser pour résoudre les espaces de noms des préfixes dans l’expression [XPath](../../../system.xml.xpath/). |
+| xpath | const String\& | L'expression [XPath](../../../system.xml.xpath/). |
+| nsmgr | const SharedPtr\<XmlNamespaceManager\>\& | Un [XmlNamespaceManager](../../xmlnamespacemanager/) à utiliser pour résoudre les espaces de noms des préfixes dans l'expression [XPath](../../../system.xml.xpath/). |
 
 ### ReturnValue
 

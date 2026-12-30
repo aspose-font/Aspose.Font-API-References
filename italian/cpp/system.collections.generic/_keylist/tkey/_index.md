@@ -1,8 +1,8 @@
 ---
-title: "Typedef System::Collections::Generic::_KeyList::TKey"
+title: "System::Collections::Generic::_KeyList::TKey typedef"
 linktitle: "TKey"
 second_title: "Aspose.Font per C++"
-description: "Typedef System::Collections::Generic::_KeyList::TKey. Tipo di chiave in C++."
+description: "System::Collections::Generic::_KeyList::TKey typedef. Tipo di chiave in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.collections.generic/_keylist/tkey/

@@ -19,7 +19,7 @@ int System::Security::Cryptography::KeySizes::get_MaxSize() const
 
 ### ReturnValue
 
-Dimensione massima valida della chiave, in bit.
+Dimensione massima valida della chiave, bit.
 
 ## Vedi anche
 

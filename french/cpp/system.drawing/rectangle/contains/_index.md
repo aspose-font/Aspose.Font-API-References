@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Rectangle::Contains méthode"
+title: "Méthode System::Drawing::Rectangle::Contains"
 linktitle: "Contains"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Rectangle::Contains méthode. Détermine si le point spécifié se trouve à l'intérieur du rectangle représenté par l'objet actuel en C++."
+description: "Méthode System::Drawing::Rectangle::Contains. Détermine si le point spécifié est situé à l'intérieur du rectangle représenté par l'objet actuel en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.drawing/rectangle/contains/
@@ -34,7 +34,7 @@ Vrai si le point spécifié se trouve à l'intérieur du rectangle représenté 
 ## Rectangle::Contains(const Rectangle\&) const method
 
 
-Détermine si le rectangle spécifié est situé à l'intérieur du rectangle représenté par l'objet actuel.
+Détermine si le rectangle spécifié se trouve à l'intérieur du rectangle représenté par l'objet actuel.
 
 ```cpp
 bool System::Drawing::Rectangle::Contains(const Rectangle &rect) const
@@ -51,7 +51,6 @@ Vrai si le rectangle spécifié se trouve à l'intérieur du rectangle représen
 
 ## Voir aussi
 
-* Class [Rectangle](../)
 * Class [Rectangle](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

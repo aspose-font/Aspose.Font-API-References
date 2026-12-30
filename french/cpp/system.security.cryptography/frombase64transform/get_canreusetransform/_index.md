@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::FromBase64Transform::get_CanReuseTransform méthode"
-linktitle: "obtenir_CanReuseTransform"
+linktitle: "get_CanReuseTransform"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::FromBase64Transform::get_CanReuseTransform méthode. Obtient une valeur indiquant si la transformation actuelle peut être réutilisée en C++."
 type: docs

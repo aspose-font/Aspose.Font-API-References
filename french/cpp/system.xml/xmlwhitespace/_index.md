@@ -2,7 +2,7 @@
 title: "Classe System::Xml::XmlWhitespace"
 linktitle: "XmlWhitespace"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Xml::XmlWhitespace. Représente les espaces blancs dans le contenu d'élément en C++."
+description: "Classe System::Xml::XmlWhitespace. Représente les espaces blancs dans le contenu d'un élément en C++."
 type: docs
 weight: 4300
 url: /fr/cpp/system.xml/xmlwhitespace/
@@ -38,7 +38,7 @@ class XmlWhitespace : public System::Xml::XmlCharacterData
 
 
 
-Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ## Voir aussi
 

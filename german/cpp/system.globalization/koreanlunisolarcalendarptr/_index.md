@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::KoreanLunisolarCalendarPtr Typedef"
+title: "System::Globalization::KoreanLunisolarCalendarPtr typedef"
 linktitle: "KoreanLunisolarCalendarPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::KoreanLunisolarCalendarPtr Typedef. KoreanLunisolarCalendar-Zeigertyp in C++."
+description: "System::Globalization::KoreanLunisolarCalendarPtr typedef. KoreanLunisolarCalendar Zeigertyp in C++."
 type: docs
 weight: 5600
 url: /de/cpp/system.globalization/koreanlunisolarcalendarptr/

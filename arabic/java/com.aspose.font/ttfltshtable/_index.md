@@ -1,9 +1,9 @@
 ---
 title: "TtfLtshTable"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل جدول العتبة الخطية لملف خط TTF."
 type: docs
-weight: 103
+weight: 112
 url: /ar/java/com.aspose.font/ttfltshtable/
 ---
 **Inheritance:**
@@ -23,8 +23,8 @@ public class TtfLtshTable extends TtfTableBase
 | [getOffset()](#getOffset--) | يحصل على الإزاحة من بداية sfnt. |
 | [getTag()](#getTag--) | يحصل على علامة الجدول. |
 | [getTtfTables()](#getTtfTables--) | مرجع إلى مستودع جدول TTF. |
-| [getVersion()](#getVersion--) | يحصل على نسخة الجدول. |
-| [getYPel(int glyphNum)](#getYPel-int-) | يعيد ارتفاع الـ pel العمودي للglyph/zero إذا كان رقم glyph غير صحيح. |
+| [getVersion()](#getVersion--) | يحصل على نسخة الجدول \_version. |
+| [getYPel(int glyphNum)](#getYPel-int-) | يرجع ارتفاع البكسل العمودي للرمز/الصفر إذا كان رقم الرمز غير صحيح. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -76,7 +76,7 @@ public long getOffset()
 يحصل على الإزاحة من بداية sfnt.
 
 **Returns:**
-long - إزاحة من بداية sfnt.
+long - الإزاحة من بداية sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
@@ -103,17 +103,17 @@ public int getVersion()
 ```
 
 
-يحصل على نسخة الجدول.
+يحصل على نسخة الجدول \_version.
 
 **Returns:**
-int - إصدار الجدول.
+int - ال \_version.
 ### getYPel(int glyphNum) {#getYPel-int-}
 ```
 public byte getYPel(int glyphNum)
 ```
 
 
-يعيد ارتفاع الـ pel العمودي للglyph/zero إذا كان رقم glyph غير صحيح.
+يرجع ارتفاع البكسل العمودي للرمز/الصفر إذا كان رقم الرمز غير صحيح.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -121,7 +121,7 @@ public byte getYPel(int glyphNum)
 | glyphNum | int | رقم رمز (فهرس). |
 
 **Returns:**
-byte - ارتفاع الـ pel العمودي للglyph/zero إذا كان رقم glyph غير صحيح.
+byte - الارتفاع العمودي للبكسل للرمز/صفر إذا كان رقم الرمز غير صحيح.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

@@ -24,7 +24,7 @@ bool System::TimeSpan::operator==(std::nullptr_t) const
 ## TimeSpan::operator==(TimeSpan) const method
 
 
-يحدد ما إذا كان الفاصل الزمني الممثل بواسطة الكائن الحالي يساوي الفاصل الزمني الممثل بواسطة الكائن المحدد.
+يحدد ما إذا كانت الفترة الزمنية التي يمثلها الكائن الحالي مساوية للفترة الزمنية التي يمثلها الكائن المحدد.
 
 ```cpp
 bool System::TimeSpan::operator==(TimeSpan value) const
@@ -37,11 +37,10 @@ bool System::TimeSpan::operator==(TimeSpan value) const
 
 ### ReturnValue
 
-صحيح إذا كان الكائن الحالي والكائن المحدد يمثلان نفس الفترة الزمنية، وإلا - خطأ
+صحيح إذا كان الكائن الحالي والكائن المحدد يمثلان نفس الفاصل الزمني، وإلا - خطأ
 
 ## انظر أيضًا
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

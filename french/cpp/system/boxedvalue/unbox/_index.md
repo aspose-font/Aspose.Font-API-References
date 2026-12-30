@@ -1,8 +1,8 @@
 ---
 title: "Méthode System::BoxedValue::unbox"
-linktitle: "déballer"
+linktitle: "unbox"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::BoxedValue::unbox. Déballe la valeur représentée par l'objet actuel en C++."
+description: "Méthode System::BoxedValue::unbox. Désemballe la valeur représentée par l'objet actuel en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system/boxedvalue/unbox/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/boxedvalue/unbox/
 ## BoxedValue::unbox method
 
 
-Désencapsule la valeur représentée par l'objet actuel.
+Décompacte la valeur représentée par l'objet actuel.
 
 ```cpp
 const T & System::BoxedValue<T>::unbox() const
@@ -19,7 +19,7 @@ const T & System::BoxedValue<T>::unbox() const
 
 ### ReturnValue
 
-La valeur déballée
+La valeur désemballée
 
 ## Voir aussi
 

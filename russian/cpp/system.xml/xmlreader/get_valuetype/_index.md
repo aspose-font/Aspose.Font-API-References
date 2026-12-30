@@ -19,7 +19,7 @@ virtual TypeInfo System::Xml::XmlReader::get_ValueType()
 
 ### ReturnValue
 
-Тип, соответствующий типизированному значению узла. По умолчанию — [String](../../../system/string/).
+Тип, соответствующий типизированному значению узла. По умолчанию это [String](../../../system/string/).
 
 ## См. также
 

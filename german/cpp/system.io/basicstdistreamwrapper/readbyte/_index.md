@@ -10,7 +10,7 @@ url: /de/cpp/system.io/basicstdistreamwrapper/readbyte/
 ## BasicSTDIStreamWrapper::ReadByte method
 
 
-Wenn der Wrap‑Modus binär ist, liest er ein einzelnes Byte aus dem Speicher des zuletzt dekodierten Zeichens, andernfalls liest er ein einzelnes Zeichen aus dem Stream und konvertiert es in den Typ uint8_t.
+Wenn der Wrapper-Modus binär ist, liest er ein einzelnes Byte aus dem zuletzt dekodierten Zeichenpuffer, andernfalls liest er ein einzelnes Zeichen aus dem Stream und konvertiert es in den Typ uint8_t.
 
 ```cpp
 virtual int System::IO::BasicSTDIStreamWrapper<T, typename>::ReadByte() override

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::IO::FileStream::Close"
-linktitle: "Fermer"
+title: "Méthode Close de System::IO::FileStream"
+linktitle: "Close"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::FileStream::Close. Ferme l'objet FileStream actuel en C++."
+description: "Méthode Close de System::IO::FileStream. Ferme l'objet FileStream actuel en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.io/filestream/close/

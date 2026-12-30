@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::ServicePoint::set_ConnectionLimit"
+title: "System::Net::ServicePoint::set_ConnectionLimit method"
 linktitle: "set_ConnectionLimit"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::ServicePoint::set_ConnectionLimit. Imposta il numero massimo di connessioni consentite dall'istanza corrente in C++."
+description: "System::Net::ServicePoint::set_ConnectionLimit method. Imposta il numero massimo di connessioni consentite dall'istanza corrente in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.net/servicepoint/set_connectionlimit/

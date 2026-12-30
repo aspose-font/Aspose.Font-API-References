@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Sockets::NetworkStream::set_Position"
+title: "System::Net::Sockets::NetworkStream::set_Position method"
 linktitle: "set_Position"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Sockets::NetworkStream::set_Position. يحدد موضع التيار في C++."
+description: "System::Net::Sockets::NetworkStream::set_Position method. يضبط موضع الدفق في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.net.sockets/networkstream/set_position/
@@ -19,7 +19,7 @@ void System::Net::Sockets::NetworkStream::set_Position(int64_t value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int64_t | الإزاحة بالبايت لتحديد موضع التيار إلى |
+| القيمة | int64_t | الإزاحة بالبايت لضبط موضع الدفق إلى |
 
 ## انظر أيضًا
 

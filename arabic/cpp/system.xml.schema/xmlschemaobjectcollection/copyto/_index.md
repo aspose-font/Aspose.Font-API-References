@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaObjectCollection::CopyTo طريقة"
 linktitle: "CopyTo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaObjectCollection::CopyTo طريقة. ينسخ جميع XmlSchemaObjects من المجموعة إلى المصفوفة المعطاة، بدءًا من الفهرس المعطى في C++."
+description: "System::Xml::Schema::XmlSchemaObjectCollection::CopyTo طريقة. ينسخ جميع XmlSchemaObjects من المجموعة إلى المصفوفة المعطاة، بدءًا من الفهرس المحدد في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.schema/xmlschemaobjectcollection/copyto/
@@ -19,8 +19,8 @@ void System::Xml::Schema::XmlSchemaObjectCollection::CopyTo(const ArrayPtr<Share
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| array | const ArrayPtr\<SharedPtr\<XmlSchemaObject\>\>\& | المصفوفة التي هي وجهة العناصر المنقولة من [XmlSchemaObjectCollection](../). يجب أن تكون المصفوفة ذات فهرسة صفرية. |
-| الفهرس | int32_t | الفهرس الصفري في المصفوفة الذي يبدأ عنده النسخ. |
+| array | const ArrayPtr\<SharedPtr\<XmlSchemaObject\>\>\& | المصفوفة التي هي وجهة العناصر المنسوخة من [XmlSchemaObjectCollection](../). يجب أن تكون المصفوفة ذات فهرسة صفرية. |
+| المؤشر | int32_t | الفهرس الصفري في المصفوفة الذي يبدأ عنده النسخ. |
 
 ## انظر أيضًا
 

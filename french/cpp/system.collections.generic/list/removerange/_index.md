@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::RemoveRange method"
+title: "Méthode System::Collections::Generic::List::RemoveRange"
 linktitle: "RemoveRange"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::List::RemoveRange method. Supprime une tranche de la liste en C++."
+description: "Méthode System::Collections::Generic::List::RemoveRange. Supprime une tranche de la liste en C++."
 type: docs
 weight: 4000
 url: /fr/cpp/system.collections.generic/list/removerange/

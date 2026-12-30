@@ -2,7 +2,7 @@
 title: "System::Globalization::IdnMapping class"
 linktitle: "IdnMapping"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::IdnMapping class. IdnMapping utilisé pour mapper les noms en Punycode. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
+description: "System::Globalization::IdnMapping class. IdnMapping est utilisé pour mapper les noms en Punycode. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.globalization/idnmapping/
@@ -21,20 +21,20 @@ class IdnMapping : public System::Object
 | Méthode | Description |
 | --- | --- |
 | [Equals](./equals/)(SharedPtr\<Object\>) override | Compare deux objets [IdnMapping](./). |
-| [get_AllowUnassigned](./get_allowunassigned/)() const | Obtient le drapeau indiquant si des points de code non assignés sont utilisés dans les opérations. |
-| [get_UseStd3AsciiRules](./get_usestd3asciirules/)() const | Obtient le drapeau indiquant si les conventions de nommage standard sont utilisées dans les opérations. |
-| [GetAscii](./getascii/)(const String\&) const | [Convert](../../system/convert/) nom de domaine unicode en équivalent ASCII. |
-| [GetAscii](./getascii/)(const String\&, int) const | [Convert](../../system/convert/) nom de domaine unicode en équivalent ASCII. |
-| [GetAscii](./getascii/)(const String\&, int, int) const | [Convert](../../system/convert/) nom de domaine unicode en équivalent ASCII. |
-| [GetHashCode](./gethashcode/)() const override | Obtient le code de hachage de l'objet [IdnMapping](./) actuel. |
-| [GetUnicode](./getunicode/)(const String\&) const | [Convert](../../system/convert/) nom de domaine ASCII en équivalent Unicode. |
-| [GetUnicode](./getunicode/)(const String\&, int) const | [Convert](../../system/convert/) nom de domaine ASCII en équivalent Unicode. |
-| [GetUnicode](./getunicode/)(const String\&, int, int) const | [Convert](../../system/convert/) nom de domaine ASCII en équivalent Unicode. |
+| [get_AllowUnassigned](./get_allowunassigned/)() const | Obtient le drapeau qui indique si des points de code non assignés sont utilisés dans les opérations. |
+| [get_UseStd3AsciiRules](./get_usestd3asciirules/)() const | Obtient le drapeau qui indique si les conventions de nommage standard sont utilisées dans les opérations. |
+| [GetAscii](./getascii/)(const String\&) const | [Convert](../../system/convert/) nom de domaine unicode en équivalent ascii. |
+| [GetAscii](./getascii/)(const String\&, int) const | [Convert](../../system/convert/) nom de domaine unicode en équivalent ascii. |
+| [GetAscii](./getascii/)(const String\&, int, int) const | [Convert](../../system/convert/) nom de domaine unicode en équivalent ascii. |
+| [GetHashCode](./gethashcode/)() const override | Obtient le code de hachage pour l'objet [IdnMapping](./) actuel. |
+| [GetUnicode](./getunicode/)(const String\&) const | [Convert](../../system/convert/) nom de domaine ascii en équivalent unicode. |
+| [GetUnicode](./getunicode/)(const String\&, int) const | [Convert](../../system/convert/) nom de domaine ascii en équivalent unicode. |
+| [GetUnicode](./getunicode/)(const String\&, int, int) const | [Convert](../../system/convert/) nom de domaine ascii en équivalent unicode. |
 | [IdnMapping](./idnmapping/)() | Informations RTTI. |
 | [IdnMapping](./idnmapping/)(const IdnMapping\&) |  |
 | [operator=](./operator=/)(const IdnMapping\&) |  |
-| [set_AllowUnassigned](./set_allowunassigned/)(bool) | Définit le drapeau indiquant si des points de code non assignés sont utilisés dans les opérations. |
-| [set_UseStd3AsciiRules](./set_usestd3asciirules/)(bool) | Définit le drapeau indiquant si les conventions de nommage standard sont utilisées dans les opérations. |
+| [set_AllowUnassigned](./set_allowunassigned/)(bool) | Définit le drapeau qui indique si des points de code non assignés sont utilisés dans les opérations. |
+| [set_UseStd3AsciiRules](./set_usestd3asciirules/)(bool) | Définit le drapeau qui indique si les conventions de nommage standard sont utilisées dans les opérations. |
 ## Voir aussi
 
 * Class [Object](../../system/object/)

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::operator!= metodo"
+title: "metodo Aspose::Font::operator!=."
 linktitle: "operator!="
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::operator!= metodo. Implementazione dell'operatore di disuguaglianza in C++."
+description: "metodo Aspose::Font::operator!=. Implementazione dell'operatore di disuguaglianza in C++."
 type: docs
 weight: 3700
 url: /it/cpp/aspose.font/operator!=/
@@ -19,7 +19,7 @@ bool Aspose::Font::operator!=(const System::SharedPtr<MultiLanguageString> &obj1
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj1 | const System::SharedPtr\<MultiLanguageString\>\& | stringa multilingua da confrontare |
+| obj1 | const System::SharedPtr\<MultiLanguageString\>\& | stringa multilingue da confrontare |
 | obj2 | const System::String\& | stringa da confrontare |
 
 ### ReturnValue
@@ -46,7 +46,7 @@ bool Aspose::Font::operator!=(const System::String &obj1, const System::SharedPt
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | obj1 | const System::String\& | stringa da confrontare |
-| obj2 | const System::SharedPtr\<MultiLanguageString\>\& | stringa multilingua da confrontare |
+| obj2 | const System::SharedPtr\<MultiLanguageString\>\& | stringa multilingue da confrontare |
 
 ### ReturnValue
 

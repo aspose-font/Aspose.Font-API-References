@@ -2,9 +2,9 @@
 title: "System::Array::const_reverse_iterator typedef"
 linktitle: "const_reverse_iterator"
 second_title: "Aspose.Font для C++"
-description: "System::Array::const_reverse_iterator typedef. Тип константного обратного итератора в C++."
+description: "System::Array::const_reverse_iterator typedef. Константный обратный итератор в C++."
 type: docs
-weight: 6100
+weight: 6300
 url: /ru/cpp/system/array/const_reverse_iterator/
 ---
 ## const_reverse_iterator typedef

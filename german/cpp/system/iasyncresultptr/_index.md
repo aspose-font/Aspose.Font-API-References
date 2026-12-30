@@ -4,7 +4,7 @@ linktitle: "IAsyncResultPtr"
 second_title: "Aspose.Font für C++"
 description: "System::IAsyncResultPtr typedef. Gemeinsamer Zeiger auf IAsyncResult in C++."
 type: docs
-weight: 12200
+weight: 13500
 url: /de/cpp/system/iasyncresultptr/
 ---
 ## IAsyncResultPtr typedef

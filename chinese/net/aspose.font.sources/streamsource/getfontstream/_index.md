@@ -1,7 +1,7 @@
 ---
 title: "StreamSource.GetFontStream"
 second_title: "Aspose.Font for .NET API 参考"
-description: "StreamSource 方法。返回字体流"
+description: "StreamSource 方法。返回字体流。"
 type: docs
 weight: 40
 url: /zh/net/aspose.font.sources/streamsource/getfontstream/
@@ -18,7 +18,7 @@ public abstract Stream GetFontStream()
 
 字体流。
 
-### 另见
+### 另请参阅
 
 * class [StreamSource](../)
 * namespace [Aspose.Font.Sources](../../../aspose.font.sources/)

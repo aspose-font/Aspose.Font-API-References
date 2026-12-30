@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::File::ReadAllText"
+title: "System::IO::File::ReadAllText method"
 linktitle: "ReadAllText"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::File::ReadAllText. تقرأ محتوى ملف النص المحدد إلى كائن String واحد باستخدام الترميز المحدد في C++."
+description: "System::IO::File::ReadAllText method. يقرأ محتوى ملف النص المحدد إلى كائن String واحد باستخدام الترميز المحدد في C++."
 type: docs
 weight: 2500
 url: /ar/cpp/system.io/file/readalltext/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/file/readalltext/
 ## File::ReadAllText method
 
 
-تقرأ محتوى ملف النص المحدد إلى كائن [String](../../../system/string/) واحد باستخدام الترميز المحدد.
+يقرأ محتوى ملف النص المحدد إلى كائن [String](../../../system/string/) واحد باستخدام الترميز المحدد.
 
 ```cpp
 static String System::IO::File::ReadAllText(const String &path, const EncodingPtr &encoding=Text::Encoding::get_UTF8())
@@ -19,8 +19,8 @@ static String System::IO::File::ReadAllText(const String &path, const EncodingPt
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مسار | const String\& | مسار الملف الذي سيتم قراءته |
-| encoding | const EncodingPtr\& | ترميز الأحرف الذي سيُستخدم |
+| مسار | const String\& | مسار الملف للقراءة |
+| encoding | const EncodingPtr\& | ترميز الأحرف المستخدم |
 
 ### ReturnValue
 

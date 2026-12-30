@@ -44,7 +44,7 @@ int32_t System::Threading::Tasks::WaitAny(const ArrayPtr<TaskPtr> &tasks, const 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | tasks | const ArrayPtr\<TaskPtr\>\& | Массив экземпляров [Task](../task/), на которых следует ожидать. |
-| cancellationToken | const CancellationToken\& | Объект [CancellationToken](../../system.threading/cancellationtoken/) для наблюдения во время ожидания завершения задач. |
+| cancellationToken | const CancellationToken\& | Объект [CancellationToken](../../system.threading/cancellationtoken/), который следует наблюдать во время ожидания завершения задач. |
 
 ### ReturnValue
 

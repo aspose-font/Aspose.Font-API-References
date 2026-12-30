@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::AppendChild Methode"
+title: "System::Xml::XmlNode::AppendChild method"
 linktitle: "AppendChild"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNode::AppendChild Methode. Fügt den angegebenen Knoten am Ende der Liste von Kindknoten dieses Knotens in C++ hinzu."
+description: "System::Xml::XmlNode::AppendChild method. Fügt den angegebenen Knoten am Ende der Liste der Kindknoten dieses Knotens in C++ hinzu."
 type: docs
 weight: 100
 url: /de/cpp/system.xml/xmlnode/appendchild/
@@ -23,7 +23,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNode::AppendChild(SharedPtr<XmlNode> 
 
 ### ReturnValue
 
-Der Knoten wurde hinzugefügt.
+Der hinzugefügte Knoten.
 
 ## Siehe auch
 

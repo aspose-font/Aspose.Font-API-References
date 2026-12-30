@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_IndianRed méthode"
-linktitle: "get_RougeIndien"
+linktitle: "get_IndianRed"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_IndianRed méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFCD5C5C en C++."
 type: docs

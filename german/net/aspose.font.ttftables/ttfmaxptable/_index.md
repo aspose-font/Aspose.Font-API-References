@@ -1,14 +1,14 @@
 ---
-title: TtfMaxpTable
-second_title: Aspose.Font für .NET-API-Referenz
-description: Repräsentiert die maxpTabelle der TTFSchriftartdatei.
+title: "Klasse TtfMaxpTable"
+second_title: "Aspose.Font für .NET API-Referenz"
+description: "Aspose.Font.TtfTables.TtfMaxpTable class. Stellt die maxp-Tabelle der TTF-Schriftdatei dar."
 type: docs
-weight: 890
+weight: 1210
 url: /de/net/aspose.font.ttftables/ttfmaxptable/
 ---
 ## TtfMaxpTable class
 
-Repräsentiert die „maxp“-Tabelle der TTF-Schriftartdatei.
+Stellt die "maxp"-Tabelle der TTF-Schriftdatei dar.
 
 ```csharp
 public class TtfMaxpTable : TtfTableBase
@@ -18,30 +18,30 @@ public class TtfMaxpTable : TtfTableBase
 
 | Name | Beschreibung |
 | --- | --- |
-| [MaxComponentContours](../../aspose.font.ttftables/ttfmaxptable/maxcomponentcontours) { get; } | Ruft uint16 maxComponentContours-Konturen in zusammengesetzter Glyphe ab. |
-| [MaxComponentDepth](../../aspose.font.ttftables/ttfmaxptable/maxcomponentdepth) { get; } | Ruft uint16 maxComponentDepth-Rekursionsebenen ab, auf 0 gesetzt, wenn die Schriftart nur einfache Glyphen enthält. |
-| [MaxComponentElements](../../aspose.font.ttftables/ttfmaxptable/maxcomponentelements) { get; } | Ruft die uint16 maxComponentElements-Anzahl der Glyphen ab, auf die auf oberster Ebene verwiesen wird. |
-| [MaxComponentPoints](../../aspose.font.ttftables/ttfmaxptable/maxcomponentpoints) { get; } | Ruft uint16 maxComponentPoints-Punkte in zusammengesetzter Glyphe ab. |
-| [MaxContours](../../aspose.font.ttftables/ttfmaxptable/maxcontours) { get; } | Ruft uint16 maxContours-Konturen in nicht zusammengesetzter Glyphe ab. |
-| [MaxFunctionDefs](../../aspose.font.ttftables/ttfmaxptable/maxfunctiondefs) { get; } | Ruft uint16 maxFunctionDefs Anzahl von FDEFs ab. |
-| [MaxInstructionDefs](../../aspose.font.ttftables/ttfmaxptable/maxinstructiondefs) { get; } | Ruft uint16 maxInstructionDefs Anzahl von IDEFs ab. |
-| [MaxPoints](../../aspose.font.ttftables/ttfmaxptable/maxpoints) { get; } | Ruft uint16 maxPoints-Punkte in nicht zusammengesetzter Glyphe ab. |
-| [MaxSizeOfInstructions](../../aspose.font.ttftables/ttfmaxptable/maxsizeofinstructions) { get; } | Ruft die Byteanzahl von uint16 maxSizeOfInstructions für Glyphenanweisungen ab. |
-| [MaxStackElements](../../aspose.font.ttftables/ttfmaxptable/maxstackelements) { get; } | Ruft die maximale Stack-Tiefe von uint16 maxStackElements ab. |
-| [MaxStorage](../../aspose.font.ttftables/ttfmaxptable/maxstorage) { get; } | Ruft die uint16 maxStorage-Anzahl von Speicherorten ab. |
-| [MaxTwilightPoints](../../aspose.font.ttftables/ttfmaxptable/maxtwilightpoints) { get; } | Ruft uint16 maxTwilightPoints-Punkte ab, die in Twilight Zone (Z0) verwendet werden. |
-| [MaxZones](../../aspose.font.ttftables/ttfmaxptable/maxzones) { get; } | Setzt uint16 maxZones auf 2. |
-| [NumGlyphs](../../aspose.font.ttftables/ttfmaxptable/numglyphs) { get; } | Ruft uint16 numGlyphs die Anzahl der Glyphen in der Schriftart ab. |
-| [Offset](../../aspose.font.ttftables/ttftablebase/offset) { get; } | Ruft Offset vom Anfang von sfnt. ab |
-| [TableVersion](../../aspose.font.ttftables/ttfmaxptable/tableversion) { get; } | Ruft die Formatversion ab. Verwenden Sie die Eigenschaften MajorNumber und MinorNumber des Objekts[`Version16Dot16`](../../aspose.font.ttfcommon/version16dot16) in hexadezimaler Schreibweise, um die verwendete Version zu erkennen. |
-| [TtfTables](../../aspose.font.ttftables/ttftablebase/ttftables) { get; } | Verweis auf TTF-Tabellen-Repository. |
-| [Version](../../aspose.font.ttftables/ttfmaxptable/version) { get; } | Ruft feste Version 0x00010000 ab, wenn (Version 1.0). Veraltet, verwenden[`TableVersion`](./tableversion)stattdessen property . |
-| static [Tag](../../aspose.font.ttftables/ttfmaxptable/tag) { get; } | Ruft Tabellen-Tag ab. |
+| [MaxComponentContours](../../aspose.font.ttftables/ttfmaxptable/maxcomponentcontours/) { get; } | Ermittelt uint16 maxComponentContours Konturen im zusammengesetzten Glyph. |
+| [MaxComponentDepth](../../aspose.font.ttftables/ttfmaxptable/maxcomponentdepth/) { get; } | Ermittelt uint16 maxComponentDepth Rekursionsebenen, auf 0 gesetzt, wenn die Schrift nur einfache Glyphen enthält. |
+| [MaxComponentElements](../../aspose.font.ttftables/ttfmaxptable/maxcomponentelements/) { get; } | Ermittelt uint16 maxComponentElements Anzahl der Glyphen, die auf oberster Ebene referenziert werden. |
+| [MaxComponentPoints](../../aspose.font.ttftables/ttfmaxptable/maxcomponentpoints/) { get; } | Gibt uint16 maxComponentPoints Punkte im zusammengesetzten Glyph zurück. |
+| [MaxContours](../../aspose.font.ttftables/ttfmaxptable/maxcontours/) { get; } | Gibt uint16 maxContours Konturen im nicht zusammengesetzten Glyph zurück. |
+| [MaxFunctionDefs](../../aspose.font.ttftables/ttfmaxptable/maxfunctiondefs/) { get; } | Gibt uint16 maxFunctionDefs Anzahl der FDEFs zurück. |
+| [MaxInstructionDefs](../../aspose.font.ttftables/ttfmaxptable/maxinstructiondefs/) { get; } | Gibt uint16 maxInstructionDefs Anzahl der IDEFs zurück. |
+| [MaxPoints](../../aspose.font.ttftables/ttfmaxptable/maxpoints/) { get; } | Gibt uint16 maxPoints Punkte im nicht zusammengesetzten Glyph zurück. |
+| [MaxSizeOfInstructions](../../aspose.font.ttftables/ttfmaxptable/maxsizeofinstructions/) { get; } | Gibt uint16 maxSizeOfInstructions Byteanzahl für Glyph-Anweisungen zurück. |
+| [MaxStackElements](../../aspose.font.ttftables/ttfmaxptable/maxstackelements/) { get; } | Gibt uint16 maxStackElements maximale Stapeltiefe zurück. |
+| [MaxStorage](../../aspose.font.ttftables/ttfmaxptable/maxstorage/) { get; } | Gibt uint16 maxStorage Anzahl der Speicherbereichspositionen zurück. |
+| [MaxTwilightPoints](../../aspose.font.ttftables/ttfmaxptable/maxtwilightpoints/) { get; } | Gibt uint16 maxTwilightPoints Punkte, die in der Twilight Zone (Z0) verwendet werden, zurück. |
+| [MaxZones](../../aspose.font.ttftables/ttfmaxptable/maxzones/) { get; } | Gibt uint16 maxZones, gesetzt auf 2, zurück. |
+| [NumGlyphs](../../aspose.font.ttftables/ttfmaxptable/numglyphs/) { get; } | Gibt uint16 numGlyphs, die Anzahl der Glyphs in der Schrift, zurück. |
+| [Offset](../../aspose.font.ttftables/ttftablebase/offset/) { get; } | Ermittelt den Offset vom Anfang von sfnt. |
+| [TableVersion](../../aspose.font.ttftables/ttfmaxptable/tableversion/) { get; } | Ruft die Formatversion ab. Verwenden Sie die Eigenschaften MajorNumber und MinorNUmber des Objekts [`Version16Dot16`](../../aspose.font.ttfcommon/version16dot16/) in hexadezimaler Schreibweise, um die verwendete Version zu ermitteln. |
+| [TtfTables](../../aspose.font.ttftables/ttftablebase/ttftables/) { get; } | Verweis auf das TTF-Tabellen-Repository. |
+| [Version](../../aspose.font.ttftables/ttfmaxptable/version/) { get; } | Gibt die feste Version 0x00010000 zurück, wenn (Version 1.0). Veraltet, verwenden Sie stattdessen die Eigenschaft [`TableVersion`](./tableversion/). |
+| static [Tag](../../aspose.font.ttftables/ttfmaxptable/tag/) { get; } | Ermittelt den Tabellen-Tag. |
 
 ### Siehe auch
 
-* class [TtfTableBase](../ttftablebase)
-* namensraum [Aspose.Font.TtfTables](../../aspose.font.ttftables)
-* Montage [Aspose.Font](../../)
+* class [TtfTableBase](../ttftablebase/)
+* namespace [Aspose.Font.TtfTables](../../aspose.font.ttftables/)
+* assembly [Aspose.Font](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+

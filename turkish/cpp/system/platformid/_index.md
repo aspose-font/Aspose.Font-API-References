@@ -1,10 +1,10 @@
 ---
 title: "System::PlatformID enum"
 linktitle: "PlatformID"
-second_title: "Aspose.Font için C++"
-description: "System::PlatformID enum. C++'da bir işletim sistemi platformunu temsil eder."
+second_title: "Aspose.Font C++ için"
+description: "System::PlatformID enum. C++'ta bir işletim sistemi platformunu temsil eder."
 type: docs
-weight: 8400
+weight: 9400
 url: /tr/cpp/system/platformid/
 ---
 ## PlatformID enum
@@ -16,9 +16,9 @@ Bir işletim sistemi platformunu temsil eder.
 enum class PlatformID
 ```
 
-### Değerler
+### Values
 
-| Ad | Değer | Açıklama |
+| Name | Value | Açıklama |
 | --- | --- | --- |
 | Win32S | 0 | Win32S katmanı. |
 | Win32Windows | 1 | [Windows](../../system.windows/) 95 veya [Windows](../../system.windows/) 98. |

@@ -1,8 +1,8 @@
 ---
-title: "typedef di System::Collections::Generic::LinkedList::reverse_iterator"
+title: "System::Collections::Generic::LinkedList::reverse_iterator typedef"
 linktitle: "reverse_iterator"
 second_title: "Aspose.Font per C++"
-description: "typedef di System::Collections::Generic::LinkedList::reverse_iterator. Tipo di iteratore inverso in C++."
+description: "System::Collections::Generic::LinkedList::reverse_iterator typedef. Tipo di iteratore inverso in C++."
 type: docs
 weight: 3500
 url: /it/cpp/system.collections.generic/linkedlist/reverse_iterator/

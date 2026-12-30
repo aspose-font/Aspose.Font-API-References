@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::WaitHandle::get_Handle méthode"
+title: "Méthode System::Threading::WaitHandle::get_Handle"
 linktitle: "get_Handle"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Threading::WaitHandle::get_Handle. Obtient la poignée en C++."
+description: "Méthode System::Threading::WaitHandle::get_Handle. Obtient le handle en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.threading/waithandle/get_handle/
@@ -19,7 +19,7 @@ wait_handle_t System::Threading::WaitHandle::get_Handle()
 
 ### ReturnValue
 
-Poignée brute détenue par l'objet.
+Handle brut détenu par l'objet.
 
 ## Voir aussi
 

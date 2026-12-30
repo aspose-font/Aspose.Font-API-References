@@ -7,19 +7,19 @@ type: docs
 weight: 400
 url: /ru/cpp/aspose.font/license/setlicense/
 ---
-## License::SetLicense(System::SharedPtr\<System::IO::Stream\>) method
+## License::SetLicense(const System::SharedPtr\<System::IO::Stream\>\&) method
 
 
 Лицензирует компонент.
 
 ```cpp
-void Aspose::Font::License::SetLicense(System::SharedPtr<System::IO::Stream> stream)
+void Aspose::Font::License::SetLicense(const System::SharedPtr<System::IO::Stream> &stream)
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| поток | System::SharedPtr\<System::IO::Stream\> | Поток, содержащий лицензию. |
+| поток | const System::SharedPtr\<System::IO::Stream\>\& | Поток, содержащий лицензию. |
 ## Примечания
 
 
@@ -34,19 +34,19 @@ void Aspose::Font::License::SetLicense(System::SharedPtr<System::IO::Stream> str
 * Class [License](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)
-## License::SetLicense(System::String) method
+## License::SetLicense(const System::String\&) method
 
 
 Лицензирует компонент.
 
 ```cpp
-void Aspose::Font::License::SetLicense(System::String licenseName)
+void Aspose::Font::License::SetLicense(const System::String &licenseName)
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| licenseName | System::String | Может быть полным или коротким именем файла<ms> или именем встроенного ресурса</ms>. Используйте пустую строку, чтобы переключиться в режим оценки. |
+| licenseName | const System::String\& | Может быть полным или коротким именем файла<ms> или именем встроенного ресурса</ms>. Используйте пустую строку для перехода в режим оценки. |
 ## Примечания
 
 
@@ -60,7 +60,7 @@ void Aspose::Font::License::SetLicense(System::String licenseName)
 
 3. Папка, содержащая вызывающую сборку клиента.
 
-4. Папка, содержащая входную (запускаемую) сборку.
+4. Папка, содержащая входную (запускную) сборку.
 
 5. Встроенный ресурс в вызывающей сборке клиента.
 
@@ -74,9 +74,9 @@ void Aspose::Font::License::SetLicense(System::String licenseName)
 
 <java>
 
-2. Папка, содержащая JAR‑файл компонента **Aspose**.
+2. Папка, содержащая JAR-файл компонента **Aspose**.
 
-3. Папка, содержащая вызывающий JAR‑файл клиента.
+3. Папка, содержащая вызывающий JAR-файл клиента.
 
 </java>
 

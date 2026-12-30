@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::EncoderFallback::get_StandardSafeFallback"
+title: "System::Text::EncoderFallback::get_StandardSafeFallback طريقة"
 linktitle: "get_StandardSafeFallback"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::EncoderFallback::get_StandardSafeFallback. يحصل على تنفيذ الاحتياطي الافتراضي الآمن القياسي في C++."
+description: "طريقة System::Text::EncoderFallback::get_StandardSafeFallback. يحصل على تنفيذ الاسترجاع الآمن القياسي الافتراضي في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.text/encoderfallback/get_standardsafefallback/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/encoderfallback/get_standardsafefallback/
 ## EncoderFallback::get_StandardSafeFallback method
 
 
-يحصل على تنفيذ الاحتياطي الافتراضي القياسي الآمن.
+يحصل على تنفيذ الاسترجاع الافتراضي القياسي الآمن.
 
 ```cpp
 static const EncoderFallbackPtr System::Text::EncoderFallback::get_StandardSafeFallback()
@@ -19,7 +19,7 @@ static const EncoderFallbackPtr System::Text::EncoderFallback::get_StandardSafeF
 
 ### ReturnValue
 
-كائن الاحتياطي.
+كائن العودة.
 
 ## انظر أيضًا
 

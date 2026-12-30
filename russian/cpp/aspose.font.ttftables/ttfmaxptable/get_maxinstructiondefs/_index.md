@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttftables/ttfmaxptable/get_maxinstructiondefs/
 ## TtfMaxpTable::get_MaxInstructionDefs method
 
 
-Получает количество IDEFs uint16 maxInstructionDefs.
+Получает uint16 maxInstructionDefs количество IDEF.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfMaxpTable::get_MaxInstructionDefs() const

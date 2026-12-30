@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::Schema::XmlSchemaMinExclusiveFacet::Ptr typedef"
 linktitle: "Ptr"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::Schema::XmlSchemaMinExclusiveFacet::Ptr typedef. Bu sınıfın bir örneğine ortak gösterici için bir takma addır C++'da."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::Schema::XmlSchemaMinExclusiveFacet::Ptr typedef. C++'da bu sınıfın bir örneğine ortak gösterici için bir takma ad."
 type: docs
 weight: 200
 url: /tr/cpp/system.xml.schema/xmlschemaminexclusivefacet/ptr/
@@ -10,10 +10,10 @@ url: /tr/cpp/system.xml.schema/xmlschemaminexclusivefacet/ptr/
 ## Ptr typedef
 
 
-Bu sınıfın bir örneğine ortak gösterici için bir takma ad.
+Bu sınıfın bir örneğine yönelik paylaşımlı işaretçi için bir takma ad.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaMinExclusiveFacet::Ptr =  SharedPtr<XmlSchemaMinExclusiveFacet>
+using System::Xml::Schema::XmlSchemaMinExclusiveFacet::Ptr = SharedPtr<XmlSchemaMinExclusiveFacet>
 ```
 
 ## Ayrıca Bakınız

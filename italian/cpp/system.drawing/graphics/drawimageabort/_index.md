@@ -1,8 +1,8 @@
 ---
-title: "typedef System::Drawing::Graphics::DrawImageAbort"
+title: "System::Drawing::Graphics::DrawImageAbort typedef"
 linktitle: "DrawImageAbort"
 second_title: "Aspose.Font per C++"
-description: "typedef System::Drawing::Graphics::DrawImageAbort. Il tipo di un oggetto funzione di callback usato come argomento per il metodo DrawImage in C++."
+description: "System::Drawing::Graphics::DrawImageAbort typedef. Il tipo di un oggetto funzione di callback utilizzato come argomento per il metodo DrawImage in C++."
 type: docs
 weight: 9000
 url: /it/cpp/system.drawing/graphics/drawimageabort/
@@ -10,10 +10,10 @@ url: /it/cpp/system.drawing/graphics/drawimageabort/
 ## DrawImageAbort typedef
 
 
-Il tipo di un oggetto funzione di callback utilizzato come argomento per il metodo DrawImage.
+Il tipo di un oggetto funzione di callback usato come argomento per il metodo DrawImage.
 
 ```cpp
-using System::Drawing::Graphics::DrawImageAbort =  std::function<bool(IntPtr ptr)>
+using System::Drawing::Graphics::DrawImageAbort = std::function<bool(IntPtr ptr)>
 ```
 
 ## Vedi anche

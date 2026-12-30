@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::DictionaryIterator::DictionaryIterator منشئ"
+title: "منشئ System::Collections::Generic::DictionaryIterator::DictionaryIterator"
 linktitle: "DictionaryIterator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::DictionaryIterator::DictionaryIterator منشئ. المنشئ في C++."
+description: "منشئ System::Collections::Generic::DictionaryIterator::DictionaryIterator. منشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/dictionaryiterator/dictionaryiterator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/dictionaryiterator/dictionaryiterator/
 ## DictionaryIterator::DictionaryIterator(const typename Dict::map_t::const_iterator\&, const typename Dict::map_t::const_iterator\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Collections::Generic::DictionaryIterator<Dict>::DictionaryIterator(const typename Dict::map_t::const_iterator &iterator, const typename Dict::map_t::const_iterator &end)
@@ -19,7 +19,7 @@ System::Collections::Generic::DictionaryIterator<Dict>::DictionaryIterator(const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| iterator | const typename Dict::map_t::const_iterator\& | المؤشر للاحتفاظ به. |
+| مكرر | const typename Dict::map_t::const_iterator\& | المؤشر للاحتفاظ. |
 | end | const typename Dict::map_t::const_iterator\& | المؤشر إلى نهاية الحاوية. |
 
 ## انظر أيضًا
@@ -44,13 +44,12 @@ System::Collections::Generic::DictionaryIterator<Dict>::DictionaryIterator(Dicti
 ## انظر أيضًا
 
 * Class [DictionaryIterator](../)
-* Class [DictionaryIterator](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DictionaryIterator::DictionaryIterator(typename Dict::map_t::const_iterator\&&, typename Dict::map_t::const_iterator\&&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Collections::Generic::DictionaryIterator<Dict>::DictionaryIterator(typename Dict::map_t::const_iterator &&iterator, typename Dict::map_t::const_iterator &&end) noexcept
@@ -59,7 +58,7 @@ System::Collections::Generic::DictionaryIterator<Dict>::DictionaryIterator(typen
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| iterator | typename Dict::map_t::const_iterator\&& | المؤشر للاحتفاظ به. |
+| مكرر | typename Dict::map_t::const_iterator\&& | المؤشر للاحتفاظ. |
 | end | typename Dict::map_t::const_iterator\&& | المؤشر إلى نهاية الحاوية. |
 
 ## انظر أيضًا

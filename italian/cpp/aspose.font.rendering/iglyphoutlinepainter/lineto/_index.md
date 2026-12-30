@@ -13,13 +13,13 @@ url: /it/cpp/aspose.font.rendering/iglyphoutlinepainter/lineto/
 Elabora l'operazione LineTo.
 
 ```cpp
-virtual void Aspose::Font::Rendering::IGlyphOutlinePainter::LineTo(System::SharedPtr<Aspose::Font::RenderingPath::LineTo> lineTo)=0
+virtual void Aspose::Font::Rendering::IGlyphOutlinePainter::LineTo(const System::SharedPtr<Aspose::Font::RenderingPath::LineTo> &lineTo)=0
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| lineTo | System::SharedPtr\<Aspose::Font::RenderingPath::LineTo\> | LineTo riferimento |
+| lineTo | const System::SharedPtr\<Aspose::Font::RenderingPath::LineTo\>\& | Riferimento LineTo |
 
 ## Vedi anche
 

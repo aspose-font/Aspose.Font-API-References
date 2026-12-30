@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedSet::ThisPtr typedef"
+title: "System::Collections::Generic::SortedSet::ThisPtr Typedef"
 linktitle: "ThisPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::SortedSet::ThisPtr typedef. Zeigertyp in C++."
+description: "System::Collections::Generic::SortedSet::ThisPtr Typedef. Zeigertyp in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.collections.generic/sortedset/thisptr/
@@ -13,7 +13,7 @@ url: /de/cpp/system.collections.generic/sortedset/thisptr/
 Zeigertyp.
 
 ```cpp
-using System::Collections::Generic::SortedSet< T >::ThisPtr =  SharedPtr<ThisType>
+using System::Collections::Generic::SortedSet< T >::ThisPtr = SharedPtr<ThisType>
 ```
 
 ## Siehe auch

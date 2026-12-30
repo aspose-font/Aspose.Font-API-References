@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfnametable/mslanguageid/
 ## MSLanguageId enum
 
 
-تعداد معرف لغة منصة مايكروسوفت.
+تعداد معرف لغة منصة Microsoft.
 
 ```cpp
 enum class MSLanguageId
@@ -20,211 +20,211 @@ enum class MSLanguageId
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| الأفريكانية | غير متوفر | الأفريكانية (المنطقة: جنوب أفريقيا, SA) قيمة LanguageId. |
-| الألبانية | غير متوفر | الألبانية (المنطقة: ألبانيا, SQI) قيمة LanguageId. |
-| الألزاسية | غير متوفر | الألزاسية (المنطقة: فرنسا) قيمة LanguageId. |
-| الأمهرية | غير متوفر | الأمهرية (المنطقة: إثيوبيا) قيمة LanguageId. |
-| Arabic_Algeria | غير متوفر | العربية (المنطقة: الجزائر) قيمة LanguageId. |
-| Arabic_Bahrain | غير متوفر | العربية (المنطقة: البحرين) قيمة LanguageId. |
-| Arabic_Egypt | غير متوفر | العربية (المنطقة: مصر) قيمة LanguageId. |
-| Arabic_Iraq | غير متوفر | العربية (المنطقة: العراق) قيمة LanguageId. |
-| Arabic_Jordan | غير متوفر | العربية (المنطقة: الأردن) قيمة LanguageId. |
-| Arabic_Kuwait | غير متوفر | العربية (المنطقة: الكويت) قيمة LanguageId. |
-| Arabic_Lebanon | غير متوفر | العربية (المنطقة: لبنان) قيمة LanguageId. |
-| Arabic_Libya | غير متوفر | العربية (المنطقة: ليبيا) قيمة LanguageId. |
-| Arabic_Morocco | غير متوفر | العربية (المنطقة: المغرب) قيمة LanguageId. |
-| Arabic_Oman | غير متوفر | العربية (المنطقة: عمان) قيمة LanguageId. |
-| Arabic_Qatar | غير متوفر | العربية (المنطقة: قطر) قيمة LanguageId. |
-| Arabic_Saudi_Arabia | غير متوفر | العربية (المنطقة: السعودية) قيمة LanguageId. |
-| Arabic_Syria | غير متوفر | العربية (المنطقة: سوريا) قيمة LanguageId. |
-| Arabic_Tunisia | غير متوفر | العربية (المنطقة: تونس) قيمة LanguageId. |
-| Arabic_U_A_E | غير متوفر | العربية (المنطقة: الإمارات العربية المتحدة) قيمة LanguageId. |
-| Arabic_Yemen | غير متوفر | العربية (المنطقة: اليمن) قيمة LanguageId. |
-| الأرمنية | غير متوفر | الأرمنية (المنطقة: أرمينيا) قيمة LanguageId. |
-| الأسامية | غير متوفر | الأسامية (المنطقة: الهند) قيمة LanguageId. |
-| Azeri_Cyrillic | غير متوفر | Azeri (Cyrillic, المنطقة: Azerbaijan) قيمة LanguageId. |
-| Azeri_Latin | غير متوفر | Azeri (Latin, المنطقة: Azerbaijan) قيمة LanguageId. |
-| Bashkir | غير متوفر | Bashkir (المنطقة: Russia) قيمة LanguageId. |
-| Basque | غير متوفر | Basque (المنطقة: Basque, EUQ) قيمة LanguageId. |
-| Belarusian | غير متوفر | Belarusian (المنطقة: Belarus, BEL) قيمة LanguageId. |
-| Bengali_Bangladesh | غير متوفر | Bengali (المنطقة: Bangladesh) قيمة LanguageId. |
-| Bengali_India | غير متوفر | Bengali (المنطقة: India) قيمة LanguageId. |
-| Bosnian_Cyrillic | غير متوفر | Bosnian (Cyrillic, المنطقة: Bosnia and Herzegovina) قيمة LanguageId. |
-| Bosnian_Latin | غير متوفر | Bosnian (Latin, المنطقة: Bosnia and Herzegovina) قيمة LanguageId. |
-| Breton | غير متوفر | Breton (المنطقة: France) قيمة LanguageId. |
-| Bulgarian | غير متوفر | Bulgarian (المنطقة: Bulgaria, BGR) قيمة LanguageId. |
-| Catalan | غير متوفر | Catalan (المنطقة: Catalan, CAT) قيمة LanguageId. |
-| Chinese_Hong_Kong | غير متوفر | الصينية (المنطقة: هونغ كونغ S.A.R.) قيمة LanguageId. |
-| Chinese_Macao | غير متوفر | الصينية (المنطقة: ماكاو S.A.R.) قيمة LanguageId. |
-| Chinese_PRC | غير متوفر | الصينية (المنطقة: جمهورية الصين الشعبية) قيمة LanguageId. |
-| Chinese_Singapore | غير متوفر | الصينية (المنطقة: سنغافورة) قيمة LanguageId. |
-| Chinese_Taiwan | غير متوفر | الصينية (المنطقة: تايوان) قيمة LanguageId. |
-| الكورسيكية | غير متوفر | الكورسيكية (المنطقة: فرنسا) قيمة LanguageId. |
-| الكرواتية | غير متوفر | الكرواتية (المنطقة: كرواتيا, SHL) قيمة LanguageId. |
-| Croatian_Latin | غير متوفر | الكرواتية (لاتينية, المنطقة: البوسنة والهرسك) قيمة LanguageId. |
-| التشيكية | غير متوفر | التشيكية (المنطقة: التشيك, CSY) قيمة LanguageId. |
-| الدنماركية | غير متوفر | الدنماركية (المنطقة: الدنمارك, DAN) قيمة LanguageId. |
-| الداري | غير متوفر | الداري (المنطقة: أفغانستان) قيمة LanguageId. |
-| الديفيهية | غير متوفر | الديفيهية (المنطقة: جزر المالديف) قيمة LanguageId. |
-| Dutch_Belgium | غير متوفر | الهولندية (الفلمنكية, المنطقة: بلجيكا, NLB) قيمة LanguageId. |
-| Dutch_Netherlands | غير متوفر | هولندي (قياسي، المنطقة: هولندا، NLD) قيمة LanguageId. |
-| English_Australia | غير متوفر | إنجليزي (أسترالي، المنطقة: أستراليا، ENA) قيمة LanguageId. |
-| English_Belize | غير متوفر | إنجليزي (المنطقة: بليز) قيمة LanguageId. |
-| English_Canada | غير متوفر | إنجليزي (كندي، المنطقة: كندا، ENC) قيمة LanguageId. |
-| English_Caribbean | غير متوفر | إنجليزي (المنطقة: الكاريبي) قيمة LanguageId. |
-| English_India | غير متوفر | إنجليزي (المنطقة: الهند) قيمة LanguageId. |
-| English_Ireland | غير متوفر | إنجليزي (المنطقة: أيرلندا، ENI) قيمة LanguageId. |
-| English_Jamaica | غير متوفر | إنجليزي (المنطقة: جامايكا) قيمة LanguageId. |
-| English_Malaysia | غير متوفر | إنجليزي (المنطقة: ماليزيا) قيمة LanguageId. |
-| English_New_Zealand | غير متوفر | إنجليزي (المنطقة: نيوزيلندا، ENZ) قيمة LanguageId. |
-| English_ROP | غير متوفر | إنجليزي (المنطقة: جمهورية الفلبين، ROP) قيمة LanguageId. |
-| English_Singapore | غير متوفر | إنجليزي (المنطقة: سنغافورة) قيمة LanguageId. |
-| English_South_Africa | غير متوفر | قيمة LanguageId للإنجليزية (المنطقة: جنوب أفريقيا، SA). |
-| English_TT | غير متوفر | قيمة LanguageId للإنجليزية (المنطقة: ترينيداد وتوباغو، TT). |
-| English_United_Kingdom | غير متوفر | قيمة LanguageId للإنجليزية (بريطانية، المنطقة: المملكة المتحدة، ENG). |
-| English_United_States | غير متوفر | قيمة LanguageId للإنجليزية (أمريكية، المنطقة: الولايات المتحدة، ENU). |
-| English_Zimbabwe | غير متوفر | قيمة LanguageId للإنجليزية (المنطقة: زيمبابوي). |
-| الإستونية | غير متوفر | قيمة LanguageId للإستونية (المنطقة: إستونيا، ETI). |
-| الفاروية | غير متوفر | قيمة LanguageId للفاروية (المنطقة: جزر فارو). |
-| الفلبينية | غير متوفر | قيمة LanguageId للفلبينية (المنطقة: الفلبين). |
-| الفنلندية | غير متوفر | قيمة LanguageId للفنلندية (المنطقة: فنلندا، FIN). |
-| French_Belgium | غير متوفر | قيمة LanguageId للفرنسية (بلجيكية، المنطقة: بلجيكا، FRB). |
-| French_Canada | غير متوفر | قيمة LanguageId للفرنسية (كندية، المنطقة: كندا، FRC). |
-| French_France | غير متوفر | قيمة LanguageId للفرنسية (قياسية، المنطقة: فرنسا، FRA). |
-| French_Luxembourg | غير متوفر | قيمة LanguageId للفرنسية (المنطقة: لوكسمبورغ، FRL). |
-| الفرنسية_MC | غير متوفر | الفرنسية (المنطقة: إمارة موناكو، MC) LanguageId قيمة. |
-| الفرنسية_سويسرا | غير متوفر | الفرنسية (سويسري، المنطقة: سويسرا، FRS) LanguageId قيمة. |
-| الفريزية | غير متوفر | الفريزية (المنطقة: هولندا، NLD) LanguageId قيمة. |
-| الجاليكية | غير متوفر | الجاليكية (المنطقة: جاليكيا) LanguageId قيمة. |
-| الجورجية | غير متوفر | الجورجية (المنطقة: جورجيا) LanguageId قيمة. |
-| الألمانية_النمسا | غير متوفر | الألمانية (نمساوية، المنطقة: النمسا، DEA) LanguageId قيمة. |
-| الألمانية_ألمانيا | غير متوفر | الألمانية (قياسية، المنطقة: ألمانيا، DEU) LanguageId قيمة. |
-| الألمانية_ليختنشتاين | غير متوفر | الألمانية (المنطقة: ليختنشتاين، DEC) LanguageId قيمة. |
-| الألمانية_لوكسمبورغ | غير متوفر | الألمانية (المنطقة: لوكسمبورغ، DEL) LanguageId قيمة. |
-| الألمانية_سويسرا | غير متوفر | الألمانية (سويسرية، المنطقة: سويسرا، DES) LanguageId قيمة. |
-| اليونانية | غير متوفر | اليونانية (المنطقة: اليونان، ELL) LanguageId قيمة. |
-| الجرينلاندية | غير متوفر | الجرينلاندية (المنطقة: غرينلاند) LanguageId قيمة. |
-| الغوجاراتية | غير متوفر | قيمة LanguageId لـ Gujarati (المنطقة: الهند). |
-| هاوسا | غير متوفر | قيمة LanguageId لـ Hausa (لاتيني، المنطقة: نيجيريا). |
-| العبرية | غير متوفر | قيمة LanguageId لـ Hebrew (المنطقة: إسرائيل). |
-| الهندية | غير متوفر | قيمة LanguageId لـ Hindi (المنطقة: الهند). |
-| المجرية | غير متوفر | قيمة LanguageId لـ Hungarian (المنطقة: المجر، HUN). |
-| الأيسلندية | غير متوفر | قيمة LanguageId لـ Icelandic (المنطقة: أيسلندا، ISL). |
-| إغبو | غير متوفر | قيمة LanguageId لـ Igbo (المنطقة: نيجيريا). |
-| الإندونيسية | غير متوفر | قيمة LanguageId لـ Indonesian (المنطقة: إندونيسيا). |
-| إنوكتيتوت | غير متوفر | قيمة LanguageId لـ Inuktitut (المنطقة: كندا). |
-| Inuktitut_Latin | غير متوفر | قيمة LanguageId لـ Inuktitut (لاتيني، المنطقة: كندا). |
-| الأيرلندية | غير متوفر | قيمة LanguageId لـ Irish (المنطقة: أيرلندا). |
-| isiXhosa | غير متوفر | قيمة LanguageId لـ isiXhosa (المنطقة: جنوب أفريقيا، SA) |
-| isiZulu | غير متوفر | قيمة LanguageId لـ isiZulu (المنطقة: جنوب أفريقيا، SA) |
-| Italian_Italy | غير متوفر | Italian (قياسي, المنطقة: إيطاليا, ITA) قيمة LanguageId. |
-| Italian_Switzerland | غير متوفر | Italian (سويسري, المنطقة: سويسرا, ITS) قيمة LanguageId. |
-| Japanese | غير متوفر | Japanese (المنطقة: اليابان) قيمة LanguageId. |
-| Kannada | غير متوفر | Kannada (المنطقة: الهند) قيمة LanguageId. |
-| Kazakh | غير متوفر | Kazakh (المنطقة: كازاخستان) قيمة LanguageId. |
-| Khmer | غير متوفر | Khmer (المنطقة: كمبوديا) قيمة LanguageId. |
-| Kiche | غير متوفر | K’iche (المنطقة: غواتيمالا) قيمة LanguageId. |
-| Kinyarwanda | غير متوفر | Kinyarwanda (المنطقة: رواندا) قيمة LanguageId. |
-| Kiswahili | غير متوفر | Kiswahili (المنطقة: كينيا) قيمة LanguageId. |
-| Konkani | غير متوفر | Konkani (المنطقة: الهند) قيمة LanguageId. |
-| Korean | غير متوفر | Korean (المنطقة: كوريا) قيمة LanguageId. |
-| Kyrgyz | غير متوفر | Kyrgyz (المنطقة: قيرغيزستان) قيمة LanguageId. |
-| Lao | غير متوفر | قيمة LanguageId للغة لاو (المنطقة: لاو P.D.R.). |
-| اللاتفية | غير متوفر | قيمة LanguageId للغة اللاتفية (المنطقة: لاتفيا، LVI). |
-| الليتوانية | غير متوفر | قيمة LanguageId للغة الليتوانية (المنطقة: ليتوانيا، LTH). |
-| الصربية السفلية | غير متوفر | قيمة LanguageId للغة الصربية السفلية (المنطقة: ألمانيا). |
-| اللوكسمبورغية | غير متوفر | قيمة LanguageId للغة اللوكسمبورغية (المنطقة: لوكسمبورغ). |
-| المقدونية | غير متوفر | قيمة LanguageId للغة المقدونية (المنطقة: مقدونيا الشمالية). |
-| Malay_Brunei_Darussalam | غير متوفر | قيمة LanguageId للغة الملايو (المنطقة: بروناي دار السلام). |
-| Malay_Malaysia | غير متوفر | قيمة LanguageId للغة الملايو (المنطقة: ماليزيا). |
-| المالايالامية | غير متوفر | قيمة LanguageId للغة المالايالامية (المنطقة: الهند). |
-| المالطية | غير متوفر | قيمة LanguageId للغة المالطية (المنطقة: مالطا). |
-| الماورية | غير متوفر | قيمة LanguageId للغة الماورية (المنطقة: نيوزيلندا). |
-| المابودونغون | غير متوفر | قيمة LanguageId للغة المابودونغون (المنطقة: تشيلي). |
-| الماراثية | غير متوفر | قيمة LanguageId للغة الماراثية (المنطقة: الهند). |
-| موهوك | غير متوفر | موهوك (المنطقة: موهوك) قيمة LanguageId. |
-| Mongolian_Cyrillic | غير متوفر | المغولية (السيريلية، المنطقة: منغوليا) قيمة LanguageId. |
-| Mongolian_Traditional | غير متوفر | المغولية (التقليدية، المنطقة: جمهورية الصين الشعبية) قيمة LanguageId. |
-| النيبالية | غير متوفر | النيبالية (المنطقة: نيبال) قيمة LanguageId. |
-| Norwegian_Bokmal | غير متوفر | النرويجية (Bokmal، المنطقة: النرويج، NOR) قيمة LanguageId. |
-| Norwegian_Nynorsk | غير متوفر | النرويجية (Nynorsk، المنطقة: النرويج، NON) قيمة LanguageId. |
-| الأوكسيتانية | غير متوفر | الأوكسيتانية (المنطقة: فرنسا) قيمة LanguageId. |
-| الأوديا | غير متوفر | الأوديا (سابقًا Oriya، المنطقة: الهند) قيمة LanguageId. |
-| البشتونية | غير متوفر | البشتونية (المنطقة: أفغانستان) قيمة LanguageId. |
-| البولندية | غير متوفر | البولندية (المنطقة: بولندا، PLK) قيمة LanguageId. |
-| Portuguese_Brazil | غير متوفر | البرتغالية (البرازيلية، المنطقة: البرازيل، PTB) قيمة LanguageId. |
-| Portuguese_Portugal | غير متوفر | البرتغالية (القياسية، المنطقة: البرتغال، PTG) قيمة LanguageId. |
-| البنجابية | غير متوفر | قيمة LanguageId للغة البنجابية (المنطقة: الهند). |
-| Quechua_Bolivia | غير متوفر | قيمة LanguageId للغة الكيتشوا (المنطقة: بوليفيا). |
-| Quechua_Ecuador | غير متوفر | قيمة LanguageId للغة الكيتشوا (المنطقة: الإكوادور). |
-| Quechua_Peru | غير متوفر | قيمة LanguageId للغة الكيتشوا (المنطقة: بيرو). |
-| الرومانية | غير متوفر | قيمة LanguageId للغة الرومانية (المنطقة: رومانيا، ROM). |
-| الرومانسية | غير متوفر | قيمة LanguageId للغة الرومانسية (المنطقة: سويسرا). |
-| الروسية | غير متوفر | قيمة LanguageId للغة الروسية (المنطقة: روسيا، RUS). |
-| Sami_Inari | غير متوفر | قيمة LanguageId للغة السامي (إناري، المنطقة: فنلندا). |
-| Sami_Lule_Norway | غير متوفر | قيمة LanguageId للغة السامي (لولي، المنطقة: النرويج). |
-| Sami_Lule_Sweden | غير متوفر | قيمة LanguageId للغة السامي (لولي، المنطقة: السويد). |
-| Sami_Northern_Finland | غير متوفر | قيمة LanguageId للغة السامي (الشمالية، المنطقة: فنلندا). |
-| Sami_Northern_Norway | غير متوفر | قيمة LanguageId للغة السامي (الشمالية، المنطقة: النرويج). |
-| Sami_Northern_Sweden | غير متوفر | قيمة LanguageId للغة السامي (الشمالية، المنطقة: السويد). |
-| Sami_Skolt | غير متوفر | Sami (Skolt، المنطقة: فنلندا) قيمة LanguageId. |
-| Sami_Southern_Norway | غير متوفر | Sami (Southern، المنطقة: النرويج) قيمة LanguageId. |
-| Sami_Southern_Sweden | غير متوفر | Sami (Southern، المنطقة: السويد) قيمة LanguageId. |
-| Sanskrit | غير متوفر | Sanskrit (المنطقة: الهند) قيمة LanguageId. |
-| Serbian_Cyrillic_BIH | غير متوفر | Serbian (Cyrillic، المنطقة: البوسنة والهرسك) قيمة LanguageId. |
-| Serbian_Cyrillic_Serbia | غير متوفر | Serbian (Cyrillic، المنطقة: صربيا) قيمة LanguageId. |
-| Serbian_Latin_BIH | غير متوفر | Serbian (Latin، المنطقة: البوسنة والهرسك) قيمة LanguageId. |
-| Serbian_Latin_Serbia | غير متوفر | Serbian (Latin، المنطقة: صربيا) قيمة LanguageId. |
-| Sesotho_Sa_Leboa | غير متوفر | Sesotho sa Leboa (سوثو الشمالية، المنطقة: جنوب أفريقيا، SA) قيمة LanguageId. |
-| Setswana | غير متوفر | Setswana (المنطقة: جنوب أفريقيا، SA) قيمة LanguageId. |
-| Sinhala | غير متوفر | Sinhala (المنطقة: سريلانكا) قيمة LanguageId. |
-| Slovak | غير متوفر | Slovak (المنطقة: سلوفاكيا، SKY) قيمة LanguageId. |
-| Slovenian | غير متوفر | السلوفينية (المنطقة: سلوفينيا، SLV) قيمة LanguageId. |
-| Spanish_Argentina | غير متوفر | الإسبانية (المنطقة: الأرجنتين) قيمة LanguageId. |
-| Spanish_Bolivia | غير متوفر | الإسبانية (المنطقة: بوليفيا) قيمة LanguageId. |
-| Spanish_Chile | غير متوفر | الإسبانية (المنطقة: تشيلي) قيمة LanguageId. |
-| Spanish_Colombia | غير متوفر | الإسبانية (المنطقة: كولومبيا) قيمة LanguageId. |
-| Spanish_Costa_Rica | غير متوفر | الإسبانية (المنطقة: كوستاريكا) قيمة LanguageId. |
-| Spanish_Dominican_Republic | غير متوفر | الإسبانية (المنطقة: جمهورية الدومينيكان) قيمة LanguageId. |
-| Spanish_Ecuador | غير متوفر | الإسبانية (المنطقة: إكوادور) قيمة LanguageId. |
-| Spanish_El_Salvador | غير متوفر | الإسبانية (المنطقة: السلفادور) قيمة LanguageId. |
-| Spanish_Guatemala | غير متوفر | الإسبانية (المنطقة: غواتيمالا) قيمة LanguageId. |
-| Spanish_Honduras | غير متوفر | الإسبانية (المنطقة: هندوراس) قيمة LanguageId. |
-| Spanish_Mexico | غير متوفر | الإسبانية (المكسيكية، المنطقة: المكسيك، ESM) قيمة LanguageId. |
-| Spanish_Nicaragua | غير متوفر | الإسبانية (المنطقة: نيكاراغوا) قيمة LanguageId. |
-| Spanish_Panama | غير متوفر | الإسبانية (المنطقة: Panama) قيمة LanguageId. |
-| Spanish_Paraguay | غير متوفر | الإسبانية (المنطقة: Paraguay) قيمة LanguageId. |
-| Spanish_Peru | غير متوفر | الإسبانية (المنطقة: Peru) قيمة LanguageId. |
-| Spanish_Puerto_Rico | غير متوفر | الإسبانية (المنطقة: Puerto Rico) قيمة LanguageId. |
-| Spanish_Modern_Sort | غير متوفر | الإسبانية (ترتيب حديث، المنطقة: Spain، ESN) قيمة LanguageId. |
-| Spanish_Traditional_Sort | غير متوفر | الإسبانية (ترتيب تقليدي، المنطقة: Spain، ESP) قيمة LanguageId. |
-| Spanish_United_States | غير متوفر | الإسبانية (المنطقة: United States) قيمة LanguageId. |
-| Spanish_Uruguay | غير متوفر | الإسبانية (المنطقة: Uruguay) قيمة LanguageId. |
-| Spanish_Venezuela | غير متوفر | الإسبانية (المنطقة: Venezuela) قيمة LanguageId. |
-| Swedish_Finland | غير متوفر | السويدية (المنطقة: Finland) قيمة LanguageId. |
-| Swedish_Sweden | غير متوفر | السويدية (المنطقة: Sweden، SVE) قيمة LanguageId. |
-| Syriac | غير متوفر | السريانية (المنطقة: Syria) قيمة LanguageId. |
-| Tajik | غير متوفر | قيمة LanguageId للغة الطاجيكية (السيريلية، المنطقة: طاجيكستان). |
-| تمازيغت | غير متوفر | قيمة LanguageId للغة التمازيغت (اللاتينية، المنطقة: الجزائر). |
-| التاميلية | غير متوفر | قيمة LanguageId للغة التاميلية (المنطقة: الهند). |
-| التتارية | غير متوفر | قيمة LanguageId للغة التتارية (المنطقة: روسيا). |
-| التيلوغو | غير متوفر | قيمة LanguageId للغة التيلوغو (المنطقة: الهند). |
-| التايلاندية | غير متوفر | قيمة LanguageId للغة التايلاندية (المنطقة: تايلاند). |
-| التبتية | غير متوفر | قيمة LanguageId للغة التبتية (المنطقة: الصين). |
-| التركية | غير متوفر | قيمة LanguageId للغة التركية (المنطقة: تركيا، TRK). |
-| التركمانية | غير متوفر | قيمة LanguageId للغة التركمانية (المنطقة: تركمانستان). |
-| الأويغورية | غير متوفر | قيمة LanguageId للغة الأويغورية (المنطقة: الصين). |
-| الأوكرانية | غير متوفر | قيمة LanguageId للغة الأوكرانية (المنطقة: أوكرانيا، UKR). |
-| الصربية العليا | غير متوفر | قيمة LanguageId للغة الصربية العليا (المنطقة: ألمانيا). |
-| الأردية | غير متوفر | قيمة LanguageId للغة الأردية (المنطقة: جمهورية باكستان الإسلامية). |
-| Uzbek_Cyrillic | غير متوفر | قيمة LanguageId للأوزبكية (السيريلية، المنطقة: أوزبكستان). |
-| Uzbek_Latin | غير متوفر | قيمة LanguageId للأوزبكية (اللاتينية، المنطقة: أوزبكستان). |
-| الفيتنامية | غير متوفر | قيمة LanguageId للفيتنامية (المنطقة: فيتنام). |
-| الويلزية | غير متوفر | قيمة LanguageId للويلزية (المنطقة: المملكة المتحدة). |
-| الولوف | غير متوفر | قيمة LanguageId للولوف (المنطقة: السنغال). |
-| اليكوت | غير متوفر | قيمة LanguageId لليكوت (المنطقة: روسيا). |
-| الي | غير متوفر | قيمة LanguageId للي (المنطقة: الصين). |
-| اليوروبا | غير متوفر | قيمة LanguageId لليوروبا (المنطقة: نيجيريا). |
+| Afrikaans | n/a | Afrikaans (المنطقة: جنوب أفريقيا, SA) قيمة LanguageId |
+| Albanian | n/a | Albanian (المنطقة: ألبانيا, SQI) قيمة LanguageId |
+| Alsatian | n/a | Alsatian (المنطقة: فرنسا) قيمة LanguageId |
+| Amharic | n/a | Amharic (المنطقة: إثيوبيا) قيمة LanguageId |
+| Arabic_Algeria | n/a | Arabic (المنطقة: الجزائر) قيمة LanguageId |
+| Arabic_Bahrain | n/a | Arabic (المنطقة: البحرين) قيمة LanguageId |
+| Arabic_Egypt | n/a | العربية (المنطقة: مصر) قيمة LanguageId. |
+| العربية_العراق | n/a | العربية (المنطقة: العراق) قيمة LanguageId. |
+| العربية_الأردن | n/a | العربية (المنطقة: الأردن) قيمة LanguageId. |
+| العربية_الكويت | n/a | العربية (المنطقة: الكويت) قيمة LanguageId. |
+| العربية_لبنان | n/a | العربية (المنطقة: لبنان) قيمة LanguageId. |
+| العربية_ليبيا | n/a | العربية (المنطقة: ليبيا) قيمة LanguageId. |
+| العربية_المغرب | n/a | العربية (المنطقة: المغرب) قيمة LanguageId. |
+| العربية_عمان | n/a | العربية (المنطقة: عمان) قيمة LanguageId. |
+| العربية_قطر | n/a | العربية (المنطقة: قطر) قيمة LanguageId. |
+| العربية_السعودية | n/a | العربية (المنطقة: السعودية) قيمة LanguageId. |
+| العربية_سوريا | n/a | العربية (المنطقة: سوريا) قيمة LanguageId. |
+| العربية_تونس | n/a | العربية (المنطقة: تونس) قيمة LanguageId. |
+| العربية_الإمارات | n/a | العربية (المنطقة: الإمارات العربية المتحدة) قيمة LanguageId. |
+| العربية_اليمن | n/a | العربية (المنطقة: اليمن) قيمة LanguageId. |
+| الأرمنية | n/a | الأرمنية (المنطقة: أرمينيا) قيمة LanguageId. |
+| الأسامية | n/a | الأسامية (المنطقة: الهند) قيمة LanguageId. |
+| الأذربيجانية_السيريلية | n/a | الأذربيجانية (السيريلية، المنطقة: أذربيجان) قيمة LanguageId. |
+| الأذربيجانية_اللاتينية | n/a | الأذربيجانية (اللاتينية، المنطقة: أذربيجان) قيمة LanguageId. |
+| الباشكيرية | n/a | الباشكيرية (المنطقة: روسيا) قيمة LanguageId. |
+| الباسكية | n/a | الباسكية (المنطقة: الباسك، EUQ) قيمة LanguageId. |
+| البيلاروسية | n/a | البيلاروسية (المنطقة: بيلاروس، BEL) قيمة LanguageId. |
+| البنغالية_بنغلاديش | n/a | البنغالية (المنطقة: بنغلاديش) قيمة LanguageId. |
+| البنغالية_الهند | n/a | البنغالية (المنطقة: الهند) قيمة LanguageId. |
+| البوسنية_السيريلية | n/a | البوسنية (السيريلية، المنطقة: البوسنة والهرسك) قيمة LanguageId. |
+| البوسنية_اللاتينية | n/a | البوسنية (اللاتينية، المنطقة: البوسنة والهرسك) قيمة LanguageId. |
+| البريتونية | n/a | البريتونية (المنطقة: فرنسا) LanguageId قيمة. |
+| البلغارية | n/a | البلغارية (المنطقة: بلغاريا, BGR) LanguageId قيمة. |
+| الكتالونية | n/a | الكتالونية (المنطقة: كتالونية, CAT) LanguageId قيمة. |
+| Chinese_Hong_Kong | n/a | الصينية (المنطقة: هونغ كونغ S.A.R.) LanguageId قيمة. |
+| Chinese_Macao | n/a | الصينية (المنطقة: ماكاو S.A.R.) LanguageId قيمة. |
+| Chinese_PRC | n/a | الصينية (المنطقة: جمهورية الصين الشعبية) LanguageId قيمة. |
+| Chinese_Singapore | n/a | الصينية (المنطقة: سنغافورة) LanguageId قيمة. |
+| Chinese_Taiwan | n/a | الصينية (المنطقة: تايوان) LanguageId قيمة. |
+| الكورسيكية | n/a | الكورسيكية (المنطقة: فرنسا) LanguageId قيمة. |
+| الكرواتية | n/a | الكرواتية (المنطقة: كرواتيا, SHL) LanguageId قيمة. |
+| Croatian_Latin | n/a | الكرواتية (لاتينية, المنطقة: البوسنة والهرسك) LanguageId قيمة. |
+| التشيكية | n/a | التشيكية (المنطقة: التشيك, CSY) LanguageId قيمة. |
+| الدنماركية | n/a | الدنماركية (المنطقة: الدنمارك, DAN) LanguageId قيمة. |
+| داري | n/a | داري (المنطقة: Afghanistan) قيمة LanguageId. |
+| ديفيه | n/a | ديفيه (المنطقة: Maldives) قيمة LanguageId. |
+| الهولندية_بلجيكا | n/a | الهولندية (الفلامانية، المنطقة: Belgium، NLB) قيمة LanguageId. |
+| الهولندية_هولندا | n/a | الهولندية (القياسية، المنطقة: Netherlands، NLD) قيمة LanguageId. |
+| الإنجليزية_أستراليا | n/a | الإنجليزية (الأسترالية، المنطقة: Australia، ENA) قيمة LanguageId. |
+| الإنجليزية_بيليز | n/a | الإنجليزية (المنطقة: Belize) قيمة LanguageId. |
+| الإنجليزية_كندا | n/a | الإنجليزية (الكندية، المنطقة: Canada، ENC) قيمة LanguageId. |
+| الإنجليزية_الكاريبي | n/a | الإنجليزية (المنطقة: Caribbean) قيمة LanguageId. |
+| الإنجليزية_الهند | n/a | الإنجليزية (المنطقة: India) قيمة LanguageId. |
+| الإنجليزية_أيرلندا | n/a | الإنجليزية (المنطقة: Ireland، ENI) قيمة LanguageId. |
+| الإنجليزية_جامايكا | n/a | الإنجليزية (المنطقة: Jamaica) قيمة LanguageId. |
+| الإنجليزية_ماليزيا | n/a | الإنجليزية (المنطقة: Malaysia) قيمة LanguageId. |
+| الإنجليزية_نيوزيلندا | n/a | الإنجليزية (المنطقة: نيوزيلندا, ENZ) LanguageId القيمة. |
+| الإنجليزية_ROP | n/a | الإنجليزية (المنطقة: جمهورية الفلبين, ROP) LanguageId القيمة. |
+| الإنجليزية_Singapore | n/a | الإنجليزية (المنطقة: سنغافورة) LanguageId القيمة. |
+| الإنجليزية_South_Africa | n/a | الإنجليزية (المنطقة: جنوب أفريقيا, SA) LanguageId القيمة. |
+| الإنجليزية_TT | n/a | الإنجليزية (المنطقة: ترينيداد وتوباغو, TT) LanguageId القيمة. |
+| الإنجليزية_United_Kingdom | n/a | الإنجليزية (بريطانية, المنطقة: المملكة المتحدة, ENG) LanguageId القيمة. |
+| الإنجليزية_United_States | n/a | الإنجليزية (أمريكية, المنطقة: الولايات المتحدة, ENU) LanguageId القيمة. |
+| الإنجليزية_Zimbabwe | n/a | الإنجليزية (المنطقة: زيمبابوي) LanguageId القيمة. |
+| الإستونية | n/a | الإستونية (المنطقة: إستونيا, ETI) LanguageId القيمة. |
+| الفاروية | n/a | الفاروية (المنطقة: جزر فارو) LanguageId القيمة. |
+| الفلبينية | n/a | الفلبينية (المنطقة: الفلبين) LanguageId القيمة. |
+| الفنلندية | n/a | الفنلندية (المنطقة: فنلندا, FIN) LanguageId القيمة. |
+| الفرنسية_Belgium | n/a | الفرنسية (بلجيكية, المنطقة: بلجيكا, FRB) LanguageId القيمة. |
+| French_Canada | n/a | الفرنسية (كندي، المنطقة: كندا، FRC) قيمة LanguageId. |
+| French_France | n/a | الفرنسية (قياسي، المنطقة: فرنسا، FRA) قيمة LanguageId. |
+| French_Luxembourg | n/a | الفرنسية (المنطقة: لوكسمبورغ، FRL) قيمة LanguageId. |
+| French_MC | n/a | الفرنسية (المنطقة: إمارة موناكو، MC) قيمة LanguageId. |
+| French_Switzerland | n/a | الفرنسية (سويسري، المنطقة: سويسرا، FRS) قيمة LanguageId. |
+| الفريزية | n/a | الفريزية (المنطقة: هولندا، NLD) قيمة LanguageId. |
+| الجاليكية | n/a | الجاليكية (المنطقة: جاليكيا) قيمة LanguageId. |
+| الجورجية | n/a | الجورجية (المنطقة: جورجيا) قيمة LanguageId. |
+| German_Austria | n/a | الألمانية (نمساوي، المنطقة: النمسا، DEA) قيمة LanguageId. |
+| German_Germany | n/a | الألمانية (قياسي، المنطقة: ألمانيا، DEU) قيمة LanguageId. |
+| German_Liechtenstein | n/a | الألمانية (المنطقة: ليختنشتاين، DEC) قيمة LanguageId. |
+| German_Luxembourg | n/a | الألمانية (المنطقة: لوكسمبورغ، DEL) قيمة LanguageId. |
+| German_Switzerland | n/a | الألمانية (سويسري، المنطقة: سويسرا، DES) قيمة LanguageId. |
+| اليونانية | n/a | اليونانية (المنطقة: اليونان، ELL) قيمة LanguageId. |
+| الجرينلاندية. | n/a | الجرينلاندية (المنطقة: جرينلاند) قيمة LanguageId. |
+| الغوجاراتية. | n/a | الغوجاراتية (المنطقة: الهند) قيمة LanguageId. |
+| الهوسا. | n/a | الهوسا (لاتيني، المنطقة: نيجيريا) قيمة LanguageId. |
+| العبرية | n/a | العبرية (المنطقة: إسرائيل) قيمة LanguageId. |
+| الهندية. | n/a | الهندية (المنطقة: الهند) قيمة LanguageId. |
+| المجرية. | n/a | المجرية (المنطقة: المجر، HUN) قيمة LanguageId. |
+| الأيسلندية. | n/a | الأيسلندية (المنطقة: أيسلندا، ISL) قيمة LanguageId. |
+| الإغبو. | n/a | الإغبو (المنطقة: نيجيريا) قيمة LanguageId. |
+| الإندونيسية. | n/a | الإندونيسية (المنطقة: إندونيسيا) قيمة LanguageId. |
+| الإينوكتيت. | n/a | الإينوكتيت (المنطقة: كندا) قيمة LanguageId. |
+| الإينوكتيت_لاتيني. | n/a | الإينوكتيت (لاتيني، المنطقة: كندا) قيمة LanguageId. |
+| الأيرلندية. | n/a | الأيرلندية (المنطقة: أيرلندا) قيمة LanguageId. |
+| isiXhosa | n/a | isiXhosa (المنطقة: جنوب أفريقيا، SA) LanguageId قيمة |
+| isiZulu | n/a | isiZulu (المنطقة: جنوب أفريقيا، SA) LanguageId قيمة |
+| Italian_Italy | n/a | Italian (قياسي، المنطقة: إيطاليا، ITA) LanguageId قيمة. |
+| Italian_Switzerland | n/a | Italian (سويسري، المنطقة: سويسرا، ITS) LanguageId قيمة. |
+| Japanese | n/a | Japanese (المنطقة: اليابان) LanguageId قيمة. |
+| Kannada | n/a | Kannada (المنطقة: الهند) LanguageId قيمة. |
+| Kazakh | n/a | Kazakh (المنطقة: كازاخستان) LanguageId قيمة. |
+| Khmer | n/a | Khmer (المنطقة: كمبوديا) LanguageId قيمة. |
+| Kiche | n/a | K’iche (المنطقة: غواتيمالا) LanguageId قيمة. |
+| Kinyarwanda | n/a | Kinyarwanda (المنطقة: رواندا) LanguageId قيمة. |
+| Kiswahili | n/a | Kiswahili (المنطقة: كينيا) LanguageId قيمة. |
+| Konkani | n/a | Konkani (المنطقة: الهند) LanguageId قيمة. |
+| Korean | n/a | Korean (المنطقة: Korea) قيمة LanguageId. |
+| Kyrgyz | n/a | Kyrgyz (المنطقة: Kyrgyzstan) قيمة LanguageId. |
+| Lao | n/a | Lao (المنطقة: Lao P.D.R.) قيمة LanguageId. |
+| Latvian | n/a | Latvian (المنطقة: Latvia, LVI) قيمة LanguageId. |
+| Lithuanian | n/a | Lithuanian (المنطقة: Lithuania, LTH) قيمة LanguageId. |
+| Lower_Sorbian | n/a | Lower Sorbian (المنطقة: Germany) قيمة LanguageId. |
+| Luxembourgish | n/a | Luxembourgish (المنطقة: Luxembourg) قيمة LanguageId. |
+| Macedonian | n/a | Macedonian (المنطقة: North Macedonia) قيمة LanguageId. |
+| Malay_Brunei_Darussalam | n/a | Malay (المنطقة: Brunei Darussalam) قيمة LanguageId. |
+| Malay_Malaysia | n/a | Malay (المنطقة: Malaysia) قيمة LanguageId. |
+| Malayalam | n/a | Malayalam (المنطقة: India) قيمة LanguageId. |
+| Maltese | n/a | Maltese (المنطقة: Malta) قيمة LanguageId. |
+| Maori | n/a | Maori (المنطقة: New Zealand) قيمة LanguageId. |
+| Mapudungun | n/a | Mapudungun (المنطقة: تشيلي) LanguageId قيمة. |
+| Marathi | n/a | Marathi (المنطقة: الهند) LanguageId قيمة. |
+| Mohawk | n/a | Mohawk (المنطقة: موهوك) LanguageId قيمة. |
+| Mongolian_Cyrillic | n/a | Mongolian (Cyrillic, المنطقة: منغوليا) LanguageId قيمة. |
+| Mongolian_Traditional | n/a | Mongolian (تقليدي, المنطقة: جمهورية الصين الشعبية) LanguageId قيمة. |
+| Nepali | n/a | Nepali (المنطقة: نيبال) LanguageId قيمة. |
+| Norwegian_Bokmal | n/a | Norwegian (Bokmal, المنطقة: النرويج, NOR) LanguageId قيمة. |
+| Norwegian_Nynorsk | n/a | Norwegian (Nynorsk, المنطقة: النرويج, NON) LanguageId قيمة. |
+| Occitan | n/a | Occitan (المنطقة: فرنسا) LanguageId قيمة. |
+| Odia | n/a | Odia (سابقًا أورييا, المنطقة: الهند) LanguageId قيمة. |
+| Pashto | n/a | Pashto (المنطقة: أفغانستان) LanguageId قيمة. |
+| Polish | n/a | Polish (المنطقة: بولندا, PLK) LanguageId قيمة. |
+| Portuguese_Brazil | n/a | البرتغالية (البرازيلية, المنطقة: Brazil, PTB) قيمة LanguageId. |
+| البرتغالية_Portugal | n/a | البرتغالية (القياسية, المنطقة: Portugal, PTG) قيمة LanguageId. |
+| البنجابية | n/a | البنجابية (المنطقة: India) قيمة LanguageId. |
+| الكويتشوا_Bolivia | n/a | الكويتشوا (المنطقة: Bolivia) قيمة LanguageId. |
+| الكويتشوا_Ecuador | n/a | الكويتشوا (المنطقة: Ecuador) قيمة LanguageId. |
+| الكويتشوا_Peru | n/a | الكويتشوا (المنطقة: Peru) قيمة LanguageId. |
+| الرومانية | n/a | الرومانية (المنطقة: Romania, ROM) قيمة LanguageId. |
+| الرومانش | n/a | الرومانش (المنطقة: Switzerland) قيمة LanguageId. |
+| الروسية | n/a | الروسية (المنطقة: Russia, RUS) قيمة LanguageId. |
+| السامي_Inari | n/a | السامي (Inari, المنطقة: Finland) قيمة LanguageId. |
+| السامي_Lule_Norway | n/a | السامي (Lule, المنطقة: Norway) قيمة LanguageId. |
+| السامي_Lule_Sweden | n/a | السامي (Lule, المنطقة: Sweden) قيمة LanguageId. |
+| السامي_Northern_Finland | n/a | السامي (Northern, المنطقة: Finland) قيمة LanguageId. |
+| Sami_Northern_Norway | n/a | Sami (الشمالي، المنطقة: النرويج) LanguageId القيمة. |
+| Sami_Northern_Sweden | n/a | Sami (الشمالي، المنطقة: السويد) LanguageId القيمة. |
+| Sami_Skolt | n/a | Sami (Skolt، المنطقة: فنلندا) LanguageId القيمة. |
+| Sami_Southern_Norway | n/a | Sami (الجنوبي، المنطقة: النرويج) LanguageId القيمة. |
+| Sami_Southern_Sweden | n/a | Sami (الجنوبي، المنطقة: السويد) LanguageId القيمة. |
+| Sanskrit | n/a | Sanskrit (المنطقة: الهند) LanguageId القيمة. |
+| Serbian_Cyrillic_BIH | n/a | Serbian (Cyrillic، المنطقة: البوسنة والهرسك) LanguageId القيمة. |
+| Serbian_Cyrillic_Serbia | n/a | Serbian (Cyrillic، المنطقة: صربيا) LanguageId القيمة. |
+| Serbian_Latin_BIH | n/a | Serbian (Latin، المنطقة: البوسنة والهرسك) LanguageId القيمة. |
+| Serbian_Latin_Serbia | n/a | Serbian (Latin، المنطقة: صربيا) LanguageId القيمة. |
+| Sesotho_Sa_Leboa | n/a | Sesotho sa Leboa (سوثو الشمالي، المنطقة: جنوب أفريقيا، SA) LanguageId القيمة. |
+| Setswana | n/a | Setswana (المنطقة: جنوب أفريقيا، SA) LanguageId القيمة. |
+| Sinhala | n/a | السنهالية (المنطقة: سري لانكا) قيمة LanguageId. |
+| السلوفاكية | n/a | السلوفاكية (المنطقة: سلوفاكيا, SKY) قيمة LanguageId. |
+| السلوفينية | n/a | السلوفينية (المنطقة: سلوفينيا, SLV) قيمة LanguageId. |
+| Spanish_Argentina | n/a | الإسبانية (المنطقة: الأرجنتين) قيمة LanguageId. |
+| Spanish_Bolivia | n/a | الإسبانية (المنطقة: بوليفيا) قيمة LanguageId. |
+| Spanish_Chile | n/a | الإسبانية (المنطقة: تشيلي) قيمة LanguageId. |
+| Spanish_Colombia | n/a | الإسبانية (المنطقة: كولومبيا) قيمة LanguageId. |
+| Spanish_Costa_Rica | n/a | الإسبانية (المنطقة: كوستاريكا) قيمة LanguageId. |
+| Spanish_Dominican_Republic | n/a | الإسبانية (المنطقة: جمهورية الدومينيكان) قيمة LanguageId. |
+| Spanish_Ecuador | n/a | الإسبانية (المنطقة: إكوادور) قيمة LanguageId. |
+| Spanish_El_Salvador | n/a | الإسبانية (المنطقة: السلفادور) قيمة LanguageId. |
+| Spanish_Guatemala | n/a | الإسبانية (المنطقة: غواتيمالا) قيمة LanguageId. |
+| Spanish_Honduras | n/a | الإسبانية (المنطقة: هندوراس) قيمة LanguageId. |
+| الإسبانية_المكسيك | n/a | الإسبانية (المكسيكية, المنطقة: المكسيك, ESM) قيمة LanguageId. |
+| الإسبانية_نيكاراغوا | n/a | الإسبانية (المنطقة: نيكاراغوا) قيمة LanguageId. |
+| الإسبانية_بنما | n/a | الإسبانية (المنطقة: بنما) قيمة LanguageId. |
+| الإسبانية_باراغواي | n/a | الإسبانية (المنطقة: باراغواي) قيمة LanguageId. |
+| الإسبانية_بيرو | n/a | الإسبانية (المنطقة: بيرو) قيمة LanguageId. |
+| الإسبانية_بورتو_ريكو | n/a | الإسبانية (المنطقة: بورتو ريكو) قيمة LanguageId. |
+| الإسبانية_الترتيب_الحديث | n/a | الإسبانية (ترتيب حديث, المنطقة: إسبانيا, ESN) قيمة LanguageId. |
+| الإسبانية_الترتيب_التقليدي | n/a | الإسبانية (ترتيب تقليدي, المنطقة: إسبانيا, ESP) قيمة LanguageId. |
+| الإسبانية_الولايات_المتحدة | n/a | الإسبانية (المنطقة: الولايات المتحدة) قيمة LanguageId. |
+| الإسبانية_أوروغواي | n/a | الإسبانية (المنطقة: أوروغواي) قيمة LanguageId. |
+| الإسبانية_فنزويلا | n/a | الإسبانية (المنطقة: فنزويلا) قيمة LanguageId. |
+| السويدية_فنلندا | n/a | السويدية (المنطقة: فنلندا) قيمة LanguageId. |
+| السويدية_السويد | n/a | قيمة LanguageId للغة السويدية (Region: Sweden, SVE). |
+| السريانية | n/a | قيمة LanguageId للغة السريانية (Region: Syria). |
+| الطاجيكية | n/a | قيمة LanguageId للغة الطاجيكية (Cyrillic, Region: Tajikistan). |
+| تمازيغت | n/a | قيمة LanguageId للغة التمازيغت (Latin, Region: Algeria). |
+| التاميل | n/a | قيمة LanguageId للغة التاميل (Region: India). |
+| التتارية | n/a | قيمة LanguageId للغة التتارية (Region: Russia). |
+| التيلوغو | n/a | قيمة LanguageId للغة التيلوغو (Region: India). |
+| التايلاندية | n/a | قيمة LanguageId للغة التايلاندية (Region: Thailand). |
+| التبتية | n/a | قيمة LanguageId للغة التبتية (Region: PRC). |
+| التركية | n/a | قيمة LanguageId للغة التركية (Region: Turkey, TRK). |
+| التركمانية | n/a | قيمة LanguageId للغة التركمانية (Region: Turkmenistan). |
+| الأويغورية | n/a | قيمة LanguageId للغة الأويغورية (Region: PRC). |
+| الأوكرانية | n/a | قيمة LanguageId للغة الأوكرانية (Region: Ukraine, UKR). |
+| سوربيان_العليا | n/a | سوربيان العليا (المنطقة: ألمانيا) قيمة LanguageId. |
+| الأردية | n/a | الأردية (المنطقة: جمهورية باكستان الإسلامية) قيمة LanguageId. |
+| أوزبك_سيريلية | n/a | الأوزبكية (سيريلية، المنطقة: أوزبكستان) قيمة LanguageId. |
+| أوزبك_لاتينية | n/a | الأوزبكية (لاتينية، المنطقة: أوزبكستان) قيمة LanguageId. |
+| الفيتنامية | n/a | الفيتنامية (المنطقة: فيتنام) قيمة LanguageId. |
+| الويلزية | n/a | الويلزية (المنطقة: المملكة المتحدة) قيمة LanguageId. |
+| الولوف | n/a | الولوف (المنطقة: السنغال) قيمة LanguageId. |
+| ياكوت | n/a | ياكوت (المنطقة: روسيا) قيمة LanguageId. |
+| يي | n/a | يي (المنطقة: الصين) قيمة LanguageId. |
+| اليوروبا | n/a | اليوروبا (المنطقة: نيجيريا) قيمة LanguageId. |
 
 ## انظر أيضًا
 

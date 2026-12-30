@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Graphics::GetSkCanvas méthode"
+title: "Méthode System::Drawing::Graphics::GetSkCanvas"
 linktitle: "GetSkCanvas"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode GetSkCanvas de la classe System::Drawing::Graphics en C++."

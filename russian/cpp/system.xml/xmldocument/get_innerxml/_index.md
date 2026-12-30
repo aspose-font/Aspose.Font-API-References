@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::get_InnerXml метод"
+title: "Метод System::Xml::XmlDocument::get_InnerXml"
 linktitle: "get_InnerXml"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlDocument::get_InnerXml метод. Возвращает разметку, представляющую дочерние элементы текущего узла в C++."
+description: "Метод System::Xml::XmlDocument::get_InnerXml. Возвращает разметку, представляющую дочерние элементы текущего узла, в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system.xml/xmldocument/get_innerxml/

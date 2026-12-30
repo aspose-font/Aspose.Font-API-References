@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::KoreanCalendar::GetMonth"
+title: "System::Globalization::KoreanCalendar::GetMonth method"
 linktitle: "GetMonth"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::KoreanCalendar::GetMonth. Ottiene il mese per il punto temporale specificato in C++."
+description: "System::Globalization::KoreanCalendar::GetMonth method. Ottiene il mese per il punto temporale specificato in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.globalization/koreancalendar/getmonth/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/koreancalendar/getmonth/
 ## KoreanCalendar::GetMonth method
 
 
-Restituisce il mese per il punto temporale specificato.
+Ottiene il mese per il punto temporale specificato.
 
 ```cpp
 int System::Globalization::KoreanCalendar::GetMonth(DateTime time) const override

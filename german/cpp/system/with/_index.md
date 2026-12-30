@@ -1,16 +1,16 @@
 ---
-title: "System::With Methode"
+title: "System::With-Methode"
 linktitle: "With"
 second_title: "Aspose.Font für C++"
-description: "System::With Methode. Klont das Referenz‑Record und wendet darauf einen Initialisierungs‑Functor in C++ an."
+description: "System::With-Methode. Klont das Referenz-Record und wendet den Initialisierungs-Funktor darauf an in C++."
 type: docs
-weight: 40200
+weight: 42200
 url: /de/cpp/system/with/
 ---
 ## System::With(const SharedPtr\<T\>\&, const A\&) method
 
 
-Klont das Referenz‑Record und wendet darauf einen Initialisierungs‑Functor an.
+Klont das Referenz-Record und wendet den Initialisierungs-Funktor darauf an.
 
 ```cpp
 template<typename T,typename A> SharedPtr<T> System::With(const SharedPtr<T> &record, const A &initializer)
@@ -19,17 +19,17 @@ template<typename T,typename A> SharedPtr<T> System::With(const SharedPtr<T> &re
 
 | Parameter | Beschreibung |
 | --- | --- |
-| T | Record‑Typ zum Klonen. |
-| A | Initialisierungs‑Functor‑Typ. |
+| T | Record-Typ zum Klonen. |
+| A | Typ des Initialisierungs-Funktors. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Record | const SharedPtr\<T\>\& | Gemeinsamer Zeiger auf das Objekt, das geklont und initialisiert werden soll. |
-| Initialisierer | const A\& | Initialisierungs-Funktor wird auf die Klonkopie des Datensatzes angewendet. |
+| record | const SharedPtr\<T\>\& | Gemeinsamer Zeiger auf das zu klonende und zu initialisierende Objekt. |
+| initializer | const A\& | Auf das geklonte Record angewendeter Initialisierungs-Funktor. |
 
 ### ReturnValue
 
-Shared-Pointer auf geklonten Datensatz.
+Gemeinsamer Zeiger auf das geklonte Record.
 
 ## Siehe auch
 
@@ -39,7 +39,7 @@ Shared-Pointer auf geklonten Datensatz.
 ## System::With(const T\&, const A\&) method
 
 
-Kopiert Strukturdatensatz und wendet Initialisierungs-Funktor darauf an.
+Kopiert das Struktur-Record und wendet den Initialisierungs-Funktor darauf an.
 
 ```cpp
 template<typename T,typename A> T System::With(const T &record, const A &initializer)
@@ -48,17 +48,17 @@ template<typename T,typename A> T System::With(const T &record, const A &initial
 
 | Parameter | Beschreibung |
 | --- | --- |
-| T | Datensatztyp zum Kopieren. |
-| A | Initialisierungs‑Functor‑Typ. |
+| T | Record-Typ zum Kopieren. |
+| A | Typ des Initialisierungs-Funktors. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Record | const T\& | Datensatz zum Kopieren und Initialisieren. |
-| Initialisierer | const A\& | Initialisierungs-Funktor wird auf die Kopie des Datensatzes angewendet. |
+| record | const T\& | Record zum Kopieren und Initialisieren. |
+| initializer | const A\& | Auf die Kopie des Records angewendeter Initialisierungs-Funktor. |
 
 ### ReturnValue
 
-Kopierter Datensatz.
+Kopiertes Record.
 
 ## Siehe auch
 

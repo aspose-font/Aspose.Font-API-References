@@ -19,7 +19,7 @@ static DateTime System::IO::Directory::GetCreationTimeUtc(const String &path)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | L'entità di cui recuperare l'ora di creazione |
+| percorso | const String\\& | L'entità di cui recuperare l'ora di creazione |
 
 ### ReturnValue
 

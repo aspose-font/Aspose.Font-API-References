@@ -3,7 +3,7 @@ title: IGlyphRenderer
 second_title: Aspose.Font for Java API Reference
 description: Interface used to render glyphs.
 type: docs
-weight: 130
+weight: 141
 url: /java/com.aspose.font/iglyphrenderer/
 ---```
 public interface IGlyphRenderer
@@ -15,7 +15,7 @@ Interface used to render glyphs.
 | Method | Description |
 | --- | --- |
 | [renderGlyph(IFont font, GlyphId glyphId)](#renderGlyph-com.aspose.font.IFont-com.aspose.font.GlyphId-) | Renders glyph. |
-| [renderGlyph(IFont font, GlyphId glyphId, Glyph glyph, TransformationMatrix glyphPlacementMatrix)](#renderGlyph-com.aspose.font.IFont-com.aspose.font.GlyphId-com.aspose.font.Glyph-com.aspose.font.TransformationMatrix-) | Renders glyph, an objective of this overloaded version - to be used with cache for glyphs. |
+| [renderGlyph(IFont font, GlyphId glyphId, Glyph glyph, TransformationMatrix glyphPlacementMatrix)](#renderGlyph-com.aspose.font.IFont-com.aspose.font.GlyphId-com.aspose.font.Glyph-com.aspose.font.TransformationMatrix-) | Renders glyph, an objective of this overloaded \_version - to be used with cache for glyphs. |
 | [renderGlyph(IFont font, GlyphId glyphId, TransformationMatrix glyphPlacementMatrix)](#renderGlyph-com.aspose.font.IFont-com.aspose.font.GlyphId-com.aspose.font.TransformationMatrix-) | Renders glyph. |
 | [renderGlyph(IFont font, long glyphIndex)](#renderGlyph-com.aspose.font.IFont-long-) | Renders glyph. |
 | [renderGlyph(IFont font, long glyphIndex, TransformationMatrix glyphPlacementMatrix)](#renderGlyph-com.aspose.font.IFont-long-com.aspose.font.TransformationMatrix-) | Renders glyph. |
@@ -40,7 +40,7 @@ public abstract void renderGlyph(IFont font, GlyphId glyphId, Glyph glyph, Trans
 ```
 
 
-Renders glyph, an objective of this overloaded version - to be used with cache for glyphs.
+Renders glyph, an objective of this overloaded \_version - to be used with cache for glyphs.
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -100,7 +100,7 @@ public abstract void renderIndependentGlyphPath(IFont font, GlyphId glyphId, Gly
 ```
 
 
-Renders glyph using independent glyph path. RenderGlyph() function family changes glyph path on rendering. It then leads to necessity reload this glyph again. This function uses copy of glyph path and doesn't changes original glyph path, so the same glyph could be reused multiple times. This version of function is intended for use with cache of glyphs.
+Renders glyph using independent glyph path. RenderGlyph() function family changes glyph path on rendering. It then leads to necessity reload this glyph again. This function uses copy of glyph path and doesn't changes original glyph path, so the same glyph could be reused multiple times. This \_version of function is intended for use with cache of glyphs.
 
 **Parameters:**
 | Parameter | Type | Description |

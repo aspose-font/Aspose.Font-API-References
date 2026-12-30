@@ -1,6 +1,6 @@
 ---
 title: "منشئ System::Array::Array"
-linktitle: "المصفوفة"
+linktitle: "مصفوفة"
 second_title: "Aspose.Font لـ C++"
 description: "منشئ System::Array::Array. ينشئ مصفوفة فارغة في C++."
 type: docs
@@ -24,7 +24,7 @@ System::Array<T>::Array()
 ## Array::Array(const std::array\<UnderlyingType, InitArraySize\>\&) constructor
 
 
-ينشئ كائنًا من [Array](../) ويملأه بالقيم من المصفوفة المحددة التي تحتوي على عناصر من النوع **[UnderlyingType](../underlyingtype/)**.
+ينشئ كائنًا من نوع [Array](../) ويملأه بالقيم من المصفوفة المحددة التي تحتوي على عناصر من النوع **[UnderlyingType](../underlyingtype/)**.
 
 ```cpp
 template<std::size_t> System::Array<T>::Array(const std::array<UnderlyingType, InitArraySize> &init)
@@ -57,11 +57,11 @@ template<typename Q,typename> System::Array<T>::Array(const std::vector<Q> &valu
 
 | معامل | الوصف |
 | --- | --- |
-| Q | نوع عناصر كائن std::vector الذي تُنسخ العناصر منه |
+| Q | نوع عناصر كائن std::vector الذي تُنسخ منه العناصر |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const std::vector\<Q\>\& | std::vector لنسخ القيم منه |
+| القيمة | const std::vector\<Q\>\& | std::vector لنسخ القيم منه |
 
 ## انظر أيضًا
 
@@ -99,7 +99,7 @@ System::Array<T>::Array(int count, const T &init=T())
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| count | int | الحجم الأولي للمصفوفة |
+| عدد | int | الحجم الأولي للمصفوفة |
 | init | const T\& | القيمة الأولية المستخدمة لملء المصفوفة |
 
 ## انظر أيضًا
@@ -119,8 +119,8 @@ System::Array<T>::Array(int count, const T inits[])
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| count | int | الحجم الأولي للمصفوفة |
-| تهيئات | const T | القيم لملء المصفوفة |
+| عدد | int | الحجم الأولي للمصفوفة |
+| inits | const T | القيم لملء المصفوفة |
 
 ## انظر أيضًا
 
@@ -130,7 +130,7 @@ System::Array<T>::Array(int count, const T inits[])
 ## Array::Array(std::initializer_list\<bool\>, int) constructor
 
 
-ينشئ كائن [Array](../) ويملأه بالقيم من قائمة التهيئة المحددة التي تحتوي على عناصر من نوع bool.
+ينشئ كائنًا من نوع [Array](../) ويملأه بالقيم من قائمة التهيئة المحددة التي تحتوي على عناصر من النوع bool.
 
 ```cpp
 System::Array<T>::Array(std::initializer_list<bool> init, int=0)
@@ -139,7 +139,7 @@ System::Array<T>::Array(std::initializer_list<bool> init, int=0)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| init | std::initializer_list\<bool\> | قائمة تهيئة تحتوي على عناصر لتعبئة المصفوفة بها |
+| init | std::initializer_list\<bool\> | قائمة تهيئة تحتوي على عناصر لملء المصفوفة |
 
 ## انظر أيضًا
 
@@ -149,7 +149,7 @@ System::Array<T>::Array(std::initializer_list<bool> init, int=0)
 ## Array::Array(std::initializer_list\<UnderlyingType\>) constructor
 
 
-ينشئ كائن [Array](../) ويملأه بالقيم من قائمة التهيئة المحددة التي تحتوي على عناصر من نوع **[UnderlyingType](../underlyingtype/)**.
+ينشئ كائنًا من نوع [Array](../) ويملأه بالقيم من قائمة التهيئة المحددة التي تحتوي على عناصر من النوع **[UnderlyingType](../underlyingtype/)**.
 
 ```cpp
 System::Array<T>::Array(std::initializer_list<UnderlyingType> init)
@@ -158,7 +158,7 @@ System::Array<T>::Array(std::initializer_list<UnderlyingType> init)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| init | std::initializer_list\<UnderlyingType\> | قائمة تهيئة تحتوي على عناصر لتعبئة المصفوفة بها |
+| init | std::initializer_list\<UnderlyingType\> | قائمة تهيئة تحتوي على عناصر لملء المصفوفة |
 
 ## انظر أيضًا
 
@@ -169,7 +169,7 @@ System::Array<T>::Array(std::initializer_list<UnderlyingType> init)
 ## Array::Array(std::vector\<Q\>\&&) constructor
 
 
-ينشئ كائن [Array](../) ويملأه بالقيم المنقولة من كائن std::vector يكون نوع قيمه هو نفسه **T** لكنه مختلف عن **[UnderlyingType](../underlyingtype/)**.
+ينشئ كائنًا من نوع [Array](../) ويملأه بالقيم المنقولة من كائن std::vector يكون نوع قيمه هو نفسه **T** لكنه مختلف عن **[UnderlyingType](../underlyingtype/)**.
 
 ```cpp
 template<typename Q,typename> System::Array<T>::Array(std::vector<Q> &&value)
@@ -178,11 +178,11 @@ template<typename Q,typename> System::Array<T>::Array(std::vector<Q> &&value)
 
 | معامل | الوصف |
 | --- | --- |
-| Q | نوع عناصر كائن std::vector الذي تُنقل العناصر منه |
+| Q | نوع عناصر كائن std::vector الذي تُنقل منه العناصر |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | std::vector\<Q\>\&& | std::vector لنسخ القيم منه |
+| القيمة | std::vector\<Q\>\&& | std::vector لنسخ القيم منه |
 
 ## انظر أيضًا
 
@@ -205,7 +205,7 @@ template<typename ValueType> System::Array<T>::Array(typename std::enable_if<std
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| count | typename std::enable_if\<std::is_arithmetic\<T\>::value\&&std::is_arithmetic\<ValueType\>::value\&&std::is_convertible\<ValueType, T\>::value, int\>::type | الحجم الأولي للمصفوفة |
+| عدد | typename std::enable_if\<std::is_arithmetic\<T\>::value\&&std::is_arithmetic\<ValueType\>::value\&&std::is_convertible\<ValueType, T\>::value, int\>::type | الحجم الأولي للمصفوفة |
 | init | ValueType | القيمة الأولية المستخدمة لملء المصفوفة |
 
 ## انظر أيضًا
@@ -226,7 +226,7 @@ System::Array<T>::Array(vector_t &&value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | vector_t\&& | std::vector، العناصر التي يتم الحصول عليها بواسطة المصفوفة |
+| القيمة | vector_t\&& | std::vector, العناصر التي يتم الحصول عليها بواسطة المصفوفة |
 
 ## انظر أيضًا
 

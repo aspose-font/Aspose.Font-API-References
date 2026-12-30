@@ -28,7 +28,6 @@ Un'istanza della classe [CacheControlHeaderValue](../).
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [CacheControlHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [CacheControlHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::TransitionTimeToDateTime method"
+title: "System::TimeZoneInfo::TransitionTimeToDateTime metodo"
 linktitle: "TransitionTimeToDateTime"
 second_title: "Aspose.Font per C++"
-description: "System::TimeZoneInfo::TransitionTimeToDateTime method. Funzione di supporto che converte un anno e TransitionTime in un DateTime in C++."
+description: "System::TimeZoneInfo::TransitionTimeToDateTime metodo. Funzione di supporto che converte un anno e TransitionTime in un DateTime in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system/timezoneinfo/transitiontimetodatetime/

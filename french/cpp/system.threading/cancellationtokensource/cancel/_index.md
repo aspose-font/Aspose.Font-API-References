@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading/cancellationtokensource/cancel/
 ## CancellationTokenSource::Cancel method
 
 
-Communique une demande d’annulation.
+Communique une demande d'annulation.
 
 ```cpp
 void System::Threading::CancellationTokenSource::Cancel()

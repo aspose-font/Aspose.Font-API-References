@@ -1,10 +1,10 @@
 ---
-title: "méthode System::Greater"
+title: "System::Greater méthode"
 linktitle: "Greater"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Greater. Implémente la traduction du motif relatif ''>'' en C++."
+description: "System::Greater méthode. Implémente la traduction du motif relatif ''>'' en C++."
 type: docs
-weight: 21800
+weight: 23500
 url: /fr/cpp/system/greater/
 ---
 ## System::Greater method

@@ -2,7 +2,7 @@
 title: "Класс System::Collections::Concurrent::ConcurrentDictionary"
 linktitle: "ConcurrentDictionary"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Collections::Concurrent::ConcurrentDictionary. Потокобезопасная реализация словаря. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "Класс System::Collections::Concurrent::ConcurrentDictionary. Потокобезопасная реализация словаря. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.concurrent/concurrentdictionary/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.concurrent/concurrentdictionary/
 ## ConcurrentDictionary class
 
 
-Потокобезопасная реализация словаря. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Потокобезопасная реализация словаря. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 template<class TKey,class TValue>class ConcurrentDictionary : public System::Collections::Generic::Dictionary<TKey, TValue>
@@ -34,10 +34,10 @@ template<class TKey,class TValue>class ConcurrentDictionary : public System::Col
 | [TryAdd](./tryadd/)(const TKey\&, const TValue\&) | Пытается добавить пару ключ/значение в словарь. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [BaseType](./basetype/) | Тип реализации. |
-| [ThisType](./thistype/) | Этот тип. |
+| [ThisType](./thistype/) | Текущий тип. |
 ## Примечания
 
 
@@ -53,10 +53,10 @@ int main()
 {
   const int itemsCount = 32;
 
-  // Создаёт экземпляр класса ConcurrentDictionary.
+  // Создайте экземпляр класса ConcurrentDictionary.
   auto concurrentDictionary = MakeObject<ConcurrentDictionary<int, int>>();
 
-  // Заполняет потокобезопасный словарь.
+  // Заполните конкурентный словарь.
   for (auto i = 0; i < itemsCount; ++i)
   {
     concurrentDictionary->Add(i, i * i);

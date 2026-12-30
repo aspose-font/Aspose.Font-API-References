@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::_ValueCollection::_ValueCollection costruttore"
+title: "Costruttore System::Collections::Generic::_ValueCollection::_ValueCollection"
 linktitle: "_ValueCollection"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::_ValueCollection::_ValueCollection costruttore. Inizializza la collezione facendo riferimento al dizionario specificato in C++."
+description: "Costruttore System::Collections::Generic::_ValueCollection::_ValueCollection. Inizializza la collezione che fa riferimento al dizionario specificato in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.collections.generic/_valuecollection/_valuecollection/

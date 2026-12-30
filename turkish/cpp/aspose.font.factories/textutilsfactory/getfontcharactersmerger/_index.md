@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Factories::TextUtilsFactory::GetFontCharactersMerger yöntemi"
+title: "Aspose::Font::Factories::TextUtilsFactory::GetFontCharactersMerger method"
 linktitle: "GetFontCharactersMerger"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Factories::TextUtilsFactory::GetFontCharactersMerger yöntemi. C++'da FontCharactersMerger sınıfının örneğini alır."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Factories::TextUtilsFactory::GetFontCharactersMerger method. C++'da FontCharactersMerger sınıfının örneğini alır."
 type: docs
 weight: 200
 url: /tr/cpp/aspose.font.factories/textutilsfactory/getfontcharactersmerger/
@@ -13,14 +13,14 @@ url: /tr/cpp/aspose.font.factories/textutilsfactory/getfontcharactersmerger/
 [FontCharactersMerger](../) sınıfının örneğini alır.
 
 ```cpp
-System::SharedPtr<Common_FontMerger::FontCharactersMerger> Aspose::Font::Factories::TextUtilsFactory::GetFontCharactersMerger(System::SharedPtr<Font> primaryFont, System::SharedPtr<Font> secondaryFont, FontType outType)
+System::SharedPtr<Common_FontMerger::FontCharactersMerger> Aspose::Font::Factories::TextUtilsFactory::GetFontCharactersMerger(const System::SharedPtr<Font> &primaryFont, const System::SharedPtr<Font> &secondaryFont, FontType outType)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| primaryFont | System::SharedPtr\<Font\> | Gliflerin alınacağı birincil yazı tipi |
-| secondaryFont | System::SharedPtr\<Font\> | Gliflerin alınacağı ikincil yazı tipi |
+| primaryFont | const System::SharedPtr\<Font\>\& | Gliflerin alınacağı birincil font |
+| secondaryFont | const System::SharedPtr\<Font\>\& | Glifleri alacak Secondary font |
 | outType | FontType | Çıktı birleştirilmiş yazı tipinin biçimi. |
 
 ### ReturnValue

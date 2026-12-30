@@ -1,9 +1,9 @@
 ---
 title: "FontBBox"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل صندوق حدود الخط."
 type: docs
-weight: 34
+weight: 35
 url: /ar/java/com.aspose.font/fontbbox/
 ---
 **Inheritance:**

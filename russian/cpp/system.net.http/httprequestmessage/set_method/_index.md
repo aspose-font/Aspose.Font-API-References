@@ -19,7 +19,7 @@ void System::Net::Http::HttpRequestMessage::set_Method(System::SharedPtr<HttpMet
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<HttpMethod\> | Значение, которое будет установлено. |
+| value | System::SharedPtr\<HttpMethod\> | Значение, которое будет установлено. |
 
 ## См. также
 

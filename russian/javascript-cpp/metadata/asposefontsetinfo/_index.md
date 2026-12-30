@@ -23,13 +23,13 @@ function AsposeFontSetInfo(
 
 | Параметр | Тип | Описание |
 | --------- | ---- | ----------- |
-| fileBlob | Объект Blob | Содержимое исходного шрифта для конвертации. |
+| fileBlob | Объект Blob | Содержимое исходного шрифта для преобразования. |
 | fileName | string | Имя файла. |
-| nameId | TtfNameTableNameId | Идентификатор имени, логическая категория строки, указанная перечислением [`NameId`](../../enumerations/ttfnametablenameid/). |
+| nameId | TtfNameTableNameId | Идентификатор имени, логическая категория строки, указанная перечислением [`NameId`](../../enumerations/ttfnametablenameid/) |
 |  | platformId | TtfNameTablePlatformId | Идентификатор платформы |
 | platformSpecificId | int | Идентификатор кодировки, специфичной для платформы. Пожалуйста, используйте значение из одного из следующих перечислений — [`UnicodePlatformSpecificId`](../../enumerations/ttfnametableunicodeplatformspecificid/), [`MacPlatformSpecificId`](../../ttfnametable.macplatformspecificid/), [`MSPlatformSpecificId`](../../enumerations/ttfnametablemsplatformspecificid/). Какое перечисление использовать, определяется контекстом (параметр *platformId*). |
-| languageId | int | Идентификатор языка. Пожалуйста, используйте значение из перечислений [`MSLanguageId`](../../enumerations/ttfnametablemslanguageid/) или [`MacLanguageId`](../../enumerations/ttfnametablemaclanguageid/), зависящее от контекста, определяемого параметром *platformId*. |
-|  | text | string | Фактические строковые данные |
+| languageId | int | Идентификатор языка. Пожалуйста, используйте значение из перечислений [`MSLanguageId`](../../enumerations/ttfnametablemslanguageid/) или [`MacLanguageId`](../../enumerations/ttfnametablemaclanguageid/). Выбор зависит от контекста, определяемого параметром *platformId*. |
+|  | текст | string | Фактические данные строки |
 
 ### Возвращаемое значение
 

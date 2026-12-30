@@ -1,10 +1,10 @@
 ---
-title: "Classe System::Buffer"
+title: "classe System::Buffer"
 linktitle: "Buffer"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Buffer. Contiene metodi che manipolano array di byte grezzi. È un tipo statico senza servizi di istanza. Non dovresti mai creare istanze di essa in alcun modo in C++."
+description: "classe System::Buffer. Contiene metodi che manipolano array di byte grezzi. Questo è un tipo statico senza servizi di istanza. Non dovresti mai creare istanze di esso con alcun mezzo in C++."
 type: docs
-weight: 1000
+weight: 1200
 url: /it/cpp/system/buffer/
 ---
 ## Buffer class
@@ -20,8 +20,9 @@ class Buffer
 
 | Metodo | Descrizione |
 | --- | --- |
-| static [BlockCopy](./blockcopy/)(const uint8_t *, int, uint8_t *, int, int) | Copia un numero specificato di byte dal buffer sorgente al buffer di destinazione. |
+| static [BlockCopy](./blockcopy/)(const uint8_t *, int, uint8_t *, int, int) | Copia un numero specificato di byte dal buffer di origine al buffer di destinazione. |
 | static [BlockCopy](./blockcopy/)(const SharedPtr\<Array\<TSrc\>\>\&, int, const SharedPtr\<Array\<TDst\>\>\&, int, int) | Interpreta due array tipizzati specificati come array grezzi di byte e copia i dati da uno all'altro. |
+| static [BlockCopy](./blockcopy/)(const SharedPtr\<ArrayBase\>\&, int, const SharedPtr\<ArrayBase\>\&, int, int) | Interpreta due array specificati come array grezzi di byte e copia i dati da uno all'altro. |
 | static [BlockCopy](./blockcopy/)(const System::Details::ArrayView\<TSrc\>\&, int, const System::Details::ArrayView\<TDst\>\&, int, int) | Interpreta due array tipizzati specificati come array grezzi di byte e copia i dati da uno all'altro. |
 | static [BlockCopy](./blockcopy/)(const SharedPtr\<Array\<TSrc\>\>\&, int, const System::Details::ArrayView\<TDst\>\&, int, int) | Interpreta due array tipizzati specificati come array grezzi di byte e copia i dati da uno all'altro. |
 | static [BlockCopy](./blockcopy/)(const System::Details::ArrayView\<TSrc\>\&, int, const SharedPtr\<Array\<TDst\>\>\&, int, int) | Interpreta due array tipizzati specificati come array grezzi di byte e copia i dati da uno all'altro. |
@@ -31,12 +32,12 @@ class Buffer
 | static [ByteLength](./bytelength/)(const SharedPtr\<Array\<T\>\>\&) | Determina il numero di byte occupati da tutti gli elementi dell'array specificato. |
 | static [ByteLength](./bytelength/)(const System::Details::ArrayView\<T\>\&) | Determina il numero di byte occupati da tutti gli elementi dell'array specificato. |
 | static [ByteLength](./bytelength/)(const System::Details::StackArray\<T, N\>\&) | Determina il numero di byte occupati da tutti gli elementi dell'array specificato. |
-| static [GetByte](./getbyte/)(const SharedPtr\<Array\<T\>\>\&, int) | Interpreta l'array tipizzato specificato come un array grezzo di byte e recupera il valore byte allo offset di byte specificato. |
-| static [GetByte](./getbyte/)(const System::Details::ArrayView\<T\>\&, int) | Interpreta l'array tipizzato specificato come un array grezzo di byte e recupera il valore byte allo offset di byte specificato. |
-| static [GetByte](./getbyte/)(const System::Details::StackArray\<T, N\>\&, int) | Interpreta l'array tipizzato specificato come un array grezzo di byte e recupera il valore byte allo offset di byte specificato. |
-| static [SetByte](./setbyte/)(const SharedPtr\<Array\<T\>\>\&, int, uint8_t) | Interpreta l'array tipizzato specificato come un array di byte grezzo e imposta il valore byte specificato allo spostamento di byte specificato. |
-| static [SetByte](./setbyte/)(const System::Details::ArrayView\<T\>\&, int, uint8_t) | Interpreta l'array tipizzato specificato come un array di byte grezzo e imposta il valore byte specificato allo spostamento di byte specificato. |
-| static [SetByte](./setbyte/)(const System::Details::StackArray\<T, N\>\&, int, uint8_t) | Interpreta l'array tipizzato specificato come un array di byte grezzo e imposta il valore byte specificato allo spostamento di byte specificato. |
+| static [GetByte](./getbyte/)(const SharedPtr\<Array\<T\>\>\&, int) | Interpreta l'array tipizzato specificato come un array grezzo di byte e recupera il valore del byte all'offset di byte specificato. |
+| static [GetByte](./getbyte/)(const System::Details::ArrayView\<T\>\&, int) | Interpreta l'array tipizzato specificato come un array grezzo di byte e recupera il valore del byte all'offset di byte specificato. |
+| static [GetByte](./getbyte/)(const System::Details::StackArray\<T, N\>\&, int) | Interpreta l'array tipizzato specificato come un array grezzo di byte e recupera il valore del byte all'offset di byte specificato. |
+| static [SetByte](./setbyte/)(const SharedPtr\<Array\<T\>\>\&, int, uint8_t) | Interpreta l'array tipizzato specificato come un array grezzo di byte e imposta il valore del byte specificato all'offset di byte specificato. |
+| static [SetByte](./setbyte/)(const System::Details::ArrayView\<T\>\&, int, uint8_t) | Interpreta l'array tipizzato specificato come un array grezzo di byte e imposta il valore del byte specificato all'offset di byte specificato. |
+| static [SetByte](./setbyte/)(const System::Details::StackArray\<T, N\>\&, int, uint8_t) | Interpreta l'array tipizzato specificato come un array grezzo di byte e imposta il valore del byte specificato all'offset di byte specificato. |
 ## Osservazioni
 
 

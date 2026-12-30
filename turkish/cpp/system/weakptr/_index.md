@@ -1,16 +1,16 @@
 ---
 title: "System::WeakPtr sınıfı"
 linktitle: "WeakPtr"
-second_title: "Aspose.Font için C++"
-description: "System::WeakPtr sınıfı. Oluşturulurken kendisini zayıf moda ayarlayan System::SmartPtr sınıfının alt sınıfı. Lütfen bu sınıfın, set_Mode() hâlâ erişilebilir olduğu sürece örneğinin her zaman zayıf modda kalacağını garanti etmediğini unutmayın. Bu tip, diğer nesnelerin silinmesini yönetmek için bir işaretçidir. C++'ta yığıt (stack) üzerinde tahsis edilmeli ve fonksiyonlara değer olarak ya da const referansla geçirilmelidir."
+second_title: "Aspose.Font C++ için"
+description: "System::WeakPtr sınıfı. Yapılandırma sırasında kendisini zayıf moda ayarlayan System::SmartPtr sınıfının alt sınıfı. Lütfen bu sınıfın set_Mode() hâlâ erişilebilir olduğu sürece örneğinin her zaman zayıf modda kalacağını garanti etmediğini unutmayın. Bu tip, diğer nesnelerin silinmesini yönetmek için bir işaretçidir. C++'ta yığıt üzerinde ayrılmalı ve fonksiyonlara değer olarak ya da const referansla geçirilmelidir."
 type: docs
-weight: 7500
+weight: 8400
 url: /tr/cpp/system/weakptr/
 ---
 ## WeakPtr class
 
 
-[System::SmartPtr](../smartptr/) sınıfının oluşturulurken kendisini zayıf moda ayarlayan alt sınıfı. Lütfen bu sınıfın, [set_Mode()](../smartptr/set_mode/) hâlâ erişilebilir olduğu sürece örneğinin her zaman zayıf modda kalacağını garanti etmediğini unutmayın. Bu tip, diğer nesnenin silinmesini yönetmek için bir işaretçidir. Yığıt üzerinde tahsis edilmeli ve fonksiyonlara değer olarak ya da const referansla geçirilmelidir.
+Subclass of [System::SmartPtr](../smartptr/) sınıfının alt sınıfı; yapılandırma sırasında kendisini zayıf moda ayarlar. Lütfen bu sınıfın [set_Mode()](../smartptr/set_mode/) hâlâ erişilebilir olduğu sürece örneğinin her zaman zayıf modda kalacağını garanti etmediğini unutmayın. Bu tip, diğer nesnelerin silinmesini yönetmek için bir işaretçidir. Yığıt üzerinde ayrılmalı ve fonksiyonlara değer olarak ya da const referansla geçirilmelidir.
 
 ```cpp
 template<class T>class WeakPtr : public System::SmartPtr<T>
@@ -39,7 +39,7 @@ template<class T>class WeakPtr : public System::SmartPtr<T>
 
 | Typedef | Açıklama |
 | --- | --- |
-| [Pointee_](./pointee_/) | İşaret edilen tip. |
+| [Pointee_](./pointee_/) | İşaret edilen tip için takma ad. |
 | [SmartPtr_](./smartptr_/) | İlgili [SmartPtr](../smartptr/) sınıfı için takma ad. |
 | [WeakPtr_](./weakptr_/) | Kendi tipi için takma ad. |
 

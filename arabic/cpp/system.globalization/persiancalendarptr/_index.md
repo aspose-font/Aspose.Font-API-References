@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::PersianCalendarPtr تعريف نوع"
+title: "System::Globalization::PersianCalendarPtr typedef"
 linktitle: "PersianCalendarPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::PersianCalendarPtr تعريف نوع. نوع مؤشر PersianCalendar في C++."
+description: "System::Globalization::PersianCalendarPtr typedef. نوع مؤشر PersianCalendar في C++."
 type: docs
 weight: 5800
 url: /ar/cpp/system.globalization/persiancalendarptr/

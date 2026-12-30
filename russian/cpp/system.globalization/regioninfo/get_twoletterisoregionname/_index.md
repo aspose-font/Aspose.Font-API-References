@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::RegionInfo::get_TwoLetterISORegionName"
+title: "метод System::Globalization::RegionInfo::get_TwoLetterISORegionName"
 linktitle: "get_TwoLetterISORegionName"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::RegionInfo::get_TwoLetterISORegionName. Получает двухбуквенный ISO-код региона в C++."
+description: "метод System::Globalization::RegionInfo::get_TwoLetterISORegionName. Получает двухбуквенный ISO-код региона в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.globalization/regioninfo/get_twoletterisoregionname/

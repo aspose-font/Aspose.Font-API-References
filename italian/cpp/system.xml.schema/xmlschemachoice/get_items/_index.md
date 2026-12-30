@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaChoice::get_I
 
 ### ReturnValue
 
-La raccolta di elementi contenuti all'interno di [XmlSchemaChoice](../).
+La raccolta degli elementi contenuti in [XmlSchemaChoice](../).
 
 ## Vedi anche
 

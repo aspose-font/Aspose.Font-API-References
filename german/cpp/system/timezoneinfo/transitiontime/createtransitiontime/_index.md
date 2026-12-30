@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::TransitionTime::CreateTransitionTime‑Methode"
+title: "System::TimeZoneInfo::TransitionTime::CreateTransitionTime Methode"
 linktitle: "CreateTransitionTime"
 second_title: "Aspose.Font für C++"
-description: "System::TimeZoneInfo::TransitionTime::CreateTransitionTime‑Methode. Erstellt eine Instanz der Klasse TransitionTime, die eine Zeitumstellung darstellt, die mit den angegebenen Parametern in C++ beschrieben wird."
+description: "System::TimeZoneInfo::TransitionTime::CreateTransitionTime Methode. Erstellt eine Instanz der Klasse TransitionTime, die eine Zeitumstellung darstellt, die mit den angegebenen Parametern in C++ beschrieben wird."
 type: docs
 weight: 1200
 url: /de/cpp/system/timezoneinfo/transitiontime/createtransitiontime/
@@ -32,7 +32,6 @@ Eine Instanz der Klasse [TransitionTime](../), die die beschriebene Zeitumstellu
 
 ## Siehe auch
 
-* Class [TransitionTime](../)
 * Class [DateTime](../../../datetime/)
 * Enum [DayOfWeek](../../../dayofweek/)
 * Class [TransitionTime](../)

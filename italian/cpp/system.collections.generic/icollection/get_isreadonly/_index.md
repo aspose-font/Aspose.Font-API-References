@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Collections::Generic::ICollection::get_IsReadOnly"
+title: "System::Collections::Generic::ICollection::get_IsReadOnly metodo"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Collections::Generic::ICollection::get_IsReadOnly. Verifica se la collezione è di sola lettura in C++."
+description: "System::Collections::Generic::ICollection::get_IsReadOnly metodo. Verifica se la collezione è di sola lettura in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.collections.generic/icollection/get_isreadonly/

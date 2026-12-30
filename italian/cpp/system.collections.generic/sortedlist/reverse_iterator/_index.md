@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::SortedList::reverse_iterator typedef"
+title: "Typedef System::Collections::Generic::SortedList::reverse_iterator"
 linktitle: "reverse_iterator"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::Generic::SortedList::reverse_iterator typedef. Tipo di iteratore inverso in C++."

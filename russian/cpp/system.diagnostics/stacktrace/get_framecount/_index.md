@@ -10,7 +10,7 @@ url: /ru/cpp/system.diagnostics/stacktrace/get_framecount/
 ## StackTrace::get_FrameCount method
 
 
-Получает количество кадров в трассировке стека.
+Получает количество кадров в стековой трассировке.
 
 ```cpp
 int System::Diagnostics::StackTrace::get_FrameCount() const
@@ -19,7 +19,7 @@ int System::Diagnostics::StackTrace::get_FrameCount() const
 
 ### ReturnValue
 
-Количество доступных кадров.
+Доступное количество кадров.
 
 ## См. также
 

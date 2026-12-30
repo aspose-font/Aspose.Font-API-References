@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphIdEventArgs::GlyphIdEventArgs مُنشئ"
+title: "منشئ Aspose::Font::Glyphs::GlyphIdEventArgs::GlyphIdEventArgs"
 linktitle: "GlyphIdEventArgs"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام مُنشئ GlyphIdEventArgs من الفئة Aspose::Font::Glyphs::GlyphIdEventArgs في C++."
+description: "كيفية استخدام منشئ GlyphIdEventArgs في فئة Aspose::Font::Glyphs::GlyphIdEventArgs في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.glyphs/glyphideventargs/glyphideventargs/
@@ -13,7 +13,7 @@ url: /ar/cpp/aspose.font.glyphs/glyphideventargs/glyphideventargs/
 
 
 ```cpp
-Aspose::Font::Glyphs::GlyphIdEventArgs::GlyphIdEventArgs(System::SharedPtr<Aspose::Font::Glyphs::GlyphId> glyphId)
+Aspose::Font::Glyphs::GlyphIdEventArgs::GlyphIdEventArgs(const System::SharedPtr<Aspose::Font::Glyphs::GlyphId> &glyphId)
 ```
 
 ## انظر أيضًا

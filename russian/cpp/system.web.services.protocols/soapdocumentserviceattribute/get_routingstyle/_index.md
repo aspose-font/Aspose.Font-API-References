@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::get_RoutingStyle метод"
 linktitle: "get_RoutingStyle"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::get_RoutingStyle метод. Получает значение, показывающее, как SOAP‑сообщения маршрутизируются к сервису в C++."
+description: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::get_RoutingStyle метод. Получает значение, показывающее, как сообщения SOAP маршрутизируются к сервису в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.web.services.protocols/soapdocumentserviceattribute/get_routingstyle/
@@ -19,7 +19,7 @@ SoapServiceRoutingStyle System::Web::Services::Protocols::SoapDocumentServiceAtt
 
 ### ReturnValue
 
-Значение, показывающее, как SOAP‑сообщения маршрутизируются к сервису.
+Значение, показывающее, как сообщения SOAP маршрутизируются к сервису.
 
 ## См. также
 

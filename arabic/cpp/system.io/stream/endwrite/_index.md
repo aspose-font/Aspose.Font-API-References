@@ -2,7 +2,7 @@
 title: "طريقة System::IO::Stream::EndWrite"
 linktitle: "EndWrite"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::Stream::EndWrite. تُنهي عملية كتابة غير متزامنة. تنتظر حتى تكتمل عملية الكتابة غير المتزامنة المحددة في C++."
+description: "طريقة System::IO::Stream::EndWrite. تنهي عملية كتابة غير متزامنة. تنتظر حتى تكتمل عملية الكتابة غير المتزامنة المحددة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.io/stream/endwrite/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/stream/endwrite/
 ## Stream::EndWrite method
 
 
-ينهي عملية كتابة غير متزامنة. ينتظر حتى يكتمل عملية الكتابة غير المتزامنة المحددة.
+ينهي عملية كتابة غير متزامنة. ينتظر حتى تكتمل عملية الكتابة غير المتزامنة المحددة.
 
 ```cpp
 virtual void System::IO::Stream::EndWrite(System::SharedPtr<System::IAsyncResult> asyncResult)
@@ -19,7 +19,7 @@ virtual void System::IO::Stream::EndWrite(System::SharedPtr<System::IAsyncResult
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| asyncResult | System::SharedPtr\<System::IAsyncResult\> | كائن [IAsyncResult](../../../system/iasyncresult/) يمثل عملية كتابة غير متزامنة |
+| asyncResult | System::SharedPtr\<System::IAsyncResult\> | كائن [IAsyncResult](../../../system/iasyncresult/) الذي يمثل عملية كتابة غير متزامنة |
 
 ## انظر أيضًا
 

@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/linkedlist/virtualizeendconstiterator/
 ## LinkedList::virtualizeEndConstIterator method
 
 
-Liefert die Implementierung des end‑const‑Iterators für den aktuellen Container.
+Gibt die Implementierung des end const-Iterators für den aktuellen Container zurück.
 
 ```cpp
 System::Details::VirtualizedIteratorBase<T> * System::Collections::Generic::LinkedList<T>::virtualizeEndConstIterator() const override

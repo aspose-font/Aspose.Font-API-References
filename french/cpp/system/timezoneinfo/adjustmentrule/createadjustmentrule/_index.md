@@ -19,9 +19,9 @@ static AdjustmentRulePtr System::TimeZoneInfo::AdjustmentRule::CreateAdjustmentR
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| date_start | DateTime | La date et l'heure auxquelles la règle d'ajustement entre en vigueur. |
-| date_end | DateTime | La date et l'heure auxquelles la règle d'ajustement cesse d'être effective. |
-| daylight_delta | TimeSpan | La durée requise pour établir l'heure d'été du fuseau horaire. |
+| date_start | DateTime | La date et l'heure à laquelle la règle d'ajustement entre en vigueur. |
+| date_end | DateTime | La date et l'heure à laquelle la règle d'ajustement cesse d'être effective. |
+| daylight_delta | TimeSpan | La durée nécessaire pour établir l'heure d'été du fuseau horaire. |
 | daylight_transition_start | const TransitionTime\& | Les informations sur la transition de l'heure d'été à l'heure standard. |
 | daylight_transition_end | const TransitionTime\& | Les informations sur la transition de l'heure standard à l'heure d'été. |
 
@@ -51,9 +51,9 @@ static AdjustmentRulePtr System::TimeZoneInfo::AdjustmentRule::CreateAdjustmentR
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| date_start | DateTime | La date et l'heure auxquelles la règle d'ajustement entre en vigueur. |
-| date_end | DateTime | La date et l'heure auxquelles la règle d'ajustement cesse d'être effective. |
-| daylight_delta | TimeSpan | La durée requise pour établir l'heure d'été du fuseau horaire. |
+| date_start | DateTime | La date et l'heure à laquelle la règle d'ajustement entre en vigueur. |
+| date_end | DateTime | La date et l'heure à laquelle la règle d'ajustement cesse d'être effective. |
+| daylight_delta | TimeSpan | La durée nécessaire pour établir l'heure d'été du fuseau horaire. |
 | daylight_transition_start | const TransitionTime\& | Les informations sur la transition de l'heure d'été à l'heure standard. |
 | daylight_transition_end | const TransitionTime\& | Les informations sur la transition de l'heure standard à l'heure d'été. |
 | base_utc_offset_delta | TimeSpan | Le delta par rapport au décalage UTC par défaut. |

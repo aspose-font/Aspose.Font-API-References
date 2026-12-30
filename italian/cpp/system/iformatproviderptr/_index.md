@@ -2,9 +2,9 @@
 title: "typedef System::IFormatProviderPtr"
 linktitle: "IFormatProviderPtr"
 second_title: "Aspose.Font per C++"
-description: "System::IFormatProviderPtr typedef. Un alias per un puntatore intelligente che punta a un'istanza della classe System::IFormatProvider in C++."
+description: "typedef System::IFormatProviderPtr. Un alias per un puntatore intelligente che punta a un'istanza della classe System::IFormatProvider in C++."
 type: docs
-weight: 12300
+weight: 13600
 url: /it/cpp/system/iformatproviderptr/
 ---
 ## IFormatProviderPtr typedef

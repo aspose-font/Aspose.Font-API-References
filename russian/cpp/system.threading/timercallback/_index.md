@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::TimerCallback typedef"
+title: "typedef System::Threading::TimerCallback"
 linktitle: "TimerCallback"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::TimerCallback typedef. Функция обратного вызова, вызываемая таймером в C++."
+description: "typedef System::Threading::TimerCallback. Функция обратного вызова, вызываемая таймером в C++."
 type: docs
-weight: 2400
+weight: 2700
 url: /ru/cpp/system.threading/timercallback/
 ---
 ## TimerCallback typedef
@@ -13,7 +13,7 @@ url: /ru/cpp/system.threading/timercallback/
 Функция обратного вызова, вызываемая таймером.
 
 ```cpp
-using System::Threading::TimerCallback =  System::MulticastDelegate<void(System::SharedPtr<System::Object>)>
+using System::Threading::TimerCallback = System::MulticastDelegate<void(System::SharedPtr<System::Object>)>
 ```
 
 ## См. также

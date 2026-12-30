@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::IO::Stream::set_Position"
+title: "System::IO::Stream::set_Position method"
 linktitle: "set_Position"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::IO::Stream::set_Position. Imposta la posizione del stream in C++."
+description: "System::IO::Stream::set_Position method. Imposta la posizione del stream'' in C++."
 type: docs
 weight: 2200
 url: /it/cpp/system.io/stream/set_position/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/stream/set_position/
 ## Stream::set_Position method
 
 
-Imposta la posizione del flusso.
+Imposta la posizione dello stream.
 
 ```cpp
 virtual void System::IO::Stream::set_Position(int64_t value)=0
@@ -19,7 +19,7 @@ virtual void System::IO::Stream::set_Position(int64_t value)=0
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | int64_t | L'offset in byte a cui impostare la posizione del flusso |
+| valore | int64_t | L'offset in byte a cui impostare la posizione dello stream |
 
 ## Vedi anche
 

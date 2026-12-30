@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Rectangle::get_Width"
+title: "System::Drawing::Rectangle::get_Width metodo"
 linktitle: "get_Width"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Rectangle::get_Width. Restituisce la larghezza del rettangolo rappresentato dall'oggetto corrente in C++."
+description: "System::Drawing::Rectangle::get_Width metodo. Restituisce la larghezza del rettangolo rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.drawing/rectangle/get_width/

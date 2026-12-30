@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::CffIndexProviderType enum"
 linktitle: "CffIndexProviderType"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::CffDataProviders::CffIndexProviderType enum. Gibt an, welche INDEX-Strukturen von der Index-Provider-Schnittstellenfamilie in C++ unterstützt werden."
+description: "Aspose::Font::CffDataProviders::CffIndexProviderType enum. Gibt die von der Index‑Provider‑Schnittstellenfamilie in C++ unterstützten INDEX-Strukturen an."
 type: docs
 weight: 900
 url: /de/cpp/aspose.font.cffdataproviders/cffindexprovidertype/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cffdataproviders/cffindexprovidertype/
 ## CffIndexProviderType enum
 
 
-Gibt INDEX-Strukturen an, die von der Index‑Provider‑Schnittstellenfamilie unterstützt werden.
+Gibt die von der Index-Provider-Schnittstellenfamilie unterstützten INDEX-Strukturen an.
 
 ```cpp
 enum class CffIndexProviderType

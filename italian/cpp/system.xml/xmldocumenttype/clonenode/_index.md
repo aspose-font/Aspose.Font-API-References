@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlDocumentType::CloneNode(bool deep) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| profondo | bool | **true** per clonare ricorsivamente il sottoalbero sotto il nodo specificato; **false** per clonare solo il nodo stesso. Per i nodi di tipo documento, il nodo clonato include sempre il sottoalbero, indipendentemente dall'impostazione del parametro. |
+| deep | bool | **true** per clonare ricorsivamente il sottoalbero sotto il nodo specificato; **false** per clonare solo il nodo stesso. Per i nodi di tipo documento, il nodo clonato include sempre il sottoalbero, indipendentemente dall'impostazione del parametro. |
 
 ### ReturnValue
 

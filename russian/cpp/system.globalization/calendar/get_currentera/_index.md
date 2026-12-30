@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::get_CurrentEra метод"
 linktitle: "get_CurrentEra"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::Calendar::get_CurrentEra метод. Получает индекс текущей эпохи в C++."
+description: "System::Globalization::Calendar::get_CurrentEra метод. Возвращает индекс текущей эры в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.globalization/calendar/get_currentera/
@@ -19,7 +19,7 @@ int System::Globalization::Calendar::get_CurrentEra() const
 
 ### ReturnValue
 
-Индекс текущей эпохи.
+Индекс текущей эры.
 
 ## См. также
 

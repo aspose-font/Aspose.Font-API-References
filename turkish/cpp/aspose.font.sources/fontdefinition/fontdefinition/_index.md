@@ -1,26 +1,26 @@
 ---
 title: "Aspose::Font::Sources::FontDefinition::FontDefinition yapıcı"
 linktitle: "FontDefinition"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Sources::FontDefinition::FontDefinition yapıcı. C++'da çok dosyalı Font tanımı oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Sources::FontDefinition::FontDefinition yapıcı. C++'da çok dosyalı bir Font tanımı oluşturur."
 type: docs
 weight: 100
 url: /tr/cpp/aspose.font.sources/fontdefinition/fontdefinition/
 ---
-## FontDefinition::FontDefinition(Aspose::Font::FontType, System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\>) constructor
+## FontDefinition::FontDefinition(Aspose::Font::FontType, const System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\>\&) constructor
 
 
 Çok dosyalı [Font](../../../aspose.font/font/) tanımı oluşturur.
 
 ```cpp
-Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fontType, System::ArrayPtr<System::SharedPtr<FontFileDefinition>> fileDefinitions)
+Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fontType, const System::ArrayPtr<System::SharedPtr<FontFileDefinition>> &fileDefinitions)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | fontType | Aspose::Font::FontType | [Font](../../../aspose.font/font/) türü. |
-| fileDefinitions | System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\> | [FontFileDefinition](../../fontfiledefinition/) nesnelerinin dizisi. |
+| fileDefinitions | const System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\>\& | [FontFileDefinition](../../fontfiledefinition/) nesnelerinin dizisi. |
 
 ## Ayrıca Bakınız
 
@@ -31,20 +31,20 @@ Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fon
 * Class [FontDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontDefinition::FontDefinition(Aspose::Font::FontType, System::SharedPtr\<FontFileDefinition\>) constructor
+## FontDefinition::FontDefinition(Aspose::Font::FontType, const System::SharedPtr\<FontFileDefinition\>\&) constructor
 
 
 Tek dosyalı [Font](../../../aspose.font/font/) tanımı oluşturur.
 
 ```cpp
-Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fontType, System::SharedPtr<FontFileDefinition> fileDefinition)
+Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fontType, const System::SharedPtr<FontFileDefinition> &fileDefinition)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | fontType | Aspose::Font::FontType | [Font](../../../aspose.font/font/) türü. |
-| fileDefinition | System::SharedPtr\<FontFileDefinition\> | [FontFileDefinition](../../fontfiledefinition/). |
+| fileDefinition | const System::SharedPtr\<FontFileDefinition\>\& | [FontFileDefinition](../../fontfiledefinition/). |
 
 ## Ayrıca Bakınız
 
@@ -54,20 +54,20 @@ Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fon
 * Class [FontDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontDefinition::FontDefinition(Aspose::Font::FontType, System::SharedPtr\<StreamSource\>) constructor
+## FontDefinition::FontDefinition(Aspose::Font::FontType, const System::SharedPtr\<StreamSource\>\&) constructor
 
 
 Tek dosyalı [Font](../../../aspose.font/font/) tanımı oluşturur.
 
 ```cpp
-Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fontType, System::SharedPtr<StreamSource> streamSource)
+Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fontType, const System::SharedPtr<StreamSource> &streamSource)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | fontType | Aspose::Font::FontType | [Font](../../../aspose.font/font/) türü. |
-| streamSource | System::SharedPtr\<StreamSource\> | [Font](../../../aspose.font/font/) akış kaynağı. |
+| streamSource | const System::SharedPtr\<StreamSource\>\& | [Font](../../../aspose.font/font/) akış kaynağı. |
 
 ## Ayrıca Bakınız
 
@@ -77,21 +77,21 @@ Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fon
 * Class [FontDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontDefinition::FontDefinition(Aspose::Font::FontType, System::String, System::SharedPtr\<StreamSource\>) constructor
+## FontDefinition::FontDefinition(Aspose::Font::FontType, const System::String\&, const System::SharedPtr\<StreamSource\>\&) constructor
 
 
 Tek dosyalı [Font](../../../aspose.font/font/) tanımı oluşturur.
 
 ```cpp
-Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fontType, System::String fileExtension, System::SharedPtr<StreamSource> streamSource)
+Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fontType, const System::String &fileExtension, const System::SharedPtr<StreamSource> &streamSource)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | fontType | Aspose::Font::FontType | [Font](../../../aspose.font/font/) türü. |
-| fileExtension | System::String | [Font](../../../aspose.font/font/) dosya uzantısı. |
-| streamSource | System::SharedPtr\<StreamSource\> | [Font](../../../aspose.font/font/) akış kaynağı. |
+| fileExtension | const System::String\& | [Font](../../../aspose.font/font/) dosya uzantısı. |
+| streamSource | const System::SharedPtr\<StreamSource\>\& | [Font](../../../aspose.font/font/) akış kaynağı. |
 
 ## Ayrıca Bakınız
 
@@ -102,22 +102,22 @@ Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fon
 * Class [FontDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontDefinition::FontDefinition(System::SharedPtr\<MultiLanguageString\>, System::SharedPtr\<MultiLanguageString\>, Aspose::Font::FontType, System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\>) constructor
+## FontDefinition::FontDefinition(const System::SharedPtr\<MultiLanguageString\>\&, const System::SharedPtr\<MultiLanguageString\>\&, Aspose::Font::FontType, const System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\>\&) constructor
 
 
 Çok dosyalı [Font](../../../aspose.font/font/) tanımı oluşturur.
 
 ```cpp
-Aspose::Font::Sources::FontDefinition::FontDefinition(System::SharedPtr<MultiLanguageString> fontNames, System::SharedPtr<MultiLanguageString> postscriptNames, Aspose::Font::FontType fontType, System::ArrayPtr<System::SharedPtr<FontFileDefinition>> fileDefinitions)
+Aspose::Font::Sources::FontDefinition::FontDefinition(const System::SharedPtr<MultiLanguageString> &fontNames, const System::SharedPtr<MultiLanguageString> &postscriptNames, Aspose::Font::FontType fontType, const System::ArrayPtr<System::SharedPtr<FontFileDefinition>> &fileDefinitions)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| fontNames | System::SharedPtr\<MultiLanguageString\> | [Font](../../../aspose.font/font/) adları. |
-| postscriptNames | System::SharedPtr\<MultiLanguageString\> | Postscript [Font](../../../aspose.font/font/) adları. |
+| fontNames | const System::SharedPtr\<MultiLanguageString\>\& | [Font](../../../aspose.font/font/) adları. |
+| postscriptNames | const System::SharedPtr\<MultiLanguageString\>\& | Postscript [Font](../../../aspose.font/font/) adları. |
 | fontType | Aspose::Font::FontType | [Font](../../../aspose.font/font/) türü. |
-| fileDefinitions | System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\> | [FontFileDefinition](../../fontfiledefinition/) nesnelerinin dizisi. |
+| fileDefinitions | const System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\>\& | [FontFileDefinition](../../fontfiledefinition/) nesnelerinin dizisi. |
 
 ## Ayrıca Bakınız
 
@@ -129,22 +129,22 @@ Aspose::Font::Sources::FontDefinition::FontDefinition(System::SharedPtr<MultiLan
 * Class [FontDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontDefinition::FontDefinition(System::SharedPtr\<MultiLanguageString\>, System::SharedPtr\<MultiLanguageString\>, Aspose::Font::FontType, System::SharedPtr\<FontFileDefinition\>) constructor
+## FontDefinition::FontDefinition(const System::SharedPtr\<MultiLanguageString\>\&, const System::SharedPtr\<MultiLanguageString\>\&, Aspose::Font::FontType, const System::SharedPtr\<FontFileDefinition\>\&) constructor
 
 
 Çok dosyalı [Font](../../../aspose.font/font/) tanımı oluşturur.
 
 ```cpp
-Aspose::Font::Sources::FontDefinition::FontDefinition(System::SharedPtr<MultiLanguageString> fontNames, System::SharedPtr<MultiLanguageString> postscriptNames, Aspose::Font::FontType fontType, System::SharedPtr<FontFileDefinition> fileDefinition)
+Aspose::Font::Sources::FontDefinition::FontDefinition(const System::SharedPtr<MultiLanguageString> &fontNames, const System::SharedPtr<MultiLanguageString> &postscriptNames, Aspose::Font::FontType fontType, const System::SharedPtr<FontFileDefinition> &fileDefinition)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| fontNames | System::SharedPtr\<MultiLanguageString\> | [Font](../../../aspose.font/font/) adları. |
-| postscriptNames | System::SharedPtr\<MultiLanguageString\> | Postscript [Font](../../../aspose.font/font/) adları. |
+| fontNames | const System::SharedPtr\<MultiLanguageString\>\& | [Font](../../../aspose.font/font/) adları. |
+| postscriptNames | const System::SharedPtr\<MultiLanguageString\>\& | Postscript [Font](../../../aspose.font/font/) adları. |
 | fontType | Aspose::Font::FontType | [Font](../../../aspose.font/font/) türü. |
-| fileDefinition | System::SharedPtr\<FontFileDefinition\> | [FontFileDefinition](../../fontfiledefinition/). |
+| fileDefinition | const System::SharedPtr\<FontFileDefinition\>\& | [FontFileDefinition](../../fontfiledefinition/). |
 
 ## Ayrıca Bakınız
 
@@ -155,21 +155,21 @@ Aspose::Font::Sources::FontDefinition::FontDefinition(System::SharedPtr<MultiLan
 * Class [FontDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontDefinition::FontDefinition(System::String, Aspose::Font::FontType, System::SharedPtr\<FontFileDefinition\>) constructor
+## FontDefinition::FontDefinition(const System::String\&, Aspose::Font::FontType, const System::SharedPtr\<FontFileDefinition\>\&) constructor
 
 
 Tek dosyalı [Font](../../../aspose.font/font/) tanımı oluşturur.
 
 ```cpp
-Aspose::Font::Sources::FontDefinition::FontDefinition(System::String fontName, Aspose::Font::FontType fontType, System::SharedPtr<FontFileDefinition> fileDefinition)
+Aspose::Font::Sources::FontDefinition::FontDefinition(const System::String &fontName, Aspose::Font::FontType fontType, const System::SharedPtr<FontFileDefinition> &fileDefinition)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| fontName | System::String | [Font](../../../aspose.font/font/) adı. |
+| fontName | const System::String\& | [Font](../../../aspose.font/font/) adı. |
 | fontType | Aspose::Font::FontType | [Font](../../../aspose.font/font/) türü. |
-| fileDefinition | System::SharedPtr\<FontFileDefinition\> | [FontFileDefinition](../../fontfiledefinition/). |
+| fileDefinition | const System::SharedPtr\<FontFileDefinition\>\& | [FontFileDefinition](../../fontfiledefinition/). |
 
 ## Ayrıca Bakınız
 
@@ -180,22 +180,22 @@ Aspose::Font::Sources::FontDefinition::FontDefinition(System::String fontName, A
 * Class [FontDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontDefinition::FontDefinition(System::String, Aspose::Font::FontType, System::String, System::SharedPtr\<StreamSource\>) constructor
+## FontDefinition::FontDefinition(const System::String\&, Aspose::Font::FontType, const System::String\&, const System::SharedPtr\<StreamSource\>\&) constructor
 
 
 Tek dosyalı [Font](../../../aspose.font/font/) tanımı oluşturur.
 
 ```cpp
-Aspose::Font::Sources::FontDefinition::FontDefinition(System::String fontName, Aspose::Font::FontType fontType, System::String fileExtension, System::SharedPtr<StreamSource> streamSource)
+Aspose::Font::Sources::FontDefinition::FontDefinition(const System::String &fontName, Aspose::Font::FontType fontType, const System::String &fileExtension, const System::SharedPtr<StreamSource> &streamSource)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| fontName | System::String | [Font](../../../aspose.font/font/) adı. |
+| fontName | const System::String\& | [Font](../../../aspose.font/font/) adı. |
 | fontType | Aspose::Font::FontType | [Font](../../../aspose.font/font/) türü. |
-| fileExtension | System::String | [Font](../../../aspose.font/font/) dosya uzantısı. |
-| streamSource | System::SharedPtr\<StreamSource\> | [Font](../../../aspose.font/font/) akış kaynağı. |
+| fileExtension | const System::String\& | [Font](../../../aspose.font/font/) dosya uzantısı. |
+| streamSource | const System::SharedPtr\<StreamSource\>\& | [Font](../../../aspose.font/font/) akış kaynağı. |
 
 ## Ayrıca Bakınız
 
@@ -206,22 +206,22 @@ Aspose::Font::Sources::FontDefinition::FontDefinition(System::String fontName, A
 * Class [FontDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontDefinition::FontDefinition(System::String, System::String, Aspose::Font::FontType, System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\>) constructor
+## FontDefinition::FontDefinition(const System::String\&, const System::String\&, Aspose::Font::FontType, const System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\>\&) constructor
 
 
 Çok dosyalı [Font](../../../aspose.font/font/) tanımı oluşturur.
 
 ```cpp
-Aspose::Font::Sources::FontDefinition::FontDefinition(System::String fontName, System::String postscriptName, Aspose::Font::FontType fontType, System::ArrayPtr<System::SharedPtr<FontFileDefinition>> fileDefinitions)
+Aspose::Font::Sources::FontDefinition::FontDefinition(const System::String &fontName, const System::String &postscriptName, Aspose::Font::FontType fontType, const System::ArrayPtr<System::SharedPtr<FontFileDefinition>> &fileDefinitions)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| fontName | System::String | [Font](../../../aspose.font/font/) adı. |
-| postscriptName | System::String | Postscript [Font](../../../aspose.font/font/) adı. |
+| fontName | const System::String\& | [Font](../../../aspose.font/font/) adı. |
+| postscriptName | const System::String\& | Postscript [Font](../../../aspose.font/font/) adı. |
 | fontType | Aspose::Font::FontType | [Font](../../../aspose.font/font/) türü. |
-| fileDefinitions | System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\> | [FontFileDefinition](../../fontfiledefinition/) nesnelerinin dizisi. |
+| fileDefinitions | const System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\>\& | [FontFileDefinition](../../fontfiledefinition/) nesnelerinin dizisi. |
 
 ## Ayrıca Bakınız
 
@@ -233,22 +233,22 @@ Aspose::Font::Sources::FontDefinition::FontDefinition(System::String fontName, S
 * Class [FontDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontDefinition::FontDefinition(System::String, System::String, Aspose::Font::FontType, System::SharedPtr\<FontFileDefinition\>) constructor
+## FontDefinition::FontDefinition(const System::String\&, const System::String\&, Aspose::Font::FontType, const System::SharedPtr\<FontFileDefinition\>\&) constructor
 
 
 Tek dosyalı [Font](../../../aspose.font/font/) tanımı oluşturur.
 
 ```cpp
-Aspose::Font::Sources::FontDefinition::FontDefinition(System::String fontName, System::String postscriptName, Aspose::Font::FontType fontType, System::SharedPtr<FontFileDefinition> fileDefinition)
+Aspose::Font::Sources::FontDefinition::FontDefinition(const System::String &fontName, const System::String &postscriptName, Aspose::Font::FontType fontType, const System::SharedPtr<FontFileDefinition> &fileDefinition)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| fontName | System::String | [Font](../../../aspose.font/font/) adı. |
-| postscriptName | System::String | Postscript [Font](../../../aspose.font/font/) adı. |
+| fontName | const System::String\& | [Font](../../../aspose.font/font/) adı. |
+| postscriptName | const System::String\& | Postscript [Font](../../../aspose.font/font/) adı. |
 | fontType | Aspose::Font::FontType | [Font](../../../aspose.font/font/) türü. |
-| fileDefinition | System::SharedPtr\<FontFileDefinition\> | [FontFileDefinition](../../fontfiledefinition/). |
+| fileDefinition | const System::SharedPtr\<FontFileDefinition\>\& | [FontFileDefinition](../../fontfiledefinition/). |
 
 ## Ayrıca Bakınız
 

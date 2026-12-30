@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpHeaderValueCollection::ParseAdd طريقة"
 linktitle: "ParseAdd"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection::ParseAdd طريقة. يحلل تمثيل سلسلة رأس ويضيفه إلى المجموعة الحالية في C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection::ParseAdd طريقة. يحلل تمثيل سلسلة الرأس ويضيفه إلى المجموعة الحالية في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.net.http.headers/httpheadervaluecollection/parseadd/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httpheadervaluecollection/parseadd/
 ## HttpHeaderValueCollection::ParseAdd method
 
 
-يقوم بتحليل تمثيل نصي للعنوان ويضيفه إلى المجموعة الحالية.
+يقوم بتحليل تمثيل نصي للرأس ويضيفه إلى المجموعة الحالية.
 
 ```cpp
 void System::Net::Http::Headers::HttpHeaderValueCollection<T>::ParseAdd(String input)
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpHeaderValueCollection<T>::ParseAdd(String i
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | String | تمثيل نصي لرأس. |
+| الإدخال | سلسلة | تمثيل نصي لترويسة. |
 
 ## انظر أيضًا
 

@@ -1,9 +1,9 @@
 ---
 title: "GlyphIdList"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示字形 ID 列表。"
 type: docs
-weight: 51
+weight: 53
 url: /zh/java/com.aspose.font/glyphidlist/
 ---
 **Inheritance:**
@@ -23,7 +23,7 @@ public class GlyphIdList extends ArrayList<GlyphId>
 | [add(int arg0, E arg1)](#add-int-E-) |  |
 | [addAll(int arg0, Collection<? extends E> arg1)](#addAll-int-java.util.Collection---extends-E--) |  |
 | [addAll(Collection<? extends E> arg0)](#addAll-java.util.Collection---extends-E--) |  |
-| [clear()](#clear--) | 清除列表。 |
+| [clear()](#clear--) | 清空列表。 |
 | [clone()](#clone--) |  |
 | [contains(GlyphId glyphId)](#contains-com.aspose.font.GlyphId-) | 如果字形 ID 在列表中，则返回 true。 |
 | [contains(Object arg0)](#contains-java.lang.Object-) |  |
@@ -156,7 +156,7 @@ public void clear()
 ```
 
 
-清除列表。
+清空列表。
 
 ### clone() {#clone--}
 ```
@@ -182,7 +182,7 @@ public boolean contains(GlyphId glyphId)
 | glyphId | [GlyphId](../../com.aspose.font/glyphid) | 字形标识符 |
 
 **Returns:**
-布尔型 - 如果字形 ID 在列表中则为 true，否则为 false
+boolean - 如果字形 ID 在列表中则为 true，否则为 false
 ### contains(Object arg0) {#contains-java.lang.Object-}
 ```
 public boolean contains(Object arg0)
@@ -394,7 +394,7 @@ public boolean remove(GlyphId glyphId)
 | glyphId | [GlyphId](../../com.aspose.font/glyphid) | 字形标识符 |
 
 **Returns:**
-布尔型 - 如果成功移除项则为 true；否则为 false
+boolean - 如果成功移除项则为 true；否则为 false
 ### remove(int arg0) {#remove-int-}
 ```
 public E remove(int arg0)

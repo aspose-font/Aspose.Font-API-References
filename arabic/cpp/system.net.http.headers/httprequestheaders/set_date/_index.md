@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::HttpRequestHeaders::set_Date"
+title: "System::Net::Http::Headers::HttpRequestHeaders::set_Date طريقة"
 linktitle: "set_Date"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::HttpRequestHeaders::set_Date. يضبط قيمة رأس ''Date'' في C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::set_Date طريقة. يضبط قيمة رأس ''Date'' في C++."
 type: docs
 weight: 3700
 url: /ar/cpp/system.net.http.headers/httprequestheaders/set_date/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpRequestHeaders::set_Date(Nullable<DateTimeO
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | Nullable\<DateTimeOffset\> | القيمة التي يجب تعيينها. |
+| القيمة | Nullable\<DateTimeOffset\> | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

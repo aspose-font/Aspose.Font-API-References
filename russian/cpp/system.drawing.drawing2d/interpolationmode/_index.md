@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::InterpolationMode перечисление"
+title: "System::Drawing::Drawing2D::InterpolationMode enum"
 linktitle: "InterpolationMode"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Drawing2D::InterpolationMode перечисление. Указывает алгоритм, используемый при вращении или масштабировании изображений в C++."
+description: "System::Drawing::Drawing2D::InterpolationMode enum. Указывает алгоритм, используемый при вращении или масштабировании изображений в C++."
 type: docs
 weight: 2300
 url: /ru/cpp/system.drawing.drawing2d/interpolationmode/
@@ -22,13 +22,13 @@ enum class InterpolationMode
 | --- | --- | --- |
 | Invalid | n/a | Эквивалентно [QualityMode::Invalid](../qualitymode/). |
 | Default | n/a | Режим по умолчанию. |
-| Низкий | n/a | Низкое качество. |
-| Высокий | n/a | Высокое качество. |
+| Низкое | n/a | Низкое качество. |
+| Высокое | n/a | Высокое качество. |
 | Билинейный | n/a | Билинейная интерполяция. |
 | Бикубический | n/a | Бикубическая интерполяция. |
 | NearestNeighbor | n/a | Интерполяция ближайшего соседа. |
-| HighQualityBilinear | n/a | Высококачественная билинейная интерполяция. |
-| HighQualityBicubic | n/a | Высококачественная бикубическая интерполяция. |
+| HighQualityBilinear | n/a | Билинейная интерполяция высокого качества. |
+| HighQualityBicubic | n/a | Бикубическая интерполяция высокого качества. |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::Schema::XmlSchemaDocumentation::get_Language méthode"
-linktitle: "obtenir_Language"
+linktitle: "get_Language"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaDocumentation::get_Language méthode. Retourne l'attribut **xml:lang**. Cela sert d'indicateur de la langue utilisée dans le contenu en C++."
+description: "System::Xml::Schema::XmlSchemaDocumentation::get_Language méthode. Retourne l'attribut xml:lang. Cela sert d'indicateur de la langue utilisée dans le contenu en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml.schema/xmlschemadocumentation/get_language/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemadocumentation/get_language/
 ## XmlSchemaDocumentation::get_Language method
 
 
-Renvoie l'attribut **xml:lang**. Celui-ci sert d'indicateur de la langue utilisée dans le contenu.
+Renvoie l'attribut **xml:lang**. Cela sert d'indicateur de la langue utilisée dans le contenu.
 
 ```cpp
 String System::Xml::Schema::XmlSchemaDocumentation::get_Language()

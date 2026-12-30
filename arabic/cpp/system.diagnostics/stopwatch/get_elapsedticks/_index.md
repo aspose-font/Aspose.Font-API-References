@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Diagnostics::Stopwatch::get_ElapsedTicks"
+title: "System::Diagnostics::Stopwatch::get_ElapsedTicks طريقة"
 linktitle: "get_ElapsedTicks"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Diagnostics::Stopwatch::get_ElapsedTicks. يحصل على إجمالي الوقت المنقضي المقاس بواسطة المثيل الحالي، بوحدات عدّ المؤقت في C++."
+description: "System::Diagnostics::Stopwatch::get_ElapsedTicks طريقة. يحصل على إجمالي الوقت المنقضي المقاس بواسطة المثيل الحالي، بوحدات عدّ المؤقت في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.diagnostics/stopwatch/get_elapsedticks/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.diagnostics/stopwatch/get_elapsedticks/
 ## Stopwatch::get_ElapsedTicks method
 
 
-يحصل على إجمالي الوقت المنقضي المقاس بواسطة النسخة الحالية، بوحدات نبضات المؤقت.
+يحصل على الوقت الإجمالي المنقضي المقاس بواسطة المثيل الحالي، بوحدات نبضات المؤقت.
 
 ```cpp
 int64_t System::Diagnostics::Stopwatch::get_ElapsedTicks() const

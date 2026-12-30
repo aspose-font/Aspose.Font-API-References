@@ -19,7 +19,7 @@ CookieVariant System::Net::HeaderVariantInfo::get_Variant()
 
 ### ReturnValue
 
-La specifica del cookie.
+La specifica del cookie''s.
 
 ## Vedi anche
 

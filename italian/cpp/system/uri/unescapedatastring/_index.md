@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Uri::UnescapeDataString"
+title: "System::Uri::UnescapeDataString metodo"
 linktitle: "UnescapeDataString"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Uri::UnescapeDataString. Rimuove le sequenze di escape dalla stringa specificata in C++."
+description: "System::Uri::UnescapeDataString metodo. Decodifica la stringa specificata con escape in C++."
 type: docs
 weight: 4500
 url: /it/cpp/system/uri/unescapedatastring/
@@ -19,11 +19,11 @@ static String System::Uri::UnescapeDataString(const String &stringToUnescape)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stringToUnescape | const String\& | La stringa da de-escapare |
+| stringToUnescape | const String\\& | La stringa da decodificare |
 
 ### ReturnValue
 
-Una nuova stringa contenente la rappresentazione de-escapata di **stringToUnescape**
+Una nuova stringa contenente la rappresentazione decodificata di **stringToUnescape**
 
 ## Vedi anche
 

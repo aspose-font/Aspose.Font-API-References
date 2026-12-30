@@ -4,7 +4,7 @@ linktitle: "ArraySegment"
 second_title: "Aspose.Font für C++"
 description: "System::ArraySegment‑Klasse. Stellt ein Segment des eindimensionalen Arrays dar. Dieser Typ sollte auf dem Stack alloziert und an Funktionen per Wert oder Referenz übergeben werden. Verwenden Sie niemals die System::SmartPtr‑Klasse, um Objekte dieses Typs in C++ zu verwalten."
 type: docs
-weight: 300
+weight: 500
 url: /de/cpp/system/arraysegment/
 ---
 ## ArraySegment class
@@ -19,7 +19,7 @@ template<typename T>class ArraySegment : public System::Object
 
 | Parameter | Beschreibung |
 | --- | --- |
-| T | Der Typ der Elemente des Array‑Segments. |
+| T | Der Typ der Elemente des Arraysegments. |
 ## Methoden
 
 | Methode | Beschreibung |
@@ -29,10 +29,13 @@ template<typename T>class ArraySegment : public System::Object
 | [ArraySegment](./arraysegment/)() |  |
 | [Equals](./equals/)(System::SharedPtr\<Object\>) override |  |
 | [Equals](./equals/)(ArraySegment\<T\>) |  |
-| [get_Array](./get_array/)() |  |
-| [get_Count](./get_count/)() |  |
-| [get_Offset](./get_offset/)() |  |
+| [get_Array](./get_array/)() const |  |
+| [get_Count](./get_count/)() const |  |
+| [get_Offset](./get_offset/)() const |  |
 | [GetHashCode](./gethashcode/)() const override | Analog zur C#-Methode [Object.GetHashCode()](../object/gethashcode/). Ermöglicht das Hashen benutzerdefinierter Objekte. |
+| [operator[]](./operator[]/)(int32_t) const |  |
+| [Slice](./slice/)(int32_t, int32_t) |  |
+| [ToArray](./toarray/)() const |  |
 ## Hinweise
 
 
@@ -60,16 +63,16 @@ int main()
   array[1] = u"Second";
   array[2] = u"Third";
 
-  // Erstelle das Array‑Segment, das das gesamte Array enthält.
+  // Erstelle das Arraysegment, das das gesamte Array enthält.
   auto fullArray = MakeObject<ArraySegment<String>>(array);
 
-  // Gib die Elemente des Array‑Segments aus.
+  // Gib die Elemente des Arraysegments aus.
   Print(fullArray);
 
-  // Erstelle das Array‑Segment.
+  // Erstelle das Arraysegment.
   auto segment = MakeObject<ArraySegment<String>>(array, 1, 2);
 
-  // Gib die Elemente des Array‑Segments aus.
+  // Gib die Elemente des Arraysegments aus.
   Print(segment);
 
   return 0;

@@ -19,7 +19,7 @@ virtual SharedPtr<CspKeyContainerInfo> System::Security::Cryptography::ICspAsymm
 ## Примечания
 
 
-Возвращает объект [CspKeyContainerInfo](../../cspkeycontainerinfo/).
+Получает объект [CspKeyContainerInfo](../../cspkeycontainerinfo/).
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

@@ -21,11 +21,11 @@ bool System::Security::Cryptography::DSACryptoServiceProvider::VerifyHash(const 
 | --- | --- | --- |
 | rgb_hash | const ByteArrayPtr\& | Hachage calculé pour les données reçues. |
 | str | const String\& | Nom de l'algorithme de hachage utilisé. |
-| rgb_signature | const ByteArrayPtr\& | Signature telle que reçue. |
+| rgb_signature | const ByteArrayPtr\& | Signature telle qu'elle a été reçue. |
 
 ### ReturnValue
 
-True si la signature est valide, false sinon.
+Vrai si la signature est valide, faux sinon.
 
 ## Voir aussi
 

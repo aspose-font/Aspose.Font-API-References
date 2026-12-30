@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::Schema::XmlSchemaSet::Reprocess метод"
-linktitle: "Повторно обработать"
+linktitle: "Reprocess"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaSet::Reprocess метод. Повторно обрабатывает схему языка определения XML Schema (XSD), уже существующую в XmlSchemaSet в C++."
+description: "System::Xml::Schema::XmlSchemaSet::Reprocess метод. Повторно обрабатывает схему XML Schema definition language (XSD), уже существующую в XmlSchemaSet в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.xml.schema/xmlschemaset/reprocess/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaset/reprocess/
 ## XmlSchemaSet::Reprocess method
 
 
-Повторно обрабатывает схему XML [Schema](../../) (XSD), уже существующую в [XmlSchemaSet](../).
+Повторно обрабатывает схему XML [Schema](../../) definition language (XSD), уже существующую в [XmlSchemaSet](../).
 
 ```cpp
 SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaSet::Reprocess(SharedPtr<XmlSchema> schema)
@@ -23,7 +23,7 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaSet::Reprocess(SharedPtr<XmlS
 
 ### ReturnValue
 
-Объект [XmlSchema](../../xmlschema/), если схема является действительной. Если схема недействительна и указан [ValidationEventHandler](../../validationeventhandler/), возвращается **nullptr** и генерируется соответствующее событие проверки. В противном случае бросается [XmlSchemaException](../../xmlschemaexception/).
+Объект [XmlSchema](../../xmlschema/), если схема является действительной. Если схема недействительна и указан [ValidationEventHandler](../../validationeventhandler/), возвращается **nullptr** и генерируется соответствующее событие проверки. В противном случае выбрасывается [XmlSchemaException](../../xmlschemaexception/).
 
 ## См. также
 

@@ -1,0 +1,28 @@
+---
+title: "System::Text::Json::Nodes::JsonValueCustomized::SetTemplateWeakPtr méthode"
+linktitle: "SetTemplateWeakPtr"
+second_title: "Aspose.Font pour C++"
+description: "System::Text::Json::Nodes::JsonValueCustomized::SetTemplateWeakPtr méthode. Définir le nᵉ argument de modèle comme un pointeur faible (plutôt que partagé). Permet de basculer les pointeurs dans les conteneurs en mode faible en C++."
+type: docs
+weight: 300
+url: /fr/cpp/system.text.json.nodes/jsonvaluecustomized/settemplateweakptr/
+---
+## JsonValueCustomized::SetTemplateWeakPtr method
+
+
+Définir le n-ième argument de modèle comme un pointeur faible (plutôt que partagé). Permet de basculer les pointeurs dans les conteneurs en mode faible.
+
+```cpp
+void System::Text::Json::Nodes::JsonValueCustomized<TValue>::SetTemplateWeakPtr(uint32_t argument) override
+```
+
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| argument | uint32_t | [Index](../../../system/index/) de l'argument de modèle à traiter comme pointeur faible. |
+
+## Voir aussi
+
+* Class [JsonValueCustomized](../)
+* Namespace [System::Text::Json::Nodes](../../)
+* Library [Aspose.Font for C++](../../../)

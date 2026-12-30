@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::CffDataProviders::TopDictDataProvider::SetWeightSid"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetWeightSid طريقة"
 linktitle: "SetWeightSid"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::CffDataProviders::TopDictDataProvider::SetWeightSid. يحدث قيمة SID (معرف سلسلة) لحقل Weight في بيانات CFF Top DICT في C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetWeightSid طريقة. يحدّث قيمة SID(string identifier) لحقل Weight في بيانات CFF Top DICT في C++."
 type: docs
 weight: 7100
 url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/setweightsid/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/setweightsid/
 ## TopDictDataProvider::SetWeightSid method
 
 
-يقوم بتحديث قيمة SID (معرف النص) لحقل الوزن في بيانات CFF Top DICT.
+يقوم بتحديث قيمة SID(string identifier) لحقل Weight في بيانات CFF Top DICT.
 
 ```cpp
 void Aspose::Font::CffDataProviders::TopDictDataProvider::SetWeightSid(int32_t sid)
@@ -19,7 +19,7 @@ void Aspose::Font::CffDataProviders::TopDictDataProvider::SetWeightSid(int32_t s
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| sid | int32_t | قيمة SID جديدة لحقل الوزن (المشغل) |
+| sid | int32_t | قيمة SID الجديدة لحقل Weight (المعامل) |
 
 ## انظر أيضًا
 

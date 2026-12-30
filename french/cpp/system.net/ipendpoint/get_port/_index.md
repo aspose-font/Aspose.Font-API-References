@@ -1,5 +1,5 @@
 ---
-title: "méthode System::Net::IPEndPoint::get_Port"
+title: "Méthode System::Net::IPEndPoint::get_Port"
 linktitle: "get_Port"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Net::IPEndPoint::get_Port. Obtient le numéro de port en C++."

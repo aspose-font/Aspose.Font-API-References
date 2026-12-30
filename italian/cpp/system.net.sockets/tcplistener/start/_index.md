@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Sockets::TcpListener::Start metodo"
-linktitle: "Start"
+linktitle: "Inizio"
 second_title: "Aspose.Font per C++"
 description: "System::Net::Sockets::TcpListener::Start metodo. Avvia l'ascolto delle connessioni in ingresso in C++."
 type: docs
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.sockets/tcplistener/start/
 ## TcpListener::Start() method
 
 
-Avvia l'ascolto delle connessioni in arrivo.
+Avvia l'ascolto delle connessioni in ingresso.
 
 ```cpp
 void System::Net::Sockets::TcpListener::Start()
@@ -24,7 +24,7 @@ void System::Net::Sockets::TcpListener::Start()
 ## TcpListener::Start(int32_t) method
 
 
-Avvia l'ascolto delle connessioni in arrivo.
+Avvia l'ascolto delle connessioni in ingresso.
 
 ```cpp
 void System::Net::Sockets::TcpListener::Start(int32_t backlog)

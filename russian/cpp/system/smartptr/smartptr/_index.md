@@ -2,42 +2,15 @@
 title: "Конструктор System::SmartPtr::SmartPtr"
 linktitle: "SmartPtr"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::SmartPtr::SmartPtr. Преобразует тип ссылочного массива, создавая новый массив другого типа. Полезно, если в C# есть приведение типа массива, которое не поддерживается в C++."
+description: "Конструктор System::SmartPtr::SmartPtr. Создаёт SmartPtr, который разделяет информацию о владении с начальным значением ptr, но содержит несвязанный и неуправляемый указатель p в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/smartptr/smartptr/
 ---
-## SmartPtr::SmartPtr(const SmartPtr\<Array\<Y\>\>\&, SmartPtrMode) constructor
-
-
-Преобразует тип ссылочного массива, создавая новый массив другого типа. Полезно, если в C# есть приведение типа массива, которое не поддерживается в C++.
-
-```cpp
-template<typename Y> System::SmartPtr<T>::SmartPtr(const SmartPtr<Array<Y>> &src, SmartPtrMode mode=SmartPtrMode::Shared)
-```
-
-
-| Параметр | Описание |
-| --- | --- |
-| Y | Тип исходного массива. |
-
-| Параметр | Тип | Описание |
-| --- | --- | --- |
-| src | const SmartPtr\<Array\<Y\>\>\& | Указатель на массив, из которого нужно создать копию, но с другим типом элементов. |
-| режим | SmartPtrMode | Режим указателя. |
-
-## См. также
-
-* Class [SmartPtr](../)
-* Class [Array](../../array/)
-* Enum [SmartPtrMode](../../smartptrmode/)
-* Class [SmartPtr](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
 ## SmartPtr::SmartPtr(const SmartPtr\<P\>\&, Pointee_ *, SmartPtrMode) constructor
 
 
-Создаёт [SmartPtr](../), который разделяет информацию о владении с исходным значением ptr, но содержит несвязанный и неуправляемый указатель p.
+Создаёт [SmartPtr](../), который разделяет информацию о владении с начальным значением ptr, но содержит несвязанный и неуправляемый указатель p.
 
 ```cpp
 template<typename P> System::SmartPtr<T>::SmartPtr(const SmartPtr<P> &ptr, Pointee_ *p, SmartPtrMode mode=SmartPtrMode::Shared)
@@ -46,13 +19,12 @@ template<typename P> System::SmartPtr<T>::SmartPtr(const SmartPtr<P> &ptr, Point
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ptr | const SmartPtr\<P\>\& | Другой умный указатель для совместного владения с тем, откуда. |
+| ptr | const SmartPtr\<P\>\& | Другой умный указатель для совместного владения. |
 | p | Pointee_ * | Указатель на объект для управления. |
 | режим | SmartPtrMode | Режим указателя. |
 
 ## См. также
 
-* Class [SmartPtr](../)
 * Typedef [Pointee_](../pointee_/)
 * Enum [SmartPtrMode](../../smartptrmode/)
 * Class [SmartPtr](../)
@@ -61,7 +33,7 @@ template<typename P> System::SmartPtr<T>::SmartPtr(const SmartPtr<P> &ptr, Point
 ## SmartPtr::SmartPtr(const SmartPtr\<Q\>\&, SmartPtrMode) constructor
 
 
-Копирующий конструктор объекта [SmartPtr](../). Оба указателя указывают на один и тот же объект после этого. Выполняет преобразование типа, если это разрешено.
+Создаёт копию объекта [SmartPtr](../). Оба указателя указывают на один и тот же объект после этого. Выполняет преобразование типов, если разрешено.
 
 ```cpp
 template<class Q,typename> System::SmartPtr<T>::SmartPtr(const SmartPtr<Q> &x, SmartPtrMode mode=SmartPtrMode::Shared)
@@ -79,7 +51,6 @@ template<class Q,typename> System::SmartPtr<T>::SmartPtr(const SmartPtr<Q> &x, S
 
 ## См. также
 
-* Class [SmartPtr](../)
 * Enum [SmartPtrMode](../../smartptrmode/)
 * Class [SmartPtr](../)
 * Namespace [System](../../)
@@ -87,7 +58,7 @@ template<class Q,typename> System::SmartPtr<T>::SmartPtr(const SmartPtr<Q> &x, S
 ## SmartPtr::SmartPtr(const SmartPtr_\&, SmartPtrMode) constructor
 
 
-Копирующий конструктор объекта [SmartPtr](../). Оба указателя указывают на один и тот же объект после этого.
+Создаёт копию объекта [SmartPtr](../). Оба указателя указывают на один и тот же объект после этого.
 
 ```cpp
 System::SmartPtr<T>::SmartPtr(const SmartPtr_ &ptr, SmartPtrMode mode=SmartPtrMode::Shared)
@@ -109,7 +80,7 @@ System::SmartPtr<T>::SmartPtr(const SmartPtr_ &ptr, SmartPtrMode mode=SmartPtrMo
 ## SmartPtr::SmartPtr(const Y\&) constructor
 
 
-Инициализирует пустой массив. Используется для преобразования некоторых конструкций кода C#.
+Инициализирует пустой массив. Используется для трансляции некоторых конструкций кода C#.
 
 ```cpp
 template<typename Y,typename> System::SmartPtr<T>::SmartPtr(const Y &)
@@ -150,7 +121,7 @@ System::SmartPtr<T>::SmartPtr(Pointee_ *object, SmartPtrMode mode=SmartPtrMode::
 ## SmartPtr::SmartPtr(SmartPtr_\&&, SmartPtrMode) constructor
 
 
-Перемещающий конструктор объекта [SmartPtr](../). По сути, меняет местами два указателя, если они оба в одном режиме. x может стать недоступным после вызова.
+Перемещающим конструктором создаёт объект [SmartPtr](../). По сути, меняет местами два указателя, если они находятся в одинаковом режиме. x может стать недоступным после вызова.
 
 ```cpp
 System::SmartPtr<T>::SmartPtr(SmartPtr_ &&x, SmartPtrMode mode=SmartPtrMode::Shared) noexcept

@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_PowderBlue метод"
 linktitle: "get_PowderBlue"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_PowderBlue метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FFB0E0E6 в C++."
+description: "System::Drawing::Pens::get_PowderBlue метод. Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FFB0E0E6 в C++."
 type: docs
 weight: 11200
 url: /ru/cpp/system.drawing/pens/get_powderblue/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_powderblue/
 ## Pens::get_PowderBlue method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FFB0E0E6.
+Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FFB0E0E6.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_PowderBlue()

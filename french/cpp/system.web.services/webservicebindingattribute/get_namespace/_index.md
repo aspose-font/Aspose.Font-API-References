@@ -1,8 +1,8 @@
 ---
 title: "System::Web::Services::WebServiceBindingAttribute::get_Namespace méthode"
-linktitle: "obtenir_Namespace"
+linktitle: "get_Namespace"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::WebServiceBindingAttribute::get_Namespace méthode. Obtient l'espace de noms associé au binding en C++."
+description: "System::Web::Services::WebServiceBindingAttribute::get_Namespace méthode. Obtient l'espace de noms associé à la liaison en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.web.services/webservicebindingattribute/get_namespace/
@@ -19,7 +19,7 @@ String System::Web::Services::WebServiceBindingAttribute::get_Namespace()
 
 ### ReturnValue
 
-L'espace de noms associé au binding.
+L'espace de noms associé à la liaison.
 
 ## Voir aussi
 

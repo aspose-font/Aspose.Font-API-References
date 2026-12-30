@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Xsl::Runtime::StringConcat::Clear method"
-linktitle: "Clear"
+linktitle: "مسح"
 second_title: "Aspose.Font لـ C++"
 description: "System::Xml::Xsl::Runtime::StringConcat::Clear method. يمسح سلسلة النتيجة في C++."
 type: docs

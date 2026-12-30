@@ -20,7 +20,7 @@ System::Xml::Schema::XmlSchemaValidator::XmlSchemaValidator(const SharedPtr<XmlN
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | nameTable | const SharedPtr\<XmlNameTable\>\& | Un objet [XmlNameTable](../../../system.xml/xmlnametable/) contenant les noms d'éléments et d'attributs sous forme de chaînes atomisées. |
-| schemas | const SharedPtr\<XmlSchemaSet\>\& | Un objet [XmlSchemaSet](../../xmlschemaset/) contenant les schémas du langage de définition du [Schema](../../) XML (XSD) utilisés pour la validation. |
+| schemas | const SharedPtr\<XmlSchemaSet\>\& | Un objet [XmlSchemaSet](../../xmlschemaset/) contenant les schémas XML [Schema](../../) Definition Language (XSD) utilisés pour la validation. |
 | namespaceResolver | const SharedPtr\<IXmlNamespaceResolver\>\& | Un objet [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) utilisé pour résoudre les espaces de noms rencontrés lors de la validation. |
 | validationFlags | XmlSchemaValidationFlags | Une valeur [XmlSchemaValidationFlags](../../xmlschemavalidationflags/) spécifiant les options de validation du schéma. |
 

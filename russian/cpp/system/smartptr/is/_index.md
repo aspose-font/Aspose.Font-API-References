@@ -1,8 +1,8 @@
 ---
-title: "Метод System::SmartPtr::Is"
+title: "System::SmartPtr::Is метод"
 linktitle: "Is"
 second_title: "Aspose.Font для C++"
-description: "Метод System::SmartPtr::Is. Проверяет, является ли указываемый объект определённого типа или его дочерним типом. Следует семантике ''is'' в C# в C++."
+description: "System::SmartPtr::Is метод. Проверяет, является ли указанный объект объектом конкретного типа или его дочерним типом. Следует семантике C# ''is'' в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system/smartptr/is/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/smartptr/is/
 ## SmartPtr::Is method
 
 
-Проверяет, является ли указанный объект конкретным типом или его дочерним типом. Следует семантике C# 'is'.
+Проверяет, является ли указываемый объект объектом конкретного типа или его дочерним типом. Соответствует семантике C# 'is'.
 
 ```cpp
 bool System::SmartPtr<T>::Is(const System::TypeInfo &target) const

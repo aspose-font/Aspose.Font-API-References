@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.imaging/bitmapdata/set_stride/
 ## BitmapData::set_Stride method
 
 
-Définit la largeur du pas (stride) de l'image en octets.
+Définit la largeur du pas de l'image en octets.
 
 ```cpp
 void System::Drawing::Imaging::BitmapData::set_Stride(int value)

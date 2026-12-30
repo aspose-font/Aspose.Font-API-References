@@ -1,14 +1,14 @@
 ---
 title: "DownloadFileAuto"
-second_title: "Aspose.Font للـ JavaScript عبر C++"
-description: "إنشاء رابط في HTML لتحميل الملف وبدء التحميل بعد ثانيتين."
+second_title: "Aspose.Font لـ JavaScript عبر C++"
+description: "إنشاء رابط في HTML لتنزيل الملف وبدء التنزيل بعد ثانيتين."
 type: docs
 url: /ar/javascript-cpp/misc/downloadfileauto/
 ---
 
 ## DownloadFileAuto function
 
-إنشاء رابط في HTML لتحميل الملف وبدء التحميل بعد ثانيتين.
+إنشاء رابط في HTML لتنزيل الملف وبدء التنزيل بعد ثانيتين.
 
 ```js
 function DownloadFileAuto(
@@ -17,7 +17,7 @@ function DownloadFileAuto(
 )
 ```
 
-### المعلمات
+### معلمات
 
 * **fileName** file name
 * **mime** string "mime/type"

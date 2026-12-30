@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Point::getStdHash"
+title: "System::Drawing::Point::getStdHash metodo"
 linktitle: "getStdHash"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Point::getStdHash. Restituisce un valore hash per l'oggetto corrente in C++."
+description: "System::Drawing::Point::getStdHash metodo. Restituisce un valore hash per l'oggetto corrente in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.drawing/point/getstdhash/

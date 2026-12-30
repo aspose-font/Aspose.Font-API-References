@@ -1,6 +1,6 @@
 ---
 title: "System::Globalization::TaiwanCalendar::Clone طريقة"
-linktitle: "استنساخ"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
 description: "System::Globalization::TaiwanCalendar::Clone طريقة. معلومات RTTI في C++."
 type: docs
@@ -23,7 +23,6 @@ SharedPtr<Object> System::Globalization::TaiwanCalendar::Clone() override
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TaiwanCalendar](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

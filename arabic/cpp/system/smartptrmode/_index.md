@@ -4,7 +4,7 @@ linktitle: "SmartPtrMode"
 second_title: "Aspose.Font لـ C++"
 description: "System::SmartPtrMode enum. نوع مؤشر SmartPtr: ضعيف أو مشترك. يحدد ما إذا كان يتم عد المؤشر عند اتخاذ قرار حذف الكائن أم لا في C++."
 type: docs
-weight: 8500
+weight: 9500
 url: /ar/cpp/system/smartptrmode/
 ---
 ## SmartPtrMode enum
@@ -20,8 +20,8 @@ enum class SmartPtrMode : char
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| Shared | 0 | وضع مشترك: المؤشر يشارك في عد المراجع. |
-| Weak | 1 | وضع ضعيف: المؤشر لا يشارك في عد المراجع. |
+| مشترك | 0 | وضع مشترك: المؤشر يشارك في عد المراجع. |
+| ضعيف | 1 | وضع ضعيف: المؤشر لا يشارك في عد المراجع. |
 
 ## انظر أيضًا
 

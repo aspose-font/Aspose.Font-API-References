@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::AddSeconds metodo"
+title: "Metodo System::DateTime::AddSeconds"
 linktitle: "AddSeconds"
 second_title: "Aspose.Font per C++"
-description: "System::DateTime::AddSeconds metodo. Restituisce una nuova istanza della classe DateTime che rappresenta il valore di data e ora risultante dalla somma del valore rappresentato dall'oggetto corrente e del numero specificato di secondi in C++."
+description: "Metodo System::DateTime::AddSeconds. Restituisce una nuova istanza della classe DateTime che rappresenta il valore di data e ora risultante dalla somma del valore rappresentato dall'oggetto corrente e del numero specificato di secondi in C++."
 type: docs
 weight: 800
 url: /it/cpp/system/datetime/addseconds/
@@ -27,7 +27,6 @@ Una nuova istanza della classe [DateTime](../) che rappresenta il valore di data
 
 ## Vedi anche
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

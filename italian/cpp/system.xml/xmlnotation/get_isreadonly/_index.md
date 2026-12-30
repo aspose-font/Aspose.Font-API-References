@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNotation::get_IsReadOnly method"
+title: "System::Xml::XmlNotation::get_IsReadOnly metodo"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNotation::get_IsReadOnly method. Restituisce un valore che indica se il nodo è di sola lettura in C++."
+description: "System::Xml::XmlNotation::get_IsReadOnly metodo. Restituisce un valore che indica se il nodo è di sola lettura in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml/xmlnotation/get_isreadonly/

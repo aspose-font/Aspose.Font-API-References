@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieCollection::idx_get طريقة"
+title: "System::Net::CookieCollection::idx_get method"
 linktitle: "idx_get"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::CookieCollection::idx_get طريقة. تُرجع كوكي من مجموعة الكوكيز عند الفهرس المحدد في C++."
+description: "System::Net::CookieCollection::idx_get method. يرجع ملف تعريف الارتباط من مجموعة ملفات تعريف الارتباط عند الفهرس المحدد في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.net/cookiecollection/idx_get/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/cookiecollection/idx_get/
 ## CookieCollection::idx_get(int32_t) method
 
 
-يرجع ملف تعريف الارتباط من مجموعة ملفات تعريف الارتباط عند الفهرس المحدد.
+يعيد ملف تعريف ارتباط من مجموعة ملفات تعريف الارتباط عند الفهرس المحدد.
 
 ```cpp
 System::SharedPtr<Cookie> System::Net::CookieCollection::idx_get(int32_t index)
@@ -19,11 +19,11 @@ System::SharedPtr<Cookie> System::Net::CookieCollection::idx_get(int32_t index)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int32_t | الفهرس الخاص بالكوكي التي يجب إرجاعها. |
+| المؤشر | int32_t | الفهرس لملف تعريف الارتباط الذي يجب إرجاعه. |
 
 ### ReturnValue
 
-كوكي عند الفهرس المحدد.
+ملف تعريف الارتباط عند الفهرس المحدد.
 
 ## انظر أيضًا
 
@@ -35,7 +35,7 @@ System::SharedPtr<Cookie> System::Net::CookieCollection::idx_get(int32_t index)
 ## CookieCollection::idx_get(String) method
 
 
-يرجع ملف تعريف الارتباط من مجموعة ملفات تعريف الارتباط بالاسم المحدد.
+يعيد ملف تعريف ارتباط من مجموعة ملفات تعريف الارتباط بالاسم المحدد.
 
 ```cpp
 System::SharedPtr<Cookie> System::Net::CookieCollection::idx_get(String name)
@@ -44,11 +44,11 @@ System::SharedPtr<Cookie> System::Net::CookieCollection::idx_get(String name)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الكوكي التي يجب إرجاعها. |
+| name | سلسلة | اسم ملف تعريف الارتباط الذي يجب إرجاعه. |
 
 ### ReturnValue
 
-كوكي من مجموعة الكوكيز بالاسم المحدد إذا تم العثور عليه، وإلا nullptr.
+ملف تعريف الارتباط من مجموعة ملفات تعريف الارتباط بالاسم المحدد عندما يتم العثور عليه، وإلا nullptr.
 
 ## انظر أيضًا
 

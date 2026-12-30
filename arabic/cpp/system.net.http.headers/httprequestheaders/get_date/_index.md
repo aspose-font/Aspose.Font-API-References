@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::get_Date طريقة"
+title: "طريقة System::Net::Http::Headers::HttpRequestHeaders::get_Date"
 linktitle: "get_Date"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_Date طريقة. الحصول على قيمة رأس ''Date'' في C++."
+description: "طريقة System::Net::Http::Headers::HttpRequestHeaders::get_Date. تحصل على قيمة رأس ''Date'' في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.net.http.headers/httprequestheaders/get_date/

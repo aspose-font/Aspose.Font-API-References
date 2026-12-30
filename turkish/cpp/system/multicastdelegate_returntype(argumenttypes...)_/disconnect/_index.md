@@ -1,8 +1,8 @@
 ---
 title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::disconnect yöntemi"
 linktitle: "disconnect"
-second_title: "Aspose.Font için C++"
-description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::disconnect yöntemi. Belirtilen delegeyi C++'ta delege koleksiyonundan kaldırır."
+second_title: "Aspose.Font C++ için"
+description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::disconnect yöntemi. C++'da belirtilen temsilciyi temsilci koleksiyonundan kaldırır."
 type: docs
 weight: 500
 url: /tr/cpp/system/multicastdelegate_returntype(argumenttypes...)_/disconnect/
@@ -43,13 +43,13 @@ template<class MemberType,class ClassType> MulticastDelegate & System::Multicast
 
 | Parametre | Açıklama |
 | --- | --- |
-| MemberType | Delege koleksiyonundan kaldırılacak statik olmayan yöntemin tipi |
-| ClassType | Delege koleksiyonundan kaldırılacak nesne yönteminin tipi |
+| MemberType | Temsilci koleksiyonundan kaldırılacak statik olmayan yöntemin türü |
+| ClassType | Temsilci koleksiyonundan kaldırılacak nesne yönteminin türü |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | üye | MemberType ClassType::* | Belirtilen nesnenin statik olmayan yöntemine bir işaretçi |
-| obj | ClassType * | Delege koleksiyonundan kaldırılacak bir nesne üye yöntemine işaretçi |
+| obj | ClassType * | Temsilci koleksiyonundan kaldırılacak nesne üye yöntemine bir işaretçi |
 
 ### ReturnValue
 
@@ -72,13 +72,13 @@ template<class MemberType,class ClassType> MulticastDelegate & System::Multicast
 
 | Parametre | Açıklama |
 | --- | --- |
-| MemberType | Delege koleksiyonundan kaldırılacak statik olmayan yöntemin tipi |
-| ClassType | Delege koleksiyonundan kaldırılacak nesne yönteminin tipi |
+| MemberType | Temsilci koleksiyonundan kaldırılacak statik olmayan yöntemin türü |
+| ClassType | Temsilci koleksiyonundan kaldırılacak nesne yönteminin türü |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | üye | MemberType ClassType::* | Belirtilen nesnenin statik olmayan yöntemine bir işaretçi |
-| obj | const SharedPtr\<ClassType\>\& | Delege koleksiyonundan kaldırılacak bir nesne üye yöntemine ortak işaretçi |
+| obj | const SharedPtr\<ClassType\>\& | Temsilci koleksiyonundan kaldırılacak nesne üye yöntemine bir paylaşımlı işaretçi |
 
 ### ReturnValue
 
@@ -102,7 +102,34 @@ MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::dis
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| diğer | MulticastDelegate\& | Delege koleksiyonundan kaldırmak için MulticastDelegate sınıfının bir örneği |
+| diğer | MulticastDelegate\& | Temsilci koleksiyonundan kaldırılacak MulticastDelegate sınıfının bir örneği |
+
+### ReturnValue
+
+Kendine bir referans
+
+## Ayrıca Bakınız
+
+* Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## MulticastDelegate< ReturnType(ArgumentTypes...)>::disconnect(T\&&) method
+
+
+Belirtilen geçici MulticastDelegate nesnesinin delegelerini delegeler koleksiyonundan kaldırır.
+
+```cpp
+template<class T,typename std::enable_if< std::is_same< T, MulticastDelegate >::value, int >::type> MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::disconnect(T &&other)
+```
+
+
+| Parametre | Açıklama |
+| --- | --- |
+| T | Tam olarak MulticastDelegate olmalı (yalnızca rvalue); diğer çağrılabilirlerin hâlâ [disconnect(Callback)](./) adresine çözülmesini sağlamak için kısıtlanmıştır |
+
+| Parametre | Tür | Açıklama |
+| --- | --- | --- |
+| diğer | T\&& | Temsilci koleksiyonundan kaldırılacak MulticastDelegate sınıfının geçici bir örneği |
 
 ### ReturnValue
 

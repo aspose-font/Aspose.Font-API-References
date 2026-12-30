@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Globalization::DaylightTime::DaylightTime"
+title: "System::Globalization::DaylightTime::DaylightTime конструктор"
 linktitle: "DaylightTime"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Globalization::DaylightTime::DaylightTime. Информация RTTI в C++."
+description: "System::Globalization::DaylightTime::DaylightTime конструктор. Информация RTTI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.globalization/daylighttime/daylighttime/
@@ -19,8 +19,8 @@ System::Globalization::DaylightTime::DaylightTime(DateTime start, DateTime end, 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| начало | DateTime | Дата и время начала летнего времени (должно быть в локальном времени). |
-| end | DateTime | Дата и время окончания летнего времени (должно быть в локальном времени). |
+| start | DateTime | Дата и время, когда начинается переход на летнее время (должно быть в локальном времени). |
+| end | DateTime | Дата и время, когда заканчивается переход на летнее время (должно быть в локальном времени). |
 | delta | TimeSpan | Разница между стандартным временем и летним временем. |
 ## Примечания
 

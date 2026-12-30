@@ -1,9 +1,9 @@
 ---
-title: "Aspose.Font для Java"
+title: "Aspose.Font for Java"
 type: docs
 weight: 11
 url: /ru/java/
-description: "Справочники API Aspose.Font for Java содержат примеры, фрагменты кода и документацию API. Они предоставляют пакеты, классы, интерфейсы и другие детали API."
+description: "Aspose.Font for Java API References contain examples, code snippets, and API documentation. It provides packages, classes, interfaces, and other API details."
 is_root: true
 ---
 ## Packages

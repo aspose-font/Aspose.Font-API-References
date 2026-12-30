@@ -1,7 +1,7 @@
 ---
-title: "Övriga funktioner"
+title: "Diverse funktioner"
 second_title: "Aspose.Font för JavaScript via C++"
-description: "Sekundära funktioner för att arbeta med Font-filer."
+description: "Sekundära funktioner för att arbeta med Font‑filer."
 type: docs
 url: /sv/javascript-cpp/misc/
 ---
@@ -15,7 +15,7 @@ url: /sv/javascript-cpp/misc/
 
 ## Detailed Description
 
-Sekundära funktioner för att arbeta med Font-filer.
+Sekundära funktioner för att arbeta med Font‑filer.
 
 ```js
 /* Web Worker*/

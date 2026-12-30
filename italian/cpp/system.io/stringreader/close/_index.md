@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StringReader::Close metodo"
+title: "Metodo System::IO::StringReader::Close"
 linktitle: "Close"
 second_title: "Aspose.Font per C++"
-description: "System::IO::StringReader::Close metodo. Chiude lo stream in C++."
+description: "Metodo System::IO::StringReader::Close. Chiude il flusso in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.io/stringreader/close/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/stringreader/close/
 ## StringReader::Close method
 
 
-Chiude lo stream.
+Chiude il flusso.
 
 ```cpp
 virtual void System::IO::StringReader::Close() override

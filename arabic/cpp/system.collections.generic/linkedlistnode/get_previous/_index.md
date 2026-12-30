@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::Generic::LinkedListNode::get_Previous"
 linktitle: "get_Previous"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::LinkedListNode::get_Previous. يحصل على العقدة السابقة في C++."
+description: "طريقة System::Collections::Generic::LinkedListNode::get_Previous. تحصل على العقدة السابقة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.collections.generic/linkedlistnode/get_previous/
@@ -24,7 +24,6 @@ SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedListNode<T>::ge
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [LinkedListNode](../)
 * Class [LinkedListNode](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

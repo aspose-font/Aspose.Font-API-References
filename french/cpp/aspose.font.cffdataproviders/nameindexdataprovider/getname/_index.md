@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::NameIndexDataProvider::GetName méthode"
 linktitle: "GetName"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::CffDataProviders::NameIndexDataProvider::GetName method. Obtient le nom de la police à l'index spécifié en C++."
+description: "Aspose::Font::CffDataProviders::NameIndexDataProvider::GetName méthode. Obtient le nom de la police à l'index spécifié en C++."
 type: docs
 weight: 300
 url: /fr/cpp/aspose.font.cffdataproviders/nameindexdataprovider/getname/

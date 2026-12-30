@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtrInfo::operator! method"
+title: "System::SmartPtrInfo::operator! Methode"
 linktitle: "operator!"
 second_title: "Aspose.Font für C++"
-description: "System::SmartPtrInfo::operator! method. Prüft, ob das Info-Objekt nicht auf einen nicht-null Zeiger in C++ zeigt."
+description: "System::SmartPtrInfo::operator! Methode. Prüft, ob das Info-Objekt nicht auf einen nicht‑null Zeiger in C++ zeigt."
 type: docs
 weight: 600
 url: /de/cpp/system/smartptrinfo/operator!/
@@ -19,7 +19,7 @@ bool System::SmartPtrInfo::operator!() const
 
 ### ReturnValue
 
-False, wenn das Info-Objekt auf keinen Zeiger zeigt oder der referenzierte Zeiger null ist, sonst true.
+Falsch, wenn das Info-Objekt auf keinen Zeiger zeigt oder der referenzierte Zeiger null ist, andernfalls wahr.
 
 ## Siehe auch
 

@@ -1,9 +1,9 @@
 ---
 title: "GlyphIdType"
 second_title: "Aspose.Font för Java API-referens"
-description: "Specificerar typer av glyfid."
+description: "Anger typer av glyfid."
 type: docs
-weight: 137
+weight: 148
 url: /sv/java/com.aspose.font/glyphidtype/
 ---
 **Inheritance:**
@@ -12,13 +12,13 @@ java.lang.Object, java.lang.Enum
 public enum GlyphIdType extends Enum<GlyphIdType>
 ```
 
-Specificerar typer av glyfid.
+Anger typer av glyfid.
 ## Fält
 
 | Fält | Beskrivning |
 | --- | --- |
-| [ASCIIStringName](#ASCIIStringName) | ASCII-sträng för glyfnamn. |
-| [Int32Index](#Int32Index) | Heltalsindex för glyf. |
+| [ASCIIStringName](#ASCIIStringName) | ASCII-strängens glyfnamn. |
+| [Int32Index](#Int32Index) | Heltalsglyfindex. |
 ## Metoder
 
 | Metod | Beskrivning |
@@ -46,7 +46,7 @@ public static final GlyphIdType ASCIIStringName
 ```
 
 
-ASCII-sträng för glyfnamn.
+ASCII-strängens glyfnamn.
 
 ### Int32Index {#Int32Index}
 ```
@@ -54,7 +54,7 @@ public static final GlyphIdType Int32Index
 ```
 
 
-Heltalsindex för glyf.
+Heltalsglyfindex.
 
 ### <T>valueOf(Class<T> arg0, String arg1) {#-T-valueOf-java.lang.Class-T--java.lang.String-}
 ```

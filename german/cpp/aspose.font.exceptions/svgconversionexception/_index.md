@@ -13,7 +13,7 @@ url: /de/cpp/aspose.font.exceptions/svgconversionexception/
 
 
 ```cpp
-using Aspose::Font::Exceptions::SvgConversionException =  System::ExceptionWrapper<Details_SvgConversionException>
+using Aspose::Font::Exceptions::SvgConversionException = System::ExceptionWrapper<Details_SvgConversionException>
 ```
 
 ## Siehe auch

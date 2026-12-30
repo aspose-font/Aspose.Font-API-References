@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::StringCollection::IndexOf metodu"
+title: "System::Collections::Specialized::StringCollection::IndexOf yöntemi"
 linktitle: "IndexOf"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Specialized::StringCollection::IndexOf metodu. C++'da kapsayıcı içinde belirli bir dizeyi arar."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Specialized::StringCollection::IndexOf yöntemi. C++'da kapsayıcı içinde belirli bir dizeyi arar."
 type: docs
 weight: 1800
 url: /tr/cpp/system.collections.specialized/stringcollection/indexof/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.collections.specialized/stringcollection/indexof/
 ## StringCollection::IndexOf method
 
 
-Konteyner içinde belirli bir dizeyi arar.
+Kapsayıcı içinde belirli bir dizeyi arar.
 
 ```cpp
 int System::Collections::Specialized::StringCollection::IndexOf(const System::String &value) const
@@ -19,11 +19,11 @@ int System::Collections::Specialized::StringCollection::IndexOf(const System::St
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| value | const System::String\& | Aranacak [String](../../../system/string/) |
+| value | const System::String\& | Aranacak [String](../../../system/string/). |
 
 ### ReturnValue
 
-Belirtilen dizenin ilk oluşumunun indeksi veya bulunamazsa -1.
+[Index](../../../system/index/) of first occurrence of specified string or -1 if not found.
 
 ## Ayrıca Bakınız
 

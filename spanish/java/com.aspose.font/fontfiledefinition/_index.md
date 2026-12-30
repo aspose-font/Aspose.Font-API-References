@@ -1,9 +1,9 @@
 ---
 title: "FontFileDefinition"
 second_title: "Referencia de API de Aspose.Font para Java"
-description: "Representa la definición del archivo Font."
+description: "Representa la definición de archivo Font."
 type: docs
-weight: 42
+weight: 44
 url: /es/java/com.aspose.font/fontfiledefinition/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public class FontFileDefinition
 ```
 
-Representa la definición del archivo Font.
+Representa la definición de archivo Font.
 ## Constructores
 
 | Constructor | Descripción |
@@ -49,7 +49,7 @@ Crea una definición de archivo usando solo el contenido del archivo.
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Fuente de flujo de fuente. |
+| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Origen del flujo de fuente. |
 
 ### FontFileDefinition(String fileExtension, StreamSource streamSource) {#FontFileDefinition-java.lang.String-com.aspose.font.StreamSource-}
 ```
@@ -62,8 +62,8 @@ Crea una definición de archivo usando solo el contenido del archivo.
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| fileExtension | java.lang.String | Extensión del archivo de fuente. |
-| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Fuente de flujo de fuente. |
+| fileExtension | java.lang.String | Extensión de archivo Font. |
+| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Origen del flujo de fuente. |
 
 ### FontFileDefinition(String fileExtension, StreamSource streamSource, long offset) {#FontFileDefinition-java.lang.String-com.aspose.font.StreamSource-long-}
 ```
@@ -76,9 +76,9 @@ Crea una definición de archivo usando solo el contenido del archivo.
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| fileExtension | java.lang.String | Extensión del archivo de fuente. |
-| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Fuente de flujo de fuente. |
-| desplazamiento | long | Desplazamiento a los datos de la fuente en la fuente del flujo. |
+| fileExtension | java.lang.String | Extensión de archivo Font. |
+| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Origen del flujo de fuente. |
+| offset | long | Desplazamiento a los datos de la fuente en la fuente del flujo. |
 
 ### FontFileDefinition(File fontFile) {#FontFileDefinition-java.io.File-}
 ```

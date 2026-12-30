@@ -19,11 +19,11 @@ static DateTime System::IO::Directory::GetCreationTime(const String &path)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | L'entità di cui recuperare l'ora di creazione |
+| percorso | const String\\& | L'entità di cui recuperare l'ora di creazione |
 
 ### ReturnValue
 
-Un oggetto [DateTime](../../../system/datetime/) che rappresenta l'ora di creazione dell'entità specificata come ora locale
+Un oggetto [DateTime](../../../system/datetime/) che rappresenta la data di creazione dell'entità specificata come ora locale
 
 ## Vedi anche
 

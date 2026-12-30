@@ -1,8 +1,8 @@
 ---
-title: "System::Text::ASCIIEncoding::ASCIIEncoding constructeur"
+title: "Constructeur System::Text::ASCIIEncoding::ASCIIEncoding"
 linktitle: "ASCIIEncoding"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::ASCIIEncoding::ASCIIEncoding constructeur. Constructeur en C++."
+description: "Constructeur System::Text::ASCIIEncoding::ASCIIEncoding. Constructeur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.text/asciiencoding/asciiencoding/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpKnownHeaderNames::ContentLocation حقل"
+title: "حقل System::Net::HttpKnownHeaderNames::ContentLocation"
 linktitle: "ContentLocation"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpKnownHeaderNames::ContentLocation حقل. اسم الترويسة ''Content-Location'' في C++."
+description: "حقل System::Net::HttpKnownHeaderNames::ContentLocation. اسم الرأس ''Content-Location'' في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.net/httpknownheadernames/contentlocation/

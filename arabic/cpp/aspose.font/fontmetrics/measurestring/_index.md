@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::FontMetrics::MeasureString"
+title: "Aspose::Font::FontMetrics::MeasureString طريقة"
 linktitle: "MeasureString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::FontMetrics::MeasureString. يقيس السلسلة ويعيد عرض السلسلة في C++."
+description: "Aspose::Font::FontMetrics::MeasureString طريقة. يقيس السلسلة ويعيد عرض السلسلة في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/aspose.font/fontmetrics/measurestring/
@@ -13,14 +13,14 @@ url: /ar/cpp/aspose.font/fontmetrics/measurestring/
 يقيس السلسلة ويعيد عرض السلسلة.
 
 ```cpp
-double Aspose::Font::FontMetrics::MeasureString(System::String unicode, double fontSize) override=0
+double Aspose::Font::FontMetrics::MeasureString(const System::String &unicode, double fontSize) override=0
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| unicode | System::String | سلسلة يونيكود. |
-| fontSize | double | حجم [Font](../../font/). |
+| unicode | const System::String\& | سلسلة Unicode. |
+| fontSize | double | [Font](../../font/) حجم. |
 
 ### ReturnValue
 

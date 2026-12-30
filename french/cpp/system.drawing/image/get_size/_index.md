@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Image::get_Size"
+title: "System::Drawing::Image::get_Size méthode"
 linktitle: "get_Size"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Image::get_Size. Retourne un objet Size qui représente la largeur et la hauteur de l'image en pixels en C++."
+description: "System::Drawing::Image::get_Size méthode. Retourne un objet Size qui représente la largeur et la hauteur de l'image en pixels en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.drawing/image/get_size/

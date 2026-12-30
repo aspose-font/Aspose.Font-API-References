@@ -4,7 +4,7 @@ linktitle: "ToString"
 second_title: "Aspose.Font per C++"
 description: "System::Text::StringBuilder::ToString metodo. Ottiene la stringa attualmente contenuta nel builder in C++."
 type: docs
-weight: 1800
+weight: 1900
 url: /it/cpp/system.text/stringbuilder/tostring/
 ---
 ## StringBuilder::ToString() const method
@@ -39,7 +39,7 @@ String System::Text::StringBuilder::ToString(int startIndex, int length) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| startIndex | int | Indice di inizio dell'intervallo di estrazione. |
+| startIndex | int | Indice iniziale dell'intervallo di estrazione. |
 | lunghezza | int | Numero di caratteri da estrarre. |
 
 ### ReturnValue

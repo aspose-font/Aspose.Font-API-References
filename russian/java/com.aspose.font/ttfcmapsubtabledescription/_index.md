@@ -1,6 +1,6 @@
 ---
 title: "TtfCMapTable.TtfCMapSubtableDescription"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Предоставляет краткую информацию о подтаблице CMap."
 type: docs
 weight: 10
@@ -63,7 +63,7 @@ public int getFormat()
 Получает формат субтаблицы.
 
 **Returns:**
-int - формат субтаблицы.
+int - Формат субтаблицы.
 ### getPlatformId() {#getPlatformId--}
 ```
 public int getPlatformId()
@@ -73,7 +73,7 @@ public int getPlatformId()
 Получает идентификатор платформы.
 
 **Returns:**
-int - идентификатор платформы.
+int - Идентификатор платформы.
 ### getPlatformSpecificId() {#getPlatformSpecificId--}
 ```
 public int getPlatformSpecificId()
@@ -83,7 +83,7 @@ public int getPlatformSpecificId()
 Получает идентификатор кодировки, специфичной для платформы.
 
 **Returns:**
-int - идентификатор кодировки, специфичной для платформы.
+int - Идентификатор кодировки, специфичной для платформы.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

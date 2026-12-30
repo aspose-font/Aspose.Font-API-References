@@ -1,8 +1,8 @@
 ---
-title: "Метод System::UriShim::EscapeAsciiChar"
+title: "System::UriShim::EscapeAsciiChar method"
 linktitle: "EscapeAsciiChar"
 second_title: "Aspose.Font для C++"
-description: "Метод System::UriShim::EscapeAsciiChar. Преобразует символ в экранированную шестнадцатеричную форму в C++."
+description: "System::UriShim::EscapeAsciiChar method. Преобразует символ в экранированную шестнадцатеричную форму в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/urishim/escapeasciichar/
@@ -20,8 +20,8 @@ static void System::UriShim::EscapeAsciiChar(char16_t ch, const System::ArrayPtr
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | ch | char16_t | Символ для преобразования. |
-| to | const System::ArrayPtr\<char16_t\>\& | Буфер вывода. |
-| pos | int32_t\& | Позиция в буфере вывода; увеличивается после кодирования. |
+| до | const System::ArrayPtr\<char16_t\>\& | Буфер вывода. |
+| pos | int32_t\& | Позиция в буфере вывода; продвигается после кодирования. |
 
 ## См. также
 

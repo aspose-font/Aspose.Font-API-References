@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::TimeZoneInfo::AdjustmentRule::get_DateEnd"
+title: "System::TimeZoneInfo::AdjustmentRule::get_DateEnd method"
 linktitle: "get_DateEnd"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::TimeZoneInfo::AdjustmentRule::get_DateEnd. تُرجع كائن DateTime يمثل التاريخ والوقت الذي يتوقف فيه قاعدة التعديل عن السريان في C++."
+description: "System::TimeZoneInfo::AdjustmentRule::get_DateEnd method. يُرجع كائن DateTime يمثل التاريخ والوقت عندما تتوقف قاعدة التعديل عن السريان في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system/timezoneinfo/adjustmentrule/get_dateend/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/timezoneinfo/adjustmentrule/get_dateend/
 ## AdjustmentRule::get_DateEnd method
 
 
-تُرجع كائن [DateTime](../../../datetime/) يمثل التاريخ والوقت الذي يتوقف فيه قاعدة التعديل عن السريان.
+يُرجع كائن [DateTime](../../../datetime/) يمثل التاريخ والوقت عندما تتوقف قاعدة التعديل عن السريان.
 
 ```cpp
 DateTime System::TimeZoneInfo::AdjustmentRule::get_DateEnd() const

@@ -23,8 +23,8 @@ class TtfVmtxTable : public Aspose::Font::TtfTables::TtfTableBase
 
 | Methode | Beschreibung |
 | --- | --- |
-| static [get_Tag](./get_tag/)() | Liefert das Tabellentag. |
-| [get_TopSideBearings](./get_topsidebearings/)() | Ermittelt Top Side Bearings. Array der oberen Seitenabstände des Glyphen. |
+| static [get_Tag](./get_tag/)() | Ermittelt das Tabellentag. |
+| [get_TopSideBearings](./get_topsidebearings/)() | Liefert obere Seitenabstände. Array der oberen Seitenabstände des Glyphen. |
 | [get_VMetrics](./get_vmetrics/)() | Ermittelt vertikale Metriken. |
 ## Siehe auch
 

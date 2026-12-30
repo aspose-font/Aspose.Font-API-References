@@ -1,8 +1,8 @@
 ---
-title: "Méthode GetByteCount de System::Text::UTF7Encoding"
+title: "méthode System::Text::UTF7Encoding::GetByteCount"
 linktitle: "GetByteCount"
 second_title: "Aspose.Font pour C++"
-description: "Méthode GetByteCount de System::Text::UTF7Encoding. Obtient le nombre de caractères nécessaires pour encoder un tampon de caractères en C++."
+description: "méthode System::Text::UTF7Encoding::GetByteCount. Obtient le nombre de caractères nécessaires pour encoder un tampon de caractères en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.text/utf7encoding/getbytecount/

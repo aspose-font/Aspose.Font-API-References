@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Imaging::Metafile::GetMetafileHeader"
+title: "System::Drawing::Imaging::Metafile::GetMetafileHeader طريقة"
 linktitle: "GetMetafileHeader"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Imaging::Metafile::GetMetafileHeader. تُرجع رأسًا مرتبطًا بالكائن الحالي في C++."
+description: "System::Drawing::Imaging::Metafile::GetMetafileHeader طريقة. يرجع رأسًا مرتبطًا بالكائن الحالي في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.drawing.imaging/metafile/getmetafileheader/

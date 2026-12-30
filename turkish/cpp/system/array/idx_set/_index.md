@@ -1,8 +1,8 @@
 ---
-title: "System::Array::idx_set metodu"
+title: "System::Array::idx_set yöntemi"
 linktitle: "idx_set"
-second_title: "Aspose.Font için C++"
-description: "System::Array::idx_set metodu. Belirtilen değeri, C++'ta belirtilen indeksteki dizi öğesi olarak ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "System::Array::idx_set yöntemi. Belirtilen değeri, dizide belirtilen indeksteki öğe olarak ayarlar C++'ta."
 type: docs
 weight: 2800
 url: /tr/cpp/system/array/idx_set/
@@ -19,8 +19,8 @@ virtual void System::Array<T>::idx_set(int index, T value) override
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Değerin ayarlanacağı indeks |
-| değer | T | Belirtilen indekste ayarlanacak değer |
+| index | int | [Index](../../index/) değeri ayarlamak için |
+| value | T | Belirtilen indekste ayarlanacak değer |
 
 ## Ayrıca Bakınız
 

@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/icollection/remove/
 ## ICollection::Remove method
 
 
-Supprime l’élément de la collection.
+Supprime l''élément de la collection.
 
 ```cpp
 virtual bool System::Collections::Generic::ICollection<T>::Remove(const T &item)=0

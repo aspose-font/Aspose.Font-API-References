@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::StringBuilder::CopyTo"
+title: "System::Text::StringBuilder::CopyTo طريقة"
 linktitle: "CopyTo"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::StringBuilder::CopyTo. ينسخ بيانات الـ builder''s إلى مواضع المصفوفة الموجودة في C++."
+description: "System::Text::StringBuilder::CopyTo طريقة. ينسخ بيانات builder''s إلى مواضع المصفوفة الموجودة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.text/stringbuilder/copyto/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/stringbuilder/copyto/
 ## StringBuilder::CopyTo method
 
 
-ينسخ بيانات المُنشئ إلى مواضع المصفوفة الحالية.
+ينسخ بيانات المُنشئ إلى مواضع المصفوفة الموجودة.
 
 ```cpp
 void System::Text::StringBuilder::CopyTo(int sourceIndex, System::ArrayPtr<char_t> const &destination, int destinationIndex, int count)
@@ -19,10 +19,10 @@ void System::Text::StringBuilder::CopyTo(int sourceIndex, System::ArrayPtr<char_
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| sourceIndex | int | فهرس في الـ builder لبدء النسخ منه. |
-| destination | System::ArrayPtr\<char_t\> const\& | مصفوفة الوجهة. |
-| destinationIndex | int | فهرس في مصفوفة الوجهة لبدء الإدراج عنده. |
-| count | int | عدد الأحرف للنسخ. |
+| sourceIndex | int | [Index](../../../system/index/) في المُنشئ لبدء النسخ من. |
+| الوجهة | System::ArrayPtr\<char_t\> const\& | المصفوفة الوجهة. |
+| destinationIndex | int | [Index](../../../system/index/) في مصفوفة الوجهة لبدء الإدراج عند. |
+| عدد | int | عدد الأحرف التي سيتم نسخها. |
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::ContentEncoding поле"
 linktitle: "ContentEncoding"
 second_title: "Aspose.Font для C++"
-description: "System::Net::HttpKnownHeaderNames::ContentEncoding поле. Имя заголовка ''Content-Encoding'' в C++."
+description: "System::Net::HttpKnownHeaderNames::ContentEncoding поле. ''Content-Encoding'' заголовок в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.net/httpknownheadernames/contentencoding/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpknownheadernames/contentencoding/
 ## ContentEncoding field
 
 
-Заголовок 'Content-Encoding'.
+Имя заголовка 'Content-Encoding'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::ContentEncoding

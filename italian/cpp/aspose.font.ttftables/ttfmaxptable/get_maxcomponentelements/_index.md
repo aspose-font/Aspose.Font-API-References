@@ -2,7 +2,7 @@
 title: "Metodo Aspose::Font::TtfTables::TtfMaxpTable::get_MaxComponentElements"
 linktitle: "get_MaxComponentElements"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::TtfTables::TtfMaxpTable::get_MaxComponentElements. Ottiene uint16 maxComponentElements, numero di glifi referenziati al livello superiore in C++."
+description: "Metodo Aspose::Font::TtfTables::TtfMaxpTable::get_MaxComponentElements. Ottiene il numero uint16 maxComponentElements di glifi referenziati al livello superiore in C++."
 type: docs
 weight: 400
 url: /it/cpp/aspose.font.ttftables/ttfmaxptable/get_maxcomponentelements/

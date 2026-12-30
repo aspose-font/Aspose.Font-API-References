@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAttributeGroupRef::set_RefName method"
 linktitle: "set_RefName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaAttributeGroupRef::set_RefName method. يضبط اسم عنصر attributeGroup المشار إليه في C++."
+description: "System::Xml::Schema::XmlSchemaAttributeGroupRef::set_RefName method. يضبط اسم العنصر attributeGroup المشار إليه في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.schema/xmlschemaattributegroupref/set_refname/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaAttributeGroupRef::set_RefName(const SharedPt
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<XmlQualifiedName\>\& | القيمة التي سيتم تعيينها. |
+| القيمة | const SharedPtr\<XmlQualifiedName\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

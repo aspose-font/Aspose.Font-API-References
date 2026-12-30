@@ -1,10 +1,10 @@
 ---
-title: "System::TypeInfo::BoxedValue yapısı"
+title: "System::TypeInfo::BoxedValue yapı"
 linktitle: "BoxedValue"
-second_title: "Aspose.Font için C++"
-description: "System::TypeInfo::BoxedValue yapısı. C++'ta BoxedValue sınıfı için TypeInfo yapısı."
+second_title: "Aspose.Font C++ için"
+description: "System::TypeInfo::BoxedValue yapı. C++'ta BoxedValue sınıfı için TypeInfo yapısı."
 type: docs
-weight: 5700
+weight: 6100
 url: /tr/cpp/system/typeinfo/boxedvalue/
 ---
 ## BoxedValue struct
@@ -21,6 +21,11 @@ template<class T>class BoxedValue : public System::TypeInfoPtr
 | Yöntem | Açıklama |
 | --- | --- |
 | [BoxedValue](./boxedvalue/)() | Uygun tür adını doldurur. |
+## Alanlar
+
+| Alan | Açıklama |
+| --- | --- |
+| [ptr](../../typeinfoptr/ptr/) | [TypeInfo](../) nesnesine benzersiz işaretçi. |
 ## Ayrıca Bakınız
 
 * Class [TypeInfo](../)

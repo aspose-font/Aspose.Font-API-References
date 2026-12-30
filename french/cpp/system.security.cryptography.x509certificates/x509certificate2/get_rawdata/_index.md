@@ -19,7 +19,7 @@ ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certificate2:
 
 ### ReturnValue
 
-Données brutes du certificat.
+Données brutes en octets du certificat.
 
 ## Voir aussi
 

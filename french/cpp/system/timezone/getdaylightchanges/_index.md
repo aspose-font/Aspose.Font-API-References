@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZone::GetDaylightChanges méthode"
+title: "Méthode System::TimeZone::GetDaylightChanges"
 linktitle: "GetDaylightChanges"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::TimeZone::GetDaylightChanges. Retourne la période d'heure d'été pour une année particulière en C++."
+description: "Méthode System::TimeZone::GetDaylightChanges. Renvoie la période d'heure d'été pour une année particulière en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system/timezone/getdaylightchanges/
@@ -19,7 +19,7 @@ virtual Globalization::DaylightTimePtr System::TimeZone::GetDaylightChanges(int3
 
 ### ReturnValue
 
-Un objet DaylightTime qui contient la date de début et de fin de l'heure d'été dans l'année.
+Un objet DaylightTime qui contient la date de début et de fin de l'heure d'été pour l'année.
 
 ## Voir aussi
 

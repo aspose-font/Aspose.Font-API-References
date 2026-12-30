@@ -1,9 +1,9 @@
 ---
 title: "TtfPrepTable"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет таблицу prep файла шрифта TTF."
 type: docs
-weight: 108
+weight: 117
 url: /ru/java/com.aspose.font/ttfpreptable/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfPrepTable extends TtfTableBase
 ```
 
-Представляет таблицу "prep" файла шрифта TTF.
+Представляет таблицу "prep" файла TTF‑шрифта.
 ## Методы
 
 | Метод | Описание |
@@ -22,7 +22,7 @@ public class TtfPrepTable extends TtfTableBase
 | [getOffset()](#getOffset--) | Получает смещение от начала sfnt. |
 | [getProgram()](#getProgram--) | Набор инструкций. |
 | [getTag()](#getTag--) | Получает тег таблицы. |
-| [getTtfTables()](#getTtfTables--) | Ссылка на репозиторий таблицы TTF. |
+| [getTtfTables()](#getTtfTables--) | Ссылка на репозиторий таблиц TTF. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -64,7 +64,7 @@ public long getOffset()
 Получает смещение от начала sfnt.
 
 **Returns:**
-long — Смещение от начала sfnt.
+long - Смещение от начала sfnt.
 ### getProgram() {#getProgram--}
 ```
 public byte[] getProgram()
@@ -84,14 +84,14 @@ public static String getTag()
 Получает тег таблицы.
 
 **Returns:**
-java.lang.String - Тег таблицы.
+java.lang.String - тег таблицы.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
 ```
 
 
-Ссылка на репозиторий таблицы TTF.
+Ссылка на репозиторий таблиц TTF.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - Reference to TTF table repository.

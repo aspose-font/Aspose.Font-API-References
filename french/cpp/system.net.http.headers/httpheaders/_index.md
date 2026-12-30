@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Net::Http::Headers::HttpHeaders"
+title: "System::Net::Http::Headers::HttpHeaders classe"
 linktitle: "HttpHeaders"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Net::Http::Headers::HttpHeaders. La collection des en‑têtes HTTP. Les objets de cette classe ne doivent être alloués qu’en utilisant la fonction System::MakeObject() . Ne créez jamais d’instance de ce type sur la pile ou avec l’opérateur new, car cela entraînera des erreurs d’exécution et/ou des échecs d’assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour la transmettre aux fonctions en tant qu’argument en C++."
+description: "System::Net::Http::Headers::HttpHeaders classe. La collection des en‑têtes HTTP. Les objets de cette classe ne doivent être alloués qu’en utilisant la fonction System::MakeObject() . Ne créez jamais d’instance de ce type sur la pile ou en utilisant l’opérateur new, car cela entraînera des erreurs d’exécution et/ou des fautes d’assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour la transmettre aux fonctions en tant qu’argument en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.net.http.headers/httpheaders/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/httpheaders/
 ## HttpHeaders class
 
 
-La collection des en‑têtes HTTP. Les objets de cette classe ne doivent être alloués qu’en utilisant la fonction [System::MakeObject()](../../system/makeobject/) . Ne créez jamais d’instance de ce type sur la pile ou avec l’opérateur new, car cela entraînera des erreurs d’exécution et/ou des échecs d’assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour la transmettre aux fonctions en tant qu’argument.
+La collection des en‑têtes HTTP. Les objets de cette classe ne doivent être alloués qu’en utilisant la fonction [System::MakeObject()](../../system/makeobject/) . Ne créez jamais d’instance de ce type sur la pile ou en utilisant l’opérateur new, car cela entraînera des erreurs d’exécution et/ou des fautes d’assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour la transmettre aux fonctions en tant qu’argument.
 
 ```cpp
 class HttpHeaders : public System::Collections::Generic::IEnumerable<System::Collections::Generic::KeyValuePair<System::String, System::SharedPtr<System::Collections::Generic::IEnumerable<System::String>>>>
@@ -22,8 +22,8 @@ class HttpHeaders : public System::Collections::Generic::IEnumerable<System::Col
 | --- | --- |
 | [Add](./add/)(String, System::SharedPtr\<Collections::Generic::IEnumerable\<String\>\>) | Valide une nouvelle paire nom‑valeurs et l’ajoute à la collection actuelle. |
 | [Add](./add/)(String, String) | Valide une nouvelle paire nom‑valeur et l’ajoute à la collection actuelle. |
-| virtual [AddHeaders](./addheaders/)(System::SharedPtr\<HttpHeaders\>) | Concatène l'instance HttpHeaders-class spécifiée avec celle actuelle. |
-| [AddParsedValue](./addparsedvalue/)(String, System::SharedPtr\<Object\>) | Obtient un en-tête par le nom spécifié et ajoute une valeur analysée à l'en-tête. |
+| virtual [AddHeaders](./addheaders/)(System::SharedPtr\<HttpHeaders\>) | Concatène l'instance de classe HttpHeaders spécifiée avec celle actuelle. |
+| [AddParsedValue](./addparsedvalue/)(String, System::SharedPtr\<Object\>) | Obtient un en‑tête par le nom spécifié et ajoute une valeur analysée à l’en‑tête. |
 | [Clear](./clear/)() | Supprime tous les éléments de la collection. |
 | [Contains](./contains/)(String) |  |
 | [ContainsParsedValue](./containsparsedvalue/)(String, System::SharedPtr\<Object\>) | Vérifie si l'en-tête contient la valeur spécifiée. |

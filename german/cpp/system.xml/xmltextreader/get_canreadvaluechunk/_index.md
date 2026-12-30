@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextReader::get_CanReadValueChunk Methode"
 linktitle: "get_CanReadValueChunk"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlTextReader::get_CanReadValueChunk Methode. Gibt einen Wert zurück, der angibt, ob der XmlTextReader die XmlReader::ReadValueChunk Methode in C++ implementiert."
+description: "System::Xml::XmlTextReader::get_CanReadValueChunk Methode. Gibt einen Wert zurück, der angibt, ob der XmlTextReader die XmlReader::ReadValueChunk‑Methode in C++ implementiert."
 type: docs
 weight: 600
 url: /de/cpp/system.xml/xmltextreader/get_canreadvaluechunk/

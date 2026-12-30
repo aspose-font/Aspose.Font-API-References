@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::NameValueCollection::GetValues метод"
+title: "Метод System::Collections::Specialized::NameValueCollection::GetValues"
 linktitle: "GetValues"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Specialized::NameValueCollection::GetValues метод. Получает значения, связанные с указанным ключом, в C++."
+description: "Метод System::Collections::Specialized::NameValueCollection::GetValues. Получает значения, связанные с указанным ключом, в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.collections.specialized/namevaluecollection/getvalues/

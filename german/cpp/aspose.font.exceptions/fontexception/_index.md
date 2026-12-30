@@ -2,7 +2,7 @@
 title: "Aspose::Font::Exceptions::FontException Typedef"
 linktitle: "FontException"
 second_title: "Aspose.Font für C++"
-description: "Wie verwendet man den Typedef Aspose::Font::Exceptions::FontException in C++."
+description: "Wie man den Typedef Aspose::Font::Exceptions::FontException in C++ verwendet."
 type: docs
 weight: 500
 url: /de/cpp/aspose.font.exceptions/fontexception/
@@ -13,7 +13,7 @@ url: /de/cpp/aspose.font.exceptions/fontexception/
 
 
 ```cpp
-using Aspose::Font::Exceptions::FontException =  System::ExceptionWrapper<Details_FontException>
+using Aspose::Font::Exceptions::FontException = System::ExceptionWrapper<Details_FontException>
 ```
 
 ## Siehe auch

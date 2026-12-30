@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttf/ttffont/numglyphs/
 public override int NumGlyphs { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfFont](../)
 * namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)

@@ -1,5 +1,5 @@
 ---
-title: "System::IO::File::Delete Methode"
+title: "System::IO::File::Delete-Methode"
 linktitle: "Löschen"
 second_title: "Aspose.Font für C++"
 description: "System::IO::File::Delete Methode. Löscht die angegebene Datei oder das Verzeichnis in C++."
@@ -19,7 +19,7 @@ static void System::IO::File::Delete(const String &path)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Pfad | const String\& | Der Pfad der zu löschenden Datei oder des zu löschenden Verzeichnisses |
+| Pfad | const String\& | Der Pfad der zu löschenden Datei oder des Verzeichnisses |
 
 ## Siehe auch
 

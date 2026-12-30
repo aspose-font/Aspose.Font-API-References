@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_DeepPink метод"
 linktitle: "get_DeepPink"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_DeepPink метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFF1493 в C++."
+description: "System::Drawing::Brushes::get_DeepPink метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFF1493, в C++."
 type: docs
 weight: 3900
 url: /ru/cpp/system.drawing/brushes/get_deeppink/

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::File::ReadLines"
+title: "System::IO::File::ReadLines метод"
 linktitle: "ReadLines"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::File::ReadLines. Считывает содержимое указанного текстового файла построчно, используя указанную кодировку символов, и возвращает перечисляемую коллекцию строк, каждая из которых представляет отдельную строку содержимого файла в C++."
+description: "System::IO::File::ReadLines метод. Считывает содержимое указанного текстового файла построчно, используя указанную кодировку символов, и возвращает перечисляемую коллекцию строк, каждая из которых представляет отдельную строку содержимого файла в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/system.io/file/readlines/
@@ -19,7 +19,7 @@ static SharedPtr<Collections::Generic::IEnumerable<String>> System::IO::File::Re
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь к файлу, который нужно прочитать |
+| path | const String\& | Путь к файлу для чтения |
 | encoding | const EncodingPtr\& | Кодировка символов, которую следует использовать |
 
 ### ReturnValue

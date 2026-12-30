@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::operator+ metodo"
+title: "Metodo System::DateTime::operator+"
 linktitle: "operator+"
 second_title: "Aspose.Font per C++"
-description: "System::DateTime::operator+ metodo. Restituisce una nuova istanza della classe DateTime che rappresenta il valore di data e ora risultante dalla somma del valore rappresentato dall'oggetto corrente e dell'intervallo di tempo specificato in C++."
+description: "Metodo System::DateTime::operator+. Restituisce una nuova istanza della classe DateTime che rappresenta il valore di data e ora risultante dalla somma del valore rappresentato dall'oggetto corrente e dell'intervallo di tempo specificato in C++."
 type: docs
 weight: 3200
 url: /it/cpp/system/datetime/operator+/
@@ -27,7 +27,6 @@ Una nuova istanza della classe [DateTime](../) che rappresenta il valore di data
 
 ## Vedi anche
 
-* Class [DateTime](../)
 * Class [TimeSpan](../../timespan/)
 * Class [DateTime](../)
 * Namespace [System](../../)

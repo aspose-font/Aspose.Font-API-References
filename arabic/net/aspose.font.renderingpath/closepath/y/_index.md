@@ -1,7 +1,7 @@
 ---
 title: "ClosePath.Y"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية ClosePath. تحصل على الإحداثي y"
+description: "خاصية ClosePath. يحصل على الإحداثي y"
 type: docs
 weight: 20
 url: /ar/net/aspose.font.renderingpath/closepath/y/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.renderingpath/closepath/y/
 public double Y { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [ClosePath](../)
 * namespace [Aspose.Font.RenderingPath](../../../aspose.font.renderingpath/)

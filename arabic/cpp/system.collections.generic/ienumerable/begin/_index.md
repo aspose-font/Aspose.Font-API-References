@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::IEnumerable::begin طريقة"
 linktitle: "begin"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::IEnumerable::begin طريقة. يحصل على مُؤشِّر يشير إلى العنصر الأول (إن وجد) من المجموعة. لا يمكن استخدام هذا المؤشر لتغيير كائن مُشار إليه لأن GetEnumerator() تُعيد نسخة من الكائن من النوع T في C++."
+description: "System::Collections::Generic::IEnumerable::begin طريقة. يحصل على مُؤشر يُشير إلى العنصر الأول (إن وجد) من المجموعة. لا يمكن استخدام هذا المؤشر لتغيير كائن مُشار إليه لأن GetEnumerator() تُعيد نسخة من الكائن من النوع T في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/ienumerable/begin/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/ienumerable/begin/
 ## IEnumerable::begin() method
 
 
-يحصل على مُؤشِّر يشير إلى العنصر الأول (إن وجد) من المجموعة. لا يمكن استخدام هذا المؤشر لتغيير كائن مُشار إليه لأن [GetEnumerator()](../getenumerator/) تُعيد نسخة من الكائن من النوع T.
+يحصل على مُؤشر يُشير إلى العنصر الأول (إن وجد) من المجموعة. لا يمكن استخدام هذا المؤشر لتغيير كائن مُشار إليه لأن [GetEnumerator()](../getenumerator/) تُعيد نسخة من الكائن من النوع T.
 
 ```cpp
 iterator System::Collections::Generic::IEnumerable<T>::begin()
@@ -19,7 +19,7 @@ iterator System::Collections::Generic::IEnumerable<T>::begin()
 
 ### ReturnValue
 
-مؤشر يشير إلى العنصر الأول (إن وجد) من المجموعة
+مؤشر يشير إلى العنصر الأول (إن وجد) في المجموعة
 
 ## انظر أيضًا
 
@@ -30,7 +30,7 @@ iterator System::Collections::Generic::IEnumerable<T>::begin()
 ## IEnumerable::begin() const method
 
 
-يحصل على مكرّر يشير إلى العنصر الأول (إن وجد) في النسخة المؤهلة بـ const من المجموعة.
+يحصل على المؤشر الذي يشير إلى العنصر الأول (إن وجد) في النسخة المؤهلة بـ const من المجموعة.
 
 ```cpp
 const_iterator System::Collections::Generic::IEnumerable<T>::begin() const
@@ -39,7 +39,7 @@ const_iterator System::Collections::Generic::IEnumerable<T>::begin() const
 
 ### ReturnValue
 
-مؤشر يشير إلى العنصر الأول (إن وجد) من النسخة المؤهَّلة بـ const من المجموعة
+مؤشر يشير إلى العنصر الأول (إن وجد) في النسخة المؤهلة كـ const من المجموعة
 
 ## انظر أيضًا
 

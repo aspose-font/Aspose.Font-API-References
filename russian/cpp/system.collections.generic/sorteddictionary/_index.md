@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::SortedDictionary класс"
 linktitle: "SortedDictionary"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::SortedDictionary класс. Предварительное объявление типа отсортированного словаря в C++."
+description: "System::Collections::Generic::SortedDictionary класс. Прямое объявление типа отсортированного словаря в C++."
 type: docs
-weight: 4000
+weight: 4500
 url: /ru/cpp/system.collections.generic/sorteddictionary/
 ---
 ## SortedDictionary class
@@ -30,9 +30,9 @@ template<typename TKey,typename TValue>class SortedDictionary : public System::C
 | --- | --- |
 | [crbegin](./crbegin/)() const | Получает обратный итератор к последнему элементу коллекции с const‑квалификатором (первый в обратном порядке). |
 | [crend](./crend/)() const | Получает обратный итератор для несуществующего элемента с const‑квалификатором перед началом коллекции. |
-| [get_Comparer](./get_comparer/)() const | Получает [IComparer<TKey>](../icomparer/), используемый для упорядочивания элементов SortedDictionary<TKey,TValue>. |
+| [get_Comparer](./get_comparer/)() const | Возвращает [IComparer<TKey>](../icomparer/), используемый для упорядочивания элементов SortedDictionary<TKey,TValue>. |
 | static [GetDefaultKeyComparer](./getdefaultkeycomparer/)() | Функция доступа к синглтону. |
-| [GetEnumerator](./getenumerator/)() override | Получает перечислитель для обхода текущего словаря. |
+| [GetEnumerator](./getenumerator/)() override | Возвращает перечислитель для обхода текущего словаря. |
 | [rbegin](./rbegin/)() | Получает обратный итератор к последнему элементу коллекции (первый в обратном порядке). |
 | [rbegin](./rbegin/)() const | Получает обратный итератор к последнему элементу const‑квалифицированной коллекции (первый в обратном порядке). |
 | [rend](./rend/)() | Получает обратный итератор для несуществующего элемента перед началом коллекции. |
@@ -43,15 +43,15 @@ template<typename TKey,typename TValue>class SortedDictionary : public System::C
 | [SortedDictionary](./sorteddictionary/)(const SharedPtr\<IDictionary\<TKey, TValue\>\>\&, const SharedPtr\<IComparer\<typename BasePointerType\<TKey\>::type\>\>\&) | Конструктор копирования. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [const_iterator](./const_iterator/) | Тип константного итератора. |
 | [const_reverse_iterator](./const_reverse_iterator/) | Тип константного обратного итератора. |
 | [IEnumerablePtr](./ienumerableptr/) | Коллекция одинаковых элементов. |
-| [IEnumeratorPtr](./ienumeratorptr/) | Тип [Enumerator](./enumerator/). |
+| [IEnumeratorPtr](./ienumeratorptr/) | [Enumerator](./enumerator/) тип. |
 | [iterator](./iterator/) | Тип итератора. |
 | [KeyCollection](./keycollection/) | Тип коллекции ключей. |
-| [KVPair](./kvpair/) | Тип пары «ключ‑значение». |
+| [KVPair](./kvpair/) | Тип пары ключ‑значение. |
 | [map_t](./map_t/) | Базовый тип данных. |
 | [Ptr](./ptr/) | Тип указателя. |
 | [reverse_iterator](./reverse_iterator/) | Тип обратного итератора. |
@@ -60,7 +60,7 @@ template<typename TKey,typename TValue>class SortedDictionary : public System::C
 ## Примечания
 
 
-Класс отсортированного словаря, оборачивающий STL map. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Класс отсортированного словаря, оборачивающий STL map. Экземпляры этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ## См. также
 

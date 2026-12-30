@@ -13,7 +13,7 @@ url: /ar/cpp/system.io/systemistreamwrapper/
 تخصيصات [BasicSystemIStreamWrapper](../basicsystemistreamwrapper/) لأنواع الأحرف char.
 
 ```cpp
-using System::IO::SystemIStreamWrapper =  BasicSystemIStreamWrapper<char, std::char_traits<char>>
+using System::IO::SystemIStreamWrapper = BasicSystemIStreamWrapper<char, std::char_traits<char>>
 ```
 
 ## انظر أيضًا

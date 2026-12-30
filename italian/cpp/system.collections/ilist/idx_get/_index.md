@@ -28,7 +28,7 @@ L'elemento all'indice specificato.
 ## Osservazioni
 
 
-Restituisce l'elemento all'indice specificato.
+Ottiene l'elemento all'indice specificato.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

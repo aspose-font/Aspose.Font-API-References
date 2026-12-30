@@ -10,7 +10,7 @@ url: /de/cpp/system.collections/ilistimplvaluetype/indexof/
 ## IListImplValueType::IndexOf method
 
 
-Gibt den Index des ersten Auftretens des Elements im Container zurück.
+Ermittelt den Index des ersten Auftretens des Elements im Container.
 
 ```cpp
 virtual int System::Collections::IListImplValueType<T>::IndexOf(System::SharedPtr<System::Object> value) const override
@@ -19,11 +19,11 @@ virtual int System::Collections::IListImplValueType<T>::IndexOf(System::SharedPt
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | System::SharedPtr\<System::Object\> | Zu suchendes Element. |
+| Wert | System::SharedPtr\<System::Object\> | Element, nach dem gesucht werden soll. |
 
 ### ReturnValue
 
-Index des ersten Auftretens eines Elements im Container oder -1, falls nicht gefunden.
+[Index](../../../system/index/) of first appearance of item in container or -1 if not found.
 
 ## Siehe auch
 

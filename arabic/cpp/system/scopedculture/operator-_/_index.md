@@ -2,7 +2,7 @@
 title: "طريقة System::ScopedCulture::operator->"
 linktitle: "operator->"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة operator-> من الفئة System::ScopedCulture في C++."
+description: "كيفية استخدام طريقة operator-> من فئة System::ScopedCulture في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system/scopedculture/operator-_/

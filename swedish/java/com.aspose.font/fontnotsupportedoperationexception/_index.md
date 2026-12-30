@@ -1,9 +1,9 @@
 ---
 title: "FontNotSupportedOperationException"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar undantag för ej stödjande operation."
+description: "Representerar undantag för ej stödd operation."
 type: docs
-weight: 45
+weight: 47
 url: /sv/java/com.aspose.font/fontnotsupportedoperationexception/
 ---
 **Inheritance:**
@@ -12,14 +12,14 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class FontNotSupportedOperationException extends FontException
 ```
 
-Representerar ett undantag för en operation som inte stöds. Undantaget kan kastas om en viss operation inte stöds för en viss typsnittstyp.
+Representerar ett undantag för ej stödd operation. Undantaget kan kastas om en operation inte stöds för en viss teckensnittstyp.
 ## Konstruktörer
 
 | Konstruktor | Beskrivning |
 | --- | --- |
-| [FontNotSupportedOperationException()](#FontNotSupportedOperationException--) | Initierar ett nytt FontNotSupportedOperationException-objekt. |
-| [FontNotSupportedOperationException(String message)](#FontNotSupportedOperationException-java.lang.String-) | Initierar ett nytt FontNotSupportedOperationException-objekt. |
-| [FontNotSupportedOperationException(String message, RuntimeException innerException)](#FontNotSupportedOperationException-java.lang.String-java.lang.RuntimeException-) | Initierar ett nytt FontNotSupportedOperationException-objekt. |
+| [FontNotSupportedOperationException()](#FontNotSupportedOperationException--) | Initierar ett nytt FontNotSupportedOperationException‑objekt. |
+| [FontNotSupportedOperationException(String message)](#FontNotSupportedOperationException-java.lang.String-) | Initierar ett nytt FontNotSupportedOperationException‑objekt. |
+| [FontNotSupportedOperationException(String message, RuntimeException innerException)](#FontNotSupportedOperationException-java.lang.String-java.lang.RuntimeException-) | Initierar ett nytt FontNotSupportedOperationException‑objekt. |
 ## Metoder
 
 | Metod | Beskrivning |
@@ -51,7 +51,7 @@ public FontNotSupportedOperationException()
 ```
 
 
-Initierar ett nytt FontNotSupportedOperationException-objekt.
+Initierar ett nytt FontNotSupportedOperationException‑objekt.
 
 ### FontNotSupportedOperationException(String message) {#FontNotSupportedOperationException-java.lang.String-}
 ```
@@ -59,7 +59,7 @@ public FontNotSupportedOperationException(String message)
 ```
 
 
-Initierar ett nytt FontNotSupportedOperationException-objekt.
+Initierar ett nytt FontNotSupportedOperationException‑objekt.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
@@ -72,7 +72,7 @@ public FontNotSupportedOperationException(String message, RuntimeException inner
 ```
 
 
-Initierar ett nytt FontNotSupportedOperationException-objekt.
+Initierar ett nytt FontNotSupportedOperationException‑objekt.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |

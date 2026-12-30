@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlwritersettings/get_conformancelevel/
 ## XmlWriterSettings::get_ConformanceLevel method
 
 
-Restituisce il livello di conformità per cui lo scrittore XML verifica l'output XML.
+Restituisce il livello di conformità che lo scrittore XML verifica nell'output XML.
 
 ```cpp
 System::Xml::ConformanceLevel System::Xml::XmlWriterSettings::get_ConformanceLevel()
@@ -19,7 +19,7 @@ System::Xml::ConformanceLevel System::Xml::XmlWriterSettings::get_ConformanceLev
 
 ### ReturnValue
 
-Uno dei valori dell'enumerazione che specifica il livello di conformità (documento, frammento o rilevamento automatico). Il valore predefinito è [ConformanceLevel::Document](../../conformancelevel/).
+Uno dei valori di enumerazione che specifica il livello di conformità (documento, frammento o rilevamento automatico). Il valore predefinito è [ConformanceLevel::Document](../../conformancelevel/).
 
 ## Vedi anche
 

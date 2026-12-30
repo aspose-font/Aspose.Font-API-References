@@ -2,7 +2,7 @@
 title: "System::Globalization::CultureInfo::get_Name Methode"
 linktitle: "get_Name"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::CultureInfo::get_Name method. Gibt den Kulturnamen in C++ zurück."
+description: "System::Globalization::CultureInfo::get_Name Methode. Ermittelt den Kulturnamen in C++."
 type: docs
 weight: 1600
 url: /de/cpp/system.globalization/cultureinfo/get_name/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/cultureinfo/get_name/
 ## CultureInfo::get_Name method
 
 
-Gibt den Kulturnamen zurück.
+Ermittelt den Namen der Kultur.
 
 ```cpp
 virtual String System::Globalization::CultureInfo::get_Name() const

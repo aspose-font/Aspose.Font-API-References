@@ -10,7 +10,7 @@ url: /ru/cpp/system.text.regularexpressions/regex/get_matchtimeout/
 ## Regex::get_MatchTimeout method
 
 
-Возвращает тайм‑аут сопоставления.
+Получает тайм‑аут сопоставления.
 
 ```cpp
 TimeSpan System::Text::RegularExpressions::Regex::get_MatchTimeout()

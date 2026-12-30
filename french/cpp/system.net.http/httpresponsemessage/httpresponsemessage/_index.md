@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpResponseMessage::HttpResponseMessage constructeur"
+title: "constructeur System::Net::Http::HttpResponseMessage::HttpResponseMessage"
 linktitle: "HttpResponseMessage"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::HttpResponseMessage::HttpResponseMessage constructeur. Crée une nouvelle instance en C++."
+description: "constructeur System::Net::Http::HttpResponseMessage::HttpResponseMessage. Crée une nouvelle instance en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net.http/httpresponsemessage/httpresponsemessage/
@@ -33,7 +33,7 @@ System::Net::Http::HttpResponseMessage::HttpResponseMessage(HttpStatusCode statu
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| codeStatut | HttpCodeStatut | Le code d'état HTTP. |
+| statusCode | HttpStatusCode | Le code d'état HTTP. |
 
 ## Voir aussi
 

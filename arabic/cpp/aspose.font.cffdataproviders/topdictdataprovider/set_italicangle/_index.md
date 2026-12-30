@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::CffDataProviders::TopDictDataProvider::set_ItalicAngle"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_ItalicAngle طريقة"
 linktitle: "set_ItalicAngle"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::CffDataProviders::TopDictDataProvider::set_ItalicAngle. يحصل/يضبط ItalicAngle في C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_ItalicAngle طريقة. يحصل على/يضبط ItalicAngle في C++."
 type: docs
 weight: 4000
 url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_italicangle/

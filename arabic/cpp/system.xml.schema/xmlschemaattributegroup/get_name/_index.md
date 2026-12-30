@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttributeGroup::get_Name method"
+title: "System::Xml::Schema::XmlSchemaAttributeGroup::get_Name طريقة"
 linktitle: "get_Name"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaAttributeGroup::get_Name method. يرجع اسم مجموعة السمات في C++."
+description: "System::Xml::Schema::XmlSchemaAttributeGroup::get_Name طريقة. يرجع اسم مجموعة السمات في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.schema/xmlschemaattributegroup/get_name/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaattributegroup/get_name/
 ## XmlSchemaAttributeGroup::get_Name method
 
 
-يعيد اسم مجموعة السمات.
+يرجع اسم مجموعة السمات.
 
 ```cpp
 String System::Xml::Schema::XmlSchemaAttributeGroup::get_Name()

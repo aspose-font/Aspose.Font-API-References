@@ -1,9 +1,9 @@
 ---
 title: "FontFactory"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "包含打开不同类型字体的功能以及用于创建各种对象的其他方法。"
 type: docs
-weight: 41
+weight: 43
 url: /zh/java/com.aspose.font/fontfactory/
 ---
 **Inheritance:**
@@ -27,7 +27,7 @@ public class FontFactory
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [open(FontDefinition fontDefinition)](#open-com.aspose.font.FontDefinition-) | 打开字体，使用 FontDefinition 对象。 |
+| [open(FontDefinition fontDefinition)](#open-com.aspose.font.FontDefinition-) | 使用 FontDefinition 对象打开字体。 |
 | [open(FontType fontType, byte[] fontData)](#open-com.aspose.font.FontType-byte---) | 打开字体，使用字体类型和字体数据字节数组。 |
 | [open(FontType fontType, StreamSource fontStreamSource)](#open-com.aspose.font.FontType-com.aspose.font.StreamSource-) | 打开字体，使用字体类型和流源。 |
 | [open(FontType fontType, String fileName)](#open-com.aspose.font.FontType-java.lang.String-) | 打开字体，使用字体类型和字体文件名。 |
@@ -100,7 +100,7 @@ public Font open(FontDefinition fontDefinition)
 ```
 
 
-打开字体，使用 FontDefinition 对象。
+使用 FontDefinition 对象打开字体。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -137,7 +137,7 @@ public Font open(FontType fontType, StreamSource fontStreamSource)
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | fontType | [FontType](../../com.aspose.font/fonttype) | 字体类型。 |
-| fontStreamSource | [StreamSource](../../com.aspose.font/streamsource) | 字体的流来源。 |
+| fontStreamSource | [StreamSource](../../com.aspose.font/streamsource) | 字体的流源。 |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.
@@ -153,7 +153,7 @@ public Font open(FontType fontType, String fileName)
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | fontType | [FontType](../../com.aspose.font/fonttype) | 字体类型。 |
-| 文件名 | java.lang.String | 字体文件名。 |
+| fileName | java.lang.String | 字体文件名。 |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.

@@ -2,7 +2,7 @@
 title: "طريقة System::ComponentModel::RunWorkerCompletedEventArgs::get_Result"
 linktitle: "get_Result"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::ComponentModel::RunWorkerCompletedEventArgs::get_Result. يحصل على قيمة تمثل نتيجة عملية غير متزامنة في C++."
+description: "طريقة System::ComponentModel::RunWorkerCompletedEventArgs::get_Result. تحصل على قيمة تمثل نتيجة عملية غير متزامنة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.componentmodel/runworkercompletedeventargs/get_result/

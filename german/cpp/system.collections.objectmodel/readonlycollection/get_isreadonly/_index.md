@@ -2,7 +2,7 @@
 title: "System::Collections::ObjectModel::ReadOnlyCollection::get_IsReadOnly Methode"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::get_IsReadOnly Methode. Prüft, ob die Sammlung in C++ schreibgeschützt ist."
+description: "System::Collections::ObjectModel::ReadOnlyCollection::get_IsReadOnly Methode. Prüft, ob die Sammlung schreibgeschützt ist in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.collections.objectmodel/readonlycollection/get_isreadonly/

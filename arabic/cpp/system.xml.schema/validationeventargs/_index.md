@@ -1,8 +1,8 @@
 ---
-title: "الفئة System::Xml::Schema::ValidationEventArgs"
+title: "System::Xml::Schema::ValidationEventArgs class"
 linktitle: "ValidationEventArgs"
 second_title: "Aspose.Font لـ C++"
-description: "الفئة System::Xml::Schema::ValidationEventArgs. تُرجع معلومات تفصيلية متعلقة بـ ValidationEventHandler في C++."
+description: "System::Xml::Schema::ValidationEventArgs class. يعيد معلومات مفصلة متعلقة بـ ValidationEventHandler في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.schema/validationeventargs/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/validationeventargs/
 ## ValidationEventArgs class
 
 
-تُرجع معلومات تفصيلية متعلقة بـ [ValidationEventHandler](../validationeventhandler/).
+يعيد معلومات مفصلة متعلقة بـ [ValidationEventHandler](../validationeventhandler/).
 
 ```cpp
 class ValidationEventArgs : public System::EventArgs
@@ -20,24 +20,24 @@ class ValidationEventArgs : public System::EventArgs
 
 | طريقة | الوصف |
 | --- | --- |
-| [get_Exception](./get_exception/)() | تُرجع [XmlSchemaException](../xmlschemaexception/) المرتبطة بحدث التحقق. |
-| [get_Message](./get_message/)() | تُرجع الوصف النصي المقابل لحدث التحقق. |
-| [get_Severity](./get_severity/)() | تُرجع شدة حدث التحقق. |
+| [get_Exception](./get_exception/)() | يعيد [XmlSchemaException](../xmlschemaexception/) المرتبطة بحدث التحقق. |
+| [get_Message](./get_message/)() | يعيد الوصف النصي المقابل لحدث التحقق. |
+| [get_Severity](./get_severity/)() | يعيد شدة حدث التحقق. |
 ## الحقول
 
 | حقل | الوصف |
 | --- | --- |
-| static [Empty](../../system/eventargs/empty/) | عضو ثابت يمثل مؤشرًا مشتركًا "فارغ" [EventArgs](../../system/eventargs/) (مؤشر فارغ). |
+| static [Empty](../../system/eventargs/empty/) | عضو ثابت يمثل مؤشرًا مشتركًا "فارغًا" لـ [EventArgs](../../system/eventargs/) (مؤشر فارغ). |
 ## Typedefs
 
 | تعريف نوع | الوصف |
 | --- | --- |
-| [Ptr](./ptr/) | اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة. |
+| [Ptr](./ptr/) | اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة. |
 ## ملاحظات
 
 
 
-يجب تخصيص كائنات هذه الفئة فقط باستخدام دالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء نسخ من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. قم دائمًا بلف هذه الفئة داخل مؤشر [System::SmartPtr](../../system/smartptr/) واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل.
+يجب تخصيص كائنات هذه الفئة فقط باستخدام دالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء مثيلات من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة داخل مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ## انظر أيضًا
 

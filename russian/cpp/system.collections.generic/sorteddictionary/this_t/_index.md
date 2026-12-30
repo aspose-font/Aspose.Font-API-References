@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedDictionary::this_t typedef"
 linktitle: "this_t"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::SortedDictionary::this_t typedef. Сам тип в C++."
+description: "System::Collections::Generic::SortedDictionary::this_t typedef. Тип самого себя в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system.collections.generic/sorteddictionary/this_t/

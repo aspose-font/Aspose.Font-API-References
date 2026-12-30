@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Pen::set_CompoundArray"
 linktitle: "set_CompoundArray"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Pen::set_CompoundArray. تُحدد مصفوفة من القيم التي تُعرّف قلمًا مركبًا في C++."
+description: "طريقة System::Drawing::Pen::set_CompoundArray. تحدد مصفوفة من القيم التي تُعرّف قلمًا مركبًا في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/system.drawing/pen/set_compoundarray/
@@ -19,7 +19,7 @@ void System::Drawing::Pen::set_CompoundArray(const System::ArrayPtr<float> &valu
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const System::ArrayPtr\<float\>\& | القيمة المراد تعيينها |
+| القيمة | const System::ArrayPtr\<float\>\& | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

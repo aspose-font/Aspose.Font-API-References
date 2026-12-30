@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextReader::get_WhitespaceHandling-Methode"
+title: "System::Xml::XmlTextReader::get_WhitespaceHandling Methode"
 linktitle: "get_WhitespaceHandling"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlTextReader::get_WhitespaceHandling-Methode. Gibt einen Wert zurück, der bestimmt, wie Leerzeichen in C++ behandelt werden."
+description: "System::Xml::XmlTextReader::get_WhitespaceHandling Methode. Gibt einen Wert zurück, der bestimmt, wie Leerzeichen in C++ behandelt werden."
 type: docs
 weight: 3000
 url: /de/cpp/system.xml/xmltextreader/get_whitespacehandling/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmltextreader/get_whitespacehandling/
 ## XmlTextReader::get_WhitespaceHandling method
 
 
-Gibt einen Wert zurück, der angibt, wie Leerzeichen verarbeitet werden.
+Gibt einen Wert zurück, der festlegt, wie Leerzeichen behandelt werden.
 
 ```cpp
 System::Xml::WhitespaceHandling System::Xml::XmlTextReader::get_WhitespaceHandling()

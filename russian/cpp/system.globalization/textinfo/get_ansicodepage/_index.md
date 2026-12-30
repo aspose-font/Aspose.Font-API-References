@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/textinfo/get_ansicodepage/
 ## TextInfo::get_ANSICodePage method
 
 
-Возвращает кодовую страницу ANSI.
+Получает кодовую страницу ANSI.
 
 ```cpp
 virtual int System::Globalization::TextInfo::get_ANSICodePage() const

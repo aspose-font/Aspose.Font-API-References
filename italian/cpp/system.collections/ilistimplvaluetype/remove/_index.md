@@ -10,7 +10,7 @@ url: /it/cpp/system.collections/ilistimplvaluetype/remove/
 ## IListImplValueType::Remove method
 
 
-Rimuove la prima istanza dell'elemento specifico dall'elenco.
+Rimuove la prima istanza di un elemento specifico dalla lista.
 
 ```cpp
 virtual void System::Collections::IListImplValueType<T>::Remove(SharedPtr<System::Object> item) override

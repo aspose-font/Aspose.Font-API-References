@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::RenderingPath::LineTo::Shift méthode"
-linktitle: "Shift"
+title: "Méthode Aspose::Font::RenderingPath::LineTo::Shift"
+linktitle: "Maj"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::RenderingPath::LineTo::Shift méthode. Effectue un déplacement selon les coordonnées x et y en C++."
+description: "Méthode Aspose::Font::RenderingPath::LineTo::Shift. Effectue un déplacement selon les coordonnées x et y en C++."
 type: docs
 weight: 700
 url: /fr/cpp/aspose.font.renderingpath/lineto/shift/

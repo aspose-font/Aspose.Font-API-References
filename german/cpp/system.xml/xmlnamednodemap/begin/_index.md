@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNamedNodeMap::begin-Methode"
+title: "System::Xml::XmlNamedNodeMap::begin Methode"
 linktitle: "begin"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNamedNodeMap::begin-Methode. Liefert einen Iterator zum ersten Element der Sammlung in C++."
+description: "System::Xml::XmlNamedNodeMap::begin Methode. Gibt einen Iterator auf das erste Element der Sammlung in C++ zurück."
 type: docs
 weight: 100
 url: /de/cpp/system.xml/xmlnamednodemap/begin/
@@ -19,7 +19,7 @@ iterator System::Xml::XmlNamedNodeMap::begin() const noexcept
 
 ### ReturnValue
 
-Ein Iterator, der auf das erste Element der Sammlung zeigt.
+Ein Iterator, der auf das erste Element in der Sammlung zeigt.
 
 ## Siehe auch
 

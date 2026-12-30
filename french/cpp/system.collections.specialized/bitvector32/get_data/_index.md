@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Specialized::BitVector32::get_Data méthode"
-linktitle: "obtenir_Données"
+linktitle: "get_Data"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Specialized::BitVector32::get_Data méthode. renvoie les données brutes stockées dans ce vecteur de bits en C++."
 type: docs

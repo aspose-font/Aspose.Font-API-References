@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pen::Pen-Konstruktor"
+title: "System::Drawing::Pen::Pen Konstruktor"
 linktitle: "Pen"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Pen::Pen-Konstruktor. Erstellt ein neues Pen‑Objekt, das die angegebene Farbe in C++ darstellt."
+description: "System::Drawing::Pen::Pen Konstruktor. Konstruiert ein neues Pen-Objekt, das die angegebene Farbe repräsentiert, in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.drawing/pen/pen/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/pen/pen/
 ## Pen::Pen(const Color\&) constructor
 
 
-Erstellt ein neues [Pen](../)-Objekt, das die angegebene Farbe darstellt.
+Konstruiert ein neues [Pen](../)-Objekt, das die angegebene Farbe repräsentiert.
 
 ```cpp
 System::Drawing::Pen::Pen(const Color &color)
@@ -19,7 +19,7 @@ System::Drawing::Pen::Pen(const Color &color)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Farbe | const Color\& | Die Farbe des Pen, das vom zu konstruierenden Objekt dargestellt wird. |
+| Farbe | const Color\& | Die Farbe des Pen, die vom zu konstruierenden Objekt repräsentiert wird. |
 
 ## Siehe auch
 
@@ -30,7 +30,7 @@ System::Drawing::Pen::Pen(const Color &color)
 ## Pen::Pen(const Color\&, float) constructor
 
 
-Erstellt ein neues [Pen](../)-Objekt, das die angegebene Farbe und Breite darstellt.
+Konstruiert ein neues [Pen](../)-Objekt, das die angegebene Farbe und Breite repräsentiert.
 
 ```cpp
 System::Drawing::Pen::Pen(const Color &color, float width)
@@ -39,8 +39,8 @@ System::Drawing::Pen::Pen(const Color &color, float width)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Farbe | const Color\& | Die Farbe des Pen, das vom zu konstruierenden Objekt dargestellt wird. |
-| width | float | Die Breite des Pen, das vom zu konstruierenden Objekt dargestellt wird. |
+| Farbe | const Color\& | Die Farbe des Pen, die vom zu konstruierenden Objekt repräsentiert wird. |
+| Breite | float | Die Breite des Pen, die vom zu konstruierenden Objekt repräsentiert wird. |
 
 ## Siehe auch
 
@@ -51,7 +51,7 @@ System::Drawing::Pen::Pen(const Color &color, float width)
 ## Pen::Pen(const SharedPtr\<Brush\>\&) constructor
 
 
-Erstellt ein neues [Pen](../)-Objekt und initialisiert es mit dem angegebenen [Brush](../../brush/)-Objekt.
+Konstruiert ein neues [Pen](../)-Objekt und initialisiert es mit dem angegebenen [Brush](../../brush/)-Objekt.
 
 ```cpp
 System::Drawing::Pen::Pen(const SharedPtr<Brush> &brush)
@@ -60,7 +60,7 @@ System::Drawing::Pen::Pen(const SharedPtr<Brush> &brush)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | Das [Brush](../../brush/)-Objekt, das die Füll‑Eigenschaften des Pen, das vom zu konstruierenden Objekt dargestellt wird, festlegt. |
+| brush | const SharedPtr\<Brush\>\& | Das [Brush](../../brush/)-Objekt, das die Fülleigenschaften des Pen, das vom zu konstruierenden Objekt repräsentiert wird, angibt. |
 
 ## Siehe auch
 
@@ -72,7 +72,7 @@ System::Drawing::Pen::Pen(const SharedPtr<Brush> &brush)
 ## Pen::Pen(const SharedPtr\<Brush\>\&, float) constructor
 
 
-Erstellt ein neues [Pen](../)-Objekt und initialisiert es mit dem angegebenen [Brush](../../brush/)-Objekt.
+Konstruiert ein neues [Pen](../)-Objekt und initialisiert es mit dem angegebenen [Brush](../../brush/)-Objekt.
 
 ```cpp
 System::Drawing::Pen::Pen(const SharedPtr<Brush> &brush, float width)
@@ -81,8 +81,8 @@ System::Drawing::Pen::Pen(const SharedPtr<Brush> &brush, float width)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | Das [Brush](../../brush/)-Objekt, das die Füll‑Eigenschaften des Pen, das vom zu konstruierenden Objekt dargestellt wird, festlegt. |
-| width | float | Die Breite des Pen, das vom zu konstruierenden Objekt dargestellt wird. |
+| brush | const SharedPtr\<Brush\>\& | Das [Brush](../../brush/)-Objekt, das die Fülleigenschaften des Pen, das vom zu konstruierenden Objekt repräsentiert wird, angibt. |
+| Breite | float | Die Breite des Pen, die vom zu konstruierenden Objekt repräsentiert wird. |
 
 ## Siehe auch
 

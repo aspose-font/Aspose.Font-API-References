@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XslCompiledTransform::get_OutputSettings Methode"
+title: "Methode System::Xml::Xsl::XslCompiledTransform::get_OutputSettings"
 linktitle: "get_OutputSettings"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Xsl::XslCompiledTransform::get_OutputSettings Methode. Gibt ein XmlWriterSettings-Objekt zurück, das die Ausgabedaten enthält, die aus dem xsl:output-Element des Stylesheets in C++ abgeleitet wurden."
+description: "Methode System::Xml::Xsl::XslCompiledTransform::get_OutputSettings. Gibt ein XmlWriterSettings-Objekt zurück, das die Ausgabedaten enthält, die aus dem **xsl:output**-Element des Stylesheets in C++ abgeleitet wurden."
 type: docs
 weight: 200
 url: /de/cpp/system.xml.xsl/xslcompiledtransform/get_outputsettings/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xsl/xslcompiledtransform/get_outputsettings/
 ## XslCompiledTransform::get_OutputSettings method
 
 
-Gibt ein [XmlWriterSettings](../../../system.xml/xmlwritersettings/) Objekt zurück, das die Ausgabedaten enthält, die aus dem **xsl:output**-Element des Stylesheets abgeleitet wurden.
+Gibt ein [XmlWriterSettings](../../../system.xml/xmlwritersettings/)-Objekt zurück, das die Ausgabedaten enthält, die aus dem **xsl:output**-Element des Stylesheets abgeleitet wurden.
 
 ```cpp
 SharedPtr<XmlWriterSettings> System::Xml::Xsl::XslCompiledTransform::get_OutputSettings()
@@ -19,7 +19,7 @@ SharedPtr<XmlWriterSettings> System::Xml::Xsl::XslCompiledTransform::get_OutputS
 
 ### ReturnValue
 
-Ein schreibgeschütztes [XmlWriterSettings](../../../system.xml/xmlwritersettings/) Objekt, das die Ausgabedaten enthält, die aus dem **xsl:output**-Element des Stylesheets abgeleitet wurden. Dieser Wert kann **nullptr** sein.
+Ein schreibgeschütztes [XmlWriterSettings](../../../system.xml/xmlwritersettings/)-Objekt, das die Ausgabedaten enthält, die aus dem **xsl:output**-Element des Stylesheets abgeleitet wurden. Dieser Wert kann **nullptr** sein.
 
 ## Siehe auch
 

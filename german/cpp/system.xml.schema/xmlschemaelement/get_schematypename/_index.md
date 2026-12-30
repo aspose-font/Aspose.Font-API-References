@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::get_SchemaTypeName Methode"
+title: "System::Xml::Schema::XmlSchemaElement::get_SchemaTypeName-Methode"
 linktitle: "get_SchemaTypeName"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaElement::get_SchemaTypeName Methode. Gibt den Namen eines im Schema definierten eingebauten Datentyps oder eines anderen durch den angegebenen Namespace angegebenen Schemas in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaElement::get_SchemaTypeName-Methode. Gibt den Namen eines im Schema definierten eingebauten Datentyps zurück, der in diesem Schema oder einem anderen, durch den angegebenen Namensraum angegebenen Schema in C++ definiert ist."
 type: docs
 weight: 1800
 url: /de/cpp/system.xml.schema/xmlschemaelement/get_schematypename/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaelement/get_schematypename/
 ## XmlSchemaElement::get_SchemaTypeName method
 
 
-Gibt den Namen eines im Schema (oder einem anderen durch den angegebenen Namespace bezeichneten Schema) definierten eingebauten Datentyps zurück.
+Gibt den Namen eines im Schema (oder einem anderen, durch den angegebenen Namespace bezeichneten Schema) definierten eingebauten Datentyps zurück.
 
 ```cpp
 SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaElement::get_SchemaTypeName()
@@ -19,7 +19,7 @@ SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaElement::get_SchemaTyp
 
 ### ReturnValue
 
-Der Name des eingebauten Datentyps.
+Der Name des integrierten Datentyps.
 
 ## Siehe auch
 

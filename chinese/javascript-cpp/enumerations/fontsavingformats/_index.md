@@ -21,6 +21,6 @@ public enum FontSavingFormats
 | TTF | `0` | TTF（TrueType）字体格式。 |
 | WOFF | `1` | WOFF（Web Open Font Format）。 |
 | WOFF2 | `2` | WOFF 文件格式 2.0 |
-| SVG | `3` | SVG（可缩放矢量图形）字体格式 |
+| SVG | `3` | SVG（Scalable Vector Graphics）字体格式 |
 | OTF | `4` | OTF（OpenType）字体格式 |
 

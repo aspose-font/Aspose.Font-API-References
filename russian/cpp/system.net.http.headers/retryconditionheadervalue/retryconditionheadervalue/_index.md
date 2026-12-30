@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Net::Http::Headers::RetryConditionHeaderValue::RetryConditionHeaderValue"
+title: "System::Net::Http::Headers::RetryConditionHeaderValue::RetryConditionHeaderValue конструктор"
 linktitle: "RetryConditionHeaderValue"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::RetryConditionHeaderValue::RetryConditionHeaderValue конструктор. Создает новый экземпляр в C++."
+description: "System::Net::Http::Headers::RetryConditionHeaderValue::RetryConditionHeaderValue конструктор. Создаёт новый экземпляр в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net.http.headers/retryconditionheadervalue/retryconditionheadervalue/

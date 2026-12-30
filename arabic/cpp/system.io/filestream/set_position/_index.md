@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::FileStream::set_Position"
+title: "System::IO::FileStream::set_Position طريقة"
 linktitle: "set_Position"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::FileStream::set_Position. تقوم بتفريغ الدفق ثم تضبط موضع stream''s في C++."
+description: "System::IO::FileStream::set_Position طريقة. يفرغ التدفق ثم يحدد موضع التدفق في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.io/filestream/set_position/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/filestream/set_position/
 ## FileStream::set_Position method
 
 
-يفرغ التدفق ثم يضبط موقعه.
+يفرغ التدفق ثم يضبط موضعه.
 
 ```cpp
 void System::IO::FileStream::set_Position(int64_t value) override
@@ -19,7 +19,7 @@ void System::IO::FileStream::set_Position(int64_t value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int64_t | إزاحة البايت لتعيين موضع stream's إلى. |
+| القيمة | int64_t | الإزاحة بالبايت لتعيين موضع التدفق إلى. |
 
 ## انظر أيضًا
 

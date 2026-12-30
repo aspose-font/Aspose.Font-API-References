@@ -2,7 +2,7 @@
 title: "طريقة System::Text::ICUDecoder::GetChars"
 linktitle: "GetChars"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::ICUDecoder::GetChars. احصل على الأحرف الناتجة عن فك ترميز المخزن المؤقت في C++."
+description: "طريقة System::Text::ICUDecoder::GetChars. احصل على الأحرف الناتجة عن فك تشفير مخزن مؤقت في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.text/icudecoder/getchars/
@@ -19,10 +19,10 @@ virtual int System::Text::ICUDecoder::GetChars(ArrayPtr<uint8_t> bytes, int byte
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| بايتات | ArrayPtr\<uint8_t\> | البايتات للفك. |
+| بايتات | ArrayPtr\<uint8_t\> | بايتات لفك الترميز. |
 | byteIndex | int | إزاحة مخزن الإدخال. |
-| byteCount | int | حجم المخزن المؤقت للإدخال. |
-| chars | ArrayPtr\<char_t\> | مخزن الأحرف الوجهة. |
+| byteCount | int | حجم مخزن الإدخال. |
+| chars | ArrayPtr\<char_t\> | مخزن الأحرف الهدف. |
 | charIndex | int | إزاحة مصفوفة الوجهة. |
 
 ### ReturnValue
@@ -47,10 +47,10 @@ virtual int System::Text::ICUDecoder::GetChars(ArrayPtr<uint8_t> bytes, int byte
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| بايتات | ArrayPtr\<uint8_t\> | البايتات للفك. |
+| بايتات | ArrayPtr\<uint8_t\> | بايتات لفك الترميز. |
 | byteIndex | int | إزاحة مخزن الإدخال. |
-| byteCount | int | حجم المخزن المؤقت للإدخال. |
-| chars | ArrayPtr\<char_t\> | مخزن الأحرف الوجهة. |
+| byteCount | int | حجم مخزن الإدخال. |
+| chars | ArrayPtr\<char_t\> | مخزن الأحرف الهدف. |
 | charIndex | int | إزاحة مصفوفة الوجهة. |
 | flush | bool | إذا كان صحيحًا، ينظف حالة المفكّك الداخلية بعد الحساب. |
 
@@ -76,9 +76,9 @@ virtual int System::Text::ICUDecoder::GetChars(const uint8_t *bytes, int byteCou
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| بايتات | const uint8_t * | البايتات للفك. |
-| byteCount | int | حجم المخزن المؤقت للإدخال. |
-| chars | char_t * | مخزن الأحرف الوجهة. |
+| بايتات | const uint8_t * | بايتات لفك الترميز. |
+| byteCount | int | حجم مخزن الإدخال. |
+| chars | char_t * | مخزن الأحرف الهدف. |
 | charCount | int | حجم مصفوفة الوجهة. |
 | flush | bool | إذا كان صحيحًا، ينظف حالة المفكّك الداخلية بعد الحساب. |
 

@@ -2,7 +2,7 @@
 title: "طريقة System::Buffer::GetByte"
 linktitle: "GetByte"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Buffer::GetByte. تفسر المصفوفة المكتوبة المحددة كمصفوفة بايت خام وتسترجع قيمة البايت عند إزاحة البايت المحددة في C++."
+description: "طريقة System::Buffer::GetByte. تقوم بتفسير المصفوفة ذات النوع المحدد كمصفوفة بايت خام وتسترجع قيمة البايت عند الإزاحة المحددة بالبايت في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system/buffer/getbyte/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/buffer/getbyte/
 ## Buffer::GetByte(const SharedPtr\<Array\<T\>\>\&, int) method
 
 
-يفسر المصفوفة ذات النوع المحدد كمصفوفة بايت خام ويسترجع قيمة البايت عند الإزاحة البايتية المحددة.
+يفسر المصفوفة ذات النوع المحدد كمصوفة بايت خام ويسترجع قيمة البايت عند الإزاحة المحددة.
 
 ```cpp
 template<typename T> static uint8_t System::Buffer::GetByte(const SharedPtr<Array<T>> &array, int index)
@@ -24,7 +24,7 @@ template<typename T> static uint8_t System::Buffer::GetByte(const SharedPtr<Arra
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | مصفوفة | const SharedPtr\<Array\<T\>\>\& | المصفوفة الهدف |
-| الفهرس | int | إزاحة صفرية للبايت المراد استرجاعه |
+| المؤشر | int | إزاحة صفرية للبايت المراد استرجاعه |
 
 ### ReturnValue
 
@@ -40,7 +40,7 @@ template<typename T> static uint8_t System::Buffer::GetByte(const SharedPtr<Arra
 ## Buffer::GetByte(const System::Details::ArrayView\<T\>\&, int) method
 
 
-يفسر المصفوفة ذات النوع المحدد كمصفوفة بايت خام ويسترجع قيمة البايت عند الإزاحة البايتية المحددة.
+يفسر المصفوفة ذات النوع المحدد كمصوفة بايت خام ويسترجع قيمة البايت عند الإزاحة المحددة.
 
 ```cpp
 template<typename T> static uint8_t System::Buffer::GetByte(const System::Details::ArrayView<T> &array, int index)
@@ -54,7 +54,7 @@ template<typename T> static uint8_t System::Buffer::GetByte(const System::Detail
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | مصفوفة | const System::Details::ArrayView\<T\>\& | عرض المصفوفة الهدف |
-| الفهرس | int | إزاحة صفرية للبايت المراد استرجاعه |
+| المؤشر | int | إزاحة صفرية للبايت المراد استرجاعه |
 
 ### ReturnValue
 
@@ -68,7 +68,7 @@ template<typename T> static uint8_t System::Buffer::GetByte(const System::Detail
 ## Buffer::GetByte(const System::Details::StackArray\<T, N\>\&, int) method
 
 
-يفسر المصفوفة ذات النوع المحدد كمصفوفة بايت خام ويسترجع قيمة البايت عند الإزاحة البايتية المحددة.
+يفسر المصفوفة ذات النوع المحدد كمصوفة بايت خام ويسترجع قيمة البايت عند الإزاحة المحددة.
 
 ```cpp
 template<typename T,std::size_t> static uint8_t System::Buffer::GetByte(const System::Details::StackArray<T, N> &array, int index)
@@ -83,7 +83,7 @@ template<typename T,std::size_t> static uint8_t System::Buffer::GetByte(const Sy
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | مصفوفة | const System::Details::StackArray\<T, N\>\& | مصفوفة المكدس الهدف |
-| الفهرس | int | إزاحة صفرية للبايت المراد استرجاعه |
+| المؤشر | int | إزاحة صفرية للبايت المراد استرجاعه |
 
 ### ReturnValue
 

@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_Transparent méthode"
-linktitle: "obtenir_Transparent"
+linktitle: "get_Transparent"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_Transparent méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #00FFFFFF en C++."
 type: docs

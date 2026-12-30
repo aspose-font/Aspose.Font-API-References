@@ -10,7 +10,7 @@ url: /it/cpp/system/uri/urischememailto/
 ## UriSchemeMailto field
 
 
-Specifica che il [Uri](../) è un indirizzo email ed è accessibile tramite il Simple Mail Transport Protocol.
+Specifica che il [Uri](../) è un indirizzo email e viene accessibile tramite il Simple Mail Transport Protocol.
 
 ```cpp
 static const String System::Uri::UriSchemeMailto

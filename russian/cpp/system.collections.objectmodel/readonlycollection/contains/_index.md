@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.objectmodel/readonlycollection/contains/
 ## ReadOnlyCollection::Contains method
 
 
-Проверяет, содержит ли контейнер указанный элемент.
+Проверяет, содержит ли контейнер конкретный элемент.
 
 ```cpp
 virtual bool System::Collections::ObjectModel::ReadOnlyCollection<T>::Contains(const T &item) const override
@@ -19,11 +19,11 @@ virtual bool System::Collections::ObjectModel::ReadOnlyCollection<T>::Contains(c
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const T\& | Элемент для поиска. |
+| item | const T\& | Элемент для поиска. |
 
 ### ReturnValue
 
-true, если элемент найден, false в противном случае.
+true, если элемент найден, иначе false.
 
 ## См. также
 

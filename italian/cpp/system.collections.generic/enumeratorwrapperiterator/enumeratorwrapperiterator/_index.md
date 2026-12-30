@@ -1,5 +1,5 @@
 ---
-title: "Costruttore System::Collections::Generic::EnumeratorWrapperIterator::EnumeratorWrapperIterator"
+title: "System::Collections::Generic::EnumeratorWrapperIterator::EnumeratorWrapperIterator costruttore"
 linktitle: "EnumeratorWrapperIterator"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il costruttore EnumeratorWrapperIterator della classe System::Collections::Generic::EnumeratorWrapperIterator in C++."

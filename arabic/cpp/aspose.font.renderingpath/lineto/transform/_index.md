@@ -1,8 +1,8 @@
 ---
 title: "طريقة Aspose::Font::RenderingPath::LineTo::Transform"
-linktitle: "تحويل"
+linktitle: "Transform"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::RenderingPath::LineTo::Transform. تحول الإحداثيات باستخدام مصفوفة التحويل في C++."
+description: "طريقة Aspose::Font::RenderingPath::LineTo::Transform. تُحوِّل الإحداثيات باستخدام مصفوفة التحويل في C++."
 type: docs
 weight: 800
 url: /ar/cpp/aspose.font.renderingpath/lineto/transform/
@@ -13,13 +13,13 @@ url: /ar/cpp/aspose.font.renderingpath/lineto/transform/
 يحوّل الإحداثيات باستخدام مصفوفة التحويل.
 
 ```cpp
-void Aspose::Font::RenderingPath::LineTo::Transform(System::SharedPtr<TransformationMatrix> matrix) override
+void Aspose::Font::RenderingPath::LineTo::Transform(const System::SharedPtr<TransformationMatrix> &matrix) override
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مصفوفة | System::SharedPtr\<TransformationMatrix\> | مصفوفة التحويل. |
+| المصفوفة | const System::SharedPtr\<TransformationMatrix\>\& | مصفوفة التحويل. |
 
 ## انظر أيضًا
 

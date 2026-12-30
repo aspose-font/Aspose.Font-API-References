@@ -2,7 +2,7 @@
 title: "System::IO::Stream::get_CanSeek Methode"
 linktitle: "get_CanSeek"
 second_title: "Aspose.Font für C++"
-description: "System::IO::Stream::get_CanSeek Methode. Bestimmt, ob der Stream in C++ das Suchen unterstützt."
+description: "System::IO::Stream::get_CanSeek Methode. Bestimmt, ob der Stream das Suchen in C++ unterstützt."
 type: docs
 weight: 1100
 url: /de/cpp/system.io/stream/get_canseek/
@@ -19,7 +19,7 @@ virtual bool System::IO::Stream::get_CanSeek() const =0
 
 ### ReturnValue
 
-True, wenn der Stream das Suchen unterstützt; andernfalls - false
+Wahr, wenn der Stream das Suchen unterstützt; andernfalls - falsch
 
 ## Siehe auch
 

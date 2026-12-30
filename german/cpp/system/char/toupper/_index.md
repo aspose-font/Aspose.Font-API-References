@@ -23,7 +23,7 @@ static char_t System::Char::ToUpper(char_t c)
 
 ### ReturnValue
 
-Das angegebene Zeichen in Großbuchstaben, wenn das angegebene Zeichen ein Kleinbuchstabe ist, andernfalls - das angegebene Zeichen
+Das angegebene Zeichen in Großbuchstaben, wenn das angegebene Zeichen ein Kleinbuchstabe ist, andernfalls - das angegebene Zeichen.
 
 ## Siehe auch
 
@@ -47,7 +47,7 @@ static char_t System::Char::ToUpper(char_t c, const SharedPtr<Globalization::Cul
 
 ### ReturnValue
 
-Das angegebene Zeichen in Großbuchstaben, wenn das angegebene Zeichen ein Kleinbuchstabe ist, andernfalls - das angegebene Zeichen
+Das angegebene Zeichen in Großbuchstaben, wenn das angegebene Zeichen ein Kleinbuchstabe ist, andernfalls - das angegebene Zeichen.
 
 ## Siehe auch
 

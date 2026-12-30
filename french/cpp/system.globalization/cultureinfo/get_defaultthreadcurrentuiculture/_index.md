@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CultureInfo::get_DefaultThreadCurrentUICulture méthode"
+title: "Méthode System::Globalization::CultureInfo::get_DefaultThreadCurrentUICulture"
 linktitle: "get_DefaultThreadCurrentUICulture"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::CultureInfo::get_DefaultThreadCurrentUICulture méthode. Obtient la culture UI par défaut dans le domaine d'application actuel en C++."
+description: "Méthode System::Globalization::CultureInfo::get_DefaultThreadCurrentUICulture. Obtient la culture UI par défaut dans le domaine d'application actuel en C++."
 type: docs
 weight: 3900
 url: /fr/cpp/system.globalization/cultureinfo/get_defaultthreadcurrentuiculture/
@@ -19,7 +19,7 @@ static CultureInfoPtr System::Globalization::CultureInfo::get_DefaultThreadCurre
 
 ### ReturnValue
 
-Objet de culture.
+Objet Culture.
 
 ## Voir aussi
 

@@ -1,10 +1,10 @@
 ---
-title: "مساحة الأسماء System::Timers"
+title: "نطاق الاسم System::Timers"
 linktitle: "System::Timers"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام مساحة الأسماء System::Timers في C++."
+description: "كيفية استخدام نطاق الاسم System::Timers في C++."
 type: docs
-weight: 7100
+weight: 8300
 url: /ar/cpp/system.timers/
 ---
 

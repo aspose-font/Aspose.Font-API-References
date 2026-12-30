@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::Glyphs::Glyph::get_GlyphBBox"
+title: "Aspose::Font::Glyphs::Glyph::get_GlyphBBox method"
 linktitle: "get_GlyphBBox"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Glyphs::Glyph::get_GlyphBBox. يحصل على BBox الشكل في C++."
+description: "Aspose::Font::Glyphs::Glyph::get_GlyphBBox method. يحصل على BBox للglyph في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.glyphs/glyph/get_glyphbbox/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.glyphs/glyph/get_glyphbbox/
 ## Glyph::get_GlyphBBox method
 
 
-يحصل على BBox للرمز.
+يحصل على BBox الشكل.
 
 ```cpp
 System::SharedPtr<FontBBox> Aspose::Font::Glyphs::Glyph::get_GlyphBBox()

@@ -1,9 +1,9 @@
 ---
 title: "Version16Dot16"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar Version16Dot16-datatypen"
+description: "Representerar Version16Dot16-datatyp"
 type: docs
-weight: 118
+weight: 129
 url: /sv/java/com.aspose.font/version16dot16/
 ---
 **Inheritance:**
@@ -15,7 +15,7 @@ java.lang.Cloneable
 public class Version16Dot16 implements Cloneable
 ```
 
-Representerar Version16Dot16-datatypen
+Representerar Version16Dot16-datatyp
 ## Konstruktörer
 
 | Konstruktor | Beskrivning |
@@ -26,18 +26,18 @@ Representerar Version16Dot16-datatypen
 
 | Metod | Beskrivning |
 | --- | --- |
-| [clone()](#clone--) | Skapa en kopia av  Version16Dot16  objektet. |
+| [clone()](#clone--) | Skapa en kopia av objektet  Version16Dot16 . |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getMajorNumber()](#getMajorNumber--) | Hämtar huvudversionsnummer. |
-| [getMinorNumber()](#getMinorNumber--) | Hämtar mindre versionsnummer. |
-| [getRawBytes()](#getRawBytes--) | Hämtar alla råa bitar för Version16Dot16 versionsnummer som byte-array med storlek 4 byte. |
+| [getMajorNumber()](#getMajorNumber--) | Hämtar huvud‑\_version‑nummer. |
+| [getMinorNumber()](#getMinorNumber--) | Hämtar mindre‑\_version‑nummer. |
+| [getRawBytes()](#getRawBytes--) | Hämtar alla råa bitar för Version16Dot16 \_version‑nummer som byte‑array med storlek 4 byte. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setMajorNumber(int value)](#setMajorNumber-int-) | Ställer in huvudversionsnummer. |
-| [setMinorNumber(int value)](#setMinorNumber-int-) | Ställer in mindre versionsnummer. |
-| [toString()](#toString--) | Returnerar versionsvärdet som en formaterad sträng. Till exempel "0.5", "1.1", "3.0" osv. |
+| [setMajorNumber(int value)](#setMajorNumber-int-) | Sätter huvud‑\_version‑nummer. |
+| [setMinorNumber(int value)](#setMinorNumber-int-) | Sätter mindre‑\_version‑nummer. |
+| [toString()](#toString--) | Returnerar \_version‑värdet som en formaterad sträng. Till exempel \"0.5\", \"1.1\", \"3.0\" osv. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
 | [wait(long arg0, int arg1)](#wait-long-int-) |  |
@@ -60,8 +60,8 @@ Konstruktor
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| majorNumber | int | Huvudversionsnummer |
-| minorNumber | int | Mindre versionsnummer |
+| majorNumber | int | Huvud‑\_version‑nummer |
+| minorNumber | int | Mindre‑\_version‑nummer |
 
 ### clone() {#clone--}
 ```
@@ -69,7 +69,7 @@ public Object clone()
 ```
 
 
-Skapa en kopia av  Version16Dot16  objektet.
+Skapa en kopia av objektet  Version16Dot16 .
 
 **Returns:**
 java.lang.Object - Objekt av typen  Version16Dot16
@@ -104,30 +104,30 @@ public int getMajorNumber()
 ```
 
 
-Hämtar huvudversionsnummer. Värdet har bara mening i hexadecimal notation, till exempel version 0.5 för 'maxp' i faktiska teckensnittsfiler är 4 byte: \{0, 0, 80, 0\}, vilket har hexadecimal representation 0x00005000. Efter att ha läst denna version från teckensnittsfilen kommer huvud- och sekundära nummer för objektet  Version16Dot16  att vara 0 respektive 20480. Och dessa värden i hexadecimal form är 0x0000 och 0x5000.
+Hämtar huvud \_version‑nummer. Värdet har bara mening i hexadecimal notation, till exempel \_version 0.5 för 'maxp' i faktiska teckensnittsfiler är 4 byte: \{0, 0, 80, 0\}, vilket har hexadecimal representation 0x00005000. Efter att ha läst denna \_version från teckensnittsfilen, kommer huvud‑ och undernummer för objektet  Version16Dot16  att vara 0 respektive 20480. Och dessa värden i hexadecimal form är 0x0000 och 0x5000.
 
 **Returns:**
-int - Huvudversionsnummer.
+int - Huvud \_version‑nummer.
 ### getMinorNumber() {#getMinorNumber--}
 ```
 public int getMinorNumber()
 ```
 
 
-Hämtar mindre versionsnummer. Värdet har bara mening i hexadecimal notation, till exempel version 0.5 för 'maxp' i faktiska teckensnittsfiler är 4 byte: \{0, 0, 80, 0\}, vilket har hexadecimal representation 0x00005000. Efter att ha läst denna version från teckensnittsfilen kommer huvud- och sekundära nummer för objektet  Version16Dot16  att vara 0 respektive 20480. Och dessa värden i hexadecimal form är 0x0000 och 0x5000.
+Hämtar under \_version‑nummer. Värdet har bara mening i hexadecimal notation, till exempel \_version 0.5 för 'maxp' i faktiska teckensnittsfiler är 4 byte: \{0, 0, 80, 0\}, vilket har hexadecimal representation 0x00005000. Efter att ha läst denna \_version från teckensnittsfilen, kommer huvud‑ och undernummer för objektet  Version16Dot16  att vara 0 respektive 20480. Och dessa värden i hexadecimal form är 0x0000 och 0x5000.
 
 **Returns:**
-int - Mindre versionsnummer.
+int - Under \_version‑nummer.
 ### getRawBytes() {#getRawBytes--}
 ```
 public byte[] getRawBytes()
 ```
 
 
-Hämtar alla råa bitar för Version16Dot16 versionsnummer som byte-array med storlek 4 byte.
+Hämtar alla råa bitar för Version16Dot16 \_version‑nummer som byte‑array med storlek 4 byte.
 
 **Returns:**
-byte[] - Alla råa bitar för Version16Dot16 versionsnummer som byte-array med storlek 4 byte.
+byte[] - Alla råa bitar för Version16Dot16 \_version‑nummer som byte‑array med storlek 4 byte.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -160,12 +160,12 @@ public void setMajorNumber(int value)
 ```
 
 
-Ställer in huvudversionsnummer. Värdet har bara mening i hexadecimal notation, till exempel version 0.5 för 'maxp' i faktiska teckensnittsfiler är 4 byte: \{0, 0, 80, 0\}, vilket har hexadecimal representation 0x00005000. Efter att ha läst denna version från teckensnittsfilen kommer huvud- och sekundära nummer för objektet  Version16Dot16  att vara 0 respektive 20480. Och dessa värden i hexadecimal form är 0x0000 och 0x5000.
+Ställer in huvud \_version‑nummer. Värdet har bara mening i hexadecimal notation, till exempel \_version 0.5 för 'maxp' i faktiska teckensnittsfiler är 4 byte: \{0, 0, 80, 0\}, vilket har hexadecimal representation 0x00005000. Efter att ha läst denna \_version från teckensnittsfilen, kommer huvud‑ och undernummer för objektet  Version16Dot16  att vara 0 respektive 20480. Och dessa värden i hexadecimal form är 0x0000 och 0x5000.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| värde | int | Huvudversionsnummer. |
+| värde | int | Huvud \_version‑nummer. |
 
 ### setMinorNumber(int value) {#setMinorNumber-int-}
 ```
@@ -173,12 +173,12 @@ public void setMinorNumber(int value)
 ```
 
 
-Ställer in mindre versionsnummer. Värdet har bara mening i hexadecimal notation, till exempel version 0.5 för 'maxp' i faktiska teckensnittsfiler är 4 byte: \{0, 0, 80, 0\}, vilket har hexadecimal representation 0x00005000. Efter att ha läst denna version från teckensnittsfilen kommer huvud- och sekundära nummer för objektet  Version16Dot16  att vara 0 respektive 20480. Och dessa värden i hexadecimal form är 0x0000 och 0x5000.
+Ställer in under \_version‑nummer. Värdet har bara mening i hexadecimal notation, till exempel \_version 0.5 för 'maxp' i faktiska teckensnittsfiler är 4 byte: \{0, 0, 80, 0\}, vilket har hexadecimal representation 0x00005000. Efter att ha läst denna \_version från teckensnittsfilen, kommer huvud‑ och undernummer för objektet  Version16Dot16  att vara 0 respektive 20480. Och dessa värden i hexadecimal form är 0x0000 och 0x5000.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| värde | int | Mindre versionsnummer. |
+| värde | int | Under \_version‑nummer. |
 
 ### toString() {#toString--}
 ```
@@ -186,7 +186,7 @@ public String toString()
 ```
 
 
-Returnerar versionsvärdet som en formaterad sträng. Till exempel "0.5", "1.1", "3.0" osv.
+Returnerar \_version‑värdet som en formaterad sträng. Till exempel \"0.5\", \"1.1\", \"3.0\" osv.
 
 **Returns:**
 java.lang.String - Objekt av  String  typ

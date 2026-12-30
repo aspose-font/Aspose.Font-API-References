@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnamednodemap/get_count/
 ## XmlNamedNodeMap::get_Count method
 
 
-تُرجع عدد العقد في [XmlNamedNodeMap](../).
+تُرجع عدد العقد في الـ [XmlNamedNodeMap](../).
 
 ```cpp
 virtual int32_t System::Xml::XmlNamedNodeMap::get_Count()

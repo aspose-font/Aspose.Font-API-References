@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathnavigator/get_outerxml/
 ## XPathNavigator::get_OuterXml method
 
 
-Gibt das Markup zurück, das die öffnenden und schließenden Tags des aktuellen Knotens und seiner Kindknoten darstellt.
+Gibt das Markup zurück, das die öffnenden und schließenden Tags des aktuellen Knotens und seiner untergeordneten Knoten darstellt.
 
 ```cpp
 virtual String System::Xml::XPath::XPathNavigator::get_OuterXml()

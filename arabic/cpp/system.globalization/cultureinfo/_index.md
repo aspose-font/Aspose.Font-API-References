@@ -2,7 +2,7 @@
 title: "System::Globalization::CultureInfo class"
 linktitle: "CultureInfo"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Globalization::CultureInfo. مجموعة من القيم والخوارزميات الخاصة بالثقافة. عمليات الضبط مفعلة فقط على الكائنات غير القابلة للقراءة فقط. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject() . لا تقم أبداً بإنشاء مثال من هذا النوع على المكدس أو باستخدام عامل new، حيث سيتسبب ذلك في أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "System::Globalization::CultureInfo class. مجموعة من القيم والخوارزميات الخاصة بالثقافة. عمليات الضبط مفعلة فقط على الكائنات غير القابلة للقراءة فقط. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبدًا بإنشاء مثيل من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أعطال التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.globalization/cultureinfo/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/cultureinfo/
 ## CultureInfo class
 
 
-مجموعة من القيم والخوارزميات الخاصة بالثقافة. عمليات الضبط مفعلة فقط على الكائنات غير القابلة للقراءة فقط. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء مثال من هذا النوع على المكدس أو باستخدام عامل new، حيث سيتسبب ذلك في أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل.
+مجموعة من القيم والخوارزميات الخاصة بالثقافة. عمليات الضبط مفعلة فقط على الكائنات غير القابلة للقراءة فقط. يجب إنشاء كائنات هذه الفئة باستخدام الدالة [System::MakeObject()](../../system/makeobject/) فقط. لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام عامل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أعطال التأكيد. احرص دائمًا على تغليف هذه الفئة داخل مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ```cpp
 class CultureInfo : public virtual System::Object,
@@ -24,12 +24,12 @@ class CultureInfo : public virtual System::Object,
 | --- | --- |
 | [ClearCachedData](./clearcacheddata/)() | يقوم بتحديث معلومات الثقافة المخزنة مؤقتًا. |
 | [Clone](./clone/)() override | ينسخ معلومات الثقافة. |
-| static [CreateSpecificCulture](./createspecificculture/)(const String\&) | ينشئ ثقافة بناءً على الاسم. |
+| static [CreateSpecificCulture](./createspecificculture/)(const String\&) | ينشئ ثقافة بالاسم. |
 | explicit [CultureInfo](./cultureinfo/)(int) | معلومات RTTI. |
-| [CultureInfo](./cultureinfo/)(int, bool) | المُنشئ. |
-| explicit [CultureInfo](./cultureinfo/)(const String\&) | المُنشئ. |
-| [CultureInfo](./cultureinfo/)(const String\&, bool) | المُنشئ. |
-| [CultureInfo](./cultureinfo/)(std::nullptr_t) | دائمًا يرمي استثناء ArgumentNullException. |
+| [CultureInfo](./cultureinfo/)(int, bool) | منشئ. |
+| explicit [CultureInfo](./cultureinfo/)(const String\&) | منشئ. |
+| [CultureInfo](./cultureinfo/)(const String\&, bool) | منشئ. |
+| [CultureInfo](./cultureinfo/)(std::nullptr_t) | دائمًا يطرح استثناء ArgumentNullException. |
 | [Equals](./equals/)(SharedPtr\<Object\>) override | يقارن الكائنات. |
 | virtual [get_Calendar](./get_calendar/)() const | يحصل على التقويم المستخدم من قبل الثقافة. |
 | virtual [get_CompareInfo](./get_compareinfo/)() const | يحصل على مُقارن السلاسل الذي يلتزم بقواعد الثقافة. |
@@ -57,26 +57,26 @@ class CultureInfo : public virtual System::Object,
 | virtual [get_ThreeLetterISOLanguageName](./get_threeletterisolanguagename/)() const | يحصل على رمز اللغة ISO 639-2 المكوّن من ثلاثة أحرف. |
 | virtual [get_ThreeLetterWindowsLanguageName](./get_threeletterwindowslanguagename/)() const | يحصل على رمز اللغة المكوّن من ثلاثة أحرف كما هو معرف في واجهة برمجة تطبيقات [Windows](../../system.windows/). |
 | virtual [get_TwoLetterISOLanguageName](./get_twoletterisolanguagename/)() const | يحصل على اسم اللغة ISO المكوّن من حرفين المرتبط بالثقافة. |
-| [get_UseUserOverride](./get_useuseroverride/)() const | يحصل على إشارة توضح ما إذا كان [CultureInfo](./) يستخدم إعدادات الثقافة التي يختارها المستخدم. |
+| [get_UseUserOverride](./get_useuseroverride/)() const | يحصل على علم يشير إلى ما إذا كان [CultureInfo](./) يستخدم إعدادات الثقافة التي يختارها المستخدم. |
 | [GetConsoleFallbackUICulture](./getconsolefallbackuiculture/)() const | يحصل على ثقافة بديلة مناسبة لتطبيقات سطر الأوامر. |
-| static [GetCultureInfo](./getcultureinfo/)(const String\&) | يحصل على الثقافة حسب اسمها. نفس وظيفة CreateSpecificCulture. |
-| static [GetCultureInfo](./getcultureinfo/)(const String\&, const String\&) | يحصل على الثقافة حسب اسمها. |
-| static [GetCultureInfo](./getcultureinfo/)(int32_t) | يحصل على الثقافة حسب المعرف. |
+| static [GetCultureInfo](./getcultureinfo/)(const String\&) | يحصل على الثقافة بحسب اسمها. نفس وظيفة CreateSpecificCulture. |
+| static [GetCultureInfo](./getcultureinfo/)(const String\&, const String\&) | يحصل على الثقافة بحسب اسمها. |
+| static [GetCultureInfo](./getcultureinfo/)(int32_t) | يحصل على الثقافة بحسب المعرف. |
 | static [GetCultureInfoByIetfLanguageTag](./getcultureinfobyietflanguagetag/)(const String\&) | مهمل. يحصل على كائن [CultureInfo](./) للقراءة فقط وفقًا لعلامة اللغة RFC 4646 المحددة. |
 | static [GetCultures](./getcultures/)(CultureTypes) | يحصل على الثقافات التي تنتمي إلى الأنواع المحددة. |
-| [GetFormat](./getformat/)(const TypeInfo\&) override | يحصل على كائن التنسيق للنوع المحدد. |
+| [GetFormat](./getformat/)(const TypeInfo\&) override | يحصل على كائن التنسيق لنوع محدد. |
 | [GetHashCode](./gethashcode/)() const override | يرجع رمز التجزئة للكائن. |
-| [IsInherited](./isinherited/)() const | يحصل على إشارة الوراثة. للاستخدام الداخلي فقط. |
+| [IsInherited](./isinherited/)() const | يحصل على علم الوراثة. للاستخدام الداخلي. |
 | [operator=](./operator=/)(const CultureInfo\&) |  |
 | [operator==](./operator==/)(const CultureInfo\&) const | يقارن معلمات الثقافة. |
 | static [ReadOnly](./readonly/)(const CultureInfoPtr\&) | يحصل على نسخة للقراءة فقط من الثقافة. |
-| static [set_CurrentCulture](./set_currentculture/)(const CultureInfoPtr\&) | يضبط الثقافة للخيط الحالي. |
-| static [set_CurrentUICulture](./set_currentuiculture/)(const CultureInfoPtr\&) | يضبط ثقافة واجهة المستخدم للخيط الحالي. |
+| static [set_CurrentCulture](./set_currentculture/)(const CultureInfoPtr\&) | يضبط الثقافة للخلية الحالية. |
+| static [set_CurrentUICulture](./set_currentuiculture/)(const CultureInfoPtr\&) | يضبط ثقافة واجهة المستخدم للخلية الحالية. |
 | virtual [set_DateTimeFormat](./set_datetimeformat/)(DateTimeFormatInfoPtr) | يضبط معلومات تنسيق التاريخ. |
 | static [set_DefaultThreadCurrentCulture](./set_defaultthreadcurrentculture/)(const CultureInfoPtr\&) | يضبط الثقافة الافتراضية في نطاق التطبيق الحالي. |
 | static [set_DefaultThreadCurrentUICulture](./set_defaultthreadcurrentuiculture/)(const CultureInfoPtr\&) | يضبط ثقافة واجهة المستخدم الافتراضية في نطاق التطبيق الحالي. |
 | virtual [set_NumberFormat](./set_numberformat/)(NumberFormatInfoPtr) | يحصل على معلومات تنسيق الأرقام. |
-| [ToString](./tostring/)() const override | يحوّل الثقافة إلى سلسلة. |
+| [ToString](./tostring/)() const override | يحول الثقافة إلى سلسلة. |
 ## انظر أيضًا
 
 * Class [Object](../../system/object/)

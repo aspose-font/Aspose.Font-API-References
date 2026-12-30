@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/brushes/get_wheat/
 ## Brushes::get_Wheat method
 
 
-Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFF5DEB3.
+Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFF5DEB3.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Wheat()

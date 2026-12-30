@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/dictionary/map_t/
 ## map_t typedef
 
 
-Tipo di dato sottostante.
+Tipo di dati sottostante.
 
 ```cpp
 typedef std::unordered_map<TKey, TValue, EqualityComparerHashAdapter<TKey>, EqualityComparerAdapter<TKey>, ASPOSE_MAP_ALLOCATOR_TYPE(TKey, TValue)> System::Collections::Generic::Dictionary< TKey, TValue >::map_t

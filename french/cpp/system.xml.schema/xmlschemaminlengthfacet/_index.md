@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaMinLengthFacet classe"
 linktitle: "XmlSchemaMinLengthFacet"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaMinLengthFacet class. Représente l'élément minLength du XML Schema tel que spécifié par le World Wide Web Consortium (W3C). Cette classe peut être utilisée pour spécifier une restriction sur la longueur minimale de la valeur de données d'un élément simpleType. La longueur doit être supérieure à la valeur de l'élément minLength en C++."
+description: "System::Xml::Schema::XmlSchemaMinLengthFacet classe. Représente l'élément minLength du XML Schema tel que spécifié par le World Wide Web Consortium (W3C). Cette classe peut être utilisée pour spécifier une restriction sur la longueur minimale de la valeur de données d'un élément simpleType. La longueur doit être supérieure à la valeur de l'élément minLength en C++."
 type: docs
 weight: 4700
 url: /fr/cpp/system.xml.schema/xmlschemaminlengthfacet/
@@ -30,7 +30,7 @@ class XmlSchemaMinLengthFacet : public System::Xml::Schema::XmlSchemaNumericFace
 
 
 
-Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ## Voir aussi
 

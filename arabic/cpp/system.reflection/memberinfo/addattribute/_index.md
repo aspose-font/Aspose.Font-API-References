@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::MemberInfo::AddAttribute طريقة"
+title: "System::Reflection::MemberInfo::AddAttribute method"
 linktitle: "AddAttribute"
 second_title: "Aspose.Font لـ C++"
-description: "System::Reflection::MemberInfo::AddAttribute طريقة. يضيف السمة إلى المجموعة في C++."
+description: "System::Reflection::MemberInfo::AddAttribute method. يضيف سمة إلى المجموعة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.reflection/memberinfo/addattribute/

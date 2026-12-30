@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_IssuerName метод"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_IssuerName method"
 linktitle: "get_IssuerName"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_IssuerName метод. Получает имя стороны, выдавшей сертификат, в C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_IssuerName method. Получает имя стороны, выдавшей сертификат, в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.security.cryptography.x509certificates/x509certificate2/get_issuername/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography.x509certificates/x509certificate2/get_
 ## X509Certificate2::get_IssuerName method
 
 
-Получает имя стороны, выдавшей сертификат.
+Возвращает имя стороны, выдавшей сертификат.
 
 ```cpp
 SharedPtr<X500DistinguishedName> System::Security::Cryptography::X509Certificates::X509Certificate2::get_IssuerName() const

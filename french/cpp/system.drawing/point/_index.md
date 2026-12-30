@@ -28,15 +28,15 @@ class Point
 | [get_Y](./get_y/)() const | Renvoie la valeur de la coordonnée Y représentée par l'objet actuel. |
 | [GetHashCode](./gethashcode/)() const | Renvoie un code de hachage pour l'objet actuel. |
 | [getStdHash](./getstdhash/)() const | Renvoie une valeur de hachage pour l'objet actuel. |
-| [IsNull](./isnull/)() const | Retourne toujours false. |
-| [Offset](./offset/)(int, int) | Décale les valeurs des coordonnées X et Y représentées par l'objet actuel des valeurs spécifiées. |
-| [Offset](./offset/)(Point) | Décale les coordonnées X et Y représentées par l'objet actuel des valeurs des coordonnées X et Y représentées par l'objet [Point](./) spécifié de manière correspondante. |
+| [IsNull](./isnull/)() const | Renvoie toujours faux. |
+| [Offset](./offset/)(int, int) | Décale les valeurs des coordonnées X et Y représentées par l'objet actuel selon les valeurs spécifiées. |
+| [Offset](./offset/)(Point) | Décale les coordonnées X et Y représentées par l'objet actuel selon les valeurs des coordonnées X et Y représentées par l'objet [Point](./) spécifié de manière correspondante. |
 | [operator PointF](./operatorpointf/)() const | Construit une instance de l'objet [PointF](../pointf/) et l'initialise avec les valeurs des coordonnées X et Y de l'objet [Point](./) actuel. |
 | [operator Size](./operatorsize/)() const | Construit une instance de l'objet [Size](../size/) et initialise ses valeurs de largeur et de hauteur avec les valeurs des coordonnées X et Y représentées par l'objet actuel de manière correspondante. |
 | [Point](./point/)() | Construit un nouvel objet [Point](./) et initialise ses valeurs de coordonnées X et Y à 0. |
 | [Point](./point/)(int, int) | Construit un nouvel objet [Point](./) et l'initialise avec les valeurs spécifiées. |
 | [Point](./point/)(const Size\&) | Construit un nouvel objet [Point](./) et initialise ses valeurs de coordonnées X et Y avec les valeurs de largeur et de hauteur de l'objet [SizeF](../sizef/) spécifié de manière correspondante. |
-| [Point](./point/)(int) | Construit un nouvel objet [Point](./) et initialise sa valeur de coordonnée X avec une valeur formée par les 16 bits supérieurs de l'entier 32 bits spécifié, et sa valeur de coordonnée Y avec une valeur formée par les 16 bits inférieurs de la même valeur entière 32 bits. |
+| [Point](./point/)(int) | Construit un nouvel objet [Point](./) et initialise sa valeur de coordonnée X avec une valeur formée par les 16 bits supérieurs de l'entier 32 bits spécifié et sa valeur de coordonnée Y avec une valeur formée par les 16 bits inférieurs de la valeur entière 32 bits spécifiée. |
 | static [Round](./round/)(const PointF\&) | Construit un objet [Point](./) à partir de l'objet [PointF](../pointf/) spécifié en arrondissant les valeurs des coordonnées X et Y de l'objet [PointF](../pointf/) à l'entier le plus proche. |
 | [set_X](./set_x/)(int) | Définit la valeur de la coordonnée X représentée par l'objet actuel. |
 | [set_Y](./set_y/)(int) | Définit la valeur de la coordonnée Y représentée par l'objet actuel. |

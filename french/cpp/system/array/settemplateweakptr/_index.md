@@ -1,16 +1,16 @@
 ---
-title: "System::Array::SetTemplateWeakPtr method"
+title: "Méthode System::Array::SetTemplateWeakPtr"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font pour C++"
-description: "System::Array::SetTemplateWeakPtr method. Fait en sorte que le tableau traite les pointeurs stockés comme faibles (le cas échéant) en C++."
+description: "Méthode System::Array::SetTemplateWeakPtr. Force le tableau à traiter les pointeurs stockés comme faibles (le cas échéant) en C++."
 type: docs
-weight: 4000
+weight: 4100
 url: /fr/cpp/system/array/settemplateweakptr/
 ---
 ## Array::SetTemplateWeakPtr method
 
 
-Fait que le tableau traite les pointeurs stockés comme faibles (le cas échéant).
+Fait en sorte que le tableau traite les pointeurs stockés comme faibles (le cas échéant).
 
 ```cpp
 void System::Array<T>::SetTemplateWeakPtr(uint32_t argument) override

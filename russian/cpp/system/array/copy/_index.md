@@ -1,10 +1,10 @@
 ---
 title: "System::Array::Copy метод"
-linktitle: "Copy"
+linktitle: "Копировать"
 second_title: "Aspose.Font для C++"
-description: "System::Array::Copy метод. Копирует указанное количество элементов из исходного массива в массив назначения в C++."
+description: "System::Array::Copy метод. Копирует указанное количество элементов из исходного массива в целевой массив в C++."
 type: docs
-weight: 4900
+weight: 5100
 url: /ru/cpp/system/array/copy/
 ---
 ## Array::Copy(const ArrayPtr\<SrcType\>\&, const ArrayPtr\<DstType\>\&, int64_t) method
@@ -32,7 +32,7 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(c
 ## Array::Copy(const ArrayPtr\<SrcType\>\&, int64_t, const ArrayPtr\<DstType\>\&, int64_t, int64_t) method
 
 
-Копирует указанное количество элементов из исходного массива, начиная с указанного индекса, в указанную позицию целевого массива.
+Копирует указанное количество элементов из исходного массива, начиная с указанного индекса, в указанную позицию в целевом массиве.
 
 ```cpp
 template<typename SrcType,typename DstType> static void System::Array<T>::Copy(const ArrayPtr<SrcType> &srcArray, int64_t srcIndex, const ArrayPtr<DstType> &dstArray, int64_t dstIndex, int64_t count)
@@ -47,9 +47,9 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(c
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | srcArray | const ArrayPtr\<SrcType\>\& | Исходный массив |
-| srcIndex | int64_t | Индекс в исходном массиве, указывающий начало диапазона копируемых элементов |
+| srcIndex | int64_t | [Index](../../index/) в исходном массиве, обозначающий начало диапазона элементов для копирования |
 | dstArray | const ArrayPtr\<DstType\>\& | Целевой массив |
-| dstIndex | int64_t | Индекс в целевом массиве, с которого начинается вставка скопированных элементов |
+| dstIndex | int64_t | [Index](../../index/) в целевом массиве, с которого начинать вставку скопированных элементов |
 | count | int64_t | Количество элементов для копирования |
 
 ## См. также
@@ -61,7 +61,7 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(c
 ## Array::Copy(const ArrayPtr\<SrcType\>\&, int64_t, System::Details::ArrayView\<DstType\>, int64_t, int64_t) method
 
 
-Копирует указанное количество элементов из исходного массива, начиная с указанного индекса, в указанную позицию представления целевого массива.
+Копирует указанное количество элементов из исходного массива, начиная с указанного индекса, в указанную позицию в представлении целевого массива.
 
 ```cpp
 template<typename SrcType,typename DstType> static void System::Array<T>::Copy(const ArrayPtr<SrcType> &srcArray, int64_t srcIndex, System::Details::ArrayView<DstType> dstArray, int64_t dstIndex, int64_t count)
@@ -76,9 +76,9 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(c
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | srcArray | const ArrayPtr\<SrcType\>\& | Исходный массив |
-| srcIndex | int64_t | Индекс в исходном массиве, указывающий начало диапазона копируемых элементов |
-| dstArray | System::Details::ArrayView\<DstType\> | Представление массива назначения |
-| dstIndex | int64_t | Индекс в представлении массива назначения, с которого начинать вставку скопированных элементов |
+| srcIndex | int64_t | [Index](../../index/) в исходном массиве, обозначающий начало диапазона элементов для копирования |
+| dstArray | System::Details::ArrayView\<DstType\> | Представление целевого массива |
+| dstIndex | int64_t | [Index](../../index/) в представлении целевого массива, с которого начинать вставку скопированных элементов |
 | count | int64_t | Количество элементов для копирования |
 
 ## См. также
@@ -90,7 +90,7 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(c
 ## Array::Copy(const ArrayPtr\<SrcType\>\&, int64_t, System::Details::StackArray\<DstType, N\>\&, int64_t, int64_t) method
 
 
-Копирует указанное количество элементов из исходного массива, начиная с указанного индекса, в указанную позицию целевого массива в стеке.
+Копирует указанное количество элементов из исходного массива, начиная с указанного индекса, в указанную позицию в целевом массиве в стеке.
 
 ```cpp
 template<typename SrcType,typename DstType,std::size_t> static void System::Array<T>::Copy(const ArrayPtr<SrcType> &srcArray, int64_t srcIndex, System::Details::StackArray<DstType, N> &dstArray, int64_t dstIndex, int64_t count)
@@ -100,14 +100,14 @@ template<typename SrcType,typename DstType,std::size_t> static void System::Arra
 | Параметр | Описание |
 | --- | --- |
 | SrcType | Тип элементов в исходном массиве |
-| DstType | Тип элементов в массиве назначения в стеке |
+| DstType | Тип элементов в целевом массиве в стеке |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | srcArray | const ArrayPtr\<SrcType\>\& | Исходный массив |
-| srcIndex | int64_t | Индекс в исходном массиве, указывающий начало диапазона копируемых элементов |
-| dstArray | System::Details::StackArray\<DstType, N\>\& | Массив назначения в стеке |
-| dstIndex | int64_t | Индекс в массиве назначения в стеке, с которого начинать вставку скопированных элементов |
+| srcIndex | int64_t | [Index](../../index/) в исходном массиве, обозначающий начало диапазона элементов для копирования |
+| dstArray | System::Details::StackArray\<DstType, N\>\& | Целевой массив в стеке |
+| dstIndex | int64_t | [Index](../../index/) в целевом массиве в стеке, с которого начать вставку скопированных элементов |
 | count | int64_t | Количество элементов для копирования |
 
 ## См. также
@@ -129,7 +129,7 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(c
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | srcArray | const ArrayPtr\<SrcType\>\& | Исходный массив |
-| dstArray | System::Details::ArrayView\<DstType\> | Представление массива назначения |
+| dstArray | System::Details::ArrayView\<DstType\> | Представление целевого массива |
 | count | int64_t | Количество элементов для копирования |
 
 ## См. также
@@ -141,7 +141,7 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(c
 ## Array::Copy(const ArrayPtr\<SrcType\>\&, System::Details::StackArray\<DstType, N\>\&, int64_t) method
 
 
-Копирует указанное количество элементов из исходного массива в целевой массив в стеке.
+Копирует указанное количество элементов из исходного массива в целевой массив на стеке.
 
 ```cpp
 template<typename SrcType,typename DstType,std::size_t> static void System::Array<T>::Copy(const ArrayPtr<SrcType> &srcArray, System::Details::StackArray<DstType, N> &dstArray, int64_t count)
@@ -151,7 +151,7 @@ template<typename SrcType,typename DstType,std::size_t> static void System::Arra
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | srcArray | const ArrayPtr\<SrcType\>\& | Исходный массив |
-| dstArray | System::Details::StackArray\<DstType, N\>\& | Массив назначения в стеке |
+| dstArray | System::Details::StackArray\<DstType, N\>\& | Целевой массив в стеке |
 | count | int64_t | Количество элементов для копирования |
 
 ## См. также
@@ -163,7 +163,7 @@ template<typename SrcType,typename DstType,std::size_t> static void System::Arra
 ## Array::Copy(System::Details::ArrayView\<SrcType\>\&, int64_t, System::Details::StackArray\<DstType, ND\>\&, int64_t, int64_t) method
 
 
-Копирует указанное количество элементов из представления исходного массива, начиная с указанного индекса, в указанную позицию целевого массива в стеке.
+Копирует указанное количество элементов из представления исходного массива, начиная с указанного индекса, в указанную позицию в целевом массиве в стеке.
 
 ```cpp
 template<typename SrcType,typename DstType,std::size_t> static void System::Array<T>::Copy(System::Details::ArrayView<SrcType> &srcArray, int64_t srcIndex, System::Details::StackArray<DstType, ND> &dstArray, int64_t dstIndex, int64_t count)
@@ -173,14 +173,14 @@ template<typename SrcType,typename DstType,std::size_t> static void System::Arra
 | Параметр | Описание |
 | --- | --- |
 | SrcType | Тип элементов в исходном массиве в стеке |
-| DstType | Тип элементов в массиве назначения в стеке |
+| DstType | Тип элементов в целевом массиве в стеке |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | srcArray | System::Details::ArrayView\<SrcType\>\& | Представление исходного массива |
-| srcIndex | int64_t | Индекс в представлении исходного массива, обозначающий начало диапазона элементов для копирования |
-| dstArray | System::Details::StackArray\<DstType, ND\>\& | Массив назначения в стеке |
-| dstIndex | int64_t | Индекс в массиве назначения в стеке, с которого начинать вставку скопированных элементов |
+| srcIndex | int64_t | [Index](../../index/) в представлении исходного массива, обозначающий начало диапазона элементов для копирования |
+| dstArray | System::Details::StackArray\<DstType, ND\>\& | Целевой массив в стеке |
+| dstIndex | int64_t | [Index](../../index/) в целевом массиве в стеке, с которого начать вставку скопированных элементов |
 | count | int64_t | Количество элементов для копирования |
 
 ## См. также
@@ -213,7 +213,7 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(S
 ## Array::Copy(System::Details::ArrayView\<SrcType\>, int64_t, const ArrayPtr\<DstType\>\&, int64_t, int64_t) method
 
 
-Копирует указанное количество элементов из представления исходного массива, начиная с указанного индекса, в указанную позицию целевого массива.
+Копирует указанное количество элементов из представления исходного массива, начиная с указанного индекса, в указанную позицию в целевом массиве.
 
 ```cpp
 template<typename SrcType,typename DstType> static void System::Array<T>::Copy(System::Details::ArrayView<SrcType> srcArray, int64_t srcIndex, const ArrayPtr<DstType> &dstArray, int64_t dstIndex, int64_t count)
@@ -228,9 +228,9 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(S
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | srcArray | System::Details::ArrayView\<SrcType\> | Представление исходного массива |
-| srcIndex | int64_t | Индекс в представлении исходного массива, обозначающий начало диапазона элементов для копирования |
+| srcIndex | int64_t | [Index](../../index/) в представлении исходного массива, обозначающий начало диапазона элементов для копирования |
 | dstArray | const ArrayPtr\<DstType\>\& | Целевой массив |
-| dstIndex | int64_t | Индекс в целевом массиве, с которого начинается вставка скопированных элементов |
+| dstIndex | int64_t | [Index](../../index/) в целевом массиве, с которого начинать вставку скопированных элементов |
 | count | int64_t | Количество элементов для копирования |
 
 ## См. также
@@ -242,7 +242,7 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(S
 ## Array::Copy(System::Details::ArrayView\<SrcType\>, int64_t, System::Details::ArrayView\<DstType\>, int64_t, int64_t) method
 
 
-Копирует указанное количество элементов из представления исходного массива, начиная с указанного индекса, в указанную позицию представления целевого массива.
+Копирует указанное количество элементов из представления исходного массива, начиная с указанного индекса, в указанную позицию в представлении целевого массива.
 
 ```cpp
 template<typename SrcType,typename DstType> static void System::Array<T>::Copy(System::Details::ArrayView<SrcType> srcArray, int64_t srcIndex, System::Details::ArrayView<DstType> dstArray, int64_t dstIndex, int64_t count)
@@ -257,9 +257,9 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(S
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | srcArray | System::Details::ArrayView\<SrcType\> | Представление исходного массива |
-| srcIndex | int64_t | Индекс в представлении исходного массива, обозначающий начало диапазона элементов для копирования |
-| dstArray | System::Details::ArrayView\<DstType\> | Представление массива назначения |
-| dstIndex | int64_t | Индекс в представлении массива назначения, с которого начинать вставку скопированных элементов |
+| srcIndex | int64_t | [Index](../../index/) в представлении исходного массива, обозначающий начало диапазона элементов для копирования |
+| dstArray | System::Details::ArrayView\<DstType\> | Представление целевого массива |
+| dstIndex | int64_t | [Index](../../index/) в представлении целевого массива, с которого начинать вставку скопированных элементов |
 | count | int64_t | Количество элементов для копирования |
 
 ## См. также
@@ -280,7 +280,7 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(S
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | srcArray | System::Details::ArrayView\<SrcType\> | Представление исходного массива |
-| dstArray | System::Details::ArrayView\<DstType\> | Представление массива назначения |
+| dstArray | System::Details::ArrayView\<DstType\> | Представление целевого массива |
 | count | int64_t | Количество элементов для копирования |
 
 ## См. также
@@ -291,7 +291,7 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(S
 ## Array::Copy(System::Details::StackArray\<SrcType, N\>\&, const ArrayPtr\<DstType\>\&, int64_t) method
 
 
-Копирует указанное количество элементов из исходного массива в стеке в целевой массив.
+Копирует указанное количество элементов из массива на стеке в целевой массив.
 
 ```cpp
 template<typename SrcType,std::size_t,typename DstType> static void System::Array<T>::Copy(System::Details::StackArray<SrcType, N> &srcArray, const ArrayPtr<DstType> &dstArray, int64_t count)
@@ -313,7 +313,7 @@ template<typename SrcType,std::size_t,typename DstType> static void System::Arra
 ## Array::Copy(System::Details::StackArray\<SrcType, N\>\&, int64_t, const ArrayPtr\<DstType\>\&, int64_t, int64_t) method
 
 
-Копирует указанное количество элементов из исходного массива в стеке, начиная с указанного индекса, в указанную позицию целевого массива.
+Копирует указанное количество элементов из массива-источника в стеке, начиная с указанного индекса, в указанную позицию в целевом массиве.
 
 ```cpp
 template<typename SrcType,std::size_t,typename DstType> static void System::Array<T>::Copy(System::Details::StackArray<SrcType, N> &srcArray, int64_t srcIndex, const ArrayPtr<DstType> &dstArray, int64_t dstIndex, int64_t count)
@@ -328,9 +328,9 @@ template<typename SrcType,std::size_t,typename DstType> static void System::Arra
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | srcArray | System::Details::StackArray\<SrcType, N\>\& | Исходный массив в стеке |
-| srcIndex | int64_t | Индекс в исходном массиве в стеке, указывающий начало диапазона элементов для копирования |
+| srcIndex | int64_t | [Index](../../index/) в исходном массиве в стеке, обозначающий начало диапазона элементов для копирования |
 | dstArray | const ArrayPtr\<DstType\>\& | Целевой массив |
-| dstIndex | int64_t | Индекс в целевом массиве, с которого начинается вставка скопированных элементов |
+| dstIndex | int64_t | [Index](../../index/) в целевом массиве, с которого начинать вставку скопированных элементов |
 | count | int64_t | Количество элементов для копирования |
 
 ## См. также
@@ -342,7 +342,7 @@ template<typename SrcType,std::size_t,typename DstType> static void System::Arra
 ## Array::Copy(System::Details::StackArray\<SrcType, NS\>\&, int64_t, System::Details::StackArray\<DstType, ND\>\&, int64_t, int64_t) method
 
 
-Копирует указанное количество элементов из исходного массива в стеке, начиная с указанного индекса, в указанную позицию целевого массива в стеке.
+Копирует указанное количество элементов из массива-источника в стеке, начиная с указанного индекса, в указанную позицию в целевом массиве в стеке.
 
 ```cpp
 template<typename SrcType,std::size_t,typename DstType,std::size_t> static void System::Array<T>::Copy(System::Details::StackArray<SrcType, NS> &srcArray, int64_t srcIndex, System::Details::StackArray<DstType, ND> &dstArray, int64_t dstIndex, int64_t count)
@@ -352,14 +352,14 @@ template<typename SrcType,std::size_t,typename DstType,std::size_t> static void 
 | Параметр | Описание |
 | --- | --- |
 | SrcType | Тип элементов в исходном массиве в стеке |
-| DstType | Тип элементов в массиве назначения в стеке |
+| DstType | Тип элементов в целевом массиве в стеке |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | srcArray | System::Details::StackArray\<SrcType, NS\>\& | Исходный массив в стеке |
-| srcIndex | int64_t | Индекс в исходном массиве в стеке, указывающий начало диапазона элементов для копирования |
-| dstArray | System::Details::StackArray\<DstType, ND\>\& | Массив назначения в стеке |
-| dstIndex | int64_t | Индекс в массиве назначения в стеке, с которого начинать вставку скопированных элементов |
+| srcIndex | int64_t | [Index](../../index/) в исходном массиве в стеке, обозначающий начало диапазона элементов для копирования |
+| dstArray | System::Details::StackArray\<DstType, ND\>\& | Целевой массив в стеке |
+| dstIndex | int64_t | [Index](../../index/) в целевом массиве в стеке, с которого начать вставку скопированных элементов |
 | count | int64_t | Количество элементов для копирования |
 
 ## См. также
@@ -370,7 +370,7 @@ template<typename SrcType,std::size_t,typename DstType,std::size_t> static void 
 ## Array::Copy(System::Details::StackArray\<SrcType, NS\>\&, System::Details::StackArray\<DstType, ND\>\&, int64_t) method
 
 
-Копирует указанное количество элементов из исходного массива в стеке в целевой массив в стеке.
+Копирует указанное количество элементов из массива на стеке в целевой массив на стеке.
 
 ```cpp
 template<typename SrcType,std::size_t,typename DstType,std::size_t> static void System::Array<T>::Copy(System::Details::StackArray<SrcType, NS> &srcArray, System::Details::StackArray<DstType, ND> &dstArray, int64_t count)
@@ -380,7 +380,7 @@ template<typename SrcType,std::size_t,typename DstType,std::size_t> static void 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | srcArray | System::Details::StackArray\<SrcType, NS\>\& | Исходный массив в стеке |
-| dstArray | System::Details::StackArray\<DstType, ND\>\& | Массив назначения в стеке |
+| dstArray | System::Details::StackArray\<DstType, ND\>\& | Целевой массив в стеке |
 | count | int64_t | Количество элементов для копирования |
 
 ## См. также

@@ -1,8 +1,8 @@
 ---
 title: "Méthode System::Drawing::SizeF::operator PointF"
-linktitle: "opérateur PointF"
+linktitle: "operator PointF"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::SizeF::operator PointF méthode. Convertit l'objet actuel en une instance de l'objet Point en initialisant ses coordonnées X et Y avec les valeurs de largeur et de hauteur de l'objet actuel respectivement en C++."
+description: "Méthode System::Drawing::SizeF::operator PointF. Convertit l'objet actuel en une instance d'objet Point en initialisant ses coordonnées X et Y avec les valeurs de largeur et de hauteur de l'objet actuel, respectivement, en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.drawing/sizef/operatorpointf/

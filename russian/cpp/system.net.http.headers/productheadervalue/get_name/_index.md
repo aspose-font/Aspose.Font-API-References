@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ProductHeaderValue::get_Name метод"
 linktitle: "get_Name"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::ProductHeaderValue::get_Name метод. Информация RTTI в C++."
+description: "System::Net::Http::Headers::ProductHeaderValue::get_Name метод. Информация RTTI на C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.net.http.headers/productheadervalue/get_name/

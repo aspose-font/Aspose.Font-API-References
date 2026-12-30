@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::SignedXml::XmlDsigSHA512Url Feld"
 linktitle: "XmlDsigSHA512Url"
 second_title: "Aspose.Font für C++"
-description: "Wie man das XmlDsigSHA512Url Feld der Klasse System::Security::Cryptography::Xml::SignedXml in C++ verwendet."
+description: "Wie man das Feld XmlDsigSHA512Url der Klasse System::Security::Cryptography::Xml::SignedXml in C++ verwendet."
 type: docs
 weight: 4000
 url: /de/cpp/system.security.cryptography.xml/signedxml/xmldsigsha512url/

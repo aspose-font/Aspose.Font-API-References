@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::get_Parameters method"
+title: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::get_Parameters metodo"
 linktitle: "get_Parameters"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::get_Parameters method. Informazioni RTTI in C++."
+description: "Metodo System::Net::Http::Headers::NameValueWithParametersHeaderValue::get_Parameters. Informazioni RTTI in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.net.http.headers/namevaluewithparametersheadervalue/get_parameters/
@@ -28,7 +28,6 @@ Restituisce i parametri dall'istanza corrente.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ICollection](../../../system.collections.generic/icollection/)
-* Class [NameValueHeaderValue](../../namevalueheadervalue/)
 * Class [NameValueWithParametersHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

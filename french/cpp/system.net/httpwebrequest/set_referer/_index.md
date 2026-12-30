@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpWebRequest::set_Referer méthode"
-linktitle: "définir_Referer"
+linktitle: "set_Referer"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpWebRequest::set_Referer méthode. Définit une valeur de l'en-tête ''Referer'' en C++."
 type: docs

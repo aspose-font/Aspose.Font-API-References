@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::ChineseLunisolarCalendar::GetMonthsInYear method"
+title: "System::Globalization::ChineseLunisolarCalendar::GetMonthsInYear طريقة"
 linktitle: "GetMonthsInYear"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::ChineseLunisolarCalendar::GetMonthsInYear method. معلومات RTTI في C++."
+description: "System::Globalization::ChineseLunisolarCalendar::GetMonthsInYear طريقة. معلومات RTTI في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.globalization/chineselunisolarcalendar/getmonthsinyear/
@@ -33,12 +33,12 @@ int System::Globalization::ChineseLunisolarCalendar::GetMonthsInYear(int year, i
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| السنة | int | السنة للحصول على عدد الأشهر فيها. |
+| السنة | int | السنة التي يتم الحصول على عدد الأشهر فيها. |
 | العصر | int | العصر. |
 
 ### ReturnValue
 
-عدد الأشهر في السنة المحددة للحقبة المحددة.
+عدد الأشهر في السنة المحددة من العصر المحدد.
 
 ## انظر أيضًا
 

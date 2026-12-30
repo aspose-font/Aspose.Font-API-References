@@ -2,7 +2,7 @@
 title: "Metodo System::Collections::Generic::IDictionary::CopyTo"
 linktitle: "CopyTo"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Collections::Generic::IDictionary::CopyTo. Copia il contenuto del dizionario negli elementi di array esistenti in C++."
+description: "Metodo System::Collections::Generic::IDictionary::CopyTo. Copia il contenuto del dizionario negli elementi di un array esistente in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.collections.generic/idictionary/copyto/
@@ -19,7 +19,7 @@ virtual void System::Collections::Generic::IDictionary<TKey, TValue>::CopyTo(Arr
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| arr | ArrayPtr\<KeyValuePair\<TKey, TValue\>\> | Array di destinazione. |
+| arr | ArrayPtr\\<KeyValuePair\\<TKey, TValue\\>\\> | Array di destinazione. |
 | indice | int | Indice di inizio dell'array di destinazione. |
 
 ## Vedi anche

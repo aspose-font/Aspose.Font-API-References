@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::Encrypt method"
-linktitle: "Encrypt"
+linktitle: "Шифровать"
 second_title: "Aspose.Font для C++"
 description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::Encrypt method. Шифрует поток в C++."
 type: docs
@@ -13,13 +13,13 @@ url: /ru/cpp/aspose.font.rijndael/rijndaelcryptoprovider/encrypt/
 Шифрует поток.
 
 ```cpp
-System::ArrayPtr<uint8_t> Aspose::Font::Rijndael::RijndaelCryptoProvider::Encrypt(System::SharedPtr<System::IO::Stream> input)
+System::ArrayPtr<uint8_t> Aspose::Font::Rijndael::RijndaelCryptoProvider::Encrypt(const System::SharedPtr<System::IO::Stream> &input)
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | System::SharedPtr\<System::IO::Stream\> | Входной поток для шифрования. |
+| ввод | const System::SharedPtr\<System::IO::Stream\>\& | Входной поток для шифрования. |
 
 ### ReturnValue
 

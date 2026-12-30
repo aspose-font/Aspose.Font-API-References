@@ -1,8 +1,8 @@
 ---
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::X509Certificate yapıcı"
 linktitle: "X509Certificate"
-second_title: "Aspose.Font için C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::X509Certificate yapıcı. C++'de yapıcı."
+second_title: "Aspose.Font C++ için"
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::X509Certificate yapıcı. C++'da yapıcı."
 type: docs
 weight: 100
 url: /tr/cpp/system.security.cryptography.x509certificates/x509certificate/x509certificate/
@@ -53,7 +53,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| raw_data | const ByteArrayPtr\& | Kodlanmış sertifikayı (genel kısım) temsil eden bayt dizisi. |
+| raw_data | const ByteArrayPtr\& | Kodlanmış sertifikayı (genel kısmı) temsil eden bayt dizisi. |
 | private_key | const ByteArrayPtr\& | Özel anahtarı temsil eden bayt dizisi. |
 | key_storage_flags | X509KeyStorageFlags | Anahtarın nasıl saklanacağını gösteren bayraklar. |
 
@@ -174,7 +174,6 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [X509Certificate](../)
-* Class [X509Certificate](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)
 ## X509Certificate::X509Certificate(const String\&) constructor
@@ -189,7 +188,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| filename | const String\& | Sertifikayı yüklemek için dosya. |
+| filename | const String\& | Sertifikanın yükleneceği dosya. |
 
 ## Ayrıca Bakınız
 
@@ -209,7 +208,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| filename | const String\& | Sertifikayı yüklemek için dosya. |
+| filename | const String\& | Sertifikanın yükleneceği dosya. |
 | password | const SecureStringPtr\& | Sertifika verilerine erişmek için kullanılan parola. |
 
 ## Ayrıca Bakınız
@@ -231,7 +230,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| filename | const String\& | Sertifikayı yüklemek için dosya. |
+| filename | const String\& | Sertifikanın yükleneceği dosya. |
 | password | const SecureStringPtr\& | Sertifika verilerine erişmek için kullanılan parola. |
 | key_storage_flags | X509KeyStorageFlags | Anahtarın nasıl saklanacağını gösteren bayraklar. |
 
@@ -255,7 +254,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| filename | const String\& | Sertifikayı yüklemek için dosya. |
+| filename | const String\& | Sertifikanın yükleneceği dosya. |
 | password | const String\& | Sertifika verilerine erişmek için kullanılan parola. |
 
 ## Ayrıca Bakınız
@@ -276,7 +275,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| filename | const String\& | Sertifikayı yüklemek için dosya. |
+| filename | const String\& | Sertifikanın yükleneceği dosya. |
 | password | const String\& | Sertifika verilerine erişmek için kullanılan parola. |
 | key_storage_flags | X509KeyStorageFlags | Anahtarın nasıl saklanacağını gösteren bayraklar. |
 
@@ -298,7 +297,6 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 ## Ayrıca Bakınız
 
-* Class [X509Certificate](../)
 * Class [X509Certificate](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)

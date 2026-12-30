@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Pen::set_StartCap"
+title: "System::Drawing::Pen::set_StartCap méthode"
 linktitle: "set_StartCap"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Pen::set_StartCap. Définit le cap de ligne de départ de l'objet Pen actuel en C++."
+description: "System::Drawing::Pen::set_StartCap méthode. Définit le cap de ligne de départ de l'objet Pen actuel en C++."
 type: docs
 weight: 3600
 url: /fr/cpp/system.drawing/pen/set_startcap/

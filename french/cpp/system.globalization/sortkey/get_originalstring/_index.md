@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Globalization::SortKey::get_OriginalString"
-linktitle: "obtenir_ChaîneOriginale"
+linktitle: "get_OriginalString"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Globalization::SortKey::get_OriginalString. Obtient la chaîne originale utilisée pour créer cet objet en C++."
 type: docs

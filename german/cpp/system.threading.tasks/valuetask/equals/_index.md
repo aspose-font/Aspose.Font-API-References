@@ -1,6 +1,6 @@
 ---
 title: "System::Threading::Tasks::ValueTask::Equals-Methode"
-linktitle: "Gleich"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
 description: "System::Threading::Tasks::ValueTask::Equals-Methode. Bestimmt, ob diese Instanz einem anderen Objekt in C++ entspricht."
 type: docs
@@ -23,7 +23,7 @@ bool System::Threading::Tasks::ValueTask::Equals(System::SharedPtr<System::Objec
 
 ### ReturnValue
 
-bool True, wenn das Objekt ein [ValueTask](../) ist und dieser Instanz entspricht; andernfalls false.
+bool true, wenn das Objekt ein [ValueTask](../) ist und dieser Instanz entspricht; andernfalls false.
 
 ## Siehe auch
 
@@ -44,15 +44,14 @@ bool System::Threading::Tasks::ValueTask::Equals(ValueTask other) override
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| other | ValueTask | Das andere [ValueTask](../), das mit dieser Instanz verglichen wird. |
+| other | ValueTask | Das andere [ValueTask](../) zum Vergleich mit dieser Instanz. |
 
 ### ReturnValue
 
-bool True, wenn die Instanzen gleich sind; andernfalls false.
+bool true, wenn die Instanzen gleich sind; andernfalls false.
 
 ## Siehe auch
 
-* Class [ValueTask](../)
 * Class [ValueTask](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::CheckState enum"
+title: "System::Windows::Forms::CheckState перечисление"
 linktitle: "CheckState"
 second_title: "Aspose.Font для C++"
-description: "System::Windows::Forms::CheckState enum. Состояние проверяемого элемента управления (например, флажок) в C++."
+description: "System::Windows::Forms::CheckState перечисление. Состояние проверяемого элемента управления (например, флажка) в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.windows.forms/checkstate/
@@ -20,9 +20,9 @@ enum class CheckState
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| Unchecked | 0 | Не отмечено. |
-| Отмечено | 1 | Отмечено. |
-| Неопределено | 2 | Переходное состояние, которое обычно отображается затенённым. |
+| Unchecked | 0 | Unchecked. |
+| Checked | 1 | Checked. |
+| Indeterminate | 2 | Переходное состояние, обычно отображаемое как затенённое. |
 
 ## См. также
 

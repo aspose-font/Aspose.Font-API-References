@@ -3,7 +3,7 @@ title: "FontConversionException"
 second_title: "Aspose.Font för Java API-referens"
 description: "Representerar Font-konverteringsundantag."
 type: docs
-weight: 36
+weight: 37
 url: /sv/java/com.aspose.font/fontconversionexception/
 ---
 **Inheritance:**
@@ -12,14 +12,14 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class FontConversionException extends FontException
 ```
 
-Representerar Font‑konverteringsundantag. Undantaget kan kastas vid fel under fontkonverteringsprocessen.
+Representerar ett Font-konverteringsundantag. Undantaget kan kastas vid fel under fontkonverteringsprocessen.
 ## Konstruktörer
 
 | Konstruktor | Beskrivning |
 | --- | --- |
-| [FontConversionException()](#FontConversionException--) | Initierar nytt  FontConversionException  objekt. |
-| [FontConversionException(String message)](#FontConversionException-java.lang.String-) | Initierar nytt  FontConversionException  objekt. |
-| [FontConversionException(String message, RuntimeException innerException)](#FontConversionException-java.lang.String-java.lang.RuntimeException-) | Initierar nytt  FontConversionException  objekt. |
+| [FontConversionException()](#FontConversionException--) | Initierar ett nytt FontConversionException-objekt. |
+| [FontConversionException(String message)](#FontConversionException-java.lang.String-) | Initierar ett nytt FontConversionException-objekt. |
+| [FontConversionException(String message, RuntimeException innerException)](#FontConversionException-java.lang.String-java.lang.RuntimeException-) | Initierar ett nytt FontConversionException-objekt. |
 ## Metoder
 
 | Metod | Beskrivning |
@@ -51,7 +51,7 @@ public FontConversionException()
 ```
 
 
-Initierar nytt  FontConversionException  objekt.
+Initierar ett nytt FontConversionException-objekt.
 
 ### FontConversionException(String message) {#FontConversionException-java.lang.String-}
 ```
@@ -59,7 +59,7 @@ public FontConversionException(String message)
 ```
 
 
-Initierar nytt  FontConversionException  objekt.
+Initierar ett nytt FontConversionException-objekt.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
@@ -72,7 +72,7 @@ public FontConversionException(String message, RuntimeException innerException)
 ```
 
 
-Initierar nytt  FontConversionException  objekt.
+Initierar ett nytt FontConversionException-objekt.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |

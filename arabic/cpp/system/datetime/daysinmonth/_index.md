@@ -2,7 +2,7 @@
 title: "System::DateTime::DaysInMonth طريقة"
 linktitle: "DaysInMonth"
 second_title: "Aspose.Font لـ C++"
-description: "System::DateTime::DaysInMonth طريقة. تُرجع عدد الأيام في الشهر المحدد من السنة المحددة في C++."
+description: "System::DateTime::DaysInMonth طريقة. إرجاع عدد الأيام في الشهر المحدد من السنة المحددة في C++."
 type: docs
 weight: 5600
 url: /ar/cpp/system/datetime/daysinmonth/

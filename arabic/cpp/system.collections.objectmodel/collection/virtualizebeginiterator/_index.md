@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<T> * System::Collections::ObjectModel::
 
 ### ReturnValue
 
-مؤشر إلى كائن نواة المؤشر الذي تم إنشاؤه حديثًا.
+مؤشر إلى كائن نواة المكرّر (iterator) الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_ResponseNamespace Methode"
+title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_ResponseNamespace method"
 linktitle: "get_ResponseNamespace"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_ResponseNamespace Methode. Gibt den Namespace zurück, der mit der SOAP-Antwort in C++ verknüpft ist."
+description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_ResponseNamespace method. Gibt den Namespace zurück, der mit der SOAP-Antwort in C++ verknüpft ist."
 type: docs
 weight: 900
 url: /de/cpp/system.web.services.protocols/soapdocumentmethodattribute/get_responsenamespace/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soapdocumentmethodattribute/get_respo
 ## SoapDocumentMethodAttribute::get_ResponseNamespace method
 
 
-Gibt den Namespace zurück, der mit der SOAP-Antwort verknüpft ist.
+Liefert den Namespace, der mit der SOAP-Antwort verknüpft ist.
 
 ```cpp
 String System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_ResponseNamespace()

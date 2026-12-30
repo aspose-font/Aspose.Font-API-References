@@ -2,7 +2,7 @@
 title: "طريقة System::Threading::Thread::get_IsThreadPoolThread"
 linktitle: "get_IsThreadPoolThread"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Thread::get_IsThreadPoolThread. تتحقق مما إذا كان الخيط مملوكًا لمجمع الخيوط في C++."
+description: "طريقة System::Threading::Thread::get_IsThreadPoolThread. يتحقق مما إذا كان الخيط مملوكًا من قبل مجموعة خيوط في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.threading/thread/get_isthreadpoolthread/
@@ -19,7 +19,7 @@ bool System::Threading::Thread::get_IsThreadPoolThread()
 
 ### ReturnValue
 
-صحيح إذا كان الخيط جزءًا من [ThreadPool](../../threadpool/)، خطأ خلاف ذلك.
+True إذا كان الخيط جزءًا من [ThreadPool](../../threadpool/)، false غير ذلك.
 
 ## انظر أيضًا
 

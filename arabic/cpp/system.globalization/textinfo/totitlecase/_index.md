@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/textinfo/totitlecase/
 ## TextInfo::ToTitleCase method
 
 
-يحوّل السلسلة إلى حالة العنوان (باستثناء الاختصارات التي هي بالفعل بحروف كبيرة).
+يحوّل السلسلة إلى حالة العنوان (باستثناء الاختصارات التي هي بالفعل بأحرف كبيرة).
 
 ```cpp
 String System::Globalization::TextInfo::ToTitleCase(String str) const
@@ -19,7 +19,7 @@ String System::Globalization::TextInfo::ToTitleCase(String str) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | String | [String](../../../system/string/) لتحويل حالة |
+| str | String | [String](../../../system/string/) لتحويل الحالة. |
 
 ### ReturnValue
 

@@ -1,0 +1,29 @@
+---
+title: "Enum CffUpdateStringIndexStrategy"
+second_title: "Riferimento API di Aspose.Font per .NET"
+description: "Aspose.Font.CffDataProviders.CffUpdateStringIndexStrategy enum. Specifica come aggiungere stringhe allo storage CFF String INDEX. Quando proviamo ad aggiungere una stringa nel CFF String INDEX può verificarsi che questa stringa sia già presente nello String INDEX. Utilizzando l'opzione SearchForDuplicates possiamo forzare la ricerca nello String INDEX per rilevare se la stringa è già presente o meno. Questo approccio salva spazio nella struttura String INDEX ma richiede più tempo per aggiungere la stringa."
+type: docs
+weight: 70
+url: /it/net/aspose.font.cffdataproviders/cffupdatestringindexstrategy/
+---
+## CffUpdateStringIndexStrategy enumeration
+
+Specifica come aggiungere stringhe allo storage CFF String INDEX. Quando proviamo ad aggiungere una stringa al CFF String INDEX, può verificarsi la situazione in cui questa stringa è già presente nello String INDEX. Utilizzando l'opzione SearchForDuplicates possiamo forzare la ricerca nello String INDEX per rilevare se questa stringa è già presente o meno. Questo approccio salva spazio nella struttura String INDEX, ma richiede più tempo per aggiungere la stringa.
+
+```csharp
+public enum CffUpdateStringIndexStrategy
+```
+
+### Valori
+
+| Nome | Valore | Descrizione |
+| --- | --- | --- |
+| SearchForDuplicates | `0` | Specifica che la ricerca della stringa da aggiungere deve essere eseguita nella struttura String INDEX per evitare l'aggiunta di duplicati. |
+| AddStringAsIs | `1` | Specifica che non devono essere eseguiti controlli per i duplicati durante l'aggiunta di una stringa. Questo approccio è più veloce, ma può comportare un utilizzo inefficiente della memoria per String INDEX. |
+
+### Vedi anche
+
+* namespace [Aspose.Font.CffDataProviders](../../aspose.font.cffdataproviders/)
+* assembly [Aspose.Font](../../)
+
+

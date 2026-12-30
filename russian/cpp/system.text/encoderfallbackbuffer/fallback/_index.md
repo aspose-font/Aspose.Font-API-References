@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Text::EncoderFallbackBuffer::Fallback"
-linktitle: "Fallback"
+title: "System::Text::EncoderFallbackBuffer::Fallback метод"
+linktitle: "Откат"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Text::EncoderFallbackBuffer::Fallback. Реализует фактическую процедуру отката в C++."
+description: "System::Text::EncoderFallbackBuffer::Fallback метод. Реализует фактическую процедуру отката в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.text/encoderfallbackbuffer/fallback/
@@ -20,7 +20,7 @@ virtual bool System::Text::EncoderFallbackBuffer::Fallback(char_t charUnknown, i
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | charUnknown | char_t | Кодировщик символов не может выполнить кодирование. |
-| индекс | int | Индекс символа, вызвавшего ошибку. |
+| index | int | [Индекс](../../../system/index/) символа, вызвавшего ошибку. |
 
 ### ReturnValue
 
@@ -45,7 +45,7 @@ virtual bool System::Text::EncoderFallbackBuffer::Fallback(char_t charUnknownHig
 | --- | --- | --- |
 | charUnknownHigh | char_t | Высокая часть суррогатной пары, вызвавшей ошибку. |
 | charUnknownLow | char_t | Низкая часть суррогатной пары, вызвавшей ошибку. |
-| индекс | int | Индекс символа, вызвавшего ошибку. |
+| index | int | [Индекс](../../../system/index/) символа, вызвавшего ошибку. |
 
 ### ReturnValue
 

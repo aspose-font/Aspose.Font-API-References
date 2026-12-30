@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlNodeChangedEventArgs::get_NewParent()
 
 ### ReturnValue
 
-Значение **ParentNode** после завершения операции. Этот метод возвращает **nullptr**, если узел удаляется. Для узлов‑атрибутов этот метод возвращает значение [XmlAttribute::get_OwnerElement](../../xmlattribute/get_ownerelement/).
+Значение **ParentNode** после завершения операции. Этот метод возвращает **nullptr**, если узел удаляется. Для атрибутных узлов этот метод возвращает значение [XmlAttribute::get_OwnerElement](../../xmlattribute/get_ownerelement/).
 
 ## См. также
 

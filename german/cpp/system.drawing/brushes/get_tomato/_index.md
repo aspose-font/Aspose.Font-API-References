@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_Tomato Methode"
 linktitle: "get_Tomato"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_Tomato Methode. Gibt die feste Füllfarbe zurück, deren hexadezimaler Wert #FFFF6347 in C++ ist."
+description: "System::Drawing::Brushes::get_Tomato Methode. Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFFF6347 in C++ ist."
 type: docs
 weight: 13300
 url: /de/cpp/system.drawing/brushes/get_tomato/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_tomato/
 ## Brushes::get_Tomato method
 
 
-Gibt die Vollton‑Füllfarbe zurück, deren hexadezimaler Wert #FFFF6347 ist.
+Gibt die Vollfüllfarbe zurück, deren hexadezimaler Wert #FFFF6347 ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Tomato()

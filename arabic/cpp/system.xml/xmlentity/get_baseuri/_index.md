@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlentity/get_baseuri/
 ## XmlEntity::get_BaseURI method
 
 
-يرجع معرف الموارد الموحد (URI) الأساسي للعقدة الحالية.
+يعيد معرف الموارد الموحد (URI) الأساسي للعقدة الحالية.
 
 ```cpp
 String System::Xml::XmlEntity::get_BaseURI() override

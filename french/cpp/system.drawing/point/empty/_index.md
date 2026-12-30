@@ -2,7 +2,7 @@
 title: "System::Drawing::Point::Champ vide"
 linktitle: "Vide"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Point::Empty field. Une instance vide de la classe Point dont les valeurs des coordonnées X et Y sont 0 en C++."
+description: "System::Drawing::Point::Champ vide. Une instance vide de la classe Point dont les valeurs des coordonnées X et Y sont 0 en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.drawing/point/empty/

@@ -8,7 +8,7 @@ url: /zh/net/aspose.font.cffdataproviders/topdictdataprovider/setweight/
 ---
 ## TopDictDataProvider.SetWeight method
 
-设置 Weight 字段的字符串值，并返回与新设置的字符串值关联的 SID。
+为 Weight 字段设置字符串值，并返回与新设置的字符串值关联的 SID。
 
 ```csharp
 public int SetWeight(string value)
@@ -20,9 +20,9 @@ public int SetWeight(string value)
 
 ### 返回值
 
-Weight SID（字符串标识符）
+Weight SID(字符串标识符)
 
-### 另见
+### 另请参阅
 
 * class [TopDictDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

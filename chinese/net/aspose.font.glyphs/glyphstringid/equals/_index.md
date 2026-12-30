@@ -16,13 +16,13 @@ public override bool Equals(object obj)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj | Object | 用于比较的字形字符串标识符。 |
+| obj | Object | 用于比较的 Glyph 字符串标识符。 |
 
 ### 返回值
 
 比较结果。
 
-### 另见
+### 另请参阅
 
 * class [GlyphStringId](../)
 * namespace [Aspose.Font.Glyphs](../../../aspose.font.glyphs/)

@@ -2,9 +2,9 @@
 title: "Classe System::Threading::Thread"
 linktitle: "Thread"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Threading::Thread. Implémentation du thread. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
+description: "Classe System::Threading::Thread. Implémentation du thread. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument en C++."
 type: docs
-weight: 1200
+weight: 1500
 url: /fr/cpp/system.threading/thread/
 ---
 ## Thread class
@@ -24,15 +24,15 @@ class Thread : public System::Object
 | [get_CurrentCulture](./get_currentculture/)() | Obtient la culture du thread. |
 | static [get_CurrentThread](./get_currentthread/)() | Obtient l'objet qui décrit le thread actuel. |
 | [get_CurrentUICulture](./get_currentuiculture/)() | Obtient la culture de l'interface utilisateur utilisée par le thread. |
-| [get_IsAlive](./get_isalive/)() | Vérifie si le thread est actif. |
+| [get_IsAlive](./get_isalive/)() | Vérifie si le thread est vivant. |
 | [get_IsBackground](./get_isbackground/)() | Vérifie si le thread est en arrière-plan. |
 | [get_IsThreadPoolThread](./get_isthreadpoolthread/)() | Vérifie si le thread appartient à un pool de threads. |
-| [get_ManagedThreadId](./get_managedthreadid/)() const | Obtient l'identifiant du thread. Il peut être récupéré auprès du système d'exploitation, mais si l'identifiant du thread OS dépasse les limites d'un int, les identifiants des threads peuvent se chevaucher. |
+| [get_ManagedThreadId](./get_managedthreadid/)() const | Obtient l'identifiant du thread. Peut être récupéré depuis le système d'exploitation, mais si l'identifiant du thread du système d'exploitation dépasse les limites d'un int, les identifiants des threads peuvent se chevaucher. |
 | [get_Name](./get_name/)() | Obtient le nom du thread. |
 | [get_ThreadState](./get_threadstate/)() | Obtient l'état du thread. |
 | static [GetCurrentThreadId](./getcurrentthreadid/)() | Obtient l'identifiant du thread actuel. |
 | [GetHashCode](./gethashcode/)() const override |  |
-| [Interrupt](./interrupt/)() | Interrompt le thread. Non implémenté. |
+| [Interrupt](./interrupt/)() | Interrompt un thread qui est dans l'état WaitSleepJoin. Si le thread est actuellement dans l'état Running, l'interruption est enregistrée comme en attente et sera délivrée lors du prochain appel à [Sleep()](./sleep/). N'a aucun effet sur un thread qui n'a pas encore été démarré ou qui est déjà Stopped. Correspond au comportement de .NET pour le cas Running. |
 | [Join](./join/)() | Joint le thread géré. Effectue une attente illimitée si nécessaire. |
 | [Join](./join/)(int) | Joint le thread géré. Effectue une attente limitée. |
 | [Join](./join/)(TimeSpan) | Joint le thread géré. Effectue une attente limitée. |
@@ -40,7 +40,7 @@ class Thread : public System::Object
 | [operator=](./operator=/)(const Thread\&) | Copie les données TLS d'un autre thread. |
 | [set_CurrentCulture](./set_currentculture/)(const SharedPtr\<Globalization::CultureInfo\>\&) | Définit la culture du thread. |
 | [set_CurrentUICulture](./set_currentuiculture/)(const SharedPtr\<Globalization::CultureInfo\>\&) | Définit la culture de l'interface utilisateur utilisée par le thread. |
-| [set_IsBackground](./set_isbackground/)(bool) | Définit le thread comme arrière-plan ou premier plan. |
+| [set_IsBackground](./set_isbackground/)(bool) | Définit le thread en arrière-plan ou au premier plan. |
 | [set_Name](./set_name/)(const System::String\&) | Définit le nom du thread. |
 | static [Sleep](./sleep/)(int) | Arrête le thread actuel pendant le délai spécifié. |
 | static [Sleep](./sleep/)(TimeSpan) | Arrête le thread actuel pendant le délai spécifié. |
@@ -51,7 +51,7 @@ class Thread : public System::Object
 | [Thread](./thread/)(ThreadStart) | Constructeur. |
 | [Thread](./thread/)(ParameterizedThreadStart) | Constructeur. |
 | [Thread](./thread/)(Thread\&) | Constructeur de copie. |
-| static [Yield](./yield/)() | Génère un thread. |
+| static [Yield](./yield/)() | Cède le thread. |
 | virtual [~Thread](./~thread/)() | Destructeur. |
 ## Remarques
 

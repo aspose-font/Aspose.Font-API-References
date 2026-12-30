@@ -1,10 +1,10 @@
 ---
 title: "System::Net::HttpKnownHeaderNames sınıfı"
 linktitle: "HttpKnownHeaderNames"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Net::HttpKnownHeaderNames sınıfı. C++'de bilinen başlık adlarının dize değerlerini içerir."
 type: docs
-weight: 1500
+weight: 1600
 url: /tr/cpp/system.net/httpknownheadernames/
 ---
 ## HttpKnownHeaderNames class
@@ -66,7 +66,7 @@ class HttpKnownHeaderNames
 | static [ProxyAuthenticate](./proxyauthenticate/) | 'Proxy-Authenticate' başlık adı. |
 | static [ProxyAuthorization](./proxyauthorization/) | 'Proxy-Authorization' başlık adı. |
 | static [ProxyConnection](./proxyconnection/) | 'Proxy-Connection' başlık adı. |
-| static [Range](./range/) | 'Range' başlık adı. |
+| static [Range](./range/) | '[Range](../../system/range/)' başlık adı. |
 | static [Referer](./referer/) | 'Referer' başlık adı. |
 | static [RetryAfter](./retryafter/) | 'Retry-After' başlık adı. |
 | static [SecWebSocketAccept](./secwebsocketaccept/) | 'Sec-WebSocket-Accept' başlık adı. |

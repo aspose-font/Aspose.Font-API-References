@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::SetSocketOption metodu"
+title: "System::Net::Sockets::Socket::SetSocketOption method"
 linktitle: "SetSocketOption"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Sockets::Socket::SetSocketOption metodu. C++'de belirtilen soket seçeneğini belirtilen değere ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Sockets::Socket::SetSocketOption yöntemi. C++'ta belirtilen soket seçeneğini belirtilen değere ayarlar."
 type: docs
 weight: 6200
 url: /tr/cpp/system.net.sockets/socket/setsocketoption/
@@ -98,7 +98,6 @@ void System::Net::Sockets::Socket::SetSocketOption(SocketOptionLevel optionLevel
 * Enum [SocketOptionLevel](../../socketoptionlevel/)
 * Enum [SocketOptionName](../../socketoptionname/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::XmlDsigC14NTransform::LoadInput طريقة"
+title: "طريقة System::Security::Cryptography::Xml::XmlDsigC14NTransform::LoadInput"
 linktitle: "LoadInput"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة LoadInput لفئة System::Security::Cryptography::Xml::XmlDsigC14NTransform في C++."
@@ -19,7 +19,6 @@ void System::Security::Cryptography::Xml::XmlDsigC14NTransform::LoadInput(Shared
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlDsigC14NTransform](../)
 * Namespace [System::Security::Cryptography::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

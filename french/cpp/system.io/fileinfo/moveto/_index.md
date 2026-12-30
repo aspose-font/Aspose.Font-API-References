@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileInfo::MoveTo méthode"
+title: "Méthode System::IO::FileInfo::MoveTo"
 linktitle: "MoveTo"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::FileInfo::MoveTo méthode. Déplace le fichier représenté par l'objet actuel vers l'emplacement spécifié en C++."
+description: "Méthode System::IO::FileInfo::MoveTo. Déplace le fichier représenté par l'objet actuel vers l'emplacement spécifié en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.io/fileinfo/moveto/

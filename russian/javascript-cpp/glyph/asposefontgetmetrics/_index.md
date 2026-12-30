@@ -5,12 +5,12 @@ description: "Получить информацию (метаданные) из 
 type: docs
 url: /ru/javascript-cpp/glyph/asposefontgetmetrics/
 ---
-## FontGetFontMetrics function
+## AsposeFontGetMetrics function
 
 _Получить количество глифов шрифта._
 
 ```js
-function FontGetFontMetrics(
+function AsposeFontGetMetrics(
     fileBlob,
     fileName
 )
@@ -18,7 +18,7 @@ function FontGetFontMetrics(
 
 | Параметр | Тип | Описание |
 | --------- | ---- | ----------- |
-| fileBlob | Объект Blob | Содержимое исходного шрифта для конвертации. |
+| fileBlob | Объект Blob | Содержимое исходного шрифта для преобразования. |
 | fileName | string | Имя файла. |
 
 ### Возвращаемое значение
@@ -29,13 +29,13 @@ function FontGetFontMetrics(
 |  | errorCode | код ошибки (0 — нет ошибки) |
 |  | errorText | текст ошибки ("" — нет ошибки) |
 |  | метрики | Объект JSON |
-| * восхождение |
+| * подъем |
 | * спуск |
-| * lineGap |
-| * advanceWidthMax |
-| * minLeftSideBearing |
-| * minRightSideBearing |
-| * xMaxExtent |
+| * промежуток строк |
+| * максимальная ширина продвижения |
+| * минимальное левое боковое расстояние |
+| * минимальное правое боковое расстояние |
+| * максимальное расширение по X |
 
 ### Примеры
 
@@ -68,7 +68,7 @@ function FontGetFontMetrics(
   var ffileFontGetGlyphCount = function (e) {
     const file_reader = new FileReader();
     file_reader.onload = (event) => {
-      const json = FontGetFontMetrics(event.target.result, e.target.files[0].name);
+      const json = AsposeFontGetMetrics(event.target.result, e.target.files[0].name);
       if (json.errorCode == 0) {
         document.getElementById('output').textContent = "Glyph count: " + json.glyphCount;
       }

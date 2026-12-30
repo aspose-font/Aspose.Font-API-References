@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpListener::EndAcceptTcpClient méthode"
+title: "Méthode System::Net::Sockets::TcpListener::EndAcceptTcpClient"
 linktitle: "EndAcceptTcpClient"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::TcpListener::EndAcceptTcpClient méthode. Attend que l'opération d'acceptation asynchrone spécifiée se termine en C++."
+description: "Méthode System::Net::Sockets::TcpListener::EndAcceptTcpClient. Attend que l'opération d'acceptation asynchrone spécifiée se termine en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.net.sockets/tcplistener/endaccepttcpclient/

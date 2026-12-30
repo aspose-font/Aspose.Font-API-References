@@ -1,6 +1,6 @@
 ---
 title: "System::Uri::GetHashCode metodo"
-linktitle: "OttieniCodiceHash"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
 description: "System::Uri::GetHashCode metodo. Ottiene il codice hash per l'URI in C++."
 type: docs

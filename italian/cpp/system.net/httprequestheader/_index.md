@@ -4,13 +4,13 @@ linktitle: "HttpRequestHeader"
 second_title: "Aspose.Font per C++"
 description: "System::Net::HttpRequestHeader enum. Elenca le intestazioni di richiesta in C++."
 type: docs
-weight: 4400
+weight: 4500
 url: /it/cpp/system.net/httprequestheader/
 ---
 ## HttpRequestHeader enum
 
 
-Enumera le intestazioni della richiesta. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../system/smartptr/) e utilizza tale puntatore per passarlo alle funzioni come argomento.
+Enumera le intestazioni della richiesta.
 
 ```cpp
 enum class HttpRequestHeader
@@ -45,7 +45,7 @@ enum class HttpRequestHeader
 | AcceptEncoding | 22 | L'intestazione 'Accept-Encoding'. |
 | AcceptLanguage | 23 | L'intestazione 'Accept-Language'. |
 | Authorization | 24 | L'intestazione 'Authorization'. |
-| Cookie | 25 | L'intestazione '[Cookie](../cookie/)' . |
+| Cookie | 25 | L'intestazione '[Cookie](../cookie/)' |
 | Expect | 26 | L'intestazione 'Expect'. |
 | From | 27 | L'intestazione 'From'. |
 | Host | 28 | L'intestazione 'Host'. |
@@ -57,9 +57,9 @@ enum class HttpRequestHeader
 | MaxForwards | 34 | L'intestazione 'Max-Forwards'. |
 | ProxyAuthorization | 35 | L'intestazione 'Proxy-Authorization'. |
 | Referer | 36 | L'intestazione 'Referer'. |
-| Range | 37 | L'intestazione 'Range'. |
+| Range | 37 | L'intestazione '[Range](../../system/range/)'. |
 | Te | 38 | L'intestazione 'TE'. |
-| Trasla | 39 | L'intestazione 'Translate'. |
+| Translate | 39 | L'intestazione 'Translate'. |
 | UserAgent | 40 | L'intestazione 'User-Agent'. |
 
 ## Vedi anche

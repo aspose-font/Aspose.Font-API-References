@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::CompositeGlyph::get_Components méthode"
+title: "Méthode Aspose::Font::Glyphs::CompositeGlyph::get_Components"
 linktitle: "get_Components"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Glyphs::CompositeGlyph::get_Components méthode. Obtient la liste des composants en C++."
+description: "Méthode Aspose::Font::Glyphs::CompositeGlyph::get_Components. Obtient la liste des composants en C++."
 type: docs
 weight: 200
 url: /fr/cpp/aspose.font.glyphs/compositeglyph/get_components/

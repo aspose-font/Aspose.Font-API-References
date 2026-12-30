@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Net::WebProxy::WebProxy"
+title: "System::Net::WebProxy::WebProxy منشئ"
 linktitle: "WebProxy"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Net::WebProxy::WebProxy. ينشئ مثيلاً جديداً في C++."
+description: "System::Net::WebProxy::WebProxy منشئ. يُنشئ نسخة جديدة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net/webproxy/webproxy/
@@ -33,7 +33,7 @@ System::Net::WebProxy::WebProxy(String Address)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العنوان | String | عنوان خادم الوكيل. |
+| العنوان | سلسلة | عنوان خادم الوكيل. |
 
 ## انظر أيضًا
 
@@ -53,8 +53,8 @@ System::Net::WebProxy::WebProxy(String Address, bool BypassOnLocal)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العنوان | String | عنوان خادم الوكيل. |
-| BypassOnLocal | bool | قيمة تشير إلى ما إذا كان يجب استخدام خادم الوكيل للعناوين المحلية. |
+| العنوان | سلسلة | عنوان خادم الوكيل. |
+| BypassOnLocal | bool | قيمة تُشير إلى ما إذا كان يجب استخدام خادم الوكيل للعناوين المحلية. |
 
 ## انظر أيضًا
 
@@ -74,8 +74,8 @@ System::Net::WebProxy::WebProxy(String Address, bool BypassOnLocal, System::Arra
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العنوان | String | عنوان خادم الوكيل. |
-| BypassOnLocal | bool | قيمة تشير إلى ما إذا كان يجب استخدام خادم الوكيل للعناوين المحلية. |
+| العنوان | سلسلة | عنوان خادم الوكيل. |
+| BypassOnLocal | bool | قيمة تُشير إلى ما إذا كان يجب استخدام خادم الوكيل للعناوين المحلية. |
 | BypassList | System::ArrayPtr\<String\> | قائمة العناوين التي لا تستخدم خادم الوكيل. |
 
 ## انظر أيضًا
@@ -97,10 +97,10 @@ System::Net::WebProxy::WebProxy(String Address, bool BypassOnLocal, System::Arra
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العنوان | String | عنوان خادم الوكيل. |
-| BypassOnLocal | bool | قيمة تشير إلى ما إذا كان يجب استخدام خادم الوكيل للعناوين المحلية. |
+| العنوان | سلسلة | عنوان خادم الوكيل. |
+| BypassOnLocal | bool | قيمة تُشير إلى ما إذا كان يجب استخدام خادم الوكيل للعناوين المحلية. |
 | BypassList | System::ArrayPtr\<String\> | قائمة العناوين التي لا تستخدم خادم الوكيل. |
-| Credentials | System::SharedPtr\<ICredentials\> | بيانات الاعتماد التي يتم إرسالها إلى خادم الوكيل للمصادقة. |
+| بيانات الاعتماد | System::SharedPtr\<ICredentials\> | بيانات الاعتماد التي تُرسل إلى خادم الوكيل للمصادقة. |
 
 ## انظر أيضًا
 
@@ -123,7 +123,7 @@ System::Net::WebProxy::WebProxy(String Host, int32_t Port)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| Host | String | اسم المضيف. |
+| Host | سلسلة | اسم المضيف. |
 | Port | int32_t | رقم المنفذ. |
 
 ## انظر أيضًا
@@ -166,7 +166,7 @@ System::Net::WebProxy::WebProxy(System::SharedPtr<Uri> Address, bool BypassOnLoc
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | العنوان | System::SharedPtr\<Uri\> | عنوان خادم الوكيل. |
-| BypassOnLocal | bool | قيمة تشير إلى ما إذا كان يجب استخدام خادم الوكيل للعناوين المحلية. |
+| BypassOnLocal | bool | قيمة تُشير إلى ما إذا كان يجب استخدام خادم الوكيل للعناوين المحلية. |
 
 ## انظر أيضًا
 
@@ -188,7 +188,7 @@ System::Net::WebProxy::WebProxy(System::SharedPtr<Uri> Address, bool BypassOnLoc
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | العنوان | System::SharedPtr\<Uri\> | عنوان خادم الوكيل. |
-| BypassOnLocal | bool | قيمة تشير إلى ما إذا كان يجب استخدام خادم الوكيل للعناوين المحلية. |
+| BypassOnLocal | bool | قيمة تُشير إلى ما إذا كان يجب استخدام خادم الوكيل للعناوين المحلية. |
 | BypassList | System::ArrayPtr\<String\> | قائمة العناوين التي لا تستخدم خادم الوكيل. |
 
 ## انظر أيضًا
@@ -213,9 +213,9 @@ System::Net::WebProxy::WebProxy(System::SharedPtr<Uri> Address, bool BypassOnLoc
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | العنوان | System::SharedPtr\<Uri\> | عنوان خادم الوكيل. |
-| BypassOnLocal | bool | قيمة تشير إلى ما إذا كان يجب استخدام خادم الوكيل للعناوين المحلية. |
+| BypassOnLocal | bool | قيمة تُشير إلى ما إذا كان يجب استخدام خادم الوكيل للعناوين المحلية. |
 | BypassList | System::ArrayPtr\<String\> | قائمة العناوين التي لا تستخدم خادم الوكيل. |
-| Credentials | System::SharedPtr\<ICredentials\> | بيانات الاعتماد التي يتم إرسالها إلى خادم الوكيل للمصادقة. |
+| بيانات الاعتماد | System::SharedPtr\<ICredentials\> | بيانات الاعتماد التي تُرسل إلى خادم الوكيل للمصادقة. |
 
 ## انظر أيضًا
 

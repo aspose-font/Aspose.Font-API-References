@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObjectCollection::IndexOf метод"
+title: "System::Xml::Schema::XmlSchemaObjectCollection::IndexOf method"
 linktitle: "IndexOf"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaObjectCollection::IndexOf метод. Возвращает индекс коллекции, соответствующий указанному XmlSchemaObject, в C++."
+description: "System::Xml::Schema::XmlSchemaObjectCollection::IndexOf method. Возвращает индекс коллекции, соответствующий указанному XmlSchemaObject, в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.xml.schema/xmlschemaobjectcollection/indexof/
@@ -19,7 +19,7 @@ int32_t System::Xml::Schema::XmlSchemaObjectCollection::IndexOf(const SharedPtr<
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| item | const SharedPtr\<XmlSchemaObject\>\& | Элемент [XmlSchemaObject](../../xmlschemaobject/), индекс которого вы хотите получить. |
+| item | const SharedPtr\<XmlSchemaObject\>\& | [XmlSchemaObject](../../xmlschemaobject/), индекс которого вы хотите получить. |
 
 ### ReturnValue
 

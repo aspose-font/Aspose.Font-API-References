@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::DateTimeFormatInfo::get_AbbreviatedDayNames метод"
+title: "Метод System::Globalization::DateTimeFormatInfo::get_AbbreviatedDayNames"
 linktitle: "get_AbbreviatedDayNames"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::DateTimeFormatInfo::get_AbbreviatedDayNames метод. Получает сокращённые названия дней недели в C++."
+description: "Метод System::Globalization::DateTimeFormatInfo::get_AbbreviatedDayNames. Получает сокращённые названия дней в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.globalization/datetimeformatinfo/get_abbreviateddaynames/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/datetimeformatinfo/get_abbreviateddaynames/
 ## DateTimeFormatInfo::get_AbbreviatedDayNames method
 
 
-Получает сокращённые названия дней.
+Возвращает сокращённые названия дней.
 
 ```cpp
 ArrayPtr<String> System::Globalization::DateTimeFormatInfo::get_AbbreviatedDayNames() const

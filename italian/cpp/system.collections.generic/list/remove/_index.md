@@ -1,8 +1,8 @@
 ---
-title: "Metodo Remove di System::Collections::Generic::List"
+title: "System::Collections::Generic::List::Remove metodo"
 linktitle: "Rimuovi"
 second_title: "Aspose.Font per C++"
-description: "Metodo Remove di System::Collections::Generic::List. Rimuove la prima occorrenza di un elemento specifico dalla lista in C++."
+description: "System::Collections::Generic::List::Remove metodo. Rimuove la prima istanza di un elemento specifico dalla lista in C++."
 type: docs
 weight: 3700
 url: /it/cpp/system.collections.generic/list/remove/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/list/remove/
 ## List::Remove method
 
 
-Rimuove la prima istanza dell'elemento specifico dall'elenco.
+Rimuove la prima istanza di un elemento specifico dalla lista.
 
 ```cpp
 bool System::Collections::Generic::List<T>::Remove(const T &item) override

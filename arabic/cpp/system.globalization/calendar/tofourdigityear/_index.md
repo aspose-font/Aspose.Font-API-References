@@ -2,7 +2,7 @@
 title: "طريقة System::Globalization::Calendar::ToFourDigitYear"
 linktitle: "ToFourDigitYear"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::Calendar::ToFourDigitYear. يحول السنة إلى سنة مكوّنة من 4 أرقام باستخدام الخاصية TwoDigitYearMax في C++."
+description: "طريقة System::Globalization::Calendar::ToFourDigitYear. يحول السنة إلى سنة بأربعة أرقام باستخدام خاصية TwoDigitYearMax في C++."
 type: docs
 weight: 4100
 url: /ar/cpp/system.globalization/calendar/tofourdigityear/

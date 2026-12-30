@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1FontMetrics::GetGlyphWidth yöntemi"
+title: "Aspose::Font::Type1::Type1FontMetrics::GetGlyphWidth metodu"
 linktitle: "GetGlyphWidth"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Type1::Type1FontMetrics::GetGlyphWidth yöntemi. Glif genişliğini döndürür. C++'de belirli yazı tipi kodlaması kalıtımları tarafından geçersiz kılınabilir."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Type1::Type1FontMetrics::GetGlyphWidth metodu. Glif genişliğini döndürür. C++'ta belirli font kodlaması miras alanları tarafından geçersiz kılınabilir."
 type: docs
 weight: 1400
 url: /tr/cpp/aspose.font.type1/type1fontmetrics/getglyphwidth/
@@ -10,16 +10,16 @@ url: /tr/cpp/aspose.font.type1/type1fontmetrics/getglyphwidth/
 ## Type1FontMetrics::GetGlyphWidth method
 
 
-Glif genişliğini döndürür. Belirli yazı tipi kodlaması miras alanları tarafından geçersiz kılınabilir.
+Glyph genişliğini döndürür. Belirli font kodlama kalıtımları tarafından geçersiz kılınabilir.
 
 ```cpp
-double Aspose::Font::Type1::Type1FontMetrics::GetGlyphWidth(System::SharedPtr<Glyphs::GlyphId> glyphId) override
+double Aspose::Font::Type1::Type1FontMetrics::GetGlyphWidth(const System::SharedPtr<Glyphs::GlyphId> &glyphId) override
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | Glif tanımlayıcısı. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Glif tanımlayıcısı. |
 
 ### ReturnValue
 

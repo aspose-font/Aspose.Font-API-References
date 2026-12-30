@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Stack::GetEnumerator Methode"
+title: "System::Collections::Generic::Stack::GetEnumerator-Methode"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::Stack::GetEnumerator Methode. Gibt einen Enumerator zurück, um durch den aktuellen Stack in C++ zu iterieren."
+description: "System::Collections::Generic::Stack::GetEnumerator Methode. Gibt einen Enumerator zurück, um den aktuellen Stack in C++ zu durchlaufen."
 type: docs
 weight: 700
 url: /de/cpp/system.collections.generic/stack/getenumerator/
@@ -19,7 +19,7 @@ IEnumeratorPtr System::Collections::Generic::Stack<T>::GetEnumerator() override
 
 ### ReturnValue
 
-Neu erstellter Enumerator zum Durchlaufen des aktuellen Stacks.
+Neu erstellter Enumerator, um den aktuellen Stack zu durchlaufen.
 
 ## Siehe auch
 

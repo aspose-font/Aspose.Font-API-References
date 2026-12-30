@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::Runtime::StringConcat::Concat method"
+title: "Метод System::Xml::Xsl::Runtime::StringConcat::Concat"
 linktitle: "Concat"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Xsl::Runtime::StringConcat::Concat method. Конкатенирует новую строку к результату в C++."
+description: "Метод System::Xml::Xsl::Runtime::StringConcat::Concat. Конкатенирует новую строку к результату в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml.xsl.runtime/stringconcat/concat/
@@ -19,7 +19,7 @@ void System::Xml::Xsl::Runtime::StringConcat::Concat(const String &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Значение **string**, которое будет конкатенировано к результату. |
+| value | const String\& | Значение **string**, которое будет конкатенировано к результату. |
 
 ## См. также
 

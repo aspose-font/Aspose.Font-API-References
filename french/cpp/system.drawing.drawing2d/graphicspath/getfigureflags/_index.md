@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Drawing2D::GraphicsPath::GetFigureFlags méthode"
-linktitle: "ObtenirDrapeauxFigure"
+linktitle: "GetFigureFlags"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Drawing2D::GraphicsPath::GetFigureFlags méthode. Retourne une valeur qui est une combinaison bit à bit des valeurs Detail::FigureType indiquant quels types de figures sont contenus dans le chemin représenté par l'objet actuel en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/graphicspath/getfigureflags/
 ## GraphicsPath::GetFigureFlags method
 
 
-Renvoie une valeur qui est une combinaison binaire des valeurs Detail::FigureType indiquant quels types de figures sont contenus dans le chemin représenté par l'objet actuel.
+Renvoie une valeur qui est une combinaison binaire des valeurs Detail::FigureType indiquant quels types de figures sont contenus dans le tracé représenté par l'objet actuel.
 
 ```cpp
 Detail::FigureType System::Drawing::Drawing2D::GraphicsPath::GetFigureFlags()

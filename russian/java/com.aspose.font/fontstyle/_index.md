@@ -1,9 +1,9 @@
 ---
 title: "FontStyle"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Перечисление стилей шрифта"
 type: docs
-weight: 47
+weight: 49
 url: /ru/java/com.aspose.font/fontstyle/
 ---
 **Inheritance:**
@@ -17,9 +17,9 @@ public final class FontStyle
 
 | Поле | Описание |
 | --- | --- |
-| [Bold](#Bold) | Указывает жирный стиль шрифта. |
-| [Italic](#Italic) | Указывает курсивный стиль шрифта. |
-| [Regular](#Regular) | Указывает обычный стиль шрифта. |
+| [Bold](#Bold) | Указывает жирный стиль Font. |
+| [Italic](#Italic) | Указывает курсивный стиль Font. |
+| [Regular](#Regular) | Указывает обычный стиль Font. |
 ## Методы
 
 | Метод | Описание |
@@ -39,7 +39,7 @@ public static final int Bold
 ```
 
 
-Указывает жирный стиль шрифта.
+Указывает жирный стиль Font.
 
 ### Italic {#Italic}
 ```
@@ -47,7 +47,7 @@ public static final int Italic
 ```
 
 
-Указывает курсивный стиль шрифта.
+Указывает курсивный стиль Font.
 
 ### Regular {#Regular}
 ```
@@ -55,7 +55,7 @@ public static final int Regular
 ```
 
 
-Указывает обычный стиль шрифта.
+Указывает обычный стиль Font.
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```

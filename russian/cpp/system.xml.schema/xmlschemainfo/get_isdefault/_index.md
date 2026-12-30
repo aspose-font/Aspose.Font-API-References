@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaInfo::get_IsDefault метод"
-linktitle: "The number of attributes on the current node. This number includes default attributes."
+title: "Метод System::Xml::Schema::XmlSchemaInfo::get_IsDefault"
+linktitle: "get_IsDefault"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaInfo::get_IsDefault метод. Возвращает значение, указывающее, был ли этот проверенный XML‑узел установлен в результате применения значения по умолчанию во время проверки схемы XML Schema Definition Language (XSD) в C++."
+description: "Метод System::Xml::Schema::XmlSchemaInfo::get_IsDefault. Возвращает значение, указывающее, был ли этот проверенный XML‑узел установлен в результате применения значения по умолчанию во время проверки схемы XML Schema Definition Language (XSD) в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml.schema/xmlschemainfo/get_isdefault/

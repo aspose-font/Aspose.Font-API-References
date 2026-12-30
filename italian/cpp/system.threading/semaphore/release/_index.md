@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::Semaphore::Release"
+title: "System::Threading::Semaphore::Release metodo"
 linktitle: "Release"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::Semaphore::Release. Rilascia il blocco sul semaforo in C++."
+description: "System::Threading::Semaphore::Release metodo. Rilascia il lock sul semaforo in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.threading/semaphore/release/
@@ -19,7 +19,7 @@ int System::Threading::Semaphore::Release()
 
 ### ReturnValue
 
-Il conteggio dei blocchi subito prima che [Release()](./) fosse chiamato.
+Il conteggio dei lock subito prima che [Release()](./) fosse chiamato.
 
 ## Vedi anche
 
@@ -38,11 +38,11 @@ int System::Threading::Semaphore::Release(int releaseCount)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| releaseCount | int | Numero di blocchi da rilasciare. |
+| releaseCount | int | Numero di lock da rilasciare. |
 
 ### ReturnValue
 
-Il conteggio dei blocchi subito prima che [Release()](./) fosse chiamato.
+Il conteggio dei lock subito prima che [Release()](./) fosse chiamato.
 
 ## Vedi anche
 

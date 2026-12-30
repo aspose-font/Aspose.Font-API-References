@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::get_ExclusiveAddressUse méthode"
 linktitle: "get_ExclusiveAddressUse"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::Socket::get_ExclusiveAddressUse méthode. Obtient une valeur qui indique si un seul processus peut lier le socket à un port en C++."
+description: "System::Net::Sockets::Socket::get_ExclusiveAddressUse méthode. Obtient une valeur indiquant si un seul processus peut lier le socket à un port en C++."
 type: docs
 weight: 2400
 url: /fr/cpp/system.net.sockets/socket/get_exclusiveaddressuse/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.sockets/socket/get_exclusiveaddressuse/
 ## Socket::get_ExclusiveAddressUse method
 
 
-Obtient une valeur indiquant si un seul processus peut lier le socket à un port.
+Obtient une valeur qui indique si un seul processus peut lier le socket à un port.
 
 ```cpp
 bool System::Net::Sockets::Socket::get_ExclusiveAddressUse()
@@ -19,7 +19,7 @@ bool System::Net::Sockets::Socket::get_ExclusiveAddressUse()
 
 ### ReturnValue
 
-Une valeur qui indique si un seul processus peut lier le socket à un port.
+Une valeur indiquant si un seul processus peut lier le socket à un port.
 
 ## Voir aussi
 

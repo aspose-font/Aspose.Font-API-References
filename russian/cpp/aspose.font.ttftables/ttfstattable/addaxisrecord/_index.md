@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::AddAxisRecord метод"
+title: "Метод Aspose::Font::TtfTables::TtfStatTable::AddAxisRecord"
 linktitle: "AddAxisRecord"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AddAxisRecord метод. Добавляет структуру Axis Record в таблицу в C++."
+description: "Метод Aspose::Font::TtfTables::TtfStatTable::AddAxisRecord. Добавляет структуру Axis Record в таблицу на C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font.ttftables/ttfstattable/addaxisrecord/
@@ -13,13 +13,13 @@ url: /ru/cpp/aspose.font.ttftables/ttfstattable/addaxisrecord/
 Добавляет структуру Axis Record в таблицу.
 
 ```cpp
-void Aspose::Font::TtfTables::TtfStatTable::AddAxisRecord(System::SharedPtr<TtfStatTable::AxisRecord> axisRecord)
+void Aspose::Font::TtfTables::TtfStatTable::AddAxisRecord(const System::SharedPtr<TtfStatTable::AxisRecord> &axisRecord)
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| axisRecord | System::SharedPtr\<TtfStatTable::AxisRecord\> | [AxisRecord](../axisrecord/) структура |
+| axisRecord | const System::SharedPtr\<TtfStatTable::AxisRecord\>\& | [AxisRecord](../axisrecord/) структура |
 
 ## См. также
 

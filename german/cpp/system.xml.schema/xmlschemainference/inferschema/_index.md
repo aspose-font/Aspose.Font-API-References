@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaInference::InferSchema Methode"
+title: "System::Xml::Schema::XmlSchemaInference::InferSchema-Methode"
 linktitle: "InferSchema"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaInference::InferSchema-Methode. Ermittelt ein XML Schema Definition Language (XSD)-Schema aus dem XML-Dokument, das im angegebenen XmlReader-Objekt in C++ enthalten ist."
+description: "System::Xml::Schema::XmlSchemaInference::InferSchema-Methode. Leitet ein XML Schema Definition Language (XSD)-Schema aus dem XML-Dokument ab, das im angegebenen XmlReader-Objekt in C++ enthalten ist."
 type: docs
 weight: 400
 url: /de/cpp/system.xml.schema/xmlschemainference/inferschema/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemainference/inferschema/
 ## XmlSchemaInference::InferSchema(const SharedPtr\<XmlReader\>\&) method
 
 
-Ermittelt ein XML [Schema](../../) Definition Language (XSD)-Schema aus dem XML-Dokument, das im angegebenen [XmlReader](../../../system.xml/xmlreader/) Objekt enthalten ist.
+Leitet ein XML [Schema](../../) Definition Language (XSD)-Schema aus dem XML-Dokument ab, das im angegebenen [XmlReader](../../../system.xml/xmlreader/)‑Objekt enthalten ist.
 
 ```cpp
 SharedPtr<XmlSchemaSet> System::Xml::Schema::XmlSchemaInference::InferSchema(const SharedPtr<XmlReader> &instanceDocument)
@@ -19,11 +19,11 @@ SharedPtr<XmlSchemaSet> System::Xml::Schema::XmlSchemaInference::InferSchema(con
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| instanceDocument | const SharedPtr\<XmlReader\>\& | Ein [XmlReader](../../../system.xml/xmlreader/)‑Objekt, das das XML‑Dokument enthält, aus dem ein Schema ermittelt werden soll. |
+| instanceDocument | const SharedPtr\<XmlReader\>\& | Ein [XmlReader](../../../system.xml/xmlreader/)-Objekt, das das XML-Dokument enthält, aus dem ein Schema abgeleitet werden soll. |
 
 ### ReturnValue
 
-Ein [XmlSchemaSet](../../xmlschemaset/)‑Objekt, das die ermittelten Schemata enthält.
+Ein [XmlSchemaSet](../../xmlschemaset/)-Objekt, das die abgeleiteten Schemas enthält.
 
 ## Siehe auch
 
@@ -36,7 +36,7 @@ Ein [XmlSchemaSet](../../xmlschemaset/)‑Objekt, das die ermittelten Schemata e
 ## XmlSchemaInference::InferSchema(const SharedPtr\<XmlReader\>\&, SharedPtr\<XmlSchemaSet\>) method
 
 
-Ermittelt ein XML [Schema](../../) Definition Language (XSD)-Schema aus dem im angegebenen [XmlReader](../../../system.xml/xmlreader/)‑Objekt enthaltenen XML‑Dokument und verfeinert das ermittelte Schema mithilfe eines vorhandenen Schemas im angegebenen [XmlSchemaSet](../../xmlschemaset/)‑Objekt mit demselben Ziel‑Namespace.
+Leitet ein XML [Schema](../../) Definition Language (XSD)-Schema aus dem im angegebenen [XmlReader](../../../system.xml/xmlreader/)-Objekt enthaltenen XML-Dokument ab und verfeinert das abgeleitete Schema mithilfe eines vorhandenen Schemas im angegebenen [XmlSchemaSet](../../xmlschemaset/)-Objekt mit demselben Zielnamensraum.
 
 ```cpp
 SharedPtr<XmlSchemaSet> System::Xml::Schema::XmlSchemaInference::InferSchema(const SharedPtr<XmlReader> &instanceDocument, SharedPtr<XmlSchemaSet> schemas)
@@ -45,12 +45,12 @@ SharedPtr<XmlSchemaSet> System::Xml::Schema::XmlSchemaInference::InferSchema(con
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| instanceDocument | const SharedPtr\<XmlReader\>\& | Ein [XmlReader](../../../system.xml/xmlreader/)‑Objekt, das das XML‑Dokument enthält, aus dem ein Schema ermittelt werden soll. |
-| schemas | SharedPtr\<XmlSchemaSet\> | Ein [XmlSchemaSet](../../xmlschemaset/)‑Objekt, das ein vorhandenes Schema enthält, das zur Verfeinerung des ermittelten Schemas verwendet wird. |
+| instanceDocument | const SharedPtr\<XmlReader\>\& | Ein [XmlReader](../../../system.xml/xmlreader/)-Objekt, das das XML-Dokument enthält, aus dem ein Schema abgeleitet werden soll. |
+| schemas | SharedPtr\<XmlSchemaSet\> | Ein [XmlSchemaSet](../../xmlschemaset/)-Objekt, das ein vorhandenes Schema enthält, das zum Verfeinern des abgeleiteten Schemas verwendet wird. |
 
 ### ReturnValue
 
-Ein [XmlSchemaSet](../../xmlschemaset/)‑Objekt, das die ermittelten Schemata enthält.
+Ein [XmlSchemaSet](../../xmlschemaset/)-Objekt, das die abgeleiteten Schemas enthält.
 
 ## Siehe auch
 

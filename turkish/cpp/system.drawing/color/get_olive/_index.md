@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::get_Olive yöntemi"
+title: "System::Drawing::Color::get_Olive metodu"
 linktitle: "get_Olive"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_Olive yöntemi. #FF808000 hexadecimal gösteriminde ARGB değerine sahip bir renk döndürür C++'ta."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_Olive metodu. C++'da onaltılık gösterimde ARGB değeri #FF808000 olan bir rengi döndürür."
 type: docs
 weight: 11900
 url: /tr/cpp/system.drawing/color/get_olive/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Olive()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

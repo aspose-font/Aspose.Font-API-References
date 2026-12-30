@@ -1,8 +1,8 @@
 ---
-title: "System::DynamicWeakPtr::Reference::Reference constructor"
-linktitle: "Reference"
-second_title: "Aspose.Font için C++"
-description: "System::DynamicWeakPtr::Reference::Reference constructor. C++'ta akıllı işaretçi referansı oluşturur."
+title: "System::DynamicWeakPtr::Reference::Reference yapıcı"
+linktitle: "Referans"
+second_title: "Aspose.Font C++ için"
+description: "System::DynamicWeakPtr::Reference::Reference yapıcı. C++'ta akıllı işaretçi referansı oluşturur."
 type: docs
 weight: 100
 url: /tr/cpp/system/dynamicweakptr/reference/reference/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/dynamicweakptr/reference/reference/
 ## Reference::Reference(DynamicWeakPtr_\&) constructor
 
 
-Akıllı gösterici referansı oluşturur.
+Akıllı işaretçi referansı oluşturur.
 
 ```cpp
 System::DynamicWeakPtr<T, trunkMode, weakLeafs>::Reference::Reference(DynamicWeakPtr_ &ptr)
@@ -31,7 +31,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::Reference::Reference(DynamicWea
 ## Reference::Reference(Reference\&&) constructor
 
 
-Akıllı gösterici referansını taşıyarak oluşturur.
+Akıllı işaretçi referansını taşıyarak oluşturur.
 
 ```cpp
 System::DynamicWeakPtr<T, trunkMode, weakLeafs>::Reference::Reference(Reference &&reference) noexcept
@@ -40,11 +40,10 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::Reference::Reference(Reference 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| reference | Reference\&& | [Reference](../) taşımak için. |
+| reference | Reference\&& | Taşınacak [Reference](../). |
 
 ## Ayrıca Bakınız
 
-* Class [Reference](../)
 * Class [Reference](../)
 * Class [DynamicWeakPtr](../../)
 * Namespace [System](../../../)

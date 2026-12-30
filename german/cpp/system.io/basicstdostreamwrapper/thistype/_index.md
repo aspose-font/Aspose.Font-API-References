@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSTDOStreamWrapper::ThisType typedef"
+title: "System::IO::BasicSTDOStreamWrapper::ThisType Typedef"
 linktitle: "ThisType"
 second_title: "Aspose.Font für C++"
-description: "Wie man den System::IO::BasicSTDOStreamWrapper::ThisType typedef der System::IO::BasicSTDOStreamWrapper‑Klasse in C++ verwendet."
+description: "Wie man den System::IO::BasicSTDOStreamWrapper::ThisType Typedef der System::IO::BasicSTDOStreamWrapper‑Klasse in C++ verwendet."
 type: docs
 weight: 1100
 url: /de/cpp/system.io/basicstdostreamwrapper/thistype/
@@ -13,7 +13,7 @@ url: /de/cpp/system.io/basicstdostreamwrapper/thistype/
 
 
 ```cpp
-using System::IO::BasicSTDOStreamWrapper< T, typename >::ThisType =  BasicSTDOStreamWrapper<T>
+using System::IO::BasicSTDOStreamWrapper< T, typename >::ThisType = BasicSTDOStreamWrapper<T>
 ```
 
 ## Siehe auch

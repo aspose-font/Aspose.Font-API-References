@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::Clear method"
-linktitle: "Clear"
+title: "System::Drawing::Graphics::Clear طريقة"
+linktitle: "مسح"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Graphics::Clear method. يمسح سطح الرسم الممثل بالكائن الحالي ويملأه باللون المحدد في C++."
+description: "System::Drawing::Graphics::Clear طريقة. يمسح سطح الرسم المُمثل بالكائن الحالي ويملؤه باللون المحدد في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.drawing/graphics/clear/
@@ -19,7 +19,7 @@ void System::Drawing::Graphics::Clear(Color color)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| لون | Color | اللون المستخدم لتعبئة السطح |
+| لون | اللون | اللون لملء السطح به |
 
 ## انظر أيضًا
 

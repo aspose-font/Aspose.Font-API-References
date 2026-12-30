@@ -19,7 +19,7 @@ SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaSimpleContentExtension
 
 ### ReturnValue
 
-Der Basis-Typname.
+Der Name des Basistyps.
 
 ## Siehe auch
 

@@ -1,16 +1,16 @@
 ---
-title: "System::Ref metodo"
+title: "Metodo System::Ref"
 linktitle: "Ref"
 second_title: "Aspose.Font per C++"
-description: "System::Ref metodo. Wrapper per garantire che Ref(std::ref(DynamicWeakPtr)) funzioni in C++."
+description: "Metodo System::Ref. Wrapper per assicurarsi che Ref(std::ref(DynamicWeakPtr)) funzioni in C++."
 type: docs
-weight: 36700
+weight: 38700
 url: /it/cpp/system/ref/
 ---
 ## System::Ref(const std::reference_wrapper\<T\>\&) method
 
 
-Wrapper per garantire che Ref(std::ref(DynamicWeakPtr)) funzioni.
+Wrapper per assicurarsi che Ref(std::ref(DynamicWeakPtr)) funzioni.
 
 ```cpp
 template<typename T> decltype(Ref(std::declval<T &>())) System::Ref(const std::reference_wrapper<T> &wrapper)
@@ -23,11 +23,11 @@ template<typename T> decltype(Ref(std::declval<T &>())) System::Ref(const std::r
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| wrapper | const std::reference_wrapper\<T\>\& | wrapper std per svelare. |
+| wrapper | const std::reference_wrapper\<T\>\& | wrapper std per rimuovere il wrapper. |
 
 ### ReturnValue
 
-Tipo di riferimento definito in [System](../):: piuttosto che in std.
+Tipo di riferimento definito in [System](../):: anziché in std.
 
 ## Vedi anche
 
@@ -47,7 +47,7 @@ template<typename T,SmartPtrMode,unsigned int ...> DynamicWeakPtr<T, trunkMode, 
 | --- | --- |
 | T | Tipo puntato. |
 | trunkMode | Modalità del puntatore intelligente stesso. |
-| weakLeafs | Indici degli argomenti del modello per i quali deve essere chiamato il metodo SetTemplateWeakPtr. |
+| weakLeafs | Indici degli argomenti template per i quali deve essere chiamato il metodo SetTemplateWeakPtr. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
@@ -78,7 +78,7 @@ template<typename T> T & System::Ref(T &value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | T\& | Valore per creare un riferimento a. |
+| valore | T\& | Valore a cui creare un riferimento. |
 
 ### ReturnValue
 

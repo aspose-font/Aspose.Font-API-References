@@ -2,7 +2,7 @@
 title: "System::IO::BinaryReader::ReadInt32 Methode"
 linktitle: "ReadInt32"
 second_title: "Aspose.Font für C++"
-description: "System::IO::BinaryReader::ReadInt32 Methode. Liest 4 Bytes aus dem Eingabestrom und gibt sie als 32‑Bit‑Ganzzahlwert in C++ zurück."
+description: "System::IO::BinaryReader::ReadInt32 Methode. Liest 4 Bytes aus dem Eingabestream und gibt sie als 32‑Bit‑Ganzzahlwert in C++ zurück."
 type: docs
 weight: 1600
 url: /de/cpp/system.io/binaryreader/readint32/
@@ -19,7 +19,7 @@ virtual int System::IO::BinaryReader::ReadInt32()
 
 ### ReturnValue
 
-Ein 132‑Bit‑Ganzzahlwert gelesen
+Ein gelesener 132‑Bit‑Ganzzahlwert
 
 ## Siehe auch
 

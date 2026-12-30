@@ -10,7 +10,7 @@ url: /fr/cpp/system/decimal/operator%=/
 ## Decimal::operator%= method
 
 
-Attribue à l'objet actuel une nouvelle valeur résultant d'une opération modulo avec les valeurs représentées par l'objet actuel et l'objet spécifié.
+Attribue à l'objet actuel une nouvelle valeur qui est le résultat d'une opération modulo avec les valeurs représentées par l'objet actuel et l'objet spécifié.
 
 ```cpp
 Decimal & System::Decimal::operator%=(const Decimal &d)
@@ -27,7 +27,6 @@ Une référence à l'objet lui-même
 
 ## Voir aussi
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Color::Color конструктор"
-linktitle: "Color"
+linktitle: "Цвет"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Color::Color конструктор. Создаёт \"пустой\" экземпляр класса Color, который не представляет никакого цвета в C++."
+description: "System::Drawing::Color::Color конструктор. Создаёт «пустой» экземпляр класса Color, который не представляет никакого цвета в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.drawing/color/color/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/color/color/
 ## Color::Color constructor
 
 
-Создаёт "пустой" экземпляр класса [Color](../), который не представляет никакого цвета.
+Создаёт «пустой» экземпляр класса [Color](../), который не представляет никакого цвета.
 
 ```cpp
 System::Drawing::Color::Color()

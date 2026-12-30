@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ListPtr::ListPtr constructeur"
+title: "Constructeur System::Collections::Generic::ListPtr::ListPtr"
 linktitle: "ListPtr"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::ListPtr::ListPtr constructeur. Initialise le pointeur vers la liste spécifiée en C++."
+description: "Constructeur System::Collections::Generic::ListPtr::ListPtr. Initialise le pointeur vers la liste spécifiée en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections.generic/listptr/listptr/
@@ -19,7 +19,7 @@ System::Collections::Generic::ListPtr<T>::ListPtr(const SharedPtr<List<T>> &obj)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| obj | const SharedPtr\<List\<T\>\>\& | [List](../../list/) pour pointer vers. |
+| obj | const SharedPtr\<List\<T\>\>\& | [List](../../list/) à pointer vers. |
 
 ## Voir aussi
 

@@ -26,7 +26,7 @@ class ElapsedEventArgs : public System::EventArgs
 
 | Campo | Descrizione |
 | --- | --- |
-| static [Empty](../../system/eventargs/empty/) | Un membro statico che rappresenta un puntatore condiviso "empty" [EventArgs](../../system/eventargs/) (null-pointer). |
+| static [Empty](../../system/eventargs/empty/) | Un membro statico che rappresenta un puntatore condiviso "vuoto" [EventArgs](../../system/eventargs/) (null-pointer). |
 ## Vedi anche
 
 * Class [EventArgs](../../system/eventargs/)

@@ -2,7 +2,7 @@
 title: "System::Decimal::operator/= طريقة"
 linktitle: "operator/="
 second_title: "Aspose.Font لـ C++"
-description: "System::Decimal::operator/= طريقة. يعيّن للكائن الحالي قيمة جديدة هي نتيجة قسمة القيمة التي يمثلها الكائن الحالي على القيمة التي يمثلها الكائن المحدد في C++."
+description: "System::Decimal::operator/= طريقة. يعيّن للكيان الحالي قيمة جديدة هي نتيجة قسمة القيمة التي يمثلها الكيان الحالي على القيمة التي يمثلها الكيان المحدد في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system/decimal/operator/=/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/decimal/operator/=/
 ## Decimal::operator/= method
 
 
-يعين للكائن الحالي قيمة جديدة هي نتيجة قسمة القيمة التي يمثلها الكائن الحالي على القيمة التي يمثلها الكائن المحدد.
+يقوم بتعيين قيمة جديدة للكيان الحالي تكون نتيجة قسمة القيمة الممثلة للكيان الحالي على القيمة الممثلة للكيان المحدد.
 
 ```cpp
 Decimal & System::Decimal::operator/=(const Decimal &d)
@@ -27,7 +27,6 @@ Decimal & System::Decimal::operator/=(const Decimal &d)
 
 ## انظر أيضًا
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebRequest::set_AllowWriteStreamBuffering طريقة"
 linktitle: "set_AllowWriteStreamBuffering"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpWebRequest::set_AllowWriteStreamBuffering طريقة. يحدد قيمة تشير إلى ما إذا كان التخزين المؤقت مفعلاً لإرسال البيانات في C++."
+description: "System::Net::HttpWebRequest::set_AllowWriteStreamBuffering طريقة. يضبط قيمة تشير إلى ما إذا كان التخزين المؤقت مفعلاً لإرسال البيانات في C++."
 type: docs
 weight: 3900
 url: /ar/cpp/system.net/httpwebrequest/set_allowwritestreambuffering/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpwebrequest/set_allowwritestreambuffering/
 ## HttpWebRequest::set_AllowWriteStreamBuffering method
 
 
-يضبط قيمة تشير إلى ما إذا كان تمكين التخزين المؤقت لإرسال البيانات.
+يضبط قيمة تشير إلى ما إذا كان التخزين المؤقت مفعلاً لإرسال البيانات.
 
 ```cpp
 virtual void System::Net::HttpWebRequest::set_AllowWriteStreamBuffering(bool value)
@@ -19,7 +19,7 @@ virtual void System::Net::HttpWebRequest::set_AllowWriteStreamBuffering(bool val
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي يجب تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

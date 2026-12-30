@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::Collections::Generic::SortedList::IndexOfKey"
+title: "System::Collections::Generic::SortedList::IndexOfKey méthode"
 linktitle: "IndexOfKey"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Collections::Generic::SortedList::IndexOfKey. Recherche une clé spécifique en C++."
@@ -19,7 +19,7 @@ int System::Collections::Generic::SortedList<TKey, TValue>::IndexOfKey(TKey key)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| clé | TKey | Clé à rechercher. |
+| key | TKey | Clé à rechercher. |
 
 ### ReturnValue
 

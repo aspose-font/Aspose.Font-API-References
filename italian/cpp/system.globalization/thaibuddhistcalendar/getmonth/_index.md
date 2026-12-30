@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::ThaiBuddhistCalendar::GetMonth"
+title: "System::Globalization::ThaiBuddhistCalendar::GetMonth metodo"
 linktitle: "GetMonth"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::ThaiBuddhistCalendar::GetMonth. Ottiene il mese per il punto temporale specificato in C++."
+description: "System::Globalization::ThaiBuddhistCalendar::GetMonth metodo. Ottiene il mese per il punto temporale specificato in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.globalization/thaibuddhistcalendar/getmonth/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/thaibuddhistcalendar/getmonth/
 ## ThaiBuddhistCalendar::GetMonth method
 
 
-Restituisce il mese per il punto temporale specificato.
+Ottiene il mese per il punto temporale specificato.
 
 ```cpp
 int System::Globalization::ThaiBuddhistCalendar::GetMonth(DateTime time) const override

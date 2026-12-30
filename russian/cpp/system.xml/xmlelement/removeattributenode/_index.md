@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlElement::RemoveAttributeNode method"
+title: "System::Xml::XmlElement::RemoveAttributeNode метод"
 linktitle: "RemoveAttributeNode"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlElement::RemoveAttributeNode method. Удаляет указанный XmlAttribute в C++."
+description: "System::Xml::XmlElement::RemoveAttributeNode метод. Удаляет указанный XmlAttribute в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system.xml/xmlelement/removeattributenode/
@@ -23,7 +23,7 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::RemoveAttributeNode(Sha
 
 ### ReturnValue
 
-Удалённый [XmlAttribute](../../xmlattribute/) или **nullptr**, если **oldAttr** не является узлом‑атрибутом [XmlElement](../).
+Удаленный [XmlAttribute](../../xmlattribute/) или **nullptr**, если **oldAttr** не является узлом‑атрибутом [XmlElement](../).
 
 ## См. также
 
@@ -44,12 +44,12 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::RemoveAttributeNode(Str
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| localName | String | Локальное имя атрибута. |
-| namespaceURI | String | URI пространства имён атрибута. |
+| localName | Строка | Локальное имя атрибута. |
+| namespaceURI | Строка | URI пространства имён атрибута. |
 
 ### ReturnValue
 
-Удалённый [XmlAttribute](../../xmlattribute/) или **nullptr**, если у [XmlElement](../) нет соответствующего узла атрибута.
+Удалённый [XmlAttribute](../../xmlattribute/) или **nullptr**, если у [XmlElement](../) нет соответствующего узла‑атрибута.
 
 ## См. также
 

@@ -1,10 +1,10 @@
 ---
-title: "System::Comparison::operator() metodo"
+title: "System::Comparison::operator() method"
 linktitle: "operator()"
 second_title: "Aspose.Font per C++"
-description: "System::Comparison::operator() metodo. Invoca l'oggetto invocabile puntato dall'oggetto corrente in C++."
+description: "System::Comparison::operator() method. Invoca l'oggetto invocabile a cui punta l'oggetto corrente in C++."
 type: docs
-weight: 200
+weight: 100
 url: /it/cpp/system/comparison/operator()/
 ---
 ## Comparison::operator() method

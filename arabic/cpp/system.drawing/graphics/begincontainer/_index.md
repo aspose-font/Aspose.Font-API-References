@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Graphics::BeginContainer"
 linktitle: "BeginContainer"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Graphics::BeginContainer. يحفظ حاوية بحالة الكائن الحالي، يفتح ويستخدم حاوية جديدة ويعيد الحاوية المحفوظة في C++."
+description: "System::Drawing::Graphics::BeginContainer method. يحفظ حاوية بحالة الكائن الحالية، يفتح ويستخدم حاوية جديدة ويعيد الحاوية المحفوظة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.drawing/graphics/begincontainer/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/graphics/begincontainer/
 ## Graphics::BeginContainer() method
 
 
-يحفظ حاوية بحالة الكائن الحالية، يفتح ويستخدم حاوية جديدة ويعيد الحاوية المحفوظة.
+يحفظ حاوية بحالة هذا الكائن الحالية، يفتح ويستخدم حاوية جديدة ويعيد الحاوية المحفوظة.
 
 ```cpp
 SharedPtr<Drawing2D::GraphicsContainer> System::Drawing::Graphics::BeginContainer()
@@ -26,7 +26,7 @@ SharedPtr<Drawing2D::GraphicsContainer> System::Drawing::Graphics::BeginContaine
 ## Graphics::BeginContainer(Rectangle, Rectangle, GraphicsUnit) method
 
 
-يحفظ حاوية بحالة الكائن الحالية، يفتح ويستخدم حاوية جديدة ويعيد الحاوية المحفوظة.
+يحفظ حاوية بحالة هذا الكائن الحالية، يفتح ويستخدم حاوية جديدة ويعيد الحاوية المحفوظة.
 
 ```cpp
 SharedPtr<Drawing2D::GraphicsContainer> System::Drawing::Graphics::BeginContainer(Rectangle dstrect, Rectangle srcrect, GraphicsUnit unit)
@@ -51,7 +51,7 @@ SharedPtr<Drawing2D::GraphicsContainer> System::Drawing::Graphics::BeginContaine
 ## Graphics::BeginContainer(RectangleF, RectangleF, GraphicsUnit) method
 
 
-يحفظ حاوية بحالة الكائن الحالية، يفتح ويستخدم حاوية جديدة ويعيد الحاوية المحفوظة.
+يحفظ حاوية بحالة هذا الكائن الحالية، يفتح ويستخدم حاوية جديدة ويعيد الحاوية المحفوظة.
 
 ```cpp
 SharedPtr<Drawing2D::GraphicsContainer> System::Drawing::Graphics::BeginContainer(RectangleF dstrect, RectangleF srcrect, GraphicsUnit unit)

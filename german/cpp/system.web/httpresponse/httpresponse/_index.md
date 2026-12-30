@@ -1,8 +1,8 @@
 ---
-title: "System::Web::HttpResponse::HttpResponse-Konstruktor"
+title: "System::Web::HttpResponse::HttpResponse Konstruktor"
 linktitle: "HttpResponse"
 second_title: "Aspose.Font für C++"
-description: "System::Web::HttpResponse::HttpResponse-Konstruktor. Nicht in C++ implementiert."
+description: "System::Web::HttpResponse::HttpResponse Konstruktor. Nicht implementiert in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.web/httpresponse/httpresponse/

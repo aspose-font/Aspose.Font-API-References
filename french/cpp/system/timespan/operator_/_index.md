@@ -42,16 +42,15 @@ Vrai si l'intervalle de temps représenté par l'objet actuel est plus court que
 ## Voir aussi
 
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
 title: System::TimeSpan::operator> méthode
-titreLien: operator>
+linktitle: operator>
 deuxième_titre: Aspose.Font pour C++
 description: 'Comment utiliser la méthode operator> de la classe System::TimeSpan en C++.'
-type: documentation
-weight: 3100
+type: docs
+poids: 3100
 url: /cpp/system/timespan/operator_/
 ---
 ## TimeSpan::operator>(std::nullptr_t) const method
@@ -88,7 +87,6 @@ Vrai si l'intervalle de temps représenté par l'objet actuel est plus long que 
 
 ## Voir aussi
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

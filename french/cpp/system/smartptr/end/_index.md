@@ -1,6 +1,6 @@
 ---
 title: "System::SmartPtr::end méthode"
-linktitle: "fin"
+linktitle: "end"
 second_title: "Aspose.Font pour C++"
 description: "System::SmartPtr::end méthode. Accesseur de la méthode end() d'une collection sous-jacente. Ne compile que si SmartPtr_ est un type de spécialisation avec la méthode end() en C++."
 type: docs
@@ -19,7 +19,7 @@ template<typename Q> decltype(std::declval<Q>().end()) System::SmartPtr<T>::end(
 
 ### ReturnValue
 
-itérateur vers la fin de la collection
+Itérateur vers la fin de la collection
 
 ## Voir aussi
 
@@ -38,7 +38,7 @@ template<typename Q> decltype(std::declval<const Q>().end()) System::SmartPtr<T>
 
 ### ReturnValue
 
-itérateur vers la fin de la collection
+Itérateur vers la fin de la collection
 
 ## Voir aussi
 

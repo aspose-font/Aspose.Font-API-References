@@ -1,10 +1,10 @@
 ---
-title: "System::ScopedCulture sınıfı"
+title: "System::ScopedCulture class"
 linktitle: "ScopedCulture"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::ScopedCulture sınıfı. C++'ta kapsam içinde kullanılan bir kültürü temsil eder."
 type: docs
-weight: 5400
+weight: 6200
 url: /tr/cpp/system/scopedculture/
 ---
 ## ScopedCulture class

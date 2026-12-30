@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::Cryptography::operator<<"
+title: "System::Security::Cryptography::operator<< metodo"
 linktitle: "operator<<"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::operator<<. Inserisce i dati nel flusso usando la codifica UTF-8 in C++."
+description: "System::Security::Cryptography::operator<< metodo. Inserisce dati nello stream usando la codifica UTF-8 in C++."
 type: docs
 weight: 6600
 url: /it/cpp/system.security.cryptography/operator__/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/operator__/
 ## System::Security::Cryptography::operator<<(std::ostream\&, const HashAlgorithmName\&) method
 
 
-Inserisci dati nello stream usando la codifica UTF-8.
+Inserisci dati nel flusso usando la codifica UTF-8.
 
 ```cpp
 std::ostream & System::Security::Cryptography::operator<<(std::ostream &stream, const HashAlgorithmName &name)
@@ -19,7 +19,7 @@ std::ostream & System::Security::Cryptography::operator<<(std::ostream &stream, 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | std::ostream\& | Stream di output in cui inserire i dati. |
+| flusso | std::ostream\& | Flusso di output in cui inserire i dati. |
 | name | const HashAlgorithmName\& | [Data](../../system.data/) da inserire. |
 
 ### ReturnValue
@@ -33,7 +33,7 @@ std::ostream & System::Security::Cryptography::operator<<(std::ostream &stream, 
 ## System::Security::Cryptography::operator<<(std::wostream\&, const HashAlgorithmName\&) method
 
 
-Inserisci dati nello stream.
+Inserisci i dati nel flusso.
 
 ```cpp
 std::wostream & System::Security::Cryptography::operator<<(std::wostream &stream, const HashAlgorithmName &name)
@@ -42,7 +42,7 @@ std::wostream & System::Security::Cryptography::operator<<(std::wostream &stream
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | std::wostream\& | Stream di output in cui inserire i dati. |
+| flusso | std::wostream\& | Flusso di output in cui inserire i dati. |
 | name | const HashAlgorithmName\& | [Data](../../system.data/) da inserire. |
 
 ### ReturnValue

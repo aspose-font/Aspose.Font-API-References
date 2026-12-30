@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::ServicePointManager::get_Expect100Continue"
+title: "System::Net::ServicePointManager::get_Expect100Continue метод"
 linktitle: "get_Expect100Continue"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::ServicePointManager::get_Expect100Continue. Получает значение, указывающее, используют ли экземпляры класса ServicePoint поведение 100-Continue в C++."
+description: "System::Net::ServicePointManager::get_Expect100Continue метод. Получает значение, указывающее, используют ли экземпляры класса ServicePoint поведение 100‑Continue в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.net/servicepointmanager/get_expect100continue/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/servicepointmanager/get_expect100continue/
 ## ServicePointManager::get_Expect100Continue method
 
 
-Получает значение, указывающее, используют ли экземпляры класса ServicePoint поведение 100‑Continue.
+Получает значение, указывающее, используют ли экземпляры ServicePoint-class поведение 100‑Continue.
 
 ```cpp
 static bool System::Net::ServicePointManager::get_Expect100Continue()

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::SystemColors::get_ScrollBar metodo"
+title: "Metodo System::Drawing::SystemColors::get_ScrollBar"
 linktitle: "get_ScrollBar"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::SystemColors::get_ScrollBar metodo. Restituisce un oggetto Color che rappresenta il colore dello sfondo di una barra di scorrimento in C++."
+description: "Metodo System::Drawing::SystemColors::get_ScrollBar. Restituisce un oggetto Color che rappresenta il colore dello sfondo di una barra di scorrimento in C++."
 type: docs
 weight: 3000
 url: /it/cpp/system.drawing/systemcolors/get_scrollbar/

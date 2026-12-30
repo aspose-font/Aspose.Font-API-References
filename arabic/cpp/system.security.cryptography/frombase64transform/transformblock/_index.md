@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::FromBase64Transform::TransformBlock"
+title: "System::Security::Cryptography::FromBase64Transform::TransformBlock طريقة"
 linktitle: "TransformBlock"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة TransformBlock في فئة System::Security::Cryptography::FromBase64Transform في C++."
+description: "كيفية استخدام طريقة TransformBlock من فئة System::Security::Cryptography::FromBase64Transform في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.security.cryptography/frombase64transform/transformblock/

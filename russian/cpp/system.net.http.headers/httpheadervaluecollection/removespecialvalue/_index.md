@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::Http::Headers::HttpHeaderValueCollection::RemoveSpecialValue"
+title: "System::Net::Http::Headers::HttpHeaderValueCollection::RemoveSpecialValue метод"
 linktitle: "RemoveSpecialValue"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Http::Headers::HttpHeaderValueCollection::RemoveSpecialValue. Удаляет \"special value\" в C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection::RemoveSpecialValue метод. Удаляет \"специальное значение\" в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.net.http.headers/httpheadervaluecollection/removespecialvalue/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.http.headers/httpheadervaluecollection/removespecialvalu
 ## HttpHeaderValueCollection::RemoveSpecialValue method
 
 
-Удаляет "специальное значение".
+Удаляет "special value".
 
 ```cpp
 void System::Net::Http::Headers::HttpHeaderValueCollection<T>::RemoveSpecialValue()

@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services/webservicebindingattribute/get_namespace/
 ## WebServiceBindingAttribute::get_Namespace method
 
 
-Restituisce lo spazio dei nomi associato al binding.
+Ottiene lo spazio dei nomi associato al binding.
 
 ```cpp
 String System::Web::Services::WebServiceBindingAttribute::get_Namespace()

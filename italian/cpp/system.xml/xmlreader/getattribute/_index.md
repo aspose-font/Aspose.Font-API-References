@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlReader::GetAttribute"
+title: "System::Xml::XmlReader::GetAttribute metodo"
 linktitle: "GetAttribute"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlReader::GetAttribute. Quando sovrascritto in una classe derivata, ottiene il valore dell'attributo con l'indice specificato in C++."
+description: "System::Xml::XmlReader::GetAttribute metodo. Quando sovrascritto in una classe derivata, ottiene il valore dell'attributo con l'indice specificato in C++."
 type: docs
 weight: 2800
 url: /it/cpp/system.xml/xmlreader/getattribute/
@@ -19,7 +19,7 @@ virtual String System::Xml::XmlReader::GetAttribute(int32_t i)=0
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| i | int32_t | L'indice dell'attributo. L'indice parte da zero. (Il primo attributo ha indice 0.) |
+| i | int32_t | L'indice dell'attributo. L'indice è basato su zero. (Il primo attributo ha indice 0.) |
 
 ### ReturnValue
 
@@ -68,11 +68,11 @@ virtual String System::Xml::XmlReader::GetAttribute(String name, String namespac
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | nome | Stringa | Il nome locale dell'attributo. |
-| namespaceURI | Stringa | L'URI dello spazio dei nomi dell'attributo. |
+| namespaceURI | Stringa | L'URI di namespace dell'attributo. |
 
 ### ReturnValue
 
-Il valore dell'attributo specificato. Se l'attributo non viene trovato o il valore è [String::Empty](../../../system/string/empty/), **nullptr** viene restituito. Questo metodo non sposta il lettore.
+Il valore dell'attributo specificato. Se l'attributo non viene trovato o il valore è [String::Empty](../../../system/string/empty/), viene restituito **nullptr**. Questo metodo non sposta il lettore.
 
 ## Vedi anche
 

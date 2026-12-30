@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Font::FromLogFont yöntemi"
+title: "System::Drawing::Font::FromLogFont metodu"
 linktitle: "FromLogFont"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Font::FromLogFont yöntemi. C++'da HENÜZ UYGULANMADI."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Font::FromLogFont metodu. C++'da YAPILMAMIŞTIR."
 type: docs
 weight: 2000
 url: /tr/cpp/system.drawing/font/fromlogfont/
@@ -20,8 +20,6 @@ static SharedPtr<Font> System::Drawing::Font::FromLogFont(const SharedPtr<Object
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../)
-* Class [Object](../../../system/object/)
 * Class [Font](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

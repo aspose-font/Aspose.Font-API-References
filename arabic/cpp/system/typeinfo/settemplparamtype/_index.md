@@ -1,10 +1,10 @@
 ---
-title: "طريقة System::TypeInfo::SetTemplParamType"
+title: "System::TypeInfo::SetTemplParamType طريقة"
 linktitle: "SetTemplParamType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::TypeInfo::SetTemplParamType. تعيين موصّف نوع معلمة القالب في C++."
+description: "System::TypeInfo::SetTemplParamType طريقة. يضبط موصّف نوع معامل القالب في C++."
 type: docs
-weight: 5200
+weight: 5600
 url: /ar/cpp/system/typeinfo/settemplparamtype/
 ---
 ## TypeInfo::SetTemplParamType method
@@ -19,11 +19,10 @@ void System::TypeInfo::SetTemplParamType(const TypeInfo &templParam)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| templParam | const TypeInfo\& | مؤشر إلى موصّف نوع معلمة القالب لتعيينه. |
+| templParam | const TypeInfo\& | مؤشر إلى موصّف نوع معامل القالب لتعيينه. |
 
 ## انظر أيضًا
 
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

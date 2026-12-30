@@ -10,7 +10,7 @@ url: /it/cpp/system.net/webclient/get_encoding/
 ## WebClient::get_Encoding method
 
 
-Ottiene la codifica usata per scaricare o caricare stringhe.
+Ottiene la codifica utilizzata per scaricare o caricare stringhe.
 
 ```cpp
 SharedPtr<Text::Encoding> System::Net::WebClient::get_Encoding() const

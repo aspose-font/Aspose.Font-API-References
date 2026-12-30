@@ -1,8 +1,8 @@
 ---
-title: "System::Text::Encoding::GetBytes méthode"
+title: "Méthode System::Text::Encoding::GetBytes"
 linktitle: "GetBytes"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::Encoding::GetBytes méthode. Obtient les octets résultant du codage d'un tampon de caractères en C++."
+description: "Méthode System::Text::Encoding::GetBytes. Obtient les octets résultant de l'encodage d'un tampon de caractères en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system.text/encoding/getbytes/

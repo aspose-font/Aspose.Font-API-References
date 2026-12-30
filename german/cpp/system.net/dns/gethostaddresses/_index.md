@@ -2,7 +2,7 @@
 title: "System::Net::Dns::GetHostAddresses-Methode"
 linktitle: "GetHostAddresses"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Dns::GetHostAddresses Methode. Gibt eine Sammlung von IP-Adressen des angegebenen Hostnamens oder der IP-Adresse in C++ zurück."
+description: "System::Net::Dns::GetHostAddresses-Methode. Gibt eine Sammlung von IP-Adressen des angegebenen Hostnamens oder der IP-Adresse in C++ zurück."
 type: docs
 weight: 900
 url: /de/cpp/system.net/dns/gethostaddresses/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/dns/gethostaddresses/
 ## Dns::GetHostAddresses method
 
 
-Gibt eine Sammlung von IP-Adressen des angegebenen Hostnamens oder der angegebenen IP-Adresse zurück.
+Gibt eine Sammlung von IP-Adressen des angegebenen Hostnamens oder der IP-Adresse zurück.
 
 ```cpp
 static System::ArrayPtr<System::SharedPtr<IPAddress>> System::Net::Dns::GetHostAddresses(String hostNameOrAddress)

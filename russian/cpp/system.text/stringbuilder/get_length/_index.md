@@ -2,9 +2,9 @@
 title: "System::Text::StringBuilder::get_Length метод"
 linktitle: "get_Length"
 second_title: "Aspose.Font для C++"
-description: "System::Text::StringBuilder::get_Length метод. Получает длину строки, в данный момент находящейся в builder в C++."
+description: "System::Text::StringBuilder::get_Length метод. Получает длину строки, текущей в builder, в C++."
 type: docs
-weight: 900
+weight: 1000
 url: /ru/cpp/system.text/stringbuilder/get_length/
 ---
 ## StringBuilder::get_Length method
@@ -19,7 +19,7 @@ int System::Text::StringBuilder::get_Length() const
 
 ### ReturnValue
 
-Количество символов, в данный момент хранящихся в построителе.
+Количество символов, в данный момент хранящихся в builder.
 
 ## См. также
 

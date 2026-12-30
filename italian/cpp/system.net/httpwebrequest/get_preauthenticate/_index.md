@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebRequest::get_PreAuthenticate metodo"
 linktitle: "get_PreAuthenticate"
 second_title: "Aspose.Font per C++"
-description: "System::Net::HttpWebRequest::get_PreAuthenticate metodo. Ottiene un valore che indica se la richiesta deve essere pre-autenticata in C++."
+description: "Metodo System::Net::HttpWebRequest::get_PreAuthenticate. Ottiene un valore che indica se la richiesta deve essere pre‑autenticata in C++."
 type: docs
 weight: 2400
 url: /it/cpp/system.net/httpwebrequest/get_preauthenticate/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net/httpwebrequest/get_preauthenticate/
 ## HttpWebRequest::get_PreAuthenticate method
 
 
-Ottiene un valore che indica se la richiesta deve essere pre‑autenticata.
+Ottiene un valore che indica se la richiesta deve essere pre-autenticata.
 
 ```cpp
 bool System::Net::HttpWebRequest::get_PreAuthenticate() override
@@ -19,7 +19,7 @@ bool System::Net::HttpWebRequest::get_PreAuthenticate() override
 
 ### ReturnValue
 
-Un valore che indica se la richiesta deve essere pre-autenticata.
+Un valore che indica se la richiesta deve essere pre‑autenticata.
 
 ## Vedi anche
 

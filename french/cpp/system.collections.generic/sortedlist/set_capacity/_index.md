@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::SortedList::set_Capacity méthode"
+title: "Méthode System::Collections::Generic::SortedList::set_Capacity"
 linktitle: "set_Capacity"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Generic::SortedList::set_Capacity méthode. Définit la capacité actuelle de la liste en C++."

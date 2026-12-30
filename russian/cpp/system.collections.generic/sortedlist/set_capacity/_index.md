@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedList::set_Capacity метод"
 linktitle: "set_Capacity"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::SortedList::set_Capacity метод. Устанавливает текущую ёмкость списка в C++."
+description: "System::Collections::Generic::SortedList::set_Capacity method. Устанавливает текущую ёмкость списка в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.collections.generic/sortedlist/set_capacity/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/sortedlist/set_capacity/
 ## SortedList::set_Capacity method
 
 
-Устанавливает текущую ёмкость списка.
+Устанавливает ёмкость текущего списка.
 
 ```cpp
 void System::Collections::Generic::SortedList<TKey, TValue>::set_Capacity(int capacity)

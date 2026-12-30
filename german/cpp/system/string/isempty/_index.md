@@ -1,8 +1,8 @@
 ---
-title: "System::String::IsEmpty method"
+title: "System::String::IsEmpty-Methode"
 linktitle: "IsEmpty"
 second_title: "Aspose.Font für C++"
-description: "System::String::IsEmpty method. Prüft, ob der String sowohl nicht null als auch leer ist in C++."
+description: "System::String::IsEmpty-Methode. Prüft, ob der String sowohl nicht null als auch leer ist in C++."
 type: docs
 weight: 2000
 url: /de/cpp/system/string/isempty/
@@ -10,7 +10,7 @@ url: /de/cpp/system/string/isempty/
 ## String::IsEmpty method
 
 
-Überprüft, ob der String sowohl nicht null als auch leer ist.
+Überprüft, ob die Zeichenkette sowohl nicht null als auch leer ist.
 
 ```cpp
 bool System::String::IsEmpty() const

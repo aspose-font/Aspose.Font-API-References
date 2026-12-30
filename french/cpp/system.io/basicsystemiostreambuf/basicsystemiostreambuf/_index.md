@@ -38,7 +38,6 @@ System::IO::BasicSystemIOStreamBuf<Elem, Traits>::BasicSystemIOStreamBuf(BasicSy
 ## Voir aussi
 
 * Class [BasicSystemIOStreamBuf](../)
-* Class [BasicSystemIOStreamBuf](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSystemIOStreamBuf::BasicSystemIOStreamBuf(const BasicSystemIOStreamBuf\&) constructor
@@ -52,7 +51,6 @@ System::IO::BasicSystemIOStreamBuf<Elem, Traits>::BasicSystemIOStreamBuf(const B
 
 ## Voir aussi
 
-* Class [BasicSystemIOStreamBuf](../)
 * Class [BasicSystemIOStreamBuf](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -69,7 +67,7 @@ System::IO::BasicSystemIOStreamBuf<Elem, Traits>::BasicSystemIOStreamBuf(const S
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | str | const SharedPtr\<Stream\>\& | Pointeur intelligent vers le flux |
-| mode | SystemIOStreamWrappingMode | Mode d'enveloppement |
+| mode | SystemIOStreamWrappingMode | Mode d'enveloppe |
 | locale | const std::locale\& | [Stream](../../stream/) locale |
 
 ## Voir aussi

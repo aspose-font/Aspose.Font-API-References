@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebRequest::get_ClientCertificates метод"
+title: "Метод System::Net::HttpWebRequest::get_ClientCertificates"
 linktitle: "get_ClientCertificates"
 second_title: "Aspose.Font для C++"
-description: "System::Net::HttpWebRequest::get_ClientCertificates метод. Получает коллекцию сертификатов, связанных с текущим запросом, в C++."
+description: "Метод System::Net::HttpWebRequest::get_ClientCertificates. Получает коллекцию сертификатов, связанных с текущим запросом, в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.net/httpwebrequest/get_clientcertificates/

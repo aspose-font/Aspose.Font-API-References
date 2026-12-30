@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Graphics::FillRectangle"
+title: "System::Drawing::Graphics::FillRectangle metodo"
 linktitle: "FillRectangle"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Graphics::FillRectangle. Riempie il rettangolo specificato con il pennello specificato in C++."
+description: "System::Drawing::Graphics::FillRectangle metodo. Riempie il rettangolo specificato con il pennello specificato in C++."
 type: docs
 weight: 3700
 url: /it/cpp/system.drawing/graphics/fillrectangle/
@@ -19,7 +19,7 @@ void System::Drawing::Graphics::FillRectangle(const SharedPtr<Brush> &brush, flo
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | Un oggetto [Brush](../../brush/) da utilizzare per il riempimento |
+| brush | const SharedPtr\<Brush\>\& | Un oggetto [Brush](../../brush/) da usare per il riempimento |
 | x | float | La coordinata X dell'angolo superiore sinistro del rettangolo da riempire |
 | y | float | La coordinata Y dell'angolo superiore sinistro del rettangolo da riempire |
 | larghezza | float | La larghezza del rettangolo da riempire |
@@ -44,7 +44,7 @@ void System::Drawing::Graphics::FillRectangle(const SharedPtr<Brush> &brush, int
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | Un oggetto [Brush](../../brush/) da utilizzare per il riempimento |
+| brush | const SharedPtr\<Brush\>\& | Un oggetto [Brush](../../brush/) da usare per il riempimento |
 | x | int | La coordinata X dell'angolo superiore sinistro del rettangolo da riempire |
 | y | int | La coordinata Y dell'angolo superiore sinistro del rettangolo da riempire |
 | larghezza | int | La larghezza del rettangolo da riempire |
@@ -69,7 +69,7 @@ void System::Drawing::Graphics::FillRectangle(const SharedPtr<Brush> &brush, Rec
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | Un oggetto [Brush](../../brush/) da utilizzare per il riempimento |
+| brush | const SharedPtr\<Brush\>\& | Un oggetto [Brush](../../brush/) da usare per il riempimento |
 | rect | Rectangle | Un oggetto [Rectangle](../../rectangle/) che specifica la posizione e le dimensioni del rettangolo da riempire |
 
 ## Vedi anche
@@ -92,7 +92,7 @@ void System::Drawing::Graphics::FillRectangle(const SharedPtr<Brush> &brush, Rec
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | Un oggetto [Brush](../../brush/) da utilizzare per il riempimento |
+| brush | const SharedPtr\<Brush\>\& | Un oggetto [Brush](../../brush/) da usare per il riempimento |
 | rect | RectangleF | Un oggetto [RectangleF](../../rectanglef/) che specifica la posizione e le dimensioni del rettangolo da riempire |
 
 ## Vedi anche

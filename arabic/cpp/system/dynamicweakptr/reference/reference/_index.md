@@ -1,8 +1,8 @@
 ---
-title: "System::DynamicWeakPtr::Reference::Reference constructor"
+title: "منشئ System::DynamicWeakPtr::Reference::Reference"
 linktitle: "Reference"
 second_title: "Aspose.Font لـ C++"
-description: "System::DynamicWeakPtr::Reference::Reference constructor. ينشئ مرجع مؤشر ذكي في C++."
+description: "منشئ System::DynamicWeakPtr::Reference::Reference. ينشئ إشارة إلى مؤشر ذكي في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system/dynamicweakptr/reference/reference/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/dynamicweakptr/reference/reference/
 ## Reference::Reference(DynamicWeakPtr_\&) constructor
 
 
-ينشئ مرجع المؤشر الذكي.
+ينشئ مرجعًا لمؤشر ذكي.
 
 ```cpp
 System::DynamicWeakPtr<T, trunkMode, weakLeafs>::Reference::Reference(DynamicWeakPtr_ &ptr)
@@ -19,7 +19,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::Reference::Reference(DynamicWea
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| ptr | DynamicWeakPtr_\& | مرجع خام إلى المؤشر الذكي. |
+| ptr | DynamicWeakPtr_\& | إشارة خام إلى المؤشر الذكي. |
 
 ## انظر أيضًا
 
@@ -31,7 +31,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::Reference::Reference(DynamicWea
 ## Reference::Reference(Reference\&&) constructor
 
 
-يبني مرجع المؤشر الذكي بنقل.
+يبني مرجع مؤشر ذكي بنقل.
 
 ```cpp
 System::DynamicWeakPtr<T, trunkMode, weakLeafs>::Reference::Reference(Reference &&reference) noexcept
@@ -40,11 +40,10 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::Reference::Reference(Reference 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| reference | Reference\&& | [Reference](../) للتحريك. |
+| reference | Reference\&& | [Reference](../) للنقل. |
 
 ## انظر أيضًا
 
-* Class [Reference](../)
 * Class [Reference](../)
 * Class [DynamicWeakPtr](../../)
 * Namespace [System](../../../)

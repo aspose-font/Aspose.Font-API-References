@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::operator bool méthode"
-linktitle: "opérateur bool"
+title: "méthode System::SmartPtr::operator bool"
+linktitle: "operator bool"
 second_title: "Aspose.Font pour C++"
-description: "System::SmartPtr::operator bool méthode. Vérifie si le pointeur n'est pas nul en C++."
+description: "méthode System::SmartPtr::operator bool. Vérifie si le pointeur n'est pas nul en C++."
 type: docs
 weight: 2300
 url: /fr/cpp/system/smartptr/operatorbool/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/smartptr/operatorbool/
 ## SmartPtr::operator bool method
 
 
-Vérifie si le pointeur n'est pas nul.
+Vérifie que le pointeur n’est pas nul.
 
 ```cpp
 System::SmartPtr<T>::operator bool() const noexcept

@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::BaseSet::ThisPtr typedef'ı"
+title: "System::Collections::Generic::BaseSet::ThisPtr typedef"
 linktitle: "ThisPtr"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::BaseSet::ThisPtr typedef'ı. C++'da işaretçi tipi."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::BaseSet::ThisPtr typedef. C++'de işaretçi türü."
 type: docs
-weight: 2500
+weight: 2600
 url: /tr/cpp/system.collections.generic/baseset/thisptr/
 ---
 ## ThisPtr typedef
@@ -13,7 +13,7 @@ url: /tr/cpp/system.collections.generic/baseset/thisptr/
 İşaretçi türü.
 
 ```cpp
-using System::Collections::Generic::BaseSet< T, SET_T >::ThisPtr =  SharedPtr<ThisType>
+using System::Collections::Generic::BaseSet< T, SET_T >::ThisPtr = SharedPtr<ThisType>
 ```
 
 ## Ayrıca Bakınız

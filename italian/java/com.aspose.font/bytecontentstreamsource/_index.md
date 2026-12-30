@@ -1,6 +1,6 @@
 ---
 title: "ByteContentStreamSource"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta una sorgente di flusso basata su _content stream."
 type: docs
 weight: 17
@@ -17,7 +17,7 @@ Rappresenta una sorgente di flusso basata sullo stream \_content.
 
 | Costruttore | Descrizione |
 | --- | --- |
-| [ByteContentStreamSource(byte[] fileContent)](#ByteContentStreamSource-byte---) | Inizializza un nuovo oggetto  ByteContentStreamSource  . |
+| [ByteContentStreamSource(byte[] fileContent)](#ByteContentStreamSource-byte---) | Inizializza un nuovo oggetto ByteContentStreamSource. |
 ## Metodi
 
 | Metodo | Descrizione |
@@ -28,7 +28,7 @@ Rappresenta una sorgente di flusso basata sullo stream \_content.
 | [getFontStream()](#getFontStream--) | Restituisce lo stream del file Font. |
 | [getOffset()](#getOffset--) | Ottiene l'offset all'interno della sorgente. |
 | [hashCode()](#hashCode--) |  |
-| [mustCloseAfterUse()](#mustCloseAfterUse--) | Gli eredi possono impedire la chiusura del stream. |
+| [mustCloseAfterUse()](#mustCloseAfterUse--) | Gli eredi possono impedire la chiusura del flusso. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [setOffset(long value)](#setOffset-long-) | Imposta l'offset all'interno della sorgente. |
@@ -42,7 +42,7 @@ public ByteContentStreamSource(byte[] fileContent)
 ```
 
 
-Inizializza un nuovo oggetto  ByteContentStreamSource  .
+Inizializza un nuovo oggetto ByteContentStreamSource.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
@@ -120,10 +120,10 @@ public boolean mustCloseAfterUse()
 ```
 
 
-Gli eredi possono impedire la chiusura del stream. Restituisce true se la sorgente di stream desidera che il stream venga chiuso dopo l'uso. Altrimenti restituisce false.
+Gli eredi possono impedire la chiusura del flusso. Restituisce true se la sorgente del flusso desidera che il flusso venga chiuso dopo l'uso. Altrimenti restituisce false.
 
 **Returns:**
-boolean - True se la sorgente di stream desidera che il stream venga chiuso dopo l'uso, altrimenti false.
+boolean - True se la sorgente del flusso desidera che il flusso venga chiuso dopo l'uso, altrimenti false.
 ### notify() {#notify--}
 ```
 public final native void notify()

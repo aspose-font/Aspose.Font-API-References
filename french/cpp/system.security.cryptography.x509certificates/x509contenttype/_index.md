@@ -1,10 +1,10 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509ContentType enum"
+title: "énumération System::Security::Cryptography::X509Certificates::X509ContentType"
 linktitle: "X509ContentType"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::X509Certificates::X509ContentType enum. Format du certificat X.509 en C++."
+description: "énumération System::Security::Cryptography::X509Certificates::X509ContentType. Format du certificat X.509 en C++."
 type: docs
-weight: 1900
+weight: 2200
 url: /fr/cpp/system.security.cryptography.x509certificates/x509contenttype/
 ---
 ## X509ContentType enum
@@ -27,7 +27,7 @@ enum class X509ContentType
 | Pfx | 3 | Certificat au format PFX. |
 | SerializedStore | 4 | Magasin de certificats sérialisé. |
 | Pkcs7 | 5 | Certificat au format PKCS #7 certifié. |
-| Authenticode | 6 | Certificat X.509 Authenticode. |
+| Authenticode | 6 | Certificat Authenticode X.509. |
 
 ## Voir aussi
 

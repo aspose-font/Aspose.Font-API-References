@@ -2,7 +2,7 @@
 title: "طريقة System::Net::FileWebRequest::set_Headers"
 linktitle: "set_Headers"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::FileWebRequest::set_Headers. تُحدد مجموعة رؤوس HTTP في C++."
+description: "طريقة System::Net::FileWebRequest::set_Headers. تعيين مجموعة رؤوس HTTP في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.net/filewebrequest/set_headers/
@@ -19,7 +19,7 @@ void System::Net::FileWebRequest::set_Headers(System::SharedPtr<WebHeaderCollect
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<WebHeaderCollection\> | مجموعة رؤوس HTTP التي سيتم ضبطها. |
+| القيمة | System::SharedPtr\<WebHeaderCollection\> | مجموعة رؤوس HTTP لتعيينها. |
 
 ## انظر أيضًا
 

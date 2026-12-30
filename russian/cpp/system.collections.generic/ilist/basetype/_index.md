@@ -4,7 +4,7 @@ linktitle: "BaseType"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Generic::IList::BaseType typedef. Информация RTTI в C++."
 type: docs
-weight: 700
+weight: 800
 url: /ru/cpp/system.collections.generic/ilist/basetype/
 ---
 ## BaseType typedef

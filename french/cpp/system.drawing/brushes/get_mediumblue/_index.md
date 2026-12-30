@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_MediumBlue méthode"
-linktitle: "obtenir_BleuMoyen"
+linktitle: "get_MediumBlue"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_MediumBlue méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF0000CD en C++."
 type: docs

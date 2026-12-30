@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/color/get_darkseagreen/
 ## Color::get_DarkSeaGreen method
 
 
-Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Notation #FF8FBC8F ist.
+Gibt eine Farbe zurück, deren ARGB‑Wert in hexadezimaler Schreibweise #FF8FBC8F ist.
 
 ```cpp
 static Color System::Drawing::Color::get_DarkSeaGreen()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_DarkSeaGreen()
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

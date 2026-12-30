@@ -19,8 +19,8 @@ System::Security::Cryptography::Pkcs::SignedCms::SignedCms(const SharedPtr<Conte
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| контент | const SharedPtr\<ContentInfo\>\& | Содержимое для подписи. |
-| откреплённый | bool | Определяет, является ли подпись откреплённой. |
+| content | const SharedPtr\<ContentInfo\>\& | Контент для подписи. |
+| отсоединённый | bool | Отсоединена ли подпись. |
 
 ## См. также
 

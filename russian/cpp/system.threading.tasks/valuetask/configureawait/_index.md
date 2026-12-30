@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Threading::Tasks::ValueTask::ConfigureAwait"
+title: "System::Threading::Tasks::ValueTask::ConfigureAwait method"
 linktitle: "ConfigureAwait"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::Tasks::ValueTask::ConfigureAwait. Настраивает awaiter для этой задачи в C++."
+description: "System::Threading::Tasks::ValueTask::ConfigureAwait method. Настраивает awaiter для этой задачи в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.threading.tasks/valuetask/configureawait/
@@ -19,11 +19,11 @@ Runtime::CompilerServices::ConfiguredValueTaskAwaitable System::Threading::Tasks
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| continueOnCapturedContext | bool | true, чтобы попытаться передать продолжение обратно в исходный захваченный контекст; иначе false. |
+| continueOnCapturedContext | bool | true, чтобы попытаться переместить продолжение обратно в исходный захваченный контекст; иначе false. |
 
 ### ReturnValue
 
-ConfiguredValueTaskAwaitable — объект, который настраивает поведение awaiter‑ов для этой задачи.
+ConfiguredValueTaskAwaitable Объект, который настраивает поведение awaiter'ов для этой задачи.
 
 ## См. также
 

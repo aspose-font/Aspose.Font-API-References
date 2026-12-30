@@ -2,7 +2,7 @@
 title: "Метод Aspose::Font::MeteredCountService::IncreaseCount"
 linktitle: "IncreaseCount"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::MeteredCountService::IncreaseCount. Увеличить размер файлов потребления клиента и попытаться загрузить данные в C++."
+description: "Метод Aspose::Font::MeteredCountService::IncreaseCount. Увеличить размер файла потребления клиента и попытаться загрузить данные в C++."
 type: docs
 weight: 700
 url: /ru/cpp/aspose.font/meteredcountservice/increasecount/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font/meteredcountservice/increasecount/
 ## MeteredCountService::IncreaseCount(double) method
 
 
-Увеличить размер файла потребления клиента и попытаться загрузить данные.
+Увеличивает размер файла потребления клиента и пытается загрузить данные.
 
 ```cpp
 void Aspose::Font::MeteredCountService::IncreaseCount(double count)
@@ -19,7 +19,7 @@ void Aspose::Font::MeteredCountService::IncreaseCount(double count)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| count | double | увеличенные количества, в МБ |
+| count | double | увеличенные количества, в единицах МБ |
 
 ## См. также
 
@@ -29,7 +29,7 @@ void Aspose::Font::MeteredCountService::IncreaseCount(double count)
 ## MeteredCountService::IncreaseCount(System::Decimal, bool) method
 
 
-Увеличить размер файла потребления клиента.
+Увеличивает размер файла потребления клиента.
 
 ```cpp
 void Aspose::Font::MeteredCountService::IncreaseCount(System::Decimal count, bool isSend)
@@ -38,8 +38,8 @@ void Aspose::Font::MeteredCountService::IncreaseCount(System::Decimal count, boo
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| count | System::Decimal | увеличенные количества файлов, в МБ |
-| isSend | bool | загружать ли данные |
+| count | System::Decimal | увеличенные количества файлов, в единицах МБ |
+| isSend | bool | нужно ли загружать данные |
 
 ## См. также
 

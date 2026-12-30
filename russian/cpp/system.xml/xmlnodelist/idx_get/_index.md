@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNodeList::idx_get метод"
 linktitle: "idx_get"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlNodeList::idx_get method. Возвращает узел по указанному индексу в C++."
+description: "System::Xml::XmlNodeList::idx_get метод. Возвращает узел по заданному индексу в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml/xmlnodelist/idx_get/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlnodelist/idx_get/
 ## XmlNodeList::idx_get method
 
 
-Возвращает узел по указанному индексу.
+Возвращает узел по заданному индексу.
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::XmlNodeList::idx_get(int32_t i)
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNodeList::idx_get(int32_t i)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| i | int32_t | Нулевой индекс в списке узлов. |
+| i | int32_t | Нулевой (начинающийся с нуля) индекс в списке узлов. |
 
 ### ReturnValue
 

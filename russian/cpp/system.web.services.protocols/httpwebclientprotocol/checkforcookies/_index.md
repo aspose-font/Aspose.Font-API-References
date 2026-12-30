@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::HttpWebClientProtocol::CheckForCookies метод"
+title: "System::Web::Services::Protocols::HttpWebClientProtocol::CheckForCookies method"
 linktitle: "CheckForCookies"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Protocols::HttpWebClientProtocol::CheckForCookies метод. Добавляет файлы cookie из указанного запроса во внутренний контейнер cookie в C++."
+description: "System::Web::Services::Protocols::HttpWebClientProtocol::CheckForCookies method. Добавляет файлы cookie из указанного запроса во внутренний контейнер файлов cookie в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.web.services.protocols/httpwebclientprotocol/checkforcookies/
@@ -19,7 +19,7 @@ virtual void System::Web::Services::Protocols::HttpWebClientProtocol::CheckForCo
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| Ответ | System::SharedPtr\<Net::HttpWebResponse\> | Ответ, из которого будут взяты файлы cookie. |
+| ответ | System::SharedPtr\<Net::HttpWebResponse\> | Ответ, из которого будут получены файлы cookie. |
 
 ## См. также
 

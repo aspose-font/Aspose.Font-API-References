@@ -1,6 +1,6 @@
 ---
 title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::connect metodo"
-linktitle: "collega"
+linktitle: "connetti"
 second_title: "Aspose.Font per C++"
 description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::connect metodo. Aggiunge il delegato specificato alla collezione in C++."
 type: docs
@@ -131,6 +131,33 @@ template<class R,class...> MulticastDelegate & System::MulticastDelegate<ReturnT
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | f | std::function\<R(Args...)> | L'oggetto funzione da aggiungere alla collezione |
+
+### ReturnValue
+
+Un riferimento a se stesso
+
+## Vedi anche
+
+* Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## MulticastDelegate< ReturnType(ArgumentTypes...)>::connect(T\&&) method
+
+
+Aggiunge i delegati dell'oggetto MulticastDelegate temporaneo specificato alla collezione di delegati. Consente di collegare il risultato di un cast al tipo delegato dell'evento, ad esempio connect(static_cast<Handler>(lambda)), che è ciò a cui viene tradotto il codice C# come 'event += ((a, b) => ...)'.
+
+```cpp
+template<class T,typename std::enable_if< std::is_same< T, MulticastDelegate >::value, int >::type> MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::connect(T &&other)
+```
+
+
+| Parametro | Descrizione |
+| --- | --- |
+| T | Deve essere esattamente MulticastDelegate (solo rvalue); limitato in modo che altri callable risolvano ancora a [connect(Callback)](./) |
+
+| Parametro | Tipo | Descrizione |
+| --- | --- | --- |
+| altro | T\&& | Un'istanza temporanea della classe MulticastDelegate da aggiungere alla collezione di delegati |
 
 ### ReturnValue
 

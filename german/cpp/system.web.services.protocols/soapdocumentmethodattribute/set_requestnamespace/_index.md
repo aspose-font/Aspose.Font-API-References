@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_RequestNamespace Methode"
 linktitle: "set_RequestNamespace"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_RequestNamespace Methode. Legt den Namespace fest, der mit der SOAP-Anforderung verknüpft ist, in C++."
+description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_RequestNamespace Methode. Legt den Namespace fest, der mit der SOAP-Anforderung in C++ verknüpft ist."
 type: docs
 weight: 1600
 url: /de/cpp/system.web.services.protocols/soapdocumentmethodattribute/set_requestnamespace/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soapdocumentmethodattribute/set_reque
 ## SoapDocumentMethodAttribute::set_RequestNamespace method
 
 
-Legt den Namensraum fest, der mit der SOAP-Anforderung verknüpft ist.
+Setzt den Namespace, der mit der SOAP-Anforderung verknüpft ist.
 
 ```cpp
 void System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_RequestNamespace(String value)

@@ -1,7 +1,7 @@
 ---
 title: "TtfOs2Table.GetLicenseFlags"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfOs2Table 方法。获取对象表示中的嵌入 flagsfsType"
+description: "TtfOs2Table 方法。获取以对象表示形式的嵌入 flagsfsType"
 type: docs
 weight: 370
 url: /zh/net/aspose.font.ttftables/ttfos2table/getlicenseflags/
@@ -18,7 +18,7 @@ public LicenseFlags GetLicenseFlags()
 
 嵌入标志。
 
-### 另见
+### 另请参阅
 
 * class [LicenseFlags](../../../aspose.font.ttf/licenseflags/)
 * class [TtfOs2Table](../)

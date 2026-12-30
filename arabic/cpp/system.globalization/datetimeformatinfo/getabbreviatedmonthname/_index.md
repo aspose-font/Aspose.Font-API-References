@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::DateTimeFormatInfo::GetAbbreviatedMonthName"
+title: "System::Globalization::DateTimeFormatInfo::GetAbbreviatedMonthName طريقة"
 linktitle: "GetAbbreviatedMonthName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::DateTimeFormatInfo::GetAbbreviatedMonthName. يحصل على اسم الشهر المختصر في C++."
+description: "System::Globalization::DateTimeFormatInfo::GetAbbreviatedMonthName طريقة. يحصل على اسم الشهر المختصر في C++."
 type: docs
 weight: 3100
 url: /ar/cpp/system.globalization/datetimeformatinfo/getabbreviatedmonthname/

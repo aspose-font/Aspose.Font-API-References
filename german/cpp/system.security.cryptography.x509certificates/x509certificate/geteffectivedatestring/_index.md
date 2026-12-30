@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetEffectiveDateString Methode"
 linktitle: "GetEffectiveDateString"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetEffectiveDateString Methode. Gibt das Gültigkeitsdatum des aktuellen Zertifikats in C++ zurück."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetEffectiveDateString-Methode. Gibt das Gültigkeitsdatum des aktuellen Zertifikats in C++ zurück."
 type: docs
 weight: 1000
 url: /de/cpp/system.security.cryptography.x509certificates/x509certificate/geteffectivedatestring/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography.x509certificates/x509certificate/getef
 ## X509Certificate::GetEffectiveDateString method
 
 
-Erhält das Gültigkeitsdatum des aktuellen Zertifikats.
+Liefert das Wirksamkeitsdatum des aktuellen Zertifikats.
 
 ```cpp
 virtual String System::Security::Cryptography::X509Certificates::X509Certificate::GetEffectiveDateString() const

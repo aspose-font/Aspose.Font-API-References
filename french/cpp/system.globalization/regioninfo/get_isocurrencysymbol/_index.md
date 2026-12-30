@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/regioninfo/get_isocurrencysymbol/
 ## RegionInfo::get_ISOCurrencySymbol method
 
 
-Obtient le symbole ISO de la devise.
+Obtient le symbole monétaire ISO.
 
 ```cpp
 virtual String System::Globalization::RegionInfo::get_ISOCurrencySymbol() const

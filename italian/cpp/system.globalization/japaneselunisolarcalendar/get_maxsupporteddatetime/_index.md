@@ -2,7 +2,7 @@
 title: "System::Globalization::JapaneseLunisolarCalendar::get_MaxSupportedDateTime metodo"
 linktitle: "get_MaxSupportedDateTime"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::JapaneseLunisolarCalendar::get_MaxSupportedDateTime metodo. Punto massimo nel tempo supportato dal calendario in C++."
+description: "System::Globalization::JapaneseLunisolarCalendar::get_MaxSupportedDateTime metodo. Punto temporale massimo supportato dal calendario in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.globalization/japaneselunisolarcalendar/get_maxsupporteddatetime/

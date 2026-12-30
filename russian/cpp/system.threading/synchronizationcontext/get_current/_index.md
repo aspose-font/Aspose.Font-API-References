@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Threading::SynchronizationContext::get_Current"
+title: "System::Threading::SynchronizationContext::get_Current метод"
 linktitle: "get_Current"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::SynchronizationContext::get_Current. Получает контекст синхронизации для текущего потока в C++."
+description: "System::Threading::SynchronizationContext::get_Current метод. Получает контекст синхронизации для текущего потока в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.threading/synchronizationcontext/get_current/
@@ -29,7 +29,6 @@ static const SharedPtr<SynchronizationContext> & System::Threading::Synchronizat
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SynchronizationContext](../)
 * Class [SynchronizationContext](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

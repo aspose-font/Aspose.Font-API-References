@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpClient::get_SendTimeout method"
+title: "Metodo System::Net::Sockets::TcpClient::get_SendTimeout"
 linktitle: "get_SendTimeout"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::TcpClient::get_SendTimeout method. Ottiene un valore che indica un intervallo di tempo dopo il quale l'invio dei dati scade in C++."
+description: "Metodo System::Net::Sockets::TcpClient::get_SendTimeout. Ottiene un valore che indica un intervallo di tempo dopo il quale l'invio dei dati scade in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.net.sockets/tcpclient/get_sendtimeout/

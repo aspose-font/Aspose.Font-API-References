@@ -2,7 +2,7 @@
 title: "Aspose::Font::Ttf::TtfFont::get_FontFamily метод"
 linktitle: "get_FontFamily"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Ttf::TtfFont::get_FontFamily метод. Получает или задает семейство шрифтов в C++."
+description: "Aspose::Font::Ttf::TtfFont::get_FontFamily метод. Получает или задаёт семейство шрифта в C++."
 type: docs
 weight: 500
 url: /ru/cpp/aspose.font.ttf/ttffont/get_fontfamily/

@@ -4,7 +4,7 @@ linktitle: "PtrToStringUTF8"
 second_title: "Aspose.Font für C++"
 description: "System::Runtime::InteropServices::Marshal::PtrToStringUTF8-Methode. Erstellt einen verwalteten String aus einem nicht verwalteten nullterminierten UTF8-String in C++."
 type: docs
-weight: 800
+weight: 900
 url: /de/cpp/system.runtime.interopservices/marshal/ptrtostringutf8/
 ---
 ## Marshal::PtrToStringUTF8(IntPtr) method

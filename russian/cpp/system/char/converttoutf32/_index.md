@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Char::ConvertToUtf32"
+title: "System::Char::ConvertToUtf32 method"
 linktitle: "ConvertToUtf32"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Char::ConvertToUtf32. Преобразует указанную UTF-16 суррогатную пару в кодовую единицу UTF-32 в C++."
+description: "System::Char::ConvertToUtf32 method. Преобразует указанную UTF-16 суррогатную пару в кодовую единицу UTF-32 в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system/char/converttoutf32/
@@ -19,8 +19,8 @@ static int System::Char::ConvertToUtf32(char_t highSurrogate, char_t lowSurrogat
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| highSurrogate | char_t | Высокий суррогат UTF-16 суррогатной пары для преобразования |
-| lowSurrogate | char_t | Низкий суррогат UTF-16 суррогатной пары для преобразования |
+| highSurrogate | char_t | Старший суррогат UTF-16 суррогатной пары для преобразования |
+| lowSurrogate | char_t | Младший суррогат UTF-16 суррогатной пары для преобразования |
 
 ### ReturnValue
 
@@ -34,7 +34,7 @@ static int System::Char::ConvertToUtf32(char_t highSurrogate, char_t lowSurrogat
 ## Char::ConvertToUtf32(const String\&, int) method
 
 
-Преобразует значение символа UTF-16 или пары суррогатов, находящихся в указанной позиции строки, в кодовую единицу UTF-32.
+Преобразует значение символа, закодированного в UTF-16, или пары суррогатов в указанной позиции строки в кодовую единицу UTF-32.
 
 ```cpp
 static int System::Char::ConvertToUtf32(const String &s, int index)
@@ -44,7 +44,7 @@ static int System::Char::ConvertToUtf32(const String &s, int index)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | s | const String\& | Строка, содержащая символ или суррогатную пару |
-| индекс | int | Индекс символа или суррогатной пары в указанной строке |
+| индекс | int | Позиция индекса символа или суррогатной пары в указанной строке |
 
 ### ReturnValue
 

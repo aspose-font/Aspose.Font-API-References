@@ -2,7 +2,7 @@
 title: "System::IO::BufferedStream::get_CanWrite méthode"
 linktitle: "get_CanWrite"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::BufferedStream::get_CanWrite méthode. Détermine si le flux est modifiable en C++."
+description: "System::IO::BufferedStream::get_CanWrite méthode. Détermine si le flux est écrivable en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.io/bufferedstream/get_canwrite/

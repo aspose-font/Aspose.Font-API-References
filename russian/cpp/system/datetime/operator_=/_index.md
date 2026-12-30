@@ -19,15 +19,14 @@ bool System::DateTime::operator<=(DateTime other) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | DateTime | Объект [DateTime](../) для сравнения с текущим объектом |
+| other | DateTime | [DateTime](../) объект для сравнения с текущим объектом |
 
 ### ReturnValue
 
-Истина, если значение даты и времени, представленное текущим объектом, раньше или равно значению, представленному **other**, иначе — ложь
+True, если значение даты и времени, представленное текущим объектом, ранее или равно значению, представленному **other**, иначе — false
 
 ## См. также
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -47,10 +46,10 @@ bool System::DateTime::operator<=(std::nullptr_t) const
 * Library [Aspose.Font for C++](../../../)
 ---
 title: System::DateTime::operator>= метод
-заголовок ссылки: operator>=
+текст ссылки: operator>=
 второй_заголовок: Aspose.Font для C++
 description: 'System::DateTime::operator>= метод. Определяет, представляет ли текущий объект значение даты и времени, которое позже или равно значению, представленному указанным объектом DateTime, в C++.'
-тип: docs
+тип: документы
 weight: 4100
 url: /cpp/system/datetime/operator_=/
 ---
@@ -66,15 +65,14 @@ bool System::DateTime::operator>=(DateTime other) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | DateTime | Объект [DateTime](../) для сравнения с текущим объектом |
+| other | DateTime | [DateTime](../) объект для сравнения с текущим объектом |
 
 ### ReturnValue
 
-Истина, если значение даты и времени, представленное текущим объектом, позже или равно значению, представленному **other**, иначе — ложь
+True, если значение даты и времени, представленное текущим объектом, позже или равно значению, представленному **other**, иначе — false
 
 ## См. также
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "System::Drawing::StringFormat::get_Trimming méthode"
 linktitle: "get_Trimming"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::StringFormat::get_Trimming méthode. Renvoie une valeur qui indique comment la chaîne est tronquée en C++."
+description: "System::Drawing::StringFormat::get_Trimming méthode. Retourne une valeur qui indique comment la chaîne est tronquée en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.drawing/stringformat/get_trimming/

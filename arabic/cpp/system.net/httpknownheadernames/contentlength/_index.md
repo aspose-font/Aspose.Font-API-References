@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpKnownHeaderNames::ContentLength حقل"
+title: "حقل System::Net::HttpKnownHeaderNames::ContentLength"
 linktitle: "ContentLength"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpKnownHeaderNames::ContentLength حقل. اسم الترويسة ''Content-Length'' في C++."
+description: "حقل System::Net::HttpKnownHeaderNames::ContentLength. اسم الرأس ''Content-Length'' في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.net/httpknownheadernames/contentlength/

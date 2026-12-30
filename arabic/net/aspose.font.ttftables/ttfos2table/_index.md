@@ -1,9 +1,9 @@
 ---
 title: "الفئة TtfOs2Table"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "فئة Aspose.Font.TtfTables.TtfOs2Table. تمثل جدول OS/2 لملف الخط TTF"
+description: "فئة Aspose.Font.TtfTables.TtfOs2Table. تمثّل جدول OS/2 لملف الخط TTF"
 type: docs
-weight: 1270
+weight: 1310
 url: /ar/net/aspose.font.ttftables/ttfos2table/
 ---
 ## TtfOs2Table class
@@ -19,16 +19,16 @@ public class TtfOs2Table : TtfTableBase
 | الاسم | الوصف |
 | --- | --- |
 | [AchVendId](../../aspose.font.ttftables/ttfos2table/achvendid/) { get; } | يحصل على قيمة AchVendId. |
-| [FSSelection](../../aspose.font.ttftables/ttfos2table/fsselection/) { get; } | يحتوي على معلومات تتعلق بطبيعة أنماط الخط. 0 بت 1 ITALIC الخط يحتوي على أحرف مائلة، وإلا فهي عمودية. 1 UNDERSCORE الأحرف تحتها خط. 2 NEGATIVE الأحرف لها الخلفية والواجهة مقلوبتان. 3 OUTLINED أحرف ذات حدود (مجوفة)، وإلا فهي صلبة. 4 STRIKEOUT الأحرف مشطوبة. 5 بت 0 BOLD الأحرف مغمّسة. 6 REGULAR الأحرف في الوزن/النمط القياسي للخط. |
+| [FSSelection](../../aspose.font.ttftables/ttfos2table/fsselection/) { get; } | يحتوي على معلومات تتعلق بطبيعة أنماط الخط. البت 0: 1 ITALIC الخط يحتوي على أحرف مائلة، وإلا فهي عمودية. 1 UNDERSCORE الأحرف مُسطّرة. 2 NEGATIVE الأحرف ذات خلفية ومقدمة مقلوبة. 3 OUTLINED الأحرف ذات الخط الخارجي (مجوفة)، وإلا فهي صلبة. 4 STRIKEOUT الأحرف مشطوبة. 5 البت 0: BOLD الأحرف مُعززة بالسمك. 6 REGULAR الأحرف ذات الوزن/النمط القياسي للخط. |
 | [FSType](../../aspose.font.ttftables/ttfos2table/fstype/) { get; } | يحصل على قيمة FSType. |
 | [Offset](../../aspose.font.ttftables/ttftablebase/offset/) { get; } | يحصل على الإزاحة من بداية sfnt. |
-| [Panose](../../aspose.font.ttftables/ttfos2table/panose/) { get; } | تُستخدم سلسلة الأرقام المكوّنة من 10 بايتات لوصف الخصائص البصرية لنوع الخط المحدد. تُستَخدم هذه الخصائص بعد ذلك لربط الخط بخطوط أخرى ذات مظهر مشابه ولكن بأسماء مختلفة. |
+| [Panose](../../aspose.font.ttftables/ttfos2table/panose/) { get; } | هذه السلسلة المكوّنة من 10 بايت من الأرقام تُستخدم لوصف الخصائص البصرية للخط المعطى. تُستَخدم هذه الخصائص بعد ذلك لربط الخط بخطوط أخرى ذات مظهر مشابه ولكن بأسماء مختلفة. |
 | [SCapHeight](../../aspose.font.ttftables/ttfos2table/scapheight/) { get; } | يحصل على قيمة SCapHeight. |
-| [SFamilyClass](../../aspose.font.ttftables/ttfos2table/sfamilyclass/) { get; } | هذا المعامل هو تصنيف لتصميم عائلة الخط. فئة الخط والفئة الفرعية للخط هي قيم مسجلة تُعيّنها IBM لكل عائلة خط. يُقصد بهذا المعامل استخدامه لاختيار خط بديل عندما لا يكون الخط المطلوب متاحًا. |
+| [SFamilyClass](../../aspose.font.ttftables/ttfos2table/sfamilyclass/) { get; } | هذه المعلمة هي تصنيف لتصميم عائلة الخط. فئة الخط وفئة الفرعية للخط هي قيم مسجلة يخصصها IBM لكل عائلة خطوط. تُقصد هذه المعلمة للاستخدام عند اختيار خط بديل إذا كان الخط المطلوب غير متوفر. |
 | [STypoAscender](../../aspose.font.ttftables/ttfos2table/stypoascender/) { get; } | يحصل على قيمة STypoAscender. |
 | [STypoDescender](../../aspose.font.ttftables/ttfos2table/stypodescender/) { get; } | يحصل على قيمة STypoDescender. |
 | [STypoLineGap](../../aspose.font.ttftables/ttfos2table/stypolinegap/) { get; } | يحصل على قيمة STypoLineGap. |
-| [SupportedTableVersions](../../aspose.font.ttftables/ttfos2table/supportedtableversions/) { get; } | يحصل على إصدارات جدول OS/2 المدعومة. |
+| [SupportedTableVersions](../../aspose.font.ttftables/ttfos2table/supportedtableversions/) { get; } | يحصل على الإصدارات المدعومة لجدول OS/2. |
 | [SXHeight](../../aspose.font.ttftables/ttfos2table/sxheight/) { get; } | يحصل على قيمة SXHeight. |
 | [TtfTables](../../aspose.font.ttftables/ttftablebase/ttftables/) { get; } | إشارة إلى مستودع جدول TTF. |
 | [ULCodePageRange](../../aspose.font.ttftables/ttfos2table/ulcodepagerange/) { get; } | يحصل على قيمة ULCodePageRange. |
@@ -41,11 +41,11 @@ public class TtfOs2Table : TtfTableBase
 | [USMaxContext](../../aspose.font.ttftables/ttfos2table/usmaxcontext/) { get; } | يحصل على قيمة USMaxContext. |
 | [USUpperOpticalPointSize](../../aspose.font.ttftables/ttfos2table/usupperopticalpointsize/) { get; } | يحصل على قيمة USUpperOpticalPointSize. |
 | [USWeightClass](../../aspose.font.ttftables/ttfos2table/usweightclass/) { get; } | يشير إلى الوزن البصري (درجة السواد أو سمك الخطوط) للأحرف في الخط. |
-| [USWidthClass](../../aspose.font.ttftables/ttfos2table/uswidthclass/) { get; } | يشير إلى تغيير نسبي عن نسبة الأبعاد العادية (العرض إلى الارتفاع) كما حددها مصمم الخط للأحرف في الخط. |
+| [USWidthClass](../../aspose.font.ttftables/ttfos2table/uswidthclass/) { get; } | يشير إلى تغيير نسبي عن نسبة العرض إلى الارتفاع الطبيعية (العرض إلى الارتفاع) كما يحددها مصمم الخط للرموز في الخط. |
 | [USWinAscent](../../aspose.font.ttftables/ttfos2table/uswinascent/) { get; } | يحصل على قيمة USWinAscent. |
 | [USWinDescent](../../aspose.font.ttftables/ttfos2table/uswindescent/) { get; } | يحصل على قيمة USWinDescent. |
 | [Version](../../aspose.font.ttftables/ttfos2table/version/) { get; } | يحصل على قيمة Version. |
-| [XAvgCharWidth](../../aspose.font.ttftables/ttfos2table/xavgcharwidth/) { get; } | يحصل على معامل متوسط عرض الحرف. |
+| [XAvgCharWidth](../../aspose.font.ttftables/ttfos2table/xavgcharwidth/) { get; } | يحصل على معامل Average Character Width. |
 | [YStrikeoutPosition](../../aspose.font.ttftables/ttfos2table/ystrikeoutposition/) { get; } | يحصل على قيمة YStrikeoutPosition. |
 | [YStrikeoutSize](../../aspose.font.ttftables/ttfos2table/ystrikeoutsize/) { get; } | يحصل على قيمة YStrikeoutSize. |
 | [YSubscriptXOffset](../../aspose.font.ttftables/ttfos2table/ysubscriptxoffset/) { get; } | يحصل على قيمة YSubscriptXOffset. |
@@ -62,9 +62,9 @@ public class TtfOs2Table : TtfTableBase
 
 | الاسم | الوصف |
 | --- | --- |
-| [GetLicenseFlags](../../aspose.font.ttftables/ttfos2table/getlicenseflags/)() | يحصل على العلامات المدمجة (fsType) في تمثيل الكائن. |
+| [GetLicenseFlags](../../aspose.font.ttftables/ttfos2table/getlicenseflags/)() | يحصل على العلامات المضمنة (fsType) في تمثيل الكائن. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfTableBase](../ttftablebase/)
 * namespace [Aspose.Font.TtfTables](../../aspose.font.ttftables/)

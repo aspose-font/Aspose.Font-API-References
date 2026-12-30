@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Xml::Xsl::XsltArgumentList::XsltArgumentList"
+title: "System::Xml::Xsl::XsltArgumentList::XsltArgumentList منشئ"
 linktitle: "XsltArgumentList"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Xml::Xsl::XsltArgumentList::XsltArgumentList. ينفّذ نسخة جديدة من XsltArgumentList في C++."
+description: "System::Xml::Xsl::XsltArgumentList::XsltArgumentList منشئ. ينفذ نسخة جديدة من XsltArgumentList في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.xsl/xsltargumentlist/xsltargumentlist/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xsl/xsltargumentlist/xsltargumentlist/
 ## XsltArgumentList::XsltArgumentList constructor
 
 
-ينفّذ نسخة جديدة من [XsltArgumentList](../).
+ينفذ نسخة جديدة من [XsltArgumentList](../).
 
 ```cpp
 System::Xml::Xsl::XsltArgumentList::XsltArgumentList()

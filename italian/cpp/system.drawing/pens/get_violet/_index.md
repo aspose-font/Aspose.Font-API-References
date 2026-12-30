@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Pens::get_Violet"
+title: "System::Drawing::Pens::get_Violet metodo"
 linktitle: "get_Violet"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Pens::get_Violet. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFEE82EE in C++."
+description: "System::Drawing::Pens::get_Violet metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFEE82EE in C++."
 type: docs
 weight: 13600
 url: /it/cpp/system.drawing/pens/get_violet/

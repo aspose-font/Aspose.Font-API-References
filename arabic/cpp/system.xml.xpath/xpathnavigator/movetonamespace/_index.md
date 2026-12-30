@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::MoveToNamespace طريقة"
+title: "طريقة System::Xml::XPath::XPathNavigator::MoveToNamespace"
 linktitle: "MoveToNamespace"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathNavigator::MoveToNamespace طريقة. ينقل الـ XPathNavigator إلى عقدة المجال بالبادئة المحددة للمجال في C++."
+description: "طريقة System::Xml::XPath::XPathNavigator::MoveToNamespace. تنقل XPathNavigator إلى عقدة الفضاء الاسمي ذات البادئة المحددة في C++."
 type: docs
 weight: 5900
 url: /ar/cpp/system.xml.xpath/xpathnavigator/movetonamespace/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/movetonamespace/
 ## XPathNavigator::MoveToNamespace method
 
 
-ينقل الـ [XPathNavigator](../) إلى عقدة المجال ذات البادئة المحددة للمجال.
+ينقل [XPathNavigator](../) إلى عقدة الفضاء الاسمي ذات البادئة المحددة.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToNamespace(String name)
@@ -19,7 +19,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToNamespace(String name)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | بادئة المجال لعقدة المجال. |
+| name | سلسلة | بادئة الفضاء الاسمي لعقدة الفضاء الاسمي. |
 
 ### ReturnValue
 

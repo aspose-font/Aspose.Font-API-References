@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::HttpContentHeaders::set_ContentLocation méthode"
-linktitle: "définir_EmplacementContenu"
+linktitle: "set_ContentLocation"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::Headers::HttpContentHeaders::set_ContentLocation méthode. Définit une valeur de l'en-tête ''Content-Location'' en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/httpcontentheaders/set_contentlocation/
 ## HttpContentHeaders::set_ContentLocation method
 
 
-Définit une valeur de l'en-tête 'Content-Location'.
+Définit une valeur pour l'en-tête 'Content-Location'.
 
 ```cpp
 void System::Net::Http::Headers::HttpContentHeaders::set_ContentLocation(System::SharedPtr<Uri> value)

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::Collection::Remove-Methode"
+title: "System::Collections::ObjectModel::Collection::Remove Methode"
 linktitle: "Entfernen"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::ObjectModel::Collection::Remove-Methode. Entfernt ein bestimmtes Element in C++."
+description: "System::Collections::ObjectModel::Collection::Remove Methode. Entfernt ein bestimmtes Element in C++."
 type: docs
 weight: 1700
 url: /de/cpp/system.collections.objectmodel/collection/remove/
@@ -19,7 +19,7 @@ bool System::Collections::ObjectModel::Collection<T>::Remove(const T &item) over
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Element | const T\& | Zu entfernendes Element. |
+| Element | const T\& | Element zum Entfernen. |
 
 ### ReturnValue
 

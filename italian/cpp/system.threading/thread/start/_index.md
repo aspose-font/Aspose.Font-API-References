@@ -1,6 +1,6 @@
 ---
 title: "System::Threading::Thread::Start metodo"
-linktitle: "Start"
+linktitle: "Inizio"
 second_title: "Aspose.Font per C++"
 description: "System::Threading::Thread::Start metodo. Avvia il thread utilizzando un oggetto argomento nullo in C++."
 type: docs
@@ -10,7 +10,7 @@ url: /it/cpp/system.threading/thread/start/
 ## Thread::Start() method
 
 
-Avvia il thread usando un oggetto argomento nullo.
+Avvia il thread usando un oggetto argomento null.
 
 ```cpp
 void System::Threading::Thread::Start()

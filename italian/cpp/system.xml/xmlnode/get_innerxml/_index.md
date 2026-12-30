@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::get_InnerXml metodo"
+title: "Metodo System::Xml::XmlNode::get_InnerXml"
 linktitle: "get_InnerXml"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNode::get_InnerXml metodo. Restituisce il markup che rappresenta solo i nodi figlio di questo nodo in C++."
+description: "Metodo System::Xml::XmlNode::get_InnerXml. Restituisce il markup che rappresenta solo i nodi figlio di questo nodo in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.xml/xmlnode/get_innerxml/

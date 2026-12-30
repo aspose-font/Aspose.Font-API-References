@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNodeReader::get_HasValue Methode"
 linktitle: "get_HasValue"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNodeReader::get_HasValue Methode. Gibt einen Wert zurück, der angibt, ob der aktuelle Knoten einen XmlNodeReader::get_Value-Wert in C++ haben kann."
+description: "System::Xml::XmlNodeReader::get_HasValue Methode. Gibt einen Wert zurück, der angibt, ob der aktuelle Knoten in C++ einen XmlNodeReader::get_Value-Wert haben kann."
 type: docs
 weight: 1000
 url: /de/cpp/system.xml/xmlnodereader/get_hasvalue/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlnodereader/get_hasvalue/
 ## XmlNodeReader::get_HasValue method
 
 
-Gibt einen Wert zurück, der angibt, ob der aktuelle Knoten einen [XmlNodeReader::get_Value](../get_value/) Wert haben kann.
+Gibt einen Wert zurück, der angibt, ob der aktuelle Knoten einen [XmlNodeReader::get_Value](../get_value/) Wert.
 
 ```cpp
 bool System::Xml::XmlNodeReader::get_HasValue() override

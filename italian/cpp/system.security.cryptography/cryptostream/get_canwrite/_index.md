@@ -19,7 +19,7 @@ bool System::Security::Cryptography::CryptoStream::get_CanWrite() const override
 
 ### ReturnValue
 
-Vero se lo stream è stato creato con [CryptoStreamMode::Write](../../cryptostreammode/), falso altrimenti.
+True se lo stream è stato creato con [CryptoStreamMode::Write](../../cryptostreammode/), false altrimenti.
 
 ## Vedi anche
 

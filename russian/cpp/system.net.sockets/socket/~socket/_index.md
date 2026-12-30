@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::~Socket метод"
+title: "System::Net::Sockets::Socket::~Socket method"
 linktitle: "~Socket"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::Socket::~Socket метод. Уничтожает текущий экземпляр в C++."
+description: "System::Net::Sockets::Socket::~Socket method. Разрушает текущий экземпляр в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.net.sockets/socket/~socket/

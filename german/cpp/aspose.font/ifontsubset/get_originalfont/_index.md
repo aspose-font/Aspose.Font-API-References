@@ -2,7 +2,7 @@
 title: "Aspose::Font::IFontSubset::get_OriginalFont Methode"
 linktitle: "get_OriginalFont"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::IFontSubset::get_OriginalFont Methode. Gibt die Originalschriftart des Font-Teilsets in C++ zurück."
+description: "Aspose::Font::IFontSubset::get_OriginalFont Methode. Gibt die Originalschriftart des Font-Subset in C++ zurück."
 type: docs
 weight: 100
 url: /de/cpp/aspose.font/ifontsubset/get_originalfont/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/ifontsubset/get_originalfont/
 ## IFontSubset::get_OriginalFont method
 
 
-Gibt die Originalschriftart des [Font](../../font/) Teilsets zurück.
+Gibt die Originalschriftart des [Font](../../font/) Subsets zurück.
 
 ```cpp
 virtual System::SharedPtr<Font> Aspose::Font::IFontSubset::get_OriginalFont()=0

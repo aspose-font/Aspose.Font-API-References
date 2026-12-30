@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmltextreader/readattributevalue/
 ## XmlTextReader::ReadAttributeValue method
 
 
-Analysiert den Attributwert in einen oder mehrere **[Text](../../../system.text/)**, **EntityReference**, oder **EndEntity**-Knoten.
+Analysiert den Attributwert in einen oder mehrere **[Text](../../../system.text/)**, **EntityReference** oder **EndEntity** Knoten.
 
 ```cpp
 bool System::Xml::XmlTextReader::ReadAttributeValue() override

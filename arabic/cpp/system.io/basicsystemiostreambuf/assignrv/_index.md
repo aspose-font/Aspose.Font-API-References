@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSystemIOStreamBuf::AssignRV method"
+title: "System::IO::BasicSystemIOStreamBuf::AssignRV طريقة"
 linktitle: "AssignRV"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::BasicSystemIOStreamBuf::AssignRV. تُستخدم في منشئ النقل ومشغل الإسناد بالنقل لإعادة تعيين المؤشرات واستدعاء swap() في C++."
+description: "System::IO::BasicSystemIOStreamBuf::AssignRV طريقة. تُستخدم في مُنشئ النقل ومُعامل الإسناد بالنقل لإعادة تعيين المؤشرات واستدعاء swap() في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.io/basicsystemiostreambuf/assignrv/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/basicsystemiostreambuf/assignrv/
 ## BasicSystemIOStreamBuf::AssignRV method
 
 
-تُستخدم في منشئ النقل ومشغل الإسناد بالنقل لإعادة تعيين المؤشرات واستدعاء [swap()](../swap/).
+تُستخدم في مُنشئ النقل ومُعامل الإسناد بالنقل لإعادة تعيين المؤشرات واستدعاء [swap()](../swap/).
 
 ```cpp
 void System::IO::BasicSystemIOStreamBuf<Elem, Traits>::AssignRV(BasicSystemIOStreamBuf &&right)
@@ -19,11 +19,10 @@ void System::IO::BasicSystemIOStreamBuf<Elem, Traits>::AssignRV(BasicSystemIOStr
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| يمين | BasicSystemIOStreamBuf\&& | مرجع قيمة مضافة إلى الكائن ليتم تبديله |
+| يمين | BasicSystemIOStreamBuf\&& | مرجع قيمة منقولة إلى الكائن لتبديله |
 
 ## انظر أيضًا
 
-* Class [BasicSystemIOStreamBuf](../)
 * Class [BasicSystemIOStreamBuf](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

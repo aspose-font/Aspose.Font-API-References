@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ImageAttributes::ClearNoOp méthode"
 linktitle: "ClearNoOp"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::ImageAttributes::ClearNoOp méthode. NON IMPLEMENTÉ en C++."
+description: "Méthode System::Drawing::Imaging::ImageAttributes::ClearNoOp. NON IMPLEMENTÉ en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.drawing.imaging/imageattributes/clearnoop/

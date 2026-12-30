@@ -4,7 +4,7 @@ linktitle: "ParameterizedThreadStart"
 second_title: "Aspose.Font pour C++"
 description: "System::Threading::ParameterizedThreadStart typedef. Fonction de thread avec un seul paramètre en C++."
 type: docs
-weight: 2100
+weight: 2400
 url: /fr/cpp/system.threading/parameterizedthreadstart/
 ---
 ## ParameterizedThreadStart typedef
@@ -13,7 +13,7 @@ url: /fr/cpp/system.threading/parameterizedthreadstart/
 [Thread](../thread/) function with single parameter.
 
 ```cpp
-using System::Threading::ParameterizedThreadStart =  System::MulticastDelegate<void(System::SharedPtr<System::Object>)>
+using System::Threading::ParameterizedThreadStart = System::MulticastDelegate<void(System::SharedPtr<System::Object>)>
 ```
 
 ## Voir aussi

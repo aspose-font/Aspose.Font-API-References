@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpWebRequest::GetResponse méthode"
-linktitle: "ObtenirRéponse"
+linktitle: "GetResponse"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpWebRequest::GetResponse méthode. Retourne la réponse web associée à la requête web actuelle en C++."
 type: docs

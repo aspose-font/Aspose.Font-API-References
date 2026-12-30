@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextWriter::XmlTextWriter-Konstruktor"
+title: "System::Xml::XmlTextWriter::XmlTextWriter Konstruktor"
 linktitle: "XmlTextWriter"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlTextWriter::XmlTextWriter-Konstruktor. Erstellt eine Instanz der XmlTextWriter-Klasse mit dem angegebenen Stream und der angegebenen Kodierung in C++."
+description: "System::Xml::XmlTextWriter::XmlTextWriter Konstruktor. Erstellt eine Instanz der XmlTextWriter-Klasse mit dem angegebenen Stream und der angegebenen Kodierung in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml/xmltextwriter/xmltextwriter/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmltextwriter/xmltextwriter/
 ## XmlTextWriter::XmlTextWriter(const SharedPtr\<IO::Stream\>\&, const SharedPtr\<Text::Encoding\>\&) constructor
 
 
-Erstellt eine Instanz der [XmlTextWriter](../)-Klasse mit dem angegebenen Stream und der angegebenen Kodierung.
+Erstellt eine Instanz der [XmlTextWriter](../)-Klasse mit dem angegebenen Stream und der Kodierung.
 
 ```cpp
 System::Xml::XmlTextWriter::XmlTextWriter(const SharedPtr<IO::Stream> &w, const SharedPtr<Text::Encoding> &encoding)
@@ -20,7 +20,7 @@ System::Xml::XmlTextWriter::XmlTextWriter(const SharedPtr<IO::Stream> &w, const 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | w | const SharedPtr\<IO::Stream\>\& | Der Stream, in den Sie schreiben möchten. |
-| encoding | const SharedPtr\<Text::Encoding\>\& | Die zu erzeugende Kodierung. Wenn die Kodierung **nullptr** ist, schreibt es den Stream als UTF-8 und lässt das Kodierungsattribut der **ProcessingInstruction** weg. |
+| encoding | const SharedPtr\<Text::Encoding\>\& | Die zu erzeugende Kodierung. Wenn die Kodierung **nullptr** ist, wird der Stream als UTF-8 geschrieben und das Kodierungsattribut im **ProcessingInstruction** weggelassen. |
 
 ## Siehe auch
 
@@ -42,7 +42,7 @@ System::Xml::XmlTextWriter::XmlTextWriter(const SharedPtr<IO::TextWriter> &w)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| w | const SharedPtr\<IO::TextWriter\>\& | Der TextWriter, in den geschrieben werden soll. Es wird angenommen, dass der TextWriter bereits auf die korrekte Kodierung eingestellt ist. |
+| w | const SharedPtr\<IO::TextWriter\>\& | Der TextWriter, in den geschrieben werden soll. Es wird angenommen, dass der TextWriter bereits auf die richtige Kodierung eingestellt ist. |
 
 ## Siehe auch
 
@@ -63,8 +63,8 @@ System::Xml::XmlTextWriter::XmlTextWriter(const String &filename, const SharedPt
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| filename | const String\& | Der Dateiname, in den geschrieben werden soll. Wenn die Datei existiert, wird sie gekürzt und mit dem neuen Inhalt überschrieben. |
-| encoding | const SharedPtr\<Text::Encoding\>\& | Die zu erzeugende Kodierung. Wenn die Kodierung **nullptr** ist, schreibt es die Datei als UTF-8 und lässt das Kodierungsattribut der **ProcessingInstruction** weg. |
+| filename | const String\& | Der Dateiname, in den geschrieben werden soll. Wenn die Datei existiert, wird sie trunciert und mit dem neuen Inhalt überschrieben. |
+| encoding | const SharedPtr\<Text::Encoding\>\& | Die zu erzeugende Kodierung. Wenn die Kodierung **nullptr** ist, wird die Datei als UTF-8 geschrieben und das Kodierungsattribut im **ProcessingInstruction** weggelassen. |
 
 ## Siehe auch
 

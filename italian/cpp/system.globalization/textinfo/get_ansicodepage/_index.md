@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::TextInfo::get_ANSICodePage"
+title: "System::Globalization::TextInfo::get_ANSICodePage method"
 linktitle: "get_ANSICodePage"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::TextInfo::get_ANSICodePage. Ottiene la codepage ANSI in C++."
+description: "System::Globalization::TextInfo::get_ANSICodePage method. Ottiene la codepage ANSI in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.globalization/textinfo/get_ansicodepage/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/textinfo/get_ansicodepage/
 ## TextInfo::get_ANSICodePage method
 
 
-Ottiene la codepage ANSI.
+Restituisce la codepage ANSI.
 
 ```cpp
 virtual int System::Globalization::TextInfo::get_ANSICodePage() const

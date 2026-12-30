@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Data::DataRow::GetChildRows"
+title: "System::Data::DataRow::GetChildRows метод"
 linktitle: "GetChildRows"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Data::DataRow::GetChildRows. Получает строки, считающиеся дочерними через указанное отношение в C++."
+description: "System::Data::DataRow::GetChildRows метод. Получает строки, которые считаются дочерними через указанную связь в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.data/datarow/getchildrows/
@@ -19,7 +19,7 @@ System::ArrayPtr<System::SharedPtr<System::Data::DataRow>> System::Data::DataRow
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| relation | const System::SharedPtr\<System::Data::DataRelation\>\& | Объект отношения для указания связи родительской строки - дочерней строки. |
+| отношение | const System::SharedPtr\<System::Data::DataRelation\>\& | Объект отношения для указания связи родительской строки — дочерней строки. |
 
 ### ReturnValue
 

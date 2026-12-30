@@ -1,8 +1,8 @@
 ---
-title: "فئة Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription"
+title: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription فئة"
 linktitle: "TtfCMapSubtableDescription"
 second_title: "Aspose.Font لـ C++"
-description: "فئة Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription. يقدم معلومات مختصرة عن جدول فرعي CMap في C++."
+description: "فئة Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription. توفر معلومات مختصرة حول جدول فرعي CMap في C++."
 type: docs
 weight: 500
 url: /ar/cpp/aspose.font.ttftables/ttfcmaptable/ttfcmapsubtabledescription/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfcmaptable/ttfcmapsubtabledescription/
 ## TtfCMapSubtableDescription class
 
 
-يقدم معلومات مختصرة عن جدول فرعي CMap.
+توفر معلومات مختصرة حول جدول فرعي CMap.
 
 ```cpp
 class TtfCMapSubtableDescription : public System::Object

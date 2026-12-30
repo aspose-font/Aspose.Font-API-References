@@ -10,7 +10,7 @@ url: /de/cpp/system/timezoneinfo/transitiontime/get_isfixeddaterule/
 ## TransitionTime::get_IsFixedDateRule method
 
 
-Gibt den Wert zurück, der angibt, ob die Zeitumstellung zu einem festen Datum und einer festen Uhrzeit oder zu einem flexiblen Datum und einer flexiblen Uhrzeit erfolgt.
+Gibt den Wert zurück, der angibt, ob die Zeitumstellung zu einem festen Datum und einer festen Uhrzeit oder zu einem variablen Datum und einer variablen Uhrzeit erfolgt.
 
 ```cpp
 bool System::TimeZoneInfo::TransitionTime::get_IsFixedDateRule() const
@@ -19,7 +19,7 @@ bool System::TimeZoneInfo::TransitionTime::get_IsFixedDateRule() const
 
 ### ReturnValue
 
-Wahr, wenn die Zeitumstellung an einem festen Datum und einer festen Uhrzeit erfolgt, andernfalls – falsch
+Wahr, wenn die Zeitumstellung an einem festen Datum und einer festen Uhrzeit erfolgt, sonst – falsch
 
 ## Siehe auch
 

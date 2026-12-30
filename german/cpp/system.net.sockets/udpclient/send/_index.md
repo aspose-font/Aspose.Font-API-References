@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Sockets::UdpClient::Send Methode"
-linktitle: "Send"
+linktitle: "Senden"
 second_title: "Aspose.Font für C++"
 description: "System::Net::Sockets::UdpClient::Send Methode. Sendet ein UDP-Datagramm an einen entfernten Host in C++."
 type: docs
@@ -46,8 +46,8 @@ int32_t System::Net::Sockets::UdpClient::Send(System::ArrayPtr<uint8_t> dgram, i
 | --- | --- | --- |
 | dgram | System::ArrayPtr\<uint8_t\> | Ein Array vom Typ [Byte](../../../system/byte/) zum Senden |
 | Bytes | int32_t | Die Anzahl der Bytes im Datagramm. |
-| hostname | String | Ein Name des entfernten Hosts. |
-| port | int32_t | Eine entfernte Portnummer. |
+| Hostname | String | Ein Name des entfernten Hosts. |
+| Port | int32_t | Eine entfernte Portnummer. |
 
 ### ReturnValue
 
@@ -74,7 +74,7 @@ int32_t System::Net::Sockets::UdpClient::Send(System::ArrayPtr<uint8_t> dgram, i
 | --- | --- | --- |
 | dgram | System::ArrayPtr\<uint8_t\> | Ein Array vom Typ [Byte](../../../system/byte/) zum Senden |
 | Bytes | int32_t | Die Anzahl der Bytes im Datagramm. |
-| endPoint | System::SharedPtr\<IPEndPoint\> | Ein [IPEndPoint](../../../system.net/ipendpoint/), das den Host und den Port darstellt, an den das Datagramm gesendet werden soll. |
+| endPoint | System::SharedPtr\<IPEndPoint\> | Ein [IPEndPoint](../../../system.net/ipendpoint/) der den Host und Port darstellt, an den das Datagramm gesendet werden soll. |
 
 ### ReturnValue
 

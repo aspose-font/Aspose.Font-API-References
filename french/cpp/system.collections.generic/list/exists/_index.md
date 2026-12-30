@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::Exists method"
-linktitle: "Exists"
+title: "System::Collections::Generic::List::Exists méthode"
+linktitle: "Existe"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::List::Exists method. Vérifie si un élément répondant à un prédicat spécifique existe dans la liste en C++."
+description: "System::Collections::Generic::List::Exists méthode. Vérifie si un élément respectant un prédicat spécifique existe dans la liste en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system.collections.generic/list/exists/
@@ -23,7 +23,7 @@ bool System::Collections::Generic::List<T>::Exists(System::Predicate<T> match)
 
 ### ReturnValue
 
-Vrai si un élément correspondant est trouvé, sinon faux.
+Vrai si un élément correspondant est trouvé, faux sinon.
 
 ## Voir aussi
 

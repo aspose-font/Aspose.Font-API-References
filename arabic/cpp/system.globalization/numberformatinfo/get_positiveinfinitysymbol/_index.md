@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::get_PositiveInfinitySymbol طريقة"
+title: "طريقة System::Globalization::NumberFormatInfo::get_PositiveInfinitySymbol"
 linktitle: "get_PositiveInfinitySymbol"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::NumberFormatInfo::get_PositiveInfinitySymbol طريقة. يحصل على رمز اللانهاية الموجبة في C++."
+description: "طريقة System::Globalization::NumberFormatInfo::get_PositiveInfinitySymbol. يحصل على رمز اللانهاية الموجبة في C++."
 type: docs
 weight: 2900
 url: /ar/cpp/system.globalization/numberformatinfo/get_positiveinfinitysymbol/

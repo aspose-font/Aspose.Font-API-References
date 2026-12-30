@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::Matrix конструктор"
-linktitle: "Matrix"
+title: "Конструктор System::Drawing::Drawing2D::Matrix::Matrix"
+linktitle: "Матрица"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Drawing2D::Matrix::Matrix конструктор. Создаёт новый экземпляр класса Matrix, представляющий единичную матрицу в C++."
+description: "Конструктор System::Drawing::Drawing2D::Matrix::Matrix. Создает новый экземпляр класса Matrix, представляющий единичную матрицу в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.drawing.drawing2d/matrix/matrix/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/matrix/matrix/
 ## Matrix::Matrix() constructor
 
 
-Создаёт новый экземпляр класса [Matrix](../), представляющий единичную матрицу.
+Создает новый экземпляр класса [Matrix](../), представляющий единичную матрицу.
 
 ```cpp
 System::Drawing::Drawing2D::Matrix::Matrix()
@@ -24,7 +24,7 @@ System::Drawing::Drawing2D::Matrix::Matrix()
 ## Matrix::Matrix(const Rectangle\&, const ArrayPtr\<Point\>\&) constructor
 
 
-Создаёт новый экземпляр класса [Matrix](../) для геометрического преобразования, определённого указанным прямоугольником и массивом точек.
+Создает новый экземпляр класса [Matrix](../) для геометрического преобразования, определенного указанным прямоугольником и массивом точек.
 
 ```cpp
 System::Drawing::Drawing2D::Matrix::Matrix(const Rectangle &rect, const ArrayPtr<Point> &plgpts)
@@ -41,7 +41,7 @@ System::Drawing::Drawing2D::Matrix::Matrix(const Rectangle &rect, const ArrayPtr
 ## Matrix::Matrix(const RectangleF\&, const ArrayPtr\<PointF\>\&) constructor
 
 
-Создаёт новый экземпляр класса [Matrix](../) для геометрического преобразования, определённого указанным прямоугольником и массивом точек.
+Создает новый экземпляр класса [Matrix](../) для геометрического преобразования, определенного указанным прямоугольником и массивом точек.
 
 ```cpp
 System::Drawing::Drawing2D::Matrix::Matrix(const RectangleF &rect, const ArrayPtr<PointF> &plgpts)
@@ -58,7 +58,7 @@ System::Drawing::Drawing2D::Matrix::Matrix(const RectangleF &rect, const ArrayPt
 ## Matrix::Matrix(float, float, float, float, float, float) constructor
 
 
-Создаёт новый экземпляр класса [Matrix](../) и инициализирует его указанными значениями.
+Создает новый экземпляр класса [Matrix](../) и инициализирует его указанными значениями.
 
 ```cpp
 System::Drawing::Drawing2D::Matrix::Matrix(float m11, float m12, float m21, float m22, float dx, float dy)

@@ -2,7 +2,7 @@
 title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::GetType Methode"
 linktitle: "GetType"
 second_title: "Aspose.Font für C++"
-description: "Wie verwendet man die GetType‑Methode der Klasse System::MulticastDelegate< ReturnType(ArgumentTypes...)> in C++."
+description: "Wie man die GetType‑Methode der System::MulticastDelegate< ReturnType(ArgumentTypes...)>-Klasse in C++ verwendet."
 type: docs
 weight: 1100
 url: /de/cpp/system/multicastdelegate_returntype(argumenttypes...)_/gettype/

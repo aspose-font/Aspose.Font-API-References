@@ -13,7 +13,7 @@ url: /fr/cpp/system.xml.xsl/xsltmessageencounteredeventargs/ptr/
 Un alias pour un pointeur partagé vers une instance de cette classe.
 
 ```cpp
-using System::Xml::Xsl::XsltMessageEncounteredEventArgs::Ptr =  SharedPtr<XsltMessageEncounteredEventArgs>
+using System::Xml::Xsl::XsltMessageEncounteredEventArgs::Ptr = SharedPtr<XsltMessageEncounteredEventArgs>
 ```
 
 ## Voir aussi

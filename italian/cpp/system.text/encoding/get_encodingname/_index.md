@@ -10,7 +10,7 @@ url: /it/cpp/system.text/encoding/get_encodingname/
 ## Encoding::get_EncodingName method
 
 
-Ottiene il nome della codifica leggibile dall'uomo.
+Ottiene il nome di codifica leggibile dall'uomo.
 
 ```cpp
 virtual String System::Text::Encoding::get_EncodingName()

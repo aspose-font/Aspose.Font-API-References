@@ -2,7 +2,7 @@
 title: "System::Net::ServicePointManager::get_CheckCertificateRevocationList Methode"
 linktitle: "get_CheckCertificateRevocationList"
 second_title: "Aspose.Font für C++"
-description: "System::Net::ServicePointManager::get_CheckCertificateRevocationList Methode. Gibt einen Wert zurück, der angibt, ob das Zertifikat gegen die Sperrliste der Zertifizierungsstelle geprüft werden muss in C++."
+description: "System::Net::ServicePointManager::get_CheckCertificateRevocationList Methode. Gibt einen Wert zurück, der angibt, ob das Zertifikat gegen die Widerrufsliste der Zertifizierungsstelle geprüft werden muss in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.net/servicepointmanager/get_checkcertificaterevocationlist/
@@ -19,7 +19,7 @@ static bool System::Net::ServicePointManager::get_CheckCertificateRevocationList
 
 ### ReturnValue
 
-Ein Wert, der angibt, ob das Zertifikat gegen die Sperrliste der Zertifizierungsstelle geprüft werden muss.
+Ein Wert, der angibt, ob das Zertifikat gegen die Widerrufsliste der Zertifizierungsstelle geprüft werden muss.
 
 ## Siehe auch
 

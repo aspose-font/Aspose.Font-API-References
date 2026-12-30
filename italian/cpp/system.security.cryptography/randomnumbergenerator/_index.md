@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RandomNumberGenerator classe"
+title: "Classe System::Security::Cryptography::RandomNumberGenerator"
 linktitle: "RandomNumberGenerator"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::RandomNumberGenerator classe. Classe astratta da cui ereditare i generatori di numeri casuali. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject() function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into System::SmartPtr pointer and use this pointer to pass it to functions as argument in C++."
+description: "Classe System::Security::Cryptography::RandomNumberGenerator. Classe astratta da cui ereditare i generatori di numeri casuali. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 2600
 url: /it/cpp/system.security.cryptography/randomnumbergenerator/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/randomnumbergenerator/
 ## RandomNumberGenerator class
 
 
-Classe astratta da cui ereditare i generatori di numeri casuali. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../../system/smartptr/) pointer and use this pointer to pass it to functions as argument.
+Classe astratta da cui ereditare i generatori di numeri casuali. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class RandomNumberGenerator : public virtual System::Object
@@ -20,7 +20,7 @@ class RandomNumberGenerator : public virtual System::Object
 
 | Metodo | Descrizione |
 | --- | --- |
-| static [Create](./create/)() | Crea un'istanza dell'implementazione predefinita di un generatore di numeri casuali crittografico che può essere usato per generare dati casuali. Not implemented. |
+| static [Create](./create/)() | Crea un'istanza dell'implementazione predefinita di un generatore di numeri casuali crittografico che può essere usato per generare dati casuali. Non implementato. |
 | virtual [GetBytes](./getbytes/)(ArrayPtr\<uint8_t\>) | Riempie gli elementi dell'array esistente con byte casuali. |
 | virtual [GetBytes](./getbytes/)(ArrayPtr\<uint8_t\>, int, int) | Riempie la porzione dell'array esistente con byte casuali. |
 | virtual [GetBytes](./getbytes/)(System::Details::ArrayView\<uint8_t\>) | Riempie gli elementi della vista dell'array esistente con byte casuali. |

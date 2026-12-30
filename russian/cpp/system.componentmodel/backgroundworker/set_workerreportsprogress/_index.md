@@ -1,8 +1,8 @@
 ---
-title: "System::ComponentModel::BackgroundWorker::set_WorkerReportsProgress method"
+title: "Метод System::ComponentModel::BackgroundWorker::set_WorkerReportsProgress"
 linktitle: "set_WorkerReportsProgress"
 second_title: "Aspose.Font для C++"
-description: "System::ComponentModel::BackgroundWorker::set_WorkerReportsProgress method. Устанавливает значение, указывающее, может ли System::ComponentModel::BackgroundWorker сообщать об обновлениях прогресса в C++."
+description: "Метод System::ComponentModel::BackgroundWorker::set_WorkerReportsProgress. Устанавливает значение, указывающее, может ли System::ComponentModel::BackgroundWorker сообщать о прогрессе в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.componentmodel/backgroundworker/set_workerreportsprogress/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.componentmodel/backgroundworker/set_workerreportsprogress/
 ## BackgroundWorker::set_WorkerReportsProgress method
 
 
-Устанавливает значение, указывающее, может ли [System::ComponentModel::BackgroundWorker](../) сообщать об обновлениях прогресса.
+Устанавливает значение, указывающее, может ли [System::ComponentModel::BackgroundWorker](../) сообщать о прогрессе.
 
 ```cpp
 void System::ComponentModel::BackgroundWorker::set_WorkerReportsProgress(bool value)
@@ -19,7 +19,7 @@ void System::ComponentModel::BackgroundWorker::set_WorkerReportsProgress(bool va
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение true или false. |
+| value | bool | Значение true или false. |
 
 ## См. также
 

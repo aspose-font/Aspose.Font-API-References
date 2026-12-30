@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Threading::Semaphore::Release"
+title: "System::Threading::Semaphore::Release طريقة"
 linktitle: "Release"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Semaphore::Release. تُفرج عن القفل على semaphore في C++."
+description: "System::Threading::Semaphore::Release طريقة. يحرر القفل على semaphore في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.threading/semaphore/release/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading/semaphore/release/
 ## Semaphore::Release() method
 
 
-يفرج القفل عن الـ Semaphore.
+يفرج القفل على الـ semaphore.
 
 ```cpp
 int System::Threading::Semaphore::Release()
@@ -19,7 +19,7 @@ int System::Threading::Semaphore::Release()
 
 ### ReturnValue
 
-عدد الأقفال قبل استدعاء [Release()](./) مباشرةً.
+عدد الأقفال مباشرةً قبل استدعاء [Release()](./).
 
 ## انظر أيضًا
 
@@ -29,7 +29,7 @@ int System::Threading::Semaphore::Release()
 ## Semaphore::Release(int) method
 
 
-يفرج عدة أقفال عن الـ Semaphore.
+يفرج عدة أقفال على الـ semaphore.
 
 ```cpp
 int System::Threading::Semaphore::Release(int releaseCount)
@@ -42,7 +42,7 @@ int System::Threading::Semaphore::Release(int releaseCount)
 
 ### ReturnValue
 
-عدد الأقفال قبل استدعاء [Release()](./) مباشرةً.
+عدد الأقفال مباشرةً قبل استدعاء [Release()](./).
 
 ## انظر أيضًا
 

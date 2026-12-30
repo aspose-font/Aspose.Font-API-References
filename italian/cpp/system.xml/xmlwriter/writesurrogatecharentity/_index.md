@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriter::WriteSurrogateCharEntity metodo"
 linktitle: "WriteSurrogateCharEntity"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlWriter::WriteSurrogateCharEntity metodo. Quando sovrascritto in una classe derivata, genera e scrive l'entità del carattere surrogato per la coppia di caratteri surrogati in C++."
+description: "System::Xml::XmlWriter::WriteSurrogateCharEntity metodo. Quando sovrascritto in una classe derivata, genera e scrive l'entità di carattere surrogato per la coppia di caratteri surrogati in C++."
 type: docs
 weight: 3400
 url: /it/cpp/system.xml/xmlwriter/writesurrogatecharentity/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlwriter/writesurrogatecharentity/
 ## XmlWriter::WriteSurrogateCharEntity method
 
 
-Quando sovrascritto in una classe derivata, genera e scrive l'entità di carattere surrogato per la coppia di caratteri surrogati.
+Quando sovrascritto in una classe derivata, genera e scrive l'entità del carattere surrogato per la coppia di caratteri surrogati.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteSurrogateCharEntity(char16_t lowChar, char16_t highChar)=0

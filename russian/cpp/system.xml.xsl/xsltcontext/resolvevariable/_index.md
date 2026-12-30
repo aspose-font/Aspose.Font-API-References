@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltContext::ResolveVariable метод"
+title: "System::Xml::Xsl::XsltContext::ResolveVariable method"
 linktitle: "ResolveVariable"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Xsl::XsltContext::ResolveVariable метод. При переопределении в производном классе разрешает ссылку на переменную и возвращает IXsltContextVariable, представляющий переменную в C++."
+description: "System::Xml::Xsl::XsltContext::ResolveVariable method. Когда переопределяется в производном классе, разрешает ссылку на переменную и возвращает IXsltContextVariable, представляющий переменную в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml.xsl/xsltcontext/resolvevariable/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.xsl/xsltcontext/resolvevariable/
 ## XsltContext::ResolveVariable method
 
 
-При переопределении в производном классе разрешает ссылку на переменную и возвращает [IXsltContextVariable](../../ixsltcontextvariable/), представляющий переменную.
+Когда переопределяется в производном классе, разрешает ссылку на переменную и возвращает [IXsltContextVariable](../../ixsltcontextvariable/) представляющий переменную.
 
 ```cpp
 virtual SharedPtr<IXsltContextVariable> System::Xml::Xsl::XsltContext::ResolveVariable(String prefix, String name)=0
@@ -20,7 +20,7 @@ virtual SharedPtr<IXsltContextVariable> System::Xml::Xsl::XsltContext::ResolveVa
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | prefix | String | Префикс переменной, как он появляется в выражении [XPath](../../../system.xml.xpath/). |
-| имя | String | Имя переменной. |
+| name | Строка | Имя переменной. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_PrivateKey метод"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_PrivateKey method"
 linktitle: "get_PrivateKey"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_PrivateKey метод. Получает закрытый ключ, связанный с сертификатом, в C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_PrivateKey method. Получает закрытый ключ, связанный с сертификатом, в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.security.cryptography.x509certificates/x509certificate2/get_privatekey/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography.x509certificates/x509certificate2/get_
 ## X509Certificate2::get_PrivateKey method
 
 
-Получает закрытый ключ, связанный с сертификатом.
+Возвращает закрытый ключ, связанный с сертификатом.
 
 ```cpp
 SharedPtr<AsymmetricAlgorithm> System::Security::Cryptography::X509Certificates::X509Certificate2::get_PrivateKey() const

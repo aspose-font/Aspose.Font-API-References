@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::GetFileSystemInfos méthode"
+title: "Méthode System::IO::DirectoryInfo::GetFileSystemInfos"
 linktitle: "GetFileSystemInfos"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::DirectoryInfo::GetFileSystemInfos méthode. Retourne un tableau contenant des pointeurs partagés vers des objets FileSystemInfo représentant tous les fichiers et répertoires situés dans le répertoire représenté par l'objet actuel en C++."
+description: "Méthode System::IO::DirectoryInfo::GetFileSystemInfos. Retourne un tableau contenant des pointeurs partagés vers des objets FileSystemInfo représentant tous les fichiers et répertoires situés dans le répertoire représenté par l'objet actuel en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.io/directoryinfo/getfilesysteminfos/
@@ -26,7 +26,7 @@ ArrayPtr<FileSystemInfoPtr> System::IO::DirectoryInfo::GetFileSystemInfos()
 ## DirectoryInfo::GetFileSystemInfos(const String\&) method
 
 
-Recherche les fichiers et répertoires qui satisfont les critères de recherche spécifiés dans le répertoire représenté par l'objet actuel.
+Recherche les fichiers et répertoires qui répondent aux critères de recherche spécifiés dans le répertoire représenté par l'objet actuel.
 
 ```cpp
 ArrayPtr<FileSystemInfoPtr> System::IO::DirectoryInfo::GetFileSystemInfos(const String &searchPattern)
@@ -52,7 +52,7 @@ Un tableau de pointeurs partagés vers des objets [FileSystemInfo](../../filesys
 ## DirectoryInfo::GetFileSystemInfos(const String\&, SearchOption) method
 
 
-Recherche les fichiers et répertoires qui satisfont les critères de recherche spécifiés, soit dans le répertoire représenté par l'objet actuel, soit dans l'ensemble de l'arborescence de répertoires enracinée dans le répertoire représenté par l'objet actuel.
+Recherche les fichiers et répertoires qui répondent aux critères de recherche spécifiés, soit dans le répertoire représenté par l'objet actuel, soit dans l'ensemble de l'arborescence de répertoires dont la racine est le répertoire représenté par l'objet actuel.
 
 ```cpp
 ArrayPtr<FileSystemInfoPtr> System::IO::DirectoryInfo::GetFileSystemInfos(const String &searchPattern, SearchOption searchOption)

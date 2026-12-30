@@ -1,9 +1,9 @@
 ---
 title: "LicenseFlags"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет вспомогательную оболочку для флагов внедрения из поля таблицы OS/2 fsType."
 type: docs
-weight: 59
+weight: 62
 url: /ru/java/com.aspose.font/licenseflags/
 ---
 **Inheritance:**
@@ -26,9 +26,9 @@ public class LicenseFlags
 | [isFSTypeAbsent()](#isFSTypeAbsent--) | Возвращает true, если флаг fsType отсутствует в таблице 'OS/2'. |
 | [isInstallableEmbedding()](#isInstallableEmbedding--) | Определяет, является ли внедрение fsType Installable. |
 | [isNoSubsettingEmbedding()](#isNoSubsettingEmbedding--) | Определяет, разрешает ли fsType внедрение NoSubsetting. |
-| [isPreviewAndPrintEmbedding()](#isPreviewAndPrintEmbedding--) | Определяет, разрешает ли fsType внедрение Preview и Print. |
+| [isPreviewAndPrintEmbedding()](#isPreviewAndPrintEmbedding--) | Определяет, разрешает ли fsType встраивание для предварительного просмотра и печати. |
 | [isReservedType()](#isReservedType--) | Определяет, установлен ли зарезервированный бит (бит 0) для fsType. |
-| [isRestrictedLicenseEmbedding()](#isRestrictedLicenseEmbedding--) | Определяет, является ли внедрение fsType Restricted License. |
+| [isRestrictedLicenseEmbedding()](#isRestrictedLicenseEmbedding--) | Определяет, является ли fsType встраиванием с ограниченной лицензией. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
@@ -89,7 +89,7 @@ public boolean isBitmapOnlyEmbedding()
 Определяет, разрешает ли fsType внедрение BitmapOnly.
 
 **Returns:**
-boolean - Определяет, разрешает ли fsType внедрение BitmapOnly.
+boolean - Определяет, разрешает ли fsType встраивание только в виде растрового изображения.
 ### isEditableEmbedding() {#isEditableEmbedding--}
 ```
 public boolean isEditableEmbedding()
@@ -99,7 +99,7 @@ public boolean isEditableEmbedding()
 Определяет, разрешает ли fsType внедрение Editable.
 
 **Returns:**
-boolean - Определяет, разрешает ли fsType встраивание Editable.
+boolean - Определяет, разрешает ли fsType встраивание с возможностью редактирования.
 ### isFSTypeAbsent() {#isFSTypeAbsent--}
 ```
 public boolean isFSTypeAbsent()
@@ -119,7 +119,7 @@ public boolean isInstallableEmbedding()
 Определяет, является ли внедрение fsType Installable.
 
 **Returns:**
-boolean - Определяет, является ли fsType встраиванием Installable.
+boolean - Определяет, является ли fsType встраиванием, разрешённым к установке.
 ### isNoSubsettingEmbedding() {#isNoSubsettingEmbedding--}
 ```
 public boolean isNoSubsettingEmbedding()
@@ -129,17 +129,17 @@ public boolean isNoSubsettingEmbedding()
 Определяет, разрешает ли fsType внедрение NoSubsetting.
 
 **Returns:**
-boolean - Определяет, разрешает ли fsType встраивание NoSubsetting.
+boolean - Определяет, разрешает ли fsType встраивание без подмножества.
 ### isPreviewAndPrintEmbedding() {#isPreviewAndPrintEmbedding--}
 ```
 public boolean isPreviewAndPrintEmbedding()
 ```
 
 
-Определяет, разрешает ли fsType внедрение Preview и Print.
+Определяет, разрешает ли fsType встраивание для предварительного просмотра и печати.
 
 **Returns:**
-boolean - Определяет, разрешает ли fsType встраивание Preview и Print.
+boolean - Определяет, разрешает ли fsType встраивание для предварительного просмотра и печати.
 ### isReservedType() {#isReservedType--}
 ```
 public boolean isReservedType()
@@ -156,10 +156,10 @@ public boolean isRestrictedLicenseEmbedding()
 ```
 
 
-Определяет, является ли внедрение fsType Restricted License.
+Определяет, является ли fsType встраиванием с ограниченной лицензией.
 
 **Returns:**
-boolean - Определяет, является ли fsType встраиванием Restricted License.
+boolean - Определяет, является ли fsType встраиванием с ограниченной лицензией.
 ### notify() {#notify--}
 ```
 public final native void notify()

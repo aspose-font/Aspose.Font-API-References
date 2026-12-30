@@ -10,7 +10,7 @@ url: /it/cpp/system.io/filesysteminfo/set_lastaccesstimeutc/
 ## FileSystemInfo::set_LastAccessTimeUtc method
 
 
-Imposta l'ultima ora di accesso dell'entità rappresentata dall'oggetto corrente come ora UTC.
+Imposta l'ultima ora di accesso dell'entità rappresentata dall'oggetto corrente in ora UTC.
 
 ```cpp
 void System::IO::FileSystemInfo::set_LastAccessTimeUtc(DateTime value)

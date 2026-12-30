@@ -1,16 +1,16 @@
 ---
 title: "System::Version sınıfı"
-linktitle: "Sürüm"
-second_title: "Aspose.Font için C++"
-description: "System::Version sınıfı. Bir sürüm numarasını temsil eder. Bu tip yığıt (stack) üzerinde ayrılmalı ve fonksiyonlara değer olarak ya da referansla geçirilmelidir. C++'da bu tipin nesnelerini yönetmek için System::SmartPtr sınıfını asla kullanmayın."
+linktitle: "Version"
+second_title: "Aspose.Font C++ için"
+description: "System::Version sınıfı. Bir sürüm numarasını temsil eder. Bu tür, yığına (stack) tahsis edilmeli ve fonksiyonlara değer ya da referans olarak geçirilmelidir. C++'da bu türün nesnelerini yönetmek için System::SmartPtr sınıfını asla kullanmayın."
 type: docs
-weight: 7300
+weight: 8200
 url: /tr/cpp/system/version/
 ---
 ## Version class
 
 
-Bir sürüm numarasını temsil eder. Bu tip yığıt üzerinde ayrılmalı ve fonksiyonlara değer olarak ya da referansla geçirilmelidir. Bu tipin nesnelerini yönetmek için [System::SmartPtr](../smartptr/) sınıfını asla kullanmayın.
+Bir sürüm numarasını temsil eder. Bu tür, yığına tahsis edilmeli ve fonksiyonlara değer ya da referans olarak geçirilmelidir. Bu türün nesnelerini yönetmek için [System::SmartPtr](../smartptr/) sınıfını asla kullanmayın.
 
 ```cpp
 class Version
@@ -28,15 +28,15 @@ class Version
 | [get_Minor](./get_minor/)() const | Alt sürümü döndürür. |
 | [get_MinorRevision](./get_minorrevision/)() const | Revizyon numarasının düşük 16-bit değerini döndürür. |
 | [get_Revision](./get_revision/)() const | Revizyon numarasını döndürür. |
-| [GetHashCode](./gethashcode/)() const | Mevcut nesne için bir karma kodu döndürür. |
+| [GetHashCode](./gethashcode/)() const | Geçerli nesne için bir karma kodu döndürür. |
 | static [Parse](./parse/)(const String\&) | Bir sürüm numarasının dize temsilini eşdeğer bir [Version](./) sınıfı örneğine dönüştürür. |
 | [ToString](./tostring/)() const | Geçerli nesne tarafından temsil edilen sürüm numarasının dize temsilini döndürür. |
 | [ToString](./tostring/)(int) const | Geçerli nesne tarafından temsil edilen sürüm numarasının belirtilen bölüm sayısının dize temsilini döndürür. |
 | [Version](./version/)(int, int, int, int) | Belirtilen ana, alt, derleme ve revizyon değerlerini temsil eden bir örnek oluşturur. |
 | [Version](./version/)(int, int, int) | Belirtilen ana, alt ve derleme değerlerini temsil eden bir örnek oluşturur. |
 | [Version](./version/)(int, int) | Belirtilen ana ve değerleri temsil eden bir örnek oluşturur. |
-| [Version](./version/)(const String\&) | Dize olarak temsil edilen sürüm numarasını temsil eden bir örnek oluşturur. |
-| [Version](./version/)() | 0.0.-1.-1 sürüm numarasını temsil eden bir örnek oluşturur. |
+| [Version](./version/)(const String\&) | Bir dize olarak temsil edilen sürüm numarasını temsil eden bir örnek oluşturur. |
+| [Version](./version/)() | Sürüm numarası 0.0.-1.-1'i temsil eden bir örnek oluşturur. |
 ## Ayrıca Bakınız
 
 * Namespace [System](../)

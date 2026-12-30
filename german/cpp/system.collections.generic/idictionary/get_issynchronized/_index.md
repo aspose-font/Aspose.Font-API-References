@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IDictionary::get_IsSynchronized Methode"
+title: "System::Collections::Generic::IDictionary::get_IsSynchronized-Methode"
 linktitle: "get_IsSynchronized"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::IDictionary::get_IsSynchronized Methode. Prüft, ob der Container in C++ thread‑sicher ist."
+description: "System::Collections::Generic::IDictionary::get_IsSynchronized-Methode. Prüft, ob der Container in C++ thread‑sicher ist."
 type: docs
 weight: 600
 url: /de/cpp/system.collections.generic/idictionary/get_issynchronized/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/idictionary/get_issynchronized/
 ## IDictionary::get_IsSynchronized method
 
 
-Prüft, ob der Container thread‑sicher ist.
+Prüft, ob der Container Thread‑sicher ist.
 
 ```cpp
 bool System::Collections::Generic::IDictionary<TKey, TValue>::get_IsSynchronized() const
@@ -19,7 +19,7 @@ bool System::Collections::Generic::IDictionary<TKey, TValue>::get_IsSynchronized
 
 ### ReturnValue
 
-Wahr, wenn die Zugriffs‑Methoden des Containers thread‑sicher sind, sonst falsch.
+True, wenn die Zugriffs‑Methoden des Containers thread‑sicher sind, andernfalls false.
 
 ## Siehe auch
 

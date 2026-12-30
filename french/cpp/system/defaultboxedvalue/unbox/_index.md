@@ -1,8 +1,8 @@
 ---
 title: "System::DefaultBoxedValue::unbox méthode"
-linktitle: "déballer"
+linktitle: "unbox"
 second_title: "Aspose.Font pour C++"
-description: "System::DefaultBoxedValue::unbox méthode. Décompacte la valeur encapsulée en C++."
+description: "Méthode System::DefaultBoxedValue::unbox. Déballe la valeur empaquetée en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system/defaultboxedvalue/unbox/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/defaultboxedvalue/unbox/
 ## DefaultBoxedValue::unbox method
 
 
-Déboîte la valeur empaquetée.
+Dépaquette la valeur empaquetée.
 
 ```cpp
 const T & System::DefaultBoxedValue<T>::unbox() const
@@ -19,7 +19,7 @@ const T & System::DefaultBoxedValue<T>::unbox() const
 
 ### ReturnValue
 
-Une référence constante à la valeur encapsulée représentée par l'objet actuel.
+Une référence constante à la valeur empaquetée représentée par l'objet actuel.
 
 ## Voir aussi
 

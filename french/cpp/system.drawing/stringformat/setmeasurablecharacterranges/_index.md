@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::StringFormat::SetMeasurableCharacterRanges"
+title: "méthode System::Drawing::StringFormat::SetMeasurableCharacterRanges"
 linktitle: "SetMeasurableCharacterRanges"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::StringFormat::SetMeasurableCharacterRanges. Définit un tableau d'objets CharacterRange qui représentent les plages de caractères mesurées par un appel à la méthode MeasureCharacterRanges() en C++."
+description: "méthode System::Drawing::StringFormat::SetMeasurableCharacterRanges. Définit un tableau d'objets CharacterRange qui représentent les plages de caractères mesurées par un appel à la méthode MeasureCharacterRanges() en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system.drawing/stringformat/setmeasurablecharacterranges/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/stringformat/setmeasurablecharacterranges/
 ## StringFormat::SetMeasurableCharacterRanges method
 
 
-Définit un tableau d'objets [CharacterRange](../../characterrange/) qui représentent les plages de caractères mesurées par un appel à la méthode MeasureCharacterRanges().
+Définit un tableau de [CharacterRange](../../characterrange/) objets qui représentent les plages de caractères mesurées par un appel à la méthode MeasureCharacterRanges().
 
 ```cpp
 void System::Drawing::StringFormat::SetMeasurableCharacterRanges(const ArrayPtr<CharacterRange> &ranges)
@@ -19,7 +19,7 @@ void System::Drawing::StringFormat::SetMeasurableCharacterRanges(const ArrayPtr<
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| plages | const ArrayPtr\\<CharacterRange\\>\\& | Les plages de caractères à définir |
+| plages | const ArrayPtr\<CharacterRange\>\& | Les plages de caractères à définir |
 
 ## Voir aussi
 

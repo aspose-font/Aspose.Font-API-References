@@ -1,8 +1,8 @@
 ---
-title: "Метод Aspose::Font::FontEnvironment::get_Current"
+title: "Aspose::Font::FontEnvironment::get_Current метод"
 linktitle: "get_Current"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::FontEnvironment::get_Current. Получает текущую среду в C++."
+description: "Aspose::Font::FontEnvironment::get_Current метод. Получает текущую среду в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font/fontenvironment/get_current/
@@ -19,7 +19,6 @@ static System::SharedPtr<FontEnvironment> Aspose::Font::FontEnvironment::get_Cur
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [FontEnvironment](../)
 * Class [FontEnvironment](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)

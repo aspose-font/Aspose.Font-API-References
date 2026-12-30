@@ -23,7 +23,7 @@ bool System::Collections::ObjectModel::Collection<T>::Contains(const T &item) co
 
 ### ReturnValue
 
-صحيح إذا كان العنصر موجودًا، وإلا خطأ.
+صحيح إذا كان العنصر موجودًا، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

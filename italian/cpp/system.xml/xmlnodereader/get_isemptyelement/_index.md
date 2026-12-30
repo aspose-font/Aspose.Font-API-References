@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlNodeReader::get_IsEmptyElement"
+title: "System::Xml::XmlNodeReader::get_IsEmptyElement metodo"
 linktitle: "get_IsEmptyElement"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlNodeReader::get_IsEmptyElement. Restituisce un valore che indica se il nodo corrente è un elemento vuoto (ad esempio, <MyElement/>) in C++."
+description: "System::Xml::XmlNodeReader::get_IsEmptyElement metodo. Restituisce un valore che indica se il nodo corrente è un elemento vuoto (ad esempio, <MyElement/>) in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.xml/xmlnodereader/get_isemptyelement/

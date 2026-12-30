@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::Generic::ICollection::get_Count"
 linktitle: "get_Count"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::ICollection::get_Count method. يحصل على عدد العناصر في المجموعة في C++."
+description: "طريقة System::Collections::Generic::ICollection::get_Count. يحصل على عدد العناصر في المجموعة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.collections.generic/icollection/get_count/

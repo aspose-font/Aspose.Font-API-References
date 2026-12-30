@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RandomNumberGenerator::GetNonZeroBytes metodo"
+title: "Metodo System::Security::Cryptography::RandomNumberGenerator::GetNonZeroBytes"
 linktitle: "GetNonZeroBytes"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::RandomNumberGenerator::GetNonZeroBytes metodo. Riempie gli elementi dell'array esistente con byte casuali non zero in C++."
+description: "Metodo System::Security::Cryptography::RandomNumberGenerator::GetNonZeroBytes. Riempie gli elementi dell'array esistente con byte casuali diversi da zero in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.security.cryptography/randomnumbergenerator/getnonzerobytes/

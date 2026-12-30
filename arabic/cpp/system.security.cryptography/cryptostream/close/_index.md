@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::CryptoStream::Close طريقة"
 linktitle: "Close"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::CryptoStream::Close طريقة. يغلق الاتصال في C++."
+description: "الطريقة System::Security::Cryptography::CryptoStream::Close. تغلق الاتصال في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security.cryptography/cryptostream/close/

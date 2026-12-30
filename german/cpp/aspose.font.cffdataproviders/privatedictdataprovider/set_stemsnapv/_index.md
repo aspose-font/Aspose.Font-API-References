@@ -10,10 +10,10 @@ url: /de/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_stemsnapv/
 ## PrivateDictDataProvider::set_StemSnapV method
 
 
-Liest/Schreibt StemSnapV.
+Liest/Setzt StemSnapV.
 
 ```cpp
-void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_StemSnapV(System::ArrayPtr<int32_t> value)
+void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_StemSnapV(const System::ArrayPtr<int32_t> &value)
 ```
 
 ## Siehe auch

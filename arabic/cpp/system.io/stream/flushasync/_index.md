@@ -2,7 +2,7 @@
 title: "System::IO::Stream::FlushAsync طريقة"
 linktitle: "FlushAsync"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::Stream::FlushAsync طريقة. يمسح جميع المخازن لهذا التدفق بشكل غير متزامن، ويتسبب في كتابة أي بيانات مخزنة مؤقتًا إلى الجهاز الأساسي، ويراقب طلبات الإلغاء في C++."
+description: "System::IO::Stream::FlushAsync طريقة. يمسح جميع المخازن المؤقتة لهذا الـ stream بشكل غير متزامن، ويتسبب في كتابة أي بيانات مخزنة مؤقتًا إلى الجهاز الأساسي، ويراقب طلبات الإلغاء في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.io/stream/flushasync/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/stream/flushasync/
 ## Stream::FlushAsync() method
 
 
-يمسح بشكل غير متزامن جميع المخازن المؤقتة لهذا الدفق، مما يؤدي إلى كتابة أي بيانات مخزنة مؤقتًا إلى الجهاز الأساسي، ويراقب طلبات الإلغاء.
+يمسح جميع المخازن المؤقتة لهذا التدفق بشكل غير متزامن، مما يؤدي إلى كتابة أي بيانات مخزنة مؤقتًا إلى الجهاز الأساسي، ويراقب طلبات الإلغاء.
 
 ```cpp
 TaskPtr System::IO::Stream::FlushAsync()
@@ -19,7 +19,7 @@ TaskPtr System::IO::Stream::FlushAsync()
 
 ### ReturnValue
 
-مهمة تمثل عملية المسح غير المتزامنة.
+مهمة تمثل عملية التفريغ غير المتزامنة.
 
 ## انظر أيضًا
 
@@ -30,7 +30,7 @@ TaskPtr System::IO::Stream::FlushAsync()
 ## Stream::FlushAsync(const Threading::CancellationToken\&) method
 
 
-يمسح بشكل غير متزامن جميع المخازن المؤقتة لهذا الدفق، مما يؤدي إلى كتابة أي بيانات مخزنة مؤقتًا إلى الجهاز الأساسي، ويراقب طلبات الإلغاء.
+يمسح جميع المخازن المؤقتة لهذا التدفق بشكل غير متزامن، مما يؤدي إلى كتابة أي بيانات مخزنة مؤقتًا إلى الجهاز الأساسي، ويراقب طلبات الإلغاء.
 
 ```cpp
 virtual TaskPtr System::IO::Stream::FlushAsync(const Threading::CancellationToken &cancellationToken)
@@ -39,11 +39,11 @@ virtual TaskPtr System::IO::Stream::FlushAsync(const Threading::CancellationToke
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| cancellationToken | const Threading::CancellationToken\& | الرمز المميز لمراقبة طلبات الإلغاء. |
+| cancellationToken | const Threading::CancellationToken\& | الرمز لمراقبة طلبات الإلغاء. |
 
 ### ReturnValue
 
-مهمة تمثل عملية المسح غير المتزامنة.
+مهمة تمثل عملية التفريغ غير المتزامنة.
 
 ## انظر أيضًا
 

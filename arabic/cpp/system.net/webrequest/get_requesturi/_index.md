@@ -2,7 +2,7 @@
 title: "System::Net::WebRequest::get_RequestUri طريقة"
 linktitle: "get_RequestUri"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebRequest::get_RequestUri طريقة. تُرجع عنوان URI للطلب في C++."
+description: "System::Net::WebRequest::get_RequestUri طريقة. يُرجِع URI الطلب في C++."
 type: docs
 weight: 2300
 url: /ar/cpp/system.net/webrequest/get_requesturi/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/webrequest/get_requesturi/
 ## WebRequest::get_RequestUri method
 
 
-يعيد URI الطلب.
+يعيد عنوان URI للطلب.
 
 ```cpp
 virtual System::SharedPtr<Uri> System::Net::WebRequest::get_RequestUri()=0

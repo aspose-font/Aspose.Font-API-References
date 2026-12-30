@@ -20,7 +20,7 @@ class XmlNotation : public System::Xml::XmlNode
 
 | Méthode | Description |
 | --- | --- |
-| [CloneNode](./clonenode/)(bool) override | Crée un duplicata de ce nœud. Les nœuds de notation ne peuvent pas être clonés. Appeler cette méthode sur un objet [XmlNotation](./) lève une exception. |
+| [CloneNode](./clonenode/)(bool) override | Crée un duplicata de ce nœud. Les nœuds de notation ne peuvent pas être clonés. Appeler cette méthode sur un objet [XmlNotation](./) génère une exception. |
 | [get_InnerXml](./get_innerxml/)() override | Renvoie le balisage représentant les enfants de ce nœud. |
 | [get_IsReadOnly](./get_isreadonly/)() override | Renvoie une valeur indiquant si le nœud est en lecture seule. |
 | [get_LocalName](./get_localname/)() override | Renvoie le nom du nœud actuel sans le préfixe d'espace de noms. |
@@ -41,7 +41,7 @@ class XmlNotation : public System::Xml::XmlNode
 
 
 
-Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ## Voir aussi
 

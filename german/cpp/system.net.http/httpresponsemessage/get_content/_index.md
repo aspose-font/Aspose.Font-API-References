@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpResponseMessage::get_Content Methode"
+title: "System::Net::Http::HttpResponseMessage::get_Content-Methode"
 linktitle: "get_Content"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::HttpResponseMessage::get_Content Methode. Ruft den Inhalt der HTTP-Antwort in C++ ab."
+description: "System::Net::Http::HttpResponseMessage::get_Content-Methode. Ruft den Inhalt der HTTP-Antwort in C++ ab."
 type: docs
 weight: 400
 url: /de/cpp/system.net.http/httpresponsemessage/get_content/

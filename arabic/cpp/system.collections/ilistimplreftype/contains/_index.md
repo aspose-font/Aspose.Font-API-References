@@ -23,7 +23,7 @@ virtual bool System::Collections::IListImplRefType<T>::Contains(SharedPtr<System
 
 ### ReturnValue
 
-صحيح إذا تم العثور على العنصر، خطأ إذا لم يُعثر عليه.
+صحيح إذا تم العثور على العنصر، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

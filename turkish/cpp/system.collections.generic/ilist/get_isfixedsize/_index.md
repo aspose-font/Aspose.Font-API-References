@@ -1,16 +1,16 @@
 ---
 title: "System::Collections::Generic::IList::get_IsFixedSize yöntemi"
 linktitle: "get_IsFixedSize"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::IList::get_IsFixedSize yöntemi. Koleksiyonun sabit boyutta olup olmadığını C++'de kontrol eder."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::IList::get_IsFixedSize yöntemi. Koleksiyonun sabit boyutta olup olmadığını C++'ta kontrol eder."
 type: docs
-weight: 100
+weight: 200
 url: /tr/cpp/system.collections.generic/ilist/get_isfixedsize/
 ---
 ## IList::get_IsFixedSize method
 
 
-Koleksiyonun sabit boyutta olup olmadığını denetler.
+Koleksiyonun sabit boyutta olup olmadığını kontrol eder.
 
 ```cpp
 bool System::Collections::Generic::IList<T>::get_IsFixedSize()
@@ -19,7 +19,7 @@ bool System::Collections::Generic::IList<T>::get_IsFixedSize()
 
 ### ReturnValue
 
-true koleksiyonun boyutu değiştirilemezse, aksi takdirde false.
+true – koleksiyonun boyutu değiştirilemezse, aksi takdirde false.
 
 ## Ayrıca Bakınız
 

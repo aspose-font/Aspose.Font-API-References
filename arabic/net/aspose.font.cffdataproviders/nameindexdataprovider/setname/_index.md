@@ -1,7 +1,7 @@
 ---
 title: "NameIndexDataProvider.SetName"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة NameIndexDataProvider. تُعيّن اسم الخط في الفهرس المحدد"
+description: "طريقة NameIndexDataProvider. تعيين اسم الخط في الفهرس المحدد"
 type: docs
 weight: 70
 url: /ar/net/aspose.font.cffdataproviders/nameindexdataprovider/setname/
@@ -16,10 +16,10 @@ public abstract void SetName(string name, int index)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الخط |
+| name | سلسلة | اسم الخط |
 | فهرس | Int32 | فهرس الخط |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [NameIndexDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/rangeitemheadervalue/tostring/
 ## RangeItemHeaderValue::ToString method
 
 
-Analogo del metodo C# [Object.ToString()](../../../system/object/tostring/) . Consente la conversione di oggetti personalizzati in stringa.
+Analogo del metodo C# [Object.ToString()](../../../system/object/tostring/). Consente la conversione di oggetti personalizzati in stringa.
 
 ```cpp
 String System::Net::Http::Headers::RangeItemHeaderValue::ToString() const override

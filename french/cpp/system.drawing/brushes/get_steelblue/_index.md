@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Drawing::Brushes::get_SteelBlue"
-linktitle: "obtenir_BleuAcier"
+linktitle: "get_SteelBlue"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Drawing::Brushes::get_SteelBlue. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FF4682B4 en C++."
 type: docs

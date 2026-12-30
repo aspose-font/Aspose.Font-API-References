@@ -1,16 +1,16 @@
 ---
 title: "System::Text::ICUEncoding sınıfı"
 linktitle: "ICUEncoding"
-second_title: "Aspose.Font için C++"
-description: "System::Text::ICUEncoding sınıfı. ICU tabanlı kodlama uygulaması. YALNIZCA DAHİLİ KULLANIM İÇİN. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tür bir örneği yığıt üzerinde veya new operatörüyle oluşturmaktan kaçının, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirmek için kullanın."
+second_title: "Aspose.Font C++ için"
+description: "System::Text::ICUEncoding sınıfı. ICU tabanlı kodlama uygulaması. YALNIZCA DAHİLİ KULLANIM İÇİN. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tür bir örneği yığıt üzerinde veya new operatörüyle oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisiyle sarmalayın ve bu işaretçiyi C++'ta işlevlere argüman olarak geçirmek için kullanın."
 type: docs
-weight: 2200
+weight: 2400
 url: /tr/cpp/system.text/icuencoding/
 ---
 ## ICUEncoding class
 
 
-ICU tabanlı kodlama uygulaması. DAHİLİ KULLANIM İÇİN. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tür bir örneği yığıt üzerinde veya new operatörüyle oluşturmaktan kaçının, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../../system/smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirmek için kullanın.
+ICU tabanlı kodlama uygulaması. DAHİLİ KULLANIM İÇİN. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tür bir örneği yığıt üzerinde veya new operatörüyle oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../../system/smartptr/) işaretçisiyle sarmalayın ve bu işaretçiyi işlevlere argüman olarak geçirmek için kullanın.
 
 ```cpp
 class ICUEncoding : public System::Text::Encoding
@@ -43,11 +43,11 @@ class ICUEncoding : public System::Text::Encoding
 | virtual [GetChars](./getchars/)(ArrayPtr\<uint8_t\>, int, int, ArrayPtr\<char_t\>, int) | Bir bayt tamponunu çözmenin sonucunda oluşan karakterleri alın. |
 | virtual [GetChars](./getchars/)(ArrayPtr\<uint8_t\>, int, int) | Bir bayt tamponunu çözmenin sonucunda oluşan karakterleri alın. |
 | virtual [GetChars](./getchars/)(ArrayPtr\<uint8_t\>) | Bir bayt tamponunu çözmenin sonucunda oluşan karakterleri alın. |
-| [GetDecoder](./getdecoder/)() override | İstekleri bu nesneye yönlendiren bir çözücü alın. |
-| [GetEncoder](./getencoder/)() override | İstekleri bu nesneye yönlendiren bir kodlayıcı alın. |
+| [GetDecoder](./getdecoder/)() override | Bu nesneye istekleri yönlendiren bir çözücü alın. |
+| [GetEncoder](./getencoder/)() override | Bu nesneye istekleri yönlendiren bir kodlayıcı alın. |
 | [GetMaxByteCount](./getmaxbytecount/)(int) override | Belirtilen sayıda karakteri kodlamak için gereken azami bayt sayısını al. |
-| [GetMaxCharCount](./getmaxcharcount/)(int) override | Belirtilen sayıda baytı çözmek için gereken azami karakter sayısını al. |
-| [GetPreamble](./getpreamble/)() override | Kodlamayı gösteren bir bayt dizisi döndürür (ör. BOM). |
+| [GetMaxCharCount](./getmaxcharcount/)(int) override | Belirtilen sayıda baytı çözümlemek için gereken azami karakter sayısını al. |
+| [GetPreamble](./getpreamble/)() override | Kodlamayı belirten bir bayt dizisini döndürür (örn. BOM). |
 | [ICUEncoding](./icuencoding/)(const Details::EncodingInfoInternal *) | Yapıcı. |
 | [operator==](./operator==/)(const ICUEncoding\&) const | Kodlamaları kod sayfalarını kullanarak karşılaştırır. |
 ## Alanlar

@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Xml::Schema::XmlSchemaInfo::XmlSchemaInfo"
+title: "System::Xml::Schema::XmlSchemaInfo::XmlSchemaInfo منشئ"
 linktitle: "XmlSchemaInfo"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Xml::Schema::XmlSchemaInfo::XmlSchemaInfo. يهيئ مثيلاً جديداً لفئة XmlSchemaInfo في C++."
+description: "System::Xml::Schema::XmlSchemaInfo::XmlSchemaInfo منشئ. يهيئ نسخة جديدة من فئة XmlSchemaInfo في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.schema/xmlschemainfo/xmlschemainfo/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemainfo/xmlschemainfo/
 ## XmlSchemaInfo::XmlSchemaInfo constructor
 
 
-يهيئ مثيلاً جديداً للفئة [XmlSchemaInfo](../).
+تهيئ نسخة جديدة من الفئة [XmlSchemaInfo](../).
 
 ```cpp
 System::Xml::Schema::XmlSchemaInfo::XmlSchemaInfo()

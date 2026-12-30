@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::CffDataProviders::TopDictDataProvider::SetFontName"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetFontName méthode"
 linktitle: "SetFontName"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::CffDataProviders::TopDictDataProvider::SetFontName. Définit la valeur de chaîne pour le champ FontName et renvoie le SID associé à la nouvelle valeur de chaîne en C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetFontName méthode. Définit la valeur chaîne pour le champ FontName et renvoie le SID associé à la nouvelle valeur chaîne définie en C++."
 type: docs
 weight: 5900
 url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/setfontname/
@@ -13,17 +13,17 @@ url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/setfontname/
 Définit la valeur de chaîne pour le champ FontName et renvoie le SID associé à la nouvelle valeur de chaîne.
 
 ```cpp
-int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetFontName(System::String value)
+int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetFontName(const System::String &value)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | System::String | Valeur pour le champ FontName |
+| valeur | const System::String\& | Valeur pour le champ FontName |
 
 ### ReturnValue
 
-FontName SID(identifiant de chaîne)
+FontName SID(string identifier)
 
 ## Voir aussi
 

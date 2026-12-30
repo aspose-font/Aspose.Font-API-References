@@ -10,7 +10,7 @@ url: /ar/cpp/system.text.regularexpressions/group/get_captures/
 ## Group::get_Captures method
 
 
-يحصل على الالتقاطات المتاحة.
+يحصل على عمليات الالتقاط المتاحة.
 
 ```cpp
 CaptureCollectionPtr System::Text::RegularExpressions::Group::get_Captures()

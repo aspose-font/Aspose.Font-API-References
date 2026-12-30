@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::Zero-Feld"
-linktitle: "Null"
+title: "System::Decimal::Zero Feld"
+linktitle: "Zero"
 second_title: "Aspose.Font für C++"
-description: "System::Decimal::Zero-Feld. Stellt die Zahl 0 in C++ dar."
+description: "System::Decimal::Zero Feld. Stellt die Zahl 0 in C++ dar."
 type: docs
 weight: 6400
 url: /de/cpp/system/decimal/zero/

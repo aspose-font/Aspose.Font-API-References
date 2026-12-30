@@ -1,16 +1,16 @@
 ---
-title: "System::Text::ICUEncoding class"
+title: "classe System::Text::ICUEncoding"
 linktitle: "ICUEncoding"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::ICUEncoding class. Implémentation d'encodage basée sur ICU. POUR USAGE INTERNE. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour la transmettre aux fonctions en tant qu'argument en C++."
+description: "Classe System::Text::ICUEncoding. Implémentation d'encodage basée sur ICU. POUR USAGE INTERNE. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument en C++."
 type: docs
-weight: 2200
+weight: 2400
 url: /fr/cpp/system.text/icuencoding/
 ---
 ## ICUEncoding class
 
 
-Implémentation d'encodage basée sur ICU. POUR USAGE INTERNE. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour la transmettre aux fonctions en tant qu'argument.
+Implémentation d'encodage basée sur ICU. POUR USAGE INTERNE. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans le pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ```cpp
 class ICUEncoding : public System::Text::Encoding
@@ -47,9 +47,9 @@ class ICUEncoding : public System::Text::Encoding
 | [GetEncoder](./getencoder/)() override | Obtenez un encodeur qui transmet les requêtes à cet objet. |
 | [GetMaxByteCount](./getmaxbytecount/)(int) override | Obtient le nombre maximal d'octets nécessaires pour encoder un nombre spécifié de caractères. |
 | [GetMaxCharCount](./getmaxcharcount/)(int) override | Obtient le nombre maximal de caractères nécessaires pour décoder un nombre spécifié d'octets. |
-| [GetPreamble](./getpreamble/)() override | Renvoie une séquence d'octets qui indique l'encodage (par ex. BOM). |
+| [GetPreamble](./getpreamble/)() override | Renvoie une séquence d'octets qui désigne l'encodage (p. ex. BOM). |
 | [ICUEncoding](./icuencoding/)(const Details::EncodingInfoInternal *) | Constructeur. |
-| [operator==](./operator==/)(const ICUEncoding\&) const | Compare les encodages en utilisant les pages de code. |
+| [operator==](./operator==/)(const ICUEncoding\&) const | Compare les encodages en utilisant les pages de codes. |
 ## Champs
 
 | Champ | Description |

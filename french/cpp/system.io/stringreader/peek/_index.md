@@ -1,5 +1,5 @@
 ---
-title: "System::IO::StringReader::Peek méthode"
+title: "méthode System::IO::StringReader::Peek"
 linktitle: "Peek"
 second_title: "Aspose.Font pour C++"
 description: "System::IO::StringReader::Peek méthode. Lit un seul caractère du flux sans changer la position du flux en C++."
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/stringreader/peek/
 ## StringReader::Peek method
 
 
-Lit un seul caractère du flux sans changer la position du flux.
+Lit un seul caractère du flux sans modifier la position du flux.
 
 ```cpp
 virtual int System::IO::StringReader::Peek() override

@@ -2,7 +2,7 @@
 title: "System::Collections::ObjectModel::Collection::SetTemplateWeakPtr metodo"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Collections::ObjectModel::Collection::SetTemplateWeakPtr. Rende i puntatori memorizzati deboli (se applicabile) in C++."
+description: "System::Collections::ObjectModel::Collection::SetTemplateWeakPtr metodo. Rende i puntatori memorizzati deboli (se applicabile) in C++."
 type: docs
 weight: 2000
 url: /it/cpp/system.collections.objectmodel/collection/settemplateweakptr/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.objectmodel/collection/settemplateweakptr/
 ## Collection::SetTemplateWeakPtr method
 
 
-Rende deboli i puntatori memorizzati (se applicabile).
+Rende i puntatori memorizzati deboli (se applicabile).
 
 ```cpp
 void System::Collections::ObjectModel::Collection<T>::SetTemplateWeakPtr(uint32_t argument) override
@@ -19,7 +19,7 @@ void System::Collections::ObjectModel::Collection<T>::SetTemplateWeakPtr(uint32_
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| argomento | uint32_t | Dovrebbe essere 0 poiché è presente un solo argomento di modello. |
+| argomento | uint32_t | Dovrebbe essere 0 poiché è presente un solo argomento template. |
 
 ## Vedi anche
 

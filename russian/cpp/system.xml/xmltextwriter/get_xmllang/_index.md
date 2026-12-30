@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::get_XmlLang метод"
 linktitle: "get_XmlLang"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlTextWriter::get_XmlLang. Возвращает текущую область xml:lang в C++."
+description: "System::Xml::XmlTextWriter::get_XmlLang метод. Возвращает текущую область xml:lang в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.xml/xmltextwriter/get_xmllang/

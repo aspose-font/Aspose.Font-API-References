@@ -2,7 +2,7 @@
 title: "System::Threading::WaitHandle::get_Handle метод"
 linktitle: "get_Handle"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::WaitHandle::get_Handle. Получает дескриптор в C++."
+description: "System::Threading::WaitHandle::get_Handle метод. Получает дескриптор в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.threading/waithandle/get_handle/

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Directory::SetLastAccessTime metodo"
+title: "System::IO::Directory::SetLastAccessTime method"
 linktitle: "SetLastAccessTime"
 second_title: "Aspose.Font per C++"
-description: "System::IO::Directory::SetLastAccessTime metodo. Imposta l'ora dell'ultimo accesso dell'entità specificata come ora locale in C++."
+description: "System::IO::Directory::SetLastAccessTime method. Imposta l'ultimo orario di accesso dell'entità specificata come ora locale in C++."
 type: docs
 weight: 2400
 url: /it/cpp/system.io/directory/setlastaccesstime/
@@ -19,7 +19,7 @@ static void System::IO::Directory::SetLastAccessTime(const String &path, DateTim
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | L'entità di cui impostare l'ora dell'ultimo accesso |
+| percorso | const String\\& | L'entità il cui ultimo orario di accesso deve essere impostato |
 | date | DateTime | Un oggetto [DateTime](../../../system/datetime/) che rappresenta l'ora da impostare come ora locale |
 
 ## Vedi anche

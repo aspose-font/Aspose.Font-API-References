@@ -1,8 +1,8 @@
 ---
-title: "System::Text::EncodingEncoder::Convert Methode"
+title: "System::Text::EncodingEncoder::Convert-Methode"
 linktitle: "Convert"
 second_title: "Aspose.Font für C++"
-description: "System::Text::EncodingEncoder::Convert Methode. Konvertiert Zeichen in Bytes in C++."
+description: "System::Text::EncodingEncoder::Convert-Methode. Konvertiert Zeichen in Bytes in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.text/encodingencoder/convert/
@@ -19,16 +19,16 @@ virtual void System::Text::EncodingEncoder::Convert(ArrayPtr<char_t> chars, int 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| chars | ArrayPtr\<char_t\> | Zeichen zum Kodieren. |
-| charIndex | int | Versatz des Eingabepuffers. |
+| chars | ArrayPtr\<char_t\> | Zu kodierende Zeichen. |
+| charIndex | int | Offset des Eingabepuffers. |
 | charCount | int | Größe des Eingabepuffers. |
 | Bytes | ArrayPtr\<uint8_t\> | Ziel-Byte-Puffer. |
 | byteIndex | int | Versatz des Zielarrays. |
 | byteCount | int | Größe des Zielarrays. |
-| flush | bool | Wenn true, wird der interne Encoder-Zustand nach der Berechnung bereinigt. |
-| charsUsed | int\& | Referenz auf die Variable, die die Anzahl gelesener Zeichen speichert. |
-| bytesUsed | int\& | Referenz auf die Variable, die die Anzahl geschriebener Bytes speichert. |
-| completed | bool\& | Referenz auf die Variable, die auf true gesetzt wird, wenn der Eingabepuffer erschöpft ist, und andernfalls auf false. |
+| flush | bool | Wenn true, wird der interne Encoder‑Zustand nach der Berechnung bereinigt. |
+| charsUsed | int\& | Verweis auf die Variable, die die Anzahl gelesener Zeichen speichert. |
+| bytesUsed | int\& | Verweis auf die Variable, die die Anzahl geschriebener Bytes speichert. |
+| completed | bool\& | Verweis auf die Variable, die auf true gesetzt wird, wenn der Eingabepuffer erschöpft ist, und andernfalls auf false. |
 
 ## Siehe auch
 
@@ -48,14 +48,14 @@ virtual void System::Text::EncodingEncoder::Convert(const char_t *chars, int cha
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| chars | const char_t * | Zeichen zum Kodieren. |
+| chars | const char_t * | Zu kodierende Zeichen. |
 | charCount | int | Größe des Eingabepuffers. |
 | Bytes | uint8_t * | Ziel-Byte-Puffer. |
 | byteCount | int | Größe des Zielarrays. |
-| flush | bool | Wenn true, wird der interne Encoder-Zustand nach der Berechnung bereinigt. |
-| charsUsed | int\& | Referenz auf die Variable, die die Anzahl gelesener Zeichen speichert. |
-| bytesUsed | int\& | Referenz auf die Variable, die die Anzahl geschriebener Bytes speichert. |
-| completed | bool\& | Referenz auf die Variable, die auf true gesetzt wird, wenn der Eingabepuffer erschöpft ist, und andernfalls auf false. |
+| flush | bool | Wenn true, wird der interne Encoder‑Zustand nach der Berechnung bereinigt. |
+| charsUsed | int\& | Verweis auf die Variable, die die Anzahl gelesener Zeichen speichert. |
+| bytesUsed | int\& | Verweis auf die Variable, die die Anzahl geschriebener Bytes speichert. |
+| completed | bool\& | Verweis auf die Variable, die auf true gesetzt wird, wenn der Eingabepuffer erschöpft ist, und andernfalls auf false. |
 
 ## Siehe auch
 

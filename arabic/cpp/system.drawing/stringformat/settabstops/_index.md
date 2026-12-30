@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::StringFormat::SetTabStops"
+title: "System::Drawing::StringFormat::SetTabStops طريقة"
 linktitle: "SetTabStops"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::StringFormat::SetTabStops. تُعيّن نقاط التبويب لكائن StringFormat الحالي في C++."
+description: "System::Drawing::StringFormat::SetTabStops طريقة. تُحدد مواضع التبويب لكائن StringFormat الحالي في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.drawing/stringformat/settabstops/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/stringformat/settabstops/
 ## StringFormat::SetTabStops method
 
 
-تُعيّن نقاط التبويب لكائن [StringFormat](../) الحالي.
+تحدد مواضع التبويب لكائن [StringFormat](../) الحالي.
 
 ```cpp
 void System::Drawing::StringFormat::SetTabStops(float first_tab_offset, const ArrayPtr<float> &tab_stops)
@@ -19,8 +19,8 @@ void System::Drawing::StringFormat::SetTabStops(float first_tab_offset, const Ar
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| first_tab_offset | float | عدد الفراغات بين بداية سطر النص وأول نقطة تبويب |
-| tab_stops | const ArrayPtr\<float\>\& | مصفوفة تحتوي على قيم تمثل عدد الفراغات بين نقاط التبويب. |
+| first_tab_offset | float | عدد المسافات بين بداية سطر النص وأول موضع تبويب |
+| tab_stops | const ArrayPtr\<float\>\& | مصفوفة تحتوي على قيم تمثل عدد المسافات بين مواضع التبويب. |
 
 ## انظر أيضًا
 

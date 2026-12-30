@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::Dispose метод"
+title: "Метод System::Drawing::Imaging::ImageAttributes::Dispose"
 linktitle: "Dispose"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::ImageAttributes::Dispose метод. Освобождает все ресурсы операционной системы, полученные текущим объектом в C++."
+description: "Метод System::Drawing::Imaging::ImageAttributes::Dispose. Освобождает все ресурсы операционной системы, полученные текущим объектом, в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.drawing.imaging/imageattributes/dispose/

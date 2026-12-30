@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::AssemblyTypeRegistration classe"
+title: "classe System::Reflection::AssemblyTypeRegistration"
 linktitle: "AssemblyTypeRegistration"
 second_title: "Aspose.Font per C++"
-description: "System::Reflection::AssemblyTypeRegistration classe. Singleton per registrare il tipo nell'assembly in esecuzione in C++."
+description: "classe System::Reflection::AssemblyTypeRegistration. Singleton per registrare il tipo nell'assembly in esecuzione in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.reflection/assemblytyperegistration/

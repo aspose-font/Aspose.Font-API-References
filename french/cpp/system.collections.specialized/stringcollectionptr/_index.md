@@ -1,8 +1,8 @@
 ---
-title: "classe System::Collections::Specialized::StringCollectionPtr"
+title: "Classe System::Collections::Specialized::StringCollectionPtr"
 linktitle: "StringCollectionPtr"
 second_title: "Aspose.Font pour C++"
-description: "classe System::Collections::Specialized::StringCollectionPtr. Pointeur de collection de chaînes avec opérateur d'accès en C++."
+description: "Classe System::Collections::Specialized::StringCollectionPtr. Pointeur de collection de chaînes avec opérateur d'accès en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.collections.specialized/stringcollectionptr/

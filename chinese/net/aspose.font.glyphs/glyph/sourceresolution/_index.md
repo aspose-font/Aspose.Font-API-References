@@ -1,7 +1,7 @@
 ---
 title: "Glyph.SourceResolution"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Glyph 属性。获取源命令集的分辨率"
+description: "Glyph 属性。获取源命令集的分辨率。"
 type: docs
 weight: 60
 url: /zh/net/aspose.font.glyphs/glyph/sourceresolution/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.glyphs/glyph/sourceresolution/
 public int SourceResolution { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [Glyph](../)
 * namespace [Aspose.Font.Glyphs](../../../aspose.font.glyphs/)

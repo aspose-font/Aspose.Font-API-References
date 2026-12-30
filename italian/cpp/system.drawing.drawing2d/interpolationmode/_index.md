@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::InterpolationMode enum"
 linktitle: "InterpolationMode"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::InterpolationMode enum. Specifica un algoritmo da utilizzare quando le immagini vengono ruotate o scalate in C++."
+description: "Enum System::Drawing::Drawing2D::InterpolationMode. Specifica un algoritmo da utilizzare quando le immagini vengono ruotate o ridimensionate in C++."
 type: docs
 weight: 2300
 url: /it/cpp/system.drawing.drawing2d/interpolationmode/
@@ -21,7 +21,7 @@ enum class InterpolationMode
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
 | Invalid | n/a | Equivalente a [QualityMode::Invalid](../qualitymode/). |
-| Predefinito | n/a | Modalità predefinita. |
+| Default | n/a | Modalità predefinita. |
 | Bassa | n/a | Bassa qualità. |
 | Alta | n/a | Alta qualità. |
 | Bilineare | n/a | Interpolazione bilineare. |

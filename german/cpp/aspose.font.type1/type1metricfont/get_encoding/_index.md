@@ -2,7 +2,7 @@
 title: "Aspose::Font::Type1::Type1MetricFont::get_Encoding Methode"
 linktitle: "get_Encoding"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Type1::Type1MetricFont::get_Encoding Methode. Die Kodierung ist in der Metrikdatei definiert. StandardAdobeEncoding: Die Kodierung wird in C++ automatisch gefüllt."
+description: "Aspose::Font::Type1::Type1MetricFont::get_Encoding Methode. Die Codierung ist in der Metrikdatei definiert. StandardAdobeEncoding: Die Codierung wird in C++ automatisch gefüllt."
 type: docs
 weight: 100
 url: /de/cpp/aspose.font.type1/type1metricfont/get_encoding/

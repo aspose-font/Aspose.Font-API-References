@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReaderSettings::ValidationEventHandler_add metodo"
+title: "Metodo System::Xml::XmlReaderSettings::ValidationEventHandler_add"
 linktitle: "ValidationEventHandler_add"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlReaderSettings::ValidationEventHandler_add metodo. Aggiunge un gestore di eventi che si verifica quando il lettore incontra errori di convalida in C++."
+description: "Metodo System::Xml::XmlReaderSettings::ValidationEventHandler_add. Aggiunge un gestore di eventi che si verifica quando il lettore incontra errori di convalida in C++."
 type: docs
 weight: 3800
 url: /it/cpp/system.xml/xmlreadersettings/validationeventhandler_add/

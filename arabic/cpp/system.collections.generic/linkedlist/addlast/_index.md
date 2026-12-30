@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::AddLast طريقة"
+title: "System::Collections::Generic::LinkedList::AddLast method"
 linktitle: "AddLast"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::LinkedList::AddLast طريقة. يضيف newNode إلى نهاية القائمة في C++."
+description: "System::Collections::Generic::LinkedList::AddLast method. يضيف newNode إلى نهاية القائمة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.collections.generic/linkedlist/addlast/
@@ -40,7 +40,7 @@ SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedList<T>::AddLas
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| عنصر | const T\& | العنصر للإضافة. |
+| element | const T\& | العنصر للإضافة. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::IDisposable::Dispose metodo"
+title: "Metodo System::IDisposable::Dispose"
 linktitle: "Dispose"
 second_title: "Aspose.Font per C++"
-description: "System::IDisposable::Dispose metodo. Non fa nulla in C++."
+description: "Metodo System::IDisposable::Dispose. Non fa nulla in C++."
 type: docs
 weight: 100
 url: /it/cpp/system/idisposable/dispose/

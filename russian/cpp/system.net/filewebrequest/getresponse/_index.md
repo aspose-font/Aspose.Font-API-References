@@ -2,7 +2,7 @@
 title: "System::Net::FileWebRequest::GetResponse метод"
 linktitle: "GetResponse"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::FileWebRequest::GetResponse. Возвращает веб-ответ, связанный с текущим веб-запросом в C++."
+description: "System::Net::FileWebRequest::GetResponse метод. Возвращает веб‑ответ, связанный с текущим веб‑запросом в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.net/filewebrequest/getresponse/

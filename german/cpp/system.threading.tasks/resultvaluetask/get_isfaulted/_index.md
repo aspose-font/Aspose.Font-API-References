@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::ResultValueTask::get_IsFaulted Methode"
 linktitle: "get_IsFaulted"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::ResultValueTask::get_IsFaulted Methode. Gibt einen Wert zurück, der angibt, ob die Aufgabe aufgrund einer nicht behandelten Ausnahme in C++ abgeschlossen wurde."
+description: "System::Threading::Tasks::ResultValueTask::get_IsFaulted Methode. Gibt einen Wert zurück, der angibt, ob die Aufgabe aufgrund einer nicht behandelten Ausnahme in C++ beendet wurde."
 type: docs
 weight: 800
 url: /de/cpp/system.threading.tasks/resultvaluetask/get_isfaulted/

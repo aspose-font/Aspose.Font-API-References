@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfCffTable класс"
+title: "Класс Aspose::Font::TtfTables::TtfCffTable"
 linktitle: "TtfCffTable"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfCffTable класс. Представляет таблицу \"cff\" файла TTF Font в C++."
+description: "Класс Aspose::Font::TtfTables::TtfCffTable. Представляет таблицу \"cff\" файла шрифта TTF в C++."
 type: docs
 weight: 100
 url: /ru/cpp/aspose.font.ttftables/ttfcfftable/
@@ -20,7 +20,7 @@ class TtfCffTable : public Aspose::Font::TtfTables::TtfTableBase
 
 | Метод | Описание |
 | --- | --- |
-| [get_CffSource](./get_cffsource/)() | Сырые байты контуров в компактном представлении формата [Font](../../aspose.font/font/). |
+| [get_CffSource](./get_cffsource/)() | Необработанные байты контуров в представлении формата Compact [Font](../../aspose.font/font/). |
 | static [get_Tag](./get_tag/)() | Получает тег таблицы. |
 ## См. также
 

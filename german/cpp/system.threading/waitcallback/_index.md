@@ -2,18 +2,18 @@
 title: "System::Threading::WaitCallback typedef"
 linktitle: "WaitCallback"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::WaitCallback typedef. Callback-Element, das ausgeführt wird, sobald ein Platz in C++ verfügbar ist."
+description: "System::Threading::WaitCallback typedef. Rückruf-Element, das ausgeführt wird, sobald ein Platz in C++ verfügbar ist."
 type: docs
-weight: 2600
+weight: 2900
 url: /de/cpp/system.threading/waitcallback/
 ---
 ## WaitCallback typedef
 
 
-Rückruf-Element, das ausgeführt wird, sobald ein Platz verfügbar ist.
+Callback‑Element, das ausgeführt wird, sobald ein Platz verfügbar ist.
 
 ```cpp
-using System::Threading::WaitCallback =  System::MulticastDelegate<void(System::SharedPtr<System::Object>)>
+using System::Threading::WaitCallback = System::MulticastDelegate<void(System::SharedPtr<System::Object>)>
 ```
 
 ## Siehe auch

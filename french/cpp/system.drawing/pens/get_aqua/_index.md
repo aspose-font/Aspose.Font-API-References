@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Pens::get_Aqua méthode"
-linktitle: "obtenir_Aqua"
+linktitle: "get_Aqua"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Pens::get_Aqua méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF00FFFF en C++."
+description: "System::Drawing::Pens::get_Aqua méthode. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF00FFFF en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.drawing/pens/get_aqua/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pens/get_aqua/
 ## Pens::get_Aqua method
 
 
-Renvoie un objet [Pen](../../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF00FFFF.
+Retourne un objet [Pen](../../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF00FFFF.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Aqua()

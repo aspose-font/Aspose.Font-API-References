@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::Dictionary::KVPair تعريف نوع"
+title: "System::Collections::Generic::Dictionary::KVPair typedef"
 linktitle: "KVPair"
 second_title: "Aspose.Font لـ C++"
 description: "System::Collections::Generic::Dictionary::KVPair typedef. نوع زوج المفتاح والقيمة في C++."
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/dictionary/kvpair/
 ## KVPair typedef
 
 
-نوع زوج المفتاح والقيمة.
+نوع زوج المفتاح-القيمة.
 
 ```cpp
 typedef KeyValuePair<TKey, TValue> System::Collections::Generic::Dictionary< TKey, TValue >::KVPair

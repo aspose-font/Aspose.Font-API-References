@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslStream::get_CipherAlgorithm method"
 linktitle: "get_CipherAlgorithm"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Security::SslStream::get_CipherAlgorithm method. يُرجع خوارزمية التشفير في C++."
+description: "System::Net::Security::SslStream::get_CipherAlgorithm method. يرجع خوارزمية التشفير في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.net.security/sslstream/get_cipheralgorithm/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.security/sslstream/get_cipheralgorithm/
 ## SslStream::get_CipherAlgorithm method
 
 
-يعيد خوارزمية التشفير.
+يرجع خوارزمية التشفير.
 
 ```cpp
 virtual System::Security::Authentication::CipherAlgorithmType System::Net::Security::SslStream::get_CipherAlgorithm()

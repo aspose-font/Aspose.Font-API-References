@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::List::vector_t typedef"
+title: "typedef di System::Collections::Generic::List::vector_t"
 linktitle: "vector_t"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::Generic::List::vector_t typedef. Informazioni RTTI in C++."
@@ -19,7 +19,7 @@ typedef std::vector<T, ASPOSE_COLLECTION_ALLOCATOR_TYPE> System::Collections::Ge
 ## Osservazioni
 
 
-Tipo di dato sottostante.
+Tipo di dati sottostante.
 ## Vedi anche
 
 * Class [List](../)

@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlNamespaceScope énum"
+title: "System::Xml::XmlNamespaceScope enum"
 linktitle: "XmlNamespaceScope"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::XmlNamespaceScope enum. Définit la portée de l'espace de noms en C++."

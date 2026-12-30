@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::XPath::XPathNavigator::SelectSingleNode méthode"
-linktitle: "SélectionnerNœudUnique"
+linktitle: "SelectSingleNode"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XPath::XPathNavigator::SelectSingleNode méthode. Sélectionne un seul nœud dans le XPathNavigator en utilisant l'objet XPathExpression spécifié en C++."
+description: "System::Xml::XPath::XPathNavigator::SelectSingleNode méthode. Sélectionne un nœud unique dans le XPathNavigator à l'aide de l'objet XPathExpression spécifié en C++."
 type: docs
 weight: 7500
 url: /fr/cpp/system.xml.xpath/xpathnavigator/selectsinglenode/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.xpath/xpathnavigator/selectsinglenode/
 ## XPathNavigator::SelectSingleNode(SharedPtr\<XPathExpression\>) method
 
 
-Sélectionne un seul nœud dans le [XPathNavigator](../) en utilisant l'objet [XPathExpression](../../xpathexpression/) spécifié.
+Sélectionne un nœud unique dans le [XPathNavigator](../) à l'aide de l'objet [XPathExpression](../../xpathexpression/) spécifié.
 
 ```cpp
 virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::SelectSingleNode(SharedPtr<XPathExpression> expression)
@@ -23,7 +23,7 @@ virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::SelectSing
 
 ### ReturnValue
 
-Un objet [XPathNavigator](../) qui contient le premier nœud correspondant à la requête [XPath](../../) spécifiée ; sinon **nullptr** s'il n'y a aucun résultat de requête.
+Un objet [XPathNavigator](../) qui contient le premier nœud correspondant à la requête [XPath](../../) spécifiée ; sinon **nullptr** s’il n’y a aucun résultat de requête.
 
 ## Voir aussi
 
@@ -36,7 +36,7 @@ Un objet [XPathNavigator](../) qui contient le premier nœud correspondant à la
 ## XPathNavigator::SelectSingleNode(String) method
 
 
-Sélectionne un seul nœud dans le [XPathNavigator](../) en utilisant la requête [XPath](../../) spécifiée.
+Sélectionne un nœud unique dans le [XPathNavigator](../) en utilisant la requête [XPath](../../) spécifiée.
 
 ```cpp
 virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::SelectSingleNode(String xpath)
@@ -76,7 +76,7 @@ virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::SelectSing
 
 ### ReturnValue
 
-Un objet [XPathNavigator](../) qui contient le premier nœud correspondant à la requête [XPath](../../) spécifiée ; sinon **nullptr** s'il n'y a aucun résultat de requête.
+Un objet [XPathNavigator](../) qui contient le premier nœud correspondant à la requête [XPath](../../) spécifiée ; sinon **nullptr** s’il n’y a aucun résultat de requête.
 
 ## Voir aussi
 

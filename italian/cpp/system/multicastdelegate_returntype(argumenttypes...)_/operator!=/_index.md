@@ -1,5 +1,5 @@
 ---
-title: "Metodo System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator!="
+title: "metodo System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator!="
 linktitle: "operator!="
 second_title: "Aspose.Font per C++"
 description: "Metodo System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator!=. Determina se due istanze di MulticastDelegate - l'oggetto corrente e l'oggetto specificato - sono disuguali in C++."
@@ -10,7 +10,7 @@ url: /it/cpp/system/multicastdelegate_returntype(argumenttypes...)_/operator!=/
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::operator!=(const MulticastDelegate\&) const method
 
 
-Determina se due istanze di MulticastDelegate - l'oggetto corrente e l'oggetto specificato - sono diverse.
+Determina se due istanze di MulticastDelegate - l'oggetto corrente e l'oggetto specificato - sono disuguali.
 
 ```cpp
 bool System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator!=(const MulticastDelegate &other) const
@@ -23,7 +23,7 @@ bool System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator!=(const M
 
 ### ReturnValue
 
-True se entrambi gli oggetti rappresentano la stessa collezione di delegati, altrimenti - false
+Vero se entrambi gli oggetti rappresentano la stessa raccolta di delegati, altrimenti - falso
 
 ## Vedi anche
 
@@ -33,7 +33,7 @@ True se entrambi gli oggetti rappresentano la stessa collezione di delegati, alt
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::operator!=(const std::nullptr_t\&) const method
 
 
-Determina se la collezione dei delegati non è vuota.
+Determina se la raccolta di delegati non è vuota.
 
 ```cpp
 bool System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator!=(const std::nullptr_t &) const
@@ -42,7 +42,7 @@ bool System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator!=(const s
 
 ### ReturnValue
 
-True se la collezione di delegati non è vuota, altrimenti - false
+Vero se la raccolta di delegati non è vuota, altrimenti - falso
 
 ## Vedi anche
 

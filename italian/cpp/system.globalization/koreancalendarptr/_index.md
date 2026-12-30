@@ -2,7 +2,7 @@
 title: "System::Globalization::KoreanCalendarPtr typedef"
 linktitle: "KoreanCalendarPtr"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::KoreanCalendarPtr typedef. Tipo puntatore KoreanCalendar in C++."
+description: "System::Globalization::KoreanCalendarPtr typedef. Tipo di puntatore KoreanCalendar in C++."
 type: docs
 weight: 5500
 url: /it/cpp/system.globalization/koreancalendarptr/

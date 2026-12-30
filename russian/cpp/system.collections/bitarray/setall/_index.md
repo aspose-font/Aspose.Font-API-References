@@ -2,7 +2,7 @@
 title: "Метод System::Collections::BitArray::SetAll"
 linktitle: "SetAll"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::BitArray::SetAll. Устанавливает все элементы в указанное значение в C++."
+description: "Метод System::Collections::BitArray::SetAll. Устанавливает все элементы в определённое значение в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system.collections/bitarray/setall/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections/bitarray/setall/
 ## BitArray::SetAll method
 
 
-Устанавливает все элементы в конкретное значение.
+Устанавливает все элементы в указанное значение.
 
 ```cpp
 void System::Collections::BitArray::SetAll(bool value)
@@ -19,7 +19,7 @@ void System::Collections::BitArray::SetAll(bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение заполнения. |
+| value | bool | Значение заполнения. |
 
 ## См. также
 

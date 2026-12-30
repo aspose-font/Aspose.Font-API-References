@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/basicstdostreamwrapper/operator=/
 ## BasicSTDOStreamWrapper::operator= method
 
 
-Оператор копирующего присваивания. Удалён.
+Оператор присваивания копированием. Удалён.
 
 ```cpp
 BasicSTDOStreamWrapper & System::IO::BasicSTDOStreamWrapper<T, typename>::operator=(const BasicSTDOStreamWrapper &)=delete
@@ -18,7 +18,6 @@ BasicSTDOStreamWrapper & System::IO::BasicSTDOStreamWrapper<T, typename>::operat
 
 ## См. также
 
-* Class [BasicSTDOStreamWrapper](../)
 * Class [BasicSTDOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

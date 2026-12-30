@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::get_PercentGroupSeparator طريقة"
+title: "System::Globalization::NumberFormatInfo::get_PercentGroupSeparator method"
 linktitle: "get_PercentGroupSeparator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::NumberFormatInfo::get_PercentGroupSeparator طريقة. يحصل على فاصل المجموعات في قيم النسبة المئوية في C++."
+description: "System::Globalization::NumberFormatInfo::get_PercentGroupSeparator method. يحصل على فاصل المجموعات في قيم النسبة المئوية في C++."
 type: docs
 weight: 2300
 url: /ar/cpp/system.globalization/numberformatinfo/get_percentgroupseparator/
@@ -19,7 +19,7 @@ String System::Globalization::NumberFormatInfo::get_PercentGroupSeparator() cons
 
 ### ReturnValue
 
-فاصل المجموعات في القيم النسبية.
+فاصل المجموعة في قيم النسبة المئوية.
 
 ## انظر أيضًا
 

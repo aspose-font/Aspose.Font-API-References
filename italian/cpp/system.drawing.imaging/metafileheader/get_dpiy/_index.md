@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Imaging::MetafileHeader::get_DpiY"
+title: "System::Drawing::Imaging::MetafileHeader::get_DpiY metodo"
 linktitle: "get_DpiY"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Imaging::MetafileHeader::get_DpiY. NON IMPLEMENTATO in C++."
+description: "System::Drawing::Imaging::MetafileHeader::get_DpiY metodo. NON IMPLEMENTATO in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.drawing.imaging/metafileheader/get_dpiy/

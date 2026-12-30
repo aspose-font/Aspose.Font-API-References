@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Resolvers::XmlKnownDtds-Enum"
+title: "System::Xml::Resolvers::XmlKnownDtds Aufzählung"
 linktitle: "XmlKnownDtds"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Resolvers::XmlKnownDtds-Enum. Die Resolvers::XmlKnownDtds‑Aufzählung wird vom Resolvers::XmlPreloadedResolver verwendet und definiert, welche bekannten DTDs der Resolvers::XmlPreloadedResolver in C++ erkennt."
+description: "System::Xml::Resolvers::XmlKnownDtds Aufzählung. Die Resolvers::XmlKnownDtds‑Aufzählung wird vom Resolvers::XmlPreloadedResolver verwendet und definiert, welche bekannten DTDs der Resolvers::XmlPreloadedResolver in C++ erkennt."
 type: docs
 weight: 200
 url: /de/cpp/system.xml.resolvers/xmlknowndtds/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.resolvers/xmlknowndtds/
 ## XmlKnownDtds enum
 
 
-Die [Resolvers::XmlKnownDtds](./)-Aufzählung wird vom [Resolvers::XmlPreloadedResolver](../xmlpreloadedresolver/) verwendet und definiert, welche bekannten DTDs der [Resolvers::XmlPreloadedResolver](../xmlpreloadedresolver/) erkennt.
+Die [Resolvers::XmlKnownDtds](./) Aufzählung wird vom [Resolvers::XmlPreloadedResolver](../xmlpreloadedresolver/) verwendet und definiert, welche bekannten DTDs der [Resolvers::XmlPreloadedResolver](../xmlpreloadedresolver/) erkennt.
 
 ```cpp
 enum class XmlKnownDtds

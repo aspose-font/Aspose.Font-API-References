@@ -1,8 +1,8 @@
 ---
-title: "System::Net::ServicePoint::get_ProtocolVersion-Methode"
+title: "System::Net::ServicePoint::get_ProtocolVersion Methode"
 linktitle: "get_ProtocolVersion"
 second_title: "Aspose.Font für C++"
-description: "System::Net::ServicePoint::get_ProtocolVersion-Methode. Gibt die HTTP-Version in C++ zurück."
+description: "System::Net::ServicePoint::get_ProtocolVersion Methode. Gibt die HTTP-Version in C++ zurück."
 type: docs
 weight: 1300
 url: /de/cpp/system.net/servicepoint/get_protocolversion/

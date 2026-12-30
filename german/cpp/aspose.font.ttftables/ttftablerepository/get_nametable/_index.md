@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfTableRepository::get_NameTable-Methode"
+title: "Aspose::Font::TtfTables::TtfTableRepository::get_NameTable Methode"
 linktitle: "get_NameTable"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfTableRepository::get_NameTable Methode. Gibt die Namens‑Tabelle in C++ zurück."
+description: "Aspose::Font::TtfTables::TtfTableRepository::get_NameTable Methode. Gibt die name-Tabelle in C++ zurück."
 type: docs
 weight: 1300
 url: /de/cpp/aspose.font.ttftables/ttftablerepository/get_nametable/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttftablerepository/get_nametable/
 ## TtfTableRepository::get_NameTable method
 
 
-Ruft die name-Tabelle ab.
+Liefert die name-Tabelle.
 
 ```cpp
 System::SharedPtr<TtfNameTable> Aspose::Font::TtfTables::TtfTableRepository::get_NameTable() const

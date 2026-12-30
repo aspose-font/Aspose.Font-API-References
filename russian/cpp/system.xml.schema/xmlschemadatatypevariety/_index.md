@@ -20,8 +20,8 @@ enum class XmlSchemaDatatypeVariety
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| Atomic | 0 | Атомарный тип схемы XML W3C. |
-| List | 1 | Тип списка схемы XML W3C. |
+| Atomic | 0 | Тип атомарной XML‑схемы W3C. |
+| List | 1 | Тип списка XML‑схемы W3C. |
 | Union | 2 | Тип объединения схемы XML W3C. |
 
 ## См. также

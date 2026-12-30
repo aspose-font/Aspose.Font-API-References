@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens classe"
+title: "Classe System::Drawing::Pens"
 linktitle: "Pens"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pens classe. Fornisce un insieme di oggetti Pen pre‑creati. Questo è un tipo statico senza servizi di istanza. Non dovresti mai creare istanze di esso in alcun modo in C++."
+description: "Classe System::Drawing::Pens. Fornisce un insieme di oggetti Pen pre‑creati. Questo è un tipo statico senza servizi di istanza. Non dovresti mai creare istanze di esso in alcun modo in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.drawing/pens/
@@ -92,32 +92,32 @@ class Pens
 | static [get_LightPink](./get_lightpink/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFB6C1. |
 | static [get_LightSalmon](./get_lightsalmon/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFA07A. |
 | static [get_LightSeaGreen](./get_lightseagreen/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF20B2AA. |
-| static [get_LightSkyBlue](./get_lightskyblue/)() | Restituisce un oggetto [Pen](../pen/) di larghezza 1 e il cui colore ARGB in notazione esadecimale ha valore #FF87CEFA. |
-| static [get_LightSlateGray](./get_lightslategray/)() | Restituisce un oggetto [Pen](../pen/) di larghezza 1 e il cui colore ARGB in notazione esadecimale ha valore #FF778899. |
-| static [get_LightSteelBlue](./get_lightsteelblue/)() | Restituisce un oggetto [Pen](../pen/) di larghezza 1 e il cui colore ARGB in notazione esadecimale ha valore #FFB0C4DE. |
-| static [get_LightYellow](./get_lightyellow/)() | Restituisce un oggetto [Pen](../pen/) di larghezza 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFFFE0. |
-| static [get_Lime](./get_lime/)() | Restituisce un oggetto [Pen](../pen/) di larghezza 1 e il cui colore ARGB in notazione esadecimale ha valore #FF00FF00. |
-| static [get_LimeGreen](./get_limegreen/)() | Restituisce un oggetto [Pen](../pen/) di larghezza 1 e il cui colore ARGB in notazione esadecimale ha valore #FF32CD32. |
-| static [get_Linen](./get_linen/)() | Restituisce un oggetto [Pen](../pen/) di larghezza 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFAF0E6. |
+| static [get_LightSkyBlue](./get_lightskyblue/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF87CEFA. |
+| static [get_LightSlateGray](./get_lightslategray/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF778899. |
+| static [get_LightSteelBlue](./get_lightsteelblue/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFB0C4DE. |
+| static [get_LightYellow](./get_lightyellow/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFFFE0. |
+| static [get_Lime](./get_lime/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF00FF00. |
+| static [get_LimeGreen](./get_limegreen/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF32CD32. |
+| static [get_Linen](./get_linen/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFAF0E6. |
 | static [get_Magenta](./get_magenta/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFF00FF. |
-| static [get_Maroon](./get_maroon/)() | Restituisce un oggetto [Pen](../pen/) di larghezza 1 e il cui colore ARGB in notazione esadecimale ha valore #FF800000. |
-| static [get_MediumAquamarine](./get_mediumaquamarine/)() | Restituisce un oggetto [Pen](../pen/) di larghezza 1 e il cui colore ARGB in notazione esadecimale ha valore #FF66CDAA. |
-| static [get_MediumBlue](./get_mediumblue/)() | Restituisce un oggetto [Pen](../pen/) di larghezza 1 e il cui colore ARGB in notazione esadecimale ha valore #FF0000CD. |
-| static [get_MediumOrchid](./get_mediumorchid/)() | Restituisce un oggetto [Pen](../pen/) di larghezza 1 e il cui colore ARGB in notazione esadecimale ha valore #FFBA55D3. |
-| static [get_MediumPurple](./get_mediumpurple/)() | Restituisce un oggetto [Pen](../pen/) di larghezza 1 e il cui colore ARGB in notazione esadecimale ha valore #FF9370DB. |
-| static [get_MediumSeaGreen](./get_mediumseagreen/)() | Restituisce un oggetto [Pen](../pen/) di larghezza 1 e il cui colore ARGB in notazione esadecimale ha valore #FF3CB371. |
-| static [get_MediumSlateBlue](./get_mediumslateblue/)() | Restituisce un oggetto [Pen](../pen/) di larghezza 1 e il cui colore ARGB in notazione esadecimale ha valore #FF7B68EE. |
-| static [get_MediumSpringGreen](./get_mediumspringgreen/)() | Restituisce un oggetto [Pen](../pen/) di larghezza 1 e il cui colore ARGB in notazione esadecimale ha valore #FF00FA9A. |
-| static [get_MediumTurquoise](./get_mediumturquoise/)() | Restituisce un oggetto [Pen](../pen/) di larghezza 1 e il cui colore ARGB in notazione esadecimale ha valore #FF48D1CC. |
-| static [get_MediumVioletRed](./get_mediumvioletred/)() | Restituisce un oggetto [Pen](../pen/) di larghezza 1 e il cui colore ARGB in notazione esadecimale ha valore #FFC71585. |
-| static [get_MidnightBlue](./get_midnightblue/)() | Restituisce un oggetto [Pen](../pen/) di larghezza 1 e il cui colore ARGB in notazione esadecimale ha valore #FF191970. |
-| static [get_MintCream](./get_mintcream/)() | Restituisce un oggetto [Pen](../pen/) di larghezza 1 e il cui colore ARGB in notazione esadecimale ha valore #FFF5FFFA. |
-| static [get_MistyRose](./get_mistyrose/)() | Restituisce un oggetto [Pen](../pen/) di larghezza 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFE4E1. |
-| static [get_Moccasin](./get_moccasin/)() | Restituisce un oggetto [Pen](../pen/) di larghezza 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFE4B5. |
-| static [get_NavajoWhite](./get_navajowhite/)() | Restituisce un oggetto [Pen](../pen/) di larghezza 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFDEAD. |
-| static [get_Navy](./get_navy/)() | Restituisce un oggetto [Pen](../pen/) di larghezza 1 e il cui colore ARGB in notazione esadecimale ha valore #FF000080. |
-| static [get_OldLace](./get_oldlace/)() | Restituisce un oggetto [Pen](../pen/) di larghezza 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFDF5E6. |
-| static [get_Olive](./get_olive/)() | Restituisce un oggetto [Pen](../pen/) di larghezza 1 e il cui colore ARGB in notazione esadecimale ha valore #FF808000. |
+| static [get_Maroon](./get_maroon/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF800000. |
+| static [get_MediumAquamarine](./get_mediumaquamarine/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF66CDAA. |
+| static [get_MediumBlue](./get_mediumblue/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF0000CD. |
+| static [get_MediumOrchid](./get_mediumorchid/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFBA55D3. |
+| static [get_MediumPurple](./get_mediumpurple/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF9370DB. |
+| static [get_MediumSeaGreen](./get_mediumseagreen/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF3CB371. |
+| static [get_MediumSlateBlue](./get_mediumslateblue/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF7B68EE. |
+| static [get_MediumSpringGreen](./get_mediumspringgreen/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF00FA9A. |
+| static [get_MediumTurquoise](./get_mediumturquoise/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF48D1CC. |
+| static [get_MediumVioletRed](./get_mediumvioletred/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFC71585. |
+| static [get_MidnightBlue](./get_midnightblue/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF191970. |
+| static [get_MintCream](./get_mintcream/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFF5FFFA. |
+| static [get_MistyRose](./get_mistyrose/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFE4E1. |
+| static [get_Moccasin](./get_moccasin/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFE4B5. |
+| static [get_NavajoWhite](./get_navajowhite/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFDEAD. |
+| static [get_Navy](./get_navy/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF000080. |
+| static [get_OldLace](./get_oldlace/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFDF5E6. |
+| static [get_Olive](./get_olive/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF808000. |
 | static [get_OliveDrab](./get_olivedrab/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF6B8E23. |
 | static [get_Orange](./get_orange/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFA500. |
 | static [get_OrangeRed](./get_orangered/)() | Restituisce un oggetto [Pen](../pen/) con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFF4500. |

@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::HttpMethod::get_Trace méthode"
-linktitle: "obtenir_Trace"
+linktitle: "get_Trace"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::HttpMethod::get_Trace méthode. Retourne la méthode HTTP ''TRACE'' en C++."
 type: docs
@@ -24,7 +24,6 @@ La méthode HTTP 'TRACE'.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [HttpMethod](../)
 * Class [HttpMethod](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)

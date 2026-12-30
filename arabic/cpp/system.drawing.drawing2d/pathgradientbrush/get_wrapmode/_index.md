@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::PathGradientBrush::get_WrapMode طريقة"
+title: "طريقة System::Drawing::Drawing2D::PathGradientBrush::get_WrapMode"
 linktitle: "get_WrapMode"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::get_WrapMode طريقة. تُرجع وضع الالتفاف في C++."
+description: "طريقة System::Drawing::Drawing2D::PathGradientBrush::get_WrapMode. تُرجع وضع الالتفاف في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.drawing.drawing2d/pathgradientbrush/get_wrapmode/

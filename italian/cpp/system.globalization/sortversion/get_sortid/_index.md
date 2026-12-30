@@ -2,7 +2,7 @@
 title: "Metodo System::Globalization::SortVersion::get_SortId"
 linktitle: "get_SortId"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::SortVersion::get_SortId. Ottiene l'identificatore univoco per questo oggetto in C++."
+description: "System::Globalization::SortVersion::get_SortId metodo. Ottiene l'identificatore unico per questo oggetto in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.globalization/sortversion/get_sortid/
@@ -19,7 +19,7 @@ Guid System::Globalization::SortVersion::get_SortId()
 
 ### ReturnValue
 
-Identificatore univoco per questo oggetto.
+Identificatore unico per questo oggetto.
 
 ## Vedi anche
 

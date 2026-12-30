@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::NameIndexDataProvider::get_Count метод"
+title: "метод Aspose::Font::CffDataProviders::NameIndexDataProvider::get_Count"
 linktitle: "get_Count"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::CffDataProviders::NameIndexDataProvider::get_Count метод. Количество объектов в структуре CFF INDEX в C++."
+description: "метод Aspose::Font::CffDataProviders::NameIndexDataProvider::get_Count. Количество объектов в структуре CFF INDEX в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font.cffdataproviders/nameindexdataprovider/get_count/

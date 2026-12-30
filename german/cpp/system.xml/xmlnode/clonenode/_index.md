@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNode::CloneNode Methode"
 linktitle: "CloneNode"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNode::CloneNode Methode. Erstellt ein Duplikat des Knotens, wenn es in einer abgeleiteten Klasse in C++ überschrieben wird."
+description: "System::Xml::XmlNode::CloneNode Methode. Erstellt ein Duplikat des Knotens, wenn es in einer abgeleiteten Klasse überschrieben wird in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.xml/xmlnode/clonenode/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlnode/clonenode/
 ## XmlNode::CloneNode method
 
 
-Erstellt ein Duplikat des Knotens, wenn in einer abgeleiteten Klasse überschrieben.
+Erstellt ein Duplikat des Knotens, wenn es in einer abgeleiteten Klasse überschrieben wird.
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::XmlNode::CloneNode(bool deep)=0
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNode::CloneNode(bool deep)=0
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| deep | bool | **true** zum rekursiven Klonen des Teilbaums unter dem angegebenen Knoten; **false** zum Klonen nur des Knotens selbst. |
+| tief | bool | **true** zum rekursiven Klonen des Teilbaums unter dem angegebenen Knoten; **false** zum Klonen nur des Knotens selbst. |
 
 ### ReturnValue
 

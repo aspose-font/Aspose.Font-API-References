@@ -1,6 +1,6 @@
 ---
 title: "IMorseDecoder"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "声明解密莫尔斯电码的功能。"
 type: docs
 weight: 13

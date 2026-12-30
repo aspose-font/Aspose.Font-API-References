@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_Gold метод"
 linktitle: "get_Gold"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Color::get_Gold метод. Возвращает цвет, ARGB‑значение которого в шестнадцатеричной нотации равно #FFFFD700 в C++."
+description: "System::Drawing::Color::get_Gold метод. Возвращает цвет, чье ARGB‑значение в шестнадцатеричной нотации равно #FFFFD700 в C++."
 type: docs
 weight: 7000
 url: /ru/cpp/system.drawing/color/get_gold/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Gold()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::Comparer::get_Default method"
+title: "System::Collections::Generic::Comparer::get_Default méthode"
 linktitle: "get_Default"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Generic::Comparer::get_Default méthode. Retourne un comparateur d'ordre de tri par défaut pour le type spécifié par l'argument générique en C++."

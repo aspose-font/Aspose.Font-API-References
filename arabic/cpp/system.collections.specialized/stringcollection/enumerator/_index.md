@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Specialized::StringCollection::Enumerator فئة"
-linktitle: "المُعدِّد"
+linktitle: "Enumerator"
 second_title: "Aspose.Font لـ C++"
-description: "فئة. معلومات RTTI في C++."
+description: "System::Collections::Specialized::StringCollection::Enumerator فئة. معلومات RTTI في C++."
 type: docs
 weight: 3300
 url: /ar/cpp/system.collections.specialized/stringcollection/enumerator/
@@ -20,7 +20,7 @@ class Enumerator : public System::Collections::Generic::SimpleEnumerator<std::ve
 
 | طريقة | الوصف |
 | --- | --- |
-| [Enumerator](./enumerator/)(const SharedPtr\<StringCollection\>\&) | ينشئ المُعدِّد الذي يتنقل عبر المجموعة المحددة. |
+| [Enumerator](./enumerator/)(const SharedPtr\<StringCollection\>\&) | ينشئ المُعدِّد الذي يتنقل عبر المجموعة المحددة. |
 ## ملاحظات
 
 

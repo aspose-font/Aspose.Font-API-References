@@ -2,7 +2,7 @@
 title: "System::Data::SqlClient::SqlConnectionStringBuilder::get_Password méthode"
 linktitle: "get_Password"
 second_title: "Aspose.Font pour C++"
-description: "System::Data::SqlClient::SqlConnectionStringBuilder::get_Password méthode. Récupère le mot de passe utilisé pour se connecter à la base de données en C++."
+description: "System::Data::SqlClient::SqlConnectionStringBuilder::get_Password méthode. Obtient le mot de passe utilisé pour se connecter à la base de données en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.data.sqlclient/sqlconnectionstringbuilder/get_password/

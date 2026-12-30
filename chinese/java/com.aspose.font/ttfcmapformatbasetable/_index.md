@@ -1,9 +1,9 @@
 ---
 title: "TtfCMapFormatBaseTable"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 CMap 子表基类。"
 type: docs
-weight: 88
+weight: 96
 url: /zh/java/com.aspose.font/ttfcmapformatbasetable/
 ---
 **Inheritance:**
@@ -20,7 +20,7 @@ public class TtfCMapFormatBaseTable
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getAllCodes()](#getAllCodes--) | 获取当前 CMap 子表中的所有代码。 |
 | [getClass()](#getClass--) |  |
-| [getGlyphIndex(long charCode)](#getGlyphIndex-long-) | 获取给定字符代码的字形索引 |
+| [getGlyphIndex(long charCode)](#getGlyphIndex-long-) | 获取给定字符码的字形索引 |
 | [getPlatformId()](#getPlatformId--) | 获取 PlatformId。 |
 | [getPlatformSpecificId()](#getPlatformSpecificId--) | 获取 PlatformSpecificId。 |
 | [hashCode()](#hashCode--) |  |
@@ -71,12 +71,12 @@ public long getGlyphIndex(long charCode)
 ```
 
 
-获取给定字符代码的字形索引
+获取给定字符码的字形索引
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| charCode | long | 字符代码 |
+| charCode | long | 字符码 |
 
 **Returns:**
 long - 字形索引。
@@ -89,7 +89,7 @@ public int getPlatformId()
 获取 PlatformId。
 
 **Returns:**
-int - 平台标识。
+int - PlatformId。
 ### getPlatformSpecificId() {#getPlatformSpecificId--}
 ```
 public int getPlatformSpecificId()
@@ -99,7 +99,7 @@ public int getPlatformSpecificId()
 获取 PlatformSpecificId。
 
 **Returns:**
-int - 平台特定标识。
+int - PlatformSpecificId。
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

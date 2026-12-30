@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNode::get_OuterXml Methode"
 linktitle: "get_OuterXml"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNode::get_OuterXml Methode. Gibt das Markup zurück, das diesen Knoten und alle seine Kindknoten in C++ enthält."
+description: "System::Xml::XmlNode::get_OuterXml Methode. Gibt das Markup zurück, das diesen Knoten und alle seine Kindknoten enthält in C++."
 type: docs
 weight: 1900
 url: /de/cpp/system.xml/xmlnode/get_outerxml/

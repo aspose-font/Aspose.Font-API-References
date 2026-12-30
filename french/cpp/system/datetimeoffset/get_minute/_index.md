@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::DateTimeOffset::get_Minute"
+title: "System::DateTimeOffset::get_Minute méthode"
 linktitle: "get_Minute"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::DateTimeOffset::get_Minute. Obtient le composant minute de l'objet actuel en C++."
+description: "System::DateTimeOffset::get_Minute méthode. Obtient le composant minute de l'objet actuel en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system/datetimeoffset/get_minute/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/datetimeoffset/get_minute/
 ## DateTimeOffset::get_Minute method
 
 
-Obtient la composante minute de l'objet actuel.
+Obtient la composante de minute de l'objet actuel.
 
 ```cpp
 int System::DateTimeOffset::get_Minute() const

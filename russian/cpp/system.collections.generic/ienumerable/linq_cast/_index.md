@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_Cast метод"
+title: "Метод System::Collections::Generic::IEnumerable::LINQ_Cast"
 linktitle: "LINQ_Cast"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_Cast метод. Преобразует элементы к указанному типу в C++."
+description: "Метод System::Collections::Generic::IEnumerable::LINQ_Cast. Приводит элементы к указанному типу в C++."
 type: docs
-weight: 900
+weight: 1000
 url: /ru/cpp/system.collections.generic/ienumerable/linq_cast/
 ---
 ## IEnumerable::LINQ_Cast() method
@@ -19,11 +19,11 @@ template<typename ResultType> SharedPtr<IEnumerable<ResultType>> System::Collect
 
 | Параметр | Описание |
 | --- | --- |
-| ResultType | Тип, к которому необходимо преобразовать элементы последовательности. |
+| ResultType | Тип, к которому приводятся элементы последовательности. |
 
 ### ReturnValue
 
-Экземпляр [IEnumerable](../), содержащий элементы последовательности, преобразованные к ResultType.
+Объект [IEnumerable](../), содержащий элементы последовательности, приведённые к ResultType.
 
 ## См. также
 

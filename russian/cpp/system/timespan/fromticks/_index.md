@@ -1,8 +1,8 @@
 ---
-title: "System::TimeSpan::FromTicks method"
+title: "System::TimeSpan::FromTicks метод"
 linktitle: "FromTicks"
 second_title: "Aspose.Font для C++"
-description: "Метод System::TimeSpan::FromTicks. Возвращает новый объект TimeSpan, представляющий указанный интервал в C++."
+description: "System::TimeSpan::FromTicks метод. Возвращает новый объект TimeSpan, представляющий указанный интервал в C++."
 type: docs
 weight: 4100
 url: /ru/cpp/system/timespan/fromticks/
@@ -19,7 +19,7 @@ static constexpr TimeSpan System::TimeSpan::FromTicks(int64_t ticks)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| тиков | int64_t | Временной интервал, выраженный в количестве 100-наносекундных интервалов. |
+| ticks | int64_t | Временной интервал, выраженный в количестве 100‑наносекундных интервалов. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ static constexpr TimeSpan System::TimeSpan::FromTicks(int64_t ticks)
 
 ## См. также
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

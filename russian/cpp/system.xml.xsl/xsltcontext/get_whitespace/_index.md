@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltContext::get_Whitespace метод"
+title: "System::Xml::Xsl::XsltContext::get_Whitespace method"
 linktitle: "get_Whitespace"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Xsl::XsltContext::get_Whitespace метод. При переопределении в производном классе получает значение, указывающее, следует ли включать узлы пробельных символов в вывод в C++."
+description: "System::Xml::Xsl::XsltContext::get_Whitespace method. Когда переопределяется в производном классе, получает значение, указывающее, следует ли включать узлы пробельных символов в вывод в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml.xsl/xsltcontext/get_whitespace/

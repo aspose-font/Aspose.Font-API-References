@@ -19,7 +19,7 @@ bool System::Timers::Timer::get_Enabled() const
 
 ### ReturnValue
 
-true, если таймер выполняется, false, если он остановлен.
+true, если таймер работает, false — если он остановлен.
 
 ## См. также
 

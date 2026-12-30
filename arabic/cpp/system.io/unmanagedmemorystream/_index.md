@@ -1,8 +1,8 @@
 ---
-title: "فئة System::IO::UnmanagedMemoryStream"
+title: "System::IO::UnmanagedMemoryStream فئة"
 linktitle: "UnmanagedMemoryStream"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::IO::UnmanagedMemoryStream. توفر الوصول إلى الذاكرة غير المدارّة. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject() . لا تقم أبدًا بإنشاء مثيل من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيسبّب أخطاء وقت التشغيل أو أعطال التأكيد. احْطِ دائمًا هذه الفئة في مؤشر System::SmartPtr واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "System::IO::UnmanagedMemoryStream فئة. توفر وصولًا إلى الذاكرة غير المُدارة. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل أو أخطاء التأكيد. دائمًا قم بلف هذه الفئة داخل مؤشر System::SmartPtr واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 2800
 url: /ar/cpp/system.io/unmanagedmemorystream/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/unmanagedmemorystream/
 ## UnmanagedMemoryStream class
 
 
-توفر الوصول إلى الذاكرة غير المدارّة. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/) . لا تقم أبدًا بإنشاء مثيل من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيسبّب أخطاء وقت التشغيل أو أعطال التأكيد. احْطِ دائمًا هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل.
+يوفر وصولًا إلى الذاكرة غير المُدارة. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل أو أخطاء التأكيد. دائمًا قم بلف هذه الفئة داخل مؤشر [System::SmartPtr](../../system/smartptr/) واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ```cpp
 class UnmanagedMemoryStream : public System::IO::Stream
@@ -21,10 +21,10 @@ class UnmanagedMemoryStream : public System::IO::Stream
 | طريقة | الوصف |
 | --- | --- |
 | [Flush](./flush/)() override | لا يفعل شيئًا. |
-| [get_CanRead](./get_canread/)() const override | يحدد ما إذا كان الدفق قابلًا للقراءة. |
-| [get_CanSeek](./get_canseek/)() const override | يحدد ما إذا كان التدفق يدعم البحث. |
+| [get_CanRead](./get_canread/)() const override | يحدد ما إذا كان التدفق قابلًا للقراءة. |
+| [get_CanSeek](./get_canseek/)() const override | يحدد ما إذا كان التدفق يدعم التحريك. |
 | [get_CanWrite](./get_canwrite/)() const override | يحدد ما إذا كان التدفق قابلًا للكتابة. |
-| virtual [get_Capacity](./get_capacity/)() const | يعيد السعة الحالية لمخزن الذاكرة الأساسي. |
+| virtual [get_Capacity](./get_capacity/)() const | يرجع السعة الحالية للمخزن المؤقت للذاكرة الأساسي. |
 | [get_Length](./get_length/)() const override | يعيد طول التدفق بالبايت. |
 | [get_Position](./get_position/)() const override | يعيد الموضع الحالي للتدفق. |
 | [get_PositionPointer](./get_positionpointer/)() | غير مُنفّذ. |
@@ -42,7 +42,7 @@ class UnmanagedMemoryStream : public System::IO::Stream
 
 | حقل | الوصف |
 | --- | --- |
-| static [Null](../stream/null/) | تدفق بدون تخزين أساسي. |
+| static [Null](../stream/null/) | دفق بدون تخزين أساسي. |
 ## انظر أيضًا
 
 * Class [Stream](../stream/)

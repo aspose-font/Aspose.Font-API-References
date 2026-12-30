@@ -2,7 +2,7 @@
 title: "طريقة System::Linq::IOrderedEnumerable::GetEnumerator"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Linq::IOrderedEnumerable::GetEnumerator. يحصل على المُكرِّر في C++."
+description: "طريقة System::Linq::IOrderedEnumerable::GetEnumerator. يحصل على المُعدِّد في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.linq/iorderedenumerable/getenumerator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.linq/iorderedenumerable/getenumerator/
 ## IOrderedEnumerable::GetEnumerator method
 
 
-يحصل على المُعدِّد.
+يحصل على المُعدِّد.
 
 ```cpp
 virtual SharedPtr<System::Collections::Generic::IEnumerator<T>> System::Linq::IOrderedEnumerable<T>::GetEnumerator() override
@@ -19,7 +19,7 @@ virtual SharedPtr<System::Collections::Generic::IEnumerator<T>> System::Linq::IO
 
 ### ReturnValue
 
-مؤشر إلى كائن المُعدِّد الذي تم إنشاؤه حديثًا ويمكن استخدامه للتنقل عبر الكائن المتفاعل.
+مؤشر إلى كائن المُعدِّد الذي تم إنشاؤه حديثًا والذي يمكن استخدامه للتنقل عبر الكائن المتفاعل.
 
 ## انظر أيضًا
 

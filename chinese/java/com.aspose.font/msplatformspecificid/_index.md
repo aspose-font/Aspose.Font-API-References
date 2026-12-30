@@ -1,9 +1,9 @@
 ---
 title: "MSPlatformSpecificId"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 Microsoft 平台的 PlatformSpecificId 枚举。"
 type: docs
-weight: 139
+weight: 150
 url: /zh/java/com.aspose.font/msplatformspecificid/
 ---
 **Inheritance:**
@@ -19,15 +19,15 @@ public enum MSPlatformSpecificId extends Enum<MSPlatformSpecificId>
 | --- | --- |
 | [Big5](#Big5) | Big5 MS MSPlatformSpecificId。 |
 | [Johab](#Johab) | Johab MS MSPlatformSpecificId。 |
-| [PRC](#PRC) | PRC MS MSPlatformSpecificId。 |
-| [Reserved1](#Reserved1) | Reserved1 MS MSPlatformSpecificId。 |
-| [Reserved2](#Reserved2) | Reserved2 MS MSPlatformSpecificId。 |
-| [Reserved3](#Reserved3) | Reserved3 MS MSPlatformSpecificId。 |
-| [ShiftJIS](#ShiftJIS) | ShiftJIS MS MSPlatformSpecificId。 |
-| [Symbol](#Symbol) | Symbol MS MSPlatformSpecificId。 |
-| [Unicode_BMP_UCS2](#Unicode-BMP-UCS2) | Unicode BMP (UCS2) MS PlatformSpecificId。 |
-| [Unicode_UCS4](#Unicode-UCS4) | Unicode\_UCS4 MS MSPlatformSpecificId。 |
-| [Wansung](#Wansung) | Wansung MS MSPlatformSpecificId。 |
+| [PRC](#PRC) | PRC MS MSPlatformSpecificId. |
+| [Reserved1](#Reserved1) | Reserved1 MS MSPlatformSpecificId. |
+| [Reserved2](#Reserved2) | Reserved2 MS MSPlatformSpecificId. |
+| [Reserved3](#Reserved3) | Reserved3 MS MSPlatformSpecificId. |
+| [ShiftJIS](#ShiftJIS) | ShiftJIS MS MSPlatformSpecificId. |
+| [Symbol](#Symbol) | Symbol MS MSPlatformSpecificId. |
+| [Unicode_BMP_UCS2](#Unicode-BMP-UCS2) | Unicode BMP (UCS2) MS PlatformSpecificId. |
+| [Unicode_UCS4](#Unicode-UCS4) | Unicode\_UCS4 MS MSPlatformSpecificId. |
+| [Wansung](#Wansung) | Wansung MS MSPlatformSpecificId. |
 ## 方法
 
 | 方法 | 描述 |
@@ -71,7 +71,7 @@ public static final MSPlatformSpecificId PRC
 ```
 
 
-PRC MS MSPlatformSpecificId。
+PRC MS MSPlatformSpecificId.
 
 ### Reserved1 {#Reserved1}
 ```
@@ -79,7 +79,7 @@ public static final MSPlatformSpecificId Reserved1
 ```
 
 
-Reserved1 MS MSPlatformSpecificId。
+Reserved1 MS MSPlatformSpecificId.
 
 ### Reserved2 {#Reserved2}
 ```
@@ -87,7 +87,7 @@ public static final MSPlatformSpecificId Reserved2
 ```
 
 
-Reserved2 MS MSPlatformSpecificId。
+Reserved2 MS MSPlatformSpecificId.
 
 ### Reserved3 {#Reserved3}
 ```
@@ -95,7 +95,7 @@ public static final MSPlatformSpecificId Reserved3
 ```
 
 
-Reserved3 MS MSPlatformSpecificId。
+Reserved3 MS MSPlatformSpecificId.
 
 ### ShiftJIS {#ShiftJIS}
 ```
@@ -103,7 +103,7 @@ public static final MSPlatformSpecificId ShiftJIS
 ```
 
 
-ShiftJIS MS MSPlatformSpecificId。
+ShiftJIS MS MSPlatformSpecificId.
 
 ### Symbol {#Symbol}
 ```
@@ -111,7 +111,7 @@ public static final MSPlatformSpecificId Symbol
 ```
 
 
-Symbol MS MSPlatformSpecificId。
+Symbol MS MSPlatformSpecificId.
 
 ### Unicode_BMP_UCS2 {#Unicode-BMP-UCS2}
 ```
@@ -119,7 +119,7 @@ public static final MSPlatformSpecificId Unicode_BMP_UCS2
 ```
 
 
-Unicode BMP (UCS2) MS PlatformSpecificId。
+Unicode BMP (UCS2) MS PlatformSpecificId.
 
 ### Unicode_UCS4 {#Unicode-UCS4}
 ```
@@ -127,7 +127,7 @@ public static final MSPlatformSpecificId Unicode_UCS4
 ```
 
 
-Unicode\_UCS4 MS MSPlatformSpecificId。
+Unicode\_UCS4 MS MSPlatformSpecificId.
 
 ### Wansung {#Wansung}
 ```
@@ -135,7 +135,7 @@ public static final MSPlatformSpecificId Wansung
 ```
 
 
-Wansung MS MSPlatformSpecificId。
+Wansung MS MSPlatformSpecificId.
 
 ### <T>valueOf(Class<T> arg0, String arg1) {#-T-valueOf-java.lang.Class-T--java.lang.String-}
 ```

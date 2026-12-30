@@ -2,7 +2,7 @@
 title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::invoke metodo"
 linktitle: "invoke"
 second_title: "Aspose.Font per C++"
-description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::invoke metodo. Invoca tutti i delegati attualmente presenti nella collezione di delegati. I delegati sono invocati nello stesso ordine in cui sono stati aggiunti alla collezione. Il metodo blocca l'esecuzione finché i delegati sono eseguiti in C++."
+description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::invoke metodo. Invoca tutti i delegati attualmente presenti nella collezione di delegati. I delegati sono invocati nello stesso ordine in cui sono stati aggiunti alla collezione. Il metodo blocca l'esecuzione finché i delegati non vengono eseguiti in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system/multicastdelegate_returntype(argumenttypes...)_/invoke/
@@ -10,7 +10,7 @@ url: /it/cpp/system/multicastdelegate_returntype(argumenttypes...)_/invoke/
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::invoke method
 
 
-Invoca tutti i delegati attualmente presenti nella collezione di delegati. I delegati vengono invocati nello stesso ordine in cui sono stati aggiunti alla collezione. Il metodo blocca l'esecuzione finché i delegati non sono completati.
+Invoca tutti i delegati attualmente presenti nella raccolta di delegati. I delegati sono invocati nello stesso ordine in cui sono stati aggiunti alla raccolta. Il metodo blocca l'esecuzione finché i delegati non sono eseguiti.
 
 ```cpp
 ReturnType System::MulticastDelegate<ReturnType(ArgumentTypes...)>::invoke(ArgumentTypes... args) const
@@ -19,7 +19,7 @@ ReturnType System::MulticastDelegate<ReturnType(ArgumentTypes...)>::invoke(Argum
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| argomenti | ArgumentTypes... | Argomenti da passare ai delegati da invocare |
+| args | ArgumentTypes... | Argomenti da passare ai delegati da invocare |
 
 ### ReturnValue
 

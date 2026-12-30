@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPAddress::get_IsIPv6Teredo-Methode"
+title: "System::Net::IPAddress::get_IsIPv6Teredo Methode"
 linktitle: "get_IsIPv6Teredo"
 second_title: "Aspose.Font für C++"
-description: "System::Net::IPAddress::get_IsIPv6Teredo-Methode. Gibt einen Wert zurück, der angibt, ob die Adresse eine IPv6‑Teredo‑Adresse ist, in C++."
+description: "System::Net::IPAddress::get_IsIPv6Teredo Methode. Gibt einen Wert zurück, der angibt, ob die Adresse eine IPv6-Teredo-Adresse in C++ ist."
 type: docs
 weight: 800
 url: /de/cpp/system.net/ipaddress/get_isipv6teredo/

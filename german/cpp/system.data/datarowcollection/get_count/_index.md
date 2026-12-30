@@ -2,7 +2,7 @@
 title: "System::Data::DataRowCollection::get_Count Methode"
 linktitle: "get_Count"
 second_title: "Aspose.Font für C++"
-description: "System::Data::DataRowCollection::get_Count Methode. Ermittelt die Anzahl der Zeilen in der Sammlung in C++."
+description: "System::Data::DataRowCollection::get_Count Methode. Gibt die Anzahl der Zeilen in der Sammlung in C++ zurück."
 type: docs
 weight: 100
 url: /de/cpp/system.data/datarowcollection/get_count/
@@ -19,7 +19,7 @@ int32_t System::Data::DataRowCollection::get_Count()
 
 ### ReturnValue
 
-Anzahl vorhandener Zeilen.
+Anzahl der vorhandenen Zeilen.
 
 ## Siehe auch
 

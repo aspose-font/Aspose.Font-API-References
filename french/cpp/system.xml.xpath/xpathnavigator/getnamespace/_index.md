@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XPath::XPathNavigator::GetNamespace"
+title: "System::Xml::XPath::XPathNavigator::GetNamespace méthode"
 linktitle: "GetNamespace"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XPath::XPathNavigator::GetNamespace. Retourne la valeur du nœud d'espace de noms correspondant au nom local spécifié en C++."
+description: "System::Xml::XPath::XPathNavigator::GetNamespace méthode. Retourne la valeur du nœud d'espace de noms correspondant au nom local spécifié en C++."
 type: docs
 weight: 3900
 url: /fr/cpp/system.xml.xpath/xpathnavigator/getnamespace/
@@ -19,7 +19,7 @@ virtual String System::Xml::XPath::XPathNavigator::GetNamespace(String name)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom local du nœud d'espace de noms. |
+| nom | Chaîne | Le nom local du nœud d'espace de noms. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "تعريف النوع Aspose::Font::CffExceptions::CffParsingException"
+title: "Aspose::Font::CffExceptions::CffParsingException typedef"
 linktitle: "CffParsingException"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام تعريف النوع Aspose::Font::CffExceptions::CffParsingException في C++."
+description: "كيفية استخدام Aspose::Font::CffExceptions::CffParsingException typedef في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.cffexceptions/cffparsingexception/
@@ -13,7 +13,7 @@ url: /ar/cpp/aspose.font.cffexceptions/cffparsingexception/
 
 
 ```cpp
-using Aspose::Font::CffExceptions::CffParsingException =  System::ExceptionWrapper<Details_CffParsingException>
+using Aspose::Font::CffExceptions::CffParsingException = System::ExceptionWrapper<Details_CffParsingException>
 ```
 
 ## انظر أيضًا

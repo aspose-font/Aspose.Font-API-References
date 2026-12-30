@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_MediumSeaGreen метод"
 linktitle: "get_MediumSeaGreen"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Color::get_MediumSeaGreen метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации равно #FF3CB371 в C++."
+description: "System::Drawing::Color::get_MediumSeaGreen метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной записи равно #FF3CB371 в C++."
 type: docs
 weight: 10700
 url: /ru/cpp/system.drawing/color/get_mediumseagreen/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_MediumSeaGreen()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XPath::XPathNavigator::MoveToAttribute"
+title: "System::Xml::XPath::XPathNavigator::MoveToAttribute طريقة"
 linktitle: "MoveToAttribute"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XPath::XPathNavigator::MoveToAttribute. تنقل الـ XPathNavigator إلى السمة التي لها الاسم المحلي ومعرف مساحة الاسم المطابقين في C++."
+description: "System::Xml::XPath::XPathNavigator::MoveToAttribute طريقة. تنقل الـ XPathNavigator إلى السمة التي لها الاسم المحلي ومسار مساحة الاسم المطابقين في C++."
 type: docs
 weight: 5100
 url: /ar/cpp/system.xml.xpath/xpathnavigator/movetoattribute/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/movetoattribute/
 ## XPathNavigator::MoveToAttribute method
 
 
-ينقل الـ [XPathNavigator](../) إلى السمة التي لها الاسم المحلي ومعرف مساحة الاسم المطابقين.
+تنقل الـ [XPathNavigator](../) إلى السمة التي لها الاسم المحلي ومسار مساحة الاسم المطابقين.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToAttribute(String localName, String namespaceURI)
@@ -19,8 +19,8 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToAttribute(String localNam
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| localName | String | الاسم المحلي للخاصية. |
-| namespaceURI | String | معرف مساحة الاسم للسمة؛ **nullptr** لمساحة اسم فارغة. |
+| localName | سلسلة | الاسم المحلي للخاصية. |
+| namespaceURI | سلسلة | مسار مساحة الاسم الخاص بالسمة؛ **nullptr** لفضاء اسم فارغ. |
 
 ### ReturnValue
 

@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Brushes::get_Cornsilk method"
+title: "System::Drawing::Brushes::get_Cornsilk metodo"
 linktitle: "get_Cornsilk"
 second_title: "Aspose.Font per C++"
 description: "System::Drawing::Brushes::get_Cornsilk metodo. Restituisce il colore di riempimento solido il cui valore esadecimale è #FFFFF8DC in C++."

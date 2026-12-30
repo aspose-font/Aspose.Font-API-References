@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebProxy::set_BypassList method"
+title: "طريقة System::Net::WebProxy::set_BypassList"
 linktitle: "set_BypassList"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebProxy::set_BypassList method. يحدد قائمة العناوين التي لا تستخدم خادم الوكيل في C++."
+description: "طريقة System::Net::WebProxy::set_BypassList. يحدد قائمة العناوين التي لا تستخدم خادم الوكيل في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.net/webproxy/set_bypasslist/
@@ -19,7 +19,7 @@ void System::Net::WebProxy::set_BypassList(System::ArrayPtr<String> value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::ArrayPtr\<String\> | القائمة المراد تحديدها. |
+| القيمة | System::ArrayPtr\<String\> | القائمة المراد تحديدها. |
 
 ## انظر أيضًا
 

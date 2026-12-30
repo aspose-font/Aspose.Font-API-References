@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaGroup::get_Particle méthode"
+title: "System::Xml::Schema::XmlSchemaGroup::get_Particle method"
 linktitle: "get_Particle"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaGroup::get_Particle méthode. Renvoie l'une des classes XmlSchemaChoice, XmlSchemaAll ou XmlSchemaSequence en C++."
+description: "System::Xml::Schema::XmlSchemaGroup::get_Particle method. Renvoie l'une des classes XmlSchemaChoice, XmlSchemaAll ou XmlSchemaSequence en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml.schema/xmlschemagroup/get_particle/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemagroup/get_particle/
 ## XmlSchemaGroup::get_Particle method
 
 
-Renvoie l'une des classes [XmlSchemaChoice](../../xmlschemachoice/), [XmlSchemaAll](../../xmlschemaall/) ou [XmlSchemaSequence](../../xmlschemasequence/).
+Renvoie l'une des classes [XmlSchemaChoice](../../xmlschemachoice/), [XmlSchemaAll](../../xmlschemaall/), ou [XmlSchemaSequence](../../xmlschemasequence/).
 
 ```cpp
 SharedPtr<XmlSchemaGroupBase> System::Xml::Schema::XmlSchemaGroup::get_Particle()
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaGroupBase> System::Xml::Schema::XmlSchemaGroup::get_Particle(
 
 ### ReturnValue
 
-L'une des classes [XmlSchemaChoice](../../xmlschemachoice/), [XmlSchemaAll](../../xmlschemaall/) ou [XmlSchemaSequence](../../xmlschemasequence/).
+L'une des classes [XmlSchemaChoice](../../xmlschemachoice/), [XmlSchemaAll](../../xmlschemaall/), ou [XmlSchemaSequence](../../xmlschemasequence/).
 
 ## Voir aussi
 

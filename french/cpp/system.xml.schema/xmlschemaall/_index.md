@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAll classe"
+title: "Classe System::Xml::Schema::XmlSchemaAll"
 linktitle: "XmlSchemaAll"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaAll class. Représente l'élément **all** du World Wide Web Consortium (W3C) (compositeur) en C++."
+description: "Classe System::Xml::Schema::XmlSchemaAll. Représente l'élément all (compositeur) du Consortium du World Wide Web (W3C) en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.xml.schema/xmlschemaall/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaall/
 ## XmlSchemaAll class
 
 
-Représente l'élément **all** du World Wide [Web](../../system.web/) Consortium (W3C) (compositeur).
+Représente l'élément **all** du Consortium du World Wide [Web](../../system.web/) (W3C) (compositeur).
 
 ```cpp
 class XmlSchemaAll : public System::Xml::Schema::XmlSchemaGroupBase
@@ -31,7 +31,7 @@ class XmlSchemaAll : public System::Xml::Schema::XmlSchemaGroupBase
 
 
 
-Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ## Voir aussi
 

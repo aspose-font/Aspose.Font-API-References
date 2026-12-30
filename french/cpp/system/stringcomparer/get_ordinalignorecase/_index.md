@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::StringComparer::get_OrdinalIgnoreCase"
+title: "System::StringComparer::get_OrdinalIgnoreCase method"
 linktitle: "get_OrdinalIgnoreCase"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::StringComparer::get_OrdinalIgnoreCase. Comparateur ordinal insensible à la casse singleton en C++."
+description: "System::StringComparer::get_OrdinalIgnoreCase method. Comparateur singleton ordinal insensible à la casse en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system/stringcomparer/get_ordinalignorecase/

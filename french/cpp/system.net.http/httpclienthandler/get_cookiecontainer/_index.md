@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Http::HttpClientHandler::get_CookieContainer"
+title: "System::Net::Http::HttpClientHandler::get_CookieContainer méthode"
 linktitle: "get_CookieContainer"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Http::HttpClientHandler::get_CookieContainer. Obtient le conteneur de cookies utilisé pour stocker les cookies du serveur en C++."
+description: "System::Net::Http::HttpClientHandler::get_CookieContainer méthode. Obtient le conteneur de cookies qui est utilisé pour stocker les cookies du serveur en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.net.http/httpclienthandler/get_cookiecontainer/
@@ -19,7 +19,7 @@ System::SharedPtr<System::Net::CookieContainer> System::Net::Http::HttpClientHan
 
 ### ReturnValue
 
-Le conteneur de cookies utilisé pour stocker les cookies du serveur.
+Le conteneur de cookies qui est utilisé pour stocker les cookies du serveur.
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Timers::Timer::get_Enabled metodo"
+title: "System::Timers::Timer::get_Enabled method"
 linktitle: "get_Enabled"
 second_title: "Aspose.Font per C++"
-description: "System::Timers::Timer::get_Enabled metodo. Verifica se il timer è attivo in C++."
+description: "System::Timers::Timer::get_Enabled method. Verifica se il timer è attivo in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.timers/timer/get_enabled/
@@ -19,7 +19,7 @@ bool System::Timers::Timer::get_Enabled() const
 
 ### ReturnValue
 
-true se il timer è in esecuzione, false se è fermato.
+true se il timer è in esecuzione, false se è arrestato.
 
 ## Vedi anche
 

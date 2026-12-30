@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ColorMap::set_OldColor méthode"
+title: "Méthode System::Drawing::Imaging::ColorMap::set_OldColor"
 linktitle: "set_OldColor"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::ColorMap::set_OldColor méthode. Définit l'ancien objet Color représentant la couleur à convertir en C++."
+description: "Méthode System::Drawing::Imaging::ColorMap::set_OldColor. Définit l'ancien objet Color représentant la couleur à convertir en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.drawing.imaging/colormap/set_oldcolor/

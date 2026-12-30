@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::GregorianCalendar::GetMonth"
+title: "System::Globalization::GregorianCalendar::GetMonth метод"
 linktitle: "GetMonth"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::GregorianCalendar::GetMonth. Получает месяц для указанного момента времени в C++."
+description: "System::Globalization::GregorianCalendar::GetMonth метод. Получает месяц для указанного момента времени в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.globalization/gregoriancalendar/getmonth/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/gregoriancalendar/getmonth/
 ## GregorianCalendar::GetMonth method
 
 
-Получает месяц для указанной точки во времени.
+Возвращает месяц для указанного момента времени.
 
 ```cpp
 int System::Globalization::GregorianCalendar::GetMonth(DateTime time) const override

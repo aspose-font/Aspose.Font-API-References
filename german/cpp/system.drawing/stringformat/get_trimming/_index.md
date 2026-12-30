@@ -2,7 +2,7 @@
 title: "System::Drawing::StringFormat::get_Trimming-Methode"
 linktitle: "get_Trimming"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::StringFormat::get_Trimming-Methode. Gibt einen Wert zurück, der angibt, wie der String in C++ beschnitten wird."
+description: "System::Drawing::StringFormat::get_Trimming-Methode. Gibt einen Wert zurück, der angibt, wie die Zeichenkette in C++ beschnitten wird."
 type: docs
 weight: 900
 url: /de/cpp/system.drawing/stringformat/get_trimming/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/stringformat/get_trimming/
 ## StringFormat::get_Trimming method
 
 
-Gibt einen Wert zurück, der angibt, wie die Zeichenkette beschnitten wird.
+Gibt einen Wert zurück, der angibt, wie die Zeichenkette gekürzt wird.
 
 ```cpp
 StringTrimming System::Drawing::StringFormat::get_Trimming() const

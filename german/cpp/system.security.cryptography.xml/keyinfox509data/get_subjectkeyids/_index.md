@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::KeyInfoX509Data::get_SubjectKeyIds Methode"
 linktitle: "get_SubjectKeyIds"
 second_title: "Aspose.Font für C++"
-description: "Wie verwendet man die Methode get_SubjectKeyIds der Klasse System::Security::Cryptography::Xml::KeyInfoX509Data in C++."
+description: "Wie man die Methode get_SubjectKeyIds der Klasse System::Security::Cryptography::Xml::KeyInfoX509Data in C++ verwendet."
 type: docs
 weight: 800
 url: /de/cpp/system.security.cryptography.xml/keyinfox509data/get_subjectkeyids/

@@ -1,5 +1,5 @@
 ---
-title: "تعريف النوع System::Collections::Generic::IDictionary::BaseType typedef"
+title: "System::Collections::Generic::IDictionary::BaseType typedef"
 linktitle: "BaseType"
 second_title: "Aspose.Font لـ C++"
 description: "System::Collections::Generic::IDictionary::BaseType typedef. معلومات RTTI في C++."

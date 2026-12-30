@@ -2,7 +2,7 @@
 title: "طريقة Aspose::Font::TtfTables::TtfOs2Table::get_SupportedTableVersions"
 linktitle: "get_SupportedTableVersions"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfOs2Table::get_SupportedTableVersions. يحصل على إصدارات OS/2 المدعومة في C++."
+description: "طريقة Aspose::Font::TtfTables::TtfOs2Table::get_SupportedTableVersions. يحصل على إصدارات جدول OS/2 المدعومة في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/aspose.font.ttftables/ttfos2table/get_supportedtableversions/

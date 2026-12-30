@@ -2,18 +2,18 @@
 title: "System::Collections::Generic::IEnumerable::virtualized_iterator typedef"
 linktitle: "virtualized_iterator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::IEnumerable::virtualized_iterator typedef. نوع القاعدة للمؤشر الداخلي في C++."
+description: "System::Collections::Generic::IEnumerable::virtualized_iterator typedef. نوع قاعدة المؤشر الداخلي في C++."
 type: docs
-weight: 4000
+weight: 4800
 url: /ar/cpp/system.collections.generic/ienumerable/virtualized_iterator/
 ---
 ## virtualized_iterator typedef
 
 
-نوع القاعدة للمكرّر الداخلي.
+نوع القاعدة للمكرر الداخلي.
 
 ```cpp
-using System::Collections::Generic::IEnumerable< T >::virtualized_iterator =  System::Details::VirtualizedIteratorBase<T>
+using System::Collections::Generic::IEnumerable< T >::virtualized_iterator = System::Details::VirtualizedIteratorBase<T>
 ```
 
 ## انظر أيضًا

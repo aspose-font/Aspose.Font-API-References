@@ -1,7 +1,7 @@
 ---
 title: "TransformationMatrix.Multiply"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة TransformationMatrix. تضرب مع مصفوفة تحويل أخرى. لا تغير مصفوفة التحويل الأصلية وتعيد كائن TransformationMatrix جديد"
+description: "طريقة TransformationMatrix. تضرب مع مصفوفة تحويل أخرى. لا تغير مصفوفة التحويل الأصلية وتُرجع كائن TransformationMatrix جديد"
 type: docs
 weight: 90
 url: /ar/net/aspose.font/transformationmatrix/multiply/
@@ -22,7 +22,7 @@ public TransformationMatrix Multiply(TransformationMatrix matrix)
 
 كائن TransformationMatrix جديد.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TransformationMatrix](../)
 * namespace [Aspose.Font](../../../aspose.font/)

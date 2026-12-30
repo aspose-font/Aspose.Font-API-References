@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffFont::get_FontName طريقة"
+title: "طريقة Aspose::Font::Cff::CffFont::get_FontName"
 linktitle: "get_FontName"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Cff::CffFont::get_FontName طريقة. يسترجع اسم واجهة الخط في C++."
+description: "طريقة Aspose::Font::Cff::CffFont::get_FontName. تحصل على اسم وجه الخط في C++."
 type: docs
 weight: 600
 url: /ar/cpp/aspose.font.cff/cfffont/get_fontname/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.cff/cfffont/get_fontname/
 ## CffFont::get_FontName method
 
 
-يسترجع اسم واجهة [Font](../../../aspose.font/font/).
+تحصل على اسم وجه [Font](../../../aspose.font/font/) .
 
 ```cpp
 System::String Aspose::Font::Cff::CffFont::get_FontName() override

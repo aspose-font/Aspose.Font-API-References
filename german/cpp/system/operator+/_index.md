@@ -4,7 +4,7 @@ linktitle: "operator+"
 second_title: "Aspose.Font für C++"
 description: "System::operator+ Methode. Zeichenkettenverkettung in C++."
 type: docs
-weight: 27600
+weight: 29600
 url: /de/cpp/system/operator+/
 ---
 ## System::operator+(const char_t, const String\&) method
@@ -19,12 +19,12 @@ String System::operator+(const char_t left, const String &right)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| links | const char_t | Zeichen zum Verketten mit der Zeichenkette. |
+| links | const char_t | Zeichen zum Verketten mit dem String. |
 | right | const String\& | [String](../string/) zum Verketten. |
 
 ### ReturnValue
 
-Verkettete Zeichenkette.
+Verketteter String.
 
 ## Siehe auch
 
@@ -34,7 +34,7 @@ Verkettete Zeichenkette.
 ## System::operator+(const T\&, const Decimal\&) method
 
 
-Gibt eine neue Instanz der Klasse [Decimal](../decimal/) zurück, die einen Wert darstellt, der die Summe des angegebenen Wertes und des von dem angegebenen [Decimal](../decimal/) Objekt dargestellten Wertes ist.
+Gibt eine neue Instanz der Klasse [Decimal](../decimal/) zurück, die einen Wert darstellt, der die Summe des angegebenen Werts und des von dem angegebenen [Decimal](../decimal/)-Objekts repräsentierten Werts ist.
 
 ```cpp
 template<typename T,typename _> Decimal System::operator+(const T &x, const Decimal &d)
@@ -44,11 +44,11 @@ template<typename T,typename _> Decimal System::operator+(const T &x, const Deci
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | x | const T\& | Der erste Summand |
-| d | const Decimal\& | Die konstante Referenz auf das [Decimal](../decimal/) Objekt, das den zweiten Summanden darstellt. |
+| d | const Decimal\& | Die konstante Referenz auf das [Decimal](../decimal/)-Objekt, das den zweiten Summanden darstellt |
 
 ### ReturnValue
 
-Eine neue Instanz der Klasse [Decimal](../decimal/) die einen Wert darstellt, der die Summe von **x** und dem von **d** dargestellten Wert ist.
+Eine neue Instanz der Klasse [Decimal](../decimal/), die einen Wert darstellt, der die Summe von **x** und dem von **d** repräsentierten Wert ist.
 
 ## Siehe auch
 
@@ -58,7 +58,7 @@ Eine neue Instanz der Klasse [Decimal](../decimal/) die einen Wert darstellt, de
 ## System::operator+(const T1\&, const Nullable\<T2\>\&) method
 
 
-Summiert nicht-nullbare und nullable Werte.
+Addiert nicht-nullbare und nullable Werte.
 
 ```cpp
 template<typename T1,typename T2,typename> System::Nullable<decltype(some+other.get_Value())> System::operator+(const T1 &some, const Nullable<T2> &other)
@@ -73,11 +73,11 @@ template<typename T1,typename T2,typename> System::Nullable<decltype(some+other.
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | einige | const T1\& | Linker Operand. |
-| andere | const Nullable\<T2\>\& | Rechter Operand. |
+| anderes | const Nullable\<T2\>\& | Rechter Operand. |
 
 ### ReturnValue
 
-Summierungsergebnis.
+Summierergebnis.
 
 ## Siehe auch
 
@@ -87,7 +87,7 @@ Summierungsergebnis.
 ## System::operator+(MulticastDelegate\<T\>, MulticastDelegate\<T\>) method
 
 
-Verbindet alle Rückrufe vom rechten Delegaten bis zum Ende der Rückrufliste des linken Delegaten.
+Verbindet alle Callbacks vom rechten Delegate bis zum Ende der Callback-Liste des linken Delegates.
 
 ```cpp
 template<typename T> MulticastDelegate<T> System::operator+(MulticastDelegate<T> lhv, MulticastDelegate<T> rhv)
@@ -96,43 +96,15 @@ template<typename T> MulticastDelegate<T> System::operator+(MulticastDelegate<T>
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| lhv | MulticastDelegate\<T\> | Der Delegat, zu dem Rückrufe hinzugefügt werden. |
-| rhv | MulticastDelegate\<T\> | Der Delegat, dessen Rückrufe hinzugefügt werden. |
+| lhv | MulticastDelegate\<T\> | Der Delegate, zu dem Callbacks hinzugefügt werden. |
+| rhv | MulticastDelegate\<T\> | Der Delegate, dessen Callbacks hinzugefügt werden. |
 
 ### ReturnValue
 
-Gibt einen Delegaten zurück, der die Rückrufe des linken Werts enthält und anschließend die des rechten.
+Gibt einen Delegate zurück, der die Callbacks des linken Werts und anschließend die des rechten enthält.
 
 ## Siehe auch
 
-* Namespace [System](../)
-* Library [Aspose.Font for C++](../../)
-## System::operator+(T\&, const String\&) method
-
-
-[String](../string/) concatenation.
-
-```cpp
-template<typename T> std::enable_if<IsStringLiteral<T, char_t>::value, String>::type System::operator+(T &left, const String &right)
-```
-
-
-| Parameter | Beschreibung |
-| --- | --- |
-| T | [String](../string/) Literaltyp. |
-
-| Parameter | Typ | Beschreibung |
-| --- | --- | --- |
-| links | T\& | Literal zum Verketten mit einem String. |
-| right | const String\& | [String](../string/) zum Verketten. |
-
-### ReturnValue
-
-Verkettete Zeichenkette.
-
-## Siehe auch
-
-* Class [String](../string/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ## System::operator+(T\&, const String\&) method
@@ -151,12 +123,40 @@ template<typename T> std::enable_if<IsStringPointer<T, char_t>::value, String>::
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| left | T\& | [String](../string/) Zeiger zum Verketten mit einem String. |
+| left | T\& | [String](../string/) Zeiger zum Verketten mit dem String. |
 | right | const String\& | [String](../string/) zum Verketten. |
 
 ### ReturnValue
 
-Verkettete Zeichenkette.
+Verketteter String.
+
+## Siehe auch
+
+* Class [String](../string/)
+* Namespace [System](../)
+* Library [Aspose.Font for C++](../../)
+## System::operator+(T\&, const String\&) method
+
+
+[String](../string/) concatenation.
+
+```cpp
+template<typename T> std::enable_if<IsStringLiteral<T, char_t>::value, String>::type System::operator+(T &left, const String &right)
+```
+
+
+| Parameter | Beschreibung |
+| --- | --- |
+| T | [String](../string/) Literaltyp. |
+
+| Parameter | Typ | Beschreibung |
+| --- | --- | --- |
+| links | T\& | Literal zum Verketten mit dem String. |
+| right | const String\& | [String](../string/) zum Verketten. |
+
+### ReturnValue
+
+Verketteter String.
 
 ## Siehe auch
 

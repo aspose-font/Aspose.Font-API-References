@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CompareInfo::LastIndexOf méthode"
+title: "System::Globalization::CompareInfo::LastIndexOf method"
 linktitle: "LastIndexOf"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::CompareInfo::LastIndexOf méthode. Recherche la dernière occurrence du caractère spécifié en C++."
+description: "System::Globalization::CompareInfo::LastIndexOf method. Recherche la dernière occurrence du caractère spécifié en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.globalization/compareinfo/lastindexof/
@@ -24,7 +24,7 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 
 ### ReturnValue
 
-Indice de la valeur de recherche dans la chaîne source ou -1 si non trouvé.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Voir aussi
 
@@ -50,7 +50,7 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 
 ### ReturnValue
 
-Indice de la valeur de recherche dans la chaîne source ou -1 si non trouvé.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Voir aussi
 
@@ -77,7 +77,7 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 
 ### ReturnValue
 
-Indice de la valeur de recherche dans la chaîne source ou -1 si non trouvé.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Voir aussi
 
@@ -104,7 +104,7 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 
 ### ReturnValue
 
-Indice de la valeur de recherche dans la chaîne source ou -1 si non trouvé.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Voir aussi
 
@@ -132,7 +132,7 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 
 ### ReturnValue
 
-Indice de la valeur de recherche dans la chaîne source ou -1 si non trouvé.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Voir aussi
 
@@ -160,7 +160,7 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 
 ### ReturnValue
 
-Indice de la valeur de recherche dans la chaîne source ou -1 si non trouvé.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Voir aussi
 
@@ -186,7 +186,7 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 
 ### ReturnValue
 
-Indice de la valeur de recherche dans la chaîne source ou -1 si non trouvé.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Voir aussi
 
@@ -212,7 +212,7 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 
 ### ReturnValue
 
-Indice de la valeur de recherche dans la chaîne source ou -1 si non trouvé.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Voir aussi
 
@@ -239,7 +239,7 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 
 ### ReturnValue
 
-Indice de la valeur de recherche dans la chaîne source ou -1 si non trouvé.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Voir aussi
 
@@ -266,7 +266,7 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 
 ### ReturnValue
 
-Indice de la valeur de recherche dans la chaîne source ou -1 si non trouvé.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Voir aussi
 
@@ -294,7 +294,7 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 
 ### ReturnValue
 
-Indice de la valeur de recherche dans la chaîne source ou -1 si non trouvé.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Voir aussi
 
@@ -322,7 +322,7 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 
 ### ReturnValue
 
-Indice de la valeur de recherche dans la chaîne source ou -1 si non trouvé.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Voir aussi
 

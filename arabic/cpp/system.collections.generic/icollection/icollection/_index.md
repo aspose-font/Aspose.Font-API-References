@@ -2,7 +2,7 @@
 title: "منشئ System::Collections::Generic::ICollection::ICollection"
 linktitle: "ICollection"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::ICollection::ICollection constructor. المنشئ الافتراضي في C++."
+description: "منشئ System::Collections::Generic::ICollection::ICollection. منشئ افتراضي في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/icollection/icollection/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/icollection/icollection/
 ## ICollection::ICollection() constructor
 
 
-منشئ افتراضي.
+المنشئ الافتراضي.
 
 ```cpp
 System::Collections::Generic::ICollection<T>::ICollection()
@@ -33,7 +33,6 @@ System::Collections::Generic::ICollection<T>::ICollection(const ICollection &)
 ## انظر أيضًا
 
 * Class [ICollection](../)
-* Class [ICollection](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ICollection::ICollection(ICollection\&&) constructor
@@ -47,7 +46,6 @@ System::Collections::Generic::ICollection<T>::ICollection(ICollection &&) noexce
 
 ## انظر أيضًا
 
-* Class [ICollection](../)
 * Class [ICollection](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

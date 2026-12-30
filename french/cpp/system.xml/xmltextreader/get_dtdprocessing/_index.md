@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlTextReader::get_DtdProcessing"
+title: "System::Xml::XmlTextReader::get_DtdProcessing method"
 linktitle: "get_DtdProcessing"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlTextReader::get_DtdProcessing. Retourne l'énumération DtdProcessing en C++."
+description: "System::Xml::XmlTextReader::get_DtdProcessing method. Retourne l'énumération DtdProcessing en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.xml/xmltextreader/get_dtdprocessing/

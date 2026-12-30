@@ -2,7 +2,7 @@
 title: "Метод System::IO::Stream::get_CanTimeout"
 linktitle: "get_CanTimeout"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::Stream::get_CanTimeout. Возвращает значение, определяющее, может ли текущий поток завершать работу по тайм‑ауту в C++."
+description: "Метод System::IO::Stream::get_CanTimeout. Получает значение, определяющее, может ли текущий поток завершать работу по тайм-ауту на C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.io/stream/get_cantimeout/
@@ -19,7 +19,7 @@ virtual bool System::IO::Stream::get_CanTimeout() const
 
 ### ReturnValue
 
-True, когда текущий поток может завершить работу по тайм‑ауту, иначе — false.
+True, когда текущий поток может завершать работу по тайм-ауту, иначе — false.
 
 ## См. также
 

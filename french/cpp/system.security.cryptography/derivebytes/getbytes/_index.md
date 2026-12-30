@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::DeriveBytes::GetBytes méthode"
 linktitle: "GetBytes"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Security::Cryptography::DeriveBytes::GetBytes. Informations RTTI en C++."
+description: "System::Security::Cryptography::DeriveBytes::GetBytes méthode. Informations RTTI en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.security.cryptography/derivebytes/getbytes/

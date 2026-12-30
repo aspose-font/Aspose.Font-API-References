@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::Schema::XmlSchemaValidator::GetExpectedAttributes"
+title: "System::Xml::Schema::XmlSchemaValidator::GetExpectedAttributes method"
 linktitle: "GetExpectedAttributes"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::Schema::XmlSchemaValidator::GetExpectedAttributes. Restituisce gli attributi attesi per il contesto dell'elemento corrente in C++."
+description: "System::Xml::Schema::XmlSchemaValidator::GetExpectedAttributes method. Restituisce gli attributi attesi per il contesto dell'elemento corrente in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.xml.schema/xmlschemavalidator/getexpectedattributes/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemavalidator/getexpectedattributes/
 ## XmlSchemaValidator::GetExpectedAttributes method
 
 
-Restituisce gli attributi attesi per il contesto dell'elemento corrente.
+Restituisce gli attributi previsti per il contesto dell'elemento corrente.
 
 ```cpp
 ArrayPtr<SharedPtr<XmlSchemaAttribute>> System::Xml::Schema::XmlSchemaValidator::GetExpectedAttributes()

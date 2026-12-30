@@ -1,8 +1,8 @@
 ---
-title: "System::Object::ToString metodo"
+title: "Metodo System::Object::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font per C++"
-description: "System::Object::ToString metodo. Analogo del metodo C# Object.ToString(). Consente di convertire oggetti personalizzati in stringa in C++."
+description: "Metodo System::Object::ToString. Analogo al metodo C# Object.ToString(). Consente la conversione di oggetti personalizzati in stringa in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system/object/tostring/
@@ -10,7 +10,7 @@ url: /it/cpp/system/object/tostring/
 ## Object::ToString method
 
 
-Analogo del metodo C# [Object.ToString()](./). Consente di convertire oggetti personalizzati in stringa.
+Analogo al metodo C# [Object.ToString()](./). Consente la conversione di oggetti personalizzati in stringa.
 
 ```cpp
 virtual String System::Object::ToString() const

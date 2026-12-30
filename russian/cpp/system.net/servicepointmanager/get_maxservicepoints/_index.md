@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/servicepointmanager/get_maxservicepoints/
 ## ServicePointManager::get_MaxServicePoints method
 
 
-Получает максимальное количество экземпляров класса ServicePoint, которые могут управляться текущим экземпляром.
+Получает максимальное количество экземпляров ServicePoint-class, которые могут управляться текущим экземпляром.
 
 ```cpp
 static int32_t System::Net::ServicePointManager::get_MaxServicePoints()

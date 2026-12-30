@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::SortedDictionary::GetDefaultKeyComparer"
+title: "System::Collections::Generic::SortedDictionary::GetDefaultKeyComparer طريقة"
 linktitle: "GetDefaultKeyComparer"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::SortedDictionary::GetDefaultKeyComparer. دالة وصول مفردة في C++."
+description: "System::Collections::Generic::SortedDictionary::GetDefaultKeyComparer طريقة. دالة وصول مفردة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/sorteddictionary/getdefaultkeycomparer/

@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/color/get_lightpink/
 ## Color::get_LightPink method
 
 
-Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FFFFB6C1.
+Возвращает цвет, значение ARGB которого в шестнадцатеричной записи равно #FFFFB6C1.
 
 ```cpp
 static Color System::Drawing::Color::get_LightPink()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_LightPink()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

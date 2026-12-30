@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Drawing2D::ColorBlend::set_Colors"
+title: "System::Drawing::Drawing2D::ColorBlend::set_Colors metodo"
 linktitle: "set_Colors"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Drawing2D::ColorBlend::set_Colors. Imposta un array di colori da utilizzare nelle posizioni corrispondenti lungo un gradiente in C++."
+description: "System::Drawing::Drawing2D::ColorBlend::set_Colors method. Imposta un array di colori da utilizzare nelle posizioni corrispondenti lungo un gradiente in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.drawing.drawing2d/colorblend/set_colors/

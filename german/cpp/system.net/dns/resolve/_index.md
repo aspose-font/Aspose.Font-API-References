@@ -2,7 +2,7 @@
 title: "System::Net::Dns::Resolve-Methode"
 linktitle: "Resolve"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Dns::Resolve-Methode. Erstellt eine neue IPHostEntry-class-Instanz unter Verwendung des angegebenen Hostnamens in C++."
+description: "System::Net::Dns::Resolve-Methode. Erstellt eine neue IPHostEntry-Klasseninstanz unter Verwendung des angegebenen Hostnamens in C++."
 type: docs
 weight: 1400
 url: /de/cpp/system.net/dns/resolve/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/dns/resolve/
 ## Dns::Resolve method
 
 
-Erstellt eine neue Instanz der IPHostEntry-Klasse mit dem angegebenen Hostnamen.
+Erstellt eine neue IPHostEntry-Klasse-Instanz unter Verwendung des angegebenen Hostnamens.
 
 ```cpp
 static System::SharedPtr<IPHostEntry> System::Net::Dns::Resolve(String hostName)
@@ -19,7 +19,7 @@ static System::SharedPtr<IPHostEntry> System::Net::Dns::Resolve(String hostName)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| hostName | String | Ein Hostname, der verwendet wird, um eine neue Instanz der [IPHostEntry](../../iphostentry/) Klasse zu erstellen. |
+| hostName | String | Ein Hostname, der verwendet wird, um eine neue Instanz der [IPHostEntry](../../iphostentry/)-Klasse zu erstellen. |
 
 ### ReturnValue
 

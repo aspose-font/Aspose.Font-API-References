@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::KeyInfoX509Data::GetXml метод"
+title: "Метод System::Security::Cryptography::Xml::KeyInfoX509Data::GetXml"
 linktitle: "GetXml"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод GetXml класса System::Security::Cryptography::Xml::KeyInfoX509Data в C++."

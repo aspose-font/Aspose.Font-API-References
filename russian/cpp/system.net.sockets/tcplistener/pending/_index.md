@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpListener::Pending method"
-linktitle: "Pending"
+title: "System::Net::Sockets::TcpListener::Pending метод"
+linktitle: "В ожидании"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::TcpListener::Pending method. Возвращает значение, указывающее, есть ли ожидающие запросы на подключение в C++."
+description: "System::Net::Sockets::TcpListener::Pending метод. Возвращает значение, указывающее, есть ли ожидающие запросы на подключение в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.net.sockets/tcplistener/pending/

@@ -20,7 +20,7 @@ System::Web::Services::Protocols::SoapClientMessage::SoapClientMessage(System::S
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | client | System::SharedPtr\<SoapHttpClientProtocol\> | Un'istanza della classe proxy del client. |
-| msi | System::SharedPtr\<SoapMethodStubInfo\> | Informazioni sullo stub del metodo. |
+| msi | System::SharedPtr\<SoapMethodStubInfo\> | Informazioni sul metodo stub. |
 | url | Stringa | L'URL di un servizio web XML. |
 | parametri | System::ArrayPtr\<System::SharedPtr\<Object\>\> | Una raccolta di parametri. |
 
@@ -30,7 +30,6 @@ System::Web::Services::Protocols::SoapClientMessage::SoapClientMessage(System::S
 * Class [SoapHttpClientProtocol](../../soaphttpclientprotocol/)
 * Class [String](../../../system/string/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
-* Class [Object](../../../system/object/)
 * Class [SoapClientMessage](../)
 * Namespace [System::Web::Services::Protocols](../../)
 * Library [Aspose.Font for C++](../../../)

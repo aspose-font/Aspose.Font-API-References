@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::UriSchemeFile campo"
+title: "System::Uri::UriSchemeFile field"
 linktitle: "UriSchemeFile"
 second_title: "Aspose.Font per C++"
-description: "System::Uri::UriSchemeFile campo. Specifica che il Uri è un puntatore a un file in C++."
+description: "System::Uri::UriSchemeFile field. Specifica che l'Uri è un puntatore a un file in C++."
 type: docs
 weight: 4700
 url: /it/cpp/system/uri/urischemefile/

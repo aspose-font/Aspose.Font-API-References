@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::PublicKey::get_EncodedParameters metodo"
+title: "Metodo System::Security::Cryptography::X509Certificates::PublicKey::get_EncodedParameters"
 linktitle: "get_EncodedParameters"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::X509Certificates::PublicKey::get_EncodedParameters metodo. Ottiene i parametri della chiave pubblica codificati in ASN.1 in C++."
+description: "Metodo System::Security::Cryptography::X509Certificates::PublicKey::get_EncodedParameters. Ottiene i parametri della chiave pubblica codificati in ASN.1 in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.security.cryptography.x509certificates/publickey/get_encodedparameters/

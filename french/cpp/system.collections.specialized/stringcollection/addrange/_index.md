@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Specialized::StringCollection::AddRange méthode"
-linktitle: "AjouterPlage"
+linktitle: "AddRange"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Specialized::StringCollection::AddRange méthode. Ajoute des éléments dans le conteneur en C++."
 type: docs
@@ -19,7 +19,7 @@ void System::Collections::Specialized::StringCollection::AddRange(const ArrayPtr
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| plage | const ArrayPtr\\<System::String\\>\\& | Conteneur des éléments à insérer. |
+| plage | const ArrayPtr\<System::String\>\& | Conteneur d'éléments à insérer. |
 
 ## Voir aussi
 

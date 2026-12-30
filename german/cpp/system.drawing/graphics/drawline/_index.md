@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::DrawLine Methode"
+title: "System::Drawing::Graphics::DrawLine-Methode"
 linktitle: "DrawLine"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::DrawLine Methode. Zeichnet die angegebene Linie mit dem angegebenen Pen in C++."
+description: "System::Drawing::Graphics::DrawLine-Methode. Zeichnet die angegebene Linie mit dem angegebenen Stift in C++."
 type: docs
 weight: 2100
 url: /de/cpp/system.drawing/graphics/drawline/
@@ -21,9 +21,9 @@ void System::Drawing::Graphics::DrawLine(const SharedPtr<Pen> &pen, float x1, fl
 | --- | --- | --- |
 | pen | const SharedPtr\<Pen\>\& | Ein [Pen](../../pen/)-Objekt, das die grafischen Eigenschaften der zu zeichnenden Linie festlegt |
 | x1 | float | Die X‑Koordinate des ersten Punktes, der die zu zeichnende Linie definiert |
-| y1 | float | Die Y‑Koordinate des ersten Punktes, der die zu zeichnende Linie definiert |
-| x2 | float | Die X‑Koordinate des zweiten Punktes, der die zu zeichnende Linie definiert |
-| y2 | float | Die Y‑Koordinate des zweiten Punktes, der die zu zeichnende Linie definiert |
+| y1 | float | Die Y-Koordinate des ersten Punktes, der die zu zeichnende Linie definiert |
+| x2 | float | Die X-Koordinate des zweiten Punktes, der die zu zeichnende Linie definiert |
+| y2 | float | Die Y-Koordinate des zweiten Punktes, der die zu zeichnende Linie definiert |
 
 ## Siehe auch
 
@@ -46,9 +46,9 @@ void System::Drawing::Graphics::DrawLine(const SharedPtr<Pen> &pen, int x1, int 
 | --- | --- | --- |
 | pen | const SharedPtr\<Pen\>\& | Ein [Pen](../../pen/)-Objekt, das die grafischen Eigenschaften der zu zeichnenden Linie festlegt |
 | x1 | int | Die X‑Koordinate des ersten Punktes, der die zu zeichnende Linie definiert |
-| y1 | int | Die Y‑Koordinate des ersten Punktes, der die zu zeichnende Linie definiert |
-| x2 | int | Die X‑Koordinate des zweiten Punktes, der die zu zeichnende Linie definiert |
-| y2 | int | Die Y‑Koordinate des zweiten Punktes, der die zu zeichnende Linie definiert |
+| y1 | int | Die Y-Koordinate des ersten Punktes, der die zu zeichnende Linie definiert |
+| x2 | int | Die X-Koordinate des zweiten Punktes, der die zu zeichnende Linie definiert |
+| y2 | int | Die Y-Koordinate des zweiten Punktes, der die zu zeichnende Linie definiert |
 
 ## Siehe auch
 

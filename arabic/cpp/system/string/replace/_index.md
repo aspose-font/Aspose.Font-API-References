@@ -1,10 +1,10 @@
 ---
 title: "طريقة System::String::Replace"
-linktitle: "استبدال"
+linktitle: "Replace"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::String::Replace. تستبدل جميع تكرارات الحرف في السلسلة في C++."
 type: docs
-weight: 4000
+weight: 4100
 url: /ar/cpp/system/string/replace/
 ---
 ## String::Replace(char_t, char_t) const method
@@ -29,13 +29,12 @@ String System::String::Replace(char_t oldValue, char_t newValue) const
 ## انظر أيضًا
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Replace(const String\&, const String\&) const method
 
 
-يستبدل جميع تكرارات البحث في هذه السلسلة.
+يستبدل جميع تكرارات lookup في هذه السلسلة.
 
 ```cpp
 String System::String::Replace(const String &oldValue, const String &newValue) const
@@ -53,7 +52,6 @@ String System::String::Replace(const String &oldValue, const String &newValue) c
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

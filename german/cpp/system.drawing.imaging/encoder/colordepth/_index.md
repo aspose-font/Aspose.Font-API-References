@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Imaging::Encoder::ColorDepth Feld"
-linktitle: "Farbtiefe"
+linktitle: "ColorDepth"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Imaging::Encoder::ColorDepth Feld. Eine Instanz der Encoder‑Klasse, die die Farbtiefe‑Parameterkategorie in C++ darstellt."
+description: "System::Drawing::Imaging::Encoder::ColorDepth Feld. Eine Instanz der Encoder-Klasse, die die Farbtiefe-Parameterkategorie in C++ darstellt."
 type: docs
 weight: 400
 url: /de/cpp/system.drawing.imaging/encoder/colordepth/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/encoder/colordepth/
 ## ColorDepth field
 
 
-Eine Instanz der [Encoder](../)‑Klasse, die die Farbtiefe‑Parameterkategorie darstellt.
+Eine Instanz der [Encoder](../)-Klasse, die die Farbtiefe-Parameterkategorie darstellt.
 
 ```cpp
 static const EncoderPtr System::Drawing::Imaging::Encoder::ColorDepth

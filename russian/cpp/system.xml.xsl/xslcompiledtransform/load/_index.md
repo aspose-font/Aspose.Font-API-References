@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XslCompiledTransform::Load метод"
-linktitle: "Load"
+title: "System::Xml::Xsl::XslCompiledTransform::Load method"
+linktitle: "Загрузка"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Xsl::XslCompiledTransform::Load метод. Компилирует таблицу стилей, содержащуюся в объекте IXPathNavigable, в C++."
+description: "System::Xml::Xsl::XslCompiledTransform::Load method. Компилирует таблицу стилей, содержащуюся в объекте IXPathNavigable, в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml.xsl/xslcompiledtransform/load/
@@ -42,7 +42,7 @@ void System::Xml::Xsl::XslCompiledTransform::Load(const SharedPtr<System::Xml::X
 | --- | --- | --- |
 | stylesheet | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Объект, реализующий интерфейс IXPathNavigable. Он может быть либо [XmlNode](../../../system.xml/xmlnode/) (обычно [XmlDocument](../../../system.xml/xmldocument/)), либо XPathDocument, содержащим таблицу стилей. |
 | settings | SharedPtr\<XsltSettings\> | Настройки [XsltSettings](../../xsltsettings/), применяемые к таблице стилей. Если значение **nullptr**, применяется настройка [XsltSettings::get_Default](../../xsltsettings/get_default/). |
-| stylesheetResolver | SharedPtr\<XmlResolver\> | [XmlResolver](../../../system.xml/xmlresolver/) используется для разрешения любых таблиц стилей, указанных в элементах XSLT **import** и **include**. Если значение **nullptr**, внешние ресурсы не разрешаются. |
+| stylesheetResolver | SharedPtr\<XmlResolver\> | [XmlResolver](../../../system.xml/xmlresolver/), используемый для разрешения любых таблиц стилей, указанных в элементах XSLT **import** и **include**. Если значение **nullptr**, внешние ресурсы не разрешаются. |
 
 ## См. также
 
@@ -65,7 +65,7 @@ void System::Xml::Xsl::XslCompiledTransform::Load(const SharedPtr<XmlReader> &st
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| stylesheet | const SharedPtr\<XmlReader\>\& | Объект [XmlReader](../../../system.xml/xmlreader/), содержащий таблицу стилей. |
+| stylesheet | const SharedPtr\<XmlReader\>\& | [XmlReader](../../../system.xml/xmlreader/) с таблицей стилей. |
 
 ## См. также
 
@@ -77,7 +77,7 @@ void System::Xml::Xsl::XslCompiledTransform::Load(const SharedPtr<XmlReader> &st
 ## XslCompiledTransform::Load(const SharedPtr\<XmlReader\>\&, const SharedPtr\<XsltSettings\>\&, const SharedPtr\<XmlResolver\>\&) method
 
 
-Компилирует XSLT‑таблицу стилей, содержащуюся в [XmlReader](../../../system.xml/xmlreader/). [XmlResolver](../../../system.xml/xmlresolver/) разрешает любые элементы **import** или **include** XSLT, а настройки XSLT определяют разрешения для таблицы стилей.
+Компилирует XSLT‑таблицу стилей, содержащуюся в [XmlReader](../../../system.xml/xmlreader/). [XmlResolver](../../../system.xml/xmlresolver/) разрешает любые элементы XSLT **import** или **include**, а настройки XSLT определяют разрешения для таблицы стилей.
 
 ```cpp
 void System::Xml::Xsl::XslCompiledTransform::Load(const SharedPtr<XmlReader> &stylesheet, const SharedPtr<XsltSettings> &settings, const SharedPtr<XmlResolver> &stylesheetResolver)
@@ -86,9 +86,9 @@ void System::Xml::Xsl::XslCompiledTransform::Load(const SharedPtr<XmlReader> &st
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| stylesheet | const SharedPtr\<XmlReader\>\& | Объект [XmlReader](../../../system.xml/xmlreader/), содержащий таблицу стилей. |
+| stylesheet | const SharedPtr\<XmlReader\>\& | [XmlReader](../../../system.xml/xmlreader/) с таблицей стилей. |
 | settings | const SharedPtr\<XsltSettings\>\& | Настройки [XsltSettings](../../xsltsettings/), применяемые к таблице стилей. Если значение **nullptr**, применяется настройка [XsltSettings::get_Default](../../xsltsettings/get_default/). |
-| stylesheetResolver | const SharedPtr\<XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/) используется для разрешения любых таблиц стилей, указанных в элементах XSLT **import** и **include**. Если значение **nullptr**, внешние ресурсы не разрешаются. |
+| stylesheetResolver | const SharedPtr\<XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/), используемый для разрешения любых таблиц стилей, указанных в элементах XSLT **import** и **include**. Если значение **nullptr**, внешние ресурсы не разрешаются. |
 
 ## См. также
 
@@ -122,7 +122,7 @@ void System::Xml::Xsl::XslCompiledTransform::Load(const String &stylesheetUri)
 ## XslCompiledTransform::Load(const String\&, const SharedPtr\<XsltSettings\>\&, const SharedPtr\<XmlResolver\>\&) method
 
 
-Загружает и компилирует XSLT‑таблицу стилей, указанную в URI. [XmlResolver](../../../system.xml/xmlresolver/) разрешает любые элементы **import** или **include** XSLT, а настройки XSLT определяют разрешения для таблицы стилей.
+Загружает и компилирует XSLT‑таблицу стилей, указанную в URI. [XmlResolver](../../../system.xml/xmlresolver/) разрешает любые элементы XSLT **import** или **include**, а настройки XSLT определяют разрешения для таблицы стилей.
 
 ```cpp
 void System::Xml::Xsl::XslCompiledTransform::Load(const String &stylesheetUri, const SharedPtr<XsltSettings> &settings, const SharedPtr<XmlResolver> &stylesheetResolver)
@@ -133,7 +133,7 @@ void System::Xml::Xsl::XslCompiledTransform::Load(const String &stylesheetUri, c
 | --- | --- | --- |
 | stylesheetUri | const String\& | URI таблицы стилей. |
 | settings | const SharedPtr\<XsltSettings\>\& | Настройки [XsltSettings](../../xsltsettings/), применяемые к таблице стилей. Если значение **nullptr**, применяется настройка [XsltSettings::get_Default](../../xsltsettings/get_default/). |
-| stylesheetResolver | const SharedPtr\<XmlResolver\>\& | Объект [XmlResolver](../../../system.xml/xmlresolver/), используемый для разрешения URI таблицы стилей и любых таблиц стилей, указанных в элементах XSLT **import** и **include**. |
+| stylesheetResolver | const SharedPtr\<XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/), используемый для разрешения URI таблицы стилей и любых таблиц стилей, указанных в элементах XSLT **import** и **include**. |
 
 ## См. также
 

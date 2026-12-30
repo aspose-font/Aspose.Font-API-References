@@ -1,5 +1,5 @@
 ---
-title: "Méthode Aspose::Font::CffDataProviders::IStringIndexAdapter::GetItem"
+title: "Aspose::Font::CffDataProviders::IStringIndexAdapter::GetItem méthode"
 linktitle: "GetItem"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode GetItem de la classe Aspose::Font::CffDataProviders::IStringIndexAdapter en C++."

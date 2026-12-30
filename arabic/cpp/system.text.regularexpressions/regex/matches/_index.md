@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::RegularExpressions::Regex::Matches"
-linktitle: "المطابقات"
+title: "System::Text::RegularExpressions::Regex::Matches طريقة"
+linktitle: "Matches"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::RegularExpressions::Regex::Matches. يحصل على جميع المطابقات للتعبير النمطي في السلسلة المعطاة عن طريق المطابقة المتكررة في C++."
+description: "System::Text::RegularExpressions::Regex::Matches طريقة. يحصل على جميع المطابقات للتعبير النمطي في السلسلة المعطاة عن طريق المطابقة المتكررة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.text.regularexpressions/regex/matches/
@@ -19,8 +19,8 @@ MatchCollectionPtr System::Text::RegularExpressions::Regex::Matches(const String
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | const String\& | سلسلة الإدخال. |
-| startat | int | الفهرس لبدء المطابقة عنده. |
+| الإدخال | const String\& | السلسلة المدخلة. |
+| startat | int | [Index](../../../system/index/) للبدء بالمطابقة عند. |
 
 ### ReturnValue
 
@@ -45,16 +45,16 @@ static MatchCollectionPtr System::Text::RegularExpressions::Regex::Matches(const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | const String\& | سلسلة الإدخال. |
-| pattern | const String\& | نمط التعبير النمطي. |
-| الخيارات | RegexOptions | خيارات المطابقة. |
+| الإدخال | const String\& | السلسلة المدخلة. |
+| نمط | const String\& | نمط Regexp. |
+| خيارات | RegexOptions | خيارات المطابقة. |
 | matchTimeout | TimeSpan | مهلة. |
 | startat | int | [Match](../../match/) موضع البداية. |
 | الطول | int | عدد الأحرف للبحث عبرها (0 يعطل الحد). |
 
 ### ReturnValue
 
-جميع المطابقات التي تم العثور عليها عبر المطابقة المتكررة.
+جميع المطابقات التي تم العثور عليها عن طريق المطابقة المتكررة.
 
 ## انظر أيضًا
 

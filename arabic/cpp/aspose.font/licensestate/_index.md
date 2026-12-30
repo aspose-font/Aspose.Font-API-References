@@ -1,8 +1,8 @@
 ---
-title: "تعداد Aspose::Font::LicenseState"
+title: "Aspose::Font::LicenseState تعداد"
 linktitle: "LicenseState"
 second_title: "Aspose.Font لـ C++"
-description: "تعداد Aspose::Font::LicenseState. يُمثّل حالات الترخيص الممكنة في C++."
+description: "Aspose::Font::LicenseState تعداد. يمثل حالات الترخيص الممكنة في C++."
 type: docs
 weight: 3500
 url: /ar/cpp/aspose.font/licensestate/
@@ -20,8 +20,8 @@ enum class LicenseState
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| Evaluation | 0 | الترخيص هو Evaluation. |
-| Licensed | 1 | الترخيص هو ترخيص صالح وصحيح. |
+| تقييم | 0 | الترخيص هو تجريبي. |
+| مرخص | 1 | الترخيص هو ترخيص صالح وصحيح. |
 
 ## انظر أيضًا
 

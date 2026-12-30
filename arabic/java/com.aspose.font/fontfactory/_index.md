@@ -1,9 +1,9 @@
 ---
 title: "FontFactory"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يحتوي على وظائف لفتح الخطوط من أنواع مختلفة وطرق أخرى لإنشاء كائنات متنوعة."
 type: docs
-weight: 41
+weight: 43
 url: /ar/java/com.aspose.font/fontfactory/
 ---
 **Inheritance:**
@@ -12,12 +12,12 @@ java.lang.Object
 public class FontFactory
 ```
 
-يحتوي على وظيفة لفتح الخطوط من أنواع مختلفة وطرق أخرى لإنشاء كائنات مختلفة.
-## المنشئات
+يحتوي على وظيفة لفتح الخطوط من أنواع مختلفة وطرق أخرى لإنشاء كائنات متنوعة.
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
-| [FontFactory()](#FontFactory--) | منشئ |
+| [FontFactory()](#FontFactory--) | المُنشئ |
 ## الطرق
 
 | طريقة | الوصف |
@@ -28,9 +28,9 @@ public class FontFactory
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [open(FontDefinition fontDefinition)](#open-com.aspose.font.FontDefinition-) | يفتح خطًا باستخدام كائن FontDefinition. |
-| [open(FontType fontType, byte[] fontData)](#open-com.aspose.font.FontType-byte---) | يفتح خطًا باستخدام نوع الخط ومصفوفة بايتات بيانات الخط. |
-| [open(FontType fontType, StreamSource fontStreamSource)](#open-com.aspose.font.FontType-com.aspose.font.StreamSource-) | يفتح خطًا باستخدام نوع الخط ومصدر الدفق. |
-| [open(FontType fontType, String fileName)](#open-com.aspose.font.FontType-java.lang.String-) | يفتح خطًا باستخدام نوع الخط واسم ملف الخط. |
+| [open(FontType fontType, byte[] fontData)](#open-com.aspose.font.FontType-byte---) | يفتح خطًا، باستخدام نوع الخط ومصفوفة بايت لبيانات الخط. |
+| [open(FontType fontType, StreamSource fontStreamSource)](#open-com.aspose.font.FontType-com.aspose.font.StreamSource-) | يفتح خطًا، باستخدام نوع الخط ومصدر الدفق. |
+| [open(FontType fontType, String fileName)](#open-com.aspose.font.FontType-java.lang.String-) | يفتح خطًا، باستخدام نوع الخط واسم ملف الخط. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -41,7 +41,7 @@ public FontFactory()
 ```
 
 
-منشئ
+المُنشئ
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -105,7 +105,7 @@ public Font open(FontDefinition fontDefinition)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fontDefinition | [FontDefinition](../../com.aspose.font/fontdefinition) | كائن تعريف الخط. |
+| fontDefinition | [FontDefinition](../../com.aspose.font/fontdefinition) | كائن تعريف Font. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.
@@ -115,12 +115,12 @@ public Font open(FontType fontType, byte[] fontData)
 ```
 
 
-يفتح خطًا باستخدام نوع الخط ومصفوفة بايتات بيانات الخط.
+يفتح خطًا، باستخدام نوع الخط ومصفوفة بايت لبيانات الخط.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fontType | [FontType](../../com.aspose.font/fonttype) | نوع الخط. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | نوع Font. |
 | fontData | byte[] | مصفوفة بايت لتحميل الخط منها. |
 
 **Returns:**
@@ -131,13 +131,13 @@ public Font open(FontType fontType, StreamSource fontStreamSource)
 ```
 
 
-يفتح خطًا باستخدام نوع الخط ومصدر الدفق.
+يفتح خطًا، باستخدام نوع الخط ومصدر الدفق.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fontType | [FontType](../../com.aspose.font/fonttype) | نوع الخط. |
-| fontStreamSource | [StreamSource](../../com.aspose.font/streamsource) | مصدر الدفق للخط. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | نوع Font. |
+| fontStreamSource | [StreamSource](../../com.aspose.font/streamsource) | مصدر Stream للخط. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.
@@ -147,13 +147,13 @@ public Font open(FontType fontType, String fileName)
 ```
 
 
-يفتح خطًا باستخدام نوع الخط واسم ملف الخط.
+يفتح خطًا، باستخدام نوع الخط واسم ملف الخط.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fontType | [FontType](../../com.aspose.font/fonttype) | نوع الخط. |
-| fileName | java.lang.String | اسم ملف الخط. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | نوع Font. |
+| fileName | java.lang.String | اسم ملف Font. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.

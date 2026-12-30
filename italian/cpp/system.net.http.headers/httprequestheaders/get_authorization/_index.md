@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::get_Authorization method"
+title: "System::Net::Http::Headers::HttpRequestHeaders::get_Authorization metodo"
 linktitle: "get_Authorization"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_Authorization method. Ottiene un valore dell'intestazione ''Authorization'' in C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_Authorization metodo. Ottiene un valore dell'intestazione ''Authorization'' in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.net.http.headers/httprequestheaders/get_authorization/

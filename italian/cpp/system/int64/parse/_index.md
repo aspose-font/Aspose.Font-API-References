@@ -2,7 +2,7 @@
 title: "Metodo System::Int64::Parse"
 linktitle: "Analizza"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Int64::Parse. Converte la stringa specificata contenente la rappresentazione testuale di un numero nell'intero con segno a 64 bit equivalente in C++."
+description: "Metodo System::Int64::Parse. Converte la stringa specificata contenente la rappresentazione testuale di un numero nel corrispondente intero con segno a 64 bit in C++."
 type: docs
 weight: 100
 url: /it/cpp/system/int64/parse/
@@ -19,7 +19,7 @@ static int64_t System::Int64::Parse(const String &value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | La stringa da convertire. |
+| valore | const String\\& | La stringa da convertire. |
 
 ### ReturnValue
 
@@ -77,7 +77,7 @@ static int64_t System::Int64::Parse(const String &value, const SharedPtr<IFormat
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | La stringa da convertire. |
+| valore | const String\\& | La stringa da convertire. |
 | provider | const SharedPtr\<IFormatProvider\>\& | Un puntatore a un oggetto che contiene le informazioni sul formato della stringa. |
 
 ### ReturnValue
@@ -140,8 +140,8 @@ static int64_t System::Int64::Parse(const String &value, Globalization::NumberSt
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | La stringa da convertire. |
-| stili | Globalization::NumberStyles | Una combinazione bitwise dei valori dell'enumerazione NumberStyles che specifica lo stile consentito della rappresentazione testuale di un numero. |
+| valore | const String\\& | La stringa da convertire. |
+| styles | Globalization::NumberStyles | Una combinazione bitwise dei valori dell'enumerazione NumberStyles che specifica lo stile consentito della rappresentazione stringa di un numero. |
 | provider | const SharedPtr\<IFormatProvider\>\& | Un puntatore a un oggetto che contiene le informazioni sul formato della stringa. |
 
 ### ReturnValue

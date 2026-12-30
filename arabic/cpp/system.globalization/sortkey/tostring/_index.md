@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/sortkey/tostring/
 ## SortKey::ToString method
 
 
-يحول الكائن الحالي إلى تمثيله النصي.
+يحوّل الكائن الحالي إلى تمثيله النصي.
 
 ```cpp
 String System::Globalization::SortKey::ToString() const override

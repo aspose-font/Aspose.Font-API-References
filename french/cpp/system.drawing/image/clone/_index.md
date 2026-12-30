@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Image::Clone"
+title: "System::Drawing::Image::Clone method"
 linktitle: "Clone"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Image::Clone méthode. Crée une copie de l'objet actuel en C++."
+description: "System::Drawing::Image::Clone method. Crée une copie de l'objet actuel en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.drawing/image/clone/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/image/clone/
 ## Image::Clone method
 
 
-Crée une copie de l'objet actuel.
+Crée une copie de l’objet actuel.
 
 ```cpp
 virtual SharedPtr<Image> System::Drawing::Image::Clone()=0

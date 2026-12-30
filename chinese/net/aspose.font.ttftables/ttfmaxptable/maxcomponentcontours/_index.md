@@ -1,7 +1,7 @@
 ---
 title: "TtfMaxpTable.MaxComponentContours"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfMaxpTable 属性。获取 uint16 maxComponentContours，即复合字形中的轮廓数"
+description: "TtfMaxpTable 属性。获取 uint16 maxComponentContours 在复合字形中的轮廓数"
 type: docs
 weight: 10
 url: /zh/net/aspose.font.ttftables/ttfmaxptable/maxcomponentcontours/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttfmaxptable/maxcomponentcontours/
 public ushort MaxComponentContours { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfMaxpTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

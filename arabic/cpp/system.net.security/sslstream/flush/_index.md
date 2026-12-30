@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslStream::Flush طريقة"
 linktitle: "Flush"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Security::SslStream::Flush طريقة. يمسح مخازن هذا التدفق'' ويكتب جميع البيانات المخزنة في التخزين الأساسي في C++."
+description: "System::Net::Security::SslStream::Flush طريقة. يمسح مخازن الـ stream''s ويكتب جميع البيانات المخزنة مؤقتًا إلى التخزين الأساسي في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.net.security/sslstream/flush/

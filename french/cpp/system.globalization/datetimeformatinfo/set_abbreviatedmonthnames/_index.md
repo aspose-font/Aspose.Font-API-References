@@ -1,8 +1,8 @@
 ---
 title: "System::Globalization::DateTimeFormatInfo::set_AbbreviatedMonthNames méthode"
-linktitle: "définir_NomsMoisAbrégés"
+linktitle: "set_AbbreviatedMonthNames"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::DateTimeFormatInfo::set_AbbreviatedMonthNames méthode. Définit les noms abrégés des mois en C++."
+description: "System::Globalization::DateTimeFormatInfo::set_AbbreviatedMonthNames méthode. Définit les noms de mois abrégés en C++."
 type: docs
 weight: 4400
 url: /fr/cpp/system.globalization/datetimeformatinfo/set_abbreviatedmonthnames/
@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_AbbreviatedMonthNames(const 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) des noms abrégés des mois, commençant par janvier. |
+| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) des noms de mois abrégés, commençant par janvier. |
 
 ## Voir aussi
 

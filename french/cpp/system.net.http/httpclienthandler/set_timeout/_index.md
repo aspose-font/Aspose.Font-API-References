@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Http::HttpClientHandler::set_Timeout"
+title: "System::Net::Http::HttpClientHandler::set_Timeout méthode"
 linktitle: "set_Timeout"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Http::HttpClientHandler::set_Timeout. Obtient une durée en millisecondes après laquelle la requête expirera en C++."
+description: "System::Net::Http::HttpClientHandler::set_Timeout méthode. Obtient une durée en millisecondes après laquelle la requête expirera en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.net.http/httpclienthandler/set_timeout/

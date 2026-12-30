@@ -2,7 +2,7 @@
 title: "Aspose::Font::Glyphs::operator!= méthode"
 linktitle: "operator!="
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Glyphs::operator!= method. Retourne true si deux identifiants de glyphe ne sont pas égaux en C++."
+description: "Aspose::Font::Glyphs::operator!= méthode. Retourne vrai si deux identifiants de glyphe ne sont pas égaux en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/aspose.font.glyphs/operator!=/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.glyphs/operator!=/
 ## Aspose::Font::Glyphs::operator!=(const System::SharedPtr\<GlyphId\>\&, const System::SharedPtr\<System::Object\>\&) method
 
 
-Retourne true si deux identifiants de glyphe ne sont pas égaux.
+Retourne vrai si deux identifiants de glyphe ne sont pas égaux.
 
 ```cpp
 bool Aspose::Font::Glyphs::operator!=(const System::SharedPtr<GlyphId> &obj1, const System::SharedPtr<System::Object> &obj2)
@@ -20,7 +20,7 @@ bool Aspose::Font::Glyphs::operator!=(const System::SharedPtr<GlyphId> &obj1, co
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | obj1 | const System::SharedPtr\<GlyphId\>\& | Premier identifiant de glyphe à comparer. |
-| obj2 | const System::SharedPtr\<System::Object\>\& | Second identifiant de glyphe à comparer. |
+| obj2 | const System::SharedPtr\<System::Object\>\& | Deuxième identifiant de glyphe à comparer. |
 
 ### ReturnValue
 

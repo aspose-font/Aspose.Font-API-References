@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SymmetricAlgorithm::get_BlockSize Methode"
+title: "System::Security::Cryptography::SymmetricAlgorithm::get_BlockSize-Methode"
 linktitle: "get_BlockSize"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::get_BlockSize Methode. Ermittelt die Blockgröße der kryptografischen Operation in C++."
+description: "System::Security::Cryptography::SymmetricAlgorithm::get_BlockSize-Methode. Gibt die Blockgröße der kryptografischen Operation in C++ zurück."
 type: docs
 weight: 500
 url: /de/cpp/system.security.cryptography/symmetricalgorithm/get_blocksize/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/symmetricalgorithm/get_blocksize/
 ## SymmetricAlgorithm::get_BlockSize method
 
 
-Liefert die Blockgröße der kryptografischen Operation.
+Gibt die Blockgröße der kryptografischen Operation zurück.
 
 ```cpp
 virtual int System::Security::Cryptography::SymmetricAlgorithm::get_BlockSize()
@@ -19,7 +19,7 @@ virtual int System::Security::Cryptography::SymmetricAlgorithm::get_BlockSize()
 
 ### ReturnValue
 
-Blockgröße in Bit.
+Blockgröße in Bits.
 
 ## Siehe auch
 

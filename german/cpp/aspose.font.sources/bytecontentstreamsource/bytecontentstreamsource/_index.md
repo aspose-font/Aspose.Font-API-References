@@ -13,13 +13,13 @@ url: /de/cpp/aspose.font.sources/bytecontentstreamsource/bytecontentstreamsource
 Initialisiert ein neues [ByteContentStreamSource](../) Objekt.
 
 ```cpp
-Aspose::Font::Sources::ByteContentStreamSource::ByteContentStreamSource(System::ArrayPtr<uint8_t> fileContent)
+Aspose::Font::Sources::ByteContentStreamSource::ByteContentStreamSource(const System::ArrayPtr<uint8_t> &fileContent)
 ```
 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| fileContent | System::ArrayPtr\<uint8_t\> | Datei-Bytes. |
+| fileContent | const System::ArrayPtr\<uint8_t\>\& | Dateibytes. |
 
 ## Siehe auch
 

@@ -1,10 +1,10 @@
 ---
-title: "System::UriHostNameType Aufzählung"
+title: "System::UriHostNameType-Enum"
 linktitle: "UriHostNameType"
 second_title: "Aspose.Font für C++"
-description: "System::UriHostNameType Aufzählung. Stellt den Typ des Hostnamens in C++ dar."
+description: "System::UriHostNameType-Enum. Stellt den Typ des Hostnamens in C++ dar."
 type: docs
-weight: 9100
+weight: 10100
 url: /de/cpp/system/urihostnametype/
 ---
 ## UriHostNameType enum
@@ -20,7 +20,7 @@ enum class UriHostNameType
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Unbekannt | 0 | Der Hostnamen-Typ ist nicht angegeben. |
+| Unbekannt | 0 | Der Hostnamen-Typ wurde nicht angegeben. |
 | Basic | 1 | Der Name ist gesetzt, aber sein Typ kann nicht bestimmt werden. |
 | Dns | 2 | DNS-Name. |
 | IPv4 | 3 | IPv4-Adresse. |

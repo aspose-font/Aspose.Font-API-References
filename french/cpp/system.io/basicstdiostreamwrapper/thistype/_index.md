@@ -13,7 +13,7 @@ url: /fr/cpp/system.io/basicstdiostreamwrapper/thistype/
 
 
 ```cpp
-using System::IO::BasicSTDIOStreamWrapper< T, typename >::ThisType =  BasicSTDIOStreamWrapper<T>
+using System::IO::BasicSTDIOStreamWrapper< T, typename >::ThisType = BasicSTDIOStreamWrapper<T>
 ```
 
 ## Voir aussi

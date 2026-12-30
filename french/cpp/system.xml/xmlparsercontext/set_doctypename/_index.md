@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlParserContext::set_DocTypeName"
+title: "System::Xml::XmlParserContext::set_DocTypeName méthode"
 linktitle: "set_DocTypeName"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlParserContext::set_DocTypeName. Définit le nom de la déclaration du type de document en C++."
+description: "System::Xml::XmlParserContext::set_DocTypeName méthode. Définit le nom de la déclaration du type de document en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.xml/xmlparsercontext/set_doctypename/

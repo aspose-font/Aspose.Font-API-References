@@ -10,7 +10,7 @@ url: /ar/cpp/system.componentmodel/doworkeventargs/get_argument/
 ## DoWorkEventArgs::get_Argument method
 
 
-يحصل على خاصية Argument؛ غير مُنفَّذة.
+يحصل على خاصية Argument؛ غير مُنفّذة.
 
 ```cpp
 SharedPtr<System::Object> System::ComponentModel::DoWorkEventArgs::get_Argument()

@@ -1,7 +1,7 @@
 ---
 title: "IFontMetrics.GetTypoAscender"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة IFontMetrics. تُرجع الصاعد الطباعي لحجم خط محدد"
+description: "طريقة IFontMetrics. تُرجع الصاعد الطباعي لحجم الخط المحدد"
 type: docs
 weight: 160
 url: /ar/net/aspose.font/ifontmetrics/gettypoascender/
@@ -22,7 +22,7 @@ public double GetTypoAscender(double fontSize)
 
 قيمة الصاعد الطباعي.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFontMetrics](../)
 * namespace [Aspose.Font](../../../aspose.font/)

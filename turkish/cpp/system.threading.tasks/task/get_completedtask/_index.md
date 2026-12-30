@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::Tasks::Task::get_CompletedTask metodu"
+title: "System::Threading::Tasks::Task::get_CompletedTask yöntemi"
 linktitle: "get_CompletedTask"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::Tasks::Task::get_CompletedTask yöntemi. C++'ta tamamlanmış bir görev (tek örnek) alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::Tasks::Task::get_CompletedTask yöntemi. C++'da tamamlanmış bir görevi (tek örnek) alır."
 type: docs
-weight: 2600
+weight: 2700
 url: /tr/cpp/system.threading.tasks/task/get_completedtask/
 ---
 ## Task::get_CompletedTask method

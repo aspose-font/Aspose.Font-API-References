@@ -1,7 +1,7 @@
 ---
 title: "TtfHeadTable.MagicNumber"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfHeadTable 属性。获取设置为 0x5F0F3CF5 的 uint32 magicNumber"
+description: "TtfHeadTable 属性。获取 设置为 0x5F0F3CF5 的 uint32 magicNumber"
 type: docs
 weight: 100
 url: /zh/net/aspose.font.ttftables/ttfheadtable/magicnumber/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttfheadtable/magicnumber/
 public uint MagicNumber { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfHeadTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

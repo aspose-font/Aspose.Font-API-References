@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ProductInfoHeaderValue::get_Comment Methode"
+title: "System::Net::Http::Headers::ProductInfoHeaderValue::get_Comment-Methode"
 linktitle: "get_Comment"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::ProductInfoHeaderValue::get_Comment Methode. Gibt einen Kommentar in C++ zurück."
+description: "System::Net::Http::Headers::ProductInfoHeaderValue::get_Comment-Methode. Gibt einen Kommentar in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.net.http.headers/productinfoheadervalue/get_comment/

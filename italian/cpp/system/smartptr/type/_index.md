@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::Type metodo"
+title: "System::SmartPtr::Type method"
 linktitle: "Tipo"
 second_title: "Aspose.Font per C++"
-description: "System::SmartPtr::Type metodo. Scorciatoia per ottenere l'oggetto System::TypeInfo per il tipo Pointee_ in C++."
+description: "System::SmartPtr::Type method. Scorciatoia per ottenere l'oggetto System::TypeInfo per il tipo Pointee_ in C++."
 type: docs
 weight: 3700
 url: /it/cpp/system/smartptr/type/
@@ -19,7 +19,7 @@ static const System::TypeInfo & System::SmartPtr<T>::Type()
 
 ### ReturnValue
 
-Riferimento costante alla struttura [TypeInfo](../../typeinfo/) che descrive il tipo [Pointee_](../pointee_/).
+Riferimento const alla struttura [TypeInfo](../../typeinfo/) che descrive il tipo [Pointee_](../pointee_/).
 
 ## Vedi anche
 

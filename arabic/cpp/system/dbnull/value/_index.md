@@ -1,8 +1,8 @@
 ---
-title: "System::DBNull::Value حقل"
+title: "System::DBNull::Value field"
 linktitle: "القيمة"
 second_title: "Aspose.Font لـ C++"
-description: "System::DBNull::Value حقل. مؤشر مشترك إلى نسخة من DBNull في C++."
+description: "System::DBNull::Value field. مؤشر مشترك إلى نسخة من DBNull في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system/dbnull/value/

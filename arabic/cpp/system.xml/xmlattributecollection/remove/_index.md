@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Xml::XmlAttributeCollection::Remove"
-linktitle: "Remove"
+linktitle: "إزالة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlAttributeCollection::Remove. يزيل السمة المحددة من المجموعة في C++."
+description: "طريقة System::Xml::XmlAttributeCollection::Remove. تُزيل السمة المحددة من المجموعة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml/xmlattributecollection/remove/
@@ -19,11 +19,11 @@ SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::Remove(const Shared
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العقدة | const SharedPtr\<XmlAttribute\>\& | السمة التي سيتم إزالتها. |
+| node | const SharedPtr\<XmlAttribute\>\& | السمة التي سيتم إزالتها. |
 
 ### ReturnValue
 
-العقدة التي أزيلت أو **nullptr** إذا لم يتم العثور عليها في المجموعة.
+العقدة التي أُزيلت أو **nullptr** إذا لم تُعثر عليها في المجموعة.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::AppendChild metodo"
+title: "Metodo System::Xml::XPath::XPathNavigator::AppendChild"
 linktitle: "AppendChild"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XPath::XPathNavigator::AppendChild metodo. Restituisce un oggetto XmlWriter utilizzato per creare uno o più nuovi nodi figlio alla fine dell'elenco dei nodi figlio del nodo corrente in C++."
+description: "Metodo System::Xml::XPath::XPathNavigator::AppendChild. Restituisce un oggetto XmlWriter utilizzato per creare uno o più nuovi nodi figlio alla fine dell'elenco dei nodi figlio del nodo corrente in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.xml.xpath/xpathnavigator/appendchild/
@@ -82,7 +82,7 @@ virtual void System::Xml::XPath::XPathNavigator::AppendChild(String newChild)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| newChild | Stringa | La stringa di dati XML per il nuovo nodo figlio. |
+| newChild | Stringa | La stringa dei dati XML per il nuovo nodo figlio. |
 
 ## Vedi anche
 

@@ -19,7 +19,7 @@ bool System::Text::UTF8Encoding::Equals(SharedPtr<Object> obj) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | SharedPtr\<Object\> | [Object](../../../system/object/) для сравнения. |
+| obj | SharedPtr\<Object\> | [Object](../../../system/object/) для сравнения с. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ bool System::Text::UTF8Encoding::Equals(SharedPtr<Object> obj) override
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [UTF8Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

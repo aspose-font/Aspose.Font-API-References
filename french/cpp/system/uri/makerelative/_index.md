@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::MakeRelative méthode"
+title: "Méthode System::Uri::MakeRelative"
 linktitle: "MakeRelative"
 second_title: "Aspose.Font pour C++"
-description: "System::Uri::MakeRelative méthode. Détermine la différence entre deux instances Uri en C++."
+description: "Méthode System::Uri::MakeRelative. Détermine la différence entre deux instances Uri en C++."
 type: docs
 weight: 3000
 url: /fr/cpp/system/uri/makerelative/
@@ -23,13 +23,12 @@ String System::Uri::MakeRelative(const SharedPtr<Uri> &toUri)
 
 ### ReturnValue
 
-Si le nom d'hôte et le schéma des URI représentés par l'objet actuel et **toUri** sont identiques, alors cette méthode renvoie une [String](../../string/) qui représente un [Uri](../) relatif, qui, lorsqu'il est ajouté à l'instance URI actuelle, produit **toUri**. Si le nom d'hôte ou le schéma diffèrent, alors cette méthode renvoie une [String](../../string/) qui représente le paramètre **uri**.
+Si le nom d'hôte et le schéma des URI représentés par l'objet actuel et **toUri** sont identiques, alors cette méthode renvoie un [String](../../string/) qui représente un [Uri](../) relatif, qui, lorsqu'il est ajouté à l'instance d'URI actuelle, produit **toUri**. Si le nom d'hôte ou le schéma est différent, alors cette méthode renvoie un [String](../../string/) qui représente le paramètre **uri**.
 
 ## Voir aussi
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Uri](../)
 * Class [Uri](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

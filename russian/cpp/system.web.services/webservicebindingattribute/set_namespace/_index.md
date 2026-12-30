@@ -19,7 +19,7 @@ void System::Web::Services::WebServiceBindingAttribute::set_Namespace(String val
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Значение, которое должно быть установлено. |
+| value | Строка | Значение, которое должно быть установлено. |
 
 ## См. также
 

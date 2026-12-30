@@ -19,7 +19,7 @@ XmlSchemaForm System::Xml::Schema::XmlSchemaAttribute::get_Form()
 
 ### ReturnValue
 
-Einer der [XmlSchemaForm](../../xmlschemaform/)-Werte. Der Standardwert ist der [XmlSchema::get_AttributeFormDefault](../../xmlschema/get_attributeformdefault/)-Wert des Schemaelements, das das Attribut enthält. Optional.
+Einer der [XmlSchemaForm](../../xmlschemaform/)-Werte. Der Standardwert ist der [XmlSchema::get_AttributeFormDefault](../../xmlschema/get_attributeformdefault/)-Wert des Schematenelements, das das Attribut enthält. Optional.
 
 ## Siehe auch
 

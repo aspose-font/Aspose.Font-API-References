@@ -20,7 +20,6 @@ void System::Drawing::Graphics::ExcludeClip(const SharedPtr<Region> &region)
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../../region/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

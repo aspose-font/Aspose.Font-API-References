@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::Queue::Peek méthode"
 linktitle: "Peek"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::Generic::Queue::Peek. Obtient l'élément du début de la file d'attente, mais ne le supprime pas de la file en C++."
+description: "System::Collections::Generic::Queue::Peek méthode. Obtient l'élément du début de la file d'attente, mais ne le supprime pas de la file en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.collections.generic/queue/peek/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/queue/peek/
 ## Queue::Peek method
 
 
-Obtient l'élément du début de la queue, mais ne le supprime pas de la queue.
+Récupère l'élément du début de la file d'attente, mais ne le supprime pas de la file.
 
 ```cpp
 T System::Collections::Generic::Queue<T>::Peek()
@@ -19,7 +19,7 @@ T System::Collections::Generic::Queue<T>::Peek()
 
 ### ReturnValue
 
-Premier élément de la file d'attente.
+Premier élément dans la file d'attente.
 
 ## Voir aussi
 

@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttftables/ttfhmtxtable/metriclist/get_count/
 ## MetricList::get_Count method
 
 
-get_LeftSidebearings
+Получает количество метрик.
 
 ```cpp
 int32_t Aspose::Font::TtfTables::TtfHmtxTable::MetricList::get_Count()

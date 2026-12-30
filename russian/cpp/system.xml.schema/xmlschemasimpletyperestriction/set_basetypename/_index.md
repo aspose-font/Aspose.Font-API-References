@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::set_BaseTypeName метод"
+title: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::set_BaseTypeName method"
 linktitle: "set_BaseTypeName"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::set_BaseTypeName метод. Устанавливает имя квалифицированного базового типа в C++."
+description: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::set_BaseTypeName method. Устанавливает имя квалифицированного базового типа в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml.schema/xmlschemasimpletyperestriction/set_basetypename/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaSimpleTypeRestriction::set_BaseTypeName(const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlQualifiedName\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlQualifiedName\>\& | Значение для установки. |
 
 ## См. также
 

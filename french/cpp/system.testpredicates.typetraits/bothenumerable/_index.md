@@ -10,10 +10,10 @@ url: /fr/cpp/system.testpredicates.typetraits/bothenumerable/
 ## BothEnumerable typedef
 
 
-Vérifie si les deux arguments de type sont IEnumerable. Le cas échéant, le membre value est mis à true, sinon il est mis à false.
+Vérifie si les deux arguments de type sont IEnumerable. Si c'est le cas, le membre value est mis à true, sinon il est mis à false.
 
 ```cpp
-using System::TestPredicates::TypeTraits::BothEnumerable =  std::integral_constant<bool, IsEnumerable<T1>::value && IsEnumerable<T2>::value>
+using System::TestPredicates::TypeTraits::BothEnumerable = std::integral_constant<bool, IsEnumerable<T1>::value && IsEnumerable<T2>::value>
 ```
 
 

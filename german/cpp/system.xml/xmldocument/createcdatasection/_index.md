@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::CreateCDataSection Methode"
+title: "System::Xml::XmlDocument::CreateCDataSection-Methode"
 linktitle: "CreateCDataSection"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlDocument::CreateCDataSection Methode. Erstellt ein XmlCDataSection, das die angegebenen Daten in C++ enthält."
+description: "System::Xml::XmlDocument::CreateCDataSection-Methode. Erstellt ein XmlCDataSection, das die angegebenen Daten in C++ enthält."
 type: docs
 weight: 400
 url: /de/cpp/system.xml/xmldocument/createcdatasection/

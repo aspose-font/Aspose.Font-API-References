@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaExternal::set_UnhandledAttributes Methode"
 linktitle: "set_UnhandledAttributes"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaExternal::set_UnhandledAttributes Methode. Setzt die qualifizierten Attribute, die nicht zum Ziel-Namespace des Schemas gehören, in C++."
+description: "System::Xml::Schema::XmlSchemaExternal::set_UnhandledAttributes Methode. Legt die qualifizierten Attribute fest, die nicht zum Ziel‑Namespace des Schemas gehören, in C++."
 type: docs
 weight: 900
 url: /de/cpp/system.xml.schema/xmlschemaexternal/set_unhandledattributes/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaexternal/set_unhandledattributes/
 ## XmlSchemaExternal::set_UnhandledAttributes method
 
 
-Setzt die qualifizierten Attribute, die nicht zum Ziel‑Namespace des Schemas gehören.
+Setzt die qualifizierten Attribute, die nicht zum Ziel‑Namensraum des Schemas gehören.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaExternal::set_UnhandledAttributes(const ArrayPtr<SharedPtr<XmlAttribute>> &value)

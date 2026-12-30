@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpStatusDescription::Get méthode"
+title: "Méthode System::Net::HttpStatusDescription::Get"
 linktitle: "Get"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::HttpStatusDescription::Get méthode. Informations RTTI en C++."
+description: "Méthode System::Net::HttpStatusDescription::Get. Informations RTTI en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net/httpstatusdescription/get/
@@ -19,7 +19,7 @@ static String System::Net::HttpStatusDescription::Get(HttpStatusCode code)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| code | HttpCodeStatut | Le code d'état. |
+| code | HttpStatusCode | Le code d'état. |
 
 ### ReturnValue
 

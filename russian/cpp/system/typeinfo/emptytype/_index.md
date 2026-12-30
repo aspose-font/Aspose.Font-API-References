@@ -4,7 +4,7 @@ linktitle: "EmptyType"
 second_title: "Aspose.Font для C++"
 description: "System::TypeInfo::EmptyType поле. Константа, представляющая пустой список TypeInfo в C++."
 type: docs
-weight: 5400
+weight: 5800
 url: /ru/cpp/system/typeinfo/emptytype/
 ---
 ## EmptyType field

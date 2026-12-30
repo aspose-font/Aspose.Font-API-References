@@ -1,9 +1,9 @@
 ---
 title: "StringIndexDataProvider"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يعلن عن وظيفة للوصول إلى بنية فهرس السلسلة CFF."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يعلن عن وظيفة للوصول إلى بنية CFF String INDEX."
 type: docs
-weight: 75
+weight: 83
 url: /ar/java/com.aspose.font/stringindexdataprovider/
 ---
 **Inheritance:**
@@ -15,17 +15,17 @@ java.lang.Object
 public abstract class StringIndexDataProvider implements ICffIndexDataProvider
 ```
 
-يعلن عن وظيفة للوصول إلى بنية فهرس السلسلة CFF.
-## المنشئات
+يعلن عن وظيفة للوصول إلى بنية CFF String INDEX.
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
 | [StringIndexDataProvider()](#StringIndexDataProvider--) |  |
 ## الطرق
 
 | طريقة | الوصف |
 | --- | --- |
-| [addString(String value)](#addString-java.lang.String-) | يضيف السلسلة إلى بنية CFF String INDEX. |
+| [addString(String value)](#addString-java.lang.String-) | يضيف سلسلة إلى بنية CFF String INDEX. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [get(int index)](#get-int-) | يحصل/يضبط السلسلة في الفهرس المحدد. |
 | [getClass()](#getClass--) |  |
@@ -35,9 +35,9 @@ public abstract class StringIndexDataProvider implements ICffIndexDataProvider
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [removeString(int index)](#removeString-int-) | يزيل السلسلة من بنية CFF String Index عند الفهرس المحدد. |
+| [removeString(int index)](#removeString-int-) | يزيل السلسلة من بنية CFF String Index في الفهرس المحدد. |
 | [set(int index, String value)](#set-int-java.lang.String-) |  |
-| [setString(String value, int index)](#setString-java.lang.String-int-) | يضبط السلسلة في بنية CFF String Index عند الفهرس المحدد. |
+| [setString(String value, int index)](#setString-java.lang.String-int-) | يضبط السلسلة في بنية CFF String Index في الفهرس المحدد. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -54,7 +54,7 @@ public abstract void addString(String value)
 ```
 
 
-يضيف السلسلة إلى بنية CFF String INDEX.
+يضيف سلسلة إلى بنية CFF String INDEX.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -168,7 +168,7 @@ public abstract void removeString(int index)
 ```
 
 
-يزيل السلسلة من بنية CFF String Index عند الفهرس المحدد.
+يزيل السلسلة من بنية CFF String Index في الفهرس المحدد.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -195,7 +195,7 @@ public abstract void setString(String value, int index)
 ```
 
 
-يضبط السلسلة في بنية CFF String Index عند الفهرس المحدد.
+يضبط السلسلة في بنية CFF String Index في الفهرس المحدد.
 
 **Parameters:**
 | معامل | نوع | الوصف |

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlConvert::ToInt16 метод"
+title: "Метод System::Xml::XmlConvert::ToInt16"
 linktitle: "ToInt16"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlConvert::ToInt16 метод. Преобразует String в эквивалент Int16 в C++."
+description: "Метод System::Xml::XmlConvert::ToInt16. Преобразует String в эквивалент Int16 в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system.xml/xmlconvert/toint16/
@@ -23,7 +23,7 @@ static int16_t System::Xml::XmlConvert::ToInt16(const String &s)
 
 ### ReturnValue
 
-Эквивалент [Int16](../../../system/int16/) строки.
+[Int16](../../../system/int16/) эквивалент строки.
 
 ## См. также
 

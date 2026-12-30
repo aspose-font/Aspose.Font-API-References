@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IEnumeratorImplRefType::IEnumeratorImplRefType constructeur"
+title: "Constructeur System::Collections::IEnumeratorImplRefType::IEnumeratorImplRefType"
 linktitle: "IEnumeratorImplRefType"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::IEnumeratorImplRefType::IEnumeratorImplRefType constructeur. constructeur d'enveloppe en C++."
+description: "Constructeur System::Collections::IEnumeratorImplRefType::IEnumeratorImplRefType. Constructeur wrapper en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections/ienumeratorimplreftype/ienumeratorimplreftype/

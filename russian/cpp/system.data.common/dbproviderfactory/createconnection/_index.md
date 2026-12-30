@@ -1,8 +1,8 @@
 ---
-title: "System::Data::Common::DbProviderFactory::CreateConnection метод"
+title: "Метод System::Data::Common::DbProviderFactory::CreateConnection"
 linktitle: "CreateConnection"
 second_title: "Aspose.Font для C++"
-description: "System::Data::Common::DbProviderFactory::CreateConnection метод. Создает соединение с базой данных в C++."
+description: "Метод System::Data::Common::DbProviderFactory::CreateConnection. Создает подключение к базе данных в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.data.common/dbproviderfactory/createconnection/
@@ -19,7 +19,7 @@ virtual SharedPtr<DbConnection> System::Data::Common::DbProviderFactory::CreateC
 
 ### ReturnValue
 
-Пустое соединение с базой данных, покрытое этим провайдером.
+Пустое подключение к базе данных, покрытое этим провайдером.
 
 ## См. также
 

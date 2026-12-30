@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlattributecollection/remove/
 ## XmlAttributeCollection::Remove method
 
 
-Rimuove l'attributo specificato dalla raccolta.
+Rimuove l'attributo specificato dalla collezione.
 
 ```cpp
 SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::Remove(const SharedPtr<XmlAttribute> &node)
@@ -19,11 +19,11 @@ SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::Remove(const Shared
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nodo | const SharedPtr\<XmlAttribute\>\& | L'attributo da rimuovere. |
+| node | const SharedPtr\<XmlAttribute\>\& | L'attributo da rimuovere. |
 
 ### ReturnValue
 
-Il nodo rimosso o **nullptr** se non viene trovato nella collezione.
+Il nodo rimosso o **nullptr** se non è trovato nella collezione.
 
 ## Vedi anche
 

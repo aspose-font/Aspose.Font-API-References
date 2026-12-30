@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/utf7encoding/utf7_code_page/
 ## UTF7_CODE_PAGE field
 
 
-Волшебное число, используемое [Windows](../../../system.windows/) для идентификатора кодовой страницы UTF-7.
+Магическое число, используемое [Windows](../../../system.windows/) для идентификатора кодовой страницы UTF-7.
 
 ```cpp
 static int System::Text::UTF7Encoding::UTF7_CODE_PAGE

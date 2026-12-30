@@ -2,7 +2,7 @@
 title: "System::IO::TextWriter::WriteLine Methode"
 linktitle: "WriteLine"
 second_title: "Aspose.Font für C++"
-description: "System::IO::TextWriter::WriteLine Methode. Schreibt Zeilenabschlusszeichen zum Stream in C++."
+description: "System::IO::TextWriter::WriteLine Methode. Schreibt Zeilenabschlusszeichen in den Stream in C++."
 type: docs
 weight: 1000
 url: /de/cpp/system.io/textwriter/writeline/
@@ -71,7 +71,7 @@ virtual void System::IO::TextWriter::WriteLine(const ArrayPtr<char_t> &buffer)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Das Array, das die zu schreibenden Zeichen enthält |
+| Puffer | const ArrayPtr\<char_t\>\& | Das Array, das die zu schreibenden Zeichen enthält |
 
 ## Siehe auch
 
@@ -82,7 +82,7 @@ virtual void System::IO::TextWriter::WriteLine(const ArrayPtr<char_t> &buffer)
 ## TextWriter::WriteLine(const ArrayPtr\<char_t\>\&, int32_t, int32_t) method
 
 
-Schreibt den angegebenen Teilbereich von UTF-16-Zeichen aus dem angegebenen Zeichenarray, gefolgt von den Zeilenabschlusszeichen, in den Stream.
+Schreibt den angegebenen Teilbereich von UTF‑16‑Zeichen aus dem angegebenen Zeichenarray, gefolgt von den Zeilenabschlusszeichen, in den Stream.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(const ArrayPtr<char_t> &buffer, int32_t index, int32_t count)
@@ -91,9 +91,9 @@ virtual void System::IO::TextWriter::WriteLine(const ArrayPtr<char_t> &buffer, i
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Das Array, das die zu schreibenden Zeichen enthält |
-| Index | int32_t | Ein 0-basierter Index des Elements im **buffer**, an dem der zu schreibende Teilbereich beginnt |
-| count | int32_t | Die Anzahl der Zeichen im zu schreibenden Teilbereich; -1 gibt an, dass der Teilbereich dort endet, wo das **buffer**-Array endet |
+| Puffer | const ArrayPtr\<char_t\>\& | Das Array, das die zu schreibenden Zeichen enthält |
+| Index | int32_t | Ein 0-basierter Index des Elements in **buffer**, an dem der zu schreibende Teilbereich beginnt |
+| Anzahl | int32_t | Die Anzahl der Zeichen im zu schreibenden Teilbereich; -1 gibt an, dass der Teilbereich dort endet, wo das **buffer**‑Array endet |
 
 ## Siehe auch
 
@@ -137,14 +137,13 @@ virtual void System::IO::TextWriter::WriteLine(const SharedPtr<Object> &value)
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TextWriter](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TextWriter::WriteLine(const String\&, const TArgs\&...) method
 
 
-Schreibt die angegebenen Werte, formatiert gemäß dem angegebenen Format, gefolgt von den Zeilenabschlusszeichen, in den Stream.
+Schreibt die angegebenen Werte, formatiert nach dem angegebenen Format, gefolgt von den Zeilenabschlusszeichen, in den Stream.
 
 ```cpp
 template<class...> void System::IO::TextWriter::WriteLine(const String &format, const TArgs &... args)
@@ -153,7 +152,7 @@ template<class...> void System::IO::TextWriter::WriteLine(const String &format, 
 
 | Parameter | Beschreibung |
 | --- | --- |
-| TArgs | Die Liste der Typen der zu schreibenden Werte |
+| TArgs | Die Liste der zu schreibenden Wertetypen |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
@@ -229,7 +228,7 @@ virtual void System::IO::TextWriter::WriteLine(Decimal value)
 ## TextWriter::WriteLine(double) method
 
 
-Schreibt die Zeichenkettenrepräsentation des angegebenen double‑Präzisions‑Gleitkommawerts, gefolgt von den Zeilenabschlusszeichen, in den Stream.
+Schreibt die Zeichenkettenrepräsentation des angegebenen doppeltgenauen Gleitkommawerts, gefolgt von den Zeilenabschlusszeichen, in den Stream.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(double value)
@@ -248,7 +247,7 @@ virtual void System::IO::TextWriter::WriteLine(double value)
 ## TextWriter::WriteLine(float) method
 
 
-Schreibt die Zeichenkettenrepräsentation des angegebenen single‑precision Gleitkommawerts, gefolgt von den Zeilenabschlusszeichen, in den Stream.
+Schreibt die Zeichenkettenrepräsentation des angegebenen einzelpräzisen Gleitkommawerts, gefolgt von den Zeilenabschlusszeichen, in den Stream.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(float value)
@@ -305,7 +304,7 @@ virtual void System::IO::TextWriter::WriteLine(int64_t value)
 ## TextWriter::WriteLine(uint32_t) method
 
 
-Schreibt die Zeichenkettenrepräsentation des angegebenen unsigned 32‑Bit‑Ganzzahlwerts, gefolgt von den Zeilenabschlusszeichen, in den Stream.
+Schreibt die Zeichenkettenrepräsentation des angegebenen vorzeichenlosen 32‑Bit‑Ganzzahlwerts, gefolgt von den Zeilenabschlusszeichen, in den Stream.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(uint32_t value)
@@ -324,7 +323,7 @@ virtual void System::IO::TextWriter::WriteLine(uint32_t value)
 ## TextWriter::WriteLine(uint64_t) method
 
 
-Schreibt die Zeichenkettenrepräsentation des angegebenen unsigned 64‑Bit‑Ganzzahlwerts, gefolgt von den Zeilenabschlusszeichen, in den Stream.
+Schreibt die Zeichenkettenrepräsentation des angegebenen vorzeichenlosen 64‑Bit‑Ganzzahlwerts, gefolgt von den Zeilenabschlusszeichen, in den Stream.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(uint64_t value)

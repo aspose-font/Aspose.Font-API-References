@@ -1,8 +1,8 @@
 ---
-title: "System::Text::EncodingInfo::get_DisplayName طريقة"
+title: "طريقة System::Text::EncodingInfo::get_DisplayName"
 linktitle: "get_DisplayName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::EncodingInfo::get_DisplayName طريقة. يحصل على الاسم الكامل للترميز المحلي في C++."
+description: "طريقة System::Text::EncodingInfo::get_DisplayName. يحصل على الاسم الكامل للترميز المحلي في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.text/encodinginfo/get_displayname/

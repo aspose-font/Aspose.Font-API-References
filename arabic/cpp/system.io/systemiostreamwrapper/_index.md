@@ -2,7 +2,7 @@
 title: "System::IO::SystemIOStreamWrapper typedef"
 linktitle: "SystemIOStreamWrapper"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::SystemIOStreamWrapper typedef. تخصيصات BasicSystemIOStreamWrapper لأنواع الأحرف char في C++."
+description: "System::IO::SystemIOStreamWrapper typedef. التخصصات الخاصة بـ BasicSystemIOStreamWrapper لأنواع الأحرف char في C++."
 type: docs
 weight: 4800
 url: /ar/cpp/system.io/systemiostreamwrapper/
@@ -10,10 +10,10 @@ url: /ar/cpp/system.io/systemiostreamwrapper/
 ## SystemIOStreamWrapper typedef
 
 
-تخصيصات [BasicSystemIOStreamWrapper](../basicsystemiostreamwrapper/) لأنواع الأحرف char.
+التخصصات الخاصة بـ [BasicSystemIOStreamWrapper](../basicsystemiostreamwrapper/) لأنواع الأحرف char.
 
 ```cpp
-using System::IO::SystemIOStreamWrapper =  BasicSystemIOStreamWrapper<char, std::char_traits<char>>
+using System::IO::SystemIOStreamWrapper = BasicSystemIOStreamWrapper<char, std::char_traits<char>>
 ```
 
 ## انظر أيضًا

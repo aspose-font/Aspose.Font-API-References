@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::ReverseEnumerator::~ReverseEnumerator طريقة"
+title: "طريقة System::Collections::Generic::ReverseEnumerator::~ReverseEnumerator"
 linktitle: "~ReverseEnumerator"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Collections::Generic::ReverseEnumerator::~ReverseEnumerator. المُدمّر في C++."

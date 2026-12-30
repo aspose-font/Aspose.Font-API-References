@@ -1,8 +1,8 @@
 ---
-title: "System::Net::ServicePointManager::get_EnableDnsRoundRobin méthode"
+title: "System::Net::ServicePointManager::get_EnableDnsRoundRobin method"
 linktitle: "get_EnableDnsRoundRobin"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::ServicePointManager::get_EnableDnsRoundRobin méthode. Obtient une valeur qui indique si une résolution DNS tourne parmi les adresses IP applicables en C++."
+description: "System::Net::ServicePointManager::get_EnableDnsRoundRobin method. Obtient une valeur qui indique si une résolution DNS tourne parmi les adresses IP applicables en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.net/servicepointmanager/get_enablednsroundrobin/

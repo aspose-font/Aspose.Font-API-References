@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_RawData метод"
+title: "Метод System::Security::Cryptography::X509Certificates::X509Certificate2::get_RawData"
 linktitle: "get_RawData"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_RawData метод. Получает необработанные данные сертификата в C++."
+description: "Метод System::Security::Cryptography::X509Certificates::X509Certificate2::get_RawData. Получает необработанные данные сертификата в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.security.cryptography.x509certificates/x509certificate2/get_rawdata/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography.x509certificates/x509certificate2/get_
 ## X509Certificate2::get_RawData method
 
 
-Получает необработанные данные сертификата.
+Возвращает необработанные данные сертификата.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certificate2::get_RawData() const

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::DrawImage Methode"
+title: "System::Drawing::Graphics::DrawImage-Methode"
 linktitle: "DrawImage"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::DrawImage method. NICHT IMPLEMENTIERT in C++."
+description: "System::Drawing::Graphics::DrawImage-Methode. NICHT IMPLEMENTIERT in C++."
 type: docs
 weight: 1800
 url: /de/cpp/system.drawing/graphics/drawimage/
@@ -41,10 +41,15 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const A
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bild | const SharedPtr\<Image\>\& | Das zu zeichnende Bild |
-| destPoints | const ArrayPtr\<Point\>\& | Ein Array, das drei Punkte enthält, die ein Parallelogramm auf der Zeichenfläche definieren, auf das das Bild gezeichnet werden soll |
-| srcRect | Rechteck | Ein Rechteck, das den Bereich des angegebenen Bildes definiert, das gezeichnet werden soll |
+| destPoints | const ArrayPtr\<Point\>\& | Ein Array, das drei Punkte enthält, die ein Parallelogramm auf der Zeichenfläche definieren, auf das das Bild gezeichnet wird |
+| srcRect | Rectangle | Ein Rechteck, das den Bereich des angegebenen Bildes zum Zeichnen definiert |
 | srcUnit | GraphicsUnit | Die Maßeinheiten, die vom Parameter **srcRect** verwendet werden |
-| imageAttr | const SharedPtr\<Imaging::ImageAttributes\>\& | Gibt Farb- und Gamma-Informationen für das Bild an |
+| imageAttr | const SharedPtr\<Imaging::ImageAttributes\>\& | Gibt die Farb- und Gamma-Informationen für das Bild an |
+## Hinweise
+
+
+
+Derzeit werden nur die Standard- und [Bitmap](../../bitmap/) Farb-Schlüssel‑Einstellungen angewendet.
 
 ## Siehe auch
 
@@ -181,10 +186,15 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const S
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bild | const SharedPtr\<Image\>\& | Das zu zeichnende Bild |
-| destPoints | const System::ArrayPtr\<PointF\>\& | Ein Array, das drei Punkte enthält, die ein Parallelogramm auf der Zeichenfläche definieren, auf das das Bild gezeichnet werden soll |
-| srcRect | const RectangleF\& | Ein Rechteck, das den Bereich des angegebenen Bildes definiert, das gezeichnet werden soll |
+| destPoints | const System::ArrayPtr\<PointF\>\& | Ein Array, das drei Punkte enthält, die ein Parallelogramm auf der Zeichenfläche definieren, auf das das Bild gezeichnet wird |
+| srcRect | const RectangleF\& | Ein Rechteck, das den Bereich des angegebenen Bildes zum Zeichnen definiert |
 | srcUnit | GraphicsUnit | Die Maßeinheiten, die vom Parameter **srcRect** verwendet werden |
-| imgAttributes | const Imaging::ImageAttributesPtr\& | Gibt Farb- und Gamma-Informationen für das Bild an |
+| imgAttributes | const Imaging::ImageAttributesPtr\& | Gibt die Farb- und Gamma-Informationen für das Bild an |
+## Hinweise
+
+
+
+Derzeit werden nur die Standard- und [Bitmap](../../bitmap/) Farb-Schlüssel‑Einstellungen angewendet.
 
 ## Siehe auch
 
@@ -211,10 +221,15 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const S
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bild | const SharedPtr\<Image\>\& | Das zu zeichnende Bild |
-| destPoints | const System::Details::ArrayView\<PointF\>\& | Eine Array-Ansicht, die drei Punkte enthält, die ein Parallelogramm auf der Zeichenfläche definieren, auf das Bild gezeichnet werden soll |
-| srcRect | const RectangleF\& | Ein Rechteck, das den Bereich des angegebenen Bildes definiert, das gezeichnet werden soll |
+| destPoints | const System::Details::ArrayView\<PointF\>\& | Eine Array-Ansicht, die drei Punkte enthält, die ein Parallelogramm auf der Zeichenfläche definieren, in das das Bild gezeichnet wird |
+| srcRect | const RectangleF\& | Ein Rechteck, das den Bereich des angegebenen Bildes zum Zeichnen definiert |
 | srcUnit | GraphicsUnit | Die Maßeinheiten, die vom Parameter **srcRect** verwendet werden |
-| imgAttributes | const Imaging::ImageAttributesPtr\& | Gibt Farb- und Gamma-Informationen für das Bild an |
+| imgAttributes | const Imaging::ImageAttributesPtr\& | Gibt die Farb- und Gamma-Informationen für das Bild an |
+## Hinweise
+
+
+
+Derzeit werden nur die Standard- und [Bitmap](../../bitmap/) Farb-Schlüssel‑Einstellungen angewendet.
 
 ## Siehe auch
 
@@ -240,10 +255,15 @@ template<std::size_t> void System::Drawing::Graphics::DrawImage(const SharedPtr<
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bild | const SharedPtr\<Image\>\& | Das zu zeichnende Bild |
-| destPoints | const System::Details::StackArray\<PointF, N\>\& | Ein Stack-Array, das drei Punkte enthält, die ein Parallelogramm auf der Zeichenfläche definieren, auf das Bild gezeichnet werden soll |
-| srcRect | const RectangleF\& | Ein Rechteck, das den Bereich des angegebenen Bildes definiert, das gezeichnet werden soll |
+| destPoints | const System::Details::StackArray\<PointF, N\>\& | Ein Stack-Array, das drei Punkte enthält, die ein Parallelogramm auf der Zeichenfläche definieren, in das das Bild gezeichnet wird |
+| srcRect | const RectangleF\& | Ein Rechteck, das den Bereich des angegebenen Bildes zum Zeichnen definiert |
 | srcUnit | GraphicsUnit | Die Maßeinheiten, die vom Parameter **srcRect** verwendet werden |
-| imgAttributes | const Imaging::ImageAttributesPtr\& | Gibt Farb- und Gamma-Informationen für das Bild an |
+| imgAttributes | const Imaging::ImageAttributesPtr\& | Gibt die Farb- und Gamma-Informationen für das Bild an |
+## Hinweise
+
+
+
+Derzeit werden nur die Standard- und [Bitmap](../../bitmap/) Farb-Schlüssel‑Einstellungen angewendet.
 
 ## Siehe auch
 
@@ -269,8 +289,8 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, float x
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bild | const SharedPtr\<Image\>\& | Das zu zeichnende Bild |
-| x | float | Die X‑Koordinate der oberen linken Ecke des gezeichneten Bildes |
-| y | float | Die Y‑Koordinate der oberen linken Ecke des gezeichneten Bildes |
+| x | float | Die X-Koordinate der oberen linken Ecke des gezeichneten Bildes |
+| y | float | Die Y-Koordinate der oberen linken Ecke des gezeichneten Bildes |
 
 ## Siehe auch
 
@@ -292,10 +312,10 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, float x
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bild | const SharedPtr\<Image\>\& | Das zu zeichnende Bild |
-| x | float | Die X-Koordinate der oberen linken Ecke des Rechtecks, in das das Bild gezeichnet wird |
-| y | float | Die Y-Koordinate der oberen linken Ecke des Rechtecks, in das das Bild gezeichnet wird |
-| width | float | Die Breite der oberen linken Ecke des Rechtecks, in das das Bild gezeichnet wird |
-| height | float | Die Höhe der oberen linken Ecke des Rechtecks, in das das Bild gezeichnet wird |
+| x | float | Die X‑Koordinate der oberen linken Ecke des Rechtecks, in das das Bild gezeichnet wird |
+| y | float | Die Y‑Koordinate der oberen linken Ecke des Rechtecks, in das das Bild gezeichnet wird |
+| Breite | float | Die Breite des Rechtecks, in das das Bild gezeichnet wird |
+| Höhe | float | Die Höhe des Rechtecks, in das das Bild gezeichnet wird |
 
 ## Siehe auch
 
@@ -317,9 +337,9 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, float x
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bild | const SharedPtr\<Image\>\& | Das zu zeichnende Bild |
-| x | float | Die X-Koordinate der oberen linken Ecke des Rechtecks, in das das Bild gezeichnet wird |
-| y | float | Die Y-Koordinate der oberen linken Ecke des Rechtecks, in das das Bild gezeichnet wird |
-| srcRect | RectangleF | Ein Rechteck, das den Bereich des angegebenen Bildes definiert, das gezeichnet werden soll |
+| x | float | Die X‑Koordinate der oberen linken Ecke des Rechtecks, in das das Bild gezeichnet wird |
+| y | float | Die Y‑Koordinate der oberen linken Ecke des Rechtecks, in das das Bild gezeichnet wird |
+| srcRect | RectangleF | Ein Rechteck, das den Bereich des angegebenen Bildes zum Zeichnen definiert |
 | srcUnit | GraphicsUnit | Die Maßeinheiten, die vom Parameter **srcRect** verwendet werden |
 
 ## Siehe auch
@@ -344,8 +364,8 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, int x, 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bild | const SharedPtr\<Image\>\& | Das zu zeichnende Bild |
-| x | int | Die X‑Koordinate der oberen linken Ecke des gezeichneten Bildes |
-| y | int | Die Y‑Koordinate der oberen linken Ecke des gezeichneten Bildes |
+| x | int | Die X-Koordinate der oberen linken Ecke des gezeichneten Bildes |
+| y | int | Die Y-Koordinate der oberen linken Ecke des gezeichneten Bildes |
 
 ## Siehe auch
 
@@ -367,10 +387,10 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, int x, 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bild | const SharedPtr\<Image\>\& | Das zu zeichnende Bild |
-| x | int | Die X-Koordinate der oberen linken Ecke des Rechtecks, in das das Bild gezeichnet wird |
-| y | int | Die Y-Koordinate der oberen linken Ecke des Rechtecks, in das das Bild gezeichnet wird |
-| width | int | Die Breite der oberen linken Ecke des Rechtecks, in das das Bild gezeichnet wird |
-| height | int | Die Höhe der oberen linken Ecke des Rechtecks, in das das Bild gezeichnet wird |
+| x | int | Die X‑Koordinate der oberen linken Ecke des Rechtecks, in das das Bild gezeichnet wird |
+| y | int | Die Y‑Koordinate der oberen linken Ecke des Rechtecks, in das das Bild gezeichnet wird |
+| Breite | int | Die Breite des Rechtecks, in das das Bild gezeichnet wird |
+| Höhe | int | Die Höhe des Rechtecks, in das das Bild gezeichnet wird |
 
 ## Siehe auch
 
@@ -392,9 +412,9 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, int x, 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bild | const SharedPtr\<Image\>\& | Das zu zeichnende Bild |
-| x | int | Die X-Koordinate der oberen linken Ecke des Rechtecks, in das das Bild gezeichnet wird |
-| y | int | Die Y-Koordinate der oberen linken Ecke des Rechtecks, in das das Bild gezeichnet wird |
-| srcRect | Rechteck | Ein Rechteck, das den Bereich des angegebenen Bildes definiert, das gezeichnet werden soll |
+| x | int | Die X‑Koordinate der oberen linken Ecke des Rechtecks, in das das Bild gezeichnet wird |
+| y | int | Die Y‑Koordinate der oberen linken Ecke des Rechtecks, in das das Bild gezeichnet wird |
+| srcRect | Rectangle | Ein Rechteck, das den Bereich des angegebenen Bildes zum Zeichnen definiert |
 | srcUnit | GraphicsUnit | Die Maßeinheiten, die vom Parameter **srcRect** verwendet werden |
 
 ## Siehe auch
@@ -419,7 +439,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Point p
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bild | const SharedPtr\<Image\>\& | Das zu zeichnende Bild |
-| pt | Point | Der Ort der oberen linken Ecke des gezeichneten Bildes |
+| pt | Point | Die Position der oberen linken Ecke des gezeichneten Bildes |
 
 ## Siehe auch
 
@@ -442,7 +462,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, PointF 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bild | const SharedPtr\<Image\>\& | Das zu zeichnende Bild |
-| pt | PointF | Der Ort der oberen linken Ecke des gezeichneten Bildes |
+| pt | PointF | Die Position der oberen linken Ecke des gezeichneten Bildes |
 
 ## Siehe auch
 
@@ -465,12 +485,12 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bild | const SharedPtr\<Image\>\& | Das zu zeichnende Bild |
-| destRect | Rechteck | Ein Rechteck, in das das Bild gezeichnet wird |
-| srcX | float | Die X‑Koordinate der oberen linken Ecke des Rechtecks, das den Teil des Bildes angibt, der gezeichnet werden soll |
-| srcY | float | Die Y‑Koordinate der oberen linken Ecke des Rechtecks, das den Teil des Bildes angibt, der gezeichnet werden soll |
-| srcWidth | float | Die Breite der oberen linken Ecke des Rechtecks, das den Teil des Bildes angibt, der gezeichnet werden soll |
-| srcHeight | float | Die Höhe der oberen linken Ecke des Rechtecks, das den Teil des Bildes angibt, der gezeichnet werden soll |
-| srcUnit | GraphicsUnit | Die Maßeinheiten, in denen die Parameter **srcX**, **srcY**, **srcWidth** und **srcHeight** angegeben werden |
+| destRect | Rectangle | Ein Rechteck, in das das Bild gezeichnet wird |
+| srcX | float | Die X‑Koordinate der oberen linken Ecke des Rechtecks, das den zu zeichnenden Bildausschnitt angibt |
+| srcY | float | Die Y‑Koordinate der oberen linken Ecke des Rechtecks, das den zu zeichnenden Bildausschnitt angibt |
+| srcWidth | float | Die Breite der oberen linken Ecke des Rechtecks, das den zu zeichnenden Bildausschnitt angibt |
+| srcHeight | float | Die Höhe der oberen linken Ecke des Rechtecks, das den zu zeichnenden Bildausschnitt angibt |
+| srcUnit | GraphicsUnit | Die Maßeinheiten, in denen die Parameter **srcX**, **srcY**, **srcWidth** und **srcHeight** angegeben sind |
 
 ## Siehe auch
 
@@ -494,13 +514,18 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bild | const SharedPtr\<Image\>\& | Das zu zeichnende Bild |
-| destRect | Rechteck | Ein Rechteck, in das das Bild gezeichnet wird |
-| srcX | float | Die X‑Koordinate der oberen linken Ecke des Rechtecks, das den Teil des Bildes angibt, der gezeichnet werden soll |
-| srcY | float | Die Y‑Koordinate der oberen linken Ecke des Rechtecks, das den Teil des Bildes angibt, der gezeichnet werden soll |
-| srcWidth | float | Die Breite der oberen linken Ecke des Rechtecks, das den Teil des Bildes angibt, der gezeichnet werden soll |
-| srcHeight | float | Die Höhe der oberen linken Ecke des Rechtecks, das den Teil des Bildes angibt, der gezeichnet werden soll |
-| srcUnit | GraphicsUnit | Die Maßeinheiten, in denen die Parameter **srcX**, **srcY**, **srcWidth** und **srcHeight** angegeben werden |
-| imgAttributes | const Imaging::ImageAttributesPtr\& | Gibt Farb- und Gamma-Informationen für das Bild an |
+| destRect | Rectangle | Ein Rechteck, in das das Bild gezeichnet wird |
+| srcX | float | Die X‑Koordinate der oberen linken Ecke des Rechtecks, das den zu zeichnenden Bildausschnitt angibt |
+| srcY | float | Die Y‑Koordinate der oberen linken Ecke des Rechtecks, das den zu zeichnenden Bildausschnitt angibt |
+| srcWidth | float | Die Breite der oberen linken Ecke des Rechtecks, das den zu zeichnenden Bildausschnitt angibt |
+| srcHeight | float | Die Höhe der oberen linken Ecke des Rechtecks, das den zu zeichnenden Bildausschnitt angibt |
+| srcUnit | GraphicsUnit | Die Maßeinheiten, in denen die Parameter **srcX**, **srcY**, **srcWidth** und **srcHeight** angegeben sind |
+| imgAttributes | const Imaging::ImageAttributesPtr\& | Gibt die Farb- und Gamma-Informationen für das Bild an |
+## Hinweise
+
+
+
+Derzeit werden nur die Standard- und [Bitmap](../../bitmap/) Farb-Schlüssel‑Einstellungen angewendet.
 
 ## Siehe auch
 
@@ -567,12 +592,12 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bild | const SharedPtr\<Image\>\& | Das zu zeichnende Bild |
-| destRect | Rechteck | Ein Rechteck, in das das Bild gezeichnet wird |
-| srcX | int | Die X‑Koordinate der oberen linken Ecke des Rechtecks, das den Teil des Bildes angibt, der gezeichnet werden soll |
-| srcY | int | Die Y‑Koordinate der oberen linken Ecke des Rechtecks, das den Teil des Bildes angibt, der gezeichnet werden soll |
-| srcWidth | int | Die Breite der oberen linken Ecke des Rechtecks, das den Teil des Bildes angibt, der gezeichnet werden soll |
-| srcHeight | int | Die Höhe der oberen linken Ecke des Rechtecks, das den Teil des Bildes angibt, der gezeichnet werden soll |
-| srcUnit | GraphicsUnit | Die Maßeinheiten, in denen die Parameter **srcX**, **srcY**, **srcWidth** und **srcHeight** angegeben werden |
+| destRect | Rectangle | Ein Rechteck, in das das Bild gezeichnet wird |
+| srcX | int | Die X‑Koordinate der oberen linken Ecke des Rechtecks, das den zu zeichnenden Bildausschnitt angibt |
+| srcY | int | Die Y‑Koordinate der oberen linken Ecke des Rechtecks, das den zu zeichnenden Bildausschnitt angibt |
+| srcWidth | int | Die Breite der oberen linken Ecke des Rechtecks, das den zu zeichnenden Bildausschnitt angibt |
+| srcHeight | int | Die Höhe der oberen linken Ecke des Rechtecks, das den zu zeichnenden Bildausschnitt angibt |
+| srcUnit | GraphicsUnit | Die Maßeinheiten, in denen die Parameter **srcX**, **srcY**, **srcWidth** und **srcHeight** angegeben sind |
 
 ## Siehe auch
 
@@ -596,13 +621,18 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bild | const SharedPtr\<Image\>\& | Das zu zeichnende Bild |
-| destRect | Rechteck | Ein Rechteck, in das das Bild gezeichnet wird |
-| srcX | int | Die X‑Koordinate der oberen linken Ecke des Rechtecks, das den Teil des Bildes angibt, der gezeichnet werden soll |
-| srcY | int | Die Y‑Koordinate der oberen linken Ecke des Rechtecks, das den Teil des Bildes angibt, der gezeichnet werden soll |
-| srcWidth | int | Die Breite der oberen linken Ecke des Rechtecks, das den Teil des Bildes angibt, der gezeichnet werden soll |
-| srcHeight | int | Die Höhe der oberen linken Ecke des Rechtecks, das den Teil des Bildes angibt, der gezeichnet werden soll |
-| srcUnit | GraphicsUnit | Die Maßeinheiten, in denen die Parameter **srcX**, **srcY**, **srcWidth** und **srcHeight** angegeben werden |
-| imgAttributes | const Imaging::ImageAttributesPtr\& | Gibt Farb- und Gamma-Informationen für das Bild an |
+| destRect | Rectangle | Ein Rechteck, in das das Bild gezeichnet wird |
+| srcX | int | Die X‑Koordinate der oberen linken Ecke des Rechtecks, das den zu zeichnenden Bildausschnitt angibt |
+| srcY | int | Die Y‑Koordinate der oberen linken Ecke des Rechtecks, das den zu zeichnenden Bildausschnitt angibt |
+| srcWidth | int | Die Breite der oberen linken Ecke des Rechtecks, das den zu zeichnenden Bildausschnitt angibt |
+| srcHeight | int | Die Höhe der oberen linken Ecke des Rechtecks, das den zu zeichnenden Bildausschnitt angibt |
+| srcUnit | GraphicsUnit | Die Maßeinheiten, in denen die Parameter **srcX**, **srcY**, **srcWidth** und **srcHeight** angegeben sind |
+| imgAttributes | const Imaging::ImageAttributesPtr\& | Gibt die Farb- und Gamma-Informationen für das Bild an |
+## Hinweise
+
+
+
+Derzeit werden nur die Standard- und [Bitmap](../../bitmap/) Farb-Schlüssel‑Einstellungen angewendet.
 
 ## Siehe auch
 
@@ -669,8 +699,8 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bild | const SharedPtr\<Image\>\& | Das zu zeichnende Bild |
-| destRect | Rechteck | Ein Rechteck, in das das Bild gezeichnet wird |
-| srcRect | Rechteck | Ein Rechteck, das den Bereich des angegebenen Bildes definiert, das gezeichnet werden soll |
+| destRect | Rectangle | Ein Rechteck, in das das Bild gezeichnet wird |
+| srcRect | Rectangle | Ein Rechteck, das den Bereich des angegebenen Bildes zum Zeichnen definiert |
 | srcUnit | GraphicsUnit | Die Maßeinheiten, die vom Parameter **srcRect** verwendet werden |
 
 ## Siehe auch
@@ -696,7 +726,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 | --- | --- | --- |
 | Bild | const SharedPtr\<Image\>\& | Das zu zeichnende Bild |
 | destRect | RectangleF | Ein Rechteck, in das das Bild gezeichnet wird |
-| srcRect | RectangleF | Ein Rechteck, das den Bereich des angegebenen Bildes definiert, das gezeichnet werden soll |
+| srcRect | RectangleF | Ein Rechteck, das den Bereich des angegebenen Bildes zum Zeichnen definiert |
 | srcUnit | GraphicsUnit | Die Maßeinheiten, die vom Parameter **srcRect** verwendet werden |
 
 ## Siehe auch

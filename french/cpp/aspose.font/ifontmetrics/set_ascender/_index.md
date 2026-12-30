@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::IFontMetrics::set_Ascender"
-linktitle: "définir_Ascender"
+title: "Aspose::Font::IFontMetrics::set_Ascender méthode"
+linktitle: "set_Ascender"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::IFontMetrics::set_Ascender méthode. Obtient la valeur ascendente du Font en unités de Font en C++."
+description: "Aspose::Font::IFontMetrics::set_Ascender méthode. Obtient la valeur de l'ascendant de la police en unités de police en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/aspose.font/ifontmetrics/set_ascender/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font/ifontmetrics/set_ascender/
 ## IFontMetrics::set_Ascender method
 
 
-Obtient la valeur ascendente du [Font](../../font/) en unités de Font.
+Obtient la valeur de l'ascendant du [Font](../../font/) en unités de police.
 
 ```cpp
 virtual void Aspose::Font::IFontMetrics::set_Ascender(double value)=0

@@ -19,7 +19,7 @@ V & System::Collections::Generic::SortedDictionaryPtr<T, V>::operator[](const T 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| clé | const T\& | Clé pour accéder à l'élément à. |
+| key | const T\& | Clé pour accéder à l'élément |
 
 ### ReturnValue
 

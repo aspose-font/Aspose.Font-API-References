@@ -1,8 +1,8 @@
 ---
 title: "System::IO::BinaryWriter::Write طريقة"
-linktitle: "Write"
+linktitle: "كتابة"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::BinaryWriter::Write طريقة. يكتب بايتًا واحدًا بقيمة 0 إذا كانت القيمة ''true'' و 1 إذا كانت القيمة ''false'' إلى دفق الإخراج في C++."
+description: "System::IO::BinaryWriter::Write طريقة. يكتب بايتًا واحدًا بقيمة 0 إذا كانت القيمة ''true'' و 1 إذا كانت القيمة ''false'' إلى تدفق الإخراج في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.io/binarywriter/write/
@@ -19,7 +19,7 @@ virtual void System::IO::BinaryWriter::Write(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة المنطقية التي تحدد قيمة البايت للكتابة إلى دفق الإخراج |
+| القيمة | bool | القيمة المنطقية التي تحدد قيمة البايت للكتابة إلى تدفق الإخراج |
 
 ## انظر أيضًا
 
@@ -29,7 +29,7 @@ virtual void System::IO::BinaryWriter::Write(bool value)
 ## BinaryWriter::Write(char16_t) method
 
 
-يكتب قيمة الحرف بعرض 16 بت المحددة إلى تدفق الإخراج.
+يكتب القيمة المحددة للرمز عريض 16 بت إلى تدفق الإخراج.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(char16_t value)
@@ -38,7 +38,7 @@ virtual void System::IO::BinaryWriter::Write(char16_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | char16_t | القيمة المراد كتابتها |
+| القيمة | char16_t | القيمة المراد كتابتها |
 
 ## انظر أيضًا
 
@@ -57,9 +57,9 @@ virtual void System::IO::BinaryWriter::Write(const ArrayPtr<char_t> &buffer, int
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | المصفوفة التي تحتوي على الأحرف المراد كتابتها |
-| الفهرس | int | فهرس يبدأ من الصفر للعنصر في **buffer** الذي يبدأ منه النطاق الفرعي للكتابة |
-| count | int | عدد الأحرف في النطاق الفرعي للكتابة؛ -1 يحدد أن النطاق الفرعي ينتهي حيث تنتهي مصفوفة **buffer** |
+| الذاكرة المؤقتة | const ArrayPtr\<char_t\>\& | المصفوفة التي تحتوي على الأحرف المراد كتابتها |
+| المؤشر | int | فهرس يبدأ من الصفر للعنصر في **buffer** حيث يبدأ النطاق الفرعي للكتابة |
+| عدد | int | عدد الأحرف في النطاق الفرعي للكتابة؛ -1 يعني أن النطاق الفرعي ينتهي حيث تنتهي مصفوفة **buffer** |
 
 ## انظر أيضًا
 
@@ -70,7 +70,7 @@ virtual void System::IO::BinaryWriter::Write(const ArrayPtr<char_t> &buffer, int
 ## BinaryWriter::Write(const ArrayPtr\<uint8_t\>\&, int, int) method
 
 
-يكتب النطاق الفرعي المحدد من البايتات من مصفوفة البايتات المحددة إلى تدفق الإخراج.
+يكتب النطاق الفرعي المحدد من البايتات من المصفوفة البايتية المحددة إلى تدفق الإخراج.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(const ArrayPtr<uint8_t> &buffer, int index=0, int count=-1)
@@ -79,9 +79,9 @@ virtual void System::IO::BinaryWriter::Write(const ArrayPtr<uint8_t> &buffer, in
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | المصفوفة التي تحتوي على البايتات للكتابة |
-| الفهرس | int | فهرس يبدأ من الصفر للعنصر في **buffer** الذي يبدأ منه النطاق الفرعي للكتابة |
-| count | int | عدد العناصر في النطاق الفرعي للكتابة؛ -1 يحدد أن النطاق الفرعي ينتهي حيث تنتهي مصفوفة **buffer** |
+| الذاكرة المؤقتة | const ArrayPtr\<uint8_t\>\& | المصفوفة التي تحتوي على البايتات للكتابة |
+| المؤشر | int | فهرس يبدأ من الصفر للعنصر في **buffer** حيث يبدأ النطاق الفرعي للكتابة |
+| عدد | int | عدد العناصر في النطاق الفرعي للكتابة؛ -1 يحدد أن النطاق الفرعي ينتهي حيث تنتهي مصفوفة **buffer** |
 
 ## انظر أيضًا
 
@@ -92,7 +92,7 @@ virtual void System::IO::BinaryWriter::Write(const ArrayPtr<uint8_t> &buffer, in
 ## BinaryWriter::Write(const char_t *) method
 
 
-يكتب سلسلة مسبوقة بطول في الترميز الحالي إلى تدفق الإخراج.
+يكتب سلسلة ذات طول مسبق في الترميز الحالي إلى تدفق الإخراج.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(const char_t *value)
@@ -101,7 +101,7 @@ virtual void System::IO::BinaryWriter::Write(const char_t *value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const char_t * | سلسلة c-string المراد كتابتها |
+| القيمة | const char_t * | سلسلة c-string للكتابة |
 
 ## انظر أيضًا
 
@@ -111,7 +111,7 @@ virtual void System::IO::BinaryWriter::Write(const char_t *value)
 ## BinaryWriter::Write(const Decimal\&) method
 
 
-يكتب تمثيل البايت للقيمة [Decimal](../../../system/decimal/) المحددة إلى دفق الإخراج.
+يكتب تمثيل البايت للقيمة [Decimal](../../../system/decimal/) المحددة إلى تدفق الإخراج.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(const Decimal &value)
@@ -120,7 +120,7 @@ virtual void System::IO::BinaryWriter::Write(const Decimal &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const Decimal\& | القيمة المراد كتابتها |
+| القيمة | const Decimal\& | القيمة المراد كتابتها |
 
 ## انظر أيضًا
 
@@ -131,7 +131,7 @@ virtual void System::IO::BinaryWriter::Write(const Decimal &value)
 ## BinaryWriter::Write(const String\&) method
 
 
-يكتب سلسلة مسبوقة بطول في الترميز الحالي إلى تدفق الإخراج.
+يكتب سلسلة ذات طول مسبق في الترميز الحالي إلى تدفق الإخراج.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(const String &value)
@@ -140,7 +140,7 @@ virtual void System::IO::BinaryWriter::Write(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | السلسلة المراد كتابتها |
+| القيمة | const String\& | السلسلة للكتابة |
 
 ## انظر أيضًا
 
@@ -151,7 +151,7 @@ virtual void System::IO::BinaryWriter::Write(const String &value)
 ## BinaryWriter::Write(double) method
 
 
-يكتب قيمة النقطة العائمة ذات الدقة المزدوجة المحددة إلى تدفق الإخراج.
+يكتب القيمة ذات الفاصلة العائمة ذات الدقة المزدوجة المحددة إلى تدفق الإخراج.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(double value)
@@ -160,7 +160,7 @@ virtual void System::IO::BinaryWriter::Write(double value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | double | القيمة المراد كتابتها |
+| القيمة | double | القيمة المراد كتابتها |
 
 ## انظر أيضًا
 
@@ -170,7 +170,7 @@ virtual void System::IO::BinaryWriter::Write(double value)
 ## BinaryWriter::Write(float) method
 
 
-يكتب قيمة النقطة العائمة ذات الدقة المفردة المحددة إلى تدفق الإخراج.
+يكتب القيمة ذات الفاصلة العائمة ذات الدقة المفردة المحددة إلى تدفق الإخراج.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(float value)
@@ -179,7 +179,7 @@ virtual void System::IO::BinaryWriter::Write(float value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | float | القيمة المراد كتابتها |
+| القيمة | float | القيمة المراد كتابتها |
 
 ## انظر أيضًا
 
@@ -189,7 +189,7 @@ virtual void System::IO::BinaryWriter::Write(float value)
 ## BinaryWriter::Write(int) method
 
 
-يكتب قيمة العدد الصحيح 32‑بت المحددة إلى تدفق الإخراج.
+يكتب القيمة الصحيحة ذات 32 بت المحددة إلى تدفق الإخراج.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(int value)
@@ -198,7 +198,7 @@ virtual void System::IO::BinaryWriter::Write(int value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int | القيمة المراد كتابتها |
+| القيمة | int | القيمة المراد كتابتها |
 
 ## انظر أيضًا
 
@@ -208,7 +208,7 @@ virtual void System::IO::BinaryWriter::Write(int value)
 ## BinaryWriter::Write(int16_t) method
 
 
-يكتب قيمة العدد الصحيح 16‑بت المحددة إلى تدفق الإخراج.
+يكتب القيمة الصحيحة ذات 16 بت المحددة إلى تدفق الإخراج.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(int16_t value)
@@ -217,7 +217,7 @@ virtual void System::IO::BinaryWriter::Write(int16_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int16_t | القيمة المراد كتابتها |
+| القيمة | int16_t | القيمة المراد كتابتها |
 
 ## انظر أيضًا
 
@@ -227,7 +227,7 @@ virtual void System::IO::BinaryWriter::Write(int16_t value)
 ## BinaryWriter::Write(int64_t) method
 
 
-يكتب قيمة العدد الصحيح 64‑بت المحددة إلى تدفق الإخراج.
+يكتب القيمة الصحيحة ذات 64 بت المحددة إلى تدفق الإخراج.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(int64_t value)
@@ -236,7 +236,26 @@ virtual void System::IO::BinaryWriter::Write(int64_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int64_t | القيمة المراد كتابتها |
+| القيمة | int64_t | القيمة المراد كتابتها |
+
+## انظر أيضًا
+
+* Class [BinaryWriter](../)
+* Namespace [System::IO](../../)
+* Library [Aspose.Font for C++](../../../)
+## BinaryWriter::Write(int8_t) method
+
+
+يكتب القيمة الصحيحة الموقعة ذات 8 بت المحددة إلى تدفق الإخراج.
+
+```cpp
+virtual void System::IO::BinaryWriter::Write(int8_t value)
+```
+
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| القيمة | int8_t | القيمة المراد كتابتها |
 
 ## انظر أيضًا
 
@@ -246,7 +265,7 @@ virtual void System::IO::BinaryWriter::Write(int64_t value)
 ## BinaryWriter::Write(uint16_t) method
 
 
-يكتب قيمة العدد الصحيح غير الموقّع 16‑بت المحددة إلى تدفق الإخراج.
+يكتب القيمة الصحيحة غير الموقعة ذات 16 بت المحددة إلى تدفق الإخراج.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(uint16_t value)
@@ -255,7 +274,7 @@ virtual void System::IO::BinaryWriter::Write(uint16_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | uint16_t | القيمة المراد كتابتها |
+| القيمة | uint16_t | القيمة المراد كتابتها |
 
 ## انظر أيضًا
 
@@ -265,7 +284,7 @@ virtual void System::IO::BinaryWriter::Write(uint16_t value)
 ## BinaryWriter::Write(uint32_t) method
 
 
-يكتب قيمة العدد الصحيح غير الموقّع 32‑بت المحددة إلى تدفق الإخراج.
+يكتب القيمة الصحيحة غير الموقعة ذات 32 بت المحددة إلى تدفق الإخراج.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(uint32_t value)
@@ -274,7 +293,7 @@ virtual void System::IO::BinaryWriter::Write(uint32_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | uint32_t | القيمة المراد كتابتها |
+| القيمة | uint32_t | القيمة المراد كتابتها |
 
 ## انظر أيضًا
 
@@ -284,7 +303,7 @@ virtual void System::IO::BinaryWriter::Write(uint32_t value)
 ## BinaryWriter::Write(uint64_t) method
 
 
-يكتب قيمة العدد الصحيح غير الموقّع 64‑بت المحددة إلى تدفق الإخراج.
+يكتب القيمة الصحيحة غير الموقعة ذات 64 بت المحددة إلى تدفق الإخراج.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(uint64_t value)
@@ -293,7 +312,7 @@ virtual void System::IO::BinaryWriter::Write(uint64_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | uint64_t | القيمة المراد كتابتها |
+| القيمة | uint64_t | القيمة المراد كتابتها |
 
 ## انظر أيضًا
 
@@ -312,7 +331,7 @@ virtual void System::IO::BinaryWriter::Write(uint8_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | uint8_t | القيمة المراد كتابتها |
+| القيمة | uint8_t | القيمة المراد كتابتها |
 
 ## انظر أيضًا
 

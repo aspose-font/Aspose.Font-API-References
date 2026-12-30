@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHmtxTable::get_LeftSidebearings méthode"
+title: "Méthode Aspose::Font::TtfTables::TtfHmtxTable::get_LeftSidebearings"
 linktitle: "get_LeftSidebearings"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfHmtxTable::get_LeftSidebearings méthode. Obtient les marges latérales gauche en C++."
+description: "Méthode Aspose::Font::TtfTables::TtfHmtxTable::get_LeftSidebearings. Obtient les retraits latéraux gauche en C++."
 type: docs
 weight: 400
 url: /fr/cpp/aspose.font.ttftables/ttfhmtxtable/get_leftsidebearings/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttftables/ttfhmtxtable/get_leftsidebearings/
 ## TtfHmtxTable::get_LeftSidebearings method
 
 
-Obtient les décalages latéraux.
+Obtient les marges latérales gauche.
 
 ```cpp
 System::ArrayPtr<int16_t> Aspose::Font::TtfTables::TtfHmtxTable::get_LeftSidebearings()

@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::AsymmetricAlgorithm::get_LegalKeySizes Methode"
 linktitle: "get_LegalKeySizes"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::AsymmetricAlgorithm::get_LegalKeySizes Methode. Gibt ein Array zulässiger Schlüssellängen in C++ zurück."
+description: "System::Security::Cryptography::AsymmetricAlgorithm::get_LegalKeySizes Methode. Ermittelt ein Array zulässiger Schlüssellängen in C++."
 type: docs
 weight: 600
 url: /de/cpp/system.security.cryptography/asymmetricalgorithm/get_legalkeysizes/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/asymmetricalgorithm/get_legalkeysizes/
 ## AsymmetricAlgorithm::get_LegalKeySizes method
 
 
-Ruft ein Array der zulässigen Schlüssellängen ab.
+Liefert ein Array zulässiger Schlüssellängen.
 
 ```cpp
 virtual ArrayPtr<SharedPtr<KeySizes>> System::Security::Cryptography::AsymmetricAlgorithm::get_LegalKeySizes()

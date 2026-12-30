@@ -1,29 +1,29 @@
 ---
 title: "Aspose::Font::Font::Save metodo"
-linktitle: "Save"
+linktitle: "Salva"
 second_title: "Aspose.Font per C++"
 description: "Aspose::Font::Font::Save metodo. Salva il Font nel formato originale in C++."
 type: docs
 weight: 1900
 url: /it/cpp/aspose.font/font/save/
 ---
-## Font::Save(System::SharedPtr\<System::IO::Stream\>) method
+## Font::Save(const System::SharedPtr\<System::IO::Stream\>\&) method
 
 
 Salva il [Font](../) nel formato originale.
 
 ```cpp
-void Aspose::Font::Font::Save(System::SharedPtr<System::IO::Stream> stream) override
+void Aspose::Font::Font::Save(const System::SharedPtr<System::IO::Stream> &stream) override
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | System::SharedPtr\<System::IO::Stream\> | Stream per salvare il font. |
+| flusso | const System::SharedPtr\<System::IO::Stream\>\& | Stream per salvare il font. |
 ## Osservazioni
 
 
-Nota: i seguenti tipi di [Font](../) sono supportati per il salvataggio: Nuovi Font TTF; sottoinsiemi di Font TTF; sottoinsiemi di Font CFF; sottoinsiemi di [Type1](../../../aspose.font.type1/)[Font](../).
+Nota: i seguenti tipi di [Font](../) sono supportati per il salvataggio: Nuovi Font TTF; sottoinsiemi di [Font](../) TTF; sottoinsiemi di [Font](../) CFF; [Type1](../../../aspose.font.type1/)[Font](../) sottoinsiemi.
 
 ## Vedi anche
 
@@ -32,23 +32,23 @@ Nota: i seguenti tipi di [Font](../) sono supportati per il salvataggio: Nuovi F
 * Class [Font](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)
-## Font::Save(System::String) method
+## Font::Save(const System::String\&) method
 
 
 Salva il [Font](../) nel formato originale.
 
 ```cpp
-void Aspose::Font::Font::Save(System::String fileName) override
+void Aspose::Font::Font::Save(const System::String &fileName) override
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| fileName | System::String | File per salvare il font. |
+| fileName | const System::String\& | File per salvare il font. |
 ## Osservazioni
 
 
-Nota: i seguenti tipi di [Font](../) sono supportati per il salvataggio: Nuovi Font TTF; sottoinsiemi di Font TTF; sottoinsiemi di Font CFF; sottoinsiemi di [Type1](../../../aspose.font.type1/)[Font](../).
+Nota: i seguenti tipi di [Font](../) sono supportati per il salvataggio: Nuovi Font TTF; sottoinsiemi di [Font](../) TTF; sottoinsiemi di [Font](../) CFF; [Type1](../../../aspose.font.type1/)[Font](../) sottoinsiemi.
 
 ## Vedi anche
 

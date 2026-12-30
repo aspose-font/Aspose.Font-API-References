@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::IWebProxy::get_Credentials"
+title: "System::Net::IWebProxy::get_Credentials méthode"
 linktitle: "get_Credentials"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::IWebProxy::get_Credentials. Informations RTTI en C++."
+description: "System::Net::IWebProxy::get_Credentials méthode. Information RTTI en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net/iwebproxy/get_credentials/

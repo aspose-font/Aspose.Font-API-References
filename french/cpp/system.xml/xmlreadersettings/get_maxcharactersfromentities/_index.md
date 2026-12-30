@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReaderSettings::get_MaxCharactersFromEntities méthode"
+title: "Méthode System::Xml::XmlReaderSettings::get_MaxCharactersFromEntities"
 linktitle: "get_MaxCharactersFromEntities"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlReaderSettings::get_MaxCharactersFromEntities méthode. Retourne une valeur indiquant le nombre maximal de caractères autorisés dans un document résultant de l'expansion des entités en C++."
+description: "Méthode System::Xml::XmlReaderSettings::get_MaxCharactersFromEntities. Retourne une valeur indiquant le nombre maximal autorisé de caractères dans un document résultant de l'expansion des entités en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.xml/xmlreadersettings/get_maxcharactersfromentities/

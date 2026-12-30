@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::FontSpecificEncodings::RegisterEncoding yöntemi"
+title: "Aspose::Font::Type1::FontSpecificEncodings::RegisterEncoding metodu"
 linktitle: "RegisterEncoding"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Type1::FontSpecificEncodings::RegisterEncoding yöntemi. C++'ta tüketici‑bilinçli Fontlar için kodlamayı kaydeder."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Type1::FontSpecificEncodings::RegisterEncoding metodu. C++'ta tüketici‑bilinçli fontlar için kodlamayı kaydeder."
 type: docs
 weight: 100
 url: /tr/cpp/aspose.font.type1/fontspecificencodings/registerencoding/
@@ -10,17 +10,17 @@ url: /tr/cpp/aspose.font.type1/fontspecificencodings/registerencoding/
 ## FontSpecificEncodings::RegisterEncoding method
 
 
-Tüketici‑bilinçli Yazı tipleri için kodlamayı kaydedin.
+Tüketici farkındalıklı Yazı Tipleri için kodlamayı kaydet.
 
 ```cpp
-void Aspose::Font::Type1::FontSpecificEncodings::RegisterEncoding(System::String fontName, System::ArrayPtr<System::String> encoding)
+void Aspose::Font::Type1::FontSpecificEncodings::RegisterEncoding(const System::String &fontName, const System::ArrayPtr<System::String> &encoding)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| fontName | System::String | [Font](../../../aspose.font/font/) adı. |
-| encoding | System::ArrayPtr\<System::String\> | Kodlama. |
+| fontName | const System::String\& | [Font](../../../aspose.font/font/) adı. |
+| kodlama | const System::ArrayPtr\<System::String\>\& | Kodlama. |
 
 ## Ayrıca Bakınız
 

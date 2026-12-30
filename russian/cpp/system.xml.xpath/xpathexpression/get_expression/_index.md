@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XPath::XPathExpression::get_Expression"
+title: "System::Xml::XPath::XPathExpression::get_Expression method"
 linktitle: "get_Expression"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XPath::XPathExpression::get_Expression. При переопределении в производном классе возвращает строковое представление XPathExpression в C++."
+description: "System::Xml::XPath::XPathExpression::get_Expression method. При переопределении в производном классе получает строковое представление XPathExpression в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml.xpath/xpathexpression/get_expression/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.xpath/xpathexpression/get_expression/
 ## XPathExpression::get_Expression method
 
 
-При переопределении в производном классе получает **строковое** представление [XPathExpression](../).
+При переопределении в производном классе получает **string** представление [XPathExpression](../).
 
 ```cpp
 virtual String System::Xml::XPath::XPathExpression::get_Expression()=0
@@ -19,7 +19,7 @@ virtual String System::Xml::XPath::XPathExpression::get_Expression()=0
 
 ### ReturnValue
 
-**строковое** представление [XPathExpression](../).
+**string** представление [XPathExpression](../).
 
 ## См. также
 

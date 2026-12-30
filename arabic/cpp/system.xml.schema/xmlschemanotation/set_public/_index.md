@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaNotation::set_Public"
+title: "System::Xml::Schema::XmlSchemaNotation::set_Public طريقة"
 linktitle: "set_Public"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaNotation::set_Public. تُعيّن المعرف العام في C++."
+description: "System::Xml::Schema::XmlSchemaNotation::set_Public طريقة. يحدد المعرف العام في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml.schema/xmlschemanotation/set_public/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaNotation::set_Public(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | القيمة التي سيتم تعيينها. |
+| القيمة | const String\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::RSA::FromXmlString"
 linktitle: "FromXmlString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::RSA::FromXmlString. تهيئ الكائن باستخدام معلمات مشفرة بصيغة XML في C++."
+description: "طريقة System::Security::Cryptography::RSA::FromXmlString. يهيئ الكائن باستخدام معلمات مشفرة بصيغة XML في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.security.cryptography/rsa/fromxmlstring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/rsa/fromxmlstring/
 ## RSA::FromXmlString method
 
 
-يُهيئ الكائن باستخدام معلمات مشفرة بصيغة XML.
+تهيئة الكائن باستخدام معلمات مشفرة بصيغة XML.
 
 ```cpp
 void System::Security::Cryptography::RSA::FromXmlString(String xml_string) override
@@ -19,7 +19,7 @@ void System::Security::Cryptography::RSA::FromXmlString(String xml_string) overr
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| xml_string | String | معلمات بصيغة XML. |
+| xml_string | سلسلة | معلمات بصيغة XML. |
 
 ## انظر أيضًا
 

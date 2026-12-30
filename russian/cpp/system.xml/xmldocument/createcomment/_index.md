@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocument::CreateComment метод"
 linktitle: "CreateComment"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlDocument::CreateComment метод. Создаёт XmlComment, содержащий указанные данные в C++."
+description: "System::Xml::XmlDocument::CreateComment метод. Создает XmlComment, содержащий указанные данные, в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml/xmldocument/createcomment/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmldocument/createcomment/
 ## XmlDocument::CreateComment method
 
 
-Создаёт [XmlComment](../../xmlcomment/), содержащий указанные данные.
+Создает [XmlComment](../../xmlcomment/), содержащий указанные данные.
 
 ```cpp
 virtual SharedPtr<XmlComment> System::Xml::XmlDocument::CreateComment(const String &data)

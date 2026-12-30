@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Font::Clone yöntemi"
-linktitle: "Klonla"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Font::Clone yöntemi. Mevcut fontun bir kopyasını C++'da döndürür."
+title: "System::Drawing::Font::Clone metodu"
+linktitle: "Clone"
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Font::Clone metodu. C++'da geçerli yazı tipinin bir kopyasını döndürür."
 type: docs
 weight: 200
 url: /tr/cpp/system.drawing/font/clone/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.drawing/font/clone/
 ## Font::Clone method
 
 
-Geçerli fontun bir kopyasını döndürür.
+Geçerli yazı tipinin bir kopyasını döndürür.
 
 ```cpp
 SharedPtr<Font> System::Drawing::Font::Clone()
@@ -19,7 +19,6 @@ SharedPtr<Font> System::Drawing::Font::Clone()
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../)
 * Class [Font](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

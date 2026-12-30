@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography.x509certificates/x509extensionenumerat
 ## BaseType typedef
 
 
-Родительский тип.
+Тип‑родитель.
 
 ```cpp
 typedef System::Collections::Generic::IEnumerator<SharedPtr<X509Extension> > System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator::BaseType

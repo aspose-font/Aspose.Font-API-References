@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::Cff::CffEncoding::DecodeToGidParameterized"
+title: "Aspose::Font::Cff::CffEncoding::DecodeToGidParameterized طريقة"
 linktitle: "DecodeToGidParameterized"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Cff::CffEncoding::DecodeToGidParameterized. طريقة فك ترميز معلمة. غير مدعومة لنوع الخط CFF في C++."
+description: "Aspose::Font::Cff::CffEncoding::DecodeToGidParameterized طريقة. طريقة فك ترميز معلمة. غير مدعومة لنوع الخط CFF في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.cff/cffencoding/decodetogidparameterized/
@@ -10,21 +10,21 @@ url: /ar/cpp/aspose.font.cff/cffencoding/decodetogidparameterized/
 ## CffEncoding::DecodeToGidParameterized method
 
 
-طريقة فك ترميز معلمة. غير مدعومة لنوع CFF [Font](../../../aspose.font/font/).
+طريقة فك ترميز معلمة. غير مدعومة لنوع CFF [Font](../../../aspose.font/font/) .
 
 ```cpp
-System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Cff::CffEncoding::DecodeToGidParameterized(System::SharedPtr<IEncodingParameters> parameters, uint32_t charCode) override
+System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Cff::CffEncoding::DecodeToGidParameterized(const System::SharedPtr<IEncodingParameters> &parameters, uint32_t charCode) override
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| parameters | System::SharedPtr\<IEncodingParameters\> | تنفيذ واجهة [IEncodingParameters](../../../aspose.font/iencodingparameters/). |
-| charCode | uint32_t | رمز الحرف للحصول على معرف الشكل له. |
+| parameters | const System::SharedPtr\<IEncodingParameters\>\& | تنفيذ واجهة [IEncodingParameters](../../../aspose.font/iencodingparameters/). |
+| charCode | uint32_t | رمز الحرف للحصول على معرف الشكل. |
 
 ### ReturnValue
 
-معرف الحرف المتعلق بـ charCode الممرَّر.
+معرف الشكل المتعلق بـ charCode الممرَّر.
 
 ## انظر أيضًا
 

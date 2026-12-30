@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::Assembly::GetAssembly метод"
+title: "System::Reflection::Assembly::GetAssembly method"
 linktitle: "GetAssembly"
 second_title: "Aspose.Font для C++"
-description: "System::Reflection::Assembly::GetAssembly метод. Получает сборку, определяющую конкретный тип, в C++."
+description: "System::Reflection::Assembly::GetAssembly method. Получает сборку, определяющую конкретный тип в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.reflection/assembly/getassembly/
@@ -28,7 +28,6 @@ static System::SharedPtr<Assembly> System::Reflection::Assembly::GetAssembly(con
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Assembly](../)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [Assembly](../)
 * Namespace [System::Reflection](../../)

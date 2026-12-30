@@ -20,7 +20,7 @@ ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::TransformFinalB
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | inputBuffer | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) zum Lesen von Daten. |
-| inputOffset | int | Versatz des Eingabepuffers. |
+| inputOffset | int | Offset des Eingabepuffers. |
 | inputCount | int | Anzahl der zu verarbeitenden Bytes. |
 
 ### ReturnValue

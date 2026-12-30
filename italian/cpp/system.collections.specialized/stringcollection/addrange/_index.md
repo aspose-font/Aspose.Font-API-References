@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.specialized/stringcollection/addrange/
 ## StringCollection::AddRange method
 
 
-Aggiungi elementi al contenitore.
+Aggiunge elementi al contenitore.
 
 ```cpp
 void System::Collections::Specialized::StringCollection::AddRange(const ArrayPtr<System::String> &range)

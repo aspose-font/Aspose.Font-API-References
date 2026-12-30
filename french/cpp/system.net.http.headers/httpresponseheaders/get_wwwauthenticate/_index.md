@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpResponseHeaders::get_WwwAuthenticate méthode"
-linktitle: "obtenir_WwwAuthenticate"
+title: "Méthode System::Net::Http::Headers::HttpResponseHeaders::get_WwwAuthenticate"
+linktitle: "get_WwwAuthenticate"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::get_WwwAuthenticate méthode. Retourne une valeur de l'en-tête ''WWW-Authenticate'' en C++."
+description: "Méthode System::Net::Http::Headers::HttpResponseHeaders::get_WwwAuthenticate. Retourne une valeur de l'en-tête ''WWW-Authenticate'' en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.net.http.headers/httpresponseheaders/get_wwwauthenticate/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/httpresponseheaders/get_wwwauthenticate/
 ## HttpResponseHeaders::get_WwwAuthenticate method
 
 
-Renvoie la valeur de l’en‑tête 'WWW-Authenticate'.
+Renvoie la valeur de l’en‑tête « WWW-Authenticate ».
 
 ```cpp
 System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<AuthenticationHeaderValue>>> System::Net::Http::Headers::HttpResponseHeaders::get_WwwAuthenticate()

@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::Dictionary::Enumerator::Enumerator constructor"
-linktitle: "المُعدِّد"
+linktitle: "Enumerator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::Dictionary::Enumerator::Enumerator constructor. ينشئ عدّادًا في C++."
+description: "System::Collections::Generic::Dictionary::Enumerator::Enumerator constructor. ينشئ عدادًا في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/dictionary/enumerator/enumerator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/dictionary/enumerator/enumerator/
 ## Enumerator::Enumerator constructor
 
 
-ينشئ مُعدِّد.
+ينشئ المُعدِّد.
 
 ```cpp
 System::Collections::Generic::Dictionary<TKey, TValue>::Enumerator::Enumerator(Ptr dict)
@@ -19,7 +19,7 @@ System::Collections::Generic::Dictionary<TKey, TValue>::Enumerator::Enumerator(P
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| dict | Ptr | [Dictionary](../../) للتكرار عبرها. |
+| dict | Ptr | [Dictionary](../../) للتكرار عبر. |
 
 ## انظر أيضًا
 

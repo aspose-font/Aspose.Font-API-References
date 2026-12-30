@@ -1,8 +1,8 @@
 ---
-title: "Метод System::StringComparer::get_CurrentCulture"
+title: "System::StringComparer::get_CurrentCulture метод"
 linktitle: "get_CurrentCulture"
 second_title: "Aspose.Font для C++"
-description: "Метод System::StringComparer::get_CurrentCulture. Синглтон сравнивателя текущей культуры в C++."
+description: "System::StringComparer::get_CurrentCulture метод. Синглтон сравнивателя текущей культуры в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system/stringcomparer/get_currentculture/

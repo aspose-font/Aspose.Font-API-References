@@ -19,7 +19,7 @@ virtual void System::Collections::Generic::IKVCollection<T>::RemoveAt(int index)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice da cui eliminare l'elemento. |
+| index | int | [Indice](../../../system/index/) da cui eliminare l'elemento. |
 
 ## Vedi anche
 

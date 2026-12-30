@@ -1,10 +1,10 @@
 ---
-title: "System::String::Empty champ"
+title: "Champ System::String::Empty"
 linktitle: "Vide"
 second_title: "Aspose.Font pour C++"
-description: "System::String::Empty champ. Chaîne vide en C++."
+description: "Champ System::String::Empty. Chaîne vide en C++."
 type: docs
-weight: 7400
+weight: 7500
 url: /fr/cpp/system/string/empty/
 ---
 ## Empty field

@@ -4,7 +4,7 @@ linktitle: "ConfiguredValueTaskAwaitable"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare la classe System::Runtime::CompilerServices::ConfiguredValueTaskAwaitable in C++."
 type: docs
-weight: 400
+weight: 500
 url: /it/cpp/system.runtime.compilerservices/configuredvaluetaskawaitable/
 ---
 ## ConfiguredValueTaskAwaitable class

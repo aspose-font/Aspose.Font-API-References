@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::PathGradientBrush::set_WrapMode(WrapMode value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | WrapMode | Значение для установки |
+| value | WrapMode | Значение для установки |
 
 ## См. также
 

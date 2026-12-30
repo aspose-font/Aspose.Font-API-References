@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaAttribute::set_FixedValue(const String &value
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Il valore da impostare. |
+| valore | const String\\& | Il valore da impostare. |
 
 ## Vedi anche
 

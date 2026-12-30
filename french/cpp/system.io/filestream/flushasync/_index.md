@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::IO::FileStream::FlushAsync"
+title: "Méthode FlushAsync de System::IO::FileStream"
 linktitle: "FlushAsync"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::FileStream::FlushAsync. Vide de façon asynchrone tous les tampons de ce flux, entraîne l'écriture de toute donnée tamponnée sur le dispositif sous-jacent et surveille les demandes d'annulation en C++."
+description: "Méthode FlushAsync de System::IO::FileStream. Vide de façon asynchrone tous les tampons de ce flux, entraîne l'écriture des données tamponnées sur le dispositif sous-jacent, et surveille les demandes d'annulation en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.io/filestream/flushasync/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/filestream/flushasync/
 ## FileStream::FlushAsync method
 
 
-Efface de manière asynchrone tous les tampons de ce flux, force l'écriture de toutes les données tamponnées vers le dispositif sous-jacent et surveille les demandes d'annulation.
+Efface de manière asynchrone tous les tampons de ce flux, provoque l'écriture de toutes les données tamponnées vers le dispositif sous-jacent et surveille les demandes d'annulation.
 
 ```cpp
 TaskPtr System::IO::FileStream::FlushAsync(const Threading::CancellationToken &cancellationToken) override
@@ -19,7 +19,7 @@ TaskPtr System::IO::FileStream::FlushAsync(const Threading::CancellationToken &c
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| cancellationToken | const Threading::CancellationToken\\& | Le jeton à surveiller pour les demandes d'annulation. |
+| cancellationToken | const Threading::CancellationToken\& | Le jeton à surveiller pour les demandes d'annulation. |
 
 ### ReturnValue
 

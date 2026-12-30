@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlReader::ReadElementContentAsDateTime"
+title: "System::Xml::XmlReader::ReadElementContentAsDateTime طريقة"
 linktitle: "ReadElementContentAsDateTime"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReader::ReadElementContentAsDateTime. يقرأ العنصر الحالي ويعيد المحتويات ككائن DateTime في C++."
+description: "System::Xml::XmlReader::ReadElementContentAsDateTime طريقة. يقرأ العنصر الحالي ويعيد المحتويات ككائن DateTime في C++."
 type: docs
 weight: 5600
 url: /ar/cpp/system.xml/xmlreader/readelementcontentasdatetime/
@@ -30,7 +30,7 @@ virtual DateTime System::Xml::XmlReader::ReadElementContentAsDateTime()
 ## XmlReader::ReadElementContentAsDateTime(String, String) method
 
 
-يتحقق من أن الاسم المحلي المحدد وURI مساحة الاسم يطابقان ما للعنصر الحالي، ثم يقرأ العنصر الحالي ويعيد المحتويات ككائن [DateTime](../../../system/datetime/).
+يتحقق من أن الاسم المحلي المحدد وURI مساحة الاسم يطابقان ما في العنصر الحالي، ثم يقرأ العنصر الحالي ويعيد المحتويات ككائن [DateTime](../../../system/datetime/).
 
 ```cpp
 virtual DateTime System::Xml::XmlReader::ReadElementContentAsDateTime(String localName, String namespaceURI)
@@ -39,8 +39,8 @@ virtual DateTime System::Xml::XmlReader::ReadElementContentAsDateTime(String loc
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| localName | String | الاسم المحلي للعنصر. |
-| namespaceURI | String | معرف مساحة الاسم (URI) للعنصر. |
+| localName | سلسلة | الاسم المحلي للعنصر. |
+| namespaceURI | سلسلة | معرف URI للمساحة الاسمية للعنصر. |
 
 ### ReturnValue
 

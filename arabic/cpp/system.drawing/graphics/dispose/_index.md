@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Graphics::Dispose"
 linktitle: "Dispose"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Graphics::Dispose. تُحرّر جميع موارد نظام التشغيل التي يحصل عليها الكائن الحالي في C++."
+description: "طريقة System::Drawing::Graphics::Dispose. تُحرّر جميع موارد نظام التشغيل التي حصل عليها الكائن الحالي في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.drawing/graphics/dispose/

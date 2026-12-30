@@ -1,10 +1,10 @@
 ---
 title: "Méthode System::MakeYieldEnumerable"
-linktitle: "CréerÉnumérableYield"
+linktitle: "MakeYieldEnumerable"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::MakeYieldEnumerable. Crée un IEnumerable à partir d’une fonction yield en C++."
 type: docs
-weight: 25400
+weight: 27400
 url: /fr/cpp/system/makeyieldenumerable/
 ---
 ## System::MakeYieldEnumerable method

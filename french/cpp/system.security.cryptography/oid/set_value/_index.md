@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/oid/set_value/
 ## Oid::set_Value method
 
 
-Définit la chaîne d'identifiant de l'objet.
+Définit la chaîne d'identifiant d'objet.
 
 ```cpp
 void System::Security::Cryptography::Oid::set_Value(const String &value)

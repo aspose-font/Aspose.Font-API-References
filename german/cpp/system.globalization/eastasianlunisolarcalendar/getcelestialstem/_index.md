@@ -2,7 +2,7 @@
 title: "System::Globalization::EastAsianLunisolarCalendar::GetCelestialStem Methode"
 linktitle: "GetCelestialStem"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::EastAsianLunisolarCalendar::GetCelestialStem Methode. Gibt den Himmelsstamm zurück in C++."
+description: "System::Globalization::EastAsianLunisolarCalendar::GetCelestialStem Methode. Gibt den Himmelsstamm in C++ zurück."
 type: docs
 weight: 200
 url: /de/cpp/system.globalization/eastasianlunisolarcalendar/getcelestialstem/

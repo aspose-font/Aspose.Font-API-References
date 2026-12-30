@@ -1,9 +1,9 @@
 ---
-title: "TransformationMatrix"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل مصفوفة 3x3  A   B   0   C   D   0   TX  TY  1 ."
+title: "مصفوفة التحويل"
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل مصفوفة 3×3  A   B   0   C   D   0   TX  TY  1 ."
 type: docs
-weight: 78
+weight: 86
 url: /ar/java/com.aspose.font/transformationmatrix/
 ---
 **Inheritance:**
@@ -12,10 +12,10 @@ java.lang.Object
 public class TransformationMatrix
 ```
 
-يمثل مصفوفة 3x3 | A B 0 | | C D 0 | | TX TY 1 |. يحول الإحداثيات بالطريقة التالية: x1 = A\*x + C\*y + TX y1 = B\*x + D\*y + TY.
-## المنشئات
+يمثل مصفوفة 3×3 | A B 0 | | C D 0 | | TX TY 1 |. يحول الإحداثيات بالطريقة التالية: x1 = A\*x + C\*y + TX y1 = B\*x + D\*y + TY.
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
 | [TransformationMatrix()](#TransformationMatrix--) | ينشئ مصفوفة قياسية 1 إلى 1: [ A B C D TX TY ] = [ 1, 0, 0, 1, 0, 0] |
 | [TransformationMatrix(double[] matrixArray)](#TransformationMatrix-double---) | يقبل مصفوفة تحويل بالتمثيل الصفيفي التالي: [ A B C D TX TY ] |
@@ -24,25 +24,25 @@ public class TransformationMatrix
 | طريقة | الوصف |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [get(int index)](#get-int-) | يوفر وصولًا إلى المصفوفة الأساسية. |
-| [getA()](#getA--) | يحصل على قيمة مصفوفة التحويل A. |
-| [getB()](#getB--) | يحصل على قيمة مصفوفة التحويل B. |
-| [getC()](#getC--) | يحصل على قيمة مصفوفة التحويل C. |
+| [get(int index)](#get-int-) | يوفر وصولاً إلى المصفوفة الأساسية. |
+| [getA()](#getA--) | يحصل على قيمة A في مصفوفة التحويل. |
+| [getB()](#getB--) | يحصل على قيمة B في مصفوفة التحويل. |
+| [getC()](#getC--) | يحصل على قيمة C في مصفوفة التحويل. |
 | [getClass()](#getClass--) |  |
-| [getD()](#getD--) | يحصل على قيمة مصفوفة التحويل D. |
-| [getTX()](#getTX--) | يحصل على قيمة مصفوفة التحويل TX. |
-| [getTY()](#getTY--) | يحصل على قيمة مصفوفة التحويل TY. |
+| [getD()](#getD--) | يحصل على قيمة D في مصفوفة التحويل. |
+| [getTX()](#getTX--) | يحصل على قيمة TX في مصفوفة التحويل. |
+| [getTY()](#getTY--) | يحصل على قيمة TY في مصفوفة التحويل. |
 | [hashCode()](#hashCode--) |  |
 | [multiply(TransformationMatrix matrix)](#multiply-com.aspose.font.TransformationMatrix-) | يضرب مع مصفوفة تحويل أخرى. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [scale(double x, double y, double[] x1, double[] y1)](#scale-double-double-double---double---) | يقوم بتحجيم x و y باستخدام مصفوفة التحويل: x1 = A\*x + C\*y; y1 = B\*x + D\*y. |
-| [setA(double value)](#setA-double-) | يضبط قيمة مصفوفة التحويل A. |
-| [setB(double value)](#setB-double-) | يضبط قيمة مصفوفة التحويل B. |
-| [setC(double value)](#setC-double-) | يضبط قيمة مصفوفة التحويل C. |
-| [setD(double value)](#setD-double-) | يضبط قيمة مصفوفة التحويل D. |
-| [setTX(double value)](#setTX-double-) | يضبط قيمة مصفوفة التحويل TX. |
-| [setTY(double value)](#setTY-double-) | يضبط قيمة مصفوفة التحويل TY. |
+| [scale(double x, double y, double[] x1, double[] y1)](#scale-double-double-double---double---) | يقوم بتكبير x و y باستخدام مصفوفة التحويل: x1 = A\*x + C\*y; y1 = B\*x + D\*y. |
+| [setA(double value)](#setA-double-) | يضبط قيمة A في مصفوفة التحويل. |
+| [setB(double value)](#setB-double-) | يضبط قيمة B في مصفوفة التحويل. |
+| [setC(double value)](#setC-double-) | يضبط قيمة C في مصفوفة التحويل. |
+| [setD(double value)](#setD-double-) | يضبط قيمة D في مصفوفة التحويل. |
+| [setTX(double value)](#setTX-double-) | يضبط قيمة TX في مصفوفة التحويل. |
+| [setTY(double value)](#setTY-double-) | يضبط قيمة TY في مصفوفة التحويل. |
 | [toArray()](#toArray--) | يخصص مصفوفة جديدة، ينسخ مصفوفة التحويل ويعيدها. |
 | [toString()](#toString--) |  |
 | [transform(double x, double y, double[] x1, double[] y1)](#transform-double-double-double---double---) | يحول x و y باستخدام مصفوفة التحويل: x1 = A\*x + C\*y + TX; y1 = B\*x + D\*y + TY. |
@@ -93,12 +93,12 @@ public double get(int index)
 ```
 
 
-يوفر وصولًا إلى المصفوفة الأساسية.
+يوفر وصولاً إلى المصفوفة الأساسية.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| فهرس | int | الفهرس في مصفوفة مصفوفة التحويل. |
+| فهرس | int | الفهرس في مصفوفة التحويل. |
 
 **Returns:**
 double - العنصر في المصفوفة الأساسية حسب الفهرس.
@@ -108,30 +108,30 @@ public double getA()
 ```
 
 
-يحصل على قيمة مصفوفة التحويل A.
+يحصل على قيمة A في مصفوفة التحويل.
 
 **Returns:**
-double - قيمة في مصفوفة التحويل.
+double - قيمة مصفوفة التحويل A.
 ### getB() {#getB--}
 ```
 public double getB()
 ```
 
 
-يحصل على قيمة مصفوفة التحويل B.
+يحصل على قيمة B في مصفوفة التحويل.
 
 **Returns:**
-double - قيمة B في مصفوفة التحويل.
+double - قيمة مصفوفة التحويل B.
 ### getC() {#getC--}
 ```
 public double getC()
 ```
 
 
-يحصل على قيمة مصفوفة التحويل C.
+يحصل على قيمة C في مصفوفة التحويل.
 
 **Returns:**
-double - قيمة C في مصفوفة التحويل.
+double - قيمة مصفوفة التحويل C.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -148,30 +148,30 @@ public double getD()
 ```
 
 
-يحصل على قيمة مصفوفة التحويل D.
+يحصل على قيمة D في مصفوفة التحويل.
 
 **Returns:**
-double - قيمة D في مصفوفة التحويل.
+double - قيمة مصفوفة التحويل D.
 ### getTX() {#getTX--}
 ```
 public double getTX()
 ```
 
 
-يحصل على قيمة مصفوفة التحويل TX.
+يحصل على قيمة TX في مصفوفة التحويل.
 
 **Returns:**
-double - قيمة TX في مصفوفة التحويل.
+double - قيمة مصفوفة التحويل TX.
 ### getTY() {#getTY--}
 ```
 public double getTY()
 ```
 
 
-يحصل على قيمة مصفوفة التحويل TY.
+يحصل على قيمة TY في مصفوفة التحويل.
 
 **Returns:**
-double - قيمة TY في مصفوفة التحويل.
+double - قيمة مصفوفة التحويل TY.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -188,7 +188,7 @@ public TransformationMatrix multiply(TransformationMatrix matrix)
 ```
 
 
-يضرب مع مصفوفة تحويل أخرى. لا يغيّر مصفوفة التحويل الأصلية، ويعيد كائن TransformationMatrix جديد.
+يضرب بمصفوفة تحويل أخرى. لا يغيّر مصفوفة التحويل الأصلية، ويعيد كائن TransformationMatrix جديد.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -219,7 +219,7 @@ public void scale(double x, double y, double[] x1, double[] y1)
 ```
 
 
-يقوم بتحجيم x و y باستخدام مصفوفة التحويل: x1 = A\*x + C\*y; y1 = B\*x + D\*y.
+يقوم بتكبير x و y باستخدام مصفوفة التحويل: x1 = A\*x + C\*y; y1 = B\*x + D\*y.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -235,12 +235,12 @@ public void setA(double value)
 ```
 
 
-يضبط قيمة مصفوفة التحويل A.
+يضبط قيمة A في مصفوفة التحويل.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| القيمة | double | قيمة A في مصفوفة التحويل. |
+| القيمة | double | قيمة مصفوفة التحويل A. |
 
 ### setB(double value) {#setB-double-}
 ```
@@ -248,12 +248,12 @@ public void setB(double value)
 ```
 
 
-يضبط قيمة مصفوفة التحويل B.
+يضبط قيمة B في مصفوفة التحويل.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| القيمة | double | قيمة B في مصفوفة التحويل. |
+| القيمة | double | قيمة مصفوفة التحويل B. |
 
 ### setC(double value) {#setC-double-}
 ```
@@ -261,12 +261,12 @@ public void setC(double value)
 ```
 
 
-يضبط قيمة مصفوفة التحويل C.
+يضبط قيمة C في مصفوفة التحويل.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| القيمة | double | قيمة C في مصفوفة التحويل. |
+| القيمة | double | قيمة مصفوفة التحويل C. |
 
 ### setD(double value) {#setD-double-}
 ```
@@ -274,12 +274,12 @@ public void setD(double value)
 ```
 
 
-يضبط قيمة مصفوفة التحويل D.
+يضبط قيمة D في مصفوفة التحويل.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| القيمة | double | قيمة D في مصفوفة التحويل. |
+| القيمة | double | قيمة مصفوفة التحويل D. |
 
 ### setTX(double value) {#setTX-double-}
 ```
@@ -287,7 +287,7 @@ public void setTX(double value)
 ```
 
 
-يضبط قيمة مصفوفة التحويل TX.
+يضبط قيمة TX في مصفوفة التحويل.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -300,7 +300,7 @@ public void setTY(double value)
 ```
 
 
-يضبط قيمة مصفوفة التحويل TY.
+يضبط قيمة TY في مصفوفة التحويل.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -356,8 +356,8 @@ public void unScale(double x1, double y1, double[] x, double[] y)
 | --- | --- | --- |
 | x1 | double | الإحداثي x1 |
 | y1 | double | الإحداثي y1 |
-| x | double[] | الإحداثي x معاد تحجيمه. |
-| y | double[] | الإحداثي y معاد تحجيمه. |
+| x | double[] | الإحداثي x تم إرجاع مقياسه. |
+| y | double[] | الإحداثي y تم إرجاع مقياسه. |
 
 ### unTransform(double x1, double y1, double[] x, double[] y) {#unTransform-double-double-double---double---}
 ```
@@ -372,8 +372,8 @@ public void unTransform(double x1, double y1, double[] x, double[] y)
 | --- | --- | --- |
 | x1 | double | الإحداثي x1. |
 | y1 | double | الإحداثي y1. |
-| x | double[] | الإحداثي x معاد تحويله. |
-| y | double[] | الإحداثي y معاد تحويله. |
+| x | double[] | الإحداثي x تم إرجاعه بعد التحويل. |
+| y | double[] | الإحداثي y تم إرجاعه بعد التحويل. |
 
 ### wait() {#wait--}
 ```

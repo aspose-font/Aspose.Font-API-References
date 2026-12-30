@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::get_NameTable طريقة"
+title: "طريقة System::Xml::XmlReader::get_NameTable"
 linktitle: "get_NameTable"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlReader::get_NameTable طريقة. عند تجاوزها في فئة مشتقة، تحصل على XmlNameTable المرتبطة بهذا التنفيذ في C++."
+description: "طريقة System::Xml::XmlReader::get_NameTable. عند تجاوزها في فئة مشتقة، تحصل على XmlNameTable المرتبط بهذا التنفيذ في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.xml/xmlreader/get_nametable/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/get_nametable/
 ## XmlReader::get_NameTable method
 
 
-عند تجاوزها في فئة مشتقة، تحصل على [XmlNameTable](../../xmlnametable/) المرتبطة بهذا التنفيذ.
+عند تجاوزها في فئة مشتقة، تحصل على [XmlNameTable](../../xmlnametable/) المرتبط بهذا التنفيذ.
 
 ```cpp
 virtual SharedPtr<XmlNameTable> System::Xml::XmlReader::get_NameTable()=0
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNameTable> System::Xml::XmlReader::get_NameTable()=0
 
 ### ReturnValue
 
-الـ [XmlNameTable](../../xmlnametable/) التي تمكّنك من الحصول على النسخة الذرية من سلسلة داخل العقدة.
+الـ [XmlNameTable](../../xmlnametable/) الذي يتيح لك الحصول على النسخة الذرية لسلسلة داخل العقدة.
 
 ## انظر أيضًا
 

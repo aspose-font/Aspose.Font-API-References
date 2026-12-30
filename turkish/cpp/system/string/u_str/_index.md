@@ -1,10 +1,10 @@
 ---
 title: "System::String::u_str yöntemi"
 linktitle: "u_str"
-second_title: "Aspose.Font için C++"
-description: "System::String::u_str yöntemi. ICU tarzı null-terminated tampon döndürür. C++'ta dizeyi yeniden tahsis edebilir."
+second_title: "Aspose.Font C++ için"
+description: "System::String::u_str yöntemi. ICU tarzı null-terminated (null sonlu) tampon döndürür. C++'ta string'i yeniden tahsis edebilir."
 type: docs
-weight: 6100
+weight: 6200
 url: /tr/cpp/system/string/u_str/
 ---
 ## String::u_str method
@@ -19,7 +19,7 @@ const UChar * System::String::u_str() const
 
 ### ReturnValue
 
-Null-terminated dize tamponuna işaretçi.
+Null-terminated (null sonlu) string tamponuna işaretçi.
 
 ## Ayrıca Bakınız
 

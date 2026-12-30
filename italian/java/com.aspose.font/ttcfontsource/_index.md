@@ -1,9 +1,9 @@
 ---
 title: "TtcFontSource"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Rappresenta la sorgente del Font TTC."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Rappresenta la sorgente del font TTC."
 type: docs
-weight: 80
+weight: 88
 url: /it/java/com.aspose.font/ttcfontsource/
 ---
 **Inheritance:**
@@ -15,20 +15,20 @@ com.aspose.font.IFontSource
 public class TtcFontSource implements IFontSource
 ```
 
-Rappresenta la sorgente del Font TTC.
+Rappresenta la sorgente del font TTC.
 ## Costruttori
 
 | Costruttore | Descrizione |
 | --- | --- |
-| [TtcFontSource(StreamSource source)](#TtcFontSource-com.aspose.font.StreamSource-) | Crea la sorgente del font TTC basata sull'oggetto stream fornito da IStreamSource. |
-| [TtcFontSource(String filePath)](#TtcFontSource-java.lang.String-) | Crea la sorgente del font TTC basata sul percorso del file di raccolta dei font ttc. |
+| [TtcFontSource(StreamSource source)](#TtcFontSource-com.aspose.font.StreamSource-) | Crea una fonte di font TTC basata su un oggetto che fornisce lo stream IStreamSource. |
+| [TtcFontSource(String filePath)](#TtcFontSource-java.lang.String-) | Crea una fonte di font TTC basata sul percorso del file di raccolta di font ttc. |
 ## Metodi
 
 | Metodo | Descrizione |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getFontDefinitions()](#getFontDefinitions--) | Restituisce l'array di definizioni dei font della sorgente del font TTC. |
+| [getFontDefinitions()](#getFontDefinitions--) | Restituisce l'array di definizioni dei font della fonte di font TTC. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -42,7 +42,7 @@ public TtcFontSource(StreamSource source)
 ```
 
 
-Crea la sorgente del font TTC basata sull'oggetto stream fornito da IStreamSource.
+Crea una fonte di font TTC basata su un oggetto che fornisce lo stream IStreamSource.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
@@ -55,12 +55,12 @@ public TtcFontSource(String filePath)
 ```
 
 
-Crea la sorgente del font TTC basata sul percorso del file di raccolta dei font ttc.
+Crea una fonte di font TTC basata sul percorso del file di raccolta di font ttc.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filePath | java.lang.String | File di raccolta dei font. |
+| filePath | java.lang.String | File di raccolta di font. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -93,10 +93,10 @@ public FontDefinition[] getFontDefinitions()
 ```
 
 
-Restituisce l'array di definizioni dei font della sorgente del font TTC.
+Restituisce l'array di definizioni dei font della fonte di font TTC.
 
 **Returns:**
-com.aspose.font.FontDefinition[] - Tutte le definizioni di carattere dalla sorgente del font TTC.
+com.aspose.font.FontDefinition[] - Tutte le definizioni dei font dalla fonte di font TTC.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

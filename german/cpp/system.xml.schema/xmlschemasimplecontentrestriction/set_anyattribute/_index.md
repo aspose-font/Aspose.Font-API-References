@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemasimplecontentrestriction/set_anyattribut
 ## XmlSchemaSimpleContentRestriction::set_AnyAttribute method
 
 
-Setzt ein [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/) zum Verwenden für den Attributwert.
+Setzt ein [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/) für den Attributwert.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaSimpleContentRestriction::set_AnyAttribute(const SharedPtr<XmlSchemaAnyAttribute> &value)

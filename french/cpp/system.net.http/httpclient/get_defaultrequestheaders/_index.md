@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpClient::get_DefaultRequestHeaders méthode"
-linktitle: "obtenir_EnTêtesRequêteParDéfaut"
+title: "Méthode System::Net::Http::HttpClient::get_DefaultRequestHeaders"
+linktitle: "get_DefaultRequestHeaders"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::HttpClient::get_DefaultRequestHeaders méthode. Informations RTTI en C++."
+description: "Méthode System::Net::Http::HttpClient::get_DefaultRequestHeaders. Informations RTTI en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.net.http/httpclient/get_defaultrequestheaders/

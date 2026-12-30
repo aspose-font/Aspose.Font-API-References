@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpMessageInvoker::Send Methode"
-linktitle: "Send"
+title: "System::Net::Http::HttpMessageInvoker::Send-Methode"
+linktitle: "Senden"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::HttpMessageInvoker::Send Methode. Sendet die angegebene Anforderung in C++."
+description: "System::Net::Http::HttpMessageInvoker::Send-Methode. Sendet die angegebene Anfrage in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.net.http/httpmessageinvoker/send/

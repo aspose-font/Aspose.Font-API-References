@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaobjecttable/idx_get/
 ## XmlSchemaObjectTable::idx_get method
 
 
-Gibt das Element in der [XmlSchemaObjectTable](../) zurück, das durch den qualifizierten Namen angegeben ist.
+Gibt das Element im [XmlSchemaObjectTable](../) zurück, das durch den qualifizierten Namen angegeben ist.
 
 ```cpp
 SharedPtr<XmlSchemaObject> System::Xml::Schema::XmlSchemaObjectTable::idx_get(const SharedPtr<XmlQualifiedName> &name)
@@ -23,7 +23,7 @@ SharedPtr<XmlSchemaObject> System::Xml::Schema::XmlSchemaObjectTable::idx_get(co
 
 ### ReturnValue
 
-Das [XmlSchemaObject](../../xmlschemaobject/) des Elements in der [XmlSchemaObjectTable](../), das durch den qualifizierten Namen angegeben ist.
+Das [XmlSchemaObject](../../xmlschemaobject/) des Elements in der [XmlSchemaObjectTable](../) angegeben durch den qualifizierten Namen.
 
 ## Siehe auch
 

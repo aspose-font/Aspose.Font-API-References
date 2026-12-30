@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlEntityReference::get_NodeType طريقة"
+title: "طريقة System::Xml::XmlEntityReference::get_NodeType"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlEntityReference::get_NodeType طريقة. تُرجِع نوع العقدة في C++."
+description: "طريقة System::Xml::XmlEntityReference::get_NodeType. تُرجع نوع العقدة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml/xmlentityreference/get_nodetype/
@@ -19,7 +19,7 @@ XmlNodeType System::Xml::XmlEntityReference::get_NodeType() override
 
 ### ReturnValue
 
-نوع العقدة. بالنسبة لعقد [XmlEntityReference](../)، القيمة هي [XmlNodeType::EntityReference](../../xmlnodetype/).
+نوع العقدة. بالنسبة لعقد [XmlEntityReference](../)، تكون القيمة هي [XmlNodeType::EntityReference](../../xmlnodetype/).
 
 ## انظر أيضًا
 

@@ -1,9 +1,9 @@
 ---
 title: "IFontSaver"
 second_title: "Aspose.Font för Java API-referens"
-description: "Definierar ett gränssnitt för funktionalitet för att spara teckensnitt."
+description: "Definierar ett gränssnitt för funktionalitet för att spara typsnitt."
 type: docs
-weight: 126
+weight: 137
 url: /sv/java/com.aspose.font/ifontsaver/
 ---```
 public interface IFontSaver

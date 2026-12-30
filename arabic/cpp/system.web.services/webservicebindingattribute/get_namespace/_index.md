@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceBindingAttribute::get_Namespace method"
+title: "System::Web::Services::WebServiceBindingAttribute::get_Namespace طريقة"
 linktitle: "get_Namespace"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::WebServiceBindingAttribute::get_Namespace method. يحصل على مساحة الاسم المرتبطة بالارتباط في C++."
+description: "System::Web::Services::WebServiceBindingAttribute::get_Namespace طريقة. يحصل على مساحة الاسم المرتبطة بالربط في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.web.services/webservicebindingattribute/get_namespace/
@@ -19,7 +19,7 @@ String System::Web::Services::WebServiceBindingAttribute::get_Namespace()
 
 ### ReturnValue
 
-مساحة الاسم المرتبطة بالارتباط.
+مساحة الاسم المرتبطة بالربط.
 
 ## انظر أيضًا
 

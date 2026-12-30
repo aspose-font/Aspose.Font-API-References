@@ -10,7 +10,7 @@ url: /de/cpp/system.net/credentialcache/remove/
 ## CredentialCache::Remove(String, int32_t, String) method
 
 
-Entfernt Netzwerk-Anmeldedaten für den angegebenen Hostnamen, Port und Authentifizierungstyp.
+Entfernt Netzwerk-Anmeldeinformationen für den angegebenen Hostnamen, Port und Authentifizierungstyp.
 
 ```cpp
 void System::Net::CredentialCache::Remove(String host, int32_t port, String authenticationType)
@@ -20,7 +20,7 @@ void System::Net::CredentialCache::Remove(String host, int32_t port, String auth
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | host | String | Der Hostname, dem die Anmeldeinformationen zugeordnet sind. |
-| port | int32_t | Die Portnummer. |
+| Port | int32_t | Die Portnummer. |
 | authenticationType | String | Ein Authentifizierungstyp. |
 
 ## Siehe auch
@@ -32,7 +32,7 @@ void System::Net::CredentialCache::Remove(String host, int32_t port, String auth
 ## CredentialCache::Remove(System::SharedPtr\<Uri\>, String) method
 
 
-Entfernt Netzwerk-Anmeldedaten für das angegebene URI-Präfix und den Authentifizierungstyp.
+Entfernt Netzwerk-Anmeldeinformationen für das angegebene URI‑Präfix und den Authentifizierungstyp.
 
 ```cpp
 void System::Net::CredentialCache::Remove(System::SharedPtr<Uri> uriPrefix, String authenticationType)
@@ -41,7 +41,7 @@ void System::Net::CredentialCache::Remove(System::SharedPtr<Uri> uriPrefix, Stri
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| uriPrefix | System::SharedPtr\<Uri\> | Der URI-Präfix. |
+| uriPrefix | System::SharedPtr\<Uri\> | Das URI-Präfix. |
 | authenticationType | String | Der Authentifizierungstyp. |
 
 ## Siehe auch

@@ -10,7 +10,7 @@ url: /fr/cpp/system/guid/tobytearray/
 ## Guid::ToByteArray method
 
 
-Convertit le GUID représenté par l'objet actuel en tableau d'octets.
+Convertit le GUID représenté par l'objet actuel en un tableau d'octets.
 
 ```cpp
 ArrayPtr<uint8_t> System::Guid::ToByteArray() const

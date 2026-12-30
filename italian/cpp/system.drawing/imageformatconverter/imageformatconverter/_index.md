@@ -2,7 +2,7 @@
 title: "System::Drawing::ImageFormatConverter::ImageFormatConverter costruttore"
 linktitle: "ImageFormatConverter"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::ImageFormatConverter::ImageFormatConverter costruttore. Costruisce una nuova istanza di ImageFormatConverter in C++."
+description: "System::Drawing::ImageFormatConverter::ImageFormatConverter costruttore. Crea una nuova istanza di ImageFormatConverter in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.drawing/imageformatconverter/imageformatconverter/

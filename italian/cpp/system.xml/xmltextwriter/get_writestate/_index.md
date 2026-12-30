@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextWriter::get_WriteState metodo"
+title: "System::Xml::XmlTextWriter::get_WriteState method"
 linktitle: "get_WriteState"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlTextWriter::get_WriteState metodo. Restituisce lo stato dello scrittore in C++."
+description: "System::Xml::XmlTextWriter::get_WriteState method. Restituisce lo stato dello scrittore in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.xml/xmltextwriter/get_writestate/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmltextwriter/get_writestate/
 ## XmlTextWriter::get_WriteState method
 
 
-Restituisce lo stato del writer.
+Restituisce lo stato dello scrittore.
 
 ```cpp
 System::Xml::WriteState System::Xml::XmlTextWriter::get_WriteState() override

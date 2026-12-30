@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlSchemaNotation::get_System()
 
 ### ReturnValue
 
-L'identifiant **system**. La valeur doit être une URI valide.
+L'identifiant **system**. La valeur doit être un URI valide.
 
 ## Voir aussi
 

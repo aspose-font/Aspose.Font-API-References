@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httprequestheaders/get_te/
 ## HttpRequestHeaders::get_TE method
 
 
-يعيد قيمة رأس 'TE'.
+يرجع قيمة من رأس 'TE'.
 
 ```cpp
 System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<TransferCodingWithQualityHeaderValue>>> System::Net::Http::Headers::HttpRequestHeaders::get_TE()

@@ -2,7 +2,7 @@
 title: "Aspose::Font::Exceptions::FontConversionException typedef"
 linktitle: "FontConversionException"
 second_title: "Aspose.Font для C++"
-description: "Как использовать typedef Aspose::Font::Exceptions::FontConversionException в C++."
+description: "Как использовать Aspose::Font::Exceptions::FontConversionException typedef в C++."
 type: docs
 weight: 300
 url: /ru/cpp/aspose.font.exceptions/fontconversionexception/
@@ -13,7 +13,7 @@ url: /ru/cpp/aspose.font.exceptions/fontconversionexception/
 
 
 ```cpp
-using Aspose::Font::Exceptions::FontConversionException =  System::ExceptionWrapper<Details_FontConversionException>
+using Aspose::Font::Exceptions::FontConversionException = System::ExceptionWrapper<Details_FontConversionException>
 ```
 
 ## См. также

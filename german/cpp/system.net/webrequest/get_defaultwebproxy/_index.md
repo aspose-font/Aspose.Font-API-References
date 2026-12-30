@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::get_DefaultWebProxy-Methode"
+title: "System::Net::WebRequest::get_DefaultWebProxy Methode"
 linktitle: "get_DefaultWebProxy"
 second_title: "Aspose.Font für C++"
-description: "System::Net::WebRequest::get_DefaultWebProxy-Methode. Ruft den globalen HTTP-Proxy in C++ ab."
+description: "System::Net::WebRequest::get_DefaultWebProxy Methode. Ruft den globalen HTTP-Proxy in C++ ab."
 type: docs
 weight: 400
 url: /de/cpp/system.net/webrequest/get_defaultwebproxy/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/webrequest/get_defaultwebproxy/
 ## WebRequest::get_DefaultWebProxy method
 
 
-Ruft den globalen HTTP-Proxy ab.
+Liefert den globalen HTTP‑Proxy.
 
 ```cpp
 static System::SharedPtr<IWebProxy> System::Net::WebRequest::get_DefaultWebProxy()

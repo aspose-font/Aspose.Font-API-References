@@ -1,16 +1,16 @@
 ---
-title: "System::Array::Find طريقة"
+title: "[Array](../) للبحث عن عنصر في"
 linktitle: "Find"
 second_title: "Aspose.Font لـ C++"
-description: "System::Array::Find طريقة. يبحث عن أول عنصر في المصفوفة المحددة الذي يحقق شروط الدالة المحددة في C++."
+description: "مطابقة"
 type: docs
-weight: 5100
+weight: 5300
 url: /ar/cpp/system/array/find/
 ---
 ## Array::Find method
 
 
-يبحث عن أول عنصر في المصفوفة المحددة يفي بشروط الدالة الشرطية المحددة.
+يبحث عن أول عنصر في المصفوفة المحددة يفي بشروط الشرط المحدد.
 
 ```cpp
 static T System::Array<T>::Find(System::ArrayPtr<T> arr, System::Predicate<T> match)
@@ -19,12 +19,12 @@ static T System::Array<T>::Find(System::ArrayPtr<T> arr, System::Predicate<T> ma
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| arr | System::ArrayPtr\<T\> | [Array](../) للبحث عن عنصر في |
-| مطابقة | System::Predicate\<T\> | دالة شرطية تحدد الشروط لمطابقة عناصر المصفوفة |
+| arr | System::ArrayPtr\<T\> | System::Predicate\<T\> |
+| دالة شرطية تحدد الشروط لمطابقة عناصر المصفوفة ضدها | نسخة من العنصر الأول في المصفوفة الذي يحقق الشروط المحددة بواسطة الدالة الشرطية، وإلا القيمة الافتراضية من النوع T | طريقة System::Array::GetUpperBound |
 
 ### ReturnValue
 
-نسخة من أول عنصر في المصفوفة يحقق الشروط المحددة بواسطة الدالة الشرطية، وإلا القيمة الافتراضية من النوع T
+GetUpperBound
 
 ## انظر أيضًا
 

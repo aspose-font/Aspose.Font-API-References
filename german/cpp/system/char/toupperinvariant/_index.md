@@ -2,7 +2,7 @@
 title: "System::Char::ToUpperInvariant Methode"
 linktitle: "ToUpperInvariant"
 second_title: "Aspose.Font für C++"
-description: "System::Char::ToUpperInvariant Methode. Konvertiert das angegebene Zeichen in Großbuchstaben in C++."
+description: "System::Char::ToUpperInvariant-Methode. Konvertiert das angegebene Zeichen in Großbuchstaben in C++."
 type: docs
 weight: 2500
 url: /de/cpp/system/char/toupperinvariant/
@@ -23,7 +23,7 @@ static char_t System::Char::ToUpperInvariant(char_t c)
 
 ### ReturnValue
 
-Das angegebene Zeichen in Großbuchstaben, wenn das angegebene Zeichen ein Kleinbuchstabe ist, andernfalls - das angegebene Zeichen
+Das angegebene Zeichen in Großbuchstaben, wenn das angegebene Zeichen ein Kleinbuchstabe ist, andernfalls - das angegebene Zeichen.
 
 ## Siehe auch
 

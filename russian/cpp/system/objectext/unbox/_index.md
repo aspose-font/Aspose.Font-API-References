@@ -1,36 +1,33 @@
 ---
 title: "Метод System::ObjectExt::Unbox"
-linktitle: "Unbox"
+linktitle: "Разупаковать"
 second_title: "Aspose.Font для C++"
-description: "Метод System::ObjectExt::Unbox. Разупаковывает типы значений после преобразования в Object. Реализация для перечислений в C++."
+description: "Метод System::ObjectExt::Unbox. Разупаковывает строковые значения в C++."
 type: docs
-weight: 1500
+weight: 1600
 url: /ru/cpp/system/objectext/unbox/
 ---
 ## ObjectExt::Unbox(const SmartPtr\<Object\>\&) method
 
 
-Разупаковывает типы значений после преобразования в [Object](../../object/). Реализация для перечислений.
+Разупаковывает строковые значения.
 
 ```cpp
-template<typename T> static std::enable_if<std::is_enum<T>::value, T>::type System::ObjectExt::Unbox(const SmartPtr<Object> &obj)
+String System::ObjectExt::Unbox(const SmartPtr<Object> &obj)
 ```
 
 
-| Параметр | Описание |
-| --- | --- |
-| T | [Enum](../../enum/) тип. |
-
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | const SmartPtr\<Object\>\& | [Object](../../object/) для разупаковки. |
+| obj | const SmartPtr\<Object\>\& | [Object](../../object/) для разупаковки |
 
 ### ReturnValue
 
-[Enum](../../enum/) value.
+[String](../../string/) representation of boxed string, can be null if boxed string was null.
 
 ## См. также
 
+* Class [String](../../string/)
 * Class [SmartPtr](../../smartptr/)
 * Class [Object](../../object/)
 * Class [ObjectExt](../)
@@ -39,36 +36,7 @@ template<typename T> static std::enable_if<std::is_enum<T>::value, T>::type Syst
 ## ObjectExt::Unbox(const SmartPtr\<Object\>\&) method
 
 
-Разупаковывает типы значений после преобразования в [Object](../../object/). Реализация для типов, не являющихся enum и не nullable.
-
-```cpp
-template<class T> static std::enable_if<!std::is_enum<T>::value &&detail::has_operator_equal<T>::value, T>::type System::ObjectExt::Unbox(const SmartPtr<Object> &obj)
-```
-
-
-| Параметр | Описание |
-| --- | --- |
-| T | Тип значения. |
-
-| Параметр | Тип | Описание |
-| --- | --- | --- |
-| obj | const SmartPtr\<Object\>\& | [Object](../../object/) для разупаковки. |
-
-### ReturnValue
-
-Разупакованное значение.
-
-## См. также
-
-* Class [SmartPtr](../../smartptr/)
-* Class [Object](../../object/)
-* Class [ObjectExt](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectExt::Unbox(const SmartPtr\<Object\>\&) method
-
-
-Разупаковывает типы значений после преобразования в [Object](../../object/). Реализация для типов, не являющихся enum и не nullable.
+Разупаковывает типы значений после преобразования в [Object](../../object/). Реализация для типов, не являющихся enum и nullable.
 
 ```cpp
 template<class T> static std::enable_if<!std::is_enum<T>::value &&!detail::has_operator_equal<T>::value, T>::type System::ObjectExt::Unbox(const SmartPtr<Object> &obj)
@@ -97,24 +65,56 @@ template<class T> static std::enable_if<!std::is_enum<T>::value &&!detail::has_o
 ## ObjectExt::Unbox(const SmartPtr\<Object\>\&) method
 
 
-Разупаковывает строковые значения.
+Разупаковывает типы значений после преобразования в [Object](../../object/). Реализация для типов, не являющихся enum и nullable.
 
 ```cpp
-String System::ObjectExt::Unbox(const SmartPtr<Object> &obj)
+template<class T> static std::enable_if<!std::is_enum<T>::value &&detail::has_operator_equal<T>::value, T>::type System::ObjectExt::Unbox(const SmartPtr<Object> &obj)
 ```
 
 
+| Параметр | Описание |
+| --- | --- |
+| T | Тип значения. |
+
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | const SmartPtr\<Object\>\& | [Object](../../object/) для разупаковки |
+| obj | const SmartPtr\<Object\>\& | [Object](../../object/) для разупаковки. |
 
 ### ReturnValue
 
-[String](../../string/) representation of boxed string, can be null if boxed string was null.
+Разупакованное значение.
 
 ## См. также
 
-* Class [String](../../string/)
+* Class [SmartPtr](../../smartptr/)
+* Class [Object](../../object/)
+* Class [ObjectExt](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectExt::Unbox(const SmartPtr\<Object\>\&) method
+
+
+Разупаковывает типы значений после преобразования в [Object](../../object/). Реализация для enum типов.
+
+```cpp
+template<typename T> static std::enable_if<std::is_enum<T>::value, T>::type System::ObjectExt::Unbox(const SmartPtr<Object> &obj)
+```
+
+
+| Параметр | Описание |
+| --- | --- |
+| T | [Enum](../../enum/) тип. |
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| obj | const SmartPtr\<Object\>\& | [Object](../../object/) для разупаковки. |
+
+### ReturnValue
+
+[Enum](../../enum/) value.
+
+## См. также
+
 * Class [SmartPtr](../../smartptr/)
 * Class [Object](../../object/)
 * Class [ObjectExt](../)
@@ -123,7 +123,35 @@ String System::ObjectExt::Unbox(const SmartPtr<Object> &obj)
 ## ObjectExt::Unbox(E) method
 
 
-Разупаковывает enum типы в целое число.
+Преобразует enum‑типы.
+
+```cpp
+template<class T,class E> static std::enable_if<std::is_enum<E>::value &&std::is_enum<T>::value, T>::type System::ObjectExt::Unbox(E e)
+```
+
+
+| Параметр | Описание |
+| --- | --- |
+| T | Тип целевого enum. |
+| E | Тип исходного enum. |
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| e | E | Значение для распаковки. |
+
+### ReturnValue
+
+Преобразованное значение перечисления.
+
+## См. также
+
+* Class [ObjectExt](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectExt::Unbox(E) method
+
+
+Разупаковывает enum‑типы в целое число.
 
 ```cpp
 template<class T,class E> static std::enable_if<std::is_enum<E>::value &&std::numeric_limits<T>::is_integer, T>::type System::ObjectExt::Unbox(E e)
@@ -137,39 +165,11 @@ template<class T,class E> static std::enable_if<std::is_enum<E>::value &&std::nu
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| e | E | Значение для разупаковки. |
+| e | E | Значение для распаковки. |
 
 ### ReturnValue
 
-Целочисленное представление enum.
-
-## См. также
-
-* Class [ObjectExt](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectExt::Unbox(E) method
-
-
-Преобразует enum типы.
-
-```cpp
-template<class T,class E> static std::enable_if<std::is_enum<E>::value &&std::is_enum<T>::value, T>::type System::ObjectExt::Unbox(E e)
-```
-
-
-| Параметр | Описание |
-| --- | --- |
-| T | Тип перечисления назначения. |
-| E | Тип исходного enum. |
-
-| Параметр | Тип | Описание |
-| --- | --- | --- |
-| e | E | Значение для разупаковки. |
-
-### ReturnValue
-
-Преобразованное значение перечисления.
+Целочисленное представление перечисления.
 
 ## См. также
 

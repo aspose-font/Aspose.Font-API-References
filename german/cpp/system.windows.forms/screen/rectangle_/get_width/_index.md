@@ -10,7 +10,7 @@ url: /de/cpp/system.windows.forms/screen/rectangle_/get_width/
 ## Rectangle_::get_Width method
 
 
-Gibt die horizontale Größe zurück.
+Ermittelt die horizontale Größe.
 
 ```cpp
 int System::Windows::Forms::Screen::Rectangle_::get_Width() const

@@ -19,7 +19,7 @@ System::Collections::Generic::LinkedListNode<T>::LinkedListNode(const T &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const T\& | Содержимое значение. |
+| value | const T\& | Содержимое значение. |
 
 ## См. также
 

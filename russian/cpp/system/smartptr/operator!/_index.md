@@ -1,5 +1,5 @@
 ---
-title: "Метод System::SmartPtr::operator!"
+title: "System::SmartPtr::operator! метод"
 linktitle: "operator!"
 second_title: "Aspose.Font для C++"
 description: "System::SmartPtr::operator! метод. Проверяет, является ли указатель нулевым в C++."
@@ -19,7 +19,7 @@ bool System::SmartPtr<T>::operator!() const noexcept
 
 ### ReturnValue
 
-True, если указатель равен null, иначе false.
+Истина, если указатель равен null, иначе ложь.
 
 ## См. также
 

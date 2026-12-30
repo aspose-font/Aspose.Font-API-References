@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::get_DigitSubstitution Methode"
+title: "System::Globalization::NumberFormatInfo::get_DigitSubstitution-Methode"
 linktitle: "get_DigitSubstitution"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::NumberFormatInfo::get_DigitSubstitution Methode. Ermittelt einen Wert, der angibt, wie die Form einer Ziffer in C++ dargestellt wird."
+description: "System::Globalization::NumberFormatInfo::get_DigitSubstitution-Methode. Gibt einen Wert zurück, der angibt, wie die Form einer Ziffer in C++ angezeigt wird."
 type: docs
 weight: 1000
 url: /de/cpp/system.globalization/numberformatinfo/get_digitsubstitution/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/get_digitsubstitution/
 ## NumberFormatInfo::get_DigitSubstitution method
 
 
-Gibt einen Wert zurück, der angibt, wie die Form einer Ziffer angezeigt wird.
+Liefert einen Wert, der angibt, wie die Form einer Ziffer angezeigt wird.
 
 ```cpp
 DigitShapes System::Globalization::NumberFormatInfo::get_DigitSubstitution() const

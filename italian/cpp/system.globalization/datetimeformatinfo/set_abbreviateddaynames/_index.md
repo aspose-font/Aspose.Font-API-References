@@ -1,8 +1,8 @@
 ---
-title: "metodo set_AbbreviatedDayNames della classe System::Globalization::DateTimeFormatInfo"
+title: "System::Globalization::DateTimeFormatInfo::set_AbbreviatedDayNames metodo"
 linktitle: "set_AbbreviatedDayNames"
 second_title: "Aspose.Font per C++"
-description: "metodo set_AbbreviatedDayNames di System::Globalization::DateTimeFormatInfo. Imposta i nomi dei giorni abbreviati in C++."
+description: "System::Globalization::DateTimeFormatInfo::set_AbbreviatedDayNames metodo. Imposta i nomi abbreviati dei giorni in C++."
 type: docs
 weight: 4200
 url: /it/cpp/system.globalization/datetimeformatinfo/set_abbreviateddaynames/
@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_AbbreviatedDayNames(const Ar
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) dei nomi dei giorni abbreviati, a partire da domenica. |
+| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) di nomi abbreviati dei giorni, a partire da domenica. |
 
 ## Vedi anche
 

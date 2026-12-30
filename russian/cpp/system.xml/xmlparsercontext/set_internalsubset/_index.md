@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlParserContext::set_InternalSubset"
+title: "System::Xml::XmlParserContext::set_InternalSubset метод"
 linktitle: "set_InternalSubset"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlParserContext::set_InternalSubset. Устанавливает внутренний набор DTD в C++."
+description: "System::Xml::XmlParserContext::set_InternalSubset метод. Устанавливает внутренний набор DTD в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.xml/xmlparsercontext/set_internalsubset/
@@ -19,7 +19,7 @@ void System::Xml::XmlParserContext::set_InternalSubset(const String &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Значение для установки. |
+| value | const String\& | Значение для установки. |
 
 ## См. также
 

@@ -4,7 +4,7 @@ linktitle: "idx_set"
 second_title: "Aspose.Font per C++"
 description: "System::Text::StringBuilder::idx_set metodo. Imposta il carattere nella posizione specificata in C++."
 type: docs
-weight: 1100
+weight: 1200
 url: /it/cpp/system.text/stringbuilder/idx_set/
 ---
 ## StringBuilder::idx_set method

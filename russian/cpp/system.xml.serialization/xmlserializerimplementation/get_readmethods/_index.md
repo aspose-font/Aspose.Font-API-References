@@ -1,5 +1,5 @@
 ---
-title: "метод System::Xml::Serialization::XmlSerializerImplementation::get_ReadMethods"
+title: "Метод get_ReadMethods класса System::Xml::Serialization::XmlSerializerImplementation"
 linktitle: "get_ReadMethods"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод get_ReadMethods класса System::Xml::Serialization::XmlSerializerImplementation в C++."

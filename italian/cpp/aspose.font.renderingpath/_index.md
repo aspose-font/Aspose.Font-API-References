@@ -4,7 +4,7 @@ linktitle: "Aspose::Font::RenderingPath"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il namespace Aspose::Font::RenderingPath in C++."
 type: docs
-weight: 1300
+weight: 1500
 url: /it/cpp/aspose.font.renderingpath/
 ---
 
@@ -19,5 +19,5 @@ url: /it/cpp/aspose.font.renderingpath/
 | [IPathSegment](./ipathsegment/) | Rappresenta l'interfaccia di qualsiasi segmento di percorso. |
 | [LineTo](./lineto/) | Rappresenta l'operazione [LineTo](./lineto/). |
 | [MoveTo](./moveto/) | Rappresenta l'operazione [MoveTo](./moveto/). |
-| [PathSegmentCollection](./pathsegmentcollection/) | Rappresenta una raccolta di segmenti di percorso. |
+| [PathSegmentCollection](./pathsegmentcollection/) | Rappresenta una collezione di segmenti di percorso. |
 | [SegmentPath](./segmentpath/) | Rappresenta il percorso di rendering. |

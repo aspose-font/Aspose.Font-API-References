@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaFractionDigitsFacet Klasse"
+title: "System::Xml::Schema::XmlSchemaFractionDigitsFacet class"
 linktitle: "XmlSchemaFractionDigitsFacet"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaFractionDigitsFacet Klasse. Gibt eine Einschränkung für die Anzahl der Ziffern an, die für den Bruchwert eines simpleType-Elements eingegeben werden können. Der Wert von fractionDigits muss eine positive ganze Zahl sein. Stellt das fractionDigits-Facet des World Wide Web Consortium (W3C) in C++ dar."
+description: "System::Xml::Schema::XmlSchemaFractionDigitsFacet class. Gibt eine Einschränkung für die Anzahl der Ziffern an, die für den Bruchwert eines simpleType-Elements eingegeben werden können. Der Wert von fractionDigits muss eine positive ganze Zahl sein. Stellt das fractionDigits-Facet des World Wide Web Consortium (W3C) in C++ dar."
 type: docs
 weight: 3000
 url: /de/cpp/system.xml.schema/xmlschemafractiondigitsfacet/
@@ -20,17 +20,17 @@ class XmlSchemaFractionDigitsFacet : public System::Xml::Schema::XmlSchemaNumeri
 
 | Methode | Beschreibung |
 | --- | --- |
-| [XmlSchemaFractionDigitsFacet](./xmlschemafractiondigitsfacet/)() | Initialisiert eine neue Instanz der [XmlSchemaFractionDigitsFacet](./) Klasse. |
+| [XmlSchemaFractionDigitsFacet](./xmlschemafractiondigitsfacet/)() | Initialisiert eine neue Instanz der [XmlSchemaFractionDigitsFacet](./)-Klasse. |
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
 | [Ptr](./ptr/) | Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse. |
 ## Hinweise
 
 
 
-Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erstellen Sie niemals Instanzen dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/)‑Pointer und verwenden Sie diesen Pointer, um ihn als Argument an Funktionen zu übergeben.
+Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../../system/makeobject/) zugewiesen werden. Erstellen Sie niemals Instanzen dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse stets in einen [System::SmartPtr](../../system/smartptr/) Zeiger und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ## Siehe auch
 

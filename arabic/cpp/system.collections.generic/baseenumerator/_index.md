@@ -2,7 +2,7 @@
 title: "فئة System::Collections::Generic::BaseEnumerator"
 linktitle: "BaseEnumerator"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Collections::Generic::BaseEnumerator. تعريف المُعدِّد لتغليف الأنواع على نمط STL للاستخدام على نمط C#. لا يجري أي تأكيدات على بنية الحاوية باستثناء وجود مكرِّر تسلسلي. يستخدم الدوال begin() و end(). يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبدًا بإنشاء مثال من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيتسبب ذلك في أخطاء وقت التشغيل أو أخطاء تأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "فئة System::Collections::Generic::BaseEnumerator. تعريف للعداد لتغليف الأنواع ذات النمط STL للاستخدام بنمط C#. لا يجري أي تأكيدات على بنية الحاوية باستثناء وجود مكرر تسلسلي. يستخدم الدالتين begin() و end(). يجب إنشاء كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject() . لا تقم أبدًا بإنشاء مثال من هذا النوع على المكدس أو باستخدام العامل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أخطاء تأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.collections.generic/baseenumerator/
@@ -19,13 +19,13 @@ template<typename Container,typename Element>class BaseEnumerator : public Syste
 
 | معامل | الوصف |
 | --- | --- |
-| حاوية | نوع حاوية على نمط STL. |
+| حاوية | نوع حاوية بنمط STL. |
 | Element | نوع العنصر. |
 ## الطرق
 
 | طريقة | الوصف |
 | --- | --- |
-| [BaseEnumerator](./baseenumerator/)(const Object::ptr\&, Container\&) | يُهيّئ المكرّر. |
+| [BaseEnumerator](./baseenumerator/)(const Object::ptr\&, Container\&) | يُهيئ المكرّر. |
 | [IsValid](./isvalid/)() const | يتحقق مما إذا تم استدعاء [MoveNext()](./movenext/) ولم يتم الوصول إلى النهاية. |
 | [MoveNext](./movenext/)() override | زيادة على نمط المكرّر. |
 | [Reset](./reset/)() override | يعيد ضبط المكرّر للسماح بإعادة تعداد العناصر. |

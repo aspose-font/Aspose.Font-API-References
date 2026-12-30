@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::ThaiBuddhistCalendar::GetMonth"
+title: "System::Globalization::ThaiBuddhistCalendar::GetMonth méthode"
 linktitle: "GetMonth"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::ThaiBuddhistCalendar::GetMonth. Obtient le mois pour le point temporel spécifié en C++."
+description: "System::Globalization::ThaiBuddhistCalendar::GetMonth méthode. Obtient le mois pour le point temporel spécifié en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.globalization/thaibuddhistcalendar/getmonth/

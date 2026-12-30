@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Brushes::get_SeaGreen"
-linktitle: "obtenir_SeaGreen"
+title: "System::Drawing::Brushes::get_SeaGreen méthode"
+linktitle: "get_SeaGreen"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Brushes::get_SeaGreen. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FF2E8B57 en C++."
+description: "System::Drawing::Brushes::get_SeaGreen méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FF2E8B57 en C++."
 type: docs
 weight: 12000
 url: /fr/cpp/system.drawing/brushes/get_seagreen/

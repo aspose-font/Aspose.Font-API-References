@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.specialized/stringcollection/getenumerator/
 ## StringCollection::GetEnumerator method
 
 
-Получает перечислитель, проходящий по текущей коллекции.
+Получает перечислитель, итерирующий текущую коллекцию.
 
 ```cpp
 SharedPtr<Generic::IEnumerator<System::String>> System::Collections::Specialized::StringCollection::GetEnumerator() override
@@ -19,7 +19,7 @@ SharedPtr<Generic::IEnumerator<System::String>> System::Collections::Specialized
 
 ### ReturnValue
 
-Ново созданный перечислитель, перебирающий текущую коллекцию.
+Новосозданный перечислитель, перебирающий текущую коллекцию.
 
 ## См. также
 

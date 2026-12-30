@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::set_ShortestDayNames Methode"
 linktitle: "set_ShortestDayNames"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::DateTimeFormatInfo::set_ShortestDayNames Methode. Setzt die kürzesten Tagesnamen, die in C++ möglich sind."
+description: "System::Globalization::DateTimeFormatInfo::set_ShortestDayNames Methode. Legt die kürzest möglichen Tagesnamen in C++ fest."
 type: docs
 weight: 5900
 url: /de/cpp/system.globalization/datetimeformatinfo/set_shortestdaynames/
@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_ShortestDayNames(const Array
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) der kürzesten möglichen Tagesnamen, beginnend mit Sonntag. |
+| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) der kürzest möglichen Tagesnamen, beginnend mit Sonntag. |
 
 ## Siehe auch
 

@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::CompositingMode enum"
 linktitle: "CompositingMode"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::CompositingMode enum. يحدد كيفية دمج ألوان المصدر وألوان الخلفية في C++."
+description: "System::Drawing::Drawing2D::CompositingMode enum. يحدد كيف يتم دمج ألوان المصدر وألوان الخلفية في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.drawing.drawing2d/compositingmode/
@@ -20,7 +20,7 @@ enum class CompositingMode
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| SourceOver | 0 | اللون المُعالج يكتب فوق لون الخلفية. |
+| SourceOver | 0 | اللون المُرَسَم يكتب فوق لون الخلفية. |
 | SourceCopy | 1 |  |
 
 ## انظر أيضًا

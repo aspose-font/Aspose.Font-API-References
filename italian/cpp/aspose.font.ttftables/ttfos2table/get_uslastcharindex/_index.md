@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfos2table/get_uslastcharindex/
 ## TtfOs2Table::get_USLastCharIndex method
 
 
-Ottiene il valore di USLastCharIndex.
+Ottiene il valore USLastCharIndex.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfOs2Table::get_USLastCharIndex() const

@@ -1,8 +1,8 @@
 ---
-title: "Класс Aspose::Font::Glyphs::Glyph"
+title: "Aspose::Font::Glyphs::Glyph class"
 linktitle: "Glyph"
 second_title: "Aspose.Font для C++"
-description: "Класс Aspose::Font::Glyphs::Glyph. Представляет глиф шрифта в C++."
+description: "Aspose::Font::Glyphs::Glyph class. Представляет глиф шрифта в C++."
 type: docs
 weight: 400
 url: /ru/cpp/aspose.font.glyphs/glyph/
@@ -21,12 +21,12 @@ class Glyph : public System::ICloneable
 | Метод | Описание |
 | --- | --- |
 | [Clone](./clone/)() override | Возвращает копию глифа. |
-| [get_GlyphBBox](./get_glyphbbox/)() | Получает ограничивающий прямоугольник глифа. |
+| [get_GlyphBBox](./get_glyphbbox/)() | Получает BBox глифа. |
 | [get_IsEmpty](./get_isempty/)() | Истина, если глиф не содержит инструкций рисования. |
 | [get_LeftSidebearingX](./get_leftsidebearingx/)() | Получает координату x бокового отступа глифа. |
 | [get_LeftSidebearingY](./get_leftsidebearingy/)() | Получает координату y бокового отступа глифа. |
 | virtual [get_Path](./get_path/)() | Получает путь глифа. |
-| [get_SourceResolution](./get_sourceresolution/)() const | Получает разрешение исходного набора команд. |
+| [get_SourceResolution](./get_sourceresolution/)() const | Получает разрешение набора исходных команд. |
 | [get_State](./get_state/)() const | Получает состояние глифа. |
 | [get_WidthVectorX](./get_widthvectorx/)() const | Получает вектор ширины глифа. Координата x. |
 | [get_WidthVectorY](./get_widthvectory/)() const | Получает вектор ширины глифа. Координата y. |

@@ -2,7 +2,7 @@
 title: "Метод System::Xml::XmlConvert::ToDateTime"
 linktitle: "ToDateTime"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlConvert::ToDateTime метод. Преобразует String в эквивалент DateTime в C++."
+description: "Метод System::Xml::XmlConvert::ToDateTime. Преобразует String в эквивалент DateTime в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.xml/xmlconvert/todatetime/
@@ -98,11 +98,11 @@ static DateTime System::Xml::XmlConvert::ToDateTime(const String &s, XmlDateTime
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | s | const String\& | Значение [String](../../../system/string/) для преобразования. |
-| dateTimeOption | XmlDateTimeSerializationMode | Одно из значений перечисления, указывающее, следует ли преобразовывать дату во местное время или сохранять её как всемирное координированное время (UTC), если это UTC‑дата. |
+| dateTimeOption | XmlDateTimeSerializationMode | Одно из значений перечисления, указывающее, следует ли преобразовывать дату во местное время или сохранять её как всемирное координированное время (UTC), если это дата UTC. |
 
 ### ReturnValue
 
-Эквивалент [DateTime](../../../system/datetime/) [String](../../../system/string/).
+Эквивалент [DateTime](../../../system/datetime/) для [String](../../../system/string/).
 
 ## См. также
 

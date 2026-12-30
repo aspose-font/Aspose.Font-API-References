@@ -1,7 +1,7 @@
 ---
 title: "TransformationMatrix.ToArray"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة TransformationMatrix. تخصّص مصفوفة جديدة، تنسخ مصفوفة التحويل وتعيدها"
+description: "طريقة TransformationMatrix. تخصّص مصفوفة جديدة تنسخ مصفوفة التحويل وتعيدها"
 type: docs
 weight: 110
 url: /ar/net/aspose.font/transformationmatrix/toarray/
@@ -18,7 +18,7 @@ public double[] ToArray()
 
 TransformationMatrix في شكل مصفوفة.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TransformationMatrix](../)
 * namespace [Aspose.Font](../../../aspose.font/)

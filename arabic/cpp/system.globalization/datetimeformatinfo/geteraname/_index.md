@@ -2,7 +2,7 @@
 title: "طريقة System::Globalization::DateTimeFormatInfo::GetEraName"
 linktitle: "GetEraName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::DateTimeFormatInfo::GetEraName. يحصل على اسم العصر في C++."
+description: "طريقة System::Globalization::DateTimeFormatInfo::GetEraName. تقوم بالحصول على اسم العصر في C++."
 type: docs
 weight: 3500
 url: /ar/cpp/system.globalization/datetimeformatinfo/geteraname/

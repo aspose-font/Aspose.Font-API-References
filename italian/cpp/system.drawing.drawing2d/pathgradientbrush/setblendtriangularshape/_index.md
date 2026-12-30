@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::PathGradientBrush::SetBlendTriangularShape metodo"
+title: "System::Drawing::Drawing2D::PathGradientBrush::SetBlendTriangularShape method"
 linktitle: "SetBlendTriangularShape"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::SetBlendTriangularShape metodo. NON IMPLEMENTATO in C++."
+description: "System::Drawing::Drawing2D::PathGradientBrush::SetBlendTriangularShape method. NON IMPLEMENTATO in C++."
 type: docs
 weight: 2400
 url: /it/cpp/system.drawing.drawing2d/pathgradientbrush/setblendtriangularshape/

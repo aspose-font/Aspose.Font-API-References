@@ -2,7 +2,7 @@
 title: "System::Xml::XmlValidatingReader::get_IsDefault طريقة"
 linktitle: "get_IsDefault"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlValidatingReader::get_IsDefault طريقة. تُرجع قيمة تشير إلى ما إذا كانت العقدة الحالية سمة تم إنشاؤها من القيمة الافتراضية المعرفة في تعريف نوع المستند (DTD) أو المخطط في C++."
+description: "System::Xml::XmlValidatingReader::get_IsDefault طريقة. تُرجع قيمة تشير إلى ما إذا كان العقدة الحالية سمة تم إنشاؤها من القيمة الافتراضية المعرفة في تعريف نوع المستند (DTD) أو المخطط في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.xml/xmlvalidatingreader/get_isdefault/

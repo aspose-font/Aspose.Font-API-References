@@ -19,7 +19,7 @@ virtual SharedPtr<XmlEntityReference> System::Xml::XmlDocument::CreateEntityRefe
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome | const String\& | Il nome del riferimento all'entità. |
+| nome | const String\\& | Il nome del riferimento dell'entità. |
 
 ### ReturnValue
 

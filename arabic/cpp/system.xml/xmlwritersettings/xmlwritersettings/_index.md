@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Xml::XmlWriterSettings::XmlWriterSettings"
+title: "System::Xml::XmlWriterSettings::XmlWriterSettings منشئ"
 linktitle: "XmlWriterSettings"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Xml::XmlWriterSettings::XmlWriterSettings. يهيئ نسخة جديدة من فئة XmlWriterSettings في C++."
+description: "System::Xml::XmlWriterSettings::XmlWriterSettings منشئ. يهيئ نسخة جديدة من فئة XmlWriterSettings في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml/xmlwritersettings/xmlwritersettings/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlwritersettings/xmlwritersettings/
 ## XmlWriterSettings::XmlWriterSettings constructor
 
 
-يهيئ نسخة جديدة من فئة [XmlWriterSettings](../).
+يهيئ نسخة جديدة من الفئة [XmlWriterSettings](../).
 
 ```cpp
 System::Xml::XmlWriterSettings::XmlWriterSettings()

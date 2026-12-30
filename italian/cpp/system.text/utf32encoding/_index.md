@@ -1,16 +1,16 @@
 ---
-title: "Classe System::Text::UTF32Encoding"
+title: "System::Text::UTF32Encoding classe"
 linktitle: "UTF32Encoding"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Text::UTF32Encoding. Codifica UTF-32. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject() . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Text::UTF32Encoding classe. Codifica UTF-32. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject() . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare questo puntatore per passarla alle funzioni come argomento in C++."
 type: docs
-weight: 2600
+weight: 2800
 url: /it/cpp/system.text/utf32encoding/
 ---
 ## UTF32Encoding class
 
 
-Codifica UTF-32. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/) . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Codifica UTF-32. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/) . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class UTF32Encoding : public System::Text::ICUEncoding
@@ -23,7 +23,7 @@ class UTF32Encoding : public System::Text::ICUEncoding
 | [Clone](./clone/)() override | Clona l'oggetto di codifica. |
 | [Equals](./equals/)(SharedPtr\<Object\>) override | Confronta con l'oggetto. |
 | [GetHashCode](./gethashcode/)() const override | Ottiene il codice hash della codifica. |
-| [GetPreamble](./getpreamble/)() override | Ottiene il preambolo della pagina di codice. |
+| [GetPreamble](./getpreamble/)() override | Ottieni il preambolo della pagina di codice. |
 | [operator==](./operator==/)(const UTF32Encoding\&) const | Confronta i parametri delle codifiche. |
 | [UTF32Encoding](./utf32encoding/)() | Costruttore. |
 | [UTF32Encoding](./utf32encoding/)(bool, bool) | Costruttore. |

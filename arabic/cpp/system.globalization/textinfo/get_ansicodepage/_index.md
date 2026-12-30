@@ -19,7 +19,7 @@ virtual int System::Globalization::TextInfo::get_ANSICodePage() const
 
 ### ReturnValue
 
-معرّف صفحة الترميز.
+معرف صفحة الترميز.
 
 ## انظر أيضًا
 

@@ -21,9 +21,9 @@ public virtual double GetKerningValue(GlyphId prevGlyphId, GlyphId nextGlyphId)
 
 ### 返回值
 
-Kerning 值。
+字距值。
 
-### 另见
+### 另请参阅
 
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
 * class [FontMetrics](../)

@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/cachecontrolheadervalue/tostring/
 ## CacheControlHeaderValue::ToString method
 
 
-Analog der C# [Object.ToString()](../../../system/object/tostring/) Methode. Ermöglicht das Konvertieren benutzerdefinierter Objekte in einen String.
+Analogie zur C# [Object.ToString()](../../../system/object/tostring/)-Methode. Ermöglicht die Umwandlung benutzerdefinierter Objekte in einen String.
 
 ```cpp
 String System::Net::Http::Headers::CacheControlHeaderValue::ToString() const override

@@ -3,12 +3,12 @@ title: "枚举 FontStyle"
 second_title: "Aspose.Font for .NET API 参考"
 description: "Aspose.Font.FontStyle 枚举。指定字体样式"
 type: docs
-weight: 340
+weight: 380
 url: /zh/net/aspose.font/fontstyle/
 ---
 ## FontStyle enumeration
 
-指定 Font 样式。
+指定字体样式。
 
 ```csharp
 [Flags]
@@ -23,7 +23,7 @@ public enum FontStyle
 | Bold | `2` | 指定粗体字体样式。 |
 | Italic | `4` | 指定斜体字体样式。 |
 
-### 另见
+### 另请参阅
 
 * namespace [Aspose.Font](../../aspose.font/)
 * assembly [Aspose.Font](../../)

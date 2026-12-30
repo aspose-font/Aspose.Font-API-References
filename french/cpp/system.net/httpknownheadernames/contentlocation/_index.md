@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpKnownHeaderNames::ContentLocation champ"
-linktitle: "EmplacementDuContenu"
+linktitle: "ContentLocation"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpKnownHeaderNames::ContentLocation champ. Le nom d'en-tête ''Content-Location'' en C++."
 type: docs

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::StringCollection::Enumerator::Enumerator constructor"
+title: "System::Collections::Specialized::StringCollection::Enumerator::Enumerator Konstruktor"
 linktitle: "Enumerator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Specialized::StringCollection::Enumerator::Enumerator constructor. Konstruiert einen Enumerator, der durch die angegebene Sammlung in C++ iteriert."
+description: "System::Collections::Specialized::StringCollection::Enumerator::Enumerator Konstruktor. Erstellt einen Enumerator, der durch die angegebene Sammlung in C++ iteriert."
 type: docs
 weight: 100
 url: /de/cpp/system.collections.specialized/stringcollection/enumerator/enumerator/
@@ -19,12 +19,11 @@ System::Collections::Specialized::StringCollection::Enumerator::Enumerator(const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Daten | const SharedPtr\<StringCollection\>\& | Sammlung, durch die iteriert werden soll. |
+| Daten | const SharedPtr\<StringCollection\>\& | Sammlung zum Durchlaufen. |
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../../system/sharedptr/)
-* Class [StringCollection](../../)
 * Class [Enumerator](../)
 * Class [StringCollection](../../)
 * Namespace [System::Collections::Specialized](../../../)

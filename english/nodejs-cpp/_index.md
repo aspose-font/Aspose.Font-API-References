@@ -32,6 +32,11 @@ is_root: true
 | [AsposeFontGetInfo](./metadata/asposefontgetinfo/) | Get info (metadata) from a Font-file. |
 | [AsposeFontSetInfo](./metadata/asposefontsetinfo/) | Set info (metadata) in a Font-file. |
 | [AsposeFontGetBasicProperties](./metadata/asposefontgetbasicproperties/) | Returns basic font properties: family name, style, and font type. |
+| [AsposeFontUpdateName](./metadata/asposefontupdatename/) | Update matching TrueType name records for a specific platform, encoding, and language. |
+| [AsposeFontDeleteName](./metadata/asposefontdeletename/) | Delete matching TrueType name records for a specific platform, encoding, and language. |
+| [AsposeFontUpdateNamesByNameId](./metadata/asposefontupdatenamesbynameid/) | Replace the text of every TrueType name record with the specified name ID. |
+| [AsposeFontDeleteNamesByNameId](./metadata/asposefontdeletenamesbynameid/) | Delete every TrueType name record with the specified name ID. |
+
 
 ## Glyph Font functions
 
@@ -40,6 +45,13 @@ is_root: true
 | [AsposeFontGetGlyphCount](./glyph/asposefontgetglyphcount/) | Get glyph count of font. |
 | [AsposeFontGetMetrics](./glyph/asposefontgetmetrics/) | Get metrics of font. |
 | [AsposeFontGetGlyphNames](./glyph/asposefontgetglyphnames/) | Get glyph names of font. |
+| [AsposeFontMeasureString](./glyph/asposefontmeasurestring/) | Measure the width of a Unicode string at a specified font size. |
+| [AsposeFontGetScaledMetrics](./glyph/asposefontgetscaledmetrics/) | Get vertical font metrics at a specified font size. |
+| [AsposeFontGetGlyphId](./glyph/asposefontgetglyphid/) | Find the glyph ID for a Unicode code point in a TrueType font. |
+| [AsposeFontGetGlyphWidth](./glyph/asposefontgetglyphwidth/) | Get the horizontal advance of a glyph in font units. |
+| [AsposeFontGetGlyphBBox](./glyph/asposefontgetglyphbbox/) | Get the bounding box reported for a glyph in a TrueType font. |
+| [AsposeFontGetGlyphPath](./glyph/asposefontgetglyphpath/) | Read the outline of a glyph as a sequence of drawing commands. |
+| [AsposeFontGetKerning](./glyph/asposefontgetkerning/) | Get the kerning adjustment for an ordered pair of characters. |
 
 
 ## Miscellaneous

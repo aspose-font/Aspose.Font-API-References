@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services/soap12/element/upgrade/
 ## Upgrade field
 
 
-التمثيل النصي لاسم العنصر 'Upgrade'.
+التمثيل النصي لاسم العنصر 'Upgrade'
 
 ```cpp
 static const String System::Web::Services::Soap12::Element::Upgrade

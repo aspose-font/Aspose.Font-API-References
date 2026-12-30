@@ -1,6 +1,6 @@
 ---
 title: "Champ System::Net::IPAddress::None"
-linktitle: "Aucun"
+linktitle: "None"
 second_title: "Aspose.Font pour C++"
 description: "Champ System::Net::IPAddress::None. L'adresse IPv4 qui indique si le serveur ne doit pas écouter aucune interface réseau en C++."
 type: docs

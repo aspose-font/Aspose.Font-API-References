@@ -1,6 +1,6 @@
 ---
-title: "System::Security::Cryptography::Xml::X509IssuerSerial::get_SerialNumber méthode"
-linktitle: "obtenir_SerialNumber"
+title: "Méthode System::Security::Cryptography::Xml::X509IssuerSerial::get_SerialNumber"
+linktitle: "get_SerialNumber"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode get_SerialNumber de la classe System::Security::Cryptography::Xml::X509IssuerSerial en C++."
 type: docs

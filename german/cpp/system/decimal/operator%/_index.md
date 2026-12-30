@@ -2,7 +2,7 @@
 title: "System::Decimal::operator% Methode"
 linktitle: "operator%"
 second_title: "Aspose.Font für C++"
-description: "System::Decimal::operator% Methode. Gibt eine neue Instanz der Decimal‑Klasse zurück, die einen Wert darstellt, der das Ergebnis einer Modulo‑Operation mit den von dem aktuellen und den angegebenen Objekten dargestellten Werten in C++ ist."
+description: "System::Decimal::operator% Methode. Gibt eine neue Instanz der Decimal-Klasse zurück, die einen Wert darstellt, der das Ergebnis einer Modulo-Operation mit den von dem aktuellen und dem angegebenen Objekt dargestellten Werten in C++ ist."
 type: docs
 weight: 1100
 url: /de/cpp/system/decimal/operator%/
@@ -10,7 +10,7 @@ url: /de/cpp/system/decimal/operator%/
 ## Decimal::operator% method
 
 
-Gibt eine neue Instanz der [Decimal](../)-Klasse zurück, die einen Wert darstellt, der das Ergebnis einer Modulo‑Operation mit den von dem aktuellen und den angegebenen Objekten dargestellten Werten ist.
+Gibt eine neue Instanz der [Decimal](../)-Klasse zurück, die einen Wert darstellt, der das Ergebnis einer Modulo-Operation mit den von dem aktuellen und dem angegebenen Objekt dargestellten Werten ist.
 
 ```cpp
 Decimal System::Decimal::operator%(const Decimal &d) const
@@ -23,11 +23,10 @@ Decimal System::Decimal::operator%(const Decimal &d) const
 
 ### ReturnValue
 
-Eine neue Instanz der [Decimal](../)-Klasse, die einen Wert darstellt, der das Ergebnis einer Modulo‑Operation mit den von dem aktuellen und den angegebenen Objekten dargestellten Werten ist.
+Eine neue Instanz der [Decimal](../)-Klasse, die einen Wert darstellt, der das Ergebnis einer Modulo-Operation mit den von dem aktuellen und dem angegebenen Objekt dargestellten Werten ist.
 
 ## Siehe auch
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_GhostWhite méthode"
-linktitle: "obtenir_BlancFantôme"
+linktitle: "get_GhostWhite"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_GhostWhite méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFF8F8FF en C++."
 type: docs

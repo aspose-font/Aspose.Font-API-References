@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffFont::get_FontDefinition метод"
+title: "Метод Aspose::Font::Cff::CffFont::get_FontDefinition"
 linktitle: "get_FontDefinition"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Cff::CffFont::get_FontDefinition метод. Получает определение шрифта в C++."
+description: "Метод Aspose::Font::Cff::CffFont::get_FontDefinition. Получает определение шрифта в C++."
 type: docs
 weight: 400
 url: /ru/cpp/aspose.font.cff/cfffont/get_fontdefinition/

@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::StringInfo::GetTextElementEnumerator метод"
+title: "Метод System::Globalization::StringInfo::GetTextElementEnumerator"
 linktitle: "GetTextElementEnumerator"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Globalization::StringInfo::GetTextElementEnumerator. Создает перечислитель для перебора символов строки в C++."
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/stringinfo/gettextelementenumerator/
 ## StringInfo::GetTextElementEnumerator(const String\&) method
 
 
-Создаёт перечислитель для перебора символов строки.
+Создает перечислитель для перебора символов строки.
 
 ```cpp
 static SharedPtr<TextElementEnumerator> System::Globalization::StringInfo::GetTextElementEnumerator(const String &str)
@@ -36,7 +36,7 @@ static SharedPtr<TextElementEnumerator> System::Globalization::StringInfo::GetTe
 ## StringInfo::GetTextElementEnumerator(const String\&, int) method
 
 
-Создаёт перечислитель для перебора символов строки, начиная с указанного индекса.
+Создает перечислитель для перебора символов строки, начиная с указанного индекса.
 
 ```cpp
 static SharedPtr<TextElementEnumerator> System::Globalization::StringInfo::GetTextElementEnumerator(const String &str, int index)

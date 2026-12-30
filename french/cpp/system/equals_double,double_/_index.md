@@ -4,7 +4,7 @@ linktitle: "Equals< double, double >"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Equals< double, double >. Spécialisation pour les valeurs à virgule flottante double précision en C++."
 type: docs
-weight: 18400
+weight: 19900
 url: /fr/cpp/system/equals_double,double_/
 ---
 ## System::Equals< double, double > method
@@ -19,12 +19,12 @@ bool System::Equals<double, double>(const double &a, const double &b)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| a | const double\& | Le premier comparande |
-| b | const double\& | Le deuxième comparande |
+| a | const double\& | Le premier comparand |
+| b | const double\& | Le deuxième comparand |
 
 ### ReturnValue
 
-True si les deux valeurs sont NaN ou égales, sinon - false
+Vrai si les deux valeurs sont NaN ou sont égales, sinon - faux
 
 ## Voir aussi
 

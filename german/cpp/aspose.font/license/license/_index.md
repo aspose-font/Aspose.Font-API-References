@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::License::License constructor"
+title: "Aspose::Font::License::License Konstruktor"
 linktitle: "License"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::License::License constructor. Initialisiert eine neue Instanz dieser Klasse in C++."
+description: "Aspose::Font::License::License Konstruktor. Initialisiert eine neue Instanz dieser Klasse in C++."
 type: docs
 weight: 100
 url: /de/cpp/aspose.font/license/license/

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAny::XmlSchemaAny منشئ"
+title: "منشئ System::Xml::Schema::XmlSchemaAny::XmlSchemaAny"
 linktitle: "XmlSchemaAny"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaAny::XmlSchemaAny منشئ. يهيئ مثيلاً جديداً لفئة XmlSchemaAny في C++."
+description: "منشئ System::Xml::Schema::XmlSchemaAny::XmlSchemaAny. يهيّئ نسخة جديدة من فئة XmlSchemaAny في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.schema/xmlschemaany/xmlschemaany/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaany/xmlschemaany/
 ## XmlSchemaAny::XmlSchemaAny constructor
 
 
-يهيئ مثيلاً جديداً للفئة [XmlSchemaAny](../).
+يُهيّئ نسخة جديدة من الفئة [XmlSchemaAny](../).
 
 ```cpp
 System::Xml::Schema::XmlSchemaAny::XmlSchemaAny()

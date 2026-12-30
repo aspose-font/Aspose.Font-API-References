@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_BlanchedAlmond méthode"
-linktitle: "obtenir_AmandeBlanchie"
+linktitle: "get_BlanchedAlmond"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_BlanchedAlmond méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFEBCD en C++."
 type: docs

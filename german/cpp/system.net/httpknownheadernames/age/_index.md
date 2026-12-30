@@ -1,8 +1,8 @@
 ---
 title: "System::Net::HttpKnownHeaderNames::Age Feld"
-linktitle: "Age"
+linktitle: "Alter"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpKnownHeaderNames::Age Feld. Der ''Age''-Header-Name in C++."
+description: "System::Net::HttpKnownHeaderNames::Age Feld. Der ''Age'' Header-Name in C++."
 type: docs
 weight: 700
 url: /de/cpp/system.net/httpknownheadernames/age/

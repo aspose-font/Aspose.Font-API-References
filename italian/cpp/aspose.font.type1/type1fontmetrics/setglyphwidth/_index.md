@@ -2,7 +2,7 @@
 title: "Aspose::Font::Type1::Type1FontMetrics::SetGlyphWidth metodo"
 linktitle: "SetGlyphWidth"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Type1::Type1FontMetrics::SetGlyphWidth metodo. Imposta la larghezza del glifo in C++."
+description: "Aspose::Font::Type1::Type1FontMetrics::SetGlyphWidth metodo. Imposta la larghezza del glifo. Non attualmente supportato in C++."
 type: docs
 weight: 1700
 url: /it/cpp/aspose.font.type1/type1fontmetrics/setglyphwidth/
@@ -10,16 +10,16 @@ url: /it/cpp/aspose.font.type1/type1fontmetrics/setglyphwidth/
 ## Type1FontMetrics::SetGlyphWidth method
 
 
-Imposta la larghezza del glifo.
+Imposta la larghezza del glifo. Attualmente non supportato.
 
 ```cpp
-void Aspose::Font::Type1::Type1FontMetrics::SetGlyphWidth(System::SharedPtr<Glyphs::GlyphId> glyphId, double value) override
+void Aspose::Font::Type1::Type1FontMetrics::SetGlyphWidth(const System::SharedPtr<Glyphs::GlyphId> &glyphId, double value) override
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | Identificatore del glifo. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Identificatore del glifo. |
 | valore | double | Nuova larghezza |
 
 ## Vedi anche

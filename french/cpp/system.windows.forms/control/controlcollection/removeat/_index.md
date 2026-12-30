@@ -1,6 +1,6 @@
 ---
 title: "System::Windows::Forms::Control::ControlCollection::RemoveAt méthode"
-linktitle: "SupprimerÀ"
+linktitle: "RemoveAt"
 second_title: "Aspose.Font pour C++"
 description: "System::Windows::Forms::Control::ControlCollection::RemoveAt méthode. Supprime le contrôle de la collection en C++."
 type: docs

@@ -1,16 +1,16 @@
 ---
-title: "System::Runtime::InteropServices::Marshal::WriteInt64 metodo"
+title: "Metodo System::Runtime::InteropServices::Marshal::WriteInt64"
 linktitle: "WriteInt64"
 second_title: "Aspose.Font per C++"
-description: "System::Runtime::InteropServices::Marshal::WriteInt64 metodo. Scrive un long nella memoria in C++."
+description: "Metodo System::Runtime::InteropServices::Marshal::WriteInt64. Scrive un long nella memoria in C++."
 type: docs
-weight: 2000
+weight: 2200
 url: /it/cpp/system.runtime.interopservices/marshal/writeint64/
 ---
 ## Marshal::WriteInt64 method
 
 
-Scrive long in memoria.
+Scrive un long nella memoria.
 
 ```cpp
 static void System::Runtime::InteropServices::Marshal::WriteInt64(IntPtr ptr, int offset, int64_t value)
@@ -19,7 +19,7 @@ static void System::Runtime::InteropServices::Marshal::WriteInt64(IntPtr ptr, in
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| ptr | IntPtr | Buffer di memoria. |
+| ptr | IntPtr | [Memoria](../../../system/memory/) buffer. |
 | offset | int | Offset al buffer di memoria. |
 | valore | int64_t | da scrivere. |
 

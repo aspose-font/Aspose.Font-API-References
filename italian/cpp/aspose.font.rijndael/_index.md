@@ -1,10 +1,10 @@
 ---
-title: "Aspose::Font::Rijndael spazio dei nomi"
+title: "Namespace Aspose::Font::Rijndael"
 linktitle: "Aspose::Font::Rijndael"
 second_title: "Aspose.Font per C++"
-description: "Come utilizzare lo spazio dei nomi Aspose::Font::Rijndael in C++."
+description: "Come utilizzare il namespace Aspose::Font::Rijndael in C++."
 type: docs
-weight: 1400
+weight: 1600
 url: /it/cpp/aspose.font.rijndael/
 ---
 

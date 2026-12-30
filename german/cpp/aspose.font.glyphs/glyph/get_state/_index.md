@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.glyphs/glyph/get_state/
 ## Glyph::get_State method
 
 
-Liefert den Glyphen‑Zustand.
+Liest den Glyph-Zustand aus.
 
 ```cpp
 GlyphState Aspose::Font::Glyphs::Glyph::get_State() const

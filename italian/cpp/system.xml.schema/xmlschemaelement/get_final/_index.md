@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::get_Final metodo"
+title: "Metodo System::Xml::Schema::XmlSchemaElement::get_Final"
 linktitle: "get_Final"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaElement::get_Final metodo. Restituisce il valore Final per indicare che non sono consentite ulteriori derivazioni in C++."
+description: "Metodo System::Xml::Schema::XmlSchemaElement::get_Final. Restituisce il valore Final per indicare che non sono consentite ulteriori derivazioni in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.xml.schema/xmlschemaelement/get_final/

@@ -2,7 +2,7 @@
 title: "Aspose::Font::IFontMetrics::get_TypoLineGap Methode"
 linktitle: "get_TypoLineGap"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::IFontMetrics::get_TypoLineGap Methode. Gibt den typografischen LineGap-Wert der Schrift in Schrift‑Einheiten in C++ zurück."
+description: "Aspose::Font::IFontMetrics::get_TypoLineGap Methode. Gibt den typografischen LineGap-Wert der Schrift in Schrift-Einheiten in C++ zurück."
 type: docs
 weight: 900
 url: /de/cpp/aspose.font/ifontmetrics/get_typolinegap/

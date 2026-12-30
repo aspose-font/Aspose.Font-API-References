@@ -2,7 +2,7 @@
 title: "System::Threading::ThreadPool::GetAvailableThreads метод"
 linktitle: "GetAvailableThreads"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::ThreadPool::GetAvailableThreads метод. Возвращает количество доступных потоков в C++."
+description: "System::Threading::ThreadPool::GetAvailableThreads метод. Получает количество доступных потоков в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.threading/threadpool/getavailablethreads/

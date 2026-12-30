@@ -1,7 +1,7 @@
 ---
 title: "TtfTableRepository.HmtxTable"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfTableRepository 属性. 获取 hmtx 表"
+description: "TtfTableRepository 属性。获取 hmtx 表"
 type: docs
 weight: 90
 url: /zh/net/aspose.font.ttftables/ttftablerepository/hmtxtable/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttftablerepository/hmtxtable/
 public TtfHmtxTable HmtxTable { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfHmtxTable](../../ttfhmtxtable/)
 * class [TtfTableRepository](../)

@@ -1,7 +1,7 @@
 ---
 title: "CompositeGlyphComponentList"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل قائمة مكوّنات الحرف المركب."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل قائمة مكوّنات glyph المركبة."
 type: docs
 weight: 27
 url: /ar/java/com.aspose.font/compositeglyphcomponentlist/
@@ -12,7 +12,7 @@ java.lang.Object, java.util.AbstractCollection, java.util.AbstractList, java.uti
 public class CompositeGlyphComponentList extends ArrayList<CompositeGlyphComponent>
 ```
 
-يمثل قائمة مكوّنات الحرف المركب.
+يمثل قائمة مكوّنات glyph المركبة.
 ## الطرق
 
 | طريقة | الوصف |

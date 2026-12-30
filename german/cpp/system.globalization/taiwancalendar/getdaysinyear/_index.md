@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TaiwanCalendar::GetDaysInYear Methode"
+title: "System::Globalization::TaiwanCalendar::GetDaysInYear-Methode"
 linktitle: "GetDaysInYear"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::TaiwanCalendar::GetDaysInYear Methode. Gibt die Anzahl der Tage im angegebenen Jahr in C++ zurück."
+description: "System::Globalization::TaiwanCalendar::GetDaysInYear-Methode. Gibt die Anzahl der Tage im angegebenen Jahr in C++ zurück."
 type: docs
 weight: 1100
 url: /de/cpp/system.globalization/taiwancalendar/getdaysinyear/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/taiwancalendar/getdaysinyear/
 ## TaiwanCalendar::GetDaysInYear(int) const method
 
 
-Liefert die Anzahl der Tage in einem bestimmten Jahr.
+Ermittelt die Anzahl der Tage in einem bestimmten Jahr.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDaysInYear(int year) const
@@ -33,7 +33,7 @@ Anzahl der Tage im angegebenen Jahr.
 ## TaiwanCalendar::GetDaysInYear(int, int) const method
 
 
-Liefert die Anzahl der Tage in einem bestimmten Jahr.
+Ermittelt die Anzahl der Tage in einem bestimmten Jahr.
 
 ```cpp
 int System::Globalization::TaiwanCalendar::GetDaysInYear(int year, int era) const override

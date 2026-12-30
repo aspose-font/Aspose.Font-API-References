@@ -2,7 +2,7 @@
 title: "System::Text::DecoderReplacementFallback::DecoderReplacementFallback Konstruktor"
 linktitle: "DecoderReplacementFallback"
 second_title: "Aspose.Font für C++"
-description: "System::Text::DecoderReplacementFallback::DecoderReplacementFallback Konstruktor. Konstruktor, der den deafault \\\"?\\\" Ersetzungsstring in C++ verwendet."
+description: "System::Text::DecoderReplacementFallback::DecoderReplacementFallback Konstruktor. Konstruktor, der die Standard‑\\\"?\\\"‑Ersetzungszeichenfolge in C++ verwendet."
 type: docs
 weight: 100
 url: /de/cpp/system.text/decoderreplacementfallback/decoderreplacementfallback/
@@ -33,7 +33,7 @@ System::Text::DecoderReplacementFallback::DecoderReplacementFallback(const Strin
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| replacement_ | const String\& | Ersatzstring. |
+| replacement_ | const String\& | Ersatzzeichenfolge. |
 
 ## Siehe auch
 

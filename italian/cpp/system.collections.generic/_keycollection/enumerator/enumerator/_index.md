@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/_keycollection/enumerator/enumerator/
 ## Enumerator::Enumerator constructor
 
 
-Crea enumeratore di chiavi per il dizionario specificato.
+Crea un enumeratore di chiavi per il dizionario specificato.
 
 ```cpp
 System::Collections::Generic::_KeyCollection<Dict>::Enumerator::Enumerator(const typename Dict::Ptr &dict)
@@ -19,7 +19,7 @@ System::Collections::Generic::_KeyCollection<Dict>::Enumerator::Enumerator(const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| dict | const typename Dict::Ptr\& | [Dictionary](../../../dictionary/) da fare riferimento. |
+| dict | const typename Dict::Ptr\& | [Dictionary](../../../dictionary/) per fare riferimento. |
 
 ## Vedi anche
 

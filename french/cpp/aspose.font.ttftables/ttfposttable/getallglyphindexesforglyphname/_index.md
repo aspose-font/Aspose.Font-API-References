@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfPostTable::GetAllGlyphIndexesForGlyphName méthode"
 linktitle: "GetAllGlyphIndexesForGlyphName"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfPostTable::GetAllGlyphIndexesForGlyphName method. Obtient un tableau d’index de glyphes par nom de glyphe en C++."
+description: "Aspose::Font::TtfTables::TtfPostTable::GetAllGlyphIndexesForGlyphName méthode. Obtient un tableau d'index de glyphes par nom de glyphe en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/aspose.font.ttftables/ttfposttable/getallglyphindexesforglyphname/
@@ -13,17 +13,17 @@ url: /fr/cpp/aspose.font.ttftables/ttfposttable/getallglyphindexesforglyphname/
 Obtient le tableau des index de glyphes par nom de glyphe.
 
 ```cpp
-System::ArrayPtr<uint32_t> Aspose::Font::TtfTables::TtfPostTable::GetAllGlyphIndexesForGlyphName(System::String glyphName)
+System::ArrayPtr<uint32_t> Aspose::Font::TtfTables::TtfPostTable::GetAllGlyphIndexesForGlyphName(const System::String &glyphName)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| glyphName | System::String | Nom du glyphe |
+| glyphName | const System::String\& | Nom du glyphe |
 
 ### ReturnValue
 
-tableau d’index de glyphes
+tableau d'index de glyphes
 
 ## Voir aussi
 

@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::operator= Methode"
 linktitle: "operator="
 second_title: "Aspose.Font für C++"
-description: "Wie man die operator= Methode der Klasse System::Globalization::NumberFormatInfo in C++ verwendet."
+description: "Wie man die operator=-Methode der Klasse System::Globalization::NumberFormatInfo in C++ verwendet."
 type: docs
 weight: 3200
 url: /de/cpp/system.globalization/numberformatinfo/operator=/
@@ -18,7 +18,6 @@ NumberFormatInfo & System::Globalization::NumberFormatInfo::operator=(const Numb
 
 ## Siehe auch
 
-* Class [NumberFormatInfo](../)
 * Class [NumberFormatInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

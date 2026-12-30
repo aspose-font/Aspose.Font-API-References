@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::cbegin metodo"
+title: "System::SmartPtr::cbegin method"
 linktitle: "cbegin"
 second_title: "Aspose.Font per C++"
-description: "System::SmartPtr::cbegin metodo. Accessore per il metodo cbegin() di una collezione sottostante. Compila solo se SmartPtr_ è un tipo specializzato con il metodo cbegin() in C++."
+description: "System::SmartPtr::cbegin method. Accessore per il metodo cbegin() di una collezione sottostante. Compila solo se SmartPtr_ è un tipo specializzato con il metodo cbegin() in C++."
 type: docs
 weight: 500
 url: /it/cpp/system/smartptr/cbegin/

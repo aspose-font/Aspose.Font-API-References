@@ -1,10 +1,10 @@
 ---
-title: "System::RTaskPtr typedef"
+title: "typedef System::RTaskPtr"
 linktitle: "RTaskPtr"
 second_title: "Aspose.Font pour C++"
-description: "System::RTaskPtr typedef. Un alias pour un pointeur intelligent qui pointe vers une instance de la classe System::Threading::Tasks::ResultTask en C++."
+description: "typedef System::RTaskPtr. Un alias pour un pointeur intelligent qui pointe vers une instance de la classe System::Threading::Tasks::ResultTask en C++."
 type: docs
-weight: 12700
+weight: 14000
 url: /fr/cpp/system/rtaskptr/
 ---
 ## RTaskPtr typedef
@@ -13,7 +13,7 @@ url: /fr/cpp/system/rtaskptr/
 Un alias pour un pointeur intelligent qui pointe vers une instance de la classe [System::Threading::Tasks::ResultTask](../../system.threading.tasks/resulttask/).
 
 ```cpp
-using System::RTaskPtr =  System::SmartPtr<System::Threading::Tasks::ResultTask<T>>
+using System::RTaskPtr = System::SmartPtr<System::Threading::Tasks::ResultTask<T>>
 ```
 
 ## Voir aussi

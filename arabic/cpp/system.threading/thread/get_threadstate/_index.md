@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Thread::get_ThreadState طريقة"
+title: "طريقة System::Threading::Thread::get_ThreadState"
 linktitle: "get_ThreadState"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Thread::get_ThreadState طريقة. يحصل على حالة الخيط في C++."
+description: "طريقة System::Threading::Thread::get_ThreadState. يحصل على حالة الخيط في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.threading/thread/get_threadstate/
@@ -19,7 +19,7 @@ ThreadState System::Threading::Thread::get_ThreadState()
 
 ### ReturnValue
 
-حالة الخيط المتحكم فيه.
+حالة الخيط المتحكم به.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::MoveToNextNamespace طريقة"
+title: "System::Xml::XPath::XPathNavigator::MoveToNextNamespace method"
 linktitle: "MoveToNextNamespace"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathNavigator::MoveToNextNamespace طريقة. ينقل XPathNavigator إلى عقدة النطاق التالي في C++."
+description: "طريقة System::Xml::XPath::XPathNavigator::MoveToNextNamespace. تنقل XPathNavigator إلى عقدة الفضاء الاسمي التالية في C++."
 type: docs
 weight: 6200
 url: /ar/cpp/system.xml.xpath/xpathnavigator/movetonextnamespace/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/movetonextnamespace/
 ## XPathNavigator::MoveToNextNamespace() method
 
 
-ينقل [XPathNavigator](../) إلى عقدة النطاق التالي.
+تنقل [XPathNavigator](../) إلى عقدة الفضاء الاسمي التالية.
 
 ```cpp
 bool System::Xml::XPath::XPathNavigator::MoveToNextNamespace()
@@ -29,7 +29,7 @@ bool System::Xml::XPath::XPathNavigator::MoveToNextNamespace()
 ## XPathNavigator::MoveToNextNamespace(XPathNamespaceScope) method
 
 
-عند تجاوزها في فئة مشتقة، تنقل [XPathNavigator](../) إلى عقدة النطاق التالي التي تطابق [XPathNamespaceScope](../../xpathnamespacescope/) المحدد.
+عند تجاوزها في فئة مشتقة، تنقل [XPathNavigator](../) إلى عقدة الفضاء الاسمي التالية التي تطابق [XPathNamespaceScope](../../xpathnamespacescope/) المحدد.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToNextNamespace(XPathNamespaceScope namespaceScope)=0

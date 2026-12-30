@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::get_UserEscaped méthode"
+title: "méthode System::Uri::get_UserEscaped"
 linktitle: "get_UserEscaped"
 second_title: "Aspose.Font pour C++"
-description: "System::Uri::get_UserEscaped méthode. Détermine si la chaîne URI passée au constructeur de l'objet actuel était entièrement échappée en C++."
+description: "Méthode System::Uri::get_UserEscaped. Détermine si la chaîne d'URI transmise au constructeur de l'objet actuel était entièrement échappée en C++."
 type: docs
 weight: 2300
 url: /fr/cpp/system/uri/get_userescaped/

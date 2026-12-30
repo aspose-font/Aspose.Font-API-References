@@ -1,7 +1,7 @@
 ---
 title: "CffFont.GetIndexDataProvider"
 second_title: "Aspose.Font for .NET API 参考"
-description: "CffFont 方法。获取指定 CFF INDEX 结构类型的提供程序"
+description: "CffFont 方法。获取指定 CFF INDEX 结构类型的提供程序。"
 type: docs
 weight: 190
 url: /zh/net/aspose.font.cff/cfffont/getindexdataprovider/
@@ -22,7 +22,7 @@ public ICffIndexDataProvider GetIndexDataProvider(CffIndexProviderType indexType
 
 实现 [`ICffIndexDataProvider`](../../../aspose.font.cffdataproviders/icffindexdataprovider/) 接口
 
-### 另见
+### 另请参阅
 
 * interface [ICffIndexDataProvider](../../../aspose.font.cffdataproviders/icffindexdataprovider/)
 * enum [CffIndexProviderType](../../../aspose.font.cffdataproviders/cffindexprovidertype/)

@@ -1,6 +1,6 @@
 ---
 title: "System::IO::StringWriter::get_Encoding méthode"
-linktitle: "obtenir_Encodage"
+linktitle: "get_Encoding"
 second_title: "Aspose.Font pour C++"
 description: "System::IO::StringWriter::get_Encoding méthode. Retourne l'encodage actuellement utilisé en C++."
 type: docs

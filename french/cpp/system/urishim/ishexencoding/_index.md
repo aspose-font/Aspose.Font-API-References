@@ -1,8 +1,8 @@
 ---
-title: "System::UriShim::IsHexEncoding méthode"
+title: "Méthode System::UriShim::IsHexEncoding"
 linktitle: "IsHexEncoding"
 second_title: "Aspose.Font pour C++"
-description: "System::UriShim::IsHexEncoding méthode. Vérifie si le motif donné est une forme hexadécimale échappée en C++."
+description: "Méthode System::UriShim::IsHexEncoding. Vérifie si le motif donné est une forme hexadécimale échappée en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system/urishim/ishexencoding/
@@ -24,7 +24,7 @@ static bool System::UriShim::IsHexEncoding(const String &pattern, int32_t index)
 
 ### ReturnValue
 
-Vrai s'il existe un motif hexadécimal échappé à la position donnée, sinon faux.
+Vrai s'il y a un motif hexadécimal échappé à la position donnée, faux sinon.
 
 ## Voir aussi
 

@@ -4,13 +4,13 @@ linktitle: "TrimEnd"
 second_title: "Aspose.Font для C++"
 description: "System::String::TrimEnd метод. Удаляет все пробельные символы с конца строки в C++."
 type: docs
-weight: 5900
+weight: 6000
 url: /ru/cpp/system/string/trimend/
 ---
 ## String::TrimEnd() const method
 
 
-Удаляет все пробельные символы в конце строки.
+Удаляет все пробельные символы с конца строки.
 
 ```cpp
 String System::String::TrimEnd() const
@@ -24,13 +24,12 @@ String System::String::TrimEnd() const
 ## См. также
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::TrimEnd(char_t) const method
 
 
-Удаляет все вхождения переданного символа в конце строки.
+Удаляет все вхождения переданного символа с конца строки.
 
 ```cpp
 String System::String::TrimEnd(char_t ch) const
@@ -48,13 +47,12 @@ String System::String::TrimEnd(char_t ch) const
 ## См. также
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::TrimEnd(const ArrayPtr\<char_t\>\&) const method
 
 
-Удаляет все вхождения переданных символов в конце строки.
+Удаляет все вхождения переданных символов с конца строки.
 
 ```cpp
 String System::String::TrimEnd(const ArrayPtr<char_t> &anyOf) const
@@ -71,7 +69,6 @@ String System::String::TrimEnd(const ArrayPtr<char_t> &anyOf) const
 
 ## См. также
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -79,7 +76,7 @@ String System::String::TrimEnd(const ArrayPtr<char_t> &anyOf) const
 ## String::TrimEnd(const String\&) const method
 
 
-Удаляет все вхождения переданных символов в конце строки.
+Удаляет все вхождения переданных символов с конца строки.
 
 ```cpp
 String System::String::TrimEnd(const String &anyOf) const
@@ -96,7 +93,6 @@ String System::String::TrimEnd(const String &anyOf) const
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

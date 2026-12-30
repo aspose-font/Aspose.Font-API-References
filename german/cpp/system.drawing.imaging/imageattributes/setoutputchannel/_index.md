@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::SetOutputChannel Methode"
+title: "System::Drawing::Imaging::ImageAttributes::SetOutputChannel-Methode"
 linktitle: "SetOutputChannel"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Imaging::ImageAttributes::SetOutputChannel Methode. NICHT IMPLEMENTIERT in C++."
+description: "System::Drawing::Imaging::ImageAttributes::SetOutputChannel-Methode. NICHT IMPLEMENTIERT in C++."
 type: docs
 weight: 2000
 url: /de/cpp/system.drawing.imaging/imageattributes/setoutputchannel/

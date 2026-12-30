@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::IO::DirectoryInfo::Create"
-linktitle: "Créer"
+linktitle: "Create"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::IO::DirectoryInfo::Create. Crée un répertoire au chemin représenté par l'objet actuel en C++."
 type: docs

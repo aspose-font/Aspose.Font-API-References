@@ -13,7 +13,7 @@ url: /fr/cpp/system.xml.xsl/xsltransform/ptr/
 Un alias pour un pointeur partagé vers une instance de cette classe.
 
 ```cpp
-using System::Xml::Xsl::XslTransform::Ptr =  SharedPtr<XslTransform>
+using System::Xml::Xsl::XslTransform::Ptr = SharedPtr<XslTransform>
 ```
 
 ## Voir aussi

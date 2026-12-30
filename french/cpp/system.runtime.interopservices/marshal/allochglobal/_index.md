@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Runtime::InteropServices::Marshal::AllocHGlobal"
+title: "System::Runtime::InteropServices::Marshal::AllocHGlobal méthode"
 linktitle: "AllocHGlobal"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Runtime::InteropServices::Marshal::AllocHGlobal. Alloue de la mémoire non gérée en C++."
+description: "System::Runtime::InteropServices::Marshal::AllocHGlobal méthode. Alloue de la mémoire non gérée en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.runtime.interopservices/marshal/allochglobal/

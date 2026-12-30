@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::TryParse method"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::TryParse metodu"
 linktitle: "TryParse"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::TryParse method. Verilen bir dizeyi C++'da CacheControlHeaderValue sınıfının bir örneğine dönüştürmeye çalışır."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Http::Headers::CacheControlHeaderValue::TryParse metodu. Geçilen bir dizeyi C++ içinde CacheControlHeaderValue sınıfının bir örneğine dönüştürmeye çalışır."
 type: docs
 weight: 3600
 url: /tr/cpp/system.net.http.headers/cachecontrolheadervalue/tryparse/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.net.http.headers/cachecontrolheadervalue/tryparse/
 ## CacheControlHeaderValue::TryParse method
 
 
-Verilen bir dizeyi [CacheControlHeaderValue](../) sınıfının bir örneğine dönüştürmeye çalışır.
+Geçilen bir dizeyi [CacheControlHeaderValue](../) sınıfının bir örneğine dönüştürmeye çalışır.
 
 ```cpp
 static bool System::Net::Http::Headers::CacheControlHeaderValue::TryParse(String input, System::SharedPtr<CacheControlHeaderValue> &parsedValue)
@@ -24,13 +24,12 @@ static bool System::Net::Http::Headers::CacheControlHeaderValue::TryParse(String
 
 ### ReturnValue
 
-Ayrıştırma başarılı bir şekilde tamamlandığında doğru, aksi takdirde yanlış.
+Ayrıştırma başarıyla tamamlandığında doğru, aksi takdirde yanlış.
 
 ## Ayrıca Bakınız
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [CacheControlHeaderValue](../)
 * Class [CacheControlHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

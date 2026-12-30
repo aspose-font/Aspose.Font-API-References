@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Region::Region constructeur"
-linktitle: "Region"
+linktitle: "Région"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Region::Region constructeur. Crée une nouvelle instance de la classe Region en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/region/region/
 ## Region::Region() constructor
 
 
-Crée une nouvelle instance de la classe [Region](../).
+Construit une nouvelle instance de la classe [Region](../).
 
 ```cpp
 System::Drawing::Region::Region()
@@ -24,7 +24,7 @@ System::Drawing::Region::Region()
 ## Region::Region(const Rectangle\&) constructor
 
 
-Crée une nouvelle instance de la classe [Region](../) qui représente une région définie par le rectangle spécifié.
+Construit une nouvelle instance de la classe [Region](../) qui représente une région définie par le rectangle spécifié.
 
 ```cpp
 System::Drawing::Region::Region(const Rectangle &rect)
@@ -44,7 +44,7 @@ System::Drawing::Region::Region(const Rectangle &rect)
 ## Region::Region(const RectangleF\&) constructor
 
 
-Crée une nouvelle instance de la classe [Region](../) qui représente une région définie par le rectangle spécifié.
+Construit une nouvelle instance de la classe [Region](../) qui représente une région définie par le rectangle spécifié.
 
 ```cpp
 System::Drawing::Region::Region(const RectangleF &rect)
@@ -64,7 +64,7 @@ System::Drawing::Region::Region(const RectangleF &rect)
 ## Region::Region(const SharedPtr\<Drawing2D::GraphicsPath\>\&) constructor
 
 
-Crée une nouvelle instance de la classe [Region](../) qui représente une région définie par le chemin spécifié.
+Construit une nouvelle instance de la classe [Region](../) qui représente une région définie par le chemin spécifié.
 
 ```cpp
 System::Drawing::Region::Region(const SharedPtr<Drawing2D::GraphicsPath> &path)
@@ -85,7 +85,7 @@ System::Drawing::Region::Region(const SharedPtr<Drawing2D::GraphicsPath> &path)
 ## Region::Region(const SharedPtr\<Drawing2D::RegionData\>\&) constructor
 
 
-Crée une nouvelle instance de la classe [Region](../) qui représente une région définie par l'objet RegionData spécifié.
+Construit une nouvelle instance de la classe [Region](../) qui représente une région définie par l'objet RegionData spécifié.
 
 ```cpp
 System::Drawing::Region::Region(const SharedPtr<Drawing2D::RegionData> &region_data)

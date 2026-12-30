@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::BaseDictionary::GetEnumerator metodo"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Collections::Generic::BaseDictionary::GetEnumerator. Crea un'istanza dell'enumeratore, dovrebbe essere implementato dalla sottoclasse in C++."
+description: "System::Collections::Generic::BaseDictionary::GetEnumerator metodo. Crea un'istanza di enumeratore, dovrebbe essere implementato dalla sottoclasse in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.collections.generic/basedictionary/getenumerator/

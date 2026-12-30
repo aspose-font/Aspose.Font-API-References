@@ -1,9 +1,9 @@
 ---
 title: "FontFileDefinition"
-second_title: "Справочник API Aspose.Font for Java"
-description: "Представляет определение файла Font."
+second_title: "Справочник API Aspose.Font для Java"
+description: "Представляет определение файла шрифта."
 type: docs
-weight: 42
+weight: 44
 url: /ru/java/com.aspose.font/fontfiledefinition/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public class FontFileDefinition
 ```
 
-Представляет определение файла Font.
+Представляет определение файла шрифта.
 ## Конструкторы
 
 | Конструктор | Описание |
@@ -20,7 +20,7 @@ public class FontFileDefinition
 | [FontFileDefinition(StreamSource streamSource)](#FontFileDefinition-com.aspose.font.StreamSource-) | Создаёт определение файла, используя только содержимое файла. |
 | [FontFileDefinition(String fileExtension, StreamSource streamSource)](#FontFileDefinition-java.lang.String-com.aspose.font.StreamSource-) | Создаёт определение файла, используя только содержимое файла. |
 | [FontFileDefinition(String fileExtension, StreamSource streamSource, long offset)](#FontFileDefinition-java.lang.String-com.aspose.font.StreamSource-long-) | Создаёт определение файла, используя только содержимое файла. |
-| [FontFileDefinition(File fontFile)](#FontFileDefinition-java.io.File-) | Создает определение файла, используя файл шрифта (представленный объектом File) и содержимое файла. |
+| [FontFileDefinition(File fontFile)](#FontFileDefinition-java.io.File-) | Создаёт определение файла, используя файл шрифта (представленный объектом File) и содержимое файла. |
 ## Методы
 
 | Метод | Описание |
@@ -78,7 +78,7 @@ public FontFileDefinition(String fileExtension, StreamSource streamSource, long 
 | --- | --- | --- |
 | fileExtension | java.lang.String | Расширение файла шрифта. |
 | streamSource | [StreamSource](../../com.aspose.font/streamsource) | Источник потока шрифта. |
-| смещение | long | Смещение к данным шрифта в источнике потока. |
+| offset | long | Смещение к данным шрифта в источнике потока. |
 
 ### FontFileDefinition(File fontFile) {#FontFileDefinition-java.io.File-}
 ```
@@ -86,7 +86,7 @@ public FontFileDefinition(File fontFile)
 ```
 
 
-Создает определение файла, используя файл шрифта (представленный объектом File) и содержимое файла.
+Создаёт определение файла, используя файл шрифта (представленный объектом File) и содержимое файла.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -127,7 +127,7 @@ public String getFileExtension()
 Получает расширение файла.
 
 **Returns:**
-java.lang.String — расширение файла.
+java.lang.String - Расширение файла.
 ### getFileName() {#getFileName--}
 ```
 public String getFileName()
@@ -137,7 +137,7 @@ public String getFileName()
 Получает имя файла.
 
 **Returns:**
-java.lang.String — имя файла.
+java.lang.String - Имя файла.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
@@ -147,7 +147,7 @@ public long getOffset()
 Получает смещение внутри потока.
 
 **Returns:**
-long — смещение внутри потока.
+long - Смещение внутри потока.
 ### getStreamSource() {#getStreamSource--}
 ```
 public StreamSource getStreamSource()

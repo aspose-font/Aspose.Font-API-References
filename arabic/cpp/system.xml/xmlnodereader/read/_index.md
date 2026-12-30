@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::XmlNodeReader::Read طريقة"
-linktitle: "Read"
+linktitle: "قراءة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlNodeReader::Read. تقرأ العقدة التالية من الدفق في C++."
+description: "System::Xml::XmlNodeReader::Read طريقة. يقرأ العقدة التالية من الدفق في C++."
 type: docs
 weight: 3000
 url: /ar/cpp/system.xml/xmlnodereader/read/

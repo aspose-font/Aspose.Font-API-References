@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Imaging::ColorMatrix::get_Matrix44"
+title: "System::Drawing::Imaging::ColorMatrix::get_Matrix44 طريقة"
 linktitle: "get_Matrix44"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Imaging::ColorMatrix::get_Matrix44. تُرجع قيمة في الصف الرابع والعمود الرابع في C++."
+description: "System::Drawing::Imaging::ColorMatrix::get_Matrix44 طريقة. تُرجع قيمة في الصف الرابع والعمود الرابع في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/system.drawing.imaging/colormatrix/get_matrix44/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/colormatrix/get_matrix44/
 ## ColorMatrix::get_Matrix44 method
 
 
-إرجاع قيمة في الصف الرابع والعمود الرابع.
+يعيد قيمة في الصف 4 والعمود 4.
 
 ```cpp
 float System::Drawing::Imaging::ColorMatrix::get_Matrix44() const

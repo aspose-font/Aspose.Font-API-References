@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontEncoding::DecodeToGidParameterized method"
+title: "Aspose::Font::IFontEncoding::DecodeToGidParameterized метод"
 linktitle: "DecodeToGidParameterized"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::IFontEncoding::DecodeToGidParameterized. Параметризованный метод декодирования в C++."
+description: "Aspose::Font::IFontEncoding::DecodeToGidParameterized метод. Параметризованный метод декодирования в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font/ifontencoding/decodetogidparameterized/
@@ -13,14 +13,14 @@ url: /ru/cpp/aspose.font/ifontencoding/decodetogidparameterized/
 Параметризованный метод декодирования.
 
 ```cpp
-virtual System::SharedPtr<Glyphs::GlyphId> Aspose::Font::IFontEncoding::DecodeToGidParameterized(System::SharedPtr<IEncodingParameters> parameters, uint32_t charCode)=0
+virtual System::SharedPtr<Glyphs::GlyphId> Aspose::Font::IFontEncoding::DecodeToGidParameterized(const System::SharedPtr<IEncodingParameters> &parameters, uint32_t charCode)=0
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| parameters | System::SharedPtr\<IEncodingParameters\> | Реализация интерфейса [IEncodingParameters](../../iencodingparameters/). |
-| charCode | uint32_t | Код символа, для которого требуется получить идентификатор глифа. |
+| parameters | const System::SharedPtr\<IEncodingParameters\>\& | Реализация интерфейса [IEncodingParameters](../../iencodingparameters/). |
+| charCode | uint32_t | Код символа, для которого нужно получить идентификатор глифа. |
 
 ### ReturnValue
 
@@ -28,7 +28,7 @@ virtual System::SharedPtr<Glyphs::GlyphId> Aspose::Font::IFontEncoding::DecodeTo
 ## Примечания
 
 
-Некоторые типы шрифтов могут иметь несколько алгоритмов/карт кодировок. Поэтому интерфейс [IEncodingParameters](../../iencodingparameters/) используется для создания конкретных параметров кодировки шрифта.
+Некоторые типы шрифтов могут иметь несколько алгоритмов/карт кодирования. Поэтому интерфейс [IEncodingParameters](../../iencodingparameters/) используется для создания конкретных параметров кодирования шрифта.
 
 ## См. также
 

@@ -10,10 +10,10 @@ url: /it/cpp/system.xml.xsl/xsltmessageencounteredeventhandler/
 ## XsltMessageEncounteredEventHandler typedef
 
 
-Rappresenta il metodo che gestirà l'evento **XsltArgumentList::XsltMessageEncountered**.
+Rappresenta il metodo che gestirà l'evento [XsltArgumentList::XsltMessageEncountered](../xsltargumentlist/xsltmessageencountered/).
 
 ```cpp
-using System::Xml::Xsl::XsltMessageEncounteredEventHandler =  System::MulticastDelegate<void(SharedPtr<Object> , SharedPtr<XsltMessageEncounteredEventArgs> )>
+using System::Xml::Xsl::XsltMessageEncounteredEventHandler = System::MulticastDelegate<void(SharedPtr<Object> , SharedPtr<XsltMessageEncounteredEventArgs> )>
 ```
 
 

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Security::Cryptography::HashAlgorithm::get_HashSize"
+title: "System::Security::Cryptography::HashAlgorithm::get_HashSize méthode"
 linktitle: "get_HashSize"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Security::Cryptography::HashAlgorithm::get_HashSize. Obtient la taille de la valeur de hachage calculée en octets en C++."
+description: "System::Security::Cryptography::HashAlgorithm::get_HashSize méthode. Obtient la taille de la valeur de hachage calculée en octets en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.security.cryptography/hashalgorithm/get_hashsize/

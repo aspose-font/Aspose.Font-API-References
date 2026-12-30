@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::SetTemplateWeakPtr metodu"
 linktitle: "SetTemplateWeakPtr"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::SetTemplateWeakPtr metodu. n'inci şablon argümanını zayıf bir işaretçi (paylaşılan yerine) olarak ayarlar. C++'ta konteynerlerdeki işaretçileri zayıf moda geçiş yapmaya izin verir."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::SetTemplateWeakPtr metodu. n''th şablon argümanını zayıf bir işaretçi olarak ayarlar (paylaşılan yerine). Konteynerlerde işaretçileri zayıf moda geçirmeye izin verir C++'da."
 type: docs
 weight: 1500
 url: /tr/cpp/system.net.http.headers/string_/settemplateweakptr/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.net.http.headers/string_/settemplateweakptr/
 ## String >::SetTemplateWeakPtr method
 
 
-n'inci şablon argümanını zayıf bir gösterici (paylaşılan yerine) olarak ayarlayın. Kapsayıcılardaki göstericileri zayıf moda geçiş yapmayı sağlar.
+n'inci şablon argümanını zayıf gösterici (paylaşımlı yerine) olarak ayarlayın. Kapsayıcılardaki göstergeleri zayıf moda geçişe izin verir.
 
 ```cpp
 void System::Net::Http::Headers::HttpHeaderValueCollection<System::String>::SetTemplateWeakPtr(uint32_t argument) override
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpHeaderValueCollection<System::String>::SetT
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| argüman | uint32_t | Zayıf işaretçi olarak ele alınacak şablon argümanının indeksi. |
+| argument | uint32_t | [Dizin](../../../system/index/) şablon argümanını zayıf işaretçi olarak ele alacak. |
 
 ## Ayrıca Bakınız
 

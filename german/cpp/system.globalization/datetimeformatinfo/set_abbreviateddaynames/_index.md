@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::DateTimeFormatInfo::set_AbbreviatedDayNames Methode"
+title: "System::Globalization::DateTimeFormatInfo::set_AbbreviatedDayNames-Methode"
 linktitle: "set_AbbreviatedDayNames"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::DateTimeFormatInfo::set_AbbreviatedDayNames Methode. Setzt die abgekürzten Tagesnamen in C++."
+description: "System::Globalization::DateTimeFormatInfo::set_AbbreviatedDayNames-Methode. Legt abgekürzte Tagesnamen in C++ fest."
 type: docs
 weight: 4200
 url: /de/cpp/system.globalization/datetimeformatinfo/set_abbreviateddaynames/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/datetimeformatinfo/set_abbreviateddaynames/
 ## DateTimeFormatInfo::set_AbbreviatedDayNames method
 
 
-Legt abgekürzte Tagesnamen fest.
+Setzt die abgekürzten Tagesnamen.
 
 ```cpp
 void System::Globalization::DateTimeFormatInfo::set_AbbreviatedDayNames(const ArrayPtr<String> &value)

@@ -2,7 +2,7 @@
 title: "System::Net::WebHeaderCollection::get_Keys metodo"
 linktitle: "get_Keys"
 second_title: "Aspose.Font per C++"
-description: "System::Net::WebHeaderCollection::get_Keys metodo. Restituisce una raccolta di nomi di intestazioni memorizzati nella collezione in C++."
+description: "System::Net::WebHeaderCollection::get_Keys metodo. Restituisce una raccolta di nomi di intestazione che sono memorizzati nella raccolta in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.net/webheadercollection/get_keys/
@@ -19,7 +19,7 @@ System::ArrayPtr<String> System::Net::WebHeaderCollection::get_Keys()
 
 ### ReturnValue
 
-Una collezione di nomi di intestazione memorizzati nella collezione.
+Una raccolta di nomi di intestazione che sono memorizzati nella raccolta.
 
 ## Vedi anche
 

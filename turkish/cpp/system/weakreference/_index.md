@@ -1,16 +1,16 @@
 ---
 title: "System::WeakReference sınıfı"
 linktitle: "WeakReference"
-second_title: "Aspose.Font için C++"
-description: "System::WeakReference sınıfı. Bir nesneyi referans alırken, o nesnenin C++'ta silinmesine izin veren zayıf bir referansı temsil eder."
+second_title: "Aspose.Font C++ için"
+description: "System::WeakReference sınıfı. Bir nesneyi referans alırken, nesnenin C++'ta silinmesine izin veren zayıf bir referansı temsil eder."
 type: docs
-weight: 7600
+weight: 8500
 url: /tr/cpp/system/weakreference/
 ---
 ## WeakReference class
 
 
-Bir nesneyi referans alırken yine de o nesnenin silinmesine izin veren zayıf bir referansı temsil eder.
+Bir nesneyi referans alırken onun silinmesine izin veren zayıf referansı temsil eder.
 
 ```cpp
 template<typename...>class WeakReference
@@ -19,7 +19,7 @@ template<typename...>class WeakReference
 
 | Parametre | Açıklama |
 | --- | --- |
-| Args | Bir zayıf referansın, referans verilen nesnenin tipini belirten şablon argümanları; argüman sayısı sıfır ya da bir olabilir. |
+| Argümanlar | Bir zayıf referansın, referans verilen nesnenin tipini belirten şablon bağımsız değişkenleri; bağımsız değişken sayısı sıfır ya da bir olabilir. |
 
 ## Ayrıca Bakınız
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebHeaderCollection::get_Count метод"
+title: "Метод System::Net::WebHeaderCollection::get_Count"
 linktitle: "get_Count"
 second_title: "Aspose.Font для C++"
-description: "System::Net::WebHeaderCollection::get_Count метод. Возвращает количество элементов в коллекции в C++."
+description: "Метод System::Net::WebHeaderCollection::get_Count. Возвращает количество элементов в коллекции в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.net/webheadercollection/get_count/

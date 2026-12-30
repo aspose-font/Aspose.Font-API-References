@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::Validate طريقة"
-linktitle: "Validate"
+title: "طريقة System::Xml::XmlDocument::Validate"
+linktitle: "تحقق"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlDocument::Validate طريقة. يتحقق من صحة XmlDocument مقابل مخططات لغة تعريف مخطط XML (XSD) الموجودة في قائمة XmlDocument::get_Schemas في C++."
+description: "طريقة System::Xml::XmlDocument::Validate. تتحقق من صحة XmlDocument مقابل مخططات لغة تعريف مخطط XML (XSD) الموجودة في قائمة XmlDocument::get_Schemas في C++."
 type: docs
 weight: 4300
 url: /ar/cpp/system.xml/xmldocument/validate/
@@ -19,7 +19,7 @@ void System::Xml::XmlDocument::Validate(Schema::ValidationEventHandler validatio
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| validationEventHandler | Schema::ValidationEventHandler | كائن [Schema::ValidationEventHandler](../../../system.xml.schema/validationeventhandler/) الذي يتلقى معلومات حول تحذيرات وأخطاء التحقق من صحة المخطط. |
+| validationEventHandler | Schema::ValidationEventHandler | الكائن [Schema::ValidationEventHandler](../../../system.xml.schema/validationeventhandler/) الذي يتلقى معلومات حول تحذيرات وأخطاء التحقق من صحة المخطط. |
 
 ## انظر أيضًا
 
@@ -30,7 +30,7 @@ void System::Xml::XmlDocument::Validate(Schema::ValidationEventHandler validatio
 ## XmlDocument::Validate(Schema::ValidationEventHandler, const SharedPtr\<XmlNode\>\&) method
 
 
-يتحقق من صحة كائن [XmlNode](../../xmlnode/) المحدد مقابل مخططات XML [Schema](../../../system.xml.schema/) لغة تعريف المخطط (XSD) الموجودة في قائمة [XmlDocument::get_Schemas](../get_schemas/).
+يتحقق من صحة الكائن [XmlNode](../../xmlnode/) المحدد مقابل مخططات لغة تعريف XML [Schema](../../../system.xml.schema/) (XSD) في قائمة [XmlDocument::get_Schemas](../get_schemas/).
 
 ```cpp
 void System::Xml::XmlDocument::Validate(Schema::ValidationEventHandler validationEventHandler, const SharedPtr<XmlNode> &nodeToValidate)
@@ -39,8 +39,8 @@ void System::Xml::XmlDocument::Validate(Schema::ValidationEventHandler validatio
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| validationEventHandler | Schema::ValidationEventHandler | كائن [Schema::ValidationEventHandler](../../../system.xml.schema/validationeventhandler/) الذي يتلقى معلومات حول تحذيرات وأخطاء التحقق من صحة المخطط. |
-| nodeToValidate | const SharedPtr\<XmlNode\>\& | كائن [XmlNode](../../xmlnode/) الذي تم إنشاؤه من [XmlDocument](../) للتحقق. |
+| validationEventHandler | Schema::ValidationEventHandler | الكائن [Schema::ValidationEventHandler](../../../system.xml.schema/validationeventhandler/) الذي يتلقى معلومات حول تحذيرات وأخطاء التحقق من صحة المخطط. |
+| nodeToValidate | const SharedPtr\<XmlNode\>\& | الكائن [XmlNode](../../xmlnode/) الذي تم إنشاؤه من [XmlDocument](../) للتحقق من الصحة. |
 
 ## انظر أيضًا
 

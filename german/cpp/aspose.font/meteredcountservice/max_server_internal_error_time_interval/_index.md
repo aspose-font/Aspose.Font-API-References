@@ -2,9 +2,9 @@
 title: "Aspose::Font::MeteredCountService::MAX_SERVER_INTERNAL_ERROR_TIME_INTERVAL Feld"
 linktitle: "MAX_SERVER_INTERNAL_ERROR_TIME_INTERVAL"
 second_title: "Aspose.Font für C++"
-description: "Wie man das Feld MAX_SERVER_INTERNAL_ERROR_TIME_INTERVAL der Klasse Aspose::Font::MeteredCountService in C++ verwendet."
+description: "Wie verwendet man das Feld MAX_SERVER_INTERNAL_ERROR_TIME_INTERVAL der Klasse Aspose::Font::MeteredCountService in C++."
 type: docs
-weight: 900
+weight: 1400
 url: /de/cpp/aspose.font/meteredcountservice/max_server_internal_error_time_interval/
 ---
 ## MAX_SERVER_INTERNAL_ERROR_TIME_INTERVAL field

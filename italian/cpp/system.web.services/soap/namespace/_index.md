@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap::Namespace campo"
+title: "campo System::Web::Services::Soap::Namespace"
 linktitle: "Spazio dei nomi"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Soap::Namespace campo. Il valore dell'attributo ''xmlns:soap'' in C++."
+description: "campo System::Web::Services::Soap::Namespace. Il valore dell'attributo ''xmlns:soap'' in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.web.services/soap/namespace/

@@ -2,7 +2,7 @@
 title: "System::Drawing::FontFamily::GetCellDescent Methode"
 linktitle: "GetCellDescent"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::FontFamily::GetCellDescent Methode. Gibt den Zellabstand der von dem aktuellen Objekt dargestellten Schriftfamilie für den angegebenen Schriftstil in C++ zurück."
+description: "System::Drawing::FontFamily::GetCellDescent Methode. Gibt den Zellabstieg der Schriftfamilie zurück, die vom aktuellen Objekt für den angegebenen Schriftstil in C++ repräsentiert wird."
 type: docs
 weight: 800
 url: /de/cpp/system.drawing/fontfamily/getcelldescent/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/fontfamily/getcelldescent/
 ## FontFamily::GetCellDescent method
 
 
-Gibt den Zelltiefgang der vom aktuellen Objekt dargestellten Schriftfamilie für den angegebenen Schriftsstil zurück.
+Gibt den Zellabstieg der Schriftfamilie zurück, die vom aktuellen Objekt für den angegebenen Schriftschnitt repräsentiert wird.
 
 ```cpp
 int System::Drawing::FontFamily::GetCellDescent(FontStyle style)

@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font/multilanguagestring/equals/
 ## MultiLanguageString::Equals method
 
 
-Renvoie vrai si les objets sont considérés égaux.
+Renvoie true si les objets sont considérés égaux.
 
 ```cpp
 bool Aspose::Font::MultiLanguageString::Equals(System::SharedPtr<System::Object> objToCompare) override

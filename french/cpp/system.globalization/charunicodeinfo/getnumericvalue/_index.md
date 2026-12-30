@@ -43,7 +43,7 @@ static double System::Globalization::CharUnicodeInfo::GetNumericValue(const Stri
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | str | const String\& | La chaîne contenant le caractère Unicode. |
-| indice | int | L'index du caractère unicode. |
+| indice | int | L'index du caractère Unicode. |
 
 ### ReturnValue
 

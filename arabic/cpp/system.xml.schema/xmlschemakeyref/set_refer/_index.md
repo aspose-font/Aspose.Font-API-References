@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaKeyref::set_Refer طريقة"
+title: "System::Xml::Schema::XmlSchemaKeyref::set_Refer method"
 linktitle: "set_Refer"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaKeyref::set_Refer طريقة. يحدد اسم المفتاح الذي يشير إليه هذا القيد في نوع بسيط أو مركب آخر في C++."
+description: "System::Xml::Schema::XmlSchemaKeyref::set_Refer method. يحدد اسم المفتاح الذي تشير إليه هذه القيد في نوع بسيط أو مركب آخر في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.schema/xmlschemakeyref/set_refer/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaKeyref::set_Refer(const SharedPtr<XmlQualifie
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<XmlQualifiedName\>\& | القيمة التي سيتم تعيينها. |
+| القيمة | const SharedPtr\<XmlQualifiedName\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNodeList::idx_get méthode"
 linktitle: "idx_get"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNodeList::idx_get méthode. Retourne un nœud à l’indice donné en C++."
+description: "System::Xml::XmlNodeList::idx_get méthode. Retourne un nœud à l'index donné en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml/xmlnodelist/idx_get/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlnodelist/idx_get/
 ## XmlNodeList::idx_get method
 
 
-Renvoie un nœud à l'index indiqué.
+Renvoie un nœud à l'index donné.
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::XmlNodeList::idx_get(int32_t i)
@@ -19,11 +19,11 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNodeList::idx_get(int32_t i)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| i | int32_t | L’indice basé sur zéro dans la liste de nœuds. |
+| i | int32_t | L'index basé sur zéro dans la liste des nœuds. |
 
 ### ReturnValue
 
-Le [XmlNode](../../xmlnode/) avec l’indice spécifié dans la collection. Si l’indice est supérieur ou égal au nombre de nœuds dans la liste, cela renvoie **nullptr**.
+Le [XmlNode](../../xmlnode/) avec l'index spécifié dans la collection. Si l'index est supérieur ou égal au nombre de nœuds dans la liste, cela retourne **nullptr**.
 
 ## Voir aussi
 

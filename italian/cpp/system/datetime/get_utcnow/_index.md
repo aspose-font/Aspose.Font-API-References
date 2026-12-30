@@ -19,6 +19,5 @@ static DateTime System::DateTime::get_UtcNow()
 ## Vedi anche
 
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

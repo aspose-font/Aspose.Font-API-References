@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::AdjustableArrowCap::get_MiddleInset Methode"
 linktitle: "get_MiddleInset"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::AdjustableArrowCap::get_MiddleInset Methode. Legt den Abstand zwischen der Linie und der Kappe fest, die vom aktuellen Objekt in C++ dargestellt wird."
+description: "System::Drawing::Drawing2D::AdjustableArrowCap::get_MiddleInset method. Legt den Abstand zwischen der Linie und der Kappe fest, die vom aktuellen Objekt in C++ dargestellt wird."
 type: docs
 weight: 400
 url: /de/cpp/system.drawing.drawing2d/adjustablearrowcap/get_middleinset/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.drawing2d/adjustablearrowcap/get_middleinset/
 ## AdjustableArrowCap::get_MiddleInset method
 
 
-Legt den Abstand zwischen der Linie und dem vom aktuellen Objekt dargestellten Abschluss fest.
+Setzt den Abstand zwischen der Linie und dem durch das aktuelle Objekt dargestellten Abschluss.
 
 ```cpp
 float System::Drawing::Drawing2D::AdjustableArrowCap::get_MiddleInset() const

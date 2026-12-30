@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::get_From method"
+title: "System::Net::Http::Headers::HttpRequestHeaders::get_From metodo"
 linktitle: "get_From"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_From method. Ottiene un valore dell'intestazione ''From'' in C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_From metodo. Ottiene un valore dell'intestazione ''From'' in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.net.http.headers/httprequestheaders/get_from/

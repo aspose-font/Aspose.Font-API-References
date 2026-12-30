@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.pkcs/contentinfo/contentinfo/
 ## ContentInfo::ContentInfo constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::Pkcs::ContentInfo::ContentInfo(const System::ArrayPtr<uint8_t> &content)

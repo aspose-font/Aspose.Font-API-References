@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaElement::set_SubstitutionGroup метод"
 linktitle: "set_SubstitutionGroup"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaElement::set_SubstitutionGroup метод. Устанавливает имя элемента, который заменяется этим элементом, в C++."
+description: "System::Xml::Schema::XmlSchemaElement::set_SubstitutionGroup метод. Устанавливает имя элемента, который заменяется этим элементом в C++."
 type: docs
 weight: 3100
 url: /ru/cpp/system.xml.schema/xmlschemaelement/set_substitutiongroup/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaElement::set_SubstitutionGroup(const SharedPt
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlQualifiedName\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlQualifiedName\>\& | Значение для установки. |
 
 ## См. также
 

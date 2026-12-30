@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlTextReader::get_Name"
 linktitle: "get_Name"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlTextReader::get_Name. تُرجع الاسم المؤهل للعقدة الحالية في C++."
+description: "طريقة System::Xml::XmlTextReader::get_Name. تُرجِع الاسم المؤهل للعقدة الحالية في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.xml/xmltextreader/get_name/
@@ -24,14 +24,14 @@ String System::Xml::XmlTextReader::get_Name() override
 
 
 
-الاسم المُرجع يعتمد على قيمة [XmlTextReader::get_NodeType](../get_nodetype/) للعقدة. أنواع العقد التالية تُرجع القيم المذكورة. جميع أنواع العقد الأخرى تُرجع سلسلة فارغة. |||
+الاسم المُرجَع يعتمد على قيمة [XmlTextReader::get_NodeType](../get_nodetype/) للعقدة. الأنواع التالية من العقد تُرجِع القيم المذكورة. جميع الأنواع الأخرى من العقد تُرجِع سلسلة فارغة. |||
 |-|-|
 | نوع العقدة | الاسم |
 | Attribute | اسم السمة. |
-| نوع المستند | اسم نوع المستند. |
-| Element | اسم الوسم. |
-| مرجع كيان | اسم الكيان المشار إليه. |
-| تعليمات المعالجة | هدف تعليمات المعالجة. |
+| DocumentType | اسم نوع المستند. |
+| Element | اسم العلامة. |
+| EntityReference | اسم الكيان المشار إليه. |
+| ProcessingInstruction | هدف تعليمات المعالجة. |
 | XmlDeclaration | السلسلة الحرفية xml. |
 
 ## انظر أيضًا

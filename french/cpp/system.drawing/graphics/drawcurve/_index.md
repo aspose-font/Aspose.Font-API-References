@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::DrawCurve méthode"
-linktitle: "DessinerCourbe"
+title: "System::Drawing::Graphics::DrawCurve method"
+linktitle: "DrawCurve"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Graphics::DrawCurve méthode. Trace une spline en utilisant le pen spécifié en C++."
+description: "Méthode System::Drawing::Graphics::DrawCurve. Dessine une spline en utilisant le stylo spécifié en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.drawing/graphics/drawcurve/
@@ -19,7 +19,7 @@ void System::Drawing::Graphics::DrawCurve(const SharedPtr<Pen> &pen, const Array
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| stylo | const SharedPtr\<Pen\>\& | Un pen à utiliser lors du tracé de la spline |
+| stylo | const SharedPtr\<Pen\>\& | Un stylo à utiliser lors du tracé de la spline |
 | points | const ArrayPtr\<Point\>\& | [Array](../../../system/array/) de points qui déterminent la spline |
 | tension | float | Valeur qui spécifie la tension de la spline |
 
@@ -44,10 +44,10 @@ void System::Drawing::Graphics::DrawCurve(const SharedPtr<Pen> &pen, const Array
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| stylo | const SharedPtr\<Pen\>\& | Un pen à utiliser lors du tracé de la spline |
+| stylo | const SharedPtr\<Pen\>\& | Un stylo à utiliser lors du tracé de la spline |
 | points | const ArrayPtr\<Point\>\& | [Array](../../../system/array/) de points qui déterminent la spline |
-| décalage | int32_t | Décalage depuis le 1er élément du tableau **points** |
-| nombreDeSegments | int32_t | Nombre de segments à inclure dans la courbe |
+| décalage | int32_t | Décalage à partir du premier élément du tableau **points** array |
+| numberOfSegments | int32_t | Nombre de segments à inclure dans la courbe |
 | tension | float | Valeur qui spécifie la tension de la spline |
 
 ## Voir aussi
@@ -71,7 +71,7 @@ void System::Drawing::Graphics::DrawCurve(const SharedPtr<Pen> &pen, const Array
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| stylo | const SharedPtr\<Pen\>\& | Un pen à utiliser lors du tracé de la spline |
+| stylo | const SharedPtr\<Pen\>\& | Un stylo à utiliser lors du tracé de la spline |
 | points | const ArrayPtr\<PointF\>\& | [Array](../../../system/array/) de points qui déterminent la spline |
 | tension | float | Valeur qui spécifie la tension de la spline |
 
@@ -96,10 +96,10 @@ void System::Drawing::Graphics::DrawCurve(const SharedPtr<Pen> &pen, const Array
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| stylo | const SharedPtr\<Pen\>\& | Un pen à utiliser lors du tracé de la spline |
+| stylo | const SharedPtr\<Pen\>\& | Un stylo à utiliser lors du tracé de la spline |
 | points | const ArrayPtr\<PointF\>\& | [Array](../../../system/array/) de points qui déterminent la spline |
-| décalage | int32_t | Décalage depuis le 1er élément du tableau **points** |
-| nombreDeSegments | int32_t | Nombre de segments à inclure dans la courbe |
+| décalage | int32_t | Décalage à partir du premier élément du tableau **points** array |
+| numberOfSegments | int32_t | Nombre de segments à inclure dans la courbe |
 | tension | float | Valeur qui spécifie la tension de la spline |
 
 ## Voir aussi

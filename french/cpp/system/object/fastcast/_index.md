@@ -2,7 +2,7 @@
 title: "Méthode System::Object::FastCast"
 linktitle: "FastCast"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Object::FastCast. À usage interne uniquement en C++."
+description: "Méthode System::Object::FastCast. À des fins internes uniquement en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system/object/fastcast/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/object/fastcast/
 ## Object::FastCast method
 
 
-À usage interne uniquement.
+À des fins internes uniquement.
 
 ```cpp
 virtual bool System::Object::FastCast(const Details::FastRttiBase &helper, void **out_ptr) const

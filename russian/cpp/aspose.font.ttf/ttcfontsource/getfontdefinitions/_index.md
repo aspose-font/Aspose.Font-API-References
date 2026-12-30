@@ -2,7 +2,7 @@
 title: "Aspose::Font::Ttf::TtcFontSource::GetFontDefinitions метод"
 linktitle: "GetFontDefinitions"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Ttf::TtcFontSource::GetFontDefinitions метод. Возвращает массив определений шрифта TTC-источника в C++."
+description: "Aspose::Font::Ttf::TtcFontSource::GetFontDefinitions метод. Возвращает массив определений шрифтов Font источника TTC Font в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font.ttf/ttcfontsource/getfontdefinitions/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttf/ttcfontsource/getfontdefinitions/
 ## TtcFontSource::GetFontDefinitions method
 
 
-Возвращает массив определений [Font](../../../aspose.font/font/) TTC [Font](../../../aspose.font/font/) источника.
+Возвращает массив определений [Font](../../../aspose.font/font/) источника TTC [Font](../../../aspose.font/font/).
 
 ```cpp
 System::ArrayPtr<System::SharedPtr<Sources::FontDefinition>> Aspose::Font::Ttf::TtcFontSource::GetFontDefinitions() override
@@ -19,7 +19,7 @@ System::ArrayPtr<System::SharedPtr<Sources::FontDefinition>> Aspose::Font::Ttf::
 
 ### ReturnValue
 
-Все определения шрифтов из TTC [Font](../../../aspose.font/font/) источника.
+Все определения шрифтов из источника TTC [Font](../../../aspose.font/font/).
 
 ## См. также
 

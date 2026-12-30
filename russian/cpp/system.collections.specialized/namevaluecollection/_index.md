@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::NameValueCollection class"
+title: "System::Collections::Specialized::NameValueCollection класс"
 linktitle: "NameValueCollection"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Specialized::NameValueCollection class. Коллекция связанных ключей String и значений String, к которым можно получить доступ либо по ключу, либо по индексу в C++."
+description: "System::Collections::Specialized::NameValueCollection класс. Коллекция связанных ключей String и значений String, к которым можно получить доступ либо по ключу, либо по индексу в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.collections.specialized/namevaluecollection/
@@ -20,8 +20,8 @@ class NameValueCollection : public System::Collections::Generic::ICollection<Sys
 
 | Метод | Описание |
 | --- | --- |
-| [Add](./add/)(const String\&) override | Переопределить метод [ICollection](../../system.collections/icollection/) — не реализовано. |
-| [Add](./add/)(const System::SharedPtr\<NameValueCollection\>\&) | Копирует записи из указанного [NameValueCollection](./) в текущий. |
+| [Add](./add/)(const String\&) override | Переопределить метод [ICollection](../../system.collections/icollection/) - не реализовано. |
+| [Add](./add/)(const System::SharedPtr\<NameValueCollection\>\&) | Копирует элементы из указанного [NameValueCollection](./) в текущий. |
 | virtual [Add](./add/)(const String\&, const String\&) | Добавляет запись с указанным именем и значением. |
 | [Clear](./clear/)() override | Удаляет все элементы. |
 | [Contains](./contains/)(const String\&) const override | Проверяет, присутствует ли элемент в коллекции. |
@@ -32,7 +32,7 @@ class NameValueCollection : public System::Collections::Generic::ICollection<Sys
 | virtual [get_Keys](./get_keys/)() | Получает все ключи. |
 | [GetEnumerator](./getenumerator/)() override | Получает перечислитель для обхода коллекции. |
 | virtual [GetValues](./getvalues/)(const String\&) | Получает значения, связанные с указанным ключом. |
-| [HasKeys](./haskeys/)() | Получает значение, указывающее, содержит ли [NameValueCollection](./) ключи, которые не являются null. |
+| [HasKeys](./haskeys/)() | Получает значение, указывающее, содержит ли [NameValueCollection](./) ключи, не равные null. |
 | [idx_get](./idx_get/)(const String\&) | Получает значение по указанному индексу. |
 | [idx_set](./idx_set/)(const String\&, const String\&) | Устанавливает значение записи. |
 | [NameValueCollection](./namevaluecollection/)() | Инициализирует новый экземпляр класса [NameValueCollection](./), который пуст. |

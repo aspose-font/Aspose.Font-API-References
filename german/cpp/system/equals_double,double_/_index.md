@@ -1,10 +1,10 @@
 ---
 title: "System::Equals< double, double > Methode"
-linktitle: "Gleich< double, double >"
+linktitle: "Equals< double, double >"
 second_title: "Aspose.Font für C++"
 description: "System::Equals< double, double > Methode. Spezialisierung für double‑Präzisions‑Gleitkommawerte in C++."
 type: docs
-weight: 18400
+weight: 19900
 url: /de/cpp/system/equals_double,double_/
 ---
 ## System::Equals< double, double > method
@@ -24,7 +24,7 @@ bool System::Equals<double, double>(const double &a, const double &b)
 
 ### ReturnValue
 
-True, wenn beide Werte NaN sind oder gleich sind, sonst false
+True, wenn beide Werte NaN sind oder gleich sind, sonst - false
 
 ## Siehe auch
 

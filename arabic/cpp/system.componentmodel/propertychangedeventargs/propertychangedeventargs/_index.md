@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::ComponentModel::PropertyChangedEventArgs::PropertyChangedEventArgs"
+title: "System::ComponentModel::PropertyChangedEventArgs::PropertyChangedEventArgs منشئ"
 linktitle: "PropertyChangedEventArgs"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::ComponentModel::PropertyChangedEventArgs::PropertyChangedEventArgs. يهيئ معلمات حدث PropertyChanged في C++."
+description: "System::ComponentModel::PropertyChangedEventArgs::PropertyChangedEventArgs منشئ. يقوم بتهيئة معلمات حدث PropertyChanged في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.componentmodel/propertychangedeventargs/propertychangedeventargs/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.componentmodel/propertychangedeventargs/propertychangedevent
 ## PropertyChangedEventArgs::PropertyChangedEventArgs constructor
 
 
-يُهيئ معلمات حدث PropertyChanged.
+يقوم بتهيئة وسائط حدث PropertyChanged.
 
 ```cpp
 System::ComponentModel::PropertyChangedEventArgs::PropertyChangedEventArgs(const String &propertyName)
@@ -19,7 +19,7 @@ System::ComponentModel::PropertyChangedEventArgs::PropertyChangedEventArgs(const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| propertyName | const String\& | اسم الخاصية التي تم تغييرها. |
+| propertyName | const String\& | اسم الخاصية المتغيّرة. |
 
 ## انظر أيضًا
 

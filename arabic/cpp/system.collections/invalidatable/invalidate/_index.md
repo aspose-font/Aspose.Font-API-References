@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::Invalidatable::Invalidate"
 linktitle: "إبطال"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Invalidatable::Invalidate. يغيّر الحالة الحالية، ملغيًا جميع المتتبعات التي تم إنشاؤها مسبقًا في C++."
+description: "طريقة System::Collections::Invalidatable::Invalidate. يغيّر الحالة الحالية، ملغيًا جميع المتعقّبين الذين تم إنشاؤهم مسبقًا في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections/invalidatable/invalidate/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections/invalidatable/invalidate/
 ## Invalidatable::Invalidate method
 
 
-يغيّر الحالة الحالية، ملغيًا جميع المتعقّبات التي تم إنشاؤها مسبقًا.
+يغيّر الحالة الحالية، ملغيًا جميع المتعقّبين الذين تم إنشاؤهم مسبقًا.
 
 ```cpp
 void System::Collections::Invalidatable::Invalidate()

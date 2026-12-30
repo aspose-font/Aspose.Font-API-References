@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Tuple::Tuple"
+title: "System::Tuple::Tuple constructeur"
 linktitle: "Tuple"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Tuple::Tuple. Construit un objet tuple en C++."
+description: "System::Tuple::Tuple constructeur. Construit un objet tuple en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/tuple/tuple/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::GetHashCode metodo"
-linktitle: "OttieniCodiceHash"
+title: "Metodo System::Net::Http::Headers::NameValueWithParametersHeaderValue::GetHashCode"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::GetHashCode metodo. Analogo al metodo C# Object.GetHashCode(). Consente l'hashing di oggetti personalizzati in C++."
+description: "Metodo System::Net::Http::Headers::NameValueWithParametersHeaderValue::GetHashCode. Analogo al metodo C# Object.GetHashCode(). Consente l'hashing di oggetti personalizzati in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.net.http.headers/namevaluewithparametersheadervalue/gethashcode/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/namevaluewithparametersheadervalue/gethashc
 ## NameValueWithParametersHeaderValue::GetHashCode method
 
 
-Analogo del metodo C# [Object.GetHashCode()](../../../system/object/gethashcode/). Consente l'hashing di oggetti personalizzati.
+Analogo al metodo C# [Object.GetHashCode()](../../../system/object/gethashcode/). Consente l'hashing di oggetti personalizzati.
 
 ```cpp
 int32_t System::Net::Http::Headers::NameValueWithParametersHeaderValue::GetHashCode() const override

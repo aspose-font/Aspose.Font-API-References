@@ -1,5 +1,5 @@
 ---
-title: "Конструктор System::Xml::XmlWriterSettings::XmlWriterSettings"
+title: "конструктор System::Xml::XmlWriterSettings::XmlWriterSettings"
 linktitle: "XmlWriterSettings"
 second_title: "Aspose.Font для C++"
 description: "Конструктор System::Xml::XmlWriterSettings::XmlWriterSettings. Инициализирует новый экземпляр класса XmlWriterSettings в C++."

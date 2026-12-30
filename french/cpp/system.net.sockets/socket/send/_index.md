@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Sockets::Socket::Send méthode"
-linktitle: "Envoyer"
+linktitle: "Send"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Sockets::Socket::Send méthode. Envoie les données spécifiées au socket en C++."
 type: docs
@@ -45,7 +45,7 @@ int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer, int
 | --- | --- | --- |
 | tampon | System::ArrayPtr\<uint8_t\> | Les données à envoyer. |
 | décalage | int32_t | Le décalage en octets dans le tableau spécifié. |
-| taille | int32_t | Le nombre d'octets dans le tableau spécifié à partir du paramètre 'offset'. |
+| size | int32_t | Le nombre d'octets dans le tableau spécifié à partir du paramètre 'offset'. |
 | socketFlags | SocketFlags | Le comportement d'envoi. |
 
 ### ReturnValue
@@ -73,9 +73,9 @@ int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer, int
 | --- | --- | --- |
 | tampon | System::ArrayPtr\<uint8_t\> | Les données à envoyer. |
 | décalage | int32_t | Le décalage en octets dans le tableau spécifié. |
-| taille | int32_t | Le nombre d'octets dans le tableau spécifié à partir du paramètre 'offset'. |
+| size | int32_t | Le nombre d'octets dans le tableau spécifié à partir du paramètre 'offset'. |
 | socketFlags | SocketFlags | Le comportement d'envoi. |
-| errorCode | SocketError\& | Le paramètre de sortie où le code d'erreur sera attribué lorsque l'opération d'envoi échoue. |
+| errorCode | SocketError\& | Le paramètre de sortie où le code d'erreur sera assigné lorsque l'opération d'envoi échoue. |
 
 ### ReturnValue
 
@@ -102,7 +102,7 @@ int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer, int
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | tampon | System::ArrayPtr\<uint8_t\> | Les données à envoyer. |
-| taille | int32_t | Le nombre d'octets des données spécifiées qui doivent être envoyés. |
+| size | int32_t | Le nombre d'octets des données spécifiées qui doivent être envoyés. |
 | socketFlags | SocketFlags | Le comportement d'envoi. |
 
 ### ReturnValue
@@ -179,7 +179,7 @@ int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> b
 | --- | --- | --- |
 | tampon | System::Details::ArrayView\<uint8_t\> | Les données à envoyer. |
 | décalage | int32_t | Le décalage en octets dans le tableau spécifié. |
-| taille | int32_t | Le nombre d'octets dans le tableau spécifié à partir du paramètre 'offset'. |
+| size | int32_t | Le nombre d'octets dans le tableau spécifié à partir du paramètre 'offset'. |
 | socketFlags | SocketFlags | Le comportement d'envoi. |
 
 ### ReturnValue
@@ -206,9 +206,9 @@ int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> b
 | --- | --- | --- |
 | tampon | System::Details::ArrayView\<uint8_t\> | Les données à envoyer. |
 | décalage | int32_t | Le décalage en octets dans le tableau spécifié. |
-| taille | int32_t | Le nombre d'octets dans le tableau spécifié à partir du paramètre 'offset'. |
+| size | int32_t | Le nombre d'octets dans le tableau spécifié à partir du paramètre 'offset'. |
 | socketFlags | SocketFlags | Le comportement d'envoi. |
-| errorCode | SocketError\& | Le paramètre de sortie où le code d'erreur sera attribué lorsque l'opération d'envoi échoue. |
+| errorCode | SocketError\& | Le paramètre de sortie où le code d'erreur sera assigné lorsque l'opération d'envoi échoue. |
 
 ### ReturnValue
 
@@ -234,7 +234,7 @@ int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> b
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | tampon | System::Details::ArrayView\<uint8_t\> | Les données à envoyer. |
-| taille | int32_t | Le nombre d'octets des données spécifiées qui doivent être envoyés. |
+| size | int32_t | Le nombre d'octets des données spécifiées qui doivent être envoyés. |
 | socketFlags | SocketFlags | Le comportement d'envoi. |
 
 ### ReturnValue
@@ -309,7 +309,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details
 | --- | --- | --- |
 | tampon | System::Details::StackArray\<uint8_t, N\>\& | Les données à envoyer. |
 | décalage | int32_t | Le décalage en octets dans le tableau spécifié. |
-| taille | int32_t | Le nombre d'octets dans le tableau spécifié à partir du paramètre 'offset'. |
+| size | int32_t | Le nombre d'octets dans le tableau spécifié à partir du paramètre 'offset'. |
 | socketFlags | SocketFlags | Le comportement d'envoi. |
 
 ### ReturnValue
@@ -336,9 +336,9 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details
 | --- | --- | --- |
 | tampon | System::Details::StackArray\<uint8_t, N\>\& | Les données à envoyer. |
 | décalage | int32_t | Le décalage en octets dans le tableau spécifié. |
-| taille | int32_t | Le nombre d'octets dans le tableau spécifié à partir du paramètre 'offset'. |
+| size | int32_t | Le nombre d'octets dans le tableau spécifié à partir du paramètre 'offset'. |
 | socketFlags | SocketFlags | Le comportement d'envoi. |
-| errorCode | SocketError\& | Le paramètre de sortie où le code d'erreur sera attribué lorsque l'opération d'envoi échoue. |
+| errorCode | SocketError\& | Le paramètre de sortie où le code d'erreur sera assigné lorsque l'opération d'envoi échoue. |
 
 ### ReturnValue
 
@@ -364,7 +364,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | tampon | System::Details::StackArray\<uint8_t, N\>\& | Les données à envoyer. |
-| taille | int32_t | Le nombre d'octets des données spécifiées qui doivent être envoyés. |
+| size | int32_t | Le nombre d'octets des données spécifiées qui doivent être envoyés. |
 | socketFlags | SocketFlags | Le comportement d'envoi. |
 
 ### ReturnValue
@@ -414,7 +414,7 @@ int32_t System::Net::Sockets::Socket::Send(System::SharedPtr<Collections::Generi
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampons | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Une collection de tableaux d'octets à partir desquels les données doivent être envoyées. |
+| buffers | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Une collection de tableaux d'octets à partir desquels les données doivent être envoyées. |
 
 ### ReturnValue
 
@@ -440,7 +440,7 @@ int32_t System::Net::Sockets::Socket::Send(System::SharedPtr<Collections::Generi
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampons | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Une collection de tableaux d'octets à partir desquels les données doivent être envoyées. |
+| buffers | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Une collection de tableaux d'octets à partir desquels les données doivent être envoyées. |
 | socketFlags | SocketFlags | Le comportement d'envoi. |
 
 ### ReturnValue
@@ -468,9 +468,9 @@ int32_t System::Net::Sockets::Socket::Send(System::SharedPtr<Collections::Generi
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampons | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Une collection de tableaux d'octets à partir desquels les données doivent être envoyées. |
+| buffers | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Une collection de tableaux d'octets à partir desquels les données doivent être envoyées. |
 | socketFlags | SocketFlags | Le comportement d'envoi. |
-| errorCode | SocketError\& | Le paramètre de sortie où le code d'erreur sera attribué lorsque l'opération d'envoi échoue. |
+| errorCode | SocketError\& | Le paramètre de sortie où le code d'erreur sera assigné lorsque l'opération d'envoi échoue. |
 
 ### ReturnValue
 

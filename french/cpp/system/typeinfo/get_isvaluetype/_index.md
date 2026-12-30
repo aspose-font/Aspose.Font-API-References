@@ -4,7 +4,7 @@ linktitle: "get_IsValueType"
 second_title: "Aspose.Font pour C++"
 description: "System::TypeInfo::get_IsValueType méthode. Obtient une valeur indiquant si le Type est un type valeur en C++."
 type: docs
-weight: 2400
+weight: 2600
 url: /fr/cpp/system/typeinfo/get_isvaluetype/
 ---
 ## TypeInfo::get_IsValueType method

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::TimeZoneInfo::FindSystemTimeZoneById"
+title: "System::TimeZoneInfo::FindSystemTimeZoneById méthode"
 linktitle: "FindSystemTimeZoneById"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::TimeZoneInfo::FindSystemTimeZoneById. Obtient le fuseau horaire avec l'identifiant spécifié en C++."
+description: "System::TimeZoneInfo::FindSystemTimeZoneById méthode. Obtient le fuseau horaire avec l'identifiant spécifié en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system/timezoneinfo/findsystemtimezonebyid/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/timezoneinfo/findsystemtimezonebyid/
 ## TimeZoneInfo::FindSystemTimeZoneById method
 
 
-Obtient le fuseau horaire avec l'identifiant spécifié.
+Obtient le fuseau horaire avec l’identifiant spécifié.
 
 ```cpp
 static TimeZoneInfoPtr System::TimeZoneInfo::FindSystemTimeZoneById(const String &id)

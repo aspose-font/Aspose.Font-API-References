@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.drawing2d/pathgradientbrush/set_centerpoint/
 ## PathGradientBrush::set_CenterPoint method
 
 
-Setzt den Mittelpunkt des Farbverlaufs.
+Legt den Mittelpunkt des Farbverlaufs fest.
 
 ```cpp
 void System::Drawing::Drawing2D::PathGradientBrush::set_CenterPoint(const PointF &value)

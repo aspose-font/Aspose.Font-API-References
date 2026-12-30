@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaNotation class"
+title: "System::Xml::Schema::XmlSchemaNotation classe"
 linktitle: "XmlSchemaNotation"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaNotation class. Rappresenta l'elemento notation dello Schema XML come specificato dal World Wide Web Consortium (W3C). Una dichiarazione XML Schemanotation è una ricostruzione delle dichiarazioni NOTATION di XML 1.0. Lo scopo delle notazioni è descrivere il formato dei dati non XML all'interno di un documento XML in C++."
+description: "System::Xml::Schema::XmlSchemaNotation classe. Rappresenta l'elemento notation dallo Schema XML come specificato dal World Wide Web Consortium (W3C). Una dichiarazione notation di XML Schema è una ricostruzione delle dichiarazioni NOTATION di XML 1.0. Lo scopo delle notazioni è descrivere il formato dei dati non-XML all'interno di un documento XML in C++."
 type: docs
 weight: 4800
 url: /it/cpp/system.xml.schema/xmlschemanotation/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemanotation/
 ## XmlSchemaNotation class
 
 
-Rappresenta l'elemento **notation** dello XML [Schema](../) come specificato dal World Wide [Web](../../system.web/) Consortium (W3C). Una dichiarazione XML [Schema](../)**notation** è una ricostruzione delle dichiarazioni **XML** 1.0 NOTATION. Lo scopo delle notazioni è descrivere il formato dei dati non-XML all'interno di un documento XML.
+Rappresenta l'elemento **notation** dallo XML [Schema](../) come specificato dal World Wide [Web](../../system.web/) Consortium (W3C). Una dichiarazione [Schema](../)**notation** di XML è una ricostruzione delle dichiarazioni NOTATION di **XML** 1.0. Lo scopo delle notazioni è descrivere il formato dei dati non-XML all'interno di un documento XML.
 
 ```cpp
 class XmlSchemaNotation : public System::Xml::Schema::XmlSchemaAnnotated
@@ -29,14 +29,14 @@ class XmlSchemaNotation : public System::Xml::Schema::XmlSchemaAnnotated
 | [XmlSchemaNotation](./xmlschemanotation/)() | Inizializza una nuova istanza della classe [XmlSchemaNotation](./). |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Ptr](./ptr/) | Un alias per un puntatore condiviso a un'istanza di questa classe. |
 ## Osservazioni
 
 
 
-Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ## Vedi anche
 

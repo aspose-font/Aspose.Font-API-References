@@ -59,6 +59,31 @@ String System::Text::UTF7Encoding::GetString(ArrayPtr<uint8_t> bytes, int index,
 * Class [UTF7Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
+## UTF7Encoding::GetString(const ReadOnlySpan\<uint8_t\>\&) method
+
+
+Decodifica un buffer di byte in una stringa.
+
+```cpp
+String System::Text::Encoding::GetString(const ReadOnlySpan<uint8_t> &bytes)
+```
+
+
+| Parametro | Tipo | Descrizione |
+| --- | --- | --- |
+| bytes | const ReadOnlySpan\<uint8_t\>\& | [Buffer](../../../system/buffer/) da cui leggere i byte. |
+
+### ReturnValue
+
+[String](../../../system/string/) of decoded characters.
+
+## Vedi anche
+
+* Class [String](../../../system/string/)
+* Class [ReadOnlySpan](../../../system/readonlyspan/)
+* Class [UTF7Encoding](../)
+* Namespace [System::Text](../../)
+* Library [Aspose.Font for C++](../../../)
 ## UTF7Encoding::GetString(const System::Details::ArrayView\<uint8_t\>\&) method
 
 

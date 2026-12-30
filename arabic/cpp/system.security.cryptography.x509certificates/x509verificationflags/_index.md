@@ -1,10 +1,10 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509VerificationFlags تعداد"
+title: "تعداد System::Security::Cryptography::X509Certificates::X509VerificationFlags"
 linktitle: "X509VerificationFlags"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام System::Security::Cryptography::X509Certificates::X509VerificationFlags enum في C++."
+description: "كيفية استخدام تعداد System::Security::Cryptography::X509Certificates::X509VerificationFlags في C++."
 type: docs
-weight: 2500
+weight: 2800
 url: /ar/cpp/system.security.cryptography.x509certificates/x509verificationflags/
 ---
 ## X509VerificationFlags enum

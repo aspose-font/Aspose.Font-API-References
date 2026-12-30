@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieContainer::InternalGetCookies method"
+title: "System::Net::CookieContainer::InternalGetCookies метод"
 linktitle: "InternalGetCookies"
 second_title: "Aspose.Font для C++"
-description: "System::Net::CookieContainer::InternalGetCookies method. Возвращает коллекцию кук, связанных с указанным URI в C++."
+description: "System::Net::CookieContainer::InternalGetCookies метод. Возвращает коллекцию cookies, связанных с указанным URI в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.net/cookiecontainer/internalgetcookies/
@@ -19,11 +19,11 @@ System::SharedPtr<CookieCollection> System::Net::CookieContainer::InternalGetCoo
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| uri | System::SharedPtr\<Uri\> | URI, для которого будут искаться куки. |
+| uri | System::SharedPtr\<Uri\> | URI, для которого будут искаться cookies. |
 
 ### ReturnValue
 
-Коллекция кук, связанных с указанным URI.
+Коллекция cookies, связанных с указанным URI.
 
 ## См. также
 

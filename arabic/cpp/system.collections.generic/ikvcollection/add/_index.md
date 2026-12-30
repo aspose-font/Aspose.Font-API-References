@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Collections::Generic::IKVCollection::Add"
-linktitle: "Add"
+linktitle: "إضافة"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Collections::Generic::IKVCollection::Add. يضيف العنصر إلى الحاوية في C++."
 type: docs

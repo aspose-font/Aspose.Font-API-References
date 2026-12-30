@@ -10,7 +10,7 @@ url: /fr/cpp/system/dynamicweakptr/dynamicweakptr_/
 ## DynamicWeakPtr_ typedef
 
 
-Alias du type lui-même.
+Alias de type Self.
 
 ```cpp
 typedef DynamicWeakPtr<T, trunkMode, weakLeafs...> System::DynamicWeakPtr< T, trunkMode, weakLeafs >::DynamicWeakPtr_

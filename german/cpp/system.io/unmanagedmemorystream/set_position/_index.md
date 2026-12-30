@@ -2,7 +2,7 @@
 title: "System::IO::UnmanagedMemoryStream::set_Position Methode"
 linktitle: "set_Position"
 second_title: "Aspose.Font für C++"
-description: "System::IO::UnmanagedMemoryStream::set_Position Methode. Setzt die Position des Streams in C++."
+description: "System::IO::UnmanagedMemoryStream::set_Position method. Setzt die Position des Streams in C++."
 type: docs
 weight: 1200
 url: /de/cpp/system.io/unmanagedmemorystream/set_position/
@@ -19,7 +19,7 @@ virtual void System::IO::UnmanagedMemoryStream::set_Position(int64_t value) over
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | int64_t | Der Byte-Offset, auf den die Position des Streams gesetzt werden soll |
+| Wert | int64_t | Der Byteversatz, um die Position des Streams festzulegen |
 
 ## Siehe auch
 

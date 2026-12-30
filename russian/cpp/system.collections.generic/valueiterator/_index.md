@@ -4,7 +4,7 @@ linktitle: "ValueIterator"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Generic::ValueIterator класс. Итератор словаря, предоставляющий доступ к значениям в C++."
 type: docs
-weight: 4800
+weight: 5300
 url: /ru/cpp/system.collections.generic/valueiterator/
 ---
 ## ValueIterator class

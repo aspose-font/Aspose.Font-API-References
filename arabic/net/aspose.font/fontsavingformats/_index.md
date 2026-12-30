@@ -1,9 +1,9 @@
 ---
 title: "تعداد FontSavingFormats"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "تعداد Aspose.Font.FontSavingFormats. يحدد نوع الخط"
+description: "تعداد Aspose.Font.FontSavingFormats. يحدد نوع الخط."
 type: docs
-weight: 330
+weight: 370
 url: /ar/net/aspose.font/fontsavingformats/
 ---
 ## FontSavingFormats enumeration
@@ -24,7 +24,7 @@ public enum FontSavingFormats
 | SVG | `3` | تنسيق الخط SVG (Scalable Vector Graphics) |
 | OTF | `4` | خط OpenType. تنسيق خط OpenType هو امتداد لتنسيق خط TrueType، يضيف دعمًا لبيانات خط PostScript. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * namespace [Aspose.Font](../../aspose.font/)
 * assembly [Aspose.Font](../../)

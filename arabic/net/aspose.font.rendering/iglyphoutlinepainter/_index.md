@@ -1,9 +1,9 @@
 ---
 title: "الواجهة IGlyphOutlinePainter"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "واجهة Aspose.Font.Rendering.IGlyphOutlinePainter. تحدد طريقة مخطط لرسم الرموز"
+description: "الواجهة Aspose.Font.Rendering.IGlyphOutlinePainter. تحدد طريقة مخطط لرسم الرموز"
 type: docs
-weight: 620
+weight: 660
 url: /ar/net/aspose.font.rendering/iglyphoutlinepainter/
 ---
 ## IGlyphOutlinePainter interface
@@ -23,7 +23,7 @@ public interface IGlyphOutlinePainter : IGlyphPainter
 | [LineTo](../../aspose.font.rendering/iglyphoutlinepainter/lineto/)(LineTo) | يعالج عملية LineTo. |
 | [MoveTo](../../aspose.font.rendering/iglyphoutlinepainter/moveto/)(MoveTo) | يعالج عملية MoveTo. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IGlyphPainter](../iglyphpainter/)
 * namespace [Aspose.Font.Rendering](../../aspose.font.rendering/)

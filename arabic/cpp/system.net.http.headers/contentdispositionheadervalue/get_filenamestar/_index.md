@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_FileNameStar طريقة"
 linktitle: "get_FileNameStar"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_FileNameStar طريقة. يحصل على قيمة تحدد كيفية إنشاء أسماء ملفات لتخزين حمولة الرسالة. يُستخدم عندما تكون الكيانات منفصلة ومخزنة في ملفات منفصلة في C++."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_FileNameStar طريقة. يحصل على قيمة تحدد كيفية إنشاء أسماء ملفات لتخزين حمولة الرسالة. يُستخدم عندما يتم فصل الكيانات وتخزينها في ملفات منفصلة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net.http.headers/contentdispositionheadervalue/get_filenamestar/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/contentdispositionheadervalue/get_filenames
 ## ContentDispositionHeaderValue::get_FileNameStar method
 
 
-يحصل على قيمة تحدد كيفية إنشاء أسماء الملفات لتخزين حمولة الرسالة. يُستخدم عندما تكون الكيانات منفصلة وتُخزن في ملفات منفصلة.
+يحصل على قيمة تحدد كيفية إنشاء أسماء ملفات لتخزين حمولة الرسالة. يُستخدم عندما تكون الكيانات منفصلة ومخزنة في ملفات منفصلة.
 
 ```cpp
 String System::Net::Http::Headers::ContentDispositionHeaderValue::get_FileNameStar()

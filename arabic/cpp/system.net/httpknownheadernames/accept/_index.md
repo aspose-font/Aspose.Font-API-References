@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Net::HttpKnownHeaderNames::Accept"
-linktitle: "Accept"
+title: "System::Net::HttpKnownHeaderNames::Accept حقل"
+linktitle: "قبول"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Net::HttpKnownHeaderNames::Accept. اسم رأس ''Accept'' في C++."
+description: "System::Net::HttpKnownHeaderNames::Accept حقل. اسم الرأس ''Accept'' في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net/httpknownheadernames/accept/

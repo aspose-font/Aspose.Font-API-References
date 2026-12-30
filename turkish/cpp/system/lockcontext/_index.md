@@ -1,10 +1,10 @@
 ---
 title: "System::LockContext sınıfı"
 linktitle: "LockContext"
-second_title: "Aspose.Font için C++"
-description: "System::LockContext sınıfı. C++'da C# lock() ifadesini uygulayan koruma nesnesi."
+second_title: "Aspose.Font C++ için"
+description: "System::LockContext sınıfı. C++'ta C# lock() ifadesini uygulayan koruma nesnesi."
 type: docs
-weight: 4300
+weight: 4700
 url: /tr/cpp/system/lockcontext/
 ---
 ## LockContext class
@@ -22,7 +22,7 @@ class LockContext
 | --- | --- |
 | [LockContext](./lockcontext/)(Object *) | Nesneyi kilitler. |
 | [unlock](./unlock/)() | Nesnenin kilidini açar. |
-| [~LockContext](./~lockcontext/)() | Nesnenin kilidi henüz alınmamışsa kilidini açar. |
+| [~LockContext](./~lockcontext/)() | Nesnenin kilidi henüz açılmamışsa kilidini açar. |
 ## Ayrıca Bakınız
 
 * Namespace [System](../)

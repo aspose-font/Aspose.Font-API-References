@@ -1,16 +1,16 @@
 ---
 title: "System::Collections::Generic::operator<< yöntemi"
 linktitle: "operator<<"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::operator<< yöntemi. C++'da UTF-8 kodlamasını kullanarak veriyi akışa ekler."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::operator<< yöntemi. C++'ta UTF-8 kodlamasını kullanarak veriyi akışa ekleyin."
 type: docs
-weight: 5400
+weight: 5900
 url: /tr/cpp/system.collections.generic/operator__/
 ---
 ## System::Collections::Generic::operator<<(std::ostream\&, const KeyValuePair\<TKey, TValue\>\&) method
 
 
-UTF-8 kodlaması kullanarak akıma veri ekleyin.
+Verileri UTF-8 kodlamasıyla akışa ekleyin.
 
 ```cpp
 template<typename TKey,typename TValue> std::ostream & System::Collections::Generic::operator<<(std::ostream &stream, const KeyValuePair<TKey, TValue> &pair)
@@ -20,11 +20,11 @@ template<typename TKey,typename TValue> std::ostream & System::Collections::Gene
 | Parametre | Açıklama |
 | --- | --- |
 | TKey | Anahtar türü. |
-| TValue | Değer türü. |
+| TValue | Değer tipi. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | std::ostream\& | Veri eklemek için çıktı akışı. |
+| stream | std::ostream\& | Veri eklemek için çıktı akışı. |
 | pair | const KeyValuePair\<TKey, TValue\>\& | [Data](../../system.data/) eklemek için. |
 
 ### ReturnValue
@@ -39,7 +39,7 @@ template<typename TKey,typename TValue> std::ostream & System::Collections::Gene
 ## System::Collections::Generic::operator<<(std::wostream\&, const KeyValuePair\<TKey, TValue\>\&) method
 
 
-Akıma veri ekleyin.
+Veriyi akışa ekle.
 
 ```cpp
 template<typename TKey,typename TValue> std::wostream & System::Collections::Generic::operator<<(std::wostream &stream, const KeyValuePair<TKey, TValue> &pair)
@@ -49,11 +49,11 @@ template<typename TKey,typename TValue> std::wostream & System::Collections::Gen
 | Parametre | Açıklama |
 | --- | --- |
 | TKey | Anahtar türü. |
-| TValue | Değer türü. |
+| TValue | Değer tipi. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| akış | std::wostream\& | Veri eklemek için çıktı akışı. |
+| stream | std::wostream\& | Veri eklemek için çıktı akışı. |
 | pair | const KeyValuePair\<TKey, TValue\>\& | [Data](../../system.data/) eklemek için. |
 
 ### ReturnValue

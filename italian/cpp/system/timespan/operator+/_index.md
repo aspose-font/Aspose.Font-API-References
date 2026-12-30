@@ -19,7 +19,6 @@ TimeSpan System::TimeSpan::operator+() const
 ## Vedi anche
 
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::operator+(TimeSpan) const method
@@ -42,7 +41,6 @@ Una nuova istanza della classe [TimeSpan](../) che rappresenta un intervallo di 
 
 ## Vedi anche
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

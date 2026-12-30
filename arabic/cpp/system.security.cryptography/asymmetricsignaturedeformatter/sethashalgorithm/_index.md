@@ -23,7 +23,7 @@ virtual void System::Security::Cryptography::AsymmetricSignatureDeformatter::Set
 ## ملاحظات
 
 
-يضبط خوارزمية التجزئة المرتبطة بالمُفكّك.
+يضبط خوارزمية التجزئة المرتبطة بـ deformatter.
 ## انظر أيضًا
 
 * Class [String](../../../system/string/)

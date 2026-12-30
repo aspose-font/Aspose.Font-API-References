@@ -1,7 +1,7 @@
 ---
 title: "FontDefinition.FontType"
 second_title: "Aspose.Font for .NET API 参考"
-description: "FontDefinition 属性。获取字体类型。"
+description: "FontDefinition 属性。获取字体类型"
 type: docs
 weight: 60
 url: /zh/net/aspose.font.sources/fontdefinition/fonttype/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.sources/fontdefinition/fonttype/
 public FontType FontType { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * enum [FontType](../../../aspose.font/fonttype/)
 * class [FontDefinition](../)

@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpKnownHeaderNames::SecWebSocketKey champ"
-linktitle: "CléWebSocketSécurisée"
+linktitle: "SecWebSocketKey"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpKnownHeaderNames::SecWebSocketKey champ. Le nom d'en-tête ''Sec-WebSocket-Key'' en C++."
 type: docs

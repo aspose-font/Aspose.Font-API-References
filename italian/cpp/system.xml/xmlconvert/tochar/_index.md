@@ -19,7 +19,7 @@ static char16_t System::Xml::XmlConvert::ToChar(const String &s)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| s | const String\& | La stringa contenente un singolo carattere da convertire. |
+| s | const String\\& | La stringa contenente un singolo carattere da convertire. |
 
 ### ReturnValue
 

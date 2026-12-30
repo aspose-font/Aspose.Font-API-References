@@ -2,9 +2,9 @@
 title: "Метод System::Array::Find"
 linktitle: "Find"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Array::Find. Ищет первый элемент в указанном массиве, который удовлетворяет условиям заданного предиката в C++."
+description: "Метод System::Array::Find. Ищет первый элемент в указанном массиве, удовлетворяющий условиям заданного предиката, в C++."
 type: docs
-weight: 5100
+weight: 5300
 url: /ru/cpp/system/array/find/
 ---
 ## Array::Find method
@@ -24,7 +24,7 @@ static T System::Array<T>::Find(System::ArrayPtr<T> arr, System::Predicate<T> ma
 
 ### ReturnValue
 
-Копия первого элемента массива, который удовлетворяет условиям, определённым предикатом; в противном случае возвращается значение по умолчанию типа T
+Копия первого элемента массива, удовлетворяющего условиям, определённым предикатом, иначе значение по умолчанию типа T
 
 ## См. также
 

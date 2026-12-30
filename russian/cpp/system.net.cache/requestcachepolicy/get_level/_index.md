@@ -23,7 +23,7 @@ RequestCacheLevel System::Net::Cache::RequestCachePolicy::get_Level()
 ## Примечания
 
 
-Возвращает указанное значение [RequestCacheLevel](../../requestcachelevel/).
+Получает указанное значение [RequestCacheLevel](../../requestcachelevel/).
 ## См. также
 
 * Enum [RequestCacheLevel](../../requestcachelevel/)

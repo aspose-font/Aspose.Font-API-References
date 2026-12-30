@@ -1,16 +1,16 @@
 ---
-title: "System::Array::FindIndex Methode"
+title: "System::Array::FindIndex method"
 linktitle: "FindIndex"
 second_title: "Aspose.Font für C++"
-description: "System::Array::FindIndex Methode. Sucht das erste Element im angegebenen Array, das die Bedingungen des angegebenen Prädikats in C++ erfüllt."
+description: "System::Array::FindIndex method. Durchsucht das angegebene Array nach dem ersten Element, das die Bedingungen des angegebenen Prädikats in C++ erfüllt."
 type: docs
-weight: 5300
+weight: 5500
 url: /de/cpp/system/array/findindex/
 ---
 ## Array::FindIndex method
 
 
-Durchsucht das angegebene Array nach dem ersten Element, das die Bedingungen des angegebenen Prädikats erfüllt.
+Sucht das erste Element im angegebenen Array, das die Bedingungen des angegebenen Prädikats erfüllt.
 
 ```cpp
 static int System::Array<T>::FindIndex(System::ArrayPtr<T> arr, System::Predicate<T> match)
@@ -19,12 +19,12 @@ static int System::Array<T>::FindIndex(System::ArrayPtr<T> arr, System::Predicat
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| arr | System::ArrayPtr\<T\> | [Array](../) um ein Element darin zu suchen |
-| Übereinstimmung | System::Predicate\<T\> | Ein Prädikat, das die Bedingungen definiert, gegen die Array-Elemente abgeglichen werden sollen. |
+| arr | System::ArrayPtr\<T\> | System::Predicate\<T\> |
+| Ein Prädikat, das die Bedingungen definiert, gegen die Array-Elemente abgeglichen werden sollen | Kopie des ersten Elements im Array, das die durch das Prädikat definierten Bedingungen erfüllt, andernfalls der Standardwert des Typs T | Methode System::Array::GetUpperBound |
 
 ### ReturnValue
 
-Der Index des ersten Elements im Array, das die durch das Prädikat definierten Bedingungen erfüllt, sonst -1.
+Der Index des ersten Elements im Array, das die durch das Prädikat definierten Bedingungen erfüllt, andernfalls -1
 
 ## Siehe auch
 

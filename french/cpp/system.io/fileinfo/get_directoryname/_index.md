@@ -2,7 +2,7 @@
 title: "System::IO::FileInfo::get_DirectoryName méthode"
 linktitle: "get_DirectoryName"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::FileInfo::get_DirectoryName méthode. Retourne le nom complet du répertoire dans lequel le fichier représenté par l'objet actuel est situé en C++."
+description: "System::IO::FileInfo::get_DirectoryName méthode. Renvoie le nom complet du répertoire dans lequel le fichier représenté par l'objet actuel est situé en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.io/fileinfo/get_directoryname/

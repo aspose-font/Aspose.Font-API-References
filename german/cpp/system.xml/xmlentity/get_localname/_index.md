@@ -2,7 +2,7 @@
 title: "System::Xml::XmlEntity::get_LocalName Methode"
 linktitle: "get_LocalName"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlEntity::get_LocalName Methode. Gibt den Namen des Knotens ohne den Namensraum-Präfix in C++ zurück."
+description: "System::Xml::XmlEntity::get_LocalName Methode. Gibt den Namen des Knotens ohne den Namensraum‑Präfix in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/system.xml/xmlentity/get_localname/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlentity/get_localname/
 ## XmlEntity::get_LocalName method
 
 
-Gibt den Namen des Knotens ohne das Namespace‑Präfix zurück.
+Gibt den Namen des Knotens ohne das Namespace-Präfix zurück.
 
 ```cpp
 String System::Xml::XmlEntity::get_LocalName() override

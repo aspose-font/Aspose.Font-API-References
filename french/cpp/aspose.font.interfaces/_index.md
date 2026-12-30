@@ -1,10 +1,10 @@
 ---
-title: "Espace de noms Aspose::Font::Interfaces"
+title: "Aspose::Font::Interfaces espace de noms"
 linktitle: "Aspose::Font::Interfaces"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser l'espace de noms Aspose::Font::Interfaces en C++."
 type: docs
-weight: 900
+weight: 1000
 url: /fr/cpp/aspose.font.interfaces/
 ---
 

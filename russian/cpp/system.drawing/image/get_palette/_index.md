@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/image/get_palette/
 ## Image::get_Palette method
 
 
-Возвращает цветовую палитру, используемую изображением, представленным текущим объектом.
+Возвращает цветовую палитру, используемую изображением, представленного текущим объектом.
 
 ```cpp
 virtual Imaging::ColorPalettePtr System::Drawing::Image::get_Palette() const

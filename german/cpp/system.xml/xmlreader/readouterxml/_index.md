@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadOuterXml Methode"
+title: "System::Xml::XmlReader::ReadOuterXml-Methode"
 linktitle: "ReadOuterXml"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlReader::ReadOuterXml Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, liest sie den Inhalt, einschließlich Markup, der diesen Knoten und alle seine Kinder in C++ darstellt."
+description: "System::Xml::XmlReader::ReadOuterXml-Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, liest sie den Inhalt, einschließlich Markup, der diesen Knoten und alle seine Kinder in C++ darstellt."
 type: docs
 weight: 6700
 url: /de/cpp/system.xml/xmlreader/readouterxml/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreader/readouterxml/
 ## XmlReader::ReadOuterXml method
 
 
-Wenn in einer abgeleiteten Klasse überschrieben, liest es den Inhalt, einschließlich Markup, der diesen Knoten und alle seine Kinder darstellt.
+Wird in einer abgeleiteten Klasse überschrieben, liest es den Inhalt, einschließlich Markup, der diesen Knoten und alle seine Kindknoten darstellt.
 
 ```cpp
 virtual String System::Xml::XmlReader::ReadOuterXml()

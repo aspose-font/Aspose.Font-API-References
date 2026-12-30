@@ -1,6 +1,6 @@
 ---
-title: "System::Threading::CancellationToken::Register méthode"
-linktitle: "Enregistrer"
+title: "Méthode System::Threading::CancellationToken::Register"
+linktitle: "Register"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Threading::CancellationToken::Register. Enregistre un rappel qui sera invoqué lorsque l'annulation est demandée en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading/cancellationtoken/register/
 ## CancellationToken::Register method
 
 
-Enregistre un rappel qui sera invoqué lorsque l'annulation est demandée.
+Enregistre un rappel qui sera invoqué lorsqu’une annulation est demandée.
 
 ```cpp
 CancellationTokenRegistration System::Threading::CancellationToken::Register(const Action<> &callback) const

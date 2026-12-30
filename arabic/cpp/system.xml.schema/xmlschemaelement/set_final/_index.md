@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::set_Final طريقة"
+title: "طريقة System::Xml::Schema::XmlSchemaElement::set_Final"
 linktitle: "set_Final"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaElement::set_Final طريقة. يحدد قيمة Final للإشارة إلى أنه لا يُسمح بأي اشتقاقات إضافية في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaElement::set_Final. تُعيّن قيمة Final للإشارة إلى أنه لا يُسمح بأي اشتقاقات إضافية في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system.xml.schema/xmlschemaelement/set_final/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaelement/set_final/
 ## XmlSchemaElement::set_Final method
 
 
-يضبط قيمة **Final** للدلالة على عدم السماح بمزيد من الاشتقاقات.
+يضبط القيمة **Final** للإشارة إلى أنه لا يُسمح بمزيد من الاستنتاجات.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaElement::set_Final(XmlSchemaDerivationMethod value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaElement::set_Final(XmlSchemaDerivationMethod 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | XmlSchemaDerivationMethod | القيمة التي سيتم تعيينها. |
+| القيمة | XmlSchemaDerivationMethod | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

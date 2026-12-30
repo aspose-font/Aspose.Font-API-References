@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::get_AbsoluteUri méthode"
+title: "méthode System::Uri::get_AbsoluteUri"
 linktitle: "get_AbsoluteUri"
 second_title: "Aspose.Font pour C++"
-description: "System::Uri::get_AbsoluteUri méthode. Retourne l'URI absolu en C++."
+description: "Méthode System::Uri::get_AbsoluteUri. Retourne l'URI absolu en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system/uri/get_absoluteuri/

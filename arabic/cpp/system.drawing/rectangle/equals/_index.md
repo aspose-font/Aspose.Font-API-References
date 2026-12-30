@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Rectangle::Equals method"
+title: "System::Drawing::Rectangle::Equals طريقة"
 linktitle: "يساوي"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Rectangle::Equals method. يحدد ما إذا كان المستطيلان الممثلان بواسطة الكائن الحالي والكائن المحدد متطابقان في C++."
+description: "System::Drawing::Rectangle::Equals طريقة. يحدد ما إذا كانت المستطيلات الممثلة بالكائن الحالي والكائن المحدد متطابقة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.drawing/rectangle/equals/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/rectangle/equals/
 ## Rectangle::Equals method
 
 
-يحدد ما إذا كانت المستطيلات الممثلة بواسطة الكائن الحالي والكائن المحدد متطابقة.
+يحدّد ما إذا كانت المستطيلات الممثّلة بواسطة الكائنين الحالي والمحدّد متطابقة.
 
 ```cpp
 bool System::Drawing::Rectangle::Equals(const Rectangle &rect) const
@@ -27,7 +27,6 @@ bool System::Drawing::Rectangle::Equals(const Rectangle &rect) const
 
 ## انظر أيضًا
 
-* Class [Rectangle](../)
 * Class [Rectangle](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

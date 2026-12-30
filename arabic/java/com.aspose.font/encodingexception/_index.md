@@ -1,9 +1,9 @@
 ---
 title: "EncodingException"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل استثناء الترميز."
 type: docs
-weight: 30
+weight: 31
 url: /ar/java/com.aspose.font/encodingexception/
 ---
 **Inheritance:**
@@ -13,13 +13,13 @@ public class EncodingException extends FontException
 ```
 
 يمثل استثناء الترميز. يمكن إلقاء الاستثناء في حالة وجود مشكلة في ترميز/فك ترميز النص.
-## المنشئات
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
-| [EncodingException()](#EncodingException--) | يقوم بتهيئة كائن EncodingException جديد. |
-| [EncodingException(String message)](#EncodingException-java.lang.String-) | يقوم بتهيئة كائن EncodingException جديد. |
-| [EncodingException(String message, RuntimeException innerException)](#EncodingException-java.lang.String-java.lang.RuntimeException-) | يقوم بتهيئة كائن EncodingException جديد. |
+| [EncodingException()](#EncodingException--) | يُهيئ كائن EncodingException جديد. |
+| [EncodingException(String message)](#EncodingException-java.lang.String-) | يُهيئ كائن EncodingException جديد. |
+| [EncodingException(String message, RuntimeException innerException)](#EncodingException-java.lang.String-java.lang.RuntimeException-) | يُهيئ كائن EncodingException جديد. |
 ## الطرق
 
 | طريقة | الوصف |
@@ -51,7 +51,7 @@ public EncodingException()
 ```
 
 
-يقوم بتهيئة كائن EncodingException جديد.
+يُهيئ كائن EncodingException جديد.
 
 ### EncodingException(String message) {#EncodingException-java.lang.String-}
 ```
@@ -59,12 +59,12 @@ public EncodingException(String message)
 ```
 
 
-يقوم بتهيئة كائن EncodingException جديد.
+يُهيئ كائن EncodingException جديد.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رسالة | java.lang.String | رسالة تصف الخطأ. |
+| الرسالة | java.lang.String | رسالة تصف الخطأ. |
 
 ### EncodingException(String message, RuntimeException innerException) {#EncodingException-java.lang.String-java.lang.RuntimeException-}
 ```
@@ -72,13 +72,13 @@ public EncodingException(String message, RuntimeException innerException)
 ```
 
 
-يقوم بتهيئة كائن EncodingException جديد.
+يُهيئ كائن EncodingException جديد.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رسالة | java.lang.String | رسالة تصف الخطأ. |
-| innerException | java.lang.RuntimeException | الاستثناء الذي هو سبب الاستثناء الحالي. |
+| الرسالة | java.lang.String | رسالة تصف الخطأ. |
+| الاستثناء الداخلي | java.lang.RuntimeException | الاستثناء الذي هو سبب الاستثناء الحالي. |
 
 ### addSuppressed(Throwable arg0) {#addSuppressed-java.lang.Throwable-}
 ```

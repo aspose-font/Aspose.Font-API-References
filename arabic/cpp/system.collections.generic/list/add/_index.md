@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::Add طريقة"
-linktitle: "Add"
+title: "طريقة System::Collections::Generic::List::Add"
+linktitle: "إضافة"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::List::Add طريقة. يضيف العنصر إلى نهاية القائمة في C++."
+description: "طريقة System::Collections::Generic::List::Add. يضيف العنصر إلى نهاية القائمة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.collections.generic/list/add/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/list/add/
 ## List::Add method
 
 
-يضيف العنصر إلى نهاية القائمة.
+يضيف عنصرًا إلى نهاية القائمة.
 
 ```cpp
 void System::Collections::Generic::List<T>::Add(const T &item) override

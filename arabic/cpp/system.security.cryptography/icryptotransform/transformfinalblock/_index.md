@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::ICryptoTransform::TransformFinalBlock"
 linktitle: "TransformFinalBlock"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::ICryptoTransform::TransformFinalBlock. تعالج الكتلة الأخيرة من البيانات وتحسب قيمة الإخراج في C++."
+description: "طريقة System::Security::Cryptography::ICryptoTransform::TransformFinalBlock. يعالج آخر كتلة من البيانات ويحسب قيمة الإخراج في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.security.cryptography/icryptotransform/transformfinalblock/
@@ -21,7 +21,7 @@ virtual ArrayPtr<uint8_t> System::Security::Cryptography::ICryptoTransform::Tran
 | --- | --- | --- |
 | inputBuffer | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) لقراءة البيانات من. |
 | inputOffset | int | إزاحة مخزن الإدخال. |
-| inputCount | int | عدد البايتات للمعالجة. |
+| inputCount | int | عدد البايتات التي سيتم معالجتها. |
 
 ### ReturnValue
 

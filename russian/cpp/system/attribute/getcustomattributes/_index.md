@@ -2,7 +2,7 @@
 title: "Метод System::Attribute::GetCustomAttributes"
 linktitle: "GetCustomAttributes"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Attribute::GetCustomAttributes. Возвращает все пользовательские атрибуты, применённые к указанному типу, в C++."
+description: "System::Attribute::GetCustomAttributes method. Возвращает все пользовательские атрибуты, применённые к указанному типу в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system/attribute/getcustomattributes/
@@ -19,7 +19,7 @@ static ArrayPtr<Object::ptr> System::Attribute::GetCustomAttributes(const TypeIn
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| тип | const TypeInfo\& | Тип атрибутов, которые следует получить |
+| тип | const TypeInfo\& | Атрибуты типа, которые нужно получить |
 
 ### ReturnValue
 

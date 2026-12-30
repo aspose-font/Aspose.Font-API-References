@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_ModificationDate Methode"
 linktitle: "set_ModificationDate"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_ModificationDate Methode. Legt das Änderungsdatum der Datei in C++ fest."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_ModificationDate Methode. Setzt das Änderungsdatum der Datei in C++."
 type: docs
 weight: 1700
 url: /de/cpp/system.net.http.headers/contentdispositionheadervalue/set_modificationdate/

@@ -24,7 +24,6 @@ static bool System::DateTime::TryParseExact(const String &s, const ArrayPtr<Stri
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::TryParseExact(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, Globalization::DateTimeStyles, DateTime\&) method
@@ -44,13 +43,12 @@ static bool System::DateTime::TryParseExact(const String &s, const ArrayPtr<Stri
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::TryParseExact(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles, DateTime\&) method
 
 
-Преобразует указанное строковое представление значения даты и времени в эквивалентный объект [DateTime](../), используя указанные форматы, специфичную для культуры информацию о формате и стиль. Формат строкового представления должен точно соответствовать одному или нескольким из указанных форматов.
+Преобразует указанное строковое представление значения даты и времени в эквивалентный объект [DateTime](../), используя указанные форматы, сведения о культуре и стиль. Формат строкового представления должен точно соответствовать одному или нескольким из указанных форматов.
 
 ```cpp
 static bool System::DateTime::TryParseExact(const String &s, const ArrayPtr<String> &formats, const SharedPtr<IFormatProvider> &provider, Globalization::DateTimeStyles styles, DateTime &result)
@@ -63,7 +61,7 @@ static bool System::DateTime::TryParseExact(const String &s, const ArrayPtr<Stri
 | форматы | const ArrayPtr\<String\>\& | Массив строковых форматов. |
 | provider | const SharedPtr\<IFormatProvider\>\& | Объект [IFormatProvider](../../iformatprovider/), предоставляющий сведения о форматах, специфичных для культуры. |
 | styles | Globalization::DateTimeStyles | Битовая комбинация значений перечисления, предоставляющая дополнительную информацию о **s**, о стилевых элементах, которые могут присутствовать в **s**, или о преобразовании из **s** в объект [DateTime](../). |
-| result | DateTime\& | Выходной аргумент, который, если преобразование успешно, содержит результат преобразования. |
+| result | DateTime\& | Выходной аргумент, который при успешном преобразовании содержит результат преобразования. |
 
 ### ReturnValue
 
@@ -76,7 +74,6 @@ True, если преобразование успешно, иначе — false
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -94,7 +91,6 @@ static bool System::DateTime::TryParseExact(const String &s, const ArrayPtr<Stri
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -114,7 +110,6 @@ static bool System::DateTime::TryParseExact(const String &s, const String &forma
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::TryParseExact(const String\&, const String\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, Globalization::DateTimeStyles, DateTime\&) method
@@ -133,13 +128,12 @@ static bool System::DateTime::TryParseExact(const String &s, const String &forma
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::TryParseExact(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles, DateTime\&) method
 
 
-Преобразует указанное строковое представление значения даты и времени в эквивалентный объект [DateTime](../), используя указанный формат, специфичную для культуры информацию о формате и стиль. Формат строкового представления должен точно соответствовать указанному формату.
+Преобразует указанное строковое представление значения даты и времени в эквивалентный объект [DateTime](../), используя указанный формат, сведения о культуре и стиль. Формат строкового представления должен точно соответствовать указанному формату.
 
 ```cpp
 static bool System::DateTime::TryParseExact(const String &s, const String &format, const SharedPtr<IFormatProvider> &provider, Globalization::DateTimeStyles styles, DateTime &result)
@@ -152,7 +146,7 @@ static bool System::DateTime::TryParseExact(const String &s, const String &forma
 | формат | const String\& | Строковый формат. |
 | provider | const SharedPtr\<IFormatProvider\>\& | Объект [IFormatProvider](../../iformatprovider/), предоставляющий сведения о форматах, специфичных для культуры. |
 | styles | Globalization::DateTimeStyles | Битовая комбинация значений перечисления, предоставляющая дополнительную информацию о **s**, о стилевых элементах, которые могут присутствовать в **s**, или о преобразовании из **s** в объект [DateTime](../). |
-| result | DateTime\& | Выходной аргумент, который, если преобразование успешно, содержит результат преобразования. |
+| result | DateTime\& | Выходной аргумент, который при успешном преобразовании содержит результат преобразования. |
 
 ### ReturnValue
 
@@ -164,7 +158,6 @@ True, если преобразование успешно, иначе — false
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -181,7 +174,6 @@ static bool System::DateTime::TryParseExact(const String &s, const String &forma
 
 * Class [String](../../string/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

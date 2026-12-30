@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebRequest::set_ProtocolVersion طريقة"
+title: "System::Net::HttpWebRequest::set_ProtocolVersion method"
 linktitle: "set_ProtocolVersion"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpWebRequest::set_ProtocolVersion طريقة. معلومات RTTI في C++."
+description: "System::Net::HttpWebRequest::set_ProtocolVersion method. معلومات RTTI في C++."
 type: docs
 weight: 5200
 url: /ar/cpp/system.net/httpwebrequest/set_protocolversion/

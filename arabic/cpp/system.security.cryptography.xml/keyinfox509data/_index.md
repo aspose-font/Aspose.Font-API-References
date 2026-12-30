@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Security::Cryptography::Xml::KeyInfoX509Data"
+title: "الفئة System::Security::Cryptography::Xml::KeyInfoX509Data"
 linktitle: "KeyInfoX509Data"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Security::Cryptography::Xml::KeyInfoX509Data. تمثل عنصر ''X509Data''. يحتوي على معلومات شهادة X.509v3 المتعلقة بمفتاح التحقق أو التشفير. يجب إنشاء كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject() function. لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيسبب أخطاء وقت التشغيل أو أعطال في التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "الفئة System::Security::Cryptography::Xml::KeyInfoX509Data. تمثل عنصر ''X509Data''. تحتوي على معلومات شهادة X.509v3 المتعلقة بمفتاح التحقق أو التشفير. يجب إنشاء كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject() function. لا تقم أبدًا بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيسبب أخطاءً في وقت التشغيل أو أعطال تأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.security.cryptography.xml/keyinfox509data/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.xml/keyinfox509data/
 ## KeyInfoX509Data class
 
 
-تمثل عنصر 'X509Data'. يحتوي على معلومات شهادة X.509v3 المتعلقة بمفتاح التحقق أو التشفير. يجب إنشاء كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/) function. لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيسبب أخطاء وقت التشغيل أو أعطال في التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
+تمثل عنصر 'X509Data'. تحتوي على معلومات شهادة X.509v3 المتعلقة بمفتاح التحقق أو التشفير. يجب إنشاء كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/) function. لا تقم أبدًا بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيسبب أخطاءً في وقت التشغيل أو أعطال تأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ```cpp
 class KeyInfoX509Data : public System::Security::Cryptography::Xml::KeyInfoClause

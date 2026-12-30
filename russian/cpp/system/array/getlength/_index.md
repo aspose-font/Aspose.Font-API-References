@@ -1,8 +1,8 @@
 ---
-title: "System::Array::GetLength метод"
+title: "Метод System::Array::GetLength"
 linktitle: "GetLength"
 second_title: "Aspose.Font для C++"
-description: "System::Array::GetLength метод. Возвращает количество элементов в указанном измерении в C++."
+description: "Метод System::Array::GetLength. Возвращает количество элементов в указанном измерении в C++."
 type: docs
 weight: 2200
 url: /ru/cpp/system/array/getlength/
@@ -19,11 +19,11 @@ int System::Array<T>::GetLength(int dimension)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| размерность | int | Размерность, длина которой должна быть возвращена |
+| размерность | int | Измерение, длину которого нужно вернуть |
 
 ### ReturnValue
 
-Количество элементов в указанной размерности
+Количество элементов в указанном измерении
 
 ## См. также
 

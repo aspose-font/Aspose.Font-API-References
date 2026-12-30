@@ -19,7 +19,7 @@ virtual bool System::Globalization::RegionInfo::get_IsMetric() const
 
 ### ReturnValue
 
-Vero se la regione utilizza il sistema metrico, falso altrimenti.
+True se la regione utilizza il sistema metrico, false altrimenti.
 
 ## Vedi anche
 

@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::NameValueWithParametersHeaderValue constructeur"
 linktitle: "NameValueWithParametersHeaderValue"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::NameValueWithParametersHeaderValue constructeur. Construit une nouvelle instance en C++."
+description: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::NameValueWithParametersHeaderValue constructeur. Crée une nouvelle instance en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net.http.headers/namevaluewithparametersheadervalue/namevaluewithparametersheadervalue/
@@ -33,7 +33,7 @@ System::Net::Http::Headers::NameValueWithParametersHeaderValue::NameValueWithPar
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom de l'en-tête. |
+| nom | Chaîne | Le nom de l'en-tête. |
 
 ## Voir aussi
 
@@ -53,8 +53,8 @@ System::Net::Http::Headers::NameValueWithParametersHeaderValue::NameValueWithPar
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom de l'en-tête. |
-| valeur | String | La valeur de l'en-tête. |
+| nom | Chaîne | Le nom de l'en-tête. |
+| valeur | Chaîne | La valeur de l'en-tête. |
 
 ## Voir aussi
 

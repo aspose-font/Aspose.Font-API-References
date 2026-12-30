@@ -1,9 +1,9 @@
 ---
 title: "IGlyphOutlinePainter"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Definiert eine Umriss-Methode zum Zeichnen von Glyphen."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Definiert eine Umrissmethode zum Zeichnen von Glyphen."
 type: docs
-weight: 128
+weight: 139
 url: /de/java/com.aspose.font/iglyphoutlinepainter/
 ---
 **All Implemented Interfaces:**
@@ -12,7 +12,7 @@ url: /de/java/com.aspose.font/iglyphoutlinepainter/
 public interface IGlyphOutlinePainter extends IGlyphPainter
 ```
 
-Definiert eine Umriss-Methode zum Zeichnen von Glyphen.
+Definiert eine Umrissmethode zum Zeichnen von Glyphen.
 ## Methoden
 
 | Methode | Beschreibung |
@@ -20,7 +20,7 @@ Definiert eine Umriss-Methode zum Zeichnen von Glyphen.
 | [closePath()](#closePath--) | Verarbeitet ClosePath-Operation. |
 | [curveTo(CurveTo curveTo)](#curveTo-com.aspose.font.CurveTo-) | Verarbeitet CurveTo-Operation. |
 | [lineTo(LineTo lineTo)](#lineTo-com.aspose.font.LineTo-) | Verarbeitet LineTo-Operation. |
-| [moveTo(MoveTo moveTo)](#moveTo-com.aspose.font.MoveTo-) | Führt MoveTo-Operation aus. |
+| [moveTo(MoveTo moveTo)](#moveTo-com.aspose.font.MoveTo-) | Verarbeitet MoveTo-Operation. |
 ### closePath() {#closePath--}
 ```
 public abstract void closePath()
@@ -61,7 +61,7 @@ public abstract void moveTo(MoveTo moveTo)
 ```
 
 
-Führt MoveTo-Operation aus.
+Verarbeitet MoveTo-Operation.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |

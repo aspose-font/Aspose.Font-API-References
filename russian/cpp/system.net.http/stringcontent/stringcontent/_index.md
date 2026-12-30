@@ -19,7 +19,7 @@ System::Net::Http::StringContent::StringContent(String content)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| контент | String | Содержимое HTTP. |
+| content | Строка | HTTP‑контент. |
 ## Примечания
 
 
@@ -42,8 +42,8 @@ System::Net::Http::StringContent::StringContent(String content, System::SharedPt
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| контент | String | Содержимое HTTP. |
-| encoding | System::SharedPtr\<Text::Encoding\> | Кодировка содержимого HTTP. |
+| content | Строка | HTTP‑контент. |
+| encoding | System::SharedPtr\<Text::Encoding\> | Кодировка HTTP‑контента. |
 
 ## См. также
 
@@ -65,9 +65,9 @@ System::Net::Http::StringContent::StringContent(String content, System::SharedPt
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| контент | String | Содержимое HTTP. |
-| encoding | System::SharedPtr\<Text::Encoding\> | Кодировка содержимого HTTP. |
-| mediaType | String | Тип MIME. |
+| content | Строка | HTTP‑контент. |
+| encoding | System::SharedPtr\<Text::Encoding\> | Кодировка HTTP‑контента. |
+| mediaType | Строка | MIME‑тип. |
 
 ## См. также
 

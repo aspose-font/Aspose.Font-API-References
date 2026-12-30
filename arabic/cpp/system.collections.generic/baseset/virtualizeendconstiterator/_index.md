@@ -1,10 +1,10 @@
 ---
-title: "طريقة System::Collections::Generic::BaseSet::virtualizeEndConstIterator"
+title: "System::Collections::Generic::BaseSet::virtualizeEndConstIterator طريقة"
 linktitle: "virtualizeEndConstIterator"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::BaseSet::virtualizeEndConstIterator. يحصل على تنفيذ مكرر end const للحاوية الحالية في C++."
+description: "System::Collections::Generic::BaseSet::virtualizeEndConstIterator طريقة. يحصل على تنفيذ المؤشر الثابت للنهاية للحاوية الحالية في C++."
 type: docs
-weight: 1700
+weight: 1800
 url: /ar/cpp/system.collections.generic/baseset/virtualizeendconstiterator/
 ---
 ## BaseSet::virtualizeEndConstIterator method
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<T> * System::Collections::Generic::Base
 
 ### ReturnValue
 
-مؤشر إلى كائن نواة المؤشر الذي تم إنشاؤه حديثًا.
+مؤشر إلى كائن نواة المكرّر (iterator) الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Graphics::ScaleTransform méthode"
+title: "System::Drawing::Graphics::ScaleTransform method"
 linktitle: "ScaleTransform"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Graphics::ScaleTransform method. Applique le vecteur d'échelle spécifié à la matrice de transformation du monde de l'objet actuel en C++."

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphStringId class"
+title: "Aspose::Font::Glyphs::GlyphStringId sınıfı"
 linktitle: "GlyphStringId"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Glyphs::GlyphStringId class. C++'da dize glif kimliğini temsil eder."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Glyphs::GlyphStringId sınıfı. C++'da dize glif kimliğini temsil eder."
 type: docs
 weight: 800
 url: /tr/cpp/aspose.font.glyphs/glyphstringid/
@@ -25,10 +25,10 @@ class GlyphStringId : public Aspose::Font::Glyphs::GlyphId
 | static [get_NotDefId](./get_notdefid/)() | Varsayılan olmayan değeri alır. |
 | [get_Value](./get_value/)() const | Dize değerini alır. |
 | [GetHashCode](./gethashcode/)() const override | GetHashCode uygulaması. |
-| [GlyphStringId](./glyphstringid/)(System::String) | Yeni [GlyphStringId](./) nesnesini başlatır. |
-| [set_Value](./set_value/)(System::String) | Dize değerini ayarlar. |
-| [ToGlyphStringId](./toglyphstringid/)() override | Dönüştür [GlyphId](../glyphid/) öğesini [GlyphStringId](./) öğesine. |
-| [ToString](./tostring/)() const override | Glif kimliğinin dize değerini döndürür. |
+| [GlyphStringId](./glyphstringid/)(const System::String\&) | Yeni [GlyphStringId](./) nesnesini başlatır. |
+| [set_Value](./set_value/)(const System::String\&) | Dize değerini ayarlar. |
+| [ToGlyphStringId](./toglyphstringid/)() override | [GlyphId](../glyphid/) öğesini [GlyphStringId](./) tipine dönüştürür. |
+| [ToString](./tostring/)() const override | Glyph kimliğinin dize değerini döndürür. |
 ## Ayrıca Bakınız
 
 * Class [GlyphId](../glyphid/)

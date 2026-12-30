@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/systemcolors/get_controllightlight/
 ## SystemColors::get_ControlLightLight method
 
 
-تُرجع كائن [Color](../../color/) يمثل لون تمييز عنصر ثلاثي الأبعاد.
+تُرجع كائنًا من [Color](../../color/) يمثل لون تمييز عنصر ثلاثي الأبعاد.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_ControlLightLight()

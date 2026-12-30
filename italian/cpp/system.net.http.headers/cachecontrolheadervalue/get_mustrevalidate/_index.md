@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::get_MustRevalidate metodo"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::get_MustRevalidate method"
 linktitle: "get_MustRevalidate"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::get_MustRevalidate metodo. Ottiene il valore che determina se il server richiede la rivalidazione di una voce di cache quando diventa obsoleta in C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::get_MustRevalidate method. Ottiene il valore che determina se il server richiede la rivalutazione di una voce della cache quando questa diventa obsoleta in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.net.http.headers/cachecontrolheadervalue/get_mustrevalidate/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/cachecontrolheadervalue/get_mustrevalidate/
 ## CacheControlHeaderValue::get_MustRevalidate method
 
 
-Ottiene il valore che determina se il server richiede la rivalutazione di una voce della cache quando diventa obsoleta.
+Ottiene il valore che determina se il server richiede la rivalutazione di una voce di cache quando diventa obsoleta.
 
 ```cpp
 bool System::Net::Http::Headers::CacheControlHeaderValue::get_MustRevalidate()
@@ -19,7 +19,7 @@ bool System::Net::Http::Headers::CacheControlHeaderValue::get_MustRevalidate()
 
 ### ReturnValue
 
-Il valore che determina se il server richiede la rivalidazione di una voce di cache quando diventa obsoleta.
+Il valore che determina se il server richiede la rivalutazione di una voce della cache quando questa diventa obsoleta.
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::get_PercentDecimalDigits metodo"
+title: "Metodo System::Globalization::NumberFormatInfo::get_PercentDecimalDigits"
 linktitle: "get_PercentDecimalDigits"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::NumberFormatInfo::get_PercentDecimalDigits metodo. Ottiene il numero di cifre decimali nei valori percentuali in C++."
+description: "Metodo System::Globalization::NumberFormatInfo::get_PercentDecimalDigits. Ottiene il numero di cifre decimali nei valori percentuali in C++."
 type: docs
 weight: 2100
 url: /it/cpp/system.globalization/numberformatinfo/get_percentdecimaldigits/

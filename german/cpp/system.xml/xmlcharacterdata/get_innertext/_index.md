@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlCharacterData::get_InnerText Methode"
+title: "System::Xml::XmlCharacterData::get_InnerText-Methode"
 linktitle: "get_InnerText"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlCharacterData::get_InnerText Methode. Gibt die verketteten Werte des Knotens und aller seiner Kindknoten in C++ zurück."
+description: "System::Xml::XmlCharacterData::get_InnerText-Methode. Gibt die zusammengefügten Werte des Knotens und aller seiner Kindknoten in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/system.xml/xmlcharacterdata/get_innertext/
@@ -19,7 +19,7 @@ String System::Xml::XmlCharacterData::get_InnerText() override
 
 ### ReturnValue
 
-Die verketteten Werte des Knotens und aller seiner Kindknoten.
+Die zusammengefügten Werte des Knotens und aller seiner Kindknoten.
 
 ## Siehe auch
 

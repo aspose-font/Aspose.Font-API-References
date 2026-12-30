@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::ReadOnlyCollection::idx_get metodu"
+title: "System::Collections::ObjectModel::ReadOnlyCollection::idx_get yöntemi"
 linktitle: "idx_get"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::idx_get metodu. C++'ta belirli konumdaki öğeyi alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::ObjectModel::ReadOnlyCollection::idx_get yöntemi. Belirli konumdaki öğeyi C++'ta alır."
 type: docs
 weight: 700
 url: /tr/cpp/system.collections.objectmodel/readonlycollection/idx_get/
@@ -19,7 +19,7 @@ virtual T System::Collections::ObjectModel::ReadOnlyCollection<T>::idx_get(int i
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Öğenin alınacağı indeks. |
+| index | int | [Index](../../../system/index/) öğeyi almak için. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPAddress::Broadcast Feld"
+title: "System::Net::IPAddress::Broadcast‑Feld"
 linktitle: "Broadcast"
 second_title: "Aspose.Font für C++"
-description: "System::Net::IPAddress::Broadcast Feld. Die IPv4-Broadcast-Adresse in C++."
+description: "System::Net::IPAddress::Broadcast‑Feld. Die IPv4‑Broadcast‑Adresse in C++."
 type: docs
 weight: 2400
 url: /de/cpp/system.net/ipaddress/broadcast/

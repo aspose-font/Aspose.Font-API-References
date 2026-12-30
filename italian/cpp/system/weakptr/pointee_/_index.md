@@ -2,7 +2,7 @@
 title: "System::WeakPtr::Pointee_ typedef"
 linktitle: "Pointee_"
 second_title: "Aspose.Font per C++"
-description: "System::WeakPtr::Pointee_ typedef. Tipo puntato in C++."
+description: "System::WeakPtr::Pointee_ typedef. Alias per il tipo puntato in C++."
 type: docs
 weight: 600
 url: /it/cpp/system/weakptr/pointee_/
@@ -10,7 +10,7 @@ url: /it/cpp/system/weakptr/pointee_/
 ## Pointee_ typedef
 
 
-Tipo puntato.
+Alias per il tipo puntato.
 
 ```cpp
 typedef T System::SmartPtr< T >::Pointee_

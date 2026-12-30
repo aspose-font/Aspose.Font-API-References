@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<T> * System::Collections::Generic::Queu
 
 ### ReturnValue
 
-Pointeur vers l'objet noyau d'itérateur nouvellement créé.
+Pointeur vers l’objet noyau d’itérateur nouvellement créé.
 
 ## Voir aussi
 

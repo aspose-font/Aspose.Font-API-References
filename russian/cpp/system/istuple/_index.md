@@ -4,7 +4,7 @@ linktitle: "IsTuple"
 second_title: "Aspose.Font для C++"
 description: "Метод System::IsTuple. Проверяет, является ли объект кортежем (реализует интерфейс ITuple). Используется в реализации позиционных шаблонов в C++."
 type: docs
-weight: 23100
+weight: 24900
 url: /ru/cpp/system/istuple/
 ---
 ## System::IsTuple method
@@ -24,7 +24,7 @@ bool System::IsTuple(const SharedPtr<Object> &object, int32_t length)
 
 ### ReturnValue
 
-объект является кортежем, и его длина равна ожидаемой
+является ли объект кортежем и его длина равна ожидаемой
 
 ## См. также
 

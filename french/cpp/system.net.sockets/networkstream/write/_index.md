@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Sockets::NetworkStream::Write méthode"
-linktitle: "Write"
+linktitle: "Écrire"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Sockets::NetworkStream::Write méthode. Écrit la sous-plage spécifiée d'octets du tableau d'octets spécifié dans le flux en C++."
 type: docs
@@ -21,7 +21,7 @@ void System::Net::Sockets::NetworkStream::Write(const ArrayPtr<uint8_t> &buffer,
 | --- | --- | --- |
 | tampon | const ArrayPtr\<uint8_t\>\& | Le tableau contenant les octets à écrire. |
 | décalage | int32_t | Le décalage en octets dans le tableau spécifié. |
-| taille | int32_t | Le nombre d'éléments dans la sous-plage à écrire. |
+| size | int32_t | Le nombre d'éléments dans la sous-plage à écrire. |
 
 ## Voir aussi
 
@@ -41,9 +41,9 @@ void System::Net::Sockets::NetworkStream::Write(const System::Details::ArrayView
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | const System::Details::ArrayView\<uint8_t\>\& | La vue du tableau contenant les octets à écrire |
-| décalage | int32_t | Un indice basé sur 0 de l'élément dans **buffer** à partir duquel commence la sous-plage à écrire |
-| taille | int32_t | Le nombre d'éléments dans la sous-plage à écrire |
+| tampon | const System::Details::ArrayView\<uint8_t\>\& | La vue de tableau contenant les octets à écrire |
+| décalage | int32_t | Un indice basé à 0 de l'élément dans **buffer** où commence la sous-plage à écrire |
+| size | int32_t | Le nombre d'éléments dans la sous-plage à écrire |
 
 ## Voir aussi
 

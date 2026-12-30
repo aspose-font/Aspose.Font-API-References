@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_Snow طريقة"
 linktitle: "get_Snow"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Brushes::get_Snow طريقة. يرجع لون التعبئة الصلب الذي قيمته الست عشرية هي #FFFFFAFA في C++."
+description: "System::Drawing::Brushes::get_Snow طريقة. تُرجع لون التعبئة الصلب الذي قيمته السداسية #FFFFFAFA في C++."
 type: docs
 weight: 12700
 url: /ar/cpp/system.drawing/brushes/get_snow/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_snow/
 ## Brushes::get_Snow method
 
 
-يرجع لون التعبئة الصلب الذي قيمته السداسية #FFFFFAFA.
+يعيد لون التعبئة الصلب الذي قيمته السداسية #FFFFFAFA.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Snow()

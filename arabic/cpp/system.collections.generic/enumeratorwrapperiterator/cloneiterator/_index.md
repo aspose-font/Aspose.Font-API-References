@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::EnumeratorWrapperIterator::CloneIterator"
+title: "System::Collections::Generic::EnumeratorWrapperIterator::CloneIterator method"
 linktitle: "CloneIterator"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::EnumeratorWrapperIterator::CloneIterator. تنسخ المؤشر الحالي في C++."
+description: "System::Collections::Generic::EnumeratorWrapperIterator::CloneIterator method. ينسخ المؤشر الحالي في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.collections.generic/enumeratorwrapperiterator/cloneiterator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/enumeratorwrapperiterator/cloneiterator/
 ## EnumeratorWrapperIterator::CloneIterator method
 
 
-ينسخ المكرِّر الحالي.
+ينسخ المُكرِّر الحالي.
 
 ```cpp
 System::Details::VirtualizedIteratorBase<Element> * System::Collections::Generic::EnumeratorWrapperIterator<Element>::CloneIterator() const override

@@ -1,16 +1,16 @@
 ---
-title: "System::Net::HeaderVariantInfo classe"
+title: "Classe System::Net::HeaderVariantInfo"
 linktitle: "HeaderVariantInfo"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Net::HeaderVariantInfo. Utilizzata per corrispondere al nome e alla specifica del cookie. Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "Classe System::Net::HeaderVariantInfo. Utilizzata per confrontare il nome del cookie e la specifica. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
-weight: 1400
+weight: 1500
 url: /it/cpp/system.net/headervariantinfo/
 ---
 ## HeaderVariantInfo class
 
 
-Utilizzata per corrispondere al nome e alla specifica del cookie. Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
+Utilizzata per confrontare il nome del cookie e la specifica. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class HeaderVariantInfo : public System::Object

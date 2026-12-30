@@ -19,7 +19,7 @@ void System::Xml::XmlReaderSettings::set_Schemas(const SharedPtr<Schema::XmlSche
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<Schema::XmlSchemaSet\>\& | Значение для установки. |
+| value | const SharedPtr\<Schema::XmlSchemaSet\>\& | Значение для установки. |
 
 ## См. также
 

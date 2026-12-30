@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/datetimeformatinfo/get_monthdaypattern/
 ## DateTimeFormatInfo::get_MonthDayPattern method
 
 
-Ottiene il modello di giorno del mese.
+Ottiene il modello giorno del mese.
 
 ```cpp
 String System::Globalization::DateTimeFormatInfo::get_MonthDayPattern() const

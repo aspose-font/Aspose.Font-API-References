@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/binarywriter/get_basestream/
 ## BinaryWriter::get_BaseStream method
 
 
-Возвращает выходной поток.
+Возвращает поток вывода.
 
 ```cpp
 StreamPtr System::IO::BinaryWriter::get_BaseStream()

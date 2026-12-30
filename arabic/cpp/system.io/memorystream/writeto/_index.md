@@ -1,8 +1,8 @@
 ---
-title: "System::IO::MemoryStream::WriteTo طريقة"
+title: "طريقة System::IO::MemoryStream::WriteTo"
 linktitle: "WriteTo"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::MemoryStream::WriteTo طريقة. تُكتب محتويات الذاكرة الداخلية إلى الدفق المحدد في C++."
+description: "طريقة System::IO::MemoryStream::WriteTo. يكتب محتوى المخزن المؤقت الأساسي إلى التدفق المحدد في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.io/memorystream/writeto/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/memorystream/writeto/
 ## MemoryStream::WriteTo method
 
 
-يكتب محتوى المخزن الأساسي إلى التدفق المحدد.
+يكتب محتوى المخزن المؤقت الأساسي إلى التدفق المحدد.
 
 ```cpp
 virtual void System::IO::MemoryStream::WriteTo(SharedPtr<Stream> stream)
@@ -19,7 +19,7 @@ virtual void System::IO::MemoryStream::WriteTo(SharedPtr<Stream> stream)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | SharedPtr\<Stream\> | الدفق للكتابة إليه |
+| دفق | SharedPtr\<Stream\> | التدفق للكتابة إليه |
 
 ## انظر أيضًا
 

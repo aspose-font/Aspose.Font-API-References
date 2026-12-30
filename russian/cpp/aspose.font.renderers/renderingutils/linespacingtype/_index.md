@@ -1,8 +1,8 @@
 ---
-title: "Перечисление Aspose::Font::Renderers::RenderingUtils::LineSpacingType"
+title: "Aspose::Font::Renderers::RenderingUtils::LineSpacingType enum"
 linktitle: "LineSpacingType"
 second_title: "Aspose.Font для C++"
-description: "Перечисление Aspose::Font::Renderers::RenderingUtils::LineSpacingType. Тип межстрочного интервала. Количество пикселей или процент от высоты шрифта в C++."
+description: "Aspose::Font::Renderers::RenderingUtils::LineSpacingType enum. Тип межстрочного интервала. Количество пикселей или процент от высоты шрифта в C++."
 type: docs
 weight: 300
 url: /ru/cpp/aspose.font.renderers/renderingutils/linespacingtype/

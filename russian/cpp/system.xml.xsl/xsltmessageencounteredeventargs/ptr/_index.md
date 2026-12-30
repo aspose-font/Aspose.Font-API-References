@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml.xsl/xsltmessageencounteredeventargs/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::Xsl::XsltMessageEncounteredEventArgs::Ptr =  SharedPtr<XsltMessageEncounteredEventArgs>
+using System::Xml::Xsl::XsltMessageEncounteredEventArgs::Ptr = SharedPtr<XsltMessageEncounteredEventArgs>
 ```
 
 ## См. также

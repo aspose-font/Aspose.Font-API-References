@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::operator[]"
+title: "System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::operator[] метод"
 linktitle: "operator[]"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::operator[] . Доступ в C++."
+description: "System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::operator[] метод. Доступ в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.security.cryptography.x509certificates/x509extensioncollectionptr/operator[]/
@@ -19,7 +19,7 @@ SharedPtr<X509Extension> & System::Security::Cryptography::X509Certificates::X50
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| idx | int32_t | Индекс сертификата для получения. |
+| idx | int32_t | [Index](../../../system/index/) сертификата для получения. |
 
 ### ReturnValue
 

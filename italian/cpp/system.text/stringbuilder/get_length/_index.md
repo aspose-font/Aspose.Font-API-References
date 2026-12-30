@@ -4,7 +4,7 @@ linktitle: "get_Length"
 second_title: "Aspose.Font per C++"
 description: "System::Text::StringBuilder::get_Length metodo. Ottiene la lunghezza della stringa attualmente nel builder in C++."
 type: docs
-weight: 900
+weight: 1000
 url: /it/cpp/system.text/stringbuilder/get_length/
 ---
 ## StringBuilder::get_Length method

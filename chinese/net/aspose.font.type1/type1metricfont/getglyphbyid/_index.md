@@ -22,7 +22,7 @@ public override Glyph GetGlyphById(string id)
 
 字形。
 
-### 另见
+### 另请参阅
 
 * class [Glyph](../../../aspose.font.glyphs/glyph/)
 * class [Type1MetricFont](../)
@@ -47,7 +47,7 @@ public override Glyph GetGlyphById(GlyphId id)
 
 字形。
 
-### 另见
+### 另请参阅
 
 * class [Glyph](../../../aspose.font.glyphs/glyph/)
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)

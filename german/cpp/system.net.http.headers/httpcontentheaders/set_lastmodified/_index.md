@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpContentHeaders::set_LastModified Methode"
+title: "System::Net::Http::Headers::HttpContentHeaders::set_LastModified method"
 linktitle: "set_LastModified"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpContentHeaders::set_LastModified Methode. Setzt einen Wert des ''Last-Modified''-Headers in C++."
+description: "System::Net::Http::Headers::HttpContentHeaders::set_LastModified method. Setzt einen Wert des ''Last-Modified''-Headers in C++."
 type: docs
 weight: 2000
 url: /de/cpp/system.net.http.headers/httpcontentheaders/set_lastmodified/

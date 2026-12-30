@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_GhostWhite метод"
 linktitle: "get_GhostWhite"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_GhostWhite метод. Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFF8F8FF в C++."
+description: "System::Drawing::Brushes::get_GhostWhite метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFF8F8FF в C++."
 type: docs
 weight: 4800
 url: /ru/cpp/system.drawing/brushes/get_ghostwhite/

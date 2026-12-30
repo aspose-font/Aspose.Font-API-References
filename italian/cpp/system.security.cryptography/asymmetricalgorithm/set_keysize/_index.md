@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::AsymmetricAlgorithm::set_KeySize metodo"
+title: "Metodo set_KeySize di System::Security::Cryptography::AsymmetricAlgorithm"
 linktitle: "set_KeySize"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::AsymmetricAlgorithm::set_KeySize metodo. Imposta la dimensione della chiave in C++."
+description: "Metodo set_KeySize di System::Security::Cryptography::AsymmetricAlgorithm. Imposta la dimensione della chiave in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.security.cryptography/asymmetricalgorithm/set_keysize/

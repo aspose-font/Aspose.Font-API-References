@@ -1,10 +1,10 @@
 ---
 title: "System::Threading::ManualResetEvent sınıfı"
 linktitle: "ManualResetEvent"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::ManualResetEvent sınıfı. Otomatik olarak sıfırlanmayan, bekleyen iş parçacığını bilgilendiren olay. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tür bir örneği yığına (stack) ya da new operatörüyle oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına neden olur. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirin."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::ManualResetEvent sınıfı. Otomatik olarak sıfırlanmayan bekleyen iş parçacığını bilgilendiren olay. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tipin örneğini yığına (stack) veya operator new ile asla oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisiyle sarmalayın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirin."
 type: docs
-weight: 700
+weight: 900
 url: /tr/cpp/system.threading/manualresetevent/
 ---
 ## ManualResetEvent class
@@ -25,7 +25,7 @@ class ManualResetEvent : public System::Threading::EventWaitHandle
 
 | Alan | Açıklama |
 | --- | --- |
-| static [WaitTimeout](../waithandle/waittimeout/) | Fonksiyon tarafından döndürülecek özel değer, aksi takdirde zaman aşımı geçerse ve hiçbir şey sinyal göndermezse, dizideki sinyalleri olan nesnenin indeksini döndürür. |
+| static [WaitTimeout](../waithandle/waittimeout/) | Fonksiyon tarafından döndürülecek özel değer, aksi takdirde zaman aşımı aşılır ve hiçbir şey sinyal vermezse dizideki sinyallenen nesnenin indeksini döndürür. |
 ## Ayrıca Bakınız
 
 * Class [EventWaitHandle](../eventwaithandle/)

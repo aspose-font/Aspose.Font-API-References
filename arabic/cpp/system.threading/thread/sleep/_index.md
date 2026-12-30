@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Threading::Thread::Sleep"
-linktitle: "Sleep"
+linktitle: "نوم"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Thread::Sleep. يوقف الخيط الحالي للمهلة المحددة في C++."
+description: "طريقة System::Threading::Thread::Sleep. توقف الخيط الحالي للمهلة المحددة في C++."
 type: docs
 weight: 2400
 url: /ar/cpp/system.threading/thread/sleep/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading/thread/sleep/
 ## Thread::Sleep(int) method
 
 
-يوقف الخيط الحالي لمدة زمنية محددة.
+يوقف الخيط الحالي لمدة مهلة محددة.
 
 ```cpp
 static void System::Threading::Thread::Sleep(int millisecondsTimeout)
@@ -29,7 +29,7 @@ static void System::Threading::Thread::Sleep(int millisecondsTimeout)
 ## Thread::Sleep(TimeSpan) method
 
 
-يوقف الخيط الحالي لمدة زمنية محددة.
+يوقف الخيط الحالي لمدة مهلة محددة.
 
 ```cpp
 static void System::Threading::Thread::Sleep(TimeSpan timeout)

@@ -2,7 +2,7 @@
 title: "System::Threading::Monitor::TryEnter метод"
 linktitle: "TryEnter"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Monitor::TryEnter метод. Пытается захватить эксклюзивную блокировку на указанном объекте. Не реализовано в C++."
+description: "System::Threading::Monitor::TryEnter метод. Пытается получить эксклюзивную блокировку на указанном объекте. Не реализовано в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.threading/monitor/tryenter/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.threading/monitor/tryenter/
 ## Monitor::TryEnter(const SharedPtr\<Object\>\&) method
 
 
-Пытается получить эксклюзивную блокировку указанного объекта Не реализовано.
+Пытается получить эксклюзивную блокировку указанного объекта. Не реализовано.
 
 ```cpp
 static bool System::Threading::Monitor::TryEnter(const SharedPtr<Object> &obj)
@@ -20,14 +20,13 @@ static bool System::Threading::Monitor::TryEnter(const SharedPtr<Object> &obj)
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Monitor::TryEnter(const SharedPtr\<Object\>\&, int32_t) method
 
 
-Пытается в течение указанного количества миллисекунд получить эксклюзивную блокировку указанного объекта Не реализовано.
+Пытается в течение указанного количества миллисекунд получить эксклюзивную блокировку указанного объекта. Не реализовано.
 
 ```cpp
 static bool System::Threading::Monitor::TryEnter(const SharedPtr<Object> &obj, int32_t millisecondsTimeout)
@@ -37,14 +36,13 @@ static bool System::Threading::Monitor::TryEnter(const SharedPtr<Object> &obj, i
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Monitor::TryEnter(const SharedPtr\<Object\>\&, TimeSpan) method
 
 
-Пытается в течение указанного периода времени получить эксклюзивную блокировку указанного объекта Не реализовано.
+Пытается в течение указанного периода времени получить эксклюзивную блокировку указанного объекта. Не реализовано.
 
 ```cpp
 static bool System::Threading::Monitor::TryEnter(const SharedPtr<Object> &obj, TimeSpan timeout)
@@ -54,7 +52,6 @@ static bool System::Threading::Monitor::TryEnter(const SharedPtr<Object> &obj, T
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TimeSpan](../../../system/timespan/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
@@ -71,7 +68,6 @@ static void System::Threading::Monitor::TryEnter(const System::SharedPtr<Object>
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -87,7 +83,6 @@ static void System::Threading::Monitor::TryEnter(const System::SharedPtr<Object>
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -103,7 +98,6 @@ static void System::Threading::Monitor::TryEnter(const System::SharedPtr<Object>
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TimeSpan](../../../system/timespan/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)

@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/encoderparameters/set_param/
 ## EncoderParameters::set_Param method
 
 
-تُعيّن مصفوفة من كائنات [EncoderParameter](../../encoderparameter/) إلى كائن [EncoderParameters](../) الحالي.
+تُعيّن مصفوفة من كائنات [EncoderParameter](../../encoderparameter/) إلى الكائن الحالي [EncoderParameters](../).
 
 ```cpp
 void System::Drawing::Imaging::EncoderParameters::set_Param(const System::ArrayPtr<EncoderParameterPtr> &value)
@@ -19,7 +19,7 @@ void System::Drawing::Imaging::EncoderParameters::set_Param(const System::ArrayP
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const System::ArrayPtr\<EncoderParameterPtr\>\& | مصفوفة للتعيين |
+| القيمة | const System::ArrayPtr\<EncoderParameterPtr\>\& | مصفوفة للتعيين |
 
 ## انظر أيضًا
 

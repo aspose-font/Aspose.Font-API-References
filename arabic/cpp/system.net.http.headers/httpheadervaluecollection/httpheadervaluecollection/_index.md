@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpHeaderValueCollection::HttpHeaderValueCollection منشئ"
 linktitle: "HttpHeaderValueCollection"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection::HttpHeaderValueCollection منشئ. ينشئ مثيلًا جديدًا في C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection::HttpHeaderValueCollection منشئ. ينشئ نسخة جديدة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.http.headers/httpheadervaluecollection/httpheadervaluecollection/
@@ -19,7 +19,7 @@ System::Net::Http::Headers::HttpHeaderValueCollection<T>::HttpHeaderValueCollect
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| headerName | String | اسم الرأس. |
+| headerName | سلسلة | اسم الرأس. |
 | مخزن | System::SharedPtr\<HttpHeaders\> | مجموعة رؤوس HTTP. |
 
 ## انظر أيضًا
@@ -42,9 +42,9 @@ System::Net::Http::Headers::HttpHeaderValueCollection<T>::HttpHeaderValueCollect
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| headerName | String | اسم الرأس. |
+| headerName | سلسلة | اسم الرأس. |
 | مخزن | System::SharedPtr\<HttpHeaders\> | مجموعة رؤوس HTTP. |
-| مدقق | Action\<System::SharedPtr\<HttpHeaderValueCollection\<T\>\>, T\> | المندوب الذي يُستخدم للتحقق من صحة العناصر المضافة. |
+| المتحقق | Action\<System::SharedPtr\<HttpHeaderValueCollection\<T\>\>, T\> | المندوب الذي يُستخدم للتحقق من العناصر المضافة. |
 
 ## انظر أيضًا
 
@@ -52,7 +52,6 @@ System::Net::Http::Headers::HttpHeaderValueCollection<T>::HttpHeaderValueCollect
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpHeaders](../../httpheaders/)
 * Typedef [Action](../../../system/action/)
-* Class [HttpHeaderValueCollection](../)
 * Class [HttpHeaderValueCollection](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -68,9 +67,9 @@ System::Net::Http::Headers::HttpHeaderValueCollection<T>::HttpHeaderValueCollect
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| headerName | String | اسم الرأس. |
+| headerName | سلسلة | اسم الرأس. |
 | مخزن | System::SharedPtr\<HttpHeaders\> | مجموعة رؤوس HTTP. |
-| specialValue | T | قيمة "خاصة". |
+| القيمة الخاصة | T | قيمة "خاصة". |
 
 ## انظر أيضًا
 
@@ -92,10 +91,10 @@ System::Net::Http::Headers::HttpHeaderValueCollection<T>::HttpHeaderValueCollect
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| headerName | String | اسم الرأس. |
+| headerName | سلسلة | اسم الرأس. |
 | مخزن | System::SharedPtr\<HttpHeaders\> | مجموعة رؤوس HTTP. |
-| specialValue | T | قيمة "خاصة". |
-| مدقق | Action\<System::SharedPtr\<HttpHeaderValueCollection\<T\>\>, T\> | المندوب الذي يُستخدم للتحقق من صحة العناصر المضافة. |
+| القيمة الخاصة | T | قيمة "خاصة". |
+| المتحقق | Action\<System::SharedPtr\<HttpHeaderValueCollection\<T\>\>, T\> | المندوب الذي يُستخدم للتحقق من العناصر المضافة. |
 
 ## انظر أيضًا
 
@@ -103,7 +102,6 @@ System::Net::Http::Headers::HttpHeaderValueCollection<T>::HttpHeaderValueCollect
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpHeaders](../../httpheaders/)
 * Typedef [Action](../../../system/action/)
-* Class [HttpHeaderValueCollection](../)
 * Class [HttpHeaderValueCollection](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

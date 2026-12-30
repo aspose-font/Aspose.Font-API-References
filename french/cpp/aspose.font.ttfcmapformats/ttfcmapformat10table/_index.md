@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttfcmapformats/ttfcmapformat10table/
 ## TtfCMapFormat10Table class
 
 
-Représente la sous-table CMap Format10 du fichier TTF [Font](../../aspose.font/font/).
+Représente la sous-table CMap Format10 du fichier TTF [Font](../../aspose.font/font/) file.
 
 ```cpp
 class TtfCMapFormat10Table : public Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable
@@ -20,7 +20,7 @@ class TtfCMapFormat10Table : public Aspose::Font::TtfCMapFormats::TtfCMapFormatB
 
 | Méthode | Description |
 | --- | --- |
-| [GetGlyphIndex](./getglyphindex/)(uint32_t) override | Obtient un indice de glyphe pour un code de caractère donné. |
+| [GetGlyphIndex](./getglyphindex/)(uint32_t) override | Obtient l'index d'un glyphe pour un code de caractère donné. |
 ## Voir aussi
 
 * Class [TtfCMapFormatBaseTable](../ttfcmapformatbasetable/)

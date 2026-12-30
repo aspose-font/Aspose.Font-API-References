@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::IKVCollection::Add"
-linktitle: "Add"
+title: "System::Collections::Generic::IKVCollection::Add метод"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::IKVCollection::Add. Добавляет элемент в контейнер в C++."
+description: "System::Collections::Generic::IKVCollection::Add метод. Добавляет элемент в контейнер в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.generic/ikvcollection/add/
@@ -19,7 +19,7 @@ virtual void System::Collections::Generic::IKVCollection<T>::Add(const T &item) 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const T\& | Элемент для добавления в контейнер. |
+| item | const T\& | Элемент для добавления в контейнер. |
 
 ## См. также
 

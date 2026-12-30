@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/transfercodingwithqualityheadervalue/parse/
 ## TransferCodingWithQualityHeaderValue::Parse method
 
 
-Konvertiert einen übergebenen String zu einer Instanz der [TransferCodingWithQualityHeaderValue](../)-Klasse.
+Konvertiert einen übergebenen String in eine Instanz der [TransferCodingWithQualityHeaderValue](../)-Klasse.
 
 ```cpp
 static System::SharedPtr<TransferCodingWithQualityHeaderValue> System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::Parse(String input)
@@ -28,7 +28,6 @@ Eine Instanz der [TransferCodingWithQualityHeaderValue](../)-Klasse.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TransferCodingWithQualityHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [TransferCodingWithQualityHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

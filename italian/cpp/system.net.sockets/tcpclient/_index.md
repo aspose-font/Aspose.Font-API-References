@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpClient classe"
+title: "Classe System::Net::Sockets::TcpClient"
 linktitle: "TcpClient"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::TcpClient classe. Rappresenta un client per i servizi di rete TCP. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "Classe System::Net::Sockets::TcpClient. Rappresenta un client per i servizi di rete TCP. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.net.sockets/tcpclient/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.sockets/tcpclient/
 ## TcpClient class
 
 
-Rappresenta un client per i servizi di rete TCP. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Rappresenta un client per i servizi di rete TCP. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class TcpClient : public System::IDisposable
@@ -35,18 +35,18 @@ class TcpClient : public System::IDisposable
 | [get_ExclusiveAddressUse](./get_exclusiveaddressuse/)() | Ottiene un valore che indica se l'istanza corrente consente a un solo client di utilizzare una porta. |
 | [get_LingerState](./get_lingerstate/)() | Ottiene un valore che indica se il socket ritarderà la chiusura nel tentativo di inviare tutti i dati in sospeso. |
 | [get_NoDelay](./get_nodelay/)() | Ottiene un valore che indica se l'istanza corrente sta usando l'algoritmo di Nagle. |
-| [get_ReceiveBufferSize](./get_receivebuffersize/)() | Ottiene la dimensione del buffer utilizzato per la ricezione dei dati. |
-| [get_ReceiveTimeout](./get_receivetimeout/)() | Ottiene un valore che indica un intervallo di tempo dopo il quale la ricezione dei dati scadrà. |
-| [get_SendBufferSize](./get_sendbuffersize/)() | Ottiene la dimensione del buffer utilizzato per l'invio dei dati. |
+| [get_ReceiveBufferSize](./get_receivebuffersize/)() | Ottiene la dimensione del buffer utilizzato per ricevere i dati. |
+| [get_ReceiveTimeout](./get_receivetimeout/)() | Ottiene un valore che indica un intervallo di tempo dopo il quale il ricevimento dei dati scadrà. |
+| [get_SendBufferSize](./get_sendbuffersize/)() | Ottiene la dimensione del buffer utilizzato per inviare i dati. |
 | [get_SendTimeout](./get_sendtimeout/)() | Ottiene un valore che indica un intervallo di tempo dopo il quale l'invio dei dati scadrà. |
-| [GetStream](./getstream/)() | Restituisce lo stream utilizzato per l'invio e la ricezione dei dati. |
+| [GetStream](./getstream/)() | Restituisce lo stream utilizzato per inviare e ricevere i dati. |
 | [set_Client](./set_client/)(System::SharedPtr\<Socket\>) | Imposta il socket. |
 | [set_ExclusiveAddressUse](./set_exclusiveaddressuse/)(bool) | Imposta un valore che indica se l'istanza corrente consente a un solo client di utilizzare una porta. |
 | [set_LingerState](./set_lingerstate/)(System::SharedPtr\<LingerOption\>) | Imposta un valore che indica se il socket ritarderà la chiusura nel tentativo di inviare tutti i dati in sospeso. |
-| [set_NoDelay](./set_nodelay/)(bool) | Imposta un valore che indica se l'istanza corrente sta utilizzando l'algoritmo di Nagle. |
-| [set_ReceiveBufferSize](./set_receivebuffersize/)(int32_t) | Imposta la dimensione del buffer utilizzato per la ricezione dei dati. |
-| [set_ReceiveTimeout](./set_receivetimeout/)(int32_t) | Imposta un valore che indica un intervallo di tempo dopo il quale la ricezione dei dati scadrà. |
-| [set_SendBufferSize](./set_sendbuffersize/)(int32_t) | Imposta la dimensione del buffer utilizzato per l'invio dei dati. |
+| [set_NoDelay](./set_nodelay/)(bool) | Imposta un valore che indica se l'istanza corrente sta usando l'algoritmo di Nagle. |
+| [set_ReceiveBufferSize](./set_receivebuffersize/)(int32_t) | Imposta la dimensione del buffer utilizzato per ricevere i dati. |
+| [set_ReceiveTimeout](./set_receivetimeout/)(int32_t) | Imposta un valore che indica un intervallo di tempo dopo il quale il ricevimento dei dati scadrà. |
+| [set_SendBufferSize](./set_sendbuffersize/)(int32_t) | Imposta la dimensione del buffer utilizzato per inviare i dati. |
 | [set_SendTimeout](./set_sendtimeout/)(int32_t) | Imposta un valore che indica un intervallo di tempo dopo il quale l'invio dei dati scadrà. |
 | [TcpClient](./tcpclient/)(System::SharedPtr\<IPEndPoint\>) | Crea una nuova istanza. |
 | [TcpClient](./tcpclient/)() | Crea una nuova istanza. |

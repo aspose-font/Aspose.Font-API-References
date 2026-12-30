@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslStream::get_CanRead-Methode"
 linktitle: "get_CanRead"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Security::SslStream::get_CanRead Methode. Bestimmt, ob der Stream lesbar ist in C++."
+description: "System::Net::Security::SslStream::get_CanRead-Methode. Bestimmt, ob der Stream in C++ lesbar ist."
 type: docs
 weight: 1000
 url: /de/cpp/system.net.security/sslstream/get_canread/

@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Decimal::GetBytes"
+title: "Méthode System::Decimal::GetBytes"
 linktitle: "GetBytes"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Decimal::GetBytes. Convertit la valeur Decimal spécifiée en un tableau d'octets en C++."
+description: "Méthode System::Decimal::GetBytes. Convertit la valeur Decimal spécifiée en un tableau d'octets en C++."
 type: docs
 weight: 3900
 url: /fr/cpp/system/decimal/getbytes/
@@ -24,7 +24,6 @@ static void System::Decimal::GetBytes(const Decimal &value, const System::ArrayP
 
 ## Voir aussi
 
-* Class [Decimal](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [Decimal](../)
 * Namespace [System](../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::VectorTransformPoints طريقة"
+title: "طريقة System::Drawing::Drawing2D::Matrix::VectorTransformPoints"
 linktitle: "VectorTransformPoints"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::Matrix::VectorTransformPoints طريقة. يضرب كل متجه في مصفوفة بالمصفوفة التي يمثلها الكائن الحالي في C++."
+description: "طريقة System::Drawing::Drawing2D::Matrix::VectorTransformPoints. تضرب كل متجه في مصفوفة بالمصفوفة التي يمثلها الكائن الحالي في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.drawing.drawing2d/matrix/vectortransformpoints/
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::Matrix::VectorTransformPoints(const ArrayPtr<Po
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| pts | const ArrayPtr\<Point\>\& | مصفوفة تحتوي على النقاط التي سيتم تحويلها |
+| pts | const ArrayPtr\<Point\>\& | مصفوفة تحتوي على النقاط المراد تحويلها |
 
 ## انظر أيضًا
 
@@ -40,7 +40,7 @@ void System::Drawing::Drawing2D::Matrix::VectorTransformPoints(const System::Det
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| pts | const System::Details::ArrayView\<Point\>\& | عرض مصفوفة يحتوي على النقاط التي سيتم تحويلها |
+| pts | const System::Details::ArrayView\<Point\>\& | عرض مصفوفة يحتوي على النقاط المراد تحويلها |
 
 ## انظر أيضًا
 

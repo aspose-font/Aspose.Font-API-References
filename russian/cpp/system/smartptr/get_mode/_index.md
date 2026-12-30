@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::get_Mode метод"
+title: "Метод System::SmartPtr::get_Mode"
 linktitle: "get_Mode"
 second_title: "Aspose.Font для C++"
-description: "System::SmartPtr::get_Mode метод. Получает режим указателя в C++."
+description: "Метод System::SmartPtr::get_Mode. Получает режим указателя в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system/smartptr/get_mode/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/smartptr/get_mode/
 ## SmartPtr::get_Mode method
 
 
-Получает режим указателя.
+Возвращает режим указателя.
 
 ```cpp
 SmartPtrMode System::SmartPtr<T>::get_Mode() const

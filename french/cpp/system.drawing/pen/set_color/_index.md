@@ -2,7 +2,7 @@
 title: "System::Drawing::Pen::set_Color méthode"
 linktitle: "set_Color"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Pen::set_Color méthode. Définit la couleur de ce stylo en C++."
+description: "System::Drawing::Pen::set_Color méthode. Définit la couleur de ce Pen en C++."
 type: docs
 weight: 2500
 url: /fr/cpp/system.drawing/pen/set_color/

@@ -6,7 +6,7 @@ type: docs
 url: /zh/javascript-cpp/core/asposefontprepare/
 ---
 
-_保存 BLOB 到内存文件系统以供处理._
+_保存 BLOB 到内存文件系统以进行处理。_
 
 ```js
 function AsposeFontPrepare(

@@ -10,7 +10,7 @@ url: /fr/cpp/system/string/compareto/
 ## String::CompareTo method
 
 
-Compare deux chaînes dans le style 'less-equals-more'. Utilise la culture actuelle.
+Compare deux chaînes dans le style « moins‑égal‑plus ». Utilise la culture actuelle.
 
 ```cpp
 int System::String::CompareTo(const String &str) const
@@ -27,7 +27,6 @@ Valeur négative si ceci est considéré inférieur à str, zéro s'ils correspo
 
 ## Voir aussi
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

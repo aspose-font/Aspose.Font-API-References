@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::IO::MemoryStream::WriteTo"
+title: "System::IO::MemoryStream::WriteTo metodo"
 linktitle: "WriteTo"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::IO::MemoryStream::WriteTo. Scrive il contenuto del buffer sottostante nello stream specificato in C++."
+description: "System::IO::MemoryStream::WriteTo metodo. Scrive il contenuto del buffer sottostante nel flusso specificato in C++."
 type: docs
 weight: 2100
 url: /it/cpp/system.io/memorystream/writeto/
@@ -19,7 +19,7 @@ virtual void System::IO::MemoryStream::WriteTo(SharedPtr<Stream> stream)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | SharedPtr\<Stream\> | Lo stream su cui scrivere |
+| flusso | SharedPtr\<Stream\> | Il flusso su cui scrivere |
 
 ## Vedi anche
 

@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/webrequest/get_usedefaultcredentials/
 ## WebRequest::get_UseDefaultCredentials method
 
 
-Получает значение, указывающее, равно ли свойство 'Credential' свойству 'DefaultCredentials'.
+Возвращает значение, указывающее, равен ли параметр 'Credential' параметру 'DefaultCredentials'.
 
 ```cpp
 virtual bool System::Net::WebRequest::get_UseDefaultCredentials()
@@ -19,7 +19,7 @@ virtual bool System::Net::WebRequest::get_UseDefaultCredentials()
 
 ### ReturnValue
 
-Значение, указывающее, равно ли свойство 'Credential' свойству 'DefaultCredentials'.
+Значение, указывающее, равен ли параметр 'Credential' параметру 'DefaultCredentials'.
 
 ## См. также
 

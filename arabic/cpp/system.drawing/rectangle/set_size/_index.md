@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Rectangle::set_Size method"
+title: "طريقة System::Drawing::Rectangle::set_Size"
 linktitle: "set_Size"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Rectangle::set_Size method. يحدد عرض وارتفاع المستطيل الممثل بواسطة الكائن الحالي في C++."
+description: "طريقة System::Drawing::Rectangle::set_Size. تقوم بتعيين عرض وارتفاع المستطيل الممثل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 2500
 url: /ar/cpp/system.drawing/rectangle/set_size/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/rectangle/set_size/
 ## Rectangle::set_Size method
 
 
-يضبط العرض والارتفاع للمستطيل الممثل بالكائن الحالي.
+يضبط العرض والارتفاع للمستطيل الممثل بواسطة الكائن الحالي.
 
 ```cpp
 void System::Drawing::Rectangle::set_Size(Size value)
@@ -19,7 +19,7 @@ void System::Drawing::Rectangle::set_Size(Size value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| value | Size | مثال على فئة [Size](../../size/) يحدد قيم العرض والارتفاع لتعيينها |
+| value | Size | كائن من فئة [Size](../../size/) يحدد قيم العرض والارتفاع لتعيينها |
 
 ## انظر أيضًا
 

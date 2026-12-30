@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::BaseSet::iterator typedef"
 linktitle: "iteratore"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::BaseSet::iterator typedef. Tipo di iteratore in C++."
+description: "typedef System::Collections::Generic::BaseSet::iterator. Tipo di iteratore in C++."
 type: docs
-weight: 2300
+weight: 2400
 url: /it/cpp/system.collections.generic/baseset/iterator/
 ---
 ## iterator typedef
@@ -13,7 +13,7 @@ url: /it/cpp/system.collections.generic/baseset/iterator/
 Tipo di iteratore.
 
 ```cpp
-using System::Collections::Generic::BaseSet< T, SET_T >::iterator =  typename set_t::iterator
+using System::Collections::Generic::BaseSet< T, SET_T >::iterator = typename set_t::iterator
 ```
 
 ## Vedi anche

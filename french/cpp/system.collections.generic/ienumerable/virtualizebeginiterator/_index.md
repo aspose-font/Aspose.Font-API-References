@@ -4,7 +4,7 @@ linktitle: "virtualizeBeginIterator"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Generic::IEnumerable::virtualizeBeginIterator method. Obtient l'implémentation de l'itérateur de début pour le conteneur actuel en C++."
 type: docs
-weight: 3300
+weight: 4100
 url: /fr/cpp/system.collections.generic/ienumerable/virtualizebeginiterator/
 ---
 ## IEnumerable::virtualizeBeginIterator method
@@ -19,7 +19,7 @@ virtual virtualized_iterator * System::Collections::Generic::IEnumerable<T>::vir
 
 ### ReturnValue
 
-Pointeur vers l'objet noyau d'itérateur nouvellement créé.
+Pointeur vers l’objet noyau d’itérateur nouvellement créé.
 
 ## Voir aussi
 

@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfposttable/get_maxmemtype42/
 ## TtfPostTable::get_MaxMemType42 method
 
 
-Gibt uint32 maxMemType42 zurück, den maximalen Speicherverbrauch, wenn eine TrueType-Schrift als Type 42 [Font](../../../aspose.font/font/) heruntergeladen wird.
+Ermittelt uint32 maxMemType42 die maximale Speichernutzung, wenn eine TrueType-Schriftart als Type 42 [Font](../../../aspose.font/font/) heruntergeladen wird.
 
 ```cpp
 uint32_t Aspose::Font::TtfTables::TtfPostTable::get_MaxMemType42()

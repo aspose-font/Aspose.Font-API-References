@@ -1,8 +1,8 @@
 ---
-title: "Metodo get_DisplayName di System::Text::EncodingInfo"
+title: "Metodo System::Text::EncodingInfo::get_DisplayName"
 linktitle: "get_DisplayName"
 second_title: "Aspose.Font per C++"
-description: "Metodo get_DisplayName di System::Text::EncodingInfo. Ottiene il nome completo localizzato della codifica in C++."
+description: "Metodo System::Text::EncodingInfo::get_DisplayName. Ottiene il nome completo localizzato della codifica in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.text/encodinginfo/get_displayname/

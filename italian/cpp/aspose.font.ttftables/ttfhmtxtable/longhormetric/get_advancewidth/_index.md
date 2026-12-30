@@ -1,8 +1,8 @@
 ---
-title: "metodo Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric::get_AdvanceWidth"
+title: "Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric::get_AdvanceWidth metodo"
 linktitle: "get_AdvanceWidth"
 second_title: "Aspose.Font per C++"
-description: "metodo Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric::get_AdvanceWidth. Ottiene il valore della larghezza di avanzamento in C++."
+description: "Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric::get_AdvanceWidth metodo. Ottiene il valore della larghezza di avanzamento in C++."
 type: docs
 weight: 200
 url: /it/cpp/aspose.font.ttftables/ttfhmtxtable/longhormetric/get_advancewidth/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfhmtxtable/longhormetric/get_advancewidth/
 ## LongHorMetric::get_AdvanceWidth method
 
 
-Ottiene il valore della larghezza di avanzamento.
+Restituisce il valore della larghezza di avanzamento.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric::get_AdvanceWidth() const

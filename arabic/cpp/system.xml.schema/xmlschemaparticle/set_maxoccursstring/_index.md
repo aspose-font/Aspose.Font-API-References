@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaParticle::set_MaxOccursString"
+title: "System::Xml::Schema::XmlSchemaParticle::set_MaxOccursString طريقة"
 linktitle: "set_MaxOccursString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaParticle::set_MaxOccursString. تُعيّن العدد كقيمة نصية. الحد الأقصى لعدد المرات التي يمكن أن يحدث فيها الجسيم في C++."
+description: "System::Xml::Schema::XmlSchemaParticle::set_MaxOccursString طريقة. يضبط العدد كقيمة نصية. الحد الأقصى لعدد المرات التي يمكن أن يحدث فيها الجسيم في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml.schema/xmlschemaparticle/set_maxoccursstring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaparticle/set_maxoccursstring/
 ## XmlSchemaParticle::set_MaxOccursString method
 
 
-يضبط العدد كقيمة نصية. الحد الأقصى لعدد مرات حدوث الجسيم.
+يضبط الرقم كقيمة نصية. الحد الأقصى لعدد المرات التي يمكن أن يحدث فيها الجسيم.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaParticle::set_MaxOccursString(const String &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaParticle::set_MaxOccursString(const String &v
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | القيمة التي سيتم تعيينها. |
+| القيمة | const String\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

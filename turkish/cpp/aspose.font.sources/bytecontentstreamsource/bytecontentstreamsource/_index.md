@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Sources::ByteContentStreamSource::ByteContentStreamSource yapıcı"
 linktitle: "ByteContentStreamSource"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Sources::ByteContentStreamSource::ByteContentStreamSource yapıcı. C++'ta yeni ByteContentStreamSource nesnesini başlatır."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Sources::ByteContentStreamSource::ByteContentStreamSource yapıcı. C++'da yeni bir ByteContentStreamSource nesnesi başlatır."
 type: docs
 weight: 100
 url: /tr/cpp/aspose.font.sources/bytecontentstreamsource/bytecontentstreamsource/
@@ -10,16 +10,16 @@ url: /tr/cpp/aspose.font.sources/bytecontentstreamsource/bytecontentstreamsource
 ## ByteContentStreamSource::ByteContentStreamSource constructor
 
 
-Yeni [ByteContentStreamSource](../) nesnesini başlatır.
+Yeni bir [ByteContentStreamSource](../) nesnesi başlatır.
 
 ```cpp
-Aspose::Font::Sources::ByteContentStreamSource::ByteContentStreamSource(System::ArrayPtr<uint8_t> fileContent)
+Aspose::Font::Sources::ByteContentStreamSource::ByteContentStreamSource(const System::ArrayPtr<uint8_t> &fileContent)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| fileContent | System::ArrayPtr\<uint8_t\> | Dosya baytları. |
+| fileContent | const System::ArrayPtr\<uint8_t\>\& | Dosya baytları. |
 
 ## Ayrıca Bakınız
 

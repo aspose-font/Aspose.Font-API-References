@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Diagnostics::Process::get_StandardOutput"
+title: "méthode System::Diagnostics::Process::get_StandardOutput"
 linktitle: "get_StandardOutput"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Diagnostics::Process::get_StandardOutput. Fournit un lecteur pour lire la sortie standard du processus. Non implémenté en C++."
+description: "méthode System::Diagnostics::Process::get_StandardOutput. Fournit un lecteur pour lire la sortie standard du processus. Non implémenté en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.diagnostics/process/get_standardoutput/

@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_NominalWidthX"
+title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_NominalWidthX طريقة"
 linktitle: "get_NominalWidthX"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_NominalWidthX. يحصل/يضبط nominalWidthX في C++."
+description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_NominalWidthX طريقة. يحصل/يضبط nominalWidthX في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_nominalwidthx/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_nominalwid
 ## PrivateDictDataProvider::get_NominalWidthX method
 
 
-الحصول على/تعيين nominalWidthX.
+يحصل/يضبط nominalWidthX.
 
 ```cpp
 int32_t Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_NominalWidthX()

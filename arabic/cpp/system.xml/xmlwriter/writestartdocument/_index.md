@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlWriter::WriteStartDocument"
 linktitle: "WriteStartDocument"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlWriter::WriteStartDocument. عند تجاوزها في فئة مشتقة، تقوم بكتابة إعلان XML بالإصدار \"1.0\" في C++."
+description: "طريقة System::Xml::XmlWriter::WriteStartDocument. عند تجاوزها في فئة مشتقة، تكتب إعلان XML بالإصدار \"1.0\" في C++."
 type: docs
 weight: 3100
 url: /ar/cpp/system.xml/xmlwriter/writestartdocument/
@@ -25,7 +25,7 @@ virtual void System::Xml::XmlWriter::WriteStartDocument()=0
 ## XmlWriter::WriteStartDocument(bool) method
 
 
-عند تجاوزها في فئة مشتقة، تكتب إعلان XML بالإصدار "1.0" وخصيصة standalone.
+عند تجاوزها في فئة مشتقة، تكتب إعلان XML بالإصدار "1.0" والخاصية المستقلة.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteStartDocument(bool standalone)=0
@@ -34,7 +34,7 @@ virtual void System::Xml::XmlWriter::WriteStartDocument(bool standalone)=0
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| standalone | bool | إذا **true**, يكتب "standalone=yes"؛ إذا **false**, يكتب "standalone=no". |
+| مستقل | bool | إذا كان **true**، يكتب "standalone=yes"؛ إذا كان **false**، يكتب "standalone=no". |
 
 ## انظر أيضًا
 

@@ -18,7 +18,7 @@ public override int GetHashCode()
 
 قيمة التجزئة للكائن
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [MultiLanguageString](../)
 * namespace [Aspose.Font](../../../aspose.font/)

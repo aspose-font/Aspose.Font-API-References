@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::NameValueCollection classe"
 linktitle: "NameValueCollection"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Specialized::NameValueCollection classe. Collection de paires de clés et valeurs String associées qui peuvent être accédées soit par la clé, soit par l'index en C++."
+description: "System::Collections::Specialized::NameValueCollection classe. Collection de clés String associées et de valeurs String qui peuvent être accessibles soit par la clé, soit par l'index en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.collections.specialized/namevaluecollection/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.specialized/namevaluecollection/
 ## NameValueCollection class
 
 
-Collection de paires de clés et valeurs [String](../../system/string/) associées qui peuvent être accédées soit par la clé, soit par l'index.
+Collection de clés [String](../../system/string/) associées et de valeurs [String](../../system/string/) qui peuvent être accessibles soit par la clé, soit par l'index.
 
 ```cpp
 class NameValueCollection : public System::Collections::Generic::ICollection<System::String>
@@ -20,8 +20,8 @@ class NameValueCollection : public System::Collections::Generic::ICollection<Sys
 
 | Méthode | Description |
 | --- | --- |
-| [Add](./add/)(const String\&) override | Remplacer la méthode [ICollection](../../system.collections/icollection/) - non implémentée. |
-| [Add](./add/)(const System::SharedPtr\<NameValueCollection\>\&) | Copie les entrées de la [NameValueCollection](./) spécifiée vers la collection actuelle. |
+| [Add](./add/)(const String\&) override | Remplace la méthode [ICollection](../../system.collections/icollection/) - non implémentée. |
+| [Add](./add/)(const System::SharedPtr\<NameValueCollection\>\&) | Copie les entrées de la [NameValueCollection](./) spécifiée vers l'actuelle. |
 | virtual [Add](./add/)(const String\&, const String\&) | Ajoute une entrée avec le nom et la valeur spécifiés. |
 | [Clear](./clear/)() override | Supprime tous les éléments. |
 | [Contains](./contains/)(const String\&) const override | Vérifie si l'élément est présent dans la collection. |
@@ -32,12 +32,12 @@ class NameValueCollection : public System::Collections::Generic::ICollection<Sys
 | virtual [get_Keys](./get_keys/)() | Obtient toutes les clés. |
 | [GetEnumerator](./getenumerator/)() override | Obtient l'énumérateur pour parcourir la collection. |
 | virtual [GetValues](./getvalues/)(const String\&) | Obtient les valeurs associées à la clé spécifiée. |
-| [HasKeys](./haskeys/)() | Obtient une valeur indiquant si la [NameValueCollection](./) contient des clés qui ne sont pas null. |
+| [HasKeys](./haskeys/)() | Obtient une valeur indiquant si la [NameValueCollection](./) contient des clés qui ne sont pas nulles. |
 | [idx_get](./idx_get/)(const String\&) | Obtient la valeur à l'index spécifié. |
 | [idx_set](./idx_set/)(const String\&, const String\&) | Définit la valeur d'une entrée. |
 | [NameValueCollection](./namevaluecollection/)() | Initialise une nouvelle instance de la classe [NameValueCollection](./) qui est vide. |
-| [NameValueCollection](./namevaluecollection/)(const System::SharedPtr\<NameValueCollection\>\&) | Copie les entrées du [NameValueCollection](./) spécifié vers un nouveau [NameValueCollection](./). |
-| [Remove](./remove/)(const String\&) override | Supprime l'élément spécifié. |
+| [NameValueCollection](./namevaluecollection/)(const System::SharedPtr\<NameValueCollection\>\&) | Copie les entrées de la [NameValueCollection](./) spécifiée vers une nouvelle [NameValueCollection](./). |
+| [Remove](./remove/)(const String\&) override | Supprime l'élément spécifique. |
 | virtual [Set](./set/)(const String\&, const String\&) | Définit la valeur d'une entrée. |
 | [virtualizeBeginConstIterator](./virtualizebeginconstiterator/)() const override | Obtient l'implémentation de l'itérateur const begin pour le conteneur actuel. |
 | [virtualizeBeginIterator](./virtualizebeginiterator/)() override | Obtient l'implémentation de l'itérateur begin pour le conteneur actuel. |

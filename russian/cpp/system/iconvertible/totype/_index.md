@@ -1,8 +1,8 @@
 ---
-title: "System::IConvertible::ToType метод"
+title: "Метод System::IConvertible::ToType"
 linktitle: "ToType"
 second_title: "Aspose.Font для C++"
-description: "System::IConvertible::ToType метод. Преобразует значение этого экземпляра в System::Object указанного System::Type, имеющего эквивалентное значение, используя указанные сведения о форматировании, зависящие от культуры, в C++."
+description: "Метод System::IConvertible::ToType. Преобразует значение этого экземпляра в System::Object указанного System::Type, имеющего эквивалентное значение, используя указанные сведения о форматировании, зависящие от культуры, в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system/iconvertible/totype/
@@ -19,12 +19,12 @@ virtual System::SharedPtr<System::Object> System::IConvertible::ToType(const Typ
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| conversionType | const TypeInfo\& | System::Type, в который преобразуется значение этого экземпляра. |
+| conversionType | const TypeInfo\& | System::Type, к которому преобразуется значение этого экземпляра. |
 | provider | System::SharedPtr\<System::IFormatProvider\> | Реализация интерфейса [System::IFormatProvider](../../iformatprovider/), предоставляющая сведения о форматировании, зависящие от культуры. |
 
 ### ReturnValue
 
-Экземпляр [System::Object](../../object/) типа conversionType, значение которого эквивалентно значению этого экземпляра.
+[System::Object](../../object/) экземпляр типа conversionType, значение которого эквивалентно значению этого экземпляра.
 
 ## См. также
 

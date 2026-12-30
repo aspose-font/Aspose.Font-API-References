@@ -1,8 +1,8 @@
 ---
 title: "System::IO::BufferedStream::Write Methode"
-linktitle: "Write"
+linktitle: "Schreiben"
 second_title: "Aspose.Font für C++"
-description: "System::IO::BufferedStream::Write Methode. Schreibt den angegebenen Teilbereich von Bytes aus dem angegebenen Byte-Array in den zugrunde liegenden Stream in C++."
+description: "System::IO::BufferedStream::Write Methode. Schreibt den angegebenen Teilbereich von Bytes aus dem angegebenen Byte‑Array in den zugrunde liegenden Stream in C++."
 type: docs
 weight: 1400
 url: /de/cpp/system.io/bufferedstream/write/
@@ -19,9 +19,9 @@ virtual void System::IO::BufferedStream::Write(const ArrayPtr<uint8_t> &buffer, 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Das Array, das die zu schreibenden Bytes enthält |
-| Offset | int32_t | Ein 0-basierter Index des Elements im **buffer**, an dem der zu schreibende Teilbereich beginnt |
-| count | int32_t | Die Anzahl der Elemente im zu schreibenden Teilbereich |
+| Puffer | const ArrayPtr\<uint8_t\>\& | Das Array, das die zu schreibenden Bytes enthält |
+| Versatz | int32_t | Ein 0‑basierter Index des Elements im **buffer**, an dem der zu schreibende Teilbereich beginnt |
+| Anzahl | int32_t | Die Anzahl der Elemente im zu schreibenden Teilbereich |
 
 ## Siehe auch
 
@@ -41,9 +41,9 @@ virtual void System::IO::BufferedStream::Write(const System::Details::ArrayView<
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const System::Details::ArrayView\<uint8_t\>\& | Das Array, das die zu schreibenden Bytes enthält |
-| Offset | int32_t | Ein 0-basierter Index des Elements im **buffer**, an dem der zu schreibende Teilbereich beginnt |
-| count | int32_t | Die Anzahl der Elemente im zu schreibenden Teilbereich |
+| Puffer | const System::Details::ArrayView\<uint8_t\>\& | Das Array, das die zu schreibenden Bytes enthält |
+| Versatz | int32_t | Ein 0‑basierter Index des Elements im **buffer**, an dem der zu schreibende Teilbereich beginnt |
+| Anzahl | int32_t | Die Anzahl der Elemente im zu schreibenden Teilbereich |
 
 ## Siehe auch
 

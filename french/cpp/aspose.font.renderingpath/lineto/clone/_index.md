@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::RenderingPath::LineTo::Clone méthode"
+title: "Méthode Aspose::Font::RenderingPath::LineTo::Clone"
 linktitle: "Clone"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::RenderingPath::LineTo::Clone méthode. Crée un nouvel objet qui est une copie de l'instance actuelle en C++."
+description: "Méthode Aspose::Font::RenderingPath::LineTo::Clone. Crée un nouvel objet qui est une copie de l'instance actuelle en C++."
 type: docs
 weight: 200
 url: /fr/cpp/aspose.font.renderingpath/lineto/clone/

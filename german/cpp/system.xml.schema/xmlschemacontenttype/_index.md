@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaContentType Aufzählung"
+title: "System::Xml::Schema::XmlSchemaContentType Enum"
 linktitle: "XmlSchemaContentType"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaContentType Aufzählung. Aufzählungen für das Inhaltsmodell des komplexen Typs. Dies stellt den Inhalt im nach‑Schema‑Validierungs‑Informationssatz (Infoset) in C++ dar."
+description: "System::Xml::Schema::XmlSchemaContentType Enum. Aufzählungen für das Inhaltsmodell des komplexen Typs. Dies stellt den Inhalt im Informationssatz nach der Schemagültigkeitsprüfung (Infoset) in C++ dar."
 type: docs
 weight: 7400
 url: /de/cpp/system.xml.schema/xmlschemacontenttype/
@@ -20,9 +20,9 @@ enum class XmlSchemaContentType
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| TextOnly | 0 | Nur‑Text‑Inhalt. |
-| Empty | 1 | Leerer Inhalt. |
-| ElementOnly | 2 | Nur‑Element‑Inhalt. |
+| TextOnly | 0 | Textinhalt. |
+| Leer | 1 | Leerer Inhalt. |
+| ElementOnly | 2 | Elementinhalt. |
 | Mixed | 3 | Gemischter Inhalt. |
 
 ## Siehe auch

@@ -1,8 +1,8 @@
 ---
-title: "constructeur Enumerator de System::Collections::Generic::_ValueCollection::Enumerator"
-linktitle: "Énumérateur"
+title: "System::Collections::Generic::_ValueCollection::Enumerator::Enumerator constructeur"
+linktitle: "Enumerator"
 second_title: "Aspose.Font pour C++"
-description: "constructeur Enumerator de System::Collections::Generic::_ValueCollection::Enumerator. Crée un énumérateur de valeurs pour le dictionnaire spécifié en C++."
+description: "System::Collections::Generic::_ValueCollection::Enumerator::Enumerator constructeur. Crée un énumérateur de valeurs pour le dictionnaire spécifié en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections.generic/_valuecollection/enumerator/enumerator/
@@ -19,7 +19,7 @@ System::Collections::Generic::_ValueCollection<Dict>::Enumerator::Enumerator(con
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| dict | const typename Dict::Ptr\& | [Dictionary](../../../dictionary/) à référencer. |
+| dict | const typename Dict::Ptr\& | [Dictionary](../../../dictionary/) pour référencer. |
 
 ## Voir aussi
 

@@ -1,10 +1,10 @@
 ---
-title: "classe System::WeakReference"
+title: "Classe System::WeakReference"
 linktitle: "WeakReference"
 second_title: "Aspose.Font pour C++"
-description: "classe System::WeakReference. Représente une référence faible, qui référence un objet tout en permettant que cet objet soit supprimé en C++."
+description: "Classe System::WeakReference. Représente une référence faible, qui référence un objet tout en permettant que cet objet soit supprimé en C++."
 type: docs
-weight: 7600
+weight: 8500
 url: /fr/cpp/system/weakreference/
 ---
 ## WeakReference class

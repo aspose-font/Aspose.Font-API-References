@@ -1,16 +1,16 @@
 ---
-title: "System::Collections::Generic::LinkedListNode Klasse"
+title: "Klasse System::Collections::Generic::LinkedListNode"
 linktitle: "LinkedListNode"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::LinkedListNode Klasse. Knoten einer verketteten Liste. Implementiert eine Wrapper‑Klasse über einen Iterator von std::list, der in einer verketteten Liste gekapselt ist. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse stets in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "Klasse System::Collections::Generic::LinkedListNode. Knoten einer verketteten Liste. Implementiert einen Wrapper über einen Iterator von std::list, der in einer verketteten Liste gekapselt ist. Objekte dieser Klasse sollten nur mit der Funktion System::MakeObject() alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse stets in einen System::SmartPtr‑Zeiger und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
-weight: 3200
+weight: 3600
 url: /de/cpp/system.collections.generic/linkedlistnode/
 ---
 ## LinkedListNode class
 
 
-Knoten einer verketteten Liste. Implementiert einen Wrapper über einen Iterator von std::list, der in einer verketteten Liste gekapselt ist. Objekte dieser Klasse sollten nur über die Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse stets in einen [System::SmartPtr](../../system/smartptr/)‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
+Knoten einer verketteten Liste. Implementiert einen Wrapper über einen Iterator von std::list, der in einer verketteten Liste gekapselt ist. Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse stets in einen [System::SmartPtr](../../system/smartptr/) Zeiger und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ```cpp
 template<typename T>class LinkedListNode : public System::Object
@@ -19,7 +19,7 @@ template<typename T>class LinkedListNode : public System::Object
 
 | Parameter | Beschreibung |
 | --- | --- |
-| T | Typ für gespeicherten Wert. |
+| T | Typ des gespeicherten Werts. |
 ## Methoden
 
 | Methode | Beschreibung |

@@ -1,16 +1,16 @@
 ---
-title: "Перечисление System::Net::DecompressionMethods"
+title: "System::Net::DecompressionMethods перечисление"
 linktitle: "DecompressionMethods"
 second_title: "Aspose.Font для C++"
-description: "Перечисление System::Net::DecompressionMethods. Перечисляет алгоритм сжатия‑разжатия в C++."
+description: "System::Net::DecompressionMethods перечисление. Перечисляет алгоритм сжатия‑разжатия в C++."
 type: docs
-weight: 4300
+weight: 4400
 url: /ru/cpp/system.net/decompressionmethods/
 ---
 ## DecompressionMethods enum
 
 
-Перечисляет алгоритм сжатия‑разжатия.
+Перечисляет алгоритмы сжатия‑расжатия.
 
 ```cpp
 enum class DecompressionMethods
@@ -20,7 +20,7 @@ enum class DecompressionMethods
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| Нет | 0 | Алгоритм сжатия‑разжатия не используется. |
+| None | 0 | Алгоритм сжатия‑разжатия не используется. |
 | GZip | 1 | Алгоритм сжатия‑разжатия gZip. |
 | Deflate | 2 | Алгоритм сжатия‑разжатия deflate. |
 

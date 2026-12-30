@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::MeteredBillingService::instance Feld"
-linktitle: "instance"
+title: "Aspose::Font::MeteredBillingService::instance-Feld"
+linktitle: "Instanz"
 second_title: "Aspose.Font für C++"
-description: "Wie man das instance Feld der Klasse Aspose::Font::MeteredBillingService in C++ verwendet."
+description: "Wie man das instance-Feld der Klasse Aspose::Font::MeteredBillingService in C++ verwendet."
 type: docs
 weight: 1100
 url: /de/cpp/aspose.font/meteredbillingservice/instance/

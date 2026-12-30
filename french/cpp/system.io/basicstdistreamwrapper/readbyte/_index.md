@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/basicstdistreamwrapper/readbyte/
 ## BasicSTDIStreamWrapper::ReadByte method
 
 
-Si le mode d'encapsulation est binaire, lit un octet unique depuis le stockage du dernier caractère décodé, sinon lit un caractère unique depuis le flux et le convertit en type uint8_t.
+Si le mode d'encapsulation est binaire, lit un octet unique depuis le stockage du dernier caractère décodé, sinon lit un caractère unique du flux et le convertit en type uint8_t.
 
 ```cpp
 virtual int System::IO::BasicSTDIStreamWrapper<T, typename>::ReadByte() override

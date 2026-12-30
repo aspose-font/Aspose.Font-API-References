@@ -19,19 +19,18 @@ bool System::Security::Cryptography::RSACryptoServiceProvider::VerifyData(const 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| buffer | const ByteArrayPtr\& | [Data](../../../system.data/) pour vérifier la signature. |
+| buffer | const ByteArrayPtr\& | [Data](../../../system.data/) pour vérifier la signature de. |
 | halg | const SharedPtr\<Object\>\& | Algorithme de hachage à utiliser. |
-| signature | const ByteArrayPtr\& | Signature telle que reçue. |
+| signature | const ByteArrayPtr\& | Signature telle qu'elle a été reçue. |
 
 ### ReturnValue
 
-True si la signature est valide, false sinon.
+Vrai si la signature est valide, faux sinon.
 
 ## Voir aussi
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [RSACryptoServiceProvider](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

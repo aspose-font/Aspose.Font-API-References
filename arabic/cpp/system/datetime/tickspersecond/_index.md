@@ -2,7 +2,7 @@
 title: "حقل System::DateTime::TicksPerSecond"
 linktitle: "TicksPerSecond"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::DateTime::TicksPerSecond. عدد النقرات في الثانية في C++."
+description: "حقل System::DateTime::TicksPerSecond. عدد الـ ticks في الثانية في C++."
 type: docs
 weight: 8100
 url: /ar/cpp/system/datetime/tickspersecond/

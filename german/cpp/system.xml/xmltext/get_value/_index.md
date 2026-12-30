@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlText::get_Value Methode"
+title: "System::Xml::XmlText::get_Value method"
 linktitle: "get_Value"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlText::get_Value Methode. Gibt den Wert des Knotens in C++ zurück."
+description: "System::Xml::XmlText::get_Value method. Gibt den Wert des Knotens in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/system.xml/xmltext/get_value/

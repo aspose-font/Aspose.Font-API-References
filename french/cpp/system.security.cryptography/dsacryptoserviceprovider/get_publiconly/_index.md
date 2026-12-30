@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Security::Cryptography::DSACryptoServiceProvider::get_PublicOnly"
-linktitle: "obtenir_PublicOnly"
+title: "System::Security::Cryptography::DSACryptoServiceProvider::get_PublicOnly méthode"
+linktitle: "get_PublicOnly"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Security::Cryptography::DSACryptoServiceProvider::get_PublicOnly. Vérifie si seule la clé publique est présente dans l'objet CSP en C++."
+description: "System::Security::Cryptography::DSACryptoServiceProvider::get_PublicOnly méthode. Vérifie si seule la clé publique est présente dans l'objet CSP en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.security.cryptography/dsacryptoserviceprovider/get_publiconly/
@@ -19,7 +19,7 @@ bool System::Security::Cryptography::DSACryptoServiceProvider::get_PublicOnly() 
 
 ### ReturnValue
 
-Vrai si la clé publique est présente et la clé privée ne l'est pas, faux sinon.
+Vrai si la clé publique est présente et que la clé privée ne l’est pas, sinon faux.
 
 ## Voir aussi
 

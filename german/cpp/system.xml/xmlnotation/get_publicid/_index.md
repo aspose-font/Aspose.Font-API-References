@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlNotation::get_PublicId-Methode"
+title: "System::Xml::XmlNotation::get_PublicId Methode"
 linktitle: "get_PublicId"
 second_title: "Aspose.Font für C++"
 description: "System::Xml::XmlNotation::get_PublicId Methode. Gibt den Wert des öffentlichen Identifikators in der Notationsdeklaration in C++ zurück."

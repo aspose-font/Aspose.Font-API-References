@@ -2,7 +2,7 @@
 title: "System::IO::STDOStreamWrapper typedef"
 linktitle: "STDOStreamWrapper"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::STDOStreamWrapper typedef. تخصيصات BasicSTDOStreamWrapper لأنواع الأحرف char في C++."
+description: "System::IO::STDOStreamWrapper typedef. تخصيصات من BasicSTDOStreamWrapper لأنواع الأحرف char في C++."
 type: docs
 weight: 4400
 url: /ar/cpp/system.io/stdostreamwrapper/
@@ -10,10 +10,10 @@ url: /ar/cpp/system.io/stdostreamwrapper/
 ## STDOStreamWrapper typedef
 
 
-تخصيصات [BasicSTDOStreamWrapper](../basicstdostreamwrapper/) لأنواع الأحرف char.
+تخصيصات من [BasicSTDOStreamWrapper](../basicstdostreamwrapper/) لأنواع الأحرف char.
 
 ```cpp
-using System::IO::STDOStreamWrapper =  BasicSTDOStreamWrapper<std::ostream>
+using System::IO::STDOStreamWrapper = BasicSTDOStreamWrapper<std::ostream>
 ```
 
 ## انظر أيضًا

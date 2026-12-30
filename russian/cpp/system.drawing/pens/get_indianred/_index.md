@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Pens::get_IndianRed"
+title: "System::Drawing::Pens::get_IndianRed метод"
 linktitle: "get_IndianRed"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Pens::get_IndianRed. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FFCD5C5C в C++."
+description: "System::Drawing::Pens::get_IndianRed метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FFCD5C5C в C++."
 type: docs
 weight: 5600
 url: /ru/cpp/system.drawing/pens/get_indianred/

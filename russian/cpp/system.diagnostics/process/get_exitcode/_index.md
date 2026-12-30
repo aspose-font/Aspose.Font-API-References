@@ -10,7 +10,7 @@ url: /ru/cpp/system.diagnostics/process/get_exitcode/
 ## Process::get_ExitCode method
 
 
-Возвращает код завершения процесса.
+Получает код завершения процесса.
 
 ```cpp
 int System::Diagnostics::Process::get_ExitCode() const

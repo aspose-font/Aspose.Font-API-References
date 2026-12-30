@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::DateTimeFormatInfo::get_AMDesignator طريقة"
+title: "طريقة System::Globalization::DateTimeFormatInfo::get_AMDesignator"
 linktitle: "get_AMDesignator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::DateTimeFormatInfo::get_AMDesignator طريقة. يحصل على محدد الصباح في C++."
+description: "طريقة System::Globalization::DateTimeFormatInfo::get_AMDesignator. يحصل على محدد الصباح AM في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.globalization/datetimeformatinfo/get_amdesignator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/datetimeformatinfo/get_amdesignator/
 ## DateTimeFormatInfo::get_AMDesignator method
 
 
-يحصل على مُحدِّد الصباح (AM).
+يحصل على محدد الصباح (AM).
 
 ```cpp
 String System::Globalization::DateTimeFormatInfo::get_AMDesignator() const
@@ -19,7 +19,7 @@ String System::Globalization::DateTimeFormatInfo::get_AMDesignator() const
 
 ### ReturnValue
 
-سلسلة محدد الصباح.
+سلسلة محدد الصباح AM.
 
 ## انظر أيضًا
 

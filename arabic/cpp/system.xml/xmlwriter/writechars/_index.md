@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlwriter/writechars/
 ## XmlWriter::WriteChars method
 
 
-عند تجاوزها في فئة مشتقة، تكتب النص مخزنًا مؤقتًا واحدًا في كل مرة.
+عند تجاوزها في فئة مشتقة، يكتب النص مخزنًا مؤقتًا واحدًا في كل مرة.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteChars(ArrayPtr<char16_t> buffer, int32_t index, int32_t count)=0
@@ -19,9 +19,9 @@ virtual void System::Xml::XmlWriter::WriteChars(ArrayPtr<char16_t> buffer, int32
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | ArrayPtr\<char16_t\> | مصفوفة أحرف تحتوي على النص المراد كتابته. |
-| الفهرس | int32_t | الموضع في المخزن المؤقت الذي يشير إلى بداية النص المراد كتابته. |
-| count | int32_t | عدد الأحرف المراد كتابتها. |
+| الذاكرة المؤقتة | ArrayPtr\<char16_t\> | مصفوفة أحرف تحتوي على النص المراد كتابته. |
+| المؤشر | int32_t | الموضع في المخزن المؤقت الذي يشير إلى بداية النص المراد كتابته. |
+| عدد | int32_t | عدد الأحرف المراد كتابتها. |
 
 ## انظر أيضًا
 

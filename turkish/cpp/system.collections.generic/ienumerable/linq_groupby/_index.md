@@ -1,10 +1,10 @@
 ---
 title: "System::Collections::Generic::IEnumerable::LINQ_GroupBy yöntemi"
 linktitle: "LINQ_GroupBy"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::Collections::Generic::IEnumerable sınıfının LINQ_GroupBy yöntemini nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "C++'da System::Collections::Generic::IEnumerable sınıfının LINQ_GroupBy yöntemini nasıl kullanılır."
 type: docs
-weight: 1700
+weight: 1900
 url: /tr/cpp/system.collections.generic/ienumerable/linq_groupby/
 ---
 ## IEnumerable::LINQ_GroupBy(System::Func\<Source, Key\>) method
@@ -55,11 +55,11 @@ template<typename Key> System::SharedPtr<IEnumerable<System::SharedPtr<System::L
 
 | Parametre | Açıklama |
 | --- | --- |
-| Anahtar | keyPredicate tarafından döndürülen anahtarın türü |
+| Key | keyPredicate tarafından döndürülen anahtarın tipi |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| keyPredicate | System::Func\<T, Key\> | Her öğe için anahtarı çıkartan bir işlev. |
+| keyPredicate | System::Func\<T, Key\> | Her eleman için anahtarı çıkartan bir fonksiyon. |
 
 ### ReturnValue
 
@@ -86,13 +86,13 @@ template<typename Key,typename Element> System::SharedPtr<IEnumerable<System::Sh
 
 | Parametre | Açıklama |
 | --- | --- |
-| Anahtar | keyPredicate tarafından döndürülen anahtarın türü |
-| Element | elementSelector tarafından döndürülen öğenin türü |
+| Key | keyPredicate tarafından döndürülen anahtarın tipi |
+| Öğe | elementSelector tarafından döndürülen elemanın tipi |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| keyPredicate | System::Func\<T, Key\> | Her öğe için anahtarı çıkartan bir işlev. |
-| elementSelector | System::Func\<T, Element\> | Her öğe için değer anahtarını çıkartan bir işlev. |
+| keyPredicate | System::Func\<T, Key\> | Her eleman için anahtarı çıkartan bir fonksiyon. |
+| elementSelector | System::Func\<T, Element\> | Her eleman için değer anahtarını çıkartan bir fonksiyon. |
 
 ### ReturnValue
 

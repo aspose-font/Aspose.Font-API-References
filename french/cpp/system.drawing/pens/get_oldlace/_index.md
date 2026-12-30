@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Pens::get_OldLace"
-linktitle: "obtenir_DentelleAncienne"
+title: "System::Drawing::Pens::get_OldLace méthode"
+linktitle: "get_OldLace"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Pens::get_OldLace. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFDF5E6 en C++."
+description: "System::Drawing::Pens::get_OldLace méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFDF5E6 en C++."
 type: docs
 weight: 9700
 url: /fr/cpp/system.drawing/pens/get_oldlace/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pens/get_oldlace/
 ## Pens::get_OldLace method
 
 
-Retourne un objet [Pen](../../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFDF5E6.
+Renvoie un objet [Pen](../../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFDF5E6.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_OldLace()

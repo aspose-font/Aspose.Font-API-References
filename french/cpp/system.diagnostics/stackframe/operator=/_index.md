@@ -2,7 +2,7 @@
 title: "System::Diagnostics::StackFrame::operator= méthode"
 linktitle: "operator="
 second_title: "Aspose.Font pour C++"
-description: "System::Diagnostics::StackFrame::operator= méthode. Pas de modification en C++."
+description: "System::Diagnostics::StackFrame::operator= méthode. Aucun changement en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.diagnostics/stackframe/operator=/
@@ -18,7 +18,6 @@ const StackFrame & System::Diagnostics::StackFrame::operator=(const StackFrame &
 
 ## Voir aussi
 
-* Class [StackFrame](../)
 * Class [StackFrame](../)
 * Namespace [System::Diagnostics](../../)
 * Library [Aspose.Font for C++](../../../)

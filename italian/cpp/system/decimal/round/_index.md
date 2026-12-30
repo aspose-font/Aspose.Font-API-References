@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Decimal::Round"
+title: "System::Decimal::Round metodo"
 linktitle: "Round"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Decimal::Round. Arrotonda il valore specificato al valore più vicino con il numero specificato di cifre frazionarie. Un parametro specifica il comportamento della funzione se il valore specificato è equidistante dai due numeri più vicini in C++."
+description: "System::Decimal::Round metodo. Arrotonda il valore specificato al valore più vicino con il numero specificato di cifre frazionarie. Un parametro specifica il comportamento della funzione se il valore specificato è equidistante dai due numeri più vicini in C++."
 type: docs
 weight: 4400
 url: /it/cpp/system/decimal/round/
@@ -21,7 +21,7 @@ static Decimal System::Decimal::Round(const Decimal &d, int digits, MidpointRoun
 | --- | --- | --- |
 | d | const Decimal\& | Il valore da arrotondare |
 | cifre | int | Il numero di cifre frazionarie nel valore arrotondato |
-| mode | MidpointRounding | Specifica come eseguire l'arrotondamento se **value** è equidistante dai due numeri più vicini. |
+| modalità | MidpointRounding | Specifica come eseguire l'arrotondamento se **value** è equidistante dai due numeri più vicini. |
 
 ### ReturnValue
 
@@ -29,7 +29,6 @@ Il numero con il numero specificato di cifre più vicino a **value**
 
 ## Vedi anche
 
-* Class [Decimal](../)
 * Enum [MidpointRounding](../../midpointrounding/)
 * Class [Decimal](../)
 * Namespace [System](../../)
@@ -47,7 +46,7 @@ static Decimal System::Decimal::Round(const Decimal &d, MidpointRounding mode=Mi
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | d | const Decimal\& | Il valore da arrotondare |
-| mode | MidpointRounding | Specifica come eseguire l'arrotondamento se **value** è equidistante dai due numeri più vicini. |
+| modalità | MidpointRounding | Specifica come eseguire l'arrotondamento se **value** è equidistante dai due numeri più vicini. |
 
 ### ReturnValue
 
@@ -55,7 +54,6 @@ static Decimal System::Decimal::Round(const Decimal &d, MidpointRounding mode=Mi
 
 ## Vedi anche
 
-* Class [Decimal](../)
 * Enum [MidpointRounding](../../midpointrounding/)
 * Class [Decimal](../)
 * Namespace [System](../../)

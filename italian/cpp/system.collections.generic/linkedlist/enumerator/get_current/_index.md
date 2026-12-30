@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/linkedlist/enumerator/get_current/
 ## Enumerator::get_Current method
 
 
-Restituisce l'elemento corrente.
+Ottiene l'elemento corrente.
 
 ```cpp
 MakeConstRef_t<T> System::Collections::Generic::LinkedList<T>::Enumerator::get_Current() const override

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlCharacterData::ReplaceData"
-linktitle: "RemplacerDonnées"
+title: "System::Xml::XmlCharacterData::ReplaceData méthode"
+linktitle: "ReplaceData"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlCharacterData::ReplaceData. Remplace le nombre spécifié de caractères à partir du décalage spécifié par la chaîne spécifiée en C++."
+description: "System::Xml::XmlCharacterData::ReplaceData méthode. Remplace le nombre spécifié de caractères à partir du décalage spécifié par la chaîne spécifiée en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.xml/xmlcharacterdata/replacedata/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlcharacterdata/replacedata/
 ## XmlCharacterData::ReplaceData method
 
 
-Remplace le nombre spécifié de caractères à partir de l'offset indiqué par la chaîne spécifiée.
+Remplace le nombre spécifié de caractères à partir de la position indiquée par la chaîne spécifiée.
 
 ```cpp
 virtual void System::Xml::XmlCharacterData::ReplaceData(int32_t offset, int32_t count, String strData)
@@ -21,7 +21,7 @@ virtual void System::Xml::XmlCharacterData::ReplaceData(int32_t offset, int32_t 
 | --- | --- | --- |
 | décalage | int32_t | La position dans la chaîne où commencer le remplacement. |
 | count | int32_t | Le nombre de caractères à remplacer. |
-| strData | String | Les nouvelles données qui remplacent les anciennes données de chaîne. |
+| strData | Chaîne | Les nouvelles données qui remplacent les anciennes données de chaîne. |
 
 ## Voir aussi
 

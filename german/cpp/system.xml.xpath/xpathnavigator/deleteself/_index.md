@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::DeleteSelf-Methode"
 linktitle: "DeleteSelf"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::DeleteSelf-Methode. Löscht den aktuellen Knoten und seine Kindknoten in C++."
+description: "System::Xml::XPath::XPathNavigator::DeleteSelf-Methode. Löscht den aktuellen Knoten und seine untergeordneten Knoten in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.xml.xpath/xpathnavigator/deleteself/

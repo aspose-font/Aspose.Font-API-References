@@ -1,8 +1,8 @@
 ---
-title: "System::Runtime::Serialization::FormatterConverter::ToByte Methode"
+title: "System::Runtime::Serialization::FormatterConverter::ToByte-Methode"
 linktitle: "ToByte"
 second_title: "Aspose.Font für C++"
-description: "System::Runtime::Serialization::FormatterConverter::ToByte Methode. Konvertiert einen Wert in ein uint8_t in C++."
+description: "System::Runtime::Serialization::FormatterConverter::ToByte-Methode. Konvertiert einen Wert in ein uint8_t in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.runtime.serialization/formatterconverter/tobyte/
@@ -28,7 +28,6 @@ Der konvertierte Wert.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

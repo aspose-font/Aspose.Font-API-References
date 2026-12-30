@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::FileSystemStreamSource::Clone method"
-linktitle: "Clona"
+title: "Aspose::Font::Sources::FileSystemStreamSource::Clone metodo"
+linktitle: "Clone"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Sources::FileSystemStreamSource::Clone method. Clona l'oggetto FileSystemStreamSource in C++."
+description: "Aspose::Font::Sources::FileSystemStreamSource::Clone metodo. Clona l'oggetto FileSystemStreamSource in C++."
 type: docs
 weight: 200
 url: /it/cpp/aspose.font.sources/filesystemstreamsource/clone/

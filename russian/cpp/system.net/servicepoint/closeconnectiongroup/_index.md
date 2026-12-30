@@ -19,7 +19,7 @@ bool System::Net::ServicePoint::CloseConnectionGroup(String connectionGroupName)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| connectionGroupName | String | Имя группы соединений. |
+| connectionGroupName | Строка | Имя группы соединений. |
 
 ### ReturnValue
 

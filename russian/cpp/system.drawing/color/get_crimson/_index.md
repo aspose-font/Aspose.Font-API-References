@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_Crimson метод"
 linktitle: "get_Crimson"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Color::get_Crimson метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации равно #FFDC143C в C++."
+description: "System::Drawing::Color::get_Crimson метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FFDC143C в C++."
 type: docs
 weight: 4100
 url: /ru/cpp/system.drawing/color/get_crimson/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Crimson()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

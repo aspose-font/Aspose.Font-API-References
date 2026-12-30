@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SimpleEnumerator::get_Current طريقة"
+title: "System::Collections::Generic::SimpleEnumerator::get_Current method"
 linktitle: "get_Current"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::SimpleEnumerator::get_Current طريقة. يسترجع العنصر ''current'' في C++."
+description: "System::Collections::Generic::SimpleEnumerator::get_Current method. يحصل على العنصر ''current'' في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.collections.generic/simpleenumerator/get_current/
@@ -19,7 +19,7 @@ MakeConstRef_t<Element> System::Collections::Generic::SimpleEnumerator<Container
 
 ### ReturnValue
 
-العنصر الحالي (إن وجد) أو عنصر مُنشأ افتراضيًا خلاف ذلك.
+العنصر الحالي (إن وجد) أو عنصر مُنشأ افتراضيًا إذا لم يكن كذلك.
 
 ## انظر أيضًا
 

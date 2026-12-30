@@ -19,8 +19,8 @@ void System::Net::WebHeaderCollection::Set(String name, String value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom de l'en-tête. |
-| valeur | String | La valeur à définir. |
+| nom | Chaîne | Le nom de l'en-tête. |
+| valeur | Chaîne | La valeur à définir. |
 
 ## Voir aussi
 

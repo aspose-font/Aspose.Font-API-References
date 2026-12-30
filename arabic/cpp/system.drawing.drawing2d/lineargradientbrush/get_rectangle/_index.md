@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Drawing2D::LinearGradientBrush::get_Rectangle"
+title: "System::Drawing::Drawing2D::LinearGradientBrush::get_Rectangle طريقة"
 linktitle: "get_Rectangle"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Drawing2D::LinearGradientBrush::get_Rectangle. تُرجع مستطيلًا محيطًا في C++."
+description: "System::Drawing::Drawing2D::LinearGradientBrush::get_Rectangle طريقة. يُرجع مستطيلًا محيطًا في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.drawing.drawing2d/lineargradientbrush/get_rectangle/

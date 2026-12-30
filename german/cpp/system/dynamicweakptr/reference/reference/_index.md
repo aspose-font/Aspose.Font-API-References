@@ -1,8 +1,8 @@
 ---
-title: "System::DynamicWeakPtr::Reference::Reference constructor"
-linktitle: "Reference"
+title: "System::DynamicWeakPtr::Reference::Reference Konstruktor"
+linktitle: "Referenz"
 second_title: "Aspose.Font für C++"
-description: "System::DynamicWeakPtr::Reference::Reference constructor. Erstellt eine Smart-Pointer-Referenz in C++."
+description: "System::DynamicWeakPtr::Reference::Reference Konstruktor. Erstellt eine Smart‑Pointer‑Referenz in C++."
 type: docs
 weight: 100
 url: /de/cpp/system/dynamicweakptr/reference/reference/
@@ -19,7 +19,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::Reference::Reference(DynamicWea
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| ptr | DynamicWeakPtr_\& | Rohreferenz auf Smart-Pointer. |
+| ptr | DynamicWeakPtr_\& | Rohreferenz auf Smart‑Pointer. |
 
 ## Siehe auch
 
@@ -31,7 +31,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::Reference::Reference(DynamicWea
 ## Reference::Reference(Reference\&&) constructor
 
 
-Erzeugt Smart-Pointer-Referenz mittels Move.
+Erzeugt Smart-Pointer-Referenz durch Move-Konstruktion.
 
 ```cpp
 System::DynamicWeakPtr<T, trunkMode, weakLeafs>::Reference::Reference(Reference &&reference) noexcept
@@ -44,7 +44,6 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::Reference::Reference(Reference 
 
 ## Siehe auch
 
-* Class [Reference](../)
 * Class [Reference](../)
 * Class [DynamicWeakPtr](../../)
 * Namespace [System](../../../)

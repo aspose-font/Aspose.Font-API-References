@@ -4,7 +4,7 @@ linktitle: "LINQ_Where"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::Generic::IEnumerable::LINQ_Where metodo. Filtra una sequenza in base al predicato specificato in C++."
 type: docs
-weight: 3100
+weight: 3800
 url: /it/cpp/system.collections.generic/ienumerable/linq_where/
 ---
 ## IEnumerable::LINQ_Where method
@@ -19,11 +19,11 @@ SharedPtr<IEnumerable<T>> System::Collections::Generic::IEnumerable<T>::LINQ_Whe
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| predicato | std::function\<bool(T)> | Una funzione che verifica ogni elemento per una certa condizione. |
+| predicato | std::function\<bool(T)> | Una funzione che testa ogni elemento per una certa condizione. |
 
 ### ReturnValue
 
-Un [IEnumerable](../) che contiene gli elementi filtrati.
+Un [IEnumerable](../) che contiene elementi filtrati.
 
 ## Vedi anche
 

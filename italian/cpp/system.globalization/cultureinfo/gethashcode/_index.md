@@ -1,8 +1,8 @@
 ---
-title: "Metodo GetHashCode di System::Globalization::CultureInfo"
-linktitle: "OttieniCodiceHash"
+title: "System::Globalization::CultureInfo::GetHashCode metodo"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
-description: "Metodo GetHashCode di System::Globalization::CultureInfo. Restituisce il codice hash dell'oggetto in C++."
+description: "System::Globalization::CultureInfo::GetHashCode metodo. Restituisce il codice hash dell'oggetto in C++."
 type: docs
 weight: 2800
 url: /it/cpp/system.globalization/cultureinfo/gethashcode/

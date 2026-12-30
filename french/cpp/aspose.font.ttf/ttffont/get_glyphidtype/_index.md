@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Ttf::TtfFont::get_GlyphIdType méthode"
-linktitle: "obtenir_TypeIdGlyph"
+linktitle: "get_GlyphIdType"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Ttf::TtfFont::get_GlyphIdType méthode. Obtient la spécification du type d'identifiant de glyphe en C++."
+description: "Aspose::Font::Ttf::TtfFont::get_GlyphIdType method. Obtient la spécification du type d'identifiant de glyphe en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/aspose.font.ttf/ttffont/get_glyphidtype/

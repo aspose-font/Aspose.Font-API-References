@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TransformationMatrix::UnScale"
+title: "Aspose::Font::TransformationMatrix::UnScale طريقة"
 linktitle: "UnScale"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TransformationMatrix::UnScale. يعيد قياس x1 و y1 ويعيد x و y قبل مصفوفة التحويل في C++."
+description: "Aspose::Font::TransformationMatrix::UnScale طريقة. يعيد قياس x1 و y1 ويعيد x و y قبل مصفوفة التحويل في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/aspose.font/transformationmatrix/unscale/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/transformationmatrix/unscale/
 ## TransformationMatrix::UnScale method
 
 
-يقوم بتقليل x1 و y1 ويعيد x و y قبل مصفوفة التحويل.
+يعيد تحجيم x1 و y1 ويعيد x و y قبل مصفوفة التحويل.
 
 ```cpp
 void Aspose::Font::TransformationMatrix::UnScale(double x1, double y1, double &x, double &y)
@@ -21,8 +21,8 @@ void Aspose::Font::TransformationMatrix::UnScale(double x1, double y1, double &x
 | --- | --- | --- |
 | x1 | double | الإحداثي x1. |
 | y1 | double | الإحداثي y1. |
-| x | double\& | الإحداثي x تم إرجاعه بعد التحجيم. |
-| y | double\& | الإحداثي y تم إرجاعه بعد التحجيم. |
+| x | double\& | الإحداثي x معاد قياسه. |
+| y | double\& | الإحداثي y معاد قياسه. |
 
 ## انظر أيضًا
 

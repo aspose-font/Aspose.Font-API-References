@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextReader::ResolveEntity طريقة"
+title: "طريقة System::Xml::XmlTextReader::ResolveEntity"
 linktitle: "ResolveEntity"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlTextReader::ResolveEntity طريقة. يحل مرجع الكيان لعقد EntityReference في C++."
+description: "طريقة System::Xml::XmlTextReader::ResolveEntity. تحل مرجع الكيان لعقد EntityReference في C++."
 type: docs
 weight: 5300
 url: /ar/cpp/system.xml/xmltextreader/resolveentity/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmltextreader/resolveentity/
 ## XmlTextReader::ResolveEntity method
 
 
-يحلّ مرجع الكيان لعقد **EntityReference**.
+يحل مرجع الكيان لعقد **EntityReference**.
 
 ```cpp
 void System::Xml::XmlTextReader::ResolveEntity() override

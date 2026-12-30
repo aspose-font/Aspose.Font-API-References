@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ReverseEnumerator::~ReverseEnumerator méthode"
+title: "Méthode System::Collections::Generic::ReverseEnumerator::~ReverseEnumerator"
 linktitle: "~ReverseEnumerator"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::ReverseEnumerator::~ReverseEnumerator méthode. Destructeur en C++."
+description: "Méthode System::Collections::Generic::ReverseEnumerator::~ReverseEnumerator. Destructeur en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.collections.generic/reverseenumerator/~reverseenumerator/

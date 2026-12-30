@@ -23,7 +23,7 @@ int System::Text::UTF7Encoding::GetMaxByteCount(int char_count) override
 
 ### ReturnValue
 
-Nombre d’octets suffisant pour encoder toute chaîne d’une longueur de caractères donnée.
+Nombre d'octets suffisants pour encoder toute chaîne de longueur de caractères donnée.
 
 ## Voir aussi
 

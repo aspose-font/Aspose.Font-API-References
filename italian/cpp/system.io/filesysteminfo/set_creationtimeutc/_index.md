@@ -10,7 +10,7 @@ url: /it/cpp/system.io/filesysteminfo/set_creationtimeutc/
 ## FileSystemInfo::set_CreationTimeUtc method
 
 
-Imposta l'ora di creazione dell'entità rappresentata dall'oggetto corrente come ora UTC.
+Imposta la data di creazione dell'entità rappresentata dall'oggetto corrente in ora UTC.
 
 ```cpp
 void System::IO::FileSystemInfo::set_CreationTimeUtc(DateTime value)

@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::Generic::LinkedList::RemoveFirst"
 linktitle: "RemoveFirst"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::LinkedList::RemoveFirst. تُزيل أول عقدة من القائمة في C++."
+description: "طريقة System::Collections::Generic::LinkedList::RemoveFirst. يزيل أول عقدة من القائمة في C++."
 type: docs
 weight: 2400
 url: /ar/cpp/system.collections.generic/linkedlist/removefirst/

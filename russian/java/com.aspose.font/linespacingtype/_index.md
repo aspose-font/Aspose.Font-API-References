@@ -1,6 +1,6 @@
 ---
 title: "RenderingUtils.LineSpacingType"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Тип межстрочного интервала."
 type: docs
 weight: 10
@@ -199,7 +199,7 @@ public static RenderingUtils.LineSpacingType valueOf(String name)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | java.lang.String |  |
+| name | java.lang.String |  |
 
 **Returns:**
 [LineSpacingType](../../com.aspose.font/linespacingtype)

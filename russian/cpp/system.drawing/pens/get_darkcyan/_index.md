@@ -2,7 +2,7 @@
 title: "Метод System::Drawing::Pens::get_DarkCyan"
 linktitle: "get_DarkCyan"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Pens::get_DarkCyan. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричном представлении, имеющим значение #FF008B8B в C++."
+description: "Метод System::Drawing::Pens::get_DarkCyan. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, значение которого #FF008B8B в C++."
 type: docs
 weight: 2300
 url: /ru/cpp/system.drawing/pens/get_darkcyan/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_darkcyan/
 ## Pens::get_DarkCyan method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричном представлении, имеющим значение #FF008B8B.
+Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, значение которого #FF008B8B.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_DarkCyan()

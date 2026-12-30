@@ -1,9 +1,9 @@
 ---
 title: "LicenseFlags"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل غلافًا مساعدًا لأعلام التضمين من حقل جدول OS/2 fsType."
 type: docs
-weight: 59
+weight: 62
 url: /ar/java/com.aspose.font/licenseflags/
 ---
 **Inheritance:**
@@ -21,14 +21,14 @@ public class LicenseFlags
 | [getClass()](#getClass--) |  |
 | [getFSType()](#getFSType--) | يحصل على قيمة fsType الخام من جدول OS/2 أو 0 إذا لم يكن هذا الحقل موجودًا في الجدول. |
 | [hashCode()](#hashCode--) |  |
-| [isBitmapOnlyEmbedding()](#isBitmapOnlyEmbedding--) | يكشف ما إذا كان fsType يسمح بالتضمين BitmapOnly. |
-| [isEditableEmbedding()](#isEditableEmbedding--) | يكشف ما إذا كان fsType يسمح بالتضمين Editable. |
+| [isBitmapOnlyEmbedding()](#isBitmapOnlyEmbedding--) | يكشف ما إذا كان fsType يسمح بتضمين BitmapOnly. |
+| [isEditableEmbedding()](#isEditableEmbedding--) | يكشف ما إذا كان fsType يسمح بتضمين Editable. |
 | [isFSTypeAbsent()](#isFSTypeAbsent--) | يرجع true إذا كان علم fsType غير موجود في جدول 'OS/2'. |
-| [isInstallableEmbedding()](#isInstallableEmbedding--) | يكشف ما إذا كان fsType هو التضمين Installable. |
-| [isNoSubsettingEmbedding()](#isNoSubsettingEmbedding--) | يكشف ما إذا كان fsType يسمح بالتضمين NoSubsetting. |
-| [isPreviewAndPrintEmbedding()](#isPreviewAndPrintEmbedding--) | يكشف ما إذا كان fsType يسمح بالتضمين Preview and Print. |
-| [isReservedType()](#isReservedType--) | يكشف ما إذا كان البت المحجوز (bit 0) مُعيّنًا لـ fsType. |
-| [isRestrictedLicenseEmbedding()](#isRestrictedLicenseEmbedding--) | يكشف ما إذا كان fsType هو التضمين Restricted License. |
+| [isInstallableEmbedding()](#isInstallableEmbedding--) | يكشف ما إذا كان fsType هو تضمين Installable. |
+| [isNoSubsettingEmbedding()](#isNoSubsettingEmbedding--) | يكشف ما إذا كان fsType يسمح بتضمين NoSubsetting. |
+| [isPreviewAndPrintEmbedding()](#isPreviewAndPrintEmbedding--) | يكشف ما إذا كان fsType يسمح بتضمين Preview و Print. |
+| [isReservedType()](#isReservedType--) | يكشف ما إذا كان البت المحجوز (bit 0) مضبوطًا لـ fsType. |
+| [isRestrictedLicenseEmbedding()](#isRestrictedLicenseEmbedding--) | يكشف ما إذا كان fsType هو تضمين Restricted License. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
@@ -86,20 +86,20 @@ public boolean isBitmapOnlyEmbedding()
 ```
 
 
-يكشف ما إذا كان fsType يسمح بالتضمين BitmapOnly.
+يكشف ما إذا كان fsType يسمح بتضمين BitmapOnly.
 
 **Returns:**
-boolean - يكشف ما إذا كان fsType يسمح بالتضمين BitmapOnly.
+boolean - يكشف ما إذا كان fsType يسمح بتضمين BitmapOnly.
 ### isEditableEmbedding() {#isEditableEmbedding--}
 ```
 public boolean isEditableEmbedding()
 ```
 
 
-يكشف ما إذا كان fsType يسمح بالتضمين Editable.
+يكشف ما إذا كان fsType يسمح بتضمين Editable.
 
 **Returns:**
-منطقي - يكتشف ما إذا كان fsType يسمح بالتضمين القابل للتحرير.
+boolean - يكشف ما إذا كان fsType يسمح بتضمين Editable.
 ### isFSTypeAbsent() {#isFSTypeAbsent--}
 ```
 public boolean isFSTypeAbsent()
@@ -109,57 +109,57 @@ public boolean isFSTypeAbsent()
 يرجع true إذا كان علم fsType غير موجود في جدول 'OS/2'.
 
 **Returns:**
-منطقي - صحيح إذا كانت علامة fsType غير موجودة في جدول 'OS/2'.
+boolean - True إذا كان علم fsType غير موجود في جدول 'OS/2'.
 ### isInstallableEmbedding() {#isInstallableEmbedding--}
 ```
 public boolean isInstallableEmbedding()
 ```
 
 
-يكشف ما إذا كان fsType هو التضمين Installable.
+يكشف ما إذا كان fsType هو تضمين Installable.
 
 **Returns:**
-منطقي - يكتشف ما إذا كان fsType هو تضمين قابل للتثبيت.
+boolean - يكشف ما إذا كان fsType هو تضمين Installable.
 ### isNoSubsettingEmbedding() {#isNoSubsettingEmbedding--}
 ```
 public boolean isNoSubsettingEmbedding()
 ```
 
 
-يكشف ما إذا كان fsType يسمح بالتضمين NoSubsetting.
+يكشف ما إذا كان fsType يسمح بتضمين NoSubsetting.
 
 **Returns:**
-منطقي - يكتشف ما إذا كان fsType يسمح بتضمين بدون تقطيع.
+boolean - يكشف ما إذا كان fsType يسمح بتضمين NoSubsetting.
 ### isPreviewAndPrintEmbedding() {#isPreviewAndPrintEmbedding--}
 ```
 public boolean isPreviewAndPrintEmbedding()
 ```
 
 
-يكشف ما إذا كان fsType يسمح بالتضمين Preview and Print.
+يكشف ما إذا كان fsType يسمح بتضمين Preview و Print.
 
 **Returns:**
-منطقي - يكتشف ما إذا كان fsType يسمح بتضمين المعاينة والطباعة.
+boolean - يكشف ما إذا كان fsType يسمح بتضمين Preview و Print.
 ### isReservedType() {#isReservedType--}
 ```
 public boolean isReservedType()
 ```
 
 
-يكشف ما إذا كان البت المحجوز (bit 0) مُعيّنًا لـ fsType.
+يكشف ما إذا كان البت المحجوز (bit 0) مضبوطًا لـ fsType.
 
 **Returns:**
-منطقي - يكتشف ما إذا كان البت المحجوز (البت 0) مضبوطًا لـ fsType.
+boolean - يكشف ما إذا كان البت المحجوز (bit 0) مضبوطًا لـ fsType.
 ### isRestrictedLicenseEmbedding() {#isRestrictedLicenseEmbedding--}
 ```
 public boolean isRestrictedLicenseEmbedding()
 ```
 
 
-يكشف ما إذا كان fsType هو التضمين Restricted License.
+يكشف ما إذا كان fsType هو تضمين Restricted License.
 
 **Returns:**
-منطقي - يكتشف ما إذا كان fsType هو تضمين برخصة مقيدة.
+boolean - يكشف ما إذا كان fsType هو تضمين Restricted License.
 ### notify() {#notify--}
 ```
 public final native void notify()

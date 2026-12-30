@@ -1,10 +1,10 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2::Verify metodu"
-linktitle: "Verify"
-second_title: "Aspose.Font için C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::Verify metodu. Sertifika zincirini C++'da doğrular."
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2::Verify method"
+linktitle: "Doğrula"
+second_title: "Aspose.Font C++ için"
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::Verify method. C++'ta sertifika zincirini doğrular."
 type: docs
-weight: 3000
+weight: 2400
 url: /tr/cpp/system.security.cryptography.x509certificates/x509certificate2/verify/
 ---
 ## X509Certificate2::Verify method
@@ -19,7 +19,7 @@ bool System::Security::Cryptography::X509Certificates::X509Certificate2::Verify(
 
 ### ReturnValue
 
-Sertifika geçerliyse doğru, aksi takdirde yanlış.
+Sertifika geçerliyse true, aksi takdirde false.
 
 ## Ayrıca Bakınız
 

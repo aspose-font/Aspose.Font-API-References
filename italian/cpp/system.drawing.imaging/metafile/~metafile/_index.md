@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::Metafile::~Metafile metodo"
+title: "Metodo System::Drawing::Imaging::Metafile::~Metafile"
 linktitle: "~Metafile"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Imaging::Metafile::~Metafile metodo. Distruttore in C++."
+description: "Metodo System::Drawing::Imaging::Metafile::~Metafile. Distruttore in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.drawing.imaging/metafile/~metafile/

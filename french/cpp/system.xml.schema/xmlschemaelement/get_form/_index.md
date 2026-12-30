@@ -19,7 +19,7 @@ XmlSchemaForm System::Xml::Schema::XmlSchemaElement::get_Form()
 
 ### ReturnValue
 
-La forme de l'élément. La valeur par défaut est celle de [XmlSchema::get_ElementFormDefault](../../xmlschema/get_elementformdefault/). Optionnel.
+La forme de l'élément. La valeur par défaut est celle de [XmlSchema::get_ElementFormDefault](../../xmlschema/get_elementformdefault/). Facultatif.
 
 ## Voir aussi
 

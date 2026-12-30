@@ -2,9 +2,9 @@
 title: "typedef System::String::reverse_iterator"
 linktitle: "reverse_iterator"
 second_title: "Aspose.Font для C++"
-description: "System::String::reverse_iterator typedef. Тип обратного итератора в C++."
+description: "typedef System::String::reverse_iterator. Тип обратного итератора в C++."
 type: docs
-weight: 7600
+weight: 7700
 url: /ru/cpp/system/string/reverse_iterator/
 ---
 ## reverse_iterator typedef
@@ -13,7 +13,7 @@ url: /ru/cpp/system/string/reverse_iterator/
 Тип обратного итератора.
 
 ```cpp
-using System::String::reverse_iterator =  std::reverse_iterator<const char16_t*>
+using System::String::reverse_iterator = std::reverse_iterator<const char16_t*>
 ```
 
 ## См. также

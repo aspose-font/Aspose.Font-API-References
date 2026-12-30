@@ -55,7 +55,7 @@ Le [ResultValueTask](../) représentera l'état et le résultat de la tâche fou
 ## ResultValueTask::ResultValueTask(const T\&) constructor
 
 
-Construit un [ResultValueTask](../) terminé avec le résultat spécifié.
+Construit un [ResultValueTask](../) complété avec le résultat spécifié.
 
 ```cpp
 System::Threading::Tasks::ResultValueTask<T>::ResultValueTask(const T &result)

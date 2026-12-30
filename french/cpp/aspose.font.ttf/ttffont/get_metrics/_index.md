@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::Ttf::TtfFont::get_Metrics méthode"
-linktitle: "obtenir_Métriques"
+linktitle: "get_Metrics"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::Ttf::TtfFont::get_Metrics méthode. Obtient les métriques de la police en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttf/ttffont/get_metrics/
 ## TtfFont::get_Metrics method
 
 
-Obtient les métriques du [Font](../../../aspose.font/font/).
+Obtient les métriques de la [Font](../../../aspose.font/font/).
 
 ```cpp
 System::SharedPtr<IFontMetrics> Aspose::Font::Ttf::TtfFont::get_Metrics() override

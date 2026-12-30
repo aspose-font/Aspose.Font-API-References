@@ -1,8 +1,8 @@
 ---
-title: "metodo Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric::get_LeftSideBearing"
+title: "Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric::get_LeftSideBearing metodo"
 linktitle: "get_LeftSideBearing"
 second_title: "Aspose.Font per C++"
-description: "metodo Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric::get_LeftSideBearing. Ottiene il valore del margine sinistro in C++."
+description: "Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric::get_LeftSideBearing metodo. Ottiene il valore del margine sinistro in C++."
 type: docs
 weight: 300
 url: /it/cpp/aspose.font.ttftables/ttfhmtxtable/longhormetric/get_leftsidebearing/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfhmtxtable/longhormetric/get_leftsidebearin
 ## LongHorMetric::get_LeftSideBearing method
 
 
-Ottiene il valore del margine sinistro.
+Restituisce il valore dello spazio laterale sinistro.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric::get_LeftSideBearing() const

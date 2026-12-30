@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Net::WebHeaderCollection::WebHeaderCollection"
+title: "System::Net::WebHeaderCollection::WebHeaderCollection costruttore"
 linktitle: "WebHeaderCollection"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Net::WebHeaderCollection::WebHeaderCollection. Crea una nuova istanza in C++."
+description: "System::Net::WebHeaderCollection::WebHeaderCollection costruttore. Costruisce una nuova istanza in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net/webheadercollection/webheadercollection/

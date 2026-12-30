@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::ChineseLunisolarCalendar::ChineseLunisolarCalendar constructor"
+title: "منشئ System::Globalization::ChineseLunisolarCalendar::ChineseLunisolarCalendar"
 linktitle: "ChineseLunisolarCalendar"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::ChineseLunisolarCalendar::ChineseLunisolarCalendar constructor. المُنشئ الافتراضي في C++."
+description: "منشئ System::Globalization::ChineseLunisolarCalendar::ChineseLunisolarCalendar. المنشئ الافتراضي في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.globalization/chineselunisolarcalendar/chineselunisolarcalendar/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/chineselunisolarcalendar/chineselunisolarcalen
 ## ChineseLunisolarCalendar::ChineseLunisolarCalendar constructor
 
 
-منشئ افتراضي.
+المنشئ الافتراضي.
 
 ```cpp
 System::Globalization::ChineseLunisolarCalendar::ChineseLunisolarCalendar()

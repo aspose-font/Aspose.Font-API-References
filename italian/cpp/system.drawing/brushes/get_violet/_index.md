@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_Violet method"
+title: "Metodo System::Drawing::Brushes::get_Violet"
 linktitle: "get_Violet"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Brushes::get_Violet method. Restituisce il colore di riempimento solido il cui valore esadecimale è #FFEE82EE in C++."
+description: "System::Drawing::Brushes::get_Violet metodo. Restituisce il colore di riempimento solido il cui valore esadecimale è #FFEE82EE in C++."
 type: docs
 weight: 13600
 url: /it/cpp/system.drawing/brushes/get_violet/

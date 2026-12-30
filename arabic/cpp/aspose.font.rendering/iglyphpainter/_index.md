@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Rendering::IGlyphPainter class"
+title: "Aspose::Font::Rendering::IGlyphPainter فئة"
 linktitle: "IGlyphPainter"
 second_title: "Aspose.Font لـ C++"
-description: "فئة Aspose::Font::Rendering::IGlyphPainter. تعرف طريقة لرسم الرموز في C++."
+description: "Aspose::Font::Rendering::IGlyphPainter فئة. يحدد طريقة لرسم الرموز في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.rendering/iglyphpainter/

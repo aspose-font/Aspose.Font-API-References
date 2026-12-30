@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Security::Cryptography::RSA::EncryptValue"
+title: "System::Security::Cryptography::RSA::EncryptValue метод"
 linktitle: "EncryptValue"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::Cryptography::RSA::EncryptValue. Шифрует значение, используя закрытый ключ, в C++."
+description: "System::Security::Cryptography::RSA::EncryptValue метод. Шифрует значение, используя закрытый ключ, на C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.security.cryptography/rsa/encryptvalue/

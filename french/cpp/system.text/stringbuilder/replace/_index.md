@@ -2,9 +2,9 @@
 title: "System::Text::StringBuilder::Replace méthode"
 linktitle: "Remplacer"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::StringBuilder::Replace méthode. Remplace le caractère via le constructeur en C++."
+description: "System::Text::StringBuilder::Replace méthode. Remplace le caractère dans le StringBuilder en C++."
 type: docs
-weight: 1500
+weight: 1600
 url: /fr/cpp/system.text/stringbuilder/replace/
 ---
 ## StringBuilder::Replace(char_t, char_t) method
@@ -28,7 +28,6 @@ Ce pointeur.
 
 ## Voir aussi
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -56,7 +55,6 @@ Ce pointeur.
 ## Voir aussi
 
 * Class [StringBuilder](../)
-* Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Replace(const String\&, const String\&) method
@@ -80,7 +78,6 @@ Ce pointeur.
 
 ## Voir aussi
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -108,7 +105,6 @@ Ce pointeur.
 
 ## Voir aussi
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)

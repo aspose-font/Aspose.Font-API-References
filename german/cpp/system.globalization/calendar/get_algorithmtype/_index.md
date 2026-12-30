@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::Calendar::get_AlgorithmType-Methode"
+title: "System::Globalization::Calendar::get_AlgorithmType Methode"
 linktitle: "get_AlgorithmType"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::Calendar::get_AlgorithmType-Methode. Gibt den Algorithmustyp zurück in C++."
+description: "System::Globalization::Calendar::get_AlgorithmType Methode. Ermittelt den Algorithmustyp in C++."
 type: docs
 weight: 1000
 url: /de/cpp/system.globalization/calendar/get_algorithmtype/

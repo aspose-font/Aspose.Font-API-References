@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::MetafileHeader::get_Bounds method"
+title: "System::Drawing::Imaging::MetafileHeader::get_Bounds طريقة"
 linktitle: "get_Bounds"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::MetafileHeader::get_Bounds method. يُرجِع مستطيلًا محيطًا لملف ميتا مرتبط بالكائن الحالي في C++."
+description: "System::Drawing::Imaging::MetafileHeader::get_Bounds طريقة. تُرجع مستطيلًا محيطًا لملف ميتافايل مرتبط بالكائن الحالي في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing.imaging/metafileheader/get_bounds/

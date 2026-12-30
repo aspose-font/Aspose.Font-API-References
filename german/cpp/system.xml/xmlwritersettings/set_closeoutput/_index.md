@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriterSettings::set_CloseOutput Methode"
 linktitle: "set_CloseOutput"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlWriterSettings::set_CloseOutput method. Legt einen Wert fest, der angibt, ob der XmlWriter den zugrunde liegenden Stream oder TextWriter ebenfalls schließen soll, wenn die XmlWriter::Close method in C++ aufgerufen wird."
+description: "System::Xml::XmlWriterSettings::set_CloseOutput Methode. Setzt einen Wert, der angibt, ob der XmlWriter den zugrunde liegenden Stream oder TextWriter ebenfalls schließen soll, wenn die XmlWriter::Close Methode in C++ aufgerufen wird."
 type: docs
 weight: 1900
 url: /de/cpp/system.xml/xmlwritersettings/set_closeoutput/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlwritersettings/set_closeoutput/
 ## XmlWriterSettings::set_CloseOutput method
 
 
-Legt einen Wert fest, der angibt, ob der [XmlWriter](../../xmlwriter/) den zugrunde liegenden Stream oder TextWriter ebenfalls schließen soll, wenn die [XmlWriter::Close](../../xmlwriter/close/) method aufgerufen wird.
+Setzt einen Wert, der angibt, ob der [XmlWriter](../../xmlwriter/) den zugrunde liegenden Stream oder TextWriter ebenfalls schließen soll, wenn die [XmlWriter::Close](../../xmlwriter/close/) Methode aufgerufen wird.
 
 ```cpp
 void System::Xml::XmlWriterSettings::set_CloseOutput(bool value)

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::SetLastAccessTimeUtc طريقة"
+title: "طريقة System::IO::File::SetLastAccessTimeUtc"
 linktitle: "SetLastAccessTimeUtc"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::File::SetLastAccessTimeUtc طريقة. غير مُنفَّذ في C++."
+description: "طريقة System::IO::File::SetLastAccessTimeUtc. غير مُنفَّذ في C++."
 type: docs
 weight: 3200
 url: /ar/cpp/system.io/file/setlastaccesstimeutc/

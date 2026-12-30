@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaParticle::set_MaxOccursString metodo"
+title: "System::Xml::Schema::XmlSchemaParticle::set_MaxOccursString method"
 linktitle: "set_MaxOccursString"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaParticle::set_MaxOccursString metodo. Imposta il numero come valore stringa. Numero massimo di volte in cui la particella può verificarsi in C++."
+description: "System::Xml::Schema::XmlSchemaParticle::set_MaxOccursString method. Imposta il numero come valore stringa. Numero massimo di volte in cui la particella può verificarsi in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.xml.schema/xmlschemaparticle/set_maxoccursstring/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaParticle::set_MaxOccursString(const String &v
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Il valore da impostare. |
+| valore | const String\\& | Il valore da impostare. |
 
 ## Vedi anche
 

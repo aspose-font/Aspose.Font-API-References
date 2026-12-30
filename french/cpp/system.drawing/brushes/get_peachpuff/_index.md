@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_PeachPuff méthode"
-linktitle: "obtenir_PêcheDouce"
+linktitle: "get_PeachPuff"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_PeachPuff méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFFFDAB9 en C++."
 type: docs

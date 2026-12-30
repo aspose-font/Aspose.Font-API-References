@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::GetInstance метод"
 linktitle: "GetInstance"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::NumberFormatInfo::GetInstance метод. Получает форматировщик, связанный с поставщиком формата в C++."
+description: "System::Globalization::NumberFormatInfo::GetInstance метод. Получает форматировщик, связанный с поставщиком формата, в C++."
 type: docs
 weight: 6200
 url: /ru/cpp/system.globalization/numberformatinfo/getinstance/
@@ -19,7 +19,7 @@ static NumberFormatInfoPtr System::Globalization::NumberFormatInfo::GetInstance(
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| поставщик | const IFormatProviderPtr\& | Поставщик, для которого необходимо получить формат. |
+| provider | const IFormatProviderPtr\& | Провайдер для получения формата. |
 
 ### ReturnValue
 

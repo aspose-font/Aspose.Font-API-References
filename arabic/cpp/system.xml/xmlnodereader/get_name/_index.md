@@ -28,10 +28,10 @@ String System::Xml::XmlNodeReader::get_Name() override
 |-|-|
 | نوع العقدة | الاسم |
 | Attribute | اسم السمة. |
-| نوع المستند | اسم نوع المستند. |
-| Element | اسم الوسم. |
-| مرجع كيان | اسم الكيان المشار إليه. |
-| تعليمات المعالجة | هدف تعليمات المعالجة. |
+| DocumentType | اسم نوع المستند. |
+| Element | اسم العلامة. |
+| EntityReference | اسم الكيان المشار إليه. |
+| ProcessingInstruction | هدف تعليمات المعالجة. |
 | XmlDeclaration | السلسلة الحرفية xml. |
 
 ## انظر أيضًا

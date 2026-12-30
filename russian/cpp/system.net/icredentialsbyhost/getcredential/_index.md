@@ -1,8 +1,8 @@
 ---
-title: "System::Net::ICredentialsByHost::GetCredential метод"
+title: "Метод System::Net::ICredentialsByHost::GetCredential"
 linktitle: "GetCredential"
 second_title: "Aspose.Font для C++"
-description: "System::Net::ICredentialsByHost::GetCredential метод. Информация RTTI в C++."
+description: "Метод System::Net::ICredentialsByHost::GetCredential. Информация RTTI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net/icredentialsbyhost/getcredential/
@@ -19,9 +19,9 @@ virtual System::SharedPtr<NetworkCredential> System::Net::ICredentialsByHost::Ge
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| host | String | Хост, который аутентифицирует клиента. |
-| port | int32_t | Номер порта хоста. |
-| authenticationType | String | Тип аутентификации. |
+| хост | Строка | Хост, аутентифицирующий клиента. |
+| порт | int32_t | Номер порта хоста. |
+| authenticationType | Строка | Тип аутентификации. |
 ## Примечания
 
 

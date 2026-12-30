@@ -2,7 +2,7 @@
 title: "System::Net::ServicePoint::get_IdleSince метод"
 linktitle: "get_IdleSince"
 second_title: "Aspose.Font для C++"
-description: "System::Net::ServicePoint::get_IdleSince метод. Возвращает дату и время последнего соединения с узлом в C++."
+description: "System::Net::ServicePoint::get_IdleSince метод. Возвращает дату и время последнего соединения с хостом в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.net/servicepoint/get_idlesince/
@@ -19,7 +19,7 @@ DateTime System::Net::ServicePoint::get_IdleSince()
 
 ### ReturnValue
 
-Дата и время последнего соединения с узлом.
+Дата и время последнего соединения с хостом.
 
 ## См. также
 

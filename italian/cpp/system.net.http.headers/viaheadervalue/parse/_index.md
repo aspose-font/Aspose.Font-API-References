@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ViaHeaderValue::Parse metodo"
+title: "System::Net::Http::Headers::ViaHeaderValue::Parse method"
 linktitle: "Analizza"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::ViaHeaderValue::Parse metodo. Converte una stringa passata in un'istanza della classe ViaHeaderValue in C++."
+description: "System::Net::Http::Headers::ViaHeaderValue::Parse method. Converte una stringa passata in un'istanza della classe ViaHeaderValue in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.net.http.headers/viaheadervalue/parse/
@@ -28,7 +28,6 @@ Un'istanza della classe [ViaHeaderValue](../).
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ViaHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [ViaHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

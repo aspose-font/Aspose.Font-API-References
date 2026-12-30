@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::Thread::set_CurrentCulture"
+title: "System::Threading::Thread::set_CurrentCulture metodo"
 linktitle: "set_CurrentCulture"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::Thread::set_CurrentCulture. Imposta la cultura del thread in C++."
+description: "System::Threading::Thread::set_CurrentCulture metodo. Imposta la cultura del thread in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.threading/thread/set_currentculture/

@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/ipendpoint/anyport/
 ## AnyPort field
 
 
-Une valeur qui indique si n'importe quel port peut être utilisé.
+Une valeur indiquant si n'importe quel port peut être utilisé.
 
 ```cpp
 static const int32_t System::Net::IPEndPoint::AnyPort

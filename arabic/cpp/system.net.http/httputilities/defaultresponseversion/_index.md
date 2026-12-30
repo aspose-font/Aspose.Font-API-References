@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpUtilities::DefaultResponseVersion حقل"
+title: "حقل System::Net::Http::HttpUtilities::DefaultResponseVersion"
 linktitle: "DefaultResponseVersion"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::HttpUtilities::DefaultResponseVersion حقل. الإصدار الافتراضي لبروتوكول HTTP لتلقي الاستجابات في C++."
+description: "الحقل System::Net::Http::HttpUtilities::DefaultResponseVersion. الإصدار الافتراضي لبروتوكول HTTP لتلقي الاستجابات في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net.http/httputilities/defaultresponseversion/

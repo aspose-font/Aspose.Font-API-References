@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Path::ToString méthode"
+title: "System::IO::Path::ToString method"
 linktitle: "ToString"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::Path::ToString méthode. Retourne une représentation sous forme de chaîne de l'objet path de Boost spécifié en C++."
+description: "System::IO::Path::ToString method. Retourne une représentation sous forme de chaîne de l'objet Boost''s path spécifié en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.io/path/tostring/

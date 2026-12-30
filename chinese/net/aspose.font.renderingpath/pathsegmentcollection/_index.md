@@ -3,7 +3,7 @@ title: "类 PathSegmentCollection"
 second_title: "Aspose.Font for .NET API 参考"
 description: "Aspose.Font.RenderingPath.PathSegmentCollection 类。表示路径段集合"
 type: docs
-weight: 690
+weight: 730
 url: /zh/net/aspose.font.renderingpath/pathsegmentcollection/
 ---
 ## PathSegmentCollection class
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.renderingpath/pathsegmentcollection/
 public class PathSegmentCollection : List<IPathSegment>
 ```
 
-### 另见
+### 另请参阅
 
 * interface [IPathSegment](../ipathsegment/)
 * namespace [Aspose.Font.RenderingPath](../../aspose.font.renderingpath/)

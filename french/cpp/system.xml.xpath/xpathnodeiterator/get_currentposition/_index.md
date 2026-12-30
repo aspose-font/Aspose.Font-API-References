@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XPath::XPathNodeIterator::get_CurrentPosition"
+title: "System::Xml::XPath::XPathNodeIterator::get_CurrentPosition method"
 linktitle: "get_CurrentPosition"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XPath::XPathNodeIterator::get_CurrentPosition. Lorsqu'elle est remplacée dans une classe dérivée, obtient l'index de la position actuelle dans l'ensemble de nœuds sélectionné en C++."
+description: "System::Xml::XPath::XPathNodeIterator::get_CurrentPosition method. Lorsqu'il est remplacé dans une classe dérivée, obtient l'indice de la position actuelle dans l'ensemble de nœuds sélectionné en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.xml.xpath/xpathnodeiterator/get_currentposition/
@@ -19,7 +19,7 @@ virtual int32_t System::Xml::XPath::XPathNodeIterator::get_CurrentPosition()=0
 
 ### ReturnValue
 
-L'index de la position actuelle.
+L'indice de la position actuelle.
 
 ## Voir aussi
 

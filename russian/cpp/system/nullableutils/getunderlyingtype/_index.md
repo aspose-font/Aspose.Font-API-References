@@ -1,8 +1,8 @@
 ---
-title: "метод System::NullableUtils::GetUnderlyingType"
+title: "Метод System::NullableUtils::GetUnderlyingType"
 linktitle: "GetUnderlyingType"
 second_title: "Aspose.Font для C++"
-description: "метод System::NullableUtils::GetUnderlyingType. Возвращает аргумент типа, лежащий в основе указанного nullable‑типа в C++."
+description: "Метод System::NullableUtils::GetUnderlyingType. Возвращает базовый типовой аргумент указанного nullable‑типа в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/nullableutils/getunderlyingtype/
@@ -23,7 +23,7 @@ static const System::TypeInfo & System::NullableUtils::GetUnderlyingType(const S
 
 ### ReturnValue
 
-Аргумент типа параметра nullableType, если параметр nullableType является закрытым обобщённым nullable‑типом; в противном случае — null
+Типовой аргумент параметра nullableType, если параметр nullableType является закрытым обобщённым nullable‑типом; иначе null.
 
 ## См. также
 

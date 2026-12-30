@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::BaseDictionary::ContainsKey"
+title: "System::Collections::Generic::BaseDictionary::ContainsKey طريقة"
 linktitle: "ContainsKey"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::BaseDictionary::ContainsKey. يتحقق مما إذا كان المفتاح موجودًا في القاموس في C++."
+description: "System::Collections::Generic::BaseDictionary::ContainsKey طريقة. يتحقق مما إذا كان المفتاح موجودًا في القاموس في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.collections.generic/basedictionary/containskey/
@@ -19,11 +19,11 @@ bool System::Collections::Generic::BaseDictionary<Map>::ContainsKey(const key_t 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المفتاح | const key_t\& | المفتاح للبحث عنه. |
+| key | const key_t\& | المفتاح للبحث عنه. |
 
 ### ReturnValue
 
-true إذا كان المفتاح موجودًا، false خلاف ذلك.
+صحيح إذا كان المفتاح موجودًا، خطأ إذا لم يكن موجودًا.
 
 ## انظر أيضًا
 

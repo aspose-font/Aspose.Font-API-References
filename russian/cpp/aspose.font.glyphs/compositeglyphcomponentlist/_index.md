@@ -1,8 +1,8 @@
 ---
-title: "Класс Aspose::Font::Glyphs::CompositeGlyphComponentList"
+title: "Aspose::Font::Glyphs::CompositeGlyphComponentList класс"
 linktitle: "CompositeGlyphComponentList"
 second_title: "Aspose.Font для C++"
-description: "Класс Aspose::Font::Glyphs::CompositeGlyphComponentList. Представляет список составных компонентов глифа в C++."
+description: "Aspose::Font::Glyphs::CompositeGlyphComponentList класс. Представляет список компонентов составного глифа в C++."
 type: docs
 weight: 300
 url: /ru/cpp/aspose.font.glyphs/compositeglyphcomponentlist/
@@ -20,7 +20,7 @@ class CompositeGlyphComponentList : public System::Collections::Generic::List<Sy
 
 | Метод | Описание |
 | --- | --- |
-| [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | Установите n‑й аргумент шаблона как слабый указатель (а не shared). Позволяет переключать указатели в контейнерах в режим weak. |
+| [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | Установите n‑й шаблонный аргумент как слабый указатель (а не shared). Позволяет переключать указатели в контейнерах в режим weak. |
 ## См. также
 
 * Class [List](../../system.collections.generic/list/)

@@ -28,6 +28,5 @@ static DateTimeOffset System::DateTimeOffset::FromFileTime(int64_t file_time)
 ## См. также
 
 * Class [DateTimeOffset](../)
-* Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

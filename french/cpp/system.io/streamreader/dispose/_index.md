@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StreamReader::Dispose method"
+title: "System::IO::StreamReader::Dispose méthode"
 linktitle: "Dispose"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::StreamReader::Dispose method. Libère toutes les ressources utilisées par l'objet actuel et ferme le flux sous-jacent en C++."
+description: "System::IO::StreamReader::Dispose méthode. Libère toutes les ressources utilisées par l'objet actuel et ferme le flux sous-jacent en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.io/streamreader/dispose/

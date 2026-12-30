@@ -1,10 +1,10 @@
 ---
-title: "Campo System::Text::Encoding::DEFAULT_CODE_PAGE"
+title: "System::Text::Encoding::DEFAULT_CODE_PAGE campo"
 linktitle: "DEFAULT_CODE_PAGE"
 second_title: "Aspose.Font per C++"
-description: "Campo System::Text::Encoding::DEFAULT_CODE_PAGE. Valore predefinito della pagina di codifica in C++."
+description: "System::Text::Encoding::DEFAULT_CODE_PAGE campo. Valore predefinito della pagina di codice in C++."
 type: docs
-weight: 4300
+weight: 4400
 url: /it/cpp/system.text/encoding/default_code_page/
 ---
 ## DEFAULT_CODE_PAGE field

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1FontMetrics::get_CapHeight طريقة"
+title: "طريقة Aspose::Font::Type1::Type1FontMetrics::get_CapHeight"
 linktitle: "get_CapHeight"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Type1::Type1FontMetrics::get_CapHeight طريقة. يحصل على قيمة ارتفاع الحرف الكبير في C++."
+description: "طريقة Aspose::Font::Type1::Type1FontMetrics::get_CapHeight. يحصل على قيمة ارتفاع الحرف الرأسي في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.type1/type1fontmetrics/get_capheight/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.type1/type1fontmetrics/get_capheight/
 ## Type1FontMetrics::get_CapHeight method
 
 
-يحصل على قيمة ارتفاع الحرف الرأسي.
+يحصل على قيمة ارتفاع الحرف الكبير.
 
 ```cpp
 double Aspose::Font::Type1::Type1FontMetrics::get_CapHeight() const

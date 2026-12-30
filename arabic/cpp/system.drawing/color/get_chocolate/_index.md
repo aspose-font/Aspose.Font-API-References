@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/color/get_chocolate/
 ## Color::get_Chocolate method
 
 
-إرجاع لون تكون قيمة ARGB الخاصة به في الصيغة السداسية عشرية هي #FFD2691E.
+يعيد لونًا تكون قيمته ARGB في الصيغة السداسية العشرية #FFD2691E.
 
 ```cpp
 static Color System::Drawing::Color::get_Chocolate()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Chocolate()
 
 ## انظر أيضًا
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

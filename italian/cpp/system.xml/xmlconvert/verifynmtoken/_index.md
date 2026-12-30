@@ -19,11 +19,11 @@ static String System::Xml::XmlConvert::VerifyNMTOKEN(const String &name)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome | const String\& | La stringa che desideri verificare. |
+| nome | const String\\& | La stringa che desideri verificare. |
 
 ### ReturnValue
 
-Il token di nome, se è un NMTOKEN valido.
+Il token del nome, se è un NMTOKEN valido.
 
 ## Vedi anche
 

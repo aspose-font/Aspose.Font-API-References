@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::SystemFonts::get_MessageBoxFont"
+title: "System::Drawing::SystemFonts::get_MessageBoxFont méthode"
 linktitle: "get_MessageBoxFont"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::SystemFonts::get_MessageBoxFont. NON IMPLEMENTÉ en C++."
+description: "System::Drawing::SystemFonts::get_MessageBoxFont méthode. NON IMPLEMENTÉ en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.drawing/systemfonts/get_messageboxfont/

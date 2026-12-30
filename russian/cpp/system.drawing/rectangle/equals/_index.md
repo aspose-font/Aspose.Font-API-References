@@ -2,7 +2,7 @@
 title: "System::Drawing::Rectangle::Equals метод"
 linktitle: "Equals"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Rectangle::Equals метод. Определяет, идентичны ли прямоугольники, представленные текущим и указанным объектами, в C++."
+description: "System::Drawing::Rectangle::Equals метод. Определяет, являются ли прямоугольники, представленные текущим и указанным объектами, идентичными, в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.drawing/rectangle/equals/
@@ -19,15 +19,14 @@ bool System::Drawing::Rectangle::Equals(const Rectangle &rect) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rect | const Rectangle\& | Объект [Rectangle](../) для сравнения с текущим объектом |
+| rect | const Rectangle\& | Объект [Rectangle](../), с которым сравнивается текущий объект |
 
 ### ReturnValue
 
-True, если прямоугольники, представленные текущим и указанным объектами, идентичны, иначе — false
+Истина, если прямоугольники, представленные текущим и указанным объектами, идентичны, иначе — ложь
 
 ## См. также
 
-* Class [Rectangle](../)
 * Class [Rectangle](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

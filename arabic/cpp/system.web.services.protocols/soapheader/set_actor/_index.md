@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Web::Services::Protocols::SoapHeader::set_Actor"
+title: "System::Web::Services::Protocols::SoapHeader::set_Actor method"
 linktitle: "set_Actor"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Web::Services::Protocols::SoapHeader::set_Actor. يحدد URI لمستلم رأس SOAP عندما يُستخدم إصدار SOAP 1.1 في C++."
+description: "System::Web::Services::Protocols::SoapHeader::set_Actor method. يحدد URI لمستلم رأس SOAP عندما يتم استخدام إصدار SOAP 1.1 في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.web.services.protocols/soapheader/set_actor/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services.protocols/soapheader/set_actor/
 ## SoapHeader::set_Actor method
 
 
-يضبط URI لمستلم رأس SOAP عند استخدام نسخة SOAP 1.1.
+يضبط URI المستلم لرأس SOAP عندما يتم استخدام نسخة SOAP 1.1.
 
 ```cpp
 void System::Web::Services::Protocols::SoapHeader::set_Actor(String value)
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapHeader::set_Actor(String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي يجب تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

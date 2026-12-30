@@ -1,19 +1,19 @@
 ---
 title: "System::Action typedef"
 linktitle: "Action"
-second_title: "Aspose.Font için C++"
-description: "System::Action typedef. C++'ta dönüş değeri olmayan yöntemlere referans veren bir temsilci türü."
+second_title: "Aspose.Font C++ için"
+description: "System::Action typedef. C++'ta dönüş değeri olmayan yöntemlere referans veren bir temsilci türüdür."
 type: docs
-weight: 9400
+weight: 10400
 url: /tr/cpp/system/action/
 ---
 ## Action typedef
 
 
-Dönüş değeri olmayan yöntemleri referans alan bir delege tipini temsil eder.
+Geri dönüş değeri olmayan yöntemlere referans veren temsilci türü.
 
 ```cpp
-using System::Action =  MulticastDelegate<void(Args...)>
+using System::Action = MulticastDelegate<void(Args...)>
 ```
 
 ## Açıklamalar
@@ -25,7 +25,7 @@ using System::Action =  MulticastDelegate<void(Args...)>
 
 using namespace System;
 
-// Geçilen dizeyi yazdıran işlev.
+// Verilen dizeyi yazdıran fonksiyon.
 void PrintString(const String &string)
 {
   using namespace std;
@@ -34,7 +34,7 @@ void PrintString(const String &string)
 
 int main()
 {
-  // Action sınıfının bir örneğini oluştur.
+  // Action örneği oluştur.
   auto action = Action<String>(std::bind(&PrintString, std::placeholders::_1));
 
   // Eylemi çağır.

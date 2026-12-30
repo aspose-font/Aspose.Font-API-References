@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_underlinethick
 ## TopDictDataProvider::get_UnderlineThickness method
 
 
-Liest/Setzt UnderlineThickness.
+Liest/Schreibt UnderlineThickness.
 
 ```cpp
 int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::get_UnderlineThickness()

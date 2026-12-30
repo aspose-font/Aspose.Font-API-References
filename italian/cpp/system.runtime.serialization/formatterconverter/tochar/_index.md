@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Runtime::Serialization::FormatterConverter::ToChar"
+title: "System::Runtime::Serialization::FormatterConverter::ToChar metodo"
 linktitle: "ToChar"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Runtime::Serialization::FormatterConverter::ToChar. Converte un valore in char16_t in C++."
+description: "System::Runtime::Serialization::FormatterConverter::ToChar metodo. Converte un valore in un char16_t in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.runtime.serialization/formatterconverter/tochar/
@@ -28,7 +28,6 @@ Il valore convertito.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

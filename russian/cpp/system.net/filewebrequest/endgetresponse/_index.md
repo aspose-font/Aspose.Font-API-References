@@ -23,7 +23,7 @@ virtual System::SharedPtr<WebResponse> System::Net::FileWebRequest::EndGetRespon
 
 ### ReturnValue
 
-Веб‑ответ.
+Веб-ответ.
 
 ## См. также
 

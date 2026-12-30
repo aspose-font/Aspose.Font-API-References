@@ -23,7 +23,7 @@ static String System::Web::HttpUtility::UrlEncode(const System::ArrayPtr<uint8_t
 
 ### ReturnValue
 
-جزء URI مُرمّز.
+جزء URI المُرمّز.
 
 ## انظر أيضًا
 
@@ -45,12 +45,12 @@ static String System::Web::HttpUtility::UrlEncode(const System::ArrayPtr<uint8_t
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | بايتات | const System::ArrayPtr\<uint8_t\>\& | جزء URI للترميز. |
-| إزاحة | int32_t | الإزاحة في مصفوفة البايتات المعطاة. |
-| count | int32_t | عدد البايتات للقراءة من. |
+| الإزاحة | int32_t | الإزاحة في مصفوفة البايتات المعطاة. |
+| عدد | int32_t | عدد البايتات للقراءة من. |
 
 ### ReturnValue
 
-جزء URI مُرمّز.
+جزء URI المُرمّز.
 
 ## انظر أيضًا
 
@@ -71,11 +71,11 @@ static String System::Web::HttpUtility::UrlEncode(String str)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | String | جزء URI للترميز. |
+| str | سلسلة | جزء URI للترميز. |
 
 ### ReturnValue
 
-جزء URI مُرمّز.
+جزء URI المُرمّز.
 
 ## انظر أيضًا
 
@@ -95,12 +95,12 @@ static String System::Web::HttpUtility::UrlEncode(String str, const System::Shar
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | String | جزء URI للترميز. |
+| str | سلسلة | جزء URI للترميز. |
 | e | const System::SharedPtr\<Text::Encoding\>\& | الترميز للاستخدام. |
 
 ### ReturnValue
 
-جزء URI مُرمّز.
+جزء URI المُرمّز.
 
 ## انظر أيضًا
 

@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_forcebold/
 ## PrivateDictDataProvider::get_ForceBold method
 
 
-Liest/Schreibt ForceBold.
+Liest/Setzt ForceBold.
 
 ```cpp
 bool Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_ForceBold()

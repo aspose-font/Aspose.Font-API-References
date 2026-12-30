@@ -20,7 +20,7 @@ static bool System::Uri::IsHexEncoding(const String &pattern, int32_t index)
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | motif | const String\& | La chaîne à vérifier |
-| indice | int32_t | Position zéro‑basée du caractère à tester |
+| indice | int32_t | Position zéro-basée du caractère à tester |
 
 ### ReturnValue
 

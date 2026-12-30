@@ -1,8 +1,8 @@
 ---
-title: "classe System::Security::Cryptography::Xml::RSAKeyValue"
+title: "System::Security::Cryptography::Xml::RSAKeyValue classe"
 linktitle: "RSAKeyValue"
 second_title: "Aspose.Font per C++"
-description: "classe System::Security::Cryptography::Xml::RSAKeyValue. Rappresenta l'elemento ''RSAKeyValue'' della firma XML. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e usarlo per passarlo alle funzioni come argomento in C++."
+description: "System::Security::Cryptography::Xml::RSAKeyValue classe. Rappresenta l'elemento ''RSAKeyValue'' della firma XML. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.security.cryptography.xml/rsakeyvalue/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography.xml/rsakeyvalue/
 ## RSAKeyValue class
 
 
-Rappresenta l'elemento '[RSAKeyValue](./)' della firma XML. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/) . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usarlo per passarlo alle funzioni come argomento.
+Rappresenta l'elemento '[RSAKeyValue](./)' della firma XML. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class RSAKeyValue : public System::Security::Cryptography::Xml::KeyInfoClause

@@ -1,5 +1,5 @@
 ---
-title: "Конструктор Aspose::Font::Renderers::RenderingUtils::RenderingUtils"
+title: "Aspose::Font::Renderers::RenderingUtils::RenderingUtils конструктор"
 linktitle: "RenderingUtils"
 second_title: "Aspose.Font для C++"
 description: "Как использовать конструктор RenderingUtils класса Aspose::Font::Renderers::RenderingUtils в C++."

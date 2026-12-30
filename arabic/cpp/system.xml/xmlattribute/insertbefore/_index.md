@@ -19,12 +19,12 @@ SharedPtr<XmlNode> System::Xml::XmlAttribute::InsertBefore(SharedPtr<XmlNode> ne
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| newChild | SharedPtr\<XmlNode\> | ‏[XmlNode](../../xmlnode/) المراد إدراجه. |
-| refChild | SharedPtr\<XmlNode\> | ‏[XmlNode](../../xmlnode/) الذي هو عقدة الإشارة. الـ **newChild** يُوضَع قبل هذه العقدة. |
+| newChild | SharedPtr\<XmlNode\> | العقدة [XmlNode](../../xmlnode/) المراد إدراجها. |
+| refChild | SharedPtr\<XmlNode\> | العقدة [XmlNode](../../xmlnode/) التي هي عقدة الإشارة. الـ **newChild** يُوضَع قبل هذه العقدة. |
 
 ### ReturnValue
 
-‏[XmlNode](../../xmlnode/) المُدرج.
+العقدة [XmlNode](../../xmlnode/) المُدرَجة.
 
 ## انظر أيضًا
 

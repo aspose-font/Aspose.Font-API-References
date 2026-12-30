@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Collections::Generic::List::Clear"
-linktitle: "Clear"
+linktitle: "Effacer"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Collections::Generic::List::Clear. Supprime tous les éléments en C++."
 type: docs

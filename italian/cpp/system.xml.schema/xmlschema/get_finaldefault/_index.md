@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchema::get_FinalDefault metodo"
 linktitle: "get_FinalDefault"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchema::get_FinalDefault metodo. Restituisce l'attributo finalDefault che imposta il valore predefinito dell'attributo final su elementi e tipi complessi nello spazio dei nomi di destinazione dello schema in C++."
+description: "System::Xml::Schema::XmlSchema::get_FinalDefault metodo. Restituisce l'attributo finalDefault che imposta il valore predefinito dell'attributo final su elementi e tipi complessi nel namespace di destinazione dello schema in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.xml.schema/xmlschema/get_finaldefault/

@@ -10,7 +10,7 @@ url: /fr/cpp/system/int16/minvalue/
 ## MinValue field
 
 
-Valeur la plus petite possible.
+Valeur minimale possible.
 
 ```cpp
 static int16_t System::Int16::MinValue

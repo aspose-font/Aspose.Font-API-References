@@ -10,7 +10,7 @@ url: /de/cpp/system.text/encoderexceptionfallbackbuffer/getnextchar/
 ## EncoderExceptionFallbackBuffer::GetNextChar method
 
 
-Liefert das nächste verfügbare Zeichen.
+Ermittelt das nächste verfügbare Zeichen.
 
 ```cpp
 virtual char_t System::Text::EncoderExceptionFallbackBuffer::GetNextChar() override
@@ -19,7 +19,7 @@ virtual char_t System::Text::EncoderExceptionFallbackBuffer::GetNextChar() overr
 
 ### ReturnValue
 
-Gibt immer einen Platzhalterwert zurück, da tatsächlich nichts gepuffert wird.
+Gibt immer einen Platzhalterwert zurück, da nichts tatsächlich gepuffert wird.
 
 ## Siehe auch
 

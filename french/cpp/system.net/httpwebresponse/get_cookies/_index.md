@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebResponse::get_Cookies méthode"
 linktitle: "get_Cookies"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::HttpWebResponse::get_Cookies méthode. Renvoie les cookies associés à la réponse web en C++."
+description: "System::Net::HttpWebResponse::get_Cookies méthode. Retourne les cookies associés à la réponse Web en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.net/httpwebresponse/get_cookies/
@@ -19,7 +19,7 @@ virtual System::SharedPtr<CookieCollection> System::Net::HttpWebResponse::get_Co
 
 ### ReturnValue
 
-Cookies associés à la réponse web.
+Cookies associés à la réponse Web.
 
 ## Voir aussi
 

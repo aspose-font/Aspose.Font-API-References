@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::Http::Headers::AuthenticationHeaderValue::GetAuthenticationLength"
+title: "System::Net::Http::Headers::AuthenticationHeaderValue::GetAuthenticationLength метод"
 linktitle: "GetAuthenticationLength"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Http::Headers::AuthenticationHeaderValue::GetAuthenticationLength. Разбирает указанную строку и возвращает последний индекс строкового представления в C++."
+description: "System::Net::Http::Headers::AuthenticationHeaderValue::GetAuthenticationLength метод. Разбирает указанную строку и возвращает последний индекс строкового представления в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.net.http.headers/authenticationheadervalue/getauthenticationlength/
@@ -19,7 +19,7 @@ static int32_t System::Net::Http::Headers::AuthenticationHeaderValue::GetAuthent
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строка, которую необходимо разобрать. |
+| ввод | Строка | Строка, которую необходимо разобрать. |
 | startIndex | int32_t | Начальная позиция для разбора. |
 | parsedValue | System::SharedPtr\<Object\>\& | Выходной параметр, в который будет записано разобранное значение. |
 
@@ -31,7 +31,6 @@ static int32_t System::Net::Http::Headers::AuthenticationHeaderValue::GetAuthent
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [AuthenticationHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -19,7 +19,7 @@ virtual bool System::Collections::IList::Contains(SharedPtr<System::Object> item
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Element | SharedPtr\<System::Object\> | Das gesuchte Element. |
+| Element | SharedPtr\<System::Object\> | Das zu suchende Element. |
 
 ### ReturnValue
 

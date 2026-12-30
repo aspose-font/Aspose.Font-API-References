@@ -1,9 +1,9 @@
 ---
 title: "Transformationsmatrix"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt eine 3x3-Matrix  A   B   0   C   D   0   TX  TY  1 ."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt eine 3x3-Matrix  A   B   0   C   D   0   TX  TY  1  dar."
 type: docs
-weight: 78
+weight: 86
 url: /de/java/com.aspose.font/transformationmatrix/
 ---
 **Inheritance:**
@@ -12,13 +12,13 @@ java.lang.Object
 public class TransformationMatrix
 ```
 
-Stellt eine 3x3-Matrix | A B 0 | | C D 0 | | TX TY 1 | dar. Transformiert Koordinaten auf folgende Weise: x1 = A\*x + C\*y + TX y1 = B\*x + D\*y + TY.
+Stellt eine 3x3-Matrix | A B 0 | | C D 0 | | TX TY 1 | dar. Transformiert Koordinaten wie folgt: x1 = A\\*x + C\\*y + TX y1 = B\\*x + D\\*y + TY.
 ## Konstruktoren
 
 | Konstruktor | Beschreibung |
 | --- | --- |
-| [TransformationMatrix()](#TransformationMatrix--) | Erstellt eine Standard‑1‑zu‑1‑Matrix: [ A B C D TX TY ] = [ 1, 0, 0, 1, 0, 0] |
-| [TransformationMatrix(double[] matrixArray)](#TransformationMatrix-double---) | Akzeptiert eine Transformationsmatrix mit folgender Array‑Darstellung: [ A B C D TX TY ] |
+| [TransformationMatrix()](#TransformationMatrix--) | Erstellt eine Standard-1-zu-1-Matrix: [ A B C D TX TY ] = [ 1, 0, 0, 1, 0, 0] |
+| [TransformationMatrix(double[] matrixArray)](#TransformationMatrix-double---) | Akzeptiert eine Transformationsmatrix mit folgender Array-Darstellung: [ A B C D TX TY ] |
 ## Methoden
 
 | Methode | Beschreibung |
@@ -36,7 +36,7 @@ Stellt eine 3x3-Matrix | A B 0 | | C D 0 | | TX TY 1 | dar. Transformiert Koordi
 | [multiply(TransformationMatrix matrix)](#multiply-com.aspose.font.TransformationMatrix-) | Multipliziert mit einer anderen Transformationsmatrix. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [scale(double x, double y, double[] x1, double[] y1)](#scale-double-double-double---double---) | Skaliert x und y mit der Transformationsmatrix: x1 = A\*x + C\*y; y1 = B\*x + D\*y; |
+| [scale(double x, double y, double[] x1, double[] y1)](#scale-double-double-double---double---) | Skaliert x und y mit der Transformationsmatrix: x1 = A\\*x + C\\*y; y1 = B\\*x + D\\*y. |
 | [setA(double value)](#setA-double-) | Setzt den Wert A der Transformationsmatrix. |
 | [setB(double value)](#setB-double-) | Setzt den Wert B der Transformationsmatrix. |
 | [setC(double value)](#setC-double-) | Setzt den Wert C der Transformationsmatrix. |
@@ -45,7 +45,7 @@ Stellt eine 3x3-Matrix | A B 0 | | C D 0 | | TX TY 1 | dar. Transformiert Koordi
 | [setTY(double value)](#setTY-double-) | Setzt den Wert TY der Transformationsmatrix. |
 | [toArray()](#toArray--) | Allokiert ein neues Array, kopiert die Transformationsmatrix und gibt es zurück. |
 | [toString()](#toString--) |  |
-| [transform(double x, double y, double[] x1, double[] y1)](#transform-double-double-double---double---) | Transformiert x und y mit der Transformationsmatrix: x1 = A\*x + C\*y + TX; y1 = B\*x + D\*y + TY; |
+| [transform(double x, double y, double[] x1, double[] y1)](#transform-double-double-double---double---) | Transformiert x und y mit der Transformationsmatrix: x1 = A\\*x + C\\*y + TX; y1 = B\\*x + D\\*y + TY. |
 | [unScale(double x1, double y1, double[] x, double[] y)](#unScale-double-double-double---double---) | Skaliert x1 und y1 zurück und gibt x und y vor der Transformationsmatrix zurück. |
 | [unTransform(double x1, double y1, double[] x, double[] y)](#unTransform-double-double-double---double---) | Transformiert x1 und y1 zurück und gibt x und y vor der Transformationsmatrix zurück. |
 | [wait()](#wait--) |  |
@@ -57,7 +57,7 @@ public TransformationMatrix()
 ```
 
 
-Erstellt eine Standard‑1‑zu‑1‑Matrix: [ A B C D TX TY ] = [ 1, 0, 0, 1, 0, 0]
+Erstellt eine Standard-1-zu-1-Matrix: [ A B C D TX TY ] = [ 1, 0, 0, 1, 0, 0]
 
 ### TransformationMatrix(double[] matrixArray) {#TransformationMatrix-double---}
 ```
@@ -65,7 +65,7 @@ public TransformationMatrix(double[] matrixArray)
 ```
 
 
-Akzeptiert eine Transformationsmatrix mit folgender Array‑Darstellung: [ A B C D TX TY ]
+Akzeptiert eine Transformationsmatrix mit folgender Array-Darstellung: [ A B C D TX TY ]
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -219,7 +219,7 @@ public void scale(double x, double y, double[] x1, double[] y1)
 ```
 
 
-Skaliert x und y mit der Transformationsmatrix: x1 = A\*x + C\*y; y1 = B\*x + D\*y;
+Skaliert x und y mit der Transformationsmatrix: x1 = A\\*x + C\\*y; y1 = B\\*x + D\\*y.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -240,7 +240,7 @@ Setzt den Wert A der Transformationsmatrix.
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | double | Ein Transformationsmatrixwert. |
+| Wert | double | A Transformationsmatrixwert. |
 
 ### setB(double value) {#setB-double-}
 ```
@@ -333,7 +333,7 @@ public void transform(double x, double y, double[] x1, double[] y1)
 ```
 
 
-Transformiert x und y mit der Transformationsmatrix: x1 = A\*x + C\*y + TX; y1 = B\*x + D\*y + TY;
+Transformiert x und y mit der Transformationsmatrix: x1 = A\\*x + C\\*y + TX; y1 = B\\*x + D\\*y + TY.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -356,8 +356,8 @@ Skaliert x1 und y1 zurück und gibt x und y vor der Transformationsmatrix zurüc
 | --- | --- | --- |
 | x1 | double | Koordinate x1 |
 | y1 | double | Koordinate y1 |
-| x | double[] | Koordinate x zurückskaliert. |
-| y | double[] | Koordinate y zurückskaliert. |
+| x | double[] | Koordinate x zurück skaliert. |
+| y | double[] | Koordinate y zurück skaliert. |
 
 ### unTransform(double x1, double y1, double[] x, double[] y) {#unTransform-double-double-double---double---}
 ```
@@ -372,8 +372,8 @@ Transformiert x1 und y1 zurück und gibt x und y vor der Transformationsmatrix z
 | --- | --- | --- |
 | x1 | double | Koordinate x1. |
 | y1 | double | Koordinate y1. |
-| x | double[] | Koordinate x zurücktransformiert. |
-| y | double[] | Koordinate y zurücktransformiert. |
+| x | double[] | Koordinate x zurück transformiert. |
+| y | double[] | Koordinate y zurück transformiert. |
 
 ### wait() {#wait--}
 ```

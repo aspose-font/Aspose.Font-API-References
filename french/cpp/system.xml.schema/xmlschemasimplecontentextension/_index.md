@@ -1,8 +1,8 @@
 ---
-title: "classe System::Xml::Schema::XmlSchemaSimpleContentExtension"
+title: "Classe System::Xml::Schema::XmlSchemaSimpleContentExtension"
 linktitle: "XmlSchemaSimpleContentExtension"
 second_title: "Aspose.Font pour C++"
-description: "classe System::Xml::Schema::XmlSchemaSimpleContentExtension. Représente l'élément d'extension pour le contenu simple du XML Schema tel que spécifié par le World Wide Web Consortium (W3C). Cette classe peut être utilisée pour dériver des types simples par extension. De telles dérivations sont utilisées pour étendre le contenu du type simple de l'élément en ajoutant des attributs en C++."
+description: "Classe System::Xml::Schema::XmlSchemaSimpleContentExtension. Représente l'élément **extension** pour le contenu simple du schéma XML tel que spécifié par le World Wide Web Consortium (W3C). Cette classe peut être utilisée pour dériver des types simples par extension. De telles dérivations sont utilisées pour étendre le contenu du type simple de l'élément en ajoutant des attributs en C++."
 type: docs
 weight: 6000
 url: /fr/cpp/system.xml.schema/xmlschemasimplecontentextension/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemasimplecontentextension/
 ## XmlSchemaSimpleContentExtension class
 
 
-Représente l'élément **extension** pour le contenu simple du XML [Schema](../) tel que spécifié par le World Wide [Web](../../system.web/) Consortium (W3C). Cette classe peut être utilisée pour dériver des types simples par extension. De telles dérivations sont utilisées pour étendre le contenu du type simple de l'élément en ajoutant des attributs.
+Représente l'élément **extension** pour le contenu simple du [Schema](../) XML tel que spécifié par le World Wide [Web](../../system.web/) Consortium (W3C). Cette classe peut être utilisée pour dériver des types simples par extension. De telles dérivations sont utilisées pour étendre le contenu du type simple de l'élément en ajoutant des attributs.
 
 ```cpp
 class XmlSchemaSimpleContentExtension : public System::Xml::Schema::XmlSchemaContent
@@ -35,7 +35,7 @@ class XmlSchemaSimpleContentExtension : public System::Xml::Schema::XmlSchemaCon
 
 
 
-Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ## Voir aussi
 

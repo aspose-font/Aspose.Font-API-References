@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::Add metodo"
-linktitle: "Add"
+title: "Metodo System::DateTimeOffset::Add"
+linktitle: "Aggiungi"
 second_title: "Aspose.Font per C++"
-description: "System::DateTimeOffset::Add metodo. Aggiunge un intervallo di tempo specificato all'oggetto DateTimeOffset in C++."
+description: "Metodo System::DateTimeOffset::Add. Aggiunge un intervallo di tempo specificato all'oggetto DateTimeOffset in C++."
 type: docs
 weight: 200
 url: /it/cpp/system/datetimeoffset/add/
@@ -27,7 +27,6 @@ Risultato dell'operazione.
 
 ## Vedi anche
 
-* Class [DateTimeOffset](../)
 * Class [TimeSpan](../../timespan/)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

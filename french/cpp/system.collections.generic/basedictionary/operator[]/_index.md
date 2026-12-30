@@ -19,7 +19,7 @@ virtual mapped_t & System::Collections::Generic::BaseDictionary<Map>::operator[]
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| key | const key_t\& | Clé [Dictionary](../../dictionary/) à accéder. |
+| key | const key_t\& | [Dictionary](../../dictionary/) clé d'accès. |
 
 ### ReturnValue
 

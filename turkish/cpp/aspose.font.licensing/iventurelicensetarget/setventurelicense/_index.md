@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Licensing::IVentureLicenseTarget::SetVentureLicense yöntemi"
+title: "Aspose::Font::Licensing::IVentureLicenseTarget::SetVentureLicense method"
 linktitle: "SetVentureLicense"
-second_title: "Aspose.Font için C++"
-description: "C++'ta Aspose::Font::Licensing::IVentureLicenseTarget sınıfının SetVentureLicense yöntemini nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "C++'ta Aspose::Font::Licensing::IVentureLicenseTarget sınıfının SetVentureLicense yöntemini nasıl kullanılır?"
 type: docs
 weight: 200
 url: /tr/cpp/aspose.font.licensing/iventurelicensetarget/setventurelicense/
@@ -13,7 +13,7 @@ url: /tr/cpp/aspose.font.licensing/iventurelicensetarget/setventurelicense/
 
 
 ```cpp
-virtual void Aspose::Font::Licensing::IVentureLicenseTarget::SetVentureLicense(System::SharedPtr<VentureLicense> license)=0
+virtual void Aspose::Font::Licensing::IVentureLicenseTarget::SetVentureLicense(const System::SharedPtr<VentureLicense> &license)=0
 ```
 
 ## Ayrıca Bakınız

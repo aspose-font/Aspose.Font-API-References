@@ -13,7 +13,7 @@ url: /fr/cpp/system.collections.generic/hashset/basetype/
 Type de base.
 
 ```cpp
-using System::Collections::Generic::HashSet< T >::BaseType =  BaseSet<T, std::unordered_set<T, EqualityComparerHashAdapter<T>, EqualityComparerAdapter<T>, typename System::Details::CollectionHelpers::ContainerPointerMode<T>::allocator_type>>
+using System::Collections::Generic::HashSet< T >::BaseType = BaseSet<T, std::unordered_set<T, EqualityComparerHashAdapter<T>, EqualityComparerAdapter<T>, typename System::Details::CollectionHelpers::ContainerPointerMode<T>::allocator_type>>
 ```
 
 ## Voir aussi

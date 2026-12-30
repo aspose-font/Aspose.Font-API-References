@@ -2,9 +2,9 @@
 title: "طريقة System::Collections::Generic::IEnumerable::LINQ_OfType"
 linktitle: "LINQ_OfType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::IEnumerable::LINQ_OfType. تُفلتر عناصر التسلسل بناءً على النوع المحدد في C++."
+description: "طريقة System::Collections::Generic::IEnumerable::LINQ_OfType. تصفية العناصر في التسلسل بناءً على النوع المحدد في C++."
 type: docs
-weight: 2200
+weight: 2400
 url: /ar/cpp/system.collections.generic/ienumerable/linq_oftype/
 ---
 ## IEnumerable::LINQ_OfType() method
@@ -23,7 +23,7 @@ template<typename ResultType> SharedPtr<IEnumerable<ResultType>> System::Collect
 
 ### ReturnValue
 
-[IEnumerable](../) يحتوي على عناصر من تسلسل الـ ResultType.
+‏[IEnumerable](../) يحتوي على عناصر من تسلسل الـ ResultType.
 
 ## انظر أيضًا
 

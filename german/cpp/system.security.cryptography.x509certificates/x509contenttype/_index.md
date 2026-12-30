@@ -1,10 +1,10 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509ContentType enum"
+title: "System::Security::Cryptography::X509Certificates::X509ContentType Enum"
 linktitle: "X509ContentType"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509ContentType enum. Format eines X.509-Zertifikats in C++."
+description: "System::Security::Cryptography::X509Certificates::X509ContentType Enum. Format des X.509-Zertifikats in C++."
 type: docs
-weight: 1900
+weight: 2200
 url: /de/cpp/system.security.cryptography.x509certificates/x509contenttype/
 ---
 ## X509ContentType enum

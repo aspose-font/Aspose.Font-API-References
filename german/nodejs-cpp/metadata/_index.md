@@ -1,7 +1,7 @@
 ---
-title: "Metadaten-Schriftfunktionen"
+title: "Metadaten‑Schriftfunktionen"
 second_title: "Aspose.Font für Node.js via C++"
-description: "Funktionen zum Arbeiten mit Metadaten-Schriftdateien"
+description: "Funktionen zum Arbeiten mit Metadaten‑Schriftdateien"
 type: docs
 url: /de/nodejs-cpp/metadata/
 ---
@@ -10,10 +10,11 @@ url: /de/nodejs-cpp/metadata/
 
 | Name | Beschreibung |
 | -------------- | -------------- |
-| [AsposeFontGetInfo](./asposefontgetinfo/) | Lese Informationen (Metadaten) aus einer Schriftdatei. |
-| [AsposeFontSetInfo](./asposefontsetinfo/) | Setze Informationen (Metadaten) in eine Font-Datei. |
+| [AsposeFontGetInfo](./asposefontgetinfo/) | Rufe Informationen (Metadaten) aus einer Schriftdatei ab. |
+| [AsposeFontSetInfo](./asposefontsetinfo/) | Informationen (Metadaten) in eine Schriftdatei setzen. |
+| [AsposeFontGetBasicProperties](./asposefontgetbasicproperties/) | Gibt grundlegende Schriftart-Eigenschaften zurück: Familienname, Stil und Schriftarttyp. |
 
 ## Detailed Description
 
-Funktionen zum Arbeiten mit Metadaten‑Font‑Dateien.
+Funktionen zum Arbeiten mit Metadaten‑Schriftdateien.
 

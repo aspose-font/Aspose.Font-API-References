@@ -1,9 +1,9 @@
 ---
 title: "FontException"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta un'eccezione comune relativa all'elaborazione del Font."
 type: docs
-weight: 40
+weight: 42
 url: /it/java/com.aspose.font/fontexception/
 ---
 **Inheritance:**
@@ -17,9 +17,9 @@ Rappresenta un'eccezione comune relativa all'elaborazione del Font.
 
 | Costruttore | Descrizione |
 | --- | --- |
-| [FontException()](#FontException--) | Inizializza un nuovo oggetto  FontException  . |
-| [FontException(String message)](#FontException-java.lang.String-) | Inizializza un nuovo oggetto  FontException  . |
-| [FontException(String message, RuntimeException innerException)](#FontException-java.lang.String-java.lang.RuntimeException-) | Inizializza un nuovo oggetto  FontException  . |
+| [FontException()](#FontException--) | Inizializza un nuovo  FontException  oggetto. |
+| [FontException(String message)](#FontException-java.lang.String-) | Inizializza un nuovo  FontException  oggetto. |
+| [FontException(String message, RuntimeException innerException)](#FontException-java.lang.String-java.lang.RuntimeException-) | Inizializza un nuovo  FontException  oggetto. |
 ## Metodi
 
 | Metodo | Descrizione |
@@ -51,7 +51,7 @@ public FontException()
 ```
 
 
-Inizializza un nuovo oggetto  FontException  .
+Inizializza un nuovo  FontException  oggetto.
 
 ### FontException(String message) {#FontException-java.lang.String-}
 ```
@@ -59,7 +59,7 @@ public FontException(String message)
 ```
 
 
-Inizializza un nuovo oggetto  FontException  .
+Inizializza un nuovo  FontException  oggetto.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
@@ -72,7 +72,7 @@ public FontException(String message, RuntimeException innerException)
 ```
 
 
-Inizializza un nuovo oggetto  FontException  .
+Inizializza un nuovo  FontException  oggetto.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |

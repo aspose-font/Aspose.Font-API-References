@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::UnescapeDataString méthode"
+title: "Méthode System::Uri::UnescapeDataString"
 linktitle: "UnescapeDataString"
 second_title: "Aspose.Font pour C++"
-description: "System::Uri::UnescapeDataString méthode. Déséscape la chaîne échappée spécifiée en C++."
+description: "Méthode System::Uri::UnescapeDataString. Déséscape la chaîne échappée spécifiée en C++."
 type: docs
 weight: 4500
 url: /fr/cpp/system/uri/unescapedatastring/

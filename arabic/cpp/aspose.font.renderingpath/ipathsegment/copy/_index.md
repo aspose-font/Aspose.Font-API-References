@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::RenderingPath::IPathSegment::Copy"
+title: "Aspose::Font::RenderingPath::IPathSegment::Copy طريقة"
 linktitle: "Copy"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::RenderingPath::IPathSegment::Copy. تنشئ نسخة من كائن المقطع في C++."
+description: "Aspose::Font::RenderingPath::IPathSegment::Copy طريقة. ينشئ نسخة من كائن الجزء في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.renderingpath/ipathsegment/copy/

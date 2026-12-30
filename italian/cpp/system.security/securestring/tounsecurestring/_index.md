@@ -2,7 +2,7 @@
 title: "System::Security::SecureString::ToUnsecureString metodo"
 linktitle: "ToUnsecureString"
 second_title: "Aspose.Font per C++"
-description: "System::Security::SecureString::ToUnsecureString metodo. Copia il contenuto di questa stringa sicura in un oggetto String non sicuro. Usare con cautela in C++."
+description: "System::Security::SecureString::ToUnsecureString method. Copia il contenuto di questa stringa sicura in un oggetto String non sicuro. Usare con cautela in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.security/securestring/tounsecurestring/

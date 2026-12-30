@@ -2,15 +2,15 @@
 title: "System::String::CompareOrdinal метод"
 linktitle: "CompareOrdinal"
 second_title: "Aspose.Font для C++"
-description: "System::String::CompareOrdinal метод. Сравнивает две строки, определяя меньше, равно или больше, используя порядковый режим в C++."
+description: "System::String::CompareOrdinal метод. Сравнивает две строки в порядковом режиме (меньше‑равно‑больше) в C++."
 type: docs
-weight: 6300
+weight: 6400
 url: /ru/cpp/system/string/compareordinal/
 ---
 ## String::CompareOrdinal(const String\&, const String\&) method
 
 
-Less-equal-greater сравнивает две строки, используя ординальный режим.
+Сравнивает две строки в стиле less-equal-greater, используя ординальный режим.
 
 ```cpp
 static int System::String::CompareOrdinal(const String &strA, const String &strB)
@@ -29,13 +29,12 @@ static int System::String::CompareOrdinal(const String &strA, const String &strB
 ## См. также
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::CompareOrdinal(const String\&, int, const String\&, int, int) method
 
 
-Less-equal-greater сравнивает две строки, используя ординальный режим.
+Сравнивает две строки в стиле less-equal-greater, используя ординальный режим.
 
 ```cpp
 static int System::String::CompareOrdinal(const String &strA, int indexA, const String &strB, int indexB, int length)
@@ -56,7 +55,6 @@ static int System::String::CompareOrdinal(const String &strA, int indexA, const 
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

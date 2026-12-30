@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::AddMonths metodo"
+title: "Metodo System::DateTimeOffset::AddMonths"
 linktitle: "AddMonths"
 second_title: "Aspose.Font per C++"
-description: "System::DateTimeOffset::AddMonths metodo. Aggiunge un numero specificato di mesi all'oggetto DateTimeOffset in C++."
+description: "Metodo System::DateTimeOffset::AddMonths. Aggiunge un numero specificato di mesi all'oggetto DateTimeOffset in C++."
 type: docs
 weight: 700
 url: /it/cpp/system/datetimeoffset/addmonths/
@@ -27,7 +27,6 @@ Risultato dell'operazione.
 
 ## Vedi anche
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

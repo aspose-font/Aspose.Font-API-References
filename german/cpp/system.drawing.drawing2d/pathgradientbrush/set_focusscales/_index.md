@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::PathGradientBrush::set_FocusScales Methode"
 linktitle: "set_FocusScales"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::set_FocusScales method. Legt den Fokuspunkt für den Farbverlaufabfall in C++ fest."
+description: "System::Drawing::Drawing2D::PathGradientBrush::set_FocusScales Methode. Legt den Fokuspunkt für das Abklingen des Farbverlaufs in C++ fest."
 type: docs
 weight: 1900
 url: /de/cpp/system.drawing.drawing2d/pathgradientbrush/set_focusscales/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.drawing2d/pathgradientbrush/set_focusscales/
 ## PathGradientBrush::set_FocusScales method
 
 
-Setzt den Fokuspunkt für das Abfallen des Farbverlaufs.
+Legt den Fokuspunkt für das Abfallen des Farbverlaufs fest.
 
 ```cpp
 void System::Drawing::Drawing2D::PathGradientBrush::set_FocusScales(const PointF &value)

@@ -19,7 +19,7 @@ void System::Xml::XmlReaderSettings::set_NameTable(const SharedPtr<XmlNameTable>
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlNameTable\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlNameTable\>\& | Значение для установки. |
 
 ## См. также
 

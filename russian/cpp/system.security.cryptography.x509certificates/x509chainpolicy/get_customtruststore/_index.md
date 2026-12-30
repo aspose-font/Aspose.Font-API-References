@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Security::Cryptography::X509Certificates::X509ChainPolicy::get_CustomTrustStore"
+title: "System::Security::Cryptography::X509Certificates::X509ChainPolicy::get_CustomTrustStore метод"
 linktitle: "get_CustomTrustStore"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод get_CustomTrustStore класса System::Security::Cryptography::X509Certificates::X509ChainPolicy в C++."

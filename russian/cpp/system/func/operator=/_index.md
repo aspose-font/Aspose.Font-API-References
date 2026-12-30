@@ -28,7 +28,6 @@ Func & System::Func<Args>::operator=(const Func &other)
 ## См. также
 
 * Class [Func](../)
-* Class [Func](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Func::operator=(Func\&&) method
@@ -51,7 +50,6 @@ Func & System::Func<Args>::operator=(Func &&other) noexcept
 
 ## См. также
 
-* Class [Func](../)
 * Class [Func](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

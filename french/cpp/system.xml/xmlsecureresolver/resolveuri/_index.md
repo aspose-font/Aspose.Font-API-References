@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlSecureResolver::ResolveUri"
+title: "System::Xml::XmlSecureResolver::ResolveUri méthode"
 linktitle: "ResolveUri"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlSecureResolver::ResolveUri. Résout l'URI absolu à partir des URI de base et relatives en appelant ResolveUri sur le XmlResolver sous-jacent en C++."
+description: "System::Xml::XmlSecureResolver::ResolveUri méthode. Résout l'URI absolu à partir des URI de base et relatives en appelant ResolveUri sur le XmlResolver sous-jacent en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml/xmlsecureresolver/resolveuri/
@@ -20,11 +20,11 @@ SharedPtr<Uri> System::Xml::XmlSecureResolver::ResolveUri(SharedPtr<Uri> baseUri
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | baseUri | SharedPtr\<Uri\> | L’URI de base utilisée pour résoudre l’URI relative. |
-| relativeUri | String | L’URI à résoudre. L’URI peut être absolue ou relative. Si elle est absolue, cette valeur remplace effectivement la valeur **baseUri**. Si elle est relative, elle se combine avec **baseUri** pour former une URI absolue. |
+| relativeUri | Chaîne | L’URI à résoudre. L’URI peut être absolue ou relative. Si elle est absolue, cette valeur remplace effectivement la valeur de **baseUri**. Si elle est relative, elle se combine avec **baseUri** pour créer une URI absolue. |
 
 ### ReturnValue
 
-L'URI absolu ou **nullptr** si l'URI relatif ne peut pas être résolu (renvoyé en appelant **ResolveUri** sur le [XmlResolver](../../xmlresolver/) sous-jacent).
+L'URI absolu ou **nullptr** si l'URI relative ne peut pas être résolu (renvoyé en appelant **ResolveUri** sur le [XmlResolver](../../xmlresolver/) sous-jacent).
 
 ## Voir aussi
 

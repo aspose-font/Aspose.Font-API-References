@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::CookieContainer::get_MaxCookieSize"
+title: "System::Net::CookieContainer::get_MaxCookieSize طريقة"
 linktitle: "get_MaxCookieSize"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::CookieContainer::get_MaxCookieSize. يحصل على الحد الأقصى لحجم ملف تعريف الارتباط في C++."
+description: "System::Net::CookieContainer::get_MaxCookieSize طريقة. يحصل على الحد الأقصى لحجم ملف تعريف الارتباط في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net/cookiecontainer/get_maxcookiesize/

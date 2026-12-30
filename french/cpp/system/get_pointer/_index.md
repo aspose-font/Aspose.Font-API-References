@@ -1,16 +1,16 @@
 ---
-title: "Méthode System::get_pointer"
+title: "méthode System::get_pointer"
 linktitle: "get_pointer"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::get_pointer. Obtient l'objet référencé du pointeur intelligent en C++."
+description: "méthode System::get_pointer. Obtient l’objet référencé du pointeur intelligent en C++."
 type: docs
-weight: 21200
+weight: 22900
 url: /fr/cpp/system/get_pointer/
 ---
 ## System::get_pointer method
 
 
-Obtient l'objet référencé du pointeur intelligent.
+Obtient l’objet référencé du pointeur intelligent.
 
 ```cpp
 template<class T> T * System::get_pointer(System::SmartPtr<T> const &x)
@@ -19,7 +19,7 @@ template<class T> T * System::get_pointer(System::SmartPtr<T> const &x)
 
 | Paramètre | Description |
 | --- | --- |
-| T | Type pointeur. |
+| T | Type pointé. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
@@ -27,7 +27,7 @@ template<class T> T * System::get_pointer(System::SmartPtr<T> const &x)
 
 ### ReturnValue
 
-Pointeur brut vers l'objet référencé par le pointeur intelligent passé.
+Pointeur brut vers l’objet référencé par le pointeur intelligent passé.
 
 ## Voir aussi
 

@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::CollectionBase::get_Count Methode"
+title: "System::Collections::CollectionBase::get_Count method"
 linktitle: "get_Count"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::CollectionBase::get_Count Methode. Gibt die Anzahl der in der Sammlungsinstanz enthaltenen Elemente zurück. Diese Methode kann in C++ nicht überschrieben werden."
@@ -19,7 +19,7 @@ int32_t System::Collections::CollectionBase<T>::get_Count()
 
 ### ReturnValue
 
-Die Anzahl der in der Sammlungsinstanz enthaltenen Elemente. Das Abrufen des Wertes dieser Methode ist ein O(1)-Vorgang.
+Die Anzahl der in der Sammlungsinstanz enthaltenen Elemente. Das Abrufen des Wertes dieser Methode ist eine O(1)-Operation.
 
 ## Siehe auch
 

@@ -1,10 +1,10 @@
 ---
 title: "System::Text::DecoderExceptionFallbackBuffer sınıfı"
 linktitle: "DecoderExceptionFallbackBuffer"
-second_title: "Aspose.Font için C++"
-description: "System::Text::DecoderExceptionFallbackBuffer sınıfı. İstisna fırlatan kod çözme geri dönüş stratejisi için tampon. Aslında hiçbir şey depolamaz, ancak bunun yerine bir istisna fırlatır. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tür bir örneği yığına (stack) ya da operator new ile oluşturmaktan kaçının, çünkü bu çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisiyle sarmalayın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirmek için kullanın."
+second_title: "Aspose.Font C++ için"
+description: "System::Text::DecoderExceptionFallbackBuffer sınıfı. İstisna fırlatan kod çözme geri dönüş stratejisi için tampon. Aslında hiçbir şey depolamaz, ancak bir istisna fırlatır. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tür bir örnek hiçbir zaman yığıt (stack) üzerinde veya operator new kullanılarak oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirmek için kullanın."
 type: docs
-weight: 400
+weight: 500
 url: /tr/cpp/system.text/decoderexceptionfallbackbuffer/
 ---
 ## DecoderExceptionFallbackBuffer class

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaExternal::get_Schema метод"
+title: "System::Xml::Schema::XmlSchemaExternal::get_Schema method"
 linktitle: "get_Schema"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaExternal::get_Schema метод. Возвращает XmlSchema для ссылочной схемы в C++."
+description: "System::Xml::Schema::XmlSchemaExternal::get_Schema method. Возвращает XmlSchema для ссылочной схемы в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml.schema/xmlschemaexternal/get_schema/

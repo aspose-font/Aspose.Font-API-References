@@ -1,10 +1,10 @@
 ---
-title: "Метод System::Array::Exists"
-linktitle: "Exists"
+title: "System::Array::Exists method"
+linktitle: "Существует"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Array::Exists. Определяет, содержит ли указанный объект Array элемент, удовлетворяющий требованиям указанного предиката в C++."
 type: docs
-weight: 5000
+weight: 5200
 url: /ru/cpp/system/array/exists/
 ---
 ## Array::Exists method
@@ -20,7 +20,7 @@ static bool System::Array<T>::Exists(ArrayPtr<T> arr, std::function<bool(T)> mat
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | arr | ArrayPtr\<T\> | Массив, в котором искать элемент |
-| соответствие | std::function\\<bool(T)> | Функциональный объект, определяющий требования и проверяющий, удовлетворяет ли элемент этим требованиям |
+| соответствие | std::function\<bool(T)> | Функциональный объект, определяющий требования и проверяющий, удовлетворяет ли элемент этим требованиям |
 
 ### ReturnValue
 

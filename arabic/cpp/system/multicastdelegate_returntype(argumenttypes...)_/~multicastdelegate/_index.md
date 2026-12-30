@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::MulticastDelegate< ReturnType(ArgumentTypes...)>::~MulticastDelegate"
+title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::~MulticastDelegate method"
 linktitle: "~MulticastDelegate"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::MulticastDelegate< ReturnType(ArgumentTypes...)>::~MulticastDelegate. المدمر في C++."
+description: "طريقة System::MulticastDelegate< ReturnType(ArgumentTypes...)>::~MulticastDelegate. المُدمّر في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system/multicastdelegate_returntype(argumenttypes...)_/~multicastdelegate/

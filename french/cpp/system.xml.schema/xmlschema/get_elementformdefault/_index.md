@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchema::get_ElementFormDefault"
+title: "System::Xml::Schema::XmlSchema::get_ElementFormDefault méthode"
 linktitle: "get_ElementFormDefault"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchema::get_ElementFormDefault. Renvoie la forme des éléments déclarés dans l'espace de noms cible du schéma en C++."
+description: "System::Xml::Schema::XmlSchema::get_ElementFormDefault méthode. Retourne la forme des éléments déclarés dans l’espace de noms cible du schéma en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.xml.schema/xmlschema/get_elementformdefault/
@@ -19,7 +19,7 @@ XmlSchemaForm System::Xml::Schema::XmlSchema::get_ElementFormDefault()
 
 ### ReturnValue
 
-La valeur [XmlSchemaForm](../../xmlschemaform/) qui indique si les éléments de l'espace de noms cible doivent être qualifiés avec le préfixe d'espace de noms. La valeur par défaut est [XmlSchemaForm::None](../../xmlschemaform/).
+La valeur [XmlSchemaForm](../../xmlschemaform/) qui indique si les éléments de l’espace de noms cible doivent être qualifiés avec le préfixe de l’espace de noms. La valeur par défaut est [XmlSchemaForm::None](../../xmlschemaform/).
 
 ## Voir aussi
 

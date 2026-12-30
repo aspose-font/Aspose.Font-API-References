@@ -2,7 +2,7 @@
 title: "Méthode System::Threading::Tasks::FromException"
 linktitle: "FromException"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Threading::Tasks::FromException. Crée une tâche qui s’est terminée avec une exception spécifiée en C++."
+description: "Méthode System::Threading::Tasks::FromException. Crée une tâche qui s'est terminée avec une exception spécifiée et un type de résultat en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.threading.tasks/fromexception/
@@ -10,31 +10,7 @@ url: /fr/cpp/system.threading.tasks/fromexception/
 ## System::Threading::Tasks::FromException(const Exception\&) method
 
 
-Crée une tâche qui s’est terminée avec une exception spécifiée.
-
-```cpp
-TaskPtr System::Threading::Tasks::FromException(const Exception &exception)
-```
-
-
-| Paramètre | Type | Description |
-| --- | --- | --- |
-| exception | const Exception\& | L’exception avec laquelle terminer la tâche. |
-
-### ReturnValue
-
-Une tâche en échec.
-
-## Voir aussi
-
-* Typedef [TaskPtr](../../system/taskptr/)
-* Typedef [Exception](../../system/exception/)
-* Namespace [System::Threading::Tasks](../)
-* Library [Aspose.Font for C++](../../)
-## System::Threading::Tasks::FromException(const Exception\&) method
-
-
-Crée une tâche qui s’est terminée avec une exception spécifiée et un type de résultat.
+Crée une tâche qui s'est terminée avec une exception spécifiée et un type de résultat.
 
 ```cpp
 template<typename TResult> RTaskPtr<TResult> System::Threading::Tasks::FromException(const Exception &exception)
@@ -47,7 +23,7 @@ template<typename TResult> RTaskPtr<TResult> System::Threading::Tasks::FromExcep
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| exception | const Exception\& | L’exception avec laquelle terminer la tâche. |
+| exception | const Exception\& | L'exception avec laquelle terminer la tâche. |
 
 ### ReturnValue
 
@@ -56,6 +32,30 @@ Une tâche en échec avec le type de résultat spécifié.
 ## Voir aussi
 
 * Typedef [RTaskPtr](../../system/rtaskptr/)
+* Typedef [Exception](../../system/exception/)
+* Namespace [System::Threading::Tasks](../)
+* Library [Aspose.Font for C++](../../)
+## System::Threading::Tasks::FromException(const Exception\&) method
+
+
+Crée une tâche qui s'est terminée avec une exception spécifiée.
+
+```cpp
+TaskPtr System::Threading::Tasks::FromException(const Exception &exception)
+```
+
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| exception | const Exception\& | L'exception avec laquelle terminer la tâche. |
+
+### ReturnValue
+
+Une tâche en échec.
+
+## Voir aussi
+
+* Typedef [TaskPtr](../../system/taskptr/)
 * Typedef [Exception](../../system/exception/)
 * Namespace [System::Threading::Tasks](../)
 * Library [Aspose.Font for C++](../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSACryptoServiceProvider::ImportCspBlob طريقة"
+title: "طريقة System::Security::Cryptography::RSACryptoServiceProvider::ImportCspBlob"
 linktitle: "ImportCspBlob"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::ImportCspBlob طريقة. يستورد كتلة مع معلومات عن المفتاح. غير مُنفَّذ في C++."
+description: "طريقة System::Security::Cryptography::RSACryptoServiceProvider::ImportCspBlob. تستورد كتلة تحتوي على معلومات المفتاح. غير مطبق في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.security.cryptography/rsacryptoserviceprovider/importcspblob/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/rsacryptoserviceprovider/importcspblob
 ## RSACryptoServiceProvider::ImportCspBlob method
 
 
-يستورد كتلة بيانات تحتوي على معلومات عن المفتاح. غير مُنفّذ.
+يستورد كتلة بيانات تحتوي على معلومات حول المفتاح. غير مُنفّذ.
 
 ```cpp
 void System::Security::Cryptography::RSACryptoServiceProvider::ImportCspBlob(ByteArrayPtr key_blob) override
@@ -19,7 +19,7 @@ void System::Security::Cryptography::RSACryptoServiceProvider::ImportCspBlob(Byt
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| key_blob | ByteArrayPtr | الـblob المُصدَّر مسبقًا يحتوي على معلومات المفتاح. |
+| key_blob | ByteArrayPtr | كتلة تم تصديرها مسبقًا تحتوي على معلومات المفتاح. |
 
 ## انظر أيضًا
 

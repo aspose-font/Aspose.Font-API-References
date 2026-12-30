@@ -1,7 +1,7 @@
 ---
 title: "GlyphUInt32Id.Value"
 second_title: "Aspose.Font for .NET API 参考"
-description: "GlyphUInt32Id 属性。获取或设置 ID 的整数值"
+description: "GlyphUInt32Id 属性。获取或设置 ID 的 int 值"
 type: docs
 weight: 30
 url: /zh/net/aspose.font.glyphs/glyphuint32id/value/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.glyphs/glyphuint32id/value/
 public uint Value { get; set; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [GlyphUInt32Id](../)
 * namespace [Aspose.Font.Glyphs](../../../aspose.font.glyphs/)

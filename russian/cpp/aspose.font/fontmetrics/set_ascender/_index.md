@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::FontMetrics::set_Ascender метод"
+title: "Метод Aspose::Font::FontMetrics::set_Ascender"
 linktitle: "set_Ascender"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::FontMetrics::set_Ascender метод. Получает значение Ascender в C++."
+description: "Метод Aspose::Font::FontMetrics::set_Ascender. Получает значение Ascender в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/aspose.font/fontmetrics/set_ascender/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font/fontmetrics/set_ascender/
 ## FontMetrics::set_Ascender method
 
 
-Возвращает значение Ascender.
+Получает значение Ascender.
 
 ```cpp
 void Aspose::Font::FontMetrics::set_Ascender(double value) override

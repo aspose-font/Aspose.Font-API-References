@@ -2,7 +2,7 @@
 title: "طريقة System::DateTimeOffset::get_Day"
 linktitle: "get_Day"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::DateTimeOffset::get_Day. تحصل على يوم الشهر للكائن الحالي في C++."
+description: "طريقة System::DateTimeOffset::get_Day. يحصل على يوم الشهر للكائن الحالي في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system/datetimeoffset/get_day/

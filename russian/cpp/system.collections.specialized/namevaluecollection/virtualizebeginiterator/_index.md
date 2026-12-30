@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::NameValueCollection::virtualizeBeginIterator метод"
+title: "Метод System::Collections::Specialized::NameValueCollection::virtualizeBeginIterator"
 linktitle: "virtualizeBeginIterator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Specialized::NameValueCollection::virtualizeBeginIterator метод. Получает реализацию начального итератора для текущего контейнера в C++."
+description: "Метод System::Collections::Specialized::NameValueCollection::virtualizeBeginIterator. Получает реализацию итератора начала для текущего контейнера в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.collections.specialized/namevaluecollection/virtualizebeginiterator/

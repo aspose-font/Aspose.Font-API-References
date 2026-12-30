@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArrayPtr::operator[] метод"
+title: "System::Collections::BitArrayPtr::operator[] method"
 linktitle: "operator[]"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::BitArrayPtr::operator[] метод. Доступ к биту в C++."
+description: "System::Collections::BitArrayPtr::operator[] method. Доступ к биту в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.collections/bitarrayptr/operator[]/
@@ -19,7 +19,7 @@ BitArray::Reference System::Collections::BitArrayPtr::operator[](int idx) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| idx | int | Индекс для адреса. |
+| idx | int | [Index](../../../system/index/) для адресации. |
 
 ### ReturnValue
 

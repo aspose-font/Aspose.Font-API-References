@@ -4,7 +4,7 @@ linktitle: "ArrayPtr"
 second_title: "Aspose.Font لـ C++"
 description: "System::ArrayPtr typedef. اسم مستعار لنوع ''pointer to array'' في C++."
 type: docs
-weight: 9600
+weight: 10800
 url: /ar/cpp/system/arrayptr/
 ---
 ## ArrayPtr typedef
@@ -13,7 +13,7 @@ url: /ar/cpp/system/arrayptr/
 اسم مستعار لنوع 'مؤشر إلى مصفوفة'.
 
 ```cpp
-using System::ArrayPtr =  SmartPtr<Array<T>>
+using System::ArrayPtr = SmartPtr<Array<T>>
 ```
 
 

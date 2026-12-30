@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services.protocols/soapheaderattribute/set_membername/
 ## SoapHeaderAttribute::set_MemberName method
 
 
-Imposta il nome della variabile membro del servizio SOAP XML utilizzato per ricevere il contenuto dell'intestazione SOAP.
+Imposta il nome di una variabile membro del servizio XML SOAP utilizzato per ricevere il contenuto dell'intestazione SOAP.
 
 ```cpp
 void System::Web::Services::Protocols::SoapHeaderAttribute::set_MemberName(String value)

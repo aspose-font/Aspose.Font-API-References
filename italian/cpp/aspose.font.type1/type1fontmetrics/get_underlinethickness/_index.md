@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1FontMetrics::get_UnderlineThickness metodo"
+title: "Aspose::Font::Type1::Type1MetricFont::get_Style metodo"
 linktitle: "get_UnderlineThickness"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Type1::Type1FontMetrics::get_UnderlineThickness method. Ottiene il valore dello spessore della sottolineatura in C++."
+description: "Aspose::Font::Type1::Type1MetricFont::get_Style metodo. Ottiene lo stile del Font in C++."
 type: docs
 weight: 1000
 url: /it/cpp/aspose.font.type1/type1fontmetrics/get_underlinethickness/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.type1/type1fontmetrics/get_underlinethickness/
 ## Type1FontMetrics::get_UnderlineThickness method
 
 
-Ottiene il valore dello spessore della sottolineatura.
+Ottiene il valore dello spessore di sottolineatura.
 
 ```cpp
 double Aspose::Font::Type1::Type1FontMetrics::get_UnderlineThickness() const

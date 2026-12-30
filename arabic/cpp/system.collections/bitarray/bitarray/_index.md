@@ -2,7 +2,7 @@
 title: "منشئ System::Collections::BitArray::BitArray"
 linktitle: "BitArray"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Collections::BitArray::BitArray. منشئ النسخ في C++."
+description: "منشئ System::Collections::BitArray::BitArray. منشئ نسخة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections/bitarray/bitarray/
@@ -24,7 +24,6 @@ System::Collections::BitArray::BitArray(const BitArray &bits)
 ## انظر أيضًا
 
 * Class [BitArray](../)
-* Class [BitArray](../)
 * Namespace [System::Collections](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BitArray::BitArray(const BitArrayPtr\&) constructor
@@ -39,7 +38,7 @@ System::Collections::BitArray::BitArray(const BitArrayPtr &array)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| array | const BitArrayPtr\& | [BitArray](../) لنسخ البيانات منها. |
+| array | const BitArrayPtr\& | [BitArray](../) لنسخ البيانات منه. |
 
 ## انظر أيضًا
 
@@ -79,7 +78,7 @@ System::Collections::BitArray::BitArray(const System::ArrayPtr<bool> &values)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| القيم | const System::ArrayPtr\<bool\>\& | الحاوية لنسخ البيانات عنصرًا ب عنصر منها. |
+| قِيَم | const System::ArrayPtr\<bool\>\& | حاوية لنسخ البيانات عنصرًا عنصرًا منها. |
 
 ## انظر أيضًا
 
@@ -99,7 +98,7 @@ System::Collections::BitArray::BitArray(const System::ArrayPtr<int> &values)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| القيم | const System::ArrayPtr\<int\>\& | الحاوية لنسخ البيانات على مستوى البت منها. |
+| قِيَم | const System::ArrayPtr\<int\>\& | حاوية لنسخ البيانات بتًا بتًا منها. |
 
 ## انظر أيضًا
 
@@ -119,7 +118,7 @@ System::Collections::BitArray::BitArray(const System::ArrayPtr<uint8_t> &bytes)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| بايتات | const System::ArrayPtr\<uint8_t\>\& | الحاوية لنسخ البيانات على مستوى البت منها. |
+| بايتات | const System::ArrayPtr\<uint8_t\>\& | حاوية لنسخ البيانات بتًا بتًا منها. |
 
 ## انظر أيضًا
 
@@ -139,7 +138,7 @@ System::Collections::BitArray::BitArray(int length, bool defaultValue=false)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الطول | int | عدد العناصر التي يجب تعبئتها. |
+| الطول | int | عدد العناصر التي سيتم ملؤها. |
 | defaultValue | bool | قيمة التعبئة. |
 
 ## انظر أيضًا

@@ -1,8 +1,8 @@
 ---
-title: "Costruttore EncodingInfo di System::Text::EncodingInfo"
+title: "Costruttore System::Text::EncodingInfo::EncodingInfo"
 linktitle: "EncodingInfo"
 second_title: "Aspose.Font per C++"
-description: "Costruttore EncodingInfo di System::Text::EncodingInfo. Costruttore in C++."
+description: "Costruttore System::Text::EncodingInfo::EncodingInfo. Costruttore in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.text/encodinginfo/encodinginfo/
@@ -19,9 +19,9 @@ System::Text::EncodingInfo::EncodingInfo(int codepage, const String &name, const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| codepage | int | [Windows](../../../system.windows/) ID codepage. |
+| codepage | int | [Windows](../../../system.windows/) ID della codepage. |
 | name | const String\& | [Encoding](../../encoding/) nome breve (web). |
-| display_name | const String\& | Nome completo localizzato della codifica (solo l'inglese è supportato). |
+| display_name | const String\\& | Nome completo localizzato della codifica (solo l'inglese è supportato). |
 
 ## Vedi anche
 

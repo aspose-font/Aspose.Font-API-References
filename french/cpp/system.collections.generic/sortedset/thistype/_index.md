@@ -10,10 +10,10 @@ url: /fr/cpp/system.collections.generic/sortedset/thistype/
 ## ThisType typedef
 
 
-Type auto.
+Type lui-même.
 
 ```cpp
-using System::Collections::Generic::SortedSet< T >::ThisType =  System::Collections::Generic::SortedSet<T>
+using System::Collections::Generic::SortedSet< T >::ThisType = System::Collections::Generic::SortedSet<T>
 ```
 
 ## Voir aussi

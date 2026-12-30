@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlConvert::DecodeName"
 linktitle: "DecodeName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlConvert::DecodeName. يفك تشفير اسم. تقوم هذه الطريقة بالعكس بالنسبة إلى طريقتي XmlConvert::EncodeName(String) و XmlConvert::EncodeLocalName(String) في C++."
+description: "طريقة System::Xml::XmlConvert::DecodeName. تقوم بفك تشفير اسم. هذه الطريقة تقوم بالعكس بالنسبة لطريقتي XmlConvert::EncodeName(String) و XmlConvert::EncodeLocalName(String) في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml/xmlconvert/decodename/
@@ -19,11 +19,11 @@ static String System::Xml::XmlConvert::DecodeName(const String &name)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | const String\& | الاسم المراد تحويله. |
+| name | const String\& | الاسم الذي سيتم تحويله. |
 
 ### ReturnValue
 
-الاسم المفكك.
+الاسم المفكوك.
 
 ## انظر أيضًا
 

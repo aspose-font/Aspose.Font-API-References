@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Text::PrivateFontCollection::get_Families method"
+title: "طريقة System::Drawing::Text::PrivateFontCollection::get_Families"
 linktitle: "get_Families"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Text::PrivateFontCollection::get_Families method. يُرجِع مصفوفة من كائنات FontFamily المرتبطة بمجموعة الخطوط التي يمثلها الكائن الحالي في C++."
+description: "طريقة System::Drawing::Text::PrivateFontCollection::get_Families. تُرجِع مصفوفة من كائنات FontFamily المرتبطة بمجموعة الخطوط التي يمثلها الكائن الحالي في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.drawing.text/privatefontcollection/get_families/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.text/privatefontcollection/get_families/
 ## PrivateFontCollection::get_Families method
 
 
-يُرجِع مصفوفة من كائنات [FontFamily](../../../system.drawing/fontfamily/) المرتبطة بمجموعة الخطوط التي يمثلها الكائن الحالي.
+تُرجِع مصفوفة من كائنات [FontFamily](../../../system.drawing/fontfamily/) المرتبطة بمجموعة الخطوط التي يمثلها الكائن الحالي.
 
 ```cpp
 ArrayPtr<SharedPtr<FontFamily>> System::Drawing::Text::PrivateFontCollection::get_Families() override

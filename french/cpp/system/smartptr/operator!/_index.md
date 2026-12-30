@@ -10,7 +10,7 @@ url: /fr/cpp/system/smartptr/operator!/
 ## SmartPtr::operator! method
 
 
-Vérifie si le pointeur est nul.
+Vérifie que le pointeur est nul.
 
 ```cpp
 bool System::SmartPtr<T>::operator!() const noexcept

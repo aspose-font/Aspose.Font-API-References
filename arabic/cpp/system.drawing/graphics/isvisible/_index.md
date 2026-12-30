@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Graphics::IsVisible"
+title: "System::Drawing::Graphics::IsVisible طريقة"
 linktitle: "IsVisible"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Graphics::IsVisible. غير مُنفَّذة في C++."
+description: "System::Drawing::Graphics::IsVisible طريقة. غير مُنفَّذ في C++."
 type: docs
 weight: 6300
 url: /ar/cpp/system.drawing/graphics/isvisible/
@@ -70,7 +70,7 @@ bool System::Drawing::Graphics::IsVisible(int32_t x, int32_t y, int32_t width, i
 ## Graphics::IsVisible(Point) method
 
 
-يحدِّد ما إذا كانت النقطة المحددة موجودة داخل منطقة القص المرئية لكائن [Graphics](../) الحالي.
+يحدد ما إذا كانت النقطة المحددة موجودة داخل منطقة القص المرئية للكائن [Graphics](../) الحالي.
 
 ```cpp
 bool System::Drawing::Graphics::IsVisible(Point point)
@@ -83,7 +83,7 @@ bool System::Drawing::Graphics::IsVisible(Point point)
 
 ### ReturnValue
 
-صحيح إذا كانت **point** موجودة داخل منطقة القص المرئية لكائن [Graphics](../) الحالي، وإلا - خطأ
+صحيح إذا كانت **point** موجودة داخل منطقة القص المرئية للكائن [Graphics](../) الحالي، وإلا - خطأ
 
 ## انظر أيضًا
 

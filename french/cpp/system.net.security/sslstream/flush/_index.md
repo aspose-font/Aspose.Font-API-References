@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Security::SslStream::Flush"
+title: "System::Net::Security::SslStream::Flush méthode"
 linktitle: "Flush"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Security::SslStream::Flush. Vide les tampons de ce flux et écrit toutes les données tamponnées dans le stockage sous-jacent en C++."
+description: "System::Net::Security::SslStream::Flush méthode. Vide les tampons de ce flux et écrit toutes les données tamponnées dans le stockage sous-jacent en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.net.security/sslstream/flush/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.security/sslstream/flush/
 ## SslStream::Flush method
 
 
-Efface les tampons de ce flux et écrit toutes les données tamponnées dans le stockage sous-jacent.
+Vide les tampons de ce flux et écrit toutes les données tamponnées dans le stockage sous-jacent.
 
 ```cpp
 void System::Net::Security::SslStream::Flush() override

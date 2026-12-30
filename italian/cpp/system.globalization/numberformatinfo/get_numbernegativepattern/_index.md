@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::NumberFormatInfo::get_NumberNegativePattern"
+title: "System::Globalization::NumberFormatInfo::get_NumberNegativePattern metodo"
 linktitle: "get_NumberNegativePattern"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::NumberFormatInfo::get_NumberNegativePattern. Ottiene il modello di numero negativo in C++."
+description: "System::Globalization::NumberFormatInfo::get_NumberNegativePattern metodo. Ottiene il modello di numero negativo in C++."
 type: docs
 weight: 2000
 url: /it/cpp/system.globalization/numberformatinfo/get_numbernegativepattern/
@@ -19,7 +19,7 @@ int System::Globalization::NumberFormatInfo::get_NumberNegativePattern() const
 
 ### ReturnValue
 
-Indice del modello nell'array {"(n)", "-n", "- n", "n-", "n -"}, dove "n" è il numero e "-" è il segno meno.
+[Index](../../../system/index/) of the pattern in array {"(n)", "-n", "- n", "n-", "n -"}, where "n" is number and "-" is minus sign.
 
 ## Vedi anche
 

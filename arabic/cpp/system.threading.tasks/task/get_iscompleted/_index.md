@@ -2,9 +2,9 @@
 title: "System::Threading::Tasks::Task::get_IsCompleted طريقة"
 linktitle: "get_IsCompleted"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Tasks::Task::get_IsCompleted طريقة. يُرجع ما إذا كانت المهمة قد اكتملت في C++."
+description: "System::Threading::Tasks::Task::get_IsCompleted طريقة. يتحقق مما إذا كانت المهمة قد اكتملت في C++."
 type: docs
-weight: 1500
+weight: 1600
 url: /ar/cpp/system.threading.tasks/task/get_iscompleted/
 ---
 ## Task::get_IsCompleted method

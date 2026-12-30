@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieComparer::Compare-Methode"
+title: "System::Net::CookieComparer::Compare Methode"
 linktitle: "Compare"
 second_title: "Aspose.Font für C++"
-description: "System::Net::CookieComparer::Compare-Methode. Vergleicht die angegebenen Objekte in C++."
+description: "System::Net::CookieComparer::Compare Methode. Vergleicht die angegebenen Objekte in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.net/cookiecomparer/compare/

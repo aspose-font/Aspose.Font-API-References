@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaDocumentation::get_Source method"
+title: "System::Xml::Schema::XmlSchemaDocumentation::get_Source metodo"
 linktitle: "get_Source"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaDocumentation::get_Source method. Restituisce l'Uniform Resource Identifier (URI) di origine delle informazioni in C++."
+description: "Metodo System::Xml::Schema::XmlSchemaDocumentation::get_Source. Restituisce l'Uniform Resource Identifier (URI) di origine delle informazioni in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml.schema/xmlschemadocumentation/get_source/

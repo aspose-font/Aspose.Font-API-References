@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Threading::Tasks::Task"
-linktitle: "Tâche"
+title: "classe System::Threading::Tasks::Task"
+linktitle: "Task"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Threading::Tasks::Task. Représente une opération asynchrone qui peut être attendue et composée avec d'autres tâches en C++."
+description: "classe System::Threading::Tasks::Task. Représente une opération asynchrone qui peut être attendue et composée avec d'autres tâches en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.threading.tasks/task/
@@ -23,14 +23,15 @@ class Task : public System::IDisposable
 | [Activate](./activate/)(const SharedPtr\<TaskScheduler\>\&) | Active la tâche pour son exécution sur un planificateur. |
 | [AddCompletionAction](./addcompletionaction/)(const Action<>\&) | Ajoute une action de continuation à exécuter lors de l'achèvement. |
 | [Cancel](./cancel/)() | Marque la tâche comme annulée et termine la tâche. |
-| [Complete](./complete/)() | Marque la tâche comme terminée et finalise la tâche. |
-| [ConfigureAwait](./configureawait/)(bool) const | Configure la façon dont les await sur cette tâche doivent se comporter concernant la capture du contexte. |
+| [Complete](./complete/)() | Marque la tâche comme terminée et termine la tâche. |
+| [ConfigureAwait](./configureawait/)(bool) const | Configure la façon dont les attentes sur cette tâche doivent se comporter concernant la capture du contexte. |
 | [ContinueWith](./continuewith/)(const Action\<TaskPtr\>\&) | Crée une continuation qui s'exécute lorsque la tâche se termine. |
 | [ContinueWith](./continuewith/)(const Func\<TaskPtr, TResult\>\&) | Crée une continuation qui s'exécute lorsque la tâche se termine. |
+| [Deactivate](./deactivate/)() | Désactive la tâche pour son exécution sur son planificateur actuel, le cas échéant. |
 | [Dispose](./dispose/)() override | Libère les ressources associées à la tâche. |
 | [Execute](./execute/)() | Exécute la fonction de la tâche. |
 | [get_AsyncState](./get_asyncstate/)() const | Obtient l'objet d'état défini par l'utilisateur associé à la tâche. |
-| static [get_CompletedTask](./get_completedtask/)() | Obtient une tâche terminée (singleton) |
+| static [get_CompletedTask](./get_completedtask/)() | Obtient une tâche terminée (singleton). |
 | static [get_CurrentId](./get_currentid/)() |  |
 | [get_Exception](./get_exception/)() const | Obtient l'ID de la tâche. |
 | [get_Id](./get_id/)() const |  |
@@ -40,7 +41,7 @@ class Task : public System::IDisposable
 | [get_Scheduler](./get_scheduler/)() const | Obtient le planificateur associé à cette tâche. |
 | [get_Status](./get_status/)() const | Obtient l'état actuel de la tâche. |
 | [GetAwaiter](./getawaiter/)() const | Obtient un awaiter pour cette tâche à utiliser avec Await. |
-| [RunSynchronously](./runsynchronously/)() | Exécute la tâche de manière synchrone sur le thread actuel. |
+| [RunSynchronously](./runsynchronously/)() | Exécute la tâche de façon synchrone sur le thread actuel. |
 | [RunSynchronously](./runsynchronously/)(const SharedPtr\<TaskScheduler\>\&) | Exécute la tâche de manière synchrone en utilisant le planificateur spécifié. |
 | [set_Function](./set_function/)(const FunctionT\&) | Définit la fonction interne à exécuter. |
 | [set_Scheduler](./set_scheduler/)(const SharedPtr\<TaskScheduler\>\&) | Définit le planificateur associé à cette tâche. |
@@ -52,18 +53,18 @@ class Task : public System::IDisposable
 | [Task](./task/)(const Action\<SharedPtr\<Object\>\>\&, const SharedPtr\<Object\>\&) | Construit un [Task](./) avec une action avec état et un objet d'état. |
 | [Task](./task/)(const Action\<SharedPtr\<Object\>\>\&, const SharedPtr\<Object\>\&, const CancellationToken\&) | Construit un [Task](./) avec une action avec état, un état et un jeton d'annulation. |
 | [Task](./task/)() | Constructeur interne pour créer des tâches non initialisées. |
-| [Wait](./wait/)(const CancellationToken\&) | Attend que la tâche se termine avec prise en charge de l’annulation. |
+| [Wait](./wait/)(const CancellationToken\&) | Attend que la tâche se termine avec prise en charge de l'annulation. |
 | [Wait](./wait/)() | Attend que la tâche se termine. |
 | [~Task](./~task/)() | Destructeur. |
 ## Typedefs
 
 | Typedef | Description |
 | --- | --- |
-| [FunctionT](./functiont/) | Implémentation interne. Pas pour le code utilisateur. |
+| [FunctionT](./functiont/) | Implémentation interne. Pas destiné au code utilisateur. |
 ## Remarques
 
 
-Fournit une implémentation C++ similaire à [System.Threading.Tasks.Task](./) dans .NET, prenant en charge l’annulation, les continuations et les modèles async/await.
+Fournit une implémentation C++ similaire à [System.Threading.Tasks.Task](./) dans .NET, prenant en charge l'annulation, les continuations et les modèles async/await
 ## Voir aussi
 
 * Class [IDisposable](../../system/idisposable/)

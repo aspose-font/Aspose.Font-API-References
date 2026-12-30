@@ -23,7 +23,7 @@ bool System::Collections::Generic::EnumeratorWrapperIterator<Element>::IteratorE
 
 ### ReturnValue
 
-True если оба этих и **other** итератора указывают на один и тот же элемент, иначе false.
+Истина, если оба текущих и **other** итератора указывают на один и тот же элемент, иначе — ложь.
 
 ## См. также
 

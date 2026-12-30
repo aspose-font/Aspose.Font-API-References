@@ -19,7 +19,7 @@ String System::Security::Cryptography::ECDsa::get_KeyExchangeAlgorithm() overrid
 
 ### ReturnValue
 
-Nome algoritmo.
+Nome dell'algoritmo.
 ## Osservazioni
 
 

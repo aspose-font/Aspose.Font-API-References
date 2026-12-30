@@ -1,10 +1,10 @@
 ---
-title: "Метод System::String::ToU32Str"
+title: "System::String::ToU32Str метод"
 linktitle: "ToU32Str"
 second_title: "Aspose.Font для C++"
-description: "Метод System::String::ToU32Str. Преобразует строку в std::u32string в C++."
+description: "System::String::ToU32Str метод. Преобразует строку в std::u32string в C++."
 type: docs
-weight: 5300
+weight: 5400
 url: /ru/cpp/system/string/tou32str/
 ---
 ## String::ToU32Str method

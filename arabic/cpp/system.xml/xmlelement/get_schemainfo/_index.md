@@ -2,7 +2,7 @@
 title: "System::Xml::XmlElement::get_SchemaInfo طريقة"
 linktitle: "get_SchemaInfo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlElement::get_SchemaInfo طريقة. تُرجع مجموعة المعلومات بعد التحقق من المخطط التي تم تعيينها لهذه العقدة نتيجة للتحقق من المخطط في C++."
+description: "System::Xml::XmlElement::get_SchemaInfo طريقة. يرجع مجموعة معلومات ما بعد التحقق من صحة المخطط التي تم تعيينها لهذه العقدة نتيجة التحقق من صحة المخطط في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.xml/xmlelement/get_schemainfo/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlelement/get_schemainfo/
 ## XmlElement::get_SchemaInfo method
 
 
-يعيد مجموعة معلومات ما بعد التحقق من صحة المخطط التي تم تعيينها لهذه العقدة نتيجة للتحقق من صحة المخطط.
+يرجع مجموعة معلومات ما بعد التحقق من صحة المخطط التي تم تعيينها لهذه العقدة نتيجة للتحقق من صحة المخطط.
 
 ```cpp
 SharedPtr<Schema::IXmlSchemaInfo> System::Xml::XmlElement::get_SchemaInfo() override
@@ -19,7 +19,7 @@ SharedPtr<Schema::IXmlSchemaInfo> System::Xml::XmlElement::get_SchemaInfo() over
 
 ### ReturnValue
 
-كائن IXmlSchemaInfo يحتوي على مجموعة المعلومات بعد التحقق من المخطط لهذه العقدة.
+كائن IXmlSchemaInfo يحتوي على مجموعة معلومات ما بعد التحقق من صحة المخطط لهذه العقدة.
 
 ## انظر أيضًا
 

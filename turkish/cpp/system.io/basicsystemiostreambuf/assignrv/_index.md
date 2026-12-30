@@ -1,8 +1,8 @@
 ---
 title: "System::IO::BasicSystemIOStreamBuf::AssignRV metodu"
 linktitle: "AssignRV"
-second_title: "Aspose.Font için C++"
-description: "System::IO::BasicSystemIOStreamBuf::AssignRV metodu. C++'ta göstericileri sıfırlamak ve swap() çağırmak için taşıma yapıcı ve taşıma atama operatöründe kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "System::IO::BasicSystemIOStreamBuf::AssignRV metodu. C++'da göstericileri sıfırlamak ve swap() çağırmak için move yapıcı ve move atama operatöründe kullanılır."
 type: docs
 weight: 300
 url: /tr/cpp/system.io/basicsystemiostreambuf/assignrv/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.io/basicsystemiostreambuf/assignrv/
 ## BasicSystemIOStreamBuf::AssignRV method
 
 
-Taşıma yapıcı ve taşıma atama operatöründe göstericileri sıfırlamak ve [swap()](../swap/) çağırmak için kullanılır.
+Göstericileri sıfırlamak ve [swap()](../swap/) çağırmak için move yapıcı ve move atama operatöründe kullanılır.
 
 ```cpp
 void System::IO::BasicSystemIOStreamBuf<Elem, Traits>::AssignRV(BasicSystemIOStreamBuf &&right)
@@ -23,7 +23,6 @@ void System::IO::BasicSystemIOStreamBuf<Elem, Traits>::AssignRV(BasicSystemIOStr
 
 ## Ayrıca Bakınız
 
-* Class [BasicSystemIOStreamBuf](../)
 * Class [BasicSystemIOStreamBuf](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

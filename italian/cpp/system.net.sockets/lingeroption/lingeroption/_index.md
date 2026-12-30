@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::LingerOption::LingerOption costruttore"
 linktitle: "LingerOption"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::LingerOption::LingerOption costruttore. Crea una nuova istanza in C++."
+description: "System::Net::Sockets::LingerOption::LingerOption costruttore. Costruisce una nuova istanza in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net.sockets/lingeroption/lingeroption/

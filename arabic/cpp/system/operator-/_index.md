@@ -4,13 +4,13 @@ linktitle: "operator-"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::operator-. تُرجع نسخة جديدة من فئة Decimal تمثل قيمة هي نتيجة طرح القيمة التي يمثلها كائن Decimal المحدد من القيمة المحددة في C++."
 type: docs
-weight: 28200
+weight: 30200
 url: /ar/cpp/system/operator-/
 ---
 ## System::operator-(const T\&, const Decimal\&) method
 
 
-يعيد مثيلاً جديدًا من الفئة [Decimal](../decimal/) التي تمثل قيمة هي نتيجة طرح القيمة الممثلة بواسطة كائن [Decimal](../decimal/) المحدد من القيمة المحددة.
+تُرجع نسخة جديدة من فئة [Decimal](../decimal/) تمثل قيمة هي نتيجة طرح القيمة التي يمثلها كائن [Decimal](../decimal/) المحدد من القيمة المحددة.
 
 ```cpp
 template<typename T,typename _> Decimal System::operator-(const T &x, const Decimal &d)
@@ -19,12 +19,12 @@ template<typename T,typename _> Decimal System::operator-(const T &x, const Deci
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| x | const T\& | القيمة التي سيتم الطرح منها |
-| d | const Decimal\& | كائن [Decimal](../decimal/) الذي يمثل القيمة المطروحة |
+| x | const T\& | القيمة التي يُطرح منها |
+| d | const Decimal\& | كائن [Decimal](../decimal/) الذي يمثل القيمة المخصومة |
 
 ### ReturnValue
 
-مثيل جديد من الفئة [Decimal](../decimal/) التي تمثل قيمة هي نتيجة طرح القيمة الممثلة بواسطة **d** من **x**.
+نسخة جديدة من فئة [Decimal](../decimal/) تمثل قيمة هي نتيجة طرح القيمة التي يمثلها **d** من **x**.
 
 ## انظر أيضًا
 
@@ -34,7 +34,7 @@ template<typename T,typename _> Decimal System::operator-(const T &x, const Deci
 ## System::operator-(const T1\&, const Nullable\<T2\>\&) method
 
 
-يطرح القيم غير القابلة للفراغ والقابلة للفراغ.
+يطرح القيم غير القابلة للnull والقابلة للnull.
 
 ```cpp
 template<typename T1,typename T2,typename> System::Nullable<decltype(some - other.get_Value())> System::operator-(const T1 &some, const Nullable<T2> &other)
@@ -43,17 +43,17 @@ template<typename T1,typename T2,typename> System::Nullable<decltype(some - othe
 
 | معامل | الوصف |
 | --- | --- |
-| T1 | نوع العامل الأيسر. |
-| T2 | نوع العامل الأيمن. |
+| T1 | نوع المعامل الأيسر. |
+| T2 | نوع المعامل الأيمن. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| بعض | const T1\& | العامل الأيسر. |
+| بعض | const T1\& | المعامل الأيسر. |
 | أخرى | const Nullable\<T2\>\& | العامل الأيمن. |
 
 ### ReturnValue
 
-نتيجة الطرح.
+نتيجة المحطة الفرعية.
 
 ## انظر أيضًا
 
@@ -72,12 +72,12 @@ auto System::operator-(DayOfWeek a, DayOfWeek b)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| أ | DayOfWeek | المُطرح منه |
-| b | DayOfWeek | المُطرح |
+| a | DayOfWeek | المطرح |
+| b | DayOfWeek | الطرح |
 
 ### ReturnValue
 
-عدد الأيام بين أيام الأسبوع **a** و **b**؛ القيمة المرجعة هي عدد سالب إذا *goes* after ****
+عدد الأيام بين أيام الأسبوع **a** و **b**؛ القيمة المرجعة هي رقم سالب إذا *goes* after ****
 
 ## انظر أيضًا
 
@@ -87,7 +87,7 @@ auto System::operator-(DayOfWeek a, DayOfWeek b)
 ## System::operator-(MulticastDelegate\<T\>, MulticastDelegate\<T\>) method
 
 
-يفصل جميع ردود النداء في المفوضية اليمنى من نهاية قائمة ردود النداء في المفوضية اليسرى.
+يفصل جميع ردود النداء في المفوضية اليمنى من نهاية قائمة ردود النداء للمفوضية اليسرى.
 
 ```cpp
 template<typename T> MulticastDelegate<T> System::operator-(MulticastDelegate<T> lhv, MulticastDelegate<T> rhv)
@@ -96,12 +96,12 @@ template<typename T> MulticastDelegate<T> System::operator-(MulticastDelegate<T>
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| lhv | MulticastDelegate\<T\> | المفوضية التي ستُزال منها ردود النداء. |
+| lhv | MulticastDelegate\<T\> | المفوضية التي سيتم إزالة ردود النداء منها. |
 | rhv | MulticastDelegate\<T\> | المفوضية التي ستُزال ردود النداء الخاصة بها. |
 
 ### ReturnValue
 
-يعيد مفوضية تحتوي على ردود النداء للقيمة اليسرى، ولكن بدون ردود النداء للقيمة اليمنى.
+يرجع مفوضية تحتوي على ردود النداء للقيمة اليسرى، ولكن بدون ردود النداء للقيمة اليمنى.
 
 ## انظر أيضًا
 

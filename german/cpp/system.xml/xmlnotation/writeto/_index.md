@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNotation::WriteTo Methode"
 linktitle: "WriteTo"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNotation::WriteTo Methode. Speichert den Knoten in den angegebenen XmlWriter. Diese Methode hat keine Auswirkung auf XmlNotation‑Knoten in C++."
+description: "System::Xml::XmlNotation::WriteTo Methode. Speichert den Knoten im angegebenen XmlWriter. Diese Methode hat keine Wirkung auf XmlNotation-Knoten in C++."
 type: docs
 weight: 1200
 url: /de/cpp/system.xml/xmlnotation/writeto/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlnotation/writeto/
 ## XmlNotation::WriteTo method
 
 
-Speichert den Knoten in den angegebenen [XmlWriter](../../xmlwriter/). Diese Methode hat keine Auswirkung auf [XmlNotation](../)-Knoten.
+Speichert den Knoten im angegebenen [XmlWriter](../../xmlwriter/). Diese Methode hat keine Wirkung auf [XmlNotation](../)-Knoten.
 
 ```cpp
 void System::Xml::XmlNotation::WriteTo(const SharedPtr<XmlWriter> &w) override

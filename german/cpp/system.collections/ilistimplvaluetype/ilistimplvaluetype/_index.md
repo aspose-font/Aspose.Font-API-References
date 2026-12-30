@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IListImplValueType::IListImplValueType-Konstruktor"
+title: "System::Collections::IListImplValueType::IListImplValueType Konstruktor"
 linktitle: "IListImplValueType"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::IListImplValueType::IListImplValueType-Konstruktor. Erstellt eine neue Objektinstanz in C++."
+description: "System::Collections::IListImplValueType::IListImplValueType Konstruktor. Erstellt eine neue Objektinstanz in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.collections/ilistimplvaluetype/ilistimplvaluetype/

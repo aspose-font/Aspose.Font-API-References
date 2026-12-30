@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileStream::Flush method"
+title: "Metodo System::IO::FileStream::Flush"
 linktitle: "Flush"
 second_title: "Aspose.Font per C++"
-description: "System::IO::FileStream::Flush method. Svuota i buffer di questo stream e scrive tutti i dati bufferizzati nel file sottostante in C++."
+description: "Metodo System::IO::FileStream::Flush. Cancella i buffer di questo stream e scrive tutti i dati bufferizzati nel file sottostante in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.io/filestream/flush/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/filestream/flush/
 ## FileStream::Flush() method
 
 
-Svuota i buffer di questo flusso e scrive tutti i dati bufferizzati sul file sottostante.
+Svuota i buffer di questo flusso e scrive tutti i dati bufferizzati nel file sottostante.
 
 ```cpp
 void System::IO::FileStream::Flush() override
@@ -24,7 +24,7 @@ void System::IO::FileStream::Flush() override
 ## FileStream::Flush(bool) method
 
 
-Svuota i buffer di questo stream e scrive tutti i dati bufferizzati nel file sottostante. Sinonimo del metodo [Flush()](./).
+Cancella i buffer di questo stream e scrive tutti i dati bufferizzati nel file sottostante. Sinonimo del metodo [Flush()](./).
 
 ```cpp
 void System::IO::FileStream::Flush(bool flush_to_disk)

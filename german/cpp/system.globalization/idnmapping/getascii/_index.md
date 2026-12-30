@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::IdnMapping::GetAscii Methode"
+title: "System::Globalization::IdnMapping::GetAscii-Methode"
 linktitle: "GetAscii"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::IdnMapping::GetAscii Methode. Konvertiert einen Unicode-Domainnamen in das ASCII-Äquivalent in C++."
+description: "System::Globalization::IdnMapping::GetAscii-Methode. Konvertiert Unicode-Domainnamen in das ASCII-Äquivalent in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.globalization/idnmapping/getascii/
@@ -70,7 +70,7 @@ String System::Globalization::IdnMapping::GetAscii(const String &unicode, int in
 | --- | --- | --- |
 | unicode | const String\& | [String](../../../system/string/) zum Konvertieren. |
 | Index | int | Startindex des zu konvertierenden Teilstrings |
-| count | int | Anzahl der zu konvertierenden Zeichen. |
+| Anzahl | int | Anzahl der zu konvertierenden Zeichen. |
 
 ### ReturnValue
 

@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::Regex::InfiniteMatchTimeout поле"
 linktitle: "InfiniteMatchTimeout"
 second_title: "Aspose.Font для C++"
-description: "System::Text::RegularExpressions::Regex::InfiniteMatchTimeout поле. Специальное значение тайм‑аута для отключения прерывания совпадения по тайм‑ауту в C++."
+description: "System::Text::RegularExpressions::Regex::InfiniteMatchTimeout поле. Специальное значение тайм‑аута для отключения прерывания сопоставления по тайм‑ауту в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.text.regularexpressions/regex/infinitematchtimeout/

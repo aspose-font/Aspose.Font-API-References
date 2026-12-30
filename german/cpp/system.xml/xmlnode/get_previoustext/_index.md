@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::get_PreviousText-Methode"
+title: "System::Xml::XmlNode::get_PreviousText method"
 linktitle: "get_PreviousText"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNode::get_PreviousText-Methode. Gibt den Textknoten zurück, der diesem Knoten in C++ unmittelbar vorausgeht."
+description: "System::Xml::XmlNode::get_PreviousText Methode. Gibt den Textknoten zurück, der diesem Knoten in C++ unmittelbar vorausgeht."
 type: docs
 weight: 2400
 url: /de/cpp/system.xml/xmlnode/get_previoustext/

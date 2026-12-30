@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfStatTable::AxisValue::AxisValue constructeur"
 linktitle: "AxisValue"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisValue::AxisValue constructor. Constructeur en C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisValue::AxisValue constructeur. Constructeur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font.ttftables/ttfstattable/axisvalue/axisvalue/

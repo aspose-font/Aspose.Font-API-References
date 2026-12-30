@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XPath::XPathNavigator::AppendChild"
-linktitle: "AjouterEnfant"
+title: "System::Xml::XPath::XPathNavigator::AppendChild méthode"
+linktitle: "AppendChild"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XPath::XPathNavigator::AppendChild. Retourne un objet XmlWriter utilisé pour créer un ou plusieurs nouveaux nœuds enfants à la fin de la liste des nœuds enfants du nœud actuel en C++."
+description: "System::Xml::XPath::XPathNavigator::AppendChild méthode. Retourne un objet XmlWriter utilisé pour créer un ou plusieurs nouveaux nœuds enfants à la fin de la liste des nœuds enfants du nœud actuel en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml.xpath/xpathnavigator/appendchild/
@@ -82,7 +82,7 @@ virtual void System::Xml::XPath::XPathNavigator::AppendChild(String newChild)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nouvelEnfant | String | La chaîne de données XML pour le nouveau nœud enfant. |
+| newChild | Chaîne | La chaîne de données XML pour le nouveau nœud enfant. |
 
 ## Voir aussi
 

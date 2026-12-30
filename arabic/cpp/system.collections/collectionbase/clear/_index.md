@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::CollectionBase::Clear method"
-linktitle: "Clear"
+title: "طريقة System::Collections::CollectionBase::Clear"
+linktitle: "مسح"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::CollectionBase::Clear method. يزيل جميع الكائنات من نسخة المجموعة. لا يمكن تجاوز هذه الطريقة في C++."
+description: "طريقة System::Collections::CollectionBase::Clear. تزيل جميع الكائنات من نسخة المجموعة. لا يمكن تجاوز هذه الطريقة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections/collectionbase/clear/

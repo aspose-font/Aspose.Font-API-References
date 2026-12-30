@@ -1,10 +1,10 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_PrivateKey метод"
+title: "Метод System::Security::Cryptography::X509Certificates::X509Certificate2::set_PrivateKey"
 linktitle: "set_PrivateKey"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::Cryptography::X509Certificates::X509Certificate2::set_PrivateKey. Устанавливает или удаляет закрытый ключ, связанный с сертификатом, в C++."
+description: "Метод System::Security::Cryptography::X509Certificates::X509Certificate2::set_PrivateKey. Устанавливает или очищает закрытый ключ, связанный с сертификатом, в C++."
 type: docs
-weight: 2800
+weight: 2200
 url: /ru/cpp/system.security.cryptography.x509certificates/x509certificate2/set_privatekey/
 ---
 ## X509Certificate2::set_PrivateKey method
@@ -19,7 +19,7 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::set_Pri
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<AsymmetricAlgorithm\>\& | Объект закрытого ключа (или nullptr для сброса). |
+| value | const SharedPtr\<AsymmetricAlgorithm\>\& | Объект закрытого ключа (или nullptr, чтобы очистить). |
 
 ## См. также
 

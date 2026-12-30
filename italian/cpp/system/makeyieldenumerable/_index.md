@@ -1,10 +1,10 @@
 ---
 title: "Metodo System::MakeYieldEnumerable"
-linktitle: "MakeYieldEnumerable"
+linktitle: "CreaYieldEnumerable"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::MakeYieldEnumerable. Crea un IEnumerable da una funzione yield in C++."
 type: docs
-weight: 25400
+weight: 27400
 url: /it/cpp/system/makeyieldenumerable/
 ---
 ## System::MakeYieldEnumerable method
@@ -23,7 +23,7 @@ template<typename T> SharedPtr<Collections::Generic::IEnumerable<T>> System::Mak
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| fnc | const Details::YieldFunction\\<T\\>\\& | La funzione yield da eseguire |
+| fnc | const Details::YieldFunction\<T\>\& | La funzione yield da eseguire |
 
 ### ReturnValue
 

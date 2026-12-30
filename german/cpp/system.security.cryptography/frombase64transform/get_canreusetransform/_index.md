@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/frombase64transform/get_canreusetransf
 ## FromBase64Transform::get_CanReuseTransform method
 
 
-Gibt einen Wert zurück, der angibt, ob die aktuelle Transformation wiederverwendet werden kann.
+Ermittelt einen Wert, der angibt, ob die aktuelle Transformation wiederverwendet werden kann.
 
 ```cpp
 virtual bool System::Security::Cryptography::FromBase64Transform::get_CanReuseTransform()

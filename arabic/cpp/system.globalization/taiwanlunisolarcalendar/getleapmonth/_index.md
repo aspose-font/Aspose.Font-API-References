@@ -23,7 +23,7 @@ virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
 
 ### ReturnValue
 
-الشهر الكبيس للسنة المحددة أو صفر إذا لم تكن السنة لها شهر كبيس.
+الشهر الكبيس للسنة المحددة أو صفر إذا لم يكن للسنة شهر كبيس.
 
 ## انظر أيضًا
 
@@ -47,7 +47,7 @@ int System::Globalization::TaiwanLunisolarCalendar::GetLeapMonth(int year, int e
 
 ### ReturnValue
 
-الشهر الكبيس للسنة المحددة من العصر المحدد أو صفر إذا لم تكن السنة لها شهر كبيس.
+الشهر الكبيس للسنة المحددة من العصر المحدد أو صفر إذا لم يكن للسنة شهر كبيس.
 
 ## انظر أيضًا
 

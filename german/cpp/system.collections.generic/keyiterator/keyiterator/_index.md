@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::KeyIterator::KeyIterator-Konstruktor"
+title: "System::Collections::Generic::KeyIterator::KeyIterator Konstruktor"
 linktitle: "KeyIterator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::KeyIterator::KeyIterator-Konstruktor. Konstruktor in C++."
+description: "System::Collections::Generic::KeyIterator::KeyIterator Konstruktor. Konstruktor in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.collections.generic/keyiterator/keyiterator/
@@ -30,7 +30,7 @@ System::Collections::Generic::KeyIterator<Dict>::KeyIterator(const typename Dict
 ## KeyIterator::KeyIterator(KeyIterator\&&) constructor
 
 
-Move-Konstruktor.
+Move‑Konstruktor.
 
 ```cpp
 System::Collections::Generic::KeyIterator<Dict>::KeyIterator(KeyIterator &&other) noexcept
@@ -39,11 +39,10 @@ System::Collections::Generic::KeyIterator<Dict>::KeyIterator(KeyIterator &&other
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| andere | KeyIterator\&& | Iterator, von dem Daten bewegt werden. |
+| anderes | KeyIterator\&& | Iterator zum Verschieben von Daten. |
 
 ## Siehe auch
 
-* Class [KeyIterator](../)
 * Class [KeyIterator](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "System::Net::CookieContainer::get_Capacity méthode"
 linktitle: "get_Capacity"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::CookieContainer::get_Capacity méthode. Obtient la capacité de la collection en C++."
+description: "Méthode System::Net::CookieContainer::get_Capacity. Obtient la capacité de la collection en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.net/cookiecontainer/get_capacity/

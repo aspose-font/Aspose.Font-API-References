@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Http::Headers::HttpHeaderValueCollection::ParseAdd"
-linktitle: "AnalyserAjout"
+title: "System::Net::Http::Headers::HttpHeaderValueCollection::ParseAdd méthode"
+linktitle: "ParseAdd"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Http::Headers::HttpHeaderValueCollection::ParseAdd. Analyse une représentation sous forme de chaîne d’en-tête et l’ajoute à la collection actuelle en C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection::ParseAdd méthode. Analyse une représentation de chaîne d’en-tête et l’ajoute à la collection actuelle en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.net.http.headers/httpheadervaluecollection/parseadd/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/httpheadervaluecollection/parseadd/
 ## HttpHeaderValueCollection::ParseAdd method
 
 
-Analyse une représentation sous forme de chaîne d’en-tête et l’ajoute à la collection actuelle.
+Analyse une représentation de chaîne d’en‑tête et l’ajoute à la collection actuelle.
 
 ```cpp
 void System::Net::Http::Headers::HttpHeaderValueCollection<T>::ParseAdd(String input)
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpHeaderValueCollection<T>::ParseAdd(String i
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | String | Une représentation sous forme de chaîne d’un en-tête. |
+| entrée | Chaîne | Une représentation sous forme de chaîne d’un en-tête. |
 
 ## Voir aussi
 

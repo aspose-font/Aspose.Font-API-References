@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Collections::Generic::SortedDictionary::Enumerator"
-linktitle: "المُعدِّد"
+title: "System::Collections::Generic::SortedDictionary::Enumerator فئة"
+linktitle: "Enumerator"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Collections::Generic::SortedDictionary::Enumerator. نوع عداد للتنقل عبر القاموس. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "System::Collections::Generic::SortedDictionary::Enumerator فئة. نوع عداد للتنقل عبر القاموس. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أخطاء تأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.collections.generic/sorteddictionary/enumerator/
@@ -20,12 +20,12 @@ class Enumerator : public System::Collections::Generic::SimpleEnumerator<map_t, 
 
 | طريقة | الوصف |
 | --- | --- |
-| [Enumerator](./enumerator/)(const Ptr\&) | ينشئ عدادًا فوق قاموس محدد. |
+| [Enumerator](./enumerator/)(const Ptr\&) | ينشئ عداداً على القاموس المحدد. |
 ## Typedefs
 
 | تعريف نوع | الوصف |
 | --- | --- |
-| [EnumeratorType](./enumeratortype/) | [Enumerator](./) اسم مستعار للنوع. |
+| [EnumeratorType](./enumeratortype/) | [العداد](./) اسم نوع. |
 ## انظر أيضًا
 
 * Class [SimpleEnumerator](../../simpleenumerator/)

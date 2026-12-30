@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpContentHeaders::set_ContentLength(Nullable<
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Nullable\<int64_t\> | Значение, которое будет установлено. |
+| value | Nullable\<int64_t\> | Значение, которое будет установлено. |
 
 ## См. также
 

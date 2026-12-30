@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::Thread класс"
+title: "Класс System::Threading::Thread"
 linktitle: "Thread"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Threading::Thread. Реализация потока. Объекты этого класса должны выделяться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "Класс System::Threading::Thread. Реализация потока. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
-weight: 1200
+weight: 1500
 url: /ru/cpp/system.threading/thread/
 ---
 ## Thread class
@@ -32,7 +32,7 @@ class Thread : public System::Object
 | [get_ThreadState](./get_threadstate/)() | Получает состояние потока. |
 | static [GetCurrentThreadId](./getcurrentthreadid/)() | Получает идентификатор текущего потока. |
 | [GetHashCode](./gethashcode/)() const override |  |
-| [Interrupt](./interrupt/)() | Прерывает поток. Не реализовано. |
+| [Interrupt](./interrupt/)() | Прерывает поток, находящийся в состоянии WaitSleepJoin. Если поток в данный момент находится в состоянии Running, прерывание записывается как отложенное и будет доставлено при следующем вызове [Sleep()](./sleep/). Не оказывает влияния на поток, который ещё не был запущен или уже остановлен. Соответствует поведению .NET для случая Running. |
 | [Join](./join/)() | Ожидает завершения управляемого потока. При необходимости выполняет неограниченное ожидание. |
 | [Join](./join/)(int) | Ожидает завершения управляемого потока. Выполняет ограниченное ожидание. |
 | [Join](./join/)(TimeSpan) | Ожидает завершения управляемого потока. Выполняет ограниченное ожидание. |
@@ -40,10 +40,10 @@ class Thread : public System::Object
 | [operator=](./operator=/)(const Thread\&) | Копирует данные TLS из другого потока. |
 | [set_CurrentCulture](./set_currentculture/)(const SharedPtr\<Globalization::CultureInfo\>\&) | Устанавливает культуру потока. |
 | [set_CurrentUICulture](./set_currentuiculture/)(const SharedPtr\<Globalization::CultureInfo\>\&) | Устанавливает культуру пользовательского интерфейса, используемую потоком. |
-| [set_IsBackground](./set_isbackground/)(bool) | Устанавливает поток в фоновый или передний режим. |
+| [set_IsBackground](./set_isbackground/)(bool) | Устанавливает поток в фоновый или передний план. |
 | [set_Name](./set_name/)(const System::String\&) | Устанавливает имя потока. |
-| static [Sleep](./sleep/)(int) | Останавливает текущий поток на указанный тайм-аут. |
-| static [Sleep](./sleep/)(TimeSpan) | Останавливает текущий поток на указанный тайм-аут. |
+| static [Sleep](./sleep/)(int) | Останавливает текущий поток на указанное время. |
+| static [Sleep](./sleep/)(TimeSpan) | Останавливает текущий поток на указанное время. |
 | static [SpinWait](./spinwait/)(int) | Ожидает определённое количество итераций цикла. |
 | [Start](./start/)() | Запускает поток, используя объект аргумента null. |
 | [Start](./start/)(const System::SharedPtr\<System::Object\>\&) | Запускает поток. |

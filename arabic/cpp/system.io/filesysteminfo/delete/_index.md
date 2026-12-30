@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileSystemInfo::Delete طريقة"
+title: "طريقة System::IO::FileSystemInfo::Delete"
 linktitle: "حذف"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::FileSystemInfo::Delete طريقة. يحذف الكيان الممثَّل بواسطة الكائن الحالي في C++."
+description: "طريقة System::IO::FileSystemInfo::Delete. تحذف الكيان المُمَثَّل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.io/filesysteminfo/delete/

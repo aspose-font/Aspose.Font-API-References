@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseEnumerator::Reset méthode"
+title: "Méthode System::Collections::Generic::BaseEnumerator::Reset"
 linktitle: "Reset"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::BaseEnumerator::Reset méthode. Réinitialise l'énumérateur pour permettre de réénumérer les éléments en C++."
+description: "Méthode System::Collections::Generic::BaseEnumerator::Reset. Réinitialise l'énumérateur pour permettre de ré‑énumérer les éléments en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.collections.generic/baseenumerator/reset/

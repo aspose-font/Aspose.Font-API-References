@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Drawing::Pens::get_LavenderBlush"
-linktitle: "obtenir_LavandeRouge"
+linktitle: "get_LavenderBlush"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Drawing::Pens::get_LavenderBlush. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFF0F5 en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pens/get_lavenderblush/
 ## Pens::get_LavenderBlush method
 
 
-Renvoie un objet [Pen](../../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFF0F5.
+Renvoie un [Pen](../../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFF0F5.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_LavenderBlush()

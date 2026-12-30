@@ -2,7 +2,7 @@
 title: "System::TimeZone::GetDaylightChanges Methode"
 linktitle: "GetDaylightChanges"
 second_title: "Aspose.Font für C++"
-description: "System::TimeZone::GetDaylightChanges Methode. Gibt den Sommerzeit‑Zeitraum für ein bestimmtes Jahr in C++ zurück."
+description: "System::TimeZone::GetDaylightChanges Methode. Gibt den Zeitraum der Sommerzeit für ein bestimmtes Jahr in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system/timezone/getdaylightchanges/
@@ -19,7 +19,7 @@ virtual Globalization::DaylightTimePtr System::TimeZone::GetDaylightChanges(int3
 
 ### ReturnValue
 
-Ein DaylightTime-Objekt, das das Start‑ und Enddatum der Sommerzeit im Jahr enthält.
+Ein DaylightTime‑Objekt, das das Anfangs‑ und Enddatum der Sommerzeit im Jahr enthält.
 
 ## Siehe auch
 

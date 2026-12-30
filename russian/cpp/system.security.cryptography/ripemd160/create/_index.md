@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RIPEMD160::Create метод"
+title: "Метод System::Security::Cryptography::RIPEMD160::Create"
 linktitle: "Create"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::RIPEMD160::Create метод. Создаёт экземпляр алгоритма хеширования в C++."
+description: "Метод System::Security::Cryptography::RIPEMD160::Create. Создаёт экземпляр алгоритма хеширования в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography/ripemd160/create/
@@ -25,7 +25,6 @@ static SharedPtr<RIPEMD160> System::Security::Cryptography::RIPEMD160::Create()
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [RIPEMD160](../)
-* Class [RIPEMD160](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## RIPEMD160::Create(const String\&) method
@@ -40,7 +39,7 @@ static SharedPtr<RIPEMD160> System::Security::Cryptography::RIPEMD160::Create(co
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| algName | const String\& | Должно быть "System.Security.Cryptography.RIPEMD160". |
+| algName | const String\& | Must be "System.Security.Cryptography.RIPEMD160". |
 
 ### ReturnValue
 
@@ -49,7 +48,6 @@ static SharedPtr<RIPEMD160> System::Security::Cryptography::RIPEMD160::Create(co
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RIPEMD160](../)
 * Class [String](../../../system/string/)
 * Class [RIPEMD160](../)
 * Namespace [System::Security::Cryptography](../../)

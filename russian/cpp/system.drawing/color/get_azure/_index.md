@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/color/get_azure/
 ## Color::get_Azure method
 
 
-Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FFF0FFFF.
+Возвращает цвет, значение ARGB которого в шестнадцатеричной записи равно #FFF0FFFF.
 
 ```cpp
 static Color System::Drawing::Color::get_Azure()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Azure()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

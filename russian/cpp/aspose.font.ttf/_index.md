@@ -1,10 +1,10 @@
 ---
-title: "Пространство имён Aspose::Font::Ttf"
+title: "namespace Aspose::Font::Ttf"
 linktitle: "Aspose::Font::Ttf"
 second_title: "Aspose.Font для C++"
-description: "Как использовать пространство имён Aspose::Font::Ttf в C++."
+description: "Как использовать namespace Aspose::Font::Ttf в C++."
 type: docs
-weight: 1700
+weight: 1900
 url: /ru/cpp/aspose.font.ttf/
 ---
 
@@ -14,7 +14,7 @@ url: /ru/cpp/aspose.font.ttf/
 
 | Класс | Описание |
 | --- | --- |
-| [LicenseFlags](./licenseflags/) | Представляет вспомогательную обёртку для флагов внедрения из таблицы 'OS/2' (поле fsType). |
+| [LicenseFlags](./licenseflags/) | Представляет вспомогательную оболочку для флагов внедрения из таблицы 'OS/2' (поле fsType). |
 | [TtcFontFileDefinition](./ttcfontfiledefinition/) | Представляет определение файла для TTC [Font](../aspose.font/font/). |
 | [TtcFontSource](./ttcfontsource/) | Представляет источник TTC [Font](../aspose.font/font/). |
 | [TtfEncoding](./ttfencoding/) | Представляет кодировку TTF [Font](../aspose.font/font/). |

@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services/soap12/element/faultcode/
 ## FaultCode field
 
 
-Строковое представление имени элемента '[Code](../../code/)'.
+Строковое представление имени элемента '[Code](../../code/)'
 
 ```cpp
 static const String System::Web::Services::Soap12::Element::FaultCode

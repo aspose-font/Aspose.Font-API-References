@@ -2,7 +2,7 @@
 title: "System::TypeInfo::BoxedValue::BoxedValue costruttore"
 linktitle: "BoxedValue"
 second_title: "Aspose.Font per C++"
-description: "System::TypeInfo::BoxedValue::BoxedValue costruttore. Riempie il nome di tipo appropriato in C++."
+description: "System::TypeInfo::BoxedValue::BoxedValue costruttore. Riempie il nome del tipo appropriato in C++."
 type: docs
 weight: 100
 url: /it/cpp/system/typeinfo/boxedvalue/boxedvalue/

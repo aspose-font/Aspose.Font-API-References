@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::SelectMode enum"
+title: "System::Net::Sockets::SelectMode Aufzählung"
 linktitle: "SelectMode"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::SelectMode enum. Gibt den Modus zum Abfragen des Status des Sockets in C++ an."
+description: "System::Net::Sockets::SelectMode Aufzählung. Gibt den Modus zum Abfragen des Status des Sockets in C++ an."
 type: docs
 weight: 1200
 url: /de/cpp/system.net.sockets/selectmode/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.sockets/selectmode/
 ## SelectMode enum
 
 
-Gibt den Modus zum Abfragen des Socket‑Status an.
+Gibt den Modus zum Abfragen des Status des Sockets an.
 
 ```cpp
 enum class SelectMode

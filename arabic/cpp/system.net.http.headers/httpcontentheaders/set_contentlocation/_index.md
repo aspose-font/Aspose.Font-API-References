@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpContentHeaders::set_ContentLocation(System:
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<Uri\> | القيمة التي سيتم تعيينها. |
+| القيمة | System::SharedPtr\<Uri\> | القيمة التي سيتم تعيينها. |
 
 ## انظر أيضًا
 

@@ -10,7 +10,7 @@ url: /de/cpp/system.io/streamreader/dispose/
 ## StreamReader::Dispose method
 
 
-Gibt alle vom aktuellen Objekt verwendeten Ressourcen frei und schließt den zugrunde liegenden Stream.
+Gibt alle vom aktuellen Objekt genutzten Ressourcen frei und schließt den zugrunde liegenden Stream.
 
 ```cpp
 virtual void System::IO::TextReader::Dispose() override

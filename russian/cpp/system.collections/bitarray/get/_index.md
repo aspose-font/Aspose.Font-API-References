@@ -19,7 +19,7 @@ bool System::Collections::BitArray::Get(int index) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Индекс бита для получения. |
+| index | int | [Index](../../../system/index/) бита для получения. |
 
 ### ReturnValue
 

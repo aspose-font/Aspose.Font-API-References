@@ -1,8 +1,8 @@
 ---
-title: "System::Resources::ResourceManager::GetString طريقة"
+title: "طريقة System::Resources::ResourceManager::GetString"
 linktitle: "GetString"
 second_title: "Aspose.Font لـ C++"
-description: "System::Resources::ResourceManager::GetString طريقة. يحصل على مورد نصي في C++."
+description: "طريقة System::Resources::ResourceManager::GetString . يحصل على مورد نصي في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.resources/resourcemanager/getstring/
@@ -19,7 +19,7 @@ virtual String System::Resources::ResourceManager::GetString(String name)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم المورد. |
+| name | سلسلة | اسم المورد. |
 
 ### ReturnValue
 
@@ -43,8 +43,8 @@ virtual String System::Resources::ResourceManager::GetString(String name, Shared
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم المورد. |
-| الثقافة | SharedPtr\<System::Globalization::CultureInfo\> | الثقافة التي يجب استخدامها أثناء البحث عن الموارد وفك تشفيرها. |
+| name | سلسلة | اسم المورد. |
+| الثقافة | SharedPtr\<System::Globalization::CultureInfo\> | الثقافة المستخدمة أثناء البحث عن الموارد وفك تشفيرها. |
 
 ### ReturnValue
 

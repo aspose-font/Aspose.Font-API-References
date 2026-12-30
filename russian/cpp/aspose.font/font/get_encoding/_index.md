@@ -2,7 +2,7 @@
 title: "Aspose::Font::Font::get_Encoding method"
 linktitle: "get_Encoding"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Font::get_Encoding method. Получает кодировку шрифта в C++."
+description: "Aspose::Font::Font::get_Encoding method. Получает кодировку Font в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font/font/get_encoding/

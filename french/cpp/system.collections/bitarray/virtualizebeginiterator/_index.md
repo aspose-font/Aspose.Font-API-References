@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::virtualizeBeginIterator method"
+title: "System::Collections::BitArray::virtualizeBeginIterator méthode"
 linktitle: "virtualizeBeginIterator"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::BitArray::virtualizeBeginIterator. Obtient l'implémentation de l'itérateur de début pour le conteneur actuel en C++."
+description: "System::Collections::BitArray::virtualizeBeginIterator méthode. Obtient l'implémentation de l'itérateur begin pour le conteneur actuel en C++."
 type: docs
 weight: 2400
 url: /fr/cpp/system.collections/bitarray/virtualizebeginiterator/
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<bool> * System::Collections::BitArray::
 
 ### ReturnValue
 
-Pointeur vers l'objet noyau d'itérateur nouvellement créé.
+Pointeur vers l’objet noyau d’itérateur nouvellement créé.
 
 ## Voir aussi
 

@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::SignedXml::ComputeSignature метод"
+title: "Метод System::Security::Cryptography::Xml::SignedXml::ComputeSignature"
 linktitle: "ComputeSignature"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод ComputeSignature класса System::Security::Cryptography::Xml::SignedXml в C++."

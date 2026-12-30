@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseSet::get_Count метод"
+title: "System::Collections::Generic::BaseSet::get_Count method"
 linktitle: "get_Count"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::BaseSet::get_Count метод. Получает количество элементов в наборе в C++."
+description: "System::Collections::Generic::BaseSet::get_Count method. Получает количество элементов в наборе в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.collections.generic/baseset/get_count/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/baseset/get_count/
 ## BaseSet::get_Count method
 
 
-Получает количество элементов в множестве.
+Получает количество элементов в наборе.
 
 ```cpp
 int System::Collections::Generic::BaseSet<T, SET_T>::get_Count() const override

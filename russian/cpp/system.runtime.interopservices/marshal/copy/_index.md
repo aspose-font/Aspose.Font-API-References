@@ -1,8 +1,8 @@
 ---
 title: "System::Runtime::InteropServices::Marshal::Copy метод"
-linktitle: "Copy"
+linktitle: "Копировать"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Runtime::InteropServices::Marshal::Copy. Реализует public static void Copy(char[] source, int startIndex, IntPtr destination, int length) в C++."
+description: "System::Runtime::InteropServices::Marshal::Copy метод. Реализует public static void Copy(char[] source, int startIndex, IntPtr destination, int length) в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.runtime.interopservices/marshal/copy/
@@ -23,7 +23,7 @@ template<typename container> static void System::Runtime::InteropServices::Marsh
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| источник | const container\& | Указатель на данные источника. |
+| source | const container\& | Указатель на данные источника. |
 | startIndex | int | Начальный индекс источника. |
 | destination | IntPtr | Указатель на данные назначения. |
 | длина | int | Количество элементов для копирования. |
@@ -49,7 +49,7 @@ template<typename container> static void System::Runtime::InteropServices::Marsh
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| источник | const container\& | Указатель на данные источника. |
+| source | const container\& | Указатель на данные источника. |
 | startIndex | int | Начальный индекс источника. |
 | destination | void * | Указатель на данные назначения. |
 | длина | int | Количество элементов для копирования. |
@@ -75,7 +75,7 @@ template<typename container> static void System::Runtime::InteropServices::Marsh
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| источник | const IntPtr | Указатель на данные источника. |
+| source | const IntPtr | Указатель на данные источника. |
 | destination | container\&& | Контейнер, в который копируются данные. |
 | startIndex | int | Начальный индекс источника. |
 | длина | int | Количество элементов для копирования. |
@@ -101,7 +101,7 @@ template<typename container> static void System::Runtime::InteropServices::Marsh
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| источник | const void * | Указатель на данные источника. |
+| source | const void * | Указатель на данные источника. |
 | destination | container\&& | Контейнер, в который копируются данные. |
 | startIndex | int | Начальный индекс источника. |
 | длина | int | Количество элементов для копирования. |

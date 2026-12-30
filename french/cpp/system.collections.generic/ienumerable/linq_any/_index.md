@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_Any method"
+title: "System::Collections::Generic::IEnumerable::LINQ_Any méthode"
 linktitle: "LINQ_Any"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Generic::IEnumerable::LINQ_Any méthode. Détermine si une séquence contient des éléments en C++."
@@ -38,7 +38,7 @@ bool System::Collections::Generic::IEnumerable<T>::LINQ_Any(std::function<bool(T
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| prédicat | std::function\<bool(T)> | Une fonction pour tester chaque élément selon une condition. |
+| predicate | std::function\<bool(T)> | Une fonction pour tester chaque élément selon une condition. |
 
 ### ReturnValue
 

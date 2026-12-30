@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/operator__/
 ## System::Security::Cryptography::operator<<(std::ostream\&, const HashAlgorithmName\&) method
 
 
-Insérez des données dans le flux en utilisant l'encodage UTF-8.
+Insérez des données dans le flux en utilisant l’encodage UTF-8.
 
 ```cpp
 std::ostream & System::Security::Cryptography::operator<<(std::ostream &stream, const HashAlgorithmName &name)
@@ -33,7 +33,7 @@ std::ostream & System::Security::Cryptography::operator<<(std::ostream &stream, 
 ## System::Security::Cryptography::operator<<(std::wostream\&, const HashAlgorithmName\&) method
 
 
-Insérez des données dans le flux.
+Insérer des données dans le flux.
 
 ```cpp
 std::wostream & System::Security::Cryptography::operator<<(std::wostream &stream, const HashAlgorithmName &name)

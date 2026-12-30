@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::X509IssuerSerial::X509IssuerSerial constructeur"
+title: "Constructeur System::Security::Cryptography::Xml::X509IssuerSerial::X509IssuerSerial"
 linktitle: "X509IssuerSerial"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser le constructeur X509IssuerSerial de la classe System::Security::Cryptography::Xml::X509IssuerSerial en C++."

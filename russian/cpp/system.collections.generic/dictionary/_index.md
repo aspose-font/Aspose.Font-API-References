@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::Dictionary класс"
 linktitle: "Dictionary"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::Dictionary класс. Предварительное объявление класса Dictionary в C++."
+description: "System::Collections::Generic::Dictionary класс. Объявление класса Dictionary в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.collections.generic/dictionary/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/dictionary/
 ## Dictionary class
 
 
-Предварительное объявление класса [Dictionary](./).
+Объявление класса [Dictionary](./).
 
 ```cpp
 template<typename TKey,typename TValue>class Dictionary : public System::Collections::Generic::BaseDictionary<std::unordered_map<TKey, TValue, EqualityComparerHashAdapter<TKey>, EqualityComparerAdapter<TKey>, ASPOSE_MAP_ALLOCATOR_TYPE(TKey, TValue)>>
@@ -30,20 +30,20 @@ template<typename TKey,typename TValue>class Dictionary : public System::Collect
 | --- | --- |
 | [Dictionary](./dictionary/)() | Создаёт пустой словарь. |
 | [Dictionary](./dictionary/)(const map_t\&) | Копирует данные из карты. |
-| [Dictionary](./dictionary/)(int) | Перегрузка, соответствующая созданию предварительно выделенного словаря; фактически не выполняет выделение. |
+| [Dictionary](./dictionary/)(int) | Перегрузка, соответствующая созданию предварительно выделенного словаря; фактически не выполняет выделение памяти. |
 | [Dictionary](./dictionary/)(const SharedPtr\<IDictionary\<TKey, TValue\>\>\&) | Конструктор копирования. |
 | [Dictionary](./dictionary/)(const SharedPtr\<IDictionary\<TKey, TValue\>\>\&, const SharedPtr\<IEqualityComparer\<TKey\>\>\&) | Конструктор копирования. |
 | [Dictionary](./dictionary/)(const SharedPtr\<IEqualityComparer\<TKey\>\>\&) | Создаёт пустой словарь. |
 | [Dictionary](./dictionary/)(int, const SharedPtr\<IEqualityComparer\<TKey\>\>\&) | Создаёт пустой словарь. |
-| [GetEnumerator](./getenumerator/)() override | Создаёт объект перечислителя. |
+| [GetEnumerator](./getenumerator/)() override | Создает объект перечислителя. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [IEnumerablePtr](./ienumerableptr/) | Указатель на интерфейс перечисления. |
 | [IEnumeratorPtr](./ienumeratorptr/) | Указатель на перечислитель. |
 | [KeyCollection](./keycollection/) | Информация RTTI. |
-| [KVPair](./kvpair/) | Тип пары «ключ‑значение». |
+| [KVPair](./kvpair/) | Тип пары ключ‑значение. |
 | [map_t](./map_t/) | Базовый тип данных. |
 | [Ptr](./ptr/) | Тип указателя. |
 | [ValueCollection](./valuecollection/) | Коллекция значений для извлечения. |
@@ -62,7 +62,7 @@ using namespace System::Collections::Generic;
 
 int main()
 {
-  // Создать экземпляр класса Dictionary-class.
+  // Создать экземпляр класса Dictionary.
   auto dictionary = MakeObject<Dictionary<int, String>>();
 
   // Заполнить словарь.

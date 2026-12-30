@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/getke
 ## X509Certificate::GetKeyAlgorithmParameters method
 
 
-يحصل على معلومات المفتاح للشهادة الحالية كمصفوفة من البايتات.
+يسترجع معلومات المفتاح للشهادة الحالية كمصفوفة من البايتات.
 
 ```cpp
 virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certificate::GetKeyAlgorithmParameters() const

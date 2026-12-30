@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseDictionary::GetEnumerator-Methode"
+title: "System::Collections::Generic::BaseDictionary::GetEnumerator Methode"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::BaseDictionary::GetEnumerator-Methode. Erstellt eine Enumerator-Instanz, sollte in einer Unterklasse in C++ implementiert werden."
+description: "System::Collections::Generic::BaseDictionary::GetEnumerator Methode. Erstellt eine Enumerator-Instanz, die von einer Unterklasse in C++ implementiert werden sollte."
 type: docs
 weight: 1300
 url: /de/cpp/system.collections.generic/basedictionary/getenumerator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/basedictionary/getenumerator/
 ## BaseDictionary::GetEnumerator method
 
 
-Erstellt eine Enumerator-Instanz, die von einer Unterklasse implementiert werden sollte.
+Erstellt eine Enumerator‑Instanz, sollte von einer Unterklasse implementiert werden.
 
 ```cpp
 SharedPtr<IEnumerator<KeyValuePair<key_t, mapped_t>>> System::Collections::Generic::BaseDictionary<Map>::GetEnumerator() override=0

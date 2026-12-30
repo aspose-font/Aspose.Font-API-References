@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HeaderVariantInfo::get_Name метод"
+title: "Метод System::Net::HeaderVariantInfo::get_Name"
 linktitle: "get_Name"
 second_title: "Aspose.Font для C++"
-description: "System::Net::HeaderVariantInfo::get_Name метод. Информация RTTI в C++."
+description: "Метод System::Net::HeaderVariantInfo::get_Name. Информация RTTI в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.net/headervariantinfo/get_name/

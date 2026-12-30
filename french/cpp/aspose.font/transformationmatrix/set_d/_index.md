@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font/transformationmatrix/set_d/
 ## TransformationMatrix::set_D method
 
 
-Définit la valeur de la matrice de transformation D.
+Définit la valeur D de la matrice de transformation.
 
 ```cpp
 void Aspose::Font::TransformationMatrix::set_D(double value)

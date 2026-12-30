@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::CustomLineCap::get_BaseInset метод"
 linktitle: "get_BaseInset"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Drawing2D::CustomLineCap::get_BaseInset метод. Возвращает расстояние между линией и заглушкой в C++."
+description: "System::Drawing::Drawing2D::CustomLineCap::get_BaseInset метод. Возвращает расстояние между линией и заглавной частью в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.drawing.drawing2d/customlinecap/get_baseinset/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/customlinecap/get_baseinset/
 ## CustomLineCap::get_BaseInset method
 
 
-Возвращает расстояние между линией и элементом.
+Возвращает расстояние между линией и окончанием.
 
 ```cpp
 float System::Drawing::Drawing2D::CustomLineCap::get_BaseInset() const

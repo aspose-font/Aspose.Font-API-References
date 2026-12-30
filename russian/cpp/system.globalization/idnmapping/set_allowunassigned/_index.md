@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::IdnMapping::set_AllowUnassigned"
+title: "System::Globalization::IdnMapping::set_AllowUnassigned метод"
 linktitle: "set_AllowUnassigned"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::IdnMapping::set_AllowUnassigned. Устанавливает флаг, указывающий, используются ли непредназначенные кодовые точки в операциях в C++."
+description: "System::Globalization::IdnMapping::set_AllowUnassigned метод. Устанавливает флаг, указывающий, используются ли в операциях в C++ не назначенные кодовые точки."
 type: docs
 weight: 900
 url: /ru/cpp/system.globalization/idnmapping/set_allowunassigned/
@@ -19,7 +19,7 @@ void System::Globalization::IdnMapping::set_AllowUnassigned(bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Флаг, указывающий, используются ли непредназначенные кодовые точки в операциях. |
+| value | bool | Флаг, указывающий, используются ли в операциях не назначенные кодовые точки. |
 
 ## См. также
 

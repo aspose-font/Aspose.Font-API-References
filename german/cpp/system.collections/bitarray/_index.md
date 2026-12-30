@@ -2,7 +2,7 @@
 title: "System::Collections::BitArray Klasse"
 linktitle: "BitArray"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::BitArray Klasse. Array von Bits, das über den Index adressiert werden kann. Objekte dieser Klasse sollten nur mit der Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um sie als Argument an Funktionen in C++ zu übergeben."
+description: "System::Collections::BitArray Klasse. Array von Bits, das über den Index adressiert werden kann. Objekte dieser Klasse sollten nur mit der Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
 weight: 100
 url: /de/cpp/system.collections/bitarray/
@@ -33,9 +33,9 @@ class BitArray : public virtual System::Object,
 | [BitArray](./bitarray/)(const System::ArrayPtr\<bool\>\&) | Kopierkonstruktor. |
 | [BitArray](./bitarray/)(const System::ArrayPtr\<uint8_t\>\&) | Kopierkonstruktor. |
 | [BitArray](./bitarray/)(const System::ArrayPtr\<int\>\&) | Kopierkonstruktor. |
-| [BitArray](./bitarray/)(int, bool) | Füllkonstruktor. |
+| [BitArray](./bitarray/)(int, bool) | Fill‑Konstruktor. |
 | [Clear](./clear/)() override | Löscht alle Elemente. |
-| [Contains](./contains/)(const bool\&) const override | Prüft, ob ein bestimmter Wert im Container vorhanden ist. Nicht implementiert. |
+| [Contains](./contains/)(const bool\&) const override | Überprüft, ob ein bestimmter Wert im Container vorhanden ist. Nicht implementiert. |
 | [CopyTo](./copyto/)(System::ArrayPtr\<bool\>, int) override | Kopiert Daten in vorhandene Array-Elemente. |
 | [data](./data/)() | Zugriff auf die zugrunde liegende Datenstruktur. |
 | [data](./data/)() const | Zugriff auf die zugrunde liegende Datenstruktur. |
@@ -54,14 +54,14 @@ class BitArray : public virtual System::Object,
 | [Set](./set/)(int, bool) | Setzt das [BitArray](./)-Element. |
 | [SetAll](./setall/)(bool) | Setzt alle Elemente auf einen bestimmten Wert. |
 | [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | Formale Implementierung des schwachen Template-Argument-Mechanismus; nicht anwendbar auf diese Klasse. |
-| [virtualizeBeginConstIterator](./virtualizebeginconstiterator/)() const override | Liefert die Implementierung des begin‑const‑Iterators für den aktuellen Container. |
-| [virtualizeBeginIterator](./virtualizebeginiterator/)() override | Liefert die Implementierung des begin‑Iterators für den aktuellen Container. |
-| [virtualizeEndConstIterator](./virtualizeendconstiterator/)() const override | Liefert die Implementierung des end‑const‑Iterators für den aktuellen Container. |
-| [virtualizeEndIterator](./virtualizeenditerator/)() override | Liefert die Implementierung des end‑Iterators für den aktuellen Container. |
+| [virtualizeBeginConstIterator](./virtualizebeginconstiterator/)() const override | Gibt die Implementierung des begin const-Iterators für den aktuellen Container zurück. |
+| [virtualizeBeginIterator](./virtualizebeginiterator/)() override | Gibt die Implementierung des begin-Iterators für den aktuellen Container zurück. |
+| [virtualizeEndConstIterator](./virtualizeendconstiterator/)() const override | Gibt die Implementierung des end const-Iterators für den aktuellen Container zurück. |
+| [virtualizeEndIterator](./virtualizeenditerator/)() override | Gibt die Implementierung des end-Iterators für den aktuellen Container zurück. |
 | [Xor](./xor/)(const BitArrayPtr\&) | Berechnet das bitweise 'xor' zwischen zwei BitSets. |
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
 | [bitset](./bitset/) | RTTI-Informationen. |
 ## Hinweise
@@ -86,7 +86,7 @@ void Print(const System::SmartPtr<System::Collections::Generic::IEnumerable<bool
 
 int main()
 {
-  // Konstruiert eine neue Instanz der BitArray class.
+  // Konstruiert eine neue Instanz der BitArray-Klasse.
   auto bitArray = MakeObject<System::Collections::BitArray>(3);
 
   // Werte ausgeben.

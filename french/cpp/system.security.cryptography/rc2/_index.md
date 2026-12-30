@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RC2 classe"
 linktitle: "RC2"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::RC2 classe. Classe de base de l'algorithme symétrique RC2. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject() . Ne jamais créer d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
+description: "System::Security::Cryptography::RC2 classe. Classe de base de l'algorithme symétrique RC2. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
 type: docs
 weight: 2700
 url: /fr/cpp/system.security.cryptography/rc2/

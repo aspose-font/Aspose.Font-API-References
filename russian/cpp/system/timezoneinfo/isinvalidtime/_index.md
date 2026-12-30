@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::IsInvalidTime метод"
+title: "метод System::TimeZoneInfo::IsInvalidTime"
 linktitle: "IsInvalidTime"
 second_title: "Aspose.Font для C++"
-description: "System::TimeZoneInfo::IsInvalidTime метод. Проверяет, является ли указанная дата и время недействительными в C++."
+description: "метод System::TimeZoneInfo::IsInvalidTime. Проверяет, является ли указанная дата и время недействительными в C++."
 type: docs
 weight: 3000
 url: /ru/cpp/system/timezoneinfo/isinvalidtime/
@@ -23,7 +23,7 @@ bool System::TimeZoneInfo::IsInvalidTime(DateTime date_time) const
 
 ### ReturnValue
 
-True, если date_time недействительна.
+True, если date_time недействителен.
 
 ## См. также
 

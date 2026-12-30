@@ -19,7 +19,7 @@ virtual int System::Text::EncoderExceptionFallbackBuffer::get_Remaining() const 
 
 ### ReturnValue
 
-دائمًا يُعيد 0.
+دائمًا يُرجع 0.
 
 ## انظر أيضًا
 

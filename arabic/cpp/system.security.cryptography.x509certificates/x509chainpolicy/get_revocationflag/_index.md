@@ -1,5 +1,5 @@
 ---
-title: "طريقة get_RevocationFlag في System::Security::Cryptography::X509Certificates::X509ChainPolicy"
+title: "System::Security::Cryptography::X509Certificates::X509ChainPolicy::get_RevocationFlag طريقة"
 linktitle: "get_RevocationFlag"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة get_RevocationFlag في فئة System::Security::Cryptography::X509Certificates::X509ChainPolicy في C++."

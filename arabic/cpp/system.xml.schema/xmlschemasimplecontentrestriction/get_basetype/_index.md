@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_BaseType طريقة"
 linktitle: "get_BaseType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_BaseType طريقة. يعيد قيمة القاعدة للنوع البسيط في C++."
+description: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_BaseType طريقة. يرجع قيمة القاعدة للنوع البسيط في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.schema/xmlschemasimplecontentrestriction/get_basetype/

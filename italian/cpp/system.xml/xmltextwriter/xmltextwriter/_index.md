@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextWriter::XmlTextWriter costruttore"
+title: "Costruttore System::Xml::XmlTextWriter::XmlTextWriter"
 linktitle: "XmlTextWriter"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlTextWriter::XmlTextWriter costruttore. Crea un'istanza della classe XmlTextWriter utilizzando lo stream e la codifica specificati in C++."
+description: "Costruttore System::Xml::XmlTextWriter::XmlTextWriter. Crea un'istanza della classe XmlTextWriter utilizzando lo stream e la codifica specificati in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.xml/xmltextwriter/xmltextwriter/
@@ -63,8 +63,8 @@ System::Xml::XmlTextWriter::XmlTextWriter(const String &filename, const SharedPt
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | const String\& | Il nome del file su cui scrivere. Se il file esiste, lo tronca e lo sovrascrive con il nuovo contenuto. |
-| encoding | const SharedPtr\<Text::Encoding\>\& | La codifica da generare. Se la codifica è **nullptr** scrive il file come UTF-8 e omette l'attributo di codifica dall'**ProcessingInstruction**. |
+| filename | const String\\& | Il nome del file su cui scrivere. Se il file esiste, lo tronca e lo sovrascrive con il nuovo contenuto. |
+| encoding | const SharedPtr\<Text::Encoding\>\& | La codifica da generare. Se la codifica è **nullptr** scrive il file come UTF-8 e omette l'attributo di codifica dal **ProcessingInstruction**. |
 
 ## Vedi anche
 

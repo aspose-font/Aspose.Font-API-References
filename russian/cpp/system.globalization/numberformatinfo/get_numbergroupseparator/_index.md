@@ -19,7 +19,7 @@ String System::Globalization::NumberFormatInfo::get_NumberGroupSeparator() const
 
 ### ReturnValue
 
-Разделитель групп.
+Разделитель группы.
 
 ## См. также
 

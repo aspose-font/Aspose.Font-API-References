@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::Xml::SignedXml::set_KeyInfo"
+title: "الطريقة System::Security::Cryptography::Xml::SignedXml::set_KeyInfo"
 linktitle: "set_KeyInfo"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة set_KeyInfo في فئة System::Security::Cryptography::Xml::SignedXml بلغة C++."
+description: "كيفية استخدام طريقة set_KeyInfo من فئة System::Security::Cryptography::Xml::SignedXml في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.security.cryptography.xml/signedxml/set_keyinfo/

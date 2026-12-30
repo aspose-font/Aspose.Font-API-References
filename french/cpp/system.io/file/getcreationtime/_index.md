@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::IO::File::GetCreationTime"
+title: "System::IO::File::GetCreationTime méthode"
 linktitle: "GetCreationTime"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::File::GetCreationTime. Retourne l'heure de création de l'entité spécifiée en heure locale en C++."
+description: "System::IO::File::GetCreationTime méthode. Retourne la date de création de l'entité spécifiée en heure locale en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.io/file/getcreationtime/
@@ -23,7 +23,7 @@ static DateTime System::IO::File::GetCreationTime(const String &path)
 
 ### ReturnValue
 
-Un objet [DateTime](../../../system/datetime/) représentant l'heure de création de l'entité spécifiée en heure locale
+Un objet [DateTime](../../../system/datetime/) représentant la date de création de l'entité spécifiée en heure locale
 
 ## Voir aussi
 

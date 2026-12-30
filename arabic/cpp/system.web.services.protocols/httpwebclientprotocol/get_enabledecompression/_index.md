@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services.protocols/httpwebclientprotocol/get_enabledecom
 ## HttpWebClientProtocol::get_EnableDecompression method
 
 
-يحصل على قيمة تشير إلى ما إذا كان فك الضغط مفعلاً.
+يحصل على قيمة تُشير إلى ما إذا كان فك الضغط مُفعَّل.
 
 ```cpp
 bool System::Web::Services::Protocols::HttpWebClientProtocol::get_EnableDecompression()

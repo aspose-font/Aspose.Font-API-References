@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpwebrequest/get_allowautoredirect/
 ## HttpWebRequest::get_AllowAutoRedirect method
 
 
-Liest einen Wert, der angibt, ob die Anforderung Weiterleitungen folgen soll.
+Gibt einen Wert zurück, der angibt, ob die Anforderung Weiterleitungen folgen soll.
 
 ```cpp
 virtual bool System::Net::HttpWebRequest::get_AllowAutoRedirect()

@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfmaxptable/get_maxcomponentpoints/
 ## TtfMaxpTable::get_MaxComponentPoints method
 
 
-Ottiene uint16 maxComponentPoints punti in un glifo composto.
+Ottiene uint16 maxComponentPoints punti in glifo composto.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfMaxpTable::get_MaxComponentPoints() const

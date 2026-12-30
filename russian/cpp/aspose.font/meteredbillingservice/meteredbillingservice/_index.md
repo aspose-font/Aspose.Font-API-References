@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::MeteredBillingService::MeteredBillingService конструктор"
+title: "Конструктор Aspose::Font::MeteredBillingService::MeteredBillingService"
 linktitle: "MeteredBillingService"
 second_title: "Aspose.Font для C++"
-description: "Как использовать конструктор MeteredBillingService класса Aspose::Font::MeteredBillingService на C++."
+description: "Как использовать конструктор MeteredBillingService класса Aspose::Font::MeteredBillingService в C++."
 type: docs
 weight: 500
 url: /ru/cpp/aspose.font/meteredbillingservice/meteredbillingservice/

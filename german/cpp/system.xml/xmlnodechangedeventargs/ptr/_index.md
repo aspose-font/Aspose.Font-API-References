@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNodeChangedEventArgs::Ptr typedef"
+title: "System::Xml::XmlNodeChangedEventArgs::Ptr Typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNodeChangedEventArgs::Ptr typedef. Ein Alias für einen Shared Pointer zu einer Instanz dieser Klasse in C++."
+description: "System::Xml::XmlNodeChangedEventArgs::Ptr Typedef. Ein Alias für einen Shared-Pointer auf eine Instanz dieser Klasse in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.xml/xmlnodechangedeventargs/ptr/
@@ -13,7 +13,7 @@ url: /de/cpp/system.xml/xmlnodechangedeventargs/ptr/
 Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse.
 
 ```cpp
-using System::Xml::XmlNodeChangedEventArgs::Ptr =  SharedPtr<XmlNodeChangedEventArgs>
+using System::Xml::XmlNodeChangedEventArgs::Ptr = SharedPtr<XmlNodeChangedEventArgs>
 ```
 
 ## Siehe auch

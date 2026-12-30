@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::TransformationMatrix::get_A méthode"
-linktitle: "obtenir_A"
+linktitle: "get_A"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TransformationMatrix::get_A méthode. Obtient la valeur A de la matrice de transformation en C++."
+description: "Aspose::Font::TransformationMatrix::get_A méthode. Obtient la valeur de la matrice de transformation A en C++."
 type: docs
 weight: 200
 url: /fr/cpp/aspose.font/transformationmatrix/get_a/

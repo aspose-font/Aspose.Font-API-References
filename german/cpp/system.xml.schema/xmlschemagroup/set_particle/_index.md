@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaGroup::set_Particle Methode"
+title: "System::Xml::Schema::XmlSchemaGroup::set_Particle method"
 linktitle: "set_Particle"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaGroup::set_Particle-Methode. Legt eine der Klassen XmlSchemaChoice, XmlSchemaAll oder XmlSchemaSequence in C++ fest."
+description: "System::Xml::Schema::XmlSchemaGroup::set_Particle method. Setzt eine der Klassen XmlSchemaChoice, XmlSchemaAll oder XmlSchemaSequence in C++."
 type: docs
 weight: 600
 url: /de/cpp/system.xml.schema/xmlschemagroup/set_particle/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemagroup/set_particle/
 ## XmlSchemaGroup::set_Particle method
 
 
-Legt eine der Klassen [XmlSchemaChoice](../../xmlschemachoice/), [XmlSchemaAll](../../xmlschemaall/) oder [XmlSchemaSequence](../../xmlschemasequence/) fest.
+Setzt eine der Klassen [XmlSchemaChoice](../../xmlschemachoice/), [XmlSchemaAll](../../xmlschemaall/) oder [XmlSchemaSequence](../../xmlschemasequence/).
 
 ```cpp
 void System::Xml::Schema::XmlSchemaGroup::set_Particle(const SharedPtr<XmlSchemaGroupBase> &value)

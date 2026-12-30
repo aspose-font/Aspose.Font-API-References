@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpKnownHeaderNames::Connection حقل"
+title: "حقل System::Net::HttpKnownHeaderNames::Connection"
 linktitle: "Connection"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpKnownHeaderNames::Connection حقل. اسم الترويسة ''Connection'' في C++."
+description: "حقل System::Net::HttpKnownHeaderNames::Connection. اسم الرأس ''Connection'' في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.net/httpknownheadernames/connection/

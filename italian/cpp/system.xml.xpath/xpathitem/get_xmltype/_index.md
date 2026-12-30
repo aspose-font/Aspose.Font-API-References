@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathItem::get_XmlType metodo"
 linktitle: "get_XmlType"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XPath::XPathItem::get_XmlType metodo. Quando sovrascritto in una classe derivata, ottiene lo XmlSchemaType per l'elemento in C++."
+description: "System::Xml::XPath::XPathItem::get_XmlType metodo. Quando sovrascritto in una classe derivata, ottiene l'XmlSchemaType per l'elemento in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.xml.xpath/xpathitem/get_xmltype/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.xpath/xpathitem/get_xmltype/
 ## XPathItem::get_XmlType method
 
 
-Quando sovrascritto in una classe derivata, ottiene l'XmlSchemaType per l'elemento.
+Quando sovrascritto in una classe derivata, restituisce l'XmlSchemaType dell'elemento.
 
 ```cpp
 virtual SharedPtr<System::Xml::Schema::XmlSchemaType> System::Xml::XPath::XPathItem::get_XmlType()=0
@@ -19,7 +19,7 @@ virtual SharedPtr<System::Xml::Schema::XmlSchemaType> System::Xml::XPath::XPathI
 
 ### ReturnValue
 
-Lo XmlSchemaType per l'elemento.
+Il XmlSchemaType per l'elemento.
 
 ## Vedi anche
 

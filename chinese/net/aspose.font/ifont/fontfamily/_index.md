@@ -8,13 +8,13 @@ url: /zh/net/aspose.font/ifont/fontfamily/
 ---
 ## IFont.FontFamily property
 
-获取或设置字体族。
+获取或设置字体系列。
 
 ```csharp
 public string FontFamily { get; set; }
 ```
 
-### 另见
+### 另请参阅
 
 * interface [IFont](../)
 * namespace [Aspose.Font](../../../aspose.font/)

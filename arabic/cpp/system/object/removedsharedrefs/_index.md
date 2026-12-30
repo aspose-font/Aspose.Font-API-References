@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Object::RemovedSharedRefs"
+title: "System::Object::RemovedSharedRefs method"
 linktitle: "RemovedSharedRefs"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Object::RemovedSharedRefs. تقلل عدد المراجع المشتركة بالقيمة المحددة في C++."
+description: "System::Object::RemovedSharedRefs method. يقلل عدد المراجع المشتركة بالقيمة المحددة في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system/object/removedsharedrefs/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/object/removedsharedrefs/
 ## Object::RemovedSharedRefs method
 
 
-يقلل عداد الإشارة المشتركة بالقيمة المحددة.
+يقلل عدّاد المرجع المشترك بالقيمة المحددة.
 
 ```cpp
 int System::Object::RemovedSharedRefs(int count)
@@ -19,7 +19,7 @@ int System::Object::RemovedSharedRefs(int count)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| count | int | عدد المراجع المشتركة التي يجب إزالتها. |
+| عدد | int | عدد المراجع المشتركة التي يجب إزالتها. |
 
 ### ReturnValue
 

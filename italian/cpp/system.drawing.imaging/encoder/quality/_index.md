@@ -1,8 +1,8 @@
 ---
-title: "campo Quality di System::Drawing::Imaging::Encoder"
-linktitle: "Quality"
+title: "System::Drawing::Imaging::Encoder::Quality campo"
+linktitle: "Qualità"
 second_title: "Aspose.Font per C++"
-description: "campo Quality di System::Drawing::Imaging::Encoder. Un'istanza della classe Encoder che rappresenta la categoria del parametro di qualità in C++."
+description: "System::Drawing::Imaging::Encoder::Quality campo. Un'istanza della classe Encoder che rappresenta la categoria del parametro di qualità in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.drawing.imaging/encoder/quality/

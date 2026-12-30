@@ -1,8 +1,8 @@
 ---
-title: "System::ICloneable::Clone Methode"
+title: "System::ICloneable::Clone‑Methode"
 linktitle: "Clone"
 second_title: "Aspose.Font für C++"
-description: "System::ICloneable::Clone Methode. RTTI-Informationen in C++."
+description: "System::ICloneable::Clone‑Methode. RTTI‑Informationen in C++."
 type: docs
 weight: 100
 url: /de/cpp/system/icloneable/clone/

@@ -1,8 +1,8 @@
 ---
-title: "Metodo Aspose::Font::RenderingPath::CurveTo::Transform"
-linktitle: "Trasformazione"
+title: "Aspose::Font::RenderingPath::CurveTo::Transform metodo"
+linktitle: "Transform"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::RenderingPath::CurveTo::Transform. Trasforma le coordinate con la matrice di trasformazione in C++."
+description: "Aspose::Font::RenderingPath::CurveTo::Transform metodo. Trasforma le coordinate con la matrice di trasformazione in C++."
 type: docs
 weight: 1200
 url: /it/cpp/aspose.font.renderingpath/curveto/transform/
@@ -13,13 +13,13 @@ url: /it/cpp/aspose.font.renderingpath/curveto/transform/
 Trasforma le coordinate con la matrice di trasformazione.
 
 ```cpp
-void Aspose::Font::RenderingPath::CurveTo::Transform(System::SharedPtr<TransformationMatrix> matrix) override
+void Aspose::Font::RenderingPath::CurveTo::Transform(const System::SharedPtr<TransformationMatrix> &matrix) override
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| matrice | System::SharedPtr\<TransformationMatrix\> | Matrice di trasformazione. |
+| matrice | const System::SharedPtr\<TransformationMatrix\>\& | Matrice di trasformazione. |
 
 ## Vedi anche
 

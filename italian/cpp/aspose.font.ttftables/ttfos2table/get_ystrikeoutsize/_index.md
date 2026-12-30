@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfos2table/get_ystrikeoutsize/
 ## TtfOs2Table::get_YStrikeoutSize method
 
 
-Ottiene il valore di YStrikeoutSize.
+Ottiene il valore YStrikeoutSize.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfOs2Table::get_YStrikeoutSize() const

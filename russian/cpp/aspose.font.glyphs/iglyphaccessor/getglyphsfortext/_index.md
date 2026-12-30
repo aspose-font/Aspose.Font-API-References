@@ -13,13 +13,13 @@ url: /ru/cpp/aspose.font.glyphs/iglyphaccessor/getglyphsfortext/
 Получить представление глифов для текста.
 
 ```cpp
-virtual System::ArrayPtr<System::SharedPtr<GlyphId>> Aspose::Font::Glyphs::IGlyphAccessor::GetGlyphsForText(System::String text)=0
+virtual System::ArrayPtr<System::SharedPtr<GlyphId>> Aspose::Font::Glyphs::IGlyphAccessor::GetGlyphsForText(const System::String &text)=0
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| текст | System::String | Ввод текста. |
+| text | const System::String\& | Входной текст. |
 
 ### ReturnValue
 

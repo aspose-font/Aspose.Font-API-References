@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.imaging/colormatrix/set_matrix31/
 ## ColorMatrix::set_Matrix31 method
 
 
-Imposta un valore nella riga 3 e nella colonna 1.
+Imposta un valore nella terza riga e nella seconda colonna.
 
 ```cpp
 void System::Drawing::Imaging::ColorMatrix::set_Matrix31(float value)

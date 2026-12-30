@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ReverseEnumerator::MoveNext méthode"
+title: "Méthode System::Collections::Generic::ReverseEnumerator::MoveNext"
 linktitle: "MoveNext"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::ReverseEnumerator::MoveNext méthode. Incrément de style énumérateur en C++."
+description: "Méthode System::Collections::Generic::ReverseEnumerator::MoveNext. Incrémentation de type énumérateur en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.collections.generic/reverseenumerator/movenext/
@@ -19,7 +19,7 @@ bool System::Collections::Generic::ReverseEnumerator<Container, Element>::MoveNe
 
 ### ReturnValue
 
-vrai si l'énumérateur pointe vers un élément valide, faux si la fin du conteneur est atteinte.
+true si l'énumérateur pointe vers un élément valide, false si la fin du conteneur est atteinte.
 
 ## Voir aussi
 

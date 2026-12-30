@@ -26,7 +26,7 @@ Representerar Axis value table-format 4
 | [getAxisValues()](#getAxisValues--) | Array av AxisValue-poster som tillhandahåller kombinationen av axelvärden, ett för varje bidragande axel. |
 | [getClass()](#getClass--) |  |
 | [getFlags()](#getFlags--) | Hämtar fältet för flaggor i axelvärdestabellen. |
-| [getFormat()](#getFormat--) | Hämtar formatidentifierare (versionsnummer). |
+| [getFormat()](#getFormat--) | Hämtar formatidentifierare (\_version-nummer). |
 | [getValueName()](#getValueName--) | Hämtar namnet från 'name'-tabellen som tillhandahåller en displaysträng för detta attributvärde. |
 | [getValueNameId()](#getValueNameId--) | Hämtar namn-ID för poster i 'name'-tabellen som tillhandahåller en displaysträng för detta attributvärde. |
 | [hashCode()](#hashCode--) |  |
@@ -102,10 +102,10 @@ public int getFormat()
 ```
 
 
-Hämtar formatidentifierare (versionsnummer).
+Hämtar formatidentifierare (\_version-nummer).
 
 **Returns:**
-int - Formatidentifieraren (versionsnummer).
+int - Formatidentifieraren (\_version-nummer).
 ### getValueName() {#getValueName--}
 ```
 public String getValueName()
@@ -115,7 +115,7 @@ public String getValueName()
 Hämtar namnet från 'name'-tabellen som tillhandahåller en displaysträng för detta attributvärde.
 
 **Returns:**
-java.lang.String - Namnet från 'name'-tabellen som tillhandahåller en visningssträng för detta attributvärde.
+java.lang.String - Namnet från 'name'-tabellen som tillhandahåller en displaysträng för detta attributvärde.
 ### getValueNameId() {#getValueNameId--}
 ```
 public int getValueNameId()
@@ -125,7 +125,7 @@ public int getValueNameId()
 Hämtar namn-ID för poster i 'name'-tabellen som tillhandahåller en displaysträng för detta attributvärde.
 
 **Returns:**
-int - Namn-ID för poster i 'name'-tabellen som tillhandahåller en visningssträng för detta attributvärde.
+int - Namn-ID för poster i 'name'-tabellen som tillhandahåller en displaysträng för detta attributvärde.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

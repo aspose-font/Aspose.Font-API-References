@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHeadTable::get_XMax метод. Получает FWord xMax для всех ограничительных рамок глифов в C++."
-linktitle: "Aspose::Font::TtfTables::TtfHeadTable::get_XMin метод"
+title: "Aspose::Font::TtfTables::TtfHeadTable::get_XMax method"
+linktitle: "get_XMax"
 second_title: "Aspose.Font для C++"
-description: "get_XMin"
+description: "Aspose::Font::TtfTables::TtfHeadTable::get_XMax method. Получает FWord xMax для всех ограничивающих рамок глифов в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/aspose.font.ttftables/ttfheadtable/get_xmax/

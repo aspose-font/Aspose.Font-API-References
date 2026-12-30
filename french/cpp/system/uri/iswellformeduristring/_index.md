@@ -10,7 +10,7 @@ url: /fr/cpp/system/uri/iswellformeduristring/
 ## Uri::IsWellFormedUriString method
 
 
-Détermine si la chaîne spécifiée est une URI bien formée.
+Détermine si la chaîne spécifiée est un URI bien formé.
 
 ```cpp
 static bool System::Uri::IsWellFormedUriString(const String &uriString, UriKind uriKind)

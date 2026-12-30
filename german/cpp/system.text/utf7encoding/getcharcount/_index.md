@@ -10,7 +10,7 @@ url: /de/cpp/system.text/utf7encoding/getcharcount/
 ## UTF7Encoding::GetCharCount(ArrayPtr\<uint8_t\>) method
 
 
-Ermittelt die Anzahl der Zeichen, die zum Dekodieren eines Byte-Puffers benötigt werden.
+Gibt die Anzahl der Zeichen zurück, die zum Dekodieren eines Byte-Puffers benötigt werden.
 
 ```cpp
 virtual int System::Text::Encoding::GetCharCount(ArrayPtr<uint8_t> bytes)
@@ -34,7 +34,7 @@ Anzahl der Zeichen.
 ## UTF7Encoding::GetCharCount(ArrayPtr\<uint8_t\>, int, int) method
 
 
-Ermittelt die Anzahl der Zeichen, die zum Dekodieren eines Byte-Puffers benötigt werden.
+Gibt die Anzahl der Zeichen zurück, die zum Dekodieren eines Byte-Puffers benötigt werden.
 
 ```cpp
 int System::Text::UTF7Encoding::GetCharCount(ArrayPtr<uint8_t> bytes, int index, int count) override
@@ -44,8 +44,8 @@ int System::Text::UTF7Encoding::GetCharCount(ArrayPtr<uint8_t> bytes, int index,
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bytes | ArrayPtr\<uint8_t\> | Bytes zum Dekodieren. |
-| Index | int | Slice-Anfang. |
-| count | int | Slice-Größe. |
+| Index | int | Slice-Beginn. |
+| Anzahl | int | Abschnittsgröße. |
 
 ### ReturnValue
 
@@ -60,7 +60,7 @@ Anzahl der Zeichen.
 ## UTF7Encoding::GetCharCount(const uint8_t *, int) method
 
 
-Ermittelt die Anzahl der Zeichen, die zum Dekodieren eines Byte-Puffers benötigt werden.
+Gibt die Anzahl der Zeichen zurück, die zum Dekodieren eines Byte-Puffers benötigt werden.
 
 ```cpp
 int System::Text::UTF7Encoding::GetCharCount(const uint8_t *bytes, int count) override
@@ -70,7 +70,7 @@ int System::Text::UTF7Encoding::GetCharCount(const uint8_t *bytes, int count) ov
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bytes | const uint8_t * | Bytes zum Dekodieren. |
-| count | int | Byte-Anzahl. |
+| Anzahl | int | Byte-Anzahl. |
 
 ### ReturnValue
 

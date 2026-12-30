@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::set_SchemaTypeName méthode"
+title: "System::Xml::Schema::XmlSchemaElement::set_SchemaTypeName method"
 linktitle: "set_SchemaTypeName"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaElement::set_SchemaTypeName méthode. Définit le nom d'un type de données intégré défini dans ce schéma ou dans un autre schéma indiqué par l'espace de noms spécifié en C++."
+description: "System::Xml::Schema::XmlSchemaElement::set_SchemaTypeName method. Définit le nom d'un type de données intégré défini dans ce schéma ou dans un autre schéma indiqué par l'espace de noms spécifié en C++."
 type: docs
 weight: 3000
 url: /fr/cpp/system.xml.schema/xmlschemaelement/set_schematypename/

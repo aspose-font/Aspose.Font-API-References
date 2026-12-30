@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::Text::DecoderReplacementFallback::get_DefaultString"
+title: "System::Text::DecoderReplacementFallback::get_DefaultString méthode"
 linktitle: "get_DefaultString"
 second_title: "Aspose.Font pour C++"
 description: "System::Text::DecoderReplacementFallback::get_DefaultString méthode. Obtient la chaîne de remplacement en C++."

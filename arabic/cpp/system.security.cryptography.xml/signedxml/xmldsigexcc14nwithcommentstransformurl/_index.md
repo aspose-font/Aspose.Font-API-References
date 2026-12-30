@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::SignedXml::XmlDsigExcC14NWithCommentsTransformUrl حقل"
+title: "حقل System::Security::Cryptography::Xml::SignedXml::XmlDsigExcC14NWithCommentsTransformUrl"
 linktitle: "XmlDsigExcC14NWithCommentsTransformUrl"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام حقل XmlDsigExcC14NWithCommentsTransformUrl لفئة System::Security::Cryptography::Xml::SignedXml في C++."
+description: "كيفية استخدام حقل XmlDsigExcC14NWithCommentsTransformUrl من فئة System::Security::Cryptography::Xml::SignedXml في C++."
 type: docs
 weight: 2900
 url: /ar/cpp/system.security.cryptography.xml/signedxml/xmldsigexcc14nwithcommentstransformurl/

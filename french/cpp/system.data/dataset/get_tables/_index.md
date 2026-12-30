@@ -23,7 +23,7 @@ Objet de collection de tables.
 ## Remarques
 
 
-Obtient les tables présentes dans le jeu de données.
+Obtient les tables présentes dans l'ensemble de données.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

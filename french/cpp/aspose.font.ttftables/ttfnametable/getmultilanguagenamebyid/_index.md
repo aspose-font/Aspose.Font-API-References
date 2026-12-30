@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfNameTable::GetMultiLanguageNameById méthode"
 linktitle: "GetMultiLanguageNameById"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfNameTable::GetMultiLanguageNameById method. Retourne un nom par nameId en C++."
+description: "Aspose::Font::TtfTables::TtfNameTable::GetMultiLanguageNameById méthode. Retourne un nom par nameId en C++."
 type: docs
 weight: 700
 url: /fr/cpp/aspose.font.ttftables/ttfnametable/getmultilanguagenamebyid/
@@ -46,7 +46,7 @@ System::SharedPtr<MultiLanguageString> Aspose::Font::TtfTables::TtfNameTable::Ge
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | nameId | TtfNameTable::NameId | Identifiant de nom. |
-| idPlateforme | TtfNameTable::PlatformId | Identifiant de la plateforme. |
+| platformId | TtfNameTable::PlatformId | Identifiant de la plateforme. |
 
 ### ReturnValue
 
@@ -64,7 +64,7 @@ Nom.
 ## TtfNameTable::GetMultiLanguageNameById(TtfNameTable::NameId, TtfNameTable::PlatformId, uint16_t) method
 
 
-Retourne un nom sous forme d'objet du type [MultiLanguageString](../../../aspose.font/multilanguagestring/). La méthode collecte toutes les structures [NameRecord](../namerecord/) qui coïncident avec les paramètres transmis nameId, platformId et platformSpecificId, puis construit l'objet résultant à partir de cette liste de structures.
+Retourne un nom sous forme d'objet du type [MultiLanguageString](../../../aspose.font/multilanguagestring/). La méthode collecte toutes les structures [NameRecord](../namerecord/) qui coïncident avec les paramètres passés nameId, platformId et platformSpecificId, puis construit l'objet résultant à partir de cette liste de structures.
 
 ```cpp
 System::SharedPtr<MultiLanguageString> Aspose::Font::TtfTables::TtfNameTable::GetMultiLanguageNameById(TtfNameTable::NameId nameId, TtfNameTable::PlatformId platformId, uint16_t platformSpecificId)
@@ -74,8 +74,8 @@ System::SharedPtr<MultiLanguageString> Aspose::Font::TtfTables::TtfNameTable::Ge
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | nameId | TtfNameTable::NameId | Identifiant de nom. |
-| idPlateforme | TtfNameTable::PlatformId | Identifiant de la plateforme. |
-| idSpécifiquePlateforme | uint16_t | Identifiant spécifique à la plateforme. |
+| platformId | TtfNameTable::PlatformId | Identifiant de la plateforme. |
+| platformSpecificId | uint16_t | Identifiant spécifique de plateforme. |
 
 ### ReturnValue
 

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaInfo::set_IsNil Methode"
 linktitle: "set_IsNil"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaInfo::set_IsNil Methode. Legt einen Wert fest, der angibt, ob der Wert für diesen validierten XML‑Knoten in C++ nil ist."
+description: "System::Xml::Schema::XmlSchemaInfo::set_IsNil Methode. Setzt einen Wert, der angibt, ob der Wert dieses validierten XML-Knotens in C++ nil ist."
 type: docs
 weight: 1200
 url: /de/cpp/system.xml.schema/xmlschemainfo/set_isnil/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemainfo/set_isnil/
 ## XmlSchemaInfo::set_IsNil method
 
 
-Setzt einen Wert, der angibt, ob der Wert dieses validierten XML‑Knotens **nil** ist.
+Setzt einen Wert, der angibt, ob der Wert für diesen validierten XML‑Knoten **nil** ist.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaInfo::set_IsNil(bool value)

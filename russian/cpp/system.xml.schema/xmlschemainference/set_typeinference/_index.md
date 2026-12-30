@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaInference::set_TypeInference метод"
+title: "Метод System::Xml::Schema::XmlSchemaInference::set_TypeInference"
 linktitle: "set_TypeInference"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaInference::set_TypeInference метод. Устанавливает значение XmlSchemaInference::InferenceOption, которое влияет на типы, выводимые из XML‑документа в C++."
+description: "Метод System::Xml::Schema::XmlSchemaInference::set_TypeInference. Устанавливает значение XmlSchemaInference::InferenceOption, которое влияет на типы, выводимые из XML‑документа в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml.schema/xmlschemainference/set_typeinference/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaInference::set_TypeInference(XmlSchemaInferen
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | XmlSchemaInference::InferenceOption | Значение для установки. |
+| value | XmlSchemaInference::InferenceOption | Значение для установки. |
 
 ## См. также
 

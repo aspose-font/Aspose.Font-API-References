@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfMaxpTable::get_MaxZones"
+title: "Aspose::Font::TtfTables::TtfMaxpTable::get_MaxZones طريقة"
 linktitle: "get_MaxZones"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfMaxpTable::get_MaxZones. يحصل على uint16 maxZones المعين إلى 2 في C++."
+description: "Aspose::Font::TtfTables::TtfMaxpTable::get_MaxZones طريقة. يحصل على uint16 maxZones تم تعيينه إلى 2 في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/aspose.font.ttftables/ttfmaxptable/get_maxzones/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfmaxptable/get_maxzones/
 ## TtfMaxpTable::get_MaxZones method
 
 
-يحصل على قيمة uint16 maxZones المعينة إلى 2.
+يحصل على uint16 maxZones مُعيّن إلى 2.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfMaxpTable::get_MaxZones() const

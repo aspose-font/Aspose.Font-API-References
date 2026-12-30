@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ReverseEnumerator::IsValid طريقة"
+title: "طريقة System::Collections::Generic::ReverseEnumerator::IsValid"
 linktitle: "IsValid"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::ReverseEnumerator::IsValid طريقة. يتحقق مما إذا تم استدعاء MoveNext() ولم يتم الوصول إلى النهاية في C++."
+description: "طريقة System::Collections::Generic::ReverseEnumerator::IsValid. تتحقق مما إذا تم استدعاء MoveNext() ولم يتم الوصول إلى النهاية في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.collections.generic/reverseenumerator/isvalid/
@@ -19,7 +19,7 @@ bool System::Collections::Generic::ReverseEnumerator<Container, Element>::IsVali
 
 ### ReturnValue
 
-false إذا لم يتم استدعاء [MoveNext()](../movenext/) على الإطلاق أو تم الوصول إلى نهاية الحاوية؛ true خلاف ذلك.
+خطأ إذا لم يتم استدعاء [MoveNext()](../movenext/) مطلقًا أو تم الوصول إلى نهاية الحاوية؛ صحيح خلاف ذلك.
 
 ## انظر أيضًا
 

@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmltextreader/get_nametable/
 ## XmlTextReader::get_NameTable method
 
 
-تُرجِع الـ [XmlNameTable](../../xmlnametable/) المرتبط بهذا التنفيذ.
+تُرجع الـ [XmlNameTable](../../xmlnametable/) المرتبط بهذا التنفيذ.
 
 ```cpp
 SharedPtr<XmlNameTable> System::Xml::XmlTextReader::get_NameTable() override
@@ -19,7 +19,7 @@ SharedPtr<XmlNameTable> System::Xml::XmlTextReader::get_NameTable() override
 
 ### ReturnValue
 
-الـ [XmlNameTable](../../xmlnametable/) التي تمكّنك من الحصول على النسخة الذرية من سلسلة داخل العقدة.
+الـ [XmlNameTable](../../xmlnametable/) الذي يتيح لك الحصول على النسخة الذرية لسلسلة داخل العقدة.
 
 ## انظر أيضًا
 

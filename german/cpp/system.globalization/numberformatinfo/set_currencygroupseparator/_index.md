@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::set_CurrencyGroupSeparator Methode"
 linktitle: "set_CurrencyGroupSeparator"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::NumberFormatInfo::set_CurrencyGroupSeparator Methode. Setzt das Währungsgruppentrennzeichen in C++."
+description: "System::Globalization::NumberFormatInfo::set_CurrencyGroupSeparator Methode. Setzt das Trennzeichen für Währungsgruppen in C++."
 type: docs
 weight: 3500
 url: /de/cpp/system.globalization/numberformatinfo/set_currencygroupseparator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/set_currencygroupseparator/
 ## NumberFormatInfo::set_CurrencyGroupSeparator method
 
 
-Legt das Tausendertrennzeichen für die Währung fest.
+Legt das Gruppentrennzeichen der Währung fest.
 
 ```cpp
 void System::Globalization::NumberFormatInfo::set_CurrencyGroupSeparator(const String &value)

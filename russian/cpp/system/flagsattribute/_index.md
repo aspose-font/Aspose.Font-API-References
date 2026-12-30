@@ -1,16 +1,16 @@
 ---
-title: "System::FlagsAttribute class"
+title: "Класс System::FlagsAttribute"
 linktitle: "FlagsAttribute"
 second_title: "Aspose.Font для C++"
-description: "System::FlagsAttribute class. Указывает, что перечисление может рассматриваться как битовое поле; то есть набор в C++."
+description: "Класс System::FlagsAttribute. Указывает, что перечисление может рассматриваться как битовое поле; то есть как набор флагов в C++."
 type: docs
-weight: 2700
+weight: 2900
 url: /ru/cpp/system/flagsattribute/
 ---
 ## FlagsAttribute class
 
 
-Указывает, что перечисление может рассматриваться как битовое поле; то есть набор.
+Указывает, что перечисление может рассматриваться как битовое поле; то есть как набор.
 
 ```cpp
 class FlagsAttribute : public System::Attribute

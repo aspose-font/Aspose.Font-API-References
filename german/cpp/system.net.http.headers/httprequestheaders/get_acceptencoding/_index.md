@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/httprequestheaders/get_acceptencoding/
 ## HttpRequestHeaders::get_AcceptEncoding method
 
 
-Gibt einen Wert des 'Accept-Encoding'-Headers zurück.
+Gibt den Wert des 'Accept-Encoding' Headers zurück.
 
 ```cpp
 System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<StringWithQualityHeaderValue>>> System::Net::Http::Headers::HttpRequestHeaders::get_AcceptEncoding()

@@ -1,5 +1,5 @@
 ---
-title: "Metodo get_Keys di System::Collections::Generic::SortedListHelper"
+title: "System::Collections::Generic::SortedListHelper::get_Keys metodo"
 linktitle: "get_Keys"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo get_Keys della classe System::Collections::Generic::SortedListHelper in C++."

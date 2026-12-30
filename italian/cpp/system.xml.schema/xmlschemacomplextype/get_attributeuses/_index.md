@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexType::get_AttributeUses method"
+title: "System::Xml::Schema::XmlSchemaComplexType::get_AttributeUses metodo"
 linktitle: "get_AttributeUses"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaComplexType::get_AttributeUses method. Restituisce la raccolta di tutti gli attributi compilati di questo tipo complesso e dei suoi tipi base in C++."
+description: "System::Xml::Schema::XmlSchemaComplexType::get_AttributeUses metodo. Restituisce la raccolta di tutti gli attributi compilati di questo tipo complesso e dei suoi tipi base in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.xml.schema/xmlschemacomplextype/get_attributeuses/
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaObjectTable> System::Xml::Schema::XmlSchemaComplexType::get_A
 
 ### ReturnValue
 
-La raccolta di tutti gli attributi di questo tipo complesso e dei suoi tipi base. Il valore post-compilazione di **AttributeUses**.
+La raccolta di tutti gli attributi di questo tipo complesso e dei suoi tipi base. Il valore post-compilazione **AttributeUses**.
 
 ## Vedi anche
 

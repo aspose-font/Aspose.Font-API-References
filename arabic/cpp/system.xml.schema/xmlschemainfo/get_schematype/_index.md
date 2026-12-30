@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaInfo::get_SchemaType طريقة"
 linktitle: "get_SchemaType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaInfo::get_SchemaType طريقة. يرجع نوع المخطط الثابت للغة تعريف مخطط XML (XSD) لهذا العقد XML المُتحقق منه في C++."
+description: "System::Xml::Schema::XmlSchemaInfo::get_SchemaType طريقة. تُرجع نوع مخطط تعريف لغة XML الثابت (XSD) لهذه العقدة XML التي تم التحقق منها في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.xml.schema/xmlschemainfo/get_schematype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemainfo/get_schematype/
 ## XmlSchemaInfo::get_SchemaType method
 
 
-يرجع نوع المخطط الثابت للغة تعريف مخطط XML (XSD) لهذا العقد XML المُتحقق منه.
+تُرجع نوع مخطط تعريف لغة XML [Schema](../../) الثابت (XSD) لهذه العقدة XML التي تم التحقق منها.
 
 ```cpp
 SharedPtr<XmlSchemaType> System::Xml::Schema::XmlSchemaInfo::get_SchemaType() override

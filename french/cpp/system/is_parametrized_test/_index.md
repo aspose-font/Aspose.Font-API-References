@@ -4,7 +4,7 @@ linktitle: "is_parametrized_test"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode is_parametrized_test de la classe en C++."
 type: docs
-weight: 22300
+weight: 24000
 url: /fr/cpp/system/is_parametrized_test/
 ---
 ## System::is_parametrized_test method

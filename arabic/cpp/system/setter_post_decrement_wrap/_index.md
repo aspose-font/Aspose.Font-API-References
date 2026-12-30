@@ -2,15 +2,15 @@
 title: "طريقة System::setter_post_decrement_wrap"
 linktitle: "setter_post_decrement_wrap"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::setter_post_decrement_wrap. يترجم المترجم تعبيرات ما بعد الإنقاص في C# التي تستهدف خاصية الكائن التي لديها setter و getter معرفة، إلى استدعاء هذه الدالة (إصدار لل getter الثابت) في C++."
+description: "طريقة System::setter_post_decrement_wrap. يترجم المترجم تعبيرات ما بعد الإنقاص في C#''s التي تستهدف خاصية الكائن التي لها setter و getter معرفة، إلى استدعاء هذه الدالة (إصدار للـ const getter) في C++."
 type: docs
-weight: 37700
+weight: 39700
 url: /ar/cpp/system/setter_post_decrement_wrap/
 ---
 ## System::setter_post_decrement_wrap(Host *const, T(HostConstGet::*)() const, void(HostSet::*)(T)) method
 
 
-يترجم المترجم تعبيرات ما بعد الإنقاص في C# التي تستهدف خاصية الكائن التي لديها setter و getter معرفة، إلى استدعاء هذه الدالة (إصدار لل getter الثابت).
+المترجم يترجم تعبيرات ما بعد الإنقاص في C#'s التي تستهدف خاصية الكائن التي لها setter و getter معرفة، إلى استدعاء هذه الدالة (إصدار للـ const getter).
 
 ```cpp
 template<typename T,typename Host,typename HostConstGet,typename HostSet> std::enable_if<std::is_base_of<HostConstGet, Host>::value &&std::is_base_of<HostSet, Host>::value, T>::type System::setter_post_decrement_wrap(Host *const host, T(HostConstGet::*pGetter)() const, void(HostSet::*pSetter)(T))
@@ -21,28 +21,27 @@ template<typename T,typename Host,typename HostConstGet,typename HostSet> std::e
 | --- | --- |
 | T | نوع الخاصية. |
 | Host | - فئة الكائن المراد تعديلها |
-| HostConstGet | - Host نفسه، أو النوع الأساسي له، حيث تم تعريف getter الخاصية |
-| HostSet | - Host نفسه، أو النوع الأساسي له، حيث تم تعريف setter الخاصية. |
+| HostConstGet | - الـ Host نفسه، أو نوعه الأساسي، حيث تم تعريف getter الخاصية. |
+| HostSet | - Host نفسه، أو نوعه الأساسي، حيث تم تعريف مُعيّن الخاصية |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| host | Host *const | الكائن المستهدف لاستدعاء getters و setters له. |
-| pGetter | T(HostConstGet::*)() const | مؤشر دالة يشير إلى دالة getter الخاصة بالخاصية. |
-| pSetter | void(HostSet::*)(T) | مؤشر دالة يشير إلى دالة setter الخاصة بالخاصية. |
+| host | Host *const | مثيل لاستدعاء getters و setters له. |
+| pGetter | T(HostConstGet::*)() const | مؤشر دالة يشير إلى دالة getter للخاصية |
+| pSetter | void(HostSet::*)(T) | مؤشر دالة يشير إلى دالة setter للخاصية |
 
 ### ReturnValue
 
-قيمة الخاصية قبل الزيادة.
+قيمة الخاصية قبل الزيادة
 
 ## انظر أيضًا
 
-* Enum [UriComponents](../uricomponents/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ## System::setter_post_decrement_wrap(Host *const, T(HostGet::*)(), void(HostSet::*)(T)) method
 
 
-يترجم المترجم تعبيرات ما بعد الإنقاص في C# التي تستهدف خاصية الكائن التي لديها setter و getter معرفة، إلى استدعاء هذه الدالة (إصدار لل getter غير الثابت).
+المترجم يترجم تعبيرات ما بعد الإنقاص في C#'s التي تستهدف خاصية الكائن التي لها setter و getter معرفة، إلى استدعاء هذه الدالة (إصدار للـ non-const getter).
 
 ```cpp
 template<typename T,typename Host,typename HostGet,typename HostSet> std::enable_if<std::is_base_of<HostGet, Host>::value &&std::is_base_of<HostSet, Host>::value, T>::type System::setter_post_decrement_wrap(Host *const host, T(HostGet::*pGetter)(), void(HostSet::*pSetter)(T))
@@ -53,28 +52,27 @@ template<typename T,typename Host,typename HostGet,typename HostSet> std::enable
 | --- | --- |
 | T | نوع الخاصية. |
 | Host | - فئة الكائن المراد تعديلها |
-| HostGet | - Host نفسه، أو النوع الأساسي له، حيث تم تعريف getter الخاصية |
-| HostSet | - Host نفسه، أو النوع الأساسي له، حيث تم تعريف setter الخاصية. |
+| HostGet | - الـ Host نفسه، أو نوعه الأساسي، حيث تم تعريف getter الخاصية. |
+| HostSet | - Host نفسه، أو نوعه الأساسي، حيث تم تعريف مُعيّن الخاصية |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| host | Host *const | الكائن المستهدف لاستدعاء getters و setters له. |
-| pGetter | T(HostGet::*)() | مؤشر دالة يشير إلى دالة getter الخاصة بالخاصية. |
-| pSetter | void(HostSet::*)(T) | مؤشر دالة يشير إلى دالة setter الخاصة بالخاصية. |
+| host | Host *const | مثيل لاستدعاء getters و setters له. |
+| pGetter | T(HostGet::*)() | مؤشر دالة يشير إلى دالة getter للخاصية |
+| pSetter | void(HostSet::*)(T) | مؤشر دالة يشير إلى دالة setter للخاصية |
 
 ### ReturnValue
 
-قيمة الخاصية قبل الزيادة.
+قيمة الخاصية قبل الزيادة
 
 ## انظر أيضًا
 
-* Enum [UriComponents](../uricomponents/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ## System::setter_post_decrement_wrap(T(*)(), void(*)(T)) method
 
 
-يترجم المترجم تعبيرات ما بعد الإنقاص في C# التي تستهدف خاصية الفئة التي لديها setter و getter معرفة، إلى استدعاء هذه الدالة.
+المترجم يترجم تعبيرات ما بعد الإنقاص في C#'s التي تستهدف خاصية الصنف التي لها setter و getter معرفة، إلى استدعاء هذه الدالة.
 
 ```cpp
 template<typename T> T System::setter_post_decrement_wrap(T(*pGetter)(), void(*pSetter)(T))
@@ -87,12 +85,12 @@ template<typename T> T System::setter_post_decrement_wrap(T(*pGetter)(), void(*p
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| pGetter | T(*)() | مؤشر دالة يشير إلى الدالة الحرة للمسترجع للخاصية |
-| pSetter | void(*)(T) | مؤشر دالة يشير إلى الدالة الحرة للمحدد للخاصية |
+| pGetter | T(*)() | مؤشر دالة يشير إلى دالة getter الحرة للخاصية |
+| pSetter | void(*)(T) | مؤشر دالة يشير إلى دالة setter الحرة للخاصية |
 
 ### ReturnValue
 
-قيمة الخاصية قبل الزيادة.
+قيمة الخاصية قبل الزيادة
 
 ## انظر أيضًا
 

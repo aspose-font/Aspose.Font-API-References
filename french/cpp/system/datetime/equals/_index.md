@@ -1,5 +1,5 @@
 ---
-title: "System::DateTime::Equals méthode"
+title: "Méthode System::DateTime::Equals"
 linktitle: "Equals"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::DateTime::Equals. Détermine si l'instance spécifiée de la classe DateTime représente la même valeur de date et d'heure que l'objet actuel en C++."
@@ -28,7 +28,6 @@ Vrai si **other** et l'objet actuel représentent la même valeur, sinon - faux
 ## Voir aussi
 
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::Equals(DateTime, DateTime) method
@@ -43,8 +42,8 @@ static constexpr bool System::DateTime::Equals(DateTime t1, DateTime t2)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| t1 | DateTime | Le premier comparande |
-| t2 | DateTime | Le deuxième comparande |
+| t1 | DateTime | Le premier comparand |
+| t2 | DateTime | Le deuxième comparand |
 
 ### ReturnValue
 
@@ -52,7 +51,6 @@ Vrai si **t1** et **t2** représentent la même valeur, sinon - faux
 
 ## Voir aussi
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -19,15 +19,14 @@ bool System::Decimal::Equals(const Decimal &d) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| d | const Decimal\& | كائن [Decimal](../) للمقارنة مع الكائن الحالي |
+| d | const Decimal\& | الكائن [Decimal](../) للمقارنة مع الكائن الحالي |
 
 ### ReturnValue
 
-صحيح إذا كانت القيمة التي يمثلها الكائن الحالي والكائن المحدد متساوية، وإلا - خطأ
+صحيح إذا كانت القيمة التي يمثلها الكائنان الحالي والمحدد متساوية، وإلا - خطأ
 
 ## انظر أيضًا
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,11 +42,11 @@ bool System::Decimal::Equals(const SharedPtr<Object> &obj) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | const SharedPtr\<Object\>\& | الكائن الذي يُقارن به الكائن الحالي |
+| obj | const SharedPtr\<Object\>\& | الكائن للمقارنة مع الكائن الحالي |
 
 ### ReturnValue
 
-صحيح إذا كانت القيمة التي يمثلها الكائن الحالي والكائن المحدد متساوية، وإلا - خطأ
+صحيح إذا كانت القيمة التي يمثلها الكائنان الحالي والمحدد متساوية، وإلا - خطأ
 
 ## انظر أيضًا
 
@@ -59,7 +58,7 @@ bool System::Decimal::Equals(const SharedPtr<Object> &obj) const
 ## Decimal::Equals(const Decimal\&, const Decimal\&) method
 
 
-يحدد ما إذا كانت القيم التي يمثلها الكائنات المحددة متساوية.
+يحدد ما إذا كانت القيم التي تمثلها الكائنات المحددة متساوية.
 
 ```cpp
 static bool System::Decimal::Equals(const Decimal &d1, const Decimal &d2)
@@ -77,7 +76,6 @@ static bool System::Decimal::Equals(const Decimal &d1, const Decimal &d2)
 
 ## انظر أيضًا
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

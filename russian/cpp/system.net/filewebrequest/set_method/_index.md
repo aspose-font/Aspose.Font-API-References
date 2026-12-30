@@ -19,7 +19,7 @@ void System::Net::FileWebRequest::set_Method(String value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | HTTP‑метод, который нужно установить. |
+| value | Строка | HTTP‑метод, который нужно установить. |
 
 ## См. также
 

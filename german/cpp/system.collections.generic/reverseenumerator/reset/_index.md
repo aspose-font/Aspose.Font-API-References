@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ReverseEnumerator::Reset method"
-linktitle: "Zurücksetzen"
+title: "System::Collections::Generic::ReverseEnumerator::Reset Methode"
+linktitle: "Reset"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::ReverseEnumerator::Reset method. Setzt den Enumerator zurück, um das erneute Durchlaufen von Elementen in C++ zu ermöglichen."
+description: "System::Collections::Generic::ReverseEnumerator::Reset Methode. Setzt den Enumerator zurück, um das erneute Durchlaufen von Elementen in C++ zu ermöglichen."
 type: docs
 weight: 600
 url: /de/cpp/system.collections.generic/reverseenumerator/reset/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/reverseenumerator/reset/
 ## ReverseEnumerator::Reset method
 
 
-Setzt den Enumerator zurück, um ein erneutes Durchlaufen der Elemente zu ermöglichen.
+Setzt den Enumerator zurück, um eine erneute Aufzählung der Elemente zu ermöglichen.
 
 ```cpp
 void System::Collections::Generic::ReverseEnumerator<Container, Element>::Reset() override

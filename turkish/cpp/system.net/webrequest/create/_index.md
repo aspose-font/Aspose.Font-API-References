@@ -1,8 +1,8 @@
 ---
 title: "System::Net::WebRequest::Create yöntemi"
-linktitle: "Create"
-second_title: "Aspose.Font için C++"
-description: "System::Net::WebRequest::Create yöntemi. Belirtilen URI'yi kullanarak C++'da WebRequest sınıfının yeni bir örneğini oluşturur."
+linktitle: "Oluştur"
+second_title: "Aspose.Font C++ için"
+description: "System::Net::WebRequest::Create yöntemi. Belirtilen URI'yi kullanarak WebRequest sınıfının yeni bir örneğini C++'da oluşturur."
 type: docs
 weight: 100
 url: /tr/cpp/system.net/webrequest/create/
@@ -23,12 +23,11 @@ static System::SharedPtr<WebRequest> System::Net::WebRequest::Create(String requ
 
 ### ReturnValue
 
-Yeni oluşturulmuş bir WebRequest sınıfı örneği.
+Yeni oluşturulmuş bir WebRequest-class örneği.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WebRequest](../)
 * Class [String](../../../system/string/)
 * Class [WebRequest](../)
 * Namespace [System::Net](../../)
@@ -49,12 +48,11 @@ static System::SharedPtr<WebRequest> System::Net::WebRequest::Create(System::Sha
 
 ### ReturnValue
 
-Yeni oluşturulmuş bir WebRequest sınıfı örneği.
+Yeni oluşturulmuş bir WebRequest-class örneği.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WebRequest](../)
 * Class [Uri](../../../system/uri/)
 * Class [WebRequest](../)
 * Namespace [System::Net](../../)

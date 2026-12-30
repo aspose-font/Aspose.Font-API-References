@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::CapturePtr typedef"
 linktitle: "CapturePtr"
 second_title: "Aspose.Font для C++"
-description: "System::Text::RegularExpressions::CapturePtr typedef. Указатель на объект отдельного захвата в C++."
+description: "System::Text::RegularExpressions::CapturePtr typedef. Указатель на объект одиночного захвата в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.text.regularexpressions/captureptr/

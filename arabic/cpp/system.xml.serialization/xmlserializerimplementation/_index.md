@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::XmlSerializerImplementation فئة"
+title: "الفئة System::Xml::Serialization::XmlSerializerImplementation"
 linktitle: "XmlSerializerImplementation"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Serialization::XmlSerializerImplementation فئة. فئة داخلية للاستخدام مع XmlSerializer في C++."
+description: "الفئة System::Xml::Serialization::XmlSerializerImplementation. فئة داخلية للاستخدام مع XmlSerializer في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml.serialization/xmlserializerimplementation/

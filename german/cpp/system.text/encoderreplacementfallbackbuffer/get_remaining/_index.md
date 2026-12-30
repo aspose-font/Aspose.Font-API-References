@@ -2,7 +2,7 @@
 title: "System::Text::EncoderReplacementFallbackBuffer::get_Remaining Methode"
 linktitle: "get_Remaining"
 second_title: "Aspose.Font für C++"
-description: "System::Text::EncoderReplacementFallbackBuffer::get_Remaining Methode. Ermittelt die Anzahl der verbleibenden Zeichen im Puffer in C++."
+description: "System::Text::EncoderReplacementFallbackBuffer::get_Remaining method. Gibt die Anzahl der verbleibenden Zeichen im Puffer in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.text/encoderreplacementfallbackbuffer/get_remaining/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text/encoderreplacementfallbackbuffer/get_remaining/
 ## EncoderReplacementFallbackBuffer::get_Remaining method
 
 
-Liefert die Anzahl der verbleibenden Zeichen im Puffer.
+Ermittelt die Anzahl der verbleibenden Zeichen im Puffer.
 
 ```cpp
 virtual int System::Text::EncoderReplacementFallbackBuffer::get_Remaining() const override
@@ -19,7 +19,7 @@ virtual int System::Text::EncoderReplacementFallbackBuffer::get_Remaining() cons
 
 ### ReturnValue
 
-Anzahl der zu lesenden Zeichen oder 0, wenn die Fallback‑Methode noch nicht aufgerufen wurde.
+Anzahl der zu lesenden Zeichen oder 0, wenn die Fallback-Methode noch nicht aufgerufen wurde.
 
 ## Siehe auch
 

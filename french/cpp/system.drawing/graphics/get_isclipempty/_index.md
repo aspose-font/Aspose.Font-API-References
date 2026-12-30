@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Graphics::get_IsClipEmpty"
+title: "méthode System::Drawing::Graphics::get_IsClipEmpty"
 linktitle: "get_IsClipEmpty"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Graphics::get_IsClipEmpty. NON IMPLEMENTÉE en C++."
+description: "méthode System::Drawing::Graphics::get_IsClipEmpty. NON IMPLEMENTÉ en C++."
 type: docs
 weight: 4800
 url: /fr/cpp/system.drawing/graphics/get_isclipempty/

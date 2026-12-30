@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_LightSeaGreen méthode"
-linktitle: "get_VertMerClair"
+linktitle: "get_LightSeaGreen"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_LightSeaGreen méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FF20B2AA en C++."
 type: docs

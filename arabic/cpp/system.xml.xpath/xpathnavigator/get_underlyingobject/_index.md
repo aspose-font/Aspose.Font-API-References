@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/get_underlyingobject/
 ## XPathNavigator::get_UnderlyingObject method
 
 
-تُستخدم من قبل تطبيقات [XPathNavigator](../) التي توفر عرض XML \"مُفترض\" فوق مخزن، لتوفير الوصول إلى الكائنات الأساسية.
+تُستخدم من قبل تطبيقات [XPathNavigator](../) التي توفر عرض XML "مُفترض" فوق مخزن، لتوفير الوصول إلى الكائنات الأساسية.
 
 ```cpp
 virtual SharedPtr<Object> System::Xml::XPath::XPathNavigator::get_UnderlyingObject()
@@ -24,7 +24,6 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathNavigator::get_UnderlyingObje
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XPathNavigator](../)
 * Namespace [System::Xml::XPath](../../)
 * Library [Aspose.Font for C++](../../../)

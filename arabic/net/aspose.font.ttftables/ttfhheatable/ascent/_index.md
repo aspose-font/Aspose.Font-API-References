@@ -1,7 +1,7 @@
 ---
 title: "TtfHheaTable.Ascent"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TtfHheaTable. يحصل على الارتفاع"
+description: "خاصية TtfHheaTable. يحصل على الصعود"
 type: docs
 weight: 20
 url: /ar/net/aspose.font.ttftables/ttfhheatable/ascent/
@@ -16,9 +16,9 @@ public short Ascent { get; }
 
 ### Property Value
 
-الارتفاع.
+الصعود.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfHheaTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

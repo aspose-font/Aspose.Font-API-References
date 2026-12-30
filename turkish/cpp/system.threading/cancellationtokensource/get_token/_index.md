@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::CancellationTokenSource::get_Token yöntemi"
+title: "System::Threading::CancellationTokenSource::get_Token metodu"
 linktitle: "get_Token"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::CancellationTokenSource::get_Token yöntemi. C++'da bu kaynakla ilişkili iptal belirtecini alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::CancellationTokenSource::get_Token yöntemi. Bu kaynağa bağlı iptal belirtecini C++'ta alır."
 type: docs
 weight: 500
 url: /tr/cpp/system.threading/cancellationtokensource/get_token/
@@ -23,7 +23,6 @@ CancellationToken System::Threading::CancellationTokenSource::get_Token() const
 
 ## Ayrıca Bakınız
 
-* Class [CancellationToken](../../cancellationtoken/)
 * Class [CancellationTokenSource](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

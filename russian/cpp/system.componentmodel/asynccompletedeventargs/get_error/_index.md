@@ -1,8 +1,8 @@
 ---
-title: "System::ComponentModel::AsyncCompletedEventArgs::get_Error метод"
+title: "Метод System::ComponentModel::AsyncCompletedEventArgs::get_Error"
 linktitle: "get_Error"
 second_title: "Aspose.Font для C++"
-description: "System::ComponentModel::AsyncCompletedEventArgs::get_Error метод. Получает значение, указывающее, какая ошибка произошла во время асинхронной операции в C++."
+description: "Метод System::ComponentModel::AsyncCompletedEventArgs::get_Error. Возвращает значение, указывающее, какая ошибка произошла во время асинхронной операции в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.componentmodel/asynccompletedeventargs/get_error/

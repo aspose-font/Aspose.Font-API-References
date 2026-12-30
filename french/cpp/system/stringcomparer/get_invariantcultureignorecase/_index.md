@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::StringComparer::get_InvariantCultureIgnoreCase"
+title: "System::StringComparer::get_InvariantCultureIgnoreCase method"
 linktitle: "get_InvariantCultureIgnoreCase"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::StringComparer::get_InvariantCultureIgnoreCase. Comparateur de culture invariante insensible à la casse singleton en C++."
+description: "System::StringComparer::get_InvariantCultureIgnoreCase method. Comparateur singleton de culture invariante insensible à la casse en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system/stringcomparer/get_invariantcultureignorecase/

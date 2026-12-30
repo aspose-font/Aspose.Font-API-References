@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_MediumBlue méthode"
-linktitle: "obtenir_BleuMoyen"
+linktitle: "get_MediumBlue"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_MediumBlue méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF0000CD en C++."
 type: docs

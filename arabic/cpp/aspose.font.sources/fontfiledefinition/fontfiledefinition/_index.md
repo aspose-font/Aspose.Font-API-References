@@ -1,25 +1,25 @@
 ---
-title: "Aspose::Font::Sources::FontFileDefinition::FontFileDefinition منشئ"
+title: "Aspose::Font::Sources::FontFileDefinition::FontFileDefinition constructor"
 linktitle: "FontFileDefinition"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Sources::FontFileDefinition::FontFileDefinition منشئ. ينشئ تعريف ملف باستخدام محتوى الملف فقط في C++."
+description: "Aspose::Font::Sources::FontFileDefinition::FontFileDefinition constructor. ينشئ تعريف ملف باستخدام محتوى الملف فقط في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.sources/fontfiledefinition/fontfiledefinition/
 ---
-## FontFileDefinition::FontFileDefinition(System::SharedPtr\<Aspose::Font::Sources::StreamSource\>) constructor
+## FontFileDefinition::FontFileDefinition(const System::SharedPtr\<Aspose::Font::Sources::StreamSource\>\&) constructor
 
 
 ينشئ تعريف ملف باستخدام محتوى الملف فقط.
 
 ```cpp
-Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(System::SharedPtr<Aspose::Font::Sources::StreamSource> streamSource)
+Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(const System::SharedPtr<Aspose::Font::Sources::StreamSource> &streamSource)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| streamSource | System::SharedPtr\<Aspose::Font::Sources::StreamSource\> | مصدر تدفق [Font](../../../aspose.font/font/). |
+| streamSource | const System::SharedPtr\<Aspose::Font::Sources::StreamSource\>\& | مصدر تدفق [Font](../../../aspose.font/font/). |
 
 ## انظر أيضًا
 
@@ -28,19 +28,19 @@ Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(System::SharedPtr<
 * Class [FontFileDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontFileDefinition::FontFileDefinition(System::SharedPtr\<System::IO::FileInfo\>) constructor
+## FontFileDefinition::FontFileDefinition(const System::SharedPtr\<System::IO::FileInfo\>\&) constructor
 
 
 ينشئ تعريف ملف باستخدام ملف الخط (الممثل بـ FileInfo) ومحتوى الملف.
 
 ```cpp
-Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(System::SharedPtr<System::IO::FileInfo> fontFile)
+Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(const System::SharedPtr<System::IO::FileInfo> &fontFile)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fontFile | System::SharedPtr\<System::IO::FileInfo\> | [Font](../../../aspose.font/font/) كائن FileInfo. |
+| fontFile | const System::SharedPtr\<System::IO::FileInfo\>\& | كائن FileInfo لـ [Font](../../../aspose.font/font/). |
 
 ## انظر أيضًا
 
@@ -49,20 +49,20 @@ Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(System::SharedPtr<
 * Class [FontFileDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontFileDefinition::FontFileDefinition(System::String, System::SharedPtr\<Aspose::Font::Sources::StreamSource\>) constructor
+## FontFileDefinition::FontFileDefinition(const System::String\&, const System::SharedPtr\<Aspose::Font::Sources::StreamSource\>\&) constructor
 
 
 ينشئ تعريف ملف باستخدام محتوى الملف فقط.
 
 ```cpp
-Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(System::String fileExtension, System::SharedPtr<Aspose::Font::Sources::StreamSource> streamSource)
+Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(const System::String &fileExtension, const System::SharedPtr<Aspose::Font::Sources::StreamSource> &streamSource)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fileExtension | System::String | [Font](../../../aspose.font/font/) ملحق ملف. |
-| streamSource | System::SharedPtr\<Aspose::Font::Sources::StreamSource\> | مصدر تدفق [Font](../../../aspose.font/font/). |
+| fileExtension | const System::String\& | امتداد ملف [Font](../../../aspose.font/font/). |
+| streamSource | const System::SharedPtr\<Aspose::Font::Sources::StreamSource\>\& | مصدر تدفق [Font](../../../aspose.font/font/). |
 
 ## انظر أيضًا
 
@@ -72,21 +72,21 @@ Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(System::String fil
 * Class [FontFileDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontFileDefinition::FontFileDefinition(System::String, System::SharedPtr\<Aspose::Font::Sources::StreamSource\>, int64_t) constructor
+## FontFileDefinition::FontFileDefinition(const System::String\&, const System::SharedPtr\<Aspose::Font::Sources::StreamSource\>\&, int64_t) constructor
 
 
 ينشئ تعريف ملف باستخدام محتوى الملف فقط.
 
 ```cpp
-Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(System::String fileExtension, System::SharedPtr<Aspose::Font::Sources::StreamSource> streamSource, int64_t offset)
+Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(const System::String &fileExtension, const System::SharedPtr<Aspose::Font::Sources::StreamSource> &streamSource, int64_t offset)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fileExtension | System::String | [Font](../../../aspose.font/font/) ملحق ملف. |
-| streamSource | System::SharedPtr\<Aspose::Font::Sources::StreamSource\> | مصدر تدفق [Font](../../../aspose.font/font/). |
-| إزاحة | int64_t | الإزاحة إلى بيانات الخط في مصدر الدفق. |
+| fileExtension | const System::String\& | امتداد ملف [Font](../../../aspose.font/font/). |
+| streamSource | const System::SharedPtr\<Aspose::Font::Sources::StreamSource\>\& | مصدر تدفق [Font](../../../aspose.font/font/). |
+| الإزاحة | int64_t | الإزاحة إلى بيانات الخط في مصدر الدفق. |
 
 ## انظر أيضًا
 

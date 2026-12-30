@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapClientMessage::get_Client method"
+title: "System::Web::Services::Protocols::SoapClientMessage::get_Client طريقة"
 linktitle: "get_Client"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Protocols::SoapClientMessage::get_Client method. يعيد مثالًا لفئة وكيل العميل في C++."
+description: "System::Web::Services::Protocols::SoapClientMessage::get_Client طريقة. تُرجع نسخة من فئة وكيل العميل في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.web.services.protocols/soapclientmessage/get_client/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services.protocols/soapclientmessage/get_client/
 ## SoapClientMessage::get_Client method
 
 
-إرجاع نسخة من فئة وكيل العميل.
+يعيد مثيلًا من فئة وكيل العميل.
 
 ```cpp
 System::SharedPtr<SoapHttpClientProtocol> System::Web::Services::Protocols::SoapClientMessage::get_Client()
@@ -19,7 +19,7 @@ System::SharedPtr<SoapHttpClientProtocol> System::Web::Services::Protocols::Soap
 
 ### ReturnValue
 
-مثال لفئة وكيل العميل.
+نسخة من فئة وكيل العميل.
 
 ## انظر أيضًا
 

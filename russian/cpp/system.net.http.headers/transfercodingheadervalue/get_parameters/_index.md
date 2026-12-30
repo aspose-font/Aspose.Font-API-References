@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Net::Http::Headers::TransferCodingHeaderValue::get_Parameters"
+title: "System::Net::Http::Headers::TransferCodingHeaderValue::get_Parameters метод"
 linktitle: "get_Parameters"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Net::Http::Headers::TransferCodingHeaderValue::get_Parameters. Возвращает параметры в C++."

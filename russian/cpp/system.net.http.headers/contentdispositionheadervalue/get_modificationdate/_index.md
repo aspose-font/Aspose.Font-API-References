@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_ModificationDate метод"
 linktitle: "get_ModificationDate"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_ModificationDate метод. Получает дату изменения файла в C++."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_ModificationDate метод. Получает дату изменения файла на C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.net.http.headers/contentdispositionheadervalue/get_modificationdate/

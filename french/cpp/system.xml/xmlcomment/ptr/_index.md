@@ -13,7 +13,7 @@ url: /fr/cpp/system.xml/xmlcomment/ptr/
 Un alias pour un pointeur partagé vers une instance de cette classe.
 
 ```cpp
-using System::Xml::XmlComment::Ptr =  SharedPtr<XmlComment>
+using System::Xml::XmlComment::Ptr = SharedPtr<XmlComment>
 ```
 
 ## Voir aussi

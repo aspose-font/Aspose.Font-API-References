@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Path::VolumeSeparatorChar field"
+title: "System::IO::Path::VolumeSeparatorChar حقل"
 linktitle: "VolumeSeparatorChar"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::Path::VolumeSeparatorChar field. حرف فاصل وحدة التخزين في C++."
+description: "System::IO::Path::VolumeSeparatorChar حقل. حرف فاصل وحدة في C++."
 type: docs
 weight: 2400
 url: /ar/cpp/system.io/path/volumeseparatorchar/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/path/volumeseparatorchar/
 ## VolumeSeparatorChar field
 
 
-حرف فاصل للقرص.
+حرف فاصل للمجلد (الحجم).
 
 ```cpp
 static const char_t System::IO::Path::VolumeSeparatorChar

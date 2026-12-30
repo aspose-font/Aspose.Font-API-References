@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/fileinfo/set_isreadonly/
 ## FileInfo::set_IsReadOnly method
 
 
-Définit ou supprime l'attribut ReadOnly sur le fichier.
+Définit ou supprime l'attribut ReadOnly du fichier.
 
 ```cpp
 void System::IO::FileInfo::set_IsReadOnly(bool value)
@@ -19,7 +19,7 @@ void System::IO::FileInfo::set_IsReadOnly(bool value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | bool | Vrai si l'attribut ReadOnly doit être défini, faux si l'attribut ReadOnly doit être supprimé. |
+| valeur | bool | Vrai si l'attribut ReadOnly doit être défini, faux si l'attribut ReadOnly doit être supprimé |
 
 ## Voir aussi
 

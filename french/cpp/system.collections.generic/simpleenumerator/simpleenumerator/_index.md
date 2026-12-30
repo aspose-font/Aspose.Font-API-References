@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Collections::Generic::SimpleEnumerator::SimpleEnumerator"
+title: "System::Collections::Generic::SimpleEnumerator::SimpleEnumerator constructeur"
 linktitle: "SimpleEnumerator"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Collections::Generic::SimpleEnumerator::SimpleEnumerator. Crée un itérateur simple en C++."
+description: "System::Collections::Generic::SimpleEnumerator::SimpleEnumerator constructeur. Crée un itérateur simple en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections.generic/simpleenumerator/simpleenumerator/

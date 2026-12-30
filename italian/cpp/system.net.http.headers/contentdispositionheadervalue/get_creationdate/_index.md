@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_CreationDate metodo"
 linktitle: "get_CreationDate"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_CreationDate metodo. Ottiene la data di creazione del file in C++."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_CreationDate method. Ottiene la data di creazione del file in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.net.http.headers/contentdispositionheadervalue/get_creationdate/

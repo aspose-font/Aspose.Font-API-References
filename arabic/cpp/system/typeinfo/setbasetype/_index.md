@@ -1,10 +1,10 @@
 ---
-title: "طريقة System::TypeInfo::SetBaseType"
+title: "System::TypeInfo::SetBaseType طريقة"
 linktitle: "SetBaseType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::TypeInfo::SetBaseType. تعيين موصّف النوع الأساسي في C++."
+description: "System::TypeInfo::SetBaseType طريقة. يضبط موصّف النوع الأساسي في C++."
 type: docs
-weight: 5100
+weight: 5500
 url: /ar/cpp/system/typeinfo/setbasetype/
 ---
 ## TypeInfo::SetBaseType method

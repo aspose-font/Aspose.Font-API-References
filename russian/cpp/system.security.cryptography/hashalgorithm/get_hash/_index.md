@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::HashAlgorithm::get_Hash метод"
+title: "Метод System::Security::Cryptography::HashAlgorithm::get_Hash"
 linktitle: "get_Hash"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::HashAlgorithm::get_Hash метод. Получает значение вычисленного хеш-кода в C++."
+description: "Метод System::Security::Cryptography::HashAlgorithm::get_Hash. Получает значение вычисленного хэш‑кода в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.security.cryptography/hashalgorithm/get_hash/
@@ -19,7 +19,7 @@ virtual ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::get_Has
 
 ### ReturnValue
 
-Значение хеш-кода.
+Значение хэш‑кода.
 
 ## См. также
 

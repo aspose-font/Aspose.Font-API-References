@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/pens/get_fuchsia/
 ## Pens::get_Fuchsia method
 
 
-Gibt ein [Pen](../../pen/) Objekt mit einer Breite von 1 und dessen ARGB‑Farbe in hexadezimaler Schreibweise den Wert #FFFF00FF hat.
+Gibt ein [Pen](../../pen/) Objekt mit einer Breite von 1 zurück, dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FFFF00FF hat.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Fuchsia()

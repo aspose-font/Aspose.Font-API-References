@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Xml::Schema::XmlSchemaPatternFacet"
+title: "System::Xml::Schema::XmlSchemaPatternFacet classe"
 linktitle: "XmlSchemaPatternFacet"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Xml::Schema::XmlSchemaPatternFacet. Représente l'élément pattern du schéma XML tel que spécifié par le World Wide Web Consortium (W3C). Cette classe peut être utilisée pour spécifier une restriction sur la valeur saisie pour un élément simpleType en C++."
+description: "System::Xml::Schema::XmlSchemaPatternFacet classe. Représente l'élément **pattern** du XML Schema tel que spécifié par le World Wide Web Consortium (W3C). Cette classe peut être utilisée pour spécifier une restriction sur la valeur saisie pour un élément **simpleType** en C++."
 type: docs
 weight: 5500
 url: /fr/cpp/system.xml.schema/xmlschemapatternfacet/
@@ -30,7 +30,7 @@ class XmlSchemaPatternFacet : public System::Xml::Schema::XmlSchemaFacet
 
 
 
-Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ## Voir aussi
 

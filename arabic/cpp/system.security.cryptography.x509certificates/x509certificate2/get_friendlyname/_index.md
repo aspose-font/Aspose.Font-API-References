@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_FriendlyName method"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_FriendlyName طريقة"
 linktitle: "get_FriendlyName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_FriendlyName method. يحصل على الاسم الودي للشهادة في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_FriendlyName طريقة. يحصل على الاسم الودي للشهادة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate2/get_friendlyname/

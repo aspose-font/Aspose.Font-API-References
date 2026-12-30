@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::ICredentials::GetCredential"
+title: "System::Net::ICredentials::GetCredential метод"
 linktitle: "GetCredential"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::ICredentials::GetCredential. Информация RTTI в C++."
+description: "System::Net::ICredentials::GetCredential метод. Информация RTTI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net/icredentials/getcredential/
@@ -19,8 +19,8 @@ virtual System::SharedPtr<NetworkCredential> System::Net::ICredentials::GetCrede
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| uri | System::SharedPtr\<Uri\> | URI, для которого тип аутентификации предоставляется клиентом. |
-| authType | String | Тип аутентификации. |
+| uri | System::SharedPtr\<Uri\> | URI, для которого клиент предоставляет тип аутентификации. |
+| authType | Строка | Тип аутентификации. |
 ## Примечания
 
 

@@ -1,14 +1,14 @@
 ---
-title: Type1FontMetrics
-second_title: Aspose.Font för .NET API-referens
-description: Representerar typsnittsmått för typ 1.
+title: "Klass Type1FontMetrics"
+second_title: "Aspose.Font för .NET API-referens"
+description: "Aspose.Font.Type1.Type1FontMetrics‑klass. Representerar Type1 Font‑metrik"
 type: docs
-weight: 1070
+weight: 1510
 url: /sv/net/aspose.font.type1/type1fontmetrics/
 ---
 ## Type1FontMetrics class
 
-Representerar typsnittsmått för typ 1.
+Representerar Type1-typsnittsmått.
 
 ```csharp
 public class Type1FontMetrics : FontMetrics
@@ -16,45 +16,46 @@ public class Type1FontMetrics : FontMetrics
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| override [Ascender](../../aspose.font.type1/type1fontmetrics/ascender) { get; } | Får stigande värde. |
-| [CapHeight](../../aspose.font.type1/type1fontmetrics/capheight) { get; } | Får lockhöjdsvärde. |
-| override [Descender](../../aspose.font.type1/type1fontmetrics/descender) { get; } | Får descender-värde. |
-| override [FontBBox](../../aspose.font.type1/type1fontmetrics/fontbbox) { get; } | Får FontBBox-värde. |
-| override [FontMatrix](../../aspose.font.type1/type1fontmetrics/fontmatrix) { get; } | Hämtar teckensnittstransformationsmatris. |
-| [IsFixedPitch](../../aspose.font/fontmetrics/isfixedpitch) { get; } | Får IsFixedPitch-värde. |
-| [ItalicAngle](../../aspose.font.type1/type1fontmetrics/italicangle) { get; } | Får kursiv vinkelvärde. |
-| virtual [LineGap](../../aspose.font/fontmetrics/linegap) { get; } | Får LineGap-värde. |
-| [StdHW](../../aspose.font.type1/type1fontmetrics/stdhw) { get; } | Får StdHW-värde. |
-| [StdVW](../../aspose.font.type1/type1fontmetrics/stdvw) { get; } | Får StdVW-värde. |
-| virtual [TypoAscender](../../aspose.font/fontmetrics/typoascender) { get; set; } | Får TypoAscender-värde. |
-| virtual [TypoDescender](../../aspose.font/fontmetrics/typodescender) { get; set; } | Får TypoDescender-värde. |
-| virtual [TypoLineGap](../../aspose.font/fontmetrics/typolinegap) { get; } | Får TypoLineGap-värde. |
-| [UnderlinePosition](../../aspose.font.type1/type1fontmetrics/underlineposition) { get; } | Får understruket positionsvärde. |
-| [UnderlineThickness](../../aspose.font.type1/type1fontmetrics/underlinethickness) { get; } | Får värde för understruket tjocklek. |
-| override [UnitsPerEM](../../aspose.font.type1/type1fontmetrics/unitsperem) { get; set; } | Får understruket UnitsPerEM-värde. |
-| [Weight](../../aspose.font.type1/type1fontmetrics/weight) { get; } | Blir vikt. |
-| [XHeight](../../aspose.font.type1/type1fontmetrics/xheight) { get; } | Får XHeight-värde. |
+| override [Ascender](../../aspose.font.type1/type1fontmetrics/ascender/) { get; } | Hämtar ascender-värde. |
+| [CapHeight](../../aspose.font.type1/type1fontmetrics/capheight/) { get; } | Hämtar värdet för kapitälshöjd. |
+| override [Descender](../../aspose.font.type1/type1fontmetrics/descender/) { get; } | Hämtar descender-värde. |
+| override [FontBBox](../../aspose.font.type1/type1fontmetrics/fontbbox/) { get; } | Hämtar FontBBox-värde. |
+| override [FontMatrix](../../aspose.font.type1/type1fontmetrics/fontmatrix/) { get; } | Hämtar teckensnittets transformationsmatris. |
+| [IsFixedPitch](../../aspose.font/fontmetrics/isfixedpitch/) { get; } | Hämtar IsFixedPitch-värde. |
+| [ItalicAngle](../../aspose.font.type1/type1fontmetrics/italicangle/) { get; } | Hämtar värdet för kursiv vinkel. |
+| virtual [LineGap](../../aspose.font/fontmetrics/linegap/) { get; } | Hämtar LineGap-värde. |
+| [StdHW](../../aspose.font.type1/type1fontmetrics/stdhw/) { get; } | Hämtar StdHW‑värdet. |
+| [StdVW](../../aspose.font.type1/type1fontmetrics/stdvw/) { get; } | Hämtar StdVW‑värdet. |
+| virtual [TypoAscender](../../aspose.font/fontmetrics/typoascender/) { get; set; } | Hämtar TypoAscender-värde. |
+| virtual [TypoDescender](../../aspose.font/fontmetrics/typodescender/) { get; set; } | Hämtar TypoDescender-värde. |
+| virtual [TypoLineGap](../../aspose.font/fontmetrics/typolinegap/) { get; } | Hämtar TypoLineGap-värde. |
+| [UnderlinePosition](../../aspose.font.type1/type1fontmetrics/underlineposition/) { get; } | Hämtar värdet för understrykningsposition. |
+| [UnderlineThickness](../../aspose.font.type1/type1fontmetrics/underlinethickness/) { get; } | Hämtar värdet för understrykningstjocklek. |
+| override [UnitsPerEM](../../aspose.font.type1/type1fontmetrics/unitsperem/) { get; set; } | Hämtar värdet för understryknings‑UnitsPerEM. |
+| [Weight](../../aspose.font.type1/type1fontmetrics/weight/) { get; } | Hämtar vikt. |
+| [XHeight](../../aspose.font.type1/type1fontmetrics/xheight/) { get; } | Hämtar XHeight‑värde. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| virtual [GetAscender](../../aspose.font/fontmetrics/getascender)(double) | Returnerar ascender för specifik teckenstorlek. |
-| virtual [GetDescender](../../aspose.font/fontmetrics/getdescender)(double) | Returnerar descender för specifik teckenstorlek. |
-| virtual [GetGlyphBBox](../../aspose.font/fontmetrics/getglyphbbox)(GlyphId) | Returnerar glyph BBox. Returnerar FontBBox om BBox inte definierades för glyphen. Kan åsidosättas av specifika teckensnittskodningsarv. |
-| override [GetGlyphWidth](../../aspose.font.type1/type1fontmetrics/getglyphwidth)(GlyphId) | Returnerar glyph width. Kan åsidosättas av specifika teckensnittskodande arvtagare. |
-| virtual [GetKerningValue](../../aspose.font/fontmetrics/getkerningvalue)(GlyphId, GlyphId) | Returnerar kerning-värde för glyph-paret. |
-| virtual [GetTypoAscender](../../aspose.font/fontmetrics/gettypoascender)(double) | Returnerar descender för specifik teckenstorlek. |
-| virtual [GetTypoDescender](../../aspose.font/fontmetrics/gettypodescender)(double) | Returnerar descender för specifik teckenstorlek. |
-| virtual [GetTypoLineGap](../../aspose.font/fontmetrics/gettypolinegap)(double) | Returnerar radgap för specifik teckenstorlek. |
-| override [MeasureString](../../aspose.font.type1/type1fontmetrics/measurestring)(string, double) | Mäter sträng och returnerar strängbredd. |
+| virtual [GetAscender](../../aspose.font/fontmetrics/getascender/)(double) | Returnerar ascender för en specifik teckenstorlek. |
+| virtual [GetDescender](../../aspose.font/fontmetrics/getdescender/)(double) | Returnerar descender för en specifik teckenstorlek. |
+| virtual [GetGlyphBBox](../../aspose.font/fontmetrics/getglyphbbox/)(GlyphId) | Returnerar glyph BBox. Returnerar FontBBox om BBox inte var definierad för glyphen. Kan åsidosättas av specifika fontkodningsarvklasser. |
+| override [GetGlyphWidth](../../aspose.font.type1/type1fontmetrics/getglyphwidth/)(GlyphId) | Returnerar glyph‑bredd. Kan åsidosättas av specifika teckenkodningsärvda klasser. |
+| virtual [GetKerningValue](../../aspose.font/fontmetrics/getkerningvalue/)(GlyphId, GlyphId) | Returnerar kerningvärde för glyphparet. |
+| virtual [GetTypoAscender](../../aspose.font/fontmetrics/gettypoascender/)(double) | Returnerar descender för en specifik teckenstorlek. |
+| virtual [GetTypoDescender](../../aspose.font/fontmetrics/gettypodescender/)(double) | Returnerar descender för en specifik teckenstorlek. |
+| virtual [GetTypoLineGap](../../aspose.font/fontmetrics/gettypolinegap/)(double) | Returnerar line gap för en specifik teckenstorlek. |
+| override [MeasureString](../../aspose.font.type1/type1fontmetrics/measurestring/)(string, double) | Mäter strängen och returnerar strängbredd. |
+| override [SetGlyphWidth](../../aspose.font.type1/type1fontmetrics/setglyphwidth/)(GlyphId, double) | Ställer in glyph‑bredd. Stöds för närvarande inte. |
 
 ### Se även
 
-* class [FontMetrics](../../aspose.font/fontmetrics)
-* namnutrymme [Aspose.Font.Type1](../../aspose.font.type1)
-* hopsättning [Aspose.Font](../../)
+* class [FontMetrics](../../aspose.font/fontmetrics/)
+* namespace [Aspose.Font.Type1](../../aspose.font.type1/)
+* assembly [Aspose.Font](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+

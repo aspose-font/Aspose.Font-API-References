@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Threading::Tasks::WhenAny"
+title: "System::Threading::Tasks::WhenAny метод"
 linktitle: "WhenAny"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::Tasks::WhenAny. Создаёт задачу, которая завершится, когда любая из предоставленных задач завершится в C++."
+description: "System::Threading::Tasks::WhenAny метод. Создаёт задачу, которая завершится, когда любая из предоставленных задач завершится в C++."
 type: docs
 weight: 2800
 url: /ru/cpp/system.threading.tasks/whenany/
@@ -27,7 +27,7 @@ template<typename TResult> RTaskPtr<RTaskPtr<TResult>> System::Threading::Tasks:
 
 ### ReturnValue
 
-Задача, которая возвращает первую завершившуюся задачу, когда любая задача завершается.
+Задача, возвращающая первую завершившуюся задачу, когда любая задача завершается.
 
 ## См. также
 
@@ -80,7 +80,7 @@ template<typename TResult> RTaskPtr<RTaskPtr<TResult>> System::Threading::Tasks:
 
 ### ReturnValue
 
-Задача, которая возвращает первую завершившуюся задачу, когда любая задача завершается.
+Задача, возвращающая первую завершившуюся задачу, когда любая задача завершается.
 
 ## См. также
 

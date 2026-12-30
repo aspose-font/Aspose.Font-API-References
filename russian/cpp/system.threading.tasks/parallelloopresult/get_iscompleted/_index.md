@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::ParallelLoopResult::get_IsCompleted метод"
+title: "System::Threading::Tasks::ParallelLoopResult::get_IsCompleted method"
 linktitle: "get_IsCompleted"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Tasks::ParallelLoopResult::get_IsCompleted метод. Получает, завершился ли цикл полностью в C++."
+description: "System::Threading::Tasks::ParallelLoopResult::get_IsCompleted method. Определяет, завершился ли цикл полностью в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.threading.tasks/parallelloopresult/get_iscompleted/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.threading.tasks/parallelloopresult/get_iscompleted/
 ## ParallelLoopResult::get_IsCompleted method
 
 
-Получает, завершился ли цикл полностью.
+Возвращает, завершился ли цикл полностью.
 
 ```cpp
 bool System::Threading::Tasks::ParallelLoopResult::get_IsCompleted()
@@ -19,7 +19,7 @@ bool System::Threading::Tasks::ParallelLoopResult::get_IsCompleted()
 
 ### ReturnValue
 
-true, если цикл завершил все итерации; иначе false.
+true, если цикл выполнил все итерации; иначе false.
 
 ## См. также
 

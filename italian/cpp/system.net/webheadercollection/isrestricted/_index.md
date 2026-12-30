@@ -19,7 +19,7 @@ static bool System::Net::WebHeaderCollection::IsRestricted(const String &headerN
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| headerName | const String\& | Il nome dell'intestazione da testare. |
+| headerName | const String\\& | Il nome dell'intestazione da testare. |
 
 ### ReturnValue
 

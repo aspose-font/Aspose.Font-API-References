@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileSystemInfo::get_Extension Methode"
+title: "System::IO::FileSystemInfo::get_Extension‑Methode"
 linktitle: "get_Extension"
 second_title: "Aspose.Font für C++"
-description: "System::IO::FileSystemInfo::get_Extension Methode. Gibt die Erweiterung der Datei zurück, die durch das aktuelle Objekt in C++ dargestellt wird."
+description: "System::IO::FileSystemInfo::get_Extension‑Methode. Gibt die Erweiterung der durch das aktuelle Objekt dargestellten Datei in C++ zurück."
 type: docs
 weight: 700
 url: /de/cpp/system.io/filesysteminfo/get_extension/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/filesysteminfo/get_extension/
 ## FileSystemInfo::get_Extension method
 
 
-Gibt die Erweiterung der durch das aktuelle Objekt dargestellten Datei zurück.
+Gibt die Erweiterung der vom aktuellen Objekt dargestellten Datei zurück.
 
 ```cpp
 String System::IO::FileSystemInfo::get_Extension()

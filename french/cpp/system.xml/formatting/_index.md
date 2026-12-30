@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::Formatting énum"
+title: "System::Xml::Formatting enum"
 linktitle: "Mise en forme"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::Formatting enum. Spécifie les options de mise en forme pour le XmlTextWriter en C++."
@@ -20,8 +20,8 @@ enum class Formatting
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Aucun | 0 | Aucun formatage spécial n'est appliqué. C'est la valeur par défaut. |
-| Indented | 1 | Provoque l'indentation des éléments enfants selon les paramètres [XmlTextWriter::set_Indentation](../xmltextwriter/set_indentation/) et [XmlTextWriter::set_IndentChar](../xmltextwriter/set_indentchar/). |
+| None | 0 | Aucune mise en forme spéciale n'est appliquée. C'est la valeur par défaut. |
+| Indented | 1 | Indente les éléments enfants selon les paramètres [XmlTextWriter::set_Indentation](../xmltextwriter/set_indentation/) et [XmlTextWriter::set_IndentChar](../xmltextwriter/set_indentchar/). |
 
 ## Voir aussi
 

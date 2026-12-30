@@ -1,7 +1,7 @@
 ---
 title: "GlyphId.op_Equality"
 second_title: "Aspose.Font for .NET API 参考"
-description: "GlyphId 方法。如果两个字形标识相等则返回 true"
+description: "GlyphId 方法。返回 true 如果两个字形标识相等"
 type: docs
 weight: 60
 url: /zh/net/aspose.font.glyphs/glyphid/op_equality/
@@ -23,7 +23,7 @@ public static bool operator ==(GlyphId obj1, object obj2)
 
 比较结果。
 
-### 另见
+### 另请参阅
 
 * class [GlyphId](../)
 * namespace [Aspose.Font.Glyphs](../../../aspose.font.glyphs/)

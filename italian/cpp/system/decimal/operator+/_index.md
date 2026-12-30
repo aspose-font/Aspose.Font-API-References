@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::operator+ metodo"
+title: "Metodo System::Decimal::operator+"
 linktitle: "operator+"
 second_title: "Aspose.Font per C++"
-description: "System::Decimal::operator+ metodo. Restituisce una nuova istanza della classe Decimal che rappresenta un valore che è la somma dei valori rappresentati dagli oggetti corrente e specificato in C++."
+description: "Metodo System::Decimal::operator+. Restituisce una nuova istanza della classe Decimal che rappresenta un valore che è la somma dei valori rappresentati dall'oggetto corrente e da quello specificato in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system/decimal/operator+/
@@ -10,7 +10,7 @@ url: /it/cpp/system/decimal/operator+/
 ## Decimal::operator+ method
 
 
-Restituisce una nuova istanza della classe [Decimal](../) che rappresenta un valore che è la somma dei valori rappresentati dagli oggetti corrente e specificato.
+Restituisce una nuova istanza della classe [Decimal](../) che rappresenta un valore che è la somma dei valori rappresentati dall'oggetto corrente e da quello specificato.
 
 ```cpp
 Decimal System::Decimal::operator+(const Decimal &d) const
@@ -23,11 +23,10 @@ Decimal System::Decimal::operator+(const Decimal &d) const
 
 ### ReturnValue
 
-Una nuova istanza della classe [Decimal](../) che rappresenta un valore che è la somma dei valori rappresentati dagli oggetti corrente e specificato
+Una nuova istanza della classe [Decimal](../) che rappresenta un valore che è la somma dei valori rappresentati dall'oggetto corrente e da quello specificato
 
 ## Vedi anche
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

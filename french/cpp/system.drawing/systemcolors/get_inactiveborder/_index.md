@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::SystemColors::get_InactiveBorder méthode"
-linktitle: "obtenir_InactiveBorder"
+linktitle: "get_InactiveBorder"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::SystemColors::get_InactiveBorder méthode. Renvoie un objet Color qui représente la couleur de la bordure d'une fenêtre inactive en C++."
 type: docs

@@ -1,8 +1,8 @@
 ---
-title: "System::Data::DataView::idx_get метод"
+title: "Метод System::Data::DataView::idx_get"
 linktitle: "idx_get"
 second_title: "Aspose.Font для C++"
-description: "System::Data::DataView::idx_get метод. Получает представления строк в C++."
+description: "Метод System::Data::DataView::idx_get. Получает представления строк в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.data/dataview/idx_get/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.data/dataview/idx_get/
 ## DataView::idx_get method
 
 
-Возвращает представления строк.
+Получает представления строк.
 
 ```cpp
 System::SharedPtr<System::Data::DataRowView> System::Data::DataView::idx_get(const int32_t recordIndex)

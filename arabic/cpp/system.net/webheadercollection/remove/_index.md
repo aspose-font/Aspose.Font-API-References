@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebHeaderCollection::Remove طريقة"
-linktitle: "Remove"
+title: "System::Net::WebHeaderCollection::Remove method"
+linktitle: "إزالة"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebHeaderCollection::Remove طريقة. يزيل رأس request''s المحدد في C++."
+description: "System::Net::WebHeaderCollection::Remove method. يزيل رأس الطلب المحدد في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.net/webheadercollection/remove/
@@ -19,7 +19,7 @@ void System::Net::WebHeaderCollection::Remove(HttpRequestHeader header)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رأس | HttpRequestHeader | الرأس المراد إزالته. |
+| الرأس | HttpRequestHeader | الرأس المراد إزالته. |
 
 ## انظر أيضًا
 
@@ -39,7 +39,7 @@ void System::Net::WebHeaderCollection::Remove(HttpResponseHeader header)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رأس | HttpResponseHeader | الرأس المراد إزالته. |
+| الرأس | HttpResponseHeader | الرأس المراد إزالته. |
 
 ## انظر أيضًا
 
@@ -50,7 +50,7 @@ void System::Net::WebHeaderCollection::Remove(HttpResponseHeader header)
 ## WebHeaderCollection::Remove(String) method
 
 
-يزيل الرأس باستخدام اسم الرأس المحدد.
+يزيل الرأس وفقًا لاسم الرأس المحدد.
 
 ```cpp
 void System::Net::WebHeaderCollection::Remove(String name)
@@ -59,7 +59,7 @@ void System::Net::WebHeaderCollection::Remove(String name)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الرأس. |
+| name | سلسلة | اسم الرأس. |
 
 ## انظر أيضًا
 

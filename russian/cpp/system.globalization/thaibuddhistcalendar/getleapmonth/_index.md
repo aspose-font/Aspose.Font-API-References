@@ -2,7 +2,7 @@
 title: "System::Globalization::ThaiBuddhistCalendar::GetLeapMonth метод"
 linktitle: "GetLeapMonth"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::ThaiBuddhistCalendar::GetLeapMonth method. Получает високосный месяц для указанного года в C++."
+description: "System::Globalization::ThaiBuddhistCalendar::GetLeapMonth метод. Получает високосный месяц для указанного года в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.globalization/thaibuddhistcalendar/getleapmonth/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/thaibuddhistcalendar/getleapmonth/
 ## ThaiBuddhistCalendar::GetLeapMonth(int) const method
 
 
-Получает високосный месяц для указанного года.
+Возвращает високосный месяц для указанного года.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
@@ -33,7 +33,7 @@ virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
 ## ThaiBuddhistCalendar::GetLeapMonth(int, int) const method
 
 
-Получает високосный месяц для указанного года.
+Возвращает високосный месяц для указанного года.
 
 ```cpp
 int System::Globalization::ThaiBuddhistCalendar::GetLeapMonth(int year, int era) const override

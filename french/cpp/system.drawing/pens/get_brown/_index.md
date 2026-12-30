@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_Brown méthode"
-linktitle: "obtenir_Brown"
+title: "Méthode System::Drawing::Pens::get_Brown"
+linktitle: "get_Brown"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Pens::get_Brown méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFA52A2A en C++."
+description: "Méthode System::Drawing::Pens::get_Brown. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFA52A2A en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.drawing/pens/get_brown/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pens/get_brown/
 ## Pens::get_Brown method
 
 
-Renvoie un [Pen](../../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFA52A2A.
+Renvoie un objet [Pen](../../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFA52A2A.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Brown()

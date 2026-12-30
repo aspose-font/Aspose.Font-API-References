@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/color/get_tan/
 ## Color::get_Tan method
 
 
-Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Notation #FFD2B48C ist.
+Gibt eine Farbe zurück, deren ARGB‑Wert in hexadezimaler Schreibweise #FFD2B48C ist.
 
 ```cpp
 static Color System::Drawing::Color::get_Tan()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Tan()
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

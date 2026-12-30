@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::CreateTextNode method"
+title: "طريقة System::Xml::XmlDocument::CreateTextNode"
 linktitle: "CreateTextNode"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlDocument::CreateTextNode method. ينشئ XmlText بالنص المحدد في C++."
+description: "طريقة System::Xml::XmlDocument::CreateTextNode. تنشئ XmlText بالنص المحدد في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.xml/xmldocument/createtextnode/
@@ -19,11 +19,11 @@ virtual SharedPtr<XmlText> System::Xml::XmlDocument::CreateTextNode(const String
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| text | const String\& | النص لعقدة [Text](../../../system.text/). |
+| text | const String\& | النص لـ [Text](../../../system.text/) العقدة. |
 
 ### ReturnValue
 
-العقدة [XmlText](../../xmltext/) الجديدة.
+العقدة الجديدة [XmlText](../../xmltext/).
 
 ## انظر أيضًا
 

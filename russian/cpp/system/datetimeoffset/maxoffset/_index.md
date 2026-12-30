@@ -2,7 +2,7 @@
 title: "System::DateTimeOffset::MaxOffset поле"
 linktitle: "MaxOffset"
 second_title: "Aspose.Font для C++"
-description: "System::DateTimeOffset::MaxOffset поле. Получает максимальное смещение в тиках в C++."
+description: "System::DateTimeOffset::MaxOffset поле. Возвращает максимальное смещение в тиках в C++."
 type: docs
 weight: 6000
 url: /ru/cpp/system/datetimeoffset/maxoffset/

@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::Runtime::CompilerServices::ResultValueTaskAwaiter::GetResult"
+title: "System::Runtime::CompilerServices::ResultValueTaskAwaiter::GetResult méthode"
 linktitle: "GetResult"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode GetResult de la classe System::Runtime::CompilerServices::ResultValueTaskAwaiter en C++."

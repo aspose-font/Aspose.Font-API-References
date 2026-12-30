@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::TextReader::Peek"
+title: "System::IO::TextReader::Peek method"
 linktitle: "Peek"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::TextReader::Peek. تقرأ حرفًا واحدًا من التدفق دون تغيير مؤشر القراءة في التدفق في C++."
+description: "System::IO::TextReader::Peek method. يقرأ حرفًا واحدًا من التدفق دون تغيير مؤشر القراءة في التدفق'' في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.io/textreader/peek/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/textreader/peek/
 ## TextReader::Peek method
 
 
-يقرأ حرفًا واحدًا من الدفق دون تغيير مؤشر القراءة الخاص بالدفق.
+يقرأ حرفًا واحدًا من الدفق دون تغيير مؤشر القراءة في الدفق.
 
 ```cpp
 virtual int System::IO::TextReader::Peek()
@@ -19,7 +19,7 @@ virtual int System::IO::TextReader::Peek()
 
 ### ReturnValue
 
-قراءة حرف مشفر بترميز UTF-16؛ إذا كان الحرف المقروء ممثلاً بنقطتي شفرة في ترميز UTF-16 فسيتم إرجاع الجزء العالي فقط؛ إذا لم يتم قراءة أي حرف يتم إرجاع -1.
+قراءة حرف مشفر بترميز UTF-16؛ إذا كان الحرف المقروء ممثلاً بنقطتي شفرة في ترميز UTF-16 فسيتم إرجاع الـ high surragate فقط؛ إذا لم يتم قراءة أي حرف يتم إرجاع -1
 
 ## انظر أيضًا
 

@@ -19,7 +19,7 @@ void System::Net::ServicePoint::set_BindIPEndPointDelegate(BindIPEndPoint value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | BindIPEndPoint | Значение для установки. |
+| value | BindIPEndPoint | Значение для установки. |
 
 ## См. также
 

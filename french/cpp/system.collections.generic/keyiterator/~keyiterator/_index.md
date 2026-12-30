@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::KeyIterator::~KeyIterator méthode"
+title: "Méthode System::Collections::Generic::KeyIterator::~KeyIterator"
 linktitle: "~KeyIterator"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::KeyIterator::~KeyIterator méthode. Destructeur en C++."
+description: "Méthode System::Collections::Generic::KeyIterator::~KeyIterator. Destructeur en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.collections.generic/keyiterator/~keyiterator/

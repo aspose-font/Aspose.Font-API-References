@@ -10,7 +10,7 @@ url: /ar/cpp/system/decimal/operator+=/
 ## Decimal::operator+= method
 
 
-يعيّن للكائن الحالي قيمة جديدة تكون مجموع القيم التي يمثلها الكائن الحالي والكائن المحدد.
+يُعيّن للكائن الحالي قيمة جديدة تكون مجموع القيم التي يمثلها الكائن الحالي والكائن المحدد.
 
 ```cpp
 Decimal & System::Decimal::operator+=(const Decimal &d)
@@ -19,7 +19,7 @@ Decimal & System::Decimal::operator+=(const Decimal &d)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| d | const Decimal\& | كائن [Decimal](../) الذي يمثل القيمة المراد إضافتها |
+| d | const Decimal\& | الكائن [Decimal](../) الذي يمثل القيمة المراد إضافتها |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Decimal & System::Decimal::operator+=(const Decimal &d)
 
 ## انظر أيضًا
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

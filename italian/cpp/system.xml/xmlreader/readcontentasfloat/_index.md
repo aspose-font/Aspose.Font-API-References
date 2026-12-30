@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadContentAsFloat metodo"
+title: "Metodo System::Xml::XmlReader::ReadContentAsFloat"
 linktitle: "ReadContentAsFloat"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlReader::ReadContentAsFloat metodo. Legge il contenuto testuale nella posizione corrente come numero a virgola mobile a precisione singola in C++."
+description: "Metodo System::Xml::XmlReader::ReadContentAsFloat. Legge il contenuto testuale nella posizione corrente come numero a virgola mobile a precisione singola in C++."
 type: docs
 weight: 4700
 url: /it/cpp/system.xml/xmlreader/readcontentasfloat/

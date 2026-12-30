@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1FontMetrics::SetGlyphWidth метод"
+title: "Aspose::Font::Type1::Type1FontMetrics::SetGlyphWidth method"
 linktitle: "SetGlyphWidth"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Type1::Type1FontMetrics::SetGlyphWidth метод. Устанавливает ширину глифа в C++."
+description: "Aspose::Font::Type1::Type1FontMetrics::SetGlyphWidth method. Устанавливает ширину глифа. В настоящее время не поддерживается в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/aspose.font.type1/type1fontmetrics/setglyphwidth/
@@ -10,17 +10,17 @@ url: /ru/cpp/aspose.font.type1/type1fontmetrics/setglyphwidth/
 ## Type1FontMetrics::SetGlyphWidth method
 
 
-Устанавливает ширину глифа.
+Устанавливает ширину глифа. В настоящее время не поддерживается.
 
 ```cpp
-void Aspose::Font::Type1::Type1FontMetrics::SetGlyphWidth(System::SharedPtr<Glyphs::GlyphId> glyphId, double value) override
+void Aspose::Font::Type1::Type1FontMetrics::SetGlyphWidth(const System::SharedPtr<Glyphs::GlyphId> &glyphId, double value) override
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | Идентификатор глифа. |
-| значение | double | Новая ширина |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Идентификатор глифа. |
+| value | double | Новая ширина |
 
 ## См. также
 

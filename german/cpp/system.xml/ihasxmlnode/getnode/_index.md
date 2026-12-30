@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNode> System::Xml::IHasXmlNode::GetNode()=0
 
 ### ReturnValue
 
-Das [XmlNode](../../xmlnode/) für die aktuelle Position.
+Der [XmlNode](../../xmlnode/) für die aktuelle Position.
 
 ## Siehe auch
 

@@ -19,8 +19,8 @@ System::Web::Services::Protocols::InvokeCompletedEventArgs::InvokeCompletedEvent
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| error | Exception | Toute erreur survenue lors d'une opération asynchrone. |
-| annulé | bool | Une valeur indiquant si une opération asynchrone est annulée. |
+| erreur | Exception | Toute erreur survenue pendant une opération asynchrone. |
+| annulé | bool | Une valeur qui indique si une opération asynchrone est annulée. |
 | userState | System::SharedPtr\<Object\> | L'objet d'état optionnel fourni par l'utilisateur passé à la méthode [System.ComponentModel.BackgroundWorker.RunWorkerAsync](../../../system.componentmodel/backgroundworker/runworkerasync/)([System.Object](../../../system/object/)). |
 | résultats | System::ArrayPtr\<System::SharedPtr\<Object\>\> | Une collection de résultats d'opérations asynchrones. |
 
@@ -28,7 +28,6 @@ System::Web::Services::Protocols::InvokeCompletedEventArgs::InvokeCompletedEvent
 
 * Typedef [Exception](../../../system/exception/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [InvokeCompletedEventArgs](../)
 * Namespace [System::Web::Services::Protocols](../../)

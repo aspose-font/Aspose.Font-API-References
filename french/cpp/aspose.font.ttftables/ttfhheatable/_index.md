@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHheaTable classe"
+title: "Classe Aspose::Font::TtfTables::TtfHheaTable"
 linktitle: "TtfHheaTable"
 second_title: "Aspose.Font pour C++"
 description: "Classe Aspose::Font::TtfTables::TtfHheaTable. Représente la table \"hhea\" du fichier de police TTF en C++."
@@ -20,9 +20,9 @@ class TtfHheaTable : public Aspose::Font::TtfTables::TtfTableBase
 
 | Méthode | Description |
 | --- | --- |
-| [get_AdvanceWidthMax](./get_advancewidthmax/)() const | Obtient uFWord advanceWidthMax qui doit être cohérent avec les métriques horizontales. |
-| [get_Ascent](./get_ascent/)() const | Obtient l'ascendant. |
-| [get_CaretOffset](./get_caretoffset/)() const | Obtient le décalage du caret. Spéc.: La quantité de décalage nécessaire d'une mise en évidence inclinée sur un glyphe pour obtenir la meilleure apparence. |
+| [get_AdvanceWidthMax](./get_advancewidthmax/)() const | Obtient uFWord advanceWidthMax doit être cohérent avec les métriques horizontales. |
+| [get_Ascent](./get_ascent/)() const | Obtient la hauteur d'ascension. |
+| [get_CaretOffset](./get_caretoffset/)() const | Obtient le décalage du caret. Spéc: La quantité de décalage nécessaire pour qu'une mise en surbrillance inclinée sur un glyphe soit déplacée afin d'obtenir la meilleure apparence. |
 | [get_CaretSlopeRise](./get_caretsloperise/)() const | Obtient la montée du slop du caret. |
 | [get_CaretSlopeRun](./get_caretsloperun/)() const | Obtient la course du slop du caret. |
 | [get_Descent](./get_descent/)() const | Obtient la descente. |

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Graphics::set_CompositingQuality"
+title: "System::Drawing::Graphics::set_CompositingQuality méthode"
 linktitle: "set_CompositingQuality"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Graphics::set_CompositingQuality. Définit une valeur qui spécifie le niveau de qualité à utiliser lors du compositing d'images en C++."
+description: "System::Drawing::Graphics::set_CompositingQuality méthode. Définit une valeur qui spécifie le niveau de qualité à utiliser lors du compositing d'images en C++."
 type: docs
 weight: 7600
 url: /fr/cpp/system.drawing/graphics/set_compositingquality/

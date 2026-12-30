@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtrInfo::getOwned method"
+title: "System::SmartPtrInfo::getOwned metodo"
 linktitle: "getOwned"
 second_title: "Aspose.Font per C++"
-description: "System::SmartPtrInfo::getOwned method. Ottiene il puntatore posseduto dall'oggetto in C++."
+description: "System::SmartPtrInfo::getOwned metodo. Ottiene il puntatore posseduto dall'oggetto in C++."
 type: docs
 weight: 400
 url: /it/cpp/system/smartptrinfo/getowned/

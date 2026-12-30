@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_pink/
 ## Brushes::get_Pink method
 
 
-Gibt die Vollton‑Füllfarbe zurück, deren hexadezimaler Wert #FFFFC0CB ist.
+Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFFFC0CB ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Pink()

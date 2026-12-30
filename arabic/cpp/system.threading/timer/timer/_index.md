@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Timer::Timer منشئ"
+title: "منشئ System::Threading::Timer::Timer"
 linktitle: "Timer"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Threading::Timer::Timer. المنشئ في C++."
+description: "منشئ System::Threading::Timer::Timer. منشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.threading/timer/timer/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading/timer/timer/
 ## Timer::Timer(TimerCallback) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Threading::Timer::Timer(TimerCallback callback)
@@ -19,7 +19,7 @@ System::Threading::Timer::Timer(TimerCallback callback)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| استدعاء رد | TimerCallback | دالة يتم استدعاؤها بواسطة المؤقت. |
+| دالة رد الاتصال | TimerCallback | دالة يتم استدعاؤها بواسطة المؤقت. |
 
 ## انظر أيضًا
 
@@ -30,7 +30,7 @@ System::Threading::Timer::Timer(TimerCallback callback)
 ## Timer::Timer(TimerCallback, const System::SharedPtr\<System::Object\>\&, int64_t, int64_t) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Threading::Timer::Timer(TimerCallback callback, const System::SharedPtr<System::Object> &state, int64_t dueTime, int64_t period)
@@ -39,10 +39,10 @@ System::Threading::Timer::Timer(TimerCallback callback, const System::SharedPtr<
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| استدعاء رد | TimerCallback | دالة يتم استدعاؤها بواسطة المؤقت. |
+| دالة رد الاتصال | TimerCallback | دالة يتم استدعاؤها بواسطة المؤقت. |
 | الحالة | const System::SharedPtr\<System::Object\>\& | معامل دالة رد النداء. |
-| dueTime | int64_t | [مهلة](../../timeout/) قبل الاستدعاء الأول لدالة رد النداء، بالمللي ثانية؛ القيم السلبية لا تُجدول المؤقت بعد الإنشاء بحيث يمكن إعادة جدولته لاحقًا. |
-| period | int64_t | [Timeout](../../timeout/) بين الاستدعاءات المتتالية لدالة رد النداء، بالمللي ثانية؛ القيم غير الإيجابية تعني أن المؤقت يجب أن يُنفّذ مرة واحدة فقط. |
+| dueTime | int64_t | [Timeout](../../timeout/) قبل الاستدعاء الأول لدالة رد النداء، بالميلي ثانية؛ القيم السالبة لا تُجدول المؤقت بعد الإنشاء بحيث يمكن إعادة جدولته لاحقًا. |
+| period | int64_t | [Timeout](../../timeout/) بين الاستدعاءات المتتالية لدالة رد النداء، بالميلي ثانية؛ القيم غير الموجبة تعني أن المؤقت يجب أن يُنفّذ مرة واحدة فقط. |
 
 ## انظر أيضًا
 
@@ -55,7 +55,7 @@ System::Threading::Timer::Timer(TimerCallback callback, const System::SharedPtr<
 ## Timer::Timer(TimerCallback, const System::SharedPtr\<System::Object\>\&, System::TimeSpan, System::TimeSpan) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Threading::Timer::Timer(TimerCallback callback, const System::SharedPtr<System::Object> &state, System::TimeSpan dueTime, System::TimeSpan period)
@@ -64,10 +64,10 @@ System::Threading::Timer::Timer(TimerCallback callback, const System::SharedPtr<
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| استدعاء رد | TimerCallback | دالة يتم استدعاؤها بواسطة المؤقت. |
+| دالة رد الاتصال | TimerCallback | دالة يتم استدعاؤها بواسطة المؤقت. |
 | الحالة | const System::SharedPtr\<System::Object\>\& | معامل دالة رد النداء. |
-| dueTime | System::TimeSpan | [مهلة](../../timeout/) قبل الاستدعاء الأول لدالة رد النداء؛ القيم السلبية لا تُجدول المؤقت بعد الإنشاء بحيث يمكن إعادة جدولته لاحقًا. |
-| period | System::TimeSpan | [Timeout](../../timeout/) بين الاستدعاءات المتتالية لدالة رد النداء؛ القيم غير الإيجابية تعني أن المؤقت يجب أن يُنفّذ مرة واحدة فقط. |
+| dueTime | System::TimeSpan | [Timeout](../../timeout/) قبل الاستدعاء الأول لدالة رد النداء؛ القيم السلبية لا تُجدول المؤقت بعد الإنشاء لذا يمكن إعادة جدولته لاحقًا. |
+| period | System::TimeSpan | [Timeout](../../timeout/) بين الاستدعاءات المتتالية لدالة رد النداء؛ القيم غير الموجبة تعني أن المؤقت يجب أن يُنفّذ مرة واحدة فقط. |
 
 ## انظر أيضًا
 

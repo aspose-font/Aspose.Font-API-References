@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Brushes::get_Gold méthode"
-linktitle: "obtenir_Gold"
+linktitle: "get_Gold"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Brushes::get_Gold méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFFFD700 en C++."
+description: "System::Drawing::Brushes::get_Gold méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFFFD700 en C++."
 type: docs
 weight: 4900
 url: /fr/cpp/system.drawing/brushes/get_gold/

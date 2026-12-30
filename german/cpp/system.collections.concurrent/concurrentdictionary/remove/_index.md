@@ -19,7 +19,7 @@ virtual bool System::Collections::Concurrent::ConcurrentDictionary<TKey, TValue>
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Schlüssel | const TKey\& | Schlüssel, an dem das Element entfernt werden soll. |
+| Schlüssel | const TKey\& | Schlüssel, an dem das Element entfernt wird. |
 
 ### ReturnValue
 

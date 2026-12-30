@@ -1,8 +1,8 @@
 ---
-title: "enum System::Xml::ReadState"
+title: "System::Xml::ReadState enum"
 linktitle: "ReadState"
 second_title: "Aspose.Font per C++"
-description: "enum System::Xml::ReadState. Specifica lo stato del lettore in C++."
+description: "System::Xml::ReadState enum. Specifica lo stato del lettore in C++."
 type: docs
 weight: 5300
 url: /it/cpp/system.xml/readstate/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/readstate/
 ## ReadState enum
 
 
-Specifica lo stato del reader.
+Specifica lo stato del lettore.
 
 ```cpp
 enum class ReadState

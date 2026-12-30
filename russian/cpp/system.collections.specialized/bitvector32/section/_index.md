@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Specialized::BitVector32::Section класс"
-linktitle: "Section"
+linktitle: "Раздел"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Specialized::BitVector32::Section класс. Представляет раздел вектора, который может содержать целое число в C++."
 type: docs
@@ -23,7 +23,7 @@ class Section
 | [Equals](./equals/)(const BitVector32::Section\&) | Определяет, является ли указанный объект тем же, что и текущий. |
 | [get_Mask](./get_mask/)() | Получает маску, изолирующую этот раздел внутри [BitVector32](../). |
 | [get_Offset](./get_offset/)() | Получает смещение этого раздела от начала [BitVector32](../). |
-| [GetHashCode](./gethashcode/)() const | Возвращает хеш‑код текущего объекта. |
+| [GetHashCode](./gethashcode/)() const | Возвращает хеш-код текущего объекта. |
 | [Section](./section/)() | Создаёт пустой объект. |
 | [Section](./section/)(int16_t, int16_t) | Создаёт объект [Section](./) с указанной маской и смещением. |
 | static [ToString](./tostring/)(BitVector32::Section) | Преобразует значение, представленное параметром value, в строку. |

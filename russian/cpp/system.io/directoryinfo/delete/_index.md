@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::Delete method"
+title: "System::IO::DirectoryInfo::Delete метод"
 linktitle: "Удалить"
 second_title: "Aspose.Font для C++"
-description: "System::IO::DirectoryInfo::Delete method. Удаляет каталог, на который указывает путь, представляемый текущим объектом, если каталог пуст, в C++."
+description: "System::IO::DirectoryInfo::Delete метод. Удаляет каталог, на который указывает путь, представляемый текущим объектом, если каталог пуст, в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.io/directoryinfo/delete/
@@ -24,7 +24,7 @@ virtual void System::IO::DirectoryInfo::Delete() override
 ## DirectoryInfo::Delete(bool) method
 
 
-Удаляет каталог, на который указывает путь, представленный текущим объектом. Параметр указывает, следует ли рекурсивно удалять содержимое каталога, если он не пуст.
+Удаляет каталог, на который указывает путь, представленный текущим объектом. Параметр указывает, следует ли рекурсивно удалять содержимое каталога, если каталог не пуст.
 
 ```cpp
 void System::IO::DirectoryInfo::Delete(bool recursive)
@@ -33,7 +33,7 @@ void System::IO::DirectoryInfo::Delete(bool recursive)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| рекурсивно | bool | Указывает, следует ли рекурсивно удалять содержимое каталога, если он не пуст. |
+| recursive | bool | Указывает, следует ли рекурсивно удалять содержимое каталога, если он не пуст |
 
 ## См. также
 

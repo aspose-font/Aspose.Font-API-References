@@ -1,12 +1,12 @@
 ---
 title: "AsposeFontPrepare"
 second_title: "Aspose.Font для JavaScript через C++"
-description: "Сохранить BLOB в памяти FS для обработки."
+description: "Сохранить BLOB в памяти файловой системы для обработки."
 type: docs
 url: /ru/javascript-cpp/core/asposefontprepare/
 ---
 
-_Сохраняет BLOB в Memory FS для обработки._
+_Сохраните BLOB в памяти FS для обработки._
 
 ```js
 function AsposeFontPrepare(

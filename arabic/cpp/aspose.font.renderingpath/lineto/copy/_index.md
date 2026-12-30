@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::RenderingPath::LineTo::Copy"
+title: "Aspose::Font::RenderingPath::LineTo::Copy طريقة"
 linktitle: "Copy"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::RenderingPath::LineTo::Copy. تنشئ نسخة من كائن المقطع في C++."
+description: "طريقة Aspose::Font::RenderingPath::LineTo::Copy. تُنشئ نسخة من كائن الجزء في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font.renderingpath/lineto/copy/

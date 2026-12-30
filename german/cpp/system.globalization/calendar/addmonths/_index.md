@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::Calendar::AddMonths-Methode"
+title: "System::Globalization::Calendar::AddMonths Methode"
 linktitle: "AddMonths"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::Calendar::AddMonths-Methode. Fügt Monate zu einem Zeitpunkt hinzu in C++."
+description: "System::Globalization::Calendar::AddMonths Methode. Fügt Monate zu einem Zeitpunkt in C++ hinzu."
 type: docs
 weight: 600
 url: /de/cpp/system.globalization/calendar/addmonths/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/calendar/addmonths/
 ## Calendar::AddMonths method
 
 
-Fügt dem Zeitpunkt Monate hinzu.
+Fügt Monate zum Zeitpunkt hinzu.
 
 ```cpp
 virtual DateTime System::Globalization::Calendar::AddMonths(DateTime time, int months) const

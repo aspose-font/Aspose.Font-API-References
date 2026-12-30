@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Region::GetRegionData method"
+title: "System::Drawing::Region::GetRegionData metodo"
 linktitle: "GetRegionData"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Region::GetRegionData method. Restituisce un oggetto RegionData contenente i dati che definiscono la regione rappresentata dall'oggetto corrente in C++."
+description: "System::Drawing::Region::GetRegionData metodo. Restituisce un oggetto RegionData contenente i dati che definiscono la regione rappresentata dall'oggetto corrente in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.drawing/region/getregiondata/

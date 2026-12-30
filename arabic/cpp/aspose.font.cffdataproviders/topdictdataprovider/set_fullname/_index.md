@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::CffDataProviders::TopDictDataProvider::set_FullName"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FullName طريقة"
 linktitle: "set_FullName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::CffDataProviders::TopDictDataProvider::set_FullName. يحصل/يضبط FullName في C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FullName طريقة. يحصل على/يضبط FullName في C++."
 type: docs
 weight: 3800
 url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_fullname/
@@ -13,7 +13,7 @@ url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_fullname/
 يحصل/يضبط FullName.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FullName(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FullName(const System::String &value)
 ```
 
 ## انظر أيضًا

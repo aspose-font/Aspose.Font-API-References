@@ -1,5 +1,5 @@
 ---
-title: "typedef System::IO::BasicSystemOStreamWrapper::Mysb"
+title: "System::IO::BasicSystemOStreamWrapper::Mysb typedef"
 linktitle: "Mysb"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser le typedef System::IO::BasicSystemOStreamWrapper::Mysb de la classe System::IO::BasicSystemOStreamWrapper en C++."
@@ -13,7 +13,7 @@ url: /fr/cpp/system.io/basicsystemostreamwrapper/mysb/
 
 
 ```cpp
-using System::IO::BasicSystemOStreamWrapper< Elem, Traits >::Mysb =  BasicSystemIOStreamBuf<char_type, traits_type>
+using System::IO::BasicSystemOStreamWrapper< Elem, Traits >::Mysb = BasicSystemIOStreamBuf<char_type, traits_type>
 ```
 
 ## Voir aussi

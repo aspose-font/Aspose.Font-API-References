@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaValidator::EndValidation"
+title: "System::Xml::Schema::XmlSchemaValidator::EndValidation طريقة"
 linktitle: "EndValidation"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaValidator::EndValidation. تنهي عملية التحقق وتفحص قيود الهوية لكامل مستند XML في C++."
+description: "System::Xml::Schema::XmlSchemaValidator::EndValidation طريقة. ينهي التحقق ويفحص قيود الهوية للمستند XML بالكامل في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.schema/xmlschemavalidator/endvalidation/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemavalidator/endvalidation/
 ## XmlSchemaValidator::EndValidation method
 
 
-ينهي عملية التحقق ويفحص قيود الهوية للمستند XML بالكامل.
+ينهي عملية التحقق ويفحص قيود الهوية للوثيقة XML بالكامل.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaValidator::EndValidation()

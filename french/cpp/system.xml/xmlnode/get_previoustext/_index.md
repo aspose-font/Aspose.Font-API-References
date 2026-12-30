@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::get_PreviousText méthode"
+title: "Méthode System::Xml::XmlNode::get_PreviousText"
 linktitle: "get_PreviousText"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNode::get_PreviousText méthode. Renvoie le nœud texte qui précède immédiatement ce nœud en C++."
+description: "Méthode System::Xml::XmlNode::get_PreviousText. Retourne le nœud texte qui précède immédiatement ce nœud en C++."
 type: docs
 weight: 2400
 url: /fr/cpp/system.xml/xmlnode/get_previoustext/
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNode::get_PreviousText()
 
 ### ReturnValue
 
-Renvoie [XmlNode](../).
+Retourne [XmlNode](../).
 
 ## Voir aussi
 

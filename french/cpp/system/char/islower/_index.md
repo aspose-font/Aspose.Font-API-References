@@ -1,8 +1,8 @@
 ---
-title: "System::Char::IsLower méthode"
+title: "System::Char::IsLower method"
 linktitle: "IsLower"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Char::IsLower. Détermine si le caractère spécifié est classé comme une lettre minuscule en C++."
+description: "System::Char::IsLower method. Détermine si le caractère spécifié est classé comme une lettre minuscule en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system/char/islower/
@@ -67,7 +67,7 @@ static bool System::Char::IsLower(const String &str, int idx)
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | str | const String\& | Une chaîne |
-| idx | int | Un index basé sur zéro dans la chaîne spécifiée à tester |
+| idx | int | Un indice basé sur zéro dans la chaîne spécifiée à tester |
 
 ### ReturnValue
 

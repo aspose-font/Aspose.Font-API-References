@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::SoapDocumentMethodAttribute-Konstruktor"
+title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::SoapDocumentMethodAttribute Konstruktor"
 linktitle: "SoapDocumentMethodAttribute"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::SoapDocumentMethodAttribute-Konstruktor. Erstellt eine neue Instanz in C++."
+description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::SoapDocumentMethodAttribute Konstruktor. Erstellt eine neue Instanz in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.web.services.protocols/soapdocumentmethodattribute/soapdocumentmethodattribute/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soapdocumentmethodattribute/soapdocum
 ## SoapDocumentMethodAttribute::SoapDocumentMethodAttribute() constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Web::Services::Protocols::SoapDocumentMethodAttribute::SoapDocumentMethodAttribute()
@@ -24,7 +24,7 @@ System::Web::Services::Protocols::SoapDocumentMethodAttribute::SoapDocumentMetho
 ## SoapDocumentMethodAttribute::SoapDocumentMethodAttribute(String) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Web::Services::Protocols::SoapDocumentMethodAttribute::SoapDocumentMethodAttribute(String action)

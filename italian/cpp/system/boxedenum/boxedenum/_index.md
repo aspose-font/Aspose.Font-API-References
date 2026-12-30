@@ -2,7 +2,7 @@
 title: "Costruttore System::BoxedEnum::BoxedEnum"
 linktitle: "BoxedEnum"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::BoxedEnum::BoxedEnum. Costruisce un'istanza che rappresenta il valore di enumerazione specificato in C++."
+description: "Costruttore System::BoxedEnum::BoxedEnum. Crea un'istanza che rappresenta il valore di enumerazione specificato in C++."
 type: docs
 weight: 100
 url: /it/cpp/system/boxedenum/boxedenum/
@@ -10,7 +10,7 @@ url: /it/cpp/system/boxedenum/boxedenum/
 ## BoxedEnum::BoxedEnum constructor
 
 
-Crea un'istanza che rappresenta il valore di enumerazione specificato.
+Costruisce un'istanza che rappresenta il valore di enumerazione specificato.
 
 ```cpp
 System::BoxedEnum<E, UT>::BoxedEnum(E e)

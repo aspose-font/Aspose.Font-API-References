@@ -1,8 +1,8 @@
 ---
-title: "Champ System::DateTime::UnixEpoch"
+title: "System::DateTime::UnixEpoch champ"
 linktitle: "UnixEpoch"
 second_title: "Aspose.Font pour C++"
-description: "Champ System::DateTime::UnixEpoch. Une instance de la classe DateTime qui représente le début de l'époque Unix (1970.01.01 00:00:00) en C++."
+description: "System::DateTime::UnixEpoch champ. Une instance de la classe DateTime qui représente le début de l'époque Unix (1970.01.01 00:00:00) en C++."
 type: docs
 weight: 8200
 url: /fr/cpp/system/datetime/unixepoch/

@@ -1,8 +1,8 @@
 ---
-title: "Champ System::Int32::MinValue"
+title: "System::Int32::MinValue champ"
 linktitle: "MinValue"
 second_title: "Aspose.Font pour C++"
-description: "Champ System::Int32::MinValue. Plus petite valeur possible en C++."
+description: "System::Int32::MinValue champ. Plus petite valeur possible en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system/int32/minvalue/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/int32/minvalue/
 ## MinValue field
 
 
-Valeur la plus petite possible.
+Valeur minimale possible.
 
 ```cpp
 static int32_t System::Int32::MinValue

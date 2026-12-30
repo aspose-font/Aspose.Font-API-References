@@ -1,9 +1,9 @@
 ---
-title: Type1Encoding
-second_title: Aspose.Font for .NET API Referansı
-description: Type1 Font kodlamasını temsil eder.
+title: "Sınıf Type1Encoding"
+second_title: "Aspose.Font for .NET API Referansı"
+description: "Aspose.Font.Type1.Type1Encoding sınıfı. Type1 Font kodlamasını temsil eder."
 type: docs
-weight: 1050
+weight: 1490
 url: /tr/net/aspose.font.type1/type1encoding/
 ---
 ## Type1Encoding class
@@ -14,22 +14,22 @@ Type1 Font kodlamasını temsil eder.
 public class Type1Encoding : IFontEncoding, ISupportsNameAddressing
 ```
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [DecodeToGid](../../aspose.font.type1/type1encoding/decodetogid)(uint) | Gid'in unicode'a kodunu çözer. Glif kimliği, yazı tipi türüne bağlı olan bir glif için benzersiz bir sayıdır. Örneğin: Type1'in kimliği bir glif adıdır, örneğin ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid)) class. TTF'nin kimliği bir int dizinidir, örneğin ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id) sınıf. |
-| [DecodeToGidParameterized](../../aspose.font.type1/type1encoding/decodetogidparameterized)(IEncodingParameters, uint) | Parametreli kod çözme yöntemi. Type1 Font type için desteklenmez. |
-| [Encode](../../aspose.font.type1/type1encoding/encode)(uint, uint) | Glifi kodlar. TTF Fontları için karakter kodu unicode'dur. Type1 Font türleri için desteklenmez. |
-| [GetNameToCharCodeIndex](../../aspose.font.type1/type1encoding/getnametocharcodeindex)() | Adı karakter kodu kodlama haritasına döndürür. Not: Karakter kodu bir unicode değildir. Karakter kodu, Font kodlaması "table" içindeki bir karakter dizinidir. |
-| [GidToUnicode](../../aspose.font.type1/type1encoding/gidtounicode)(GlyphId) | Gid'in Unicode'a Kodunu Çözer. Glif kimliği, yazı tipi türüne bağlı olan bir glif için benzersiz bir sayıdır. Örneğin: Type1'in kimliği bir glif adıdır, örneğin ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid)) class. TTF'nin kimliği bir int dizinidir, örneğin ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id) sınıf. |
-| [UnicodeToGid](../../aspose.font.type1/type1encoding/unicodetogid)(uint) | Unicode için GlyphId döndürür. Veya font unicode için glif içermiyorsa notdef. Glif kimliği, font türüne bağlı olan bir glif için benzersiz bir sayıdır. Örneğin: Type1'in kimliği bir glif adıdır, örneğin ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid)) class. TTF'nin kimliği bir int dizinidir, örneğin ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id) sınıf. |
+| [DecodeToGid](../../aspose.font.type1/type1encoding/decodetogid/)(uint) | Gid'yi unicode'a çözer. Glif kimliği, bir glif için benzersiz bir sayıdır ve yazı tipi türüne bağlıdır. Örneğin: Type1'in kimliği bir glif adıdır, ([`GlyphStringId`](../../aspose.font/glyphs/glyphstringid/)) sınıfının bir örneğidir. TTF'nin kimliği bir int dizinidir, ([`GlyphUInt32Id`](../../aspose.font/glyphs/glyphuint32id/)) sınıfının bir örneğidir. |
+| [DecodeToGidParameterized](../../aspose.font.type1/type1encoding/decodetogidparameterized/)(IEncodingParameters, uint) | Parametreli çözümleme yöntemi. Type1 Font türü için desteklenmez. |
+| [Encode](../../aspose.font.type1/type1encoding/encode/)(uint, uint) | Glifi kodlar. TTF Fontları için karakter kodu unicode'dur. Type1 Font türleri için desteklenmez. |
+| [GetNameToCharCodeIndex](../../aspose.font.type1/type1encoding/getnametocharcodeindex/)() | İsim ile karakter kodu kodlama haritasını döndürür. Not: Karakter kodu unicode değildir. Karakter kodu, Yazı Tipi kodlamasındaki "tablo" içinde bir karakter indeksidir. |
+| [GidToUnicode](../../aspose.font.type1/type1encoding/gidtounicode/)(GlyphId) | Gid'yi Unicode'a çözer. Glif kimliği, bir glif için benzersiz bir sayıdır ve yazı tipi türüne bağlıdır. Örneğin: Type1'in kimliği bir glif adıdır, ([`GlyphStringId`](../../aspose.font/glyphs/glyphstringid/)) sınıfının bir örneğidir. TTF'nin kimliği bir int dizinidir, ([`GlyphUInt32Id`](../../aspose.font/glyphs/glyphuint32id/)) sınıfının bir örneğidir. |
+| [UnicodeToGid](../../aspose.font.type1/type1encoding/unicodetogid/)(uint) | Unicode için GlyphId döndürür. Font unicode için glif içermiyorsa notdef döndürür. Glif kimliği, bir glif için benzersiz bir sayıdır ve yazı tipi türüne bağlıdır. Örneğin: Type1'in kimliği bir glif adıdır, ([`GlyphStringId`](../../aspose.font/glyphs/glyphstringid/)) sınıfının bir örneğidir. TTF'nin kimliği bir int dizinidir, ([`GlyphUInt32Id`](../../aspose.font/glyphs/glyphuint32id/)) sınıfının bir örneğidir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* interface [IFontEncoding](../../aspose.font/ifontencoding)
-* interface [ISupportsNameAddressing](../../aspose.font/isupportsnameaddressing)
-* ad alanı [Aspose.Font.Type1](../../aspose.font.type1)
-* toplantı [Aspose.Font](../../)
+* interface [IFontEncoding](../../aspose.font/ifontencoding/)
+* interface [ISupportsNameAddressing](../../aspose.font/isupportsnameaddressing/)
+* namespace [Aspose.Font.Type1](../../aspose.font.type1/)
+* assembly [Aspose.Font](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+

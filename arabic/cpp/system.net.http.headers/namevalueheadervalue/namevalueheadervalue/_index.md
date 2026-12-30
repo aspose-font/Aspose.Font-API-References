@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Net::Http::Headers::NameValueHeaderValue::NameValueHeaderValue"
+title: "System::Net::Http::Headers::NameValueHeaderValue::NameValueHeaderValue constructor"
 linktitle: "NameValueHeaderValue"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Net::Http::Headers::NameValueHeaderValue::NameValueHeaderValue. يُنشئ نسخة جديدة في C++."
+description: "System::Net::Http::Headers::NameValueHeaderValue::NameValueHeaderValue constructor. ينشئ مثالًا جديدًا في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.http.headers/namevalueheadervalue/namevalueheadervalue/
@@ -33,7 +33,7 @@ System::Net::Http::Headers::NameValueHeaderValue::NameValueHeaderValue(String na
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الرأس. |
+| name | سلسلة | اسم الرأس. |
 
 ## انظر أيضًا
 
@@ -53,8 +53,8 @@ System::Net::Http::Headers::NameValueHeaderValue::NameValueHeaderValue(String na
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الرأس. |
-| قيمة | String | قيمة الرأس. |
+| name | سلسلة | اسم الرأس. |
+| القيمة | سلسلة | قيمة الرأس. |
 
 ## انظر أيضًا
 

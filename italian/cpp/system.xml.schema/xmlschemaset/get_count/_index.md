@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSet::get_Count metodo"
 linktitle: "get_Count"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaSet::get_Count metodo. Restituisce il numero di schemi XML Schema definition language (XSD) logici nell'XmlSchemaSet in C++."
+description: "System::Xml::Schema::XmlSchemaSet::get_Count metodo. Restituisce il numero di schemi XML Schema definition language (XSD) logici nel XmlSchemaSet in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.xml.schema/xmlschemaset/get_count/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemaset/get_count/
 ## XmlSchemaSet::get_Count method
 
 
-Restituisce il numero di schemi XML [Schema](../../) definition language (XSD) logici nell'[XmlSchemaSet](../).
+Restituisce il numero di schemi XML [Schema](../../) definition language (XSD) logici nel [XmlSchemaSet](../).
 
 ```cpp
 int32_t System::Xml::Schema::XmlSchemaSet::get_Count()
@@ -19,7 +19,7 @@ int32_t System::Xml::Schema::XmlSchemaSet::get_Count()
 
 ### ReturnValue
 
-Il numero di schemi logici nell'[XmlSchemaSet](../).
+Il numero di schemi logici nel [XmlSchemaSet](../).
 
 ## Vedi anche
 

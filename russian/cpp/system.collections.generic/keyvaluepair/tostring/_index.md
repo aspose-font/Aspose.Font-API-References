@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::KeyValuePair::ToString"
+title: "System::Collections::Generic::KeyValuePair::ToString метод"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::KeyValuePair::ToString. Преобразует пару ключ‑значение в строку в C++."
+description: "System::Collections::Generic::KeyValuePair::ToString метод. Преобразует пару ключ‑значение в строку в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.collections.generic/keyvaluepair/tostring/

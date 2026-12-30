@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaValidator::ValidateElement-Methode"
+title: "System::Xml::Schema::XmlSchemaValidator::ValidateElement Methode"
 linktitle: "ValidateElement"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaValidator::ValidateElement-Methode. Validiert das Element im aktuellen Kontext in C++."
+description: "System::Xml::Schema::XmlSchemaValidator::ValidateElement Methode. Validiert das Element im aktuellen Kontext in C++."
 type: docs
 weight: 1700
 url: /de/cpp/system.xml.schema/xmlschemavalidator/validateelement/
@@ -48,7 +48,7 @@ void System::Xml::Schema::XmlSchemaValidator::ValidateElement(const String &loca
 | schemaInfo | const SharedPtr\<XmlSchemaInfo\>\& | Ein [XmlSchemaInfo](../../xmlschemainfo/)-Objekt, dessen Eigenschaften bei erfolgreicher Validierung des Elementnamens gesetzt werden. Dieser Parameter kann **nullptr** sein. |
 | xsiType | const String\& | Der **xsi:Type**-Attributwert des Elements. Dieser Parameter kann **nullptr** sein. |
 | xsiNil | const String\& | Der **xsi:Nil**-Attributwert des Elements. Dieser Parameter kann **nullptr** sein. |
-| xsiSchemaLocation | const String\& | Der **xsi:SchemaLocation** Attributwert des Elements. Dieser Parameter kann **nullptr** sein. |
+| xsiSchemaLocation | const String\& | Der **xsi:SchemaLocation**-Attributwert des Elements. Dieser Parameter kann **nullptr** sein. |
 | xsiNoNamespaceSchemaLocation | const String\& | Der **xsi:NoNamespaceSchemaLocation** Attributwert des Elements. Dieser Parameter kann **nullptr** sein. |
 
 ## Siehe auch

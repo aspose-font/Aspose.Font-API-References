@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Drawing2D::LinearGradientBrush::get_Transform méthode"
+title: "System::Drawing::Drawing2D::LinearGradientBrush::get_Transform method"
 linktitle: "get_Transform"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Drawing2D::LinearGradientBrush::get_Transform method. Retourne une copie d'un objet Matrix qui spécifie les transformations géométriques pour le pinceau représenté par l'objet actuel en C++."

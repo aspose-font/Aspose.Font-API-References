@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::Schema::XmlSchemaInference::set_TypeInference"
+title: "System::Xml::Schema::XmlSchemaInference::set_TypeInference metodo"
 linktitle: "set_TypeInference"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::Schema::XmlSchemaInference::set_TypeInference. Imposta il valore XmlSchemaInference::InferenceOption che influisce sui tipi inferiti dal documento XML in C++."
+description: "System::Xml::Schema::XmlSchemaInference::set_TypeInference metodo. Imposta il valore XmlSchemaInference::InferenceOption che influisce sui tipi inferiti dal documento XML in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.xml.schema/xmlschemainference/set_typeinference/

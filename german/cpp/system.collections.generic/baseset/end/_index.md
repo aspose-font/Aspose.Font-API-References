@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/baseset/end/
 ## BaseSet::end method
 
 
-Erhält einen Iterator für ein nicht existierendes Element hinter dem Ende der const‑qualifizierten Sammlung.
+Gibt einen Iterator für ein nicht vorhandenes Element hinter dem Ende der const‑qualifizierten Sammlung zurück.
 
 ```cpp
 const_iterator System::Collections::Generic::BaseSet<T, SET_T>::end() const noexcept
@@ -19,7 +19,7 @@ const_iterator System::Collections::Generic::BaseSet<T, SET_T>::end() const noex
 
 ### ReturnValue
 
-Ein Iterator, der auf das theoretische Element zeigt, das nach dem Endelement in der const‑qualifizierten Instanz des Hash‑Sets platziert ist.
+Ein Iterator, der auf das theoretische Element zeigt, das nach dem End‑Element in der const‑qualifizierten Instanz des Hash‑Sets platziert ist.
 
 ## Siehe auch
 

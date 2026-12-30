@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Tuple::get_Item"
+title: "System::Tuple::get_Item метод"
 linktitle: "get_Item"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Tuple::get_Item. Получает значение компонента объекта Tuple''s в C++."
+description: "System::Tuple::get_Item метод. Получает значение компонента объекта Tuple в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system/tuple/get_item/
@@ -19,10 +19,11 @@ template<int32_t> std::tuple_element<Index, tuple_t>::type System::Tuple<Args>::
 
 | Параметр | Описание |
 | --- | --- |
-| Индекс | Количество элементов, которое класс должен вернуть. |
+| Index | Количество элементов, которое класс должен вернуть. |
 
 ## См. также
 
+* Class [Index](../../index/)
 * Class [Tuple](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

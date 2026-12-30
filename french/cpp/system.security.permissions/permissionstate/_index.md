@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Permissions::PermissionState enum"
+title: "Énumération System::Security::Permissions::PermissionState"
 linktitle: "PermissionState"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Permissions::PermissionState enum. État de la permission en C++."
+description: "Énumération System::Security::Permissions::PermissionState. État de l'autorisation en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.security.permissions/permissionstate/
@@ -20,8 +20,8 @@ enum class PermissionState
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Non restreint | 1 | Accès complet à la ressource protégée par la permission. |
-| Aucun | 0 | Aucun accès à la ressource protégée par la permission. |
+| Illimité | 1 | Accès complet à la ressource protégée par l'autorisation. |
+| None | 0 | Aucun accès à la ressource protégée par l'autorisation. |
 
 ## Voir aussi
 

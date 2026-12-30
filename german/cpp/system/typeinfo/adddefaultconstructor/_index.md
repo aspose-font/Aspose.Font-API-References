@@ -1,8 +1,8 @@
 ---
-title: "System::TypeInfo::AddDefaultConstructor Methode"
+title: "System::TypeInfo::AddDefaultConstructor-Methode"
 linktitle: "AddDefaultConstructor"
 second_title: "Aspose.Font für C++"
-description: "System::TypeInfo::AddDefaultConstructor Methode. Setzt den Standardkonstruktor für den Typ T in C++."
+description: "System::TypeInfo::AddDefaultConstructor-Methode. Legt den Standardkonstruktor für den Typ T in C++ fest."
 type: docs
 weight: 600
 url: /de/cpp/system/typeinfo/adddefaultconstructor/
@@ -24,7 +24,7 @@ template<class T> void System::TypeInfo::AddDefaultConstructor()
 ## TypeInfo::AddDefaultConstructor(DefaultConstructor) method
 
 
-Setzt den Standardkonstruktor über den Funktor, der die Klasseninstanz erstellt.
+Setzt den Standardkonstruktor durch den Funktor, der die Klasseninstanz erstellt.
 
 ```cpp
 void System::TypeInfo::AddDefaultConstructor(DefaultConstructor method)

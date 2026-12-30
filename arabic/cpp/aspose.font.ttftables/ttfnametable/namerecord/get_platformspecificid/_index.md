@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfnametable/namerecord/get_platformspecifici
 ## NameRecord::get_PlatformSpecificId method
 
 
-معرّف الترميز الخاص بالمنصة.
+معرف الترميز الخاص بالمنصة.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfNameTable::NameRecord::get_PlatformSpecificId() const

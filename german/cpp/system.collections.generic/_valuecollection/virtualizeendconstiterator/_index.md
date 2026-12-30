@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::_ValueCollection::virtualizeEndConstIterator Methode"
+title: "System::Collections::Generic::_ValueCollection::virtualizeEndConstIterator-Methode"
 linktitle: "virtualizeEndConstIterator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::_ValueCollection::virtualizeEndConstIterator Methode. Gibt die Implementierung des end const-Iterators für den aktuellen Container in C++ zurück."
+description: "System::Collections::Generic::_ValueCollection::virtualizeEndConstIterator-Methode. Gibt die Implementierung des end const-Iterators für den aktuellen Container in C++ zurück."
 type: docs
 weight: 700
 url: /de/cpp/system.collections.generic/_valuecollection/virtualizeendconstiterator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/_valuecollection/virtualizeendconstitera
 ## _ValueCollection::virtualizeEndConstIterator method
 
 
-Liefert die Implementierung des end‑const‑Iterators für den aktuellen Container.
+Gibt die Implementierung des end const-Iterators für den aktuellen Container zurück.
 
 ```cpp
 System::Details::VirtualizedIteratorBase<TValue> * System::Collections::Generic::_ValueCollection<Dict>::virtualizeEndConstIterator() const override

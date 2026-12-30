@@ -4,7 +4,7 @@ linktitle: "TieTuple"
 second_title: "Aspose.Font для C++"
 description: "Метод System::TieTuple. Создаёт кортеж, привязанный к некоторым значениям в C++."
 type: docs
-weight: 40100
+weight: 42100
 url: /ru/cpp/system/tietuple/
 ---
 ## System::TieTuple method

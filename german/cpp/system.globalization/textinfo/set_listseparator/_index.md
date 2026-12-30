@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TextInfo::set_ListSeparator Methode"
+title: "System::Globalization::TextInfo::set_ListSeparator-Methode"
 linktitle: "set_ListSeparator"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::TextInfo::set_ListSeparator Methode. Legt das Listentrennzeichen in C++ fest."
+description: "System::Globalization::TextInfo::set_ListSeparator-Methode. Legt das Listentrennzeichen in C++ fest."
 type: docs
 weight: 1500
 url: /de/cpp/system.globalization/textinfo/set_listseparator/

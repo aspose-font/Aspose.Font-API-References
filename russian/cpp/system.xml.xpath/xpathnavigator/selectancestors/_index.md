@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.xpath/xpathnavigator/selectancestors/
 ## XPathNavigator::SelectAncestors(String, String, bool) method
 
 
-Выбирает все предковые узлы текущего узла, имеющие указанные локальное имя и URI пространства имен.
+Выбирает все предковые узлы текущего узла, имеющие указанные локальное имя и URI пространства имён.
 
 ```cpp
 virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectAncestors(String name, String namespaceURI, bool matchSelf)
@@ -19,9 +19,9 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectA
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Локальное имя узлов‑предков. |
-| namespaceURI | String | URI пространства имён узлов‑предков. |
-| matchSelf | bool | Чтобы включить контекстный узел в выборку, **true**; иначе, **false**. |
+| name | Строка | Локальное имя узлов‑предков. |
+| namespaceURI | Строка | URI пространства имён узлов‑предков. |
+| matchSelf | bool | Чтобы включить контекстный узел в выборку, **true**; иначе **false**. |
 
 ### ReturnValue
 
@@ -47,8 +47,8 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectA
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| type | XPathNodeType | Тип [XPathNodeType](../../xpathnodetype/) узлов‑предков. |
-| matchSelf | bool | Чтобы включить контекстный узел в выборку, **true**; иначе, **false**. |
+| type | XPathNodeType | [XPathNodeType](../../xpathnodetype/) узлов‑предков. |
+| matchSelf | bool | Чтобы включить контекстный узел в выборку, **true**; иначе **false**. |
 
 ### ReturnValue
 

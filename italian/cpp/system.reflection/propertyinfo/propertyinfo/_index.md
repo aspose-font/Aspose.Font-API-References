@@ -1,8 +1,8 @@
 ---
-title: "costruttore System::Reflection::PropertyInfo::PropertyInfo"
+title: "System::Reflection::PropertyInfo::PropertyInfo costruttore"
 linktitle: "PropertyInfo"
 second_title: "Aspose.Font per C++"
-description: "costruttore System::Reflection::PropertyInfo::PropertyInfo. Costruttore. Proprietà con solo getter const in C++."
+description: "System::Reflection::PropertyInfo::PropertyInfo costruttore. Costruttore. Proprietà con solo getter const in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.reflection/propertyinfo/propertyinfo/
@@ -64,7 +64,7 @@ template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(bool), bool(ClassType::*)() const) constructor
 
 
-Costruisce informazioni sulla proprietà booleana dalla classe con getter const.
+Costruisce le informazioni sulla proprietà booleana da una classe con getter const.
 
 ```cpp
 template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(bool), bool(ClassType::*get_prop_method)() const)
@@ -116,7 +116,7 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(int64_t), int64_t(ClassType::*)() const) constructor
 
 
-Costruisce informazioni sulla proprietà int64_t dalla classe con getter const.
+Costruisce le informazioni della proprietà int64_t dalla classe con getter const.
 
 ```cpp
 template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(int64_t), int64_t(ClassType::*get_prop_method)() const)
@@ -142,7 +142,7 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(int64_t), int64_t(ClassType::*)()) constructor
 
 
-Costruisce informazioni sulla proprietà int64_t.
+Costruisce le informazioni sulla proprietà int64_t.
 
 ```cpp
 template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(int64_t), int64_t(ClassType::*get_prop_method)())
@@ -168,7 +168,7 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(System::Decimal), System::Decimal(ClassType::*)() const) constructor
 
 
-Costruisce le informazioni della proprietà [Decimal](../../../system/decimal/) dalla classe con getter const.
+Costruisce le informazioni della proprietà [Decimal](../../../system/decimal/) da una classe con getter const.
 
 ```cpp
 template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(System::Decimal), System::Decimal(ClassType::*get_prop_method)() const)

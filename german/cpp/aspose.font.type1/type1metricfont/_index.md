@@ -2,7 +2,7 @@
 title: "Aspose::Font::Type1::Type1MetricFont Klasse"
 linktitle: "Type1MetricFont"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Type1::Type1MetricFont Klasse. Type1-Metrik-Schrift-Implementierung. Diese Type1-Schrift wird ausschließlich mit Metriken erstellt. Glyphen-Abruffunktionen und einige andere, die eine echte Schrift benötigen, sind nicht erlaubt; nicht erlaubte Funktionen werfen die Ausnahme Type1NotSupportedException. Andere Eigenschaften (FontName, Weight, Metrics und Encoding) werden aus der Metrikdatei in C++ verwendet."
+description: "Aspose::Font::Type1::Type1MetricFont Klasse. Type1-Metrik-Schriftimplementierung. Diese Type1-Schrift wird ausschließlich anhand von Metriken erstellt. Funktionen zum Abrufen von Glyphen und einige andere, die eine echte Schrift benötigen, sind nicht erlaubt; nicht erlaubte Funktionen werfen die Ausnahme Type1NotSupportedException. Weitere Eigenschaften (FontName, Weight, Metrics und Encoding) werden aus der Metrikdatei in C++ verwendet."
 type: docs
 weight: 500
 url: /de/cpp/aspose.font.type1/type1metricfont/
@@ -21,14 +21,14 @@ class Type1MetricFont : public Aspose::Font::Type1::Type1Font
 | Methode | Beschreibung |
 | --- | --- |
 | [get_Encoding](./get_encoding/)() override | Kodierung ist in der Metrikdatei definiert. StandardAdobeEncoding: Die Kodierung wird automatisch befüllt. |
-| [get_FontFamily](./get_fontfamily/)() override | Liefert die Familie des [Font](../../aspose.font/font/). |
-| [get_FontName](./get_fontname/)() override | Liefert den Namen des [Font](../../aspose.font/font/). |
-| [get_FontStyle](./get_fontstyle/)() override | Gibt den [Font](../../aspose.font/font/) Stil zurück. Dies ist ein berechneter Wert, der in einem verallgemeinerten Typ dargestellt wird. |
-| [get_NumGlyphs](./get_numglyphs/)() override | Ermittelt die Anzahl der Glyphen im [Font](../../aspose.font/font/). |
-| [get_Style](./get_style/)() override | Liefert den Stil des [Font](../../aspose.font/font/). |
-| [GetAllGlyphIds](./getallglyphids/)() override | Gibt alle Glyphen-IDs zurück, die im [Font](../../aspose.font/font/) verfügbar sind. Nicht unterstützt für den Typ [Type1MetricFont](./). |
-| [GetGlyphById](./getglyphbyid/)(System::String) override | Gibt die Glyphe anhand der Glyphen-ID zurück. Nicht unterstützt für den Typ [Type1MetricFont](./). |
-| [GetGlyphById](./getglyphbyid/)(System::SharedPtr\<Glyphs::GlyphId\>) override | Gibt die Glyphe anhand der Glyphen-ID zurück. Nicht unterstützt für den Typ [Type1MetricFont](./). |
+| [get_FontFamily](./get_fontfamily/)() override | Liefert die [Font](../../aspose.font/font/) Familie. |
+| [get_FontName](./get_fontname/)() override | Liefert den [Font](../../aspose.font/font/) Namen. |
+| [get_FontStyle](./get_fontstyle/)() override | Ruft den [Font](../../aspose.font/font/) Stil ab. Dies ist ein berechneter Wert, der in einem verallgemeinerten Typ dargestellt wird. |
+| [get_NumGlyphs](./get_numglyphs/)() override | Ruft die Anzahl der Glyphen in der [Font](../../aspose.font/font/) ab. |
+| [get_Style](./get_style/)() override | Liefert den [Font](../../aspose.font/font/) Stil. |
+| [GetAllGlyphIds](./getallglyphids/)() override | Gibt alle Glyph‑IDs zurück, die im [Font](../../aspose.font/font/) verfügbar sind. Nicht unterstützt für den Typ [Type1MetricFont](./). |
+| [GetGlyphById](./getglyphbyid/)(const System::String\&) override | Gibt die Glyphe anhand der Glyph‑ID zurück. Nicht unterstützt für den Typ [Type1MetricFont](./). |
+| [GetGlyphById](./getglyphbyid/)(const System::SharedPtr\<Glyphs::GlyphId\>\&) override | Gibt die Glyphe anhand der Glyph‑ID zurück. Nicht unterstützt für den Typ [Type1MetricFont](./). |
 ## Siehe auch
 
 * Class [Type1Font](../type1font/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Data::Common::DbDataReader::Close metodo"
+title: "Metodo System::Data::Common::DbDataReader::Close"
 linktitle: "Close"
 second_title: "Aspose.Font per C++"
-description: "System::Data::Common::DbDataReader::Close metodo. Chiude il canale di recupero dati in C++."
+description: "Metodo System::Data::Common::DbDataReader::Close. Chiude il canale di recupero dati in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.data.common/dbdatareader/close/

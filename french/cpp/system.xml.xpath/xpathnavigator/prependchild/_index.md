@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::PrependChild méthode"
 linktitle: "PrependChild"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XPath::XPathNavigator::PrependChild méthode. Retourne un objet XmlWriter utilisé pour créer un nouveau nœud enfant au début de la liste des nœuds enfants du nœud actuel en C++."
+description: "System::Xml::XPath::XPathNavigator::PrependChild méthode. Renvoie un objet XmlWriter utilisé pour créer un nouveau nœud enfant au début de la liste des nœuds enfants du nœud actuel en C++."
 type: docs
 weight: 6600
 url: /fr/cpp/system.xml.xpath/xpathnavigator/prependchild/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.xpath/xpathnavigator/prependchild/
 ## XPathNavigator::PrependChild() method
 
 
-Retourne un objet [XmlWriter](../../../system.xml/xmlwriter/) utilisé pour créer un nouveau nœud enfant au début de la liste des nœuds enfants du nœud actuel.
+Renvoie un objet [XmlWriter](../../../system.xml/xmlwriter/) utilisé pour créer un nouveau nœud enfant au début de la liste des nœuds enfants du nœud actuel.
 
 ```cpp
 virtual SharedPtr<XmlWriter> System::Xml::XPath::XPathNavigator::PrependChild()
@@ -82,7 +82,7 @@ virtual void System::Xml::XPath::XPathNavigator::PrependChild(String newChild)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nouvelEnfant | String | La chaîne de données XML pour le nouveau nœud enfant. |
+| newChild | Chaîne | La chaîne de données XML pour le nouveau nœud enfant. |
 
 ## Voir aussi
 

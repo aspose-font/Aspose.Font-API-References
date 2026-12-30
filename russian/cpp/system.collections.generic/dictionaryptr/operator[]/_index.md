@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::DictionaryPtr::operator[] method"
+title: "System::Collections::Generic::DictionaryPtr::operator[] метод"
 linktitle: "operator[]"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::DictionaryPtr::operator[] method. Оператор доступа в C++."
+description: "System::Collections::Generic::DictionaryPtr::operator[] метод. Оператор доступа в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.collections.generic/dictionaryptr/operator[]/
@@ -19,7 +19,7 @@ V & System::Collections::Generic::DictionaryPtr<T, V>::operator[](const T &key) 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| key | const T\& | Ключ [Dictionary](../../dictionary/). |
+| key | const T\& | [Dictionary](../../dictionary/) ключ. |
 
 ### ReturnValue
 
@@ -46,7 +46,7 @@ template<class X> V & System::Collections::Generic::DictionaryPtr<T, V>::operato
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| key | const X\& | Ключ [Dictionary](../../dictionary/). |
+| key | const X\& | [Dictionary](../../dictionary/) ключ. |
 
 ### ReturnValue
 

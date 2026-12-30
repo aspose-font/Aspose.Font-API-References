@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.imaging/colormatrix/idx_set/
 ## ColorMatrix::idx_set method
 
 
-Imposta il valore specificato nella posizione indicata nella matrice.
+Imposta il valore specificato nella posizione specificata nella matrice.
 
 ```cpp
 float System::Drawing::Imaging::ColorMatrix::idx_set(int row, int column, float value)

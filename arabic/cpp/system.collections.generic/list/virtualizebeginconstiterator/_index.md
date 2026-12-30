@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::virtualizeBeginConstIterator طريقة"
+title: "طريقة System::Collections::Generic::List::virtualizeBeginConstIterator"
 linktitle: "virtualizeBeginConstIterator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::List::virtualizeBeginConstIterator طريقة. يحصل على تنفيذ begin const iterator للحاوية الحالية في C++."
+description: "طريقة System::Collections::Generic::List::virtualizeBeginConstIterator. يحصل على تنفيذ مؤشر البداية الثابت للحاوية الحالية في C++."
 type: docs
 weight: 4800
 url: /ar/cpp/system.collections.generic/list/virtualizebeginconstiterator/
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<T> * System::Collections::Generic::List
 
 ### ReturnValue
 
-مؤشر إلى كائن نواة المؤشر الذي تم إنشاؤه حديثًا.
+مؤشر إلى كائن نواة المكرّر (iterator) الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

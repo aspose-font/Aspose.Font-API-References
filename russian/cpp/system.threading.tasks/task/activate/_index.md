@@ -1,5 +1,5 @@
 ---
-title: "System::Threading::Tasks::Task::Activate метод"
+title: "System::Threading::Tasks::Task::Activate method"
 linktitle: "Активировать"
 second_title: "Aspose.Font для C++"
 description: "System::Threading::Tasks::Task::Activate метод. Активирует задачу для выполнения планировщиком в C++."

@@ -1,5 +1,5 @@
 ---
-title: "System::TypeInfo::StringHash Methode"
+title: "System::TypeInfo::StringHash-Methode"
 linktitle: "StringHash"
 second_title: "Aspose.Font für C++"
 description: "System::TypeInfo::StringHash-Methode. Berechnet den Hash für die angegebene Zeichenkette in C++."
@@ -19,7 +19,7 @@ static uint32_t System::TypeInfo::StringHash(const char_t *str)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| str | const char_t * | [String](../../string/) zum Berechnen des Hashs für. |
+| str | const char_t * | [String](../../string/) zum Berechnen des Hashwerts. |
 
 ### ReturnValue
 

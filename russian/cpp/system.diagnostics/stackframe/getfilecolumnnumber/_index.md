@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Diagnostics::StackFrame::GetFileColumnNumber"
+title: "System::Diagnostics::StackFrame::GetFileColumnNumber метод"
 linktitle: "GetFileColumnNumber"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Diagnostics::StackFrame::GetFileColumnNumber. Получает номер столбца в C++."
+description: "System::Diagnostics::StackFrame::GetFileColumnNumber метод. Получает номер colnum в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.diagnostics/stackframe/getfilecolumnnumber/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.diagnostics/stackframe/getfilecolumnnumber/
 ## StackFrame::GetFileColumnNumber method
 
 
-Получает номер colnum.
+Получает номер столбца.
 
 ```cpp
 virtual int System::Diagnostics::StackFrame::GetFileColumnNumber()
@@ -19,7 +19,7 @@ virtual int System::Diagnostics::StackFrame::GetFileColumnNumber()
 
 ### ReturnValue
 
-Номер столбца
+Номер colnum
 
 ## См. также
 

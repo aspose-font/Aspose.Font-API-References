@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Web::Services::Protocols::HttpWebClientProtocol::get_EnableDecompression"
+title: "System::Web::Services::Protocols::HttpWebClientProtocol::get_EnableDecompression method"
 linktitle: "get_EnableDecompression"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Web::Services::Protocols::HttpWebClientProtocol::get_EnableDecompression. Получает значение, указывающее, включено ли распаковка, в C++."
+description: "Метод System::Web::Services::Protocols::HttpWebClientProtocol::get_EnableDecompression. Получает значение, указывающее, включено ли распаковывание в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.web.services.protocols/httpwebclientprotocol/get_enabledecompression/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services.protocols/httpwebclientprotocol/get_enabledecom
 ## HttpWebClientProtocol::get_EnableDecompression method
 
 
-Получает значение, указывающее, включена ли декомпрессия.
+Возвращает значение, указывающее, включено ли распаковывание.
 
 ```cpp
 bool System::Web::Services::Protocols::HttpWebClientProtocol::get_EnableDecompression()
@@ -19,7 +19,7 @@ bool System::Web::Services::Protocols::HttpWebClientProtocol::get_EnableDecompre
 
 ### ReturnValue
 
-Значение, указывающее, включена ли распаковка.
+Значение, указывающее, включено ли распаковывание.
 
 ## См. также
 

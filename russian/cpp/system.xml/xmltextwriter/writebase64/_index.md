@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::WriteBase64 метод"
 linktitle: "WriteBase64"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlTextWriter::WriteBase64 метод. Кодирует указанные двоичные байты в base64 и записывает полученный текст в C++."
+description: "Метод System::Xml::XmlTextWriter::WriteBase64. Кодирует указанные бинарные байты в base64 и записывает полученный текст в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system.xml/xmltextwriter/writebase64/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmltextwriter/writebase64/
 ## XmlTextWriter::WriteBase64 method
 
 
-Кодирует указанные двоичные байты в base64 и записывает полученный текст.
+Кодирует указанные двоичные байты в base64 и выводит полученный текст.
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteBase64(ArrayPtr<uint8_t> buffer, int32_t index, int32_t count) override

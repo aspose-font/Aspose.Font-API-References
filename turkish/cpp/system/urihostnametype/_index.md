@@ -1,26 +1,26 @@
 ---
 title: "System::UriHostNameType enum"
 linktitle: "UriHostNameType"
-second_title: "Aspose.Font için C++"
-description: "System::UriHostNameType enum. C++'de ana bilgisayar adının türünü temsil eder."
+second_title: "Aspose.Font C++ için"
+description: "System::UriHostNameType enum. C++'da ana bilgisayar adının türünü temsil eder."
 type: docs
-weight: 9100
+weight: 10100
 url: /tr/cpp/system/urihostnametype/
 ---
 ## UriHostNameType enum
 
 
-Ana bilgisayar adının tipini temsil eder.
+Ana bilgisayar adının türünü temsil eder.
 
 ```cpp
 enum class UriHostNameType
 ```
 
-### Değerler
+### Values
 
-| Ad | Değer | Açıklama |
+| Name | Value | Açıklama |
 | --- | --- | --- |
-| Bilinmiyor | 0 | Ana bilgisayar adı türü sağlanmadı. |
+| Unknown | 0 | Ana bilgisayar adı türü sağlanmadı. |
 | Basic | 1 | İsim ayarlandı ancak türü belirlenemiyor. |
 | Dns | 2 | DNS adı. |
 | IPv4 | 3 | IPv4 adresi. |

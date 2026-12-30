@@ -1,8 +1,8 @@
 ---
 title: "System::IO::BasicSTDIOStreamWrapper::BaseType typedef"
 linktitle: "BaseType"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::IO::BasicSTDIOStreamWrapper sınıfının System::IO::BasicSTDIOStreamWrapper::BaseType typedef'ını nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'ta System::IO::BasicSTDIOStreamWrapper sınıfının System::IO::BasicSTDIOStreamWrapper::BaseType typedef'ını nasıl kullanılır."
 type: docs
 weight: 1100
 url: /tr/cpp/system.io/basicstdiostreamwrapper/basetype/
@@ -13,7 +13,7 @@ url: /tr/cpp/system.io/basicstdiostreamwrapper/basetype/
 
 
 ```cpp
-using System::IO::BasicSTDIOStreamWrapper< T, typename >::BaseType =  STDIOStreamWrapperBase<T>
+using System::IO::BasicSTDIOStreamWrapper< T, typename >::BaseType = STDIOStreamWrapperBase<T>
 ```
 
 ## Ayrıca Bakınız

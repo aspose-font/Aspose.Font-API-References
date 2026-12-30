@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebResponse::get_Headers метод"
+title: "Метод System::Net::WebResponse::get_Headers"
 linktitle: "get_Headers"
 second_title: "Aspose.Font для C++"
-description: "System::Net::WebResponse::get_Headers метод. Возвращает коллекцию заголовков, связанных с текущим ответом, в C++."
+description: "Метод System::Net::WebResponse::get_Headers. Возвращает коллекцию заголовков, связанных с текущим ответом, в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.net/webresponse/get_headers/

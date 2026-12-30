@@ -1,8 +1,8 @@
 ---
-title: "metodo System::Text::EncoderFallbackBuffer::GetNextChar"
+title: "System::Text::EncoderFallbackBuffer::GetNextChar method"
 linktitle: "GetNextChar"
 second_title: "Aspose.Font per C++"
-description: "metodo System::Text::EncoderFallbackBuffer::GetNextChar. Estrae il carattere successivo nel buffer di fallback in C++."
+description: "System::Text::EncoderFallbackBuffer::GetNextChar metodo. Estrae il carattere successivo nel buffer di fallback in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.text/encoderfallbackbuffer/getnextchar/

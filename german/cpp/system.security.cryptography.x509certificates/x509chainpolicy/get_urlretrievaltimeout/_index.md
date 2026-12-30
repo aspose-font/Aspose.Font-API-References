@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509ChainPolicy::get_UrlRetrievalTimeout Methode"
 linktitle: "get_UrlRetrievalTimeout"
 second_title: "Aspose.Font für C++"
-description: "Wie man die Methode get_UrlRetrievalTimeout der Klasse System::Security::Cryptography::X509Certificates::X509ChainPolicy in C++ verwendet."
+description: "Wie man die get_UrlRetrievalTimeout-Methode der Klasse System::Security::Cryptography::X509Certificates::X509ChainPolicy in C++ verwendet."
 type: docs
 weight: 500
 url: /de/cpp/system.security.cryptography.x509certificates/x509chainpolicy/get_urlretrievaltimeout/

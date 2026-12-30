@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::JapaneseCalendar::GetDaysInMonth метод"
+title: "Метод System::Globalization::JapaneseCalendar::GetDaysInMonth"
 linktitle: "GetDaysInMonth"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::JapaneseCalendar::GetDaysInMonth метод. Получает количество дней в конкретном месяце в C++."
+description: "Метод System::Globalization::JapaneseCalendar::GetDaysInMonth. Получает количество дней в конкретном месяце в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.globalization/japanesecalendar/getdaysinmonth/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/japanesecalendar/getdaysinmonth/
 ## JapaneseCalendar::GetDaysInMonth(int, int) const method
 
 
-Получает количество дней в указанном месяце.
+Возвращает количество дней в указанном месяце.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month) const
@@ -34,7 +34,7 @@ virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month)
 ## JapaneseCalendar::GetDaysInMonth(int, int, int) const method
 
 
-Получает количество дней в указанном месяце.
+Возвращает количество дней в указанном месяце.
 
 ```cpp
 int System::Globalization::JapaneseCalendar::GetDaysInMonth(int year, int month, int era) const override
@@ -49,7 +49,7 @@ int System::Globalization::JapaneseCalendar::GetDaysInMonth(int year, int month,
 
 ### ReturnValue
 
-Количество дней в указанном месяце указанного года указанной эры.
+Количество дней в указанном месяце указанного года указанной эпохи.
 
 ## См. также
 

@@ -13,7 +13,7 @@ url: /ru/cpp/system.io/stdwiostreamwrapper/
 Специализации [BasicSTDIOStreamWrapper](../basicstdiostreamwrapper/) для типов символов wchar_t.
 
 ```cpp
-using System::IO::STDWIOStreamWrapper =  BasicSTDIOStreamWrapper<std::wiostream>
+using System::IO::STDWIOStreamWrapper = BasicSTDIOStreamWrapper<std::wiostream>
 ```
 
 ## См. также

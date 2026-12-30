@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::DictionaryIterator::ShiftIteratorBy method"
+title: "System::Collections::Generic::DictionaryIterator::ShiftIteratorBy Methode"
 linktitle: "ShiftIteratorBy"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::DictionaryIterator::ShiftIteratorBy method. Bewegt den Iterator um die angegebene Anzahl von Schritten in C++."
+description: "System::Collections::Generic::DictionaryIterator::ShiftIteratorBy Methode. Bewegt den Iterator um die angegebene Anzahl von Schritten in C++."
 type: docs
 weight: 600
 url: /de/cpp/system.collections.generic/dictionaryiterator/shiftiteratorby/
@@ -19,7 +19,7 @@ void System::Collections::Generic::DictionaryIterator<Dict>::ShiftIteratorBy(std
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Offset | std::ptrdiff_t | Anzahl der Schritte, um den Iterator zu verschieben. |
+| Versatz | std::ptrdiff_t | Anzahl der Schritte, um den Iterator zu verschieben. |
 
 ## Siehe auch
 

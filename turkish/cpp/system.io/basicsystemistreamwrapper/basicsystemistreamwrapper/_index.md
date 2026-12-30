@@ -1,7 +1,7 @@
 ---
 title: "System::IO::BasicSystemIStreamWrapper::BasicSystemIStreamWrapper yapıcı"
 linktitle: "BasicSystemIStreamWrapper"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::IO::BasicSystemIStreamWrapper::BasicSystemIStreamWrapper yapıcı. C++'ta taşıma yapıcı."
 type: docs
 weight: 100
@@ -10,7 +10,7 @@ url: /tr/cpp/system.io/basicsystemistreamwrapper/basicsystemistreamwrapper/
 ## BasicSystemIStreamWrapper::BasicSystemIStreamWrapper(BasicSystemIStreamWrapper\&&) constructor
 
 
-Taşıma kurucusu.
+Taşıma yapıcı.
 
 ```cpp
 System::IO::BasicSystemIStreamWrapper<Elem, Traits>::BasicSystemIStreamWrapper(BasicSystemIStreamWrapper &&right) noexcept
@@ -24,13 +24,12 @@ System::IO::BasicSystemIStreamWrapper<Elem, Traits>::BasicSystemIStreamWrapper(B
 ## Ayrıca Bakınız
 
 * Class [BasicSystemIStreamWrapper](../)
-* Class [BasicSystemIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSystemIStreamWrapper::BasicSystemIStreamWrapper(const BasicSystemIStreamWrapper\&) constructor
 
 
-Kopya yapıcı. Silindi.
+Kopya yapıcı. Silinmiş.
 
 ```cpp
 System::IO::BasicSystemIStreamWrapper<Elem, Traits>::BasicSystemIStreamWrapper(const BasicSystemIStreamWrapper &)=delete
@@ -38,7 +37,6 @@ System::IO::BasicSystemIStreamWrapper<Elem, Traits>::BasicSystemIStreamWrapper(c
 
 ## Ayrıca Bakınız
 
-* Class [BasicSystemIStreamWrapper](../)
 * Class [BasicSystemIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

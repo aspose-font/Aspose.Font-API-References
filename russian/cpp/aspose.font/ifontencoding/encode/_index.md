@@ -2,7 +2,7 @@
 title: "Aspose::Font::IFontEncoding::Encode метод"
 linktitle: "Encode"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::IFontEncoding::Encode метод. Кодирует глиф. Для шрифтов TTF charCode является unicode в C++."
+description: "Aspose::Font::IFontEncoding::Encode метод. Кодирует глиф. Для шрифтов TTF charCode является Unicode в C++."
 type: docs
 weight: 300
 url: /ru/cpp/aspose.font/ifontencoding/encode/

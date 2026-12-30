@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHeader::set_Role طريقة"
 linktitle: "set_Role"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Protocols::SoapHeader::set_Role طريقة. يحدد URI لمستلم رأس SOAP عندما يتم استخدام نسخة SOAP 1.2 في C++."
+description: "System::Web::Services::Protocols::SoapHeader::set_Role طريقة. يحدد URI لمستقبل رأس SOAP عندما يتم استخدام نسخة SOAP 1.2 في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.web.services.protocols/soapheader/set_role/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services.protocols/soapheader/set_role/
 ## SoapHeader::set_Role method
 
 
-يضبط URI لمستلم رأس SOAP عند استخدام نسخة SOAP 1.2.
+يضبط URI لمستلم رأس SOAP عندما يتم استخدام إصدار SOAP 1.2.
 
 ```cpp
 void System::Web::Services::Protocols::SoapHeader::set_Role(String value)
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapHeader::set_Role(String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي يجب تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

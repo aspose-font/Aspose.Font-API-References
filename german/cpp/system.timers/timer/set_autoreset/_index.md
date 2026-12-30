@@ -10,7 +10,7 @@ url: /de/cpp/system.timers/timer/set_autoreset/
 ## Timer::set_AutoReset method
 
 
-Setzt den Timer in den Auto-Reset-Modus oder entfernt ihn daraus.
+Setzt den Timer in den Auto-Reset-Modus oder deaktiviert ihn.
 
 ```cpp
 void System::Timers::Timer::set_AutoReset(bool autoreset)
@@ -19,7 +19,7 @@ void System::Timers::Timer::set_AutoReset(bool autoreset)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Auto-Reset | bool | true, um den Timer in einer Schleife aufzurufen, false, um ihn nach dem ersten Aufruf zu stoppen. |
+| autoreset | bool | true, um den Timer in einer Schleife aufzurufen, false, um ihn nach dem ersten Aufruf zu stoppen. |
 
 ## Siehe auch
 

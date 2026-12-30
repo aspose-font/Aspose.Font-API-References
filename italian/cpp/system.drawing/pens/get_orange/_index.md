@@ -1,8 +1,8 @@
 ---
-title: "metodo System::Drawing::Pens::get_Orange"
+title: "Metodo System::Drawing::Pens::get_Orange"
 linktitle: "get_Orange"
 second_title: "Aspose.Font per C++"
-description: "metodo System::Drawing::Pens::get_Orange. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFA500 in C++."
+description: "Metodo System::Drawing::Pens::get_Orange. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFA500 in C++."
 type: docs
 weight: 10000
 url: /it/cpp/system.drawing/pens/get_orange/

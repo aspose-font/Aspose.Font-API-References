@@ -2,7 +2,7 @@
 title: "Aspose::Font::Cff::CffFont::set_FontName Methode"
 linktitle: "set_FontName"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Cff::CffFont::set_FontName Methode. Legt den Schriftart‑Namen in C++ fest."
+description: "Aspose::Font::Cff::CffFont::set_FontName Methode. Legt den Schriftartnamen in C++ fest."
 type: docs
 weight: 2200
 url: /de/cpp/aspose.font.cff/cfffont/set_fontname/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cff/cfffont/set_fontname/
 ## CffFont::set_FontName method
 
 
-Legt den [Font](../../../aspose.font/font/) Namen fest.
+Legt den [Font](../../../aspose.font/font/) Schriftartnamen fest.
 
 ```cpp
 void Aspose::Font::Cff::CffFont::set_FontName(System::String value) override

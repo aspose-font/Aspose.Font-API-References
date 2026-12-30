@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::get_Ticks метод"
+title: "Метод System::DateTimeOffset::get_Ticks"
 linktitle: "get_Ticks"
 second_title: "Aspose.Font для C++"
-description: "System::DateTimeOffset::get_Ticks метод. Получает количество тиков текущего объекта в C++."
+description: "Метод System::DateTimeOffset::get_Ticks. Возвращает количество тиков текущего объекта в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/system/datetimeoffset/get_ticks/

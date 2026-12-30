@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.textutils/imorsedecoder/
 ## IMorseDecoder class
 
 
-Объявляет функциональность для расшифровки кода Морзе.
+Объявляет функциональность для расшифровки азбуки Морзе.
 
 ```cpp
 class IMorseDecoder : public virtual System::Object
@@ -20,7 +20,7 @@ class IMorseDecoder : public virtual System::Object
 
 | Метод | Описание |
 | --- | --- |
-| virtual [Decode](./decode/)(System::String, MorseAlphabets, char16_t, char16_t) | Расшифровывает код Морзе. |
+| virtual [Decode](./decode/)(const System::String\&, MorseAlphabets, char16_t, char16_t) | Расшифровывает код Морзе. |
 ## См. также
 
 * Class [Object](../../system/object/)

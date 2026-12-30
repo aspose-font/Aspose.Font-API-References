@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschematype/get_final/
 ## XmlSchemaType::get_Final method
 
 
-Renvoie l'attribut final de la dérivation du type qui indique si d'autres dérivations sont autorisées.
+Renvoie l'attribut final de la dérivation du type qui indique si des dérivations supplémentaires sont autorisées.
 
 ```cpp
 XmlSchemaDerivationMethod System::Xml::Schema::XmlSchemaType::get_Final()
@@ -19,7 +19,7 @@ XmlSchemaDerivationMethod System::Xml::Schema::XmlSchemaType::get_Final()
 
 ### ReturnValue
 
-Une des valeurs valides [XmlSchemaDerivationMethod](../../xmlschemaderivationmethod/). La valeur par défaut est [XmlSchemaDerivationMethod::None](../../xmlschemaderivationmethod/).
+L'une des valeurs valides de [XmlSchemaDerivationMethod](../../xmlschemaderivationmethod/). La valeur par défaut est [XmlSchemaDerivationMethod::None](../../xmlschemaderivationmethod/).
 
 ## Voir aussi
 

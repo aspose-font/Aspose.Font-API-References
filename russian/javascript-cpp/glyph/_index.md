@@ -10,13 +10,14 @@ url: /ru/javascript-cpp/glyph/
 
 | Имя | Описание |
 | -------------- | -------------- |
-| [AsposeFontGetGlyphCount](./asposefontgetglyphcount/) | Получить количество глифов в шрифте. |
+| [AsposeFontGetGlyphCount](./asposefontgetglyphcount/) | Получить количество глифов шрифта. |
 | [AsposeFontGetMetrics](./asposefontgetmetrics/) | Получить метрики шрифта. |
+| [AsposeFontGetGlyphNames](./asposefontgetglyphnames/) | Получить имена глифов шрифта. |
 
 
 ## Detailed Description
 
-Функции для работы с глифами шрифта.
+Функции для работы с глифами шрифтов.
 
 ```js
 /* Web Worker*/

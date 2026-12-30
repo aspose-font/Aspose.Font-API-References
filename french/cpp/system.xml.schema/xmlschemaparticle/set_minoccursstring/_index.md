@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaParticle::set_MinOccursString méthode"
 linktitle: "set_MinOccursString"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaParticle::set_MinOccursString méthode. Définit le nombre sous forme de chaîne. Le nombre minimal de fois que la particule peut se produire en C++."
+description: "System::Xml::Schema::XmlSchemaParticle::set_MinOccursString méthode. Définit le nombre sous forme de chaîne de caractères. Le nombre minimum de fois que la particule peut se produire en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.xml.schema/xmlschemaparticle/set_minoccursstring/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaparticle/set_minoccursstring/
 ## XmlSchemaParticle::set_MinOccursString method
 
 
-Définit le nombre comme une valeur de chaîne. Le nombre minimum de fois où la particule peut apparaître.
+Définit le nombre sous forme de chaîne de caractères. Le nombre minimal de fois que la particule peut se produire.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaParticle::set_MinOccursString(const String &value)

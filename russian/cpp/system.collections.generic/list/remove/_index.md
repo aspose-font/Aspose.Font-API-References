@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::List::Remove"
-linktitle: "Удалить"
+title: "System::Collections::Generic::List::Remove метод"
+linktitle: "Remove"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::List::Remove. Удаляет первое вхождение указанного элемента из списка в C++."
+description: "System::Collections::Generic::List::Remove метод. Удаляет первое вхождение указанного элемента из списка в C++."
 type: docs
 weight: 3700
 url: /ru/cpp/system.collections.generic/list/remove/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/list/remove/
 ## List::Remove method
 
 
-Удаляет первое вхождение конкретного элемента из списка.
+Удаляет первое вхождение указанного элемента из списка.
 
 ```cpp
 bool System::Collections::Generic::List<T>::Remove(const T &item) override
@@ -19,11 +19,11 @@ bool System::Collections::Generic::List<T>::Remove(const T &item) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const T\& | Элемент для удаления. |
+| item | const T\& | Элемент для удаления. |
 
 ### ReturnValue
 
-True, если элемент найден и удалён, иначе false.
+True если элемент найден и удалён, false в противном случае.
 
 ## См. также
 

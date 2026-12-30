@@ -1,10 +1,10 @@
 ---
 title: "System::Collections::InvalidatableTracker sınıfı"
 linktitle: "InvalidatableTracker"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Collections::InvalidatableTracker sınıfı. C++'ta Invalidatable nesnelerinin izleyicilerini uygulayan sınıf."
 type: docs
-weight: 1500
+weight: 1600
 url: /tr/cpp/system.collections/invalidatabletracker/
 ---
 ## InvalidatableTracker class
@@ -20,7 +20,7 @@ class InvalidatableTracker
 
 | Yöntem | Açıklama |
 | --- | --- |
-| [CheckValidity](./checkvalidity/)() const | İzlenen nesnenin durumu değişip değişmediğini kontrol eder. |
+| [CheckValidity](./checkvalidity/)() const | İzlenen nesnenin durumunun değişip değişmediğini kontrol eder. |
 | [InvalidatableTracker](./invalidatabletracker/)(Invalidatable *) | Bir izleyici nesnesi oluşturur. |
 ## Ayrıca Bakınız
 

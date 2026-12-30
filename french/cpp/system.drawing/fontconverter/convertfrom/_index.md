@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::FontConverter::ConvertFrom méthode"
+title: "System::Drawing::FontConverter::ConvertFrom method"
 linktitle: "ConvertFrom"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::FontConverter::ConvertFrom méthode. Convertit des objets en C++."
+description: "System::Drawing::FontConverter::ConvertFrom method. Convertit des objets en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.drawing/fontconverter/convertfrom/
@@ -19,8 +19,8 @@ System::SharedPtr<System::Object> System::Drawing::FontConverter::ConvertFrom(co
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| context | const System::SharedPtr\<ComponentModel::ITypeDescriptorContext\>\& | [Object](../../../system/object/) information de contexte de conversion. |
-| culture | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | Culture à utiliser lors de la conversion d'objets. |
+| context | const System::SharedPtr\<ComponentModel::ITypeDescriptorContext\>\& | [Object](../../../system/object/) informations de contexte de conversion. |
+| culture | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | Culture à utiliser lors de la conversion des objets. |
 | valeur | const System::SharedPtr\<System::Object\>\& | Un objet à convertir. |
 
 ### ReturnValue
@@ -48,8 +48,8 @@ virtual System::SharedPtr<System::Object> System::ComponentModel::TypeConverter:
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) information de contexte de conversion. |
-| culture | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | Culture à utiliser lors de la conversion d'objets. |
+| context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) informations de contexte de conversion. |
+| culture | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | Culture à utiliser lors de la conversion des objets. |
 | value | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) à convertir. |
 
 ### ReturnValue
@@ -76,8 +76,8 @@ System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::Convert
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) information de contexte de conversion. |
-| culture | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | Culture à utiliser lors de la conversion d'objets. |
+| context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) informations de contexte de conversion. |
+| culture | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | Culture à utiliser lors de la conversion des objets. |
 | valeur | const System::String\& | Valeur à convertir. |
 
 ### ReturnValue

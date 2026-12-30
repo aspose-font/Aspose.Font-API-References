@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Net::UriScheme::Https"
+title: "System::Net::UriScheme::Https field"
 linktitle: "Https"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Net::UriScheme::Https. تمثيل سلسلة HTTPS في C++."
+description: "System::Net::UriScheme::Https field. تمثيل سلسلة HTTPS في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net/urischeme/https/

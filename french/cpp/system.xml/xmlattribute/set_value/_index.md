@@ -2,7 +2,7 @@
 title: "System::Xml::XmlAttribute::set_Value méthode"
 linktitle: "set_Value"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlAttribute::set_Value method. Définit la valeur du nœud en C++."
+description: "System::Xml::XmlAttribute::set_Value méthode. Définit la valeur du nœud en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.xml/xmlattribute/set_value/
@@ -19,7 +19,7 @@ void System::Xml::XmlAttribute::set_Value(String value) override
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | La valeur à définir. |
+| valeur | Chaîne | La valeur à définir. |
 
 ## Voir aussi
 

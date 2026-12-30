@@ -1,8 +1,8 @@
 ---
-title: "System::Data::Common::DbCommand::ExecuteReader метод"
+title: "Метод System::Data::Common::DbCommand::ExecuteReader"
 linktitle: "ExecuteReader"
 second_title: "Aspose.Font для C++"
-description: "System::Data::Common::DbCommand::ExecuteReader метод. Выполняет запросную команду в C++."
+description: "Метод System::Data::Common::DbCommand::ExecuteReader. Выполняет запросную команду в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.data.common/dbcommand/executereader/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.data.common/dbcommand/executereader/
 ## DbCommand::ExecuteReader method
 
 
-Выполняет команду запроса.
+Выполняет запросную команду.
 
 ```cpp
 virtual SharedPtr<DbDataReader> System::Data::Common::DbCommand::ExecuteReader()
@@ -19,7 +19,7 @@ virtual SharedPtr<DbDataReader> System::Data::Common::DbCommand::ExecuteReader()
 
 ### ReturnValue
 
-Объект чтения данных из базы данных.
+Объект чтения данных базы данных.
 
 ## См. также
 

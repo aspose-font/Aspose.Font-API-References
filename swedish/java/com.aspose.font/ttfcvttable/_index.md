@@ -1,9 +1,9 @@
 ---
 title: "TtfCvtTable"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar Control Value Table CVT för TTF Font-filen."
+description: "Representerar Control Value Table CVT för TTF‑teckensnittfilen."
 type: docs
-weight: 91
+weight: 99
 url: /sv/java/com.aspose.font/ttfcvttable/
 ---
 **Inheritance:**
@@ -21,8 +21,8 @@ Representerar Control Value Table (CVT) i TTF-typsnittsfilen.
 | [getClass()](#getClass--) |  |
 | [getControlValues()](#getControlValues--) | Hämtar lista över värden som kan refereras av instruktioner. |
 | [getOffset()](#getOffset--) | Hämtar förskjutning från början av sfnt. |
-| [getTag()](#getTag--) | Hämtar tabellens tagg. |
-| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellarkivet. |
+| [getTag()](#getTag--) | Hämtar tabelltagg. |
+| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellens lagringsplats. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -81,17 +81,17 @@ public static String getTag()
 ```
 
 
-Hämtar tabellens tagg.
+Hämtar tabelltagg.
 
 **Returns:**
-java.lang.String - Tabellens tagg.
+java.lang.String - Tabelltagg.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
 ```
 
 
-Referens till TTF-tabellarkivet.
+Referens till TTF-tabellens lagringsplats.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - Reference to TTF table repository.

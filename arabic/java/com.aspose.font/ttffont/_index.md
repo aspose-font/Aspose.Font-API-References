@@ -1,9 +1,9 @@
 ---
 title: "TtfFont"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل خط TrueType (TTF)."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل خط TrueType TTF."
 type: docs
-weight: 94
+weight: 102
 url: /ar/java/com.aspose.font/ttffont/
 ---
 **Inheritance:**
@@ -18,9 +18,11 @@ public class TtfFont extends Font
 | طريقة | الوصف |
 | --- | --- |
 | [convert(FontType fontType)](#convert-com.aspose.font.FontType-) | يقوم بتحويل الخط إلى تنسيق آخر. |
-| [convert(FontType fontType, Collection<Integer> limitingCharacterSet)](#convert-com.aspose.font.FontType-java.util.Collection-java.lang.Integer--) | يقوم بتحويل الخط إلى تنسيق آخر مع مجموعة أحرف محدودة  *ملاحظة: نوع خط TTF مدعوم الآن فقط.* |
+| [convert(FontType fontType, ConversionOptions options)](#convert-com.aspose.font.FontType-com.aspose.font.ConversionOptions-) | يقوم بتحويل الخط إلى تنسيق آخر باستخدام خيارات التحويل المحددة. |
+| [convert(FontType fontType, Collection<Integer> limitingCharacterSet)](#convert-com.aspose.font.FontType-java.util.Collection-java.lang.Integer--) | يقوم بتحويل الخط إلى تنسيق آخر مع مجموعة أحرف محدودة |
+| [convert(FontType fontType, Collection<Integer> limitingCharacterSet, ConversionOptions options)](#convert-com.aspose.font.FontType-java.util.Collection-java.lang.Integer--com.aspose.font.ConversionOptions-) | يقوم بتحويل الخط إلى تنسيق آخر مع تحديد مجموعة الأحرف باستخدام خيارات التحويل المحددة. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAllGlyphIds()](#getAllGlyphIds--) | يعيد مصفوفة جميع معرّفات الرموز المتاحة في الخط. |
+| [getAllGlyphIds()](#getAllGlyphIds--) | يعيد مصفوفة من جميع معرفات glyph المتاحة في الخط. |
 | [getCffFont()](#getCffFont--) | يحصل على خط CFF إذا كان موجودًا. |
 | [getClass()](#getClass--) |  |
 | [getEncoding()](#getEncoding--) | يحصل على ترميز الخط. |
@@ -31,33 +33,33 @@ public class TtfFont extends Font
 | [getFontSaver()](#getFontSaver--) | يحصل على وظيفة حفظ الخط. |
 | [getFontStyle()](#getFontStyle--) | يحصل على نمط الخط. |
 | [getFontType()](#getFontType--) | يحصل على نوع الخط. |
-| [getGlyphAccessor()](#getGlyphAccessor--) | الوصول إلى رموز الخط. |
-| [getGlyphById(GlyphId id)](#getGlyphById-com.aspose.font.GlyphId-) | يعيد الرمز حسب معرّف الرمز. |
-| [getGlyphById(String glyphName)](#getGlyphById-java.lang.String-) | يعيد الرمز حسب اسم الرمز. |
-| [getGlyphById(long id)](#getGlyphById-long-) | يعيد الرمز حسب معرّف الرمز. |
-| [getGlyphComponentsById(GlyphId id, GlyphIdList componentsToPopulate)](#getGlyphComponentsById-com.aspose.font.GlyphId-com.aspose.font.GlyphIdList-) | يحصل على رمز وفقًا لمعرّف الرمز الممرّر ويملأ القائمة الممرّرة لمعرّفات الرموز بمكوّنات هذا الرمز. |
-| [getGlyphComponentsById(String glyphName, GlyphIdList componentsToPopulate)](#getGlyphComponentsById-java.lang.String-com.aspose.font.GlyphIdList-) | يحصل على رمز وفقًا لاسم الرمز الممرّر ويملأ القائمة الممرّرة لمعرّفات الرموز بمكوّنات هذا الرمز. |
-| [getGlyphComponentsById(long id, GlyphIdList componentsToPopulate)](#getGlyphComponentsById-long-com.aspose.font.GlyphIdList-) | يحصل على رمز وفقًا لفهرس الرمز الممرّر ويملأ القائمة الممرّرة لمعرّفات الرموز بمكوّنات هذا الرمز. |
-| [getGlyphIdType()](#getGlyphIdType--) | يحصل على مواصفات نوع معرّف الرمز. |
-| [getGlyphsForText(String text)](#getGlyphsForText-java.lang.String-) | احصل على تمثيل الرموز للنص. |
+| [getGlyphAccessor()](#getGlyphAccessor--) | مستخرج glyph للخط. |
+| [getGlyphById(GlyphId id)](#getGlyphById-com.aspose.font.GlyphId-) | يعيد glyph حسب معرف glyph. |
+| [getGlyphById(String glyphName)](#getGlyphById-java.lang.String-) | يعيد glyph حسب اسم glyph. |
+| [getGlyphById(long id)](#getGlyphById-long-) | يعيد glyph حسب معرف glyph. |
+| [getGlyphComponentsById(GlyphId id, GlyphIdList componentsToPopulate)](#getGlyphComponentsById-com.aspose.font.GlyphId-com.aspose.font.GlyphIdList-) | يحصل على glyph باستخدام معرف glyph الممرَّر ويملأ القائمة الممرَّرة لمعرفات glyph بمكونات هذا glyph. |
+| [getGlyphComponentsById(String glyphName, GlyphIdList componentsToPopulate)](#getGlyphComponentsById-java.lang.String-com.aspose.font.GlyphIdList-) | يحصل على glyph باستخدام اسم glyph الممرَّر ويملأ القائمة الممرَّرة لمعرفات glyph بمكونات هذا glyph. |
+| [getGlyphComponentsById(long id, GlyphIdList componentsToPopulate)](#getGlyphComponentsById-long-com.aspose.font.GlyphIdList-) | يحصل على glyph باستخدام فهرس glyph الممرَّر ويملأ القائمة الممرَّرة لمعرفات glyph بمكونات هذا glyph. |
+| [getGlyphIdType()](#getGlyphIdType--) | يحصل على مواصفة نوع معرف glyph. |
+| [getGlyphsForText(String text)](#getGlyphsForText-java.lang.String-) | احصل على تمثيل glyphs للنص. |
 | [getMetrics()](#getMetrics--) | يحصل على مقاييس الخط. |
-| [getNumGlyphs()](#getNumGlyphs--) | يحصل على عدد الرموز في الخط. |
-| [getPostscriptNames()](#getPostscriptNames--) | يحصل على أسماء خطوط Postscript. |
+| [getNumGlyphs()](#getNumGlyphs--) | يحصل على عدد glyphs في الخط. |
+| [getPostscriptNames()](#getPostscriptNames--) | يحصل على أسماء خط Postscript. |
 | [getStyle()](#getStyle--) | يحصل على نمط الخط. |
 | [getTtfTables()](#getTtfTables--) | يحصل على جداول TTF. |
 | [hashCode()](#hashCode--) |  |
-| [isSymbolic()](#isSymbolic--) | يرجع true في حالة كون الخط رمزيًا. |
+| [isSymbolic()](#isSymbolic--) | يعيد true في حالة كان الخط رمزيًا. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [open(FontDefinition fontDefinition)](#open-com.aspose.font.FontDefinition-) | يفتح خطًا باستخدام كائن FontDefinition. |
-| [open(FontType fontType, byte[] fontData)](#open-com.aspose.font.FontType-byte---) | يفتح خطًا باستخدام نوع الخط ومصفوفة بايتات بيانات الخط. |
-| [open(FontType fontType, StreamSource fontStreamSource)](#open-com.aspose.font.FontType-com.aspose.font.StreamSource-) | يفتح خطًا باستخدام نوع الخط ومصدر الدفق. |
-| [open(FontType fontType, String fileName)](#open-com.aspose.font.FontType-java.lang.String-) | يفتح خطًا باستخدام نوع الخط واسم ملف الخط. |
+| [open(FontType fontType, byte[] fontData)](#open-com.aspose.font.FontType-byte---) | يفتح خطًا، باستخدام نوع الخط ومصفوفة بايت لبيانات الخط. |
+| [open(FontType fontType, StreamSource fontStreamSource)](#open-com.aspose.font.FontType-com.aspose.font.StreamSource-) | يفتح خطًا، باستخدام نوع الخط ومصدر الدفق. |
+| [open(FontType fontType, String fileName)](#open-com.aspose.font.FontType-java.lang.String-) | يفتح خطًا، باستخدام نوع الخط واسم ملف الخط. |
 | [save(OutputStream stream)](#save-java.io.OutputStream-) | يحفظ الخط بالتنسيق الأصلي. |
 | [save(String fileName)](#save-java.lang.String-) | يحفظ الخط بالتنسيق الأصلي. |
 | [saveToFormat(OutputStream stream, FontSavingFormats outFormat)](#saveToFormat-java.io.OutputStream-com.aspose.font.FontSavingFormats-) | يحفظ الخط بالتنسيق المحدد. |
 | [setFontFamily(String value)](#setFontFamily-java.lang.String-) | يضبط عائلة الخط. |
-| [setFontName(String value)](#setFontName-java.lang.String-) | يضبط اسم وجه الخط. |
+| [setFontName(String value)](#setFontName-java.lang.String-) | يضبط اسم واجهة الخط. |
 | [setStyle(String value)](#setStyle-java.lang.String-) | يضبط نمط الخط. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
@@ -69,7 +71,7 @@ public Font convert(FontType fontType)
 ```
 
 
-يحوّل الخط إلى تنسيق آخر. ملاحظة: نوع خط TTF مدعوم الآن فقط.
+يحوّل الخط إلى تنسيق آخر. ملاحظة: أنواع خطوط TTF و CFF مدعومة الآن فقط.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -78,22 +80,59 @@ public Font convert(FontType fontType)
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font converted into new format.
+### convert(FontType fontType, ConversionOptions options) {#convert-com.aspose.font.FontType-com.aspose.font.ConversionOptions-}
+```
+public FontConversionResult convert(FontType fontType, ConversionOptions options)
+```
+
+
+يقوم بتحويل الخط إلى تنسيق آخر باستخدام خيارات التحويل المحددة.
+
+ملاحظة: أنواع خطوط TTF و CFF مدعومة الآن فقط.
+
+**Parameters:**
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| fontType | [FontType](../../com.aspose.font/fonttype) | نوع تنسيق الخط للتحويل إليه. |
+| options | [ConversionOptions](../../com.aspose.font/conversionoptions) | الخيارات التي تتحكم في عملية التحويل. |
+
+**Returns:**
+[FontConversionResult](../../com.aspose.font/fontconversionresult) - A conversion result containing the converted font and additional conversion-specific information, if available.
 ### convert(FontType fontType, Collection<Integer> limitingCharacterSet) {#convert-com.aspose.font.FontType-java.util.Collection-java.lang.Integer--}
 ```
 public Font convert(FontType fontType, Collection<Integer> limitingCharacterSet)
 ```
 
 
-يقوم بتحويل الخط إلى تنسيق آخر مع مجموعة أحرف محدودة  *ملاحظة: نوع خط TTF مدعوم الآن فقط.*
+يقوم بتحويل الخط إلى تنسيق آخر مع مجموعة أحرف محدودة
+
+ملاحظة: أنواع خطوط TTF و CFF مدعومة الآن فقط.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | fontType | [FontType](../../com.aspose.font/fonttype) | نوع تنسيق الخط للتحويل إليه. |
-| limitingCharacterSet | java.util.Collection<java.lang.Integer> | مجموعة الأحرف المحدودة. |
+| limitingCharacterSet | java.util.Collection<java.lang.Integer> | مجموعة من رموز الأحرف التي تحدد أي الرموز (glyphs) تُدرج في الخط الناتج. مرّر null لتحويل الخط دون تقييد مجموعة الرموز. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font converted into new format.
+### convert(FontType fontType, Collection<Integer> limitingCharacterSet, ConversionOptions options) {#convert-com.aspose.font.FontType-java.util.Collection-java.lang.Integer--com.aspose.font.ConversionOptions-}
+```
+public FontConversionResult convert(FontType fontType, Collection<Integer> limitingCharacterSet, ConversionOptions options)
+```
+
+
+يقوم بتحويل الخط إلى تنسيق آخر مع تحديد مجموعة الأحرف باستخدام خيارات التحويل المحددة.
+
+**Parameters:**
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| fontType | [FontType](../../com.aspose.font/fonttype) | نوع تنسيق الخط للتحويل إليه. |
+| limitingCharacterSet | java.util.Collection<java.lang.Integer> | مجموعة من رموز الأحرف التي تحدد أي الرموز (glyphs) تُدرج في الخط الناتج. مرّر null لتحويل الخط دون تقييد مجموعة الرموز. |
+| options | [ConversionOptions](../../com.aspose.font/conversionoptions) | الخيارات التي تتحكم في عملية التحويل. |
+
+**Returns:**
+[FontConversionResult](../../com.aspose.font/fontconversionresult) - A conversion result containing the converted font and additional conversion-specific information, if available
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)
@@ -115,10 +154,10 @@ public GlyphId[] getAllGlyphIds()
 ```
 
 
-يرجع مصفوفة من جميع معرفات الرموز المتاحة في الخط. معرف الرمز هو رقم فريد للرمز، يعتمد على نوع الخط. يمكن أن يكون معرف رمز خط TTF مثالًا على الفئة ( GlyphStringId ) أو الفئة ( GlyphUInt32Id ). دعم عنوان الرموز بالاسم (string) متاح لخطوط TTF عبر تعيين جدول Post. في حالة وجود خط CFF داخل، تُستخدم هياكل CFF لتحديد الرموز بالاسم.
+يرجع مصفوفة من جميع معرفات الرموز (glyph ids) المتاحة في الخط. معرف الرمز هو رقم فريد للرمز، يعتمد على نوع الخط. يمكن أن يكون معرف رمز خط TTF مثالًا على الفئة ( GlyphStringId ) أو الفئة ( GlyphUInt32Id ). يتم دعم عنونة الرموز بالاسم (string) لخطوط TTF عبر تعيين جدول Post. في حالة وجود خط CFF، تُستخدم هياكل CFF لعناوين الرموز بالاسم.
 
 **Returns:**
-com.aspose.font.GlyphId[] - معرفات الرموز.
+com.aspose.font.GlyphId[] - معرّفات الرموز.
 ### getCffFont() {#getCffFont--}
 ```
 public Font getCffFont()
@@ -178,7 +217,7 @@ public String getFontName()
 يحصل على اسم واجهة الخط.
 
 **Returns:**
-java.lang.String - اسم وجه الخط.
+java.lang.String - اسم واجهة الخط.
 ### getFontNames() {#getFontNames--}
 ```
 public MultiLanguageString getFontNames()
@@ -205,7 +244,7 @@ public int getFontStyle()
 ```
 
 
-يحصل على نمط الخط. هذه قيمة محسوبة وممثلة بنوع عام.
+يحصل على نمط الخط. هذه قيمة محسوبة وممثلة في نوع عام.
 
 **Returns:**
 int - نمط الخط. عادةً، مزيج من قيم أعلام ثابتة لفئة FontStyle أو 0.
@@ -235,7 +274,7 @@ public Glyph getGlyphById(GlyphId id)
 ```
 
 
-يُعيد الرمز وفقًا لمعرف الرمز. معرف الرمز هو رقم فريد للرمز، يعتمد على نوع الخط. يمكن أن يكون معرف رمز خط TTF مثالًا على فئة ( GlyphStringId ) أو فئة ( GlyphUInt32Id ). يتم دعم عنونة الرموز بالاسم (string) لخطوط TTF عبر تعيين جدول Post. في حالة وجود خط CFF، تُستخدم هياكل CFF لعناوين الرموز بالاسم.
+يرجع الرمز وفقًا لمعرف الرمز. معرف الرمز هو رقم فريد للرمز، يعتمد على نوع الخط. يمكن أن يكون معرف رمز خط TTF مثالًا على الفئة ( GlyphStringId ) أو الفئة ( GlyphUInt32Id ). يتم دعم عنونة الرموز بالاسم (string) لخطوط TTF عبر تعيين جدول Post. في حالة وجود خط CFF، تُستخدم هياكل CFF لعناوين الرموز بالاسم.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -250,12 +289,12 @@ public Glyph getGlyphById(String glyphName)
 ```
 
 
-يُعيد الرمز وفقًا لاسم الرمز. يتم دعم عنونة الرموز بالاسم (string) لخطوط TTF عبر تعيين جدول Post. في حالة وجود خط CFF، تُستخدم هياكل CFF لعناوين الرموز بالاسم.
+يرجع الرمز وفقًا لاسم الرمز. يتم دعم عنونة الرموز بالاسم (string) لخطوط TTF عبر تعيين جدول Post. في حالة وجود خط CFF، تُستخدم هياكل CFF لعناوين الرموز بالاسم.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphName | java.lang.String | معرف سلسلة الرمز. |
+| glyphName | java.lang.String | معرف سلسلة Glyph. |
 
 **Returns:**
 [Glyph](../../com.aspose.font/glyph) - Glyph.
@@ -265,12 +304,12 @@ public Glyph getGlyphById(long id)
 ```
 
 
-يعيد الرمز حسب معرّف الرمز.
+يعيد glyph حسب معرف glyph.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| معرف | long | فهرس الرمز. |
+| id | long | فهرس Glyph. |
 
 **Returns:**
 [Glyph](../../com.aspose.font/glyph) - Glyph.
@@ -280,17 +319,17 @@ public void getGlyphComponentsById(GlyphId id, GlyphIdList componentsToPopulate)
 ```
 
 
-يحصل على رمز وفقًا لمعرف الرمز الممرر ويملأ القائمة الممررة لمعرفات الرموز بمكونات هذا الرمز. معرف الرمز هو رقم فريد للرمز، يعتمد على نوع الخط. يمكن أن يكون معرف رمز خط TTF مثالًا على فئة ( GlyphStringId ) أو فئة ( GlyphUInt32Id ). يتم دعم عنونة الرموز بالاسم (string) لخطوط TTF عبر تعيين جدول Post. في حالة وجود خط CFF، تُستخدم هياكل CFF لعناوين الرموز بالاسم.
+يجلب Glyph باستخدام معرف Glyph الممرّر ويملأ القائمة الممرّرة لمعرفات Glyph بمكوّنات هذا Glyph. معرف Glyph هو رقم فريد لـ Glyph، يعتمد على نوع الخط. يمكن أن يكون معرف Glyph لخط TTF مثالاً على الفئة ( GlyphStringId ) أو الفئة ( GlyphUInt32Id ). يتم دعم عنونة Glyph بالاسم (string) للخطوط TTF عبر تعيين جدول Post. في حالة وجود خط CFF، تُستخدم هياكل CFF لعناوين Glyph بالاسم.
 
 --------------------
 
-يجب تمرير مجموعة فارغة componentsToPopulate التي ستحتوي على قائمة معرفات مكونات الرموز.
+يجب تمرير مجموعة فارغة componentsToPopulate التي ستحتوي على قائمة معرفات مكوّنات glyph.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| id | [GlyphId](../../com.aspose.font/glyphid) | معرف الرمز. |
-| componentsToPopulate | [GlyphIdList](../../com.aspose.font/glyphidlist) | قائمة بمعرفات الرموز للتعبئة. |
+| id | [GlyphId](../../com.aspose.font/glyphid) | معرف Glyph. |
+| componentsToPopulate | [GlyphIdList](../../com.aspose.font/glyphidlist) | قائمة بمعرفات glyph للتعبئة. |
 
 ### getGlyphComponentsById(String glyphName, GlyphIdList componentsToPopulate) {#getGlyphComponentsById-java.lang.String-com.aspose.font.GlyphIdList-}
 ```
@@ -298,17 +337,17 @@ public void getGlyphComponentsById(String glyphName, GlyphIdList componentsToPop
 ```
 
 
-يحصل على رمز وفقًا لاسم الرمز الممرّر ويملأ القائمة الممرّرة لمعرّفات الرموز بمكوّنات هذا الرمز.
+يحصل على glyph باستخدام اسم glyph الممرَّر ويملأ القائمة الممرَّرة لمعرفات glyph بمكونات هذا glyph.
 
 --------------------
 
-يجب تمرير مجموعة فارغة componentsToPopulate التي ستحتوي على قائمة معرفات مكونات الرموز.
+يجب تمرير مجموعة فارغة componentsToPopulate التي ستحتوي على قائمة معرفات مكوّنات glyph.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphName | java.lang.String | اسم الرمز. |
-| componentsToPopulate | [GlyphIdList](../../com.aspose.font/glyphidlist) | قائمة بمعرفات الرموز للتعبئة. |
+| glyphName | java.lang.String | اسم Glyph. |
+| componentsToPopulate | [GlyphIdList](../../com.aspose.font/glyphidlist) | قائمة بمعرفات glyph للتعبئة. |
 
 ### getGlyphComponentsById(long id, GlyphIdList componentsToPopulate) {#getGlyphComponentsById-long-com.aspose.font.GlyphIdList-}
 ```
@@ -316,17 +355,17 @@ public void getGlyphComponentsById(long id, GlyphIdList componentsToPopulate)
 ```
 
 
-يحصل على رمز وفقًا لفهرس الرمز الممرّر ويملأ القائمة الممرّرة لمعرّفات الرموز بمكوّنات هذا الرمز.
+يحصل على glyph باستخدام فهرس glyph الممرَّر ويملأ القائمة الممرَّرة لمعرفات glyph بمكونات هذا glyph.
 
 --------------------
 
-يجب تمرير مجموعة فارغة componentsToPopulate التي ستحتوي على قائمة معرفات مكونات الرموز.
+يجب تمرير مجموعة فارغة componentsToPopulate التي ستحتوي على قائمة معرفات مكوّنات glyph.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| معرف | long | فهرس الرمز. |
-| componentsToPopulate | [GlyphIdList](../../com.aspose.font/glyphidlist) | قائمة بمعرفات الرموز للتعبئة. |
+| id | long | فهرس Glyph. |
+| componentsToPopulate | [GlyphIdList](../../com.aspose.font/glyphidlist) | قائمة بمعرفات glyph للتعبئة. |
 
 ### getGlyphIdType() {#getGlyphIdType--}
 ```
@@ -334,7 +373,7 @@ public GlyphIdType getGlyphIdType()
 ```
 
 
-يحصل على مواصفات نوع معرّف الرمز.
+يحصل على مواصفة نوع معرف glyph.
 
 **Returns:**
 [GlyphIdType](../../com.aspose.font/glyphidtype) - Glyph id type specification.
@@ -344,7 +383,7 @@ public GlyphId[] getGlyphsForText(String text)
 ```
 
 
-احصل على تمثيل الرموز للنص.
+احصل على تمثيل glyphs للنص.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -369,17 +408,17 @@ public int getNumGlyphs()
 ```
 
 
-يحصل على عدد الرموز في الخط.
+يحصل على عدد glyphs في الخط.
 
 **Returns:**
-int - عدد الرموز في الخط.
+int - عدد glyphs في Font.
 ### getPostscriptNames() {#getPostscriptNames--}
 ```
 public MultiLanguageString getPostscriptNames()
 ```
 
 
-يحصل على أسماء خطوط Postscript.
+يحصل على أسماء خط Postscript.
 
 **Returns:**
 [MultiLanguageString](../../com.aspose.font/multilanguagestring) - Postscript font names.
@@ -389,10 +428,10 @@ public String getStyle()
 ```
 
 
-يحصل على نمط الخط. هذه قيمة سلسلة خام مقدمة من ملف الخط.
+يجلب نمط Font. هذه قيمة سلسلة خام مقدمة من ملف Font.
 
 **Returns:**
-java.lang.String - نمط الخط.
+java.lang.String - نمط Font.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
@@ -419,10 +458,10 @@ public boolean isSymbolic()
 ```
 
 
-يرجع true في حالة كون الخط رمزيًا.
+يعيد true في حالة كان الخط رمزيًا.
 
 **Returns:**
-boolean - صحيح في حالة كان الخط رمزيًا.
+boolean - صحيح في حالة كون Font رمزيًا.
 ### notify() {#notify--}
 ```
 public final native void notify()
@@ -450,7 +489,7 @@ public static Font open(FontDefinition fontDefinition)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fontDefinition | [FontDefinition](../../com.aspose.font/fontdefinition) | كائن تعريف الخط. |
+| fontDefinition | [FontDefinition](../../com.aspose.font/fontdefinition) | كائن تعريف Font. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.
@@ -460,12 +499,12 @@ public static Font open(FontType fontType, byte[] fontData)
 ```
 
 
-يفتح خطًا باستخدام نوع الخط ومصفوفة بايتات بيانات الخط.
+يفتح خطًا، باستخدام نوع الخط ومصفوفة بايت لبيانات الخط.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fontType | [FontType](../../com.aspose.font/fonttype) | نوع الخط. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | نوع Font. |
 | fontData | byte[] | مصفوفة بايت لتحميل الخط منها. |
 
 **Returns:**
@@ -476,13 +515,13 @@ public static Font open(FontType fontType, StreamSource fontStreamSource)
 ```
 
 
-يفتح خطًا باستخدام نوع الخط ومصدر الدفق.
+يفتح خطًا، باستخدام نوع الخط ومصدر الدفق.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fontType | [FontType](../../com.aspose.font/fonttype) | نوع الخط. |
-| fontStreamSource | [StreamSource](../../com.aspose.font/streamsource) | مصدر الدفق للخط. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | نوع Font. |
+| fontStreamSource | [StreamSource](../../com.aspose.font/streamsource) | مصدر Stream للخط. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.
@@ -492,13 +531,13 @@ public static Font open(FontType fontType, String fileName)
 ```
 
 
-يفتح خطًا باستخدام نوع الخط واسم ملف الخط.
+يفتح خطًا، باستخدام نوع الخط واسم ملف الخط.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fontType | [FontType](../../com.aspose.font/fonttype) | نوع الخط. |
-| fileName | java.lang.String | اسم ملف الخط. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | نوع Font. |
+| fileName | java.lang.String | اسم ملف Font. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.
@@ -523,7 +562,7 @@ public void save(OutputStream stream)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | java.io.OutputStream | دفق لحفظ الخط. |
+| stream | java.io.OutputStream | دفق لحفظ الخط. |
 
 ### save(String fileName) {#save-java.lang.String-}
 ```
@@ -559,7 +598,7 @@ public void saveToFormat(OutputStream stream, FontSavingFormats outFormat)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | java.io.OutputStream | دفق لحفظ الخط |
+| stream | java.io.OutputStream | دفق لحفظ الخط |
 | outFormat | [FontSavingFormats](../../com.aspose.font/fontsavingformats) | الصيغة المطلوبة |
 
 ### setFontFamily(String value) {#setFontFamily-java.lang.String-}
@@ -581,12 +620,12 @@ public void setFontName(String value)
 ```
 
 
-يضبط اسم وجه الخط.
+يضبط اسم واجهة الخط.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| القيمة | java.lang.String | اسم واجهة الخط الجديدة. |
+| القيمة | java.lang.String | اسم واجهة الخط الجديد. |
 
 ### setStyle(String value) {#setStyle-java.lang.String-}
 ```

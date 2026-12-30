@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttflocatable/
 ## TtfLocaTable class
 
 
-Rappresenta la tabella "loca" del file TTF [Font](../../aspose.font/font/).
+Rappresenta la tabella "loca" del file [Font](../../aspose.font/font/) TTF.
 
 ```cpp
 class TtfLocaTable : public Aspose::Font::TtfTables::TtfTableBase

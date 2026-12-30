@@ -19,8 +19,8 @@ System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush(const ArrayPtr<
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Punkte | const ArrayPtr\<Point\>\& | Ein Array, das die Scheitelpunkte des Pfads enthält |
-| wrapMode | WrapMode | Gibt an, wie die von einem Pinsel, der durch das zu erstellende Objekt dargestellt wird, gezeichneten Füllungen gekachelt werden sollen. |
+| points | const ArrayPtr\<Point\>\& | Ein Array, das die Scheitelpunkte des Pfads enthält. |
+| wrapMode | WrapMode | Gibt an, wie die von einem Pinsel, der durch das zu erstellende Objekt dargestellt wird, gezeichneten Füllungen gekachelt werden sollen |
 
 ## Siehe auch
 
@@ -42,8 +42,8 @@ System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush(const ArrayPtr<
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Punkte | const ArrayPtr\<PointF\>\& | Ein Array, das die Scheitelpunkte des Pfads enthält |
-| wrapMode | WrapMode | Gibt an, wie die von einem Pinsel, der durch das zu erstellende Objekt dargestellt wird, gezeichneten Füllungen gekachelt werden sollen. |
+| points | const ArrayPtr\<PointF\>\& | Ein Array, das die Scheitelpunkte des Pfads enthält. |
+| wrapMode | WrapMode | Gibt an, wie die von einem Pinsel, der durch das zu erstellende Objekt dargestellt wird, gezeichneten Füllungen gekachelt werden sollen |
 ## Hinweise
 
 
@@ -68,7 +68,7 @@ System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush(const SharedPtr
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | const SharedPtr\<GraphicsPath\>\& | Ein [GraphicsPath](../../graphicspath/)-Objekt, das einen Pfad definiert, der vom zu erstellenden Objekt gefüllt wird. |
+| path | const SharedPtr\<GraphicsPath\>\& | Ein [GraphicsPath](../../graphicspath/)-Objekt, das einen Pfad angibt, der vom zu erstellenden Objekt gefüllt wird. |
 
 ## Siehe auch
 

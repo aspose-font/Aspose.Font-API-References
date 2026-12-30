@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::DSA::VerifyData"
+title: "System::Security::Cryptography::DSA::VerifyData طريقة"
 linktitle: "VerifyData"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::DSA::VerifyData. تتحقق من أن توقيع البيانات المحددة صالح في C++."
+description: "System::Security::Cryptography::DSA::VerifyData طريقة. يتحقق من أن توقيع البيانات المحددة صالح في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.security.cryptography/dsa/verifydata/
@@ -19,7 +19,7 @@ bool System::Security::Cryptography::DSA::VerifyData(const ByteArrayPtr &data, c
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| البيانات | const ByteArrayPtr\& | بيانات موقعة. |
+| بيانات | const ByteArrayPtr\& | البيانات الموقعة. |
 | التوقيع | const ByteArrayPtr\& | بيانات التوقيع. |
 | hash_algorithm | const HashAlgorithmName\& | خوارزمية التجزئة. إرجاع true إذا كان التوقيع صالحًا، وإلا - false. |
 
@@ -41,9 +41,9 @@ bool System::Security::Cryptography::DSA::VerifyData(const ByteArrayPtr &data, i
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| البيانات | const ByteArrayPtr\& | بيانات موقعة. |
-| إزاحة | int32_t | الإزاحة في **data**. |
-| count | int32_t | عدد البايتات لتجزئتها. |
+| بيانات | const ByteArrayPtr\& | البيانات الموقعة. |
+| الإزاحة | int32_t | الإزاحة في **data**. |
+| عدد | int32_t | عدد البايتات لتجزئتها. |
 | التوقيع | const ByteArrayPtr\& | بيانات التوقيع. |
 | hash_algorithm | const HashAlgorithmName\& | خوارزمية التجزئة. إرجاع true إذا كان التوقيع صالحًا، وإلا - false. |
 
@@ -56,7 +56,7 @@ bool System::Security::Cryptography::DSA::VerifyData(const ByteArrayPtr &data, i
 ## DSA::VerifyData(const StreamPtr\&, const ByteArrayPtr\&, const HashAlgorithmName\&) method
 
 
-يتحقق من أن توقيع تدفق البيانات الثنائية المحدد صالح.
+يتحقق من أن توقيع تدفق الباينري المحدد صالح.
 
 ```cpp
 bool System::Security::Cryptography::DSA::VerifyData(const StreamPtr &stream, const ByteArrayPtr &signature, const HashAlgorithmName &hash_algorithm)
@@ -65,7 +65,7 @@ bool System::Security::Cryptography::DSA::VerifyData(const StreamPtr &stream, co
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | const StreamPtr\& | بيانات موقعة. |
+| دفق | const StreamPtr\& | البيانات الموقعة. |
 | التوقيع | const ByteArrayPtr\& | بيانات التوقيع. |
 | hash_algorithm | const HashAlgorithmName\& | خوارزمية التجزئة. إرجاع true إذا كان التوقيع صالحًا، وإلا - false. |
 

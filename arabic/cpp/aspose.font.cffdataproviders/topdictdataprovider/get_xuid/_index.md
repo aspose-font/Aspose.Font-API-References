@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::CffDataProviders::TopDictDataProvider::get_Xuid"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_Xuid method"
 linktitle: "get_Xuid"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::CffDataProviders::TopDictDataProvider::get_Xuid. يحصل/يضبط XUID في C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_Xuid method. يحصل/يضبط XUID في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_xuid/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CredentialCache::get_DefaultNetworkCredentials метод"
-linktitle: "get_DefaultNetworkCredentials"
+title: "System::Net::WebRequest::get_Headers method"
+linktitle: "System::Net::WebRequest::get_Headers method. Получает коллекцию HTTP-заголовков в C++."
 second_title: "Aspose.Font для C++"
-description: "System::Net::CredentialCache::get_DefaultNetworkCredentials метод. Возвращает сетевые учетные данные текущего пользователя или приложения в C++."
+description: "System::Net::WebRequest::get_PreAuthenticate method"
 type: docs
 weight: 200
 url: /ru/cpp/system.net/credentialcache/get_defaultnetworkcredentials/

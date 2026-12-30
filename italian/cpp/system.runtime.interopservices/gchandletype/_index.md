@@ -1,16 +1,16 @@
 ---
-title: "enum System::Runtime::InteropServices::GCHandleType"
+title: "Enum System::Runtime::InteropServices::GCHandleType"
 linktitle: "GCHandleType"
 second_title: "Aspose.Font per C++"
-description: "enum System::Runtime::InteropServices::GCHandleType. Definisce come l'handle è trattato dal garbage collector in C++."
+description: "Enum System::Runtime::InteropServices::GCHandleType. Definisce come il gestore è trattato dal garbage collector in C++."
 type: docs
-weight: 200
+weight: 500
 url: /it/cpp/system.runtime.interopservices/gchandletype/
 ---
 ## GCHandleType enum
 
 
-Definisce come l'handle viene gestito dal garbage collector.
+Definisce come l'handle viene trattato dal garbage collector.
 
 ```cpp
 enum class GCHandleType
@@ -20,10 +20,10 @@ enum class GCHandleType
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| Weak | 0 | Puntatore Weak. |
-| WeakTrackResurrection | 1 | Puntatore Weak con resurrezione tracciata. |
-| Normal | 2 | Puntatore Strong. |
-| Pinned | 3 | Puntatore Pinned (non eliminabile). |
+| Weak | 0 | Puntatore debole. |
+| WeakTrackResurrection | 1 | Puntatore debole con resurrezione tracciata. |
+| Normal | 2 | Puntatore forte. |
+| Fissato | 3 | Puntatore fissato (non eliminabile). |
 
 ## Vedi anche
 

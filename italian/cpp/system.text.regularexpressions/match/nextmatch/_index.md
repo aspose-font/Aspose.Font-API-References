@@ -19,7 +19,7 @@ MatchPtr System::Text::RegularExpressions::Match::NextMatch()
 
 ### ReturnValue
 
-Prossimo match.
+Prossima corrispondenza.
 
 ## Vedi anche
 

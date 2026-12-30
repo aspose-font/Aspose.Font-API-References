@@ -1,10 +1,10 @@
 ---
-title: "classe System::Threading::ManualResetEvent"
+title: "Classe System::Threading::ManualResetEvent"
 linktitle: "ManualResetEvent"
 second_title: "Aspose.Font pour C++"
-description: "classe System::Threading::ManualResetEvent. Événement qui notifie le thread en attente et qui ne se réinitialise pas automatiquement. Les objets de cette classe ne doivent être alloués qu'à l'aide de la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour la transmettre aux fonctions en argument en C++."
+description: "Classe System::Threading::ManualResetEvent. Événement qui notifie le thread en attente et qui ne se réinitialise pas automatiquement. Les objets de cette classe ne doivent être alloués qu’en utilisant la fonction System::MakeObject(). Ne créez jamais d’instance de ce type sur la pile ou avec l’opérateur new, car cela entraînera des erreurs d’exécution et/ou des échecs d’assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour la passer aux fonctions en tant qu’argument en C++."
 type: docs
-weight: 700
+weight: 900
 url: /fr/cpp/system.threading/manualresetevent/
 ---
 ## ManualResetEvent class
@@ -25,7 +25,7 @@ class ManualResetEvent : public System::Threading::EventWaitHandle
 
 | Champ | Description |
 | --- | --- |
-| static [WaitTimeout](../waithandle/waittimeout/) | Valeur spéciale à renvoyer par la fonction, sinon renvoie l’indice de l’objet signalé dans le tableau, si le délai d’attente dépasse et qu’aucun signal n’est reçu. |
+| static [WaitTimeout](../waithandle/waittimeout/) | Valeur spéciale à renvoyer par la fonction sinon renvoie l'index de l'objet signalé dans le tableau, si le délai d'attente dépasse et rien ne signale. |
 ## Voir aussi
 
 * Class [EventWaitHandle](../eventwaithandle/)

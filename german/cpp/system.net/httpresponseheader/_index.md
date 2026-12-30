@@ -1,16 +1,16 @@
 ---
-title: "System::Net::HttpResponseHeader-Enum"
+title: "System::Net::HttpResponseHeader enum"
 linktitle: "HttpResponseHeader"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpResponseHeader-Enum. Enumeriert die HTTP-Antwortheader in C++."
+description: "System::Net::HttpResponseHeader enum. Enumeriert die HTTP-Antwort-Header in C++."
 type: docs
-weight: 4500
+weight: 4600
 url: /de/cpp/system.net/httpresponseheader/
 ---
 ## HttpResponseHeader enum
 
 
-Enumeriert die HTTP-Antwort-Header.
+Enumeriert die HTTP-Antwort‑Header.
 
 ```cpp
 enum class HttpResponseHeader
@@ -41,7 +41,7 @@ enum class HttpResponseHeader
 | Expires | 18 | Der 'Expires'-Header. |
 | LastModified | 19 | Der 'Last-Modified'-Header. |
 | AcceptRanges | 20 | Der 'Accept-Ranges'-Header. |
-| Age | 21 | Der 'Age'-Header. |
+| Alter | 21 | Der 'Age'-Header. |
 | ETag | 22 | Der 'ETag'-Header. |
 | Location | 23 | Der 'Location'-Header. |
 | ProxyAuthenticate | 24 | Der 'Proxy-Authenticate'-Header. |

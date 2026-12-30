@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Path::DirectorySeparatorChar champ"
+title: "System::IO::Path::DirectorySeparatorChar field"
 linktitle: "DirectorySeparatorChar"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::Path::DirectorySeparatorChar champ. Un caractère utilisé pour séparer les niveaux de répertoire dans un chemin en C++."
+description: "System::IO::Path::DirectorySeparatorChar field. Un caractère utilisé pour séparer les niveaux de répertoires dans un chemin en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.io/path/directoryseparatorchar/

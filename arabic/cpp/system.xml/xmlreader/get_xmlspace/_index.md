@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlReader::get_XmlSpace"
+title: "System::Xml::XmlReader::get_XmlSpace طريقة"
 linktitle: "get_XmlSpace"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReader::get_XmlSpace. عند تجاوزها في فئة مشتقة، يحصل على نطاق xml:space الحالي في C++."
+description: "System::Xml::XmlReader::get_XmlSpace طريقة. عند تجاوزها في فئة مشتقة، يحصل على نطاق xml:space الحالي في C++."
 type: docs
 weight: 2700
 url: /ar/cpp/system.xml/xmlreader/get_xmlspace/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/get_xmlspace/
 ## XmlReader::get_XmlSpace method
 
 
-عند تجاوزها في فئة مشتقة، تحصل على نطاق **xml:space** الحالي.
+عند تجاوزها في فئة مشتقة، يحصل على نطاق **xml:space** الحالي.
 
 ```cpp
 virtual System::Xml::XmlSpace System::Xml::XmlReader::get_XmlSpace()
@@ -19,7 +19,7 @@ virtual System::Xml::XmlSpace System::Xml::XmlReader::get_XmlSpace()
 
 ### ReturnValue
 
-أحد قيم [XmlSpace](../../xmlspace/). إذا لم يكن هناك نطاق **xml:space**، فإن هذه القيمة تُعيّن افتراضيًا إلى [XmlSpace::None](../../xmlspace/).
+إحدى قيم [XmlSpace](../../xmlspace/). إذا لم يكن هناك نطاق **xml:space**، فإن هذه القيمة تُعَدّ افتراضيًا إلى [XmlSpace::None](../../xmlspace/).
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Guid::operator!="
+title: "System::Guid::operator!= طريقة"
 linktitle: "operator!="
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Guid::operator!=. تحدد ما إذا كانت GUIDs الممثلة بواسطة الكائن الحالي والكائن المحدد غير متساوية في C++."
+description: "طريقة System::Guid::operator!=. تحدد ما إذا كانت GUIDs التي يمثلها الكائن الحالي والكائن المحدد غير متساوية في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system/guid/operator!=/
@@ -23,11 +23,10 @@ bool System::Guid::operator!=(const Guid &b) const
 
 ### ReturnValue
 
-صحيح إذا كانت GUIDs الممثلة بواسطة الكائن الحالي والكائن المحدد غير متساوية، وإلا - خطأ
+صحيح إذا كانت GUIDs التي يمثلها الكائن الحالي والكائن المحدد غير متساوية، وإلا - خطأ
 
 ## انظر أيضًا
 
-* Class [Guid](../)
 * Class [Guid](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

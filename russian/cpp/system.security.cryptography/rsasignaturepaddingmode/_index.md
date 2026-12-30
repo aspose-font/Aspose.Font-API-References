@@ -1,8 +1,8 @@
 ---
-title: "Перечисление System::Security::Cryptography::RSASignaturePaddingMode"
+title: "System::Security::Cryptography::RSASignaturePaddingMode перечисление"
 linktitle: "RSASignaturePaddingMode"
 second_title: "Aspose.Font для C++"
-description: "Перечисление System::Security::Cryptography::RSASignaturePaddingMode. Режим заполнения, используемый при создании или проверке подписей RSA в C++."
+description: "System::Security::Cryptography::RSASignaturePaddingMode перечисление. Режим заполнения, используемый при создании или проверке подписей RSA в C++."
 type: docs
 weight: 6100
 url: /ru/cpp/system.security.cryptography/rsasignaturepaddingmode/
@@ -21,7 +21,7 @@ enum class RSASignaturePaddingMode
 | Имя | Значение | Описание |
 | --- | --- | --- |
 | Pkcs1 | 0 | PKCS #1 v1.5. |
-| Pss | 1 | Схема вероятностных подписей. |
+| Pss | 1 | Вероятностная схема подписи. |
 
 ## См. также
 

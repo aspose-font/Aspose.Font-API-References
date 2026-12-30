@@ -2,7 +2,7 @@
 title: "System::Collections::IListImplValueType::GetEnumerator طريقة"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::IListImplValueType::GetEnumerator طريقة. تنفيذ IEnumerable.GetEnumerator() يُعيد عدادًا يتكرر عبر مجموعة في C++."
+description: "System::Collections::IListImplValueType::GetEnumerator طريقة. تنفيذ IEnumerable.GetEnumerator() يُرجع عدّادًا يتنقل عبر مجموعة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.collections/ilistimplvaluetype/getenumerator/

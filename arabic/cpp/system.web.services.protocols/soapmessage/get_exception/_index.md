@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::get_Exception method"
+title: "طريقة System::Web::Services::Protocols::SoapMessage::get_Exception"
 linktitle: "get_Exception"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Protocols::SoapMessage::get_Exception method. يحصل على الاستثناء الذي يتم إلقاؤه بواسطة طريقة خدمة XML Web في C++."
+description: "طريقة System::Web::Services::Protocols::SoapMessage::get_Exception. يحصل على الاستثناء الذي يتم إلقاؤه بواسطة طريقة خدمة الويب XML في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.web.services.protocols/soapmessage/get_exception/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services.protocols/soapmessage/get_exception/
 ## SoapMessage::get_Exception method
 
 
-يحصل على الاستثناء الذي يتم إلقاؤه بواسطة طريقة خدمة XML [Web](../../../system.web/)
+يحصل على الاستثناء الذي يتم إلقاؤه بواسطة طريقة خدمة [Web](../../../system.web/) XML.
 
 ```cpp
 SoapException System::Web::Services::Protocols::SoapMessage::get_Exception()
@@ -19,7 +19,7 @@ SoapException System::Web::Services::Protocols::SoapMessage::get_Exception()
 
 ### ReturnValue
 
-الاستثناء الذي يتم إلقاؤه بواسطة طريقة خدمة XML [Web](../../../system.web/)
+الاستثناء الذي يتم إلقاؤه بواسطة طريقة خدمة [Web](../../../system.web/) XML.
 
 ## انظر أيضًا
 

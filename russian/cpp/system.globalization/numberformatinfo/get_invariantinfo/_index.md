@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/numberformatinfo/get_invariantinfo/
 ## NumberFormatInfo::get_InvariantInfo method
 
 
-Получает информацию о числовом формате, определённую инвариантной культурой.
+Получает информацию о числовом формате, определённую нейтральной культурой.
 
 ```cpp
 static const NumberFormatInfoPtr & System::Globalization::NumberFormatInfo::get_InvariantInfo()

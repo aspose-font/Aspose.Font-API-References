@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/encoding/getencoding/
 ## Encoding::GetEncoding(const String\&) method
 
 
-يحصل على الترميز بالاسم.
+يحصل على الترميز حسب الاسم.
 
 ```cpp
 static EncodingPtr System::Text::Encoding::GetEncoding(const String &name)
@@ -35,7 +35,7 @@ static EncodingPtr System::Text::Encoding::GetEncoding(const String &name)
 ## Encoding::GetEncoding(const String\&, const EncoderFallbackPtr\&, const DecoderFallbackPtr\&) method
 
 
-يحصل على الترميز بالاسم.
+يحصل على الترميز حسب الاسم.
 
 ```cpp
 static EncodingPtr System::Text::Encoding::GetEncoding(const String &name, const EncoderFallbackPtr &encoder_fallback, const DecoderFallbackPtr &decoder_fallback)
@@ -45,8 +45,8 @@ static EncodingPtr System::Text::Encoding::GetEncoding(const String &name, const
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | name | const String\& | اسم [Encoding](../). |
-| encoder_fallback | const EncoderFallbackPtr\& | البديل لاستخدامه في الترميز. |
-| decoder_fallback | const DecoderFallbackPtr\& | البديل لاستخدامه في فك الترميز. |
+| encoder_fallback | const EncoderFallbackPtr\& | البديل المستخدم للترميز. |
+| decoder_fallback | const DecoderFallbackPtr\& | البديل المستخدم لفك الترميز. |
 
 ### ReturnValue
 
@@ -64,7 +64,7 @@ static EncodingPtr System::Text::Encoding::GetEncoding(const String &name, const
 ## Encoding::GetEncoding(int) method
 
 
-يحصل على الترميز بصفحة الشيفرة.
+يحصل على الترميز حسب صفحة الشيفرة.
 
 ```cpp
 static EncodingPtr System::Text::Encoding::GetEncoding(int codepage)
@@ -73,7 +73,7 @@ static EncodingPtr System::Text::Encoding::GetEncoding(int codepage)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| codepage | int | رقم صفحة الترميز. |
+| صفحة الترميز | int | رقم صفحة الترميز. |
 
 ### ReturnValue
 
@@ -88,7 +88,7 @@ static EncodingPtr System::Text::Encoding::GetEncoding(int codepage)
 ## Encoding::GetEncoding(int, const EncoderFallbackPtr\&, const DecoderFallbackPtr\&) method
 
 
-يحصل على الترميز بصفحة الشيفرة.
+يحصل على الترميز حسب صفحة الشيفرة.
 
 ```cpp
 static EncodingPtr System::Text::Encoding::GetEncoding(int codepage, const EncoderFallbackPtr &encoder_fallback, const DecoderFallbackPtr &decoder_fallback)
@@ -97,9 +97,9 @@ static EncodingPtr System::Text::Encoding::GetEncoding(int codepage, const Encod
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| codepage | int | رقم صفحة الترميز. |
-| encoder_fallback | const EncoderFallbackPtr\& | البديل لاستخدامه في الترميز. |
-| decoder_fallback | const DecoderFallbackPtr\& | البديل لاستخدامه في فك الترميز. |
+| صفحة الترميز | int | رقم صفحة الترميز. |
+| encoder_fallback | const EncoderFallbackPtr\& | البديل المستخدم للترميز. |
+| decoder_fallback | const DecoderFallbackPtr\& | البديل المستخدم لفك الترميز. |
 
 ### ReturnValue
 

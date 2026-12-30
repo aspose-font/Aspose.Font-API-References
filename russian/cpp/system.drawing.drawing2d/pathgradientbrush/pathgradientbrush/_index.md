@@ -19,8 +19,8 @@ System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush(const ArrayPtr<
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| точки | const ArrayPtr\<Point\>\& | Массив, содержащий вершины пути |
-| wrapMode | WrapMode | Указывает, как следует чередовать заливки, нарисованные кистью, представленной создаваемым объектом. |
+| points | const ArrayPtr\<Point\>\& | Массив, содержащий вершины пути |
+| wrapMode | WrapMode | Указывает, как заполнения, нарисованные кистью, представленной создаваемым объектом, должны быть замощены |
 
 ## См. также
 
@@ -42,8 +42,8 @@ System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush(const ArrayPtr<
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| точки | const ArrayPtr\<PointF\>\& | Массив, содержащий вершины пути |
-| wrapMode | WrapMode | Указывает, как следует чередовать заливки, нарисованные кистью, представленной создаваемым объектом. |
+| points | const ArrayPtr\<PointF\>\& | Массив, содержащий вершины пути |
+| wrapMode | WrapMode | Указывает, как заполнения, нарисованные кистью, представленной создаваемым объектом, должны быть замощены |
 ## Примечания
 
 
@@ -68,7 +68,7 @@ System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush(const SharedPtr
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | const SharedPtr\<GraphicsPath\>\& | Объект [GraphicsPath](../../graphicspath/), который определяет путь, заполненный создаваемым объектом. |
+| path | const SharedPtr\<GraphicsPath\>\& | Объект [GraphicsPath](../../graphicspath/), который определяет путь, заполняемый создаваемым объектом |
 
 ## См. также
 

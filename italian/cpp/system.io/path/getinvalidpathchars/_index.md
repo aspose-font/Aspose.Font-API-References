@@ -2,7 +2,7 @@
 title: "System::IO::Path::GetInvalidPathChars metodo"
 linktitle: "GetInvalidPathChars"
 second_title: "Aspose.Font per C++"
-description: "System::IO::Path::GetInvalidPathChars metodo. Restituisce un array contenente i caratteri non consentiti nei nomi di percorso in C++."
+description: "System::IO::Path::GetInvalidPathChars metodo. Restituisce un array contenente i caratteri non consentiti nei nomi dei percorsi in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.io/path/getinvalidpathchars/

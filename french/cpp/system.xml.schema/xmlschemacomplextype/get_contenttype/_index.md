@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemacomplextype/get_contenttype/
 ## XmlSchemaComplexType::get_ContentType method
 
 
-Renvoie le modèle de contenu du type complexe qui contient la valeur post-compilation.
+Renvoie le modèle de contenu du type complexe qui contient la valeur post‑compilation.
 
 ```cpp
 XmlSchemaContentType System::Xml::Schema::XmlSchemaComplexType::get_ContentType()

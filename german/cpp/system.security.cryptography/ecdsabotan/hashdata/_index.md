@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/ecdsabotan/hashdata/
 ## ECDsaBotan::HashData(ByteArrayPtr, int32_t, int32_t, HashAlgorithmName) method
 
 
-Berechnet den Hash-Wert des angegebenen Datenarrays unter Verwendung des angegebenen Hash-Algorithmus.
+Berechnet den Hashwert des angegebenen Datenarrays mit dem angegebenen Hash-Algorithmus.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::ECDsaBotan::HashData(ByteArrayPtr data, int32_t offset, int32_t count, HashAlgorithmName hash_algorithm) override
@@ -20,8 +20,8 @@ ByteArrayPtr System::Security::Cryptography::ECDsaBotan::HashData(ByteArrayPtr d
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | data | ByteArrayPtr | [Data](../../../system.data/) zum Hashen. |
-| Offset | int32_t | Versatz in **data**. |
-| count | int32_t | Anzahl der zu hashenden Bytes. |
+| Versatz | int32_t | Versatz in **data**. |
+| Anzahl | int32_t | Anzahl der zu hashenden Bytes. |
 | hash_algorithm | HashAlgorithmName | Hash-Algorithmus. |
 
 ### ReturnValue
@@ -37,7 +37,7 @@ Gehashte Daten.
 ## ECDsaBotan::HashData(StreamPtr, HashAlgorithmName) method
 
 
-Berechnet den Hash-Wert des angegebenen Binärstroms unter Verwendung des angegebenen Hash-Algorithmus.
+Berechnet den Hashwert des angegebenen Binärstroms mit dem angegebenen Hash-Algorithmus.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::ECDsaBotan::HashData(StreamPtr stream, HashAlgorithmName hash_algorithm) override

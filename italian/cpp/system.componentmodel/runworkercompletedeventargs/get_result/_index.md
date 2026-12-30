@@ -2,7 +2,7 @@
 title: "System::ComponentModel::RunWorkerCompletedEventArgs::get_Result metodo"
 linktitle: "get_Result"
 second_title: "Aspose.Font per C++"
-description: "System::ComponentModel::RunWorkerCompletedEventArgs::get_Result metodo. Restituisce un valore che rappresenta il risultato di un'operazione asincrona in C++."
+description: "System::ComponentModel::RunWorkerCompletedEventArgs::get_Result metodo. Ottiene un valore che rappresenta il risultato di un'operazione asincrona in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.componentmodel/runworkercompletedeventargs/get_result/

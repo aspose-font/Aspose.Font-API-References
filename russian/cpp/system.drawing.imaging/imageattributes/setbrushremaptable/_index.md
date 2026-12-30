@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::SetBrushRemapTable метод"
+title: "Метод System::Drawing::Imaging::ImageAttributes::SetBrushRemapTable"
 linktitle: "SetBrushRemapTable"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::ImageAttributes::SetBrushRemapTable метод. НЕ РЕАЛИЗОВАН в C++."
+description: "Метод System::Drawing::Imaging::ImageAttributes::SetBrushRemapTable. НЕ РЕАЛИЗОВАН в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.drawing.imaging/imageattributes/setbrushremaptable/

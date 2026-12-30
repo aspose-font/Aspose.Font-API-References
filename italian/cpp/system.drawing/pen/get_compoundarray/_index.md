@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Pen::get_CompoundArray"
+title: "System::Drawing::Pen::get_CompoundArray method"
 linktitle: "get_CompoundArray"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Pen::get_CompoundArray. Restituisce un array di valori che specifica una penna composta in C++."
+description: "System::Drawing::Pen::get_CompoundArray method. Restituisce un array di valori che specifica una penna composta in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.drawing/pen/get_compoundarray/

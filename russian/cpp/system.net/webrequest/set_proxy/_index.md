@@ -19,7 +19,7 @@ virtual void System::Net::WebRequest::set_Proxy(System::SharedPtr<IWebProxy> val
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<IWebProxy\> | Прокси для установки. |
+| value | System::SharedPtr\<IWebProxy\> | Прокси для установки. |
 
 ## См. также
 

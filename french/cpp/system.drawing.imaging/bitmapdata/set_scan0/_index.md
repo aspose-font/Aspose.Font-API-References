@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::BitmapData::set_Scan0 méthode"
 linktitle: "set_Scan0"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::BitmapData::set_Scan0 méthode. Définit l'adresse des premières données de pixel du bitmap en C++."
+description: "System::Drawing::Imaging::BitmapData::set_Scan0 méthode. Définit l'adresse des premières données de pixel dans le bitmap en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.drawing.imaging/bitmapdata/set_scan0/

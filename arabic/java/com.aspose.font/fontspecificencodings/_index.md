@@ -1,9 +1,9 @@
 ---
 title: "FontSpecificEncodings"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل ترميزات محددة للخطوط المستهلكة."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل ترميزات محددة للخطوط الموجهة للمستهلك."
 type: docs
-weight: 46
+weight: 48
 url: /ar/java/com.aspose.font/fontspecificencodings/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public class FontSpecificEncodings
 ```
 
-يمثل ترميزات محددة للخطوط المستهلكة.
+يمثل ترميزات محددة للخطوط الموجهة للمستهلك.
 ## الطرق
 
 | طريقة | الوصف |
@@ -22,7 +22,7 @@ public class FontSpecificEncodings
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [registerEncoding(String fontName, String[] encoding)](#registerEncoding-java.lang.String-java.lang.String---) | سجِّل الترميز للخطوط المستهلكة. |
+| [registerEncoding(String fontName, String[] encoding)](#registerEncoding-java.lang.String-java.lang.String---) | سجّل الترميز للخطوط المدركة للمستهلك. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -84,7 +84,7 @@ public void registerEncoding(String fontName, String[] encoding)
 ```
 
 
-سجِّل الترميز للخطوط المستهلكة.
+سجّل الترميز للخطوط المدركة للمستهلك.
 
 **Parameters:**
 | معامل | نوع | الوصف |

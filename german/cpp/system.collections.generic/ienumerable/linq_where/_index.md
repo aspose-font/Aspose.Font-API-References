@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_Where Methode"
+title: "System::Collections::Generic::IEnumerable::LINQ_Where-Methode"
 linktitle: "LINQ_Where"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_Where Methode. Filtert eine Sequenz basierend auf dem angegebenen Prädikat in C++."
+description: "System::Collections::Generic::IEnumerable::LINQ_Where-Methode. Filtert eine Sequenz basierend auf dem angegebenen Prädikat in C++."
 type: docs
-weight: 3100
+weight: 3800
 url: /de/cpp/system.collections.generic/ienumerable/linq_where/
 ---
 ## IEnumerable::LINQ_Where method

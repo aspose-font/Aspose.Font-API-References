@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Color::get_Goldenrod méthode"
-linktitle: "obtenir_VergeDorée"
+linktitle: "get_Goldenrod"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Color::get_Goldenrod méthode. Retourne une couleur dont la valeur ARGB en notation hexadécimale est #FFDAA520 en C++."
 type: docs
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Goldenrod()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfHeadTable::get_YMax метод"
 linktitle: "get_YMax"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfHeadTable::get_YMax метод. Получает FWord yMax для всех ограничительных рамок глифов в C++."
+description: "Aspose::Font::TtfTables::TtfHeadTable::get_YMax метод. Возвращает FWord yMax для всех ограничительных рамок глифов в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/aspose.font.ttftables/ttfheadtable/get_ymax/

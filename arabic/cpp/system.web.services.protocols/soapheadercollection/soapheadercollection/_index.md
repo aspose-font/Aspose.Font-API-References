@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHeaderCollection::SoapHeaderCollection منشئ"
 linktitle: "SoapHeaderCollection"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Protocols::SoapHeaderCollection::SoapHeaderCollection منشئ. يهيئ نسخة جديدة من الفئة SoapHeaderCollection في C++."
+description: "System::Web::Services::Protocols::SoapHeaderCollection::SoapHeaderCollection منشئ. يهيئ نسخة جديدة من فئة SoapHeaderCollection في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.web.services.protocols/soapheadercollection/soapheadercollection/

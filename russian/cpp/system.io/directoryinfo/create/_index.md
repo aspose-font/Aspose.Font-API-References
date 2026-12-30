@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::Create method"
+title: "Метод System::IO::DirectoryInfo::Create"
 linktitle: "Create"
 second_title: "Aspose.Font для C++"
-description: "System::IO::DirectoryInfo::Create method. Создаёт каталог по пути, представленному текущим объектом, в C++."
+description: "Метод System::IO::DirectoryInfo::Create. Создаёт каталог по пути, представленному текущим объектом, в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.io/directoryinfo/create/

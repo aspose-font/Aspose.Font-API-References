@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::AssemblyConstants::Title campo"
-linktitle: "Title"
+linktitle: "Titolo"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il campo Title della classe Aspose::Font::AssemblyConstants in C++."
 type: docs

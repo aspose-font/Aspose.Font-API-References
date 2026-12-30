@@ -1,8 +1,8 @@
 ---
-title: "typedef System::Drawing::Printing::PageSettings::ptr"
+title: "System::Drawing::Printing::PageSettings::ptr تعريف نوع"
 linktitle: "ptr"
 second_title: "Aspose.Font لـ C++"
-description: "typedef System::Drawing::Printing::PageSettings::ptr. اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة في C++."
+description: "System::Drawing::Printing::PageSettings::ptr تعريف نوع. اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.drawing.printing/pagesettings/ptr/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.printing/pagesettings/ptr/
 ## ptr typedef
 
 
-اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة.
+اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة.
 
 ```cpp
 typedef SharedPtr<PageSettings> System::Drawing::Printing::PageSettings::ptr

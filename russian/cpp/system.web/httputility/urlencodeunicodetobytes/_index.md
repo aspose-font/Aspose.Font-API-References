@@ -1,8 +1,8 @@
 ---
-title: "System::Web::HttpUtility::UrlEncodeUnicodeToBytes метод"
+title: "Метод System::Web::HttpUtility::UrlEncodeUnicodeToBytes"
 linktitle: "UrlEncodeUnicodeToBytes"
 second_title: "Aspose.Font для C++"
-description: "System::Web::HttpUtility::UrlEncodeUnicodeToBytes метод. Кодирует фрагмент URI с использованием Unicode в C++."
+description: "Метод System::Web::HttpUtility::UrlEncodeUnicodeToBytes. Кодирует фрагмент URI с использованием Unicode в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.web/httputility/urlencodeunicodetobytes/

@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/numberformatinfo/set_numbernegativepattern/
 ## NumberFormatInfo::set_NumberNegativePattern method
 
 
-Imposta il modello negativo del numero.
+Imposta il modello negativo dei numeri.
 
 ```cpp
 void System::Globalization::NumberFormatInfo::set_NumberNegativePattern(int value)
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_NumberNegativePattern(int valu
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | int | Indice del modello nell'array {"(n)", "-n", "- n", "n-", "n -"}, dove "n" è il numero e "-" è il segno meno. |
+| value | int | [Indice](../../../system/index/) del modello nell'array {"(n)", "-n", "- n", "n-", "n -"}, dove "n" è il numero e "-" è il segno meno. |
 
 ## Vedi anche
 

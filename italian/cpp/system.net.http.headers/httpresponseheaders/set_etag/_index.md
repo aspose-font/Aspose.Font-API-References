@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/httpresponseheaders/set_etag/
 ## HttpResponseHeaders::set_ETag method
 
 
-Imposta un valore per l'intestazione 'ETag'.
+Imposta un valore dell'intestazione 'ETag'.
 
 ```cpp
 void System::Net::Http::Headers::HttpResponseHeaders::set_ETag(System::SharedPtr<EntityTagHeaderValue> value)

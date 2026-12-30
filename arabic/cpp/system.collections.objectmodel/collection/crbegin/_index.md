@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::ObjectModel::Collection::crbegin"
+title: "System::Collections::ObjectModel::Collection::crbegin طريقة"
 linktitle: "crbegin"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::ObjectModel::Collection::crbegin. تحصل على مكرّر عكسي إلى العنصر الأخير المؤهل كـ const في المجموعة (الأول في الاتجاه العكسي) في C++."
+description: "System::Collections::ObjectModel::Collection::crbegin طريقة. يحصل على مكرر عكسي إلى العنصر الأخير المؤهل كـ const في المجموعة (الأول في الاتجاه العكسي) في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.collections.objectmodel/collection/crbegin/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.objectmodel/collection/crbegin/
 ## Collection::crbegin method
 
 
-يحصل على مكرر عكسي للعنصر الأخير المؤهل كـ const في المجموعة (الأول في الاتجاه العكسي).
+يحصل على مكرّر عكسي للعنصر الأخير المؤهل كـ const في المجموعة (الأول في الاتجاه العكسي).
 
 ```cpp
 const_reverse_iterator System::Collections::ObjectModel::Collection<T>::crbegin() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::ObjectModel::Collection<T>::crbegin(
 
 ### ReturnValue
 
-مكرّر عكسي يشير إلى العنصر الأخير المؤهل كـ const في القائمة (الأول في الاتجاه العكسي).
+مكرر عكسي يشير إلى العنصر الأخير المؤهل كـ const في القائمة (الأول في الاتجاه العكسي).
 
 ## انظر أيضًا
 

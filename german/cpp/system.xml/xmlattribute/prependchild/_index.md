@@ -2,7 +2,7 @@
 title: "System::Xml::XmlAttribute::PrependChild-Methode"
 linktitle: "PrependChild"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlAttribute::PrependChild-Methode. Fügt den angegebenen Knoten am Anfang der Liste der Kindknoten dieses Knotens in C++ hinzu."
+description: "System::Xml::XmlAttribute::PrependChild-Methode. Fügt den angegebenen Knoten am Anfang der Liste von Kindknoten für diesen Knoten in C++ hinzu."
 type: docs
 weight: 1600
 url: /de/cpp/system.xml/xmlattribute/prependchild/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlattribute/prependchild/
 ## XmlAttribute::PrependChild method
 
 
-Fügt den angegebenen Knoten am Anfang der Liste von Kindknoten dieses Knotens hinzu.
+Fügt den angegebenen Knoten am Anfang der Liste der Kindknoten dieses Knotens hinzu.
 
 ```cpp
 SharedPtr<XmlNode> System::Xml::XmlAttribute::PrependChild(SharedPtr<XmlNode> newChild) override

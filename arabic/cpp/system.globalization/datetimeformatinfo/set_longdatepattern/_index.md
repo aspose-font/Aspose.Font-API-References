@@ -2,7 +2,7 @@
 title: "طريقة System::Globalization::DateTimeFormatInfo::set_LongDatePattern"
 linktitle: "set_LongDatePattern"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::DateTimeFormatInfo::set_LongDatePattern. يضبط نمط التاريخ الطويل في C++."
+description: "طريقة System::Globalization::DateTimeFormatInfo::set_LongDatePattern. تقوم بتعيين نمط التاريخ الطويل في C++."
 type: docs
 weight: 5200
 url: /ar/cpp/system.globalization/datetimeformatinfo/set_longdatepattern/
@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_LongDatePattern(const String
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | سلسلة التنسيق. |
+| القيمة | const String\& | سلسلة التنسيق. |
 
 ## انظر أيضًا
 

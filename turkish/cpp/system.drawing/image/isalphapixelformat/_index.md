@@ -1,10 +1,10 @@
 ---
 title: "System::Drawing::Image::IsAlphaPixelFormat yöntemi"
 linktitle: "IsAlphaPixelFormat"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Image::IsAlphaPixelFormat yöntemi. Belirtilen piksel biçiminin alfa bilgisi içerip içermediğini C++'ta belirler."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Image::IsAlphaPixelFormat yöntemi. Belirtilen piksel biçiminin C++'ta alfa bilgisi içerip içermediğini belirler."
 type: docs
-weight: 3100
+weight: 3300
 url: /tr/cpp/system.drawing/image/isalphapixelformat/
 ---
 ## Image::IsAlphaPixelFormat method
@@ -23,7 +23,7 @@ static bool System::Drawing::Image::IsAlphaPixelFormat(Imaging::PixelFormat pixf
 
 ### ReturnValue
 
-**pixfmt** alfa bilgisi içeriyorsa doğru, aksi takdirde - yanlış
+Eğer **pixfmt** alfa bilgisi içeriyorsa doğru, aksi takdirde - yanlış
 
 ## Ayrıca Bakınız
 

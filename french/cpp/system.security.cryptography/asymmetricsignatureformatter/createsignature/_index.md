@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Security::Cryptography::AsymmetricSignatureFormatter::CreateSignature"
-linktitle: "CréerSignature"
+title: "System::Security::Cryptography::AsymmetricSignatureFormatter::CreateSignature méthode"
+linktitle: "CreateSignature"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Security::Cryptography::AsymmetricSignatureFormatter::CreateSignature. Informations RTTI en C++."
+description: "System::Security::Cryptography::AsymmetricSignatureFormatter::CreateSignature méthode. Informations RTTI en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.security.cryptography/asymmetricsignatureformatter/createsignature/
@@ -19,7 +19,7 @@ virtual System::ArrayPtr<uint8_t> System::Security::Cryptography::AsymmetricSign
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| rgbHash | System::ArrayPtr\<uint8_t\> | [Data](../../../system.data/) à utiliser pour calculer le hachage. |
+| rgbHash | System::ArrayPtr\<uint8_t\> | [Données](../../../system.data/) pour calculer le hachage. |
 
 ### ReturnValue
 

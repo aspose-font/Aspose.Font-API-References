@@ -22,7 +22,7 @@ public abstract string this[int index] { get; set; }
 
 字体名称
 
-### 另见
+### 另请参阅
 
 * class [NameIndexDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

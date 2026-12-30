@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::DSASignatureFormatter class"
+title: "System::Security::Cryptography::DSASignatureFormatter sınıfı"
 linktitle: "DSASignatureFormatter"
-second_title: "Aspose.Font için C++"
-description: "System::Security::Cryptography::DSASignatureFormatter sınıfı. DSA imzası oluşturmak için kullanılır. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tipin örneğini yığına (stack) ya da operator new ile oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirin."
+second_title: "Aspose.Font C++ için"
+description: "System::Security::Cryptography::DSASignatureFormatter sınıfı. DSA imzası oluşturmak için kullanılır. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tür bir örnek asla yığına (stack) ya da new operatörüyle oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirin."
 type: docs
 weight: 1200
 url: /tr/cpp/system.security.cryptography/dsasignatureformatter/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.security.cryptography/dsasignatureformatter/
 ## DSASignatureFormatter class
 
 
-Bir [DSA](../dsa/) imzası oluşturmak için kullanılır. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tipin örneğini yığına (stack) ya da operator new ile oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../../system/smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirin.
+[DSA](../dsa/) imzası oluşturmak için kullanılır. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tür bir örnek asla yığına (stack) ya da new operatörüyle oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../../system/smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirin.
 
 ```cpp
 class DSASignatureFormatter : public System::Security::Cryptography::AsymmetricSignatureFormatter
@@ -20,9 +20,11 @@ class DSASignatureFormatter : public System::Security::Cryptography::AsymmetricS
 
 | Yöntem | Açıklama |
 | --- | --- |
-| [CreateSignature](./createsignature/)(ArrayPtr\<uint8_t\>) override | UYGULANMADI. |
-| [SetHashAlgorithm](./sethashalgorithm/)(String) override | UYGULANMADI. |
-| [SetKey](./setkey/)(SharedPtr\<AsymmetricAlgorithm\>) override | UYGULANMADI. |
+| [CreateSignature](./createsignature/)(ArrayPtr\<uint8_t\>) override | Belirtilen özet için [DSA](../dsa/) imzasını oluşturur. |
+| [DSASignatureFormatter](./dsasignatureformatter/)() | Yapıcı. |
+| [DSASignatureFormatter](./dsasignatureformatter/)(const SharedPtr\<AsymmetricAlgorithm\>\&) | Yapıcı. |
+| [SetHashAlgorithm](./sethashalgorithm/)(String) override | Kullanılacak özet algoritmasını ayarlar. |
+| [SetKey](./setkey/)(SharedPtr\<AsymmetricAlgorithm\>) override | İmzalama için kullanılacak anahtarı ayarlar. |
 ## Ayrıca Bakınız
 
 * Class [AsymmetricSignatureFormatter](../asymmetricsignatureformatter/)

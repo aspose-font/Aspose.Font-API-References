@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/webclientprotocol/get_connectiongroup
 ## WebClientProtocol::get_ConnectionGroupName method
 
 
-Liest den Namen der Verbindungsgruppe.
+Gibt den Namen der Verbindungsgruppe zurück.
 
 ```cpp
 String System::Web::Services::Protocols::WebClientProtocol::get_ConnectionGroupName()

@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Security::Cryptography::SHA512Managed::SHA512Managed"
+title: "System::Security::Cryptography::SHA512Managed::SHA512Managed منشئ"
 linktitle: "SHA512Managed"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Security::Cryptography::SHA512Managed::SHA512Managed. منشئ في C++."
+description: "System::Security::Cryptography::SHA512Managed::SHA512Managed منشئ. منشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography/sha512managed/sha512managed/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/sha512managed/sha512managed/
 ## SHA512Managed::SHA512Managed constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::SHA512Managed::SHA512Managed()

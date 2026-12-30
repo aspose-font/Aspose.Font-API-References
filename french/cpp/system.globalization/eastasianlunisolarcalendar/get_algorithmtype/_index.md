@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::EastAsianLunisolarCalendar::get_AlgorithmType méthode"
+title: "Méthode System::Globalization::EastAsianLunisolarCalendar::get_AlgorithmType"
 linktitle: "get_AlgorithmType"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::EastAsianLunisolarCalendar::get_AlgorithmType méthode. Informations RTTI en C++."
+description: "Méthode System::Globalization::EastAsianLunisolarCalendar::get_AlgorithmType. Informations RTTI en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.globalization/eastasianlunisolarcalendar/get_algorithmtype/

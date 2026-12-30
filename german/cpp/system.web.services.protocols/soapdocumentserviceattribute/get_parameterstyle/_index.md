@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::get_ParameterStyle Methode"
 linktitle: "get_ParameterStyle"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::get_ParameterStyle method. RTTI-Informationen in C++."
+description: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::get_ParameterStyle Methode. RTTI-Informationen in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.web.services.protocols/soapdocumentserviceattribute/get_parameterstyle/
@@ -19,11 +19,11 @@ SoapParameterStyle System::Web::Services::Protocols::SoapDocumentServiceAttribut
 
 ### ReturnValue
 
-Ein Wert, der anzeigt, ob Parameter in einem einzigen XML-Element unterhalb des 'Body' gekapselt sind
+Ein Wert, der angibt, ob Parameter innerhalb eines einzigen XML-Elements unterhalb des 'Body' gekapselt sind.
 ## Hinweise
 
 
-Gibt einen Wert zurück, der angibt, ob Parameter innerhalb eines einzelnen XML-Elements unterhalb des 'Body'-Elements gekapselt sind.
+Liefert einen Wert, der angibt, ob Parameter innerhalb eines einzelnen XML-Elements unter dem 'Body'-Element gekapselt sind.
 ## Siehe auch
 
 * Enum [SoapParameterStyle](../../soapparameterstyle/)

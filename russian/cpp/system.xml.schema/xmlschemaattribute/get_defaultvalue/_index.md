@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlSchemaAttribute::get_DefaultValue()
 
 ### ReturnValue
 
-Значение по умолчанию для атрибута. Значение по умолчанию — **nullptr**. Optional.
+Значение по умолчанию для атрибута. По умолчанию — **nullptr**. Необязательно.
 
 ## См. также
 

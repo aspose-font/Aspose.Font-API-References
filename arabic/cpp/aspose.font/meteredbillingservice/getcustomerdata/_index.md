@@ -2,7 +2,7 @@
 title: "طريقة Aspose::Font::MeteredBillingService::GetCustomerData"
 linktitle: "GetCustomerData"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة GetCustomerData في فئة Aspose::Font::MeteredBillingService في C++."
+description: "كيفية استخدام طريقة GetCustomerData من الفئة Aspose::Font::MeteredBillingService في C++."
 type: docs
 weight: 800
 url: /ar/cpp/aspose.font/meteredbillingservice/getcustomerdata/

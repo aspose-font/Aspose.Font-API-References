@@ -1,9 +1,9 @@
 ---
 title: "FontFactory"
 second_title: "Aspose.Font för Java API-referens"
-description: "Innehåller funktionalitet för att öppna typsnitt av olika typer och andra metoder för att skapa olika objekt."
+description: "Innehåller funktionalitet för att öppna teckensnitt av olika typer och andra metoder för att skapa olika objekt."
 type: docs
-weight: 41
+weight: 43
 url: /sv/java/com.aspose.font/fontfactory/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public class FontFactory
 ```
 
-Innehåller funktionalitet för att öppna teckensnitt av olika typer samt andra metoder för att skapa olika objekt.
+Innehåller funktionalitet för att öppna teckensnitt av olika typer och andra metoder för att skapa olika objekt.
 ## Konstruktörer
 
 | Konstruktor | Beskrivning |
@@ -27,10 +27,10 @@ Innehåller funktionalitet för att öppna teckensnitt av olika typer samt andra
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [open(FontDefinition fontDefinition)](#open-com.aspose.font.FontDefinition-) | Öppnar en font med FontDefinition-objekt. |
-| [open(FontType fontType, byte[] fontData)](#open-com.aspose.font.FontType-byte---) | Öppnar en font med fonttyp och bytearray för fontdata. |
-| [open(FontType fontType, StreamSource fontStreamSource)](#open-com.aspose.font.FontType-com.aspose.font.StreamSource-) | Öppnar en font med fonttyp och strömkälla. |
-| [open(FontType fontType, String fileName)](#open-com.aspose.font.FontType-java.lang.String-) | Öppnar en font med fonttyp och fontfilnamn. |
+| [open(FontDefinition fontDefinition)](#open-com.aspose.font.FontDefinition-) | Öppnar ett teckensnitt med FontDefinition-objekt. |
+| [open(FontType fontType, byte[] fontData)](#open-com.aspose.font.FontType-byte---) | Öppnar ett teckensnitt med teckensnittstyp och teckensnittsdata som bytearray. |
+| [open(FontType fontType, StreamSource fontStreamSource)](#open-com.aspose.font.FontType-com.aspose.font.StreamSource-) | Öppnar ett teckensnitt med teckensnittstyp och strömkälla. |
+| [open(FontType fontType, String fileName)](#open-com.aspose.font.FontType-java.lang.String-) | Öppnar ett teckensnitt med teckensnittstyp och teckensnittfilnamn. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -100,12 +100,12 @@ public Font open(FontDefinition fontDefinition)
 ```
 
 
-Öppnar en font med FontDefinition-objekt.
+Öppnar ett teckensnitt med FontDefinition-objekt.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontDefinition | [FontDefinition](../../com.aspose.font/fontdefinition) | Typsnittsdefinitionsobjekt. |
+| fontDefinition | [FontDefinition](../../com.aspose.font/fontdefinition) | Teckensnittsdefinitionsobjekt. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.
@@ -115,13 +115,13 @@ public Font open(FontType fontType, byte[] fontData)
 ```
 
 
-Öppnar en font med fonttyp och bytearray för fontdata.
+Öppnar ett teckensnitt med teckensnittstyp och teckensnittsdata som bytearray.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontType | [FontType](../../com.aspose.font/fonttype) | Typsnittstyp. |
-| fontData | byte[] | Byte‑array för att läsa in typsnitt från. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Teckensnittstyp. |
+| fontData | byte[] | Byte-array för att läsa in teckensnitt från. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.
@@ -131,13 +131,13 @@ public Font open(FontType fontType, StreamSource fontStreamSource)
 ```
 
 
-Öppnar en font med fonttyp och strömkälla.
+Öppnar ett teckensnitt med teckensnittstyp och strömkälla.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontType | [FontType](../../com.aspose.font/fonttype) | Typsnittstyp. |
-| fontStreamSource | [StreamSource](../../com.aspose.font/streamsource) | Strömkälla för typsnitt. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Teckensnittstyp. |
+| fontStreamSource | [StreamSource](../../com.aspose.font/streamsource) | Strömkälla för teckensnitt. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.
@@ -147,13 +147,13 @@ public Font open(FontType fontType, String fileName)
 ```
 
 
-Öppnar en font med fonttyp och fontfilnamn.
+Öppnar ett teckensnitt med teckensnittstyp och teckensnittfilnamn.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontType | [FontType](../../com.aspose.font/fonttype) | Typsnittstyp. |
-| fileName | java.lang.String | Fontfilnamn. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Teckensnittstyp. |
+| fileName | java.lang.String | Teckensnittfilnamn. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.

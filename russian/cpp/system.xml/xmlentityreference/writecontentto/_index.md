@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlEntityReference::WriteContentTo метод"
+title: "Метод System::Xml::XmlEntityReference::WriteContentTo"
 linktitle: "WriteContentTo"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlEntityReference::WriteContentTo метод. Сохраняет всех дочерних элементов узла в указанный XmlWriter на C++."
+description: "Метод System::Xml::XmlEntityReference::WriteContentTo. Сохраняет всех дочерних узлов в указанный XmlWriter в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.xml/xmlentityreference/writecontentto/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlentityreference/writecontentto/
 ## XmlEntityReference::WriteContentTo method
 
 
-Сохраняет всех дочерних узлов в указанный [XmlWriter](../../xmlwriter/).
+Сохраняет все дочерние элементы узла в указанный [XmlWriter](../../xmlwriter/).
 
 ```cpp
 void System::Xml::XmlEntityReference::WriteContentTo(const SharedPtr<XmlWriter> &w) override
@@ -19,7 +19,7 @@ void System::Xml::XmlEntityReference::WriteContentTo(const SharedPtr<XmlWriter> 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| w | const SharedPtr\<XmlWriter\>\& | Это [XmlWriter](../../xmlwriter/), в который вы хотите сохранить. |
+| w | const SharedPtr\<XmlWriter\>\& | [XmlWriter](../../xmlwriter/) в который вы хотите сохранить. |
 
 ## См. также
 

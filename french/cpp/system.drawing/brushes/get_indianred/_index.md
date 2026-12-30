@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_IndianRed méthode"
-linktitle: "get_RougeIndien"
+linktitle: "get_IndianRed"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_IndianRed méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFCD5C5C en C++."
 type: docs

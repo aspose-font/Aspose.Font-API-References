@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_lightseagreen/
 ## Brushes::get_LightSeaGreen method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية عشرية هي #FF20B2AA.
+يعيد لون التعبئة الصلب الذي قيمته الست عشرية #FF20B2AA.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_LightSeaGreen()

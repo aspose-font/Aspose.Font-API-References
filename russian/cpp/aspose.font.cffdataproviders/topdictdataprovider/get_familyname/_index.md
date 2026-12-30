@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_FamilyName метод"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_FamilyName method"
 linktitle: "get_FamilyName"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_FamilyName метод. Получает/устанавливает FamilyName в C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_FamilyName method. Получает/устанавливает FamilyName в C++."
 type: docs
 weight: 700
 url: /ru/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_familyname/

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSystemOStreamWrapper::BasicSystemOStreamWrapper Konstruktor"
+title: "System::IO::BasicSystemOStreamWrapper::BasicSystemOStreamWrapper-Konstruktor"
 linktitle: "BasicSystemOStreamWrapper"
 second_title: "Aspose.Font für C++"
-description: "System::IO::BasicSystemOStreamWrapper::BasicSystemOStreamWrapper Konstruktor. Move-Konstruktor in C++."
+description: "System::IO::BasicSystemOStreamWrapper::BasicSystemOStreamWrapper-Konstruktor. Move-Konstruktor in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.io/basicsystemostreamwrapper/basicsystemostreamwrapper/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/basicsystemostreamwrapper/basicsystemostreamwrapper/
 ## BasicSystemOStreamWrapper::BasicSystemOStreamWrapper(BasicSystemOStreamWrapper\&&) constructor
 
 
-Move-Konstruktor.
+Move‑Konstruktor.
 
 ```cpp
 System::IO::BasicSystemOStreamWrapper<Elem, Traits>::BasicSystemOStreamWrapper(BasicSystemOStreamWrapper &&right) noexcept
@@ -23,7 +23,6 @@ System::IO::BasicSystemOStreamWrapper<Elem, Traits>::BasicSystemOStreamWrapper(B
 
 ## Siehe auch
 
-* Class [BasicSystemOStreamWrapper](../)
 * Class [BasicSystemOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -39,13 +38,12 @@ System::IO::BasicSystemOStreamWrapper<Elem, Traits>::BasicSystemOStreamWrapper(c
 ## Siehe auch
 
 * Class [BasicSystemOStreamWrapper](../)
-* Class [BasicSystemOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSystemOStreamWrapper::BasicSystemOStreamWrapper(SharedPtr\<Stream\>, SystemIOStreamWrappingMode) constructor
 
 
-Erstellt eine neue Instanz von [BasicSystemOStreamWrapper](../).
+Konstruiert eine neue Instanz von [BasicSystemOStreamWrapper](../).
 
 ```cpp
 System::IO::BasicSystemOStreamWrapper<Elem, Traits>::BasicSystemOStreamWrapper(SharedPtr<Stream> str, SystemIOStreamWrappingMode mode=SystemIOStreamWrappingMode::Binary)
@@ -55,7 +53,7 @@ System::IO::BasicSystemOStreamWrapper<Elem, Traits>::BasicSystemOStreamWrapper(S
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | str | SharedPtr\<Stream\> | Der Zeiger auf den Stream |
-| mode | SystemIOStreamWrappingMode | Wrap‑Modus |
+| Modus | SystemIOStreamWrappingMode | Wrapper-Modus |
 
 ## Siehe auch
 

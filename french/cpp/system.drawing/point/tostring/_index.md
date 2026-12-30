@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Point::ToString méthode"
+title: "System::Drawing::Point::ToString method"
 linktitle: "ToString"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Point::ToString method. Retourne la représentation sous forme de chaîne de la paire de valeurs des coordonnées X et Y représentées par l'objet actuel en C++."

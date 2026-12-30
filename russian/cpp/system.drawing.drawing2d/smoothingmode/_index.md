@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::SmoothingMode enum"
+title: "Перечисление System::Drawing::Drawing2D::SmoothingMode"
 linktitle: "SmoothingMode"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Drawing2D::SmoothingMode enum. Указывает, какой тип сглаживания (антиалиасинга) применяется к линиям, кривым и краям заполненных областей в C++."
+description: "Перечисление System::Drawing::Drawing2D::SmoothingMode. Указывает, какой тип сглаживания (антиалиасинга) применяется к линиям, кривым и краям заполненных областей в C++."
 type: docs
 weight: 3400
 url: /ru/cpp/system.drawing.drawing2d/smoothingmode/
@@ -22,10 +22,10 @@ enum class SmoothingMode
 | --- | --- | --- |
 | Invalid | n/a | Недопустимое значение. |
 | Default | n/a | Режим по умолчанию, без антиалиасинга. |
-| HighSpeed | n/a | Без антиалиасинга, высокая скорость. |
-| HighQuality | n/a | Антиалиасинговый рендеринг, низкая скорость. |
-| Нет | n/a | Без антиалиасинга. |
-| AntiAlias | n/a | Антиалиасинговый рендеринг. |
+| ВысокаяСкорость | n/a | Без антиалиасинга, высокая скорость. |
+| ВысокоеКачество | n/a | Рендеринг с антиалиасингом, низкая скорость. |
+| None | n/a | Без сглаживания. |
+| AntiAlias | n/a | Сглаженный рендеринг. |
 
 ## См. также
 

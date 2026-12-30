@@ -1,8 +1,8 @@
 ---
-title: "System::Net::ServicePointManager::set_CertificatePolicy Methode"
+title: "System::Net::ServicePointManager::set_CertificatePolicy-Methode"
 linktitle: "set_CertificatePolicy"
 second_title: "Aspose.Font für C++"
-description: "System::Net::ServicePointManager::set_CertificatePolicy Methode. Legt eine Zertifikatspolicy in C++ fest."
+description: "System::Net::ServicePointManager::set_CertificatePolicy-Methode. Legt eine Zertifikatspolitik in C++ fest."
 type: docs
 weight: 1400
 url: /de/cpp/system.net/servicepointmanager/set_certificatepolicy/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/servicepointmanager/set_certificatepolicy/
 ## ServicePointManager::set_CertificatePolicy method
 
 
-Setzt eine Zertifikatspolicy.
+Legt eine Zertifikatsrichtlinie fest.
 
 ```cpp
 static void System::Net::ServicePointManager::set_CertificatePolicy(System::SharedPtr<ICertificatePolicy> value)

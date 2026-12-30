@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaders::GetHeaderStrings method"
+title: "System::Net::Http::Headers::HttpHeaders::GetHeaderStrings metodo"
 linktitle: "GetHeaderStrings"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpHeaders::GetHeaderStrings method. Restituisce una collezione che contiene le rappresentazioni stringa dei valori delle intestazioni'' in C++."
+description: "System::Net::Http::Headers::HttpHeaders::GetHeaderStrings metodo. Restituisce una collezione che contiene le rappresentazioni stringa dei valori delle intestazioni in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.net.http.headers/httpheaders/getheaderstrings/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/httpheaders/getheaderstrings/
 ## HttpHeaders::GetHeaderStrings method
 
 
-Restituisce una raccolta che contiene rappresentazioni stringa dei valori delle intestazioni.
+Restituisce una raccolta che contiene le rappresentazioni stringa dei valori delle intestazioni.
 
 ```cpp
 System::SharedPtr<Collections::Generic::IEnumerable<Collections::Generic::KeyValuePair<String, String>>> System::Net::Http::Headers::HttpHeaders::GetHeaderStrings()
@@ -19,7 +19,7 @@ System::SharedPtr<Collections::Generic::IEnumerable<Collections::Generic::KeyVal
 
 ### ReturnValue
 
-Una collezione che contiene le rappresentazioni stringa dei valori delle intestazioni'.
+Una collezione che contiene le rappresentazioni stringa dei valori delle intestazioni.
 
 ## Vedi anche
 

@@ -1,14 +1,14 @@
 ---
 title: "TtfHheaTable.MetricDataFormat"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TtfHheaTable. يحصل على تنسيق بيانات القياس"
+description: "خاصية TtfHheaTable. تسترجع تنسيق بيانات القياس"
 type: docs
 weight: 80
 url: /ar/net/aspose.font.ttftables/ttfhheatable/metricdataformat/
 ---
 ## TtfHheaTable.MetricDataFormat property
 
-يحصل على تنسيق بيانات القياس.
+يحصل على تنسيق بيانات المقاييس.
 
 ```csharp
 public short MetricDataFormat { get; }
@@ -18,7 +18,7 @@ public short MetricDataFormat { get; }
 
 تنسيق metricDataFormat.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfHheaTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

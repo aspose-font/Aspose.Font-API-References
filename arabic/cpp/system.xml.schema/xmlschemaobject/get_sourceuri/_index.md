@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObject::get_SourceUri طريقة"
+title: "System::Xml::Schema::XmlSchemaObject::get_SourceUri method"
 linktitle: "get_SourceUri"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaObject::get_SourceUri طريقة. يرجع موقع المصدر (URI) للملف الذي قام بتحميل المخطط في C++."
+description: "System::Xml::Schema::XmlSchemaObject::get_SourceUri method. يعيد موقع المصدر للملف الذي حمّل المخطط في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml.schema/xmlschemaobject/get_sourceuri/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaobject/get_sourceuri/
 ## XmlSchemaObject::get_SourceUri method
 
 
-يعيد موقع المصدر للملف الذي قام بتحميل المخطط.
+يعيد موقع المصدر للملف الذي حمَّل المخطط.
 
 ```cpp
 String System::Xml::Schema::XmlSchemaObject::get_SourceUri()

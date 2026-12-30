@@ -23,7 +23,7 @@ public static bool operator !=(GlyphUInt32Id obj1, object obj2)
 
 نتيجة المقارنة
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphUInt32Id](../)
 * namespace [Aspose.Font.Glyphs](../../../aspose.font.glyphs/)

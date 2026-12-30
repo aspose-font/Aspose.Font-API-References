@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlNotation::get_PublicId"
+title: "System::Xml::XmlNotation::get_PublicId méthode"
 linktitle: "get_PublicId"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlNotation::get_PublicId. Retourne la valeur de l'identifiant public dans la déclaration de notation en C++."
+description: "System::Xml::XmlNotation::get_PublicId méthode. Retourne la valeur de l'identifiant public dans la déclaration de notation en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.xml/xmlnotation/get_publicid/

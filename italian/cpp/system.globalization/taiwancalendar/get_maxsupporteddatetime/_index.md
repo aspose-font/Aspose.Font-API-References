@@ -2,7 +2,7 @@
 title: "Metodo System::Globalization::TaiwanCalendar::get_MaxSupportedDateTime"
 linktitle: "get_MaxSupportedDateTime"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::TaiwanCalendar::get_MaxSupportedDateTime. Punto temporale massimo supportato dal calendario in C++."
+description: "Metodo System::Globalization::TaiwanCalendar::get_MaxSupportedDateTime. Punto massimo nel tempo supportato dal calendario in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.globalization/taiwancalendar/get_maxsupporteddatetime/

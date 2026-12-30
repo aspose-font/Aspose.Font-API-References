@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::Regex::Matches Methode"
 linktitle: "Übereinstimmungen"
 second_title: "Aspose.Font für C++"
-description: "System::Text::RegularExpressions::Regex::Matches Methode. Gibt alle Treffer des regulären Ausdrucks im angegebenen String zurück, indem er wiederholt in C++ abgleicht."
+description: "System::Text::RegularExpressions::Regex::Matches Methode. Gibt alle Übereinstimmungen des Regex im angegebenen String zurück, indem wiederholt gematcht wird in C++."
 type: docs
 weight: 700
 url: /de/cpp/system.text.regularexpressions/regex/matches/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text.regularexpressions/regex/matches/
 ## Regex::Matches(const String\&, int) method
 
 
-Gibt alle Treffer des Regex in einer angegebenen Zeichenkette zurück, indem wiederholt gematcht wird.
+Ermittelt alle Treffer des Regex in der angegebenen Zeichenkette durch wiederholtes Matching.
 
 ```cpp
 MatchCollectionPtr System::Text::RegularExpressions::Regex::Matches(const String &input, int startat=0)
@@ -20,11 +20,11 @@ MatchCollectionPtr System::Text::RegularExpressions::Regex::Matches(const String
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Eingabe | const String\& | Eingabezeichenkette. |
-| startat | int | Index, bei dem das Matching beginnt. |
+| startat | int | [Index](../../../system/index/) zum Starten des Matchings bei. |
 
 ### ReturnValue
 
-Sammlung aller gefundenen Treffer.
+Sammlung aller gefundenen Übereinstimmungen.
 
 ## Siehe auch
 
@@ -36,7 +36,7 @@ Sammlung aller gefundenen Treffer.
 ## Regex::Matches(const String\&, const String\&, RegexOptions, TimeSpan, int, int) method
 
 
-Gibt alle Treffer zwischen Zeichenkette und Muster zurück.
+Ermittelt alle Treffer zwischen Zeichenkette und Muster.
 
 ```cpp
 static MatchCollectionPtr System::Text::RegularExpressions::Regex::Matches(const String &input, const String &pattern, RegexOptions options=RegexOptions::None, TimeSpan matchTimeout=InfiniteMatchTimeout, int startat=0, int length=0)
@@ -47,14 +47,14 @@ static MatchCollectionPtr System::Text::RegularExpressions::Regex::Matches(const
 | --- | --- | --- |
 | Eingabe | const String\& | Eingabezeichenkette. |
 | Muster | const String\& | Regexp-Muster. |
-| Optionen | RegexOptions | Abgleichoptionen. |
-| matchTimeout | TimeSpan | Zeitlimit. |
-| startat | int | [Match](../../match/) Anfangsposition. |
-| Länge | int | Anzahl der zu durchsuchenden Zeichen (0 deaktiviert das Limit). |
+| options | RegexOptions | Matching-Optionen. |
+| matchTimeout | TimeSpan | Timeout. |
+| startat | int | [Match](../../match/) Startposition. |
+| Länge | int | Anzahl der zu durchsuchenden Zeichen (0 deaktiviert die Begrenzung). |
 
 ### ReturnValue
 
-Alle durch wiederholtes Abgleichen gefundenen Treffer.
+Alle durch wiederholtes Matching gefundenen Übereinstimmungen.
 
 ## Siehe auch
 

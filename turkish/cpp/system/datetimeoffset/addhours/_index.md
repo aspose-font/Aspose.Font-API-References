@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::AddHours metodu"
+title: "System::DateTimeOffset::AddHours yöntemi"
 linktitle: "AddHours"
-second_title: "Aspose.Font için C++"
-description: "System::DateTimeOffset::AddHours metodu. C++'ta DateTimeOffset nesnesine belirtilen saat sayısını ekler."
+second_title: "Aspose.Font C++ için"
+description: "System::DateTimeOffset::AddHours yöntemi. Belirtilen sayıda saati DateTimeOffset nesnesine C++'ta ekler."
 type: docs
 weight: 400
 url: /tr/cpp/system/datetimeoffset/addhours/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/datetimeoffset/addhours/
 ## DateTimeOffset::AddHours method
 
 
-Belirtilen saat sayısını [DateTimeOffset](../) nesnesine ekler.
+Belirtilen sayıda saati [DateTimeOffset](../) nesnesine ekler.
 
 ```cpp
 DateTimeOffset System::DateTimeOffset::AddHours(double hours) const
@@ -27,7 +27,6 @@ DateTimeOffset System::DateTimeOffset::AddHours(double hours) const
 
 ## Ayrıca Bakınız
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

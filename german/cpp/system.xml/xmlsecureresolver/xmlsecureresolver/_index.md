@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlsecureresolver/xmlsecureresolver/
 ## XmlSecureResolver::XmlSecureResolver constructor
 
 
-Initialisiert eine neue Instanz der [XmlSecureResolver](../)‑Klasse mit dem bereitgestellten [XmlResolver](../../xmlresolver/) und der URL.
+Initialisiert eine neue Instanz der [XmlSecureResolver](../)-Klasse mit dem bereitgestellten [XmlResolver](../../xmlresolver/) und der URL.
 
 ```cpp
 System::Xml::XmlSecureResolver::XmlSecureResolver(const SharedPtr<XmlResolver> &resolver, const String &securityUrl)

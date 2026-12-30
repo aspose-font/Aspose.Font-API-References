@@ -1,9 +1,9 @@
 ---
 title: "StreamSource"
-second_title: "Aspose.Font 适用于 Java API 参考"
-description: "定义在需要时获取文件流的方式。"
+second_title: "Aspose.Font for Java API 参考"
+description: "定义在需要时获取文件流的方法。"
 type: docs
-weight: 74
+weight: 82
 url: /zh/java/com.aspose.font/streamsource/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public abstract class StreamSource
 ```
 
-定义在需要时获取文件流的方式。
+定义在需要时获取文件流的方法。
 ## 构造函数
 
 | 构造函数 | 描述 |
@@ -25,7 +25,7 @@ public abstract class StreamSource
 | [deepClone()](#deepClone--) | 克隆流源对象。 |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getFontStream()](#getFontStream--) | 返回 Font 流。 |
+| [getFontStream()](#getFontStream--) | 返回字体流。 |
 | [getOffset()](#getOffset--) | 获取源内部的偏移量。 |
 | [hashCode()](#hashCode--) |  |
 | [mustCloseAfterUse()](#mustCloseAfterUse--) | 子类可能阻止流关闭。 |
@@ -85,10 +85,10 @@ public abstract InputStream getFontStream()
 ```
 
 
-返回 Font 流。
+返回字体流。
 
 **Returns:**
-java.io.InputStream - Font 流。
+java.io.InputStream - 字体流。
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
@@ -115,10 +115,10 @@ public boolean mustCloseAfterUse()
 ```
 
 
-子类可能阻止流关闭。如果流源希望在使用后关闭流，则返回 true。否则返回 false。
+子类可能阻止流关闭。如果流源希望在使用后关闭流，则返回 true；否则返回 false。
 
 **Returns:**
-boolean - 若流源希望在使用后关闭流，则为 true；否则为 false。
+boolean - 如果流源希望在使用后关闭流则为 true，否则为 false。
 ### notify() {#notify--}
 ```
 public final native void notify()

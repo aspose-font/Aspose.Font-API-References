@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::ToString طريقة"
+title: "طريقة System::Xml::XPath::XPathNavigator::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathNavigator::ToString طريقة. تُرجع القيمة النصية للعقدة الحالية في C++."
+description: "طريقة System::Xml::XPath::XPathNavigator::ToString. تُرجع القيمة النصية للعقدة الحالية في C++."
 type: docs
 weight: 8000
 url: /ar/cpp/system.xml.xpath/xpathnavigator/tostring/
@@ -19,7 +19,7 @@ String System::Xml::XPath::XPathNavigator::ToString() const override
 
 ### ReturnValue
 
-سلسلة **string** تحتوي على قيمة النص للعقدة الحالية.
+**string** يحتوي على القيمة النصية للعقدة الحالية.
 
 ## انظر أيضًا
 

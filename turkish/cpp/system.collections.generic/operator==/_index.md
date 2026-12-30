@@ -1,10 +1,10 @@
 ---
 title: "System::Collections::Generic::operator== yöntemi"
 linktitle: "operator=="
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Collections::Generic::operator== yöntemi. İki anahtar-değer çiftini ''equals'' (eşitlik) semantiğiyle karşılaştırır. Her iki anahtar ve değer için C++'ta tanımlı olan operator == ya da EqualsTo yöntemini kullanır."
 type: docs
-weight: 5600
+weight: 6100
 url: /tr/cpp/system.collections.generic/operator==/
 ---
 ## System::Collections::Generic::operator== method
@@ -20,16 +20,16 @@ template<typename TKey,typename TValue> bool System::Collections::Generic::opera
 | Parametre | Açıklama |
 | --- | --- |
 | TKey | Anahtar türü. |
-| TValue | Değer türü. |
+| TValue | Değer tipi. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| sol | const KeyValuePair\<TKey, TValue\>\& | Sol taraf operandı. |
-| sağ | const KeyValuePair\<TKey, TValue\>\& | Sağ taraf operandı. |
+| sol | const KeyValuePair\<TKey, TValue\>\& | LHS işlenen. |
+| sağ | const KeyValuePair\<TKey, TValue\>\& | RHS işlenen. |
 
 ### ReturnValue
 
-Her iki anahtar ve değer eşleşiyorsa doğru, aksi takdirde yanlıştır.
+Anahtarlar ve değerler eşleşiyorsa doğru, aksi takdirde yanlış.
 
 ## Ayrıca Bakınız
 

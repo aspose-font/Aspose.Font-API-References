@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.sockets/networkstream/setlength/
 ## NetworkStream::SetLength method
 
 
-Définit la longueur du flux représentée par l'objet actuel.
+Définit la longueur du flux représenté par l'objet actuel.
 
 ```cpp
 void System::Net::Sockets::NetworkStream::SetLength(int64_t value) override

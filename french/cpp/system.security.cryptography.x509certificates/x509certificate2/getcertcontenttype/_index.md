@@ -4,7 +4,7 @@ linktitle: "GetCertContentType"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::X509Certificates::X509Certificate2::GetCertContentType méthode. Obtient le type de certificat contenu dans le tableau d'octets spécifié en C++."
 type: docs
-weight: 3100
+weight: 2500
 url: /fr/cpp/system.security.cryptography.x509certificates/x509certificate2/getcertcontenttype/
 ---
 ## X509Certificate2::GetCertContentType(const ByteArrayPtr\&) method
@@ -44,7 +44,7 @@ static X509ContentType System::Security::Cryptography::X509Certificates::X509Cer
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| filename | const String\& | Nom du fichier de certificat. |
+| filename | const String\& | Nom du fichier du certificat. |
 
 ### ReturnValue
 

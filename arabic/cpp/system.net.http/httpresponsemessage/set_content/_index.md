@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpResponseMessage::set_Content طريقة"
+title: "طريقة System::Net::Http::HttpResponseMessage::set_Content"
 linktitle: "set_Content"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::HttpResponseMessage::set_Content طريقة. يضبط محتوى استجابة HTTP في C++."
+description: "طريقة System::Net::Http::HttpResponseMessage::set_Content. يضبط محتوى استجابة HTTP في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.net.http/httpresponsemessage/set_content/
@@ -19,7 +19,7 @@ void System::Net::Http::HttpResponseMessage::set_Content(System::SharedPtr<HttpC
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<HttpContent\> | القيمة التي سيتم تعيينها. |
+| القيمة | System::SharedPtr\<HttpContent\> | القيمة التي سيتم تعيينها. |
 
 ## انظر أيضًا
 

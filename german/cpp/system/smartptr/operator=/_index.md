@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::operator=-Methode"
+title: "System::SmartPtr::operator= Methode"
 linktitle: "operator="
 second_title: "Aspose.Font für C++"
-description: "System::SmartPtr::operator=-Methode. Kopiert und weist ein SmartPtr-Objekt zu. Führt die erforderlichen Typkonvertierungen in C++ durch."
+description: "System::SmartPtr::operator= Methode. Kopiert und weist ein SmartPtr‑Objekt zu. Führt erforderliche Typkonvertierungen in C++ durch."
 type: docs
 weight: 2800
 url: /de/cpp/system/smartptr/operator=/
@@ -10,7 +10,7 @@ url: /de/cpp/system/smartptr/operator=/
 ## SmartPtr::operator=(const SmartPtr\<Q\>\&) method
 
 
-Kopiert und weist das [SmartPtr](../)-Objekt zu. Führt die erforderlichen Typkonvertierungen durch.
+Kopiert und weist ein [SmartPtr](../) Objekt zu. Führt erforderliche Typkonvertierungen durch.
 
 ```cpp
 template<typename Q> SmartPtr_ & System::SmartPtr<T>::operator=(const SmartPtr<Q> &x)
@@ -23,7 +23,7 @@ template<typename Q> SmartPtr_ & System::SmartPtr<T>::operator=(const SmartPtr<Q
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x | const SmartPtr\\<Q\\>\\& | Zeiger für Kopierzuweisung. |
+| x | const SmartPtr\<Q\>\& | Zeiger für Kopierzuweisung. |
 
 ### ReturnValue
 
@@ -33,13 +33,12 @@ Referenz auf dieses Objekt.
 
 * Typedef [SmartPtr_](../smartptr_/)
 * Class [SmartPtr](../)
-* Class [SmartPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## SmartPtr::operator=(const SmartPtr_\&) method
 
 
-Kopiert und weist das [SmartPtr](../)-Objekt zu.
+Kopiert und weist ein [SmartPtr](../) Objekt zu.
 
 ```cpp
 SmartPtr_ & System::SmartPtr<T>::operator=(const SmartPtr_ &x)
@@ -48,7 +47,7 @@ SmartPtr_ & System::SmartPtr<T>::operator=(const SmartPtr_ &x)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x | const SmartPtr_\\& | Zeiger für Kopierzuweisung. |
+| x | const SmartPtr_\& | Zeiger für Kopierzuweisung. |
 
 ### ReturnValue
 
@@ -63,7 +62,7 @@ Referenz auf dieses Objekt.
 ## SmartPtr::operator=(Pointee_ *) method
 
 
-Weist den Rohzeiger dem [SmartPtr](../)-Objekt zu.
+Weist einen Rohzeiger einem [SmartPtr](../) Objekt zu.
 
 ```cpp
 SmartPtr_ & System::SmartPtr<T>::operator=(Pointee_ *p)
@@ -88,7 +87,7 @@ Referenz auf dieses Objekt.
 ## SmartPtr::operator=(SmartPtr_\&&) method
 
 
-Verschiebt und weist das [SmartPtr](../)-Objekt zu. x wird unbenutzbar.
+Verschiebt und weist ein [SmartPtr](../) Objekt zu. x wird unbrauchbar.
 
 ```cpp
 SmartPtr_ & System::SmartPtr<T>::operator=(SmartPtr_ &&x) noexcept
@@ -97,7 +96,7 @@ SmartPtr_ & System::SmartPtr<T>::operator=(SmartPtr_ &&x) noexcept
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x | SmartPtr_\&& | Zeiger für Move-Zuweisung. |
+| x | SmartPtr_\&& | Zeiger für Move‑Zuweisung. |
 
 ### ReturnValue
 

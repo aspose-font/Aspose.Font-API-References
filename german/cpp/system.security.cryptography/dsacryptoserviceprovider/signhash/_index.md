@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::DSACryptoServiceProvider::SignHash method"
+title: "System::Security::Cryptography::DSACryptoServiceProvider::SignHash Methode"
 linktitle: "SignHash"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::DSACryptoServiceProvider::SignHash method. Berechnet die Signatur des angegebenen Eingabewerts in C++."
+description: "System::Security::Cryptography::DSACryptoServiceProvider::SignHash Methode. Berechnet die Signatur des angegebenen Eingabewerts in C++."
 type: docs
 weight: 1600
 url: /de/cpp/system.security.cryptography/dsacryptoserviceprovider/signhash/
@@ -20,7 +20,7 @@ ByteArrayPtr System::Security::Cryptography::DSACryptoServiceProvider::SignHash(
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | rgb_hash | const ByteArrayPtr\& | Hashwert der zu signierenden Daten. |
-| str | const String\& | Hash-Algorithmus-Identifikator, der zum Erstellen des Hashs verwendet wird. |
+| str | const String\& | Hash-Algorithmus-Identifikator, der zum Erstellen des Hashes verwendet wird. |
 
 ### ReturnValue
 

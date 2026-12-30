@@ -1,10 +1,10 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509KeyUsageFlags énum"
+title: "Énumération System::Security::Cryptography::X509Certificates::X509KeyUsageFlags"
 linktitle: "X509KeyUsageFlags"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::X509Certificates::X509KeyUsageFlags enum. Définit comment la clé du certificat peut être utilisée en C++."
+description: "Énumération System::Security::Cryptography::X509Certificates::X509KeyUsageFlags. Définit comment la clé du certificat peut être utilisée en C++."
 type: docs
-weight: 2200
+weight: 2500
 url: /fr/cpp/system.security.cryptography.x509certificates/x509keyusageflags/
 ---
 ## X509KeyUsageFlags enum
@@ -20,16 +20,16 @@ enum class X509KeyUsageFlags : int32_t
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Aucun | 0 | Aucun paramètre d'utilisation de la clé. |
+| None | 0 | Aucun paramètre d'utilisation de la clé. |
 | EncipherOnly | 1 | La clé ne peut être utilisée que pour le chiffrement. |
 | CrlSign | 2 | La clé peut être utilisée pour signer une liste de révocation de certificats. |
 | KeyCertSign | 4 | La clé peut être utilisée pour signer des certificats. |
 | KeyAgreement | 8 | La clé peut être utilisée pour déterminer l'accord de clé. |
 | DataEncipherment | 16 | La clé peut être utilisée pour le chiffrement des données. |
-| KeyEncipherment | 32 | La clé peut être utilisée pour le chiffrement de la clé. |
+| KeyEncipherment | 32 | La clé peut être utilisée pour le chiffrement de clé. |
 | NonRepudiation | 64 | La clé peut être utilisée pour l'authentification. |
 | DigitalSignature | 128 | La clé peut être utilisée comme signature numérique. |
-| DéchiffrerUniquement | 32768 | La clé ne peut être utilisée que pour le déchiffrement. |
+| DecipherOnly | 32768 | La clé ne peut être utilisée que pour le déchiffrement. |
 
 ## Voir aussi
 

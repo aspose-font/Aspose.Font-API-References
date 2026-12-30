@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::CustomLineCap::SetStrokeCaps Methode"
 linktitle: "SetStrokeCaps"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::CustomLineCap::SetStrokeCaps Methode. Legt die Start- und End-Linienenden des benutzerdefinierten Endes fest, das durch das aktuelle Objekt in C++ repräsentiert wird."
+description: "System::Drawing::Drawing2D::CustomLineCap::SetStrokeCaps-Methode. Legt die Start- und Endlinienenden des benutzerdefinierten Endes fest, das durch das aktuelle Objekt in C++ dargestellt wird."
 type: docs
 weight: 1300
 url: /de/cpp/system.drawing.drawing2d/customlinecap/setstrokecaps/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.drawing2d/customlinecap/setstrokecaps/
 ## CustomLineCap::SetStrokeCaps method
 
 
-Setzt die Anfangs- und Endlinienabschlüsse des durch das aktuelle Objekt dargestellten benutzerdefinierten Abschlusses.
+Setzt die Start- und Endlinienkappen der vom aktuellen Objekt dargestellten benutzerdefinierten Kappe.
 
 ```cpp
 void System::Drawing::Drawing2D::CustomLineCap::SetStrokeCaps(LineCap startCap, LineCap endCap)
@@ -19,8 +19,8 @@ void System::Drawing::Drawing2D::CustomLineCap::SetStrokeCaps(LineCap startCap, 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| startCap | LineCap | Der zu setzende Start-Cap |
-| endCap | LineCap | Der zu setzende End-Cap |
+| startCap | LineCap | Der zu setzende Startkap |
+| endCap | LineCap | Der zu setzende Endkap |
 
 ## Siehe auch
 

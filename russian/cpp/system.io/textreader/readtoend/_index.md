@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::TextReader::ReadToEnd"
+title: "System::IO::TextReader::ReadToEnd метод"
 linktitle: "ReadToEnd"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::TextReader::ReadToEnd. Считывает символы из потока до конца потока в C++."
+description: "System::IO::TextReader::ReadToEnd метод. Считывает символы из потока до конца потока в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.io/textreader/readtoend/

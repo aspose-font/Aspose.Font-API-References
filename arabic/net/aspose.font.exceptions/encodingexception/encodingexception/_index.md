@@ -8,13 +8,13 @@ url: /ar/net/aspose.font.exceptions/encodingexception/encodingexception/
 ---
 ## EncodingException() {#constructor}
 
-يهيئ كائن [`EncodingException`](../) جديد.
+يهيئ كائن جديد [`EncodingException`](../).
 
 ```csharp
 public EncodingException()
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [EncodingException](../)
 * namespace [Aspose.Font.Exceptions](../../../aspose.font.exceptions/)
@@ -24,7 +24,7 @@ public EncodingException()
 
 ## EncodingException(string) {#constructor_2}
 
-يهيئ كائن [`EncodingException`](../) جديد.
+يهيئ كائن جديد [`EncodingException`](../).
 
 ```csharp
 public EncodingException(string message)
@@ -32,9 +32,9 @@ public EncodingException(string message)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الرسالة | String | رسالة تصف الخطأ. |
+| رسالة | سلسلة | رسالة تصف الخطأ. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [EncodingException](../)
 * namespace [Aspose.Font.Exceptions](../../../aspose.font.exceptions/)
@@ -44,7 +44,7 @@ public EncodingException(string message)
 
 ## EncodingException(string, Exception) {#constructor_3}
 
-يهيئ كائن [`EncodingException`](../) جديد.
+يهيئ كائن جديد [`EncodingException`](../).
 
 ```csharp
 public EncodingException(string message, Exception innerException)
@@ -52,10 +52,10 @@ public EncodingException(string message, Exception innerException)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الرسالة | String | رسالة تصف الخطأ. |
+| رسالة | سلسلة | رسالة تصف الخطأ. |
 | الاستثناء الداخلي | استثناء | الاستثناء الذي هو سبب الاستثناء الحالي. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [EncodingException](../)
 * namespace [Aspose.Font.Exceptions](../../../aspose.font.exceptions/)
@@ -65,7 +65,7 @@ public EncodingException(string message, Exception innerException)
 
 ## EncodingException(SerializationInfo, StreamingContext) {#constructor_1}
 
-يهيئ كائن [`EncodingException`](../) جديد.
+يهيئ كائن جديد [`EncodingException`](../).
 
 ```csharp
 public EncodingException(SerializationInfo info, StreamingContext context)
@@ -73,10 +73,10 @@ public EncodingException(SerializationInfo info, StreamingContext context)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المعلومات | SerializationInfo | الكائن الذي يحتفظ ببيانات الكائن المتسلسلة. |
-| السياق | StreamingContext | المعلومات السياقية حول المصدر أو الوجهة. |
+| معلومات | SerializationInfo | الكائن الذي يحمل بيانات الكائن المتسلسل. |
+| السياق | StreamingContext | معلومات السياق حول المصدر أو الوجهة. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [EncodingException](../)
 * namespace [Aspose.Font.Exceptions](../../../aspose.font.exceptions/)

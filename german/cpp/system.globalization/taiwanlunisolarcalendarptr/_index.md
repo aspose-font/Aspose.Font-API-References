@@ -2,7 +2,7 @@
 title: "System::Globalization::TaiwanLunisolarCalendarPtr typedef"
 linktitle: "TaiwanLunisolarCalendarPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::TaiwanLunisolarCalendarPtr typedef. TaiwanLunisolarCalendar-Zeigertyp in C++."
+description: "System::Globalization::TaiwanLunisolarCalendarPtr typedef. TaiwanLunisolarCalendar Zeigertyp in C++."
 type: docs
 weight: 6400
 url: /de/cpp/system.globalization/taiwanlunisolarcalendarptr/

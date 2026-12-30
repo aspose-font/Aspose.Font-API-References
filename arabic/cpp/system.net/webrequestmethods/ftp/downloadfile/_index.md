@@ -2,7 +2,7 @@
 title: "System::Net::WebRequestMethods::Ftp::DownloadFile حقل"
 linktitle: "DownloadFile"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebRequestMethods::Ftp::DownloadFile حقل. تمثيل النص لسلسلة الطريقة ''RETR'' لبروتوكول FTP في C++."
+description: "System::Net::WebRequestMethods::Ftp::DownloadFile حقل. التمثيل النصي للطريقة ''RETR'' لبروتوكول FTP في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net/webrequestmethods/ftp/downloadfile/

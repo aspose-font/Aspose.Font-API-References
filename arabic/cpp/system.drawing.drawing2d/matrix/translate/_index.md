@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Drawing2D::Matrix::Translate"
+title: "System::Drawing::Drawing2D::Matrix::Translate طريقة"
 linktitle: "Translate"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Drawing2D::Matrix::Translate. تُطبق المتجه المحدد للترجمة على المصفوفة التي يمثلها الكائن الحالي في C++."
+description: "System::Drawing::Drawing2D::Matrix::Translate طريقة. يطبق المتجه المحدد للترجمة على المصفوفة التي يمثلها الكائن الحالي في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.drawing.drawing2d/matrix/translate/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/matrix/translate/
 ## Matrix::Translate(float, float) method
 
 
-يطبق متجه الترجمة المحدد على المصفوفة التي يمثلها الكائن الحالي.
+يطبق متجه الإزاحة المحدد على المصفوفة التي يمثلها الكائن الحالي.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::Translate(float offsetX, float offsetY)
@@ -19,8 +19,8 @@ void System::Drawing::Drawing2D::Matrix::Translate(float offsetX, float offsetY)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| offsetX | float | قيمة X التي تُترجم المصفوفة بها |
-| offsetY | float | قيمة Y التي تُترجم المصفوفة بها |
+| offsetX | float | قيمة X التي تُترجم بها المصفوفة |
+| offsetY | float | قيمة Y التي تُترجم بها المصفوفة |
 
 ## انظر أيضًا
 
@@ -30,7 +30,7 @@ void System::Drawing::Drawing2D::Matrix::Translate(float offsetX, float offsetY)
 ## Matrix::Translate(float, float, MatrixOrder) method
 
 
-يطبق متجه الترجمة المحدد على المصفوفة التي يمثلها الكائن الحالي.
+يطبق متجه الإزاحة المحدد على المصفوفة التي يمثلها الكائن الحالي.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::Translate(float offsetX, float offsetY, MatrixOrder order)
@@ -39,9 +39,9 @@ void System::Drawing::Drawing2D::Matrix::Translate(float offsetX, float offsetY,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| offsetX | float | قيمة X التي تُترجم المصفوفة بها |
-| offsetY | float | قيمة Y التي تُترجم المصفوفة بها |
-| ترتيب | MatrixOrder | الترتيب الذي يُطبق فيه متجه الإزاحة على المصفوفة |
+| offsetX | float | قيمة X التي تُترجم بها المصفوفة |
+| offsetY | float | قيمة Y التي تُترجم بها المصفوفة |
+| الترتيب | MatrixOrder | الترتيب الذي يُطبق به متجه الترجمة على المصفوفة |
 
 ## انظر أيضًا
 

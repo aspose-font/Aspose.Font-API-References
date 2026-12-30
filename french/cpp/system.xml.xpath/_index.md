@@ -4,7 +4,7 @@ linktitle: "System::Xml::XPath"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser l'espace de noms System::Xml::XPath en C++."
 type: docs
-weight: 8200
+weight: 9400
 url: /fr/cpp/system.xml.xpath/
 ---
 
@@ -15,9 +15,9 @@ url: /fr/cpp/system.xml.xpath/
 | Classe | Description |
 | --- | --- |
 | [IXPathNavigable](./ixpathnavigable/) | Fournit un accès à la classe [XPathNavigator](./xpathnavigator/). |
-| [XPathDocument](./xpathdocument/) | Fournit une représentation rapide, en lecture seule, en mémoire d'un document XML en utilisant le modèle de données [XPath](./). |
+| [XPathDocument](./xpathdocument/) | Fournit une représentation rapide, en lecture seule et en mémoire d'un document XML en utilisant le modèle de données [XPath](./). |
 | [XPathExpression](./xpathexpression/) | Fournit une classe typée qui représente une expression [XPath](./) compilée. |
-| [XPathItem](./xpathitem/) | Représente un élément du modèle XQuery 1.0 et [XPath](./) 2.0 [Data](../system.data/). |
+| [XPathItem](./xpathitem/) | Représente un élément dans le modèle XQuery 1.0 et [XPath](./) 2.0 [Data](../system.data/). |
 | [XPathNavigator](./xpathnavigator/) | Fournit un modèle de curseur pour naviguer et modifier les données XML. |
 | [XPathNodeIterator](./xpathnodeiterator/) | Fournit un itérateur sur un ensemble sélectionné de nœuds. |
 ## Enums

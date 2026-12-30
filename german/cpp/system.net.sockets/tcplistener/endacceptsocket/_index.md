@@ -10,7 +10,7 @@ url: /de/cpp/system.net.sockets/tcplistener/endacceptsocket/
 ## TcpListener::EndAcceptSocket method
 
 
-Wartet, bis die angegebene asynchrone Akzeptieroperation abgeschlossen ist.
+Wartet, bis der angegebene asynchrone Akzeptvorgang abgeschlossen ist.
 
 ```cpp
 System::SharedPtr<Socket> System::Net::Sockets::TcpListener::EndAcceptSocket(System::SharedPtr<IAsyncResult> asyncResult)

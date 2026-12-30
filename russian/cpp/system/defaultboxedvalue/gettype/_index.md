@@ -1,8 +1,8 @@
 ---
-title: "Метод System::DefaultBoxedValue::GetType"
+title: "System::DefaultBoxedValue::GetType метод"
 linktitle: "GetType"
 second_title: "Aspose.Font для C++"
-description: "Метод System::DefaultBoxedValue::GetType. Получает фактический тип объекта в C++."
+description: "System::DefaultBoxedValue::GetType метод. Получает фактический тип объекта в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system/defaultboxedvalue/gettype/

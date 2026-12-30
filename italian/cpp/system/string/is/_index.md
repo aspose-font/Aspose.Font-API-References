@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::String::Is"
+title: "System::String::Is metodo"
 linktitle: "È"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::String::Is. Verifica se l'oggetto stringa è del tipo specificato da TypeInfo passato in C++."
+description: "System::String::Is metodo. Verifica se l'oggetto stringa è del tipo specificato dal TypeInfo passato in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system/string/is/
@@ -10,7 +10,7 @@ url: /it/cpp/system/string/is/
 ## String::Is method
 
 
-Verifica se l'oggetto stringa è del tipo specificato da [TypeInfo](../../typeinfo/) passato.
+Verifica se l'oggetto stringa è del tipo specificato dal [TypeInfo](../../typeinfo/) passato.
 
 ```cpp
 bool System::String::Is(const System::TypeInfo &target) const
@@ -23,7 +23,7 @@ bool System::String::Is(const System::TypeInfo &target) const
 
 ### ReturnValue
 
-true se il target è [TypeInfo](../../typeinfo/) della classe [String](../), false altrimenti.
+vero se il target è [TypeInfo](../../typeinfo/) della classe [String](../), falso altrimenti.
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "الفئة Aspose::Font::Factories::TextUtilsFactory"
+title: "فئة Aspose::Font::Factories::TextUtilsFactory"
 linktitle: "TextUtilsFactory"
 second_title: "Aspose.Font لـ C++"
-description: "الفئة Aspose::Font::Factories::TextUtilsFactory. توفر وظائف لاسترجاع منشئي كائنات خدمة النص في C++."
+description: "فئة Aspose::Font::Factories::TextUtilsFactory. توفر وظائف لاسترجاع منشئي كائنات خدمة النص في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.factories/textutilsfactory/
@@ -20,11 +20,11 @@ class TextUtilsFactory : public System::Object
 
 | طريقة | الوصف |
 | --- | --- |
-| [GetFontCharactersMerger](./getfontcharactersmerger/)(System::SharedPtr\<Font\>, System::SharedPtr\<Font\>, FontType) | يحصل على نسخة من الفئة [FontCharactersMerger](../). |
-| [GetFontMorseDecoder](./getfontmorsedecoder/)() | يحصل على نسخة من [IFontMorseDecoder](../). |
-| [GetFontMorseEncoder](./getfontmorseencoder/)() | يحصل على نسخة من [IFontMorseEncoder](../). |
-| [GetMorseDecoder](./getmorsedecoder/)() | يحصل على نسخة من [IMorseDecoder](../). |
-| [GetMorseEncoder](./getmorseencoder/)() | يحصل على نسخة من [IMorseEncoder](../). |
+| [GetFontCharactersMerger](./getfontcharactersmerger/)(const System::SharedPtr\<Font\>\&, const System::SharedPtr\<Font\>\&, FontType) | يحصل على مثيل الفئة [FontCharactersMerger](../). |
+| [GetFontMorseDecoder](./getfontmorsedecoder/)() | يحصل على مثيل [IFontMorseDecoder](../). |
+| [GetFontMorseEncoder](./getfontmorseencoder/)() | يحصل على مثيل [IFontMorseEncoder](../). |
+| [GetMorseDecoder](./getmorsedecoder/)() | يحصل على مثيل [IMorseDecoder](../). |
+| [GetMorseEncoder](./getmorseencoder/)() | يحصل على مثيل [IMorseEncoder](../). |
 | [TextUtilsFactory](./textutilsfactory/)() |  |
 ## انظر أيضًا
 

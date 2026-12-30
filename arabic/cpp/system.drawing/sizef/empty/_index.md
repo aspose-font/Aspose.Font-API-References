@@ -2,7 +2,7 @@
 title: "حقل System::Drawing::SizeF::Empty"
 linktitle: "فارغ"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Drawing::SizeF::Empty. نسخة فارغة من فئة SizeF تكون قيم العرض والارتفاع فيها 0 في C++."
+description: "حقل System::Drawing::SizeF::Empty. نسخة فارغة من فئة SizeF يكون عرضها وارتفاعها 0 في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.drawing/sizef/empty/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/sizef/empty/
 ## Empty field
 
 
-نسخة فارغة من فئة [SizeF](../) تكون قيم العرض والارتفاع فيها 0.
+نسخة فارغة من فئة [SizeF](../) يكون عرضها وارتفاعها 0.
 
 ```cpp
 static const SizeF System::Drawing::SizeF::Empty

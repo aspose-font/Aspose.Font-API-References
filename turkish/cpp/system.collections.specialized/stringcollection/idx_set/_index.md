@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Specialized::StringCollection::idx_set yöntemi"
 linktitle: "idx_set"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Specialized::StringCollection::idx_set yöntemi. C++'da belirtilen konumda değeri ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Specialized::StringCollection::idx_set yöntemi. C++'de belirtilen konuma değeri ayarlar."
 type: docs
 weight: 1700
 url: /tr/cpp/system.collections.specialized/stringcollection/idx_set/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.collections.specialized/stringcollection/idx_set/
 ## StringCollection::idx_set method
 
 
-Belirtilen konumdaki değeri ayarlar.
+Belirtilen konuma değeri ayarlar.
 
 ```cpp
 void System::Collections::Specialized::StringCollection::idx_set(int index, const System::String &value)
@@ -19,8 +19,8 @@ void System::Collections::Specialized::StringCollection::idx_set(int index, cons
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Dizgenin ayarlanacağı indeks. |
-| value | const System::String\& | [String](../../../system/string/) belirtilen indeksde ayarlanacak değer. |
+| index | int | [Index](../../../system/index/) string ayarlamak için. |
+| value | const System::String\& | [String](../../../system/string/) değeri belirtilen dizinde ayarlamak için. |
 
 ## Ayrıca Bakınız
 

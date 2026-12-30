@@ -1,13 +1,13 @@
 ---
 title: "CffFontMetrics"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "CFF 字体度量实现"
 type: docs
 weight: 21
 url: /zh/java/com.aspose.font/cfffontmetrics/
 ---
 **Inheritance:**
-java.lang.Object, [com.aspose.font.FontMetrics](../../com.aspose.font/fontmetrics)
+java.lang.Object，[com.aspose.font.FontMetrics](../../com.aspose.font/fontmetrics)
 ```
 public class CffFontMetrics extends FontMetrics
 ```
@@ -19,23 +19,23 @@ CFF 字体度量实现
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getAscender()](#getAscender--) | 获取 Ascender 值。 |
-| [getAscender(double fontSize)](#getAscender-double-) | 返回特定字体大小的 ascender。 |
+| [getAscender(double fontSize)](#getAscender-double-) | 返回特定字体大小的上升线。 |
 | [getClass()](#getClass--) |  |
-| [getDescender()](#getDescender--) | 获取 Descender 值。 |
-| [getDescender(double fontSize)](#getDescender-double-) | 返回特定字体大小的 descender。 |
+| [getDescender()](#getDescender--) | 获取下沉线值。 |
+| [getDescender(double fontSize)](#getDescender-double-) | 返回特定字体大小的下沉线。 |
 | [getFontBBox()](#getFontBBox--) | 获取 FontBBox 值。 |
 | [getFontMatrix()](#getFontMatrix--) | 获取 FontMatrix 值。 |
-| [getFontMatrixForGlyph(GlyphId glyphId)](#getFontMatrixForGlyph-com.aspose.font.GlyphId-) | 计算由 ID 指定的字形的变换矩阵。 |
+| [getFontMatrixForGlyph(GlyphId glyphId)](#getFontMatrixForGlyph-com.aspose.font.GlyphId-) | 计算由 id 指定的字形的变换矩阵。 |
 | [getGlyphBBox(GlyphId glyphId)](#getGlyphBBox-com.aspose.font.GlyphId-) | 返回字形 Bbox。 |
 | [getGlyphWidth(GlyphId glyphId)](#getGlyphWidth-com.aspose.font.GlyphId-) | 返回字形宽度。 |
 | [getKerningValue(GlyphId prevGlyphId, GlyphId nextGlyphId)](#getKerningValue-com.aspose.font.GlyphId-com.aspose.font.GlyphId-) | 返回字形对的字距值。 |
 | [getLineGap()](#getLineGap--) | 获取 LineGap 值。 |
 | [getTypoAscender()](#getTypoAscender--) | 获取 TypoAscender 值。 |
-| [getTypoAscender(double fontSize)](#getTypoAscender-double-) | 返回特定 Font 大小的排版上升线。 |
+| [getTypoAscender(double fontSize)](#getTypoAscender-double-) | 返回特定字体大小的排版上升线。 |
 | [getTypoDescender()](#getTypoDescender--) | 获取 TypoDescender 值。 |
-| [getTypoDescender(double fontSize)](#getTypoDescender-double-) | 返回特定字体大小的排版下降线 |
+| [getTypoDescender(double fontSize)](#getTypoDescender-double-) | 返回特定字体大小的排版下沉线 |
 | [getTypoLineGap()](#getTypoLineGap--) | 获取 TypoLineGap 值。 |
-| [getTypoLineGap(double fontSize)](#getTypoLineGap-double-) | 返回特定 Font 大小的行间距。 |
+| [getTypoLineGap(double fontSize)](#getTypoLineGap-double-) | 返回特定字体大小的行间距。 |
 | [getUnitsPerEM()](#getUnitsPerEM--) | 获取 UnitsPerEM 值。 |
 | [hashCode()](#hashCode--) |  |
 | [isFixedPitch()](#isFixedPitch--) | 获取 IsFixedPitch 值。 |
@@ -83,7 +83,7 @@ public double getAscender(double fontSize)
 ```
 
 
-返回特定字体大小的 ascender。
+返回特定字体大小的上升线。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -108,17 +108,17 @@ public double getDescender()
 ```
 
 
-获取 Descender 值。
+获取下沉线值。
 
 **Returns:**
-double - Descender 值。
+double - 下沉值。
 ### getDescender(double fontSize) {#getDescender-double-}
 ```
 public double getDescender(double fontSize)
 ```
 
 
-返回特定字体大小的 descender。
+返回特定字体大小的下沉线。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -126,7 +126,7 @@ public double getDescender(double fontSize)
 | fontSize | double | 字体大小。 |
 
 **Returns:**
-double - Descender 值。
+double - 下沉值。
 ### getFontBBox() {#getFontBBox--}
 ```
 public FontBBox getFontBBox()
@@ -153,12 +153,12 @@ public TransformationMatrix getFontMatrixForGlyph(GlyphId glyphId)
 ```
 
 
-计算由 ID 指定的字形的变换矩阵。
+计算由 id 指定的字形的变换矩阵。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | 字形标识符。 |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Glyph 标识符。 |
 
 **Returns:**
 [TransformationMatrix](../../com.aspose.font/transformationmatrix) - Glyph transformation matrix.
@@ -168,12 +168,12 @@ public FontBBox getGlyphBBox(GlyphId glyphId)
 ```
 
 
-返回字形 Bbox。 如果字形未定义 BBox，则返回 FontBBox。 可能会被特定字体编码的继承者覆盖。
+返回 glyph Bbox。若 glyph 未定义 BBox，则返回 FontBBox。可能会被特定字体编码的继承者覆盖。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | 字形标识符。 |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Glyph 标识符。 |
 
 **Returns:**
 [FontBBox](../../com.aspose.font/fontbbox) - Glyph BBox.
@@ -183,15 +183,15 @@ public double getGlyphWidth(GlyphId glyphId)
 ```
 
 
-返回字形宽度。可能会被特定字体编码的继承者覆盖。
+返回字形宽度。可能被特定 Font 编码的继承者覆盖。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | 字形标识符。 |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Glyph 标识符。 |
 
 **Returns:**
-double - 字形宽度。
+double - Glyph 宽度。
 ### getKerningValue(GlyphId prevGlyphId, GlyphId nextGlyphId) {#getKerningValue-com.aspose.font.GlyphId-com.aspose.font.GlyphId-}
 ```
 public double getKerningValue(GlyphId prevGlyphId, GlyphId nextGlyphId)
@@ -203,11 +203,11 @@ public double getKerningValue(GlyphId prevGlyphId, GlyphId nextGlyphId)
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| prevGlyphId | [GlyphId](../../com.aspose.font/glyphid) | 对中的第一个字形。 |
+| prevGlyphId | [GlyphId](../../com.aspose.font/glyphid) | 对中的第一个 glyph。 |
 | nextGlyphId | [GlyphId](../../com.aspose.font/glyphid) | 字体大小。 |
 
 **Returns:**
-double - 字距调整值。
+double - 字距值。
 ### getLineGap() {#getLineGap--}
 ```
 public double getLineGap()
@@ -234,7 +234,7 @@ public double getTypoAscender(double fontSize)
 ```
 
 
-返回特定 Font 大小的排版上升线。
+返回特定字体大小的排版上升线。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -242,7 +242,7 @@ public double getTypoAscender(double fontSize)
 | fontSize | double | 字体大小。 |
 
 **Returns:**
-double - 排版上升线值。
+double - 排版上升值。
 ### getTypoDescender() {#getTypoDescender--}
 ```
 public double getTypoDescender()
@@ -259,9 +259,9 @@ public double getTypoDescender(double fontSize)
 ```
 
 
-返回特定字体大小的排版下降线
+返回特定字体大小的排版下沉线
 
-param fontSize 字体大小。
+参数 fontSize 字体大小。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -269,7 +269,7 @@ param fontSize 字体大小。
 | fontSize | double |  |
 
 **Returns:**
-double - 排版下降线值。
+double - 排版下降值。
 ### getTypoLineGap() {#getTypoLineGap--}
 ```
 public double getTypoLineGap()
@@ -286,7 +286,7 @@ public double getTypoLineGap(double fontSize)
 ```
 
 
-返回特定 Font 大小的行间距。
+返回特定字体大小的行间距。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -368,7 +368,7 @@ public void setAscender(double value)
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | double | 上升线值。 |
+| 值 | double | 上升值。 |
 
 ### setDescender(double value) {#setDescender-double-}
 ```
@@ -381,7 +381,7 @@ public void setDescender(double value)
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | double | 下降线值。 |
+| 值 | double | 下降值。 |
 
 ### setGlyphWidth(GlyphId glyphId, double value) {#setGlyphWidth-com.aspose.font.GlyphId-double-}
 ```

@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::GetSecond Methode"
 linktitle: "GetSecond"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::Calendar::GetSecond Methode. Gibt die Sekunden für den angegebenen Zeitpunkt in C++ zurück."
+description: "System::Globalization::Calendar::GetSecond Methode. Ruft die Sekunden für den angegebenen Zeitpunkt in C++ ab."
 type: docs
 weight: 3100
 url: /de/cpp/system.globalization/calendar/getsecond/

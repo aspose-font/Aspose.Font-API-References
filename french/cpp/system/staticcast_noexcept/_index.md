@@ -2,9 +2,9 @@
 title: "méthode System::StaticCast_noexcept"
 linktitle: "StaticCast_noexcept"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::StaticCast_noexcept. Effectue un cast statique sur les objets Exception en C++."
+description: "Méthode System::StaticCast_noexcept. Effectue un cast statique sur les objets Exception en C++."
 type: docs
-weight: 39500
+weight: 41500
 url: /fr/cpp/system/staticcast_noexcept/
 ---
 ## System::StaticCast_noexcept(const TFrom\&) method
@@ -19,8 +19,8 @@ template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::
 
 | Paramètre | Description |
 | --- | --- |
-| TTo | Type [Exception](../exception/) cible. |
-| TFrom | Type [Exception](../exception/) source. |
+| TTo | Type cible [Exception](../exception/). |
+| TFrom | Type source [Exception](../exception/). |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
@@ -28,10 +28,10 @@ template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::
 
 ### ReturnValue
 
-Résultat du cast si le cast est autorisé, sinon nullptr.
+Résultat du cast si le cast est autorisé ou nullptr sinon.
 
 ## Deprecated
-Conservé pour la compatibilité ascendante. Utilisez AsCast à la place.
+Conservé pour la compatibilité descendante. Utilisez AsCast à la place.
 
 ## Voir aussi
 
@@ -49,8 +49,8 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 
 | Paramètre | Description |
 | --- | --- |
-| TTo | Type du pointeur cible. |
-| TFrom | Type du pointeur source. |
+| TTo | Type pointeur cible. |
+| TFrom | Type pointeur source. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
@@ -58,10 +58,10 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 
 ### ReturnValue
 
-Résultat du cast si le cast est autorisé, sinon nullptr.
+Résultat du cast si le cast est autorisé ou nullptr sinon.
 
 ## Deprecated
-Conservé pour la compatibilité ascendante. Utilisez AsCast à la place.
+Conservé pour la compatibilité descendante. Utilisez AsCast à la place.
 
 ## Voir aussi
 
@@ -71,7 +71,7 @@ Conservé pour la compatibilité ascendante. Utilisez AsCast à la place.
 ## System::StaticCast_noexcept(SmartPtr\<TFrom\>) method
 
 
-Effectue un cast statique sur les Objets vers des objets [Exception](../exception/).
+Effectue un cast statique sur les objets Objects en objets [Exception](../exception/).
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object, TFrom>::value &&IsExceptionWrapper<TTo>::value, TTo>::type System::StaticCast_noexcept(SmartPtr<TFrom> obj) noexcept
@@ -80,8 +80,8 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object
 
 | Paramètre | Description |
 | --- | --- |
-| TTo | Type [Exception](../exception/) cible. |
-| TFrom | type [Object](../object/). |
+| TTo | Type cible [Exception](../exception/). |
+| TFrom | Type [Object](../object/). |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
@@ -89,10 +89,10 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object
 
 ### ReturnValue
 
-Résultat du cast si le cast est autorisé, sinon nullptr.
+Résultat du cast si le cast est autorisé ou nullptr sinon.
 
 ## Deprecated
-Conservé pour la compatibilité ascendante. Utilisez AsCast à la place.
+Conservé pour la compatibilité descendante. Utilisez AsCast à la place.
 
 ## Voir aussi
 
@@ -112,8 +112,8 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::StaticCast_n
 
 | Paramètre | Description |
 | --- | --- |
-| TTo | Type du pointeur cible. |
-| TFrom | Type du pointeur source. |
+| TTo | Type pointeur cible. |
+| TFrom | Type pointeur source. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
@@ -121,10 +121,10 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::StaticCast_n
 
 ### ReturnValue
 
-Résultat du cast si le cast est autorisé, sinon nullptr.
+Résultat du cast si le cast est autorisé ou nullptr sinon.
 
 ## Deprecated
-Conservé pour la compatibilité ascendante. Utilisez AsCast à la place.
+Conservé pour la compatibilité descendante. Utilisez AsCast à la place.
 
 ## Voir aussi
 

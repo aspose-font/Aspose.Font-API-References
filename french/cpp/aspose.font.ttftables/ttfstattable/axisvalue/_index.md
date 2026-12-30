@@ -21,7 +21,7 @@ class AxisValue : public System::Object
 | Méthode | Description |
 | --- | --- |
 | [AxisValue](./axisvalue/)(uint16_t, float) | Constructeur. |
-| [get_AxisIndex](./get_axisindex/)() const | Obtient le champ axisIndex. Spéc.: Index à base zéro dans le tableau d'enregistrements d'axes identifiant l'axe auquel cette valeur s'applique. Doit être inférieur à designAxisCount. |
+| [get_AxisIndex](./get_axisindex/)() const | Obtient le champ axisIndex. Spéc.: Index à base zéro dans le tableau d'enregistrements d'axe identifiant l'axe auquel cette valeur s'applique. Doit être inférieur à designAxisCount. |
 | [get_Value](./get_value/)() const | Obtient une valeur numérique pour cette valeur d'attribut. |
 ## Voir aussi
 

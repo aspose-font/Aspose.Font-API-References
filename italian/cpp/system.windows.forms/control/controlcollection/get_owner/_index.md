@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Windows::Forms::Control::ControlCollection::get_Owner"
+title: "System::Windows::Forms::Control::ControlCollection::get_Owner metodo"
 linktitle: "get_Owner"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Windows::Forms::Control::ControlCollection::get_Owner. Ottiene il controllo proprietario della collezione in C++."
+description: "System::Windows::Forms::Control::ControlCollection::get_Owner metodo. Ottiene il controllo proprietario della collezione in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.windows.forms/control/controlcollection/get_owner/
@@ -10,7 +10,7 @@ url: /it/cpp/system.windows.forms/control/controlcollection/get_owner/
 ## ControlCollection::get_Owner method
 
 
-Ottiene il controllo proprietario della collezione.
+Ottiene il controllo proprietario della raccolta.
 
 ```cpp
 System::SharedPtr<Control> System::Windows::Forms::Control::ControlCollection::get_Owner() const

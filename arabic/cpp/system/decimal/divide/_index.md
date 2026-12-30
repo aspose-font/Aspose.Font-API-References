@@ -2,7 +2,7 @@
 title: "System::Decimal::Divide طريقة"
 linktitle: "قسمة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Decimal::Divide. يقسم قيمتين Decimal محددتين في C++."
+description: "System::Decimal::Divide طريقة. يقسم قيمتين Decimal محددتين في C++."
 type: docs
 weight: 3500
 url: /ar/cpp/system/decimal/divide/
@@ -28,7 +28,6 @@ static Decimal System::Decimal::Divide(const Decimal &d1, const Decimal &d2)
 
 ## انظر أيضًا
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

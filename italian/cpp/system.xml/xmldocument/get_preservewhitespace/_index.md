@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlDocument::get_PreserveWhitespace"
+title: "System::Xml::XmlDocument::get_PreserveWhitespace metodo"
 linktitle: "get_PreserveWhitespace"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlDocument::get_PreserveWhitespace. Restituisce un valore che indica se preservare gli spazi bianchi nel contenuto dell'elemento in C++."
+description: "System::Xml::XmlDocument::get_PreserveWhitespace metodo. Restituisce un valore che indica se preservare gli spazi bianchi nel contenuto dell'elemento in C++."
 type: docs
 weight: 2800
 url: /it/cpp/system.xml/xmldocument/get_preservewhitespace/

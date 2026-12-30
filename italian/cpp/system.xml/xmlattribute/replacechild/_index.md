@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlAttribute::ReplaceChild(SharedPtr<XmlNode> ne
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| newChild | SharedPtr\<XmlNode\> | Il nuovo [XmlNode](../../xmlnode/) figlio. |
+| newChild | SharedPtr\<XmlNode\> | Il nuovo figlio [XmlNode](../../xmlnode/). |
 | oldChild | SharedPtr\<XmlNode\> | Il [XmlNode](../../xmlnode/) da sostituire. |
 
 ### ReturnValue

@@ -1,9 +1,9 @@
 ---
 title: "FontBBox"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "представляет ограничивающий прямоугольник шрифта."
 type: docs
-weight: 34
+weight: 35
 url: /ru/java/com.aspose.font/fontbbox/
 ---
 **Inheritance:**
@@ -64,7 +64,7 @@ public double getXMax()
 Получает значение XMax.
 
 **Returns:**
-double - значение XMax.
+double — значение XMax.
 ### getXMin() {#getXMin--}
 ```
 public double getXMin()
@@ -74,7 +74,7 @@ public double getXMin()
 Получает значение XMin.
 
 **Returns:**
-double - значение XMin.
+double — значение XMin.
 ### getYMax() {#getYMax--}
 ```
 public double getYMax()
@@ -84,7 +84,7 @@ public double getYMax()
 Получает значение YMax.
 
 **Returns:**
-double - значение YMax.
+double — значение YMax.
 ### getYMin() {#getYMin--}
 ```
 public double getYMin()
@@ -94,7 +94,7 @@ public double getYMin()
 Получает значение YMin.
 
 **Returns:**
-double - значение YMin.
+double — значение YMin.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

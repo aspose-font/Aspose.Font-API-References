@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::SystemColors::get_HotTrack metodo"
+title: "Metodo System::Drawing::SystemColors::get_HotTrack"
 linktitle: "get_HotTrack"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::SystemColors::get_HotTrack metodo. Restituisce un oggetto Color che rappresenta il colore di un elemento evidenziato in C++."
+description: "Metodo System::Drawing::SystemColors::get_HotTrack. Restituisce un oggetto Color che rappresenta il colore di un elemento evidenziato in C++."
 type: docs
 weight: 2000
 url: /it/cpp/system.drawing/systemcolors/get_hottrack/

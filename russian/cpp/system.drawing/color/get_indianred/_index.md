@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_IndianRed метод"
 linktitle: "get_IndianRed"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Color::get_IndianRed метод. Возвращает цвет, ARGB значение которого в шестнадцатеричной нотации #FFCD5C5C в C++."
+description: "System::Drawing::Color::get_IndianRed метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FFCD5C5C в C++."
 type: docs
 weight: 7700
 url: /ru/cpp/system.drawing/color/get_indianred/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_IndianRed()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

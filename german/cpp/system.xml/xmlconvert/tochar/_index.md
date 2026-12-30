@@ -2,7 +2,7 @@
 title: "System::Xml::XmlConvert::ToChar-Methode"
 linktitle: "ToChar"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlConvert::ToChar-Methode. Konvertiert den String in ein Char‑Äquivalent in C++."
+description: "System::Xml::XmlConvert::ToChar-Methode. Konvertiert den String in ein Char-Äquivalent in C++."
 type: docs
 weight: 1300
 url: /de/cpp/system.xml/xmlconvert/tochar/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlconvert/tochar/
 ## XmlConvert::ToChar method
 
 
-Konvertiert den [String](../../../system/string/) in ein [Char](../../../system/char/) Äquivalent.
+Konvertiert den [String](../../../system/string/) in ein [Char](../../../system/char/)-Äquivalent.
 
 ```cpp
 static char16_t System::Xml::XmlConvert::ToChar(const String &s)

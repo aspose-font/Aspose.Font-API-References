@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexContent::set_IsMixed طريقة"
+title: "طريقة System::Xml::Schema::XmlSchemaComplexContent::set_IsMixed"
 linktitle: "set_IsMixed"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaComplexContent::set_IsMixed طريقة. يضبط معلومات تحدد ما إذا كان النوع يحتوي على نموذج محتوى مختلط في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaComplexContent::set_IsMixed. تعيين معلومات تحدد ما إذا كان النوع يحتوي على نموذج محتوى مختلط في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml.schema/xmlschemacomplexcontent/set_ismixed/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemacomplexcontent/set_ismixed/
 ## XmlSchemaComplexContent::set_IsMixed method
 
 
-يضبط معلومات تحدد ما إذا كان النوع يحتوي على نموذج محتوى مختلط.
+يعيّن معلومات تحدد ما إذا كان النوع يمتلك نموذج محتوى مختلط.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaComplexContent::set_IsMixed(bool value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaComplexContent::set_IsMixed(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي سيتم تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

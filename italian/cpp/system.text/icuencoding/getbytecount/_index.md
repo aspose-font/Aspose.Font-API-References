@@ -2,7 +2,7 @@
 title: "System::Text::ICUEncoding::GetByteCount metodo"
 linktitle: "GetByteCount"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Text::ICUEncoding::GetByteCount. RTTI in C++."
+description: "System::Text::ICUEncoding::GetByteCount metodo. RTTI in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.text/icuencoding/getbytecount/
@@ -50,7 +50,7 @@ int System::Text::ICUEncoding::GetByteCount(const char_t *chars, int count) over
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | chars | const char_t * | Buffer di caratteri. |
-| count | int | Dimensione del [Buffer](../../../system/buffer/). |
+| count | int | [Buffer](../../../system/buffer/) dimensione. |
 
 ### ReturnValue
 

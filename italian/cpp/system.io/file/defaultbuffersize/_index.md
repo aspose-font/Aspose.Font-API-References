@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::DefaultBufferSize field"
+title: "System::IO::File::DefaultBufferSize campo"
 linktitle: "DefaultBufferSize"
 second_title: "Aspose.Font per C++"
-description: "System::IO::File::DefaultBufferSize field. Valore predefinito del numero di byte memorizzati in buffer durante la lettura e la scrittura di un file in C++."
+description: "System::IO::File::DefaultBufferSize campo. Valore predefinito del numero di byte memorizzati in buffer durante la lettura e la scrittura di un file in C++."
 type: docs
 weight: 3800
 url: /it/cpp/system.io/file/defaultbuffersize/

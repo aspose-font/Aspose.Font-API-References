@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/regioninfo/get_threeletterisoregionname/
 ## RegionInfo::get_ThreeLetterISORegionName method
 
 
-Liefert den dreibuchstabigen ISO-Regioncode.
+Liefert den 3‑Buchstaben‑ISO‑Regionscode.
 
 ```cpp
 virtual String System::Globalization::RegionInfo::get_ThreeLetterISORegionName() const

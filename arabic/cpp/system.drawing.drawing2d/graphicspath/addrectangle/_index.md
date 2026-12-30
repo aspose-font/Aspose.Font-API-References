@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::GraphicsPath::AddRectangle method"
 linktitle: "AddRectangle"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::AddRectangle method. يضيف المستطيل المحدد إلى المسار الذي يمثله الكائن الحالي في C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::AddRectangle method. يضيف المستطيل المحدد إلى المسار الممثل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.drawing.drawing2d/graphicspath/addrectangle/

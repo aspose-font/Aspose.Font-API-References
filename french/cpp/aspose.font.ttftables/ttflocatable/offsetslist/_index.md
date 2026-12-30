@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfLocaTable::OffsetsList classe"
-linktitle: "ListeOffsets"
+title: "Classe Aspose::Font::TtfTables::TtfLocaTable::OffsetsList"
+linktitle: "OffsetsList"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfLocaTable::OffsetsList classe. Représente la liste des décalages de glyphes en C++."
+description: "Classe Aspose::Font::TtfTables::TtfLocaTable::OffsetsList. Représente la liste des décalages de glyphes en C++."
 type: docs
 weight: 300
 url: /fr/cpp/aspose.font.ttftables/ttflocatable/offsetslist/

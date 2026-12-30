@@ -1,8 +1,8 @@
 ---
-title: "System::Text::DecoderExceptionFallback::CreateFallbackBuffer Methode"
+title: "System::Text::DecoderExceptionFallback::CreateFallbackBuffer-Methode"
 linktitle: "CreateFallbackBuffer"
 second_title: "Aspose.Font für C++"
-description: "System::Text::DecoderExceptionFallback::CreateFallbackBuffer Methode. Erstellt einen Fallback-Puffer in C++."
+description: "System::Text::DecoderExceptionFallback::CreateFallbackBuffer-Methode. Erstellt einen Fallback-Puffer in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.text/decoderexceptionfallback/createfallbackbuffer/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text/decoderexceptionfallback/createfallbackbuffer/
 ## DecoderExceptionFallback::CreateFallbackBuffer method
 
 
-Erstellt den Rückfallpuffer.
+Erstellt einen Fallback-Puffer.
 
 ```cpp
 virtual DecoderFallbackBufferPtr System::Text::DecoderExceptionFallback::CreateFallbackBuffer() override
@@ -19,7 +19,7 @@ virtual DecoderFallbackBufferPtr System::Text::DecoderExceptionFallback::CreateF
 
 ### ReturnValue
 
-Neu erstelltes Fallback-Puffer-Objekt.
+Neu erstelltes Fallback-Pufferobjekt.
 
 ## Siehe auch
 

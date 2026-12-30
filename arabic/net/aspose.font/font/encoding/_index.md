@@ -1,7 +1,7 @@
 ---
 title: "Font.Encoding"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية الخط. تحصل على ترميز الخط."
+description: "خاصية الخط. تحصل على ترميز الخط"
 type: docs
 weight: 20
 url: /ar/net/aspose.font/font/encoding/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font/font/encoding/
 public abstract IFontEncoding Encoding { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFontEncoding](../../ifontencoding/)
 * class [Font](../)

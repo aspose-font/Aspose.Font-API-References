@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections/ienumeratorimplvaluetype/ienumeratorimplvaluetyp
 ## IEnumeratorImplValueType::IEnumeratorImplValueType constructor
 
 
-منشئ الغلاف
+منشئ المغلف
 
 ```cpp
 System::Collections::IEnumeratorImplValueType<T>::IEnumeratorImplValueType(System::SharedPtr<System::Collections::Generic::IEnumerator<T>> enumerator)

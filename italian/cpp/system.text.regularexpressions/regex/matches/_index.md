@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Text::RegularExpressions::Regex::Matches"
-linktitle: "Corrispondenze"
+title: "System::Text::RegularExpressions::Regex::Matches metodo"
+linktitle: "Matches"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Text::RegularExpressions::Regex::Matches. Ottiene tutte le corrispondenze della regex nella stringa fornita eseguendo il matching ripetuto in C++."
+description: "System::Text::RegularExpressions::Regex::Matches metodo. Ottiene tutte le corrispondenze della regex nella stringa fornita mediante corrispondenza ripetuta in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.text.regularexpressions/regex/matches/
@@ -19,8 +19,8 @@ MatchCollectionPtr System::Text::RegularExpressions::Regex::Matches(const String
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| input | const String\& | Stringa di input. |
-| startat | int | Indice da cui iniziare il matching. |
+| input | const String\\& | Stringa di input. |
+| startat | int | [Index](../../../system/index/) per iniziare la corrispondenza a. |
 
 ### ReturnValue
 
@@ -45,16 +45,16 @@ static MatchCollectionPtr System::Text::RegularExpressions::Regex::Matches(const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| input | const String\& | Stringa di input. |
-| pattern | const String\& | Pattern Regexp. |
-| opzioni | RegexOptions | Opzioni di matching. |
+| input | const String\\& | Stringa di input. |
+| modello | const String\\& | Modello Regexp. |
+| options | RegexOptions | Opzioni di corrispondenza. |
 | matchTimeout | TimeSpan | Timeout. |
 | startat | int | [Match](../../match/) posizione iniziale. |
 | lunghezza | int | Numero di caratteri da esaminare (0 disabilita il limite). |
 
 ### ReturnValue
 
-Tutte le corrispondenze trovate tramite matching ripetuto.
+Tutte le corrispondenze trovate mediante corrispondenza ripetuta.
 
 ## Vedi anche
 

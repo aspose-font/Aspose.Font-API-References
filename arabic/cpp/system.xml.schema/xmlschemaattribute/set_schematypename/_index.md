@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAttribute::set_SchemaTypeName method"
 linktitle: "set_SchemaTypeName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaAttribute::set_SchemaTypeName method. يحدد اسم النوع البسيط المعرف في هذا المخطط (أو مخطط آخر يشير إليه النطاق المحدد) في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaAttribute::set_SchemaTypeName. تُعيّن اسم النوع البسيط المعرف في هذا المخطط (أو مخطط آخر يُحدَّد بالمساحة الاسمية المحددة) في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.xml.schema/xmlschemaattribute/set_schematypename/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaattribute/set_schematypename/
 ## XmlSchemaAttribute::set_SchemaTypeName method
 
 
-يضبط اسم النوع البسيط المعرفة في هذا المخطط (أو مخطط آخر يُشار إليه بالمساحة الاسمية المحددة).
+يضبط اسم النوع البسيط المعرف في هذا المخطط (أو مخطط آخر يُشار إليه بالمساحة الاسمية المحددة).
 
 ```cpp
 void System::Xml::Schema::XmlSchemaAttribute::set_SchemaTypeName(const SharedPtr<XmlQualifiedName> &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaAttribute::set_SchemaTypeName(const SharedPtr
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<XmlQualifiedName\>\& | القيمة التي سيتم تعيينها. |
+| القيمة | const SharedPtr\<XmlQualifiedName\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

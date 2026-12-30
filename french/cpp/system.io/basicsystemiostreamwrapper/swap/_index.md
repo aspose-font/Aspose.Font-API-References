@@ -19,11 +19,10 @@ void System::IO::BasicSystemIOStreamWrapper<Elem, Traits>::swap(BasicSystemIOStr
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| droite | BasicSystemIOStreamWrapper\& | Référence rvalue vers l'objet à échanger |
+| droite | BasicSystemIOStreamWrapper\& | Référence rvalue à l'objet à échanger |
 
 ## Voir aussi
 
-* Class [BasicSystemIOStreamWrapper](../)
 * Class [BasicSystemIOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

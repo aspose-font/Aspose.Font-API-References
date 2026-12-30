@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedSet::ThisType typedef"
+title: "System::Collections::Generic::SortedSet::ThisType Typedef"
 linktitle: "ThisType"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::SortedSet::ThisType typedef. Selbsttyp in C++."
+description: "System::Collections::Generic::SortedSet::ThisType Typedef. Selbsttyp in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.collections.generic/sortedset/thistype/
@@ -13,7 +13,7 @@ url: /de/cpp/system.collections.generic/sortedset/thistype/
 Selbsttyp.
 
 ```cpp
-using System::Collections::Generic::SortedSet< T >::ThisType =  System::Collections::Generic::SortedSet<T>
+using System::Collections::Generic::SortedSet< T >::ThisType = System::Collections::Generic::SortedSet<T>
 ```
 
 ## Siehe auch

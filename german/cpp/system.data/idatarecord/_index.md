@@ -2,7 +2,7 @@
 title: "System::Data::IDataRecord Klasse"
 linktitle: "IDataRecord"
 second_title: "Aspose.Font für C++"
-description: "System::Data::IDataRecord Klasse. Schnittstelle zu einem Datensatz mit Spalten. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse stets in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Data::IDataRecord Klasse. Schnittstelle zu einem Datensatz mit Spalten. Objekte dieser Klasse sollten nur mit der Funktion System::MakeObject() alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr-Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
 weight: 1300
 url: /de/cpp/system.data/idatarecord/
@@ -10,7 +10,7 @@ url: /de/cpp/system.data/idatarecord/
 ## IDataRecord class
 
 
-Schnittstelle zu einem Datensatz mit Spalten. Objekte dieser Klasse sollten nur über die Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse stets in einen [System::SmartPtr](../../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
+Schnittstelle zu einem Datensatz mit Spalten. Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/)-Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ```cpp
 class IDataRecord : public virtual System::Object
@@ -21,8 +21,8 @@ class IDataRecord : public virtual System::Object
 | Methode | Beschreibung |
 | --- | --- |
 | virtual [get_FieldCount](./get_fieldcount/)() | RTTI-Informationen. |
-| virtual [GetName](./getname/)(const int32_t) | Liefert den Namen des Feldes an der angegebenen Position. |
-| virtual [idx_get](./idx_get/)(const int32_t) | Liefert den Wert am angegebenen Index. |
+| virtual [GetName](./getname/)(const int32_t) | Gibt den Namen des Feldes an der angegebenen Position zurück. |
+| virtual [idx_get](./idx_get/)(const int32_t) | Gibt den Wert am angegebenen Index zurück. |
 ## Siehe auch
 
 * Class [Object](../../system/object/)

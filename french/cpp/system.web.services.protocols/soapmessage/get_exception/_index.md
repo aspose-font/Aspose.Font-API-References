@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapMessage::get_Exception méthode"
 linktitle: "get_Exception"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Protocols::SoapMessage::get_Exception méthode. Obtient l'exception qui est levée par la méthode du service Web XML en C++."
+description: "System::Web::Services::Protocols::SoapMessage::get_Exception méthode. Obtient l'exception qui est levée par la méthode de service XML Web en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.web.services.protocols/soapmessage/get_exception/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.web.services.protocols/soapmessage/get_exception/
 ## SoapMessage::get_Exception method
 
 
-Obtient l'exception qui est levée par la méthode du service [Web](../../../system.web/) XML.
+Obtient l'exception qui est levée par la méthode de service XML [Web](../../../system.web/).
 
 ```cpp
 SoapException System::Web::Services::Protocols::SoapMessage::get_Exception()
@@ -19,7 +19,7 @@ SoapException System::Web::Services::Protocols::SoapMessage::get_Exception()
 
 ### ReturnValue
 
-L'exception qui est levée par la méthode du service [Web](../../../system.web/) XML.
+L'exception qui est levée par la méthode de service XML [Web](../../../system.web/).
 
 ## Voir aussi
 

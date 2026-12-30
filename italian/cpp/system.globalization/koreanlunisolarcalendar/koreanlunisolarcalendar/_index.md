@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::KoreanLunisolarCalendar::KoreanLunisolarCalendar costruttore"
+title: "Costruttore System::Globalization::KoreanLunisolarCalendar::KoreanLunisolarCalendar"
 linktitle: "KoreanLunisolarCalendar"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::KoreanLunisolarCalendar::KoreanLunisolarCalendar costruttore. Costruttore in C++."
+description: "Costruttore System::Globalization::KoreanLunisolarCalendar::KoreanLunisolarCalendar. Costruttore in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.globalization/koreanlunisolarcalendar/koreanlunisolarcalendar/

@@ -1,16 +1,16 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_Where yöntemi"
+title: "System::Collections::Generic::IEnumerable::LINQ_Where metodu"
 linktitle: "LINQ_Where"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_Where yöntemi. C++'ta belirtilen koşula göre bir diziyi filtreler."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::IEnumerable::LINQ_Where yöntemi. Belirtilen koşula göre bir diziyi C++'ta filtreler."
 type: docs
-weight: 3100
+weight: 3800
 url: /tr/cpp/system.collections.generic/ienumerable/linq_where/
 ---
 ## IEnumerable::LINQ_Where method
 
 
-Belirtilen koşula göre bir diziyi filtreler.
+Bir diziyi belirtilen koşula göre filtreler.
 
 ```cpp
 SharedPtr<IEnumerable<T>> System::Collections::Generic::IEnumerable<T>::LINQ_Where(std::function<bool(T)> predicate)
@@ -19,7 +19,7 @@ SharedPtr<IEnumerable<T>> System::Collections::Generic::IEnumerable<T>::LINQ_Whe
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| koşul | std::function\<bool(T)> | Bazı koşullar için her öğeyi test eden bir işlev. |
+| predicate | std::function\<bool(T)> | Bazı koşul için her öğeyi test eden bir işlev. |
 
 ### ReturnValue
 

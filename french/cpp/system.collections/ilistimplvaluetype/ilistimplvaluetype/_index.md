@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Collections::IListImplValueType::IListImplValueType"
+title: "System::Collections::IListImplValueType::IListImplValueType constructeur"
 linktitle: "IListImplValueType"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Collections::IListImplValueType::IListImplValueType. Crée une nouvelle instance d'objet en C++."
+description: "System::Collections::IListImplValueType::IListImplValueType constructeur. Crée une nouvelle instance d'objet en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections/ilistimplvaluetype/ilistimplvaluetype/
@@ -19,7 +19,7 @@ System::Collections::IListImplValueType<T>::IListImplValueType(System::SharedPtr
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| liste | System::SharedPtr\<System::Collections::Generic::IList\<T\>\> | collection générique à encapsuler |
+| liste | System::SharedPtr\<System::Collections::Generic::IList\<T\>\> | collection générique à envelopper |
 
 ## Voir aussi
 

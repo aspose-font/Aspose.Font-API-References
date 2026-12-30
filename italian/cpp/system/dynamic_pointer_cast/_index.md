@@ -4,7 +4,7 @@ linktitle: "dynamic_pointer_cast"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::dynamic_pointer_cast. Converte puntatori intelligenti usando dynamic_cast in C++."
 type: docs
-weight: 16900
+weight: 18400
 url: /it/cpp/system/dynamic_pointer_cast/
 ---
 ## System::dynamic_pointer_cast method
@@ -19,7 +19,7 @@ template<class Y,class X> SmartPtr<Y> System::dynamic_pointer_cast(SmartPtr<X> c
 
 | Parametro | Descrizione |
 | --- | --- |
-| X | Tipo dell'oggetto puntato dal puntatore di origine. |
+| X | Tipo dell'oggetto puntato dal puntatore sorgente. |
 | Y | Tipo dell'oggetto puntato dal puntatore di destinazione. |
 
 | Parametro | Tipo | Descrizione |
@@ -28,7 +28,7 @@ template<class Y,class X> SmartPtr<Y> System::dynamic_pointer_cast(SmartPtr<X> c
 
 ### ReturnValue
 
-Puntatore dopo la conversione.
+Puntatore dopo il cast.
 
 ## Vedi anche
 

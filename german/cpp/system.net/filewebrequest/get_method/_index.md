@@ -1,8 +1,8 @@
 ---
-title: "System::Net::FileWebRequest::get_Method-Methode"
+title: "System::Net::FileWebRequest::get_Method Methode"
 linktitle: "get_Method"
 second_title: "Aspose.Font für C++"
-description: "System::Net::FileWebRequest::get_Method-Methode. Gibt die HTTP-Methode in C++ zurück."
+description: "System::Net::FileWebRequest::get_Method Methode. Gibt die HTTP-Methode in C++ zurück."
 type: docs
 weight: 900
 url: /de/cpp/system.net/filewebrequest/get_method/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/filewebrequest/get_method/
 ## FileWebRequest::get_Method method
 
 
-Liest die HTTP-Methode.
+Gibt die HTTP-Methode zurück.
 
 ```cpp
 String System::Net::FileWebRequest::get_Method() override
@@ -19,7 +19,7 @@ String System::Net::FileWebRequest::get_Method() override
 
 ### ReturnValue
 
-Die HTTP-Methode.
+Die HTTP‑Methode.
 
 ## Siehe auch
 

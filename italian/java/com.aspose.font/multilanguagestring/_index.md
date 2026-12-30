@@ -1,9 +1,9 @@
 ---
 title: "MultiLanguageString"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta una stringa multilingua."
 type: docs
-weight: 66
+weight: 69
 url: /it/java/com.aspose.font/multilanguagestring/
 ---
 **Inheritance:**
@@ -62,7 +62,7 @@ Aggiunge una stringa di una lingua specifica
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | str | java.lang.String | Stringa da aggiungere |
-| languageId | int | Identificatore della lingua |
+| languageId | int | Identificatore di lingua |
 
 ### containsString(String str) {#containsString-java.lang.String-}
 ```
@@ -133,7 +133,7 @@ public String getEnglishString()
 Restituisce la stringa inglese se trovata. Altrimenti restituisce la prima stringa non inglese.
 
 **Returns:**
-java.lang.String - Stringa inglese se trovata, altrimenti la prima stringa non inglese.
+java.lang.String - stringa inglese se trovata, altrimenti la prima stringa non inglese.
 ### getStringForLanguageId(int languageId) {#getStringForLanguageId-int-}
 ```
 public String getStringForLanguageId(int languageId)
@@ -148,7 +148,7 @@ Restituisce la stringa relativa all'identificatore di lingua fornito, se trovata
 | languageId | int | Identificatore di lingua. |
 
 **Returns:**
-java.lang.String - Stringa relativa all'identificatore di lingua fornito, se trovata. Stringa vuota altrimenti.
+java.lang.String - stringa relativa all'identificatore di lingua fornito, se trovata. Stringa vuota altrimenti.
 ### hashCode() {#hashCode--}
 ```
 public int hashCode()

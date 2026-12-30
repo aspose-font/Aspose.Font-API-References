@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::CompositingQuality enum"
+title: "Перечисление System::Drawing::Drawing2D::CompositingQuality"
 linktitle: "CompositingQuality"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Drawing2D::CompositingQuality enum. Указывает уровень качества, используемый при композитинге в C++."
+description: "Перечисление System::Drawing::Drawing2D::CompositingQuality. Указывает уровень качества, используемый при композитинге в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.drawing.drawing2d/compositingquality/
@@ -22,10 +22,10 @@ enum class CompositingQuality
 | --- | --- | --- |
 | Invalid | n/a | Недопустимое значение. |
 | Default | n/a | Значение по умолчанию. |
-| HighSpeed | n/a | Низкое качество, высокая скорость. |
-| HighQuality | n/a | Высокое качество, низкая скорость. |
-| GammaCorrected | n/a | Используется гамма‑коррекция. |
-| AssumeLinear | n/a | Предположить линейные значения. |
+| ВысокаяСкорость | n/a | Низкое качество, высокая скорость. |
+| ВысокоеКачество | n/a | Высокое качество, низкая скорость. |
+| ГаммаКорректировано | n/a | Используется гамма‑коррекция. |
+| ПредположитьЛинейность | n/a | Предположить линейные значения. |
 
 ## См. также
 

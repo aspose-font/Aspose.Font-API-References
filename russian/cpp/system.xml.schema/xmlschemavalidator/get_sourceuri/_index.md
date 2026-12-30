@@ -19,7 +19,7 @@ SharedPtr<Uri> System::Xml::Schema::XmlSchemaValidator::get_SourceUri()
 
 ### ReturnValue
 
-Объект [Uri](../../../system/uri/), представляющий исходный URI для проверяемого XML‑узла; по умолчанию **nullptr**.
+[Uri](../../../system/uri/) объект, представляющий исходный URI для проверяемого XML‑узла; по умолчанию **nullptr**.
 
 ## См. также
 

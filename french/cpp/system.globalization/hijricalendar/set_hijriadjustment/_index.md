@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::HijriCalendar::set_HijriAdjustment méthode"
-linktitle: "définir_AjustementHijri"
+title: "Méthode System::Globalization::HijriCalendar::set_HijriAdjustment"
+linktitle: "set_HijriAdjustment"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::HijriCalendar::set_HijriAdjustment méthode. Définit le réglage hijri en C++."
+description: "Méthode System::Globalization::HijriCalendar::set_HijriAdjustment. Définit le réglage hijri en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.globalization/hijricalendar/set_hijriadjustment/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/hijricalendar/set_hijriadjustment/
 ## HijriCalendar::set_HijriAdjustment method
 
 
-Définit le réglage hijri.
+Définit l'ajustement hijri.
 
 ```cpp
 void System::Globalization::HijriCalendar::set_HijriAdjustment(int value)

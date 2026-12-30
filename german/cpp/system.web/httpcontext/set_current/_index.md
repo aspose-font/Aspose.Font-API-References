@@ -2,7 +2,7 @@
 title: "System::Web::HttpContext::set_Current Methode"
 linktitle: "set_Current"
 second_title: "Aspose.Font für C++"
-description: "System::Web::HttpContext::set_Current Methode. Nicht implementiert in C++."
+description: "System::Web::HttpContext::set_Current Methode. Nicht in C++ implementiert."
 type: docs
 weight: 200
 url: /de/cpp/system.web/httpcontext/set_current/

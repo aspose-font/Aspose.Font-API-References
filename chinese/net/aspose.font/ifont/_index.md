@@ -1,9 +1,9 @@
 ---
 title: "接口 IFont"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Aspose.Font.IFont 接口。声明所有字体格式的通用功能。由 Font 类实现"
+description: "Aspose.Font.IFont 接口。声明了所有字体格式的通用功能。由 Font 类实现"
 type: docs
-weight: 480
+weight: 520
 url: /zh/net/aspose.font/ifont/
 ---
 ## IFont interface
@@ -20,7 +20,7 @@ public interface IFont
 | --- | --- |
 | [Encoding](../../aspose.font/ifont/encoding/) { get; } | 获取字体编码。 |
 | [FontDefinition](../../aspose.font/ifont/fontdefinition/) { get; } | 获取字体定义。 |
-| [FontFamily](../../aspose.font/ifont/fontfamily/) { get; set; } | 获取或设置字体族。 |
+| [FontFamily](../../aspose.font/ifont/fontfamily/) { get; set; } | 获取或设置字体系列。 |
 | [FontName](../../aspose.font/ifont/fontname/) { get; set; } | 获取或设置字体面名称。 |
 | [FontNames](../../aspose.font/ifont/fontnames/) { get; } | 获取字体名称。 |
 | [FontSaver](../../aspose.font/ifont/fontsaver/) { get; } | 获取字体保存功能。 |
@@ -38,7 +38,7 @@ public interface IFont
 | --- | --- |
 | [Convert](../../aspose.font/ifont/convert/)(FontType) | 将字体转换为其他格式。 |
 
-### 另见
+### 另请参阅
 
 * namespace [Aspose.Font](../../aspose.font/)
 * assembly [Aspose.Font](../../)

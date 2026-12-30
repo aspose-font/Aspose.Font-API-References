@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Font::Font Konstruktor"
-linktitle: "Font"
+title: "System::Drawing::Font::Font-Konstruktor"
+linktitle: "Schriftart"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Font::Font Konstruktor. Erstellt eine neue Instanz der Font-Klasse, die die angegebene vorhandene Schriftart mit dem angegebenen Schriftstil in C++ darstellt."
+description: "System::Drawing::Font::Font-Konstruktor. Erstellt eine neue Instanz der Font-Klasse, die die angegebene vorhandene Schriftart mit dem angegebenen Schriftstil in C++ darstellt."
 type: docs
 weight: 100
 url: /de/cpp/system.drawing/font/font/
@@ -19,13 +19,12 @@ System::Drawing::Font::Font(const SharedPtr<Font> &prototype, FontStyle new_styl
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| prototype | const SharedPtr\<Font\>\& | Die vorhandene Schriftart, aus der die neue erstellt werden soll |
-| new_style | FontStyle | Ein Schriftstil, der auf die neue Schriftart angewendet werden soll |
+| Prototyp | const SharedPtr\<Font\>\& | Die vorhandene Schriftart, aus der die neue erstellt werden soll |
+| new_style | FontStyle | Ein Schriftstil, der auf die neue Schriftart angewendet wird |
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../)
 * Enum [FontStyle](../../fontstyle/)
 * Class [Font](../)
 * Namespace [System::Drawing](../../)
@@ -43,11 +42,11 @@ System::Drawing::Font::Font(const SharedPtr<FontFamily> &family, float em_size, 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Familie | const SharedPtr\<FontFamily\>\& | Die Schriftfamilie der neuen Schriftart |
-| em_size | float | Die Em-Größe der neuen Schriftart in den durch den **unit**-Parameter angegebenen Einheiten |
+| em_size | float | Die Em-Größe der neuen Schriftart in den durch den Parameter **unit** angegebenen Einheiten |
 | Stil | FontStyle | Der Stil der neuen Schriftart |
-| unit | GraphicsUnit | Die Maßeinheiten der neuen Schriftart |
-| gdi_charset | uint8_t | Ein GDI charset, der für die neue Schriftart verwendet wird |
-| gdi_vertical_font | bool | Wahr, wenn die neue Schriftart von einer GDI vertical font abgeleitet ist |
+| Einheit | GraphicsUnit | Die Maßeinheiten der neuen Schriftart |
+| gdi_charset | uint8_t | Ein GDI-Zeichensatz, der für die neue Schriftart verwendet werden soll |
+| gdi_vertical_font | bool | Wahr, wenn die neue Schriftart von einer GDI‑vertikalen Schriftart abgeleitet ist |
 
 ## Siehe auch
 
@@ -71,8 +70,8 @@ System::Drawing::Font::Font(const SharedPtr<FontFamily> &family, float em_size, 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Familie | const SharedPtr\<FontFamily\>\& | Die Schriftfamilie der neuen Schriftart |
-| em_size | float | Die Em-Größe der neuen Schriftart in den durch den **unit**-Parameter angegebenen Einheiten |
-| unit | GraphicsUnit | Die Maßeinheiten der neuen Schriftart |
+| em_size | float | Die Em-Größe der neuen Schriftart in den durch den Parameter **unit** angegebenen Einheiten |
+| Einheit | GraphicsUnit | Die Maßeinheiten der neuen Schriftart |
 
 ## Siehe auch
 
@@ -95,11 +94,11 @@ System::Drawing::Font::Font(const String &family_name, float em_size, FontStyle 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | family_name | const String\& | Der Name der Schriftfamilie der neuen Schriftart |
-| em_size | float | Die Em-Größe der neuen Schriftart in den durch den **unit**-Parameter angegebenen Einheiten |
+| em_size | float | Die Em-Größe der neuen Schriftart in den durch den Parameter **unit** angegebenen Einheiten |
 | Stil | FontStyle | Der Stil der neuen Schriftart |
-| unit | GraphicsUnit | Die Maßeinheiten der neuen Schriftart |
-| gdi_charset | uint8_t | Ein GDI charset, der für die neue Schriftart verwendet wird |
-| gdi_vertical_font | bool | Wahr, wenn die neue Schriftart von einer GDI vertical font abgeleitet ist |
+| Einheit | GraphicsUnit | Die Maßeinheiten der neuen Schriftart |
+| gdi_charset | uint8_t | Ein GDI-Zeichensatz, der für die neue Schriftart verwendet werden soll |
+| gdi_vertical_font | bool | Wahr, wenn die neue Schriftart von einer GDI‑vertikalen Schriftart abgeleitet ist |
 
 ## Siehe auch
 
@@ -122,8 +121,8 @@ System::Drawing::Font::Font(const String &family_name, float em_size, GraphicsUn
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | family_name | const String\& | Der Name der Schriftfamilie der neuen Schriftart |
-| em_size | float | Die Em-Größe der neuen Schriftart in den durch den **unit**-Parameter angegebenen Einheiten |
-| unit | GraphicsUnit | Die Maßeinheiten der neuen Schriftart |
+| em_size | float | Die Em-Größe der neuen Schriftart in den durch den Parameter **unit** angegebenen Einheiten |
+| Einheit | GraphicsUnit | Die Maßeinheiten der neuen Schriftart |
 
 ## Siehe auch
 

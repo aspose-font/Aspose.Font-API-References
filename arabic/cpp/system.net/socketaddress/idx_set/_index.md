@@ -2,7 +2,7 @@
 title: "System::Net::SocketAddress::idx_set طريقة"
 linktitle: "idx_set"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::SocketAddress::idx_set. تُعيّن قيمة في المخزن المؤقت الأساسي عند الفهرس المحدد في C++."
+description: "System::Net::SocketAddress::idx_set طريقة. يضبط قيمة من المخزن المؤقت الأساسي عند الفهرس المحدد في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.net/socketaddress/idx_set/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/socketaddress/idx_set/
 ## SocketAddress::idx_set method
 
 
-يضبط قيمة في المخزن المؤقت الأساسي عند الفهرس المحدد.
+يضبط قيمة المخزن المؤقت الأساسي عند الفهرس المحدد.
 
 ```cpp
 void System::Net::SocketAddress::idx_set(int32_t offset, uint8_t value)
@@ -19,8 +19,8 @@ void System::Net::SocketAddress::idx_set(int32_t offset, uint8_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| إزاحة | int32_t | فهرس العنصر. |
-| قيمة | uint8_t | القيمة التي سيتم تعيينها. |
+| الإزاحة | int32_t | فهرس العنصر. |
+| القيمة | uint8_t | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::DSA::SignData méthode"
+title: "Méthode System::Security::Cryptography::DSA::SignData"
 linktitle: "SignData"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::DSA::SignData method. Calcule la valeur de hachage du tableau de données spécifié en utilisant l'algorithme de hachage spécifié, puis signe le résultat en C++."
+description: "Méthode System::Security::Cryptography::DSA::SignData. Calcule la valeur de hachage du tableau de données spécifié en utilisant l'algorithme de hachage indiqué, puis signe le résultat en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.security.cryptography/dsa/signdata/
@@ -20,7 +20,7 @@ ByteArrayPtr System::Security::Cryptography::DSA::SignData(const ByteArrayPtr &d
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | données | const ByteArrayPtr\& | Tableau de données d'entrée. |
-| hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. Retourne la signature [DSA](../) pour les données d'entrée. |
+| hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. Retourne une signature [DSA](../) pour les données d'entrée. |
 
 ## Voir aussi
 
@@ -43,7 +43,7 @@ ByteArrayPtr System::Security::Cryptography::DSA::SignData(const ByteArrayPtr &d
 | données | const ByteArrayPtr\& | Tableau de données d'entrée. |
 | décalage | int32_t | Décalage dans **data**. |
 | count | int32_t | Nombre d'octets à utiliser comme données d'entrée. |
-| hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. Retourne la signature [DSA](../) pour les données d'entrée. |
+| hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. Retourne une signature [DSA](../) pour les données d'entrée. |
 
 ## Voir aussi
 
@@ -64,7 +64,7 @@ ByteArrayPtr System::Security::Cryptography::DSA::SignData(const StreamPtr &stre
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | flux | const StreamPtr\& | Flux binaire. |
-| hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. Retourne la signature [DSA](../) pour les données d'entrée. |
+| hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. Retourne une signature [DSA](../) pour les données d'entrée. |
 
 ## Voir aussi
 

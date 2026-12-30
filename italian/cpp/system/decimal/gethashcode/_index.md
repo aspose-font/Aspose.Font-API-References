@@ -1,6 +1,6 @@
 ---
 title: "Metodo System::Decimal::GetHashCode"
-linktitle: "OttieniCodiceHash"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Decimal::GetHashCode. Restituisce un codice hash per l'oggetto corrente in C++."
 type: docs

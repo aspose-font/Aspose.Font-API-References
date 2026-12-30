@@ -16,10 +16,10 @@ function AsposeFontAbout()
 
 ### Valore restituito
 
-oggetto JSON
+Oggetto JSON
 | Campo | Descrizione |
 | ----- | ----------- |
-| errorCode | codice errore (0 nessun errore) |
+| errorCode | errore di codice (0 nessun errore) |
 | errorText | errore di testo ("" nessun errore) |
 | prodotto | Nome prodotto |
 | versione | Versione prodotto |

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlCDataSection::get_Name méthode"
 linktitle: "get_Name"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlCDataSection::get_Name method. Retourne le nom qualifié du nœud en C++."
+description: "System::Xml::XmlCDataSection::get_Name méthode. Renvoie le nom qualifié du nœud en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml/xmlcdatasection/get_name/

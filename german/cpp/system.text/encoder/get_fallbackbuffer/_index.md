@@ -1,8 +1,8 @@
 ---
-title: "System::Text::Encoder::get_FallbackBuffer Methode"
+title: "System::Text::Encoder::get_FallbackBuffer-Methode"
 linktitle: "get_FallbackBuffer"
 second_title: "Aspose.Font für C++"
-description: "System::Text::Encoder::get_FallbackBuffer Methode. Gibt den Fallback-Puffer in C++ zurück."
+description: "System::Text::Encoder::get_FallbackBuffer-Methode. Gibt den Fallback-Puffer in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.text/encoder/get_fallbackbuffer/

@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::get_Id method"
+title: "System::TimeZoneInfo::get_Id metodo"
 linktitle: "get_Id"
 second_title: "Aspose.Font per C++"
-description: "System::TimeZoneInfo::get_Id method. Restituisce l'identificatore del fuso orario rappresentato dall'oggetto corrente in C++."
+description: "System::TimeZoneInfo::get_Id metodo. Restituisce l'identificatore del fuso orario rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system/timezoneinfo/get_id/

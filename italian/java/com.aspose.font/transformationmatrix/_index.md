@@ -1,9 +1,9 @@
 ---
-title: "Matrice di trasformazione"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Rappresenta una matrice 3x3  A   B   0   C   D   0   TX  TY  1 ."
+title: "TransformationMatrix"
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Rappresenta la matrice 3x3  A   B   0   C   D   0   TX  TY  1 ."
 type: docs
-weight: 78
+weight: 86
 url: /it/java/com.aspose.font/transformationmatrix/
 ---
 **Inheritance:**
@@ -12,13 +12,13 @@ java.lang.Object
 public class TransformationMatrix
 ```
 
-Rappresenta una matrice 3x3 | A B 0 | | C D 0 | | TX TY 1 |. Trasforma le coordinate nel modo seguente: x1 = A\*x + C\*y + TX y1 = B\*x + D\*y + TY.
+Rappresenta la matrice 3x3 | A B 0 | | C D 0 | | TX TY 1 |. Trasforma le coordinate nel seguente modo: x1 = A\*x + C\*y + TX y1 = B\*x + D\*y + TY.
 ## Costruttori
 
 | Costruttore | Descrizione |
 | --- | --- |
 | [TransformationMatrix()](#TransformationMatrix--) | Crea una matrice standard 1 a 1: [ A B C D TX TY ] = [ 1, 0, 0, 1, 0, 0] |
-| [TransformationMatrix(double[] matrixArray)](#TransformationMatrix-double---) | Accetta una matrice di trasformazione con la seguente rappresentazione di array: [ A B C D TX TY ] |
+| [TransformationMatrix(double[] matrixArray)](#TransformationMatrix-double---) | Accetta una matrice di trasformazione con la seguente rappresentazione array: [ A B C D TX TY ] |
 ## Metodi
 
 | Metodo | Descrizione |
@@ -65,7 +65,7 @@ public TransformationMatrix(double[] matrixArray)
 ```
 
 
-Accetta una matrice di trasformazione con la seguente rappresentazione di array: [ A B C D TX TY ]
+Accetta una matrice di trasformazione con la seguente rappresentazione array: [ A B C D TX TY ]
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
@@ -111,7 +111,7 @@ public double getA()
 Ottiene il valore A della matrice di trasformazione.
 
 **Returns:**
-double - Un valore della matrice di trasformazione.
+double - Valore A della matrice di trasformazione.
 ### getB() {#getB--}
 ```
 public double getB()
@@ -240,7 +240,7 @@ Imposta il valore A della matrice di trasformazione.
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | double | Valore A della matrice di trasformazione. |
+| valore | double | Valore della matrice di trasformazione A. |
 
 ### setB(double value) {#setB-double-}
 ```
@@ -253,7 +253,7 @@ Imposta il valore B della matrice di trasformazione.
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | double | Valore B della matrice di trasformazione. |
+| valore | double | Valore della matrice di trasformazione B. |
 
 ### setC(double value) {#setC-double-}
 ```
@@ -266,7 +266,7 @@ Imposta il valore C della matrice di trasformazione.
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | double | Valore C della matrice di trasformazione. |
+| valore | double | Valore della matrice di trasformazione C. |
 
 ### setD(double value) {#setD-double-}
 ```
@@ -279,7 +279,7 @@ Imposta il valore D della matrice di trasformazione.
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | double | Valore D della matrice di trasformazione. |
+| valore | double | Valore della matrice di trasformazione D. |
 
 ### setTX(double value) {#setTX-double-}
 ```
@@ -356,8 +356,8 @@ Scala indietro x1 e y1 e restituisce x e y prima della matrice di trasformazione
 | --- | --- | --- |
 | x1 | double | Coordinata x1 |
 | y1 | double | Coordinata y1 |
-| x | double[] | Coordinata x riportata. |
-| y | double[] | Coordinata y riportata. |
+| x | double[] | Coordinata x riportata alla scala originale. |
+| y | double[] | Coordinata y riportata alla scala originale. |
 
 ### unTransform(double x1, double y1, double[] x, double[] y) {#unTransform-double-double-double---double---}
 ```

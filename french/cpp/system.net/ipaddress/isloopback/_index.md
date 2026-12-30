@@ -1,8 +1,8 @@
 ---
-title: "méthode IsLoopback de System::Net::IPAddress"
+title: "Méthode System::Net::IPAddress::IsLoopback"
 linktitle: "IsLoopback"
 second_title: "Aspose.Font pour C++"
-description: "méthode IsLoopback de System::Net::IPAddress. Retourne une valeur indiquant si l'adresse spécifiée est une adresse de boucle locale en C++."
+description: "Méthode System::Net::IPAddress::IsLoopback. Retourne une valeur qui indique si l'adresse spécifiée est une adresse de bouclage en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system.net/ipaddress/isloopback/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/ipaddress/isloopback/
 ## IPAddress::IsLoopback method
 
 
-Renvoie une valeur indiquant si l’adresse spécifiée est une adresse de boucle (loopback).
+Renvoie une valeur indiquant si l'adresse spécifiée est une adresse de boucle locale.
 
 ```cpp
 static bool System::Net::IPAddress::IsLoopback(System::SharedPtr<IPAddress> address)
@@ -19,16 +19,15 @@ static bool System::Net::IPAddress::IsLoopback(System::SharedPtr<IPAddress> addr
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| adresse | System::SharedPtr\<IPAddress\> | L'adresse à vérifier. |
+| address | System::SharedPtr\<IPAddress\> | L'adresse à vérifier. |
 
 ### ReturnValue
 
-Vrai lorsque l'adresse spécifiée est une adresse de boucle locale, sinon faux.
+Vrai lorsque l'adresse spécifiée est une adresse de bouclage, sinon faux.
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IPAddress](../)
 * Class [IPAddress](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

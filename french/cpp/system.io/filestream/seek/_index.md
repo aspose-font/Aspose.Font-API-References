@@ -20,7 +20,7 @@ int64_t System::IO::FileStream::Seek(int64_t offset, SeekOrigin origin) override
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | décalage | int64_t | Le décalage en octets relatif à une position spécifiée par **origin**. |
-| origine | SeekOrigin | Spécifie la position de départ et la direction vers laquelle le décalage est calculé. |
+| origin | SeekOrigin | Spécifie la position de départ et la direction vers laquelle le décalage est calculé. |
 
 ### ReturnValue
 

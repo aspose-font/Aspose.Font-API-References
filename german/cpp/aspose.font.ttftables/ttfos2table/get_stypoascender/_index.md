@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfos2table/get_stypoascender/
 ## TtfOs2Table::get_STypoAscender method
 
 
-Liefert den STypoAscender-Wert.
+Liest den STypoAscender-Wert.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfOs2Table::get_STypoAscender() const

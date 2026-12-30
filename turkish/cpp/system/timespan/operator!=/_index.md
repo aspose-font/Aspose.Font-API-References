@@ -1,8 +1,8 @@
 ---
 title: "System::TimeSpan::operator!= yöntemi"
 linktitle: "operator!="
-second_title: "Aspose.Font için C++"
-description: "C++'da System::TimeSpan sınıfının operator!= yöntemini nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "C++'ta System::TimeSpan sınıfının operator!= yöntemini nasıl kullanılır."
 type: docs
 weight: 2000
 url: /tr/cpp/system/timespan/operator!=/
@@ -24,7 +24,7 @@ bool System::TimeSpan::operator!=(std::nullptr_t) const
 ## TimeSpan::operator!=(TimeSpan) const method
 
 
-Geçerli nesne tarafından temsil edilen zaman aralığının, belirtilen nesne tarafından temsil edilen zaman aralığına eşit olmadığını belirler.
+Geçerli nesne tarafından temsil edilen zaman aralığının, belirtilen nesne tarafından temsil edilen zaman aralığına eşit olmamasını belirler.
 
 ```cpp
 bool System::TimeSpan::operator!=(TimeSpan value) const
@@ -33,7 +33,7 @@ bool System::TimeSpan::operator!=(TimeSpan value) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| value | TimeSpan | Mevcut nesneyle karşılaştırılacak [TimeSpan](../) nesnesi |
+| value | TimeSpan | Mevcut nesneyle karşılaştırmak için [TimeSpan](../) nesnesi |
 
 ### ReturnValue
 
@@ -41,7 +41,6 @@ Mevcut nesne ve belirtilen nesne farklı zaman aralıklarını temsil ediyorsa d
 
 ## Ayrıca Bakınız
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::RenderingPath::ClosePath::Transform metodu"
-linktitle: "Dönüştürme"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::RenderingPath::ClosePath::Transform metodu. Koordinatları dönüşüm matrisi ile C++'ta dönüştürür."
+linktitle: "Transform"
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::RenderingPath::ClosePath::Transform metodu. C++'da koordinatları dönüşüm matrisiyle dönüştürür."
 type: docs
 weight: 800
 url: /tr/cpp/aspose.font.renderingpath/closepath/transform/
@@ -13,13 +13,13 @@ url: /tr/cpp/aspose.font.renderingpath/closepath/transform/
 Koordinatları dönüşüm matrisiyle dönüştürür.
 
 ```cpp
-void Aspose::Font::RenderingPath::ClosePath::Transform(System::SharedPtr<TransformationMatrix> matrix) override
+void Aspose::Font::RenderingPath::ClosePath::Transform(const System::SharedPtr<TransformationMatrix> &matrix) override
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| matris | System::SharedPtr\<TransformationMatrix\> | Dönüşüm dönüşüm matrisi. |
+| matris | const System::SharedPtr\<TransformationMatrix\>\& | Dönüşüm dönüşüm matrisi. |
 
 ## Ayrıca Bakınız
 

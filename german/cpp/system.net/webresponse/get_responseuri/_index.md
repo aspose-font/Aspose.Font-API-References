@@ -2,7 +2,7 @@
 title: "System::Net::WebResponse::get_ResponseUri Methode"
 linktitle: "get_ResponseUri"
 second_title: "Aspose.Font für C++"
-description: "System::Net::WebResponse::get_ResponseUri Methode. Gibt die Ressource''s URI in C++ zurück."
+description: "System::Net::WebResponse::get_ResponseUri Methode. Gibt die URI der Ressource in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/system.net/webresponse/get_responseuri/
@@ -19,7 +19,7 @@ virtual System::SharedPtr<Uri> System::Net::WebResponse::get_ResponseUri()=0
 
 ### ReturnValue
 
-Der URI der Ressource.
+Die URI der Ressource.
 
 ## Siehe auch
 

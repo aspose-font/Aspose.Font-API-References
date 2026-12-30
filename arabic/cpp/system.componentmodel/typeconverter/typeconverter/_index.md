@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::ComponentModel::TypeConverter::TypeConverter"
+title: "System::ComponentModel::TypeConverter::TypeConverter منشئ"
 linktitle: "TypeConverter"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::ComponentModel::TypeConverter::TypeConverter. معلومات RTTI في C++."
+description: "System::ComponentModel::TypeConverter::TypeConverter منشئ. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.componentmodel/typeconverter/typeconverter/
@@ -19,7 +19,7 @@ System::ComponentModel::TypeConverter::TypeConverter()
 ## ملاحظات
 
 
-المُنشئ.
+منشئ.
 ## انظر أيضًا
 
 * Class [TypeConverter](../)

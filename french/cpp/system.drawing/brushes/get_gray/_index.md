@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_Gray méthode"
-linktitle: "get_Gris"
+linktitle: "get_Gray"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_Gray méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF808080 en C++."
 type: docs

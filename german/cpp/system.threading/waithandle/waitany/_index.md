@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::WaitHandle::WaitAny-Methode"
+title: "System::Threading::WaitHandle::WaitAny Methode"
 linktitle: "WaitAny"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::WaitHandle::WaitAny-Methode. Wartet darauf, dass einer der Handles in C++ ausgelöst wird."
+description: "System::Threading::WaitHandle::WaitAny Methode. Wartet darauf, dass irgendeines der Handles in C++ ausgelöst wird."
 type: docs
 weight: 200
 url: /de/cpp/system.threading/waithandle/waitany/
@@ -30,7 +30,6 @@ Wahr, wenn jedes Element in waitHandles ein Signal erhalten hat; andernfalls keh
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [WaitHandle](../)
-* Class [WaitHandle](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
 ## WaitHandle::WaitAny(const System::ArrayPtr\<System::SharedPtr\<WaitHandle\>\>\&, int) method
@@ -57,7 +56,6 @@ Wahr, wenn irgendein Handle ausgelöst wurde, falsch, wenn die Zeitüberschreitu
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [WaitHandle](../)
-* Class [WaitHandle](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
 ## WaitHandle::WaitAny(const System::ArrayPtr\<System::SharedPtr\<WaitHandle\>\>\&, TimeSpan) method
@@ -83,7 +81,6 @@ Wahr, wenn irgendein Handle ausgelöst wurde, falsch, wenn die Zeitüberschreitu
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WaitHandle](../)
 * Class [TimeSpan](../../../system/timespan/)
 * Class [WaitHandle](../)
 * Namespace [System::Threading](../../)

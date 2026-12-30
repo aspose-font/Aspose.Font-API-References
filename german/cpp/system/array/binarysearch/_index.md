@@ -1,10 +1,10 @@
 ---
-title: "System::Array::BinarySearch method"
+title: "System::Array::BinarySearch-Methode"
 linktitle: "BinarySearch"
 second_title: "Aspose.Font für C++"
-description: "System::Array::BinarySearch method. Führt eine binäre Suche im sortierten Array in C++ durch."
+description: "System::Array::BinarySearch-Methode. Führt eine binäre Suche im sortierten Array in C++ durch."
 type: docs
-weight: 4600
+weight: 4800
 url: /de/cpp/system/array/binarysearch/
 ---
 ## Array::BinarySearch(System::ArrayPtr\<T\>, const T\&) method
@@ -19,12 +19,12 @@ static int System::Array<T>::BinarySearch(System::ArrayPtr<T> arr, const T &item
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| arr | System::ArrayPtr\<T\> | Sortiertes Array, in dem gesucht werden soll |
+| arr | System::ArrayPtr\<T\> | Sortiertes Array, in dem die Suche durchgeführt wird |
 | Element | const T\& | Ein zu suchendes Element |
 
 ### ReturnValue
 
-Index des gesuchten Elements, falls es gefunden wird; andernfalls ein negativer Integer, der das bitweise Komplement des Index des nächsten Elements, das größer als das gesuchte Element ist, darstellt, oder, falls kein größeres Element existiert, das bitweise Komplement der Anzahl der Elemente im Array.
+[Index](../../index/) of the searched item if one is found, otherwise, a negative integer that is the bitwise complement of the index of the next item greater than searched item or, if there is no greater item, the bitwise complement of the number of elements in the array.
 
 ## Siehe auch
 

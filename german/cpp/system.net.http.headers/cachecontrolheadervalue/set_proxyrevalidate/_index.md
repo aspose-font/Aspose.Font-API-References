@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/cachecontrolheadervalue/set_proxyrevalidate
 ## CacheControlHeaderValue::set_ProxyRevalidate method
 
 
-Legt den Wert fest, der bestimmt, ob der Server eine erneute Validierung eines Cache‑Eintrags erfordert, wenn er für die gemeinsam genutzten User-Agent-Caches veraltet wird.
+Legt den Wert fest, der bestimmt, ob der Server eine erneute Validierung eines Cache-Eintrags erfordert, wenn er für die gemeinsam genutzten User-Agent-Caches veraltet wird.
 
 ```cpp
 void System::Net::Http::Headers::CacheControlHeaderValue::set_ProxyRevalidate(bool value)

@@ -19,7 +19,7 @@ void System::Drawing::Graphics::Restore(const SharedPtr<Drawing2D::GraphicsState
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| graphicsState | const SharedPtr\<Drawing2D::GraphicsState\>\& | Lo stato da ripristinare |
+| graphicsState | const SharedPtr\<Drawing2D::GraphicsState\>\& | Lo stato da cui ripristinare |
 
 ## Vedi anche
 

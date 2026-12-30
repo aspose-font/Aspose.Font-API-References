@@ -24,7 +24,6 @@ Zeiger auf die Schnittstelle, die Zugriff auf gespeicherte Schlüssel über die 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ICollection](../../icollection/)
 * Class [IDictionary](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

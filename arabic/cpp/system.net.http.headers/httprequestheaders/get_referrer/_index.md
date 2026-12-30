@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Net::Http::Headers::HttpRequestHeaders::get_Referrer"
+title: "System::Net::Http::Headers::HttpRequestHeaders::get_Referrer طريقة"
 linktitle: "get_Referrer"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Net::Http::Headers::HttpRequestHeaders::get_Referrer. يحصل على قيمة رأس ''Referer'' في C++."

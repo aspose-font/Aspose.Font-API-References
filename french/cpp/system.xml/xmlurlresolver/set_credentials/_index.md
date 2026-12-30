@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlurlresolver/set_credentials/
 ## XmlUrlResolver::set_Credentials method
 
 
-Définit les informations d’identification utilisées pour authentifier les requêtes web.
+Définit les informations d'identification utilisées pour authentifier les requêtes web.
 
 ```cpp
 void System::Xml::XmlUrlResolver::set_Credentials(SharedPtr<Net::ICredentials> value) override

@@ -1,16 +1,16 @@
 ---
-title: "طريقة System::StaticCast_noexcept"
+title: "System::StaticCast_noexcept method"
 linktitle: "StaticCast_noexcept"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::StaticCast_noexcept. تُجري تحويلًا ثابتًا على كائنات Exception في C++."
+description: "System::StaticCast_noexcept method. يُجري تحويلًا ثابتًا على كائنات Exception في C++."
 type: docs
-weight: 39500
+weight: 41500
 url: /ar/cpp/system/staticcast_noexcept/
 ---
 ## System::StaticCast_noexcept(const TFrom\&) method
 
 
-تُجري تحويلًا ثابتًا على كائنات [Exception](../exception/).
+يُجري تحويلًا ثابتًا على كائنات [Exception](../exception/).
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::value &&IsExceptionWrapper<TTo>::value &&(std::is_convertible<TTo, TFrom>::value||std::is_base_of<TTo, TFrom>::value), TTo>::type System::StaticCast_noexcept(const TFrom &obj)
@@ -28,10 +28,10 @@ template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::
 
 ### ReturnValue
 
-نتيجة التحويل إذا كان التحويل مسموحًا أو nullptr وإلا.
+نتيجة التحويل إذا كان التحويل مسموحًا أو nullptr خلاف ذلك.
 
 ## Deprecated
-متروك للتوافقية الخلفية. استخدم AsCast بدلاً من ذلك.
+متروك للتوافقية مع الإصدارات السابقة. استخدم AsCast بدلاً من ذلك.
 
 ## انظر أيضًا
 
@@ -40,7 +40,7 @@ template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::
 ## System::StaticCast_noexcept(SmartPtr\<TFrom\> const\&) method
 
 
-ينفّذ تحويلًا ثابتًا على كائنات [SmartPtr](../smartptr/).
+يُجري تحويلًا ثابتًا على كائنات [SmartPtr](../smartptr/).
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::value, typenameCastResult<TTo>::type>::type System::StaticCast_noexcept(SmartPtr<TFrom> const &obj)
@@ -49,7 +49,7 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 
 | معامل | الوصف |
 | --- | --- |
-| TTo | نوع العنصر المستهدف. |
+| TTo | نوع العنصر المشار إليه. |
 | TFrom | نوع العنصر المصدر. |
 
 | معامل | نوع | الوصف |
@@ -58,10 +58,10 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 
 ### ReturnValue
 
-نتيجة التحويل إذا كان التحويل مسموحًا أو nullptr وإلا.
+نتيجة التحويل إذا كان التحويل مسموحًا أو nullptr خلاف ذلك.
 
 ## Deprecated
-متروك للتوافقية الخلفية. استخدم AsCast بدلاً من ذلك.
+متروك للتوافقية مع الإصدارات السابقة. استخدم AsCast بدلاً من ذلك.
 
 ## انظر أيضًا
 
@@ -71,7 +71,7 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 ## System::StaticCast_noexcept(SmartPtr\<TFrom\>) method
 
 
-ينفّذ تحويلًا ثابتًا على الكائنات إلى كائنات [Exception](../exception/).
+يُجري تحويلًا ثابتًا على الكائنات إلى كائنات [Exception](../exception/).
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object, TFrom>::value &&IsExceptionWrapper<TTo>::value, TTo>::type System::StaticCast_noexcept(SmartPtr<TFrom> obj) noexcept
@@ -89,10 +89,10 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object
 
 ### ReturnValue
 
-نتيجة التحويل إذا كان التحويل مسموحًا أو nullptr وإلا.
+نتيجة التحويل إذا كان التحويل مسموحًا أو nullptr خلاف ذلك.
 
 ## Deprecated
-متروك للتوافقية الخلفية. استخدم AsCast بدلاً من ذلك.
+متروك للتوافقية مع الإصدارات السابقة. استخدم AsCast بدلاً من ذلك.
 
 ## انظر أيضًا
 
@@ -103,7 +103,7 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object
 ## System::StaticCast_noexcept(WeakPtr\<TFrom\> const\&) method
 
 
-ينفّذ تحويلًا ثابتًا على كائنات [WeakPtr](../weakptr/).
+يُجري تحويلًا ثابتًا على كائنات [WeakPtr](../weakptr/).
 
 ```cpp
 template<typename TTo,typename TFrom> CastResult<TTo>::type System::StaticCast_noexcept(WeakPtr<TFrom> const &obj)
@@ -112,7 +112,7 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::StaticCast_n
 
 | معامل | الوصف |
 | --- | --- |
-| TTo | نوع العنصر المستهدف. |
+| TTo | نوع العنصر المشار إليه. |
 | TFrom | نوع العنصر المصدر. |
 
 | معامل | نوع | الوصف |
@@ -121,10 +121,10 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::StaticCast_n
 
 ### ReturnValue
 
-نتيجة التحويل إذا كان التحويل مسموحًا أو nullptr وإلا.
+نتيجة التحويل إذا كان التحويل مسموحًا أو nullptr خلاف ذلك.
 
 ## Deprecated
-متروك للتوافقية الخلفية. استخدم AsCast بدلاً من ذلك.
+متروك للتوافقية مع الإصدارات السابقة. استخدم AsCast بدلاً من ذلك.
 
 ## انظر أيضًا
 

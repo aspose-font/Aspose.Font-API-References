@@ -2,7 +2,7 @@
 title: "System::Globalization::CultureInfo::GetConsoleFallbackUICulture метод"
 linktitle: "GetConsoleFallbackUICulture"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::CultureInfo::GetConsoleFallbackUICulture метод. Получает альтернативную культуру, подходящую для консольных приложений на C++."
+description: "System::Globalization::CultureInfo::GetConsoleFallbackUICulture метод. Получает альтернативную культуру, подходящую для консольных приложений в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/system.globalization/cultureinfo/getconsolefallbackuiculture/

@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::Dictionary::Dictionary Konstruktor"
-linktitle: "Dictionary"
+linktitle: "Wörterbuch"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::Generic::Dictionary::Dictionary Konstruktor. Erstellt ein leeres Wörterbuch in C++."
 type: docs
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/dictionary/dictionary/
 ## Dictionary::Dictionary() constructor
 
 
-Erstellt ein leeres Wörterbuch.
+Erstellt ein leeres Dictionary.
 
 ```cpp
 System::Collections::Generic::Dictionary<TKey, TValue>::Dictionary()
@@ -24,7 +24,7 @@ System::Collections::Generic::Dictionary<TKey, TValue>::Dictionary()
 ## Dictionary::Dictionary(const map_t\&) constructor
 
 
-Kopiert Daten von einer Map.
+Kopiert Daten aus der Map.
 
 ```cpp
 System::Collections::Generic::Dictionary<TKey, TValue>::Dictionary(const map_t &map)
@@ -53,7 +53,7 @@ System::Collections::Generic::Dictionary<TKey, TValue>::Dictionary(const SharedP
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| src | const SharedPtr\<IDictionary\<TKey, TValue\>\>\& | [Dictionary](../) zum Kopieren von Daten. |
+| src | const SharedPtr\<IDictionary\<TKey, TValue\>\>\& | [Dictionary](../) zum Kopieren von Daten aus. |
 
 ## Siehe auch
 
@@ -88,7 +88,7 @@ System::Collections::Generic::Dictionary<TKey, TValue>::Dictionary(const SharedP
 ## Dictionary::Dictionary(const SharedPtr\<IEqualityComparer\<TKey\>\>\&) constructor
 
 
-Erstellt ein leeres Wörterbuch.
+Erstellt ein leeres Dictionary.
 
 ```cpp
 System::Collections::Generic::Dictionary<TKey, TValue>::Dictionary(const SharedPtr<IEqualityComparer<TKey>> &comparer)
@@ -128,7 +128,7 @@ System::Collections::Generic::Dictionary<TKey, TValue>::Dictionary(int capacity)
 ## Dictionary::Dictionary(int, const SharedPtr\<IEqualityComparer\<TKey\>\>\&) constructor
 
 
-Erstellt ein leeres Wörterbuch.
+Erstellt ein leeres Dictionary.
 
 ```cpp
 System::Collections::Generic::Dictionary<TKey, TValue>::Dictionary(int capacity, const SharedPtr<IEqualityComparer<TKey>> &comparer)

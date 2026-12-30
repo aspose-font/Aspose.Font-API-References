@@ -13,7 +13,7 @@ url: /it/cpp/system.io/systemiostreamwrapper/
 Specializzazioni di [BasicSystemIOStreamWrapper](../basicsystemiostreamwrapper/) per i tipi di carattere char.
 
 ```cpp
-using System::IO::SystemIOStreamWrapper =  BasicSystemIOStreamWrapper<char, std::char_traits<char>>
+using System::IO::SystemIOStreamWrapper = BasicSystemIOStreamWrapper<char, std::char_traits<char>>
 ```
 
 ## Vedi anche

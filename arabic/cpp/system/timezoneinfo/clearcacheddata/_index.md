@@ -10,7 +10,7 @@ url: /ar/cpp/system/timezoneinfo/clearcacheddata/
 ## TimeZoneInfo::ClearCachedData method
 
 
-مسح بيانات المنطقة الزمنية المخزنة مؤقتًا.
+مسح البيانات المخزنة مؤقتاً للمنطقة الزمنية.
 
 ```cpp
 static void System::TimeZoneInfo::ClearCachedData()

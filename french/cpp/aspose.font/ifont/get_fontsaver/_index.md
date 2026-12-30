@@ -2,7 +2,7 @@
 title: "Aspose::Font::IFont::get_FontSaver méthode"
 linktitle: "get_FontSaver"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::IFont::get_FontSaver méthode. Obtient la fonctionnalité d'enregistrement du Font en C++."
+description: "Aspose::Font::IFont::get_FontSaver méthode. Obtient la fonctionnalité d'enregistrement de Font en C++."
 type: docs
 weight: 700
 url: /fr/cpp/aspose.font/ifont/get_fontsaver/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font/ifont/get_fontsaver/
 ## IFont::get_FontSaver method
 
 
-Obtient la fonctionnalité d'enregistrement du [Font](../../font/).
+Obtient la fonctionnalité d'enregistrement de [Font](../../font/).
 
 ```cpp
 virtual System::SharedPtr<IFontSaver> Aspose::Font::IFont::get_FontSaver()=0

@@ -1,0 +1,23 @@
+---
+title: "System::Security::SecureString::operator= method"
+linktitle: "operator="
+second_title: "Aspose.Font para C++"
+description: "Cómo usar el método operator= de la clase System::Security::SecureString en C++."
+type: docs
+weight: 1100
+url: /es/cpp/system.security/securestring/operator=/
+---
+## SecureString::operator= method
+
+
+
+
+```cpp
+SecureString & System::Security::SecureString::operator=(const SecureString &)=delete
+```
+
+## Ver también
+
+* Class [SecureString](../)
+* Namespace [System::Security](../../)
+* Library [Aspose.Font for C++](../../../)

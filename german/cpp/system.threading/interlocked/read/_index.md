@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Interlocked::Read Methode"
-linktitle: "Read"
+title: "System::Threading::Interlocked::Read-Methode"
+linktitle: "Lesen"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Interlocked::Read Methode. Gibt einen 64-bit-Wert zurück, der als atomare Operation in C++ geladen wird."
+description: "System::Threading::Interlocked::Read-Methode. Gibt einen 64-Bit-Wert zurück, der als atomare Operation in C++ geladen wird."
 type: docs
 weight: 700
 url: /de/cpp/system.threading/interlocked/read/
@@ -19,7 +19,7 @@ static int64_t System::Threading::Interlocked::Read(int64_t &location1)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| location1 | int64_t\& | Der zu ladende 64-bit-Wert. |
+| location1 | int64_t\& | Der zu ladende 64-Bit-Wert. |
 
 ### ReturnValue
 

@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders::get_Authorization Methode"
 linktitle: "get_Authorization"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_Authorization Methode. Gibt einen Wert des ''Authorization''-Headers in C++ zurück."
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_Authorization Methode. Liefert einen Wert des ''Authorization''-Headers in C++."
 type: docs
 weight: 700
 url: /de/cpp/system.net.http.headers/httprequestheaders/get_authorization/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/httprequestheaders/get_authorization/
 ## HttpRequestHeaders::get_Authorization method
 
 
-Liest einen Wert des 'Authorization'-Headers.
+Liest den Wert des 'Authorization' Headers.
 
 ```cpp
 System::SharedPtr<AuthenticationHeaderValue> System::Net::Http::Headers::HttpRequestHeaders::get_Authorization()

@@ -1,8 +1,8 @@
 ---
-title: "costruttore Encoder di System::Drawing::Imaging::Encoder"
+title: "System::Drawing::Imaging::Encoder::Encoder costruttore"
 linktitle: "Encoder"
 second_title: "Aspose.Font per C++"
-description: "costruttore Encoder di System::Drawing::Imaging::Encoder. Costruisce una nuova istanza della classe Encoder in C++."
+description: "System::Drawing::Imaging::Encoder::Encoder costruttore. Crea una nuova istanza della classe Encoder in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.drawing.imaging/encoder/encoder/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.imaging/encoder/encoder/
 ## Encoder::Encoder constructor
 
 
-Costruisce una nuova istanza della classe [Encoder](../).
+Crea una nuova istanza della classe [Encoder](../).
 
 ```cpp
 System::Drawing::Imaging::Encoder::Encoder(const Guid &guid)
@@ -19,7 +19,7 @@ System::Drawing::Imaging::Encoder::Encoder(const Guid &guid)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| guid | const Guid\& | Un GUID che specifica un insieme di parametri di codifica immagine che l'oggetto in costruzione dovrebbe rappresentare. |
+| guid | const Guid\& | Un GUID che specifica un insieme di parametri del codificatore di immagine che l'oggetto in costruzione dovrebbe rappresentare. |
 
 ## Vedi anche
 

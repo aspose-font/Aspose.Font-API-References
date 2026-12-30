@@ -1,8 +1,8 @@
 ---
-title: "System::Net::ServicePoint::get_Expect100Continue méthode"
-linktitle: "obtenir_Expect100Continue"
+title: "Méthode System::Net::ServicePoint::get_Expect100Continue"
+linktitle: "get_Expect100Continue"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::ServicePoint::get_Expect100Continue méthode. Obtient une valeur qui indique si le comportement 100-Continue est utilisé en C++."
+description: "Méthode System::Net::ServicePoint::get_Expect100Continue. Obtient une valeur qui indique si le comportement 100-Continue est utilisé en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.net/servicepoint/get_expect100continue/

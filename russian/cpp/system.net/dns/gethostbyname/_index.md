@@ -19,15 +19,15 @@ static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostByName(String hos
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| hostName | String | Имя хоста. |
+| hostName | Строка | Имя хоста. |
 
 ### ReturnValue
 
-Новый экземпляр IPHostEntry‑class.
+Новый созданный экземпляр класса IPHostEntry.
 ## Примечания
 
 
-Создаёт новый экземпляр класса IPHostEntry, используя указанное имя хоста.
+Создает новый экземпляр класса IPHostEntry, используя указанное имя хоста.
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

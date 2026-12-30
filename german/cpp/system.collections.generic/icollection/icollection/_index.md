@@ -33,13 +33,12 @@ System::Collections::Generic::ICollection<T>::ICollection(const ICollection &)
 ## Siehe auch
 
 * Class [ICollection](../)
-* Class [ICollection](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ICollection::ICollection(ICollection\&&) constructor
 
 
-Move-Konstruktor.
+Move‑Konstruktor.
 
 ```cpp
 System::Collections::Generic::ICollection<T>::ICollection(ICollection &&) noexcept
@@ -47,7 +46,6 @@ System::Collections::Generic::ICollection<T>::ICollection(ICollection &&) noexce
 
 ## Siehe auch
 
-* Class [ICollection](../)
 * Class [ICollection](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

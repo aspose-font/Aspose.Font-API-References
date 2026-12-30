@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.utils/compressionutils/compressionutils/
 public CompressionUtils()
 ```
 
-### 另见
+### 另请参阅
 
 * class [CompressionUtils](../)
 * namespace [Aspose.Font.Utils](../../../aspose.font.utils/)

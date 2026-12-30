@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::StringComparer::GetHashCode"
+title: "System::StringComparer::GetHashCode méthode"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::StringComparer::GetHashCode. Obtient le code de hachage de la chaîne en C++."
+description: "System::StringComparer::GetHashCode méthode. Obtient le code de hachage de la chaîne en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system/stringcomparer/gethashcode/

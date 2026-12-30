@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedSet::ThisPtr typedef"
 linktitle: "ThisPtr"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::SortedSet::ThisPtr typedef. Type pointeur en C++."
+description: "System::Collections::Generic::SortedSet::ThisPtr typedef. Type de pointeur en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.collections.generic/sortedset/thisptr/
@@ -13,7 +13,7 @@ url: /fr/cpp/system.collections.generic/sortedset/thisptr/
 Type de pointeur.
 
 ```cpp
-using System::Collections::Generic::SortedSet< T >::ThisPtr =  SharedPtr<ThisType>
+using System::Collections::Generic::SortedSet< T >::ThisPtr = SharedPtr<ThisType>
 ```
 
 ## Voir aussi

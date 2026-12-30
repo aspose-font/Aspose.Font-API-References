@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::set_BaseType method"
+title: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::set_BaseType метод"
 linktitle: "set_BaseType"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::set_BaseType method. Устанавливает базовое значение простого типа в C++."
+description: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::set_BaseType метод. Устанавливает базовое значение простого типа в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.xml.schema/xmlschemasimplecontentrestriction/set_basetype/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaSimpleContentRestriction::set_BaseType(const 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlSchemaSimpleType\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlSchemaSimpleType\>\& | Значение для установки. |
 
 ## См. также
 

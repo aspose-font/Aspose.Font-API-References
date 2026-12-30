@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::SymmetricAlgorithm::get_FeedbackSize Methode"
 linktitle: "get_FeedbackSize"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::get_FeedbackSize Methode. Gibt die Rückkopplungsgröße der kryptografischen Operation in C++ zurück."
+description: "System::Security::Cryptography::SymmetricAlgorithm::get_FeedbackSize Methode. Gibt die Rückmeldungsgröße der kryptografischen Operation in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/system.security.cryptography/symmetricalgorithm/get_feedbacksize/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/symmetricalgorithm/get_feedbacksize/
 ## SymmetricAlgorithm::get_FeedbackSize method
 
 
-Liefert die Rückmeldungsgröße der kryptografischen Operation.
+Gibt die Rückmeldungsgröße der kryptografischen Operation zurück.
 
 ```cpp
 virtual int System::Security::Cryptography::SymmetricAlgorithm::get_FeedbackSize()
@@ -19,7 +19,7 @@ virtual int System::Security::Cryptography::SymmetricAlgorithm::get_FeedbackSize
 
 ### ReturnValue
 
-Rückkopplungsgröße in Bit.
+Rückmeldungsgröße in Bits.
 
 ## Siehe auch
 

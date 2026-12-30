@@ -21,8 +21,8 @@ class GroupCollectionPtr : public System::SmartPtr<T0>
 | Methode | Beschreibung |
 | --- | --- |
 | [GroupCollectionPtr](./groupcollectionptr/)() | Nullzeiger-Konstruktor. |
-| [GroupCollectionPtr](./groupcollectionptr/)(const SharedPtr\<GroupCollection\>\&) | Typumwandlungs-Konstruktor. |
-| [operator[]](./operator[]/)(size_t) const | [Group](../group/) Zugriffsmethode. |
+| [GroupCollectionPtr](./groupcollectionptr/)(const SharedPtr\<GroupCollection\>\&) | Typkonvertierungs-Konstruktor. |
+| [operator[]](./operator[]/)(size_t) const | Zugriff auf [Group](../group/). |
 ## Siehe auch
 
 * Class [SmartPtr](../../system/smartptr/)

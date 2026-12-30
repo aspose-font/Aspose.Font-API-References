@@ -1,0 +1,34 @@
+---
+title: "Método System::Threading::SynchronizationContext::get_Current."
+linktitle: "get_Current"
+second_title: "Aspose.Font para C++"
+description: "Método System::Threading::SynchronizationContext::get_Current. Obtiene el contexto de sincronización para el hilo actual en C++."
+type: docs
+weight: 400
+url: /es/cpp/system.threading/synchronizationcontext/get_current/
+---
+## SynchronizationContext::get_Current method
+
+
+Obtiene el contexto de sincronización para el hilo actual.
+
+```cpp
+static const SharedPtr<SynchronizationContext> & System::Threading::SynchronizationContext::get_Current()
+```
+
+
+### ReturnValue
+
+[SharedPtr<SynchronizationContext>](../../../system/sharedptr/) A shared pointer to the current thread's synchronization context.
+## Observaciones
+
+
+
+Devuelve null si no se ha establecido un contexto de sincronización para el hilo actual.
+
+## Ver también
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [SynchronizationContext](../)
+* Namespace [System::Threading](../../)
+* Library [Aspose.Font for C++](../../../)

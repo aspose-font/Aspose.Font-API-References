@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaexternal/get_id/
 ## XmlSchemaExternal::get_Id method
 
 
-Gibt die Zeichenketten-ID zurück.
+Gibt die String-ID zurück.
 
 ```cpp
 String System::Xml::Schema::XmlSchemaExternal::get_Id()

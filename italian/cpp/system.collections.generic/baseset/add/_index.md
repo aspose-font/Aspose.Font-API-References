@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::BaseSet::Add method"
-linktitle: "Add"
+linktitle: "Aggiungi"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::Generic::BaseSet::Add method. Aggiunge un elemento al set in C++."
 type: docs

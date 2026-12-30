@@ -1,9 +1,9 @@
 ---
 title: "TtfTableRepository"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "مستودع جداول TTF"
 type: docs
-weight: 111
+weight: 120
 url: /ar/java/com.aspose.font/ttftablerepository/
 ---
 **Inheritance:**
@@ -18,26 +18,26 @@ public class TtfTableRepository
 | طريقة | الوصف |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getCMapTable()](#getCMapTable--) | يحصل على جدول cmap. |
-| [getCffTable()](#getCffTable--) | يحصل على جدول cff. |
+| [getCMapTable()](#getCMapTable--) | يجلب جدول cmap. |
+| [getCffTable()](#getCffTable--) | يجلب جدول cff. |
 | [getClass()](#getClass--) |  |
-| [getCvtTable()](#getCvtTable--) | يحصل على جدول cvt. |
-| [getFpgmTable()](#getFpgmTable--) | يحصل على جدول fpgm. |
-| [getGaspTable()](#getGaspTable--) | يحصل على جدول GASP. |
-| [getGlyfTable()](#getGlyfTable--) | يحصل على جدول glyf. |
-| [getHeadTable()](#getHeadTable--) | يحصل على جدول head. |
-| [getHheaTable()](#getHheaTable--) | يحصل على جدول hhea. |
-| [getHmtxTable()](#getHmtxTable--) | يحصل على جدول hmtx. |
-| [getLocaTable()](#getLocaTable--) | يحصل على جدول loca. |
-| [getLtshTable()](#getLtshTable--) | يحصل على جدول LTSH. |
-| [getMaxpTable()](#getMaxpTable--) | يحصل على جدول maxp. |
-| [getNameTable()](#getNameTable--) | يحصل على جدول name. |
-| [getOs2Table()](#getOs2Table--) | يحصل على جدول OS/2. |
-| [getPostTable()](#getPostTable--) | يحصل على جدول post. |
-| [getPrepTable()](#getPrepTable--) | يحصل على جدول prep. |
-| [getStatTable()](#getStatTable--) | يحصل على جدول STAT. |
-| [getVheaTable()](#getVheaTable--) | يحصل على جدول vhea. |
-| [getVmtxTable()](#getVmtxTable--) | يحصل على جدول vmtx. |
+| [getCvtTable()](#getCvtTable--) | يجلب جدول cvt. |
+| [getFpgmTable()](#getFpgmTable--) | يجلب جدول fpgm. |
+| [getGaspTable()](#getGaspTable--) | يجلب جدول GASP. |
+| [getGlyfTable()](#getGlyfTable--) | يجلب جدول glyf. |
+| [getHeadTable()](#getHeadTable--) | يجلب جدول head. |
+| [getHheaTable()](#getHheaTable--) | يجلب جدول hhea. |
+| [getHmtxTable()](#getHmtxTable--) | يجلب جدول hmtx. |
+| [getLocaTable()](#getLocaTable--) | يجلب جدول loca. |
+| [getLtshTable()](#getLtshTable--) | يجلب جدول LTSH. |
+| [getMaxpTable()](#getMaxpTable--) | يسترجع جدول maxp. |
+| [getNameTable()](#getNameTable--) | يسترجع جدول name. |
+| [getOs2Table()](#getOs2Table--) | يسترجع جدول OS/2. |
+| [getPostTable()](#getPostTable--) | يسترجع جدول post. |
+| [getPrepTable()](#getPrepTable--) | يسترجع جدول prep. |
+| [getStatTable()](#getStatTable--) | يسترجع جدول STAT. |
+| [getVheaTable()](#getVheaTable--) | يسترجع جدول vhea. |
+| [getVmtxTable()](#getVmtxTable--) | يسترجع جدول vmtx. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -66,7 +66,7 @@ public TtfCMapTable getCMapTable()
 ```
 
 
-يحصل على جدول cmap.
+يجلب جدول cmap.
 
 **Returns:**
 [TtfCMapTable](../../com.aspose.font/ttfcmaptable) - Cmap table.
@@ -76,7 +76,7 @@ public TtfCffTable getCffTable()
 ```
 
 
-يحصل على جدول cff.
+يجلب جدول cff.
 
 **Returns:**
 [TtfCffTable](../../com.aspose.font/ttfcfftable) - Cff table.
@@ -96,7 +96,7 @@ public TtfCvtTable getCvtTable()
 ```
 
 
-يحصل على جدول cvt.
+يجلب جدول cvt.
 
 **Returns:**
 [TtfCvtTable](../../com.aspose.font/ttfcvttable) - Cvt table.
@@ -106,7 +106,7 @@ public TtfFpgmTable getFpgmTable()
 ```
 
 
-يحصل على جدول fpgm.
+يجلب جدول fpgm.
 
 **Returns:**
 [TtfFpgmTable](../../com.aspose.font/ttffpgmtable) - Fpgm table.
@@ -116,7 +116,7 @@ public TtfGaspTable getGaspTable()
 ```
 
 
-يحصل على جدول GASP.
+يجلب جدول GASP.
 
 **Returns:**
 [TtfGaspTable](../../com.aspose.font/ttfgasptable) - The GASP table.
@@ -126,7 +126,7 @@ public TtfGlyfTable getGlyfTable()
 ```
 
 
-يحصل على جدول glyf.
+يجلب جدول glyf.
 
 **Returns:**
 [TtfGlyfTable](../../com.aspose.font/ttfglyftable) - Glyf table.
@@ -136,7 +136,7 @@ public TtfHeadTable getHeadTable()
 ```
 
 
-يحصل على جدول head.
+يجلب جدول head.
 
 **Returns:**
 [TtfHeadTable](../../com.aspose.font/ttfheadtable) - Head table.
@@ -146,7 +146,7 @@ public TtfHheaTable getHheaTable()
 ```
 
 
-يحصل على جدول hhea.
+يجلب جدول hhea.
 
 **Returns:**
 [TtfHheaTable](../../com.aspose.font/ttfhheatable) - Hhea table.
@@ -156,7 +156,7 @@ public TtfHmtxTable getHmtxTable()
 ```
 
 
-يحصل على جدول hmtx.
+يجلب جدول hmtx.
 
 **Returns:**
 [TtfHmtxTable](../../com.aspose.font/ttfhmtxtable) - Hmtx table.
@@ -166,7 +166,7 @@ public TtfLocaTable getLocaTable()
 ```
 
 
-يحصل على جدول loca.
+يجلب جدول loca.
 
 **Returns:**
 [TtfLocaTable](../../com.aspose.font/ttflocatable) - Loca table.
@@ -176,7 +176,7 @@ public TtfLtshTable getLtshTable()
 ```
 
 
-يحصل على جدول LTSH.
+يجلب جدول LTSH.
 
 **Returns:**
 [TtfLtshTable](../../com.aspose.font/ttfltshtable) - The LTSH table.
@@ -186,7 +186,7 @@ public TtfMaxpTable getMaxpTable()
 ```
 
 
-يحصل على جدول maxp.
+يسترجع جدول maxp.
 
 **Returns:**
 [TtfMaxpTable](../../com.aspose.font/ttfmaxptable) - Maxp table.
@@ -196,7 +196,7 @@ public TtfNameTable getNameTable()
 ```
 
 
-يحصل على جدول name.
+يسترجع جدول name.
 
 **Returns:**
 [TtfNameTable](../../com.aspose.font/ttfnametable) - Name table.
@@ -206,7 +206,7 @@ public TtfOs2Table getOs2Table()
 ```
 
 
-يحصل على جدول OS/2.
+يسترجع جدول OS/2.
 
 **Returns:**
 [TtfOs2Table](../../com.aspose.font/ttfos2table) - OS/2 table.
@@ -216,7 +216,7 @@ public TtfPostTable getPostTable()
 ```
 
 
-يحصل على جدول post.
+يسترجع جدول post.
 
 **Returns:**
 [TtfPostTable](../../com.aspose.font/ttfposttable) - Post table.
@@ -226,7 +226,7 @@ public TtfPrepTable getPrepTable()
 ```
 
 
-يحصل على جدول prep.
+يسترجع جدول prep.
 
 **Returns:**
 [TtfPrepTable](../../com.aspose.font/ttfpreptable) - Prep table.
@@ -236,7 +236,7 @@ public TtfStatTable getStatTable()
 ```
 
 
-يحصل على جدول STAT.
+يسترجع جدول STAT.
 
 **Returns:**
 [TtfStatTable](../../com.aspose.font/ttfstattable) - The STAT table.
@@ -246,7 +246,7 @@ public TtfVheaTable getVheaTable()
 ```
 
 
-يحصل على جدول vhea.
+يسترجع جدول vhea.
 
 **Returns:**
 [TtfVheaTable](../../com.aspose.font/ttfvheatable) - Vhea table.
@@ -256,7 +256,7 @@ public TtfVmtxTable getVmtxTable()
 ```
 
 
-يحصل على جدول vmtx.
+يسترجع جدول vmtx.
 
 **Returns:**
 [TtfVmtxTable](../../com.aspose.font/ttfvmtxtable) - Vmtx table.

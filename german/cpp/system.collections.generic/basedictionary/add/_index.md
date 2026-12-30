@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::BaseDictionary::Add Methode"
-linktitle: "Add"
+linktitle: "Addieren"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::BaseDictionary::Add Methode. Fügt ein Schlüssel‑Wert‑Paar in das Wörterbuch in C++ ein."
+description: "System::Collections::Generic::BaseDictionary::Add Methode. Fügt ein Schlüssel-Wert-Paar in das Wörterbuch in C++ ein."
 type: docs
 weight: 300
 url: /de/cpp/system.collections.generic/basedictionary/add/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/basedictionary/add/
 ## BaseDictionary::Add method
 
 
-Fügt ein Schlüssel-Wert-Paar zum Wörterbuch hinzu.
+Fügt ein Schlüssel-Wert-Paar zum Dictionary hinzu.
 
 ```cpp
 void System::Collections::Generic::BaseDictionary<Map>::Add(const key_t &key, const mapped_t &value) override

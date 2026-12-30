@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::Transform Methode"
-linktitle: "Transformation"
+title: "System::Drawing::Drawing2D::GraphicsPath::Transform-Methode"
+linktitle: "Transform"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::Transform Methode. Transformiert den vom aktuellen Objekt dargestellten Pfad, indem die angegebene Transformationsmatrix in C++ darauf angewendet wird."
+description: "System::Drawing::Drawing2D::GraphicsPath::Transform-Methode. Transformiert den Pfad, der durch das aktuelle Objekt repräsentiert wird, indem die angegebene Transformationsmatrix in C++ darauf angewendet wird."
 type: docs
 weight: 3700
 url: /de/cpp/system.drawing.drawing2d/graphicspath/transform/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.drawing2d/graphicspath/transform/
 ## GraphicsPath::Transform(const MatrixPtr\&) method
 
 
-Transformiert den vom aktuellen Objekt dargestellten Pfad, indem die angegebene Transformationsmatrix darauf angewendet wird.
+Transformiert den Pfad, der durch das aktuelle Objekt dargestellt wird, indem die angegebene Transformationsmatrix darauf angewendet wird.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::Transform(const MatrixPtr &matrix)

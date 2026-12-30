@@ -1,8 +1,8 @@
 ---
-title: "System::Char::IsAsciiWhiteSpace метод"
+title: "Метод System::Char::IsAsciiWhiteSpace"
 linktitle: "IsAsciiWhiteSpace"
 second_title: "Aspose.Font для C++"
-description: "System::Char::IsAsciiWhiteSpace метод. Определяет, является ли указанный символ классифицированным как ASCII пробельный символ в C++."
+description: "Метод System::Char::IsAsciiWhiteSpace. Определяет, классифицируется ли указанный символ как символ ASCII пробела в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system/char/isasciiwhitespace/
@@ -23,7 +23,7 @@ static constexpr bool System::Char::IsAsciiWhiteSpace(char_t c)
 
 ### ReturnValue
 
-Истина, если указанный символ является ASCII пробельным символом, иначе - ложь
+True, если указанный символ является символом ASCII пробела, иначе — false
 
 ## См. также
 

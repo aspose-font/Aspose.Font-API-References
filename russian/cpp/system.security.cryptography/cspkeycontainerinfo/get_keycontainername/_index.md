@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Security::Cryptography::CspKeyContainerInfo::get_KeyContainerName"
+title: "System::Security::Cryptography::CspKeyContainerInfo::get_KeyContainerName метод"
 linktitle: "get_KeyContainerName"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::Cryptography::CspKeyContainerInfo::get_KeyContainerName. Возвращает имя контейнера ключа в C++."
+description: "System::Security::Cryptography::CspKeyContainerInfo::get_KeyContainerName метод. Получает имя контейнера ключа в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.security.cryptography/cspkeycontainerinfo/get_keycontainername/

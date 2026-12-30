@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ImageFormat::Equals метод"
 linktitle: "Equals"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::ImageFormat::Equals метод. Определяет, равны ли форматы изображений, представленные текущим и указанным объектами, в C++."
+description: "System::Drawing::Imaging::ImageFormat::Equals method. Определяет, равны ли форматы изображений, представленные текущим и указанным объектами, в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.drawing.imaging/imageformat/equals/
@@ -23,7 +23,7 @@ bool System::Drawing::Imaging::ImageFormat::Equals(ImageFormatPtr format) const
 
 ### ReturnValue
 
-Истина, если текущий и указанный объекты представляют один и тот же формат изображения, иначе — ложь
+True, если текущий и указанный объекты представляют один и тот же формат изображения, иначе — false
 
 ## См. также
 

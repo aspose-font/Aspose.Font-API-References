@@ -4,7 +4,7 @@ linktitle: "IsInstanceOfType"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::TypeInfo::IsInstanceOfType. Determina se l'oggetto specificato è un'istanza del tipo corrente in C++."
 type: docs
-weight: 4500
+weight: 4800
 url: /it/cpp/system/typeinfo/isinstanceoftype/
 ---
 ## TypeInfo::IsInstanceOfType method

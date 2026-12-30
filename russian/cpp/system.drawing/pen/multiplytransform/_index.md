@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Pen::MultiplyTransform"
+title: "System::Drawing::Pen::MultiplyTransform метод"
 linktitle: "MultiplyTransform"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Pen::MultiplyTransform. Умножает матрицу преобразования текущего объекта на указанную матрицу в C++."
+description: "System::Drawing::Pen::MultiplyTransform метод. Умножает текущую матрицу преобразования объекта на указанную матрицу в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system.drawing/pen/multiplytransform/
@@ -19,8 +19,8 @@ void System::Drawing::Pen::MultiplyTransform(const SharedPtr<Drawing2D::Matrix> 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| matrix | const SharedPtr\<Drawing2D::Matrix\>\& | Матрица, на которую умножается матрица преобразования текущего объекта |
-| order | Drawing2D::MatrixOrder | Указывает порядок операции |
+| матрица | const SharedPtr\<Drawing2D::Matrix\>\& | Матрица, на которую умножается матрица преобразования текущего объекта |
+| порядок | Drawing2D::MatrixOrder | Указывает порядок операции |
 
 ## См. также
 

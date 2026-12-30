@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaType::get_IsMixed Methode"
+title: "System::Xml::Schema::XmlSchemaType::get_IsMixed-Methode"
 linktitle: "get_IsMixed"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaType::get_IsMixed Methode. Gibt einen Wert zurück, der anzeigt, ob dieser Typ ein gemischtes Inhaltsmodell hat. Dieser Aufruf ist nur in einem komplexen Typ in C++ gültig."
+description: "System::Xml::Schema::XmlSchemaType::get_IsMixed-Methode. Gibt einen Wert zurück, der anzeigt, ob dieser Typ ein gemischtes Inhaltsmodell hat. Dieser Aufruf ist nur in einem komplexen Typ in C++ gültig."
 type: docs
 weight: 800
 url: /de/cpp/system.xml.schema/xmlschematype/get_ismixed/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschematype/get_ismixed/
 ## XmlSchemaType::get_IsMixed method
 
 
-Gibt einen Wert zurück, der angibt, ob dieser Typ ein gemischtes Inhaltsmodell hat. Dieser Aufruf ist nur in einem komplexen Typ gültig.
+Gibt einen Wert zurück, der anzeigt, ob dieser Typ ein gemischtes Inhaltsmodell hat. Dieser Aufruf ist nur in einem komplexen Typ gültig.
 
 ```cpp
 virtual bool System::Xml::Schema::XmlSchemaType::get_IsMixed()

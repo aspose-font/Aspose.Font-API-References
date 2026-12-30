@@ -2,7 +2,7 @@
 title: "System::IO::TextWriter::Flush méthode"
 linktitle: "Flush"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::TextWriter::Flush méthode. Vide le contenu du tampon vers le flux sous-jacent en C++."
+description: "System::IO::TextWriter::Flush méthode. Vidange le contenu du tampon vers le flux sous-jacent en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.io/textwriter/flush/

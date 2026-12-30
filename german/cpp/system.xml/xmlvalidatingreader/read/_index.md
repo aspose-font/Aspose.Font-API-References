@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::Read‑Methode"
-linktitle: "Read"
+title: "System::Xml::XmlValidatingReader::Read Methode"
+linktitle: "Lesen"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlValidatingReader::Read‑Methode. Liest den nächsten Knoten aus dem Stream in C++."
+description: "System::Xml::XmlValidatingReader::Read Methode. Liest den nächsten Knoten aus dem Stream in C++."
 type: docs
 weight: 3900
 url: /de/cpp/system.xml/xmlvalidatingreader/read/

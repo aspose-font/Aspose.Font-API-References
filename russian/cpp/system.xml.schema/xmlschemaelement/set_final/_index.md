@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::set_Final метод"
+title: "Метод System::Xml::Schema::XmlSchemaElement::set_Final"
 linktitle: "set_Final"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaElement::set_Final метод. Устанавливает значение Final, указывая, что дальнейшие производные типы не допускаются в C++."
+description: "Метод System::Xml::Schema::XmlSchemaElement::set_Final. Устанавливает значение Final, указывающее, что дальнейшие наследования не допускаются в C++."
 type: docs
 weight: 2200
 url: /ru/cpp/system.xml.schema/xmlschemaelement/set_final/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaElement::set_Final(XmlSchemaDerivationMethod 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | XmlSchemaDerivationMethod | Значение для установки. |
+| value | XmlSchemaDerivationMethod | Значение для установки. |
 
 ## См. также
 

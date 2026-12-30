@@ -1,8 +1,8 @@
 ---
-title: "System::Text::Encoder::GetBytes Methode"
+title: "System::Text::Encoder::GetBytes-Methode"
 linktitle: "GetBytes"
 second_title: "Aspose.Font für C++"
-description: "System::Text::Encoder::GetBytes Methode. Gibt die Bytes zurück, die durch das Codieren eines Puffers in C++ entstehen."
+description: "System::Text::Encoder::GetBytes-Methode. Gibt die Bytes zurück, die durch das Codieren eines Puffers in C++ entstehen."
 type: docs
 weight: 500
 url: /de/cpp/system.text/encoder/getbytes/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text/encoder/getbytes/
 ## Encoder::GetBytes(ArrayPtr\<char_t\>, int, int, ArrayPtr\<uint8_t\>, int, bool) method
 
 
-Gibt die Bytes zurück, die durch das Kodieren eines Puffers entstehen.
+Gibt die Bytes zurück, die durch das Codieren eines Puffers entstehen.
 
 ```cpp
 virtual int System::Text::Encoder::GetBytes(ArrayPtr<char_t> chars, int charIndex, int charCount, ArrayPtr<uint8_t> bytes, int byteIndex, bool flush)
@@ -19,12 +19,12 @@ virtual int System::Text::Encoder::GetBytes(ArrayPtr<char_t> chars, int charInde
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| chars | ArrayPtr\<char_t\> | Zeichen zum Kodieren. |
-| charIndex | int | Versatz des Quellarrays. |
+| chars | ArrayPtr\<char_t\> | Zu kodierende Zeichen. |
+| charIndex | int | Quellarray-Offset. |
 | charCount | int | Länge des Quellunterarrays. |
 | Bytes | ArrayPtr\<uint8_t\> | Ziel-Byte-Puffer. |
-| byteIndex | int | Versatz des Zielpuffers. |
-| flush | bool | Wenn true, wird der interne Encoder-Zustand nach der Berechnung bereinigt. |
+| byteIndex | int | Zielpuffer-Offset. |
+| flush | bool | Wenn true, wird der interne Encoder‑Zustand nach der Berechnung bereinigt. |
 
 ### ReturnValue
 
@@ -39,7 +39,7 @@ Anzahl der geschriebenen Bytes.
 ## Encoder::GetBytes(const char_t *, int, uint8_t *, int, bool) method
 
 
-Gibt die Bytes zurück, die durch das Kodieren eines Puffers entstehen.
+Gibt die Bytes zurück, die durch das Codieren eines Puffers entstehen.
 
 ```cpp
 virtual int System::Text::Encoder::GetBytes(const char_t *chars, int charCount, uint8_t *bytes, int byteCount, bool flush)
@@ -48,11 +48,11 @@ virtual int System::Text::Encoder::GetBytes(const char_t *chars, int charCount, 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| chars | const char_t * | Zeichen zum Kodieren. |
+| chars | const char_t * | Zu kodierende Zeichen. |
 | charCount | int | Länge des Quellarrays. |
 | Bytes | uint8_t * | Ziel-Byte-Puffer. |
 | byteCount | int | Größe des Zielpuffers. |
-| flush | bool | Wenn true, wird der interne Encoder-Zustand nach der Berechnung bereinigt. |
+| flush | bool | Wenn true, wird der interne Encoder‑Zustand nach der Berechnung bereinigt. |
 
 ### ReturnValue
 

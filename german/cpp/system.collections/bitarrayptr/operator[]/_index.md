@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArrayPtr::operator[] Methode"
+title: "System::Collections::BitArrayPtr::operator[]-Methode"
 linktitle: "operator[]"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::BitArrayPtr::operator[] Methode. Bit-Zugriff in C++."
+description: "System::Collections::BitArrayPtr::operator[]-Methode. Bit-Zugriff in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.collections/bitarrayptr/operator[]/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections/bitarrayptr/operator[]/
 ## BitArrayPtr::operator[] method
 
 
-Bit-Zugriff.
+Bit‑Zugriff.
 
 ```cpp
 BitArray::Reference System::Collections::BitArrayPtr::operator[](int idx) const
@@ -19,11 +19,11 @@ BitArray::Reference System::Collections::BitArrayPtr::operator[](int idx) const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| idx | int | Index zur Adresse. |
+| idx | int | [Index](../../../system/index/) zum Ansprechen. |
 
 ### ReturnValue
 
-Referenz zum adressierten Bit.
+Referenz auf das angesprochene Bit.
 
 ## Siehe auch
 

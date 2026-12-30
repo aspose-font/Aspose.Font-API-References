@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::BaseSet::Enumerator class"
-linktitle: "المُعدِّد"
+title: "فئة System::Collections::Generic::BaseSet::Enumerator"
+linktitle: "Enumerator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::BaseSet::Enumerator class. فئة Enumerator. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أعطال التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "فئة System::Collections::Generic::BaseSet::Enumerator. فئة Enumerator. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيسبب أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
-weight: 2800
+weight: 2900
 url: /ar/cpp/system.collections.generic/baseset/enumerator/
 ---
 ## Enumerator class
@@ -20,7 +20,7 @@ class Enumerator : public System::Collections::Generic::SimpleEnumerator<set_t>
 
 | طريقة | الوصف |
 | --- | --- |
-| [Enumerator](./enumerator/)(const ThisPtr\&) | ينشئ عدادًا يتنقل عبر كائن **set**. |
+| [Enumerator](./enumerator/)(const ThisPtr\&) | ينشئ عدادًا يتجول عبر كائن **set**. |
 ## انظر أيضًا
 
 * Class [SimpleEnumerator](../../simpleenumerator/)

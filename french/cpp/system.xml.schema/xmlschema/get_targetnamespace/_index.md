@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchema::get_TargetNamespace méthode"
 linktitle: "get_TargetNamespace"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchema::get_TargetNamespace méthode. Retourne l'identifiant uniforme de ressource (URI) de l'espace de noms cible du schéma en C++."
+description: "System::Xml::Schema::XmlSchema::get_TargetNamespace méthode. Retourne l’identificateur uniforme de ressource (URI) de l’espace de noms cible du schéma en C++."
 type: docs
 weight: 1700
 url: /fr/cpp/system.xml.schema/xmlschema/get_targetnamespace/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschema/get_targetnamespace/
 ## XmlSchema::get_TargetNamespace method
 
 
-Renvoie l'Uniform Resource Identifier (URI) de l'espace de noms cible du schéma.
+Renvoie l'identifiant de ressource uniforme (URI) de l'espace de noms cible du schéma.
 
 ```cpp
 String System::Xml::Schema::XmlSchema::get_TargetNamespace()
@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlSchema::get_TargetNamespace()
 
 ### ReturnValue
 
-L'espace de noms cible du schéma.
+L’espace de noms cible du schéma.
 
 ## Voir aussi
 

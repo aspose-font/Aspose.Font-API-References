@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::ProcessStartInfo::get_UseShellExecute méthode"
+title: "méthode System::Diagnostics::ProcessStartInfo::get_UseShellExecute"
 linktitle: "get_UseShellExecute"
 second_title: "Aspose.Font pour C++"
-description: "System::Diagnostics::ProcessStartInfo::get_UseShellExecute méthode. Obtient la propriété UseShellExecute en C++."
+description: "méthode System::Diagnostics::ProcessStartInfo::get_UseShellExecute. Obtient la propriété UseShellExecute en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.diagnostics/processstartinfo/get_useshellexecute/
@@ -19,7 +19,7 @@ bool System::Diagnostics::ProcessStartInfo::get_UseShellExecute() const
 
 ### ReturnValue
 
-Si vrai, le shell est utilisé pour exécuter le processus, false sinon.
+Si true, le shell est utilisé pour exécuter le processus, false sinon.
 
 ## Voir aussi
 

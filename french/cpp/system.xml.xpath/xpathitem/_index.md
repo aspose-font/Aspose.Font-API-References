@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathItem classe"
+title: "Classe System::Xml::XPath::XPathItem"
 linktitle: "XPathItem"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XPath::XPathItem classe. Représente un élément du modèle de données XQuery 1.0 et XPath 2.0 en C++."
+description: "Classe System::Xml::XPath::XPathItem. Représente un élément du modèle de données XQuery 1.0 et XPath 2.0 en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.xml.xpath/xpathitem/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.xpath/xpathitem/
 ## XPathItem class
 
 
-Représente un élément du XQuery 1.0 et [XPath](../) 2.0 [Data](../../system.data/) modèle.
+Représente un élément du modèle de données XQuery 1.0 et [XPath](../) 2.0 [Data](../../system.data/).
 
 ```cpp
 class XPathItem : public virtual System::Object
@@ -20,10 +20,10 @@ class XPathItem : public virtual System::Object
 
 | Méthode | Description |
 | --- | --- |
-| virtual [get_IsNode](./get_isnode/)() | Lorsqu'elle est remplacée dans une classe dérivée, obtient une valeur indiquant si l'élément représente un nœud [XPath](../) ou une valeur atomique. |
-| virtual [get_TypedValue](./get_typedvalue/)() | Lorsqu'elle est remplacée dans une classe dérivée, obtient l'élément actuel sous forme d'objet empaqueté du type le plus approprié selon son type de schéma. |
-| virtual [get_Value](./get_value/)() | Lorsqu'elle est remplacée dans une classe dérivée, obtient la valeur **string** de l'élément. |
-| virtual [get_ValueAsBoolean](./get_valueasboolean/)() | Lorsqu'elle est remplacée dans une classe dérivée, obtient la valeur de l'élément sous forme de [Boolean](../../system/boolean/). |
+| virtual [get_IsNode](./get_isnode/)() | Lorsqu'il est remplacé dans une classe dérivée, obtient une valeur indiquant si l'élément représente un nœud [XPath](../) ou une valeur atomique. |
+| virtual [get_TypedValue](./get_typedvalue/)() | Lorsqu'il est remplacé dans une classe dérivée, obtient l'élément actuel sous forme d'objet emballé du type le plus approprié selon son type de schéma. |
+| virtual [get_Value](./get_value/)() | Lorsqu'il est remplacé dans une classe dérivée, obtient la valeur **string** de l'élément. |
+| virtual [get_ValueAsBoolean](./get_valueasboolean/)() | Lorsqu'il est remplacé dans une classe dérivée, obtient la valeur de l'élément en tant que [Boolean](../../system/boolean/). |
 | virtual [get_ValueAsDateTime](./get_valueasdatetime/)() | Lorsqu'il est remplacé dans une classe dérivée, obtient la valeur de l'élément en tant que [DateTime](../../system/datetime/). |
 | virtual [get_ValueAsDouble](./get_valueasdouble/)() | Lorsqu'il est remplacé dans une classe dérivée, obtient la valeur de l'élément en tant que [Double](../../system/double/). |
 | virtual [get_ValueAsInt](./get_valueasint/)() | Lorsqu'il est remplacé dans une classe dérivée, obtient la valeur de l'élément en tant que [Int32](../../system/int32/). |

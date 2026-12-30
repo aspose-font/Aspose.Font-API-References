@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseKVCollection::get_Count méthode"
+title: "Méthode System::Collections::Generic::BaseKVCollection::get_Count"
 linktitle: "get_Count"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::BaseKVCollection::get_Count méthode. Obtient le nombre d'éléments en C++."
+description: "Méthode System::Collections::Generic::BaseKVCollection::get_Count. Obtient le nombre d'éléments en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.collections.generic/basekvcollection/get_count/
@@ -19,7 +19,7 @@ virtual int System::Collections::Generic::BaseKVCollection<Dict, KV>::get_Count(
 
 ### ReturnValue
 
-Nombre d'éléments dans le dictionnaire encapsulé.
+Nombre d'éléments dans le dictionnaire enveloppé.
 
 ## Voir aussi
 

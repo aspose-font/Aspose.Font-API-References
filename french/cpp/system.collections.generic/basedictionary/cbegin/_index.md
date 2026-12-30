@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::BaseDictionary::cbegin méthode"
 linktitle: "cbegin"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::BaseDictionary::cbegin méthode. Retourne un itérateur vers le premier élément du conteneur. Implémenté dans le style STL. Si le conteneur est vide, l'itérateur retourné sera égal à end() en C++."
+description: "System::Collections::Generic::BaseDictionary::cbegin méthode. Renvoie un itérateur vers le premier élément du conteneur. Implémenté dans le style STL. Si le conteneur est vide, l'itérateur retourné sera égal à end() en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.collections.generic/basedictionary/cbegin/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/basedictionary/cbegin/
 ## BaseDictionary::cbegin method
 
 
-Retourne un itérateur vers le premier élément du conteneur. Implémenté dans le style STL. Si le conteneur est vide, l'itérateur retourné sera égal à [end()](../../ienumerable/end/).
+Renvoie un itérateur vers le premier élément du conteneur. Implémenté dans le style STL. Si le conteneur est vide, l'itérateur retourné sera égal à [end()](../../ienumerable/end/).
 
 ```cpp
 stl_const_iterator System::Collections::Generic::BaseDictionary<Map>::cbegin() const noexcept
@@ -19,7 +19,7 @@ stl_const_iterator System::Collections::Generic::BaseDictionary<Map>::cbegin() c
 
 ### ReturnValue
 
-Un itérateur pointant vers le premier élément qualifié const de la collection.
+Un itérateur pointant vers le premier élément const-qualified de la collection.
 
 ## Voir aussi
 

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlEntity::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlEntity::Ptr typedef. Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse in C++."
+description: "System::Xml::XmlEntity::Ptr typedef. Ein Alias für einen Shared Pointer auf eine Instanz dieser Klasse in C++."
 type: docs
 weight: 1700
 url: /de/cpp/system.xml/xmlentity/ptr/
@@ -13,7 +13,7 @@ url: /de/cpp/system.xml/xmlentity/ptr/
 Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse.
 
 ```cpp
-using System::Xml::XmlEntity::Ptr =  SharedPtr<XmlEntity>
+using System::Xml::XmlEntity::Ptr = SharedPtr<XmlEntity>
 ```
 
 ## Siehe auch

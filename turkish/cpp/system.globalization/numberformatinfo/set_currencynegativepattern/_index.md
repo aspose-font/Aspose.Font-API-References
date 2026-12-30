@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::set_CurrencyNegativePattern metodu"
+title: "System::Globalization::NumberFormatInfo::set_CurrencyNegativePattern yöntemi"
 linktitle: "set_CurrencyNegativePattern"
-second_title: "Aspose.Font için C++"
-description: "System::Globalization::NumberFormatInfo::set_CurrencyNegativePattern metodu. C++'de para birimi negatif desenini ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "System::Globalization::NumberFormatInfo::set_CurrencyNegativePattern yöntemi. C++'ta para birimi negatif desenini ayarlar."
 type: docs
 weight: 3700
 url: /tr/cpp/system.globalization/numberformatinfo/set_currencynegativepattern/
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_CurrencyNegativePattern(int va
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | int | Desenin dizi içindeki indeksi {"($n)", "-$n", "$-n", "$n-", "(n$)", "-n$", "n-$", "n$-", "-n $", "-$ n", "n $-", "$ n-", "$ -n", "n- $", "($ n)", "(n $)"}, burada "n" sayı, "-" eksi işareti ve "$" para birimi simgesidir. |
+| value | int | [Index](../../../system/index/) deseni dizi içinde {"($n)", "-$n", "$-n", "$n-", "(n$)", "-n$", "n-$", "n$-", "-n $", "-$ n", "n $-", "$ n-", "$ -n", "n- $", "($ n)", "(n $)"}, burada "n" sayı, "-" eksi işareti ve "$" para birimi simgesidir. |
 
 ## Ayrıca Bakınız
 

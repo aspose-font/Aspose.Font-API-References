@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedList::IEnumeratorPtr typedef"
 linktitle: "IEnumeratorPtr"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::SortedList::IEnumeratorPtr typedef. Tipo enumeratore in C++."
+description: "System::Collections::Generic::SortedList::IEnumeratorPtr typedef. Tipo di enumeratore in C++."
 type: docs
 weight: 1700
 url: /it/cpp/system.collections.generic/sortedlist/ienumeratorptr/

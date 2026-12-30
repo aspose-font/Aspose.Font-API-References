@@ -8,7 +8,7 @@ url: /it/javascript-cpp/enumerations/fonttype/
 ---
 ## FontType enumeration
 
-Specifica il tipo di Font.
+Specifica il tipo di font.
 
 ```csharp
 public enum FontType
@@ -18,8 +18,8 @@ public enum FontType
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| TTF | `0` | TTF (TrueType) tipo di Font e correlati. |
-| Type1 | `1` | Tipo di Font Type1. |
-| CFF | `2` | CFF (Compact font format) tipo di Font. |
-| OTF | `3` | OpenType Font. Il formato OpenType Font è un'estensione del formato TrueType Font, aggiungendo il supporto per i dati PostScript Font. |
+| TTF | `0` | Tipo di carattere TTF (TrueType) e correlati. |
+| Type1 | `1` | Tipo di carattere Type1. |
+| CFF | `2` | Tipo di carattere CFF (Compact font format). |
+| OTF | `3` | Font OpenType. Il formato Font OpenType è un'estensione del formato Font TrueType, aggiungendo il supporto per i dati Font PostScript. |
 

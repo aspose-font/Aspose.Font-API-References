@@ -2,7 +2,7 @@
 title: "System::Net::Cache::RequestCachePolicy::RequestCachePolicy constructeur"
 linktitle: "RequestCachePolicy"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Cache::RequestCachePolicy::RequestCachePolicy constructeur. Crée une nouvelle instance en C++."
+description: "System::Net::Cache::RequestCachePolicy::RequestCachePolicy constructeur. Construit une nouvelle instance en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net.cache/requestcachepolicy/requestcachepolicy/
@@ -24,7 +24,7 @@ System::Net::Cache::RequestCachePolicy::RequestCachePolicy()
 ## RequestCachePolicy::RequestCachePolicy(RequestCacheLevel) constructor
 
 
-Créez une nouvelle instance avec la valeur [RequestCacheLevel](../../requestcachelevel/) spécifiée.
+Construit une nouvelle instance avec la valeur [RequestCacheLevel](../../requestcachelevel/) spécifiée.
 
 ```cpp
 System::Net::Cache::RequestCachePolicy::RequestCachePolicy(RequestCacheLevel level)

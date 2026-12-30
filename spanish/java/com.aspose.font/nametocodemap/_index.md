@@ -3,7 +3,7 @@ title: "NameToCodeMap"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa el mapa de nombre a código."
 type: docs
-weight: 70
+weight: 73
 url: /es/java/com.aspose.font/nametocodemap/
 ---
 **Inheritance:**
@@ -17,7 +17,7 @@ Representa el mapa de nombre a código.
 
 | Método | Descripción |
 | --- | --- |
-| [containsKey(String name)](#containsKey-java.lang.String-) | Devuelve verdadero en caso de que la clave ya esté en el mapa. |
+| [containsKey(String name)](#containsKey-java.lang.String-) | Devuelve true si la clave ya está en el mapa. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [get(String name)](#get-java.lang.String-) | Obtiene el código por nombre. |
 | [getClass()](#getClass--) |  |
@@ -36,7 +36,7 @@ public boolean containsKey(String name)
 ```
 
 
-Devuelve verdadero en caso de que la clave ya esté en el mapa.
+Devuelve true si la clave ya está en el mapa.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
@@ -74,7 +74,7 @@ Obtiene el código por nombre.
 | nombre | java.lang.String | Nombre del glifo. |
 
 **Returns:**
-int - Código del glifo.
+int - código del glifo.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -130,7 +130,7 @@ public int size()
 Obtiene el recuento de pares nombre-código en el mapa.
 
 **Returns:**
-int - Recuento de pares nombre-código en el mapa.
+int - recuento de pares nombre-código en el mapa.
 ### toString() {#toString--}
 ```
 public String toString()

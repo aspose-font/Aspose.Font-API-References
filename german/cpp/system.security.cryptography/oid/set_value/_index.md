@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Oid::set_Value‑Methode"
+title: "System::Security::Cryptography::Oid::set_Value Methode"
 linktitle: "set_Value"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::Oid::set_Value‑Methode. Setzt die Objektbezeichner‑Zeichenkette in C++."
+description: "System::Security::Cryptography::Oid::set_Value Methode. Legt die Objektkennzeichner‑Zeichenkette in C++ fest."
 type: docs
 weight: 500
 url: /de/cpp/system.security.cryptography/oid/set_value/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/oid/set_value/
 ## Oid::set_Value method
 
 
-Setzt die Objektbezeichnerzeichenkette.
+Setzt Objektbezeichnerzeichenfolge.
 
 ```cpp
 void System::Security::Cryptography::Oid::set_Value(const String &value)

@@ -1,10 +1,10 @@
 ---
-title: "طريقة System::Collections::Generic::IList::get_IsFixedSize"
+title: "System::Collections::Generic::IList::get_IsFixedSize طريقة"
 linktitle: "get_IsFixedSize"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::IList::get_IsFixedSize. تتحقق مما إذا كانت المجموعة ذات حجم ثابت في C++."
+description: "System::Collections::Generic::IList::get_IsFixedSize طريقة. يتحقق مما إذا كانت المجموعة ذات حجم ثابت في C++."
 type: docs
-weight: 100
+weight: 200
 url: /ar/cpp/system.collections.generic/ilist/get_isfixedsize/
 ---
 ## IList::get_IsFixedSize method
@@ -19,7 +19,7 @@ bool System::Collections::Generic::IList<T>::get_IsFixedSize()
 
 ### ReturnValue
 
-true إذا لم يكن حجم المجموعة قابلًا للتغيير، false خلاف ذلك.
+صحيح إذا لم يمكن تغيير حجم المجموعة، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

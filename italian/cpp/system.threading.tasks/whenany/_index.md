@@ -2,7 +2,7 @@
 title: "Metodo System::Threading::Tasks::WhenAny"
 linktitle: "WhenAny"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::Tasks::WhenAny. Crea un'attività che si completerà quando una qualsiasi delle attività fornite sarà completata in C++."
+description: "Metodo System::Threading::Tasks::WhenAny. Crea un task che si completerà quando uno qualsiasi dei task forniti sarà completato in C++."
 type: docs
 weight: 2800
 url: /it/cpp/system.threading.tasks/whenany/
@@ -10,7 +10,7 @@ url: /it/cpp/system.threading.tasks/whenany/
 ## System::Threading::Tasks::WhenAny(const ArrayPtr\<RTaskPtr\<TResult\>\>\&) method
 
 
-Crea un'attività che si completerà quando una qualsiasi delle attività fornite sarà completata.
+Crea un task che si completerà quando uno qualsiasi dei task forniti sarà completato.
 
 ```cpp
 template<typename TResult> RTaskPtr<RTaskPtr<TResult>> System::Threading::Tasks::WhenAny(const ArrayPtr<RTaskPtr<TResult>> &tasks)
@@ -19,15 +19,15 @@ template<typename TResult> RTaskPtr<RTaskPtr<TResult>> System::Threading::Tasks:
 
 | Parametro | Descrizione |
 | --- | --- |
-| TResult | Il tipo del risultato dell'attività completata. |
+| TResult | Il tipo del risultato del task completato. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| task | const ArrayPtr\<RTaskPtr\<TResult\>\>\& | I task su cui attendere per il completamento. |
+| task | const ArrayPtr\<RTaskPtr\<TResult\>\>\& | I task da attendere per il completamento. |
 
 ### ReturnValue
 
-Un'attività che restituisce la prima attività completata quando qualsiasi attività si completa.
+Un task che restituisce il primo task completato quando qualsiasi task si completa.
 
 ## Vedi anche
 
@@ -38,7 +38,7 @@ Un'attività che restituisce la prima attività completata quando qualsiasi atti
 ## System::Threading::Tasks::WhenAny(const ArrayPtr\<TaskPtr\>\&) method
 
 
-Crea un'attività che si completerà quando una qualsiasi delle attività fornite sarà completata.
+Crea un task che si completerà quando uno qualsiasi dei task forniti sarà completato.
 
 ```cpp
 RTaskPtr<TaskPtr> System::Threading::Tasks::WhenAny(const ArrayPtr<TaskPtr> &tasks)
@@ -47,11 +47,11 @@ RTaskPtr<TaskPtr> System::Threading::Tasks::WhenAny(const ArrayPtr<TaskPtr> &tas
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| task | const ArrayPtr\<TaskPtr\>\& | I task su cui attendere per il completamento. |
+| task | const ArrayPtr\<TaskPtr\>\& | I task da attendere per il completamento. |
 
 ### ReturnValue
 
-Un'attività che rappresenta il completamento di una delle attività fornite.
+Un task che rappresenta il completamento di uno dei task forniti.
 
 ## Vedi anche
 
@@ -63,7 +63,7 @@ Un'attività che rappresenta il completamento di una delle attività fornite.
 ## System::Threading::Tasks::WhenAny(const SharedPtr\<Collections::Generic::IEnumerable\<RTaskPtr\<TResult\>\>\>\&) method
 
 
-Crea un'attività che si completerà quando una qualsiasi delle attività fornite sarà completata.
+Crea un task che si completerà quando uno qualsiasi dei task forniti sarà completato.
 
 ```cpp
 template<typename TResult> RTaskPtr<RTaskPtr<TResult>> System::Threading::Tasks::WhenAny(const SharedPtr<Collections::Generic::IEnumerable<RTaskPtr<TResult>>> &tasks)
@@ -72,15 +72,15 @@ template<typename TResult> RTaskPtr<RTaskPtr<TResult>> System::Threading::Tasks:
 
 | Parametro | Descrizione |
 | --- | --- |
-| TResult | Il tipo del risultato dell'attività completata. |
+| TResult | Il tipo del risultato del task completato. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| task | const SharedPtr\<Collections::Generic::IEnumerable\<RTaskPtr\<TResult\>\>\>\& | I task su cui attendere per il completamento. |
+| task | const SharedPtr\<Collections::Generic::IEnumerable\<RTaskPtr\<TResult\>\>\>\& | I task da attendere per il completamento. |
 
 ### ReturnValue
 
-Un'attività che restituisce la prima attività completata quando qualsiasi attività si completa.
+Un task che restituisce il primo task completato quando qualsiasi task si completa.
 
 ## Vedi anche
 
@@ -92,7 +92,7 @@ Un'attività che restituisce la prima attività completata quando qualsiasi atti
 ## System::Threading::Tasks::WhenAny(const SharedPtr\<Collections::Generic::IEnumerable\<TaskPtr\>\>\&) method
 
 
-Crea un'attività che si completerà quando una qualsiasi delle attività fornite sarà completata.
+Crea un task che si completerà quando uno qualsiasi dei task forniti sarà completato.
 
 ```cpp
 RTaskPtr<TaskPtr> System::Threading::Tasks::WhenAny(const SharedPtr<Collections::Generic::IEnumerable<TaskPtr>> &tasks)
@@ -101,11 +101,11 @@ RTaskPtr<TaskPtr> System::Threading::Tasks::WhenAny(const SharedPtr<Collections:
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| task | const SharedPtr\<Collections::Generic::IEnumerable\<TaskPtr\>\>\& | I task su cui attendere per il completamento. |
+| task | const SharedPtr\<Collections::Generic::IEnumerable\<TaskPtr\>\>\& | I task da attendere per il completamento. |
 
 ### ReturnValue
 
-Un'attività che rappresenta il completamento di una delle attività fornite.
+Un task che rappresenta il completamento di uno dei task forniti.
 
 ## Vedi anche
 

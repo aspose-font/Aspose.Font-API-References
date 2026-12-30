@@ -2,7 +2,7 @@
 title: "System::Globalization::GregorianCalendar::GetMonth méthode"
 linktitle: "GetMonth"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::GregorianCalendar::GetMonth méthode. Obtient le mois pour le point temporel spécifié en C++."
+description: "System::Globalization::GregorianCalendar::GetMonth méthode. Récupère le mois pour le point temporel spécifié en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.globalization/gregoriancalendar/getmonth/

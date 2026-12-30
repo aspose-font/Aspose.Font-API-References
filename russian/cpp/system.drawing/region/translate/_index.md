@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Region::Translate"
+title: "System::Drawing::Region::Translate метод"
 linktitle: "Translate"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Region::Translate. Перемещает координаты региона на указанную величину в C++."
+description: "System::Drawing::Region::Translate метод. Перемещает координаты области на указанное значение в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.drawing/region/translate/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/region/translate/
 ## Region::Translate(float, float) method
 
 
-Перемещает координаты региона на указанную величину.
+Смещает координаты области на указанное значение.
 
 ```cpp
 void System::Drawing::Region::Translate(float dx, float dy)
@@ -19,8 +19,8 @@ void System::Drawing::Region::Translate(float dx, float dy)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| dx | float | Указывает величину перемещения региона по горизонтали |
-| dy | float | Указывает величину перемещения региона по вертикали |
+| dx | float | Указывает величину смещения области по горизонтали |
+| dy | float | Указывает величину смещения области по вертикали |
 
 ## См. также
 
@@ -30,7 +30,7 @@ void System::Drawing::Region::Translate(float dx, float dy)
 ## Region::Translate(int, int) method
 
 
-Перемещает координаты региона на указанную величину.
+Смещает координаты области на указанное значение.
 
 ```cpp
 void System::Drawing::Region::Translate(int dx, int dy)
@@ -39,8 +39,8 @@ void System::Drawing::Region::Translate(int dx, int dy)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| dx | int | Указывает величину перемещения региона по горизонтали |
-| dy | int | Указывает величину перемещения региона по вертикали |
+| dx | int | Указывает величину смещения области по горизонтали |
+| dy | int | Указывает величину смещения области по вертикали |
 
 ## См. также
 

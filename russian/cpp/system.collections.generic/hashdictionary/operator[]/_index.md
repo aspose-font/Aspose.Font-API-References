@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::HashDictionary::operator[] метод"
+title: "Метод System::Collections::Generic::HashDictionary::operator[]"
 linktitle: "operator[]"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::HashDictionary::operator[] метод. Заглушка метода доступа в C++."
+description: "Метод System::Collections::Generic::HashDictionary::operator[]. Заглушка метода доступа в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.generic/hashdictionary/operator[]/

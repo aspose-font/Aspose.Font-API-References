@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaInclude::get_Annotation метод"
+title: "System::Xml::Schema::XmlSchemaInclude::get_Annotation method"
 linktitle: "get_Annotation"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaInclude::get_Annotation метод. Возвращает значение аннотации в C++."
+description: "System::Xml::Schema::XmlSchemaInclude::get_Annotation method. Возвращает значение аннотации в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml.schema/xmlschemainclude/get_annotation/

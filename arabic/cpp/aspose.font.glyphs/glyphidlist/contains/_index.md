@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphIdList::Contains method"
+title: "طريقة Aspose::Font::Glyphs::GlyphIdList::Contains"
 linktitle: "Contains"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Glyphs::GlyphIdList::Contains method. يرجع true في حال كان معرف الشكل موجودًا في القائمة في C++."
+description: "طريقة Aspose::Font::Glyphs::GlyphIdList::Contains. تُرجع true إذا كان معرف glyph موجودًا في القائمة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font.glyphs/glyphidlist/contains/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.glyphs/glyphidlist/contains/
 ## GlyphIdList::Contains method
 
 
-يرجع true في حال وجود معرف الرمز في القائمة.
+يرجع true في حال وجود معرف الحرف في القائمة.
 
 ```cpp
 bool Aspose::Font::Glyphs::GlyphIdList::Contains(const System::SharedPtr<GlyphId> &glyphId) const override
@@ -19,11 +19,11 @@ bool Aspose::Font::Glyphs::GlyphIdList::Contains(const System::SharedPtr<GlyphId
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphId | const System::SharedPtr\<GlyphId\>\& | معرف glyph |
+| glyphId | const System::SharedPtr\<GlyphId\>\& | معرف الشكل |
 
 ### ReturnValue
 
-true إذا كان معرف الشكل موجودًا في القائمة، وإلا false
+true إذا كان معرف glyph موجودًا في القائمة، وإلا false
 
 ## انظر أيضًا
 

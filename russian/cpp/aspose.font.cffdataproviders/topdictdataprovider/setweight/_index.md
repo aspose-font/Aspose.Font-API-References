@@ -13,13 +13,13 @@ url: /ru/cpp/aspose.font.cffdataproviders/topdictdataprovider/setweight/
 Устанавливает строковое значение для поля Weight и возвращает SID, связанный с только что установленным строковым значением.
 
 ```cpp
-int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetWeight(System::String value)
+int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetWeight(const System::String &value)
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::String | Значение для поля Weight |
+| value | const System::String\& | Значение для поля Weight |
 
 ### ReturnValue
 

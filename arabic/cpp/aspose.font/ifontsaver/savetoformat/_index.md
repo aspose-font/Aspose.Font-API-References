@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontSaver::SaveToFormat طريقة"
+title: "طريقة Aspose::Font::IFontSaver::SaveToFormat"
 linktitle: "SaveToFormat"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::IFontSaver::SaveToFormat method. تحفظ الخط بالتنسيق المحدد في C++."
+description: "طريقة Aspose::Font::IFontSaver::SaveToFormat. تحفظ الخط بالتنسيق المحدد في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font/ifontsaver/savetoformat/
@@ -10,16 +10,16 @@ url: /ar/cpp/aspose.font/ifontsaver/savetoformat/
 ## IFontSaver::SaveToFormat method
 
 
-تحفظ الـ[Font](../../font/) بالتنسيق المحدد.
+يحفظ الـ[Font](../../font/) بالتنسيق المحدد.
 
 ```cpp
-virtual void Aspose::Font::IFontSaver::SaveToFormat(System::SharedPtr<System::IO::Stream> stream, FontSavingFormats outFormat)=0
+virtual void Aspose::Font::IFontSaver::SaveToFormat(const System::SharedPtr<System::IO::Stream> &stream, FontSavingFormats outFormat)=0
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | System::SharedPtr\<System::IO::Stream\> | دفق لحفظ الخط |
+| دفق | const System::SharedPtr\<System::IO::Stream\>\& | دفق لحفظ الخط |
 | outFormat | FontSavingFormats | التنسيق المطلوب |
 
 ## انظر أيضًا

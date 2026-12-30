@@ -1,9 +1,9 @@
 ---
 title: "TtfHheaTable"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 TTF 字体文件的 hhea 表。"
 type: docs
-weight: 100
+weight: 109
 url: /zh/java/com.aspose.font/ttfhheatable/
 ---
 **Inheritance:**
@@ -12,28 +12,28 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfHheaTable extends TtfTableBase
 ```
 
-表示 "hhea" 表的 TTF 字体文件。
+表示 TTF 字体文件的 "hhea" 表。
 ## 方法
 
 | 方法 | 描述 |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getAdvanceWidthMax()](#getAdvanceWidthMax--) | 获取 uFWord advanceWidthMax 必须与水平度量保持一致。 |
-| [getAscent()](#getAscent--) | 获取上升值。 |
-| [getCaretOffset()](#getCaretOffset--) | 获取插入符号的偏移量。 |
-| [getCaretSlopeRise()](#getCaretSlopeRise--) | 获取插入符号倾斜上升。 |
-| [getCaretSlopeRun()](#getCaretSlopeRun--) | 获取插入符号倾斜水平。 |
+| [getAscent()](#getAscent--) | 获取上升。 |
+| [getCaretOffset()](#getCaretOffset--) | 获取 caret 的偏移。 |
+| [getCaretSlopeRise()](#getCaretSlopeRise--) | 获取 caret slop rise。 |
+| [getCaretSlopeRun()](#getCaretSlopeRun--) | 获取 caret slop run。 |
 | [getClass()](#getClass--) |  |
-| [getDescent()](#getDescent--) | 获取下降值。 |
-| [getLineGap()](#getLineGap--) | 获取行间距。 |
+| [getDescent()](#getDescent--) | 获取下降。 |
+| [getLineGap()](#getLineGap--) | 获取 lineGap。 |
 | [getMetricDataFormat()](#getMetricDataFormat--) | 获取度量数据的格式。 |
 | [getMinLeftSideBearing()](#getMinLeftSideBearing--) | 获取 MinLeftSideBearing 值。 |
 | [getMinRightSideBearing()](#getMinRightSideBearing--) | 获取 MinRightSideBearing 值。 |
-| [getNumOfLongHorMetrics()](#getNumOfLongHorMetrics--) | 获取 uint16 numOfLongHorMetrics，度量表中前进宽度的数量。 |
+| [getNumOfLongHorMetrics()](#getNumOfLongHorMetrics--) | 获取 uint16 numOfLongHorMetrics 度量表中 advance widths 的数量。 |
 | [getOffset()](#getOffset--) | 获取自 sfnt 开始的偏移量。 |
 | [getTag()](#getTag--) | 获取表标签。 |
 | [getTtfTables()](#getTtfTables--) | 指向 TTF 表仓库的引用。 |
-| [getVersion()](#getVersion--) | 获取版本。 |
+| [getVersion()](#getVersion--) | 获取 \_version。 |
 | [getXMaxExtent()](#getXMaxExtent--) | 获取 XMaxExtent 值。 |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -73,40 +73,40 @@ public short getAscent()
 ```
 
 
-获取上升值。
+获取上升。
 
 **Returns:**
-short - 上升值。
+short - 上升。
 ### getCaretOffset() {#getCaretOffset--}
 ```
 public short getCaretOffset()
 ```
 
 
-获取插入符号的偏移量。
+获取 caret 的偏移。
 
 **Returns:**
-short - 插入符号的偏移量。
+short - caret 的偏移。
 ### getCaretSlopeRise() {#getCaretSlopeRise--}
 ```
 public short getCaretSlopeRise()
 ```
 
 
-获取插入符号倾斜上升。
+获取 caret slop rise。
 
 **Returns:**
-short - 插入符号倾斜上升。
+short - caret slop rise。
 ### getCaretSlopeRun() {#getCaretSlopeRun--}
 ```
 public short getCaretSlopeRun()
 ```
 
 
-获取插入符号倾斜水平。
+获取 caret slop run。
 
 **Returns:**
-short - 插入符号倾斜水平。
+short - caret slop run。
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -123,20 +123,20 @@ public short getDescent()
 ```
 
 
-获取下降值。
+获取下降。
 
 **Returns:**
-short - 下沉。
+short - 下降。
 ### getLineGap() {#getLineGap--}
 ```
 public short getLineGap()
 ```
 
 
-获取行间距。
+获取 lineGap。
 
 **Returns:**
-short - 行间距。
+short - lineGap。
 ### getMetricDataFormat() {#getMetricDataFormat--}
 ```
 public short getMetricDataFormat()
@@ -156,7 +156,7 @@ public short getMinLeftSideBearing()
 获取 MinLeftSideBearing 值。
 
 **Returns:**
-short - 最小左侧间距值。
+short - MinLeftSideBearing 值。
 ### getMinRightSideBearing() {#getMinRightSideBearing--}
 ```
 public short getMinRightSideBearing()
@@ -166,17 +166,17 @@ public short getMinRightSideBearing()
 获取 MinRightSideBearing 值。
 
 **Returns:**
-short - 最小右侧间距值。
+short - MinRightSideBearing 值。
 ### getNumOfLongHorMetrics() {#getNumOfLongHorMetrics--}
 ```
 public int getNumOfLongHorMetrics()
 ```
 
 
-获取 uint16 numOfLongHorMetrics，度量表中前进宽度的数量。
+获取 uint16 numOfLongHorMetrics 度量表中 advance widths 的数量。
 
 **Returns:**
-int - UInt16 numOfLongHorMetrics 度量表中前进宽度的数量。
+int - UInt16 numOfLongHorMetrics 在度量表中的前进宽度数量。
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
@@ -213,10 +213,10 @@ public float getVersion()
 ```
 
 
-获取版本。
+获取 \_version。
 
 **Returns:**
-float - 表格格式版本。
+float - 表格格式 \_version。
 ### getXMaxExtent() {#getXMaxExtent--}
 ```
 public short getXMaxExtent()

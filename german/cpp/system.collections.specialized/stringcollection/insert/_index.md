@@ -19,8 +19,8 @@ void System::Collections::Specialized::StringCollection::Insert(int index, const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Index zum Einfügen der Zeichenkette. |
-| Wert | const System::String\& | Wert zum Einfügen an der angegebenen Position. |
+| index | int | [Index](../../../system/index/) zum Einfügen einer Zeichenkette in. |
+| Wert | const System::String\& | Wert, der an die angegebene Position eingefügt werden soll. |
 
 ## Siehe auch
 

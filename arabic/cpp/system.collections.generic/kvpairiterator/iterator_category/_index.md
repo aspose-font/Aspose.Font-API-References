@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::KVPairIterator::iterator_category typedef"
 linktitle: "iterator_category"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام typedef System::Collections::Generic::KVPairIterator::iterator_category من فئة System::Collections::Generic::KVPairIterator في C++."
+description: "كيفية استخدام System::Collections::Generic::KVPairIterator::iterator_category typedef من فئة System::Collections::Generic::KVPairIterator في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.collections.generic/kvpairiterator/iterator_category/
@@ -13,7 +13,7 @@ url: /ar/cpp/system.collections.generic/kvpairiterator/iterator_category/
 
 
 ```cpp
-using System::Collections::Generic::KVPairIterator< KVPair, Container >::iterator_category =  std::bidirectional_iterator_tag
+using System::Collections::Generic::KVPairIterator< KVPair, Container >::iterator_category = std::bidirectional_iterator_tag
 ```
 
 ## انظر أيضًا

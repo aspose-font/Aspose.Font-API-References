@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::GroupCollection::get_Item-Methode"
+title: "System::Text::RegularExpressions::GroupCollection::get_Item Methode"
 linktitle: "get_Item"
 second_title: "Aspose.Font für C++"
-description: "System::Text::RegularExpressions::GroupCollection::get_Item-Methode. Gruppenzugriff in C++."
+description: "System::Text::RegularExpressions::GroupCollection::get_Item Methode. Gruppen-Zugriff in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.text.regularexpressions/groupcollection/get_item/

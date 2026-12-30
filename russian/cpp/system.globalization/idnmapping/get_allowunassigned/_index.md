@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::IdnMapping::get_AllowUnassigned"
+title: "System::Globalization::IdnMapping::get_AllowUnassigned метод"
 linktitle: "get_AllowUnassigned"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::IdnMapping::get_AllowUnassigned. Получает флаг, указывающий, используются ли непредназначенные кодовые точки в операциях в C++."
+description: "System::Globalization::IdnMapping::get_AllowUnassigned метод. Получает флаг, указывающий, используются ли непредназначенные кодовые точки в операциях в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.globalization/idnmapping/get_allowunassigned/

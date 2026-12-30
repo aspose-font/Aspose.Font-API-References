@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::Xml::SignedXml::CheckSignatureReturningKey"
+title: "الطريقة System::Security::Cryptography::Xml::SignedXml::CheckSignatureReturningKey"
 linktitle: "CheckSignatureReturningKey"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة CheckSignatureReturningKey في فئة System::Security::Cryptography::Xml::SignedXml بلغة C++."
+description: "كيفية استخدام الطريقة CheckSignatureReturningKey في فئة System::Security::Cryptography::Xml::SignedXml بلغة C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.security.cryptography.xml/signedxml/checksignaturereturningkey/

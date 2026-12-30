@@ -19,7 +19,7 @@ virtual bool System::Xml::Xsl::XsltContext::PreserveWhitespace(SharedPtr<System:
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العقدة | SharedPtr\<System::Xml::XPath::XPathNavigator\> | عقدة المسافة البيضاء التي يجب الحفاظ عليها أو إزالتها في السياق الحالي. |
+| node | SharedPtr\<System::Xml::XPath::XPathNavigator\> | عقدة المسافة البيضاء التي يجب الحفاظ عليها أو إزالتها في السياق الحالي. |
 
 ### ReturnValue
 

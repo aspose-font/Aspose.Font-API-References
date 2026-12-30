@@ -1,16 +1,16 @@
 ---
-title: "System::Int16 sınıf"
+title: "System::Int16 sınıfı"
 linktitle: "Int16"
-second_title: "Aspose.Font için C++"
-description: "System::Int16 sınıf. C++'da 16-bit tam sayı ile çalışmak için yöntemler içerir."
+second_title: "Aspose.Font C++ için"
+description: "System::Int16 sınıfı. C++'ta 16-bit tam sayı ile çalışmak için yöntemler içerir."
 type: docs
-weight: 4000
+weight: 4400
 url: /tr/cpp/system/int16/
 ---
 ## Int16 class
 
 
-16-bit tamsayıyla çalışmak için yöntemler içerir.
+16 bit tam sayı ile çalışmak için yöntemler içerir.
 
 ```cpp
 class Int16
@@ -20,17 +20,17 @@ class Int16
 
 | Yöntem | Açıklama |
 | --- | --- |
-| static [Parse](./parse/)(const String\&) | Belirtilen sayının dize temsilini içeren dizeyi eşdeğer 16-bit işaretli tam sayıya dönüştürür. |
-| static [Parse](./parse/)(const String\&, const SharedPtr\<IFormatProvider\>\&) | Belirtilen sayının dize temsilini içeren dizeyi sağlanan biçimlendirme bilgilerini kullanarak eşdeğer 16-bit işaretli tam sayıya dönüştürür. |
+| static [Parse](./parse/)(const String\&) | Belirtilen sayının dize temsili içeren dizeyi eşdeğer 16-bit işaretli tam sayıya dönüştürür. |
+| static [Parse](./parse/)(const String\&, const SharedPtr\<IFormatProvider\>\&) | Belirtilen sayının dize temsili içeren dizeyi, sağlanan biçimlendirme bilgilerini kullanarak eşdeğer 16-bit işaretli tam sayıya dönüştürür. |
 | static [Parse](./parse/)(const String\&, const SharedPtr\<Globalization::CultureInfo\>\&) |  |
 | static [Parse](./parse/)(const String\&, const SharedPtr\<Globalization::NumberFormatInfo\>\&) |  |
 | static [Parse](./parse/)(const String\&, std::nullptr_t) |  |
-| static [Parse](./parse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&) | Belirtilen sayının dize temsilini içeren dizeyi sağlanan biçimlendirme bilgileri ve sayı stili kullanarak eşdeğer 16-bit işaretli tam sayıya dönüştürür. |
+| static [Parse](./parse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&) | Belirtilen sayının dize temsili içeren dizeyi, sağlanan biçimlendirme bilgileri ve sayı stili kullanılarak eşdeğer 16-bit işaretli tam sayıya dönüştürür. |
 | static [Parse](./parse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<Globalization::CultureInfo\>\&) |  |
 | static [Parse](./parse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<Globalization::NumberFormatInfo\>\&) |  |
 | static [Parse](./parse/)(const String\&, Globalization::NumberStyles, std::nullptr_t) |  |
-| static [TryParse](./tryparse/)(const String\&, int16_t\&) | Belirtilen sayının dize temsilini içeren dizeyi eşdeğer 16-bit işaretli tam sayıya dönüştürür. |
-| static [TryParse](./tryparse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&, int16_t\&) | Belirtilen sayının dize temsilini içeren dizeyi sağlanan biçimlendirme bilgileri ve sayı stili kullanarak eşdeğer 16-bit işaretli tam sayıya dönüştürür. |
+| static [TryParse](./tryparse/)(const String\&, int16_t\&) | Belirtilen sayının dize temsili içeren dizeyi eşdeğer 16-bit işaretli tam sayıya dönüştürür. |
+| static [TryParse](./tryparse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&, int16_t\&) | Belirtilen sayının dize temsili içeren dizeyi, sağlanan biçimlendirme bilgileri ve sayı stili kullanılarak eşdeğer 16-bit işaretli tam sayıya dönüştürür. |
 | static [TryParse](./tryparse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<Globalization::CultureInfo\>\&, int16_t\&) |  |
 | static [TryParse](./tryparse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<Globalization::NumberFormatInfo\>\&, int16_t\&) |  |
 | static [TryParse](./tryparse/)(const String\&, Globalization::NumberStyles, std::nullptr_t, int16_t\&) |  |
@@ -38,8 +38,8 @@ class Int16
 
 | Alan | Açıklama |
 | --- | --- |
-| static constexpr [MaxValue](./maxvalue/) | Alınabilecek en büyük değer. |
-| static constexpr [MinValue](./minvalue/) | Alınabilecek en küçük değer. |
+| static constexpr [MaxValue](./maxvalue/) | Mümkün olan en büyük değer. |
+| static constexpr [MinValue](./minvalue/) | Mümkün olan en küçük değer. |
 ## Ayrıca Bakınız
 
 * Namespace [System](../)

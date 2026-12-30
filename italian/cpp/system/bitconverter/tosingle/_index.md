@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::BitConverter::ToSingle"
+title: "System::BitConverter::ToSingle metodo"
 linktitle: "ToSingle"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::BitConverter::ToSingle. Converte quattro byte dall'array specificato a partire dall'indice specificato in un valore a virgola mobile a precisione singola in C++."
+description: "System::BitConverter::ToSingle metodo. Converte quattro byte dall'array specificato a partire dall'indice specificato in un valore a virgola mobile a precisione singola in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system/bitconverter/tosingle/
@@ -10,7 +10,7 @@ url: /it/cpp/system/bitconverter/tosingle/
 ## BitConverter::ToSingle(const System::ArrayPtr\<uint8_t\>\&, int) method
 
 
-Converte quattro byte dall'array specificato a partire dall'indice specificato in valore a virgola mobile a precisione singola.
+Converte quattro byte dall'array specificato a partire dall'indice specificato in un valore a virgola mobile a precisione singola.
 
 ```cpp
 static float System::BitConverter::ToSingle(const System::ArrayPtr<uint8_t> &value, int startIndex)
@@ -19,8 +19,8 @@ static float System::BitConverter::ToSingle(const System::ArrayPtr<uint8_t> &val
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| value | const System::ArrayPtr\<uint8_t\>\& | [Array](../../array/) che contiene byte da convertire |
-| startIndex | int | Indice nell'array a partire dal quale iniziare a prendere i byte per la conversione |
+| value | const System::ArrayPtr\<uint8_t\>\& | [Array](../../array/) che contiene i byte da convertire |
+| startIndex | int | [Index](../../index/) nell'array da cui iniziare a prelevare i byte per la conversione |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ Valore a virgola mobile a precisione singola risultante dalla conversione
 ## BitConverter::ToSingle(const System::Details::ArrayView\<uint8_t\>\&, int) method
 
 
-Converte quattro byte dall'array specificato a partire dall'indice specificato in valore a virgola mobile a precisione singola.
+Converte quattro byte dall'array specificato a partire dall'indice specificato in un valore a virgola mobile a precisione singola.
 
 ```cpp
 static float System::BitConverter::ToSingle(const System::Details::ArrayView<uint8_t> &value, int startIndex)
@@ -44,8 +44,8 @@ static float System::BitConverter::ToSingle(const System::Details::ArrayView<uin
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const System::Details::ArrayView\<uint8_t\>\& | ArrayView che contiene byte da convertire |
-| startIndex | int | Indice nell'array a partire dal quale iniziare a prendere i byte per la conversione |
+| valore | const System::Details::ArrayView\<uint8_t\>\& | ArrayView che contiene i byte da convertire |
+| startIndex | int | [Index](../../index/) nell'array da cui iniziare a prelevare i byte per la conversione |
 
 ### ReturnValue
 

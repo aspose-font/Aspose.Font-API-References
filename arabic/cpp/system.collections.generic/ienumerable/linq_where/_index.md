@@ -2,9 +2,9 @@
 title: "طريقة System::Collections::Generic::IEnumerable::LINQ_Where"
 linktitle: "LINQ_Where"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::IEnumerable::LINQ_Where. تصفيّ تسلسل بناءً على الشرط المحدد في C++."
+description: "طريقة System::Collections::Generic::IEnumerable::LINQ_Where. تُفلتر تسلسل بناءً على الشرط المحدد في C++."
 type: docs
-weight: 3100
+weight: 3800
 url: /ar/cpp/system.collections.generic/ienumerable/linq_where/
 ---
 ## IEnumerable::LINQ_Where method
@@ -19,11 +19,11 @@ SharedPtr<IEnumerable<T>> System::Collections::Generic::IEnumerable<T>::LINQ_Whe
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| predicate | std::function\<bool(T)> | دالة تختبر كل عنصر لوجود شرط معين. |
+| دالة شرطية | std::function\<bool(T)> | دالة تختبر كل عنصر لوجود شرط ما. |
 
 ### ReturnValue
 
-‏[IEnumerable](../) يحتوي على عناصر مُصفّاة.
+كائن [IEnumerable](../) يحتوي على عناصر مُفلترة.
 
 ## انظر أيضًا
 

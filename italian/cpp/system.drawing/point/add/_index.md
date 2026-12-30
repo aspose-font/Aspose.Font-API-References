@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Point::Add method"
-linktitle: "Add"
+linktitle: "Aggiungi"
 second_title: "Aspose.Font per C++"
 description: "System::Drawing::Point::Add method. Aggiunge i valori di larghezza e altezza dell'oggetto Size specificato ai valori delle coordinate X e Y dell'oggetto Point specificato corrispondentemente in C++."
 type: docs
@@ -28,7 +28,6 @@ Un nuovo oggetto [Point](../) il cui valore della coordinata X è uguale alla so
 
 ## Vedi anche
 
-* Class [Point](../)
 * Class [Size](../../size/)
 * Class [Point](../)
 * Namespace [System::Drawing](../../)

@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Sockets::Socket::Send Methode"
-linktitle: "Send"
+linktitle: "Senden"
 second_title: "Aspose.Font für C++"
 description: "System::Net::Sockets::Socket::Send Methode. Sendet die angegebenen Daten an den Socket in C++."
 type: docs
@@ -19,11 +19,11 @@ int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Die zu sendenden Daten. |
+| Puffer | System::ArrayPtr\<uint8_t\> | Die zu sendenden Daten. |
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 
@@ -43,14 +43,14 @@ int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer, int
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Die zu sendenden Daten. |
-| Offset | int32_t | Der Offset in Bytes im angegebenen Array. |
-| size | int32_t | Die Anzahl der Bytes im angegebenen Array, beginnend beim Parameter 'offset'. |
+| Puffer | System::ArrayPtr\<uint8_t\> | Die zu sendenden Daten. |
+| Versatz | int32_t | Der Versatz in Bytes im angegebenen Array. |
+| Größe | int32_t | Die Anzahl der Bytes im angegebenen Array, beginnend beim Parameter 'offset'. |
 | socketFlags | SocketFlags | Das Sendeverhalten. |
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 
@@ -71,15 +71,15 @@ int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer, int
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Die zu sendenden Daten. |
-| Offset | int32_t | Der Offset in Bytes im angegebenen Array. |
-| size | int32_t | Die Anzahl der Bytes im angegebenen Array, beginnend beim Parameter 'offset'. |
+| Puffer | System::ArrayPtr\<uint8_t\> | Die zu sendenden Daten. |
+| Versatz | int32_t | Der Versatz in Bytes im angegebenen Array. |
+| Größe | int32_t | Die Anzahl der Bytes im angegebenen Array, beginnend beim Parameter 'offset'. |
 | socketFlags | SocketFlags | Das Sendeverhalten. |
-| errorCode | SocketError\& | Der Ausgabewert, dem der Fehlercode zugewiesen wird, wenn die Sendeoperation fehlschlägt. |
+| errorCode | SocketError\& | Der Ausgabeparameter, in dem der Fehlercode zugewiesen wird, wenn die Sendeoperation fehlschlägt. |
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 
@@ -101,13 +101,13 @@ int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer, int
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Die zu sendenden Daten. |
-| size | int32_t | Die Anzahl der Bytes aus den angegebenen Daten, die gesendet werden müssen. |
+| Puffer | System::ArrayPtr\<uint8_t\> | Die zu sendenden Daten. |
+| Größe | int32_t | Die Anzahl der Bytes aus den angegebenen Daten, die gesendet werden müssen. |
 | socketFlags | SocketFlags | Das Sendeverhalten. |
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 
@@ -128,12 +128,12 @@ int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer, Soc
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Die zu sendenden Daten. |
+| Puffer | System::ArrayPtr\<uint8_t\> | Die zu sendenden Daten. |
 | socketFlags | SocketFlags | Das Sendeverhalten. |
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 
@@ -154,11 +154,11 @@ int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> b
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Die zu sendenden Daten. |
+| Puffer | System::Details::ArrayView\<uint8_t\> | Die zu sendenden Daten. |
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 
@@ -177,14 +177,14 @@ int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> b
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Die zu sendenden Daten. |
-| Offset | int32_t | Der Offset in Bytes im angegebenen Array. |
-| size | int32_t | Die Anzahl der Bytes im angegebenen Array, beginnend beim Parameter 'offset'. |
+| Puffer | System::Details::ArrayView\<uint8_t\> | Die zu sendenden Daten. |
+| Versatz | int32_t | Der Versatz in Bytes im angegebenen Array. |
+| Größe | int32_t | Die Anzahl der Bytes im angegebenen Array, beginnend beim Parameter 'offset'. |
 | socketFlags | SocketFlags | Das Sendeverhalten. |
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 
@@ -204,15 +204,15 @@ int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> b
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Die zu sendenden Daten. |
-| Offset | int32_t | Der Offset in Bytes im angegebenen Array. |
-| size | int32_t | Die Anzahl der Bytes im angegebenen Array, beginnend beim Parameter 'offset'. |
+| Puffer | System::Details::ArrayView\<uint8_t\> | Die zu sendenden Daten. |
+| Versatz | int32_t | Der Versatz in Bytes im angegebenen Array. |
+| Größe | int32_t | Die Anzahl der Bytes im angegebenen Array, beginnend beim Parameter 'offset'. |
 | socketFlags | SocketFlags | Das Sendeverhalten. |
-| errorCode | SocketError\& | Der Ausgabewert, dem der Fehlercode zugewiesen wird, wenn die Sendeoperation fehlschlägt. |
+| errorCode | SocketError\& | Der Ausgabeparameter, in dem der Fehlercode zugewiesen wird, wenn die Sendeoperation fehlschlägt. |
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 
@@ -233,13 +233,13 @@ int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> b
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Die zu sendenden Daten. |
-| size | int32_t | Die Anzahl der Bytes aus den angegebenen Daten, die gesendet werden müssen. |
+| Puffer | System::Details::ArrayView\<uint8_t\> | Die zu sendenden Daten. |
+| Größe | int32_t | Die Anzahl der Bytes aus den angegebenen Daten, die gesendet werden müssen. |
 | socketFlags | SocketFlags | Das Sendeverhalten. |
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 
@@ -259,12 +259,12 @@ int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> b
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Die zu sendenden Daten. |
+| Puffer | System::Details::ArrayView\<uint8_t\> | Die zu sendenden Daten. |
 | socketFlags | SocketFlags | Das Sendeverhalten. |
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 
@@ -284,11 +284,11 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Die zu sendenden Daten. |
+| Puffer | System::Details::StackArray\<uint8_t, N\>\& | Die zu sendenden Daten. |
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 
@@ -307,14 +307,14 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Die zu sendenden Daten. |
-| Offset | int32_t | Der Offset in Bytes im angegebenen Array. |
-| size | int32_t | Die Anzahl der Bytes im angegebenen Array, beginnend beim Parameter 'offset'. |
+| Puffer | System::Details::StackArray\<uint8_t, N\>\& | Die zu sendenden Daten. |
+| Versatz | int32_t | Der Versatz in Bytes im angegebenen Array. |
+| Größe | int32_t | Die Anzahl der Bytes im angegebenen Array, beginnend beim Parameter 'offset'. |
 | socketFlags | SocketFlags | Das Sendeverhalten. |
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 
@@ -334,15 +334,15 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Die zu sendenden Daten. |
-| Offset | int32_t | Der Offset in Bytes im angegebenen Array. |
-| size | int32_t | Die Anzahl der Bytes im angegebenen Array, beginnend beim Parameter 'offset'. |
+| Puffer | System::Details::StackArray\<uint8_t, N\>\& | Die zu sendenden Daten. |
+| Versatz | int32_t | Der Versatz in Bytes im angegebenen Array. |
+| Größe | int32_t | Die Anzahl der Bytes im angegebenen Array, beginnend beim Parameter 'offset'. |
 | socketFlags | SocketFlags | Das Sendeverhalten. |
-| errorCode | SocketError\& | Der Ausgabewert, dem der Fehlercode zugewiesen wird, wenn die Sendeoperation fehlschlägt. |
+| errorCode | SocketError\& | Der Ausgabeparameter, in dem der Fehlercode zugewiesen wird, wenn die Sendeoperation fehlschlägt. |
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 
@@ -363,13 +363,13 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Die zu sendenden Daten. |
-| size | int32_t | Die Anzahl der Bytes aus den angegebenen Daten, die gesendet werden müssen. |
+| Puffer | System::Details::StackArray\<uint8_t, N\>\& | Die zu sendenden Daten. |
+| Größe | int32_t | Die Anzahl der Bytes aus den angegebenen Daten, die gesendet werden müssen. |
 | socketFlags | SocketFlags | Das Sendeverhalten. |
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 
@@ -389,12 +389,12 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Die zu sendenden Daten. |
+| Puffer | System::Details::StackArray\<uint8_t, N\>\& | Die zu sendenden Daten. |
 | socketFlags | SocketFlags | Das Sendeverhalten. |
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 
@@ -418,7 +418,7 @@ int32_t System::Net::Sockets::Socket::Send(System::SharedPtr<Collections::Generi
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 
@@ -445,7 +445,7 @@ int32_t System::Net::Sockets::Socket::Send(System::SharedPtr<Collections::Generi
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 
@@ -470,11 +470,11 @@ int32_t System::Net::Sockets::Socket::Send(System::SharedPtr<Collections::Generi
 | --- | --- | --- |
 | Puffer | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Eine Sammlung von Byte-Arrays, aus denen Daten gesendet werden müssen. |
 | socketFlags | SocketFlags | Das Sendeverhalten. |
-| errorCode | SocketError\& | Der Ausgabewert, dem der Fehlercode zugewiesen wird, wenn die Sendeoperation fehlschlägt. |
+| errorCode | SocketError\& | Der Ausgabeparameter, in dem der Fehlercode zugewiesen wird, wenn die Sendeoperation fehlschlägt. |
 
 ### ReturnValue
 
-Die Anzahl gesendeter Bytes.
+Die Anzahl der gesendeten Bytes.
 
 ## Siehe auch
 

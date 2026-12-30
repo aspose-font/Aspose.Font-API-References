@@ -1,10 +1,10 @@
 ---
-title: "طريقة System::Runtime::InteropServices::Marshal::StringToHGlobalUni"
+title: "System::Runtime::InteropServices::Marshal::StringToHGlobalUni طريقة"
 linktitle: "StringToHGlobalUni"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Runtime::InteropServices::Marshal::StringToHGlobalUni. ينسخ محتويات سلسلة محددة إلى الذاكرة غير المُدارة في C++."
+description: "System::Runtime::InteropServices::Marshal::StringToHGlobalUni طريقة. ينسخ محتويات سلسلة محددة إلى الذاكرة غير المُدارة في C++."
 type: docs
-weight: 1600
+weight: 1800
 url: /ar/cpp/system.runtime.interopservices/marshal/stringtohglobaluni/
 ---
 ## Marshal::StringToHGlobalUni method
@@ -23,7 +23,7 @@ static IntPtr System::Runtime::InteropServices::Marshal::StringToHGlobalUni(cons
 
 ### ReturnValue
 
-العنوان، في الذاكرة غير المُدارة.
+العنوان، في الذاكرة غير المدارة.
 
 ## انظر أيضًا
 

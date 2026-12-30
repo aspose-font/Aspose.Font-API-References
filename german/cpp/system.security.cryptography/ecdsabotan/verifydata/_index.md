@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ECDsaBotan::VerifyData Methode"
+title: "System::Security::Cryptography::ECDsaBotan::VerifyData-Methode"
 linktitle: "VerifyData"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::ECDsaBotan::VerifyData Methode. Überprüft, ob die Signatur der angegebenen Daten in C++ gültig ist."
+description: "System::Security::Cryptography::ECDsaBotan::VerifyData-Methode. Überprüft, ob die Signatur der angegebenen Daten in C++ gültig ist."
 type: docs
 weight: 1400
 url: /de/cpp/system.security.cryptography/ecdsabotan/verifydata/
@@ -20,7 +20,7 @@ bool System::Security::Cryptography::ECDsaBotan::VerifyData(const ByteArrayPtr &
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Daten | const ByteArrayPtr\& | Signierte Daten. |
-| Signatur | const ByteArrayPtr\& | Signaturdaten. Gibt true zurück, wenn die Signatur gültig ist, sonst false. |
+| Signatur | const ByteArrayPtr\& | Signaturdaten. Gibt true zurück, wenn die Signatur gültig ist, andernfalls false. |
 
 ## Siehe auch
 
@@ -63,9 +63,9 @@ bool System::Security::Cryptography::ECDsaBotan::VerifyData(const ByteArrayPtr &
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Daten | const ByteArrayPtr\& | Signierte Daten. |
-| Offset | int32_t | Versatz in **data**. |
-| count | int32_t | Anzahl der zu hashenden Bytes. |
-| Signatur | const ByteArrayPtr\& | Signaturdaten. Gibt true zurück, wenn die Signatur gültig ist, sonst false. |
+| Versatz | int32_t | Versatz in **data**. |
+| Anzahl | int32_t | Anzahl der zu hashenden Bytes. |
+| Signatur | const ByteArrayPtr\& | Signaturdaten. Gibt true zurück, wenn die Signatur gültig ist, andernfalls false. |
 
 ## Siehe auch
 
@@ -86,8 +86,8 @@ bool System::Security::Cryptography::ECDsa::VerifyData(const ByteArrayPtr &data,
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Daten | const ByteArrayPtr\& | Signierte Daten. |
-| Offset | int32_t | Versatz in **data**. |
-| count | int32_t | Anzahl der zu hashenden Bytes. |
+| Versatz | int32_t | Versatz in **data**. |
+| Anzahl | int32_t | Anzahl der zu hashenden Bytes. |
 | Signatur | const ByteArrayPtr\& | Signaturdaten. |
 | hash_algorithm | const HashAlgorithmName\& | Hash-Algorithmus. Gibt true zurück, wenn die Signatur gültig ist, andernfalls false. |
 
@@ -110,7 +110,7 @@ bool System::Security::Cryptography::ECDsaBotan::VerifyData(const StreamPtr &str
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Stream | const StreamPtr\& | Signierte Daten. |
-| Signatur | const ByteArrayPtr\& | Signaturdaten. Gibt true zurück, wenn die Signatur gültig ist, sonst false. |
+| Signatur | const ByteArrayPtr\& | Signaturdaten. Gibt true zurück, wenn die Signatur gültig ist, andernfalls false. |
 
 ## Siehe auch
 

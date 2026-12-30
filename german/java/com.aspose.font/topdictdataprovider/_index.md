@@ -1,9 +1,9 @@
 ---
 title: "TopDictDataProvider"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Deklariert Funktionalität zum Lesen/Aktualisieren der CFF Top DICT Struktur."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Deklariert Funktionalität zum Lesen/Aktualisieren der CFF-Top-DICT-Struktur."
 type: docs
-weight: 77
+weight: 85
 url: /de/java/com.aspose.font/topdictdataprovider/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public abstract class TopDictDataProvider
 ```
 
-Deklariert Funktionalität zum Lesen/Aktualisieren der CFF Top DICT Struktur.
+Deklariert Funktionalität zum Lesen/Aktualisieren der CFF-Top-DICT-Struktur.
 ## Methoden
 
 | Methode | Beschreibung |
@@ -288,7 +288,7 @@ public void getRos(int[] registrySid, int[] orderingSid, int[] supplement)
 | --- | --- | --- |
 | registrySid | int[] |  |
 | orderingSid | int[] |  |
-| supplement | int[] |  |
+| Ergänzung | int[] |  |
 
 ### getRos(String[] registry, String[] ordering, int[] supplement) {#getRos-java.lang.String---java.lang.String---int---}
 ```
@@ -301,9 +301,9 @@ public void getRos(String[] registry, String[] ordering, int[] supplement)
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| registry | java.lang.String[] |  |
-| ordering | java.lang.String[] |  |
-| supplement | int[] |  |
+| Registrierung | java.lang.String[] |  |
+| Reihenfolge | java.lang.String[] |  |
+| Ergänzung | int[] |  |
 
 ### getStrokeWidth() {#getStrokeWidth--}
 ```
@@ -755,9 +755,9 @@ public void setRos(int registry, int ordering, int supplement)
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| registry | int |  |
-| ordering | int |  |
-| supplement | int |  |
+| Registrierung | int |  |
+| Reihenfolge | int |  |
+| Ergänzung | int |  |
 
 ### setRos(String registry, String ordering, int supplement) {#setRos-java.lang.String-java.lang.String-int-}
 ```
@@ -770,9 +770,9 @@ public void setRos(String registry, String ordering, int supplement)
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| registry | java.lang.String |  |
-| ordering | java.lang.String |  |
-| supplement | int |  |
+| Registrierung | java.lang.String |  |
+| Reihenfolge | java.lang.String |  |
+| Ergänzung | int |  |
 
 ### setStrokeWidth(int value) {#setStrokeWidth-int-}
 ```

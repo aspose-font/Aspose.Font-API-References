@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XPath::XPathNavigator::MoveToFollowing"
+title: "System::Xml::XPath::XPathNavigator::MoveToFollowing method"
 linktitle: "MoveToFollowing"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XPath::XPathNavigator::MoveToFollowing. تنقل XPathNavigator إلى العنصر الذي يحمل الاسم المحلي ومعرف مساحة الاسم المحددين بترتيب المستند في C++."
+description: "System::Xml::XPath::XPathNavigator::MoveToFollowing method. ينقل XPathNavigator إلى العنصر الذي يحمل الاسم المحلي ومعرف مساحة الاسم المحدد بترتيب المستند في C++."
 type: docs
 weight: 5700
 url: /ar/cpp/system.xml.xpath/xpathnavigator/movetofollowing/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/movetofollowing/
 ## XPathNavigator::MoveToFollowing(String, String) method
 
 
-ينقل [XPathNavigator](../) إلى العنصر الذي يحمل الاسم المحلي ومعرف مساحة الاسم المحددين بترتيب المستند.
+ينقل [XPathNavigator](../) إلى العنصر الذي يحمل الاسم المحلي ومعرف مساحة الاسم المحدد بترتيب المستند.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToFollowing(String localName, String namespaceURI)
@@ -19,8 +19,8 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToFollowing(String localNam
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| localName | String | الاسم المحلي للعنصر. |
-| namespaceURI | String | معرف مساحة الاسم (URI) للعنصر. |
+| localName | سلسلة | الاسم المحلي للعنصر. |
+| namespaceURI | سلسلة | معرف URI للمساحة الاسمية للعنصر. |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToFollowing(String localNam
 ## XPathNavigator::MoveToFollowing(String, String, SharedPtr\<XPathNavigator\>) method
 
 
-ينقل [XPathNavigator](../) إلى العنصر الذي يحمل الاسم المحلي ومعرف مساحة الاسم المحددين، إلى الحد المحدد، بترتيب المستند.
+ينقل [XPathNavigator](../) إلى العنصر الذي يحمل الاسم المحلي ومعرف مساحة الاسم المحدد، إلى الحد المحدد، بترتيب المستند.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToFollowing(String localName, String namespaceURI, SharedPtr<XPathNavigator> end)
@@ -44,9 +44,9 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToFollowing(String localNam
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| localName | String | الاسم المحلي للعنصر. |
-| namespaceURI | String | معرف مساحة الاسم (URI) للعنصر. |
-| end | SharedPtr\<XPathNavigator\> | كائن [XPathNavigator](../) الموجود على حد العنصر الذي لن يتجاوزه [XPathNavigator](../) الحالي أثناء البحث عن العنصر التالي. |
+| localName | سلسلة | الاسم المحلي للعنصر. |
+| namespaceURI | سلسلة | معرف URI للمساحة الاسمية للعنصر. |
+| end | SharedPtr\<XPathNavigator\> | كائن [XPathNavigator](../) الموضح على حد العنصر الذي لن يتجاوزه [XPathNavigator](../) الحالي أثناء البحث عن العنصر التالي. |
 
 ### ReturnValue
 
@@ -72,7 +72,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToFollowing(XPathNodeType t
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| type | XPathNodeType | [XPathNodeType](../../xpathnodetype/) الخاص بالعنصر. لا يمكن أن يكون [XPathNodeType](../../xpathnodetype/) هو [XPathNodeType::Attribute](../../xpathnodetype/) أو [XPathNodeType::Namespace](../../xpathnodetype/). |
+| type | XPathNodeType | نوع [XPathNodeType](../../xpathnodetype/) للعنصر. لا يمكن أن يكون [XPathNodeType](../../xpathnodetype/) هو [XPathNodeType::Attribute](../../xpathnodetype/) أو [XPathNodeType::Namespace](../../xpathnodetype/). |
 
 ### ReturnValue
 
@@ -96,8 +96,8 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToFollowing(XPathNodeType t
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| type | XPathNodeType | [XPathNodeType](../../xpathnodetype/) الخاص بالعنصر. لا يمكن أن يكون [XPathNodeType](../../xpathnodetype/) هو [XPathNodeType::Attribute](../../xpathnodetype/) أو [XPathNodeType::Namespace](../../xpathnodetype/). |
-| end | SharedPtr\<XPathNavigator\> | كائن [XPathNavigator](../) الموجود على حد العنصر الذي لن يتجاوزه [XPathNavigator](../) الحالي أثناء البحث عن العنصر التالي. |
+| type | XPathNodeType | نوع [XPathNodeType](../../xpathnodetype/) للعنصر. لا يمكن أن يكون [XPathNodeType](../../xpathnodetype/) هو [XPathNodeType::Attribute](../../xpathnodetype/) أو [XPathNodeType::Namespace](../../xpathnodetype/). |
+| end | SharedPtr\<XPathNavigator\> | كائن [XPathNavigator](../) الموضح على حد العنصر الذي لن يتجاوزه [XPathNavigator](../) الحالي أثناء البحث عن العنصر التالي. |
 
 ### ReturnValue
 

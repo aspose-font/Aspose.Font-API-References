@@ -84,7 +84,7 @@ Vero se i puntatori corrispondono e falso altrimenti.
 ## Object::ReferenceEquals(T const\&, std::nullptr_t) method
 
 
-Confronta per riferimento un oggetto di tipo valore con nullptr.
+Confronta per riferimento l'oggetto di tipo valore con nullptr.
 
 ```cpp
 template<typename T> static std::enable_if<!IsSmartPtr<T>::value, bool>::type System::Object::ReferenceEquals(T const &objA, std::nullptr_t)
@@ -93,7 +93,7 @@ template<typename T> static std::enable_if<!IsSmartPtr<T>::value, bool>::type Sy
 
 | Parametro | Descrizione |
 | --- | --- |
-| T | Tipo di oggetto da confrontare. |
+| T | Tipo dell'oggetto da confrontare. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
@@ -120,7 +120,7 @@ template<typename T> static std::enable_if<!IsSmartPtr<T>::value, bool>::type Sy
 
 | Parametro | Descrizione |
 | --- | --- |
-| T | Tipo di oggetti da confrontare. |
+| T | Tipo degli oggetti da confrontare. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHmtxTable::get_AdditionalAdvanceWidth метод"
-linktitle: "get_AdditionalAdvanceWidth"
+title: "Aspose::Font::TtfTables::TtfOs2Table::get_USWinAscent метод"
+linktitle: "get_USWinAscent"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfHmtxTable::get_AdditionalAdvanceWidth метод. В таблице hmtx могут быть случаи, когда общее количество глифов не равно hhea.numberOfHMetrics. Для этих случаев таблица hmtx содержит дополнительный массив ''leftSideBearing'', который соответствует свойству LeftSidebearings. Но глифы с индексами от hhea.numOfLongHorMetrics до maxp.numGlyphs также имеют ширины. И эти ширины в соответствии со спецификацией для таблицы hmtx имеют такие значения: \"Here the advanceWidth is assumed to be the same as the advanceWidth for the last entry above\" в C++."
+description: "Aspose::Font::TtfTables::TtfOs2Table::get_USWinAscent метод. Получает значение USWinAscent в C++."
 type: docs
 weight: 2400
 url: /ru/cpp/aspose.font.ttftables/ttfos2table/get_uswinascent/

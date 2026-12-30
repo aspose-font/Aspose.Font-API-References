@@ -19,12 +19,11 @@ SharedPtr<Object> System::Xml::XmlValidatingReader::get_SchemaType()
 
 ### ReturnValue
 
-XmlSchemaDatatype, XmlSchemaSimpleType oder XmlSchemaComplexType, abhängig davon, ob der Knotenwert ein eingebauter XML [Schema](../../../system.xml.schema/) Definitionssprache (XSD)-Typ oder ein benutzerdefinierter simpleType oder complexType ist; **nullptr** wenn der aktuelle Knoten keinen Schema‑Typ hat.
+XmlSchemaDatatype, XmlSchemaSimpleType oder XmlSchemaComplexType, je nachdem, ob der Knotenwert ein integrierter XML-[Schema](../../../system.xml.schema/)-Definitionssprache (XSD)-Typ oder ein benutzerdefinierter simpleType oder complexType ist; **nullptr**, wenn der aktuelle Knoten keinen Schema‑Typ hat.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlValidatingReader](../)
 * Namespace [System::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,7 +1,7 @@
 ---
 title: "System::Globalization::NumberFormatInfo::get_NumberNegativePattern yöntemi"
 linktitle: "get_NumberNegativePattern"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Globalization::NumberFormatInfo::get_NumberNegativePattern yöntemi. C++'de sayı negatif desenini alır."
 type: docs
 weight: 2000
@@ -19,7 +19,7 @@ int System::Globalization::NumberFormatInfo::get_NumberNegativePattern() const
 
 ### ReturnValue
 
-Desenin dizi içindeki indeksi {"(n)", "-n", "- n", "n-", "n -"}, burada "n" sayı ve "-" eksi işaretidir.
+[Index](../../../system/index/) of the pattern in array {"(n)", "-n", "- n", "n-", "n -"}, where "n" is number and "-" is minus sign.
 
 ## Ayrıca Bakınız
 

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::Cryptography::RSACryptoServiceProvider::Encrypt"
-linktitle: "Encrypt"
+title: "System::Security::Cryptography::RSACryptoServiceProvider::Encrypt metodo"
+linktitle: "Cifra"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::RSACryptoServiceProvider::Encrypt. Cifra i dati di input usando la modalità di padding specificata in C++."
+description: "System::Security::Cryptography::RSACryptoServiceProvider::Encrypt metodo. Cripta i dati di input usando la modalità di padding specificata in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.security.cryptography/rsacryptoserviceprovider/encrypt/
@@ -19,12 +19,12 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::Encrypt(B
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| data | ByteArrayPtr | [Byte](../../../system/byte/) array da crittografare. |
+| data | ByteArrayPtr | array di [Byte](../../../system/byte/) da cifrare. |
 | padding | SharedPtr\<RSAEncryptionPadding\> | Modalità di padding. |
 
 ### ReturnValue
 
-Dati crittografati in formato array di byte.
+Dati cifrati in formato array di byte.
 
 ## Vedi anche
 
@@ -37,7 +37,7 @@ Dati crittografati in formato array di byte.
 ## RSACryptoServiceProvider::Encrypt(const ByteArrayPtr\&, bool) method
 
 
-Cripta il messaggio. Non implementato.
+Cifra il messaggio. Non implementato.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::Encrypt(const ByteArrayPtr &rgb, bool use_oaep)
@@ -46,12 +46,12 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::Encrypt(c
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| rgb | const ByteArrayPtr\& | [Data](../../../system.data/) da cifrare. |
+| rgb | const ByteArrayPtr\& | [Data](../../../system.data/) da criptare. |
 | use_oaep | bool | True per usare il padding OAEP, false per usare il padding PKCS#1 v1.5. |
 
 ### ReturnValue
 
-Array di dati cifrati.
+Array di dati criptati.
 
 ## Vedi anche
 

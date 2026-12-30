@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::CreateNavigator-Methode"
+title: "System::Xml::XmlNode::CreateNavigator Methode"
 linktitle: "CreateNavigator"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNode::CreateNavigator-Methode. Erstellt einen XPathNavigator zum Navigieren dieses Objekts in C++."
+description: "System::Xml::XmlNode::CreateNavigator Methode. Erstellt einen XPathNavigator zum Navigieren dieses Objekts in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.xml/xmlnode/createnavigator/
@@ -19,7 +19,7 @@ SharedPtr<XPath::XPathNavigator> System::Xml::XmlNode::CreateNavigator() overrid
 
 ### ReturnValue
 
-Ein XPathNavigator-Objekt, das zum Navigieren des Knotens verwendet wird. Der XPathNavigator ist auf dem Knoten positioniert, von dem aus die Methode aufgerufen wurde. Er ist nicht auf der Wurzel des Dokuments positioniert.
+Ein XPathNavigator‑Objekt, das zum Navigieren des Knotens verwendet wird. Der XPathNavigator ist auf dem Knoten positioniert, von dem aus die Methode aufgerufen wurde. Er ist nicht auf der Wurzel des Dokuments positioniert.
 
 ## Siehe auch
 

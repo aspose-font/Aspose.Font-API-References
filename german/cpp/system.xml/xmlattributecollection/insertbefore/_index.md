@@ -19,7 +19,7 @@ SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::InsertBefore(const 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| newNode | const SharedPtr\<XmlAttribute\>\& | Das Attribut zum Einfügen. |
+| newNode | const SharedPtr\<XmlAttribute\>\& | Das einzufügende Attribut. |
 | refNode | const SharedPtr\<XmlAttribute\>\& | Das Referenzattribut. **newNode** wird vor dem **refNode** platziert. |
 
 ### ReturnValue

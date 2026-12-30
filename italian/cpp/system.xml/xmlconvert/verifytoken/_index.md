@@ -19,7 +19,7 @@ static String System::Xml::XmlConvert::VerifyTOKEN(const String &token)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| token | const String\& | Il valore stringa che desideri verificare. |
+| token | const String\\& | Il valore stringa che desideri verificare. |
 
 ### ReturnValue
 

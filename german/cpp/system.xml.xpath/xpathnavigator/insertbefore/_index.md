@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::InsertBefore Methode"
+title: "System::Xml::XPath::XPathNavigator::InsertBefore-Methode"
 linktitle: "InsertBefore"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::InsertBefore Methode. Gibt ein XmlWriter-Objekt zurück, das verwendet wird, um einen neuen Geschwisterknoten vor dem aktuell ausgewählten Knoten in C++ zu erstellen."
+description: "System::Xml::XPath::XPathNavigator::InsertBefore-Methode. Gibt ein XmlWriter-Objekt zurück, das verwendet wird, um einen neuen Geschwisterknoten vor dem aktuell ausgewählten Knoten in C++ zu erstellen."
 type: docs
 weight: 4200
 url: /de/cpp/system.xml.xpath/xpathnavigator/insertbefore/
@@ -40,7 +40,7 @@ virtual void System::Xml::XPath::XPathNavigator::InsertBefore(SharedPtr<XmlReade
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| newSibling | SharedPtr\<XmlReader\> | Ein [XmlReader](../../../system.xml/xmlreader/)-Objekt, das auf die XML-Daten des neuen Geschwisterknotens positioniert ist. |
+| newSibling | SharedPtr\<XmlReader\> | Ein [XmlReader](../../../system.xml/xmlreader/) Objekt, das auf die XML-Daten für den neuen Geschwisterknoten positioniert ist. |
 
 ## Siehe auch
 
@@ -61,7 +61,7 @@ virtual void System::Xml::XPath::XPathNavigator::InsertBefore(SharedPtr<XPathNav
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| newSibling | SharedPtr\<XPathNavigator\> | Ein [XPathNavigator](../)-Objekt, das auf den Knoten positioniert ist, der als neuer Geschwisterknoten hinzugefügt werden soll. |
+| newSibling | SharedPtr\<XPathNavigator\> | Ein [XPathNavigator](../) Objekt, das auf den Knoten positioniert ist, der als neuer Geschwisterknoten hinzugefügt werden soll. |
 
 ## Siehe auch
 
@@ -73,7 +73,7 @@ virtual void System::Xml::XPath::XPathNavigator::InsertBefore(SharedPtr<XPathNav
 ## XPathNavigator::InsertBefore(String) method
 
 
-Erstellt einen neuen Geschwisterknoten vor dem aktuell ausgewählten Knoten mithilfe der angegebenen XML-Zeichenkette.
+Erstellt einen neuen Geschwisterknoten vor dem aktuell ausgewählten Knoten mithilfe der angegebenen XML-Zeichenfolge.
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::InsertBefore(String newSibling)
@@ -82,7 +82,7 @@ virtual void System::Xml::XPath::XPathNavigator::InsertBefore(String newSibling)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| newSibling | String | Die XML-Datenzeichenkette für den neuen Geschwisterknoten. |
+| newSibling | String | Die XML-Datenzeichenfolge für den neuen Geschwisterknoten. |
 
 ## Siehe auch
 

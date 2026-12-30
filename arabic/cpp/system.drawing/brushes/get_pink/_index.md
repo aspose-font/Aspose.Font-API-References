@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_Pink طريقة"
+title: "طريقة System::Drawing::Brushes::get_Pink"
 linktitle: "get_Pink"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Brushes::get_Pink طريقة. تُرجع لون تعبئة صلب قيمته السداسية العشرية #FFFFC0CB في C++."
+description: "طريقة System::Drawing::Brushes::get_Pink. يرجع لون التعبئة الصلب الذي قيمته السداسية #FFFFC0CB في C++."
 type: docs
 weight: 11000
 url: /ar/cpp/system.drawing/brushes/get_pink/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_pink/
 ## Brushes::get_Pink method
 
 
-يرجع لون التعبئة الصلب الذي قيمته السداسية #FFFFC0CB.
+إرجاع لون التعبئة الصلب الذي قيمته السداسية عشرية هي #FFFFC0CB.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Pink()

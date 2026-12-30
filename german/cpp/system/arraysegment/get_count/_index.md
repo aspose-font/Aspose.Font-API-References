@@ -13,7 +13,7 @@ url: /de/cpp/system/arraysegment/get_count/
 
 
 ```cpp
-int32_t System::ArraySegment<T>::get_Count()
+int32_t System::ArraySegment<T>::get_Count() const
 ```
 
 ## Siehe auch

@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Match::get_Empty metodo"
+title: "Metodo System::Text::RegularExpressions::Match::get_Empty"
 linktitle: "get_Empty"
 second_title: "Aspose.Font per C++"
-description: "System::Text::RegularExpressions::Match::get_Empty metodo. Accessore per match vuoto in C++."
+description: "Metodo System::Text::RegularExpressions::Match::get_Empty. Accessore di corrispondenza vuota in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.text.regularexpressions/match/get_empty/
@@ -19,7 +19,7 @@ static MatchPtr System::Text::RegularExpressions::Match::get_Empty()
 
 ### ReturnValue
 
-Singleton di match vuoto.
+Singleton di corrispondenza vuota.
 
 ## Vedi anche
 

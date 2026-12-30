@@ -22,7 +22,6 @@ static bool System::TimeSpan::TryParse(const String &input, const SharedPtr<Glob
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParse(const String\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, TimeSpan\&) method
@@ -40,7 +39,6 @@ static bool System::TimeSpan::TryParse(const String &input, const SharedPtr<Glob
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParse(const String\&, const SharedPtr\<IFormatProvider\>\&, TimeSpan\&) method
@@ -55,20 +53,19 @@ static bool System::TimeSpan::TryParse(const String &input, const SharedPtr<IFor
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | Входная строка. |
-| поставщик | const SharedPtr\<IFormatProvider\>\& | Поставщик формата, предоставляющий информацию о форматировании, специфичную для культуры. |
+| ввод | const String\& | Входная строка. |
+| provider | const SharedPtr\<IFormatProvider\>\& | Поставщик формата, предоставляющий информацию о форматировании, специфичную для культуры. |
 | result | TimeSpan\& | Временной интервал, соответствующий строке. |
 
 ### ReturnValue
 
-True если строка была успешно преобразована; иначе false.
+True, если строка была успешно преобразована; в противном случае — false.
 
 ## См. также
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -85,7 +82,6 @@ static bool System::TimeSpan::TryParse(const String &input, std::nullptr_t, Time
 
 * Class [String](../../string/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParse(const String\&, TimeSpan\&) method
@@ -100,17 +96,16 @@ static bool System::TimeSpan::TryParse(const String &input, TimeSpan &result)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | Входная строка. |
+| ввод | const String\& | Входная строка. |
 | result | TimeSpan\& | Временной интервал, соответствующий строке. |
 
 ### ReturnValue
 
-True если строка была успешно преобразована; иначе false.
+True, если строка была успешно преобразована; в противном случае — false.
 
 ## См. также
 
 * Class [String](../../string/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

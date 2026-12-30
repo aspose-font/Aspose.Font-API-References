@@ -1,8 +1,8 @@
 ---
-title: "Поле System::Text::ASCIIEncoding::ASCII_CODE_PAGE"
+title: "System::Text::ASCIIEncoding::ASCII_CODE_PAGE поле"
 linktitle: "ASCII_CODE_PAGE"
 second_title: "Aspose.Font для C++"
-description: "Поле System::Text::ASCIIEncoding::ASCII_CODE_PAGE. RTTI в C++."
+description: "System::Text::ASCIIEncoding::ASCII_CODE_PAGE поле. RTTI в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.text/asciiencoding/ascii_code_page/
@@ -19,7 +19,7 @@ static int System::Text::ASCIIEncoding::ASCII_CODE_PAGE
 ## Примечания
 
 
-Магическое число, используемое [Windows](../../../system.windows/) для "ASCII".
+Magic‑число, используемое [Windows](../../../system.windows/) для "ASCII".
 ## См. также
 
 * Class [ASCIIEncoding](../)

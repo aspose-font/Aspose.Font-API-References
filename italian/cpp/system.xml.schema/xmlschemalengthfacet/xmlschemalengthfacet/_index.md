@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaLengthFacet::XmlSchemaLengthFacet constructor"
+title: "Costruttore System::Xml::Schema::XmlSchemaLengthFacet::XmlSchemaLengthFacet"
 linktitle: "XmlSchemaLengthFacet"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaLengthFacet::XmlSchemaLengthFacet constructor. Inizializza una nuova istanza della classe XmlSchemaLengthFacet in C++."
+description: "Costruttore System::Xml::Schema::XmlSchemaLengthFacet::XmlSchemaLengthFacet. Inizializza una nuova istanza della classe XmlSchemaLengthFacet in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.xml.schema/xmlschemalengthfacet/xmlschemalengthfacet/

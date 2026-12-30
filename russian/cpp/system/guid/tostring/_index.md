@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Guid::ToString"
+title: "System::Guid::ToString метод"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Guid::ToString. Преобразует GUID, представленный текущим объектом, в его строковое представление в C++."
+description: "System::Guid::ToString метод. Преобразует GUID, представленный текущим объектом, в его строковое представление в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system/guid/tostring/
@@ -34,7 +34,7 @@ String System::Guid::ToString(const String &format) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| формат | const String\& | Формат для использования |
+| формат | const String\& | Формат, который следует использовать |
 
 ### ReturnValue
 
@@ -58,8 +58,8 @@ String System::Guid::ToString(const String &format, const SharedPtr<Globalizatio
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| формат | const String\& | Формат для использования |
-| культура | const SharedPtr\<Globalization::CultureInfo\>\& | Культура для использования |
+| формат | const String\& | Формат, который следует использовать |
+| культура | const SharedPtr\<Globalization::CultureInfo\>\& | Культура, которую следует использовать |
 
 ### ReturnValue
 

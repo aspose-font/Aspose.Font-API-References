@@ -19,7 +19,6 @@ System::SharedPtr<TtfGlyfTable> Aspose::Font::TtfTables::TtfTableRepository::get
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TtfGlyfTable](../../ttfglyftable/)
 * Class [TtfTableRepository](../)
 * Namespace [Aspose::Font::TtfTables](../../)
 * Library [Aspose.Font for C++](../../../)

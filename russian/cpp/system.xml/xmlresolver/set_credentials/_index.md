@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlResolver::set_Credentials"
+title: "System::Xml::XmlResolver::set_Credentials метод"
 linktitle: "set_Credentials"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlResolver::set_Credentials. При переопределении в производном классе задает учетные данные, используемые для аутентификации веб‑запросов в C++."
+description: "System::Xml::XmlResolver::set_Credentials метод. При переопределении в производном классе устанавливает учётные данные, используемые для аутентификации веб‑запросов в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml/xmlresolver/set_credentials/
@@ -19,7 +19,7 @@ virtual void System::Xml::XmlResolver::set_Credentials(SharedPtr<Net::ICredentia
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | SharedPtr\<Net::ICredentials\> | Значение для установки. |
+| value | SharedPtr\<Net::ICredentials\> | Значение для установки. |
 
 ## См. также
 

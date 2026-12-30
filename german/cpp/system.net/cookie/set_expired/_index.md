@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::set_Expired Methode"
 linktitle: "set_Expired"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Cookie::set_Expired Methode. Legt einen Wert fest, der angibt, ob das cookie abgelaufen ist in C++."
+description: "System::Net::Cookie::set_Expired Methode. Setzt einen Wert, der angibt, ob das Cookie abgelaufen ist, in C++."
 type: docs
 weight: 3000
 url: /de/cpp/system.net/cookie/set_expired/

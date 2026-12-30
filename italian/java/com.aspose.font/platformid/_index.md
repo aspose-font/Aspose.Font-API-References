@@ -1,9 +1,9 @@
 ---
 title: "PlatformId"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta l'enumerazione PlatformId."
 type: docs
-weight: 141
+weight: 152
 url: /it/java/com.aspose.font/platformid/
 ---
 **Inheritance:**

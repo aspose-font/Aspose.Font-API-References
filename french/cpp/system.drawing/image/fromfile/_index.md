@@ -1,10 +1,10 @@
 ---
-title: "méthode System::Drawing::Image::FromFile"
+title: "System::Drawing::Image::FromFile méthode"
 linktitle: "FromFile"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Drawing::Image::FromFile. Crée un objet Image à partir du fichier spécifié en C++."
+description: "System::Drawing::Image::FromFile méthode. Crée un objet Image à partir du fichier spécifié en C++."
 type: docs
-weight: 2700
+weight: 2900
 url: /fr/cpp/system.drawing/image/fromfile/
 ---
 ## Image::FromFile method

@@ -2,9 +2,9 @@
 title: "System::Text::EncoderReplacementFallbackBuffer Klasse"
 linktitle: "EncoderReplacementFallbackBuffer"
 second_title: "Aspose.Font für C++"
-description: "System::Text::EncoderReplacementFallbackBuffer Klasse. Puffer zum Ersetzen der Fallback‑Strategie für die Kodierung. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Text::EncoderReplacementFallbackBuffer Klasse. Puffer zum Ersetzen der Fallback‑Strategie für Codierungen. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() zugewiesen werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse stets in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
-weight: 1500
+weight: 1600
 url: /de/cpp/system.text/encoderreplacementfallbackbuffer/
 ---
 ## EncoderReplacementFallbackBuffer class
@@ -21,12 +21,12 @@ class EncoderReplacementFallbackBuffer : public System::Text::EncoderFallbackBuf
 | Methode | Beschreibung |
 | --- | --- |
 | [EncoderReplacementFallbackBuffer](./encoderreplacementfallbackbuffer/)(const EncoderReplacementFallbackPtr\&) | Konstruktor. |
-| [Fallback](./fallback/)(char_t, int) override | Behandelt Kodierungsfehler. |
-| [Fallback](./fallback/)(char_t, char_t, int) override | Behandelt Kodierungsfehler. |
-| [get_Remaining](./get_remaining/)() const override | Liefert die Anzahl der verbleibenden Zeichen im Puffer. |
-| [GetNextChar](./getnextchar/)() override | Liefert das nächste verfügbare Zeichen. |
+| [Fallback](./fallback/)(char_t, int) override | Behandelt Codierungsfehler. |
+| [Fallback](./fallback/)(char_t, char_t, int) override | Behandelt Codierungsfehler. |
+| [get_Remaining](./get_remaining/)() const override | Ermittelt die Anzahl der verbleibenden Zeichen im Puffer. |
+| [GetNextChar](./getnextchar/)() override | Ermittelt das nächste verfügbare Zeichen. |
 | [MovePrevious](./moveprevious/)() override | Bewegt zum vorherigen Zeichen. |
-| [Reset](./reset/)() override | Setzt den Puffer auf den Ausgangszustand zurück (vor dem Aufruf von [Fallback()](./fallback/)). |
+| [Reset](./reset/)() override | Setzt den Puffer auf den Ausgangszustand zurück (vor dem Aufruf von [Fallback()](./fallback/) ). |
 ## Siehe auch
 
 * Class [EncoderFallbackBuffer](../encoderfallbackbuffer/)

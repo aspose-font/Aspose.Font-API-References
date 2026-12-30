@@ -19,7 +19,7 @@ String System::Xml::XmlNodeReader::get_NamespaceURI() override
 
 ### ReturnValue
 
-URI пространства имён текущего узла; в противном случае — пустая строка.
+URI пространства имён текущего узла; в противном случае пустая строка.
 
 ## См. также
 

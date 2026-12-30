@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_ShortestDayNames(const Array
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) самых коротких названий дней недели, начиная с воскресенья. |
+| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) самых коротких названий дней, начиная с воскресенья. |
 
 ## См. также
 

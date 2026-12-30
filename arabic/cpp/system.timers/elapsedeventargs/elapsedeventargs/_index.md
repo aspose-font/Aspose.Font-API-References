@@ -24,7 +24,7 @@ System::Timers::ElapsedEventArgs::ElapsedEventArgs(int32_t low, int32_t high)
 ## ملاحظات
 
 
-ينشئ كائن الوسائط بالمعلمات المعطاة.
+إنشاء كائن الوسائط مع المعلمات المعطاة.
 ## انظر أيضًا
 
 * Class [ElapsedEventArgs](../)

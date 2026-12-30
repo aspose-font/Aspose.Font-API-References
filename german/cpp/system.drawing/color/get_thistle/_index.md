@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/color/get_thistle/
 ## Color::get_Thistle method
 
 
-Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Notation #FFD8BFD8 ist.
+Gibt eine Farbe zurück, deren ARGB‑Wert in hexadezimaler Schreibweise #FFD8BFD8 ist.
 
 ```cpp
 static Color System::Drawing::Color::get_Thistle()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Thistle()
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

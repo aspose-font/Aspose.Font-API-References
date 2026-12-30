@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::HttpWebClientProtocol::set_AllowAutoRedirect-Methode"
+title: "System::Web::Services::Protocols::HttpWebClientProtocol::set_UserAgent-Methode. Legt einen Wert des ''User-Agent''-Headers in C++ fest."
 linktitle: "set_AllowAutoRedirect"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::HttpWebClientProtocol::set_AllowAutoRedirect-Methode. Legt einen Wert fest, der angibt, ob der Client Server-Weiterleitungen in C++ folgt."
+description: "System::Web::Services::Protocols::HttpWebClientProtocol::set_UnsafeAuthenticatedConnectionSharing-Methode"
 type: docs
 weight: 900
 url: /de/cpp/system.web.services.protocols/httpwebclientprotocol/set_allowautoredirect/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/httpwebclientprotocol/set_allowautore
 ## HttpWebClientProtocol::set_AllowAutoRedirect method
 
 
-Legt einen Wert fest, der angibt, ob der Client Server-Umleitungen folgt.
+Setzt einen Wert, der angibt, ob der Client Server-Weiterleitungen folgt.
 
 ```cpp
 void System::Web::Services::Protocols::HttpWebClientProtocol::set_AllowAutoRedirect(bool value)

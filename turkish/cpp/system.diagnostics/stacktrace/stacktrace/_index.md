@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::StackTrace::StackTrace yapıcı"
+title: "System::Diagnostics::StackTrace::StackTrace yapıcısı"
 linktitle: "StackTrace"
-second_title: "Aspose.Font için C++"
-description: "System::Diagnostics::StackTrace::StackTrace yapıcı. C++'ta mevcut yığın durumunu tanımlayan bir yığın izleme oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::Diagnostics::StackTrace::StackTrace yapıcısı. C++'da geçerli yığın durumunu tanımlayan bir yığın izleme oluşturur."
 type: docs
 weight: 100
 url: /tr/cpp/system.diagnostics/stacktrace/stacktrace/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.diagnostics/stacktrace/stacktrace/
 ## StackTrace::StackTrace() constructor
 
 
-Mevcut yığın durumunu tanımlayan yığın izini oluşturur.
+Geçerli yığın durumunu tanımlayan bir yığın izleme oluşturur.
 
 ```cpp
 System::Diagnostics::StackTrace::StackTrace()
@@ -24,7 +24,7 @@ System::Diagnostics::StackTrace::StackTrace()
 ## StackTrace::StackTrace(bool) constructor
 
 
-Mevcut yığın durumunu tanımlayan yığın izini oluşturur.
+Geçerli yığın durumunu tanımlayan bir yığın izleme oluşturur.
 
 ```cpp
 System::Diagnostics::StackTrace::StackTrace(bool isFileInfoNeeded)
@@ -33,7 +33,7 @@ System::Diagnostics::StackTrace::StackTrace(bool isFileInfoNeeded)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| isFileInfoNeeded | bool | Dosya adını, satır numarasını ve sütun numarasını yakalamak için doğru; aksi takdirde yanlış |
+| isFileInfoNeeded | bool | Dosya adı, satır numarası ve sütun numarasını yakalamak için doğru; aksi takdirde yanlış |
 
 ## Ayrıca Bakınız
 
@@ -51,7 +51,6 @@ System::Diagnostics::StackTrace::StackTrace(const StackTrace &)=delete
 
 ## Ayrıca Bakınız
 
-* Class [StackTrace](../)
 * Class [StackTrace](../)
 * Namespace [System::Diagnostics](../../)
 * Library [Aspose.Font for C++](../../../)

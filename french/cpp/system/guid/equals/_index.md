@@ -2,7 +2,7 @@
 title: "Méthode System::Guid::Equals"
 linktitle: "Equals"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Guid::Equals. Détermine si les GUID représentés par les objets actuel et spécifié sont égaux en C++."
+description: "Méthode System::Guid::Equals. Détermine si les GUID représentés par l'objet actuel et l'objet spécifié sont égaux en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system/guid/equals/
@@ -19,7 +19,7 @@ bool System::Guid::Equals(const Guid &g) const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| g | const Guid\\& | Le comparand |
+| g | const Guid\& | Le comparand |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Vrai si les GUID représentés par les objets actuel et spécifié sont égaux, 
 
 ## Voir aussi
 
-* Class [Guid](../)
 * Class [Guid](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

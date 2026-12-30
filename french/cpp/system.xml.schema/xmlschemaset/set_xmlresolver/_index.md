@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Xml::Schema::XmlSchemaSet::set_XmlResolver"
+title: "System::Xml::Schema::XmlSchemaSet::set_XmlResolver méthode"
 linktitle: "set_XmlResolver"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Xml::Schema::XmlSchemaSet::set_XmlResolver. Définit le XmlResolver utilisé pour résoudre les espaces de noms ou les emplacements référencés dans les éléments include et import d'un schéma en C++."
+description: "System::Xml::Schema::XmlSchemaSet::set_XmlResolver méthode. Définit le XmlResolver utilisé pour résoudre les espaces de noms ou les emplacements référencés dans les éléments include et import d'un schéma en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system.xml.schema/xmlschemaset/set_xmlresolver/

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::XmlSerializerNamespaces::Ptr typedef"
+title: "System::Xml::Serialization::XmlSerializerNamespaces::Ptr تعريف نوع"
 linktitle: "Ptr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Serialization::XmlSerializerNamespaces::Ptr typedef. اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة في C++."
+description: "System::Xml::Serialization::XmlSerializerNamespaces::Ptr تعريف نوع. اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.xml.serialization/xmlserializernamespaces/ptr/
@@ -10,10 +10,10 @@ url: /ar/cpp/system.xml.serialization/xmlserializernamespaces/ptr/
 ## Ptr typedef
 
 
-اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة.
+اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة.
 
 ```cpp
-using System::Xml::Serialization::XmlSerializerNamespaces::Ptr =  SharedPtr<XmlSerializerNamespaces>
+using System::Xml::Serialization::XmlSerializerNamespaces::Ptr = SharedPtr<XmlSerializerNamespaces>
 ```
 
 ## انظر أيضًا

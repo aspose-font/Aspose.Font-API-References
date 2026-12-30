@@ -1,10 +1,10 @@
 ---
-title: "System::TypeInfo::EmptyType Feld"
+title: "System::TypeInfo::EmptyType-Feld"
 linktitle: "EmptyType"
 second_title: "Aspose.Font für C++"
-description: "System::TypeInfo::EmptyType Feld. Konstante, die eine leere Liste von TypeInfo in C++ darstellt."
+description: "System::TypeInfo::EmptyType field. Konstante, die eine leere Liste von TypeInfo in C++ darstellt."
 type: docs
-weight: 5400
+weight: 5800
 url: /de/cpp/system/typeinfo/emptytype/
 ---
 ## EmptyType field

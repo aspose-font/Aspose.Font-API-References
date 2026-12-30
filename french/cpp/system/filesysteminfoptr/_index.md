@@ -1,10 +1,10 @@
 ---
-title: "System::FileSystemInfoPtr typedef"
+title: "typedef System::FileSystemInfoPtr"
 linktitle: "FileSystemInfoPtr"
 second_title: "Aspose.Font pour C++"
-description: "System::FileSystemInfoPtr typedef. Un alias pour un pointeur intelligent qui pointe vers une instance de la classe System::IO::FileSystemInfo en C++."
+description: "typedef System::FileSystemInfoPtr. Un alias pour un pointeur intelligent qui pointe vers une instance de la classe System::IO::FileSystemInfo en C++."
 type: docs
-weight: 12000
+weight: 13200
 url: /fr/cpp/system/filesysteminfoptr/
 ---
 ## FileSystemInfoPtr typedef

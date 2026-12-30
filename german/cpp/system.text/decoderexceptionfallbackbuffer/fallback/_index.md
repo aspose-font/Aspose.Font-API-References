@@ -1,8 +1,8 @@
 ---
-title: "System::Text::DecoderExceptionFallbackBuffer::Fallback Methode"
+title: "System::Text::DecoderExceptionFallbackBuffer::Fallback-Methode"
 linktitle: "Fallback"
 second_title: "Aspose.Font für C++"
-description: "System::Text::DecoderExceptionFallbackBuffer::Fallback Methode. Behandelt Dekodierungsfehler in C++."
+description: "System::Text::DecoderExceptionFallbackBuffer::Fallback-Methode. Behandelt Dekodierungsfehler in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.text/decoderexceptionfallbackbuffer/fallback/
@@ -20,11 +20,11 @@ virtual bool System::Text::DecoderExceptionFallbackBuffer::Fallback(ArrayPtr<uin
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | bytesUnknown | ArrayPtr\<uint8_t\> | [Array](../../../system/array/) unbekannter Bytes; ignoriert. |
-| Index | int | Offset unbekannter Bytes; ignoriert. |
+| Index | int | Unbekannter Byte-Offset; ignoriert. |
 
 ### ReturnValue
 
-Gibt nie tatsächlich zurück, wirft stattdessen eine Ausnahme.
+Gibt nie tatsächlich zurück, wirft stattdessen.
 
 ## Siehe auch
 

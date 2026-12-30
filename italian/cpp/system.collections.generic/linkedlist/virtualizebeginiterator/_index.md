@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::virtualizeBeginIterator method"
+title: "Metodo System::Collections::Generic::LinkedList::virtualizeBeginIterator"
 linktitle: "virtualizeBeginIterator"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::LinkedList::virtualizeBeginIterator method. Ottiene l'implementazione dell'iteratore di inizio per il contenitore corrente in C++."
+description: "Metodo System::Collections::Generic::LinkedList::virtualizeBeginIterator. Ottiene l'implementazione dell'iteratore begin per il contenitore corrente in C++."
 type: docs
 weight: 2800
 url: /it/cpp/system.collections.generic/linkedlist/virtualizebeginiterator/

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfCvtTable класс"
+title: "Класс Aspose::Font::TtfTables::TtfCvtTable"
 linktitle: "TtfCvtTable"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfCvtTable класс. Представляет таблицу контрольных значений (CVT) файла шрифта TTF в C++."
+description: "Класс Aspose::Font::TtfTables::TtfCvtTable. Представляет таблицу значений управления (CVT) файла шрифта TTF в C++."
 type: docs
 weight: 300
 url: /ru/cpp/aspose.font.ttftables/ttfcvttable/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttftables/ttfcvttable/
 ## TtfCvtTable class
 
 
-Представляет таблицу контрольных значений (CVT) файла TTF [Font](../../aspose.font/font/) файла.
+Представляет таблицу значений управления (CVT) файла TTF [Font](../../aspose.font/font/).
 
 ```cpp
 class TtfCvtTable : public Aspose::Font::TtfTables::TtfTableBase

@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::NetworkStream::Flush method"
 linktitle: "Flush"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::NetworkStream::Flush method. Löscht die Puffer dieses Streams und schreibt alle gepufferten Daten in den zugrunde liegenden Speicher in C++."
+description: "System::Net::Sockets::NetworkStream::Flush method. Löscht die Puffer dieses stream''s und schreibt alle gepufferten Daten in den zugrunde liegenden Speicher in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.net.sockets/networkstream/flush/

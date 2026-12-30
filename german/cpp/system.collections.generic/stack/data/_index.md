@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::Stack::data Methode"
 linktitle: "Daten"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::Stack::data Methode. Interner Datenstruktur‑Zugriff in C++."
+description: "System::Collections::Generic::Stack::data Methode. Interner Zugriff auf die Datenstruktur in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.collections.generic/stack/data/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/stack/data/
 ## Stack::data() method
 
 
-Interner Zugriff auf die Datenstruktur.
+Interner Datenstruktur‑Zugriff.
 
 ```cpp
 stack_t & System::Collections::Generic::Stack<T>::data()
@@ -19,7 +19,7 @@ stack_t & System::Collections::Generic::Stack<T>::data()
 
 ### ReturnValue
 
-Referenz auf die interne Datenstruktur.
+Verweis auf interne Datenstruktur.
 
 ## Siehe auch
 
@@ -30,7 +30,7 @@ Referenz auf die interne Datenstruktur.
 ## Stack::data() const method
 
 
-Interner Zugriff auf die Datenstruktur.
+Interner Datenstruktur‑Zugriff.
 
 ```cpp
 const stack_t & System::Collections::Generic::Stack<T>::data() const
@@ -39,7 +39,7 @@ const stack_t & System::Collections::Generic::Stack<T>::data() const
 
 ### ReturnValue
 
-Konstante Referenz auf die interne Datenstruktur.
+Konstanter Verweis auf interne Datenstruktur.
 
 ## Siehe auch
 

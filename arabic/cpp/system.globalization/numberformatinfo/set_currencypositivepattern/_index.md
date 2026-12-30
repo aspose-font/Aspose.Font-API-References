@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::set_CurrencyPositivePattern طريقة"
+title: "طريقة System::Globalization::NumberFormatInfo::set_CurrencyPositivePattern"
 linktitle: "set_CurrencyPositivePattern"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::NumberFormatInfo::set_CurrencyPositivePattern طريقة. يحدد نمط العملة الموجبة في C++."
+description: "طريقة System::Globalization::NumberFormatInfo::set_CurrencyPositivePattern. يحدد نمط العملة الموجبة في C++."
 type: docs
 weight: 3800
 url: /ar/cpp/system.globalization/numberformatinfo/set_currencypositivepattern/
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_CurrencyPositivePattern(int va
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int | فهرس النمط في المصفوفة {"$n", "n$", "$ n", "n $"}، حيث "n" هو الرقم و"$" هو رمز العملة. |
+| value | int | [Index](../../../system/index/) للنمط في المصفوفة {"$n", "n$", "$ n", "n $"}، حيث "n" هو الرقم و"$" هو رمز العملة. |
 
 ## انظر أيضًا
 

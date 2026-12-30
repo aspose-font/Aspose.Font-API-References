@@ -20,7 +20,7 @@ System::SharedPtr<NetworkCredential> System::Net::CredentialCache::GetCredential
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | host | String | Der Hostname, dem die Anmeldeinformationen zugeordnet sind. |
-| port | int32_t | Die Portnummer. |
+| Port | int32_t | Die Portnummer. |
 | authenticationType | String | Der Authentifizierungstyp. |
 
 ## Siehe auch
@@ -34,7 +34,7 @@ System::SharedPtr<NetworkCredential> System::Net::CredentialCache::GetCredential
 ## CredentialCache::GetCredential(System::SharedPtr\<Uri\>, String) method
 
 
-Gibt Anmeldedaten für das angegebene URI-Präfix und den Authentifizierungstyp zurück.
+Gibt Anmeldeinformationen für das angegebene URI‑Präfix und den Authentifizierungstyp zurück.
 
 ```cpp
 System::SharedPtr<NetworkCredential> System::Net::CredentialCache::GetCredential(System::SharedPtr<Uri> uriPrefix, String authenticationType) override
@@ -43,7 +43,7 @@ System::SharedPtr<NetworkCredential> System::Net::CredentialCache::GetCredential
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| uriPrefix | System::SharedPtr\<Uri\> | Der URI-Präfix. |
+| uriPrefix | System::SharedPtr\<Uri\> | Das URI-Präfix. |
 | authenticationType | String | Ein Authentifizierungstyp. |
 
 ## Siehe auch

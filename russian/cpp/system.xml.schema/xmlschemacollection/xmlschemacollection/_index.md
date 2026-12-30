@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaCollection::XmlSchemaCollection конструктор"
+title: "System::Xml::Schema::XmlSchemaCollection::XmlSchemaCollection constructor"
 linktitle: "XmlSchemaCollection"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaCollection::XmlSchemaCollection конструктор. Инициализирует новый экземпляр класса XmlSchemaCollection в C++."
+description: "System::Xml::Schema::XmlSchemaCollection::XmlSchemaCollection constructor. Инициализирует новый экземпляр класса XmlSchemaCollection в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml.schema/xmlschemacollection/xmlschemacollection/
@@ -33,7 +33,7 @@ System::Xml::Schema::XmlSchemaCollection::XmlSchemaCollection(const SharedPtr<Xm
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| nametable | const SharedPtr\<XmlNameTable\>\& | Экземпляр [XmlNameTable](../../../system.xml/xmlnametable/) для использования. |
+| nametable | const SharedPtr\<XmlNameTable\>\& | Используемый [XmlNameTable](../../../system.xml/xmlnametable/). |
 
 ## См. также
 

@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap12::Element::FaultReasonText champ"
 linktitle: "FaultReasonText"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Soap12::Element::FaultReasonText field. La représentation sous forme de chaîne du nom d'élément ''Text'' en C++."
+description: "System::Web::Services::Soap12::Element::FaultReasonText champ. La représentation sous forme de chaîne du nom d'élément ''Text'' en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.web.services/soap12/element/faultreasontext/

@@ -61,8 +61,8 @@ void System::Drawing::Drawing2D::GraphicsPath::AddEllipse(float x, float y, floa
 | --- | --- | --- |
 | x | float | La coordinata X dell'angolo in alto a sinistra del rettangolo che delimita l'ellisse da aggiungere |
 | y | float | La coordinata Y dell'angolo in alto a sinistra del rettangolo che delimita l'ellisse da aggiungere |
-| larghezza | float | La larghezza dell'angolo in alto a sinistra del rettangolo che delimita l'ellisse da aggiungere |
-| altezza | float | L'altezza dell'angolo in alto a sinistra del rettangolo che delimita l'ellisse da aggiungere |
+| larghezza | float | La larghezza del rettangolo che delimita l'ellisse da aggiungere |
+| altezza | float | L'altezza del rettangolo che delimita l'ellisse da aggiungere |
 
 ## Vedi anche
 
@@ -83,8 +83,8 @@ void System::Drawing::Drawing2D::GraphicsPath::AddEllipse(int x, int y, int widt
 | --- | --- | --- |
 | x | int | La coordinata X dell'angolo in alto a sinistra del rettangolo che delimita l'ellisse da aggiungere |
 | y | int | La coordinata Y dell'angolo in alto a sinistra del rettangolo che delimita l'ellisse da aggiungere |
-| larghezza | int | La larghezza dell'angolo in alto a sinistra del rettangolo che delimita l'ellisse da aggiungere |
-| altezza | int | L'altezza dell'angolo in alto a sinistra del rettangolo che delimita l'ellisse da aggiungere |
+| larghezza | int | La larghezza del rettangolo che delimita l'ellisse da aggiungere |
+| altezza | int | L'altezza del rettangolo che delimita l'ellisse da aggiungere |
 
 ## Vedi anche
 

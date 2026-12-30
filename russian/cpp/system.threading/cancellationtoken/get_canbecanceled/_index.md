@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::CancellationToken::get_CanBeCanceled метод"
+title: "Метод System::Threading::CancellationToken::get_CanBeCanceled"
 linktitle: "get_CanBeCanceled"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::CancellationToken::get_CanBeCanceled метод. Возвращает, может ли данный токен находиться в состоянии отмены в C++."
+description: "Метод System::Threading::CancellationToken::get_CanBeCanceled. Возвращает, может ли данный токен находиться в состоянии отмены в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.threading/cancellationtoken/get_canbecanceled/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.threading/cancellationtoken/get_canbecanceled/
 ## CancellationToken::get_CanBeCanceled method
 
 
-Определяет, может ли этот токен находиться в состоянии отмены.
+Возвращает, может ли этот токен находиться в состоянии отмены.
 
 ```cpp
 bool System::Threading::CancellationToken::get_CanBeCanceled() const

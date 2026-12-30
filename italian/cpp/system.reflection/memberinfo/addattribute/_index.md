@@ -2,7 +2,7 @@
 title: "Metodo System::Reflection::MemberInfo::AddAttribute"
 linktitle: "AddAttribute"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Reflection::MemberInfo::AddAttribute. Aggiunge l'attributo alla collezione in C++."
+description: "Metodo System::Reflection::MemberInfo::AddAttribute. Aggiunge un attributo alla collezione in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.reflection/memberinfo/addattribute/

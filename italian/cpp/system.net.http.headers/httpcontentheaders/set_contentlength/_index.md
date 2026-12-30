@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Http::Headers::HttpContentHeaders::set_ContentLength metodo"
+title: "System::Net::Http::Headers::HttpContentHeaders::set_ContentLength method"
 linktitle: "set_ContentLength"
 second_title: "Aspose.Font per C++"
 description: "System::Net::Http::Headers::HttpContentHeaders::set_ContentLength method. Imposta un valore dell'intestazione ''Content-Length'' in C++."
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpContentHeaders::set_ContentLength(Nullable<
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | Nullable\<int64_t\> | Il valore che verrà impostato. |
+| valore | Nullable\<int64_t\> | Il valore che sarà impostato. |
 
 ## Vedi anche
 

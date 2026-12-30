@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Collections::ObjectModel::Collection::Clear"
-linktitle: "Clear"
+title: "System::Collections::ObjectModel::Collection::Clear metodo"
+linktitle: "Cancella"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Collections::ObjectModel::Collection::Clear. Elimina tutti gli elementi in C++."
+description: "System::Collections::ObjectModel::Collection::Clear metodo. Elimina tutti gli elementi in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.collections.objectmodel/collection/clear/

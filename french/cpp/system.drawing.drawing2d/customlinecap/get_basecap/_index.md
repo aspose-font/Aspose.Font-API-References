@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/customlinecap/get_basecap/
 ## CustomLineCap::get_BaseCap method
 
 
-Renvoie le cap de ligne de base à partir duquel ce cap personnalisé est créé.
+Renvoie le bouchon de ligne de base à partir duquel ce bouchon personnalisé est créé.
 
 ```cpp
 LineCap System::Drawing::Drawing2D::CustomLineCap::get_BaseCap() const

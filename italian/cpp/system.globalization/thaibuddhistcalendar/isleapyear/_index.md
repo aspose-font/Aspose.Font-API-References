@@ -1,5 +1,5 @@
 ---
-title: "Metodo System::Globalization::ThaiBuddhistCalendar::IsLeapYear"
+title: "System::Globalization::ThaiBuddhistCalendar::IsLeapYear metodo"
 linktitle: "IsLeapYear"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Globalization::ThaiBuddhistCalendar::IsLeapYear. Verifica se l'anno è bisestile in C++."
@@ -23,7 +23,7 @@ virtual bool System::Globalization::Calendar::IsLeapYear(int year) const
 
 ### ReturnValue
 
-Vero se l'anno specificato è bisestile, falso altrimenti.
+True se l'anno specificato è bisestile, false altrimenti.
 
 ## Vedi anche
 
@@ -47,7 +47,7 @@ bool System::Globalization::ThaiBuddhistCalendar::IsLeapYear(int year, int era) 
 
 ### ReturnValue
 
-Vero se l'anno specificato è bisestile, falso altrimenti.
+True se l'anno specificato è bisestile, false altrimenti.
 
 ## Vedi anche
 

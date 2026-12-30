@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Renderers::IGlyphRenderer::RenderIndependentGlyphPath metodo"
+title: "Aspose::Font::Renderers::IGlyphRenderer::RenderIndependentGlyphPath method"
 linktitle: "RenderIndependentGlyphPath"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Renderers::IGlyphRenderer::RenderIndependentGlyphPath metodo. Renderizza il glifo usando un percorso di glifo indipendente. La famiglia di funzioni RenderGlyph() modifica il percorso del glifo durante il rendering. Ciò porta alla necessità di ricaricare nuovamente questo glifo. Questa funzione utilizza una copia del percorso del glifo e non modifica il percorso originale, quindi lo stesso glifo può essere riutilizzato più volte. Questa versione della funzione è destinata all'uso con la cache dei glifi in C++."
+description: "Aspose::Font::Renderers::IGlyphRenderer::RenderIndependentGlyphPath method. Renderizza il glifo usando un percorso di glifo indipendente. La famiglia di funzioni RenderGlyph() modifica il percorso del glifo durante il rendering. Ciò porta alla necessità di ricaricare nuovamente questo glifo. Questa funzione utilizza una copia del percorso del glifo e non modifica il percorso originale del glifo, quindi lo stesso glifo può essere riutilizzato più volte. Questa versione della funzione è destinata all'uso con la cache dei glifi in C++."
 type: docs
 weight: 200
 url: /it/cpp/aspose.font.renderers/iglyphrenderer/renderindependentglyphpath/
@@ -10,19 +10,19 @@ url: /it/cpp/aspose.font.renderers/iglyphrenderer/renderindependentglyphpath/
 ## IGlyphRenderer::RenderIndependentGlyphPath method
 
 
-Renderizza il glifo usando un percorso di glifo indipendente. La famiglia di funzioni [RenderGlyph()](../renderglyph/) modifica il percorso del glifo durante il rendering. Ciò porta alla necessità di ricaricare nuovamente questo glifo. Questa funzione utilizza una copia del percorso del glifo e non modifica il percorso originale del glifo, così lo stesso glifo può essere riutilizzato più volte. Questa versione della funzione è destinata all'uso con una cache di glifi.
+Renderizza il glifo usando un percorso di glifo indipendente. La famiglia di funzioni [RenderGlyph()](../renderglyph/) cambia il percorso del glifo durante il rendering. Ciò porta alla necessità di ricaricare nuovamente questo glifo. Questa funzione utilizza una copia del percorso del glifo e non modifica il percorso originale, quindi lo stesso glifo può essere riutilizzato più volte. Questa versione della funzione è destinata all'uso con una cache di glifi.
 
 ```cpp
-virtual void Aspose::Font::Renderers::IGlyphRenderer::RenderIndependentGlyphPath(System::SharedPtr<IFont> font, System::SharedPtr<Glyphs::GlyphId> glyphId, System::SharedPtr<Glyphs::Glyph> glyph, System::SharedPtr<TransformationMatrix> glyphPlacementMatrix)=0
+virtual void Aspose::Font::Renderers::IGlyphRenderer::RenderIndependentGlyphPath(const System::SharedPtr<IFont> &font, const System::SharedPtr<Glyphs::GlyphId> &glyphId, const System::SharedPtr<Glyphs::Glyph> &glyph, const System::SharedPtr<TransformationMatrix> &glyphPlacementMatrix)=0
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| font | System::SharedPtr\<IFont\> | Il font che contiene il glifo. |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | Indice fisico del glifo all'interno del font. Nota che questo non è un Unicode. |
-| glifo | System::SharedPtr\<Glyphs::Glyph\> | Glifo da renderizzare. |
-| glyphPlacementMatrix | System::SharedPtr\<TransformationMatrix\> | Matrice applicata alle coordinate del glifo. |
+| font | const System::SharedPtr\<IFont\>\& | Il font che contiene il glifo. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Indice fisico del glifo all'interno del font. Nota che questo non è un unicode. |
+| glyph | const System::SharedPtr\<Glyphs::Glyph\>\& | Glifo da renderizzare. |
+| glyphPlacementMatrix | const System::SharedPtr\<TransformationMatrix\>\& | Matrice applicata alle coordinate del glifo. |
 
 ## Vedi anche
 

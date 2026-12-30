@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriterSettings::set_IndentChars Methode"
 linktitle: "set_IndentChars"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlWriterSettings::set_IndentChars method. Legt die Zeichenfolge fest, die beim Einrücken verwendet wird. Diese Einstellung wird verwendet, wenn der XmlWriterSettings::set_Indent-Wert in C++ auf true gesetzt ist."
+description: "System::Xml::XmlWriterSettings::set_IndentChars Methode. Legt die Zeichenfolge fest, die beim Einrücken verwendet wird. Diese Einstellung wird verwendet, wenn der Wert von XmlWriterSettings::set_Indent in C++ auf true gesetzt ist."
 type: docs
 weight: 2400
 url: /de/cpp/system.xml/xmlwritersettings/set_indentchars/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlwritersettings/set_indentchars/
 ## XmlWriterSettings::set_IndentChars method
 
 
-Legt die Zeichenfolge fest, die beim Einrücken verwendet wird. Diese Einstellung wird verwendet, wenn der [XmlWriterSettings::set_Indent](../set_indent/) Wert auf **true** gesetzt ist.
+Legt die Zeichenfolge fest, die beim Einrücken verwendet wird. Diese Einstellung wird verwendet, wenn der Wert von [XmlWriterSettings::set_Indent](../set_indent/) auf **true** gesetzt ist.
 
 ```cpp
 void System::Xml::XmlWriterSettings::set_IndentChars(const String &value)

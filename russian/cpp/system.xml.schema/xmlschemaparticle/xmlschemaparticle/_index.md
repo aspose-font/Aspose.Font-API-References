@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Xml::Schema::XmlSchemaParticle::XmlSchemaParticle"
+title: "System::Xml::Schema::XmlSchemaParticle::XmlSchemaParticle constructor"
 linktitle: "XmlSchemaParticle"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Xml::Schema::XmlSchemaParticle::XmlSchemaParticle. Инициализирует новый экземпляр класса XmlSchemaParticle в C++."
+description: "System::Xml::Schema::XmlSchemaParticle::XmlSchemaParticle constructor. Инициализирует новый экземпляр класса XmlSchemaParticle в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml.schema/xmlschemaparticle/xmlschemaparticle/

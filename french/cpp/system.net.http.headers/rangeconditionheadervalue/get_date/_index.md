@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Http::Headers::RangeConditionHeaderValue::get_Date méthode"
-linktitle: "obtenir_Date"
+linktitle: "get_Date"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::RangeConditionHeaderValue::get_Date méthode. Informations RTTI en C++."
+description: "System::Net::Http::Headers::RangeConditionHeaderValue::get_Date méthode. Information RTTI en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.net.http.headers/rangeconditionheadervalue/get_date/

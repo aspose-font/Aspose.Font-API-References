@@ -33,7 +33,7 @@ System::Security::Cryptography::CspParameters::CspParameters(int dwTypeIn)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| dwTypeIn | int | Code du type de fournisseur ; ignoré. |
+| dwTypeIn | int | Code du type de fournisseur ; ignoré. |
 
 ## Voir aussi
 
@@ -52,8 +52,8 @@ System::Security::Cryptography::CspParameters::CspParameters(int dwTypeIn, const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| dwTypeIn | int | Code du type de fournisseur ; ignoré. |
-| strProviderNameIn | const System::String\& | Nom du fournisseur ; ignoré. |
+| dwTypeIn | int | Code du type de fournisseur ; ignoré. |
+| strProviderNameIn | const System::String\& | Nom du fournisseur ; ignoré. |
 
 ## Voir aussi
 
@@ -73,9 +73,9 @@ System::Security::Cryptography::CspParameters::CspParameters(int dwTypeIn, const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| dwTypeIn | int | Code du type de fournisseur ; ignoré. |
-| strProviderNameIn | const System::String\& | Nom du fournisseur ; ignoré. |
-| strContainerNameIn | const System::String\& | Nom du conteneur ; ignoré. |
+| dwTypeIn | int | Code du type de fournisseur ; ignoré. |
+| strProviderNameIn | const System::String\& | Nom du fournisseur ; ignoré. |
+| strContainerNameIn | const System::String\& | Nom du conteneur ; ignoré. |
 
 ## Voir aussi
 

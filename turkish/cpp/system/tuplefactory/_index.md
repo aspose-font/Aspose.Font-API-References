@@ -1,16 +1,16 @@
 ---
 title: "System::TupleFactory sınıfı"
 linktitle: "TupleFactory"
-second_title: "Aspose.Font için C++"
-description: "System::TupleFactory sınıfı. C++'ta tuple nesneleri oluşturmak için statik yöntemler sağlar."
+second_title: "Aspose.Font C++ için"
+description: "System::TupleFactory sınıfı. C++'da tuple nesneleri oluşturmak için statik yöntemler sağlar."
 type: docs
-weight: 6500
+weight: 7400
 url: /tr/cpp/system/tuplefactory/
 ---
 ## TupleFactory class
 
 
-Demet nesneleri oluşturmak için statik yöntemler sağlar.
+Tuple nesneleri oluşturmak için statik yöntemler sağlar.
 
 ```cpp
 class TupleFactory

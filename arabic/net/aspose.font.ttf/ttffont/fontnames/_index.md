@@ -1,7 +1,7 @@
 ---
 title: "TtfFont.FontNames"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TtfFont. يحصل على أسماء الخط"
+description: "خاصية TtfFont. تحصل على أسماء الخط."
 type: docs
 weight: 60
 url: /ar/net/aspose.font.ttf/ttffont/fontnames/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttf/ttffont/fontnames/
 public override MultiLanguageString FontNames { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [MultiLanguageString](../../../aspose.font/multilanguagestring/)
 * class [TtfFont](../)

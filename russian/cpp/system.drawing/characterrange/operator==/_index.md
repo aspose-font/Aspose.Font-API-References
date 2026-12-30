@@ -28,6 +28,5 @@ bool System::Drawing::CharacterRange::operator==(const CharacterRange &cr) const
 ## См. также
 
 * Class [CharacterRange](../)
-* Class [CharacterRange](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

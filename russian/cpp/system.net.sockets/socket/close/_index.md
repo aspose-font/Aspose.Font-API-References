@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.sockets/socket/close/
 ## Socket::Close() method
 
 
-Закрывает соединение сокета.
+Закрывает соединение socket.
 
 ```cpp
 void System::Net::Sockets::Socket::Close()
@@ -24,7 +24,7 @@ void System::Net::Sockets::Socket::Close()
 ## Socket::Close(int) method
 
 
-Закрывает соединение сокета с указанным тайм‑аутом, позволяя отправить накопленные данные.
+Закрывает соединение socket с указанным тайм-аутом, позволяя отправить накопленные данные.
 
 ```cpp
 void System::Net::Sockets::Socket::Close(int timeout)

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::MeteredBillingService::_UploadCustomerData Methode"
+title: "Aspose::Font::MeteredBillingService::_UploadCustomerData-Methode"
 linktitle: "_UploadCustomerData"
 second_title: "Aspose.Font für C++"
-description: "Wie man die _UploadCustomerData Methode der Klasse Aspose::Font::MeteredBillingService in C++ verwendet."
+description: "Wie man die _UploadCustomerData-Methode der Klasse Aspose::Font::MeteredBillingService in C++ verwendet."
 type: docs
 weight: 600
 url: /de/cpp/aspose.font/meteredbillingservice/_uploadcustomerdata/

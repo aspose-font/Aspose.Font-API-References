@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::BaseDictionary::SetTemplateWeakPtr yöntemi"
 linktitle: "SetTemplateWeakPtr"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::Collections::Generic::BaseDictionary sınıfının SetTemplateWeakPtr yöntemini nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::BaseDictionary::SetTemplateWeakPtr yöntemi. C++'ta RTTI bilgisi."
 type: docs
 weight: 2000
 url: /tr/cpp/system.collections.generic/basedictionary/settemplateweakptr/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.collections.generic/basedictionary/settemplateweakptr/
 ## BaseDictionary::SetTemplateWeakPtr method
 
 
-
+RTTI bilgisi.
 
 ```cpp
 void System::Collections::Generic::BaseDictionary<Map>::SetTemplateWeakPtr(unsigned int argument) override

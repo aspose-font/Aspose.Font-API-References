@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlSchemaFractionDigitsFacet::XmlSchemaFractionDigitsFacet constructeur"
-linktitle: "FacetteChiffresFractionnairesXmlSchema"
+linktitle: "XmlSchemaFractionDigitsFacet"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::Schema::XmlSchemaFractionDigitsFacet::XmlSchemaFractionDigitsFacet constructeur. Initialise une nouvelle instance de la classe XmlSchemaFractionDigitsFacet en C++."
 type: docs

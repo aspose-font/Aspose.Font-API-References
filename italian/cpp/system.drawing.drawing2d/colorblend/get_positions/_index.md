@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Drawing2D::ColorBlend::get_Positions"
+title: "System::Drawing::Drawing2D::ColorBlend::get_Positions metodo"
 linktitle: "get_Positions"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Drawing2D::ColorBlend::get_Positions. Restituisce l'array delle posizioni di fusione lungo un gradiente in C++."
+description: "System::Drawing::Drawing2D::ColorBlend::get_Positions metodo. Restituisce l'array delle posizioni di fusione lungo un gradiente in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.drawing.drawing2d/colorblend/get_positions/

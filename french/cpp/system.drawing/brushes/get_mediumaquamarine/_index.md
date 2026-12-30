@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_MediumAquamarine méthode"
-linktitle: "obtenir_AquamarineMoyen"
+linktitle: "get_MediumAquamarine"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_MediumAquamarine méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF66CDAA en C++."
 type: docs

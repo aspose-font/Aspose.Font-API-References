@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlCharacterData::set_Value طريقة"
+title: "طريقة System::Xml::XmlCharacterData::set_Value"
 linktitle: "set_Value"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlCharacterData::set_Value طريقة. يضبط قيمة العقدة في C++."
+description: "طريقة System::Xml::XmlCharacterData::set_Value. تقوم بتعيين قيمة العقدة في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.xml/xmlcharacterdata/set_value/
@@ -19,7 +19,7 @@ void System::Xml::XmlCharacterData::set_Value(String value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي سيتم تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

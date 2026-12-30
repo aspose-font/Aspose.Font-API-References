@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::DrawBeziers طريقة"
+title: "System::Drawing::Graphics::DrawBeziers method"
 linktitle: "DrawBeziers"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Graphics::DrawBeziers طريقة. يرسم سلسلة من المنحنيات البيزية باستخدام القلم المحدد في C++."
+description: "System::Drawing::Graphics::DrawBeziers method. يرسم سلسلة من المنحنيات البيزية باستخدام القلم المحدد في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.drawing/graphics/drawbeziers/

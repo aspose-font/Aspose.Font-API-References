@@ -19,7 +19,7 @@ void System::Security::Cryptography::DSACryptoServiceProvider::ImportParameters(
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| معلمات | DSAParameters | الهيكل لاستيراد المعلمات منه. |
+| معلمات | DSAParameters | بنية لاستيراد المعلمات منها. |
 
 ## انظر أيضًا
 

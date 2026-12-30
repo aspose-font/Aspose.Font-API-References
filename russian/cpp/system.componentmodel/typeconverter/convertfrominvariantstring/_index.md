@@ -20,7 +20,7 @@ System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::Convert
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) информация о контексте преобразования. |
-| текст | const System::String\& | Значение для преобразования. |
+| text | const System::String\& | Значение для преобразования. |
 
 ### ReturnValue
 
@@ -47,7 +47,7 @@ System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::Convert
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| текст | const System::String\& | Значение для преобразования. |
+| text | const System::String\& | Значение для преобразования. |
 
 ### ReturnValue
 

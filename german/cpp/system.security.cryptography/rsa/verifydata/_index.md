@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSA::VerifyData-Methode"
+title: "System::Security::Cryptography::RSA::VerifyData Methode"
 linktitle: "VerifyData"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::RSA::VerifyData-Methode. Überprüft, ob die Signatur der angegebenen Daten in C++ gültig ist."
+description: "System::Security::Cryptography::RSA::VerifyData Methode. Überprüft, ob die Signatur der angegebenen Daten in C++ gültig ist."
 type: docs
 weight: 1300
 url: /de/cpp/system.security.cryptography/rsa/verifydata/
@@ -22,7 +22,7 @@ bool System::Security::Cryptography::RSA::VerifyData(const ByteArrayPtr &data, c
 | Daten | const ByteArrayPtr\& | Signierte Daten. |
 | Signatur | const ByteArrayPtr\& | Signaturdaten. |
 | hash_algorithm | const HashAlgorithmName\& | Hash-Algorithmus. |
-| Padding | const SharedPtr\<RSASignaturePadding\>\& | Padding-Modus. Gibt true zurück, wenn die Signatur gültig ist, andernfalls false. |
+| Auffüllung | const SharedPtr\<RSASignaturePadding\>\& | Padding-Modus. Gibt true zurück, wenn die Signatur gültig ist, sonst false. |
 
 ## Siehe auch
 
@@ -45,11 +45,11 @@ bool System::Security::Cryptography::RSA::VerifyData(const ByteArrayPtr &data, i
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Daten | const ByteArrayPtr\& | Signierte Daten. |
-| Offset | int32_t | Versatz in **data**. |
-| count | int32_t | Anzahl der zu hashenden Bytes. |
+| Versatz | int32_t | Versatz in **data**. |
+| Anzahl | int32_t | Anzahl der zu hashenden Bytes. |
 | Signatur | const ByteArrayPtr\& | Signaturdaten. |
 | hash_algorithm | const HashAlgorithmName\& | Hash-Algorithmus. |
-| Padding | const SharedPtr\<RSASignaturePadding\>\& | Padding-Modus. Gibt true zurück, wenn die Signatur gültig ist, andernfalls false. |
+| Auffüllung | const SharedPtr\<RSASignaturePadding\>\& | Padding-Modus. Gibt true zurück, wenn die Signatur gültig ist, sonst false. |
 
 ## Siehe auch
 
@@ -74,7 +74,7 @@ bool System::Security::Cryptography::RSA::VerifyData(const StreamPtr &stream, co
 | Stream | const StreamPtr\& | Signierte Daten. |
 | Signatur | const ByteArrayPtr\& | Signaturdaten. |
 | hash_algorithm | const HashAlgorithmName\& | Hash-Algorithmus. |
-| Padding | const SharedPtr\<RSASignaturePadding\>\& | Padding-Modus. Gibt true zurück, wenn die Signatur gültig ist, andernfalls false. |
+| Auffüllung | const SharedPtr\<RSASignaturePadding\>\& | Padding-Modus. Gibt true zurück, wenn die Signatur gültig ist, sonst false. |
 
 ## Siehe auch
 

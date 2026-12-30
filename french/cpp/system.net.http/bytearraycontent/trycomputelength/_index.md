@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Http::ByteArrayContent::TryComputeLength"
+title: "System::Net::Http::ByteArrayContent::TryComputeLength méthode"
 linktitle: "TryComputeLength"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Http::ByteArrayContent::TryComputeLength. Tente de calculer la longueur du tableau d'octets en C++."
+description: "System::Net::Http::ByteArrayContent::TryComputeLength méthode. Essaie de calculer la longueur du tableau d'octets en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.net.http/bytearraycontent/trycomputelength/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http/bytearraycontent/trycomputelength/
 ## ByteArrayContent::TryComputeLength method
 
 
-Essaie de calculer la longueur du tableau d'octets.
+Tente de calculer la longueur du tableau d'octets.
 
 ```cpp
 bool System::Net::Http::ByteArrayContent::TryComputeLength(int64_t &length) override

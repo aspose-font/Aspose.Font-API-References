@@ -1,16 +1,16 @@
 ---
 title: "System::Collections::IListImplRefType sınıfı"
 linktitle: "IListImplRefType"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::IListImplRefType sınıfı. System::Collections::Generic::List nesnesi üzerinde System::Collections::IList arayüzünü uygulayan bir stub. C++'ta referans tipleri için uygulama."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::IListImplRefType sınıfı. System::Collections::Generic::List nesnesi üzerinde System::Collections::IList arayüzünü uygulayan bir stub. C++'ta referans tipleri için uygulanmıştır."
 type: docs
-weight: 1100
+weight: 1200
 url: /tr/cpp/system.collections/ilistimplreftype/
 ---
 ## IListImplRefType class
 
 
-[System::Collections::IList](../ilist/) arayüzünü [System::Collections::Generic::List](../../system.collections.generic/list/) nesnesi üzerinde uygulayan stub. Referans tipleri için uygulama.
+[System::Collections::IList](../ilist/) arayüzünü [System::Collections::Generic::List](../../system.collections.generic/list/) nesnesi üzerinde uygulayan stub. Referans tipleri için uygulanmıştır.
 
 ```cpp
 template<typename T>class IListImplRefType : public virtual System::Collections::IList
@@ -20,19 +20,19 @@ template<typename T>class IListImplRefType : public virtual System::Collections:
 
 | Yöntem | Açıklama |
 | --- | --- |
-| [Add](./add/)(SharedPtr\<System::Object\>) override | Liste sonuna bir öğe ekler. |
+| [Add](./add/)(SharedPtr\<System::Object\>) override | Öğeyi listenin sonuna ekler. |
 | static [BoxValue](./boxvalue/)(System::SharedPtr\<T\>) | Tür referansını nesne değerine dönüştürme. |
 | [Clear](./clear/)() override | Tüm öğeleri siler. |
 | [Contains](./contains/)(SharedPtr\<System::Object\>) const override | Öğenin listede bulunup bulunmadığını kontrol eder. |
-| [get_Count](./get_count/)() const override | [ICollection.get_Count()](../icollection/get_count/) metotların uygulanması Koleksiyondaki öğe sayısını alır. |
-| [GetEnumerator](./getenumerator/)() override | [IEnumerable.GetEnumerator()](../ienumerable/getenumerator/) uygulanması Bir koleksiyon üzerinde yineleme yapan bir enumerator döndürür. |
+| [get_Count](./get_count/)() const override | [ICollection.get_Count()](../icollection/get_count/) yöntemlerinin uygulanması, koleksiyondaki öğe sayısını alır. |
+| [GetEnumerator](./getenumerator/)() override | [IEnumerable.GetEnumerator()](../ienumerable/getenumerator/) uygulanması, bir koleksiyon üzerinde yineleme yapan bir enumeratör döndürür. |
 | [idx_get](./idx_get/)(int, int) const override | Belirtilen indeksteki öğeyi alır. |
-| [IListImplRefType](./ilistimplreftype/)(System::SharedPtr\<System::Collections::Generic::List\<System::SharedPtr\<T\>\>\>) | Yeni bir nesne örneği oluşturur. |
+| [IListImplRefType](./ilistimplreftype/)(System::SharedPtr\<System::Collections::Generic::List\<System::SharedPtr\<T\>\>\>) | Yeni nesne örneği oluşturur. |
 | [IndexOf](./indexof/)(System::SharedPtr\<System::Object\>) const override | Öğenin konteynerdeki ilk görünümünün indeksini alır. |
 | [Insert](./insert/)(int, System::SharedPtr\<System::Object\>) override | Öğeyi belirtilen konuma ekler, diğer öğeleri kaydırır. |
-| [Remove](./remove/)(SharedPtr\<System::Object\>) override | Belirli bir öğenin listeden ilk örneğini kaldırır. |
+| [Remove](./remove/)(SharedPtr\<System::Object\>) override | Belirli öğenin listedeki ilk örneğini kaldırır. |
 | [RemoveAt](./removeat/)(int) override | Belirtilen konumdaki öğeyi kaldırır. |
-| static [UnboxValue](./unboxvalue/)(System::SharedPtr\<System::Object\>) | Nesne değerini belirli bir tür referansına dönüştürme. |
+| static [UnboxValue](./unboxvalue/)(System::SharedPtr\<System::Object\>) | Nesne değerini belirli bir tip referansına dönüştürme. |
 ## Ayrıca Bakınız
 
 * Class [IList](../ilist/)

@@ -2,7 +2,7 @@
 title: "System::Globalization::KoreanCalendar::IsLeapYear Methode"
 linktitle: "IsLeapYear"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::KoreanCalendar::IsLeapYear Methode. Prüft, ob das Jahr in C++ ein Schaltjahr ist."
+description: "System::Globalization::KoreanCalendar::IsLeapYear Methode. Überprüft, ob das Jahr ein Schaltjahr ist in C++."
 type: docs
 weight: 1900
 url: /de/cpp/system.globalization/koreancalendar/isleapyear/
@@ -23,7 +23,7 @@ virtual bool System::Globalization::Calendar::IsLeapYear(int year) const
 
 ### ReturnValue
 
-Wahr, wenn das angegebene Jahr ein Schaltjahr ist, andernfalls falsch.
+Wahr, wenn das angegebene Jahr ein Schaltjahr ist, sonst falsch.
 
 ## Siehe auch
 
@@ -47,7 +47,7 @@ bool System::Globalization::KoreanCalendar::IsLeapYear(int year, int era) const 
 
 ### ReturnValue
 
-Wahr, wenn das angegebene Jahr ein Schaltjahr ist, andernfalls falsch.
+Wahr, wenn das angegebene Jahr ein Schaltjahr ist, sonst falsch.
 
 ## Siehe auch
 

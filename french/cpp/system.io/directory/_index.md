@@ -1,5 +1,5 @@
 ---
-title: "System::IO::Directory classe"
+title: "Classe System::IO::Directory"
 linktitle: "Directory"
 second_title: "Aspose.Font pour C++"
 description: "Classe System::IO::Directory. Contient des méthodes pour manipuler les répertoires. Il s'agit d'un type statique sans services d'instance. Vous ne devez jamais créer d'instances de celle-ci par quelque moyen que ce soit en C++."
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/directory/
 ## Directory class
 
 
-Contient des méthodes pour manipuler les répertoires. Il s'agit d'un type statique sans services d'instance. Vous ne devez jamais créer d'instances de celui-ci, quel que soit le moyen.
+Contient des méthodes pour manipuler les répertoires. Il s’agit d’un type statique sans services d’instance. Vous ne devez jamais créer d’instances de celui-ci par quelque moyen que ce soit.
 
 ```cpp
 class Directory
@@ -22,21 +22,21 @@ class Directory
 | --- | --- |
 | static [CreateDirectory_](./createdirectory_/)(const String\&) | Crée tous les répertoires dans le chemin spécifié s'ils n'existent pas. |
 | static [Delete](./delete/)(const String\&, bool) | Supprime le fichier ou le répertoire spécifié. Ne lève pas d'exception. |
-| static [EnumerateDirectories](./enumeratedirectories/)(const String\&, const String\&, SearchOption) | Recherche les répertoires qui répondent aux critères de recherche spécifiés, soit dans le répertoire indiqué, soit dans l'ensemble de l'arborescence de répertoires enracinée dans le répertoire spécifié. |
-| static [EnumerateFiles](./enumeratefiles/)(const String\&, const String\&, SearchOption) | Recherche les fichiers qui répondent aux critères de recherche spécifiés, soit dans le répertoire indiqué, soit dans l'ensemble de l'arborescence de répertoires enracinée dans le répertoire spécifié. |
-| static [EnumerateFileSystemEntries](./enumeratefilesystementries/)(const String\&, const String\&, SearchOption) | Recherche les fichiers et répertoires qui répondent aux critères de recherche spécifiés, soit dans le répertoire indiqué, soit dans l'ensemble de l'arborescence de répertoires enracinée dans le répertoire spécifié. |
+| static [EnumerateDirectories](./enumeratedirectories/)(const String\&, const String\&, SearchOption) | Recherche les répertoires qui satisfont les critères de recherche spécifiés, soit dans le répertoire spécifié, soit dans l'ensemble de l'arborescence de répertoires enracinée dans le répertoire spécifié. |
+| static [EnumerateFiles](./enumeratefiles/)(const String\&, const String\&, SearchOption) | Recherche les fichiers qui satisfont les critères de recherche spécifiés, soit dans le répertoire spécifié, soit dans l'ensemble de l'arborescence de répertoires enracinée dans le répertoire spécifié. |
+| static [EnumerateFileSystemEntries](./enumeratefilesystementries/)(const String\&, const String\&, SearchOption) | Recherche les fichiers et répertoires qui satisfont les critères de recherche spécifiés, soit dans le répertoire spécifié, soit dans l'ensemble de l'arborescence de répertoires enracinée dans le répertoire spécifié. |
 | static [Exists](./exists/)(const String\&) | Détermine si le chemin spécifié fait référence à un répertoire existant. |
 | static [GetCreationTime](./getcreationtime/)(const String\&) | Renvoie la date de création de l'entité spécifiée en heure locale. |
-| static [GetCreationTimeUtc](./getcreationtimeutc/)(const String\&) | Renvoie la date de création de l'entité spécifiée en temps UTC. |
+| static [GetCreationTimeUtc](./getcreationtimeutc/)(const String\&) | Renvoie la date de création de l'entité spécifiée en heure UTC. |
 | static [GetCurrentDirectory](./getcurrentdirectory/)() | Renvoie le nom complet (chemin inclus) du répertoire actuel. |
-| static [GetDirectories](./getdirectories/)(const String\&, const String\&, SearchOption) | Recherche les répertoires qui répondent aux critères de recherche spécifiés, soit dans le répertoire indiqué, soit dans l'ensemble de l'arborescence de répertoires enracinée dans le répertoire spécifié. |
+| static [GetDirectories](./getdirectories/)(const String\&, const String\&, SearchOption) | Recherche les répertoires qui satisfont les critères de recherche spécifiés, soit dans le répertoire spécifié, soit dans l'ensemble de l'arborescence de répertoires enracinée dans le répertoire spécifié. |
 | static [GetDirectoryRoot](./getdirectoryroot/)(const String\&) | Renvoie le répertoire racine du chemin spécifié. |
-| static [GetFiles](./getfiles/)(const String\&, const String\&, SearchOption) | Recherche les fichiers qui répondent aux critères de recherche spécifiés, soit dans le répertoire indiqué, soit dans l'ensemble de l'arborescence de répertoires enracinée dans le répertoire spécifié. |
-| static [GetFileSystemEntries](./getfilesystementries/)(const String\&, const String\&, SearchOption) | Recherche les fichiers et répertoires qui répondent aux critères de recherche spécifiés, soit dans le répertoire indiqué, soit dans l'ensemble de l'arborescence de répertoires enracinée dans le répertoire spécifié. |
+| static [GetFiles](./getfiles/)(const String\&, const String\&, SearchOption) | Recherche les fichiers qui satisfont les critères de recherche spécifiés, soit dans le répertoire spécifié, soit dans l'ensemble de l'arborescence de répertoires enracinée dans le répertoire spécifié. |
+| static [GetFileSystemEntries](./getfilesystementries/)(const String\&, const String\&, SearchOption) | Recherche les fichiers et répertoires qui satisfont les critères de recherche spécifiés, soit dans le répertoire spécifié, soit dans l'ensemble de l'arborescence de répertoires enracinée dans le répertoire spécifié. |
 | static [GetLastAccessTime](./getlastaccesstime/)(const String\&) | Renvoie la dernière heure d'accès de l'entité spécifiée en heure locale. |
-| static [GetLastAccessTimeUtc](./getlastaccesstimeutc/)(const String\&) | Renvoie la dernière heure d'accès de l'entité spécifiée en temps UTC. |
+| static [GetLastAccessTimeUtc](./getlastaccesstimeutc/)(const String\&) | Renvoie la dernière heure d'accès de l'entité spécifiée en heure UTC. |
 | static [GetLastWriteTime](./getlastwritetime/)(const String\&) | Renvoie la dernière heure d'écriture de l'entité spécifiée en heure locale. |
-| static [GetLastWriteTimeUtc](./getlastwritetimeutc/)(const String\&) | Renvoie la dernière heure d'écriture de l'entité spécifiée en temps UTC. |
+| static [GetLastWriteTimeUtc](./getlastwritetimeutc/)(const String\&) | Renvoie la dernière heure d'écriture de l'entité spécifiée en heure UTC. |
 | static [GetLogicalDrives](./getlogicaldrives/)() | NON IMPLEMENTÉ. |
 | static [GetParent](./getparent/)(const String\&) | Renvoie un pointeur partagé vers l'objet [DirectoryInfo](../directoryinfo/) représentant le répertoire parent de l'entité spécifiée. |
 | static [Move](./move/)(const String\&, const String\&) | Déplace l'entité spécifiée vers le nouvel emplacement. Si l'entité à déplacer est un répertoire, il est déplacé avec tout son contenu. |
@@ -45,8 +45,8 @@ class Directory
 | static [SetCurrentDirectory](./setcurrentdirectory/)(const String\&) | Définit le répertoire actuel. |
 | static [SetLastAccessTime](./setlastaccesstime/)(const String\&, DateTime) | Définit l'heure du dernier accès de l'entité spécifiée en heure locale. |
 | static [SetLastAccessTimeUtc](./setlastaccesstimeutc/)(const String\&, DateTime) | Définit l'heure du dernier accès de l'entité spécifiée en heure UTC. |
-| static [SetLastWriteTime](./setlastwritetime/)(const String\&, DateTime) | Définit la date et l'heure de dernière écriture de l'entité spécifiée en heure locale. |
-| static [SetLastWriteTimeUtc](./setlastwritetimeutc/)(const String\&, DateTime) | Définit la date et l'heure de dernière écriture de l'entité spécifiée en temps UTC. |
+| static [SetLastWriteTime](./setlastwritetime/)(const String\&, DateTime) | Définit la date de dernière écriture de l'entité spécifiée en heure locale. |
+| static [SetLastWriteTimeUtc](./setlastwritetimeutc/)(const String\&, DateTime) | Définit la date de dernière écriture de l'entité spécifiée en temps UTC. |
 ## Typedefs
 
 | Typedef | Description |

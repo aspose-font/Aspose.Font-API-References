@@ -3,7 +3,7 @@ title: "MoveTo"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa la operación MoveTo."
 type: docs
-weight: 65
+weight: 68
 url: /es/java/com.aspose.font/moveto/
 ---
 **Inheritance:**

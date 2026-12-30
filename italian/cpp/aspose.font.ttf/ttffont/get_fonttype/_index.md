@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttf/ttffont/get_fonttype/
 ## TtfFont::get_FontType method
 
 
-Ottiene il tipo del [Font](../../../aspose.font/font/). Restituisce il valore [FontType.TTF](../../../aspose.font/fonttype/).
+Ottiene il tipo di [Font](../../../aspose.font/font/). Restituisce il valore [FontType.TTF](../../../aspose.font/fonttype/).
 
 ```cpp
 Aspose::Font::FontType Aspose::Font::Ttf::TtfFont::get_FontType() override

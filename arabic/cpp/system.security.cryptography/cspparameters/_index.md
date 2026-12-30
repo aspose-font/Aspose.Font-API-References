@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Security::Cryptography::CspParameters"
+title: "System::Security::Cryptography::CspParameters فئة"
 linktitle: "CspParameters"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Security::Cryptography::CspParameters. معلمات مزود خدمة التشفير. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject() function. لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام عامل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "System::Security::Cryptography::CspParameters فئة. معلمات موفر الخدمة المشفرة. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أعطال التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.security.cryptography/cspparameters/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/cspparameters/
 ## CspParameters class
 
 
-معلمات مزود خدمة التشفير. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/) function. لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام عامل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
+معلمات موفر الخدمة المشفرة. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أعطال التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ```cpp
 class CspParameters : public System::Object
@@ -20,10 +20,18 @@ class CspParameters : public System::Object
 
 | طريقة | الوصف |
 | --- | --- |
-| [CspParameters](./cspparameters/)() | المُنشئ. |
-| [CspParameters](./cspparameters/)(int) | المُنشئ. |
-| [CspParameters](./cspparameters/)(int, const System::String\&) | المُنشئ. |
-| [CspParameters](./cspparameters/)(int, const System::String\&, const System::String\&) | المُنشئ. |
+| [CspParameters](./cspparameters/)() | منشئ. |
+| [CspParameters](./cspparameters/)(int) | منشئ. |
+| [CspParameters](./cspparameters/)(int, const System::String\&) | منشئ. |
+| [CspParameters](./cspparameters/)(int, const System::String\&, const System::String\&) | منشئ. |
+## الحقول
+
+| حقل | الوصف |
+| --- | --- |
+| [KeyContainerName](./keycontainername/) | معلومات RTTI. |
+| [KeyNumber](./keynumber/) | يحدد ما إذا كان المفتاح غير المتماثل مفتاح توقيع أم مفتاح تبادل. |
+| [ProviderName](./providername/) | اسم CSP. |
+| [ProviderType](./providertype/) | نوع CSP. |
 ## انظر أيضًا
 
 * Class [Object](../../system/object/)

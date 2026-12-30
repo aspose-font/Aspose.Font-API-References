@@ -19,8 +19,8 @@ float System::Drawing::Imaging::ColorMatrix::idx_set(int row, int column, float 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Zeile | int | Ein 0-basierter Index der Zeile in der Matrix, in der der Wert gesetzt werden soll |
-| Spalte | int | Ein 0-basierter Index der Spalte in der Matrix, in der der Wert gesetzt werden soll |
+| Zeile | int | Ein nullbasierter Index der Zeile in der Matrix, in der der Wert gesetzt werden soll |
+| Spalte | int | Ein nullbasierter Index der Spalte in der Matrix, in der der Wert gesetzt werden soll |
 | Wert | float | Ein Wert zum Setzen |
 
 ### ReturnValue

@@ -4,7 +4,7 @@ linktitle: "LINQ_SelectMany"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo LINQ_SelectMany della classe System::Collections::Generic::IEnumerable in C++."
 type: docs
-weight: 2700
+weight: 2900
 url: /it/cpp/system.collections.generic/ienumerable/linq_selectmany/
 ---
 ## IEnumerable::LINQ_SelectMany(const Func\<Source, SharedPtr\<IEnumerable\<Result\>\>\>\&) method

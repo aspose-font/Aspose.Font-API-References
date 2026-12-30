@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::Clear méthode"
-linktitle: "Clear"
+title: "Méthode System::Collections::BitArray::Clear"
+linktitle: "Effacer"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::BitArray::Clear méthode. Supprime tous les éléments en C++."
+description: "Méthode System::Collections::BitArray::Clear. Supprime tous les éléments en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.collections/bitarray/clear/

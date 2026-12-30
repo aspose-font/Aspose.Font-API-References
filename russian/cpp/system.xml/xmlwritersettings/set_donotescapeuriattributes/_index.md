@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Xml::XmlWriterSettings::set_DoNotEscapeUriAttributes"
+title: "метод System::Xml::XmlWriterSettings::set_DoNotEscapeUriAttributes"
 linktitle: "set_DoNotEscapeUriAttributes"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Xml::XmlWriterSettings::set_DoNotEscapeUriAttributes. Устанавливает значение, указывающее, не экранирует ли XmlWriter атрибуты URI в C++."
@@ -19,7 +19,7 @@ void System::Xml::XmlWriterSettings::set_DoNotEscapeUriAttributes(bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение для установки. |
+| value | bool | Значение для установки. |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "تعريف النوع System::Xml::Schema::XmlSchemaRedefine::Ptr"
+title: "System::Xml::Schema::XmlSchemaRedefine::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font لـ C++"
-description: "تعريف النوع System::Xml::Schema::XmlSchemaRedefine::Ptr. اختصار لمؤشر مشترك إلى نسخة من هذه الفئة في C++."
+description: "System::Xml::Schema::XmlSchemaRedefine::Ptr typedef. اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml.schema/xmlschemaredefine/ptr/
@@ -10,10 +10,10 @@ url: /ar/cpp/system.xml.schema/xmlschemaredefine/ptr/
 ## Ptr typedef
 
 
-اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة.
+اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaRedefine::Ptr =  SharedPtr<XmlSchemaRedefine>
+using System::Xml::Schema::XmlSchemaRedefine::Ptr = SharedPtr<XmlSchemaRedefine>
 ```
 
 ## انظر أيضًا

@@ -2,7 +2,7 @@
 title: "System::Net::HttpRequestHeaderExtensions::HttpRequestHeaderExtensions конструктор"
 linktitle: "HttpRequestHeaderExtensions"
 second_title: "Aspose.Font для C++"
-description: "System::Net::HttpRequestHeaderExtensions::HttpRequestHeaderExtensions конструктор. Удаленный конструктор по умолчанию в C++."
+description: "System::Net::HttpRequestHeaderExtensions::HttpRequestHeaderExtensions конструктор. Удалённый конструктор по умолчанию в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.net/httprequestheaderextensions/httprequestheaderextensions/

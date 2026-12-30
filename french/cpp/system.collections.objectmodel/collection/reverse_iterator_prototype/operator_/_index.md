@@ -1,6 +1,6 @@
 ---
-title: "Méthode System::Collections::ObjectModel::Collection::reverse_iterator_prototype::operator*"
-linktitle: "opérateur*"
+title: "System::Collections::ObjectModel::Collection::reverse_iterator_prototype::operator* méthode"
+linktitle: "operator*"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode operator* de la classe System::Collections::ObjectModel::Collection::reverse_iterator_prototype en C++."
 type: docs

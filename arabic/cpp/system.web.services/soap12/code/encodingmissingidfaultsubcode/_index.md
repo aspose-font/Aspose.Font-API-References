@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap12::Code::EncodingMissingIDFaultSubcode حقل"
+title: "حقل System::Web::Services::Soap12::Code::EncodingMissingIDFaultSubcode"
 linktitle: "EncodingMissingIDFaultSubcode"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Soap12::Code::EncodingMissingIDFaultSubcode حقل. التمثيل النصي لـ ''MissingID'' رمز SOAP الإصدار 1.2 في C++."
+description: "حقل System::Web::Services::Soap12::Code::EncodingMissingIDFaultSubcode. تمثيل السلسلة النصية لرمز SOAP الإصدار 1.2 ''MissingID'' في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.web.services/soap12/code/encodingmissingidfaultsubcode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services/soap12/code/encodingmissingidfaultsubcode/
 ## EncodingMissingIDFaultSubcode field
 
 
-التمثيل النصي للرمز 'MissingID' في نسخة SOAP 1.2.
+التمثيل النصي لرمز SOAP الإصدار 1.2 'MissingID'
 
 ```cpp
 static const String System::Web::Services::Soap12::Code::EncodingMissingIDFaultSubcode

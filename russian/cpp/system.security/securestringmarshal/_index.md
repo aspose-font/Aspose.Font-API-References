@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecureStringMarshal class"
+title: "Класс System::Security::SecureStringMarshal"
 linktitle: "SecureStringMarshal"
 second_title: "Aspose.Font для C++"
-description: "System::Security::SecureStringMarshal class. Коллекция методов для выделения и копирования неуправляемых блоков памяти в C++."
+description: "Класс System::Security::SecureStringMarshal. Коллекция методов для выделения и копирования неуправляемых блоков памяти в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.security/securestringmarshal/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security/securestringmarshal/
 ## SecureStringMarshal class
 
 
-Коллекция методов для выделения и копирования неуправляемых блоков памяти.
+Набор методов для выделения и копирования неуправляемых блоков памяти.
 
 ```cpp
 class SecureStringMarshal

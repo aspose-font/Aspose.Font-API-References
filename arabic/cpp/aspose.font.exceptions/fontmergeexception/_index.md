@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Exceptions::FontMergeException تعريف نوع"
+title: "Aspose::Font::Exceptions::FontMergeException typedef"
 linktitle: "FontMergeException"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام Aspose::Font::Exceptions::FontMergeException تعريف نوع في C++."
+description: "كيفية استخدام Aspose::Font::Exceptions::FontMergeException typedef في C++."
 type: docs
 weight: 600
 url: /ar/cpp/aspose.font.exceptions/fontmergeexception/
@@ -13,7 +13,7 @@ url: /ar/cpp/aspose.font.exceptions/fontmergeexception/
 
 
 ```cpp
-using Aspose::Font::Exceptions::FontMergeException =  System::ExceptionWrapper<Details_FontMergeException>
+using Aspose::Font::Exceptions::FontMergeException = System::ExceptionWrapper<Details_FontMergeException>
 ```
 
 ## انظر أيضًا

@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http/httpmethod/get_put/
 ## HttpMethod::get_Put method
 
 
-Gibt die 'PUT' HTTP-Methode zurück.
+Gibt die HTTP-Methode 'PUT' zurück.
 
 ```cpp
 static System::SharedPtr<HttpMethod> System::Net::Http::HttpMethod::get_Put()
@@ -24,7 +24,6 @@ Die 'PUT'-HTTP-Methode.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [HttpMethod](../)
 * Class [HttpMethod](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)

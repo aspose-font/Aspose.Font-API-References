@@ -2,7 +2,7 @@
 title: "Aspose::Font::RenderingPath::MoveTo::Copy Methode"
 linktitle: "Copy"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::RenderingPath::MoveTo::Copy Methode. Erstellt eine Kopie des Segmentobjekts in C++."
+description: "Aspose::Font::RenderingPath::MoveTo::Copy-Methode. Erstellt eine Kopie des Segmentobjekts in C++."
 type: docs
 weight: 400
 url: /de/cpp/aspose.font.renderingpath/moveto/copy/

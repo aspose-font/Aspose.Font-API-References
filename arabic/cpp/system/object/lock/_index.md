@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Object::Lock"
+title: "System::Object::Lock method"
 linktitle: "Lock"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Object::Lock. تنفذ قفل عبارة C# lock(). استدعِها مباشرة أو استخدم كائن الحراسة LockContext في C++."
+description: "System::Object::Lock method. ينفّذ قفل تعبير C# lock(). استدعِه مباشرة أو استخدم كائن الحراسة LockContext في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system/object/lock/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/object/lock/
 ## Object::Lock method
 
 
-تنفذ قفل عبارة C# lock(). استدعِها مباشرة أو استخدم كائن الحراسة [LockContext](../../lockcontext/).
+ينفّذ قفل تعبير C# lock(). استدعِه مباشرة أو استخدم كائن الحراسة [LockContext](../../lockcontext/).
 
 ```cpp
 void System::Object::Lock()

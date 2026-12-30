@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::get_Implementation Methode"
+title: "System::Xml::XmlDocument::get_Implementation-Methode"
 linktitle: "get_Implementation"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlDocument::get_Implementation Methode. Gibt das XmlImplementation-Objekt für das aktuelle Dokument in C++ zurück."
+description: "System::Xml::XmlDocument::get_Implementation-Methode. Gibt das XmlImplementation-Objekt für das aktuelle Dokument in C++ zurück."
 type: docs
 weight: 2000
 url: /de/cpp/system.xml/xmldocument/get_implementation/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmldocument/get_implementation/
 ## XmlDocument::get_Implementation method
 
 
-Gibt das [XmlImplementation](../../xmlimplementation/) Objekt für das aktuelle Dokument zurück.
+Gibt das [XmlImplementation](../../xmlimplementation/)-Objekt für das aktuelle Dokument zurück.
 
 ```cpp
 SharedPtr<XmlImplementation> System::Xml::XmlDocument::get_Implementation()
@@ -19,7 +19,7 @@ SharedPtr<XmlImplementation> System::Xml::XmlDocument::get_Implementation()
 
 ### ReturnValue
 
-Das [XmlImplementation](../../xmlimplementation/) Objekt für das aktuelle Dokument.
+Das [XmlImplementation](../../xmlimplementation/)-Objekt für das aktuelle Dokument.
 
 ## Siehe auch
 

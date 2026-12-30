@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlEntityReference::set_Value طريقة"
+title: "طريقة System::Xml::XmlEntityReference::set_Value"
 linktitle: "set_Value"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlEntityReference::set_Value طريقة. يضبط قيمة العقدة في C++."
+description: "طريقة System::Xml::XmlEntityReference::set_Value. تُعيّن قيمة العقدة في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.xml/xmlentityreference/set_value/
@@ -19,7 +19,7 @@ void System::Xml::XmlEntityReference::set_Value(String value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي سيتم تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

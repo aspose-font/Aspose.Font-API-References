@@ -1,10 +1,10 @@
 ---
-title: "Champ System::TypeInfo::EmptyTypes"
+title: "System::TypeInfo::EmptyTypes champ"
 linktitle: "EmptyTypes"
 second_title: "Aspose.Font pour C++"
-description: "Champ System::TypeInfo::EmptyTypes. Constante représentant une liste vide de TypeInfo en C++."
+description: "System::TypeInfo::EmptyTypes champ. Constante représentant une liste vide de TypeInfo en C++."
 type: docs
-weight: 5500
+weight: 5900
 url: /fr/cpp/system/typeinfo/emptytypes/
 ---
 ## EmptyTypes field

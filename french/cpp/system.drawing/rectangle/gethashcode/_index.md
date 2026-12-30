@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Rectangle::GetHashCode méthode"
+title: "Méthode System::Drawing::Rectangle::GetHashCode"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Drawing::Rectangle::GetHashCode. Retourne un code de hachage de l'objet actuel en C++."

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::get_Host метод"
+title: "Метод System::Net::Http::Headers::HttpRequestHeaders::get_Host"
 linktitle: "get_Host"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_Host метод. Получает значение заголовка ''Host'' в C++."
+description: "Метод System::Net::Http::Headers::HttpRequestHeaders::get_Host. Получает значение заголовка ''Host'' в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.net.http.headers/httprequestheaders/get_host/

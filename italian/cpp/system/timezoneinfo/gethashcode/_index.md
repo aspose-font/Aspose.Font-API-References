@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::GetHashCode metodo"
-linktitle: "OttieniCodiceHash"
+title: "Metodo System::TimeZoneInfo::GetHashCode"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
-description: "System::TimeZoneInfo::GetHashCode metodo. Analogo al metodo C# Object.GetHashCode(). Consente l'hashing di oggetti personalizzati in C++."
+description: "Metodo System::TimeZoneInfo::GetHashCode. Analogo del metodo C# Object.GetHashCode(). Consente l'hashing di oggetti personalizzati in C++."
 type: docs
 weight: 2300
 url: /it/cpp/system/timezoneinfo/gethashcode/

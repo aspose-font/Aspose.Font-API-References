@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReaderSettings::get_NameTable method"
+title: "Metodo System::Xml::XmlReaderSettings::get_NameTable"
 linktitle: "get_NameTable"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlReaderSettings::get_NameTable method. Restituisce l'XmlNameTable utilizzato per i confronti di stringhe atomizzate in C++."
+description: "Metodo System::Xml::XmlReaderSettings::get_NameTable. Restituisce l'XmlNameTable utilizzato per i confronti di stringhe atomizzate in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.xml/xmlreadersettings/get_nametable/

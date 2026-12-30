@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseSet::_add_range метод"
+title: "System::Collections::Generic::BaseSet::_add_range method"
 linktitle: "_add_range"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::BaseSet::_add_range метод. Специфично для C++."
+description: "Метод System::Collections::Generic::BaseSet::_add_range. Специфично для C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.generic/baseset/_add_range/
@@ -19,7 +19,7 @@ void System::Collections::Generic::BaseSet<T, SET_T>::_add_range(std::initialize
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| список | std::initializer_list\<T\> | Диапазон для вставки в контейнер. |
+| list | std::initializer_list\<T\> | [Range](../../../system/range/) для вставки в контейнер. |
 
 ## См. также
 

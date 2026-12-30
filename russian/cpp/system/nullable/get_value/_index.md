@@ -1,8 +1,8 @@
 ---
-title: "System::Nullable::get_Value method"
+title: "System::Nullable::get_Value метод"
 linktitle: "get_Value"
 second_title: "Aspose.Font для C++"
-description: "System::Nullable::get_Value method. Возвращает копию значения, представленного текущим объектом в C++."
+description: "System::Nullable::get_Value метод. Возвращает копию значения, представленного текущим объектом в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system/nullable/get_value/

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Font::get_Style-Methode"
+title: "System::Drawing::Font::get_Style Methode"
 linktitle: "get_Style"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Font::get_Style-Methode. Gibt den Schriftstil der vom aktuellen Objekt dargestellten Schriftart in C++ zurück."
+description: "System::Drawing::Font::get_Style Methode. Gibt den Schriftstil der vom aktuellen Objekt dargestellten Schriftart in C++ zurück."
 type: docs
 weight: 1600
 url: /de/cpp/system.drawing/font/get_style/

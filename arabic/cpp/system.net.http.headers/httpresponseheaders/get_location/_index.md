@@ -2,7 +2,7 @@
 title: "طريقة System::Net::Http::Headers::HttpResponseHeaders::get_Location"
 linktitle: "get_Location"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::HttpResponseHeaders::get_Location. يحصل على قيمة رأس ''Location'' في C++."
+description: "طريقة System::Net::Http::Headers::HttpResponseHeaders::get_Location. تحصل على قيمة رأس ''Location'' في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.net.http.headers/httpresponseheaders/get_location/

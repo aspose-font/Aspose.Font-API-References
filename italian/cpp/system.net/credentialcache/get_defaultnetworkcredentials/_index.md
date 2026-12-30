@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CredentialCache::get_DefaultNetworkCredentials method"
-linktitle: "get_DefaultNetworkCredentials"
+title: "System::Net::WebRequest::get_Headers metodo"
+linktitle: "System::Net::WebRequest::get_Headers metodo. Ottiene la raccolta delle intestazioni HTTP in C++."
 second_title: "Aspose.Font per C++"
-description: "System::Net::CredentialCache::get_DefaultNetworkCredentials method. Restituisce le credenziali di rete dell'utente corrente o dell'applicazione in C++."
+description: "System::Net::WebRequest::get_PreAuthenticate metodo"
 type: docs
 weight: 200
 url: /it/cpp/system.net/credentialcache/get_defaultnetworkcredentials/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net/credentialcache/get_defaultnetworkcredentials/
 ## CredentialCache::get_DefaultNetworkCredentials method
 
 
-Restituisce le credenziali di rete dell'utente corrente o dell'applicazione.
+Restituisce le credenziali di rete dell'utente o dell'applicazione corrente.
 
 ```cpp
 static System::SharedPtr<NetworkCredential> System::Net::CredentialCache::get_DefaultNetworkCredentials()

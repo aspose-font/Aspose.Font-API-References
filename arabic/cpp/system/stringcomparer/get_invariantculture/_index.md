@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::StringComparer::get_InvariantCulture"
+title: "System::StringComparer::get_InvariantCulture طريقة"
 linktitle: "get_InvariantCulture"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::StringComparer::get_InvariantCulture. كائن مفرد لمقارن الثقافة الثابتة في C++."
+description: "طريقة System::StringComparer::get_InvariantCulture. كائن مفرد لمقارن الثقافة المتطابقة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system/stringcomparer/get_invariantculture/
@@ -19,7 +19,7 @@ static StringComparerPtr System::StringComparer::get_InvariantCulture()
 
 ### ReturnValue
 
-مؤشر إلى المقارن للثقافة الثابتة.
+مؤشر إلى مقارن الثقافة المتطابقة.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "metodo Aspose::Font::TtfTables::TtfHmtxTable::MetricList::get_Count"
+title: "Aspose::Font::TtfTables::TtfHmtxTable::MetricList::get_Count metodo"
 linktitle: "get_Count"
 second_title: "Aspose.Font per C++"
-description: "metodo Aspose::Font::TtfTables::TtfHmtxTable::MetricList::get_Count. Ottiene il conteggio delle metriche in C++."
+description: "Aspose::Font::TtfTables::TtfHmtxTable::MetricList::get_Count metodo. Ottiene il conteggio delle metriche in C++."
 type: docs
 weight: 100
 url: /it/cpp/aspose.font.ttftables/ttfhmtxtable/metriclist/get_count/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfhmtxtable/metriclist/get_count/
 ## MetricList::get_Count method
 
 
-Ottiene il conteggio delle metriche.
+Restituisce il conteggio delle metriche.
 
 ```cpp
 int32_t Aspose::Font::TtfTables::TtfHmtxTable::MetricList::get_Count()

@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Web::Services::Soap::Code"
+title: "System::Web::Services::Soap::Code فئة"
 linktitle: "Code"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Web::Services::Soap::Code. تحتوي على أسماء رموز SOAP في C++."
+description: "System::Web::Services::Soap::Code فئة. يحتوي على أسماء رموز SOAP في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.web.services/soap/code/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services/soap/code/
 ## Code class
 
 
-تحتوي على أسماء رموز SOAP.
+يحتوي على أسماء رموز SOAP.
 
 ```cpp
 class Code
@@ -20,15 +20,15 @@ class Code
 
 | طريقة | الوصف |
 | --- | --- |
-| [Code](./code/)() | المنشئ الافتراضي محذوف. |
+| [Code](./code/)() | تم حذف المنشئ الافتراضي. |
 ## الحقول
 
 | حقل | الوصف |
 | --- | --- |
-| static [Client](./client/) | تمثيل النص لرمز SOAP 'Client'. |
-| static [MustUnderstand](./mustunderstand/) | تمثيل النص لرمز SOAP 'MustUnderstand'. |
-| static [Server](./server/) | تمثيل النص لرمز SOAP 'Server'. |
-| static [VersionMismatch](./versionmismatch/) | تمثيل النص لرمز SOAP 'VersionMismatch'. |
+| static [Client](./client/) | تمثيل النص لسلسلة رمز SOAP 'Client'. |
+| static [MustUnderstand](./mustunderstand/) | تمثيل النص لسلسلة رمز SOAP 'MustUnderstand'. |
+| static [Server](./server/) | تمثيل النص لسلسلة رمز SOAP 'Server'. |
+| static [VersionMismatch](./versionmismatch/) | تمثيل النص لسلسلة رمز SOAP 'VersionMismatch'. |
 ## انظر أيضًا
 
 * Class [Soap](../)

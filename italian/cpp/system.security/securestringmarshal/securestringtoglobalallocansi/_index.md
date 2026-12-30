@@ -2,7 +2,7 @@
 title: "System::Security::SecureStringMarshal::SecureStringToGlobalAllocAnsi metodo"
 linktitle: "SecureStringToGlobalAllocAnsi"
 second_title: "Aspose.Font per C++"
-description: "System::Security::SecureStringMarshal::SecureStringToGlobalAllocAnsi metodo. Copia il contenuto della stringa sicura specificata nella memoria non gestita, convertendola in formato ANSI in C++."
+description: "System::Security::SecureStringMarshal::SecureStringToGlobalAllocAnsi metodo. Copia il contenuto della stringa sicura specificata nella memoria non gestita, convertendo nel formato ANSI in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.security/securestringmarshal/securestringtoglobalallocansi/

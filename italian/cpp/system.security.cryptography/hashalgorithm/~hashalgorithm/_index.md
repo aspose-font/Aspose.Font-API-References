@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::HashAlgorithm::~HashAlgorithm metodo"
 linktitle: "~HashAlgorithm"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::HashAlgorithm::~HashAlgorithm metodo. Distruttore in C++."
+description: "System::Security::Cryptography::HashAlgorithm::~HashAlgorithm method. Distruttore in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.security.cryptography/hashalgorithm/~hashalgorithm/

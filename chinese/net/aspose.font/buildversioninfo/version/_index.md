@@ -14,7 +14,7 @@ url: /zh/net/aspose.font/buildversioninfo/version/
 public static string Version { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [BuildVersionInfo](../)
 * namespace [Aspose.Font](../../../aspose.font/)

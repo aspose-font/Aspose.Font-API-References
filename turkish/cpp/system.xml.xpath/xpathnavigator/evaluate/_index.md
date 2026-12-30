@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::XPath::XPathNavigator::Evaluate yöntemi"
-linktitle: "Evaluate"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::XPath::XPathNavigator::Evaluate yöntemi. XPathExpression'ı değerlendirir ve tiplenmiş sonucu C++'ta döndürür."
+linktitle: "Değerlendir"
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::XPath::XPathNavigator::Evaluate yöntemi. XPathExpression'ı değerlendirir ve C++'ta tiplenmiş sonucu döndürür."
 type: docs
 weight: 1200
 url: /tr/cpp/system.xml.xpath/xpathnavigator/evaluate/
@@ -19,16 +19,15 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathNavigator::Evaluate(SharedPtr
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| expr | SharedPtr\<XPathExpression\> | Değerlendirilebilecek bir [XPathExpression](../../xpathexpression/) |
+| expr | SharedPtr\<XPathExpression\> | Değerlendirilebilen bir [XPathExpression](../../xpathexpression/). |
 
 ### ReturnValue
 
-İfadenin sonucu ([Boolean](../../../system/boolean/), sayı, dize veya düğüm kümesi). Bu, sırasıyla [Boolean](../../../system/boolean/), [Double](../../../system/double/), [String](../../../system/string/) veya [XPathNodeIterator](../../xpathnodeiterator/) nesnelerine karşılık gelir.
+İfadenin sonucu ([Boolean](../../../system/boolean/), sayı, dize veya düğüm kümesi). Bu sırasıyla [Boolean](../../../system/boolean/), [Double](../../../system/double/), [String](../../../system/string/), veya [XPathNodeIterator](../../xpathnodeiterator/) nesnelerine karşılık gelir.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XPathExpression](../../xpathexpression/)
 * Class [XPathNavigator](../)
 * Namespace [System::Xml::XPath](../../)
@@ -45,17 +44,16 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathNavigator::Evaluate(SharedPtr
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| expr | SharedPtr\<XPathExpression\> | Değerlendirilebilecek bir [XPathExpression](../../xpathexpression/) |
-| context | SharedPtr\<XPathNodeIterator\> | Değerlendirmenin yapılacağı seçilen düğüm kümesine işaret eden bir [XPathNodeIterator](../../xpathnodeiterator/). |
+| expr | SharedPtr\<XPathExpression\> | Değerlendirilebilen bir [XPathExpression](../../xpathexpression/). |
+| context | SharedPtr\<XPathNodeIterator\> | Değerlendirmenin yapılacağı seçilen düğüm kümesini işaret eden bir [XPathNodeIterator](../../xpathnodeiterator/). |
 
 ### ReturnValue
 
-İfadenin sonucu ([Boolean](../../../system/boolean/), sayı, dize veya düğüm kümesi). Bu, sırasıyla [Boolean](../../../system/boolean/), [Double](../../../system/double/), [String](../../../system/string/) veya [XPathNodeIterator](../../xpathnodeiterator/) nesnelerine karşılık gelir.
+İfadenin sonucu ([Boolean](../../../system/boolean/), sayı, dize veya düğüm kümesi). Bu sırasıyla [Boolean](../../../system/boolean/), [Double](../../../system/double/), [String](../../../system/string/), veya [XPathNodeIterator](../../xpathnodeiterator/) nesnelerine karşılık gelir.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XPathExpression](../../xpathexpression/)
 * Class [XPathNodeIterator](../../xpathnodeiterator/)
 * Class [XPathNavigator](../)
@@ -73,16 +71,15 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathNavigator::Evaluate(String xp
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| xpath | String | Değerlendirilebilecek bir [XPath](../../) ifadesini temsil eden bir dize. |
+| xpath | String | Değerlendirilebilen bir [XPath](../../) ifadesini temsil eden bir dize. |
 
 ### ReturnValue
 
-İfadenin sonucu ([Boolean](../../../system/boolean/), sayı, dize veya düğüm kümesi). Bu, sırasıyla [Boolean](../../../system/boolean/), [Double](../../../system/double/), [String](../../../system/string/) veya [XPathNodeIterator](../../xpathnodeiterator/) nesnelerine karşılık gelir.
+İfadenin sonucu ([Boolean](../../../system/boolean/), sayı, dize veya düğüm kümesi). Bu sırasıyla [Boolean](../../../system/boolean/), [Double](../../../system/double/), [String](../../../system/string/), veya [XPathNodeIterator](../../xpathnodeiterator/) nesnelerine karşılık gelir.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [XPathNavigator](../)
 * Namespace [System::Xml::XPath](../../)
@@ -99,17 +96,16 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathNavigator::Evaluate(String xp
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| xpath | String | Değerlendirilebilecek bir [XPath](../../) ifadesini temsil eden bir dize. |
+| xpath | String | Değerlendirilebilen bir [XPath](../../) ifadesini temsil eden bir dize. |
 | resolver | SharedPtr\<IXmlNamespaceResolver\> | [XPath](../../) ifadesindeki ad alanı öneklerini çözmek için kullanılan [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) nesnesi. |
 
 ### ReturnValue
 
-İfadenin sonucu ([Boolean](../../../system/boolean/), sayı, dize veya düğüm kümesi). Bu, sırasıyla [Boolean](../../../system/boolean/), [Double](../../../system/double/), [String](../../../system/string/) veya [XPathNodeIterator](../../xpathnodeiterator/) nesnelerine karşılık gelir.
+İfadenin sonucu ([Boolean](../../../system/boolean/), sayı, dize veya düğüm kümesi). Bu sırasıyla [Boolean](../../../system/boolean/), [Double](../../../system/double/), [String](../../../system/string/), veya [XPathNodeIterator](../../xpathnodeiterator/) nesnelerine karşılık gelir.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/)
 * Class [XPathNavigator](../)

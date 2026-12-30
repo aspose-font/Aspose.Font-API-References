@@ -2,15 +2,15 @@
 title: "System::Array::iterator typedef"
 linktitle: "Iterator"
 second_title: "Aspose.Font für C++"
-description: "System::Array::iterator typedef. Iterator‑Typ in C++."
+description: "System::Array::iterator typedef. Iterator-Typ in C++."
 type: docs
-weight: 6400
+weight: 6600
 url: /de/cpp/system/array/iterator/
 ---
 ## iterator typedef
 
 
-Iteratortyp.
+Iterator-Typ.
 
 ```cpp
 typedef vector_t::iterator System::Array< T >::iterator

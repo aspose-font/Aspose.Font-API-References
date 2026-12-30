@@ -1,6 +1,6 @@
 ---
 title: "System::Net::FileWebRequest::Abort metodo"
-linktitle: "Abort"
+linktitle: "Interrompi"
 second_title: "Aspose.Font per C++"
 description: "System::Net::FileWebRequest::Abort metodo. Annulla la richiesta corrente in C++."
 type: docs

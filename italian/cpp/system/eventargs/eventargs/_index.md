@@ -1,8 +1,8 @@
 ---
-title: "System::EventArgs::EventArgs costruttore"
+title: "System::EventArgs::EventArgs constructor"
 linktitle: "EventArgs"
 second_title: "Aspose.Font per C++"
-description: "System::EventArgs::EventArgs costruttore. Costruttore in C++."
+description: "System::EventArgs::EventArgs constructor. Costruttore in C++."
 type: docs
 weight: 100
 url: /it/cpp/system/eventargs/eventargs/

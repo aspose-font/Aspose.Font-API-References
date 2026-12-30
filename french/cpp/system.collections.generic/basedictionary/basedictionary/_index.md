@@ -69,7 +69,7 @@ template<class...> System::Collections::Generic::BaseDictionary<Map>::BaseDictio
 ## BaseDictionary::BaseDictionary(int, const Args\&...) constructor
 
 
-Constructeur de transmission pour transmettre les arguments au constructeur du map sous-jacent.
+Constructeur de transfert pour pousser les arguments dans le constructeur de la map sous-jacente.
 
 ```cpp
 template<class...> System::Collections::Generic::BaseDictionary<Map>::BaseDictionary(int, const Args &... args)

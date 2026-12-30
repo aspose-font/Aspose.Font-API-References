@@ -2,7 +2,7 @@
 title: "Aspose::Font::Factories::TextUtilsFactory Klasse"
 linktitle: "TextUtilsFactory"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Factories::TextUtilsFactory Klasse. Bietet Funktionalität zum Abrufen von Erstellern von Text-Service-Objekten in C++."
+description: "Aspose::Font::Factories::TextUtilsFactory Klasse. Bietet Funktionalität zum Abrufen von Erstellern von Textdienstobjekten in C++."
 type: docs
 weight: 100
 url: /de/cpp/aspose.font.factories/textutilsfactory/
@@ -20,11 +20,11 @@ class TextUtilsFactory : public System::Object
 
 | Methode | Beschreibung |
 | --- | --- |
-| [GetFontCharactersMerger](./getfontcharactersmerger/)(System::SharedPtr\<Font\>, System::SharedPtr\<Font\>, FontType) | Ruft Instanz der [FontCharactersMerger](../) Klasse ab. |
-| [GetFontMorseDecoder](./getfontmorsedecoder/)() | Ruft [IFontMorseDecoder](../) Instanz ab. |
-| [GetFontMorseEncoder](./getfontmorseencoder/)() | Ruft [IFontMorseEncoder](../) Instanz ab. |
-| [GetMorseDecoder](./getmorsedecoder/)() | Ruft [IMorseDecoder](../) Instanz ab. |
-| [GetMorseEncoder](./getmorseencoder/)() | Ruft [IMorseEncoder](../) Instanz ab. |
+| [GetFontCharactersMerger](./getfontcharactersmerger/)(const System::SharedPtr\<Font\>\&, const System::SharedPtr\<Font\>\&, FontType) | Ruft die Instanz der [FontCharactersMerger](../) Klasse ab. |
+| [GetFontMorseDecoder](./getfontmorsedecoder/)() | Ruft die [IFontMorseDecoder](../) Instanz ab. |
+| [GetFontMorseEncoder](./getfontmorseencoder/)() | Ruft die [IFontMorseEncoder](../) Instanz ab. |
+| [GetMorseDecoder](./getmorsedecoder/)() | Ruft die [IMorseDecoder](../) Instanz ab. |
+| [GetMorseEncoder](./getmorseencoder/)() | Ruft die [IMorseEncoder](../) Instanz ab. |
 | [TextUtilsFactory](./textutilsfactory/)() |  |
 ## Siehe auch
 

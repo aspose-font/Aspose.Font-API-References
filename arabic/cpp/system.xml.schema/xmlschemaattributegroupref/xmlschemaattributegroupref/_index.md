@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaattributegroupref/xmlschemaattributegrou
 ## XmlSchemaAttributeGroupRef::XmlSchemaAttributeGroupRef constructor
 
 
-ينشئ نسخة جديدة من الفئة [XmlSchemaAttributeGroupRef](../) class.
+ينشئ نسخة جديدة من الفئة [XmlSchemaAttributeGroupRef](../).
 
 ```cpp
 System::Xml::Schema::XmlSchemaAttributeGroupRef::XmlSchemaAttributeGroupRef()

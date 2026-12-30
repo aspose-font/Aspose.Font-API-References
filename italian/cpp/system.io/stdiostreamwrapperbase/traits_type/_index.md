@@ -2,7 +2,7 @@
 title: "System::IO::STDIOStreamWrapperBase::traits_type typedef"
 linktitle: "traits_type"
 second_title: "Aspose.Font per C++"
-description: "Come utilizzare il typedef System::IO::STDIOStreamWrapperBase::traits_type della classe System::IO::STDIOStreamWrapperBase in C++."
+description: "Come utilizzare System::IO::STDIOStreamWrapperBase::traits_type typedef della classe System::IO::STDIOStreamWrapperBase in C++."
 type: docs
 weight: 1700
 url: /it/cpp/system.io/stdiostreamwrapperbase/traits_type/
@@ -13,7 +13,7 @@ url: /it/cpp/system.io/stdiostreamwrapperbase/traits_type/
 
 
 ```cpp
-using System::IO::STDIOStreamWrapperBase< T, typename >::traits_type =  typename T::traits_type
+using System::IO::STDIOStreamWrapperBase< T, typename >::traits_type = typename T::traits_type
 ```
 
 ## Vedi anche

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::SizeF::Equals метод"
+title: "Метод System::Drawing::SizeF::Equals"
 linktitle: "Equals"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::SizeF::Equals метод. Определяет, равны ли текущий объект и указанный объект, т.е. представляют одну и ту же пару значений ширины и высоты в C++."
+description: "Метод System::Drawing::SizeF::Equals. Определяет, равны ли текущий объект и указанный объект, т.е. представляют одну и ту же пару значений ширины и высоты в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.drawing/sizef/equals/
@@ -23,11 +23,10 @@ bool System::Drawing::SizeF::Equals(const SizeF &size) const
 
 ### ReturnValue
 
-True если объекты равны, иначе — false
+True, если объекты равны, иначе — false
 
 ## См. также
 
-* Class [SizeF](../)
 * Class [SizeF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

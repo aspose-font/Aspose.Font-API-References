@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::CheckValidity طريقة"
+title: "System::Xml::XPath::XPathNavigator::CheckValidity method"
 linktitle: "CheckValidity"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathNavigator::CheckValidity طريقة. يتحقق من أن بيانات XML في الـ XPathNavigator تتطابق مع مخطط تعريف XML Schema (XSD) المقدم في C++."
+description: "System::Xml::XPath::XPathNavigator::CheckValidity method. Verifies that the XML data in the XPathNavigator conforms to the XML Schema definition language (XSD) schema provided in C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.xpath/xpathnavigator/checkvalidity/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/checkvalidity/
 ## XPathNavigator::CheckValidity method
 
 
-يتحقق من أن بيانات XML في الـ [XPathNavigator](../) تتطابق مع مخطط تعريف XML [Schema](../../../system.xml.schema/) (XSD) المقدم.
+Verifies that the XML data in the [XPathNavigator](../) conforms to the XML [Schema](../../../system.xml.schema/) definition language (XSD) schema provided.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::CheckValidity(SharedPtr<System::Xml::Schema::XmlSchemaSet> schemas, System::Xml::Schema::ValidationEventHandler validationEventHandler)
@@ -19,8 +19,8 @@ virtual bool System::Xml::XPath::XPathNavigator::CheckValidity(SharedPtr<System:
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| schemas | SharedPtr\<System::Xml::Schema::XmlSchemaSet\> | مجموعة XmlSchemaSet التي تحتوي على المخططات المستخدمة للتحقق من صحة بيانات XML الموجودة في الـ [XPathNavigator](../). |
-| validationEventHandler | System::Xml::Schema::ValidationEventHandler | معالج ValidationEventHandler الذي يتلقى معلومات حول تحذيرات وأخطاء التحقق من صحة المخطط. |
+| schemas | SharedPtr\<System::Xml::Schema::XmlSchemaSet\> | The XmlSchemaSet containing the schemas used to validate the XML data contained in the [XPathNavigator](../). |
+| validationEventHandler | System::Xml::Schema::ValidationEventHandler | The ValidationEventHandler that receives information about schema validation warnings and errors. |
 
 ### ReturnValue
 

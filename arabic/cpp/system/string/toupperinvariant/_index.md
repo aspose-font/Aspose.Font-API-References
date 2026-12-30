@@ -2,9 +2,9 @@
 title: "طريقة System::String::ToUpperInvariant"
 linktitle: "ToUpperInvariant"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::String::ToUpperInvariant. يحول جميع أحرف السلسلة إلى الأحرف الكبيرة باستخدام ثقافة ثابتة في C++."
+description: "طريقة System::String::ToUpperInvariant. تُحوِّل جميع أحرف string''s إلى الأحرف الكبيرة باستخدام الثقافة الثابتة في C++."
 type: docs
-weight: 5500
+weight: 5600
 url: /ar/cpp/system/string/toupperinvariant/
 ---
 ## String::ToUpperInvariant method
@@ -23,7 +23,6 @@ String System::String::ToUpperInvariant() const
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

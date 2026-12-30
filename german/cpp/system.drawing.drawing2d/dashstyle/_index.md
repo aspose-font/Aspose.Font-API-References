@@ -20,12 +20,12 @@ enum class DashStyle
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Durchgezogen | 0 | Durchgezogene Linie. |
-| Strich | 1 | Gestrichelte Linie. |
-| Punkt | 2 | Eine Linie, die aus Punkten besteht. |
-| StrichPunkt | 3 | Eine Strich‑Punkt-Linie. |
-| StrichPunktPunkt | 4 | Eine Strich-Punkt-Punkt-Linie. |
-| Custom | 5 | Benutzerdefinierter Strichstil. |
+| Solid | 0 | Durchgezogene Linie. |
+| Dash | 1 | Gestrichelte Linie. |
+| Dot | 2 | Eine Linie, die aus Punkten besteht. |
+| DashDot | 3 | Eine Strich-Punkt-Linie. |
+| DashDotDot | 4 | Eine Strich-Punkt-Punkt-Linie. |
+| Benutzerdefiniert | 5 | Benutzerdefinierter Strichstil. |
 
 ## Siehe auch
 

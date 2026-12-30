@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_Peru Methode"
 linktitle: "get_Peru"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_Peru Methode. Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFCD853F in C++ ist."
+description: "System::Drawing::Brushes::get_Peru Methode. Gibt die feste Füllfarbe zurück, deren hexadezimaler Wert #FFCD853F in C++ ist."
 type: docs
 weight: 10900
 url: /de/cpp/system.drawing/brushes/get_peru/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_peru/
 ## Brushes::get_Peru method
 
 
-Gibt die Vollton‑Füllfarbe zurück, deren hexadezimaler Wert #FFCD853F ist.
+Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFCD853F ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Peru()

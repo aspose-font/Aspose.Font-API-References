@@ -19,7 +19,7 @@ template<typename Element>class EnumeratorWrapperIterator : public System::Detai
 
 | Parametro | Descrizione |
 | --- | --- |
-| Element | Tipo di elemento. |
+| Elemento | Tipo elemento. |
 ## Metodi
 
 | Metodo | Descrizione |

@@ -55,7 +55,7 @@ System::Net::Http::HttpClient::HttpClient(System::SharedPtr<HttpMessageHandler> 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | gestionnaire | System::SharedPtr\<HttpMessageHandler\> | Le gestionnaire HTTP utilisé pour envoyer les requêtes. |
-| disposeHandler | bool | La valeur indiquant si le gestionnaire doit être libéré lorsque cette instance est libérée. |
+| disposeHandler | bool | La valeur qui indique si le gestionnaire doit être libéré lorsque cette instance est libérée. |
 
 ## Voir aussi
 

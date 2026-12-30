@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpUtilities::DefaultRequestVersion حقل"
+title: "حقل System::Net::Http::HttpUtilities::DefaultRequestVersion"
 linktitle: "DefaultRequestVersion"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::HttpUtilities::DefaultRequestVersion حقل. معلومات RTTI في C++."
+description: "حقل System::Net::Http::HttpUtilities::DefaultRequestVersion. معلومات RTTI في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net.http/httputilities/defaultrequestversion/

@@ -19,7 +19,7 @@ void System::Net::Sockets::TcpClient::EndConnect(System::SharedPtr<IAsyncResult>
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| asyncResult | System::SharedPtr\<IAsyncResult\> | Объект [IAsyncResult](../../../system/iasyncresult/), представляющий асинхронную операцию подключения. |
+| asyncResult | System::SharedPtr\<IAsyncResult\> | Объект [IAsyncResult](../../../system/iasyncresult/) , представляющий асинхронную операцию подключения. |
 
 ## См. также
 

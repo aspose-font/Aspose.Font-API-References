@@ -2,42 +2,15 @@
 title: "منشئ System::SmartPtr::SmartPtr"
 linktitle: "SmartPtr"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::SmartPtr::SmartPtr. يحول نوع المصفوفة المشار إليها بإنشاء مصفوفة جديدة من نوع مختلف. مفيد إذا كان في C# هناك تحويل نوع للمصفوفة غير مدعوم في C++."
+description: "منشئ System::SmartPtr::SmartPtr. يُنشئ SmartPtr يشارك معلومات الملكية مع القيمة الأولية للمتغير ptr، لكنه يحتفظ بمؤشر غير مرتبط وغير مُدار p في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system/smartptr/smartptr/
 ---
-## SmartPtr::SmartPtr(const SmartPtr\<Array\<Y\>\>\&, SmartPtrMode) constructor
-
-
-يحوّل نوع المصفوفة المشار إليها بإنشاء مصفوفة جديدة من نوع مختلف. مفيد إذا كان هناك تحويل نوع مصفوفة في C# غير مدعوم في C++.
-
-```cpp
-template<typename Y> System::SmartPtr<T>::SmartPtr(const SmartPtr<Array<Y>> &src, SmartPtrMode mode=SmartPtrMode::Shared)
-```
-
-
-| معامل | الوصف |
-| --- | --- |
-| Y | نوع مصفوفة المصدر. |
-
-| معامل | نوع | الوصف |
-| --- | --- | --- |
-| src | const SmartPtr\<Array\<Y\>\>\& | مؤشر إلى المصفوفة لإنشاء نسخة منها، ولكن بنوع عناصر مختلف. |
-| mode | SmartPtrMode | وضع المؤشر. |
-
-## انظر أيضًا
-
-* Class [SmartPtr](../)
-* Class [Array](../../array/)
-* Enum [SmartPtrMode](../../smartptrmode/)
-* Class [SmartPtr](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
 ## SmartPtr::SmartPtr(const SmartPtr\<P\>\&, Pointee_ *, SmartPtrMode) constructor
 
 
-ينشئ [SmartPtr](../) يشارك معلومات الملكية مع القيمة الأولية للمتغير ptr، لكنه يحمل مؤشرًا غير مرتبط وغير مُدار p.
+ينشئ [SmartPtr](../) يشارك معلومات الملكية مع القيمة الأولية للمتغير ptr، لكنه يحتفظ بمؤشر غير مرتبط وغير مُدار p.
 
 ```cpp
 template<typename P> System::SmartPtr<T>::SmartPtr(const SmartPtr<P> &ptr, Pointee_ *p, SmartPtrMode mode=SmartPtrMode::Shared)
@@ -52,7 +25,6 @@ template<typename P> System::SmartPtr<T>::SmartPtr(const SmartPtr<P> &ptr, Point
 
 ## انظر أيضًا
 
-* Class [SmartPtr](../)
 * Typedef [Pointee_](../pointee_/)
 * Enum [SmartPtrMode](../../smartptrmode/)
 * Class [SmartPtr](../)
@@ -61,7 +33,7 @@ template<typename P> System::SmartPtr<T>::SmartPtr(const SmartPtr<P> &ptr, Point
 ## SmartPtr::SmartPtr(const SmartPtr\<Q\>\&, SmartPtrMode) constructor
 
 
-ينشئ نسخة من كائن [SmartPtr](../). كلا المؤشرين يشيران إلى نفس الكائن بعد ذلك. يقوم بتحويل النوع إذا كان مسموحًا.
+ينشئ نسخة من كائن [SmartPtr](../). كلا المؤشرين يشيران إلى نفس الكائن بعد ذلك. يُجري تحويل النوع إذا كان مسموحًا.
 
 ```cpp
 template<class Q,typename> System::SmartPtr<T>::SmartPtr(const SmartPtr<Q> &x, SmartPtrMode mode=SmartPtrMode::Shared)
@@ -79,7 +51,6 @@ template<class Q,typename> System::SmartPtr<T>::SmartPtr(const SmartPtr<Q> &x, S
 
 ## انظر أيضًا
 
-* Class [SmartPtr](../)
 * Enum [SmartPtrMode](../../smartptrmode/)
 * Class [SmartPtr](../)
 * Namespace [System](../../)
@@ -128,7 +99,7 @@ template<typename Y,typename> System::SmartPtr<T>::SmartPtr(const Y &)
 ## SmartPtr::SmartPtr(Pointee_ *, SmartPtrMode) constructor
 
 
-ينشئ [SmartPtr](../) يشير إلى الكائن المحدد، أو يحول مؤشرًا خامًا إلى [SmartPtr](../).
+ينشئ [SmartPtr](../) يشير إلى الكائن المحدد، أو يحول المؤشر الخام إلى [SmartPtr](../).
 
 ```cpp
 System::SmartPtr<T>::SmartPtr(Pointee_ *object, SmartPtrMode mode=SmartPtrMode::Shared)
@@ -150,7 +121,7 @@ System::SmartPtr<T>::SmartPtr(Pointee_ *object, SmartPtrMode mode=SmartPtrMode::
 ## SmartPtr::SmartPtr(SmartPtr_\&&, SmartPtrMode) constructor
 
 
-ينشئ بنقل كائن [SmartPtr](../). فعليًا، يبدل مؤشرين إذا كانا في نفس الوضع. قد يصبح x غير قابل للاستخدام بعد الاستدعاء.
+ينشئ نسخة من كائن [SmartPtr](../) عن طريق النقل.فعليًا، يبدل مؤشرين إذا كانا من نفس الوضع. قد يصبح x غير قابل للاستخدام بعد الاستدعاء.
 
 ```cpp
 System::SmartPtr<T>::SmartPtr(SmartPtr_ &&x, SmartPtrMode mode=SmartPtrMode::Shared) noexcept

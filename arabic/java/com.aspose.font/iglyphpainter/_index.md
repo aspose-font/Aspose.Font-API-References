@@ -1,9 +1,9 @@
 ---
 title: "IGlyphPainter"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يحدد طريقة لرسم الحروف."
 type: docs
-weight: 129
+weight: 140
 url: /ar/java/com.aspose.font/iglyphpainter/
 ---```
 public interface IGlyphPainter

@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Net::HttpKnownHeaderNames::AcceptRanges"
+title: "System::Net::HttpKnownHeaderNames::AcceptRanges حقل"
 linktitle: "AcceptRanges"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Net::HttpKnownHeaderNames::AcceptRanges. اسم رأس ''Accept-Ranges'' في C++."
+description: "System::Net::HttpKnownHeaderNames::AcceptRanges حقل. اسم الرأس ''Accept-Ranges'' في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net/httpknownheadernames/acceptranges/

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::get_NumberGroupSizes-Methode"
+title: "System::Globalization::NumberFormatInfo::get_NumberGroupSizes Methode"
 linktitle: "get_NumberGroupSizes"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::NumberFormatInfo::get_NumberGroupSizes-Methode. Gibt die Anzahl der Ziffern pro Gruppe in C++ zurück."
+description: "System::Globalization::NumberFormatInfo::get_NumberGroupSizes Methode. Ermittelt die Anzahl der Ziffern pro Gruppe in C++."
 type: docs
 weight: 1900
 url: /de/cpp/system.globalization/numberformatinfo/get_numbergroupsizes/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/get_numbergroupsizes/
 ## NumberFormatInfo::get_NumberGroupSizes method
 
 
-Gibt die Anzahl der Ziffern pro Gruppe zurück.
+Ermittelt die Anzahl der Ziffern pro Gruppe.
 
 ```cpp
 ArrayPtr<int> System::Globalization::NumberFormatInfo::get_NumberGroupSizes() const

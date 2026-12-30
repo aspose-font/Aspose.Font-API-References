@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Xml::XmlTextReader::get_NameTable"
+title: "System::Xml::XmlTextReader::get_NameTable méthode"
 linktitle: "get_NameTable"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Xml::XmlTextReader::get_NameTable. Retourne le XmlNameTable associé à cette implémentation en C++."
+description: "System::Xml::XmlTextReader::get_NameTable méthode. Renvoie le XmlNameTable associé à cette implémentation en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.xml/xmltextreader/get_nametable/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmltextreader/get_nametable/
 ## XmlTextReader::get_NameTable method
 
 
-Renvoie le [XmlNameTable](../../xmlnametable/) associé à cette implémentation.
+Retourne le [XmlNameTable](../../xmlnametable/) associé à cette implémentation.
 
 ```cpp
 SharedPtr<XmlNameTable> System::Xml::XmlTextReader::get_NameTable() override

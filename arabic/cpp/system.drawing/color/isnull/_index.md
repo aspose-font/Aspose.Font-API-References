@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/color/isnull/
 ## Color::IsNull method
 
 
-دائمًا تُعيد false.
+دائمًا يعيد false.
 
 ```cpp
 bool System::Drawing::Color::IsNull() const

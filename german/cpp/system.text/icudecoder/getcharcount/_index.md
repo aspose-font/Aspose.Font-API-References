@@ -20,12 +20,12 @@ virtual int System::Text::ICUDecoder::GetCharCount(ArrayPtr<uint8_t> bytes, int 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bytes | ArrayPtr\<uint8_t\> | Bytes zum Dekodieren. |
-| index | int | [Buffer](../../../system/buffer/) Versatz. |
-| count | int | Anzahl der zu dekodierenden Bytes. |
+| index | int | [Buffer](../../../system/buffer/) Offset. |
+| Anzahl | int | Anzahl der zu dekodierenden Bytes. |
 
 ### ReturnValue
 
-Anzahl der zum Dekodieren des Puffers erforderlichen Zeichen.
+Anzahl der Zeichen, die zum Dekodieren des Puffers erforderlich sind.
 
 ## Siehe auch
 
@@ -46,13 +46,13 @@ virtual int System::Text::ICUDecoder::GetCharCount(ArrayPtr<uint8_t> bytes, int 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bytes | ArrayPtr\<uint8_t\> | Bytes zum Dekodieren. |
-| index | int | [Buffer](../../../system/buffer/) Versatz. |
-| count | int | Anzahl der zu dekodierenden Bytes. |
-| flush | bool | Falls wahr, wird der interne Decoder-Zustand nach der Berechnung bereinigt. |
+| index | int | [Buffer](../../../system/buffer/) Offset. |
+| Anzahl | int | Anzahl der zu dekodierenden Bytes. |
+| flush | bool | Falls wahr, wird der interne Decoder‑Zustand nach der Berechnung bereinigt. |
 
 ### ReturnValue
 
-Anzahl der zum Dekodieren des Puffers erforderlichen Zeichen.
+Anzahl der Zeichen, die zum Dekodieren des Puffers erforderlich sind.
 
 ## Siehe auch
 
@@ -73,12 +73,12 @@ virtual int System::Text::ICUDecoder::GetCharCount(const uint8_t *bytes, int cou
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bytes | const uint8_t * | Bytes zum Dekodieren. |
-| count | int | Anzahl der zu dekodierenden Bytes. |
-| flush | bool | Falls wahr, wird der interne Decoder-Zustand nach der Berechnung bereinigt. |
+| Anzahl | int | Anzahl der zu dekodierenden Bytes. |
+| flush | bool | Falls wahr, wird der interne Decoder‑Zustand nach der Berechnung bereinigt. |
 
 ### ReturnValue
 
-Anzahl der zum Dekodieren des Puffers erforderlichen Zeichen.
+Anzahl der Zeichen, die zum Dekodieren des Puffers erforderlich sind.
 
 ## Siehe auch
 

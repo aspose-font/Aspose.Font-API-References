@@ -1,8 +1,8 @@
 ---
 title: "System::Timers::ElapsedEventHandler typedef"
 linktitle: "ElapsedEventHandler"
-second_title: "Aspose.Font için C++"
-description: "System::Timers::ElapsedEventHandler typedef. C++'de zamanlayıcı olayını işlemek için kullanılan delege tipi."
+second_title: "Aspose.Font C++ için"
+description: "System::Timers::ElapsedEventHandler typedef. C++'ta zamanlayıcı olayını işlemek için temsilci türü."
 type: docs
 weight: 300
 url: /tr/cpp/system.timers/elapsedeventhandler/
@@ -10,10 +10,10 @@ url: /tr/cpp/system.timers/elapsedeventhandler/
 ## ElapsedEventHandler typedef
 
 
-Zamanlayıcı olayını işlemek için temsilci türü.
+Zamanlayıcı olayını işlemek için delege türü.
 
 ```cpp
-using System::Timers::ElapsedEventHandler =  EventHandler<SharedPtr<ElapsedEventArgs>>
+using System::Timers::ElapsedEventHandler = EventHandler<SharedPtr<ElapsedEventArgs>>
 ```
 
 ## Ayrıca Bakınız

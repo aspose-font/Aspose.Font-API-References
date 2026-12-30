@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHttpClientProtocol::InitializeSerializers طريقة"
 linktitle: "InitializeSerializers"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Web::Services::Protocols::SoapHttpClientProtocol::InitializeSerializers. يهيئ الحقول الداخلية في C++."
+description: "System::Web::Services::Protocols::SoapHttpClientProtocol::InitializeSerializers طريقة. يهيئ الحقول الداخلية في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.web.services.protocols/soaphttpclientprotocol/initializeserializers/

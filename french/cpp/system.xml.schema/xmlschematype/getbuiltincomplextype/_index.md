@@ -2,7 +2,7 @@
 title: "Méthode System::Xml::Schema::XmlSchemaType::GetBuiltInComplexType"
 linktitle: "GetBuiltInComplexType"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchemaType::GetBuiltInComplexType. Retourne un XmlSchemaComplexType qui représente le type complexe intégré du type complexe spécifié par nom qualifié en C++."
+description: "Méthode System::Xml::Schema::XmlSchemaType::GetBuiltInComplexType. Retourne un XmlSchemaComplexType qui représente le type complexe intégré du type complexe spécifié par son nom qualifié en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.xml.schema/xmlschematype/getbuiltincomplextype/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschematype/getbuiltincomplextype/
 ## XmlSchemaType::GetBuiltInComplexType(const SharedPtr\<XmlQualifiedName\>\&) method
 
 
-Retourne un [XmlSchemaComplexType](../../xmlschemacomplextype/) qui représente le type complexe intégré du type complexe spécifié par nom qualifié.
+Retourne un [XmlSchemaComplexType](../../xmlschemacomplextype/) qui représente le type complexe intégré du type complexe spécifié par son nom qualifié.
 
 ```cpp
 static SharedPtr<XmlSchemaComplexType> System::Xml::Schema::XmlSchemaType::GetBuiltInComplexType(const SharedPtr<XmlQualifiedName> &qualifiedName)
@@ -45,7 +45,7 @@ static SharedPtr<XmlSchemaComplexType> System::Xml::Schema::XmlSchemaType::GetBu
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| typeCode | XmlTypeCode | Une des valeurs du [XmlTypeCode](../../xmltypecode/) représentant le type complexe. |
+| typeCode | XmlTypeCode | Une des valeurs de [XmlTypeCode](../../xmltypecode/) représentant le type complexe. |
 
 ### ReturnValue
 

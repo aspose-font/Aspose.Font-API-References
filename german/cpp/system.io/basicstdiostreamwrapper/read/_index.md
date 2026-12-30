@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSTDIOStreamWrapper::Read method"
-linktitle: "Read"
+title: "System::IO::BasicSTDIOStreamWrapper::Read Methode"
+linktitle: "Lesen"
 second_title: "Aspose.Font für C++"
-description: "System::IO::BasicSTDIOStreamWrapper::Read method. Wenn der Wrapper-Modus binär ist, liest er die angegebene Anzahl von Bytes aus dem Stream, andernfalls liest er die angegebene Anzahl von Zeichen und konvertiert sie in den Typ uint8_t. Schreibt das Ergebnis der Leseoperation in das angegebene Byte-Array in C++."
+description: "System::IO::BasicSTDIOStreamWrapper::Read-Methode. Wenn der Wrapper-Modus binär ist, liest sie die angegebene Anzahl von Bytes aus dem Stream, andernfalls liest sie die angegebene Anzahl von Zeichen und konvertiert sie in den Typ uint8_t. Schreibt das Ergebnis des Lesens in das angegebene Byte-Array in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.io/basicstdiostreamwrapper/read/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/basicstdiostreamwrapper/read/
 ## BasicSTDIOStreamWrapper::Read(const ArrayPtr\<uint8_t\>\&, int32_t, int32_t) method
 
 
-Wenn der Wrap‑Modus binär ist, liest er die angegebene Anzahl von Bytes aus dem Stream, andernfalls liest er die angegebene Anzahl von Zeichen und konvertiert sie in den Typ uint8_t. Schreibt das Ergebnis des Lesens in das angegebene Byte‑Array.
+Wenn der Wrapper-Modus binär ist, liest er die angegebene Anzahl von Bytes aus dem Stream, andernfalls liest er die angegebene Anzahl von Zeichen und konvertiert sie in den Typ uint8_t. Schreibt das Ergebnis des Lesens in das angegebene Byte‑Array.
 
 ```cpp
 virtual int32_t System::IO::BasicSTDIOStreamWrapper<T, typename>::Read(const ArrayPtr<uint8_t> &buffer, int32_t offset, int32_t count) override
@@ -19,9 +19,9 @@ virtual int32_t System::IO::BasicSTDIOStreamWrapper<T, typename>::Read(const Arr
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Das Byte-Array, in das die gelesenen Bytes geschrieben werden sollen |
-| Offset | int32_t | Eine 0-basierte Position in **buffer**, an der das Schreiben beginnen soll |
-| count | int32_t | Die Anzahl der zu lesenden Bytes |
+| Puffer | const ArrayPtr\<uint8_t\>\& | Das Byte-Array, in das die gelesenen Bytes geschrieben werden sollen |
+| Versatz | int32_t | Eine nullbasierte Position in **buffer**, an der das Schreiben beginnen soll |
+| Anzahl | int32_t | Die Anzahl der zu lesenden Bytes |
 
 ### ReturnValue
 
@@ -45,9 +45,9 @@ virtual int32_t System::IO::BasicSTDIOStreamWrapper<T, typename>::Read(const Sys
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const System::Details::ArrayView\<uint8_t\>\& | Die Byte-Array-Ansicht, in die die gelesenen Bytes geschrieben werden sollen |
-| Offset | int32_t | Eine 0-basierte Position in **buffer**, an der das Schreiben beginnen soll |
-| count | int32_t | Die Anzahl der zu lesenden Bytes |
+| Puffer | const System::Details::ArrayView\<uint8_t\>\& | Die Byte‑Array‑Ansicht, in die die gelesenen Bytes geschrieben werden sollen |
+| Versatz | int32_t | Eine nullbasierte Position in **buffer**, an der das Schreiben beginnen soll |
+| Anzahl | int32_t | Die Anzahl der zu lesenden Bytes |
 
 ### ReturnValue
 

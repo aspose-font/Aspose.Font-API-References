@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::GetEnumerator-Methode"
+title: "System::Collections::Generic::List::GetEnumerator Methode"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::List::GetEnumerator-Methode. Gibt einen Enumerator zurück, um durch die Listenelemente in C++ zu iterieren."
+description: "System::Collections::Generic::List::GetEnumerator Methode. Gibt einen Enumerator zurück, um durch die Listenelemente in C++ zu iterieren."
 type: docs
 weight: 2700
 url: /de/cpp/system.collections.generic/list/getenumerator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/list/getenumerator/
 ## List::GetEnumerator method
 
 
-Ermittelt den Enumerator, um durch Listenelemente zu iterieren.
+Gibt einen Enumerator zurück, um durch die Listenelemente zu iterieren.
 
 ```cpp
 IEnumeratorPtr System::Collections::Generic::List<T>::GetEnumerator() override
@@ -19,7 +19,7 @@ IEnumeratorPtr System::Collections::Generic::List<T>::GetEnumerator() override
 
 ### ReturnValue
 
-Zeiger auf neu erstellten Enumerator.
+Zeiger auf den neu erstellten Enumerator.
 
 ## Siehe auch
 

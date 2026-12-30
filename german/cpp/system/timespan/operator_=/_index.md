@@ -2,7 +2,7 @@
 title: "System::TimeSpan::operator<= Methode"
 linktitle: "operator<="
 second_title: "Aspose.Font für C++"
-description: "Wie man die operator<=-Methode der System::TimeSpan-Klasse in C++ verwendet."
+description: "Wie man die operator<= Methode der System::TimeSpan Klasse in C++ verwendet."
 type: docs
 weight: 2800
 url: /de/cpp/system/timespan/operator_=/
@@ -37,11 +37,10 @@ bool System::TimeSpan::operator<=(TimeSpan value) const
 
 ### ReturnValue
 
-Wahr, wenn das vom aktuellen Objekt dargestellte Zeitintervall kürzer oder gleich dem vom **value** dargestellten Zeitintervall ist, sonst - falsch
+Wahr, wenn das vom aktuellen Objekt dargestellte Zeitintervall kürzer als oder gleich dem vom **value** dargestellten Zeitintervall ist, sonst - falsch
 
 ## Siehe auch
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -49,7 +48,7 @@ Wahr, wenn das vom aktuellen Objekt dargestellte Zeitintervall kürzer oder glei
 title: System::TimeSpan::operator>= Methode
 linktitle: operator>=
 second_title: Aspose.Font für C++
-description: 'Wie man die operator>=-Methode der System::TimeSpan-Klasse in C++ verwendet.'
+description: 'Wie man die operator>= Methode der System::TimeSpan Klasse in C++ verwendet.'
 type: docs
 weight: 3200
 url: /cpp/system/timespan/operator_=/
@@ -84,11 +83,10 @@ bool System::TimeSpan::operator>=(TimeSpan value) const
 
 ### ReturnValue
 
-Wahr, wenn das vom aktuellen Objekt dargestellte Zeitintervall länger oder gleich dem vom **value** dargestellten Zeitintervall ist, sonst - falsch
+Wahr, wenn das vom aktuellen Objekt dargestellte Zeitintervall länger als oder gleich dem vom **value** dargestellten Zeitintervall ist, sonst - falsch
 
 ## Siehe auch
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

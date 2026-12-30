@@ -2,7 +2,7 @@
 title: "System::Text::UTF7Encoding::operator== Methode"
 linktitle: "operator=="
 second_title: "Aspose.Font für C++"
-description: "System::Text::UTF7Encoding::operator== Methode. Vergleicht die Parameter von Codierungen in C++."
+description: "System::Text::UTF7Encoding::operator== Methode. Vergleicht die Parameter der Kodierungen in C++."
 type: docs
 weight: 1400
 url: /de/cpp/system.text/utf7encoding/operator==/
@@ -27,7 +27,6 @@ Wahr, wenn die Parameter übereinstimmen, sonst falsch.
 
 ## Siehe auch
 
-* Class [UTF7Encoding](../)
 * Class [UTF7Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

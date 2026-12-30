@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathExpression::Compile Methode"
-linktitle: "Compile"
+title: "System::Xml::XPath::XPathExpression::Compile-Methode"
+linktitle: "Kompilieren"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathExpression::Compile Methode. Kompiliert den angegebenen XPath-Ausdruck und gibt ein XPathExpression-Objekt zurück, das den XPath-Ausdruck in C++ darstellt."
+description: "System::Xml::XPath::XPathExpression::Compile-Methode. Kompiliert den angegebenen XPath-Ausdruck und gibt ein XPathExpression-Objekt zurück, das den XPath-Ausdruck in C++ darstellt."
 type: docs
 weight: 600
 url: /de/cpp/system.xml.xpath/xpathexpression/compile/
@@ -36,7 +36,7 @@ Ein [XPathExpression](../)-Objekt.
 ## XPathExpression::Compile(const String\&, const SharedPtr\<IXmlNamespaceResolver\>\&) method
 
 
-Kompiliert den angegebenen [XPath](../../)-Ausdruck, wobei das angegebene [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/)-Objekt für die Namensauflösung verwendet wird, und gibt ein [XPathExpression](../)-Objekt zurück, das den [XPath](../../)-Ausdruck darstellt.
+Kompiliert den angegebenen [XPath](../../)-Ausdruck, mit dem angegebenen [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/)-Objekt für die Namespace-Auflösung, und gibt ein [XPathExpression](../)-Objekt zurück, das den [XPath](../../)-Ausdruck darstellt.
 
 ```cpp
 static SharedPtr<XPathExpression> System::Xml::XPath::XPathExpression::Compile(const String &xpath, const SharedPtr<IXmlNamespaceResolver> &nsResolver)
@@ -46,7 +46,7 @@ static SharedPtr<XPathExpression> System::Xml::XPath::XPathExpression::Compile(c
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | xpath | const String\& | Ein [XPath](../../)-Ausdruck. |
-| nsResolver | const SharedPtr\<IXmlNamespaceResolver\>\& | Ein Objekt, das das [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/)-Interface für die Namensauflösung implementiert. |
+| nsResolver | const SharedPtr\<IXmlNamespaceResolver\>\& | Ein Objekt, das das [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/)-Interface für die Namespace-Auflösung implementiert. |
 
 ### ReturnValue
 

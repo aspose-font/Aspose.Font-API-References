@@ -1,8 +1,8 @@
 ---
 title: "System::Globalization::DateTimeFormatInfo::get_SortableDateTimePattern méthode"
-linktitle: "obtenir_ModèleDateHeureTriable"
+linktitle: "get_SortableDateTimePattern"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::DateTimeFormatInfo::get_SortableDateTimePattern méthode. Obtient le modèle de date et d'heure triable en C++."
+description: "System::Globalization::DateTimeFormatInfo::get_SortableDateTimePattern méthode. Obtient le modèle de date et d’heure triable en C++."
 type: docs
 weight: 2500
 url: /fr/cpp/system.globalization/datetimeformatinfo/get_sortabledatetimepattern/

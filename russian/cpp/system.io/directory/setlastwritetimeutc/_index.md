@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/directory/setlastwritetimeutc/
 ## Directory::SetLastWriteTimeUtc method
 
 
-Устанавливает время последней записи указанного объекта в формате UTC.
+Устанавливает время последней записи указанной сущности как время UTC.
 
 ```cpp
 static void System::IO::Directory::SetLastWriteTimeUtc(const String &path, DateTime date)
@@ -19,8 +19,8 @@ static void System::IO::Directory::SetLastWriteTimeUtc(const String &path, DateT
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Объект, время последней записи которого нужно установить |
-| date | DateTime | Объект [DateTime](../../../system/datetime/) , представляющий время, которое нужно установить как UTC‑время |
+| path | const String\& | Объект, время последней записи которого необходимо установить |
+| date | DateTime | Объект [DateTime](../../../system/datetime/) , представляющий время, которое нужно установить как UTC |
 
 ## См. также
 

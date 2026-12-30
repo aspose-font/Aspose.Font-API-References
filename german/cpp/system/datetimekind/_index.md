@@ -2,9 +2,9 @@
 title: "System::DateTimeKind Enum"
 linktitle: "DateTimeKind"
 second_title: "Aspose.Font für C++"
-description: "System::DateTimeKind Enum. Aufzählungswerte, die die Arten von Datum und Uhrzeit in C++ darstellen."
+description: "System::DateTimeKind Enum. Enumerationswerte, die die Arten von Datum und Uhrzeit in C++ darstellen."
 type: docs
-weight: 8000
+weight: 8900
 url: /de/cpp/system/datetimekind/
 ---
 ## DateTimeKind enum
@@ -20,7 +20,7 @@ enum class DateTimeKind
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Nicht angegeben | 0 | Nicht spezifizierte Art. |
+| Unspecified | 0 | Unbestimmte Art. |
 | Utc | 1 | UTC-Zeit. |
 | Local | 2 | Lokale Zeit. |
 

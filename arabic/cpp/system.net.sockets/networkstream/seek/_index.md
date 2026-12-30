@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Sockets::NetworkStream::Seek"
-linktitle: "تحريك"
+title: "System::Net::Sockets::NetworkStream::Seek method"
+linktitle: "Seek"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Seek في System::Net::Sockets::NetworkStream. تحدد موضع الدفق الممثل بالكائن الحالي في C++."
+description: "System::Net::Sockets::NetworkStream::Seek method. يضبط موضع الدفق الممثل بالكيان الحالي في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.net.sockets/networkstream/seek/
@@ -19,8 +19,8 @@ int64_t System::Net::Sockets::NetworkStream::Seek(int64_t offset, IO::SeekOrigin
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| إزاحة | int64_t | الإزاحة بالبايت بالنسبة إلى موضع محدد بواسطة **origin** |
-| origin | IO::SeekOrigin | يحدد الموضع الذي تُحسب منه الإزاحة والاتجاه الذي تُحسب إليه. |
+| الإزاحة | int64_t | الإزاحة بالبايت نسبةً إلى موضع محدد بواسطة **origin** |
+| origin | IO::SeekOrigin | يحدد الموضع الذي يُحسب منه الإزاحة والاتجاه الذي تُحسب نحوه الإزاحة |
 
 ### ReturnValue
 

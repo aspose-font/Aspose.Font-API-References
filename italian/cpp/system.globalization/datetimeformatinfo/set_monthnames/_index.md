@@ -1,8 +1,8 @@
 ---
-title: "metodo System::Globalization::DateTimeFormatInfo::set_MonthNames"
+title: "System::Globalization::DateTimeFormatInfo::set_MonthNames metodo"
 linktitle: "set_MonthNames"
 second_title: "Aspose.Font per C++"
-description: "metodo System::Globalization::DateTimeFormatInfo::set_MonthNames. Imposta i nomi dei mesi in C++."
+description: "System::Globalization::DateTimeFormatInfo::set_MonthNames method. Imposta i nomi dei mesi in C++."
 type: docs
 weight: 5600
 url: /it/cpp/system.globalization/datetimeformatinfo/set_monthnames/
@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_MonthNames(const ArrayPtr<St
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) dei nomi dei mesi, a partire da gennaio. |
+| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) di nomi dei mesi, a partire da gennaio. |
 
 ## Vedi anche
 

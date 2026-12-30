@@ -1,25 +1,25 @@
 ---
-title: "System::ObjectExt::UnknownIsNull method"
+title: "Metodo System::ObjectExt::UnknownIsNull"
 linktitle: "UnknownIsNull"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::ObjectExt::UnknownIsNull. Verifica se l'oggetto di tipo sconosciuto è nullptr. Sovraccarico per tipi non scalari in C++."
+description: "Metodo System::ObjectExt::UnknownIsNull. Verifica se l'oggetto di tipo sconosciuto è nullptr. Sovraccarico per tipi scalari in C++."
 type: docs
-weight: 1800
+weight: 1900
 url: /it/cpp/system/objectext/unknownisnull/
 ---
 ## ObjectExt::UnknownIsNull(T) method
 
 
-Verifica se l'oggetto di tipo sconosciuto è nullptr. Sovraccarico per tipi non scalari.
+Verifica se l'oggetto di tipo sconosciuto è nullptr. Sovraccarico per i tipi scalari.
 
 ```cpp
-template<typename T> static std::enable_if<!std::is_scalar<T>::value, bool>::type System::ObjectExt::UnknownIsNull(T obj)
+template<typename T> static std::enable_if<std::is_scalar<T>::value, bool>::type System::ObjectExt::UnknownIsNull(T obj)
 ```
 
 
 | Parametro | Descrizione |
 | --- | --- |
-| T | tipo [Object](../../object/). |
+| T | Tipo [Object](../../object/). |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
@@ -27,7 +27,7 @@ template<typename T> static std::enable_if<!std::is_scalar<T>::value, bool>::typ
 
 ### ReturnValue
 
-Vero se 'obj == nullptr' è vero, falso altrimenti.
+Restituisce sempre false.
 
 ## Vedi anche
 
@@ -37,16 +37,16 @@ Vero se 'obj == nullptr' è vero, falso altrimenti.
 ## ObjectExt::UnknownIsNull(T) method
 
 
-Verifica se l'oggetto di tipo sconosciuto è nullptr. Sovraccarico per tipi scalari.
+Verifica se l'oggetto di tipo sconosciuto è nullptr. Sovraccarico per i tipi non scalari.
 
 ```cpp
-template<typename T> static std::enable_if<std::is_scalar<T>::value, bool>::type System::ObjectExt::UnknownIsNull(T obj)
+template<typename T> static std::enable_if<!std::is_scalar<T>::value, bool>::type System::ObjectExt::UnknownIsNull(T obj)
 ```
 
 
 | Parametro | Descrizione |
 | --- | --- |
-| T | tipo [Object](../../object/). |
+| T | Tipo [Object](../../object/). |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
@@ -54,7 +54,7 @@ template<typename T> static std::enable_if<std::is_scalar<T>::value, bool>::type
 
 ### ReturnValue
 
-Restituisce sempre false.
+Vero se 'obj == nullptr' è vero, falso altrimenti.
 
 ## Vedi anche
 

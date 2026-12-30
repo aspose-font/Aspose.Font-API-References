@@ -1,8 +1,8 @@
 ---
-title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::remove_empty_callbacks Methode"
+title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::remove_empty_callbacks method"
 linktitle: "remove_empty_callbacks"
 second_title: "Aspose.Font für C++"
-description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::remove_empty_callbacks Methode. Entfernt enthaltene Callbacks, die leer sind (nichts tatsächlich aufrufen), in C++."
+description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::remove_empty_callbacks method. Entfernt enthaltene Callbacks, die leer sind (tatsächlich nichts aufrufen) in C++."
 type: docs
 weight: 2000
 url: /de/cpp/system/multicastdelegate_returntype(argumenttypes...)_/remove_empty_callbacks/
@@ -10,7 +10,7 @@ url: /de/cpp/system/multicastdelegate_returntype(argumenttypes...)_/remove_empty
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::remove_empty_callbacks method
 
 
-Bereinigt enthaltene Callbacks, die leer sind (tatsächlich nichts aufrufen).
+Entfernt enthaltene Callbacks, die leer sind (nichts aufrufen).
 
 ```cpp
 void System::MulticastDelegate<ReturnType(ArgumentTypes...)>::remove_empty_callbacks() const

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::WarningHeaderValue::get_Agent method"
+title: "System::Net::Http::Headers::WarningHeaderValue::get_Agent метод"
 linktitle: "get_Agent"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::WarningHeaderValue::get_Agent method. Возвращает хост, привязанный к предупреждению, в C++."
+description: "System::Net::Http::Headers::WarningHeaderValue::get_Agent метод. Возвращает хост, прикреплённый к предупреждению, в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.net.http.headers/warningheadervalue/get_agent/
@@ -19,7 +19,7 @@ String System::Net::Http::Headers::WarningHeaderValue::get_Agent()
 
 ### ReturnValue
 
-Хост, привязанный к предупреждению.
+Хост, прикреплённый к предупреждению.
 
 ## См. также
 

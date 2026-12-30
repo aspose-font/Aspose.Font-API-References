@@ -1,8 +1,8 @@
 ---
-title: "System::String::IsNullOrEmpty méthode"
+title: "Méthode System::String::IsNullOrEmpty"
 linktitle: "IsNullOrEmpty"
 second_title: "Aspose.Font pour C++"
-description: "System::String::IsNullOrEmpty méthode. Vérifie si la chaîne est vide ou est considérée comme nulle en C++."
+description: "Méthode System::String::IsNullOrEmpty. Vérifie si la chaîne est vide ou est considérée comme nulle en C++."
 type: docs
 weight: 2300
 url: /fr/cpp/system/string/isnullorempty/
@@ -19,7 +19,7 @@ bool System::String::IsNullOrEmpty() const
 
 ### ReturnValue
 
-vrai si la chaîne est vide ou nulle, faux sinon.
+true si la chaîne est vide ou nulle, false sinon.
 
 ## Voir aussi
 
@@ -42,11 +42,10 @@ static bool System::String::IsNullOrEmpty(const String &str)
 
 ### ReturnValue
 
-vrai si la chaîne est nulle ou vide, faux sinon.
+true si la chaîne est nulle ou vide, false sinon.
 
 ## Voir aussi
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::FromBase64Transform::FromBase64Transform Konstruktor"
+title: "System::Security::Cryptography::FromBase64Transform::FromBase64Transform-Konstruktor"
 linktitle: "FromBase64Transform"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::FromBase64Transform::FromBase64Transform Konstruktor. Konstruktor in C++."
+description: "System::Security::Cryptography::FromBase64Transform::FromBase64Transform-Konstruktor. Konstruktor in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.security.cryptography/frombase64transform/frombase64transform/
@@ -33,7 +33,7 @@ System::Security::Cryptography::FromBase64Transform::FromBase64Transform(FromBas
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Leerzeichen | FromBase64TransformMode | Gibt an, ob der Leerzeichen-Behandlungsmodus |
+| Leerzeichen | FromBase64TransformMode | Gibt an, ob der Leerzeichenverarbeitungsmodus |
 
 ## Siehe auch
 

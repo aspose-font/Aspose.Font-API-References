@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::operator= méthode"
+title: "méthode System::SmartPtr::operator="
 linktitle: "operator="
 second_title: "Aspose.Font pour C++"
-description: "System::SmartPtr::operator= méthode. Copie‑assigne l’objet SmartPtr. Effectue les conversions de type requises en C++."
+description: "méthode System::SmartPtr::operator=. Copie-assigne l'objet SmartPtr. Effectue les conversions de type requises en C++."
 type: docs
 weight: 2800
 url: /fr/cpp/system/smartptr/operator=/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/smartptr/operator=/
 ## SmartPtr::operator=(const SmartPtr\<Q\>\&) method
 
 
-Copie‑assigne l’objet [SmartPtr](../). Effectue les conversions de type requises.
+Copie-assigne l'objet [SmartPtr](../). Effectue les conversions de type requises.
 
 ```cpp
 template<typename Q> SmartPtr_ & System::SmartPtr<T>::operator=(const SmartPtr<Q> &x)
@@ -19,11 +19,11 @@ template<typename Q> SmartPtr_ & System::SmartPtr<T>::operator=(const SmartPtr<Q
 
 | Paramètre | Description |
 | --- | --- |
-| Q | Type de l’objet pointé par x. |
+| Q | Type de l'objet pointé par x. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| x | const SmartPtr\<Q\>\& | Pointeur pour copie‑assignation. |
+| x | const SmartPtr\<Q\>\& | Pointeur à copier-assigner. |
 
 ### ReturnValue
 
@@ -33,13 +33,12 @@ Référence à cet objet.
 
 * Typedef [SmartPtr_](../smartptr_/)
 * Class [SmartPtr](../)
-* Class [SmartPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## SmartPtr::operator=(const SmartPtr_\&) method
 
 
-Copie‑assigne l’objet [SmartPtr](../).
+Copie-assigne l'objet [SmartPtr](../).
 
 ```cpp
 SmartPtr_ & System::SmartPtr<T>::operator=(const SmartPtr_ &x)
@@ -48,7 +47,7 @@ SmartPtr_ & System::SmartPtr<T>::operator=(const SmartPtr_ &x)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| x | const SmartPtr_\& | Pointeur pour copie‑assignation. |
+| x | const SmartPtr_\& | Pointeur à copier-assigner. |
 
 ### ReturnValue
 
@@ -63,7 +62,7 @@ Référence à cet objet.
 ## SmartPtr::operator=(Pointee_ *) method
 
 
-Assigne un pointeur brut à l’objet [SmartPtr](../).
+Assigne un pointeur brut à l'objet [SmartPtr](../).
 
 ```cpp
 SmartPtr_ & System::SmartPtr<T>::operator=(Pointee_ *p)
@@ -88,7 +87,7 @@ Référence à cet objet.
 ## SmartPtr::operator=(SmartPtr_\&&) method
 
 
-Déplace‑assigne l’objet [SmartPtr](../). x devient inutilisable.
+Effectue une assignation par déplacement de l'objet [SmartPtr](../). x devient inutilisable.
 
 ```cpp
 SmartPtr_ & System::SmartPtr<T>::operator=(SmartPtr_ &&x) noexcept
@@ -97,7 +96,7 @@ SmartPtr_ & System::SmartPtr<T>::operator=(SmartPtr_ &&x) noexcept
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| x | SmartPtr_\&& | Pointeur pour déplacement‑assignation. |
+| x | SmartPtr_\&& | Pointeur pour assignation par déplacement. |
 
 ### ReturnValue
 

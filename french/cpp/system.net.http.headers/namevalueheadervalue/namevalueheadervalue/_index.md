@@ -33,7 +33,7 @@ System::Net::Http::Headers::NameValueHeaderValue::NameValueHeaderValue(String na
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom de l'en-tête. |
+| nom | Chaîne | Le nom de l'en-tête. |
 
 ## Voir aussi
 
@@ -53,8 +53,8 @@ System::Net::Http::Headers::NameValueHeaderValue::NameValueHeaderValue(String na
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom de l'en-tête. |
-| valeur | String | La valeur de l'en-tête. |
+| nom | Chaîne | Le nom de l'en-tête. |
+| valeur | Chaîne | La valeur de l'en-tête. |
 
 ## Voir aussi
 

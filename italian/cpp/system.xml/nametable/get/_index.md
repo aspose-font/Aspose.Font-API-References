@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::NameTable::Get method"
-linktitle: "Ottieni"
+title: "Metodo System::Xml::NameTable::Get"
+linktitle: "Get"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::NameTable::Get method. Restituisce la stringa atomizzata contenente gli stessi caratteri dell'intervallo specificato di caratteri nell'array fornito in C++."
+description: "Metodo System::Xml::NameTable::Get. Restituisce la stringa atomizzata contenente gli stessi caratteri dell'intervallo specificato di caratteri nell'array fornito in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml/nametable/get/
@@ -19,13 +19,13 @@ const String & System::Xml::NameTable::Get(const ArrayPtr<char16_t> &key, int32_
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| chiave | const ArrayPtr\<char16_t\>\& | L'array di caratteri contenente il nome da trovare. |
+| key | const ArrayPtr\<char16_t\>\& | L'array di caratteri contenente il nome da trovare. |
 | start | int32_t | L'indice basato su zero nell'array che specifica il primo carattere del nome. |
 | len | int32_t | Il numero di caratteri nel nome. |
 
 ### ReturnValue
 
-La stringa atomizzata o **nullptr** se la stringa non è ancora stata atomizzata. Se **len** è zero, viene restituito [String::Empty](../../../system/string/empty/).
+La stringa atomizzata o **nullptr** se la stringa non è ancora stata atomizzata. Se **len** è zero, viene restituita [String::Empty](../../../system/string/empty/).
 
 ## Vedi anche
 
@@ -46,7 +46,7 @@ const String & System::Xml::NameTable::Get(const String &value) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Il nome da trovare. |
+| valore | const String\\& | Il nome da trovare. |
 
 ### ReturnValue
 

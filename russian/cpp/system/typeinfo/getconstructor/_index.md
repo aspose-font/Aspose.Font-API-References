@@ -1,10 +1,10 @@
 ---
-title: "System::TypeInfo::GetConstructor метод"
+title: "Метод System::TypeInfo::GetConstructor"
 linktitle: "GetConstructor"
 second_title: "Aspose.Font для C++"
-description: "System::TypeInfo::GetConstructor метод. Ищет публичный конструктор экземпляра, параметры которого соответствуют типам в указанном массиве в C++."
+description: "Метод System::TypeInfo::GetConstructor. Ищет публичный конструктор экземпляра, параметры которого соответствуют типам в указанном массиве в C++."
 type: docs
-weight: 2800
+weight: 3000
 url: /ru/cpp/system/typeinfo/getconstructor/
 ---
 ## TypeInfo::GetConstructor method
@@ -21,7 +21,6 @@ SharedPtr<System::Reflection::ConstructorInfo> System::TypeInfo::GetConstructor(
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [ConstructorInfo](../../../system.reflection/constructorinfo/)
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

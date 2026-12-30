@@ -17,13 +17,13 @@ public override double MeasureString(string unicode, double fontSize)
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | unicode | String | Unicode 字符串。 |
-| fontSize | Double | 字体大小。 |
+| fontSize | 双精度 | 字体大小。 |
 
 ### 返回值
 
 字符串宽度。
 
-### 另见
+### 另请参阅
 
 * class [TtfFontMetrics](../)
 * namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)
@@ -42,13 +42,13 @@ public double MeasureString(uint[] charCodes, double fontSize)
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | charCodes | UInt32[] | 文本字符串表示为字符代码数组。 |
-| fontSize | Double | 字体大小。 |
+| fontSize | 双精度 | 字体大小。 |
 
 ### 返回值
 
 字符串宽度。
 
-### 另见
+### 另请参阅
 
 * class [TtfFontMetrics](../)
 * namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)

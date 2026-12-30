@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::HMAC::Create méthode"
-linktitle: "Créer"
+linktitle: "Create"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::HMAC::Create méthode. NON IMPLEMENTÉ en C++."
 type: docs

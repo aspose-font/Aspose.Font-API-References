@@ -2,7 +2,7 @@
 title: "System::DynamicWeakPtr::Reference::~Reference metodo"
 linktitle: "~Reference"
 second_title: "Aspose.Font per C++"
-description: "System::DynamicWeakPtr::Reference::~Reference metodo. Distrugge il riferimento. Assicura la chiamata a Apply() sullo smart pointer referenziato in C++."
+description: "System::DynamicWeakPtr::Reference::~Reference metodo. Distrugge il riferimento. Garantisce la chiamata a Apply() sullo smart pointer referenziato in C++."
 type: docs
 weight: 200
 url: /it/cpp/system/dynamicweakptr/reference/~reference/

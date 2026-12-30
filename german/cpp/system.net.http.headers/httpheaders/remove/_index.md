@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpHeaders::Remove Methode"
 linktitle: "Entfernen"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpHeaders::Remove-Methode. Versucht, ein Element anhand des angegebenen Namens in C++ zu entfernen."
+description: "System::Net::Http::Headers::HttpHeaders::Remove Methode. Versucht, ein Element anhand des angegebenen Namens in C++ zu entfernen."
 type: docs
 weight: 1200
 url: /de/cpp/system.net.http.headers/httpheaders/remove/
@@ -23,7 +23,7 @@ bool System::Net::Http::Headers::HttpHeaders::Remove(String name)
 
 ### ReturnValue
 
-True, wenn das Element erfolgreich entfernt wurde, sonst false.
+Wahr, wenn das Element erfolgreich entfernt wurde, sonst falsch.
 
 ## Siehe auch
 

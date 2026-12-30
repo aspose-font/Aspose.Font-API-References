@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IEnumerable::GetEnumerator طريقة"
+title: "طريقة System::Collections::IEnumerable::GetEnumerator"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::IEnumerable::GetEnumerator طريقة. معلومات RTTI في C++."
+description: "طريقة System::Collections::IEnumerable::GetEnumerator. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections/ienumerable/getenumerator/
@@ -19,7 +19,7 @@ virtual SharedPtr<System::Collections::IEnumerator> System::Collections::IEnumer
 ## ملاحظات
 
 
-يعيد مُعدِّدًا يتنقل عبر مجموعة.
+يرجع مكرّرًا يتنقل عبر مجموعة.
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

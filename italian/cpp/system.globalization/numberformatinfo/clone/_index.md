@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::Clone metodo"
-linktitle: "Clona"
+title: "Metodo Clone di System::Globalization::NumberFormatInfo"
+linktitle: "Clone"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::NumberFormatInfo::Clone metodo. Clona le informazioni di formattazione in C++."
+description: "Metodo Clone di System::Globalization::NumberFormatInfo. Clona le informazioni di formato in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.globalization/numberformatinfo/clone/
@@ -24,7 +24,6 @@ Nuovo oggetto copiato dall'attuale [NumberFormatInfo](../).
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [NumberFormatInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

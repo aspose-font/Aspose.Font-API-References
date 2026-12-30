@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::Schema::XmlSchemaValidator::ValidateEndOfAttributes"
+title: "System::Xml::Schema::XmlSchemaValidator::ValidateEndOfAttributes method"
 linktitle: "ValidateEndOfAttributes"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Schema::XmlSchemaValidator::ValidateEndOfAttributes. Проверяет, присутствуют ли все обязательные атрибуты в контексте элемента, и подготавливает объект XmlSchemaValidator для проверки дочернего содержимого элемента в C++."
+description: "System::Xml::Schema::XmlSchemaValidator::ValidateEndOfAttributes method. Проверяет, присутствуют ли все обязательные атрибуты в контексте элемента, и подготавливает объект XmlSchemaValidator для проверки дочернего содержимого элемента в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system.xml.schema/xmlschemavalidator/validateendofattributes/

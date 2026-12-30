@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlEntityReference::get_IsReadOnly"
+title: "System::Xml::XmlEntityReference::get_IsReadOnly metodo"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlEntityReference::get_IsReadOnly. Restituisce un valore che indica se il nodo è di sola lettura in C++."
+description: "System::Xml::XmlEntityReference::get_IsReadOnly metodo. Restituisce un valore che indica se il nodo è di sola lettura in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml/xmlentityreference/get_isreadonly/

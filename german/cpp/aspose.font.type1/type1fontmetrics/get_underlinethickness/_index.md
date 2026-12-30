@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1FontMetrics::get_UnderlineThickness Methode"
+title: "Aspose::Font::Type1::Type1MetricFont::get_UnderlineThickness Methode"
 linktitle: "get_UnderlineThickness"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Type1::Type1FontMetrics::get_UnderlineThickness Methode. Gibt den Unterstreichungsdickenwert in C++ zurück."
+description: "Aspose::Font::Type1::Type1MetricFont::get_UnderlineThickness Methode. Gibt den Unterstreichungs-Dicke-Wert in C++ zurück."
 type: docs
 weight: 1000
 url: /de/cpp/aspose.font.type1/type1fontmetrics/get_underlinethickness/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.type1/type1fontmetrics/get_underlinethickness/
 ## Type1FontMetrics::get_UnderlineThickness method
 
 
-Liefert den Unterstreichungsdickenwert.
+Liefert den Wert der Unterstreichungsstärke.
 
 ```cpp
 double Aspose::Font::Type1::Type1FontMetrics::get_UnderlineThickness() const

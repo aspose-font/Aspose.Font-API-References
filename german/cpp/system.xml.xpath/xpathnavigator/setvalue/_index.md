@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::SetValue-Methode"
+title: "System::Xml::XPath::XPathNavigator::SetValue Methode"
 linktitle: "SetValue"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::SetValue-Methode. Setzt den Wert des aktuellen Knotens in C++."
+description: "System::Xml::XPath::XPathNavigator::SetValue Methode. Setzt den Wert des aktuellen Knotens in C++."
 type: docs
 weight: 7900
 url: /de/cpp/system.xml.xpath/xpathnavigator/setvalue/

@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.cffdataproviders/topdictdataprovider/setpostscriptsid/
 ## TopDictDataProvider::SetPostScriptSid method
 
 
-Обновляет значение SID (идентификатор строки) для поля PostScript в данных CFF Top DICT.
+Обновляет значение SID(string identifier) для поля PostScript в данных CFF Top DICT.
 
 ```cpp
 void Aspose::Font::CffDataProviders::TopDictDataProvider::SetPostScriptSid(int32_t sid)

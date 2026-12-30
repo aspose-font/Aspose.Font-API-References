@@ -1,8 +1,8 @@
 ---
 title: "metodo System::Uri::IsHexEncoding"
-linktitle: "IsHexEncoding"
+linktitle: "IsHexEncoding."
 second_title: "Aspose.Font per C++"
-description: "metodo System::Uri::IsHexEncoding. Determina se un carattere nella stringa specificata alla posizione specificata è codificato esadecimale in C++."
+description: "metodo System::Uri::IsHexEncoding. Determina se un carattere nella stringa specificata alla posizione specificata è codificato in esadecimale in C++."
 type: docs
 weight: 4200
 url: /it/cpp/system/uri/ishexencoding/
@@ -19,12 +19,12 @@ static bool System::Uri::IsHexEncoding(const String &pattern, int32_t index)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| pattern | const String\& | La stringa da verificare |
-| indice | int32_t | Posizione a indice zero del carattere da testare |
+| modello | const String\\& | La stringa da verificare |
+| indice | int32_t | Posizione a base zero del carattere da testare |
 
 ### ReturnValue
 
-True se il carattere specificato è codificato esadecimale, altrimenti - false
+True se il carattere specificato è codificato in esadecimale, altrimenti - false
 
 ## Vedi anche
 

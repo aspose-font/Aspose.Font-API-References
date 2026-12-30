@@ -2,7 +2,7 @@
 title: "System::Net::IPAddress::HostToNetworkOrder Methode"
 linktitle: "HostToNetworkOrder"
 second_title: "Aspose.Font für C++"
-description: "System::Net::IPAddress::HostToNetworkOrder Methode. Konvertiert die angegebene Host‑Byte‑Reihenfolge in die entsprechende Netzwerk‑Byte‑Reihenfolge in C++."
+description: "System::Net::IPAddress::HostToNetworkOrder Methode. Konvertiert die angegebene Host-Byte-Reihenfolge in die entsprechende Netzwerk-Byte-Reihenfolge in C++."
 type: docs
 weight: 1800
 url: /de/cpp/system.net/ipaddress/hosttonetworkorder/
@@ -23,7 +23,7 @@ static int16_t System::Net::IPAddress::HostToNetworkOrder(int16_t host)
 
 ### ReturnValue
 
-Die entsprechende Netzwerk‑Byte‑Reihenfolge.
+Die entsprechende Netzwerk-Byte-Reihenfolge.
 
 ## Siehe auch
 
@@ -46,7 +46,7 @@ static int32_t System::Net::IPAddress::HostToNetworkOrder(int32_t host)
 
 ### ReturnValue
 
-Die entsprechende Netzwerk‑Byte‑Reihenfolge.
+Die entsprechende Netzwerk-Byte-Reihenfolge.
 
 ## Siehe auch
 
@@ -69,7 +69,7 @@ static int64_t System::Net::IPAddress::HostToNetworkOrder(int64_t host)
 
 ### ReturnValue
 
-Die entsprechende Netzwerk‑Byte‑Reihenfolge.
+Die entsprechende Netzwerk-Byte-Reihenfolge.
 
 ## Siehe auch
 

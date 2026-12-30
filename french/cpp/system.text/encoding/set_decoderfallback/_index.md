@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Text::Encoding::set_DecoderFallback"
+title: "System::Text::Encoding::set_DecoderFallback méthode"
 linktitle: "set_DecoderFallback"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Text::Encoding::set_DecoderFallback. Définit le repli du décodeur en C++."
+description: "System::Text::Encoding::set_DecoderFallback méthode. Définit le repli du décodeur en C++."
 type: docs
 weight: 2800
 url: /fr/cpp/system.text/encoding/set_decoderfallback/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.text/encoding/set_decoderfallback/
 ## Encoding::set_DecoderFallback method
 
 
-Définit le repli du décodage.
+Définit le repli du décodeur.
 
 ```cpp
 void System::Text::Encoding::set_DecoderFallback(const DecoderFallbackPtr &value)

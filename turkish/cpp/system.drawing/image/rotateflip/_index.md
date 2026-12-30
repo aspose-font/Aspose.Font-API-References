@@ -1,16 +1,16 @@
 ---
-title: "System::Drawing::Image::RotateFlip yöntemi"
+title: "System::Drawing::Image::RotateFlip metodu"
 linktitle: "RotateFlip"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Image::RotateFlip yöntemi. Görüntüyü 90 derecelik katlara döndür ve C++'ta çevir."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Image::RotateFlip yöntemi. Görüntüyü 90 derecelik katlara döndürür ve C++'ta çevirir."
 type: docs
-weight: 2100
+weight: 2200
 url: /tr/cpp/system.drawing/image/rotateflip/
 ---
 ## Image::RotateFlip method
 
 
-Görüntüyü 90 derecelik katlara döndür ve çevir.
+Görüntüyü 90 derecenin katları kadar döndür ve çevir.
 
 ```cpp
 virtual void System::Drawing::Image::RotateFlip(RotateFlipType rotate_flip_type)

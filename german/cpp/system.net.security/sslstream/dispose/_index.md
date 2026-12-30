@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Security::SslStream::Dispose Methode"
+title: "System::Net::Security::SslStream::Dispose-Methode"
 linktitle: "Dispose"
 second_title: "Aspose.Font für C++"
 description: "System::Net::Security::SslStream::Dispose Methode. Gibt alle vom aktuellen Objekt verwendeten Ressourcen frei und schließt den Stream in C++."

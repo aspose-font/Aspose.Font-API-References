@@ -1,8 +1,8 @@
 ---
-title: "System::Web::HttpUtility класс"
+title: "Класс System::Web::HttpUtility"
 linktitle: "HttpUtility"
 second_title: "Aspose.Font для C++"
-description: "System::Web::HttpUtility класс. Сервисный класс, который кодирует и декодирует части URL в и из шестнадцатеричных escape‑фрагментов в C++."
+description: "Класс System::Web::HttpUtility. Сервисный класс, который кодирует и декодирует части URL в и из шестнадцатеричных escape‑фрагментов в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.web/httputility/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.web/httputility/
 ## HttpUtility class
 
 
-Сервисный класс, который кодирует и декодирует части URL в шестнадцатеричные escape‑фрагменты и обратно.
+Сервисный класс, который кодирует и декодирует части URL в/из шестнадцатеричных escape‑фрагментов.
 
 ```cpp
 class HttpUtility : public System::Object
@@ -30,7 +30,7 @@ class HttpUtility : public System::Object
 | static [UrlDecode](./urldecode/)(const System::ArrayPtr\<uint8_t\>\&, const System::SharedPtr\<Text::Encoding\>\&) | Декодирует фрагмент URI из массива байтов. |
 | static [UrlDecode](./urldecode/)(const System::ArrayPtr\<uint8_t\>\&, int32_t, int32_t, const System::SharedPtr\<Text::Encoding\>\&) | Декодирует фрагмент URI из массива байтов. |
 | static [UrlDecodeToBytes](./urldecodetobytes/)(const System::ArrayPtr\<uint8_t\>\&) | Декодирует фрагмент URI из массива байтов. |
-| static [UrlDecodeToBytes](./urldecodetobytes/)(const String\&) | Декодирует фрагмент URI из строки байтов. |
+| static [UrlDecodeToBytes](./urldecodetobytes/)(const String\&) | Декодирует фрагмент URI из байтовой строки. |
 | static [UrlDecodeToBytes](./urldecodetobytes/)(const String\&, const System::SharedPtr\<Text::Encoding\>\&) | Декодирует фрагмент URI из строки. |
 | static [UrlDecodeToBytes](./urldecodetobytes/)(const System::ArrayPtr\<uint8_t\>\&, int32_t, int32_t) | Декодирует фрагмент URI из массива байтов. |
 | static [UrlEncode](./urlencode/)(String) | Кодирует фрагмент URI. |

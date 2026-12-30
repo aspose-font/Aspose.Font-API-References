@@ -19,7 +19,7 @@ System::SharedPtr<Collections::Generic::IEnumerable<String>> System::Net::Http::
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя заголовка. |
+| name | Строка | Имя заголовка. |
 
 ### ReturnValue
 

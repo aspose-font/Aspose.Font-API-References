@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/gregoriancalendar/getmonth/
 ## GregorianCalendar::GetMonth method
 
 
-Liefert den Monat für den angegebenen Zeitpunkt.
+Ermittelt den Monat für den angegebenen Zeitpunkt.
 
 ```cpp
 int System::Globalization::GregorianCalendar::GetMonth(DateTime time) const override

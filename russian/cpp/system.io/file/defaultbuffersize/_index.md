@@ -1,8 +1,8 @@
 ---
-title: "Поле System::IO::File::DefaultBufferSize"
+title: "System::IO::File::DefaultBufferSize поле"
 linktitle: "DefaultBufferSize"
 second_title: "Aspose.Font для C++"
-description: "Поле System::IO::File::DefaultBufferSize. Значение по умолчанию количества байтов, буферизуемых при чтении из файла и записи в файл в C++."
+description: "System::IO::File::DefaultBufferSize поле. Значение по умолчанию количества байтов, буферизуемых при чтении и записи файла в C++."
 type: docs
 weight: 3800
 url: /ru/cpp/system.io/file/defaultbuffersize/

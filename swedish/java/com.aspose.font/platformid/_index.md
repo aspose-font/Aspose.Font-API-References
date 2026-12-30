@@ -1,9 +1,9 @@
 ---
 title: "PlatformId"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar PlatformId-enumeration."
+description: "Representerar PlatformId-uppräkning."
 type: docs
-weight: 141
+weight: 152
 url: /sv/java/com.aspose.font/platformid/
 ---
 **Inheritance:**
@@ -12,12 +12,12 @@ java.lang.Object, java.lang.Enum
 public enum PlatformId extends Enum<PlatformId>
 ```
 
-Representerar PlatformId-enumeration.
+Representerar PlatformId-uppräkning.
 ## Fält
 
 | Fält | Beskrivning |
 | --- | --- |
-| [ISO](#ISO) | Value2 Apple-spec: (reserverad; får inte användas) MS-spec: ISO‑kodning. |
+| [ISO](#ISO) | Value2 Apple‑spec: (reserverad; får ej användas) MS‑spec: ISO‑kodning. |
 | [Macintosh](#Macintosh) | Value 1 Macintosh Script Manager‑kod. |
 | [Microsoft](#Microsoft) | Value 3 Microsoft‑kodning. |
 | [Unicode](#Unicode) | Value 0 Unicode |
@@ -48,7 +48,7 @@ public static final PlatformId ISO
 ```
 
 
-Value2 Apple-spec: (reserverad; får inte användas) MS-spec: ISO‑kodning. Observera att plattforms‑ID 2 (ISO) har avskrivits sedan OpenType‑specifikationen v1.3. Den var avsedd att representera ISO/IEC 10646, i motsats till Unicode; båda standarderna har identiska teckenkodstilldelningar.
+Value2 Apple‑spec: (reserverad; får ej användas) MS‑spec: ISO‑kodning. Observera att plattforms‑ID 2 (ISO) har föråldrats sedan OpenType‑specifikationen v1.3. Den var avsedd att representera ISO/IEC 10646, i motsats till Unicode; båda standarderna har identiska teckenkodstilldelningar
 
 ### Macintosh {#Macintosh}
 ```

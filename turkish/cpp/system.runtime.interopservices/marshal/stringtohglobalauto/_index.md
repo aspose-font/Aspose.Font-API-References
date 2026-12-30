@@ -1,10 +1,10 @@
 ---
-title: "System::Runtime::InteropServices::Marshal::StringToHGlobalAuto yöntemi"
+title: "System::Runtime::InteropServices::Marshal::StringToHGlobalAuto metodu"
 linktitle: "StringToHGlobalAuto"
-second_title: "Aspose.Font için C++"
-description: "System::Runtime::InteropServices::Marshal::StringToHGlobalAuto yöntemi. Belirtilen dize içeriğini yönetilmeyen belleğe kopyalar, gerektiğinde C++'ta ANSI formatına dönüştürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Runtime::InteropServices::Marshal::StringToHGlobalAuto metodu. Belirtilen dize içeriğini yönetilmeyen belleğe kopyalar, gerekirse C++'de ANSI formatına dönüştürür."
 type: docs
-weight: 1500
+weight: 1700
 url: /tr/cpp/system.runtime.interopservices/marshal/stringtohglobalauto/
 ---
 ## Marshal::StringToHGlobalAuto method

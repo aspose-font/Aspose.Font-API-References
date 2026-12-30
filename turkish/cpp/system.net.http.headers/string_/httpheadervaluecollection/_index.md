@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::HttpHeaderValueCollection metodu"
 linktitle: "HttpHeaderValueCollection"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::Net::Http::Headers::HttpHeaderValueCollection< System::String > sınıfının HttpHeaderValueCollection metodunu nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "C++'da System::Net::Http::Headers::HttpHeaderValueCollection< System::String > sınıfının HttpHeaderValueCollection metodunu nasıl kullanılır."
 type: docs
 weight: 100
 url: /tr/cpp/system.net.http.headers/string_/httpheadervaluecollection/
@@ -39,7 +39,6 @@ System::Net::Http::Headers::HttpHeaderValueCollection<System::String>::HttpHeade
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpHeaders](../../httpheaders/)
 * Typedef [Action](../../../system/action/)
-* Class [HttpHeaderValueCollection](../../httpheadervaluecollection/)
 * Class [String >](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -75,7 +74,6 @@ System::Net::Http::Headers::HttpHeaderValueCollection<System::String>::HttpHeade
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpHeaders](../../httpheaders/)
 * Typedef [Action](../../../system/action/)
-* Class [HttpHeaderValueCollection](../../httpheadervaluecollection/)
 * Class [String >](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

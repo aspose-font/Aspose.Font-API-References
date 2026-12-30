@@ -2,7 +2,7 @@
 title: "System::Web::HttpUtility::UrlDecode metodo"
 linktitle: "UrlDecode"
 second_title: "Aspose.Font per C++"
-description: "System::Web::HttpUtility::UrlDecode metodo. Decodifica il frammento URI da array di byte in C++."
+description: "System::Web::HttpUtility::UrlDecode metodo. Decodifica il frammento URI da un array di byte in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.web/httputility/urldecode/
@@ -10,7 +10,7 @@ url: /it/cpp/system.web/httputility/urldecode/
 ## HttpUtility::UrlDecode(const System::ArrayPtr\<uint8_t\>\&, const System::SharedPtr\<Text::Encoding\>\&) method
 
 
-Decodifica il frammento URI da un array di byte.
+Decodifica frammento URI da array di byte.
 
 ```cpp
 static String System::Web::HttpUtility::UrlDecode(const System::ArrayPtr<uint8_t> &bytes, const System::SharedPtr<Text::Encoding> &e)
@@ -38,7 +38,7 @@ Frammento URI decodificato.
 ## HttpUtility::UrlDecode(const System::ArrayPtr\<uint8_t\>\&, int32_t, int32_t, const System::SharedPtr\<Text::Encoding\>\&) method
 
 
-Decodifica il frammento URI da un array di byte.
+Decodifica frammento URI da array di byte.
 
 ```cpp
 static String System::Web::HttpUtility::UrlDecode(const System::ArrayPtr<uint8_t> &bytes, int32_t offset, int32_t count, const System::SharedPtr<Text::Encoding> &e)
@@ -49,7 +49,7 @@ static String System::Web::HttpUtility::UrlDecode(const System::ArrayPtr<uint8_t
 | --- | --- | --- |
 | byte | const System::ArrayPtr\<uint8_t\>\& | Frammento URI codificato. |
 | offset | int32_t | Offset nell'array di byte fornito. |
-| count | int32_t | Numero di byte da leggere. |
+| count | int32_t | Numero di byte da leggere da. |
 | e | const System::SharedPtr\<Text::Encoding\>\& | Codifica da utilizzare. |
 
 ### ReturnValue

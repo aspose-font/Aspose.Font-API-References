@@ -1,8 +1,8 @@
 ---
-title: "System::Span::Fill metodo"
-linktitle: "Riempire"
+title: "Metodo System::Span::Fill"
+linktitle: "Fill"
 second_title: "Aspose.Font per C++"
-description: "System::Span::Fill metodo. Riempie il span con il valore specificato in C++."
+description: "Metodo System::Span::Fill. Riempie lo span con il valore specificato in C++."
 type: docs
 weight: 200
 url: /it/cpp/system/span/fill/
@@ -19,7 +19,7 @@ void System::Span<T>::Fill(const T &value) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const T\& | Il valore da assegnare a ciascun elemento del span. |
+| valore | const T\& | Il valore da assegnare a ciascun elemento dello span. |
 
 ## Vedi anche
 

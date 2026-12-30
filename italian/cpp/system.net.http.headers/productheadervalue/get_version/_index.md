@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ProductHeaderValue::get_Version metodo"
+title: "System::Net::Http::Headers::ProductHeaderValue::get_Version method"
 linktitle: "get_Version"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::ProductHeaderValue::get_Version metodo. Restituisce la versione del token del prodotto in C++."
+description: "System::Net::Http::Headers::ProductHeaderValue::get_Version method. Restituisce la versione del token del prodotto in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.net.http.headers/productheadervalue/get_version/

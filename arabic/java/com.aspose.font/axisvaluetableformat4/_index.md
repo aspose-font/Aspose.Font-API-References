@@ -1,34 +1,34 @@
 ---
 title: "AxisValueTableFormat4"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل تنسيق جدول قيمة المحور 4"
 type: docs
 weight: 16
 url: /ar/java/com.aspose.font/axisvaluetableformat4/
 ---
 **Inheritance:**
-java.lang.Object، [com.aspose.font.AxisValueTableBase](../../com.aspose.font/axisvaluetablebase)
+java.lang.Object, [com.aspose.font.AxisValueTableBase](../../com.aspose.font/axisvaluetablebase)
 ```
 public class AxisValueTableFormat4 extends AxisValueTableBase
 ```
 
 يمثل تنسيق جدول قيمة المحور 4
-## المنشئات
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
-| [AxisValueTableFormat4(int flags, int valueNameId, AxisValue[] axisValues)](#AxisValueTableFormat4-int-int-com.aspose.font.AxisValue---) | منشئ |
+| [AxisValueTableFormat4(int flags, int valueNameId, AxisValue[] axisValues)](#AxisValueTableFormat4-int-int-com.aspose.font.AxisValue---) | المُنشئ |
 ## الطرق
 
 | طريقة | الوصف |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAxisValues()](#getAxisValues--) | مصفوفة من سجلات AxisValue التي توفر مجموعة قيم المحاور، واحدة لكل محور مساهم. |
+| [getAxisValues()](#getAxisValues--) | مصفوفة من سجلات AxisValue التي توفر تركيبة قيم المحاور، واحدة لكل محور مساهم. |
 | [getClass()](#getClass--) |  |
 | [getFlags()](#getFlags--) | يحصل على حقل أعلام جدول قيم المحور. |
-| [getFormat()](#getFormat--) | يحصل على معرف التنسيق (رقم الإصدار). |
-| [getValueName()](#getValueName--) | يحصل على الاسم من جدول 'name' الذي يوفر سلسلة عرض لهذه قيمة السمة. |
-| [getValueNameId()](#getValueNameId--) | يحصل على معرف الاسم للمدخلات في جدول 'name' الذي يوفر سلسلة عرض لهذه قيمة السمة. |
+| [getFormat()](#getFormat--) | يحصل على معرف التنسيق (\_version number). |
+| [getValueName()](#getValueName--) | يحصل على الاسم من جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة. |
+| [getValueNameId()](#getValueNameId--) | يحصل على معرف الاسم للمدخلات في جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -42,14 +42,14 @@ public AxisValueTableFormat4(int flags, int valueNameId, AxisValue[] axisValues)
 ```
 
 
-منشئ
+المُنشئ
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | الأعلام | int | الأعلام |
-| valueNameId | int | معرف الاسم للمدخلات في جدول 'name' الذي يوفر سلسلة عرض لهذه قيمة السمة |
-| axisValues | [AxisValue\[\]](../../com.aspose.font/axisvalue) | مصفوفة من سجلات AxisValue التي توفر مجموعة قيم المحاور، واحدة لكل محور مساهم. |
+| valueNameId | int | معرّف الاسم للإدخالات في جدول 'name' التي توفر سلسلة عرض لهذه القيمة السمة |
+| axisValues | [AxisValue\[\]](../../com.aspose.font/axisvalue) | مصفوفة من سجلات AxisValue التي توفر تركيبة قيم المحاور، واحدة لكل محور مساهم. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -72,10 +72,10 @@ public AxisValue[] getAxisValues()
 ```
 
 
-مصفوفة من سجلات AxisValue التي توفر مجموعة قيم المحاور، واحدة لكل محور مساهم.
+مصفوفة من سجلات AxisValue التي توفر تركيبة قيم المحاور، واحدة لكل محور مساهم.
 
 **Returns:**
-com.aspose.font.AxisValue[] - مصفوفة من سجلات AxisValue التي توفر مجموعة قيم المحاور، واحدة لكل محور مساهم.
+com.aspose.font.AxisValue[] - مصفوفة من سجلات AxisValue التي توفر تركيبة قيم المحاور، واحدة لكل محور مساهم.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -102,17 +102,17 @@ public int getFormat()
 ```
 
 
-يحصل على معرف التنسيق (رقم الإصدار).
+يحصل على معرف التنسيق (\_version number).
 
 **Returns:**
-int - معرف التنسيق (رقم الإصدار).
+int - معرف التنسيق (\_version number).
 ### getValueName() {#getValueName--}
 ```
 public String getValueName()
 ```
 
 
-يحصل على الاسم من جدول 'name' الذي يوفر سلسلة عرض لهذه قيمة السمة.
+يحصل على الاسم من جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة.
 
 **Returns:**
 java.lang.String - الاسم من جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة.
@@ -122,10 +122,10 @@ public int getValueNameId()
 ```
 
 
-يحصل على معرف الاسم للمدخلات في جدول 'name' الذي يوفر سلسلة عرض لهذه قيمة السمة.
+يحصل على معرف الاسم للمدخلات في جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة.
 
 **Returns:**
-int - معرّف الاسم للمدخلات في جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة.
+int - معرّف الاسم للإدخالات في جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

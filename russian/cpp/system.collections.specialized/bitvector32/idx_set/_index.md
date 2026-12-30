@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::BitVector32::idx_set method"
+title: "System::Collections::Specialized::BitVector32::idx_set метод"
 linktitle: "idx_set"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Specialized::BitVector32::idx_set method. Устанавливает значение для указанного раздела в C++."
+description: "System::Collections::Specialized::BitVector32::idx_set метод. Устанавливает значение для указанного раздела в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.collections.specialized/bitvector32/idx_set/
@@ -20,7 +20,7 @@ void System::Collections::Specialized::BitVector32::idx_set(BitVector32::Section
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | раздел | BitVector32::Section | указанный раздел. |
-| значение | int32_t | указанное значение. |
+| value | int32_t | указанное значение. |
 
 ## См. также
 
@@ -41,7 +41,7 @@ void System::Collections::Specialized::BitVector32::idx_set(int32_t bit, bool va
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | бит | int32_t | указанные биты. |
-| значение | bool | значение для установки. |
+| value | bool | значение для установки. |
 
 ## См. также
 

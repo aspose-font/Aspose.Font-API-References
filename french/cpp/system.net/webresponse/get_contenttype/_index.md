@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::WebResponse::get_ContentType"
+title: "System::Net::WebResponse::get_ContentType méthode"
 linktitle: "get_ContentType"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::WebResponse::get_ContentType. Retourne le type MIME de la ressource en C++."
+description: "System::Net::WebResponse::get_ContentType méthode. Retourne le type MIME de la ressource en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.net/webresponse/get_contenttype/

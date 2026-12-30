@@ -25,6 +25,5 @@ Un objet [XmlSchemaType](../) représentant le type de base de ce type de schém
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaType](../)
-* Class [XmlSchemaType](../)
 * Namespace [System::Xml::Schema](../../)
 * Library [Aspose.Font for C++](../../../)

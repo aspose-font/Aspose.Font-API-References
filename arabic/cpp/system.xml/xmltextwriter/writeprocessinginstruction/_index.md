@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmltextwriter/writeprocessinginstruction/
 ## XmlTextWriter::WriteProcessingInstruction method
 
 
-يكتب تعليمًا معالجة مع مسافة بين الاسم والنص كما يلي: **<?name text?>**.
+يكتب تعليمًا للمعالجة مع مسافة بين الاسم والنص كما يلي: **<?name text?>**.
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteProcessingInstruction(String name, String text) override
@@ -19,7 +19,7 @@ void System::Xml::XmlTextWriter::WriteProcessingInstruction(String name, String 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم تعليم المعالجة. |
+| name | سلسلة | اسم تعليم المعالجة. |
 | text | String | [Text](../../../system.text/) لتضمينه في تعليم المعالجة. |
 ## ملاحظات
 

@@ -19,7 +19,7 @@ void System::Xml::XmlWhitespace::set_Value(String value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Значение для установки. |
+| value | Строка | Значение для установки. |
 
 ## См. также
 

@@ -3,7 +3,7 @@ title: "Aspose.Font.Glyphs"
 second_title: "Aspose.Font for .NET API 参考"
 description: "Aspose.Font.Glyphs 命名空间提供描述字形对象的类。"
 type: docs
-weight: 80
+weight: 90
 url: /zh/net/aspose.font.glyphs/
 ---
 **Aspose.Font.Glyphs** 命名空间提供描述字形对象的类。
@@ -13,7 +13,7 @@ url: /zh/net/aspose.font.glyphs/
 | 类 | 描述 |
 | --- | --- |
 | [CompositeGlyph](./compositeglyph/) | 表示字体复合字形。 |
-| [CompositeGlyphComponent](./compositeglyphcomponent/) | 表示复合字形组件（带有定位矩阵的字形）。 |
+| [CompositeGlyphComponent](./compositeglyphcomponent/) | 表示复合字形组件（带定位矩阵的字形）。 |
 | [CompositeGlyphComponentList](./compositeglyphcomponentlist/) | 表示复合字形组件列表。 |
 | [Glyph](./glyph/) | 表示字体字形。 |
 | [GlyphId](./glyphid/) | 表示字体中可用的字形 ID。字形 ID 是字形的唯一编号，取决于字体类型。例如：Type1 的 ID 是字形名称，是 ([`GlyphStringId`](../aspose.font.glyphs/glyphstringid/)) 类的实例。TTF 的 ID 是整数索引，是 ([`GlyphUInt32Id`](../aspose.font.glyphs/glyphuint32id/)) 类的实例。 |

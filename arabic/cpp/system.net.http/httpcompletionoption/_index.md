@@ -1,8 +1,8 @@
 ---
-title: "تعداد System::Net::Http::HttpCompletionOption"
+title: "System::Net::Http::HttpCompletionOption enum"
 linktitle: "HttpCompletionOption"
 second_title: "Aspose.Font لـ C++"
-description: "تعداد System::Net::Http::HttpCompletionOption. يوضح متى يجب إكمال عملية HttpClient في C++."
+description: "System::Net::Http::HttpCompletionOption enum. يوضح متى يجب إكمال عملية HttpClient في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.net.http/httpcompletionoption/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http/httpcompletionoption/
 ## HttpCompletionOption enum
 
 
-يوضح متى يجب إكمال عملية [HttpClient](../httpclient/)
+يوضح متى يجب إكمال عملية [HttpClient](../httpclient/).
 
 ```cpp
 enum class HttpCompletionOption

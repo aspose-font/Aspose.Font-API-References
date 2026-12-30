@@ -19,7 +19,7 @@ void System::Security::SecurityElement::set_Text(const String &value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Testo interno del tag. |
+| valore | const String\\& | Testo interno del tag. |
 
 ## Vedi anche
 

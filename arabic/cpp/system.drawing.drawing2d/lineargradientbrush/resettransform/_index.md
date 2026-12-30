@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/lineargradientbrush/resettransform/
 ## LinearGradientBrush::ResetTransform method
 
 
-يعيد تعيين مصفوفة تحويل الكائن الحالي.
+يعيد ضبط مصفوفة التحويل الخاصة بالكائن الحالي.
 
 ```cpp
 void System::Drawing::Drawing2D::LinearGradientBrush::ResetTransform()

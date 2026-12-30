@@ -8,7 +8,7 @@ url: /zh/net/aspose.font.type1/type1metricfont/encoding/
 ---
 ## Type1MetricFont.Encoding property
 
-编码在度量文件中定义。StandardAdobeEncoding：该编码会自动填充。
+Encoding 在度量文件中定义。StandardAdobeEncoding：该编码会自动填充。
 
 ```csharp
 public override IFontEncoding Encoding { get; }
@@ -23,9 +23,9 @@ string[] zapfDingbatsEncoding = new string[256] {null, null, ... , "space", "a1"
 FontEnvironment.Current.FontSpecificEncodings.RegisterEncoding("ZapfDingbats", zapfDingbatsEncoding);
 ```
 
-System::ArrayPtr&lt;System::String&gt; zapfDingbatsEncoding = System::MakeArray&lt;System::String&gt;({nullptr, nullptr, ..., u\"space\", u\"a1\", ...}); FontEnvironment::get_Current()-&gt;get_FontSpecificEncodings()-&gt;RegisterEncoding(u\"ZapfDingbats\", zapfDingbatsEncoding);
+System::ArrayPtr&lt;System::String&gt; zapfDingbatsEncoding = System::MakeArray&lt;System::String&gt;({nullptr, nullptr, ..., u"space", u"a1", ...}); FontEnvironment::get_Current()-&gt;get_FontSpecificEncodings()-&gt;RegisterEncoding(u"ZapfDingbats", zapfDingbatsEncoding);
 
-### 另见
+### 另请参阅
 
 * interface [IFontEncoding](../../../aspose.font/ifontencoding/)
 * class [Type1MetricFont](../)

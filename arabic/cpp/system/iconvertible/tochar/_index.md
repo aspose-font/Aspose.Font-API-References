@@ -2,7 +2,7 @@
 title: "طريقة System::IConvertible::ToChar"
 linktitle: "ToChar"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IConvertible::ToChar. يحول قيمة هذا الكائن إلى حرف يونيكود مكافئ باستخدام معلومات التنسيق الخاصة بالثقافة المحددة في C++."
+description: "طريقة System::IConvertible::ToChar. يحول قيمة هذا الكائن إلى حرف يونيكود مكافئ باستخدام معلومات التنسيق المحددة للثقافة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system/iconvertible/tochar/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/iconvertible/tochar/
 ## IConvertible::ToChar method
 
 
-يحول قيمة هذا الكائن إلى حرف Unicode مكافئ باستخدام معلومات التنسيق الخاصة بالثقافة المحددة.
+يحوّل قيمة هذا المثيل إلى حرف Unicode مكافئ باستخدام معلومات التنسيق الخاصة بالثقافة المحددة.
 
 ```cpp
 virtual char_t System::IConvertible::ToChar(System::SharedPtr<System::IFormatProvider> provider)=0
@@ -19,7 +19,7 @@ virtual char_t System::IConvertible::ToChar(System::SharedPtr<System::IFormatPro
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| provider | System::SharedPtr\<System::IFormatProvider\> | تنفيذ لواجهة [System::IFormatProvider](../../iformatprovider/) التي تزود بمعلومات التنسيق الخاصة بالثقافة. |
+| provider | System::SharedPtr\<System::IFormatProvider\> | تنفيذ واجهة [System::IFormatProvider](../../iformatprovider/) الذي يوفّر معلومات تنسيق خاصة بالثقافة. |
 
 ### ReturnValue
 

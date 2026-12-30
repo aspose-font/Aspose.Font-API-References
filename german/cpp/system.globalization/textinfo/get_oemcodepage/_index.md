@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TextInfo::get_OEMCodePage-Methode"
+title: "System::Globalization::TextInfo::get_OEMCodePage Methode"
 linktitle: "get_OEMCodePage"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::TextInfo::get_OEMCodePage-Methode. Ruft die OEM-Codepage in C++ ab."
+description: "System::Globalization::TextInfo::get_OEMCodePage Methode. Gibt die OEM-Codepage in C++ zurück."
 type: docs
 weight: 1200
 url: /de/cpp/system.globalization/textinfo/get_oemcodepage/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/textinfo/get_oemcodepage/
 ## TextInfo::get_OEMCodePage method
 
 
-Ermittelt die OEM-Codepage.
+Liefert die OEM-Codepage.
 
 ```cpp
 virtual int System::Globalization::TextInfo::get_OEMCodePage() const

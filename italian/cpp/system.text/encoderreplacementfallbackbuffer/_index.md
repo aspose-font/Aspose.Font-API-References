@@ -1,10 +1,10 @@
 ---
-title: "Classe System::Text::EncoderReplacementFallbackBuffer"
+title: "classe System::Text::EncoderReplacementFallbackBuffer"
 linktitle: "EncoderReplacementFallbackBuffer"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Text::EncoderReplacementFallbackBuffer. Buffer per la sostituzione della strategia di fallback della codifica. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "classe System::Text::EncoderReplacementFallbackBuffer. Buffer per la sostituzione della strategia di fallback della codifica. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarla alle funzioni come argomento in C++."
 type: docs
-weight: 1500
+weight: 1600
 url: /it/cpp/system.text/encoderreplacementfallbackbuffer/
 ---
 ## EncoderReplacementFallbackBuffer class
@@ -23,9 +23,9 @@ class EncoderReplacementFallbackBuffer : public System::Text::EncoderFallbackBuf
 | [EncoderReplacementFallbackBuffer](./encoderreplacementfallbackbuffer/)(const EncoderReplacementFallbackPtr\&) | Costruttore. |
 | [Fallback](./fallback/)(char_t, int) override | Gestisce i fallimenti di codifica. |
 | [Fallback](./fallback/)(char_t, char_t, int) override | Gestisce i fallimenti di codifica. |
-| [get_Remaining](./get_remaining/)() const override | Ottiene il numero di caratteri rimanenti nel buffer. |
-| [GetNextChar](./getnextchar/)() override | Ottiene il prossimo carattere disponibile. |
-| [MovePrevious](./moveprevious/)() override | Sposta al carattere precedente. |
+| [get_Remaining](./get_remaining/)() const override | Restituisce il numero di caratteri rimanenti nel buffer. |
+| [GetNextChar](./getnextchar/)() override | Restituisce il prossimo carattere disponibile. |
+| [MovePrevious](./moveprevious/)() override | Si sposta al carattere precedente. |
 | [Reset](./reset/)() override | Reimposta il buffer allo stato iniziale (prima della chiamata a [Fallback()](./fallback/)). |
 ## Vedi anche
 

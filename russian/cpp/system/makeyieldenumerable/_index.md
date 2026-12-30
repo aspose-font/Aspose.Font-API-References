@@ -1,10 +1,10 @@
 ---
-title: "System::MakeYieldEnumerable метод"
+title: "Метод System::MakeYieldEnumerable"
 linktitle: "MakeYieldEnumerable"
 second_title: "Aspose.Font для C++"
-description: "System::MakeYieldEnumerable метод. Создаёт IEnumerable из функции‑генератора в C++."
+description: "Метод System::MakeYieldEnumerable. Создаёт IEnumerable из функции‑генератора в C++."
 type: docs
-weight: 25400
+weight: 27400
 url: /ru/cpp/system/makeyieldenumerable/
 ---
 ## System::MakeYieldEnumerable method

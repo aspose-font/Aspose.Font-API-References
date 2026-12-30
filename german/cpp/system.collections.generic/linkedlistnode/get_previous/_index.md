@@ -25,6 +25,5 @@ Zeiger auf den vorherigen Knoten (falls vorhanden) oder null.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [LinkedListNode](../)
-* Class [LinkedListNode](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

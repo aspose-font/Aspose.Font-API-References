@@ -1,8 +1,8 @@
 ---
 title: "Metodo System::Windows::Forms::Control::ControlCollection::Add"
-linktitle: "Add"
+linktitle: "Aggiungi"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Windows::Forms::Control::ControlCollection::Add. Aggiunge il controllo nella collezione in C++."
+description: "Metodo System::Windows::Forms::Control::ControlCollection::Add. Aggiunge il controllo alla collezione in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.windows.forms/control/controlcollection/add/

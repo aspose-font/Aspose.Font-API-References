@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::WebClientProtocol::set_Credentials метод"
 linktitle: "set_Credentials"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::set_Credentials метод. Устанавливает информацию об аутентификации в C++."
+description: "System::Web::Services::Protocols::WebClientProtocol::set_Credentials метод. Устанавливает данные аутентификации в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.web.services.protocols/webclientprotocol/set_credentials/
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::WebClientProtocol::set_Credentials(System
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<Net::ICredentials\> | Информация аутентификации. |
+| value | System::SharedPtr\<Net::ICredentials\> | Информация аутентификации. |
 
 ## См. также
 

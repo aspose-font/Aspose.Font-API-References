@@ -2,7 +2,7 @@
 title: "System::DateTime::GetDateTimeFormats طريقة"
 linktitle: "GetDateTimeFormats"
 second_title: "Aspose.Font لـ C++"
-description: "System::DateTime::GetDateTimeFormats طريقة. تُرجع مصفوفة من السلاسل حيث كل عنصر هو تمثيل النص للكائن الحالي مُنسق بأحد محددات تنسيق التاريخ والوقت القياسية في C++."
+description: "System::DateTime::GetDateTimeFormats طريقة. إرجاع مصفوفة من السلاسل حيث كل عنصر هو تمثيل نصي للكائن الحالي مُنسق بأحد محددات تنسيق التاريخ والوقت القياسية في C++."
 type: docs
 weight: 2700
 url: /ar/cpp/system/datetime/getdatetimeformats/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetime/getdatetimeformats/
 ## DateTime::GetDateTimeFormats() const method
 
 
-يعيد مصفوفة من السلاسل حيث يكون كل عنصر هو تمثيل نصي للكائن الحالي مُنسّق بأحد محددات تنسيق التاريخ والوقت القياسية.
+يعيد مصفوفة من السلاسل حيث كل عنصر هو تمثيل نصي للكائن الحالي مُنسق بأحد محددات تنسيق التاريخ والوقت القياسية.
 
 ```cpp
 ArrayPtr<String> System::DateTime::GetDateTimeFormats() const
@@ -26,7 +26,7 @@ ArrayPtr<String> System::DateTime::GetDateTimeFormats() const
 ## DateTime::GetDateTimeFormats(char_t) const method
 
 
-يعيد مصفوفة من السلاسل حيث يكون كل عنصر هو تمثيل نصي للكائن الحالي مُنسّق بالمحدد القياسي المحدد لتنسيق التاريخ والوقت.
+يعيد مصفوفة من السلاسل حيث كل عنصر هو تمثيل نصي للكائن الحالي مُنسق بالمحدد القياسي لتنسيق التاريخ والوقت المحدد.
 
 ```cpp
 ArrayPtr<String> System::DateTime::GetDateTimeFormats(char_t format) const
@@ -47,7 +47,7 @@ ArrayPtr<String> System::DateTime::GetDateTimeFormats(char_t format) const
 ## DateTime::GetDateTimeFormats(char_t, const SharedPtr\<IFormatProvider\>\&) const method
 
 
-يعيد مصفوفة من السلاسل حيث يكون كل عنصر هو تمثيل نصي للكائن الحالي مُنسّق بالمحدد القياسي المحدد لتنسيق التاريخ والوقت ومزود التنسيق.
+يعيد مصفوفة من السلاسل حيث كل عنصر هو تمثيل نصي للكائن الحالي مُنسق بالمحدد القياسي لتنسيق التاريخ والوقت المحدد ومزود التنسيق.
 
 ```cpp
 ArrayPtr<String> System::DateTime::GetDateTimeFormats(char_t format, const SharedPtr<IFormatProvider> &provider) const
@@ -57,7 +57,7 @@ ArrayPtr<String> System::DateTime::GetDateTimeFormats(char_t format, const Share
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | صيغة | char_t | محدد تنسيق التاريخ والوقت القياسي. |
-| المزود | const SharedPtr\<IFormatProvider\>\& | مزوّد الصيغة. |
+| المزود | const SharedPtr\<IFormatProvider\>\& | مقدم التنسيق. |
 
 ## انظر أيضًا
 
@@ -71,7 +71,7 @@ ArrayPtr<String> System::DateTime::GetDateTimeFormats(char_t format, const Share
 ## DateTime::GetDateTimeFormats(const SharedPtr\<IFormatProvider\>\&) const method
 
 
-يعيد مصفوفة من السلاسل حيث يكون كل عنصر هو تمثيل نصي للكائن الحالي مُنسّق بأحد محددات تنسيق التاريخ والوقت القياسية ومزود التنسيق المحدد.
+يعيد مصفوفة من السلاسل حيث كل عنصر هو تمثيل نصي للكائن الحالي مُنسق بأحد محددات تنسيق التاريخ والوقت القياسية ومزود التنسيق المحدد.
 
 ```cpp
 ArrayPtr<String> System::DateTime::GetDateTimeFormats(const SharedPtr<IFormatProvider> &provider) const
@@ -80,7 +80,7 @@ ArrayPtr<String> System::DateTime::GetDateTimeFormats(const SharedPtr<IFormatPro
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المزود | const SharedPtr\<IFormatProvider\>\& | مزوّد الصيغة. |
+| المزود | const SharedPtr\<IFormatProvider\>\& | مقدم التنسيق. |
 
 ## انظر أيضًا
 

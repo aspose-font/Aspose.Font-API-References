@@ -1,16 +1,16 @@
 ---
-title: "System::NullableUtils Klasse"
+title: "System::NullableUtils‑Klasse"
 linktitle: "NullableUtils"
 second_title: "Aspose.Font für C++"
-description: "System::NullableUtils Klasse. Stellt die statische Klasse C# System.Nullable (ohne Typargumente) dar. Der Originalname kann aufgrund der Unfähigkeit, Klassenvorlagen in C++ zu überladen, nicht verwendet werden. Unterstützt einen Werttyp, dem null zugewiesen werden kann. Diese Klasse kann in C++ nicht geerbt werden."
+description: "System::NullableUtils‑Klasse. Stellt die statische Klasse C# System.Nullable (ohne Typargumente) dar. Der Originalname kann wegen der Unfähigkeit, Klassenvorlagen in C++ zu überladen, nicht verwendet werden. Unterstützt einen Werttyp, dem null zugewiesen werden kann. Diese Klasse kann in C++ nicht geerbt werden."
 type: docs
-weight: 4700
+weight: 5300
 url: /de/cpp/system/nullableutils/
 ---
 ## NullableUtils class
 
 
-Stellt die statische Klasse C# [System.Nullable](../nullable/) (ohne Typargumente) dar. Der Originalname kann aufgrund der Unfähigkeit, Klassenvorlagen in C++ zu überladen, nicht verwendet werden. Unterstützt einen Werttyp, dem null zugewiesen werden kann. Diese Klasse kann nicht geerbt werden.
+Stellt die statische Klasse C# [System.Nullable](../nullable/) (ohne Typargumente) dar. Der Originalname kann wegen der Unfähigkeit, Klassenvorlagen in C++ zu überladen, nicht verwendet werden. Unterstützt einen Werttyp, dem null zugewiesen werden kann. Diese Klasse kann nicht geerbt werden.
 
 ```cpp
 class NullableUtils
@@ -20,7 +20,7 @@ class NullableUtils
 
 | Methode | Beschreibung |
 | --- | --- |
-| static [GetUnderlyingType](./getunderlyingtype/)(const System::TypeInfo\&) | Gibt das zugrunde liegende Typargument des angegebenen Nullable-Typs zurück. |
+| static [GetUnderlyingType](./getunderlyingtype/)(const System::TypeInfo\&) | Gibt das zugrunde liegende Typargument des angegebenen Nullable‑Typs zurück. |
 ## Siehe auch
 
 * Namespace [System](../)

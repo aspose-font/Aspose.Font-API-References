@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::PathData::get_Types méthode"
+title: "Méthode System::Drawing::Drawing2D::PathData::get_Types"
 linktitle: "get_Types"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::PathData::get_Types méthode. Retourne un tableau contenant les valeurs qui spécifient les types des points correspondants dans le tableau Points en C++."
+description: "Méthode System::Drawing::Drawing2D::PathData::get_Types. Retourne un tableau contenant les valeurs qui spécifient les types des points correspondants dans le tableau Points en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.drawing.drawing2d/pathdata/get_types/

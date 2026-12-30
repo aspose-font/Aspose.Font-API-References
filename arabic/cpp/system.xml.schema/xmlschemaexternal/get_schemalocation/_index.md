@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaExternal::get_SchemaLocation method"
+title: "System::Xml::Schema::XmlSchemaExternal::get_SchemaLocation طريقة"
 linktitle: "get_SchemaLocation"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaExternal::get_SchemaLocation method. يُرجِع موقع معرف الموارد الموحد (URI) للمخطط، والذي يخبر معالج المخطط بمكان وجود المخطط فعليًا في C++."
+description: "System::Xml::Schema::XmlSchemaExternal::get_SchemaLocation طريقة. تُرجع موقع معرف الموارد الموحد (URI) للمخطط، والذي يخبر معالج المخطط أين يقع المخطط فعليًا في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.schema/xmlschemaexternal/get_schemalocation/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaexternal/get_schemalocation/
 ## XmlSchemaExternal::get_SchemaLocation method
 
 
-إرجاع موقع معرف الموارد الموحد (URI) للمخطط، والذي يخبر معالج المخطط بمكان وجود المخطط فعليًا.
+يعيد موقع معرف المورد الموحد (URI) للمخطط، والذي يخبر معالج المخطط بمكان وجود المخطط فعليًا.
 
 ```cpp
 String System::Xml::Schema::XmlSchemaExternal::get_SchemaLocation()

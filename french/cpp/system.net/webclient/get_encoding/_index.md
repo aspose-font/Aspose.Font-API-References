@@ -1,8 +1,8 @@
 ---
 title: "System::Net::WebClient::get_Encoding méthode"
-linktitle: "obtenir_Encodage"
+linktitle: "get_Encoding"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::WebClient::get_Encoding method. Obtient le codage utilisé pour télécharger ou envoyer des chaînes en C++."
+description: "System::Net::WebClient::get_Encoding méthode. Obtient l'encodage utilisé pour télécharger ou téléverser des chaînes en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.net/webclient/get_encoding/
@@ -19,7 +19,7 @@ SharedPtr<Text::Encoding> System::Net::WebClient::get_Encoding() const
 
 ### ReturnValue
 
-Le codage utilisé pour télécharger ou envoyer des chaînes.
+L'encodage qui est utilisé pour télécharger ou téléverser des chaînes.
 
 ## Voir aussi
 

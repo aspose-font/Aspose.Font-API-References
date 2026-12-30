@@ -1,8 +1,8 @@
 ---
-title: "تعريف النوع System::Collections::BitArray::bitset"
+title: "تعريف نوع System::Collections::BitArray::bitset"
 linktitle: "bitset"
 second_title: "Aspose.Font لـ C++"
-description: "تعريف النوع System::Collections::BitArray::bitset. معلومات RTTI في C++."
+description: "تعريف نوع System::Collections::BitArray::bitset. معلومات RTTI في C++."
 type: docs
 weight: 2800
 url: /ar/cpp/system.collections/bitarray/bitset/

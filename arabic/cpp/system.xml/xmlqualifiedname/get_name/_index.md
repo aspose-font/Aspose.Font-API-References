@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlQualifiedName::get_Name"
 linktitle: "get_Name"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlQualifiedName::get_Name. يعيد تمثيلًا نصيًا للاسم المؤهل لـ XmlQualifiedName في C++."
+description: "طريقة System::Xml::XmlQualifiedName::get_Name. تُرجع تمثيلًا نصيًا للاسم المؤهل لـ XmlQualifiedName في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml/xmlqualifiedname/get_name/

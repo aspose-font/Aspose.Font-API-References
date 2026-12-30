@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Printing::PrintDocument::Print طريقة"
-linktitle: "Print"
+linktitle: "طباعة"
 second_title: "Aspose.Font لـ C++"
 description: "System::Drawing::Printing::PrintDocument::Print طريقة. غير مُنفّذ في C++."
 type: docs

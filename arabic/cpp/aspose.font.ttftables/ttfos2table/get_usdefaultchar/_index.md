@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfOs2Table::get_USDefaultChar"
+title: "Aspose::Font::TtfTables::TtfOs2Table::get_USDefaultChar طريقة"
 linktitle: "get_USDefaultChar"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfOs2Table::get_USDefaultChar. يحصل على قيمة USDefaultChar في C++."
+description: "Aspose::Font::TtfTables::TtfOs2Table::get_USDefaultChar طريقة. يحصل على قيمة USDefaultChar في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/aspose.font.ttftables/ttfos2table/get_usdefaultchar/

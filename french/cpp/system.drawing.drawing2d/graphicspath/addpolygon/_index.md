@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Drawing2D::GraphicsPath::AddPolygon méthode"
-linktitle: "AjouterPolygone"
+linktitle: "AddPolygon"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Drawing2D::GraphicsPath::AddPolygon méthode. Ajoute le polygone spécifié au chemin représenté par l'objet actuel en C++."
 type: docs
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddPolygon(const ArrayPtr<Point> 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| points | const ArrayPtr\<Point\>\& | Un tableau contenant les points qui spécifient le polygone à ajouter |
+| points | const ArrayPtr\<Point\>\& | Un tableau contenant des points qui spécifient le polygone à ajouter |
 
 ## Voir aussi
 
@@ -40,7 +40,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddPolygon(const ArrayPtr<PointF>
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| points | const ArrayPtr\<PointF\>\& | Un tableau contenant les points qui spécifient le polygone à ajouter |
+| points | const ArrayPtr\<PointF\>\& | Un tableau contenant des points qui spécifient le polygone à ajouter |
 
 ## Voir aussi
 

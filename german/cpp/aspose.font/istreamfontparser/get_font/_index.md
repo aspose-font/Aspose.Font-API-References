@@ -2,7 +2,7 @@
 title: "Aspose::Font::IStreamFontParser::get_Font Methode"
 linktitle: "get_Font"
 second_title: "Aspose.Font für C++"
-description: "So verwenden Sie die get_Font‑Methode der Klasse Aspose::Font::IStreamFontParser in C++."
+description: "Wie man die get_Font-Methode der Klasse Aspose::Font::IStreamFontParser in C++ verwendet."
 type: docs
 weight: 100
 url: /de/cpp/aspose.font/istreamfontparser/get_font/

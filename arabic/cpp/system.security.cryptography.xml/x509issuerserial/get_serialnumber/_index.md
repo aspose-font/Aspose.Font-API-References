@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::Xml::X509IssuerSerial::get_SerialNumber"
 linktitle: "get_SerialNumber"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة get_SerialNumber الخاصة بفئة System::Security::Cryptography::Xml::X509IssuerSerial في C++."
+description: "كيفية استخدام طريقة get_SerialNumber في فئة System::Security::Cryptography::Xml::X509IssuerSerial بلغة C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.security.cryptography.xml/x509issuerserial/get_serialnumber/

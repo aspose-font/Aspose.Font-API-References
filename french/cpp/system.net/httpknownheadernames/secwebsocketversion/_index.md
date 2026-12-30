@@ -1,8 +1,8 @@
 ---
-title: "Champ System::Net::HttpKnownHeaderNames::SecWebSocketVersion"
-linktitle: "VersionWebSocketSécurisée"
+title: "System::Net::HttpKnownHeaderNames::SecWebSocketVersion champ"
+linktitle: "SecWebSocketVersion"
 second_title: "Aspose.Font pour C++"
-description: "Champ System::Net::HttpKnownHeaderNames::SecWebSocketVersion. Le nom d'en-tête ''Sec-WebSocket-Version'' en C++."
+description: "System::Net::HttpKnownHeaderNames::SecWebSocketVersion champ. Le nom d'en-tête ''Sec-WebSocket-Version'' en C++."
 type: docs
 weight: 5000
 url: /fr/cpp/system.net/httpknownheadernames/secwebsocketversion/

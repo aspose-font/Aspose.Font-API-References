@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::List::rend Methode"
 linktitle: "rend"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::List::rend Methode. Gibt einen Reverse-Iterator für ein nicht vorhandenes Element vor dem Beginn der const‑qualifizierten Sammlung in C++ zurück."
+description: "System::Collections::Generic::List::rend Methode. Gibt einen Reverse-Iterator für ein nicht existierendes Element vor dem Beginn der const-qualifizierten Sammlung in C++ zurück."
 type: docs
 weight: 4100
 url: /de/cpp/system.collections.generic/list/rend/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/list/rend/
 ## List::rend() const method
 
 
-Gibt einen Reverse‑Iterator für ein nicht vorhandenes Element vor dem Beginn der const‑qualifizierten Sammlung zurück.
+Erhält einen Rückwärts-Iterator für ein nicht vorhandenes Element vor dem Beginn der const-qualifizierten Sammlung.
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::List<T>::rend() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Generic::List<T>::rend() const noexc
 
 ### ReturnValue
 
-Ein Reverse-Iterator, der auf das theoretische Element zeigt, das dem ersten Element in der const‑qualifizierten Liste vorausgeht (letztes im Reverse).
+Ein Reverse-Iterator, der auf das theoretische Element zeigt, das dem ersten Element in der const-qualifizierten Liste vorausgeht (letztes im Reverse).
 
 ## Siehe auch
 
@@ -30,7 +30,7 @@ Ein Reverse-Iterator, der auf das theoretische Element zeigt, das dem ersten Ele
 ## List::rend() method
 
 
-Gibt einen Reverse‑Iterator für ein nicht vorhandenes Element vor dem Beginn der Sammlung zurück.
+Erhält einen Rückwärts-Iterator für ein nicht vorhandenes Element vor dem Beginn der Sammlung.
 
 ```cpp
 reverse_iterator System::Collections::Generic::List<T>::rend() noexcept

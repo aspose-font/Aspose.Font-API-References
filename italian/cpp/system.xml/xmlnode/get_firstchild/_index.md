@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::get_FirstChild metodo"
+title: "Metodo System::Xml::XmlNode::get_FirstChild"
 linktitle: "get_FirstChild"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNode::get_FirstChild metodo. Restituisce il primo figlio del nodo in C++."
+description: "Metodo System::Xml::XmlNode::get_FirstChild. Restituisce il primo figlio del nodo in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.xml/xmlnode/get_firstchild/

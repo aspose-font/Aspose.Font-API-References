@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ToBase64Transform::TransformBlock metodo"
+title: "Metodo System::Security::Cryptography::ToBase64Transform::TransformBlock"
 linktitle: "TransformBlock"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::ToBase64Transform::TransformBlock metodo. Elabora un blocco di dati e copia i dati nell'array di output in C++."
+description: "Metodo System::Security::Cryptography::ToBase64Transform::TransformBlock. Elabora un blocco di dati e copia i dati nell'array di output in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.security.cryptography/tobase64transform/transformblock/
@@ -22,7 +22,7 @@ int32_t System::Security::Cryptography::ToBase64Transform::TransformBlock(System
 | inputBuffer | System::ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) da cui leggere i dati. |
 | inputOffset | int32_t | Offset del buffer di input. |
 | inputCount | int32_t | Numero di byte da elaborare. |
-| outputBuffer | System::ArrayPtr\<uint8_t\> | Buffer di output in cui copiare i dati; nullptr per non effettuare copie. |
+| outputBuffer | System::ArrayPtr\<uint8_t\> | Buffer di output in cui copiare i dati; nullptr per non copiare. |
 | outputOffset | int32_t | Offset del buffer di output. |
 
 ### ReturnValue

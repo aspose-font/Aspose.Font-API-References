@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Collections::IListImplValueType::Clear"
-linktitle: "Clear"
+title: "System::Collections::IListImplValueType::Clear méthode"
+linktitle: "Effacer"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::IListImplValueType::Clear. Supprime tous les éléments en C++."
+description: "System::Collections::IListImplValueType::Clear méthode. Supprime tous les éléments en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.collections/ilistimplvaluetype/clear/

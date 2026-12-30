@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmltextwriter/writeenddocument/
 ## XmlTextWriter::WriteEndDocument method
 
 
-Chiude eventuali elementi o attributi aperti e riporta il writer allo stato Start.
+Chiude eventuali elementi o attributi aperti e riporta lo scrittore allo stato Start.
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteEndDocument() override

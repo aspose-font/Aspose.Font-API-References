@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/dns/endgethostentry/
 ## Dns::EndGetHostEntry method
 
 
-Ожидает завершения указанной асинхронной операции создания нового экземпляра IPHostEntry-class.
+Ожидает завершения указанной асинхронной операции по созданию нового экземпляра IPHostEntry-class.
 
 ```cpp
 static System::SharedPtr<IPHostEntry> System::Net::Dns::EndGetHostEntry(System::SharedPtr<IAsyncResult> asyncResult)
@@ -23,7 +23,7 @@ static System::SharedPtr<IPHostEntry> System::Net::Dns::EndGetHostEntry(System::
 
 ### ReturnValue
 
-Новый экземпляр IPHostEntry‑class.
+Новый созданный экземпляр класса IPHostEntry.
 
 ## См. также
 

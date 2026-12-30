@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Collections::Generic::BaseDictionary::BaseDictionary"
+title: "System::Collections::Generic::BaseDictionary::BaseDictionary конструктор"
 linktitle: "BaseDictionary"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Collections::Generic::BaseDictionary::BaseDictionary. Создаёт пустую структуру данных в C++."
+description: "System::Collections::Generic::BaseDictionary::BaseDictionary конструктор. Создает пустую структуру данных в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.generic/basedictionary/basedictionary/
@@ -69,7 +69,7 @@ template<class...> System::Collections::Generic::BaseDictionary<Map>::BaseDictio
 ## BaseDictionary::BaseDictionary(int, const Args\&...) constructor
 
 
-Перенаправляющий конструктор, передающий аргументы в конструктор базовой карты.
+Перенаправляющий конструктор для передачи аргументов во внутренний конструктор карты.
 
 ```cpp
 template<class...> System::Collections::Generic::BaseDictionary<Map>::BaseDictionary(int, const Args &... args)
@@ -82,7 +82,7 @@ template<class...> System::Collections::Generic::BaseDictionary<Map>::BaseDictio
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| args | int | Аргументы, передаваемые в базовый map. |
+| args | int | Аргументы, передаваемые базовому map. |
 
 ## См. также
 

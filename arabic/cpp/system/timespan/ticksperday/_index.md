@@ -10,7 +10,7 @@ url: /ar/cpp/system/timespan/ticksperday/
 ## TicksPerDay field
 
 
-عدد فواصل الـ 100 نانوثانية في اليوم (فاصل 24 ساعة).
+عدد فترات 100 نانوثانية في اليوم (فترة 24 ساعة).
 
 ```cpp
 static int64_t System::TimeSpan::TicksPerDay

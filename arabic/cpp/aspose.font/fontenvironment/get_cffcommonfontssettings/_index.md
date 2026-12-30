@@ -2,7 +2,7 @@
 title: "طريقة Aspose::Font::FontEnvironment::get_CffCommonFontsSettings"
 linktitle: "get_CffCommonFontsSettings"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::FontEnvironment::get_CffCommonFontsSettings. إعدادات مشتركة لخطوط CFF في C++."
+description: "طريقة Aspose::Font::FontEnvironment::get_CffCommonFontsSettings. الإعدادات المشتركة لخطوط CFF في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font/fontenvironment/get_cffcommonfontssettings/

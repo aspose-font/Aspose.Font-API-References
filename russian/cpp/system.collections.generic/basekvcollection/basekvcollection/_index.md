@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseKVCollection::BaseKVCollection конструктор"
+title: "Конструктор System::Collections::Generic::BaseKVCollection::BaseKVCollection"
 linktitle: "BaseKVCollection"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::BaseKVCollection::BaseKVCollection конструктор. Создает коллекцию в C++."
+description: "Конструктор System::Collections::Generic::BaseKVCollection::BaseKVCollection. Создаёт коллекцию в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.generic/basekvcollection/basekvcollection/

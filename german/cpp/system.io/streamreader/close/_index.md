@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StreamReader::Close-Methode"
+title: "System::IO::StreamReader::Close Methode"
 linktitle: "Close"
 second_title: "Aspose.Font für C++"
-description: "System::IO::StreamReader::Close-Methode. Schließt die aktuelle und die zugrunde liegenden Streams in C++."
+description: "System::IO::StreamReader::Close Methode. Schließt den aktuellen und den zugrunde liegenden Stream in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.io/streamreader/close/

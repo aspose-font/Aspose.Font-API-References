@@ -2,7 +2,7 @@
 title: "System::Web::Services::WebServiceBindingAttribute::set_Name méthode"
 linktitle: "set_Name"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::WebServiceBindingAttribute::set_Name méthode. Définit le nom du binding en C++."
+description: "System::Web::Services::WebServiceBindingAttribute::set_Name méthode. Définit le nom de la liaison en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.web.services/webservicebindingattribute/set_name/
@@ -19,7 +19,7 @@ void System::Web::Services::WebServiceBindingAttribute::set_Name(String value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | La valeur qui doit être définie. |
+| valeur | Chaîne | La valeur qui doit être définie. |
 
 ## Voir aussi
 

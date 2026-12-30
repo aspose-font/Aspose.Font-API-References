@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_FullDateTimePattern(const St
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Stringa di formato. |
+| valore | const String\\& | Stringa di formato. |
 
 ## Vedi anche
 

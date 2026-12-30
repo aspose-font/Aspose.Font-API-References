@@ -1,10 +1,10 @@
 ---
-title: "System::DynamicCast méthode"
+title: "Méthode System::DynamicCast"
 linktitle: "DynamicCast"
 second_title: "Aspose.Font pour C++"
-description: "System::DynamicCast méthode. Effectue un cast dynamique sur les objets Exception en C++."
+description: "Méthode System::DynamicCast. Effectue un cast dynamique sur les objets Exception en C++."
 type: docs
-weight: 17000
+weight: 18500
 url: /fr/cpp/system/dynamiccast/
 ---
 ## System::DynamicCast(const TFrom\&) method
@@ -19,8 +19,8 @@ template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::
 
 | Paramètre | Description |
 | --- | --- |
-| TTo | Type [Exception](../exception/) cible. |
-| TFrom | Type [Exception](../exception/) source. |
+| TTo | Type cible [Exception](../exception/). |
+| TFrom | Type source [Exception](../exception/). |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
@@ -49,8 +49,8 @@ template<typename TTo,typename TFrom> std::enable_if<!std::is_enum<TTo>::value &
 
 | Paramètre | Description |
 | --- | --- |
-| TTo | Type du pointeur cible. |
-| TFrom | Type du pointeur source. |
+| TTo | Type pointeur cible. |
+| TFrom | Type pointeur source. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
@@ -59,37 +59,6 @@ template<typename TTo,typename TFrom> std::enable_if<!std::is_enum<TTo>::value &
 ### ReturnValue
 
 Résultat du cast si le cast est autorisé.
-
-## Deprecated
-Conservé pour la compatibilité ascendante. Utilisez ExplicitCast à la place.
-
-## Voir aussi
-
-* Class [SmartPtr](../smartptr/)
-* Namespace [System](../)
-* Library [Aspose.Font for C++](../../)
-## System::DynamicCast(SmartPtr\<TFrom\>) method
-
-
-Décompacte l’énumération encapsulée via cast.
-
-```cpp
-template<typename TTo,typename TFrom> std::enable_if<std::is_enum<TTo>::value, TTo>::type System::DynamicCast(SmartPtr<TFrom> obj)
-```
-
-
-| Paramètre | Description |
-| --- | --- |
-| TTo | Type d’énumération cible. |
-| TFrom | Type du pointeur source. |
-
-| Paramètre | Type | Description |
-| --- | --- | --- |
-| obj | SmartPtr\<TFrom\> | Pointeur vers l’objet dont les données doivent être décompactées. |
-
-### ReturnValue
-
-Valeur d’énumération décompactée.
 
 ## Deprecated
 Conservé pour la compatibilité ascendante. Utilisez ExplicitCast à la place.
@@ -111,8 +80,8 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object
 
 | Paramètre | Description |
 | --- | --- |
-| TTo | Type [Exception](../exception/) cible. |
-| TFrom | type [Object](../object/). |
+| TTo | Type cible [Exception](../exception/). |
+| TFrom | Type [Object](../object/). |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
@@ -131,10 +100,41 @@ Conservé pour la compatibilité ascendante. Utilisez ExplicitCast à la place.
 * Class [SmartPtr](../smartptr/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
+## System::DynamicCast(SmartPtr\<TFrom\>) method
+
+
+Déballe l'énumération encapsulée via un cast.
+
+```cpp
+template<typename TTo,typename TFrom> std::enable_if<std::is_enum<TTo>::value, TTo>::type System::DynamicCast(SmartPtr<TFrom> obj)
+```
+
+
+| Paramètre | Description |
+| --- | --- |
+| TTo | Type d'énumération cible. |
+| TFrom | Type pointeur source. |
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| obj | SmartPtr\<TFrom\> | Pointeur vers l'objet dont les données doivent être déballées. |
+
+### ReturnValue
+
+Valeur d'énumération déballée.
+
+## Deprecated
+Conservé pour la compatibilité ascendante. Utilisez ExplicitCast à la place.
+
+## Voir aussi
+
+* Class [SmartPtr](../smartptr/)
+* Namespace [System](../)
+* Library [Aspose.Font for C++](../../)
 ## System::DynamicCast(std::nullptr_t) method
 
 
-Effectue un cast dynamique d’objets null.
+Effectue un cast dynamique d'objets nuls.
 
 ```cpp
 template<typename TTo> CastResult<TTo>::type System::DynamicCast(std::nullptr_t) noexcept
@@ -143,7 +143,7 @@ template<typename TTo> CastResult<TTo>::type System::DynamicCast(std::nullptr_t)
 
 | Paramètre | Description |
 | --- | --- |
-| TTo | Type du pointeur cible. |
+| TTo | Type pointeur cible. |
 
 ### ReturnValue
 
@@ -159,7 +159,7 @@ Conservé pour la compatibilité ascendante. Utilisez ExplicitCast à la place.
 ## System::DynamicCast(TFrom\&) method
 
 
-Effectue un cast dynamique sur des objets non pointeur.
+Effectue un cast dynamique sur des objets non pointeurs.
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TFrom>::value &&!IsSmartPtr<TFrom>::value &&std::is_convertible<TTo, TFrom>::value, TTo>::type System::DynamicCast(TFrom &obj)
@@ -189,7 +189,7 @@ Conservé pour la compatibilité ascendante. Utilisez ExplicitCast à la place.
 ## System::DynamicCast(TFrom) method
 
 
-Effectue un cast dynamique d’IntPtr vers un pointeur.
+Effectue un cast dynamique d'IntPtr vers un pointeur.
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<std::is_pointer<TTo>::value &&std::is_same<IntPtr, TFrom>::value, TTo>::type System::DynamicCast(TFrom value) noexcept

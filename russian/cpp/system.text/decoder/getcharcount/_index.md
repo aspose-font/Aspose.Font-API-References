@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/decoder/getcharcount/
 ## Decoder::GetCharCount(ArrayPtr\<uint8_t\>, int, int) method
 
 
-Возвращает количество символов, необходимое для декодирования буфера.
+Получает количество символов, необходимых для декодирования буфера.
 
 ```cpp
 virtual int System::Text::Decoder::GetCharCount(ArrayPtr<uint8_t> bytes, int index, int count)
@@ -19,7 +19,7 @@ virtual int System::Text::Decoder::GetCharCount(ArrayPtr<uint8_t> bytes, int ind
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| байты | The number of attributes on the current node. This number includes default attributes. | Байты для декодирования. |
+| байты | ArrayPtr\<uint8_t\> | Байты для декодирования. |
 | index | int | [Buffer](../../../system/buffer/) смещение. |
 | count | int | Количество байтов для декодирования. |
 
@@ -36,7 +36,7 @@ virtual int System::Text::Decoder::GetCharCount(ArrayPtr<uint8_t> bytes, int ind
 ## Decoder::GetCharCount(ArrayPtr\<uint8_t\>, int, int, bool) method
 
 
-Возвращает количество символов, необходимое для декодирования буфера.
+Получает количество символов, необходимых для декодирования буфера.
 
 ```cpp
 virtual int System::Text::Decoder::GetCharCount(ArrayPtr<uint8_t> bytes, int index, int count, bool flush)
@@ -45,10 +45,10 @@ virtual int System::Text::Decoder::GetCharCount(ArrayPtr<uint8_t> bytes, int ind
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| байты | The number of attributes on the current node. This number includes default attributes. | Байты для декодирования. |
+| байты | ArrayPtr\<uint8_t\> | Байты для декодирования. |
 | index | int | [Buffer](../../../system/buffer/) смещение. |
 | count | int | Количество байтов для декодирования. |
-| сброс | bool | Если истинно, очищает внутреннее состояние декодера после вычисления. |
+| flush | bool | Если true, очищает внутреннее состояние декодера после вычисления. |
 
 ### ReturnValue
 
@@ -63,7 +63,7 @@ virtual int System::Text::Decoder::GetCharCount(ArrayPtr<uint8_t> bytes, int ind
 ## Decoder::GetCharCount(const uint8_t *, int, bool) method
 
 
-Возвращает количество символов, необходимое для декодирования буфера.
+Получает количество символов, необходимых для декодирования буфера.
 
 ```cpp
 virtual int System::Text::Decoder::GetCharCount(const uint8_t *bytes, int count, bool flush)
@@ -74,7 +74,7 @@ virtual int System::Text::Decoder::GetCharCount(const uint8_t *bytes, int count,
 | --- | --- | --- |
 | байты | const uint8_t * | Байты для декодирования. |
 | count | int | Количество байтов для декодирования. |
-| сброс | bool | Если истинно, очищает внутреннее состояние декодера после вычисления. |
+| flush | bool | Если true, очищает внутреннее состояние декодера после вычисления. |
 
 ### ReturnValue
 

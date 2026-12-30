@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::get_IV method"
+title: "طريقة Aspose::Font::Rijndael::RijndaelCryptoProvider::get_IV"
 linktitle: "get_IV"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::get_IV method. يحصل على قيمة المتجه في C++."
+description: "طريقة Aspose::Font::Rijndael::RijndaelCryptoProvider::get_IV. تحصل على قيمة المتجه في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font.rijndael/rijndaelcryptoprovider/get_iv/

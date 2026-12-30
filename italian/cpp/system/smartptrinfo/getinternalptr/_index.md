@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtrInfo::getInternalPtr method"
+title: "System::SmartPtrInfo::getInternalPtr metodo"
 linktitle: "getInternalPtr"
 second_title: "Aspose.Font per C++"
-description: "System::SmartPtrInfo::getInternalPtr method. Ottiene l'oggetto grezzo a cui punta il puntatore referenziato in C++."
+description: "System::SmartPtrInfo::getInternalPtr metodo. Ottiene l'oggetto grezzo a cui punta il puntatore referenziato in C++."
 type: docs
 weight: 200
 url: /it/cpp/system/smartptrinfo/getinternalptr/

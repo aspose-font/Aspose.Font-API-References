@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Graphics::AddMetafileComment"
+title: "System::Drawing::Graphics::AddMetafileComment طريقة"
 linktitle: "AddMetafileComment"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Graphics::AddMetafileComment. غير مُنفَّذ في C++."
+description: "System::Drawing::Graphics::AddMetafileComment طريقة. غير مُنفّذة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.drawing/graphics/addmetafilecomment/

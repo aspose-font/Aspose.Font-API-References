@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BinaryReader::ReadChars méthode"
+title: "Méthode System::IO::BinaryReader::ReadChars"
 linktitle: "ReadChars"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::BinaryReader::ReadChars méthode. Lit le nombre spécifié de caractères du flux d'entrée et les renvoie en encodage UTF-16 en C++."
+description: "Méthode System::IO::BinaryReader::ReadChars. Lit le nombre spécifié de caractères depuis le flux d'entrée et les renvoie en encodage UTF-16 en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.io/binaryreader/readchars/
@@ -19,7 +19,7 @@ virtual ArrayPtr<char_t> System::IO::BinaryReader::ReadChars(int count)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| count | int | Le nombre de caractères à lire du flux d'entrée |
+| count | int | Le nombre de caractères à lire depuis le flux d'entrée |
 
 ### ReturnValue
 

@@ -2,7 +2,7 @@
 title: "طريقة System::Web::HttpContext::get_Current"
 linktitle: "get_Current"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Web::HttpContext::get_Current. غير مُنفذة في C++."
+description: "طريقة System::Web::HttpContext::get_Current. غير مُنفّذة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.web/httpcontext/get_current/

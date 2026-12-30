@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::Licensing::IVentureLicenseTarget класс"
+title: "Класс Aspose::Font::Licensing::IVentureLicenseTarget"
 linktitle: "IVentureLicenseTarget"
 second_title: "Aspose.Font для C++"
 description: "Как использовать класс Aspose::Font::Licensing::IVentureLicenseTarget в C++."
@@ -21,7 +21,7 @@ class IVentureLicenseTarget : public virtual System::Object
 | Метод | Описание |
 | --- | --- |
 | virtual [GetVentureLicense](./getventurelicense/)() |  |
-| virtual [SetVentureLicense](./setventurelicense/)(System::SharedPtr\<VentureLicense\>) |  |
+| virtual [SetVentureLicense](./setventurelicense/)(const System::SharedPtr\<VentureLicense\>\&) |  |
 ## См. также
 
 * Class [Object](../../system/object/)

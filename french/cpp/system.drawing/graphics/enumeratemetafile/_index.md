@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::EnumerateMetafile méthode"
-linktitle: "EnumérerMetafile"
+title: "Méthode System::Drawing::Graphics::EnumerateMetafile"
+linktitle: "EnumerateMetafile"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Graphics::EnumerateMetafile méthode. NON IMPLEMENTÉ en C++."
+description: "Méthode System::Drawing::Graphics::EnumerateMetafile. NON IMPLEMENTÉ en C++."
 type: docs
 weight: 3000
 url: /fr/cpp/system.drawing/graphics/enumeratemetafile/

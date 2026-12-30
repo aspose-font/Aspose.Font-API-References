@@ -19,7 +19,7 @@ bool System::Collections::ObjectModel::KeyedCollection<TKey, TItem>::Contains(TK
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| chiave | TKey | Chiave da cercare. |
+| key | TKey | Chiave da cercare. |
 
 ### ReturnValue
 

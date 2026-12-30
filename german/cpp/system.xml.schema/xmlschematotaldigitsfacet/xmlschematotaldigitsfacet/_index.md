@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaTotalDigitsFacet::XmlSchemaTotalDigitsFacet Konstruktor"
+title: "System::Xml::Schema::XmlSchemaTotalDigitsFacet::XmlSchemaTotalDigitsFacet constructor"
 linktitle: "XmlSchemaTotalDigitsFacet"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaTotalDigitsFacet::XmlSchemaTotalDigitsFacet Konstruktor. Initialisiert eine neue Instanz der XmlSchemaTotalDigitsFacet-Klasse in C++."
+description: "System::Xml::Schema::XmlSchemaTotalDigitsFacet::XmlSchemaTotalDigitsFacet constructor. Initialisiert eine neue Instanz der XmlSchemaTotalDigitsFacet-Klasse in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.schema/xmlschematotaldigitsfacet/xmlschematotaldigitsfacet/

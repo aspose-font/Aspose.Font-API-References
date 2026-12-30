@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::PointF::Empty-Feld"
-linktitle: "Empty"
+linktitle: "Leer"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::PointF::Empty-Feld. Eine leere Instanz der PointF-Klasse, deren X- und Y-Koordinatenwerte in C++ 0 sind."
+description: "System::Drawing::PointF::Empty-Feld. Eine leere Instanz der PointF-Klasse, deren X- und Y-Koordinatenwerte 0 in C++ sind."
 type: docs
 weight: 1400
 url: /de/cpp/system.drawing/pointf/empty/

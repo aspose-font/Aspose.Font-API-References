@@ -46,7 +46,7 @@ String System::Net::CookieContainer::GetCookieHeader(System::SharedPtr<Uri> uri,
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | uri | System::SharedPtr\<Uri\> | Un URI per il quale verrà costruito il nome dell'intestazione. |
-| optCookie2 | String\& | Il parametro di output dove verrà assegnato un cookie con la versione massima supportata. |
+| optCookie2 | String\\& | Il parametro di output dove verrà assegnato un cookie con la versione massima supportata. |
 
 ### ReturnValue
 

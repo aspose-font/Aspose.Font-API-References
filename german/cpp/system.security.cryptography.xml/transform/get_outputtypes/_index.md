@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::Transform::get_OutputTypes Methode"
 linktitle: "get_OutputTypes"
 second_title: "Aspose.Font für C++"
-description: "Wie man die Methode get_OutputTypes der Klasse System::Security::Cryptography::Xml::Transform in C++ verwendet."
+description: "Wie man die get_OutputTypes-Methode der System::Security::Cryptography::Xml::Transform-Klasse in C++ verwendet."
 type: docs
 weight: 400
 url: /de/cpp/system.security.cryptography.xml/transform/get_outputtypes/

@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/metered/getconsumptionquantity/
 ## Metered::GetConsumptionQuantity method
 
 
-Liefert die Verbrauchsdateigröße.
+Liefert Verbrauchsdateigröße.
 
 ```cpp
 static System::Decimal Aspose::Font::Metered::GetConsumptionQuantity()

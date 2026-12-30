@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_Gold Methode"
+title: "System::Drawing::Pens::get_Gold-Methode"
 linktitle: "get_Gold"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Pens::get_Gold Methode. Gibt ein Pen-Objekt mit einer Breite von 1 zurück, dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FFFFD700 in C++ hat."
+description: "System::Drawing::Pens::get_Gold-Methode. Gibt ein Pen-Objekt mit einer Breite von 1 zurück, dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FFFFD700 in C++ hat."
 type: docs
 weight: 4900
 url: /de/cpp/system.drawing/pens/get_gold/

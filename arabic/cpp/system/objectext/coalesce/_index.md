@@ -2,7 +2,7 @@
 title: "طريقة System::ObjectExt::Coalesce"
 linktitle: "Coalesce"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::ObjectExt::Coalesce. تنفيذ ترجمة المشغل ''??'' للأنواع القابلة للإلغاء في C++."
+description: "طريقة System::ObjectExt::Coalesce. تنفيذ ترجمة العامل ''??'' للأنواع القابلة للإلغاء في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system/objectext/coalesce/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/objectext/coalesce/
 ## ObjectExt::Coalesce(System::Nullable\<T0\>, T1) method
 
 
-تنفيذ ترجمة العامل '??' للأنواع القابلة للـ null.
+تنفيذ ترجمة المشغل '??' للأنواع القابلة للـ null.
 
 ```cpp
 template<typename T0,typename T1> static T0 System::ObjectExt::Coalesce(System::Nullable<T0> value, T1 func)
@@ -20,16 +20,16 @@ template<typename T0,typename T1> static T0 System::ObjectExt::Coalesce(System::
 | معامل | الوصف |
 | --- | --- |
 | T0 | نوع قيمة الجانب الأيسر. |
-| T1 | نوع الدالة اللامية التي تغلف تعبير الجانب الأيمن. |
+| T1 | نوع الدالة اللامبادية التي تغلف تعبير الجانب الأيمن. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::Nullable\<T0\> | قيمة الجانب الأيسر. |
-| دالة | T1 | تعبير RHS. |
+| القيمة | System::Nullable\<T0\> | قيمة الجانب الأيسر. |
+| func | T1 | تعبير الجانب الأيمن. |
 
 ### ReturnValue
 
-إذا لم تكن قيمة LHS فارغة (null)، تُرجع LHS، وإلا تحسب تعبير RHS وتُرجع النتيجة.
+إذا كانت قيمة LHS غير فارغة، تُرجع LHS، وإلا تحسب تعبير RHS وتُرجع النتيجة.
 
 ## انظر أيضًا
 
@@ -40,7 +40,7 @@ template<typename T0,typename T1> static T0 System::ObjectExt::Coalesce(System::
 ## ObjectExt::Coalesce(T0, T1) method
 
 
-تنفيذ ترجمة العامل '??' للأنواع غير القابلة للـ null.
+تنفيذ ترجمة المشغل '??' للأنواع غير القابلة للـ null.
 
 ```cpp
 template<typename T0,typename T1> static auto System::ObjectExt::Coalesce(T0 value, T1 func)
@@ -50,16 +50,16 @@ template<typename T0,typename T1> static auto System::ObjectExt::Coalesce(T0 val
 | معامل | الوصف |
 | --- | --- |
 | T0 | نوع قيمة الجانب الأيسر. |
-| T1 | نوع الدالة اللامية التي تغلف تعبير الجانب الأيمن. |
+| T1 | نوع الدالة اللامبادية التي تغلف تعبير الجانب الأيمن. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | T0 | قيمة الجانب الأيسر. |
-| دالة | T1 | تعبير RHS. |
+| القيمة | T0 | قيمة الجانب الأيسر. |
+| func | T1 | تعبير الجانب الأيمن. |
 
 ### ReturnValue
 
-إذا لم تكن قيمة LHS فارغة (null)، تُرجع LHS، وإلا تحسب تعبير RHS وتُرجع النتيجة.
+إذا كانت قيمة LHS غير فارغة، تُرجع LHS، وإلا تحسب تعبير RHS وتُرجع النتيجة.
 
 ## انظر أيضًا
 

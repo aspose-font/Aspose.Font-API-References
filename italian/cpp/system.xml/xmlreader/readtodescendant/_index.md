@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::ReadToDescendant metodo"
 linktitle: "ReadToDescendant"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlReader::ReadToDescendant metodo. Avanza l'XmlReader al prossimo elemento discendente con il nome locale e l'URI dello spazio dei nomi specificati in C++."
+description: "System::Xml::XmlReader::ReadToDescendant metodo. Avanza l'XmlReader al successivo elemento discendente con il nome locale e l'URI dello spazio dei nomi specificati in C++."
 type: docs
 weight: 7100
 url: /it/cpp/system.xml/xmlreader/readtodescendant/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlreader/readtodescendant/
 ## XmlReader::ReadToDescendant(String, String) method
 
 
-Avanza il [XmlReader](../) al prossimo elemento discendente con il nome locale e l'URI dello spazio dei nomi specificati.
+Avanza il [XmlReader](../) al successivo elemento discendente con il nome locale e l'URI dello spazio dei nomi specificati.
 
 ```cpp
 virtual bool System::Xml::XmlReader::ReadToDescendant(String localName, String namespaceURI)
@@ -44,7 +44,7 @@ virtual bool System::Xml::XmlReader::ReadToDescendant(String name)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome | Stringa | Il nome qualificato dell'elemento a cui desideri spostarti. |
+| nome | Stringa | Il nome qualificato dell'elemento a cui si desidera spostarsi. |
 
 ### ReturnValue
 

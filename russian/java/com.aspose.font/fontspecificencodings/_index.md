@@ -1,9 +1,9 @@
 ---
 title: "FontSpecificEncodings"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет специфические кодировки для шрифтов, ориентированных на потребителя."
 type: docs
-weight: 46
+weight: 48
 url: /ru/java/com.aspose.font/fontspecificencodings/
 ---
 **Inheritance:**
@@ -22,7 +22,7 @@ public class FontSpecificEncodings
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [registerEncoding(String fontName, String[] encoding)](#registerEncoding-java.lang.String-java.lang.String---) | Регистрировать кодировку для шрифтов, учитывающих потребителя. |
+| [registerEncoding(String fontName, String[] encoding)](#registerEncoding-java.lang.String-java.lang.String---) | Регистрировать кодировку для шрифтов, ориентированных на потребителя. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -84,7 +84,7 @@ public void registerEncoding(String fontName, String[] encoding)
 ```
 
 
-Регистрировать кодировку для шрифтов, учитывающих потребителя.
+Регистрировать кодировку для шрифтов, ориентированных на потребителя.
 
 **Parameters:**
 | Параметр | Тип | Описание |

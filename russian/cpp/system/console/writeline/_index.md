@@ -4,7 +4,7 @@ linktitle: "WriteLine"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Console::WriteLine. Выводит текущий разделитель строк в стандартный поток вывода в C++."
 type: docs
-weight: 1100
+weight: 1200
 url: /ru/cpp/system/console/writeline/
 ---
 ## Console::WriteLine() method
@@ -24,7 +24,7 @@ static void System::Console::WriteLine()
 ## Console::WriteLine(bool) method
 
 
-Выводит строковое представление значения bool, за которым следует текущий разделитель строк, в стандартный поток вывода.
+Выводит строковое представление значения типа bool, за которым следует текущий разделитель строк, в стандартный поток вывода.
 
 ```cpp
 static void System::Console::WriteLine(bool value)
@@ -33,7 +33,7 @@ static void System::Console::WriteLine(bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение для вывода |
+| value | bool | Значение для вывода |
 
 ## См. также
 
@@ -52,7 +52,7 @@ static void System::Console::WriteLine(char_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | char_t | Значение для вывода |
+| value | char_t | Значение для вывода |
 
 ## См. также
 
@@ -71,7 +71,7 @@ static void System::Console::WriteLine(const ArrayPtr<char_t> &buffer)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Массив для вывода |
+| буфер | const ArrayPtr\<char_t\>\& | Массив для вывода |
 
 ## См. также
 
@@ -91,7 +91,7 @@ static void System::Console::WriteLine(const ArrayPtr<char_t> &buffer, int index
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Массив символов |
+| буфер | const ArrayPtr\<char_t\>\& | Массив символов |
 | индекс | int | Индекс в массиве, с которого начинается диапазон вывода |
 | count | int | Количество элементов в диапазоне вывода |
 
@@ -118,7 +118,7 @@ static void System::Console::WriteLine(const char *)=delete
 ## Console::WriteLine(const char_t *) method
 
 
-Выводит указанный c-string, за которым следует текущий разделитель строк, в стандартный поток вывода.
+Выводит указанную C‑строку, за которой следует текущий разделитель строк, в стандартный поток вывода.
 
 ```cpp
 static void System::Console::WriteLine(const char_t *value)
@@ -127,7 +127,7 @@ static void System::Console::WriteLine(const char_t *value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const char_t * | C-строка для вывода |
+| value | const char_t * | C-строка для вывода |
 
 ## См. также
 
@@ -137,7 +137,7 @@ static void System::Console::WriteLine(const char_t *value)
 ## Console::WriteLine(const Decimal\&) method
 
 
-Выводит строковое представление значения [Decimal](../../decimal/) с последующим текущим разделителем строк в стандартный поток вывода.
+Выводит строковое представление значения [Decimal](../../decimal/), за которым следует текущий разделитель строк, в стандартный поток вывода.
 
 ```cpp
 static void System::Console::WriteLine(const Decimal &value)
@@ -146,7 +146,7 @@ static void System::Console::WriteLine(const Decimal &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const Decimal\& | Значение для вывода |
+| value | const Decimal\& | Значение для вывода |
 
 ## См. также
 
@@ -157,7 +157,7 @@ static void System::Console::WriteLine(const Decimal &value)
 ## Console::WriteLine(const Exception\&) method
 
 
-Выводит строковое представление указанного объекта [Exception](../../exception/) с последующим текущим разделителем строк в стандартный поток вывода.
+Выводит строковое представление указанного объекта [Exception](../../exception/), за которым следует текущий разделитель строк, в стандартный поток вывода.
 
 ```cpp
 static void System::Console::WriteLine(const Exception &e)
@@ -186,7 +186,7 @@ template<class T> static void System::Console::WriteLine(const SharedPtr<T> &obj
 
 | Параметр | Описание |
 | --- | --- |
-| T | Тип объекта для вывода |
+| T | Тип выводимого объекта |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -210,7 +210,7 @@ template<class...> static void System::Console::WriteLine(const String &format, 
 
 | Параметр | Описание |
 | --- | --- |
-| Эта | Типы значений для вывода |
+| Эта | типы значений для вывода |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -235,7 +235,7 @@ static void System::Console::WriteLine(const String &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Объект строки для вывода |
+| value | const String\& | Объект строки для вывода |
 
 ## См. также
 
@@ -246,7 +246,7 @@ static void System::Console::WriteLine(const String &value)
 ## Console::WriteLine(const TypeInfo\&) method
 
 
-Выводит строковое представление значения [TypeInfo](../../typeinfo/) с последующим текущим разделителем строк в стандартный поток вывода.
+Выводит строковое представление значения [TypeInfo](../../typeinfo/), за которым следует текущий разделитель строк, в стандартный поток вывода.
 
 ```cpp
 static void System::Console::WriteLine(const TypeInfo &value)
@@ -255,7 +255,7 @@ static void System::Console::WriteLine(const TypeInfo &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const TypeInfo\& | Значение для вывода |
+| value | const TypeInfo\& | Значение для вывода |
 
 ## См. также
 
@@ -275,7 +275,7 @@ static void System::Console::WriteLine(double value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | double | Значение для вывода |
+| value | double | Значение для вывода |
 
 ## См. также
 
@@ -294,7 +294,7 @@ static void System::Console::WriteLine(float value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | float | Значение для вывода |
+| value | float | Значение для вывода |
 
 ## См. также
 
@@ -313,7 +313,7 @@ static void System::Console::WriteLine(int32_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int32_t | Значение для вывода |
+| value | int32_t | Значение для вывода |
 
 ## См. также
 
@@ -323,7 +323,7 @@ static void System::Console::WriteLine(int32_t value)
 ## Console::WriteLine(int64_t) method
 
 
-Выводит строковое представление значения 64-битного целого числа, за которым следует текущий разделитель строк, в стандартный поток вывода.
+Выводит строковое представление 64‑битного целочисленного значения, за которым следует текущий разделитель строк, в стандартный поток вывода.
 
 ```cpp
 static void System::Console::WriteLine(int64_t value)
@@ -332,7 +332,7 @@ static void System::Console::WriteLine(int64_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int64_t | Значение для вывода |
+| value | int64_t | Значение для вывода |
 
 ## См. также
 
@@ -342,7 +342,7 @@ static void System::Console::WriteLine(int64_t value)
 ## Console::WriteLine(uint32_t) method
 
 
-Выводит строковое представление значения беззнакового 32-битного целого числа, за которым следует текущий разделитель строк, в стандартный поток вывода.
+Выводит строковое представление беззнакового 32‑битного целочисленного значения, за которым следует текущий разделитель строк, в стандартный поток вывода.
 
 ```cpp
 static void System::Console::WriteLine(uint32_t value)
@@ -351,7 +351,7 @@ static void System::Console::WriteLine(uint32_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | uint32_t | Значение для вывода |
+| value | uint32_t | Значение для вывода |
 
 ## См. также
 
@@ -361,7 +361,7 @@ static void System::Console::WriteLine(uint32_t value)
 ## Console::WriteLine(uint64_t) method
 
 
-Выводит строковое представление значения беззнакового 64-битного целого числа, за которым следует текущий разделитель строк, в стандартный поток вывода.
+Выводит строковое представление беззнакового 64‑битного целочисленного значения, за которым следует текущий разделитель строк, в стандартный поток вывода.
 
 ```cpp
 static void System::Console::WriteLine(uint64_t value)
@@ -370,7 +370,7 @@ static void System::Console::WriteLine(uint64_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | uint64_t | Значение для вывода |
+| value | uint64_t | Значение для вывода |
 
 ## См. также
 

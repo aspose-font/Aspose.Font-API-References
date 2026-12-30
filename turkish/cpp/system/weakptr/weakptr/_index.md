@@ -1,8 +1,8 @@
 ---
-title: "System::WeakPtr::WeakPtr kurucusu"
+title: "System::WeakPtr::WeakPtr yapıcı"
 linktitle: "WeakPtr"
-second_title: "Aspose.Font için C++"
-description: "System::WeakPtr::WeakPtr kurucusu. C++'ta x'in işaret ettiği aynı işaretçiyi referans alan zayıf işaretçi oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::WeakPtr::WeakPtr yapıcı. C++'ta x'in işaret ettiği aynı göstericiyi referans alan bir zayıf gösterici oluşturur."
 type: docs
 weight: 100
 url: /tr/cpp/system/weakptr/weakptr/
@@ -19,15 +19,14 @@ template<class Q,typename> System::WeakPtr<T>::WeakPtr(const SmartPtr<Q> &x)
 
 | Parametre | Açıklama |
 | --- | --- |
-| Q | Kaynak işaretçinin işaret ettiği tip. |
+| Q | Kaynak göstericinin işaret edilen tipi. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| x | const SmartPtr\\<Q\\>\\& | İşaret edilen değerin kopyalanacağı işaretçi. |
+| x | const SmartPtr\<Q\>\& | İşaret edilen değerin kopyalanacağı gösterici. |
 
 ## Ayrıca Bakınız
 
-* Class [SmartPtr](../../smartptr/)
 * Class [WeakPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,7 +42,7 @@ System::WeakPtr<T>::WeakPtr(const SmartPtr_ &ptr)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| ptr | const SmartPtr_\\& | İşaret edilen değerin kopyalanacağı işaretçi. |
+| ptr | const SmartPtr_\& | İşaret edilen değerin kopyalanacağı gösterici. |
 
 ## Ayrıca Bakınız
 
@@ -63,15 +62,14 @@ template<class Q,typename> System::WeakPtr<T>::WeakPtr(const WeakPtr<Q> &x)
 
 | Parametre | Açıklama |
 | --- | --- |
-| Q | Kaynak işaretlenen tür. |
+| Q | Kaynak işaret edilen tür. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| x | const WeakPtr\\<Q\\>\\& | İşaret edilen değerin kopyalanacağı işaretçi. |
+| x | const WeakPtr\<Q\>\& | İşaret edilen değerin kopyalanacağı gösterici. |
 
 ## Ayrıca Bakınız
 
-* Class [WeakPtr](../)
 * Class [WeakPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -87,7 +85,7 @@ System::WeakPtr<T>::WeakPtr(const WeakPtr_ &ptr)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| ptr | const WeakPtr_\\& | İşaret edilen değerin kopyalanacağı işaretçi. |
+| ptr | const WeakPtr_\& | İşaret edilen değerin kopyalanacağı gösterici. |
 
 ## Ayrıca Bakınız
 
@@ -107,7 +105,7 @@ System::WeakPtr<T>::WeakPtr(Pointee_ *object)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| object | Pointee_ * | [Object](../../object/) zayıf işaretçi oluşturmak için. |
+| object | Pointee_ * | Zayıf gösterici oluşturulacak [Object](../../object/). |
 
 ## Ayrıca Bakınız
 
@@ -127,7 +125,7 @@ System::WeakPtr<T>::WeakPtr(SmartPtr_ &&x)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| x | SmartPtr_\&& | İşaret edilen değerin taşınacağı işaretçi. |
+| x | SmartPtr_\&& | İşaret edilen değerin taşınacağı gösterici. |
 
 ## Ayrıca Bakınız
 

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Cookie::get_Version"
+title: "System::Net::Cookie::get_Version méthode"
 linktitle: "get_Version"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Cookie::get_Version. Obtient la valeur de l'attribut ''Version'' en C++."
+description: "System::Net::Cookie::get_Version méthode. Obtient la valeur de l'attribut ''Version'' en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.net/cookie/get_version/

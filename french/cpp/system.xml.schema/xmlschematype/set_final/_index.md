@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschematype/set_final/
 ## XmlSchemaType::set_Final method
 
 
-Définit l'attribut final de la dérivation du type qui indique si d'autres dérivations sont autorisées.
+Définit l'attribut final de la dérivation du type qui indique si des dérivations supplémentaires sont autorisées.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaType::set_Final(XmlSchemaDerivationMethod value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaType::set_Final(XmlSchemaDerivationMethod val
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | MéthodeDeDérivationXmlSchema | La valeur à définir. |
+| valeur | XmlSchemaDerivationMethod | La valeur à définir. |
 
 ## Voir aussi
 

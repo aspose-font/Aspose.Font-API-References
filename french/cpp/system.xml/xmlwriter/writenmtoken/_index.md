@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWriter::WriteNmToken méthode"
+title: "Méthode System::Xml::XmlWriter::WriteNmToken"
 linktitle: "WriteNmToken"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlWriter::WriteNmToken méthode. Lorsqu'elle est remplacée dans une classe dérivée, écrit le nom spécifié, en s'assurant qu'il s'agit d'un NmToken valide selon la recommandation W3C XML 1.0 () en C++."
+description: "Méthode System::Xml::XmlWriter::WriteNmToken. Lorsqu'elle est remplacée dans une classe dérivée, écrit le nom spécifié, en s'assurant qu'il s'agit d'un NmToken valide selon la recommandation W3C XML 1.0 () en C++."
 type: docs
 weight: 2500
 url: /fr/cpp/system.xml/xmlwriter/writenmtoken/

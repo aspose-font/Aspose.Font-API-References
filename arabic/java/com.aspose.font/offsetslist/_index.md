@@ -1,6 +1,6 @@
 ---
 title: "TtfLocaTable.OffsetsList"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل قائمة إزاحات الحروف."
 type: docs
 weight: 10
@@ -18,12 +18,12 @@ public static class TtfLocaTable.OffsetsList
 | طريقة | الوصف |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [get(int index)](#get-int-) | يحصل على الإزاحة حسب الفهرس. |
+| [get(int index)](#get-int-) | يسترجع الإزاحة حسب الفهرس. |
 | [getClass()](#getClass--) |  |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [size()](#size--) | يحصل على عدد إزاحات الحرف. |
+| [size()](#size--) | يسترجع عدد إزاحات الحرف. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -49,7 +49,7 @@ public long get(int index)
 ```
 
 
-يحصل على الإزاحة حسب الفهرس.
+يسترجع الإزاحة حسب الفهرس.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -100,7 +100,7 @@ public int size()
 ```
 
 
-يحصل على عدد إزاحات الحرف.
+يسترجع عدد إزاحات الحرف.
 
 **Returns:**
 int - عدد إزاحات الحرف.

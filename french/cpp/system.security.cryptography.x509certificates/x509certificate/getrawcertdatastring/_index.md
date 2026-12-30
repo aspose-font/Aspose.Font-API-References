@@ -1,6 +1,6 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetRawCertDataString méthode"
-linktitle: "ObtenirChaîneDonnéesCertificatBrutes"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetRawCertDataString method"
+linktitle: "GetRawCertDataString"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetRawCertDataString method. Obtient les données brutes du certificat sous forme de chaîne hexadécimale en C++."
 type: docs

@@ -19,7 +19,7 @@ void System::Net::WebProxy::set_BypassProxyOnLocal(bool value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | bool | Ein Wert zum Festlegen. |
+| Wert | bool | Ein Wert zum Setzen. |
 
 ## Siehe auch
 

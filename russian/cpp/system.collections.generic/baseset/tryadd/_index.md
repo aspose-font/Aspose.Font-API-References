@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseSet::TryAdd метод"
+title: "Метод System::Collections::Generic::BaseSet::TryAdd"
 linktitle: "TryAdd"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::BaseSet::TryAdd метод. Добавляет элемент в набор в C++."
+description: "Метод System::Collections::Generic::BaseSet::TryAdd. Добавляет элемент в множество в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.collections.generic/baseset/tryadd/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/baseset/tryadd/
 ## BaseSet::TryAdd method
 
 
-Добавляет элемент во множество.
+Добавляет элемент в набор.
 
 ```cpp
 bool System::Collections::Generic::BaseSet<T, SET_T>::TryAdd(const T &item)
@@ -19,11 +19,11 @@ bool System::Collections::Generic::BaseSet<T, SET_T>::TryAdd(const T &item)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const T\& | Элемент для добавления. |
+| item | const T\& | Элемент для добавления. |
 
 ### ReturnValue
 
-True, если элемент был добавлен, false, если уже существует.
+Истина, если элемент был добавлен, ложь, если уже существует.
 
 ## См. также
 

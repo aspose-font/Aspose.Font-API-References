@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/cspkeycontainerinfo/get_providername/
 ## CspKeyContainerInfo::get_ProviderName method
 
 
-Ruft den Namen des Anbieters ab.
+Liefert den Namen des Anbieters.
 
 ```cpp
 String System::Security::Cryptography::CspKeyContainerInfo::get_ProviderName() const

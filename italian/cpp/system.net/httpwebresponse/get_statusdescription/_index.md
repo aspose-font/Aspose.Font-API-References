@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebResponse::get_StatusDescription metodo"
 linktitle: "get_StatusDescription"
 second_title: "Aspose.Font per C++"
-description: "System::Net::HttpWebResponse::get_StatusDescription metodo. Restituisce la rappresentazione stringa del codice di stato in C++."
+description: "System::Net::HttpWebResponse::get_StatusDescription metodo. Restituisce la rappresentazione testuale del codice di stato in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.net/httpwebresponse/get_statusdescription/
@@ -19,7 +19,7 @@ virtual String System::Net::HttpWebResponse::get_StatusDescription()
 
 ### ReturnValue
 
-La rappresentazione stringa del codice di stato.
+La rappresentazione testuale del codice di stato.
 
 ## Vedi anche
 

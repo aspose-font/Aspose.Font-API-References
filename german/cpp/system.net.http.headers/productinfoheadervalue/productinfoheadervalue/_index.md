@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/productinfoheadervalue/productinfoheaderval
 ## ProductInfoHeaderValue::ProductInfoHeaderValue(String) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::ProductInfoHeaderValue::ProductInfoHeaderValue(String comment)
@@ -30,7 +30,7 @@ System::Net::Http::Headers::ProductInfoHeaderValue::ProductInfoHeaderValue(Strin
 ## ProductInfoHeaderValue::ProductInfoHeaderValue(String, String) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::ProductInfoHeaderValue::ProductInfoHeaderValue(String productName, String productVersion)
@@ -39,8 +39,8 @@ System::Net::Http::Headers::ProductInfoHeaderValue::ProductInfoHeaderValue(Strin
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| productName | String | Der Name des Produkt-Tokens. |
-| productVersion | String | Die Version des Produkt-Tokens. |
+| productName | String | Der Name des Produkttokens. |
+| productVersion | String | Die Version des Produkttokens. |
 
 ## Siehe auch
 
@@ -51,7 +51,7 @@ System::Net::Http::Headers::ProductInfoHeaderValue::ProductInfoHeaderValue(Strin
 ## ProductInfoHeaderValue::ProductInfoHeaderValue(System::SharedPtr\<ProductHeaderValue\>) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::ProductInfoHeaderValue::ProductInfoHeaderValue(System::SharedPtr<ProductHeaderValue> product)
@@ -60,7 +60,7 @@ System::Net::Http::Headers::ProductInfoHeaderValue::ProductInfoHeaderValue(Syste
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| product | System::SharedPtr\<ProductHeaderValue\> | Die ProductHeaderValue-Klasseninstanz, die verwendet wird, um die neue Instanz zu initialisieren. |
+| product | System::SharedPtr\<ProductHeaderValue\> | Die ProductHeaderValue-Klasseninstanz, die zum Initialisieren der neuen Instanz verwendet wird. |
 
 ## Siehe auch
 

@@ -8,13 +8,13 @@ url: /ar/net/aspose.font.ttftables/ttfvmtxtable/vmetrics/
 ---
 ## TtfVmtxTable.VMetrics property
 
-يحصل على المقاييس العمودية.
+يحصل على المقاييس الرأسية.
 
 ```csharp
 public LongVerMetric[] VMetrics { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * struct [LongVerMetric](../../ttfvmtxtable.longvermetric/)
 * class [TtfVmtxTable](../)

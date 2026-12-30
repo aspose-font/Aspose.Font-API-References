@@ -23,7 +23,7 @@ static uint8_t System::Xml::XmlConvert::ToByte(const String &s)
 
 ### ReturnValue
 
-Эквивалент строки типа **[Byte](../../../system/byte/)**.
+Эквивалент строки в виде **[Byte](../../../system/byte/)**.
 
 ## См. также
 

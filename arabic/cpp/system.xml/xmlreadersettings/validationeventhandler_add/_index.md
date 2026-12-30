@@ -19,7 +19,7 @@ template<class...> void System::Xml::XmlReaderSettings::ValidationEventHandler_a
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | الوسائط... | طريقة مرتبطة أو ثابتة أو مثيل ValidationEventHandler. |
+| القيمة | المعلمات... | طريقة مرتبطة أو ثابتة أو كائن ValidationEventHandler. |
 
 ## انظر أيضًا
 

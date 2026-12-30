@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/hijricalendar/set_hijriadjustment/
 ## HijriCalendar::set_HijriAdjustment method
 
 
-Imposta la correzione Hijri.
+Imposta la regolazione hijri.
 
 ```cpp
 void System::Globalization::HijriCalendar::set_HijriAdjustment(int value)

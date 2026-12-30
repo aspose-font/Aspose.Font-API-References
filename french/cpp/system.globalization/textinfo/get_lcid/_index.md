@@ -2,7 +2,7 @@
 title: "System::Globalization::TextInfo::get_LCID méthode"
 linktitle: "get_LCID"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::TextInfo::get_LCID méthode. Obtient l'ID de paramètre régional en C++."
+description: "Méthode System::Globalization::TextInfo::get_LCID. Obtient l'ID de locale en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.globalization/textinfo/get_lcid/
@@ -19,7 +19,7 @@ int System::Globalization::TextInfo::get_LCID() const
 
 ### ReturnValue
 
-ID de paramètre régional.
+ID de locale.
 
 ## Voir aussi
 

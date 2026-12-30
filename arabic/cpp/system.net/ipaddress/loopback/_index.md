@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPAddress::Loopback الحقل"
+title: "System::Net::IPAddress::Loopback حقل"
 linktitle: "Loopback"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::IPAddress::Loopback الحقل. عنوان الحلقة الخلفية IPv4 في C++."
+description: "System::Net::IPAddress::Loopback حقل. عنوان IPv4 للعودة إلى الذات في C++."
 type: docs
 weight: 2800
 url: /ar/cpp/system.net/ipaddress/loopback/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/ipaddress/loopback/
 ## Loopback field
 
 
-عنوان الحلقة الخلفية IPv4.
+العنوان IPv4 للعودة إلى الذات.
 
 ```cpp
 static System::SharedPtr<IPAddress> System::Net::IPAddress::Loopback

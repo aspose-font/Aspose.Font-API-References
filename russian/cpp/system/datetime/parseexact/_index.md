@@ -18,7 +18,6 @@ static DateTime System::DateTime::ParseExact(const String &s, const ArrayPtr<Str
 
 ## См. также
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -38,7 +37,6 @@ static DateTime System::DateTime::ParseExact(const String &s, const ArrayPtr<Str
 
 ## См. также
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -66,11 +64,10 @@ static DateTime System::DateTime::ParseExact(const String &s, const ArrayPtr<Str
 
 ### ReturnValue
 
-Новый экземпляр класса [DateTime](../), представляющий значение даты и времени, эквивалентное тому, которое представлено указанной строкой.
+Новый экземпляр класса [DateTime](../), представляющий дату и время, эквивалентные тем, которые представлены указанной строкой.
 
 ## См. также
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -90,7 +87,6 @@ static DateTime System::DateTime::ParseExact(const String &s, const ArrayPtr<Str
 
 ## См. также
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
@@ -108,7 +104,6 @@ static DateTime System::DateTime::ParseExact(const String &s, const String &form
 
 ## См. также
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
@@ -127,7 +122,6 @@ static DateTime System::DateTime::ParseExact(const String &s, const String &form
 
 ## См. также
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
@@ -154,11 +148,10 @@ static DateTime System::DateTime::ParseExact(const String &s, const String &form
 
 ### ReturnValue
 
-Новый экземпляр класса [DateTime](../), представляющий значение даты и времени, эквивалентное тому, которое представлено указанной строкой.
+Новый экземпляр класса [DateTime](../), представляющий дату и время, эквивалентные тем, которые представлены указанной строкой.
 
 ## См. также
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
@@ -177,7 +170,6 @@ static DateTime System::DateTime::ParseExact(const String &s, const String &form
 
 ## См. также
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
 * Class [DateTime](../)

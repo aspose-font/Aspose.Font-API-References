@@ -19,6 +19,5 @@ System::Globalization::SortKey::SortKey(const SortKey &)=delete
 ## См. также
 
 * Class [SortKey](../)
-* Class [SortKey](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

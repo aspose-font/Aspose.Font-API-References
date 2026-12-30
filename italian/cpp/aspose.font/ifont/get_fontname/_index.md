@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFont::get_FontName metodo"
+title: "Aspose::Font::IFont::get_FontName method"
 linktitle: "get_FontName"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::IFont::get_FontName metodo. Ottiene il nome del Font in C++."
+description: "Aspose::Font::IFont::get_FontName method. Ottiene il nome della faccia del Font in C++."
 type: docs
 weight: 500
 url: /it/cpp/aspose.font/ifont/get_fontname/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font/ifont/get_fontname/
 ## IFont::get_FontName method
 
 
-Ottiene il nome del [Font](../../font/).
+Ottiene il nome della faccia del [Font](../../font/).
 
 ```cpp
 virtual System::String Aspose::Font::IFont::get_FontName()=0

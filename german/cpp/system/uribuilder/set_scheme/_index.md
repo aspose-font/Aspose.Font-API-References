@@ -1,8 +1,8 @@
 ---
-title: "System::UriBuilder::set_Scheme Methode"
+title: "System::UriBuilder::set_Scheme-Methode"
 linktitle: "set_Scheme"
 second_title: "Aspose.Font für C++"
-description: "System::UriBuilder::set_Scheme Methode. Setzt das Schema der von dem aktuellen Objekt erstellten URI auf den angegebenen Wert in C++."
+description: "System::UriBuilder::set_Scheme-Methode. Setzt das Schema der von dem aktuellen Objekt in C++ erstellten URI auf den angegebenen Wert."
 type: docs
 weight: 500
 url: /de/cpp/system/uribuilder/set_scheme/

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::JulianCalendar::IsLeapDay метод"
+title: "System::Globalization::JulianCalendar::IsLeapDay method"
 linktitle: "IsLeapDay"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::JulianCalendar::IsLeapDay метод. Проверяет, является ли день високосным в C++."
+description: "Метод System::Globalization::JulianCalendar::IsLeapDay. Проверяет, является ли день високосным в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.globalization/juliancalendar/isleapday/
@@ -25,7 +25,7 @@ virtual bool System::Globalization::Calendar::IsLeapDay(int year, int month, int
 
 ### ReturnValue
 
-True, если указанная дата является високосной, false в противном случае.
+True, если указанная дата является високосной, иначе false.
 
 ## См. также
 
@@ -51,7 +51,7 @@ bool System::Globalization::JulianCalendar::IsLeapDay(int year, int month, int d
 
 ### ReturnValue
 
-True, если указанная дата является високосной, false в противном случае.
+True, если указанная дата является високосной, иначе false.
 
 ## См. также
 

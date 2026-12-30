@@ -19,7 +19,7 @@ GroupPtr System::Text::RegularExpressions::GroupCollection::get_Item(const Strin
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| name | const String\& | [Group](../../group/) имя. |
+| name | const String\& | Имя [Group](../../group/). |
 
 ### ReturnValue
 
@@ -44,7 +44,7 @@ GroupPtr System::Text::RegularExpressions::GroupCollection::get_Item(int index) 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| index | int | [Group](../../group/) индекс. |
+| index | int | Индекс [Группа](../../group/). |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ColorMap::set_NewColor méthode"
+title: "Méthode System::Drawing::Imaging::ColorMap::set_NewColor"
 linktitle: "set_NewColor"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::ColorMap::set_NewColor méthode. Définit le nouvel objet Color représentant la couleur vers laquelle convertir en C++."
+description: "Méthode System::Drawing::Imaging::ColorMap::set_NewColor. Définit le nouvel objet Color représentant la couleur vers laquelle convertir en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.drawing.imaging/colormap/set_newcolor/

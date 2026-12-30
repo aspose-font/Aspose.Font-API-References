@@ -14,7 +14,7 @@ url: /ar/net/aspose.font/fontbbox/ymax/
 public double YMax { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontBBox](../)
 * namespace [Aspose.Font](../../../aspose.font/)

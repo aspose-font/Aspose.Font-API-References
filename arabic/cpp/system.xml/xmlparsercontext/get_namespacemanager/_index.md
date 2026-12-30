@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlParserContext::get_NamespaceManager طريقة"
+title: "System::Xml::XmlParserContext::get_NamespaceManager method"
 linktitle: "get_NamespaceManager"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlParserContext::get_NamespaceManager طريقة. تُرجِع XmlNamespaceManager في C++."
+description: "طريقة System::Xml::XmlParserContext::get_NamespaceManager. تُرجع XmlNamespaceManager في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml/xmlparsercontext/get_namespacemanager/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlparsercontext/get_namespacemanager/
 ## XmlParserContext::get_NamespaceManager method
 
 
-تُرجِع [XmlNamespaceManager](../../xmlnamespacemanager/).
+تُرجع [XmlNamespaceManager](../../xmlnamespacemanager/).
 
 ```cpp
 SharedPtr<XmlNamespaceManager> System::Xml::XmlParserContext::get_NamespaceManager()

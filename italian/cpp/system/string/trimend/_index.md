@@ -1,10 +1,10 @@
 ---
-title: "System::String::TrimEnd metodo"
+title: "Metodo System::String::TrimEnd"
 linktitle: "TrimEnd"
 second_title: "Aspose.Font per C++"
-description: "System::String::TrimEnd metodo. Rimuove tutti i caratteri di spazio bianco dalla fine della stringa in C++."
+description: "Metodo System::String::TrimEnd. Rimuove tutti i caratteri di spazio bianco dalla fine della stringa in C++."
 type: docs
-weight: 5900
+weight: 6000
 url: /it/cpp/system/string/trimend/
 ---
 ## String::TrimEnd() const method
@@ -23,7 +23,6 @@ String System::String::TrimEnd() const
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -48,7 +47,6 @@ Risultato della rimozione.
 ## Vedi anche
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::TrimEnd(const ArrayPtr\<char_t\>\&) const method
@@ -71,7 +69,6 @@ String System::String::TrimEnd(const ArrayPtr<char_t> &anyOf) const
 
 ## Vedi anche
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -96,7 +93,6 @@ String System::String::TrimEnd(const String &anyOf) const
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

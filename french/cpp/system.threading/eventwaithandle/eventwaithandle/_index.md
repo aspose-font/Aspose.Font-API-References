@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Threading::EventWaitHandle::EventWaitHandle"
+title: "System::Threading::EventWaitHandle::EventWaitHandle constructeur"
 linktitle: "EventWaitHandle"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Threading::EventWaitHandle::EventWaitHandle. Information RTTI en C++."
+description: "System::Threading::EventWaitHandle::EventWaitHandle constructeur. Informations RTTI en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.threading/eventwaithandle/eventwaithandle/

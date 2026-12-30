@@ -1,8 +1,8 @@
 ---
-title: "System::IConvertible::ToByte metodo"
+title: "Metodo System::IConvertible::ToByte"
 linktitle: "ToByte"
 second_title: "Aspose.Font per C++"
-description: "System::IConvertible::ToByte metodo. Converte il valore di questa istanza in un uint32_teger a 8 bit equivalente utilizzando le informazioni di formattazione specifiche della cultura specificata in C++."
+description: "Metodo System::IConvertible::ToByte. Converte il valore di questa istanza in un uint32_teger a 8 bit equivalente utilizzando le informazioni di formattazione specifiche della cultura indicate in C++."
 type: docs
 weight: 300
 url: /it/cpp/system/iconvertible/tobyte/
@@ -10,7 +10,7 @@ url: /it/cpp/system/iconvertible/tobyte/
 ## IConvertible::ToByte method
 
 
-Converte il valore di questa istanza in un equivalente uint32_teger a 8 bit usando le informazioni di formattazione specifiche della cultura specificata.
+Converte il valore di questa istanza in un intero uint32_teger a 8 bit equivalente utilizzando le informazioni di formattazione specifiche della cultura specificata.
 
 ```cpp
 virtual uint8_t System::IConvertible::ToByte(System::SharedPtr<System::IFormatProvider> provider)=0
@@ -19,7 +19,7 @@ virtual uint8_t System::IConvertible::ToByte(System::SharedPtr<System::IFormatPr
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| provider | System::SharedPtr\<System::IFormatProvider\> | Una implementazione dell'interfaccia [System::IFormatProvider](../../iformatprovider/) che fornisce informazioni di formattazione specifiche della cultura. |
+| provider | System::SharedPtr\<System::IFormatProvider\> | Un'implementazione dell'interfaccia [System::IFormatProvider](../../iformatprovider/) che fornisce informazioni di formattazione specifiche della cultura. |
 
 ### ReturnValue
 

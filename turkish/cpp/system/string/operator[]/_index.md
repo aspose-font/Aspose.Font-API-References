@@ -1,10 +1,10 @@
 ---
-title: "System::String::operator[] yöntemi"
+title: "System::String::operator[] method"
 linktitle: "operator[]"
-second_title: "Aspose.Font için C++"
-description: "System::String::operator[] yöntemi. Belirtilen konumdaki karakteri C++'da alır."
+second_title: "Aspose.Font C++ için"
+description: "System::String::operator[] yöntemi. C++'da belirtilen konumdaki karakteri alır."
 type: docs
-weight: 3400
+weight: 3500
 url: /tr/cpp/system/string/operator[]/
 ---
 ## String::operator[] method
@@ -19,7 +19,7 @@ char_t System::String::operator[](int index) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Karakterin alınacağı indeks. |
+| index | int | [Index](../../index/) karakteri almak için. |
 
 ### ReturnValue
 

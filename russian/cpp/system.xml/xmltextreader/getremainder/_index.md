@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmltextreader/getremainder/
 ## XmlTextReader::GetRemainder method
 
 
-Возвращает остаток буферизованного XML.
+Возвращает оставшуюся часть буферизованного XML.
 
 ```cpp
 SharedPtr<IO::TextReader> System::Xml::XmlTextReader::GetRemainder()
@@ -19,7 +19,7 @@ SharedPtr<IO::TextReader> System::Xml::XmlTextReader::GetRemainder()
 
 ### ReturnValue
 
-TextReader, содержащий оставшуюся часть буферизованного XML.
+Объект TextReader, содержащий оставшуюся часть буферизованного XML.
 
 ## См. также
 

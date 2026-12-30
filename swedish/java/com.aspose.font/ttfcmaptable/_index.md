@@ -1,9 +1,9 @@
 ---
 title: "TtfCMapTable"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar cmap-tabellen i TTF-typsnittsfilen."
+description: "Representerar cmap-tabellen i TTF-teckensnittsfilen."
 type: docs
-weight: 89
+weight: 97
 url: /sv/java/com.aspose.font/ttfcmaptable/
 ---
 **Inheritance:**
@@ -19,12 +19,12 @@ Representerar "cmap"-tabell i TTF-typsnittsfilen.
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [findUnicodeTable()](#findUnicodeTable--) | Söker och returnerar unicode CMap. |
-| [getAllSubtables()](#getAllSubtables--) | Returnerar alla deltabeller från CMap-tabellen. |
+| [getAllSubtables()](#getAllSubtables--) | Returnerar alla \_subtables från CMap-tabellen. |
 | [getClass()](#getClass--) |  |
 | [getOffset()](#getOffset--) | Hämtar förskjutning från början av sfnt. |
-| [getPlatformTables(int platformId, int platformSpecificId)](#getPlatformTables-int-int-) | Returnerar CMap-deltabeller för planformId och platformSpecificId. |
-| [getTag()](#getTag--) | Hämtar tabellens tagg. |
-| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellarkivet. |
+| [getPlatformTables(int platformId, int platformSpecificId)](#getPlatformTables-int-int-) | Returnerar CMap \_subtables för planformId och platformSpecificId. |
+| [getTag()](#getTag--) | Hämtar tabelltagg. |
+| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellens lagringsplats. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -53,7 +53,7 @@ public TtfCMapFormatBaseTable findUnicodeTable()
 ```
 
 
-Söker och returnerar unicode CMap. om det finns ucs-4 CMap - returneras den först; annars - returneras någon unicode CMap som kan hittas.
+Söker och returnerar unicode CMap. Om det finns en ucs-4 CMap returneras den först; annars returneras någon unicode CMap som den kan hitta.
 
 **Returns:**
 [TtfCMapFormatBaseTable](../../com.aspose.font/ttfcmapformatbasetable) - Unicode subtable.
@@ -63,7 +63,7 @@ public TtfCMapTable.TtfCMapSubtableDescription[] getAllSubtables()
 ```
 
 
-Returnerar alla deltabeller från CMap-tabellen.
+Returnerar alla \_subtables från CMap-tabellen.
 
 **Returns:**
 com.aspose.font.TtfCMapTable.TtfCMapSubtableDescription[] - array av TtfCmapSubtableDescription-objekt
@@ -93,33 +93,33 @@ public TtfCMapFormatBaseTable[] getPlatformTables(int platformId, int platformSp
 ```
 
 
-Returnerar CMap-deltabeller för planformId och platformSpecificId.
+Returnerar CMap \_subtables för planformId och platformSpecificId.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| platformId | int | Plattforms-ID. |
+| platformId | int | Plattform-ID. |
 | platformSpecificId | int | Plattformspecifik kodnings-ID. |
 
 **Returns:**
-com.aspose.font.TtfCMapFormatBaseTable[] - CMap-deltabeller.
+com.aspose.font.TtfCMapFormatBaseTable[] - CMap \_subtabeller.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
 ```
 
 
-Hämtar tabellens tagg.
+Hämtar tabelltagg.
 
 **Returns:**
-java.lang.String - Tabellens tagg.
+java.lang.String - Tabelltagg.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
 ```
 
 
-Referens till TTF-tabellarkivet.
+Referens till TTF-tabellens lagringsplats.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - Reference to TTF table repository.

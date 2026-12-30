@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_NaNSymbol(const String &value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Simbolo Not-a-Number. |
+| valore | const String\\& | Simbolo Not-a-Number. |
 
 ## Vedi anche
 

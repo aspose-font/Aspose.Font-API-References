@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::ReplaceChild metodo"
+title: "Metodo System::Xml::XmlNode::ReplaceChild"
 linktitle: "ReplaceChild"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNode::ReplaceChild metodo. Sostituisce il nodo figlio oldChild con il nodo newChild in C++."
+description: "Metodo System::Xml::XmlNode::ReplaceChild. Sostituisce il nodo figlio oldChild con il nodo newChild in C++."
 type: docs
 weight: 3700
 url: /it/cpp/system.xml/xmlnode/replacechild/
@@ -19,8 +19,8 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNode::ReplaceChild(SharedPtr<XmlNode>
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| newChild | SharedPtr\<XmlNode\> | Il nuovo nodo da inserire nell'elenco dei figli. |
-| oldChild | SharedPtr\<XmlNode\> | Il nodo che viene sostituito nell'elenco. |
+| newChild | SharedPtr\<XmlNode\> | Il nuovo nodo da inserire nella lista dei figli. |
+| oldChild | SharedPtr\<XmlNode\> | Il nodo che viene sostituito nella lista. |
 
 ### ReturnValue
 

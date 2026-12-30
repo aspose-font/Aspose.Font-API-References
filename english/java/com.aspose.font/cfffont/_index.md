@@ -18,6 +18,7 @@ Represents Compact Font Format (CFF).
 | Method | Description |
 | --- | --- |
 | [convert(FontType fontType)](#convert-com.aspose.font.FontType-) | Converts the Font into another format. |
+| [convert(FontType fontType, ConversionOptions options)](#convert-com.aspose.font.FontType-com.aspose.font.ConversionOptions-) | Converts the font into another format using the specified conversion options. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getAllGlyphIds()](#getAllGlyphIds--) | Returns array of all glyph ids, available in the Font. |
 | [getClass()](#getClass--) |  |
@@ -76,6 +77,24 @@ Converts the Font into another format. Note: TTF Font type is now supported only
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font converted into new format.
+### convert(FontType fontType, ConversionOptions options) {#convert-com.aspose.font.FontType-com.aspose.font.ConversionOptions-}
+```
+public FontConversionResult convert(FontType fontType, ConversionOptions options)
+```
+
+
+Converts the font into another format using the specified conversion options.
+
+Note: TTF and CFF font types are now supported only.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Font format type to convert into. |
+| options | [ConversionOptions](../../com.aspose.font/conversionoptions) | Options that control the conversion process. |
+
+**Returns:**
+[FontConversionResult](../../com.aspose.font/fontconversionresult) - A conversion result containing the converted font and additional conversion-specific information, if available.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)

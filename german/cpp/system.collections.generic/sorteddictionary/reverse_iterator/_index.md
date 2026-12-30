@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedDictionary::reverse_iterator Typedef"
+title: "System::Collections::Generic::SortedDictionary::reverse_iterator typedef"
 linktitle: "reverse_iterator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::SortedDictionary::reverse_iterator Typedef. Reverse-Iterator-Typ in C++."
+description: "System::Collections::Generic::SortedDictionary::reverse_iterator typedef. Reverse-Iterator-Typ in C++."
 type: docs
 weight: 1800
 url: /de/cpp/system.collections.generic/sorteddictionary/reverse_iterator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/sorteddictionary/reverse_iterator/
 ## reverse_iterator typedef
 
 
-Reverse-Iteratortyp.
+Reverse-Iterator-Typ.
 
 ```cpp
 typedef map_t::reverse_iterator System::Collections::Generic::SortedDictionary< TKey, TValue >::reverse_iterator

@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfOs2Table::GetLicenseFlags méthode"
 linktitle: "GetLicenseFlags"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfOs2Table::GetLicenseFlags method. Obtient des indicateurs intégrés (fsType) dans la représentation d'objet en C++."
+description: "Aspose::Font::TtfTables::TtfOs2Table::GetLicenseFlags méthode. Obtient des indicateurs intégrés (fsType) dans la représentation d’objet en C++."
 type: docs
 weight: 3800
 url: /fr/cpp/aspose.font.ttftables/ttfos2table/getlicenseflags/

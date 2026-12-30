@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::MeteredBillingService::Setkey"
+title: "Aspose::Font::MeteredBillingService::Setkey طريقة"
 linktitle: "Setkey"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::MeteredBillingService::Setkey. تُعيّن المفتاح العام والخاص للاشتراك في C++."
+description: "Aspose::Font::MeteredBillingService::Setkey طريقة. يضبط المفتاح العام والخاص للاشتراك في C++."
 type: docs
 weight: 900
 url: /ar/cpp/aspose.font/meteredbillingservice/setkey/
@@ -13,14 +13,14 @@ url: /ar/cpp/aspose.font/meteredbillingservice/setkey/
 يضبط المفتاح العام والخاص للاشتراك.
 
 ```cpp
-bool Aspose::Font::MeteredBillingService::Setkey(System::String subscriptionPublicKey, System::String subscriptionPrivateKey)
+bool Aspose::Font::MeteredBillingService::Setkey(const System::String &subscriptionPublicKey, const System::String &subscriptionPrivateKey)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| subscriptionPublicKey | System::String | المفتاح العام للاشتراك |
-| subscriptionPrivateKey | System::String | مفتاح الاشتراك الخاص |
+| subscriptionPublicKey | const System::String\& | المفتاح العام للاشتراك |
+| subscriptionPrivateKey | const System::String\& | المفتاح الخاص للاشتراك |
 
 ### ReturnValue
 

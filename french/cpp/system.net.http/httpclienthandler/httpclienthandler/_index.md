@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Net::Http::HttpClientHandler::HttpClientHandler"
+title: "System::Net::Http::HttpClientHandler::HttpClientHandler constructeur"
 linktitle: "HttpClientHandler"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Net::Http::HttpClientHandler::HttpClientHandler. Informations RTTI en C++."
+description: "System::Net::Http::HttpClientHandler::HttpClientHandler constructeur. Informations RTTI en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net.http/httpclienthandler/httpclienthandler/

@@ -1,8 +1,8 @@
 ---
-title: "System::BoxedValueBase::ToString метод"
+title: "Метод System::BoxedValueBase::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
-description: "System::BoxedValueBase::ToString метод. Аналог метода C# Object.ToString(). Позволяет преобразовывать пользовательские объекты в строку в C++."
+description: "Метод System::BoxedValueBase::ToString. Аналог метода C# Object.ToString(). Позволяет преобразовывать пользовательские объекты в строку в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system/boxedvaluebase/tostring/

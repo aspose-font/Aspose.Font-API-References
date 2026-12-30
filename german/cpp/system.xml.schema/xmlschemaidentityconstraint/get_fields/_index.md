@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaIdentityConstraint::get_Fields-Methode"
 linktitle: "get_Fields"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaIdentityConstraint::get_Fields-Methode. Gibt die Sammlung von Feldern zurück, die als Kindknoten für den XML Path Language (XPath)-Ausdrucksselektor in C++ gelten."
+description: "System::Xml::Schema::XmlSchemaIdentityConstraint::get_Fields-Methode. Gibt die Sammlung von Feldern zurück, die als Kind für den XML Path Language (XPath)-Ausdrucksselektor in C++ gelten."
 type: docs
 weight: 200
 url: /de/cpp/system.xml.schema/xmlschemaidentityconstraint/get_fields/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaidentityconstraint/get_fields/
 ## XmlSchemaIdentityConstraint::get_Fields method
 
 
-Gibt die Sammlung von Feldern zurück, die als Kindknoten für den XML Path Language ([XPath](../../../system.xml.xpath/))-Ausdrucksselektor gelten.
+Gibt die Sammlung von Feldern zurück, die als Kind für den XML Path Language‑([XPath](../../../system.xml.xpath/))-Ausdrucksselektor gelten.
 
 ```cpp
 SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaIdentityConstraint::get_Fields()

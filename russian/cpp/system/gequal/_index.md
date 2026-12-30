@@ -1,16 +1,16 @@
 ---
-title: "System::GEqual метод"
+title: "Метод System::GEqual"
 linktitle: "GEqual"
 second_title: "Aspose.Font для C++"
-description: "System::GEqual метод. Реализует перевод относительного шаблона ''>='' в C++."
+description: "Метод System::GEqual. Реализует перевод относительного шаблона ''>='' в C++."
 type: docs
-weight: 20700
+weight: 22200
 url: /ru/cpp/system/gequal/
 ---
 ## System::GEqual method
 
 
-Реализует перевод шаблона '>='.
+Реализует перевод относительного шаблона '>='.
 
 ```cpp
 template<class ExpressionT,class ConstantT> bool System::GEqual(const ExpressionT &left, const ConstantT &constant)
@@ -24,7 +24,7 @@ template<class ExpressionT,class ConstantT> bool System::GEqual(const Expression
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| лево | const ExpressionT\& | выражение, которое будет проверяться. |
+| левый | const ExpressionT\& | выражение, которое будет проверено. |
 | константа | const ConstantT\& | выражение, которое будет сравниваться с левым. |
 
 ### ReturnValue

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::FillPath metodo"
+title: "System::Drawing::Graphics::FillPath method"
 linktitle: "FillPath"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Graphics::FillPath metodo. Riempie gli interni del percorso specificato usando il pennello specificato in C++."
+description: "System::Drawing::Graphics::FillPath method. Riempie gli interni del percorso specificato utilizzando il pennello specificato in C++."
 type: docs
 weight: 3400
 url: /it/cpp/system.drawing/graphics/fillpath/

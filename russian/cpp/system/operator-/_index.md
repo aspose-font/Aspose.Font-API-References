@@ -2,15 +2,15 @@
 title: "Метод System::operator-"
 linktitle: "operator-"
 second_title: "Aspose.Font для C++"
-description: "Метод System::operator-. Возвращает новый экземпляр класса Decimal, представляющий значение, которое является результатом вычитания значения, представленного указанным объектом Decimal, из указанного значения в C++."
+description: "Метод System::operator-. Возвращает новый экземпляр класса Decimal, представляющий значение, полученное в результате вычитания значения, представленного указанным объектом Decimal, из заданного значения в C++."
 type: docs
-weight: 28200
+weight: 30200
 url: /ru/cpp/system/operator-/
 ---
 ## System::operator-(const T\&, const Decimal\&) method
 
 
-Возвращает новый экземпляр класса [Decimal](../decimal/), представляющий значение, которое является результатом вычитания значения, представленного указанным объектом [Decimal](../decimal/), из заданного значения.
+Возвращает новый экземпляр класса [Decimal](../decimal/), представляющий значение, полученное в результате вычитания значения, представленного указанным объектом [Decimal](../decimal/), из заданного значения.
 
 ```cpp
 template<typename T,typename _> Decimal System::operator-(const T &x, const Decimal &d)
@@ -19,12 +19,12 @@ template<typename T,typename _> Decimal System::operator-(const T &x, const Deci
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| x | const T\& | Значение, из которого вычитается |
+| x | const T\& | Значение, из которого вычитают |
 | d | const Decimal\& | Объект [Decimal](../decimal/), представляющий вычитаемое значение |
 
 ### ReturnValue
 
-Новый экземпляр класса [Decimal](../decimal/), представляющий значение, которое является результатом вычитания значения, представленного **d**, из **x**.
+Новый экземпляр класса [Decimal](../decimal/), представляющий значение, полученное в результате вычитания значения, представленного **d**, из **x**.
 
 ## См. также
 
@@ -34,7 +34,7 @@ template<typename T,typename _> Decimal System::operator-(const T &x, const Deci
 ## System::operator-(const T1\&, const Nullable\<T2\>\&) method
 
 
-Вычитает значения, как не допускающие null, так и допускающие null.
+Вычитает значения, не допускающие null, и nullable-значения.
 
 ```cpp
 template<typename T1,typename T2,typename> System::Nullable<decltype(some - other.get_Value())> System::operator-(const T1 &some, const Nullable<T2> &other)
@@ -53,7 +53,7 @@ template<typename T1,typename T2,typename> System::Nullable<decltype(some - othe
 
 ### ReturnValue
 
-Результат вычитания.
+Результат подстанции.
 
 ## См. также
 
@@ -77,7 +77,7 @@ auto System::operator-(DayOfWeek a, DayOfWeek b)
 
 ### ReturnValue
 
-Количество дней между будними днями **a** и **b**; возвращаемое значение будет отрицательным, если *goes* после ****
+Количество дней между буднями **a** и **b**; возвращаемое значение отрицательное, если *goes* after ****
 
 ## См. также
 
@@ -87,7 +87,7 @@ auto System::operator-(DayOfWeek a, DayOfWeek b)
 ## System::operator-(MulticastDelegate\<T\>, MulticastDelegate\<T\>) method
 
 
-Отключает все обратные вызовы в правом делегате от конца списка обратных вызовов левого делегата.
+Отключает все обратные вызовы в делегате правой руки от конца списка обратных вызовов делегата левой руки.
 
 ```cpp
 template<typename T> MulticastDelegate<T> System::operator-(MulticastDelegate<T> lhv, MulticastDelegate<T> rhv)

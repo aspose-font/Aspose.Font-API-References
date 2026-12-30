@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/point/get_x/
 ## Point::get_X method
 
 
-يرجع قيمة إحداثي X التي يمثلها الكائن الحالي.
+يعيد قيمة إحداثي X التي يمثلها الكائن الحالي.
 
 ```cpp
 int System::Drawing::Point::get_X() const

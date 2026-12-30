@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextReader::get_Normalization метод"
 linktitle: "get_Normalization"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlTextReader::get_Normalization метод. Возвращает значение, указывающее, следует ли нормализовать пробелы и значения атрибутов в C++."
+description: "System::Xml::XmlTextReader::get_Normalization метод. Возвращает значение, указывающее, следует ли нормализовать пробельные символы и значения атрибутов в C++."
 type: docs
 weight: 2400
 url: /ru/cpp/system.xml/xmltextreader/get_normalization/

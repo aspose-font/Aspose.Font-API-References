@@ -22,8 +22,8 @@ Tillhandahåller hjälpfunktioner för komprimering och dekomprimering.
 
 | Metod | Beskrivning |
 | --- | --- |
-| [decodeByBrotli(byte[] input)](#decodeByBrotli-byte---) | Dekomprimerar den givna Brotli-komprimerade byte array. |
-| [encodeByBrotli(byte[] buff, int buffLength)](#encodeByBrotli-byte---int-) | Komprimerar den givna byte array med Brotli-algoritmen. |
+| [decodeByBrotli(byte[] input)](#decodeByBrotli-byte---) | Dekomprimerar den angivna Brotli-komprimerade bytearrayen. |
+| [encodeByBrotli(byte[] buff, int buffLength)](#encodeByBrotli-byte---int-) | Komprimerar den angivna bytearrayen med Brotli-algoritmen. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [hashCode()](#hashCode--) |  |
@@ -45,22 +45,22 @@ public static byte[] decodeByBrotli(byte[] input)
 ```
 
 
-Dekomprimerar den givna Brotli-komprimerade byte array.
+Dekomprimerar den angivna Brotli-komprimerade bytearrayen.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| inmatning | byte[] | Den komprimerade datan. |
+| input | byte[] | Den komprimerade datan. |
 
 **Returns:**
-byte[] - Den dekomprimerade byte arrayen.
+byte[] - Den dekomprimerade bytearrayen.
 ### encodeByBrotli(byte[] buff, int buffLength) {#encodeByBrotli-byte---int-}
 ```
 public static byte[] encodeByBrotli(byte[] buff, int buffLength)
 ```
 
 
-Komprimerar den givna byte array med Brotli-algoritmen.
+Komprimerar den angivna bytearrayen med Brotli-algoritmen.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
@@ -69,7 +69,7 @@ Komprimerar den givna byte array med Brotli-algoritmen.
 | buffLength | int | Längden på datan som ska komprimeras. |
 
 **Returns:**
-byte[] - Den komprimerade byte arrayen.
+byte[] - Den komprimerade bytearrayen.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)

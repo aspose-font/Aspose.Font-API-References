@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfHeadTable::get_IndexToLocFormat"
+title: "Aspose::Font::TtfTables::TtfHeadTable::get_IndexToLocFormat طريقة"
 linktitle: "get_IndexToLocFormat"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfHeadTable::get_IndexToLocFormat. يحصل على int16 indexToLocFormat 0 للإزاحات القصيرة، 1 للطويلة في C++."
+description: "Aspose::Font::TtfTables::TtfHeadTable::get_IndexToLocFormat طريقة. يحصل على int16 indexToLocFormat 0 للإزاحات القصيرة، 1 للطويلة في C++."
 type: docs
 weight: 800
 url: /ar/cpp/aspose.font.ttftables/ttfheadtable/get_indextolocformat/

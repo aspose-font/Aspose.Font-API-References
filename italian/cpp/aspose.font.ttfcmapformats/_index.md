@@ -1,10 +1,10 @@
 ---
-title: "Aspose::Font::TtfCMapFormats spazio dei nomi"
+title: "Namespace Aspose::Font::TtfCMapFormats"
 linktitle: "Aspose::Font::TtfCMapFormats"
 second_title: "Aspose.Font per C++"
-description: "Come utilizzare lo spazio dei nomi Aspose::Font::TtfCMapFormats in C++."
+description: "Come utilizzare il namespace Aspose::Font::TtfCMapFormats in C++."
 type: docs
-weight: 1800
+weight: 2000
 url: /it/cpp/aspose.font.ttfcmapformats/
 ---
 

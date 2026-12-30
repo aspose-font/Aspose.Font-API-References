@@ -20,7 +20,7 @@ virtual System::SharedPtr<NetworkCredential> System::Net::ICredentialsByHost::Ge
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | host | String | Der Host, der den Client authentifiziert. |
-| port | int32_t | Die Host-Portnummer. |
+| Port | int32_t | Die Host-Portnummer. |
 | authenticationType | String | Der Authentifizierungstyp. |
 ## Hinweise
 

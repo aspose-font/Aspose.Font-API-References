@@ -2,7 +2,7 @@
 title: "Metodo System::BoxedValue::GetUnsignedLongLongValue"
 linktitle: "GetUnsignedLongLongValue"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::BoxedValue::GetUnsignedLongLongValue. Restituisce il valore numerico dell'oggetto incapsulato se può essere convertito, zero altrimenti in C++."
+description: "Metodo System::BoxedValue::GetUnsignedLongLongValue. Restituisce il valore numerico dell'oggetto incapsulato se può essere convertito, altrimenti zero in C++."
 type: docs
 weight: 600
 url: /it/cpp/system/boxedvalue/getunsignedlonglongvalue/

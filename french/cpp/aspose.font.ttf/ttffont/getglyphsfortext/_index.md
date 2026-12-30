@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::Ttf::TtfFont::GetGlyphsForText méthode"
-linktitle: "ObtenirGlyphesPourTexte"
+linktitle: "GetGlyphsForText"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::Ttf::TtfFont::GetGlyphsForText méthode. Obtient la représentation des glyphes pour le texte en C++."
 type: docs
@@ -10,16 +10,16 @@ url: /fr/cpp/aspose.font.ttf/ttffont/getglyphsfortext/
 ## TtfFont::GetGlyphsForText method
 
 
-Obtenez la représentation des glyphes pour le texte.
+Obtenir la représentation des glyphes pour le texte.
 
 ```cpp
-System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Ttf::TtfFont::GetGlyphsForText(System::String text) override
+System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Ttf::TtfFont::GetGlyphsForText(const System::String &text) override
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| texte | System::String | Texte d'entrée. |
+| text | const System::String\& | Texte d'entrée. |
 
 ### ReturnValue
 

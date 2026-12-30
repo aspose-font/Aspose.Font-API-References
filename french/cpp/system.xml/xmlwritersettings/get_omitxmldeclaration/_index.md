@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlWriterSettings::get_OmitXmlDeclaration"
+title: "System::Xml::XmlWriterSettings::get_OmitXmlDeclaration méthode"
 linktitle: "get_OmitXmlDeclaration"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlWriterSettings::get_OmitXmlDeclaration. Retourne une valeur indiquant s’il faut omettre une déclaration XML en C++."
+description: "System::Xml::XmlWriterSettings::get_OmitXmlDeclaration méthode. Retourne une valeur indiquant s'il faut omettre une déclaration XML en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.xml/xmlwritersettings/get_omitxmldeclaration/

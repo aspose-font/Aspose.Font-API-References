@@ -19,7 +19,7 @@ V & System::Collections::Generic::DictionaryPtr<T, V>::operator[](const T &key) 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| key | const T\& | [Dictionary](../../dictionary/) clé. |
+| key | const T\& | Clé [Dictionary](../../dictionary/). |
 
 ### ReturnValue
 
@@ -46,7 +46,7 @@ template<class X> V & System::Collections::Generic::DictionaryPtr<T, V>::operato
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| key | const X\& | [Dictionary](../../dictionary/) clé. |
+| key | const X\& | Clé [Dictionary](../../dictionary/). |
 
 ### ReturnValue
 

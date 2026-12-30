@@ -1,10 +1,10 @@
 ---
 title: "System::Net::Security ad alanı"
 linktitle: "System::Net::Security"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Security ad alanını C++ içinde nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "C++'ta System::Net::Security ad alanını nasıl kullanılır."
 type: docs
-weight: 5100
+weight: 5500
 url: /tr/cpp/system.net.security/
 ---
 
@@ -14,7 +14,7 @@ url: /tr/cpp/system.net.security/
 
 | Sınıf | Açıklama |
 | --- | --- |
-| [AuthenticatedStream](./authenticatedstream/) | Bir akış üzerinden kimlik bilgilerini iletmek için yöntemleri içerir. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tür bir örnek yığına (stack) ya da operator new ile oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına neden olur. Bu sınıfı her zaman [System::SmartPtr](../system/smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüan olarak geçirin. |
+| [AuthenticatedStream](./authenticatedstream/) | Akış üzerinden kimlik bilgilerini iletmek için yöntemleri içerir. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tür bir örnek hiçbir zaman yığına (stack) ya da operator new ile oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../system/smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirin. |
 | [SslStream](./sslstream/) | Sunucuyu ve isteğe bağlı olarak istemciyi kimlik doğrulamak için SSL protokolünü kullanan bir akış. |
 ## Enums
 

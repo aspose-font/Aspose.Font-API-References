@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Graphics::FillRectangle méthode"
-linktitle: "RemplirRectangle"
+linktitle: "FillRectangle"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Graphics::FillRectangle méthode. Remplit le rectangle spécifié avec le pinceau spécifié en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/graphics/fillrectangle/
 ## Graphics::FillRectangle(const SharedPtr\<Brush\>\&, float, float, float, float) method
 
 
-Remplit le rectangle spécifié avec le pinceau spécifié.
+Remplit le rectangle spécifié avec la brosse spécifiée.
 
 ```cpp
 void System::Drawing::Graphics::FillRectangle(const SharedPtr<Brush> &brush, float x, float y, float width, float height)
@@ -22,8 +22,8 @@ void System::Drawing::Graphics::FillRectangle(const SharedPtr<Brush> &brush, flo
 | brush | const SharedPtr\<Brush\>\& | Un objet [Brush](../../brush/) à utiliser pour le remplissage |
 | x | float | La coordonnée X du coin supérieur gauche du rectangle à remplir |
 | y | float | La coordonnée Y du coin supérieur gauche du rectangle à remplir |
-| width | float | La largeur du rectangle à remplir |
-| height | float | La hauteur du rectangle à remplir |
+| largeur | float | La largeur du rectangle à remplir |
+| hauteur | float | La hauteur du rectangle à remplir |
 
 ## Voir aussi
 
@@ -35,7 +35,7 @@ void System::Drawing::Graphics::FillRectangle(const SharedPtr<Brush> &brush, flo
 ## Graphics::FillRectangle(const SharedPtr\<Brush\>\&, int, int, int, int) method
 
 
-Remplit le rectangle spécifié avec le pinceau spécifié.
+Remplit le rectangle spécifié avec la brosse spécifiée.
 
 ```cpp
 void System::Drawing::Graphics::FillRectangle(const SharedPtr<Brush> &brush, int x, int y, int width, int height)
@@ -47,8 +47,8 @@ void System::Drawing::Graphics::FillRectangle(const SharedPtr<Brush> &brush, int
 | brush | const SharedPtr\<Brush\>\& | Un objet [Brush](../../brush/) à utiliser pour le remplissage |
 | x | int | La coordonnée X du coin supérieur gauche du rectangle à remplir |
 | y | int | La coordonnée Y du coin supérieur gauche du rectangle à remplir |
-| width | int | La largeur du rectangle à remplir |
-| height | int | La hauteur du rectangle à remplir |
+| largeur | int | La largeur du rectangle à remplir |
+| hauteur | int | La hauteur du rectangle à remplir |
 
 ## Voir aussi
 
@@ -60,7 +60,7 @@ void System::Drawing::Graphics::FillRectangle(const SharedPtr<Brush> &brush, int
 ## Graphics::FillRectangle(const SharedPtr\<Brush\>\&, Rectangle) method
 
 
-Remplit le rectangle spécifié avec le pinceau spécifié.
+Remplit le rectangle spécifié avec la brosse spécifiée.
 
 ```cpp
 void System::Drawing::Graphics::FillRectangle(const SharedPtr<Brush> &brush, Rectangle rect)
@@ -83,7 +83,7 @@ void System::Drawing::Graphics::FillRectangle(const SharedPtr<Brush> &brush, Rec
 ## Graphics::FillRectangle(const SharedPtr\<Brush\>\&, RectangleF) method
 
 
-Remplit le rectangle spécifié avec le pinceau spécifié.
+Remplit le rectangle spécifié avec la brosse spécifiée.
 
 ```cpp
 void System::Drawing::Graphics::FillRectangle(const SharedPtr<Brush> &brush, RectangleF rect)

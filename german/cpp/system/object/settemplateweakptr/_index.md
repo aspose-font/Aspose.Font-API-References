@@ -1,8 +1,8 @@
 ---
-title: "System::Object::SetTemplateWeakPtr-Methode"
+title: "System::Object::SetTemplateWeakPtr Methode"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Object::SetTemplateWeakPtr-Methode. Setzt das n-te Template-Argument auf einen schwachen Zeiger (statt eines geteilten). Ermöglicht das Umschalten von Zeigern in Containern in den Weak-Modus in C++."
+description: "System::Object::SetTemplateWeakPtr Methode. Setzt das n''te Template-Argument zu einem schwachen Zeiger (statt eines geteilten). Ermöglicht das Umschalten von Zeigern in Containern in den schwachen Modus in C++."
 type: docs
 weight: 1400
 url: /de/cpp/system/object/settemplateweakptr/
@@ -10,7 +10,7 @@ url: /de/cpp/system/object/settemplateweakptr/
 ## Object::SetTemplateWeakPtr method
 
 
-Setzt das n‑te Template-Argument auf einen schwachen Zeiger (statt eines geteilten). Ermöglicht das Umschalten von Zeigern in Containern in den Weak‑Modus.
+Setzt das n'te Template-Argument auf einen schwachen Zeiger (statt eines geteilten). Ermöglicht das Umschalten von Zeigern in Containern in den schwachen Modus.
 
 ```cpp
 virtual void System::Object::SetTemplateWeakPtr(uint32_t argument)
@@ -19,7 +19,7 @@ virtual void System::Object::SetTemplateWeakPtr(uint32_t argument)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Argument | uint32_t | Index des Template‑Arguments, das als schwacher Zeiger behandelt werden soll. |
+| argument | uint32_t | [Index](../../index/) des Template-Arguments, das als schwacher Zeiger behandelt werden soll. |
 
 ## Siehe auch
 

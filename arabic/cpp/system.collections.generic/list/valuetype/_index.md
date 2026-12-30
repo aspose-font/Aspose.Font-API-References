@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::ValueType تعريف نوع"
+title: "تعريف النوع System::Collections::Generic::List::ValueType"
 linktitle: "ValueType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::List::ValueType تعريف نوع. هذا النوع في C++."
+description: "تعريف النوع System::Collections::Generic::List::ValueType. هذا النوع في C++."
 type: docs
 weight: 5900
 url: /ar/cpp/system.collections.generic/list/valuetype/

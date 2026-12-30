@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAttribute::set_SchemaTypeName метод"
 linktitle: "set_SchemaTypeName"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaAttribute::set_SchemaTypeName метод. Устанавливает имя простого типа, определённого в этой схеме (или в другой схеме, указанной заданным пространством имён) в C++."
+description: "System::Xml::Schema::XmlSchemaAttribute::set_SchemaTypeName метод. Устанавливает имя простого типа, определённого в этой схеме (или в другой схеме, указанной в заданном пространстве имён) в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system.xml.schema/xmlschemaattribute/set_schematypename/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaAttribute::set_SchemaTypeName(const SharedPtr
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlQualifiedName\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlQualifiedName\>\& | Значение для установки. |
 
 ## См. также
 

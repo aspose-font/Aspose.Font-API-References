@@ -1,8 +1,8 @@
 ---
-title: "تعريف نوع System::WeakPtr::Pointee_"
+title: "System::WeakPtr::Pointee_ تعريف نوع"
 linktitle: "Pointee_"
 second_title: "Aspose.Font لـ C++"
-description: "تعريف نوع System::WeakPtr::Pointee_. النوع المشار إليه في C++."
+description: "System::WeakPtr::Pointee_ تعريف نوع. اسم مستعار لنوع العنصر المشار إليه في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system/weakptr/pointee_/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/weakptr/pointee_/
 ## Pointee_ typedef
 
 
-نوع المؤشر إليه.
+اسم مستعار لنوع العنصر المشار إليه.
 
 ```cpp
 typedef T System::SmartPtr< T >::Pointee_

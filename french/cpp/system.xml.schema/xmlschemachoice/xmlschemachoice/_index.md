@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaChoice::XmlSchemaChoice constructeur"
-linktitle: "ChoixXmlSchema"
+title: "Constructeur System::Xml::Schema::XmlSchemaChoice::XmlSchemaChoice"
+linktitle: "XmlSchemaChoice"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaChoice::XmlSchemaChoice constructeur. Initialise une nouvelle instance de la classe XmlSchemaChoice en C++."
+description: "Constructeur System::Xml::Schema::XmlSchemaChoice::XmlSchemaChoice. Initialise une nouvelle instance de la classe XmlSchemaChoice en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml.schema/xmlschemachoice/xmlschemachoice/

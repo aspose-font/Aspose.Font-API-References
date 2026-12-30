@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::WebRequest::get_Proxy"
+title: "System::Net::WebRequest::get_Proxy طريقة"
 linktitle: "get_Proxy"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::WebRequest::get_Proxy. يحصل على وكيل HTTP في C++."
+description: "System::Net::WebRequest::get_Proxy طريقة. يحصل على وكيل HTTP في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system.net/webrequest/get_proxy/

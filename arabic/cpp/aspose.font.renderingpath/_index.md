@@ -1,10 +1,10 @@
 ---
-title: "مساحة الأسماء Aspose::Font::RenderingPath"
+title: "النطاق Aspose::Font::RenderingPath"
 linktitle: "Aspose::Font::RenderingPath"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام مساحة الأسماء Aspose::Font::RenderingPath في C++."
+description: "كيفية استخدام النطاق Aspose::Font::RenderingPath في C++."
 type: docs
-weight: 1300
+weight: 1500
 url: /ar/cpp/aspose.font.renderingpath/
 ---
 

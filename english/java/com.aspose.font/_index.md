@@ -33,6 +33,7 @@ The **com.aspose.font** is a root package for all classes that deal with fonts.
 | [CompositeGlyphComponent](../com.aspose.font/compositeglyphcomponent) | Represents composite glyph component (glyph with placement matrix). |
 | [CompositeGlyphComponentList](../com.aspose.font/compositeglyphcomponentlist) | Represents composite glyph components list. |
 | [CompressionUtils](../com.aspose.font/compressionutils) | Provides utility methods for compression and decompression. |
+| [ConversionOptions](../com.aspose.font/conversionoptions) | Base class for conversion options |
 | [CurveTo](../com.aspose.font/curveto) | Represents CurveTo operation. |
 | [EncodingException](../com.aspose.font/encodingexception) | Represents encoding exception. |
 | [FileSystemStreamSource](../com.aspose.font/filesystemstreamsource) | Represents a stream source based on file system. |
@@ -41,6 +42,7 @@ The **com.aspose.font** is a root package for all classes that deal with fonts.
 | [FontBBox](../com.aspose.font/fontbbox) | represents font bounding box. |
 | [FontCharactersMerger](../com.aspose.font/fontcharactersmerger) | Declares functionality to merge fonts of different types. |
 | [FontConversionException](../com.aspose.font/fontconversionexception) | Represents Font conversion exception. |
+| [FontConversionResult](../com.aspose.font/fontconversionresult) | Represents the result of a font conversion operation. |
 | [FontCreationException](../com.aspose.font/fontcreationexception) | Represents Font creation exception. |
 | [FontDefinition](../com.aspose.font/fontdefinition) | Represents Font file set definition. |
 | [FontEnvironment](../com.aspose.font/fontenvironment) | Provides information about the current environment and platform. |
@@ -62,6 +64,7 @@ The **com.aspose.font** is a root package for all classes that deal with fonts.
 | [GlyphUInt32Id](../com.aspose.font/glyphuint32id) | Represents integer glyph id. |
 | [HelpersFactory](../com.aspose.font/helpersfactory) | Creates objects related to TtfHelpers namespace |
 | [IncorrectFontDataException](../com.aspose.font/incorrectfontdataexception) | Represents exceptions for cases when some values of Font object are invalid. |
+| [InternalGlyphOutlinePainter](../com.aspose.font/internalglyphoutlinepainter) |  |
 | [License](../com.aspose.font/license) | Provides methods to license the component. |
 | [LicenseFlags](../com.aspose.font/licenseflags) | Represents a helper wrapper for an embedding flags from 'OS/2' table (field fsType). |
 | [LicenseRestrictionException](../com.aspose.font/licenserestrictionexception) | Represents exception which can be thrown on attempt to execute functionality which is restricted in evaluation mode. |
@@ -75,7 +78,12 @@ The **com.aspose.font** is a root package for all classes that deal with fonts.
 | [NameIndexDataProvider](../com.aspose.font/nameindexdataprovider) | Provides settings common to CFF fonts. |
 | [NameRecord](../com.aspose.font/namerecord) | Represents NameRecord structure of the 'name' table |
 | [NameToCodeMap](../com.aspose.font/nametocodemap) | Represents name to code map. |
+| [OtlBiDiGlyphSet](../com.aspose.font/otlbidiglyphset) | Represents a sequence of glyphs having a single text direction. |
+| [OtlBiDiTextUnitParams](../com.aspose.font/otlbiditextunitparams) | Describes a contiguous text run having a single resolved bidirectional text direction. |
+| [OtlExceptionConstants](../com.aspose.font/otlexceptionconstants) | Constants for exception messages related to OpenTypeLayout font processing. |
+| [PDFType1EmbeddedFontDefinition](../com.aspose.font/pdftype1embeddedfontdefinition) |  |
 | [PathSegmentCollection](../com.aspose.font/pathsegmentcollection) | Represents a path segments collection. |
+| [ReadOnlyDictionary<TKey,TValue>](../com.aspose.font/readonlydictionary) |  |
 | [RenderingUtils](../com.aspose.font/renderingutils) | Provides utility methods for rendering. |
 | [SegmentPath](../com.aspose.font/segmentpath) | Represents rendering path. |
 | [StreamSource](../com.aspose.font/streamsource) | Defines a way to get a file stream when it is needed. |
@@ -100,6 +108,7 @@ The **com.aspose.font** is a root package for all classes that deal with fonts.
 | [TtfEncoding](../com.aspose.font/ttfencoding) | Represents TTF Font encoding. |
 | [TtfEncodingParameters](../com.aspose.font/ttfencodingparameters) | Represents TTF encoding parameters. |
 | [TtfFont](../com.aspose.font/ttffont) | Represents TrueType Font (TTF). |
+| [TtfFontAdoptionOptions](../com.aspose.font/ttffontadoptionoptions) | Defines a way to create fonts |
 | [TtfFontMetrics](../com.aspose.font/ttffontmetrics) | Represents TTF Font metrics. |
 | [TtfFpgmTable](../com.aspose.font/ttffpgmtable) | Represents "fpgm" table of the TTF Font file. |
 | [TtfGaspTable](../com.aspose.font/ttfgasptable) | Represents "gasp" table of the TTF Font file. |
@@ -120,6 +129,8 @@ The **com.aspose.font** is a root package for all classes that deal with fonts.
 | [TtfStatTable](../com.aspose.font/ttfstattable) |  |
 | [TtfTableBase](../com.aspose.font/ttftablebase) | Represents TTF table definition. |
 | [TtfTableRepository](../com.aspose.font/ttftablerepository) | repository of TTF tables |
+| [TtfToCffConversionOptions](../com.aspose.font/ttftocffconversionoptions) | Represents options for converting a TrueType font to CFF format. |
+| [TtfToCffConversionResult](../com.aspose.font/ttftocffconversionresult) | Represents the result of converting a TrueType font to CFF format. |
 | [TtfVheaTable](../com.aspose.font/ttfvheatable) | Represents "hhea" table of the TTF Font file. |
 | [TtfVmtxTable](../com.aspose.font/ttfvmtxtable) | Represents "vmtx" table of the TTF Font file. |
 | [TtfVmtxTable.LongVerMetric](../com.aspose.font/ttfvmtxtable.longvermetric) | Represents vertical metrics record. |
@@ -162,4 +173,5 @@ The **com.aspose.font** is a root package for all classes that deal with fonts.
 | [MacPlatformSpecificId](../com.aspose.font/macplatformspecificid) | Represents Macintosh platform PlatformSpecificId enumeration. |
 | [PlatformId](../com.aspose.font/platformid) | Represents PlatformId enumeration. |
 | [RangeGaspBehaviorFlags](../com.aspose.font/rangegaspbehaviorflags) | Flags describing desired rasterizer behavior. |
+| [TextDirection](../com.aspose.font/textdirection) | The direction of text. |
 | [UnicodePlatformSpecificId](../com.aspose.font/unicodeplatformspecificid) | Represents unicode platform-specific enumeration. |

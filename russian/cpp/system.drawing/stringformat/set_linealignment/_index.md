@@ -19,7 +19,7 @@ void System::Drawing::StringFormat::set_LineAlignment(StringAlignment value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | StringAlignment | Значение для установки |
+| value | StringAlignment | Значение для установки |
 
 ## См. также
 

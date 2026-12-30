@@ -1,5 +1,5 @@
 ---
-title: "System::IO::Directory::GetLogicalDrives طريقة"
+title: "طريقة System::IO::Directory::GetLogicalDrives"
 linktitle: "GetLogicalDrives"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::IO::Directory::GetLogicalDrives. غير مُنفَّذة في C++."

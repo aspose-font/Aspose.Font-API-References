@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::ICspAsymmetricAlgorithm::ImportCspBlob"
+title: "System::Security::Cryptography::ICspAsymmetricAlgorithm::ImportCspBlob طريقة"
 linktitle: "ImportCspBlob"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::ICspAsymmetricAlgorithm::ImportCspBlob. تستورد معلومات المفتاح من كتلة البيانات في C++."
+description: "System::Security::Cryptography::ICspAsymmetricAlgorithm::ImportCspBlob طريقة. يستورد معلومات المفتاح من كتلة البيانات في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.security.cryptography/icspasymmetricalgorithm/importcspblob/

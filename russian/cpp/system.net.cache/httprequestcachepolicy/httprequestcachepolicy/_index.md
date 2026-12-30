@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy конструктор"
+title: "System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy constructor"
 linktitle: "HttpRequestCachePolicy"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy конструктор. Создаёт новый экземпляр в C++."
+description: "System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy constructor. Создаёт новый экземпляр в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net.cache/httprequestcachepolicy/httprequestcachepolicy/
@@ -33,7 +33,7 @@ System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy(DateTime cach
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| cacheSyncDate | DateTime | Время, когда ресурсы, хранящиеся в кэше, должны быть переоценены. |
+| cacheSyncDate | DateTime | Время, когда ресурсы, хранящиеся в кэше, должны быть повторно проверены. |
 
 ## См. также
 
@@ -54,7 +54,7 @@ System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy(HttpCacheAgeC
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | cacheAgeControl | HttpCacheAgeControl | Управляет поведением кэширования ресурсов. |
-| ageOrFreshOrStale | TimeSpan | Отрезок времени. |
+| ageOrFreshOrStale | TimeSpan | Продолжительность времени. |
 
 ## См. также
 
@@ -77,7 +77,7 @@ System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy(HttpCacheAgeC
 | --- | --- | --- |
 | cacheAgeControl | HttpCacheAgeControl | Управляет поведением кэширования ресурсов. |
 | maxAge | TimeSpan | Максимальный возраст, разрешённый для ресурсов. |
-| freshOrStale | TimeSpan | Отрезок времени. |
+| freshOrStale | TimeSpan | Продолжительность времени. |
 
 ## См. также
 
@@ -100,8 +100,8 @@ System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy(HttpCacheAgeC
 | --- | --- | --- |
 | cacheAgeControl | HttpCacheAgeControl | Управляет поведением кэширования ресурсов. |
 | maxAge | TimeSpan | Максимальный возраст, разрешённый для ресурсов. |
-| freshOrStale | TimeSpan | Отрезок времени. |
-| cacheSyncDate | DateTime | Время, когда ресурсы, хранящиеся в кэше, должны быть переоценены. |
+| freshOrStale | TimeSpan | Продолжительность времени. |
+| cacheSyncDate | DateTime | Время, когда ресурсы, хранящиеся в кэше, должны быть повторно проверены. |
 
 ## См. также
 
@@ -123,7 +123,7 @@ System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy(HttpRequestCa
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| уровень | HttpRequestCacheLevel | Поведение кэширования ресурсов. |
+| level | HttpRequestCacheLevel | Поведение кэширования ресурсов. |
 
 ## См. также
 

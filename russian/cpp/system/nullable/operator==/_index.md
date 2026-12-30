@@ -1,8 +1,8 @@
 ---
-title: "System::Nullable::operator== метод"
+title: "System::Nullable::operator== method"
 linktitle: "operator=="
 second_title: "Aspose.Font для C++"
-description: "System::Nullable::operator== метод. Определяет, равно ли значение, представленное текущим объектом, значению, представленному указанным объектом Nullable, в C++."
+description: "System::Nullable::operator== method. Определяет, равно ли значение, представленное текущим объектом, значению, представленному указанным объектом Nullable в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system/nullable/operator==/
@@ -19,19 +19,18 @@ template<typename T1> bool System::Nullable<T>::operator==(const Nullable<T1> &o
 
 | Параметр | Описание |
 | --- | --- |
-| T1 | Базовый тип объекта [Nullable](../) для сравнения |
+| T1 | Базовый тип объекта [Nullable](../), с которым сравнивают |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | const Nullable\<T1\>\& | Константная ссылка на объект [Nullable](../) для сравнения |
+| other | const Nullable\<T1\>\& | Константная ссылка на объект [Nullable](../), с которым сравнивают |
 
 ### ReturnValue
 
-True, если значение, представленное текущим объектом, равно значению, представленному указанным объектом [Nullable](../), иначе — false
+Истина, если значение, представленное текущим объектом, равно значению, представленному указанным объектом [Nullable](../), иначе — ложь
 
 ## См. также
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -55,7 +54,7 @@ template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System:
 
 ### ReturnValue
 
-True, если значение, представленное текущим объектом, равно указанному значению, иначе — false
+Истина, если значение, представленное текущим объектом, равно указанному значению, иначе — ложь
 
 ## См. также
 
@@ -74,7 +73,7 @@ bool System::Nullable<T>::operator==(std::nullptr_t) const
 
 ### ReturnValue
 
-True, если значение, представленное текущим объектом, равно null, иначе — false
+Истина, если значение, представленное текущим объектом, равно null, иначе — ложь
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::SelectChildren طريقة"
+title: "طريقة System::Xml::XPath::XPathNavigator::SelectChildren"
 linktitle: "SelectChildren"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathNavigator::SelectChildren طريقة. تحدد جميع العقد الفرعية للعقدة الحالية التي لها الاسم المحلي وURI مساحة الاسم المحددين في C++."
+description: "طريقة System::Xml::XPath::XPathNavigator::SelectChildren. تُحدد جميع العقد الفرعية للعقدة الحالية التي لها الاسم المحلي وURI مساحة الاسم المحددين في C++."
 type: docs
 weight: 7300
 url: /ar/cpp/system.xml.xpath/xpathnavigator/selectchildren/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/selectchildren/
 ## XPathNavigator::SelectChildren(String, String) method
 
 
-يختار جميع العقد الفرعية للعقدة الحالية التي لها الاسم المحلي وURI للفضاء الاسمي المحددين.
+يحدد جميع العقد الفرعية للعقدة الحالية التي لها الاسم المحلي وعنوان URI لمساحة الاسم المحددين.
 
 ```cpp
 virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectChildren(String name, String namespaceURI)
@@ -19,12 +19,12 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectC
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | الاسم المحلي للعقد الفرعية. |
-| namespaceURI | String | URI مساحة الاسم للعقد الفرعية. |
+| name | سلسلة | الاسم المحلي للعقد الفرعية. |
+| namespaceURI | سلسلة | معرف URI للمساحة الاسمية للعقد الفرعية. |
 
 ### ReturnValue
 
-كائن [XPathNodeIterator](../../xpathnodeiterator/) يحتوي على العقد المحددة.
+[XPathNodeIterator](../../xpathnodeiterator/) يحتوي على العقد المحددة.
 
 ## انظر أيضًا
 
@@ -37,7 +37,7 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectC
 ## XPathNavigator::SelectChildren(XPathNodeType) method
 
 
-تحدد جميع العقد الفرعية للعقدة الحالية التي لها [XPathNodeType](../../xpathnodetype/) المطابق.
+يختار جميع العقد الفرعية للعقدة الحالية التي لها [XPathNodeType](../../xpathnodetype/) المطابقة.
 
 ```cpp
 virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectChildren(XPathNodeType type)
@@ -50,7 +50,7 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectC
 
 ### ReturnValue
 
-كائن [XPathNodeIterator](../../xpathnodeiterator/) يحتوي على العقد المحددة.
+[XPathNodeIterator](../../xpathnodeiterator/) يحتوي على العقد المحددة.
 
 ## انظر أيضًا
 

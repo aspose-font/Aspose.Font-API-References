@@ -1,16 +1,16 @@
 ---
-title: "метод System::StaticCast_noexcept"
+title: "System::StaticCast_noexcept метод"
 linktitle: "StaticCast_noexcept"
 second_title: "Aspose.Font для C++"
-description: "метод System::StaticCast_noexcept. Выполняет статическое приведение объектов Exception в C++."
+description: "Метод System::StaticCast_noexcept. Выполняет статическое приведение типов объектов Exception в C++."
 type: docs
-weight: 39500
+weight: 41500
 url: /ru/cpp/system/staticcast_noexcept/
 ---
 ## System::StaticCast_noexcept(const TFrom\&) method
 
 
-Выполняет статическое приведение объектов [Exception](../exception/).
+Выполняет статическое приведение типов объектов [Exception](../exception/).
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::value &&IsExceptionWrapper<TTo>::value &&(std::is_convertible<TTo, TFrom>::value||std::is_base_of<TTo, TFrom>::value), TTo>::type System::StaticCast_noexcept(const TFrom &obj)
@@ -19,12 +19,12 @@ template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::
 
 | Параметр | Описание |
 | --- | --- |
-| TTo | Тип целевого [Exception](../exception/). |
-| TFrom | Тип исходного [Exception](../exception/). |
+| TTo | Целевой тип [Exception](../exception/). |
+| TFrom | Исходный тип [Exception](../exception/). |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | const TFrom\& | Указатель на источник. |
+| obj | const TFrom\& | Указатель источника. |
 
 ### ReturnValue
 
@@ -40,7 +40,7 @@ template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::
 ## System::StaticCast_noexcept(SmartPtr\<TFrom\> const\&) method
 
 
-Выполняет статическое приведение для объектов [SmartPtr](../smartptr/).
+Выполняет статическое приведение типов объектов [SmartPtr](../smartptr/).
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::value, typenameCastResult<TTo>::type>::type System::StaticCast_noexcept(SmartPtr<TFrom> const &obj)
@@ -49,12 +49,12 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 
 | Параметр | Описание |
 | --- | --- |
-| TTo | Тип целевого объекта, на который указывает указатель. |
-| TFrom | Тип исходного объекта, на который указывает указатель. |
+| TTo | Тип целевого указываемого объекта. |
+| TFrom | Тип исходного указываемого объекта. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | SmartPtr\<TFrom\> const\& | Указатель на источник. |
+| obj | SmartPtr\<TFrom\> const\& | Указатель источника. |
 
 ### ReturnValue
 
@@ -71,7 +71,7 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 ## System::StaticCast_noexcept(SmartPtr\<TFrom\>) method
 
 
-Выполняет статическое приведение объектов к объектам [Exception](../exception/).
+Выполняет статическое приведение Objects к объектам [Exception](../exception/).
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object, TFrom>::value &&IsExceptionWrapper<TTo>::value, TTo>::type System::StaticCast_noexcept(SmartPtr<TFrom> obj) noexcept
@@ -80,12 +80,12 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object
 
 | Параметр | Описание |
 | --- | --- |
-| TTo | Тип целевого [Exception](../exception/). |
+| TTo | Целевой тип [Exception](../exception/). |
 | TFrom | Тип [Object](../object/). |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | SmartPtr\<TFrom\> | Указатель на источник. |
+| obj | SmartPtr\<TFrom\> | Указатель источника. |
 
 ### ReturnValue
 
@@ -112,12 +112,12 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::StaticCast_n
 
 | Параметр | Описание |
 | --- | --- |
-| TTo | Тип целевого объекта, на который указывает указатель. |
-| TFrom | Тип исходного объекта, на который указывает указатель. |
+| TTo | Тип целевого указываемого объекта. |
+| TFrom | Тип исходного указываемого объекта. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | WeakPtr\<TFrom\> const\& | Указатель на источник. |
+| obj | WeakPtr\<TFrom\> const\& | Указатель источника. |
 
 ### ReturnValue
 

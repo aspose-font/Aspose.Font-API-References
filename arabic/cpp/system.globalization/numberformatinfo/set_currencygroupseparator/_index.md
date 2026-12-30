@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::set_CurrencyGroupSeparator طريقة"
 linktitle: "set_CurrencyGroupSeparator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::NumberFormatInfo::set_CurrencyGroupSeparator طريقة. يضبط فاصل مجموعة العملة في C++."
+description: "System::Globalization::NumberFormatInfo::set_CurrencyGroupSeparator طريقة. يحدد فاصل مجموعة العملة في C++."
 type: docs
 weight: 3500
 url: /ar/cpp/system.globalization/numberformatinfo/set_currencygroupseparator/
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_CurrencyGroupSeparator(const S
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | فاصل مجموعة العملة. |
+| القيمة | const String\& | فاصل مجموعة العملة. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ViaHeaderValue::GetViaLength metodo"
+title: "System::Net::Http::Headers::ViaHeaderValue::GetViaLength method"
 linktitle: "GetViaLength"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::ViaHeaderValue::GetViaLength metodo. Converte una stringa passata dall'indice specificato in un'istanza della classe ViaHeaderValue in C++."
+description: "System::Net::Http::Headers::ViaHeaderValue::GetViaLength method. Converte una stringa passata dall'indice specificato in un'istanza della classe ViaHeaderValue in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.net.http.headers/viaheadervalue/getvialength/
@@ -31,7 +31,6 @@ Restituisce la lunghezza di una sottostringa analizzata, altrimenti 0.
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [ViaHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

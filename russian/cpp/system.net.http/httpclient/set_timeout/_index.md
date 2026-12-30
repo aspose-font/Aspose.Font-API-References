@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpClient::set_Timeout метод"
 linktitle: "set_Timeout"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::HttpClient::set_Timeout метод. Устанавливает интервал времени ожидания до истечения срока действия запроса в C++."
+description: "System::Net::Http::HttpClient::set_Timeout метод. Устанавливает интервал ожидания до истечения времени запроса в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.net.http/httpclient/set_timeout/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.http/httpclient/set_timeout/
 ## HttpClient::set_Timeout method
 
 
-Устанавливает интервал времени ожидания до истечения тайм‑аута запроса.
+Устанавливает промежуток времени ожидания до истечения срока действия запроса.
 
 ```cpp
 void System::Net::Http::HttpClient::set_Timeout(TimeSpan value)
@@ -19,7 +19,7 @@ void System::Net::Http::HttpClient::set_Timeout(TimeSpan value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | TimeSpan | Значение, которое будет установлено. |
+| value | TimeSpan | Значение, которое будет установлено. |
 
 ## См. также
 

@@ -1,6 +1,6 @@
 ---
 title: "System::TimeSpan::Equals metodo"
-linktitle: "Uguali"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
 description: "System::TimeSpan::Equals metodo. Determina se l'intervallo di tempo rappresentato dall'oggetto corrente è uguale all'intervallo di tempo rappresentato dall'oggetto specificato in C++."
 type: docs
@@ -19,11 +19,11 @@ bool System::TimeSpan::Equals(const SharedPtr<Object> &obj) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj | const SharedPtr\<Object\>\& | L'oggetto [TimeSpan](../) da confrontare con l'oggetto corrente |
+| obj | const SharedPtr\<Object\>\& | L'oggetto [TimeSpan](../) con cui confrontare l'oggetto corrente |
 
 ### ReturnValue
 
-True se l'oggetto corrente e l'oggetto specificato rappresentano lo stesso intervallo di tempo, altrimenti - false
+Vero se l'oggetto corrente e l'oggetto specificato rappresentano lo stesso intervallo di tempo, altrimenti - falso
 
 ## Vedi anche
 
@@ -44,15 +44,14 @@ bool System::TimeSpan::Equals(TimeSpan value) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| value | TimeSpan | L'oggetto [TimeSpan](../) da confrontare con l'oggetto corrente |
+| value | TimeSpan | L'oggetto [TimeSpan](../) con cui confrontare l'oggetto corrente |
 
 ### ReturnValue
 
-True se l'oggetto corrente e l'oggetto specificato rappresentano lo stesso intervallo di tempo, altrimenti - false
+Vero se l'oggetto corrente e l'oggetto specificato rappresentano lo stesso intervallo di tempo, altrimenti - falso
 
 ## Vedi anche
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -67,7 +66,6 @@ static constexpr bool System::TimeSpan::Equals(TimeSpan a, TimeSpan b)
 
 ## Vedi anche
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

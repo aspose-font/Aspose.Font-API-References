@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::get_LocalName Methode"
+title: "System::Xml::XmlNode::get_LocalName-Methode"
 linktitle: "get_LocalName"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNode::get_LocalName method. Gibt den lokalen Namen des Knotens zurück, wenn er in einer abgeleiteten Klasse in C++ überschrieben wird."
+description: "System::Xml::XmlNode::get_LocalName-Methode. Gibt den lokalen Namen des Knotens zurück, wenn sie in einer abgeleiteten Klasse in C++ überschrieben wird."
 type: docs
 weight: 1400
 url: /de/cpp/system.xml/xmlnode/get_localname/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlnode/get_localname/
 ## XmlNode::get_LocalName method
 
 
-Gibt den lokalen Namen des Knotens zurück, wenn in einer abgeleiteten Klasse überschrieben.
+Gibt den lokalen Namen des Knotens zurück, wenn er in einer abgeleiteten Klasse überschrieben wird.
 
 ```cpp
 virtual String System::Xml::XmlNode::get_LocalName()=0
@@ -27,19 +27,19 @@ Der Name des Knotens ohne das Präfix. Zum Beispiel ist **LocalName** **book** f
 Der zurückgegebene Name hängt vom [XmlNode::get_NodeType](../get_nodetype/) des Knotens ab: |||
 |-|-|
 | Typ | Name |
-| Attribute | Der lokale Name des Attributs. |
+| Attribut | Der lokale Name des Attributs. |
 | CDATA | #cdata-section |
 | Comment | #comment |
 | Document | #document |
 | DocumentFragment | #document-fragment |
-| DocumentType | Der Dokumenttypname. |
+| DocumentType | Der Name des Dokumenttyps. |
 | Element | Der lokale Name des Elements. |
-| Entity | Der Name der Entität. |
+| Entity | Der Name der Entity. |
 | EntityReference | Der Name der referenzierten Entität. |
 | Notation | Der Notationsname. |
 | ProcessingInstruction | Das Ziel der Verarbeitungsanweisung. |
 | Text | #text |
-| Whitespace | #whitespace |
+| Leerzeichen | #whitespace |
 | SignificantWhitespace | #significant-whitespace |
 | XmlDeclaration | #xml-declaration |
 

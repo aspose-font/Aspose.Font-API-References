@@ -2,7 +2,7 @@
 title: "System::Xml::XmlConvert::VerifyWhitespace метод"
 linktitle: "VerifyWhitespace"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlConvert::VerifyWhitespace. Возвращает переданный экземпляр строки, если все символы в аргументе строки являются допустимыми символами пробела в C++."
+description: "System::Xml::XmlConvert::VerifyWhitespace метод. Возвращает переданный экземпляр строки, если все символы в аргументе строки являются допустимыми пробельными символами в C++."
 type: docs
 weight: 3400
 url: /ru/cpp/system.xml/xmlconvert/verifywhitespace/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlconvert/verifywhitespace/
 ## XmlConvert::VerifyWhitespace method
 
 
-Возвращает переданный экземпляр строки, если все символы аргумента строки являются допустимыми символами пробела.
+Возвращает переданный экземпляр строки, если все символы в аргументе строки являются допустимыми пробельными символами.
 
 ```cpp
 static String System::Xml::XmlConvert::VerifyWhitespace(const String &content)
@@ -23,7 +23,7 @@ static String System::Xml::XmlConvert::VerifyWhitespace(const String &content)
 
 ### ReturnValue
 
-Переданный экземпляр строки, если все символы в аргументе строки являются допустимыми символами пробела, иначе **nullptr**.
+Переданный экземпляр строки, если все символы в аргументе строки являются допустимыми пробельными символами, иначе **nullptr**.
 
 ## См. также
 

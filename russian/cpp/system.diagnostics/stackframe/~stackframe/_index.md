@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Diagnostics::StackFrame::~StackFrame"
+title: "System::Diagnostics::StackFrame::~StackFrame метод"
 linktitle: "~StackFrame"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Diagnostics::StackFrame::~StackFrame. Деструктор в C++."
+description: "System::Diagnostics::StackFrame::~StackFrame метод. Деструктор в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.diagnostics/stackframe/~stackframe/

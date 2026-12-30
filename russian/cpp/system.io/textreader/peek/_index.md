@@ -1,8 +1,8 @@
 ---
-title: "System::IO::TextReader::Peek method"
+title: "метод System::IO::TextReader::Peek"
 linktitle: "Peek"
 second_title: "Aspose.Font для C++"
-description: "System::IO::TextReader::Peek метод. Считывает один символ из потока, не изменяя курсор чтения потока в C++."
+description: "Метод System::IO::TextReader::Peek. Считывает один символ из потока, не изменяя позицию чтения потока в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.io/textreader/peek/
@@ -19,7 +19,7 @@ virtual int System::IO::TextReader::Peek()
 
 ### ReturnValue
 
-Считать символ, закодированный в UTF-16; если считанный символ представлен двумя кодовыми точками в кодировке UTF-16, то возвращается только старший суррогат; если символ не считан, возвращается -1.
+Считывает символ, закодированный в UTF-16; если считанный символ представлен двумя кодовыми точками в кодировке UTF-16, то возвращается только старший суррогат; если символ не считан, возвращается -1
 
 ## См. также
 

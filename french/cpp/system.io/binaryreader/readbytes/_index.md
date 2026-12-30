@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BinaryReader::ReadBytes méthode"
+title: "Méthode System::IO::BinaryReader::ReadBytes"
 linktitle: "ReadBytes"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::BinaryReader::ReadBytes méthode. Lit le nombre spécifié d'octets du flux d'entrée en C++."
+description: "Méthode System::IO::BinaryReader::ReadBytes. Lit le nombre spécifié d'octets depuis le flux d'entrée en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.io/binaryreader/readbytes/

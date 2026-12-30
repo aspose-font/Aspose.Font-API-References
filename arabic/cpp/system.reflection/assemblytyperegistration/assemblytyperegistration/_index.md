@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::AssemblyTypeRegistration::AssemblyTypeRegistration constructor"
+title: "منشئ System::Reflection::AssemblyTypeRegistration::AssemblyTypeRegistration"
 linktitle: "AssemblyTypeRegistration"
 second_title: "Aspose.Font لـ C++"
-description: "System::Reflection::AssemblyTypeRegistration::AssemblyTypeRegistration constructor. ينشئ كائنًا وحيدًا، وبالتالي يسجل النوع في التجميع الجاري تنفيذه في C++."
+description: "منشئ System::Reflection::AssemblyTypeRegistration::AssemblyTypeRegistration. ينشئ كائنًا وحيدًا، وبالتالي يسجل النوع في التجميع الجاري في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.reflection/assemblytyperegistration/assemblytyperegistration/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.reflection/assemblytyperegistration/assemblytyperegistration
 ## AssemblyTypeRegistration::AssemblyTypeRegistration() constructor
 
 
-ينشئ كائنًا واحدًا، وبالتالي يسجل النوع في التجميع الجاري.
+ينشئ كائنًا أحاديًا، وبالتالي يسجل النوع في التجميع الجاري.
 
 ```cpp
 System::Reflection::AssemblyTypeRegistration<T>::AssemblyTypeRegistration()
@@ -24,7 +24,7 @@ System::Reflection::AssemblyTypeRegistration<T>::AssemblyTypeRegistration()
 ## AssemblyTypeRegistration::AssemblyTypeRegistration(const SharedPtr\<Assembly\>\&) constructor
 
 
-ينشئ كائنًا واحدًا، وبالتالي يسجل النوع في التجميع المحدد.
+ينشئ كائنًا أحاديًا، وبالتالي يسجل النوع في التجميع المحدد.
 
 ```cpp
 System::Reflection::AssemblyTypeRegistration<T>::AssemblyTypeRegistration(const SharedPtr<Assembly> &assembly)

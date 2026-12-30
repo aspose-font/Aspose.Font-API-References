@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::get_CompositingQuality Methode"
 linktitle: "get_CompositingQuality"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::get_CompositingQuality Methode. Gibt einen Wert zurück, der das Qualitätsniveau angibt, das beim Zusammenführen von Bildern in C++ verwendet wird."
+description: "System::Drawing::Graphics::get_CompositingQuality Methode. Gibt einen Wert zurück, der die Qualitätsstufe angibt, die beim Zusammenführen von Bildern in C++ verwendet wird."
 type: docs
 weight: 4400
 url: /de/cpp/system.drawing/graphics/get_compositingquality/

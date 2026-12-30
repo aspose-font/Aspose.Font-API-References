@@ -10,7 +10,7 @@ url: /de/cpp/system.net.security/sslstream/beginwrite/
 ## SslStream::BeginWrite method
 
 
-Startet einen asynchronen Schreibvorgang.
+Startet eine asynchrone Schreiboperation.
 
 ```cpp
 System::SharedPtr<IAsyncResult> System::Net::Security::SslStream::BeginWrite(System::ArrayPtr<uint8_t> buffer, int32_t offset, int32_t count, AsyncCallback asyncCallback, System::SharedPtr<Object> asyncState) override
@@ -19,15 +19,15 @@ System::SharedPtr<IAsyncResult> System::Net::Security::SslStream::BeginWrite(Sys
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Das Byte-Array, in das Daten geschrieben werden. |
-| Offset | int32_t | Der Offset in Bytes im angegebenen Array. |
-| count | int32_t | Die Anzahl der zu schreibenden Bytes. |
-| asyncCallback | AsyncCallback | Ein Rückruf, der aufgerufen wird, wenn der Vorgang abgeschlossen ist. |
+| Puffer | System::ArrayPtr\<uint8_t\> | Das Byte-Array, in das Daten geschrieben werden sollen. |
+| Versatz | int32_t | Der Versatz in Bytes im angegebenen Array. |
+| Anzahl | int32_t | Die Anzahl der zu schreibenden Bytes. |
+| asyncCallback | AsyncCallback | Ein Callback, das aufgerufen wird, wenn der Vorgang abgeschlossen ist. |
 | asyncState | System::SharedPtr\<Object\> | Vom Benutzer bereitgestellte Daten, die verwendet werden, um jede asynchrone Schreiboperation eindeutig zu identifizieren. |
 
 ### ReturnValue
 
-Ein [IAsyncResult](../../../system/iasyncresult/) Objekt, das die initiierte asynchrone Schreiboperation darstellt.
+Ein [IAsyncResult](../../../system/iasyncresult/)-Objekt, das die initiierte asynchrone Schreiboperation darstellt.
 
 ## Siehe auch
 
@@ -35,7 +35,6 @@ Ein [IAsyncResult](../../../system/iasyncresult/) Objekt, das die initiierte asy
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [SslStream](../)
 * Namespace [System::Net::Security](../../)
 * Library [Aspose.Font for C++](../../../)

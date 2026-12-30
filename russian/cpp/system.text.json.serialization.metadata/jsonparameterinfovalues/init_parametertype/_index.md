@@ -1,0 +1,24 @@
+---
+title: "System::Text::Json::Serialization::Metadata::JsonParameterInfoValues::init_ParameterType метод"
+linktitle: "init_ParameterType"
+second_title: "Aspose.Font для C++"
+description: "Как использовать метод init_ParameterType класса System::Text::Json::Serialization::Metadata::JsonParameterInfoValues в C++."
+type: docs
+weight: 1400
+url: /ru/cpp/system.text.json.serialization.metadata/jsonparameterinfovalues/init_parametertype/
+---
+## JsonParameterInfoValues::init_ParameterType method
+
+
+
+
+```cpp
+void System::Text::Json::Serialization::Metadata::JsonParameterInfoValues::init_ParameterType(TypeInfo value)
+```
+
+## См. также
+
+* Class [TypeInfo](../../../system/typeinfo/)
+* Class [JsonParameterInfoValues](../)
+* Namespace [System::Text::Json::Serialization::Metadata](../../)
+* Library [Aspose.Font for C++](../../../)

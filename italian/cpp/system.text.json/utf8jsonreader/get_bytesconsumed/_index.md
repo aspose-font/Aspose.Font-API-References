@@ -1,0 +1,23 @@
+---
+title: "Metodo System::Text::Json::Utf8JsonReader::get_BytesConsumed"
+linktitle: "get_BytesConsumed"
+second_title: "Aspose.Font per C++"
+description: "Come utilizzare il metodo get_BytesConsumed della classe System::Text::Json::Utf8JsonReader in C++."
+type: docs
+weight: 300
+url: /it/cpp/system.text.json/utf8jsonreader/get_bytesconsumed/
+---
+## Utf8JsonReader::get_BytesConsumed method
+
+
+
+
+```cpp
+int64_t System::Text::Json::Utf8JsonReader::get_BytesConsumed()
+```
+
+## Vedi anche
+
+* Class [Utf8JsonReader](../)
+* Namespace [System::Text::Json](../../)
+* Library [Aspose.Font for C++](../../../)

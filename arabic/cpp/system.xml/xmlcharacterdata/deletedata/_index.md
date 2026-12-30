@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlCharacterData::DeleteData"
+title: "System::Xml::XmlCharacterData::DeleteData method"
 linktitle: "DeleteData"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlCharacterData::DeleteData. تُزيل نطاقًا من الأحرف من العقدة في C++."
+description: "System::Xml::XmlCharacterData::DeleteData method. يزيل نطاقًا من الأحرف من العقدة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml/xmlcharacterdata/deletedata/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlcharacterdata/deletedata/
 ## XmlCharacterData::DeleteData method
 
 
-يزيل نطاقاً من الأحرف من العقدة.
+يزيل نطاقًا من الأحرف من العقدة.
 
 ```cpp
 virtual void System::Xml::XmlCharacterData::DeleteData(int32_t offset, int32_t count)
@@ -19,8 +19,8 @@ virtual void System::Xml::XmlCharacterData::DeleteData(int32_t offset, int32_t c
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| إزاحة | int32_t | الموضع داخل السلسلة لبدء الحذف. |
-| count | int32_t | عدد الأحرف التي سيتم حذفها. |
+| الإزاحة | int32_t | الموضع داخل السلسلة لبدء الحذف. |
+| عدد | int32_t | عدد الأحرف التي سيتم حذفها. |
 
 ## انظر أيضًا
 

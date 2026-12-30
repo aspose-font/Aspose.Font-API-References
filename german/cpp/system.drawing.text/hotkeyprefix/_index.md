@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Text::HotkeyPrefix Enum"
+title: "System::Drawing::Text::HotkeyPrefix enum"
 linktitle: "HotkeyPrefix"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Text::HotkeyPrefix Enum. Gibt den Anzeigetyp für Hotkey-Präfixe an, die sich auf Text in C++ beziehen."
+description: "System::Drawing::Text::HotkeyPrefix enum. Gibt den Anzeigetyp für Hotkey‑Präfixe an, die sich auf Text in C++ beziehen."
 type: docs
 weight: 500
 url: /de/cpp/system.drawing.text/hotkeyprefix/
@@ -20,8 +20,8 @@ enum class HotkeyPrefix
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Keine | 0 | Kein Hotkey-Präfix. |
-| Anzeigen | 1 | Das Hotkey-Präfix wird angezeigt. |
+| None | 0 | Kein Hotkey‑Präfix. |
+| Anzeigen | 1 | Das Hotkey‑Präfix wird angezeigt. |
 | Ausblenden | 2 |  |
 
 ## Siehe auch

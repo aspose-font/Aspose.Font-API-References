@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpResponseHeaderExtensions::HttpResponseHeaderExtensions Konstruktor"
+title: "System::Net::HttpResponseHeaderExtensions::HttpResponseHeaderExtensions-Konstruktor"
 linktitle: "HttpResponseHeaderExtensions"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpResponseHeaderExtensions::HttpResponseHeaderExtensions Konstruktor. Der gelöschte Standardkonstruktor in C++."
+description: "System::Net::HttpResponseHeaderExtensions::HttpResponseHeaderExtensions-Konstruktor. Der gelöschte Standardkonstruktor in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.net/httpresponseheaderextensions/httpresponseheaderextensions/

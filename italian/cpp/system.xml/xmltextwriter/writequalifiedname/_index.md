@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextWriter::WriteQualifiedName metodo"
+title: "Metodo System::Xml::XmlTextWriter::WriteQualifiedName"
 linktitle: "WriteQualifiedName"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlTextWriter::WriteQualifiedName metodo. Scrive il nome qualificato dallo spazio dei nomi. Questo metodo cerca il prefisso che è in ambito per lo spazio dei nomi fornito in C++."
+description: "Metodo System::Xml::XmlTextWriter::WriteQualifiedName. Scrive il nome qualificato con lo spazio dei nomi. Questo metodo cerca il prefisso che è in ambito per lo spazio dei nomi fornito in C++."
 type: docs
 weight: 3400
 url: /it/cpp/system.xml/xmltextwriter/writequalifiedname/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmltextwriter/writequalifiedname/
 ## XmlTextWriter::WriteQualifiedName method
 
 
-Scrive il nome qualificato per lo spazio dei nomi. Questo metodo ricerca il prefisso che è in ambito per lo spazio dei nomi fornito.
+Scrive il nome qualificato per namespace. Questo metodo cerca il prefisso che è in ambito per il namespace fornito.
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteQualifiedName(const String &localName, const String &ns) override
@@ -19,8 +19,8 @@ void System::Xml::XmlTextWriter::WriteQualifiedName(const String &localName, con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| localName | const String\& | Il nome locale da scrivere. |
-| ns | const String\& | L'URI dello spazio dei nomi da associare al nome. |
+| localName | const String\\& | Il nome locale da scrivere. |
+| ns | const String\\& | L'URI dello spazio dei nomi da associare al nome. |
 
 ## Vedi anche
 

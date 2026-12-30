@@ -1,16 +1,16 @@
 ---
-title: "System::EncodingPtr typedef"
+title: "typedef System::EncodingPtr"
 linktitle: "EncodingPtr"
 second_title: "Aspose.Font для C++"
-description: "System::EncodingPtr typedef. Псевдоним для умного указателя, который указывает на экземпляр класса System::Text::Encoding в C++."
+description: "typedef System::EncodingPtr. Псевдоним умного указателя, указывающего на экземпляр класса System::Text::Encoding в C++."
 type: docs
-weight: 11200
+weight: 12400
 url: /ru/cpp/system/encodingptr/
 ---
 ## EncodingPtr typedef
 
 
-Псевдоним для умного указателя, который указывает на экземпляр класса [System::Text::Encoding](../../system.text/encoding/) class.
+Псевдоним умного указателя, указывающего на экземпляр класса [System::Text::Encoding](../../system.text/encoding/).
 
 ```cpp
 typedef System::SmartPtr<System::Text::Encoding> System::EncodingPtr

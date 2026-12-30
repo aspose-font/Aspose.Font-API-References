@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StringWriter::ToString طريقة"
+title: "طريقة System::IO::StringWriter::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::StringWriter::ToString طريقة. تُرجع السلسلة الأساسية في C++."
+description: "طريقة System::IO::StringWriter::ToString. تُعيد السلسلة الأساسية في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.io/stringwriter/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/stringwriter/tostring/
 ## StringWriter::ToString method
 
 
-يعيد السلسلة الأساسية.
+يرجع السلسلة الأساسية.
 
 ```cpp
 virtual String System::IO::StringWriter::ToString() const override

@@ -2,7 +2,7 @@
 title: "System::Security::Permissions::SecurityPermission::set_Flags метод"
 linktitle: "set_Flags"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Permissions::SecurityPermission::set_Flags метод. Устанавливает флаги, связанные с разрешением в C++."
+description: "System::Security::Permissions::SecurityPermission::set_Flags метод. Устанавливает флаги, связанные с разрешением, в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.security.permissions/securitypermission/set_flags/
@@ -19,7 +19,7 @@ void System::Security::Permissions::SecurityPermission::set_Flags(SecurityPermis
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | SecurityPermissionFlag | Флаги разрешения. |
+| value | SecurityPermissionFlag | Флаги разрешения. |
 
 ## См. также
 

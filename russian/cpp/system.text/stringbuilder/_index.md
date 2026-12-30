@@ -1,10 +1,10 @@
 ---
-title: "System::Text::StringBuilder класс"
+title: "Класс System::Text::StringBuilder"
 linktitle: "StringBuilder"
 second_title: "Aspose.Font для C++"
-description: "System::Text::StringBuilder класс. Буфер для накопления строки по частям. Этот тип может быть выделен либо в стеке как тип значения, либо в куче с помощью функции System::MakeObject(). После выделения объекта никогда не смешивайте эти два случая использования: наличие указателей SmartPtr на объекты, выделенные в стеке, строго запрещено в C++."
+description: "Класс System::Text::StringBuilder. Буфер для поэтапного накопления строки. Этот тип может быть выделен либо в стеке как тип-значение, либо в куче с помощью функции System::MakeObject(). После выделения объекта никогда не смешивайте эти два случая использования: наличие указателей SmartPtr на объекты, выделенные в стеке, строго запрещено в C++."
 type: docs
-weight: 2400
+weight: 2600
 url: /ru/cpp/system.text/stringbuilder/
 ---
 ## StringBuilder class
@@ -20,17 +20,17 @@ class StringBuilder : public System::Object
 
 | Метод | Описание |
 | --- | --- |
-| [Append](./append/)(char_t) | Добавляет символ в builder. |
-| [Append](./append/)(char_t, int) | Добавляет символы в builder. |
-| [Append](./append/)(const ArrayPtr\<char_t\>\&) | Добавляет массив символов в builder. |
-| [Append](./append/)(const ArrayPtr\<char_t\>\&, int, int) | Добавляет срез массива символов в builder. |
-| [Append](./append/)(const String\&) | Добавляет строку в builder. |
-| [Append](./append/)(const String\&, int, int) | Добавляет срез строки в builder. |
-| [Append](./append/)(const SharedPtr\<T\>\&) | Добавляет строковое представление объекта в builder. |
-| [Append](./append/)(const SharedPtr\<StringBuilder\>\&) | Добавляет содержимое builder в builder. |
-| [Append](./append/)(float) | Добавляет значение с плавающей точкой в builder. |
-| [Append](./append/)(double) | Добавляет значение с плавающей точкой в builder. |
-| [Append](./append/)(int) | Добавляет целочисленное значение в builder. |
+| [Append](./append/)(char_t) | Добавляет символ в построитель. |
+| [Append](./append/)(char_t, int) | Добавляет символы в построитель. |
+| [Append](./append/)(const ArrayPtr\<char_t\>\&) | Добавляет массив символов в построитель. |
+| [Append](./append/)(const ArrayPtr\<char_t\>\&, int, int) | Добавляет срез массива символов в построитель. |
+| [Append](./append/)(const String\&) | Добавляет строку в построитель. |
+| [Append](./append/)(const String\&, int, int) | Добавляет срез строки в построитель. |
+| [Append](./append/)(const SharedPtr\<T\>\&) | Добавляет строковое представление объекта в построитель. |
+| [Append](./append/)(const SharedPtr\<StringBuilder\>\&) | Добавляет содержимое построителя в построитель. |
+| [Append](./append/)(float) | Добавляет значение с плавающей точкой в построитель. |
+| [Append](./append/)(double) | Добавляет значение с плавающей точкой в построитель. |
+| [Append](./append/)(int) | Добавляет целочисленное значение в построитель. |
 | [Append](./append/)(T) | Добавляет арифметическое значение в построитель. |
 | [Append](./append/)(E) | Добавляет строковое представление значения перечисления в построитель. |
 | [AppendFormat](./appendformat/)(const String\&, const TArgs\&...) | Добавляет отформатированную строку в построитель. |
@@ -39,6 +39,7 @@ class StringBuilder : public System::Object
 | [AppendLine](./appendline/)(const String\&) | Добавляет строку, за которой следует символ новой строки, в построитель. |
 | [Clear](./clear/)() | Удаляет все символы из построителя. |
 | [CopyTo](./copyto/)(int, System::ArrayPtr\<char_t\> const\&, int, int) | Копирует данные построителя в существующие позиции массива. |
+| [EnsureCapacity](./ensurecapacity/)(int32_t) | Обеспечивает, что ёмкость этого экземпляра [System.Text.StringBuilder](./) как минимум равна указанному значению. |
 | [get_Capacity](./get_capacity/)() const | Получает текущую ёмкость строкового построителя. |
 | [get_Length](./get_length/)() const | Получает длину строки, находящейся в построителе. |
 | [idx_get](./idx_get/)(int) const | Получает символ в указанной позиции. |
@@ -50,7 +51,7 @@ class StringBuilder : public System::Object
 | [Insert](./insert/)(int, T) | Вставляет значение в фиксированную позицию построителя. |
 | [operator[]](./operator[]/)(int) const | Получает символ в указанной позиции. |
 | [Remove](./remove/)(int, int) | Удаляет фрагмент из построителя. |
-| [Replace](./replace/)(const String\&, const String\&) | Заменяет подстроку в построителе. |
+| [Replace](./replace/)(const String\&, const String\&) | Заменяет подстроку через построитель. |
 | [Replace](./replace/)(const String\&, const String\&, int, int) | Заменяет подстроку в диапазоне построителя. |
 | [Replace](./replace/)(char_t, char_t) | Заменяет символ в построителе. |
 | [Replace](./replace/)(char_t, char_t, int, int) | Заменяет символ в диапазоне построителя. |
@@ -61,8 +62,8 @@ class StringBuilder : public System::Object
 | [StringBuilder](./stringbuilder/)(const String\&) | Конструктор. |
 | [StringBuilder](./stringbuilder/)(const String\&, int) | Конструктор. |
 | [StringBuilder](./stringbuilder/)(const String\&, int, int, int) | Конструктор. |
-| [ToString](./tostring/)() const override | Получает строку, содержащуюся в построителе. |
-| [ToString](./tostring/)(int, int) const | Получает подстроку, содержащуюся в построителе. |
+| [ToString](./tostring/)() const override | Получает строку, текущо содержащуюся в построителе. |
+| [ToString](./tostring/)(int, int) const | Получает подстроку, текущо содержащуюся в построителе. |
 | [~StringBuilder](./~stringbuilder/)() | Деструктор. |
 ## См. также
 

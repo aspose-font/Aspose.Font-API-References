@@ -1,7 +1,7 @@
 ---
 title: "Font.Style"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية الخط. تحصل أو تعين نمط الخط. هذه قيمة نصية خام مقدمة من ملف الخط."
+description: "خاصية الخط. تحصل أو تعيين نمط الخط. هذه قيمة سلسلة خام مقدمة من ملف الخط"
 type: docs
 weight: 150
 url: /ar/net/aspose.font/font/style/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font/font/style/
 public abstract string Style { get; set; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Font](../)
 * namespace [Aspose.Font](../../../aspose.font/)

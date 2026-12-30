@@ -19,11 +19,10 @@ System::Collections::BitArray::BitArray(const BitArray &bits)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| bits | const BitArray\& | Conteneur depuis lequel copier les données. |
+| bits | const BitArray\& | Conteneur d'où copier les données. |
 
 ## Voir aussi
 
-* Class [BitArray](../)
 * Class [BitArray](../)
 * Namespace [System::Collections](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -39,7 +38,7 @@ System::Collections::BitArray::BitArray(const BitArrayPtr &array)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| array | const BitArrayPtr\& | [BitArray](../) depuis lequel copier les données. |
+| array | const BitArrayPtr\& | [BitArray](../) d'où copier les données. |
 
 ## Voir aussi
 
@@ -59,7 +58,7 @@ System::Collections::BitArray::BitArray(const bitset &bits)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| bits | const bitset\& | Conteneur depuis lequel copier les données. |
+| bits | const bitset\& | Conteneur d'où copier les données. |
 
 ## Voir aussi
 
@@ -79,7 +78,7 @@ System::Collections::BitArray::BitArray(const System::ArrayPtr<bool> &values)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeurs | const System::ArrayPtr\<bool\>\& | Conteneur depuis lequel copier les données élément par élément. |
+| valeurs | const System::ArrayPtr\<bool\>\& | Conteneur d'où copier les données élément par élément. |
 
 ## Voir aussi
 
@@ -99,7 +98,7 @@ System::Collections::BitArray::BitArray(const System::ArrayPtr<int> &values)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeurs | const System::ArrayPtr\<int\>\& | Conteneur depuis lequel copier les données bit à bit. |
+| valeurs | const System::ArrayPtr\<int\>\& | Conteneur d'où copier les données bit à bit. |
 
 ## Voir aussi
 
@@ -119,7 +118,7 @@ System::Collections::BitArray::BitArray(const System::ArrayPtr<uint8_t> &bytes)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| octets | const System::ArrayPtr\<uint8_t\>\& | Conteneur depuis lequel copier les données bit à bit. |
+| octets | const System::ArrayPtr\<uint8_t\>\& | Conteneur d'où copier les données bit à bit. |
 
 ## Voir aussi
 

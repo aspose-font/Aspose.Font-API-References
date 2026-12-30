@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Reflection::Assembly::GetAssembly"
+title: "System::Reflection::Assembly::GetAssembly method"
 linktitle: "GetAssembly"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Reflection::Assembly::GetAssembly. Obtient l'assembly définissant un type spécifique en C++."
+description: "System::Reflection::Assembly::GetAssembly method. Obtient l'assembly définissant le type spécifique en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.reflection/assembly/getassembly/
@@ -19,7 +19,7 @@ static System::SharedPtr<Assembly> System::Reflection::Assembly::GetAssembly(con
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| type | const TypeInfo\& | Type pour obtenir l'assembly définissant. |
+| type | const TypeInfo\& | Type pour obtenir l'assembly qui le définit. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ Pointeur vers l'assembly définissant le type spécifique.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Assembly](../)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [Assembly](../)
 * Namespace [System::Reflection](../../)

@@ -10,7 +10,7 @@ url: /it/cpp/system.componentmodel/canceleventargs/set_cancel/
 ## CancelEventArgs::set_Cancel method
 
 
-Imposta il valore che indica se l'evento deve essere annullato.
+Imposta un valore che indica se l'evento deve essere annullato.
 
 ```cpp
 void System::ComponentModel::CancelEventArgs::set_Cancel(bool cancel)
@@ -19,7 +19,7 @@ void System::ComponentModel::CancelEventArgs::set_Cancel(bool cancel)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| annulla | bool | Se true, l'evento deve essere annullato; se false, non deve esserlo. |
+| annulla | bool | Se vero, l'evento deve essere annullato; se falso, non deve esserlo. |
 
 ## Vedi anche
 

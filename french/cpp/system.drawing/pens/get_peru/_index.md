@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_Peru méthode"
-linktitle: "obtenir_Pérou"
+linktitle: "get_Peru"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_Peru méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFCD853F en C++."
 type: docs

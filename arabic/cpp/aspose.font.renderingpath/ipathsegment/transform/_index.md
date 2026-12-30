@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::RenderingPath::IPathSegment::Transform"
-linktitle: "تحويل"
+title: "Aspose::Font::RenderingPath::IPathSegment::Transform طريقة"
+linktitle: "Transform"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::RenderingPath::IPathSegment::Transform. تحول الإحداثيات باستخدام مصفوفة التحويل في C++."
+description: "Aspose::Font::RenderingPath::IPathSegment::Transform طريقة. يحول الإحداثيات باستخدام مصفوفة التحويل في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font.renderingpath/ipathsegment/transform/
@@ -13,13 +13,13 @@ url: /ar/cpp/aspose.font.renderingpath/ipathsegment/transform/
 يحوّل الإحداثيات باستخدام مصفوفة التحويل.
 
 ```cpp
-virtual void Aspose::Font::RenderingPath::IPathSegment::Transform(System::SharedPtr<TransformationMatrix> matrix)=0
+virtual void Aspose::Font::RenderingPath::IPathSegment::Transform(const System::SharedPtr<TransformationMatrix> &matrix)=0
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مصفوفة | System::SharedPtr\<TransformationMatrix\> | مصفوفة التحويل. |
+| المصفوفة | const System::SharedPtr\<TransformationMatrix\>\& | مصفوفة التحويل. |
 
 ## انظر أيضًا
 

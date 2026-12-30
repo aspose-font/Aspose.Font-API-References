@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::set_ReceiveTimeout-Methode"
+title: "System::Net::Sockets::Socket::set_ReceiveTimeout Methode"
 linktitle: "set_ReceiveTimeout"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::Socket::set_ReceiveTimeout-Methode. Legt einen Zeitraum fest, nach dem ein ''Receive''-Aufruf in C++ abläuft."
+description: "System::Net::Sockets::Socket::set_ReceiveTimeout Methode. Legt einen Zeitraum fest, nach dem ein ''Receive''-Aufruf in C++ eine Zeitüberschreitung erfährt."
 type: docs
 weight: 5800
 url: /de/cpp/system.net.sockets/socket/set_receivetimeout/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.sockets/socket/set_receivetimeout/
 ## Socket::set_ReceiveTimeout method
 
 
-Legt einen Zeitraum fest, nach dem ein 'Receive'-Aufruf zeitlich abläuft.
+Legt einen Zeitraum fest, nach dem ein 'Receive'-Aufruf abläuft.
 
 ```cpp
 void System::Net::Sockets::Socket::set_ReceiveTimeout(int32_t value)

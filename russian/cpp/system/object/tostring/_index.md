@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Object::ToString"
+title: "Метод System::Object::ToString."
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Object::ToString. Аналог метода C# Object.ToString(). Позволяет преобразовывать пользовательские объекты в строку в C++."

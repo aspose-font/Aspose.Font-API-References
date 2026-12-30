@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_Lime Methode"
 linktitle: "get_Lime"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Color::get_Lime Methode. Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Notation #FF00FF00 in C++ ist."
+description: "System::Drawing::Color::get_Lime Methode. Gibt eine Farbe zurück, deren ARGB‑Wert in hexadezimaler Notation #FF00FF00 in C++ ist."
 type: docs
 weight: 9800
 url: /de/cpp/system.drawing/color/get_lime/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Lime()
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

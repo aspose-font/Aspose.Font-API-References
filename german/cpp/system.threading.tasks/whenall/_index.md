@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::WhenAll Methode"
+title: "System::Threading::Tasks::WhenAll-Methode"
 linktitle: "WhenAll"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::WhenAll Methode. Erstellt einen Task, der abgeschlossen wird, sobald alle bereitgestellten Tasks in C++ abgeschlossen sind."
+description: "System::Threading::Tasks::WhenAll-Methode. Erstellt ein Task, das abgeschlossen wird, sobald alle bereitgestellten Tasks in C++ abgeschlossen sind."
 type: docs
 weight: 2400
 url: /de/cpp/system.threading.tasks/whenall/
@@ -10,7 +10,7 @@ url: /de/cpp/system.threading.tasks/whenall/
 ## System::Threading::Tasks::WhenAll(const ArrayPtr\<RTaskPtr\<TResult\>\>\&) method
 
 
-Erstellt einen Task, der abgeschlossen wird, sobald alle bereitgestellten Tasks abgeschlossen sind.
+Erstellt ein Task, das abgeschlossen wird, sobald alle bereitgestellten Tasks abgeschlossen sind.
 
 ```cpp
 template<typename TResult> RTaskPtr<ArrayPtr<TResult>> System::Threading::Tasks::WhenAll(const ArrayPtr<RTaskPtr<TResult>> &tasks)
@@ -23,11 +23,11 @@ template<typename TResult> RTaskPtr<ArrayPtr<TResult>> System::Threading::Tasks:
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Aufgaben | const ArrayPtr\<RTaskPtr\<TResult\>\>\& | Die Tasks, auf die für den Abschluss gewartet wird. |
+| Tasks | const ArrayPtr\<RTaskPtr\<TResult\>\>\& | Die Tasks, auf die gewartet wird, bis sie abgeschlossen sind. |
 
 ### ReturnValue
 
-Ein Task, der ein Array aller Ergebnisse zurückgibt, wenn alle Tasks abgeschlossen sind.
+Ein Task, das ein Array aller Ergebnisse zurückgibt, wenn alle Tasks abgeschlossen sind.
 
 ## Siehe auch
 
@@ -38,7 +38,7 @@ Ein Task, der ein Array aller Ergebnisse zurückgibt, wenn alle Tasks abgeschlos
 ## System::Threading::Tasks::WhenAll(const ArrayPtr\<TaskPtr\>\&) method
 
 
-Erstellt einen Task, der abgeschlossen wird, sobald alle bereitgestellten Tasks abgeschlossen sind.
+Erstellt ein Task, das abgeschlossen wird, sobald alle bereitgestellten Tasks abgeschlossen sind.
 
 ```cpp
 TaskPtr System::Threading::Tasks::WhenAll(const ArrayPtr<TaskPtr> &tasks)
@@ -47,11 +47,11 @@ TaskPtr System::Threading::Tasks::WhenAll(const ArrayPtr<TaskPtr> &tasks)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Aufgaben | const ArrayPtr\<TaskPtr\>\& | Die Tasks, auf die für den Abschluss gewartet wird. |
+| Tasks | const ArrayPtr\<TaskPtr\>\& | Die Tasks, auf die gewartet wird, bis sie abgeschlossen sind. |
 
 ### ReturnValue
 
-Ein Task, der den Abschluss aller bereitgestellten Tasks repräsentiert.
+Ein Task, das den Abschluss aller bereitgestellten Tasks darstellt.
 
 ## Siehe auch
 
@@ -62,7 +62,7 @@ Ein Task, der den Abschluss aller bereitgestellten Tasks repräsentiert.
 ## System::Threading::Tasks::WhenAll(const SharedPtr\<Collections::Generic::IEnumerable\<RTaskPtr\<TResult\>\>\>\&) method
 
 
-Erstellt einen Task, der abgeschlossen wird, sobald alle bereitgestellten Tasks abgeschlossen sind.
+Erstellt ein Task, das abgeschlossen wird, sobald alle bereitgestellten Tasks abgeschlossen sind.
 
 ```cpp
 template<typename TResult> RTaskPtr<ArrayPtr<TResult>> System::Threading::Tasks::WhenAll(const SharedPtr<Collections::Generic::IEnumerable<RTaskPtr<TResult>>> &tasks)
@@ -75,11 +75,11 @@ template<typename TResult> RTaskPtr<ArrayPtr<TResult>> System::Threading::Tasks:
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Aufgaben | const SharedPtr\<Collections::Generic::IEnumerable\<RTaskPtr\<TResult\>\>\>\& | Die Tasks, auf die für den Abschluss gewartet wird. |
+| Tasks | const SharedPtr\<Collections::Generic::IEnumerable\<RTaskPtr\<TResult\>\>\>\& | Die Tasks, auf die gewartet wird, bis sie abgeschlossen sind. |
 
 ### ReturnValue
 
-Ein Task, der ein Array aller Ergebnisse zurückgibt, wenn alle Tasks abgeschlossen sind.
+Ein Task, das ein Array aller Ergebnisse zurückgibt, wenn alle Tasks abgeschlossen sind.
 
 ## Siehe auch
 
@@ -92,7 +92,7 @@ Ein Task, der ein Array aller Ergebnisse zurückgibt, wenn alle Tasks abgeschlos
 ## System::Threading::Tasks::WhenAll(const SharedPtr\<Collections::Generic::IEnumerable\<TaskPtr\>\>\&) method
 
 
-Erstellt einen Task, der abgeschlossen wird, sobald alle bereitgestellten Tasks abgeschlossen sind.
+Erstellt ein Task, das abgeschlossen wird, sobald alle bereitgestellten Tasks abgeschlossen sind.
 
 ```cpp
 TaskPtr System::Threading::Tasks::WhenAll(const SharedPtr<Collections::Generic::IEnumerable<TaskPtr>> &tasks)
@@ -101,11 +101,11 @@ TaskPtr System::Threading::Tasks::WhenAll(const SharedPtr<Collections::Generic::
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Aufgaben | const SharedPtr\<Collections::Generic::IEnumerable\<TaskPtr\>\>\& | Die Tasks, auf die für den Abschluss gewartet wird. |
+| Tasks | const SharedPtr\<Collections::Generic::IEnumerable\<TaskPtr\>\>\& | Die Tasks, auf die gewartet wird, bis sie abgeschlossen sind. |
 
 ### ReturnValue
 
-Ein Task, der den Abschluss aller bereitgestellten Tasks repräsentiert.
+Ein Task, das den Abschluss aller bereitgestellten Tasks darstellt.
 
 ## Siehe auch
 

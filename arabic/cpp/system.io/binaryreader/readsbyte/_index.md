@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BinaryReader::ReadSByte طريقة"
+title: "طريقة System::IO::BinaryReader::ReadSByte"
 linktitle: "ReadSByte"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::BinaryReader::ReadSByte طريقة. يقرأ بايتًا واحدًا من تدفق الإدخال ويعيده كقيمة عدد صحيح موقّع 8-بت في C++."
+description: "طريقة System::IO::BinaryReader::ReadSByte. تقرأ بايت واحد من تدفق الإدخال وتعيده كقيمة عدد صحيح موقّع 8‑بت في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.io/binaryreader/readsbyte/
@@ -19,7 +19,7 @@ virtual int8_t System::IO::BinaryReader::ReadSByte()
 
 ### ReturnValue
 
-قيمة عدد صحيح موقّع 8-بت تم قراءتها
+قيمة عدد صحيح موقّع 8‑بت تم قراءتها
 
 ## انظر أيضًا
 

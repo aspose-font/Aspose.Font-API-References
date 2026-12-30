@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::RegionData::set_Data méthode"
-linktitle: "définir_Données"
+title: "Méthode System::Drawing::Drawing2D::RegionData::set_Data"
+linktitle: "set_Data"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::RegionData::set_Data méthode. Définit les données de région pour l'objet actuel en C++."
+description: "Méthode System::Drawing::Drawing2D::RegionData::set_Data. Définit les données de région pour l'objet actuel en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.drawing.drawing2d/regiondata/set_data/

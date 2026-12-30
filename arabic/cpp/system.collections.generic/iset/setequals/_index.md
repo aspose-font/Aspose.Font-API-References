@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ISet::SetEquals طريقة"
+title: "System::Collections::Generic::ISet::SetEquals method"
 linktitle: "SetEquals"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::ISet::SetEquals طريقة. يتحقق مما إذا كانت المجموعة والوعاء يحتويان على نفس العناصر في C++."
+description: "System::Collections::Generic::ISet::SetEquals method. يتحقق مما إذا كانت المجموعة والحاوية تحتويان على نفس العناصر في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.collections.generic/iset/setequals/
@@ -19,11 +19,11 @@ virtual bool System::Collections::Generic::ISet<T>::SetEquals(IEnumerablePtr oth
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| أخرى | IEnumerablePtr | الحاوية للتحقق ضدها. |
+| أخرى | IEnumerablePtr | الحاوية للتحقق منها. |
 
 ### ReturnValue
 
-صحيح إذا كان كلا الوعائين يحتويان على نفس العناصر، خطأ خلاف ذلك.
+صحيح إذا كانت كلتا الحاويتين تحتويان على نفس العناصر، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

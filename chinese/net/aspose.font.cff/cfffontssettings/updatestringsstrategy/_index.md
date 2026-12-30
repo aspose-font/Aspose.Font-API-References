@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.cff/cfffontssettings/updatestringsstrategy/
 public CffUpdateStringIndexStrategy UpdateStringsStrategy { get; set; }
 ```
 
-### 另见
+### 另请参阅
 
 * enum [CffUpdateStringIndexStrategy](../../../aspose.font.cffdataproviders/cffupdatestringindexstrategy/)
 * class [CffFontsSettings](../)

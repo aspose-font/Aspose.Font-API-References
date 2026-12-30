@@ -19,7 +19,7 @@ bool System::Text::RegularExpressions::Regex::get_RightToLeft()
 
 ### ReturnValue
 
-Wahr, wenn das Matching von rechts nach links durchgeführt wird, falsch, wenn es von links nach rechts durchgeführt wird.
+Wahr, wenn das Matching von rechts nach links erfolgt, falsch, wenn es von links nach rechts erfolgt.
 
 ## Siehe auch
 

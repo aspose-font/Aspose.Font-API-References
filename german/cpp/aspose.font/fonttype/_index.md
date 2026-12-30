@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::FontType enum"
+title: "Aspose::Font::FontType Enum"
 linktitle: "FontType"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::FontType enum. Gibt den Schriftarttyp in C++ an."
+description: "Aspose::Font::FontType‑Enum. Gibt den Font‑Typ in C++ an."
 type: docs
 weight: 3400
 url: /de/cpp/aspose.font/fonttype/

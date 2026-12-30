@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::_KeyCollection::_KeyCollection constructeur"
+title: "Constructeur System::Collections::Generic::_KeyCollection::_KeyCollection"
 linktitle: "_KeyCollection"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::_KeyCollection::_KeyCollection constructeur. Initialise la collection en référant le dictionnaire spécifié en C++."
+description: "Constructeur System::Collections::Generic::_KeyCollection::_KeyCollection. Initialise la collection faisant référence au dictionnaire spécifié en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections.generic/_keycollection/_keycollection/

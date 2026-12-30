@@ -19,12 +19,12 @@ bool System::Security::Cryptography::DSACryptoServiceProvider::VerifyData(const 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ByteArrayPtr\& | [Daten](../../../system.data/) zur Überprüfung der Signatur. |
+| buffer | const ByteArrayPtr\& | [Data](../../../system.data/) zum Prüfen der Signatur für. |
 | Signatur | const ByteArrayPtr\& | Signatur wie empfangen. |
 
 ### ReturnValue
 
-True, wenn die Signatur gültig ist, false sonst.
+True, wenn die Signatur gültig ist, sonst false.
 
 ## Siehe auch
 
@@ -67,8 +67,8 @@ bool System::Security::Cryptography::DSA::VerifyData(const ByteArrayPtr &data, i
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Daten | const ByteArrayPtr\& | Signierte Daten. |
-| Offset | int32_t | Versatz in **data**. |
-| count | int32_t | Anzahl der zu hashenden Bytes. |
+| Versatz | int32_t | Versatz in **data**. |
+| Anzahl | int32_t | Anzahl der zu hashenden Bytes. |
 | Signatur | const ByteArrayPtr\& | Signaturdaten. |
 | hash_algorithm | const HashAlgorithmName\& | Hash-Algorithmus. Gibt true zurück, wenn die Signatur gültig ist, andernfalls false. |
 

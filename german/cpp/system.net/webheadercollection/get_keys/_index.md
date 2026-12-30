@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebHeaderCollection::get_Keys Methode"
+title: "System::Net::WebHeaderCollection::get_Keys method"
 linktitle: "get_Keys"
 second_title: "Aspose.Font für C++"
-description: "System::Net::WebHeaderCollection::get_Keys Methode. Gibt eine Sammlung von Headernamen zurück, die in der Sammlung in C++ gespeichert sind."
+description: "System::Net::WebHeaderCollection::get_Keys method. Gibt eine Sammlung von Header-Namen zurück, die in der Sammlung in C++ gespeichert sind."
 type: docs
 weight: 500
 url: /de/cpp/system.net/webheadercollection/get_keys/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/webheadercollection/get_keys/
 ## WebHeaderCollection::get_Keys method
 
 
-Gibt eine Sammlung von Header‑Namen zurück, die in der Sammlung gespeichert sind.
+Gibt eine Sammlung von Headernamen zurück, die in der Sammlung gespeichert sind.
 
 ```cpp
 System::ArrayPtr<String> System::Net::WebHeaderCollection::get_Keys()

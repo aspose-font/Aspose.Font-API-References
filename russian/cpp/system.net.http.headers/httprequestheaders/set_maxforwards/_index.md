@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpRequestHeaders::set_MaxForwards(Nullable<in
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Nullable\<int32_t\> | Значение, которое должно быть установлено. |
+| value | Nullable\<int32_t\> | Значение, которое должно быть установлено. |
 
 ## См. также
 

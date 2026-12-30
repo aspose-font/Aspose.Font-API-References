@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAttribute::set_FixedValue Methode"
 linktitle: "set_FixedValue"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaAttribute::set_FixedValue Methode. Legt den festen Wert für das Attribut in C++ fest."
+description: "System::Xml::Schema::XmlSchemaAttribute::set_FixedValue Methode. Setzt den festen Wert für das Attribut in C++."
 type: docs
 weight: 1400
 url: /de/cpp/system.xml.schema/xmlschemaattribute/set_fixedvalue/

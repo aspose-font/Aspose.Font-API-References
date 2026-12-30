@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::DateTimeFormatInfo::set_TimeSeparator-Methode"
+title: "System::Globalization::DateTimeFormatInfo::set_TimeSeparator Methode"
 linktitle: "set_TimeSeparator"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::DateTimeFormatInfo::set_TimeSeparator-Methode. Legt das Zeittrennzeichen in C++ fest."
+description: "System::Globalization::DateTimeFormatInfo::set_TimeSeparator Methode. Legt das Zeittrennzeichen in C++ fest."
 type: docs
 weight: 6100
 url: /de/cpp/system.globalization/datetimeformatinfo/set_timeseparator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/datetimeformatinfo/set_timeseparator/
 ## DateTimeFormatInfo::set_TimeSeparator method
 
 
-Legt Zeittrennzeichen fest.
+Legt das Zeittrennzeichen fest.
 
 ```cpp
 void System::Globalization::DateTimeFormatInfo::set_TimeSeparator(const String &value)

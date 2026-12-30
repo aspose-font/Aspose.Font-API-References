@@ -1,7 +1,7 @@
 ---
 title: "IGlyphOutlinePainter.ClosePath"
 second_title: "Aspose.Font for .NET API 参考"
-description: "IGlyphOutlinePainter 方法。处理 ClosePath 操作"
+description: "IGlyphOutlinePainter 方法. 处理 ClosePath 操作"
 type: docs
 weight: 10
 url: /zh/net/aspose.font.rendering/iglyphoutlinepainter/closepath/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.rendering/iglyphoutlinepainter/closepath/
 public void ClosePath()
 ```
 
-### 另见
+### 另请参阅
 
 * interface [IGlyphOutlinePainter](../)
 * namespace [Aspose.Font.Rendering](../../../aspose.font.rendering/)

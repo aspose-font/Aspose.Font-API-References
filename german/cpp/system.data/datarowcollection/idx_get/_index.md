@@ -2,7 +2,7 @@
 title: "System::Data::DataRowCollection::idx_get Methode"
 linktitle: "idx_get"
 second_title: "Aspose.Font für C++"
-description: "System::Data::DataRowCollection::idx_get-Methode. RTTI-Informationen in C++."
+description: "System::Data::DataRowCollection::idx_get Methode. RTTI-Informationen in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.data/datarowcollection/idx_get/
@@ -27,7 +27,7 @@ Angefordertes Datenzeilenobjekt.
 ## Hinweise
 
 
-Liefert die Zeile nach Index.
+Gibt die Zeile nach Index zurück.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

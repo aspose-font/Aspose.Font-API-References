@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaDocumentation::get_Language طريقة"
+title: "طريقة System::Xml::Schema::XmlSchemaDocumentation::get_Language"
 linktitle: "get_Language"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaDocumentation::get_Language طريقة. يرجع سمة **xml:lang**. تُستخدم كمؤشر للغة المستخدمة في المحتويات في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaDocumentation::get_Language. تُرجع السمة **xml:lang**. تُستخدم كمؤشر للغة المستخدمة في المحتوى في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.schema/xmlschemadocumentation/get_language/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemadocumentation/get_language/
 ## XmlSchemaDocumentation::get_Language method
 
 
-يعيد السمة **xml:lang**. تُستخدم هذه كدلالة على اللغة المستخدمة في المحتوى.
+يعيد السمة **xml:lang**. تُستخدم كمؤشر للغة المستخدمة في المحتوى.
 
 ```cpp
 String System::Xml::Schema::XmlSchemaDocumentation::get_Language()

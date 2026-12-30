@@ -3,7 +3,7 @@ title: "类 CurveTo"
 second_title: "Aspose.Font for .NET API 参考"
 description: "Aspose.Font.RenderingPath.CurveTo 类。表示 CurveTo 操作"
 type: docs
-weight: 650
+weight: 690
 url: /zh/net/aspose.font.renderingpath/curveto/
 ---
 ## CurveTo class
@@ -34,7 +34,7 @@ public class CurveTo : IPathSegment
 | [Shift](../../aspose.font.renderingpath/curveto/shift/)(double, double) | 按 x 和 y 坐标执行平移。 |
 | [Transform](../../aspose.font.renderingpath/curveto/transform/)(TransformationMatrix) | 使用变换矩阵转换坐标。 |
 
-### 另见
+### 另请参阅
 
 * interface [IPathSegment](../ipathsegment/)
 * namespace [Aspose.Font.RenderingPath](../../aspose.font.renderingpath/)

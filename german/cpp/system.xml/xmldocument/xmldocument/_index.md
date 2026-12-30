@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::XmlDocument Konstruktor"
+title: "System::Xml::XmlDocument::XmlDocument-Konstruktor"
 linktitle: "XmlDocument"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlDocument::XmlDocument Konstruktor. Initialisiert eine neue Instanz der XmlDocument-Klasse in C++."
+description: "System::Xml::XmlDocument::XmlDocument-Konstruktor. Initialisiert eine neue Instanz der XmlDocument-Klasse in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml/xmldocument/xmldocument/

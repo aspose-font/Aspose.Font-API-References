@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Security::AuthenticatedStream::get_LeaveInnerStreamOpen Methode"
+title: "System::Net::Security::AuthenticatedStream::get_LeaveInnerStreamOpen-Methode"
 linktitle: "get_LeaveInnerStreamOpen"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Security::AuthenticatedStream::get_LeaveInnerStreamOpen Methode. RTTI-Informationen in C++."
+description: "System::Net::Security::AuthenticatedStream::get_LeaveInnerStreamOpen-Methode. RTTI-Informationen in C++."
 type: docs
 weight: 600
 url: /de/cpp/system.net.security/authenticatedstream/get_leaveinnerstreamopen/

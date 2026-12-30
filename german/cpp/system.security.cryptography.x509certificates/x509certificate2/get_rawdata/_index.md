@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_RawData Methode"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_RawData-Methode"
 linktitle: "get_RawData"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_RawData Methode. Ermittelt die rohen Daten des Zertifikats in C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_RawData-Methode. Gibt die Rohdaten des Zertifikats in C++ zurück."
 type: docs
 weight: 1100
 url: /de/cpp/system.security.cryptography.x509certificates/x509certificate2/get_rawdata/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography.x509certificates/x509certificate2/get_
 ## X509Certificate2::get_RawData method
 
 
-Liefert die Rohdaten des Zertifikats.
+Gibt die Rohdaten des Zertifikats zurück.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certificate2::get_RawData() const
@@ -19,7 +19,7 @@ ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certificate2:
 
 ### ReturnValue
 
-Rohbyte-Daten des Zertifikats.
+Roh-Byte-Daten des Zertifikats.
 
 ## Siehe auch
 

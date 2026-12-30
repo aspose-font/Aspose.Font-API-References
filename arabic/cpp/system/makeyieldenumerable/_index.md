@@ -1,10 +1,10 @@
 ---
 title: "طريقة System::MakeYieldEnumerable"
-linktitle: "MakeYieldEnumerable"
+linktitle: "إنشاء قائمة قابلة للإنتاج"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::MakeYieldEnumerable. تُنشئ IEnumerable من دالة yield في C++."
+description: "طريقة System::MakeYieldEnumerable. ينشئ IEnumerable من دالة yield في C++."
 type: docs
-weight: 25400
+weight: 27400
 url: /ar/cpp/system/makeyieldenumerable/
 ---
 ## System::MakeYieldEnumerable method
@@ -23,7 +23,7 @@ template<typename T> SharedPtr<Collections::Generic::IEnumerable<T>> System::Mak
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fnc | const Details::YieldFunction\<T\>\& | دالة الـ yield للتنفيذ |
+| fnc | const Details::YieldFunction\<T\>\& | دالة yield للتنفيذ |
 
 ### ReturnValue
 

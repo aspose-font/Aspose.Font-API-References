@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlReaderSettings::set_XmlResolver"
+title: "System::Xml::XmlReaderSettings::set_XmlResolver طريقة"
 linktitle: "set_XmlResolver"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReaderSettings::set_XmlResolver. يحدد XmlResolver المستخدم للوصول إلى المستندات الخارجية في C++."
+description: "System::Xml::XmlReaderSettings::set_XmlResolver طريقة. تُعيّن XmlResolver المستخدم للوصول إلى المستندات الخارجية في C++."
 type: docs
 weight: 3700
 url: /ar/cpp/system.xml/xmlreadersettings/set_xmlresolver/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreadersettings/set_xmlresolver/
 ## XmlReaderSettings::set_XmlResolver method
 
 
-يحدد الـ [XmlResolver](../../xmlresolver/) المستخدم للوصول إلى المستندات الخارجية.
+تُعيّن [XmlResolver](../../xmlresolver/) المستخدم للوصول إلى المستندات الخارجية.
 
 ```cpp
 void System::Xml::XmlReaderSettings::set_XmlResolver(const SharedPtr<System::Xml::XmlResolver> &value)
@@ -19,7 +19,7 @@ void System::Xml::XmlReaderSettings::set_XmlResolver(const SharedPtr<System::Xml
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<System::Xml::XmlResolver\>\& | القيمة التي سيتم تعيينها. |
+| القيمة | const SharedPtr\<System::Xml::XmlResolver\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

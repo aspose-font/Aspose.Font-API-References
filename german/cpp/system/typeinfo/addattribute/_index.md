@@ -2,7 +2,7 @@
 title: "System::TypeInfo::AddAttribute-Methode"
 linktitle: "AddAttribute"
 second_title: "Aspose.Font für C++"
-description: "System::TypeInfo::AddAttribute method. Fügt das angegebene Attribut zur Liste der Attribute des Typs in C++ hinzu."
+description: "System::TypeInfo::AddAttribute-Methode. Fügt das angegebene Attribut zur Liste der Attribute des Typs in C++ hinzu."
 type: docs
 weight: 500
 url: /de/cpp/system/typeinfo/addattribute/
@@ -23,7 +23,6 @@ void System::TypeInfo::AddAttribute(const ObjectPtr &attribute)
 
 ## Siehe auch
 
-* Class [SmartPtr](../../smartptr/)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

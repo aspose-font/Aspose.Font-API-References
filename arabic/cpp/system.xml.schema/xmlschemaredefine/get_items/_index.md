@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaRedefine::get
 
 ### ReturnValue
 
-العناصر المحتواة داخل عنصر إعادة التعريف.
+العناصر الموجودة داخل عنصر إعادة التعريف.
 
 ## انظر أيضًا
 

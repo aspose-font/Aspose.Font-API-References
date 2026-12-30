@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::MediaTypeHeaderValue::GetMediaTypeLength metodo"
+title: "Metodo System::Net::Http::Headers::MediaTypeHeaderValue::GetMediaTypeLength"
 linktitle: "GetMediaTypeLength"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::MediaTypeHeaderValue::GetMediaTypeLength metodo. Converte una stringa passata dall'indice specificato in un'istanza della classe MediaTypeHeaderValue in C++."
+description: "Metodo System::Net::Http::Headers::MediaTypeHeaderValue::GetMediaTypeLength. Converte una stringa fornita dall'indice specificato in un'istanza della classe MediaTypeHeaderValue in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.net.http.headers/mediatypeheadervalue/getmediatypelength/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/mediatypeheadervalue/getmediatypelength/
 ## MediaTypeHeaderValue::GetMediaTypeLength method
 
 
-Converte una stringa passata dall'indice specificato in un'istanza della classe [MediaTypeHeaderValue](../).
+Converte una stringa fornita dall'indice specificato in un'istanza della classe [MediaTypeHeaderValue](../).
 
 ```cpp
 static int32_t System::Net::Http::Headers::MediaTypeHeaderValue::GetMediaTypeLength(String input, int32_t startIndex, HeaderFunc<System::SharedPtr<MediaTypeHeaderValue>> mediaTypeCreator, System::SharedPtr<MediaTypeHeaderValue> &parsedValue)
@@ -33,7 +33,6 @@ Restituisce la lunghezza di una sottostringa analizzata, altrimenti 0.
 * Class [String](../../../system/string/)
 * Typedef [HeaderFunc](../../headerfunc/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [MediaTypeHeaderValue](../)
 * Class [MediaTypeHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

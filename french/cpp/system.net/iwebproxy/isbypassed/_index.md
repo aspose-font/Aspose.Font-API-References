@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::IWebProxy::IsBypassed"
+title: "System::Net::IWebProxy::IsBypassed méthode"
 linktitle: "IsBypassed"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::IWebProxy::IsBypassed. Retourne une valeur indiquant si le proxy ne doit pas être utilisé pour l'hôte spécifié en C++."
+description: "System::Net::IWebProxy::IsBypassed méthode. Retourne une valeur indiquant si le proxy ne doit pas être utilisé pour l'hôte spécifié en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.net/iwebproxy/isbypassed/

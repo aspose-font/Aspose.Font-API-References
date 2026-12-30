@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::StringCollection::Add Methode"
-linktitle: "Add"
+title: "System::Collections::Specialized::StringCollection::Add-Methode"
+linktitle: "Addieren"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Specialized::StringCollection::Add Methode. Fügt den Wert am Ende der Liste in C++ hinzu."
+description: "System::Collections::Specialized::StringCollection::Add-Methode. Fügt den Wert am Ende der Liste in C++ hinzu."
 type: docs
 weight: 200
 url: /de/cpp/system.collections.specialized/stringcollection/add/
@@ -23,7 +23,7 @@ int System::Collections::Specialized::StringCollection::Add(const System::String
 
 ### ReturnValue
 
-Index des eingefügten Elements.
+[Index](../../../system/index/) of inserted element.
 
 ## Siehe auch
 

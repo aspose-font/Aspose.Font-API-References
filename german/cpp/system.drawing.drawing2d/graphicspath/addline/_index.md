@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::AddLine-Methode"
+title: "System::Drawing::Drawing2D::GraphicsPath::AddLine Methode"
 linktitle: "AddLine"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::AddLine-Methode. Fügt die angegebene Linie zum Pfad hinzu, der vom aktuellen Objekt in C++ dargestellt wird."
+description: "System::Drawing::Drawing2D::GraphicsPath::AddLine Methode. Fügt die angegebene Linie zum Pfad hinzu, der vom aktuellen Objekt in C++ dargestellt wird."
 type: docs
 weight: 900
 url: /de/cpp/system.drawing.drawing2d/graphicspath/addline/
@@ -61,10 +61,10 @@ void System::Drawing::Drawing2D::GraphicsPath::AddLine(float x1, float y1, float
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x1 | float | Die X-Koordinate des Startpunkts der hinzuzufügenden Linie |
-| y1 | float | Die Y-Koordinate des Startpunkts der hinzuzufügenden Linie |
-| x2 | float | Die X-Koordinate des Endpunkts der hinzuzufügenden Linie |
-| y2 | float | Die Y-Koordinate des Endpunkts der hinzuzufügenden Linie |
+| x1 | float | Die X‑Koordinate des Startpunkts der hinzuzufügenden Linie |
+| y1 | float | Die Y‑Koordinate des Startpunkts der hinzuzufügenden Linie |
+| x2 | float | Die X‑Koordinate des Endpunkts der hinzuzufügenden Linie |
+| y2 | float | Die Y‑Koordinate des Endpunkts der hinzuzufügenden Linie |
 
 ## Siehe auch
 
@@ -83,10 +83,10 @@ void System::Drawing::Drawing2D::GraphicsPath::AddLine(int x1, int y1, int x2, i
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x1 | int | Die X-Koordinate des Startpunkts der hinzuzufügenden Linie |
-| y1 | int | Die Y-Koordinate des Startpunkts der hinzuzufügenden Linie |
-| x2 | int | Die X-Koordinate des Endpunkts der hinzuzufügenden Linie |
-| y2 | int | Die Y-Koordinate des Endpunkts der hinzuzufügenden Linie |
+| x1 | int | Die X‑Koordinate des Startpunkts der hinzuzufügenden Linie |
+| y1 | int | Die Y‑Koordinate des Startpunkts der hinzuzufügenden Linie |
+| x2 | int | Die X‑Koordinate des Endpunkts der hinzuzufügenden Linie |
+| y2 | int | Die Y‑Koordinate des Endpunkts der hinzuzufügenden Linie |
 
 ## Siehe auch
 

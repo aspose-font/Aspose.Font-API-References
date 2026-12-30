@@ -1,10 +1,10 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X500DistinguishedNameFlags Enum"
+title: "System::Security::Cryptography::X509Certificates::X500DistinguishedNameFlags enum"
 linktitle: "X500DistinguishedNameFlags"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X500DistinguishedNameFlags Aufzählung. X509-Zertifikat Distinguished Name Formatierungsregeln in C++."
+description: "System::Security::Cryptography::X509Certificates::X500DistinguishedNameFlags enum. Formatierungsregeln für den Distinguished Name von X509-Zertifikaten in C++."
 type: docs
-weight: 1700
+weight: 2000
 url: /de/cpp/system.security.cryptography.x509certificates/x500distinguishednameflags/
 ---
 ## X500DistinguishedNameFlags enum
@@ -20,9 +20,9 @@ enum class X500DistinguishedNameFlags
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Keine | 0 | Keine besonderen Merkmale. |
-| Umgekehrt | 1 | Name ist reserviert. |
-| UseSemicolons | 16 | Semikolons verwenden. |
+| None | 0 | Keine besonderen Merkmale. |
+| Reversed | 1 | Name ist reserviert. |
+| UseSemicolons | 16 | Verwende Semikolons. |
 | DoNotUsePlusSign | 32 | Name verwendet kein Pluszeichen. |
 | DoNotUseQuotes | 64 | Deaktiviert Anführungszeichen im Namen. |
 | UseCommas | 128 | Ermöglicht die Verwendung von Kommas. |

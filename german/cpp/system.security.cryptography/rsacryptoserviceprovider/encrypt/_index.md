@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSACryptoServiceProvider::Encrypt Methode"
-linktitle: "Encrypt"
+title: "System::Security::Cryptography::RSACryptoServiceProvider::Encrypt method"
+linktitle: "Verschlüsseln"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::Encrypt Methode. Verschlüsselt Eingabedaten mit dem angegebenen Auffüllmodus in C++."
+description: "System::Security::Cryptography::RSACryptoServiceProvider::Encrypt method. Verschlüsselt Eingabedaten mit dem angegebenen Padding-Modus in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.security.cryptography/rsacryptoserviceprovider/encrypt/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/rsacryptoserviceprovider/encrypt/
 ## RSACryptoServiceProvider::Encrypt(ByteArrayPtr, SharedPtr\<RSAEncryptionPadding\>) method
 
 
-Verschlüsselt Eingabedaten mit dem angegebenen Auffüllmodus.
+Verschlüsselt Eingabedaten unter Verwendung des angegebenen Auffüllmodus.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::Encrypt(ByteArrayPtr data, SharedPtr<RSAEncryptionPadding> padding) override
@@ -19,8 +19,8 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::Encrypt(B
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| data | ByteArrayPtr | [Byte](../../../system/byte/) Array zum Verschlüsseln. |
-| Padding | SharedPtr\<RSAEncryptionPadding\> | Padding-Modus. |
+| data | ByteArrayPtr | [Byte](../../../system/byte/)-Array zum Verschlüsseln. |
+| Auffüllung | SharedPtr\<RSAEncryptionPadding\> | Padding-Modus. |
 
 ### ReturnValue
 

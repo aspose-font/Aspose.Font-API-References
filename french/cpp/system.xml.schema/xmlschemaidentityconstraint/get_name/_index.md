@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaIdentityConstraint::get_Name méthode"
 linktitle: "get_Name"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaIdentityConstraint::get_Name méthode. Renvoie le nom de la contrainte d'identité en C++."
+description: "System::Xml::Schema::XmlSchemaIdentityConstraint::get_Name méthode. Retourne le nom de la contrainte d'identité en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml.schema/xmlschemaidentityconstraint/get_name/

@@ -2,7 +2,7 @@
 title: "Aspose::Font::TextUtils::LetterPosition enum"
 linktitle: "LetterPosition"
 second_title: "Aspose.Font per C++"
-description: "Come utilizzare l'enumerazione Aspose::Font::TextUtils::LetterPosition in C++."
+description: "Come utilizzare l'enum Aspose::Font::TextUtils::LetterPosition in C++."
 type: docs
 weight: 600
 url: /it/cpp/aspose.font.textutils/letterposition/
@@ -20,11 +20,11 @@ enum class LetterPosition
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| Predefinito | 0 |  |
+| Default | 0 |  |
 | Inizio | 1 |  |
 | Centro | 2 |  |
 | Fine | 3 |  |
-| Separare | 4 |  |
+| Separato | 4 |  |
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Char::ToUpper"
+title: "System::Char::ToUpper metodo"
 linktitle: "ToUpper"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Char::ToUpper. Converte il carattere specificato in maiuscolo in C++."
+description: "System::Char::ToUpper metodo. Converte il carattere specificato in maiuscolo in C++."
 type: docs
 weight: 2400
 url: /it/cpp/system/char/toupper/

@@ -4,7 +4,7 @@ linktitle: "HttpStatusDescription"
 second_title: "Aspose.Font لـ C++"
 description: "فئة System::Net::HttpStatusDescription. تحتوي على طرق مساعدة للحصول على تمثيل النص لحالة HTTP في C++."
 type: docs
-weight: 1800
+weight: 1900
 url: /ar/cpp/system.net/httpstatusdescription/
 ---
 ## HttpStatusDescription class
@@ -22,7 +22,7 @@ class HttpStatusDescription : public System::Object
 | --- | --- |
 | static [Get](./get/)(HttpStatusCode) | معلومات RTTI. |
 | static [Get](./get/)(int32_t) | يعيد وصفًا نصيًا لرمز حالة HTTP المحدد. |
-| [HttpStatusDescription](./httpstatusdescription/)() | المنشئ الافتراضي المحذوف. |
+| [HttpStatusDescription](./httpstatusdescription/)() | البناء الافتراضي المحذوف. |
 ## انظر أيضًا
 
 * Class [Object](../../system/object/)

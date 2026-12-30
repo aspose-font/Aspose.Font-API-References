@@ -2,9 +2,9 @@
 title: "Méthode System::String::ToCharArray"
 linktitle: "ToCharArray"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::String::ToCharArray. Convertit une chaîne ou une sous‑chaîne en tableau de caractères en C++."
+description: "Méthode System::String::ToCharArray. Convertit une chaîne ou une sous-chaîne en tableau de caractères en C++."
 type: docs
-weight: 4800
+weight: 4900
 url: /fr/cpp/system/string/tochararray/
 ---
 ## String::ToCharArray method
@@ -19,8 +19,8 @@ ArrayPtr<char_t> System::String::ToCharArray(int32_t startIndex=0, int32_t lengt
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| startIndex | int32_t | Indice de début de la sous‑chaîne. |
-| longueur | int32_t | Longueur de la sous‑chaîne. |
+| startIndex | int32_t | Indice de début de la sous-chaîne. |
+| longueur | int32_t | Longueur de la sous-chaîne. |
 
 ### ReturnValue
 

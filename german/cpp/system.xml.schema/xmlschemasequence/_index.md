@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSequence‑Klasse"
+title: "System::Xml::Schema::XmlSchemaSequence Klasse"
 linktitle: "XmlSchemaSequence"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaSequence‑Klasse. Stellt das **sequence**‑Element (Kompositor) aus dem XML‑Schema dar, wie vom World Wide Web Consortium (W3C) festgelegt. Die **sequence** erfordert, dass die Elemente in der Gruppe in der angegebenen Reihenfolge innerhalb des enthaltenden Elements in C++ erscheinen."
+description: "System::Xml::Schema::XmlSchemaSequence Klasse. Stellt das sequence‑Element (Kompositor) aus dem XML‑Schema dar, wie vom World Wide Web Consortium (W3C) festgelegt. Das sequence erfordert, dass die Elemente in der Gruppe in der angegebenen Reihenfolge innerhalb des enthaltenden Elements in C++ erscheinen."
 type: docs
 weight: 5700
 url: /de/cpp/system.xml.schema/xmlschemasequence/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemasequence/
 ## XmlSchemaSequence class
 
 
-Stellt das **sequence**‑Element (Kompositor) aus dem XML [Schema](../) dar, wie vom World Wide [Web](../../system.web/) Consortium (W3C) festgelegt. Die **sequence** erfordert, dass die Elemente in der Gruppe in der angegebenen Reihenfolge innerhalb des enthaltenden Elements erscheinen.
+Stellt das **sequence**‑Element (Kompositor) aus dem XML [Schema](../) dar, wie vom World Wide [Web](../../system.web/) Consortium (W3C) festgelegt. Das **sequence** erfordert, dass die Elemente in der Gruppe in der angegebenen Reihenfolge innerhalb des enthaltenden Elements erscheinen.
 
 ```cpp
 class XmlSchemaSequence : public System::Xml::Schema::XmlSchemaGroupBase
@@ -21,17 +21,17 @@ class XmlSchemaSequence : public System::Xml::Schema::XmlSchemaGroupBase
 | Methode | Beschreibung |
 | --- | --- |
 | [get_Items](./get_items/)() override | Die im Kompositor enthaltenen Elemente. Sammlung von [XmlSchemaElement](../xmlschemaelement/), [XmlSchemaGroupRef](../xmlschemagroupref/), [XmlSchemaChoice](../xmlschemachoice/), [XmlSchemaSequence](./) oder [XmlSchemaAny](../xmlschemaany/). |
-| [XmlSchemaSequence](./xmlschemasequence/)() | Initialisiert eine neue Instanz der Klasse [XmlSchemaSequence](./). |
+| [XmlSchemaSequence](./xmlschemasequence/)() | Initialisiert eine neue Instanz der [XmlSchemaSequence](./) Klasse. |
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
 | [Ptr](./ptr/) | Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse. |
 ## Hinweise
 
 
 
-Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erstellen Sie niemals Instanzen dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/)‑Pointer und verwenden Sie diesen Pointer, um ihn als Argument an Funktionen zu übergeben.
+Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../../system/makeobject/) zugewiesen werden. Erstellen Sie niemals Instanzen dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse stets in einen [System::SmartPtr](../../system/smartptr/) Zeiger und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ## Siehe auch
 

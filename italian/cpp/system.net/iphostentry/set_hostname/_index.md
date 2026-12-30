@@ -2,7 +2,7 @@
 title: "System::Net::IPHostEntry::set_HostName metodo"
 linktitle: "set_HostName"
 second_title: "Aspose.Font per C++"
-description: "System::Net::IPHostEntry::set_HostName metodo. Imposta il nome host in C++."
+description: "Metodo System::Net::IPHostEntry::set_HostName. Imposta il nome host in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.net/iphostentry/set_hostname/

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::FontFamily::GetEmHeight"
+title: "System::Drawing::FontFamily::GetEmHeight méthode"
 linktitle: "GetEmHeight"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::FontFamily::GetEmHeight. Retourne la hauteur du carré em en unités de conception de police pour le style spécifié en C++."
+description: "System::Drawing::FontFamily::GetEmHeight méthode. Retourne la hauteur du carré em en unités de conception de police pour le style spécifié en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.drawing/fontfamily/getemheight/
@@ -19,7 +19,7 @@ int System::Drawing::FontFamily::GetEmHeight(FontStyle style)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| style | StyleDePolice | Le style pour lequel obtenir la hauteur |
+| style | FontStyle | Le style pour lequel obtenir la hauteur |
 
 ### ReturnValue
 

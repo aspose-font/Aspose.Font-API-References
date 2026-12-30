@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_Turquoise метод"
 linktitle: "get_Turquoise"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_Turquoise метод. Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FF40E0D0 в C++."
+description: "System::Drawing::Brushes::get_Turquoise метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF40E0D0 в C++."
 type: docs
 weight: 13500
 url: /ru/cpp/system.drawing/brushes/get_turquoise/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/brushes/get_turquoise/
 ## Brushes::get_Turquoise method
 
 
-Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FF40E0D0.
+Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF40E0D0.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Turquoise()

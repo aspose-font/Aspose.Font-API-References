@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlValidatingReader::get_NodeType"
+title: "System::Xml::XmlValidatingReader::get_NodeType طريقة"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlValidatingReader::get_NodeType. تُرجع نوع العقدة الحالية في C++."
+description: "System::Xml::XmlValidatingReader::get_NodeType طريقة. تُرجع نوع العقدة الحالية في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.xml/xmlvalidatingreader/get_nodetype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlvalidatingreader/get_nodetype/
 ## XmlValidatingReader::get_NodeType method
 
 
-يعيد نوع العقدة الحالية.
+يرجع نوع العقدة الحالية.
 
 ```cpp
 XmlNodeType System::Xml::XmlValidatingReader::get_NodeType() override

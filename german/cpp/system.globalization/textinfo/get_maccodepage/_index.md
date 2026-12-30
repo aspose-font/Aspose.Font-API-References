@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TextInfo::get_MacCodePage-Methode"
+title: "System::Globalization::TextInfo::get_MacCodePage Methode"
 linktitle: "get_MacCodePage"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::TextInfo::get_MacCodePage-Methode. Gibt die Macintosh-Codepage in C++ zurück."
+description: "System::Globalization::TextInfo::get_MacCodePage Methode. Gibt die Macintosh-Codepage in C++ zurück."
 type: docs
 weight: 1100
 url: /de/cpp/system.globalization/textinfo/get_maccodepage/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/textinfo/get_maccodepage/
 ## TextInfo::get_MacCodePage method
 
 
-Ermittelt die Macintosh-Codepage.
+Liefert die Macintosh-Codepage.
 
 ```cpp
 virtual int System::Globalization::TextInfo::get_MacCodePage() const

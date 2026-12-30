@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::DrawRectangle-Methode"
 linktitle: "DrawRectangle"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::DrawRectangle-Methode. Zeichnet das angegebene Rechteck mit dem angegebenen Stift auf der von dem aktuellen Objekt dargestellten Oberfläche in C++."
+description: "System::Drawing::Graphics::DrawRectangle-Methode. Zeichnet das angegebene Rechteck mit dem angegebenen Stift auf der Oberfläche, die durch das aktuelle Objekt in C++ dargestellt wird."
 type: docs
 weight: 2600
 url: /de/cpp/system.drawing/graphics/drawrectangle/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/graphics/drawrectangle/
 ## Graphics::DrawRectangle(const SharedPtr\<Pen\>\&, float, float, float, float) method
 
 
-Zeichnet das angegebene Rechteck mit dem angegebenen Stift auf der vom aktuellen Objekt dargestellten Fläche.
+Zeichnet das angegebene Rechteck mit dem angegebenen Stift auf der Oberfläche, die vom aktuellen Objekt dargestellt wird.
 
 ```cpp
 void System::Drawing::Graphics::DrawRectangle(const SharedPtr<Pen> &pen, float x, float y, float width, float height)
@@ -22,8 +22,8 @@ void System::Drawing::Graphics::DrawRectangle(const SharedPtr<Pen> &pen, float x
 | Stift | const SharedPtr\<Pen\>\& | Ein Stift, der beim Zeichnen des Rechtecks verwendet wird |
 | x | float | Die X-Koordinate der oberen linken Ecke des zu zeichnenden Rechtecks |
 | y | float | Die Y-Koordinate der oberen linken Ecke des zu zeichnenden Rechtecks |
-| width | float | Die Breite des zu zeichnenden Rechtecks |
-| height | float | Die Höhe des zu zeichnenden Rechtecks |
+| Breite | float | Die Breite des zu zeichnenden Rechtecks |
+| Höhe | float | Die Höhe des zu zeichnenden Rechtecks |
 
 ## Siehe auch
 
@@ -35,7 +35,7 @@ void System::Drawing::Graphics::DrawRectangle(const SharedPtr<Pen> &pen, float x
 ## Graphics::DrawRectangle(const SharedPtr\<Pen\>\&, int, int, int, int) method
 
 
-Zeichnet das angegebene Rechteck mit dem angegebenen Stift auf der vom aktuellen Objekt dargestellten Fläche.
+Zeichnet das angegebene Rechteck mit dem angegebenen Stift auf der Oberfläche, die vom aktuellen Objekt dargestellt wird.
 
 ```cpp
 void System::Drawing::Graphics::DrawRectangle(const SharedPtr<Pen> &pen, int x, int y, int width, int height)
@@ -47,8 +47,8 @@ void System::Drawing::Graphics::DrawRectangle(const SharedPtr<Pen> &pen, int x, 
 | Stift | const SharedPtr\<Pen\>\& | Ein Stift, der beim Zeichnen des Rechtecks verwendet wird |
 | x | int | Die X-Koordinate der oberen linken Ecke des zu zeichnenden Rechtecks |
 | y | int | Die Y-Koordinate der oberen linken Ecke des zu zeichnenden Rechtecks |
-| width | int | Die Breite des zu zeichnenden Rechtecks |
-| height | int | Die Höhe des zu zeichnenden Rechtecks |
+| Breite | int | Die Breite des zu zeichnenden Rechtecks |
+| Höhe | int | Die Höhe des zu zeichnenden Rechtecks |
 
 ## Siehe auch
 
@@ -60,7 +60,7 @@ void System::Drawing::Graphics::DrawRectangle(const SharedPtr<Pen> &pen, int x, 
 ## Graphics::DrawRectangle(const SharedPtr\<Pen\>\&, Rectangle) method
 
 
-Zeichnet das angegebene Rechteck mit dem angegebenen Stift auf der vom aktuellen Objekt dargestellten Fläche.
+Zeichnet das angegebene Rechteck mit dem angegebenen Stift auf der Oberfläche, die vom aktuellen Objekt dargestellt wird.
 
 ```cpp
 void System::Drawing::Graphics::DrawRectangle(const SharedPtr<Pen> &pen, Rectangle rect)

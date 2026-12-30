@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::Encoder::Transformation حقل"
+title: "System::Drawing::Imaging::Encoder::Transformation field"
 linktitle: "Transformation"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::Encoder::Transformation حقل. مثال على فئة Encoder التي تمثل فئة معلمة التحويل في C++."
+description: "حقل System::Drawing::Imaging::Encoder::Transformation. نسخة من فئة Encoder تمثل فئة معلمة التحويل في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.drawing.imaging/encoder/transformation/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/encoder/transformation/
 ## Transformation field
 
 
-مثال على فئة [Encoder](../) التي تمثل فئة معلمة التحويل.
+نسخة من فئة [Encoder](../) تمثل فئة معلمة التحويل.
 
 ```cpp
 static const EncoderPtr System::Drawing::Imaging::Encoder::Transformation

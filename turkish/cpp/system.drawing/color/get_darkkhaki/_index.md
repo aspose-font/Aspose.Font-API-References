@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::get_DarkKhaki yöntemi"
+title: "System::Drawing::Color::get_DarkKhaki metodu"
 linktitle: "get_DarkKhaki"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_DarkKhaki yöntemi. C++'ta onaltılık gösterimde ARGB değeri #FFBDB76B olan bir renk döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_DarkKhaki metodu. ARGB değeri onaltılık gösterimde #FFBDB76B olan bir rengi C++'da döndürür."
 type: docs
 weight: 4800
 url: /tr/cpp/system.drawing/color/get_darkkhaki/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_DarkKhaki()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

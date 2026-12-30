@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_BlueValues"
+title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_BlueValues طريقة"
 linktitle: "set_BlueValues"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_BlueValues. يحصل/يضبط BlueValues في C++."
+description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_BlueValues طريقة. يحصل على/يضبط BlueValues في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_bluevalues/
@@ -10,10 +10,10 @@ url: /ar/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_bluevalues
 ## PrivateDictDataProvider::set_BlueValues method
 
 
-الحصول على/تعيين BlueValues.
+الحصول/التعيين BlueValues.
 
 ```cpp
-void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_BlueValues(System::ArrayPtr<int32_t> value)
+void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_BlueValues(const System::ArrayPtr<int32_t> &value)
 ```
 
 ## انظر أيضًا

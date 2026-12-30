@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlDocument::CreateElement"
+title: "Méthode CreateElement de System::Xml::XmlDocument"
 linktitle: "CreateElement"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlDocument::CreateElement. Crée un élément avec le nom spécifié en C++."
+description: "Méthode CreateElement de System::Xml::XmlDocument. Crée un élément avec le nom spécifié en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.xml/xmldocument/createelement/
@@ -19,11 +19,11 @@ SharedPtr<XmlElement> System::Xml::XmlDocument::CreateElement(const String &name
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| name | const String\& | Le nom qualifié de l'élément. Si le nom contient deux-points, la valeur [XmlNode::get_Prefix](../../xmlnode/get_prefix/) reflète la partie du nom précédant les deux-points et la valeur [XmlDocument::get_LocalName](../get_localname/) reflète la partie du nom suivant les deux-points. Le nom qualifié ne peut pas inclure de préfixe **xmlns**. |
+| name | const String\& | Le nom qualifié de l'élément. Si le nom contient deux-points, la valeur de [XmlNode::get_Prefix](../../xmlnode/get_prefix/) reflète la partie du nom précédant les deux-points et la valeur de [XmlDocument::get_LocalName](../get_localname/) reflète la partie du nom suivant les deux-points. Le nom qualifié ne peut pas inclure de préfixe **xmlns**. |
 
 ### ReturnValue
 
-Le nouvel [XmlElement](../../xmlelement/).
+Le nouveau [XmlElement](../../xmlelement/).
 
 ## Voir aussi
 
@@ -36,7 +36,7 @@ Le nouvel [XmlElement](../../xmlelement/).
 ## XmlDocument::CreateElement(const String\&, const String\&, const String\&) method
 
 
-Crée un élément avec le [XmlNode::get_Prefix](../../xmlnode/get_prefix/), le [XmlDocument::get_LocalName](../get_localname/), et le [XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/).
+Crée un élément avec le [XmlNode::get_Prefix](../../xmlnode/get_prefix/), le [XmlDocument::get_LocalName](../get_localname/) et le [XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/) spécifiés.
 
 ```cpp
 virtual SharedPtr<XmlElement> System::Xml::XmlDocument::CreateElement(const String &prefix, const String &localName, const String &namespaceURI)
@@ -51,7 +51,7 @@ virtual SharedPtr<XmlElement> System::Xml::XmlDocument::CreateElement(const Stri
 
 ### ReturnValue
 
-Le nouvel [XmlElement](../../xmlelement/).
+Le nouveau [XmlElement](../../xmlelement/).
 
 ## Voir aussi
 
@@ -64,7 +64,7 @@ Le nouvel [XmlElement](../../xmlelement/).
 ## XmlDocument::CreateElement(const String\&, const String\&) method
 
 
-Crée un [XmlElement](../../xmlelement/) avec le nom qualifié et le [XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/).
+Crée un [XmlElement](../../xmlelement/) avec le nom qualifié et [XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/).
 
 ```cpp
 SharedPtr<XmlElement> System::Xml::XmlDocument::CreateElement(const String &qualifiedName, const String &namespaceURI)
@@ -73,12 +73,12 @@ SharedPtr<XmlElement> System::Xml::XmlDocument::CreateElement(const String &qual
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| qualifiedName | const String\& | Le nom qualifié de l'élément. Si le nom contient deux-points, alors la valeur de [XmlNode::get_Prefix](../../xmlnode/get_prefix/) reflétera la partie du nom précédant les deux-points et la valeur de [XmlDocument::get_LocalName](../get_localname/) reflétera la partie du nom suivant les deux-points. Le nom qualifié ne peut pas inclure un préfixe **xmlns**. |
-| namespaceURI | const String\& | L'URI d'espace de noms de l'élément. |
+| qualifiedName | const String\& | Le nom qualifié de l'élément. Si le nom contient deux-points, la valeur de [XmlNode::get_Prefix](../../xmlnode/get_prefix/) reflétera la partie du nom précédant les deux-points et la valeur de [XmlDocument::get_LocalName](../get_localname/) reflétera la partie du nom suivant les deux-points. Le nom qualifié ne peut pas inclure de préfixe **xmlns**. |
+| namespaceURI | const String\& | L’URI d’espace de noms de l’élément. |
 
 ### ReturnValue
 
-Le nouvel [XmlElement](../../xmlelement/).
+Le nouveau [XmlElement](../../xmlelement/).
 
 ## Voir aussi
 

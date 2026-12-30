@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlReader::get_NameTable"
+title: "System::Xml::XmlReader::get_NameTable метод"
 linktitle: "get_NameTable"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlReader::get_NameTable. При переопределении в производном классе получает XmlNameTable, связанный с этой реализацией, в C++."
+description: "System::Xml::XmlReader::get_NameTable метод. При переопределении в производном классе получает XmlNameTable, связанный с этой реализацией в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.xml/xmlreader/get_nametable/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlreader/get_nametable/
 ## XmlReader::get_NameTable method
 
 
-При переопределении в производном классе получает [XmlNameTable](../../xmlnametable/), связанный с этой реализацией.
+При переопределении в производном классе получает [XmlNameTable](../../xmlnametable/) связанный с этой реализацией.
 
 ```cpp
 virtual SharedPtr<XmlNameTable> System::Xml::XmlReader::get_NameTable()=0
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNameTable> System::Xml::XmlReader::get_NameTable()=0
 
 ### ReturnValue
 
-Эта [XmlNameTable](../../xmlnametable/) позволяет получить атомизированную версию строки внутри узла.
+Этот [XmlNameTable](../../xmlnametable/) позволяет получить атомизированную версию строки внутри узла.
 
 ## См. также
 

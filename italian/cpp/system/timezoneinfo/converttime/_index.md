@@ -2,7 +2,7 @@
 title: "System::TimeZoneInfo::ConvertTime metodo"
 linktitle: "ConvertTime"
 second_title: "Aspose.Font per C++"
-description: "System::TimeZoneInfo::ConvertTime metodo. Converte l'ora nell'ora di un fuso orario specificato in C++."
+description: "System::TimeZoneInfo::ConvertTime metodo. Converte l'ora all'ora in un fuso orario specificato in C++."
 type: docs
 weight: 200
 url: /it/cpp/system/timezoneinfo/converttime/

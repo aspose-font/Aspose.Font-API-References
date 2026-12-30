@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlConvert::VerifyNMTOKEN Methode"
+title: "System::Xml::XmlConvert::VerifyNMTOKEN-Methode"
 linktitle: "VerifyNMTOKEN"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlConvert::VerifyNMTOKEN Methode. Überprüft, ob der String ein gültiger NMTOKEN gemäß der W3C XML Schema Part2: Datatypes‑Empfehlung in C++ ist."
+description: "System::Xml::XmlConvert::VerifyNMTOKEN-Methode. Überprüft, ob der String ein gültiger NMTOKEN gemäß der W3C XML Schema Part2: Datatypes-Empfehlung in C++ ist."
 type: docs
 weight: 3100
 url: /de/cpp/system.xml/xmlconvert/verifynmtoken/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlconvert/verifynmtoken/
 ## XmlConvert::VerifyNMTOKEN method
 
 
-Überprüft, ob der String ein gültiger NMTOKEN gemäß der W3C XML [Schema](../../../system.xml.schema/) Part2: Datatypes‑Empfehlung.
+Überprüft, ob der String ein gültiger NMTOKEN gemäß der W3C XML [Schema](../../../system.xml.schema/) Part2: Datatypes-Empfehlung ist.
 
 ```cpp
 static String System::Xml::XmlConvert::VerifyNMTOKEN(const String &name)
@@ -23,7 +23,7 @@ static String System::Xml::XmlConvert::VerifyNMTOKEN(const String &name)
 
 ### ReturnValue
 
-Das Namens‑Token, falls es ein gültiger NMTOKEN ist.
+Das Namens-Token, falls es ein gültiger NMTOKEN ist.
 
 ## Siehe auch
 

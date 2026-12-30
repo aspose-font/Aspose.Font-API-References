@@ -19,15 +19,14 @@ bool System::Drawing::Color::Equals(const Color &color) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| color | const Color\& | Объект [Color](../) для сравнения с текущим объектом |
+| color | const Color\& | Объект [Color](../), с которым сравнивается текущий объект |
 
 ### ReturnValue
 
-True если оба текущих и указанных объекта представляют один и тот же цвет, иначе — false
+True если оба текущий и указанный объекты представляют один и тот же цвет, иначе — false
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

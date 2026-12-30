@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlValidatingReader::ReadTypedValue‑Methode"
+title: "System::Xml::XmlValidatingReader::ReadTypedValue Methode"
 linktitle: "ReadTypedValue"
 second_title: "Aspose.Font für C++"
 description: "System::Xml::XmlValidatingReader::ReadTypedValue Methode. Gibt den Laufzeittyp für den angegebenen XML Schema-Definitionssprache (XSD)-Typ in C++ zurück."
@@ -24,7 +24,6 @@ Der Laufzeittyp für den angegebenen XML [Schema](../../../system.xml.schema/) T
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlValidatingReader](../)
 * Namespace [System::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

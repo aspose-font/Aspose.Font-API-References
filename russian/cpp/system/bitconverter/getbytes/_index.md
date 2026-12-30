@@ -19,7 +19,7 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Логическое значение для преобразования |
+| value | bool | Логическое значение для преобразования |
 
 ### ReturnValue
 
@@ -34,7 +34,7 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(bool value)
 ## BitConverter::GetBytes(char_t) method
 
 
-Преобразует указанное значение char_t в массив байтов.
+Преобразует указанное значение типа char_t в массив байтов.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(char_t value)
@@ -43,11 +43,11 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(char_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | char_t | Значение типа char_t для преобразования |
+| value | char_t | Значение типа char_t для преобразования |
 
 ### ReturnValue
 
-Массив из 2 байт, представляющий указанное значение
+2-байтовый массив, представляющий указанное значение
 
 ## См. также
 
@@ -67,11 +67,11 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(double value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | double | Вещественное значение для преобразования |
+| value | double | Вещественное значение для преобразования |
 
 ### ReturnValue
 
-Массив из 8 байт, представляющий указанное значение
+8-байтовый массив, представляющий указанное значение
 
 ## См. также
 
@@ -91,11 +91,11 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(float value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | float | Вещественное значение для преобразования |
+| value | float | Вещественное значение для преобразования |
 
 ### ReturnValue
 
-Массив из 4 байт, представляющий указанное значение
+4-байтовый массив, представляющий указанное значение
 
 ## См. также
 
@@ -106,7 +106,7 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(float value)
 ## BitConverter::GetBytes(int) method
 
 
-Преобразует указанное 32-битное целочисленное значение в массив байтов.
+Преобразует указанное 32‑битное целочисленное значение в массив байтов.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(int value)
@@ -115,11 +115,11 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(int value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int | 32-битное целое значение для преобразования |
+| value | int | 32-битное целочисленное значение для преобразования |
 
 ### ReturnValue
 
-Массив из 4 байт, представляющий указанное значение
+4-байтовый массив, представляющий указанное значение
 
 ## См. также
 
@@ -130,7 +130,7 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(int value)
 ## BitConverter::GetBytes(int16_t) method
 
 
-Преобразует указанное 16-битное целочисленное значение в массив байтов.
+Преобразует указанное 16‑битное целочисленное значение в массив байтов.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(int16_t value)
@@ -139,11 +139,11 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(int16_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int16_t | 16-битное целое значение для преобразования |
+| value | int16_t | 16-битное целочисленное значение для преобразования |
 
 ### ReturnValue
 
-Массив из 2 байт, представляющий указанное значение
+2-байтовый массив, представляющий указанное значение
 
 ## См. также
 
@@ -154,7 +154,7 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(int16_t value)
 ## BitConverter::GetBytes(int64_t) method
 
 
-Преобразует указанное 64-битное целочисленное значение в массив байтов.
+Преобразует указанное 64‑битное целочисленное значение в массив байтов.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(int64_t value)
@@ -163,11 +163,11 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(int64_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int64_t | 64-битное целое значение для преобразования |
+| value | int64_t | 64-битное целочисленное значение для преобразования |
 
 ### ReturnValue
 
-Массив из 8 байт, представляющий указанное значение
+8-байтовый массив, представляющий указанное значение
 
 ## См. также
 
@@ -178,7 +178,7 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(int64_t value)
 ## BitConverter::GetBytes(uint16_t) method
 
 
-Преобразует указанное беззнаковое 16-битное целочисленное значение в массив байтов.
+Преобразует указанное беззнаковое 16‑битное целочисленное значение в массив байтов.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(uint16_t value)
@@ -187,11 +187,11 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(uint16_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | uint16_t | Беззнаковое 16-битное целое значение для преобразования |
+| value | uint16_t | Беззнаковое 16-битное целочисленное значение для преобразования |
 
 ### ReturnValue
 
-Массив из 2 байт, представляющий указанное значение
+2-байтовый массив, представляющий указанное значение
 
 ## См. также
 
@@ -202,7 +202,7 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(uint16_t value)
 ## BitConverter::GetBytes(uint32_t) method
 
 
-Преобразует указанное беззнаковое 32-битное целочисленное значение в массив байтов.
+Преобразует указанное беззнаковое 32‑битное целочисленное значение в массив байтов.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(uint32_t value)
@@ -211,11 +211,11 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(uint32_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | uint32_t | Беззнаковое 32-битное целое значение для преобразования |
+| value | uint32_t | Беззнаковое 32-битное целочисленное значение для преобразования |
 
 ### ReturnValue
 
-Массив из 4 байт, представляющий указанное значение
+4-байтовый массив, представляющий указанное значение
 
 ## См. также
 
@@ -226,7 +226,7 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(uint32_t value)
 ## BitConverter::GetBytes(uint64_t) method
 
 
-Преобразует указанное беззнаковое 64-битное целочисленное значение в массив байтов.
+Преобразует указанное беззнаковое 64‑битное целочисленное значение в массив байтов.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(uint64_t value)
@@ -235,11 +235,11 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(uint64_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | uint64_t | Беззнаковое 64-битное целое значение для преобразования |
+| value | uint64_t | Беззнаковое 64-битное целочисленное значение для преобразования |
 
 ### ReturnValue
 
-Массив из 8 байт, представляющий указанное значение
+8-байтовый массив, представляющий указанное значение
 
 ## См. также
 

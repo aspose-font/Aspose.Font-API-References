@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Threading::Thread::Thread"
+title: "System::Threading::Thread::Thread costruttore"
 linktitle: "Thread"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Threading::Thread::Thread. Costruttore in C++."
+description: "System::Threading::Thread::Thread costruttore. Costruttore in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.threading/thread/thread/
@@ -57,7 +57,6 @@ System::Threading::Thread::Thread(Thread &t)
 
 ## Vedi anche
 
-* Class [Thread](../)
 * Class [Thread](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

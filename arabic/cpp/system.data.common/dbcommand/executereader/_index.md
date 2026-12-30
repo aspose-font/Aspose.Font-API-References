@@ -2,7 +2,7 @@
 title: "System::Data::Common::DbCommand::ExecuteReader طريقة"
 linktitle: "ExecuteReader"
 second_title: "Aspose.Font لـ C++"
-description: "System::Data::Common::DbCommand::ExecuteReader طريقة. ينفّذ أمر استعلام في C++."
+description: "System::Data::Common::DbCommand::ExecuteReader طريقة. ينفّذ أمر الاستعلام في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.data.common/dbcommand/executereader/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.data.common/dbcommand/executereader/
 ## DbCommand::ExecuteReader method
 
 
-ينفّذ أمر استعلام.
+ينفذ أمر استعلام.
 
 ```cpp
 virtual SharedPtr<DbDataReader> System::Data::Common::DbCommand::ExecuteReader()

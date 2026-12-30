@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::TransitionTime::get_DayOfWeek метод"
+title: "System::TimeZoneInfo::TransitionTime::get_DayOfWeek method"
 linktitle: "get_DayOfWeek"
 second_title: "Aspose.Font для C++"
-description: "Метод System::TimeZoneInfo::TransitionTime::get_DayOfWeek. Возвращает значение, представляющее день недели, в который происходит изменение времени в C++."
+description: "System::TimeZoneInfo::TransitionTime::get_DayOfWeek method. Возвращает значение, представляющее день недели, в который происходит изменение времени в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system/timezoneinfo/transitiontime/get_dayofweek/

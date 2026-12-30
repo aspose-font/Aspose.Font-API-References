@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpKnownHeaderNames::RetryAfter champ"
-linktitle: "RéessayerAprès"
+linktitle: "RetryAfter"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpKnownHeaderNames::RetryAfter champ. Le nom d'en-tête ''Retry-After'' en C++."
 type: docs

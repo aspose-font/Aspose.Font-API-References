@@ -1,8 +1,8 @@
 ---
-title: "Metodo Aspose::Font::RenderingPath::CurveTo::get_Y2"
+title: "Aspose::Font::RenderingPath::CurveTo::get_Y2 metodo"
 linktitle: "get_Y2"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::RenderingPath::CurveTo::get_Y2. Ottiene la coordinata y2 in C++."
+description: "Aspose::Font::RenderingPath::CurveTo::get_Y2 metodo. Ottiene la coordinata y2 in C++."
 type: docs
 weight: 900
 url: /it/cpp/aspose.font.renderingpath/curveto/get_y2/

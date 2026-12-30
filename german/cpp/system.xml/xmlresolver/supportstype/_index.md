@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlResolver::SupportsType-Methode"
+title: "System::Xml::XmlResolver::SupportsType Methode"
 linktitle: "SupportsType"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlResolver::SupportsType-Methode. Ermöglicht dem Resolver, Typen zurückzugeben, die nicht Stream sind, in C++."
+description: "System::Xml::XmlResolver::SupportsType Methode. Ermöglicht dem Resolver, Typen zurückzugeben, die nicht Stream sind, in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.xml/xmlresolver/supportstype/
@@ -19,7 +19,7 @@ virtual bool System::Xml::XmlResolver::SupportsType(SharedPtr<Uri> absoluteUri, 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| absoluteUri | SharedPtr\<Uri\> | Der URI. |
+| absoluteUri | SharedPtr\<Uri\> | Die URI. |
 | Typ | const TypeInfo\& | Der zurückzugebende Typ. |
 
 ### ReturnValue

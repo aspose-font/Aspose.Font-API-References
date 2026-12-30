@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_Indigo Methode"
 linktitle: "get_Indigo"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_Indigo Methode. Gibt die feste Füllfarbe zurück, deren hexadezimaler Wert #FF4B0082 in C++ ist."
+description: "System::Drawing::Brushes::get_Indigo Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FF4B0082 in C++ ist."
 type: docs
 weight: 5700
 url: /de/cpp/system.drawing/brushes/get_indigo/

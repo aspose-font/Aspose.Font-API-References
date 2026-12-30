@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::set_BaseType méthode"
-linktitle: "définir_BaseType"
+title: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::set_BaseType method"
+linktitle: "set_BaseType"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::set_BaseType méthode. Définit les informations sur le type de base en C++."
+description: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::set_BaseType method. Définit les informations sur le type de base en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.xml.schema/xmlschemasimpletyperestriction/set_basetype/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemasimpletyperestriction/set_basetype/
 ## XmlSchemaSimpleTypeRestriction::set_BaseType method
 
 
-Définit des informations sur le type de base.
+Définit les informations sur le type de base.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaSimpleTypeRestriction::set_BaseType(const SharedPtr<XmlSchemaSimpleType> &value)

@@ -1,16 +1,16 @@
 ---
 title: "System::DecoderReplacementFallbackPtr typedef"
 linktitle: "DecoderReplacementFallbackPtr"
-second_title: "Aspose.Font için C++"
-description: "System::DecoderReplacementFallbackPtr typedef. C++'ta System::Text::DecoderReplacementFallback sınıfının bir örneğine işaret eden akıllı işaretçi için bir takma addır."
+second_title: "Aspose.Font C++ için"
+description: "System::DecoderReplacementFallbackPtr typedef. C++'da System::Text::DecoderReplacementFallback sınıfının bir örneğine işaret eden akıllı gösterici için bir takma addır."
 type: docs
-weight: 10400
+weight: 11600
 url: /tr/cpp/system/decoderreplacementfallbackptr/
 ---
 ## DecoderReplacementFallbackPtr typedef
 
 
-Bir akıllı işaretçinin, [System::Text::DecoderReplacementFallback](../../system.text/decoderreplacementfallback/) sınıfının bir örneğine işaret etmesi için bir takma addır.
+Akıllı göstericinin, [System::Text::DecoderReplacementFallback](../../system.text/decoderreplacementfallback/) sınıfının bir örneğine işaret ettiği bir takma addır.
 
 ```cpp
 typedef System::SmartPtr<System::Text::DecoderReplacementFallback> System::DecoderReplacementFallbackPtr

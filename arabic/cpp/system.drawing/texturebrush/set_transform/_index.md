@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::TextureBrush::set_Transform طريقة"
+title: "طريقة System::Drawing::TextureBrush::set_Transform"
 linktitle: "set_Transform"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::TextureBrush::set_Transform طريقة. يضبط كائن Matrix يحدد التحويلات الهندسية للفرشاة الممثلة بالكائن الحالي في C++."
+description: "طريقة System::Drawing::TextureBrush::set_Transform. تُعيّن كائن Matrix يحدد التحولات الهندسية للفرشاة الممثلة بالكائن الحالي في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.drawing/texturebrush/set_transform/
@@ -19,7 +19,7 @@ void System::Drawing::TextureBrush::set_Transform(const System::SharedPtr<Drawin
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مصفوفة | const System::SharedPtr\<Drawing2D::Matrix\>\& | القيمة المراد تعيينها |
+| المصفوفة | const System::SharedPtr\<Drawing2D::Matrix\>\& | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

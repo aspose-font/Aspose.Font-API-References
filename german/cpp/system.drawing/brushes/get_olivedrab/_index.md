@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_olivedrab/
 ## Brushes::get_OliveDrab method
 
 
-Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FF6B8E23 ist.
+Gibt die Volltonfarbe zurück, deren hexadezimale Wert #FF6B8E23 ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_OliveDrab()

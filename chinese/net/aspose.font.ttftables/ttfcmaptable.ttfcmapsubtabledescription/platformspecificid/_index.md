@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttfcmaptable.ttfcmapsubtabledescription/platf
 public ushort PlatformSpecificId { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfCMapSubtableDescription](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

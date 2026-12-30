@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::GroupCollectionPtr class"
+title: "System::Text::RegularExpressions::GroupCollectionPtr класс"
 linktitle: "GroupCollectionPtr"
 second_title: "Aspose.Font для C++"
-description: "System::Text::RegularExpressions::GroupCollectionPtr class. Указатель на коллекцию групп. Этот тип является указателем для управления удалением другого объекта. Его следует размещать в стеке и передавать в функции либо по значению, либо по константной ссылке в C++."
+description: "System::Text::RegularExpressions::GroupCollectionPtr класс. Указатель на коллекцию групп. Этот тип является указателем для управления удалением другого объекта. Его следует размещать в стеке и передавать в функции либо по значению, либо по константной ссылке в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.text.regularexpressions/groupcollectionptr/
@@ -22,7 +22,7 @@ class GroupCollectionPtr : public System::SmartPtr<T0>
 | --- | --- |
 | [GroupCollectionPtr](./groupcollectionptr/)() | Конструктор нулевого указателя. |
 | [GroupCollectionPtr](./groupcollectionptr/)(const SharedPtr\<GroupCollection\>\&) | Конструктор преобразования типа. |
-| [operator[]](./operator[]/)(size_t) const | [Group](../group/) аксессор. |
+| [operator[]](./operator[]/)(size_t) const | Аксессор [Group](../group/). |
 ## См. также
 
 * Class [SmartPtr](../../system/smartptr/)

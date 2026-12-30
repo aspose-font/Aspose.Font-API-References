@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::HttpRequestHeaders::get_Expect"
+title: "System::Net::Http::Headers::HttpRequestHeaders::get_Expect طريقة"
 linktitle: "get_Expect"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::HttpRequestHeaders::get_Expect. يُرجع قيمة رأس ''Expect'' في C++."
+description: "طريقة System::Net::Http::Headers::HttpRequestHeaders::get_Expect. تُرجع قيمة رأس ''Expect'' في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.net.http.headers/httprequestheaders/get_expect/
@@ -19,7 +19,7 @@ System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<NameValueWithParam
 
 ### ReturnValue
 
-قيمة رأس 'Expect'.
+قيمة لرأس 'Expect'.
 
 ## انظر أيضًا
 

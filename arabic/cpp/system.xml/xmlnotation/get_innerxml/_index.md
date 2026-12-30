@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlNotation::get_InnerXml"
 linktitle: "get_InnerXml"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlNotation::get_InnerXml. تُرجع العلامة التي تمثل أبناء هذه العقدة في C++."
+description: "طريقة System::Xml::XmlNotation::get_InnerXml. تُرجع العلامات التي تمثل أبناء هذه العقدة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml/xmlnotation/get_innerxml/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnotation/get_innerxml/
 ## XmlNotation::get_InnerXml method
 
 
-يعيد الترميز الذي يمثل أبناء هذه العقدة.
+يعيد الترميز الذي يمثل أبناء هذا العقد.
 
 ```cpp
 String System::Xml::XmlNotation::get_InnerXml() override

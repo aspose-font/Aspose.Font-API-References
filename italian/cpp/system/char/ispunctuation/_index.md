@@ -2,7 +2,7 @@
 title: "System::Char::IsPunctuation metodo"
 linktitle: "IsPunctuation"
 second_title: "Aspose.Font per C++"
-description: "System::Char::IsPunctuation metodo. Determina se il carattere specificato è classificato come carattere di punteggiatura in C++."
+description: "System::Char::IsPunctuation method. Determina se il carattere specificato è classificato come carattere di punteggiatura in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system/char/ispunctuation/
@@ -10,7 +10,7 @@ url: /it/cpp/system/char/ispunctuation/
 ## Char::IsPunctuation(char_t) method
 
 
-Determina se il carattere specificato è classificato come carattere di punteggiatura.
+Determina se il carattere specificato è classificato come un carattere di punteggiatura.
 
 ```cpp
 static bool System::Char::IsPunctuation(char_t c)
@@ -23,7 +23,7 @@ static bool System::Char::IsPunctuation(char_t c)
 
 ### ReturnValue
 
-Vero se il carattere specificato è un carattere di punteggiatura, altrimenti - falso
+True se il carattere specificato è un carattere di punteggiatura, altrimenti - false
 
 ## Vedi anche
 
@@ -33,7 +33,7 @@ Vero se il carattere specificato è un carattere di punteggiatura, altrimenti - 
 ## Char::IsPunctuation(const char_t *, int) method
 
 
-Determina se il carattere all'indice specificato nel buffer di caratteri specificato è classificato come carattere di punteggiatura.
+Determina se il carattere all'indice specificato nel buffer di caratteri specificato è classificato come un carattere di punteggiatura.
 
 ```cpp
 static bool System::Char::IsPunctuation(const char_t *str, int idx)
@@ -47,7 +47,7 @@ static bool System::Char::IsPunctuation(const char_t *str, int idx)
 
 ### ReturnValue
 
-Vero se il carattere all'indice specificato è un carattere di punteggiatura, altrimenti - falso
+True se il carattere all'indice specificato è un carattere di punteggiatura, altrimenti - false
 
 ## Vedi anche
 

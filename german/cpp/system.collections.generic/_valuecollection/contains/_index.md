@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::_ValueCollection::Contains Methode"
+title: "System::Collections::Generic::_ValueCollection::Contains-Methode"
 linktitle: "Contains"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::_ValueCollection::Contains Methode. Prüft, ob das Element im Container in C++ vorhanden ist."
+description: "System::Collections::Generic::_ValueCollection::Contains-Methode. Prüft, ob das Element im Container in C++ vorhanden ist."
 type: docs
 weight: 200
 url: /de/cpp/system.collections.generic/_valuecollection/contains/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/_valuecollection/contains/
 ## _ValueCollection::Contains method
 
 
-Überprüft, ob das Element im Container vorhanden ist.
+Prüft, ob ein Element im Container vorhanden ist.
 
 ```cpp
 bool System::Collections::Generic::_ValueCollection<Dict>::Contains(const TValue &item) const override
@@ -19,7 +19,7 @@ bool System::Collections::Generic::_ValueCollection<Dict>::Contains(const TValue
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Element | const TValue\& | Zu suchendes Element. |
+| Element | const TValue\& | Element, nach dem gesucht werden soll. |
 
 ### ReturnValue
 

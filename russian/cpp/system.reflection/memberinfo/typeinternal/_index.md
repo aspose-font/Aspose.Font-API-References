@@ -2,7 +2,7 @@
 title: "System::Reflection::MemberInfo::TypeInternal класс"
 linktitle: "TypeInternal"
 second_title: "Aspose.Font для C++"
-description: "System::Reflection::MemberInfo::TypeInternal класс. Описание объявляющего типа. Этот тип должен быть выделен в стеке и передаваться в функции по значению или по ссылке. Никогда не используйте класс System::SmartPtr для управления объектами этого типа в C++."
+description: "Класс System::Reflection::MemberInfo::TypeInternal. Описание объявляющего типа. Этот тип должен быть выделен в стеке и передаваться в функции по значению или по ссылке. Никогда не используйте класс System::SmartPtr для управления объектами этого типа в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.reflection/memberinfo/typeinternal/
@@ -22,6 +22,11 @@ class TypeInternal
 | --- | --- |
 | [get_FullName](./get_fullname/)() const | Получает полное имя типа. |
 | [get_Name](./get_name/)() const | Получает короткое имя типа. |
+## Поля
+
+| Поле | Описание |
+| --- | --- |
+| [MemberInfo](./memberinfo/) | Объявление friend. |
 ## См. также
 
 * Class [MemberInfo](../)

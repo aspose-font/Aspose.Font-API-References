@@ -1,8 +1,8 @@
 ---
 title: "Конструктор System::Collections::Generic::List::Enumerator::Enumerator"
-linktitle: "Перечислитель"
+linktitle: "Enumerator"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Collections::Generic::List::Enumerator::Enumerator. Создаёт перечислитель, проходящий по конкретному списку в C++."
+description: "Конструктор System::Collections::Generic::List::Enumerator::Enumerator. Создаёт перечислитель, проходящий через конкретный список в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.generic/list/enumerator/enumerator/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/list/enumerator/enumerator/
 ## Enumerator::Enumerator constructor
 
 
-Создаёт перечислитель, перебирающий конкретный список.
+Создаёт перечислитель, итерирующий конкретный список.
 
 ```cpp
 System::Collections::Generic::List<T>::Enumerator::Enumerator(const ThisPtr &data)

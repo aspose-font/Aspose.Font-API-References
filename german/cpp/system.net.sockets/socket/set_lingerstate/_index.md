@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::set_LingerState Methode"
+title: "System::Net::Sockets::Socket::set_LingerState-Methode"
 linktitle: "set_LingerState"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::Socket::set_LingerState Methode. Setzt einen Wert, der angibt, ob der Socket das Schließen verzögert, um zu versuchen, alle ausstehenden Daten in C++ zu senden."
+description: "System::Net::Sockets::Socket::set_LingerState Methode. Legt einen Wert fest, der angibt, ob der Socket das Schließen verzögert, um zu versuchen, alle ausstehenden Daten in C++ zu senden."
 type: docs
 weight: 5400
 url: /de/cpp/system.net.sockets/socket/set_lingerstate/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.sockets/socket/set_lingerstate/
 ## Socket::set_LingerState method
 
 
-Legt einen Wert fest, der angibt, ob der Socket das Schließen verzögert, um zu versuchen, alle ausstehenden Daten zu senden.
+Legt einen Wert fest, der angibt, ob das Socket das Schließen verzögert, um zu versuchen, alle ausstehenden Daten zu senden.
 
 ```cpp
 void System::Net::Sockets::Socket::set_LingerState(System::SharedPtr<LingerOption> value)

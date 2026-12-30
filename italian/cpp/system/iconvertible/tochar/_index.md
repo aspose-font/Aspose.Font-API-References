@@ -1,8 +1,8 @@
 ---
-title: "System::IConvertible::ToChar metodo"
+title: "Metodo System::IConvertible::ToChar"
 linktitle: "ToChar"
 second_title: "Aspose.Font per C++"
-description: "System::IConvertible::ToChar metodo. Converte il valore di questa istanza in un carattere Unicode equivalente utilizzando le informazioni di formattazione specifiche della cultura specificata in C++."
+description: "Metodo System::IConvertible::ToChar. Converte il valore di questa istanza in un carattere Unicode equivalente utilizzando le informazioni di formattazione specifiche della cultura indicate in C++."
 type: docs
 weight: 400
 url: /it/cpp/system/iconvertible/tochar/
@@ -10,7 +10,7 @@ url: /it/cpp/system/iconvertible/tochar/
 ## IConvertible::ToChar method
 
 
-Converte il valore di questa istanza in un carattere Unicode equivalente usando le informazioni di formattazione specifiche della cultura specificata.
+Converte il valore di questa istanza in un carattere Unicode equivalente utilizzando le informazioni di formattazione specifiche della cultura specificata.
 
 ```cpp
 virtual char_t System::IConvertible::ToChar(System::SharedPtr<System::IFormatProvider> provider)=0
@@ -19,7 +19,7 @@ virtual char_t System::IConvertible::ToChar(System::SharedPtr<System::IFormatPro
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| provider | System::SharedPtr\<System::IFormatProvider\> | Una implementazione dell'interfaccia [System::IFormatProvider](../../iformatprovider/) che fornisce informazioni di formattazione specifiche della cultura. |
+| provider | System::SharedPtr\<System::IFormatProvider\> | Un'implementazione dell'interfaccia [System::IFormatProvider](../../iformatprovider/) che fornisce informazioni di formattazione specifiche della cultura. |
 
 ### ReturnValue
 

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAnnotated::get_Id Methode"
 linktitle: "get_Id"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaAnnotated::get_Id Methode. Gibt die Zeichenketten‑ID in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaAnnotated::get_Id Methode. Gibt die Zeichenketten‑Id in C++ zurück."
 type: docs
 weight: 200
 url: /de/cpp/system.xml.schema/xmlschemaannotated/get_id/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaannotated/get_id/
 ## XmlSchemaAnnotated::get_Id method
 
 
-Gibt die Zeichenketten-ID zurück.
+Gibt die String-ID zurück.
 
 ```cpp
 String System::Xml::Schema::XmlSchemaAnnotated::get_Id()

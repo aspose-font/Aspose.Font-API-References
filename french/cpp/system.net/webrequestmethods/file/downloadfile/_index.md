@@ -2,7 +2,7 @@
 title: "System::Net::WebRequestMethods::File::DownloadFile champ"
 linktitle: "DownloadFile"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::WebRequestMethods::File::DownloadFile champ. La représentation sous forme de chaîne de la méthode ''GET'' de FILE en C++."
+description: "System::Net::WebRequestMethods::File::DownloadFile champ. La représentation sous forme de chaîne de la méthode ''GET'' du FILE en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.net/webrequestmethods/file/downloadfile/

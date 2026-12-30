@@ -19,8 +19,8 @@ virtual SharedPtr<XmlNodeList> System::Xml::XmlElement::GetElementsByTagName(Str
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| localName | String | Le nom local à faire correspondre. L'astérisque (*) est une valeur spéciale qui correspond à toutes les balises. |
-| namespaceURI | String | L'URI d'espace de noms à faire correspondre. |
+| localName | Chaîne | Le nom local à correspondre. L'astérisque (*) est une valeur spéciale qui correspond à toutes les balises. |
+| namespaceURI | Chaîne | L'URI d'espace de noms à correspondre. |
 
 ### ReturnValue
 
@@ -37,7 +37,7 @@ Un [XmlNodeList](../../xmlnodelist/) contenant une liste de tous les nœuds corr
 ## XmlElement::GetElementsByTagName(String) method
 
 
-Retourne un [XmlNodeList](../../xmlnodelist/) contenant une liste de tous les éléments descendants qui correspondent à la [XmlElement::get_Name](../get_name/) spécifiée.
+Retourne un [XmlNodeList](../../xmlnodelist/) contenant une liste de tous les éléments descendants qui correspondent au [XmlElement::get_Name](../get_name/).
 
 ```cpp
 virtual SharedPtr<XmlNodeList> System::Xml::XmlElement::GetElementsByTagName(String name)
@@ -46,7 +46,7 @@ virtual SharedPtr<XmlNodeList> System::Xml::XmlElement::GetElementsByTagName(Str
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | La balise de nom à faire correspondre. Il s'agit d'un nom qualifié. Elle est comparée à la valeur **get_Name** du nœud correspondant. L'astérisque (*) est une valeur spéciale qui correspond à toutes les balises. |
+| nom | Chaîne | La balise de nom à correspondre. Il s'agit d'un nom qualifié. Il est comparé à la valeur **get_Name** du nœud correspondant. L'astérisque (*) est une valeur spéciale qui correspond à toutes les balises. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Web::Services::Soap::Attribute::Actor"
-linktitle: "Actor"
+title: "System::Web::Services::Soap::Attribute::Actor حقل"
+linktitle: "الممثل"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Soap::Attribute::Actor حقل. تمثيل النص لسمة ''actor'' في C++."
+description: "System::Web::Services::Soap::Attribute::Actor حقل. تمثيل السلسلة لاسم السمة ''actor'' في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.web.services/soap/attribute/actor/

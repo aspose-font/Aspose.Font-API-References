@@ -53,12 +53,12 @@ template<class...> System::Collections::Generic::BaseDictionary<Map>::BaseDictio
 
 | معامل | الوصف |
 | --- | --- |
-| المعاملات | أنواع معاملات منشئ الخريطة. |
+| Args | أنواع معاملات منشئ الخريطة. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | src | BaseType * | [Object](../../../system/object/) لنسخ البيانات منه. |
-| args | const Args\&... | المعاملات التي يتم تمريرها إلى منشئ الخريطة الأساسي. |
+| args | const Args\&... | المعلمات التي يجب تمريرها إلى منشئ الخريطة الأساسي. |
 
 ## انظر أيضًا
 
@@ -69,7 +69,7 @@ template<class...> System::Collections::Generic::BaseDictionary<Map>::BaseDictio
 ## BaseDictionary::BaseDictionary(int, const Args\&...) constructor
 
 
-منشئ توجيه لتمرير الوسائط إلى منشئ الخريطة الأساسي.
+منشئ توجيه لدفع الوسائط إلى منشئ الخريطة الأساسي.
 
 ```cpp
 template<class...> System::Collections::Generic::BaseDictionary<Map>::BaseDictionary(int, const Args &... args)
@@ -78,11 +78,11 @@ template<class...> System::Collections::Generic::BaseDictionary<Map>::BaseDictio
 
 | معامل | الوصف |
 | --- | --- |
-| المعاملات | أنواع المعاملات التي يتم تمريرها إلى الخريطة. |
+| Args | أنواع المعلمات التي يجب تمريرها إلى الخريطة. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| args | int | المعاملات التي يتم تمريرها إلى الخريطة الأساسي. |
+| args | int | المعلمات التي يجب تمريرها إلى الخريطة الأساسية. |
 
 ## انظر أيضًا
 

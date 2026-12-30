@@ -1,9 +1,9 @@
 ---
 title: "TtfGlyfTable"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 TTF 字体文件的 glyf 表。"
 type: docs
-weight: 98
+weight: 107
 url: /zh/java/com.aspose.font/ttfglyftable/
 ---
 **Inheritance:**
@@ -17,7 +17,7 @@ public class TtfGlyfTable extends TtfTableBase
 
 | 方法 | 描述 |
 | --- | --- |
-| [containsGlyph(int glyphIndex)](#containsGlyph-int-) | 如果表包含具有 glyphIndex 的字形，则返回 true。 |
+| [containsGlyph(int glyphIndex)](#containsGlyph-int-) | 如果表中包含具有 glyphIndex 的字形，则返回 true。 |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getGlyph(long glyphIndex)](#getGlyph-long-) | 根据字形索引返回字形。 |
@@ -37,7 +37,7 @@ public boolean containsGlyph(int glyphIndex)
 ```
 
 
-如果表包含具有 glyphIndex 的字形，则返回 true。
+如果表中包含具有 glyphIndex 的字形，则返回 true。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -45,7 +45,7 @@ public boolean containsGlyph(int glyphIndex)
 | glyphIndex | int | 字形索引。 |
 
 **Returns:**
-boolean - 如果表包含指定索引的字形则为 true，否则为 false。
+boolean - 如果表中包含指定索引的字形则为 true，否则为 false。
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)

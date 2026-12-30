@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ViaHeaderValue::get_ReceivedBy طريقة"
+title: "طريقة System::Net::Http::Headers::ViaHeaderValue::get_ReceivedBy"
 linktitle: "get_ReceivedBy"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::ViaHeaderValue::get_ReceivedBy طريقة. يرجع المضيف والمنفذ الذي تم استلام الطلب أو الاستجابة من قبله في C++."
+description: "طريقة System::Net::Http::Headers::ViaHeaderValue::get_ReceivedBy. تُرجع المضيف والمنفذ الذي تم استلام الطلب أو الاستجابة من خلاله في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net.http.headers/viaheadervalue/get_receivedby/
@@ -19,7 +19,7 @@ String System::Net::Http::Headers::ViaHeaderValue::get_ReceivedBy()
 
 ### ReturnValue
 
-المضيف والمنفذ الذي تم استلام الطلب أو الاستجابة من قبله.
+المضيف والمنفذ الذي تم استلام الطلب أو الاستجابة من خلاله.
 
 ## انظر أيضًا
 

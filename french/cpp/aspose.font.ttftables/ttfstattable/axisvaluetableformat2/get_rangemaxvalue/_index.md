@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat2::get_RangeMaxValue méthode"
+title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat2::get_RangeMaxValue method"
 linktitle: "get_RangeMaxValue"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat2::get_RangeMaxValue method. La valeur maximale pour une plage associée à l'ID de nom spécifié en C++."

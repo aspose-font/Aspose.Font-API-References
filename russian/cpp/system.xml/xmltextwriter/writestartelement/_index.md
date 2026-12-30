@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmltextwriter/writestartelement/
 ## XmlTextWriter::WriteStartElement method
 
 
-Записывает указанный открывающий тег и связывает его с заданным пространством имён и префиксом.
+Записывает указанный начальный тег и связывает его с заданным пространством имён и префиксом.
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteStartElement(const String &prefix, const String &localName, const String &ns) override
@@ -19,9 +19,9 @@ void System::Xml::XmlTextWriter::WriteStartElement(const String &prefix, const S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| префикс | const String\& | Префикс пространства имён элемента. |
+| prefix | const String\& | Префикс пространства имён элемента. |
 | localName | const String\& | Локальное имя элемента. |
-| ns | const String\& | URI пространства имён, которое следует связать с элементом. Если это пространство имён уже находится в области видимости и имеет связанный префикс, писатель автоматически также записывает этот префикс. |
+| ns | const String\& | URI пространства имён, которое следует связать с элементом. Если это пространство имён уже находится в области видимости и имеет связанный префикс, запись автоматически также выводит этот префикс. |
 
 ## См. также
 

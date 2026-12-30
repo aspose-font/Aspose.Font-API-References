@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::NameValueCollection::idx_get Methode"
 linktitle: "idx_get"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Specialized::NameValueCollection::idx_get Methode. Ruft den Wert am angegebenen Index in C++ ab."
+description: "System::Collections::Specialized::NameValueCollection::idx_get Methode. Gibt den Wert am angegebenen Index in C++ zurück."
 type: docs
 weight: 1300
 url: /de/cpp/system.collections.specialized/namevaluecollection/idx_get/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.specialized/namevaluecollection/idx_get/
 ## NameValueCollection::idx_get method
 
 
-Liefert den Wert am angegebenen Index.
+Ruft den Wert am angegebenen Index ab.
 
 ```cpp
 String System::Collections::Specialized::NameValueCollection::idx_get(const String &name)
@@ -23,7 +23,7 @@ String System::Collections::Specialized::NameValueCollection::idx_get(const Stri
 
 ### ReturnValue
 
-Kopie des Wertes am angegebenen Index.
+Kopie des Werts am angegebenen Index.
 
 ## Siehe auch
 

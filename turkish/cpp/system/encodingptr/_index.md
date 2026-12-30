@@ -1,16 +1,16 @@
 ---
 title: "System::EncodingPtr typedef"
 linktitle: "EncodingPtr"
-second_title: "Aspose.Font için C++"
-description: "System::EncodingPtr typedef. C++'da System::Text::Encoding sınıfının bir örneğine işaret eden akıllı işaretçi için bir takma addır."
+second_title: "Aspose.Font C++ için"
+description: "System::EncodingPtr typedef. C++'ta System::Text::Encoding sınıfının bir örneğine işaret eden akıllı gösterici için bir takma addır."
 type: docs
-weight: 11200
+weight: 12400
 url: /tr/cpp/system/encodingptr/
 ---
 ## EncodingPtr typedef
 
 
-[System::Text::Encoding](../../system.text/encoding/) sınıfının bir örneğine işaret eden akıllı işaretçi için bir takma addır.
+Akıllı gösterici, [System::Text::Encoding](../../system.text/encoding/) sınıfının bir örneğine işaret eden bir takma addır.
 
 ```cpp
 typedef System::SmartPtr<System::Text::Encoding> System::EncodingPtr

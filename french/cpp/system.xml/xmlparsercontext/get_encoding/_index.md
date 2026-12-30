@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XmlParserContext::get_Encoding méthode"
-linktitle: "obtenir_Encodage"
+linktitle: "get_Encoding"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::XmlParserContext::get_Encoding méthode. Retourne le type d'encodage en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlparsercontext/get_encoding/
 ## XmlParserContext::get_Encoding method
 
 
-Renvoie le type d’encodage.
+Renvoie le type d'encodage.
 
 ```cpp
 SharedPtr<System::Text::Encoding> System::Xml::XmlParserContext::get_Encoding()

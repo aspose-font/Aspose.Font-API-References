@@ -1,8 +1,8 @@
 ---
-title: "System::Array::IndexOf metodu"
+title: "System::Array::IndexOf yöntemi"
 linktitle: "IndexOf"
-second_title: "Aspose.Font için C++"
-description: "System::Array::IndexOf metodu. C++'ta dizide belirtilen öğenin ilk oluşumunun indeksini belirler."
+second_title: "Aspose.Font C++ için"
+description: "System::Array::IndexOf yöntemi. Dizide belirtilen öğenin ilk ortaya çıkışının indeksini belirler C++'ta."
 type: docs
 weight: 2900
 url: /tr/cpp/system/array/indexof/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/array/indexof/
 ## Array::IndexOf(const T\&) const method
 
 
-Dizide belirtilen öğenin ilk görülme konumunun indeksini belirler.
+Dizide belirtilen öğenin ilk ortaya çıkışının indeksini belirler.
 
 ```cpp
 virtual int System::Array<T>::IndexOf(const T &item) const override
@@ -23,7 +23,7 @@ virtual int System::Array<T>::IndexOf(const T &item) const override
 
 ### ReturnValue
 
-Öğe bulunursa, belirtilen öğenin ilk oluşumunun indeksi, aksi takdirde -1
+[Index](../../index/) of the first occurrence of the specified item if the item is found, otherwise -1
 
 ## Ayrıca Bakınız
 
@@ -33,7 +33,7 @@ virtual int System::Array<T>::IndexOf(const T &item) const override
 ## Array::IndexOf(const ArrayPtr\<ArrayType\>\&, const ValueType\&) method
 
 
-Dizide belirtilen öğenin ilk görülme konumunun indeksini belirler.
+Dizide belirtilen öğenin ilk oluşumunun dizinini belirler.
 
 ```cpp
 template<typename ArrayType,typename ValueType> static int System::Array<T>::IndexOf(const ArrayPtr<ArrayType> &arr, const ValueType &value)
@@ -42,17 +42,17 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Ind
 
 | Parametre | Açıklama |
 | --- | --- |
-| ArrayType | Hedef dizideki öğelerin türü |
+| ArrayType | Hedef dizideki öğelerin tipi |
 | ValueType | Dizide aranacak öğenin tipi |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| arr | const ArrayPtr\<ArrayType\>\& | Belirtilen öğeyi aramak için [Array](../) |
-| değer | const ValueType\& | Belirlenmesi gereken öğe indeksi |
+| arr | const ArrayPtr\<ArrayType\>\& | [Array](../) içinde belirtilen öğeyi aramak için |
+| value | const ValueType& | Belirlenmesi gereken öğe indeksi |
 
 ### ReturnValue
 
-Öğe bulunursa, belirtilen öğenin ilk oluşumunun indeksi, aksi takdirde -1
+[Index](../../index/) of the first occurrence specified item if the item is found, otherwise -1
 
 ## Ayrıca Bakınız
 
@@ -64,7 +64,7 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Ind
 ## Array::IndexOf(const ArrayPtr\<ArrayType\>\&, const ValueType\&, int) method
 
 
-Belirtilen dizide, belirtilen indeksden başlayarak belirtilen öğenin ilk oluşumunun dizinini belirler.
+Belirtilen dizinden başlayarak dizide belirtilen öğenin ilk oluşumunun dizinini belirler.
 
 ```cpp
 template<typename ArrayType,typename ValueType> static int System::Array<T>::IndexOf(const ArrayPtr<ArrayType> &arr, const ValueType &value, int startIndex)
@@ -73,18 +73,18 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Ind
 
 | Parametre | Açıklama |
 | --- | --- |
-| ArrayType | Hedef dizideki öğelerin türü |
+| ArrayType | Hedef dizideki öğelerin tipi |
 | ValueType | Dizide aranacak öğenin tipi |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| arr | const ArrayPtr\<ArrayType\>\& | Belirtilen öğeyi aramak için [Array](../) |
-| değer | const ValueType\& | Belirlenmesi gereken öğe indeksi |
-| startIndex | int | Aramanın başlatıldığı indeks |
+| arr | const ArrayPtr\<ArrayType\>\& | [Array](../) içinde belirtilen öğeyi aramak için |
+| value | const ValueType& | Belirlenmesi gereken öğe indeksi |
+| startIndex | int | [Index](../../index/) aramanın başlatıldığı yer |
 
 ### ReturnValue
 
-Öğe bulunursa, belirtilen öğenin ilk oluşumunun indeksi, aksi takdirde -1
+[Index](../../index/) of the first occurrence of the specified item if the item is found, otherwise -1
 
 ## Ayrıca Bakınız
 
@@ -96,7 +96,7 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Ind
 ## Array::IndexOf(const ArrayPtr\<ArrayType\>\&, const ValueType\&, int, int) method
 
 
-Başlangıç indeksi ve aralıktaki öğe sayısı ile belirtilen dizi öğeleri aralığında, belirtilen öğenin ilk oluşumunun dizinini belirler.
+Başlangıç dizini ve aralıktaki öğe sayısı ile belirtilen dizi aralığında, belirtilen öğenin ilk oluşumunun dizinini belirler.
 
 ```cpp
 template<typename ArrayType,typename ValueType> static int System::Array<T>::IndexOf(const ArrayPtr<ArrayType> &arr, const ValueType &value, int startIndex, int count)
@@ -105,19 +105,19 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Ind
 
 | Parametre | Açıklama |
 | --- | --- |
-| ArrayType | Hedef dizideki öğelerin türü |
+| ArrayType | Hedef dizideki öğelerin tipi |
 | ValueType | Dizide aranacak öğenin tipi |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| arr | const ArrayPtr\<ArrayType\>\& | Belirtilen öğeyi aramak için [Array](../) |
-| değer | const ValueType\& | Belirlenmesi gereken öğe indeksi |
-| startIndex | int | Aramanın başlatıldığı indeks |
-| count | int | Aranacak aralığın öğe sayısı |
+| arr | const ArrayPtr\<ArrayType\>\& | [Array](../) içinde belirtilen öğeyi aramak için |
+| value | const ValueType& | Belirlenmesi gereken öğe indeksi |
+| startIndex | int | [Index](../../index/) aramanın başlatıldığı yer |
+| sayım | int | Aranacak aralıktaki eleman sayısı |
 
 ### ReturnValue
 
-Öğe bulunursa, belirtilen öğenin ilk oluşumunun indeksi, aksi takdirde -1
+[Index](../../index/) of the first occurrence of the specified item if the item is found, otherwise -1
 
 ## Ayrıca Bakınız
 

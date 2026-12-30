@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::SelectSingleNode метод"
+title: "Метод System::Xml::XPath::XPathNavigator::SelectSingleNode"
 linktitle: "SelectSingleNode"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XPath::XPathNavigator::SelectSingleNode метод. Выбирает один узел в XPathNavigator, используя указанный объект XPathExpression в C++."
+description: "Метод System::Xml::XPath::XPathNavigator::SelectSingleNode. Выбирает один узел в XPathNavigator, используя указанный объект XPathExpression в C++."
 type: docs
 weight: 7500
 url: /ru/cpp/system.xml.xpath/xpathnavigator/selectsinglenode/
@@ -23,7 +23,7 @@ virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::SelectSing
 
 ### ReturnValue
 
-Объект [XPathNavigator](../), содержащий первый соответствующий узел для указанного запроса [XPath](../../); в противном случае **nullptr**, если результаты запроса отсутствуют.
+Объект [XPathNavigator](../), содержащий первый подходящий узел для указанного запроса [XPath](../../); в противном случае **nullptr**, если результаты запроса отсутствуют.
 
 ## См. также
 
@@ -45,11 +45,11 @@ virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::SelectSing
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| xpath | String | Объект [String](../../../system/string/) представляющий выражение [XPath](../../). |
+| xpath | String | [String](../../../system/string/) представляющая выражение [XPath](../../). |
 
 ### ReturnValue
 
-Объект [XPathNavigator](../), содержащий первый соответствующий узел для указанного запроса [XPath](../../); в противном случае **nullptr**, если результаты запроса отсутствуют.
+Объект [XPathNavigator](../), содержащий первый подходящий узел для указанного запроса [XPath](../../); в противном случае **nullptr**, если результаты запроса отсутствуют.
 
 ## См. также
 
@@ -62,7 +62,7 @@ virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::SelectSing
 ## XPathNavigator::SelectSingleNode(String, SharedPtr\<IXmlNamespaceResolver\>) method
 
 
-Выбирает один узел в объекте [XPathNavigator](../), используя указанный запрос [XPath](../../) с объектом [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) указанным для разрешения префиксов пространств имён.
+Выбирает один узел в объекте [XPathNavigator](../), используя указанный запрос [XPath](../../) с объектом [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/), указанным для разрешения префиксов пространств имён.
 
 ```cpp
 virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::SelectSingleNode(String xpath, SharedPtr<IXmlNamespaceResolver> resolver)
@@ -71,12 +71,12 @@ virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::SelectSing
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| xpath | String | Объект [String](../../../system/string/) представляющий выражение [XPath](../../). |
-| resolver | SharedPtr\<IXmlNamespaceResolver\> | Объект [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) используется для разрешения префиксов пространств имён в запросе [XPath](../../). |
+| xpath | String | [String](../../../system/string/) представляющая выражение [XPath](../../). |
+| resolver | SharedPtr\<IXmlNamespaceResolver\> | Объект [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/), используемый для разрешения префиксов пространств имён в запросе [XPath](../../). |
 
 ### ReturnValue
 
-Объект [XPathNavigator](../), содержащий первый соответствующий узел для указанного запроса [XPath](../../); в противном случае **nullptr**, если результаты запроса отсутствуют.
+Объект [XPathNavigator](../), содержащий первый подходящий узел для указанного запроса [XPath](../../); в противном случае **nullptr**, если результаты запроса отсутствуют.
 
 ## См. также
 

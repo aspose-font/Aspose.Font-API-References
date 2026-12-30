@@ -1,10 +1,10 @@
 ---
 title: "System::Threading::Tasks::Task::get_Status yöntemi"
 linktitle: "get_Status"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Threading::Tasks::Task::get_Status yöntemi. C++'ta görevin mevcut durumunu alır."
 type: docs
-weight: 1800
+weight: 1900
 url: /tr/cpp/system.threading.tasks/task/get_status/
 ---
 ## Task::get_Status method

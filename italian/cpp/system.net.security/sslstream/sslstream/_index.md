@@ -41,7 +41,7 @@ System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerS
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | innerStream | System::SharedPtr\<IO::Stream\> | Lo stream utilizzato per l'invio e la ricezione dei dati. |
-| leaveInnerStreamOpen | bool | Se true, la chiusura dell'istanza corrente non ha effetto su 'InnerStream'. |
+| leaveInnerStreamOpen | bool | Se true, la chiusura dell'istanza corrente non ha alcun effetto su 'InnerStream'. |
 
 ## Vedi anche
 
@@ -63,8 +63,8 @@ System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerS
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | innerStream | System::SharedPtr\<IO::Stream\> | Lo stream utilizzato per l'invio e la ricezione dei dati. |
-| leaveInnerStreamOpen | bool | Se true, la chiusura dell'istanza corrente non ha effetto su 'InnerStream'. |
-| userCertificateValidationCallback | RemoteCertificateValidationCallback | Il delegato utilizzato per convalidare il certificato fornito dalla parte remota. |
+| leaveInnerStreamOpen | bool | Se true, la chiusura dell'istanza corrente non ha alcun effetto su 'InnerStream'. |
+| userCertificateValidationCallback | RemoteCertificateValidationCallback | Il delegato utilizzato per convalidare il certificato fornito dalla controparte remota. |
 
 ## Vedi anche
 
@@ -87,8 +87,8 @@ System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerS
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | innerStream | System::SharedPtr\<IO::Stream\> | Lo stream utilizzato per l'invio e la ricezione dei dati. |
-| leaveInnerStreamOpen | bool | Se true, la chiusura dell'istanza corrente non ha effetto su 'InnerStream'. |
-| userCertificateValidationCallback | RemoteCertificateValidationCallback | Il delegato utilizzato per convalidare il certificato fornito dalla parte remota. |
+| leaveInnerStreamOpen | bool | Se true, la chiusura dell'istanza corrente non ha alcun effetto su 'InnerStream'. |
+| userCertificateValidationCallback | RemoteCertificateValidationCallback | Il delegato utilizzato per convalidare il certificato fornito dalla controparte remota. |
 | userCertificateSelectionCallback | LocalCertificateSelectionCallback | Il delegato utilizzato per selezionare il certificato usato per l'autenticazione. |
 
 ## Vedi anche
@@ -113,8 +113,8 @@ System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerS
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | innerStream | System::SharedPtr\<IO::Stream\> | Lo stream utilizzato per l'invio e la ricezione dei dati. |
-| leaveInnerStreamOpen | bool | Se true, la chiusura dell'istanza corrente non ha effetto su 'InnerStream'. |
-| userCertificateValidationCallback | RemoteCertificateValidationCallback | Il delegato utilizzato per convalidare il certificato fornito dalla parte remota. |
+| leaveInnerStreamOpen | bool | Se true, la chiusura dell'istanza corrente non ha alcun effetto su 'InnerStream'. |
+| userCertificateValidationCallback | RemoteCertificateValidationCallback | Il delegato utilizzato per convalidare il certificato fornito dalla controparte remota. |
 | userCertificateSelectionCallback | LocalCertificateSelectionCallback | Il delegato utilizzato per selezionare il certificato usato per l'autenticazione. |
 | encryptionPolicy | EncryptionPolicy | La politica di crittografia. |
 

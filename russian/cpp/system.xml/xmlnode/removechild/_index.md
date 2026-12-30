@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::RemoveChild method"
+title: "Метод System::Xml::XmlNode::RemoveChild"
 linktitle: "RemoveChild"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlNode::RemoveChild method. Удаляет указанный дочерний узел в C++."
+description: "Метод System::Xml::XmlNode::RemoveChild. Удаляет указанный дочерний узел в C++."
 type: docs
 weight: 3600
 url: /ru/cpp/system.xml/xmlnode/removechild/

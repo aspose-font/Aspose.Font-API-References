@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Region::Clone method"
-linktitle: "Clona"
+title: "System::Drawing::Region::Clone metodo"
+linktitle: "Clone"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Region::Clone method. Restituisce una copia dell'oggetto corrente in C++."
+description: "System::Drawing::Region::Clone metodo. Restituisce una copia dell'oggetto corrente in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.drawing/region/clone/
@@ -19,7 +19,6 @@ SharedPtr<Region> System::Drawing::Region::Clone() const
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

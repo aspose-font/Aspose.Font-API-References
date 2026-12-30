@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::ThreadPoolImpl::JoinAll метод"
+title: "Метод System::Threading::ThreadPoolImpl::JoinAll"
 linktitle: "JoinAll"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::ThreadPoolImpl::JoinAll метод. Объединяет все принадлежащие потоки. Ожидает бесконечно в C++."
+description: "Метод System::Threading::ThreadPoolImpl::JoinAll. Ожидает завершения всех принадлежащих потоков. Ожидает бесконечно в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.threading/threadpoolimpl/joinall/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.threading/threadpoolimpl/joinall/
 ## ThreadPoolImpl::JoinAll method
 
 
-Ожидает завершения всех принадлежащих потоков. Ждёт бесконечно.
+Ожидает завершения всех принадлежащих потоков. Ожидает бесконечно.
 
 ```cpp
 void System::Threading::ThreadPoolImpl::JoinAll()

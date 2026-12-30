@@ -2,7 +2,7 @@
 title: "System::IO::BufferedStream::BufferedStream Konstruktor"
 linktitle: "BufferedStream"
 second_title: "Aspose.Font für C++"
-description: "System::IO::BufferedStream::BufferedStream Konstruktor. Erstellt ein BufferedStream-Objekt, das den angegebenen Stream umschließt und einen 4096 Byte langen Puffer in C++ verwendet."
+description: "System::IO::BufferedStream::BufferedStream Konstruktor. Erstellt ein BufferedStream-Objekt, das den angegebenen Stream umschließt und einen 4096 Byte langen Puffer in C++ verwendet."
 type: docs
 weight: 100
 url: /de/cpp/system.io/bufferedstream/bufferedstream/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/bufferedstream/bufferedstream/
 ## BufferedStream::BufferedStream(const SharedPtr\<Stream\>\&) constructor
 
 
-Erstellt ein [BufferedStream](../)-Objekt, das den angegebenen Stream umschließt und einen 4096 Byte langen Puffer verwendet.
+Erstellt ein [BufferedStream](../)-Objekt, das den angegebenen Stream umschließt und einen 4096 Byte langen Puffer verwendet.
 
 ```cpp
 System::IO::BufferedStream::BufferedStream(const SharedPtr<Stream> &stream)

@@ -1,20 +1,20 @@
 ---
 title: "StreamSource.StreamSource"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "منشئ StreamSource. يهيئ مثيل مصدر التدفق"
+description: "منشئ StreamSource. يهيئ مثال مصدر الدفق."
 type: docs
 weight: 10
 url: /ar/net/aspose.font.sources/streamsource/streamsource/
 ---
 ## StreamSource constructor
 
-يُهيئ نسخة مصدر التدفق.
+يُهيئ مثيل مصدر التدفق.
 
 ```csharp
 public StreamSource()
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [StreamSource](../)
 * namespace [Aspose.Font.Sources](../../../aspose.font.sources/)

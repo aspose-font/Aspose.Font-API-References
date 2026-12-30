@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::PathGradientBrush::get_SurroundColors طريقة"
+title: "طريقة System::Drawing::Drawing2D::PathGradientBrush::get_SurroundColors"
 linktitle: "get_SurroundColors"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::get_SurroundColors method. تُرجع الألوان التي تتطابق مع النقاط في المسار الذي يملأه هذا PathGradientBrush في C++."
+description: "طريقة System::Drawing::Drawing2D::PathGradientBrush::get_SurroundColors. تُرجع ألوانًا تتطابق مع النقاط في المسار الذي يملأه هذا PathGradientBrush في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.drawing.drawing2d/pathgradientbrush/get_surroundcolors/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/pathgradientbrush/get_surroundcolors/
 ## PathGradientBrush::get_SurroundColors method
 
 
-تُرجع الألوان التي تتطابق مع النقاط في المسار الذي يملأه هذا [PathGradientBrush](../).
+تُرجع ألوانًا تتطابق مع النقاط في المسار الذي يملأه هذا [PathGradientBrush](../).
 
 ```cpp
 ArrayPtr<Color> System::Drawing::Drawing2D::PathGradientBrush::get_SurroundColors() const

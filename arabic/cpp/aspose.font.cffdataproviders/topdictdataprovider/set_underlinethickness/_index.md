@@ -2,7 +2,7 @@
 title: "طريقة Aspose::Font::CffDataProviders::TopDictDataProvider::set_UnderlineThickness"
 linktitle: "set_UnderlineThickness"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::CffDataProviders::TopDictDataProvider::set_UnderlineThickness. يحصل/يضبط UnderlineThickness في C++."
+description: "طريقة Aspose::Font::CffDataProviders::TopDictDataProvider::set_UnderlineThickness. الحصول/تعيين UnderlineThickness في C++."
 type: docs
 weight: 4800
 url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_underlinethickness/

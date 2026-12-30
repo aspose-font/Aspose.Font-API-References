@@ -2,7 +2,7 @@
 title: "System::Net::NetworkCredential::NetworkCredential constructeur"
 linktitle: "NetworkCredential"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::NetworkCredential::NetworkCredential constructor. Crée une nouvelle instance en C++."
+description: "System::Net::NetworkCredential::NetworkCredential constructeur. Crée une nouvelle instance en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net/networkcredential/networkcredential/
@@ -33,8 +33,8 @@ System::Net::NetworkCredential::NetworkCredential(String userName, String passwo
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| userName | String | Le nom d’utilisateur. |
-| password | String | Le mot de passe. |
+| userName | Chaîne | Le nom d’utilisateur. |
+| mot de passe | Chaîne | Le mot de passe. |
 
 ## Voir aussi
 
@@ -54,9 +54,9 @@ System::Net::NetworkCredential::NetworkCredential(String userName, String passwo
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| userName | String | Le nom d’utilisateur. |
-| password | String | Le mot de passe. |
-| domaine | String | Le domaine qui vérifie les informations d’identification. |
+| userName | Chaîne | Le nom d’utilisateur. |
+| mot de passe | Chaîne | Le mot de passe. |
+| domaine | Chaîne | Le domaine qui vérifie les informations d’identification. |
 
 ## Voir aussi
 

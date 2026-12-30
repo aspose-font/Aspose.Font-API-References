@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator-="
+title: "metodo System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator-="
 linktitle: "operator-="
 second_title: "Aspose.Font per C++"
-description: "Metodo System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator-=. Rimuove il delegato specificato dalla collezione di delegati in C++."
+description: "Metodo System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator-=. Rimuove il delegato specificato dalla raccolta di delegati in C++."
 type: docs
 weight: 1700
 url: /it/cpp/system/multicastdelegate_returntype(argumenttypes...)_/operator-=/
@@ -19,7 +19,7 @@ MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::ope
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| callback | Callback | Il delegato da rimuovere dalla collezione |
+| callback | Callback | Il delegato da rimuovere dalla raccolta |
 
 ### ReturnValue
 

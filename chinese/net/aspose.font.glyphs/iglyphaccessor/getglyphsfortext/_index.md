@@ -16,13 +16,13 @@ public GlyphId[] GetGlyphsForText(string text)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 文本 | String | 输入文本。 |
+| text | String | 输入文本。 |
 
 ### 返回值
 
 GlyphId 数组。
 
-### 另见
+### 另请参阅
 
 * class [GlyphId](../../glyphid/)
 * interface [IGlyphAccessor](../)

@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Collections::Generic::QueuePtr::QueuePtr"
+title: "System::Collections::Generic::QueuePtr::QueuePtr constructeur"
 linktitle: "QueuePtr"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Collections::Generic::QueuePtr::QueuePtr. Construit un pointeur nul en C++."
+description: "System::Collections::Generic::QueuePtr::QueuePtr constructeur. Construit un pointeur nul en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections.generic/queueptr/queueptr/

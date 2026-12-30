@@ -2,7 +2,7 @@
 title: "Aspose::Font::IFontMetrics::get_TypoLineGap method"
 linktitle: "get_TypoLineGap"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::IFontMetrics::get_TypoLineGap method. يحصل على قيمة الفجوة الطباعية بين السطور للخط في وحدات الخط في C++."
+description: "Aspose::Font::IFontMetrics::get_TypoLineGap method. يحصل على قيمة الفجوة الطباعية للخط بوحدات الخط في C++."
 type: docs
 weight: 900
 url: /ar/cpp/aspose.font/ifontmetrics/get_typolinegap/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/ifontmetrics/get_typolinegap/
 ## IFontMetrics::get_TypoLineGap method
 
 
-يحصل على قيمة الفجوة الطباعية بين السطور للـ[Font](../../font/) في وحدات الـ[Font](../../font/).
+يحصل على قيمة الفجوة الطباعية للـ [Font](../../font/) بوحدات [Font](../../font/).
 
 ```cpp
 virtual double Aspose::Font::IFontMetrics::get_TypoLineGap()=0

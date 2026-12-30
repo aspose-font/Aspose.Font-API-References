@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::set_InnerXml-Methode"
 linktitle: "set_InnerXml"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::set_InnerXml-Methode. Legt das Markup fest, das die untergeordneten Knoten des aktuellen Knotens in C++ darstellt."
+description: "System::Xml::XPath::XPathNavigator::set_InnerXml-Methode. Legt das Markup fest, das die Kindknoten des aktuellen Knotens in C++ darstellt."
 type: docs
 weight: 7600
 url: /de/cpp/system.xml.xpath/xpathnavigator/set_innerxml/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathnavigator/set_innerxml/
 ## XPathNavigator::set_InnerXml method
 
 
-Legt das Markup fest, das die untergeordneten Knoten des aktuellen Knotens darstellt.
+Legt das Markup fest, das die Kindknoten des aktuellen Knotens darstellt.
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::set_InnerXml(String value)

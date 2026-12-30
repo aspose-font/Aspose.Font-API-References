@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::StringFormat::set_FormatFlags metodo"
+title: "System::Drawing::StringFormat::set_FormatFlags method"
 linktitle: "set_FormatFlags"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::StringFormat::set_FormatFlags metodo. Imposta i flag di formattazione della stringa in C++."
+description: "System::Drawing::StringFormat::set_FormatFlags method. Imposta i flag di formattazione della stringa in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.drawing/stringformat/set_formatflags/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/stringformat/set_formatflags/
 ## StringFormat::set_FormatFlags method
 
 
-Imposta i flag del formato della stringa.
+Imposta le flag del formato stringa.
 
 ```cpp
 void System::Drawing::StringFormat::set_FormatFlags(StringFormatFlags value)

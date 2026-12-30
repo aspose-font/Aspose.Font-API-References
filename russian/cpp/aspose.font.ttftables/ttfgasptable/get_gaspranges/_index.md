@@ -1,8 +1,8 @@
 ---
-title: "Метод Aspose::Font::TtfTables::TtfGaspTable::get_GaspRanges"
+title: "Aspose::Font::TtfTables::TtfGaspTable::get_GaspRanges метод"
 linktitle: "get_GaspRanges"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::TtfTables::TtfGaspTable::get_GaspRanges. Список записей GaspRange предоставляет рекомендуемое поведение для различных размеров ppem в C++."
+description: "Aspose::Font::TtfTables::TtfGaspTable::get_GaspRanges метод. Список записей GaspRange предоставляет рекомендуемое поведение для различных размеров ppem в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font.ttftables/ttfgasptable/get_gaspranges/

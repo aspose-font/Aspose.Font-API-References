@@ -1,8 +1,8 @@
 ---
-title: "Metodo Aspose::Font::Type1::Type1Encoding::DecodeToGidParameterized"
+title: "Aspose::Font::Type1::Type1Encoding::DecodeToGidParameterized metodo"
 linktitle: "DecodeToGidParameterized"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::Type1::Type1Encoding::DecodeToGidParameterized. Metodo di decodifica parametrizzata. Non supportato per il tipo Type1Font in C++."
+description: "Aspose::Font::Type1::Type1Encoding::DecodeToGidParameterized metodo. Metodo di decodifica parametrizzata. Non supportato per il tipo Type1Font in C++."
 type: docs
 weight: 200
 url: /it/cpp/aspose.font.type1/type1encoding/decodetogidparameterized/
@@ -13,13 +13,13 @@ url: /it/cpp/aspose.font.type1/type1encoding/decodetogidparameterized/
 Metodo di decodifica parametrizzata. Non supportato per il tipo [Type1](../../)[Font](../../../aspose.font/font/).
 
 ```cpp
-System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Type1::Type1Encoding::DecodeToGidParameterized(System::SharedPtr<IEncodingParameters> parameters, uint32_t charCode) override
+System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Type1::Type1Encoding::DecodeToGidParameterized(const System::SharedPtr<IEncodingParameters> &parameters, uint32_t charCode) override
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| parameters | System::SharedPtr\<IEncodingParameters\> | Non supportato per il tipo [Type1](../../)[Font](../../../aspose.font/font/). |
+| parameters | const System::SharedPtr\<IEncodingParameters\>\& | Non supportato per il tipo [Type1](../../)[Font](../../../aspose.font/font/). |
 | charCode | uint32_t | Non supportato per il tipo [Type1](../../)[Font](../../../aspose.font/font/). |
 
 ### ReturnValue

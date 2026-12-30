@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaComplexType::set_Particle(const SharedPtr<Xml
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlSchemaParticle\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlSchemaParticle\>\& | Значение для установки. |
 
 ## См. также
 

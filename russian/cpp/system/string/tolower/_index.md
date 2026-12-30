@@ -1,10 +1,10 @@
 ---
-title: "Метод System::String::ToLower"
+title: "System::String::ToLower метод"
 linktitle: "ToLower"
 second_title: "Aspose.Font для C++"
-description: "Метод System::String::ToLower. Преобразует все символы строки в нижний регистр в C++."
+description: "System::String::ToLower метод. Преобразует все символы строки в нижний регистр в C++."
 type: docs
-weight: 4900
+weight: 5000
 url: /ru/cpp/system/string/tolower/
 ---
 ## String::ToLower() const method
@@ -24,13 +24,12 @@ String System::String::ToLower() const
 ## См. также
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::ToLower(const SharedPtr\<System::Globalization::CultureInfo\>\&) const method
 
 
-Преобразует все символы строки в нижний регистр, используя определённую культуру.
+Преобразует все символы строки в нижний регистр, используя конкретную культуру.
 
 ```cpp
 String System::String::ToLower(const SharedPtr<System::Globalization::CultureInfo> &cultureInfo) const
@@ -47,7 +46,6 @@ String System::String::ToLower(const SharedPtr<System::Globalization::CultureInf
 
 ## См. также
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [String](../)

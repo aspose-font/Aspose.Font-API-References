@@ -18,7 +18,7 @@ public virtual bool MustCloseAfterUse()
 
 如果流源希望在使用后关闭流，则为 true；否则为 false。
 
-### 另见
+### 另请参阅
 
 * class [StreamSource](../)
 * namespace [Aspose.Font.Sources](../../../aspose.font.sources/)

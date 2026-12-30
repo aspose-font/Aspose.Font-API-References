@@ -33,7 +33,6 @@ System::TimeSpan::TimeSpan(const TimeSpan &)=default
 ## Vedi anche
 
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TimeSpan(int, int, int, int, int) constructor
@@ -48,11 +47,11 @@ System::TimeSpan::TimeSpan(int days, int hours, int minutes, int seconds, int mi
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| giorni | int | Il numero di giorni nella componente giorni dell'intervallo di tempo da rappresentare dall'istanza in fase di costruzione |
-| ore | int | Il numero di ore nella componente ore dell'intervallo di tempo da rappresentare dall'istanza in fase di costruzione |
-| minuti | int | Il numero di minuti nella componente minuti dell'intervallo di tempo da rappresentare dall'istanza in fase di costruzione |
-| secondi | int | Il numero di secondi nella componente secondi dell'intervallo di tempo da rappresentare dall'istanza in fase di costruzione |
-| millisecondi | int | Il numero di millisecondi nella componente millisecondi dell'intervallo di tempo da rappresentare dall'istanza in fase di costruzione |
+| giorni | int | Il numero di giorni nella componente giorni dell'intervallo di tempo da rappresentare dall'istanza in costruzione |
+| ore | int | Il numero di ore nella componente ore dell'intervallo di tempo da rappresentare dall'istanza in costruzione |
+| minuti | int | Il numero di minuti nella componente minuti dell'intervallo di tempo da rappresentare dall'istanza in costruzione |
+| secondi | int | Il numero di secondi nella componente secondi dell'intervallo di tempo da rappresentare dall'istanza in costruzione |
+| millisecondi | int | Il numero di millisecondi nella componente millisecondi dell'intervallo di tempo da rappresentare dall'istanza in costruzione |
 
 ## Vedi anche
 
@@ -71,9 +70,9 @@ System::TimeSpan::TimeSpan(int hours, int minutes, int seconds)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| ore | int | Il numero di ore nella componente ore dell'intervallo di tempo da rappresentare dall'istanza in fase di costruzione |
-| minuti | int | Il numero di minuti nella componente minuti dell'intervallo di tempo da rappresentare dall'istanza in fase di costruzione |
-| secondi | int | Il numero di secondi nella componente secondi dell'intervallo di tempo da rappresentare dall'istanza in fase di costruzione |
+| ore | int | Il numero di ore nella componente ore dell'intervallo di tempo da rappresentare dall'istanza in costruzione |
+| minuti | int | Il numero di minuti nella componente minuti dell'intervallo di tempo da rappresentare dall'istanza in costruzione |
+| secondi | int | Il numero di secondi nella componente secondi dell'intervallo di tempo da rappresentare dall'istanza in costruzione |
 
 ## Vedi anche
 
@@ -92,7 +91,7 @@ System::TimeSpan::TimeSpan(int64_t ticks)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| tick | int64_t | L'intervallo di tempo da rappresentare dall'istanza in costruzione espresso come numero di intervalli di 100 nanosecondi. |
+| ticks | int64_t | L'intervallo di tempo da rappresentare dall'istanza in costruzione espresso come numero di intervalli di 100 nanosecondi. |
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpResponseMessage::Dispose طريقة"
+title: "طريقة System::Net::Http::HttpResponseMessage::Dispose"
 linktitle: "Dispose"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::HttpResponseMessage::Dispose طريقة. يفرغ المثيل الحالي. هذه الطريقة تفرغ أيضًا محتوى استجابة HTTP في C++."
+description: "طريقة System::Net::Http::HttpResponseMessage::Dispose. يفرغ المثيل الحالي. كما يفرغ محتوى استجابة HTTP في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net.http/httpresponsemessage/dispose/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http/httpresponsemessage/dispose/
 ## HttpResponseMessage::Dispose method
 
 
-يقوم بتحرير النسخة الحالية. كما تقوم هذه الطريقة بتحرير محتوى استجابة HTTP.
+يحرّر المثيلة الحالية. كما يقوم هذا الأسلوب بتحرير محتوى استجابة HTTP.
 
 ```cpp
 void System::Net::Http::HttpResponseMessage::Dispose() override

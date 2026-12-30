@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Rectangle::get_Location metodo"
+title: "Metodo System::Drawing::Rectangle::get_Location"
 linktitle: "get_Location"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Rectangle::get_Location metodo. Restituisce un'istanza della classe Point che specifica la posizione dell'angolo superiore sinistro del rettangolo rappresentato dall'oggetto corrente in C++."
+description: "Metodo System::Drawing::Rectangle::get_Location. Restituisce un'istanza della classe Point che specifica la posizione dell'angolo superiore sinistro del rettangolo rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.drawing/rectangle/get_location/

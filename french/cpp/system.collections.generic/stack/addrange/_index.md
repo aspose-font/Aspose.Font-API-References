@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::Stack::AddRange méthode"
-linktitle: "AjouterPlage"
+linktitle: "AddRange"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Generic::Stack::AddRange méthode. Ajoute des éléments à la pile en C++."
 type: docs

@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::UdpClient::Connect Methode"
 linktitle: "Connect"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::UdpClient::Connect Methode. Stellt eine Verbindung zum angegebenen Port am angegebenen Host in C++ her."
+description: "System::Net::Sockets::UdpClient::Connect Methode. Stellt eine Verbindung zum angegebenen Port auf dem angegebenen Host in C++ her."
 type: docs
 weight: 300
 url: /de/cpp/system.net.sockets/udpclient/connect/
@@ -19,8 +19,8 @@ void System::Net::Sockets::UdpClient::Connect(String hostname, int32_t port)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| hostname | String | Der Name des entfernten DNS-Hosts, zu dem Sie sich verbinden möchten. |
-| port | int32_t | Die lokale Portnummer, von der aus Sie kommunizieren möchten. |
+| Hostname | String | Der Name des entfernten DNS-Hosts, zu dem Sie eine Verbindung herstellen möchten. |
+| Port | int32_t | Die lokale Portnummer, von der aus Sie kommunizieren möchten. |
 
 ## Siehe auch
 
@@ -41,7 +41,7 @@ void System::Net::Sockets::UdpClient::Connect(System::SharedPtr<IPAddress> addr,
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | addr | System::SharedPtr\<IPAddress\> | Die [IPAddress](../../../system.net/ipaddress/) des entfernten Hosts, an den Daten gesendet werden sollen. |
-| port | int32_t | Die lokale Portnummer, von der aus Sie kommunizieren möchten. |
+| Port | int32_t | Die lokale Portnummer, von der aus Sie kommunizieren möchten. |
 
 ## Siehe auch
 
@@ -62,7 +62,7 @@ void System::Net::Sockets::UdpClient::Connect(System::SharedPtr<IPEndPoint> endP
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| endPoint | System::SharedPtr\<IPEndPoint\> | der Endpunkt, an den Sie die UDP-Verbindung binden. |
+| Endpunkt | System::SharedPtr\<IPEndPoint\> | Der Endpunkt, an den Sie die UDP-Verbindung binden. |
 
 ## Siehe auch
 

@@ -2,7 +2,7 @@
 title: "طريقة System::String::begin"
 linktitle: "begin"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::String::begin. تُعيد مؤشرًا إلى بداية مخزن السلسلة الفعلي. لا يعيد تخصيص أي شيء أبدًا. لا يضمن أن يكون المخزن منتهيًا بـ null في C++."
+description: "طريقة System::String::begin. تُعيد مؤشرًا إلى بداية مخزن السلسلة الفعلي. لا يعيد تخصيص أي شيء. لا يضمن أن يكون المخزن منتهيًا بـ null في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system/string/begin/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/string/begin/
 ## String::begin method
 
 
-يرجع مؤشر إلى بداية مخزن السلسلة الفعلي. لا يعيد تخصيص أي شيء أبداً. لا يضمن أن المخزن منتهي بـ null.
+يرجع مؤشرًا إلى بداية مخزن السلسلة الفعلي. لا يعيد تخصيص أي شيء أبداً. لا يضمن أن يكون المخزن منتهيًا بـ null.
 
 ```cpp
 const UChar * System::String::begin() const

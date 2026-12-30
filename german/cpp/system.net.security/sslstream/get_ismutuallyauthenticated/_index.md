@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslStream::get_IsMutuallyAuthenticated Methode"
 linktitle: "get_IsMutuallyAuthenticated"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Security::SslStream::get_IsMutuallyAuthenticated Methode. Gibt einen Wert zurück, der angibt, ob ein Server und ein Client authentifiziert sind, in C++."
+description: "System::Net::Security::SslStream::get_IsMutuallyAuthenticated Methode. Gibt einen Wert zurück, der anzeigt, ob ein Server und ein Client in C++ authentifiziert sind."
 type: docs
 weight: 2100
 url: /de/cpp/system.net.security/sslstream/get_ismutuallyauthenticated/

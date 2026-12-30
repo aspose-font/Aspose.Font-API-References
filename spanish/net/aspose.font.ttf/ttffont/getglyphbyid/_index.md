@@ -1,83 +1,83 @@
 ---
-title: GetGlyphById
-second_title: Referencia de la API de Aspose.Font para .NET
-description: Devuelve el glifo por id. de glifo. El id. de glifo es un número único para un glifo que depende del tipo de fuente. TTF El id. de glifo de fuente puede ser una instancia de GlyphStringIdaspose.font.glyphs/glyphstringid clase o GlyphUInt32Idaspose.font.glyphs/glyphuint32id  class. El direccionamiento de glifos de nombre cadena es compatible con las fuentes TTF a través de la asignación de tablas de publicación. En el caso de la fuente CFF interna las estructuras CFF se utilizan para direccionar los glifos por nombre.
+title: "TtfFont.GetGlyphById"
+second_title: "Referencia de API de Aspose.Font para .NET"
+description: "Método TtfFont. Devuelve el glifo por su id. El id de glifo es un número único para un glifo que depende del tipo de fuente. El id de glifo de una fuente TTF puede ser una instancia de la clase GlyphStringId o de la clase GlyphUInt32Id. La dirección de glifos por nombre de cadena está soportada para fuentes TTF mediante el mapeo de la tabla Post. En caso de una fuente CFF dentro, se utilizan las estructuras CFF para direccionar glifos por nombre."
 type: docs
 weight: 180
 url: /es/net/aspose.font.ttf/ttffont/getglyphbyid/
 ---
 ## GetGlyphById(GlyphId) {#getglyphbyid}
 
-Devuelve el glifo por id. de glifo. El id. de glifo es un número único para un glifo, que depende del tipo de fuente. TTF El id. de glifo de fuente puede ser una instancia de ([`GlyphStringId`](../../../aspose.font.glyphs/glyphstringid)) clase o ([`GlyphUInt32Id`](../../../aspose.font.glyphs/glyphuint32id) ) class. El direccionamiento de glifos de nombre (cadena) es compatible con las fuentes TTF a través de la asignación de tablas de publicación. En el caso de la fuente CFF interna, las estructuras CFF se utilizan para direccionar los glifos por nombre.
+Devuelve el glifo por su id. El id de glifo es un número único para un glifo, que depende del tipo de fuente. El id de glifo de una fuente TTF puede ser una instancia de la clase ([`GlyphStringId`](../../../aspose.font.glyphs/glyphstringid/)) o de la clase ([`GlyphUInt32Id`](../../../aspose.font.glyphs/glyphuint32id/)). La dirección de glifos por nombre (cadena) está soportada para fuentes TTF mediante el mapeo de la tabla Post. En caso de una fuente CFF dentro, se utilizan las estructuras CFF para direccionar glifos por nombre.
 
 ```csharp
 public override Glyph GetGlyphById(GlyphId id)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| id | GlyphId | Identificación de glifo. |
+| id | GlyphId | Id del glifo. |
 
-### Valor_devuelto
+### Valor devuelto
 
 Glifo.
 
 ### Ver también
 
-* class [Glyph](../../../aspose.font.glyphs/glyph)
-* class [GlyphId](../../../aspose.font.glyphs/glyphid)
-* class [TtfFont](../../ttffont)
-* espacio de nombres [Aspose.Font.Ttf](../../ttffont)
-* asamblea [Aspose.Font](../../../)
+* class [Glyph](../../../aspose.font.glyphs/glyph/)
+* class [GlyphId](../../../aspose.font.glyphs/glyphid/)
+* class [TtfFont](../)
+* namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## GetGlyphById(string) {#getglyphbyid_1}
 
-Devuelve el glifo por nombre de glifo. El direccionamiento de glifo de nombre (cadena) es compatible con fuentes TTF a través de la asignación de tabla Post. En el caso de la fuente CFF interna, las estructuras CFF se utilizan para direccionar los glifos por nombre.
+Devuelve el glifo por nombre de glifo. La dirección de glifos por nombre (string) es compatible con las fuentes TTF mediante el mapeo de la tabla Post. En caso de una Font CFF, se utilizan las estructuras CFF para direccionar los glifos por nombre.
 
 ```csharp
 public Glyph GetGlyphById(string glyphName)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| glyphName | String | Identificador de cadena de glifos. |
+| glyphName | String | Identificador de cadena de glifo. |
 
-### Valor_devuelto
+### Valor devuelto
 
 Glifo.
 
 ### Ver también
 
-* class [Glyph](../../../aspose.font.glyphs/glyph)
-* class [TtfFont](../../ttffont)
-* espacio de nombres [Aspose.Font.Ttf](../../ttffont)
-* asamblea [Aspose.Font](../../../)
+* class [Glyph](../../../aspose.font.glyphs/glyph/)
+* class [TtfFont](../)
+* namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## GetGlyphById(uint) {#getglyphbyid_2}
 
-Devuelve el glifo por ID de glifo.
+Devuelve el glifo por id de glifo.
 
 ```csharp
 public Glyph GetGlyphById(uint id)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| id | UInt32 | Índice de glifos. |
+| id | UInt32 | Índice del glifo. |
 
-### Valor_devuelto
+### Valor devuelto
 
 Glifo.
 
 ### Ver también
 
-* class [Glyph](../../../aspose.font.glyphs/glyph)
-* class [TtfFont](../../ttffont)
-* espacio de nombres [Aspose.Font.Ttf](../../ttffont)
-* asamblea [Aspose.Font](../../../)
+* class [Glyph](../../../aspose.font.glyphs/glyph/)
+* class [TtfFont](../)
+* namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)
+* assembly [Aspose.Font](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+

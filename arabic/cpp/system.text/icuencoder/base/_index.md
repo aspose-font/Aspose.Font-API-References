@@ -1,8 +1,8 @@
 ---
-title: "System::Text::ICUEncoder::Base تعريف نوع"
+title: "System::Text::ICUEncoder::Base typedef"
 linktitle: "Base"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::ICUEncoder::Base تعريف نوع. نوع أساسي في C++."
+description: "System::Text::ICUEncoder::Base typedef. النوع الأساسي في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.text/icuencoder/base/

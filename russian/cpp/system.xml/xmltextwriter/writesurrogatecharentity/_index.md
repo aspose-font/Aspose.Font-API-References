@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmltextwriter/writesurrogatecharentity/
 ## XmlTextWriter::WriteSurrogateCharEntity method
 
 
-Генерирует и записывает сущность суррогатного символа для пары суррогатных символов.
+Генерирует и записывает символьную сущность суррогатной пары символов.
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteSurrogateCharEntity(char16_t lowChar, char16_t highChar) override
@@ -19,8 +19,8 @@ void System::Xml::XmlTextWriter::WriteSurrogateCharEntity(char16_t lowChar, char
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| lowChar | char16_t | Нижний суррогат. Должен быть значением между **0xDC00** и **0xDFFF**. |
-| highChar | char16_t | Верхний суррогат. Должен быть значением между **0xD800** и **0xDBFF**. |
+| lowChar | char16_t | Нижний суррогат. Должен быть значением в диапазоне от **0xDC00** до **0xDFFF**. |
+| highChar | char16_t | Верхний суррогат. Должен быть значением в диапазоне от **0xD800** до **0xDBFF**. |
 
 ## См. также
 

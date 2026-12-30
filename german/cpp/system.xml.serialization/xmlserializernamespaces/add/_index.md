@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::Serialization::XmlSerializerNamespaces::Add Methode"
-linktitle: "Add"
+linktitle: "Addieren"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Serialization::XmlSerializerNamespaces::Add Methode. Fügt einem Serialization::XmlSerializerNamespaces‑Objekt in C++ ein Präfix‑ und Namespace‑Paar hinzu."
+description: "System::Xml::Serialization::XmlSerializerNamespaces::Add Methode. Fügt einem Serialization::XmlSerializerNamespaces-Objekt in C++ ein Präfix‑ und Namensraum‑Paar hinzu."
 type: docs
 weight: 200
 url: /de/cpp/system.xml.serialization/xmlserializernamespaces/add/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.serialization/xmlserializernamespaces/add/
 ## XmlSerializerNamespaces::Add method
 
 
-Fügt einem [Serialization::XmlSerializerNamespaces](../)‑Objekt ein Präfix‑ und Namespace‑Paar hinzu.
+Fügt einem [Serialization::XmlSerializerNamespaces](../)-Objekt ein Präfix‑ und Namensraum‑Paar hinzu.
 
 ```cpp
 void System::Xml::Serialization::XmlSerializerNamespaces::Add(const String &prefix, const String &ns)
@@ -19,8 +19,8 @@ void System::Xml::Serialization::XmlSerializerNamespaces::Add(const String &pref
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Präfix | const String\& | Das Präfix, das mit einem XML‑Namespace verknüpft ist. |
-| ns | const String\& | Ein XML‑Namespace. |
+| Präfix | const String\& | Das Präfix, das einem XML‑Namensraum zugeordnet ist. |
+| ns | const String\& | Ein XML‑Namensraum. |
 
 ## Siehe auch
 

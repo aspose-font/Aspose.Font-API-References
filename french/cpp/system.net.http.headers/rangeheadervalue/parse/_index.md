@@ -19,7 +19,7 @@ static System::SharedPtr<RangeHeaderValue> System::Net::Http::Headers::RangeHead
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | String | Une chaîne à analyser. |
+| entrée | Chaîne | Une chaîne à analyser. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ Une instance de la classe [RangeHeaderValue](../).
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RangeHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [RangeHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat1::get_AxisIndex метод"
 linktitle: "get_AxisIndex"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat1::get_AxisIndex метод. Возвращает нуль‑базовый индекс в массив записей осей, определяющий ось вариации дизайна, к которой применяется таблица значений оси, в C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat1::get_AxisIndex метод. Возвращает нулевой базовый индекс в массив записей осей, определяющий ось вариации дизайна, к которой применяется таблица значений оси, в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat1/get_axisindex/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat1/get_axisin
 ## AxisValueTableFormat1::get_AxisIndex method
 
 
-Получает нуль-основанный индекс в массиве записей оси, идентифицирующий ось вариации дизайна, к которой применяется таблица значений оси.
+Получает нулевой базовый индекс в массиве записей осей, идентифицирующий ось вариации дизайна, к которой применяется таблица значений осей.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat1::get_AxisIndex() const

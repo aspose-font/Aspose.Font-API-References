@@ -1,10 +1,10 @@
 ---
-title: "Metodo System::String::ToLower"
+title: "System::String::ToLower metodo"
 linktitle: "ToLower"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::String::ToLower. Converte tutti i caratteri della stringa in minuscolo in C++."
+description: "System::String::ToLower metodo. Converte tutti i caratteri della stringa'' in minuscolo in C++."
 type: docs
-weight: 4900
+weight: 5000
 url: /it/cpp/system/string/tolower/
 ---
 ## String::ToLower() const method
@@ -23,7 +23,6 @@ Stringa convertita.
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -47,7 +46,6 @@ Stringa convertita.
 
 ## Vedi anche
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [String](../)

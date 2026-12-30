@@ -1,7 +1,7 @@
 ---
 title: "GlyphStringId.NotDefId"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية GlyphStringId. تحصل على القيمة غير الافتراضية"
+description: "خاصية GlyphStringId. تحصل على قيمة غير افتراضية"
 type: docs
 weight: 20
 url: /ar/net/aspose.font.glyphs/glyphstringid/notdefid/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.glyphs/glyphstringid/notdefid/
 public static GlyphStringId NotDefId { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphStringId](../)
 * namespace [Aspose.Font.Glyphs](../../../aspose.font.glyphs/)

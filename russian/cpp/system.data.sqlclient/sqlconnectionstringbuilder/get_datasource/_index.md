@@ -10,7 +10,7 @@ url: /ru/cpp/system.data.sqlclient/sqlconnectionstringbuilder/get_datasource/
 ## SqlConnectionStringBuilder::get_DataSource method
 
 
-Получает источник данных (например, имя хоста и порт).
+Возвращает источник данных (например, имя хоста и порт).
 
 ```cpp
 String System::Data::SqlClient::SqlConnectionStringBuilder::get_DataSource() const

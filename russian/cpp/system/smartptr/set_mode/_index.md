@@ -1,8 +1,8 @@
 ---
-title: "Метод System::SmartPtr::set_Mode"
+title: "System::SmartPtr::set_Mode метод"
 linktitle: "set_Mode"
 second_title: "Aspose.Font для C++"
-description: "Метод System::SmartPtr::set_Mode. Устанавливает режим указателя. Может изменять счётчики ссылок на объект, на который ссылаются, в C++."
+description: "System::SmartPtr::set_Mode метод. Устанавливает режим указателя. Может изменять счётчики ссылок на объект в C++."
 type: docs
 weight: 3300
 url: /ru/cpp/system/smartptr/set_mode/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/smartptr/set_mode/
 ## SmartPtr::set_Mode method
 
 
-Устанавливает режим указателя. Может изменить счётчики ссылок на объект.
+Устанавливает режим указателя. Может изменять счётчики ссылок у ссылочного объекта.
 
 ```cpp
 void System::SmartPtr<T>::set_Mode(SmartPtrMode mode)

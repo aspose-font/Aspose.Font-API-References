@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::IXsltContextFunction::get_Minargs метод"
+title: "System::Xml::Xsl::IXsltContextFunction::get_Minargs method"
 linktitle: "get_Minargs"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Xsl::IXsltContextFunction::get_Minargs метод. Возвращает минимальное количество аргументов для функции. Это позволяет пользователю различать перегруженные функции в C++."
+description: "System::Xml::Xsl::IXsltContextFunction::get_Minargs method. Возвращает минимальное количество аргументов для функции. Это позволяет пользователю различать перегруженные функции в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml.xsl/ixsltcontextfunction/get_minargs/

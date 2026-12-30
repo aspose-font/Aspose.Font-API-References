@@ -19,7 +19,7 @@ bool System::Threading::Tasks::ResultValueTask<T>::operator==(const ResultValueT
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| other | const ResultValueTask\& | Das andere [ResultValueTask](../), mit dem diese Instanz verglichen wird. |
+| other | const ResultValueTask\& | Das andere [ResultValueTask](../), das mit dieser Instanz verglichen wird. |
 
 ### ReturnValue
 
@@ -28,10 +28,9 @@ bool True, wenn beide Aufgaben denselben Ergebniswert haben oder auf dieselbe zu
 
 
 
-Wenn eine der Instanzen einen direkten Ergebniswert enthält, werden die Ergebnisse direkt verglichen. Andernfalls werden die Zeiger auf die zugrunde liegende Aufgabe verglichen.
+Wenn eine der Instanzen einen direkten Ergebniswert enthält, werden die Ergebnisse direkt verglichen. Andernfalls werden die Zeiger auf die zugrunde liegenden Aufgaben verglichen.
 ## Siehe auch
 
-* Class [ResultValueTask](../)
 * Class [ResultValueTask](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)

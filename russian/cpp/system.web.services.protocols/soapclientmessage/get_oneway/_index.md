@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapClientMessage::get_OneWay метод"
+title: "System::Web::Services::Protocols::SoapClientMessage::get_OneWay method"
 linktitle: "get_OneWay"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Protocols::SoapClientMessage::get_OneWay метод. Возвращает значение, указывающее, не ждёт ли клиент, пока сервер завершит обработку метода в C++."
+description: "System::Web::Services::Protocols::SoapClientMessage::get_OneWay method. Возвращает значение, указывающее, не ожидает ли клиент завершения обработки метода сервером в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.web.services.protocols/soapclientmessage/get_oneway/

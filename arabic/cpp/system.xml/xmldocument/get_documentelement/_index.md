@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlDocument::get_DocumentElement"
+title: "System::Xml::XmlDocument::get_DocumentElement طريقة"
 linktitle: "get_DocumentElement"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlDocument::get_DocumentElement. تُرجع عنصر XmlElement الجذر للمستند في C++."
+description: "System::Xml::XmlDocument::get_DocumentElement طريقة. تُرجع عنصر XmlElement الجذر للمستند في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.xml/xmldocument/get_documentelement/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmldocument/get_documentelement/
 ## XmlDocument::get_DocumentElement method
 
 
-تُرجع العنصر الجذر [XmlElement](../../xmlelement/) للمستند.
+يرجع العنصر الجذر [XmlElement](../../xmlelement/) للمستند.
 
 ```cpp
 SharedPtr<XmlElement> System::Xml::XmlDocument::get_DocumentElement()
@@ -19,7 +19,7 @@ SharedPtr<XmlElement> System::Xml::XmlDocument::get_DocumentElement()
 
 ### ReturnValue
 
-[XmlElement](../../xmlelement/) الذي يمثل جذر شجرة مستند XML. إذا لم يكن هناك جذر، يتم إرجاع **nullptr**.
+العنصر [XmlElement](../../xmlelement/) الذي يمثل جذر شجرة مستند XML. إذا لم يكن هناك جذر، يتم إرجاع **nullptr**.
 
 ## انظر أيضًا
 

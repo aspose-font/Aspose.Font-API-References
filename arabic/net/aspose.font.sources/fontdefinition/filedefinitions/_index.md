@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.sources/fontdefinition/filedefinitions/
 public FontFileDefinition[] FileDefinitions { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontFileDefinition](../../fontfiledefinition/)
 * class [FontDefinition](../)

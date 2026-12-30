@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_ItalicAngle طريقة"
 linktitle: "get_ItalicAngle"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_ItalicAngle طريقة. يحصل/يضبط ItalicAngle في C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_ItalicAngle طريقة. يحصل على/يضبط ItalicAngle في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_italicangle/

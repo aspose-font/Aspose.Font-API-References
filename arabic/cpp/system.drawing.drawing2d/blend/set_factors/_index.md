@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Blend::set_Factors method"
+title: "طريقة System::Drawing::Drawing2D::Blend::set_Factors"
 linktitle: "set_Factors"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::Blend::set_Factors method. يحدد مصفوفة عوامل المزج للمتدرج في C++."
+description: "طريقة System::Drawing::Drawing2D::Blend::set_Factors. تحدد مصفوفة عوامل المزج للتدرج في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.drawing.drawing2d/blend/set_factors/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/blend/set_factors/
 ## Blend::set_Factors method
 
 
-يضبط المصفوفة التي تحتوي على عوامل الدمج للمتدرج.
+يضبط مصفوفة عوامل المزج للمتدرج.
 
 ```cpp
 void System::Drawing::Drawing2D::Blend::set_Factors(const ArrayPtr<float> &value)
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::Blend::set_Factors(const ArrayPtr<float> &value
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const ArrayPtr\<float\>\& | المصفوفة المراد تعيينها |
+| القيمة | const ArrayPtr\<float\>\& | المصفوفة المراد تعيينها |
 
 ## انظر أيضًا
 

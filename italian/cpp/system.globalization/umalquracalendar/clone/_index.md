@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::UmAlQuraCalendar::Clone"
-linktitle: "Clona"
+title: "System::Globalization::UmAlQuraCalendar::Clone metodo"
+linktitle: "Clone"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::UmAlQuraCalendar::Clone. Informazioni RTTI in C++."
+description: "System::Globalization::UmAlQuraCalendar::Clone metodo. Informazioni RTTI in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.globalization/umalquracalendar/clone/
@@ -23,7 +23,6 @@ Crea una copia dell'oggetto corrente e restituisce un puntatore condiviso a esso
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [UmAlQuraCalendar](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

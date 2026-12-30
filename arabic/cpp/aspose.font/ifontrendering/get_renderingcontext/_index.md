@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontRendering::get_RenderingContext method"
+title: "طريقة Aspose::Font::IFontRendering::get_RenderingContext"
 linktitle: "get_RenderingContext"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::IFontRendering::get_RenderingContext method. سياق عرض الخط في C++."
+description: "طريقة Aspose::Font::IFontRendering::get_RenderingContext. سياق عرض الخط في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font/ifontrendering/get_renderingcontext/

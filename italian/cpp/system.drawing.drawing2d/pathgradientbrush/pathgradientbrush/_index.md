@@ -20,7 +20,7 @@ System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush(const ArrayPtr<
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | punti | const ArrayPtr\<Point\>\& | Un array che contiene i vertici del percorso |
-| wrapMode | WrapMode | Specifica come i riempimenti disegnati da un pennello rappresentato dall'oggetto in fase di creazione devono essere affiancati |
+| wrapMode | WrapMode | Specifica come i riempimenti disegnati da un pennello rappresentato dall'oggetto in fase di creazione devono essere ripetuti |
 
 ## Vedi anche
 
@@ -43,7 +43,7 @@ System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush(const ArrayPtr<
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | punti | const ArrayPtr\<PointF\>\& | Un array che contiene i vertici del percorso |
-| wrapMode | WrapMode | Specifica come i riempimenti disegnati da un pennello rappresentato dall'oggetto in fase di creazione devono essere affiancati |
+| wrapMode | WrapMode | Specifica come i riempimenti disegnati da un pennello rappresentato dall'oggetto in fase di creazione devono essere ripetuti |
 ## Osservazioni
 
 

@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebResponse::get_StatusDescription méthode"
 linktitle: "get_StatusDescription"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::HttpWebResponse::get_StatusDescription méthode. Renvoie la représentation sous forme de chaîne du code d'état en C++."
+description: "System::Net::HttpWebResponse::get_StatusDescription méthode. Retourne la représentation sous forme de chaîne du code d'état en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.net/httpwebresponse/get_statusdescription/

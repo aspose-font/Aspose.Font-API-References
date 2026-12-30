@@ -1,19 +1,19 @@
 ---
-title: "Typedef System::SharedPtr"
+title: "typedef System::SharedPtr"
 linktitle: "SharedPtr"
 second_title: "Aspose.Font pour C++"
-description: "Typedef System::SharedPtr. Alias pour un pointeur intelligent largement utilisé dans la bibliothèque en C++."
+description: "System::SharedPtr typedef. Alias pour un pointeur intelligent largement utilisé dans la bibliothèque en C++."
 type: docs
-weight: 12800
+weight: 14100
 url: /fr/cpp/system/sharedptr/
 ---
 ## SharedPtr typedef
 
 
-Alias pour un pointeur intelligent largement utilisé dans la bibliothèque.
+Alias pour pointeur intelligent largement utilisé dans la bibliothèque.
 
 ```cpp
-using System::SharedPtr =  System::SmartPtr<T0>
+using System::SharedPtr = System::SmartPtr<T0>
 ```
 
 

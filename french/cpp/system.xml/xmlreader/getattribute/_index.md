@@ -2,7 +2,7 @@
 title: "Méthode System::Xml::XmlReader::GetAttribute"
 linktitle: "GetAttribute"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlReader::GetAttribute. Lorsqu'elle est remplacée dans une classe dérivée, elle récupère la valeur de l'attribut avec l'index spécifié en C++."
+description: "Méthode System::Xml::XmlReader::GetAttribute. Lorsqu'elle est remplacée dans une classe dérivée, obtient la valeur de l'attribut avec l'index spécifié en C++."
 type: docs
 weight: 2800
 url: /fr/cpp/system.xml/xmlreader/getattribute/
@@ -34,7 +34,7 @@ La valeur de l'attribut spécifié. Cette méthode ne déplace pas le lecteur.
 ## XmlReader::GetAttribute(String) method
 
 
-Lorsqu'elle est remplacée dans une classe dérivée, elle récupère la valeur de l'attribut avec la valeur [XmlReader::get_Name](../get_name/) spécifiée.
+Lorsqu'elle est remplacée dans une classe dérivée, obtient la valeur de l'attribut avec la valeur [XmlReader::get_Name](../get_name/) spécifiée.
 
 ```cpp
 virtual String System::Xml::XmlReader::GetAttribute(String name)=0
@@ -43,7 +43,7 @@ virtual String System::Xml::XmlReader::GetAttribute(String name)=0
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom qualifié de l'attribut. |
+| nom | Chaîne | Le nom qualifié de l'attribut. |
 
 ### ReturnValue
 
@@ -58,7 +58,7 @@ La valeur de l'attribut spécifié. Si l'attribut n'est pas trouvé ou que la va
 ## XmlReader::GetAttribute(String, String) method
 
 
-Lorsqu'elle est remplacée dans une classe dérivée, elle récupère la valeur de l'attribut avec les valeurs [XmlReader::get_LocalName](../get_localname/) et [XmlReader::get_NamespaceURI](../get_namespaceuri/) spécifiées.
+Lorsqu'elle est remplacée dans une classe dérivée, obtient la valeur de l'attribut avec les valeurs [XmlReader::get_LocalName](../get_localname/) et [XmlReader::get_NamespaceURI](../get_namespaceuri/) spécifiées.
 
 ```cpp
 virtual String System::Xml::XmlReader::GetAttribute(String name, String namespaceURI)=0
@@ -67,8 +67,8 @@ virtual String System::Xml::XmlReader::GetAttribute(String name, String namespac
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom local de l'attribut. |
-| namespaceURI | String | L'URI d'espace de noms de l'attribut. |
+| nom | Chaîne | Le nom local de l'attribut. |
+| namespaceURI | Chaîne | L'URI d'espace de noms de l'attribut. |
 
 ### ReturnValue
 

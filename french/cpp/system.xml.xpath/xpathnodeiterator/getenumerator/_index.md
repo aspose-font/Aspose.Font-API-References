@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XPath::XPathNodeIterator::GetEnumerator"
+title: "System::Xml::XPath::XPathNodeIterator::GetEnumerator method"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XPath::XPathNodeIterator::GetEnumerator. Retourne un objet IEnumerator pour parcourir l'ensemble de nœuds sélectionné en C++."
+description: "System::Xml::XPath::XPathNodeIterator::GetEnumerator method. Retourne un objet IEnumerator pour parcourir l'ensemble de nœuds sélectionné en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.xml.xpath/xpathnodeiterator/getenumerator/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.xpath/xpathnodeiterator/getenumerator/
 ## XPathNodeIterator::GetEnumerator method
 
 
-Renvoie un objet IEnumerator pour itérer à travers l'ensemble de nœuds sélectionné.
+Renvoie un objet IEnumerator pour parcourir l'ensemble de nœuds sélectionné.
 
 ```cpp
 SharedPtr<Collections::Generic::IEnumerator<SharedPtr<XPathNavigator>>> System::Xml::XPath::XPathNodeIterator::GetEnumerator() override

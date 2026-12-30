@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::get_InnerXml method"
+title: "طريقة System::Xml::XmlNode::get_InnerXml"
 linktitle: "get_InnerXml"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlNode::get_InnerXml method. يُرجِع الترميز الذي يمثل فقط العقد الفرعية لهذه العقدة في C++."
+description: "طريقة System::Xml::XmlNode::get_InnerXml. تُرجع الترميز الذي يمثل فقط العقد الفرعية لهذه العقدة في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.xml/xmlnode/get_innerxml/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnode/get_innerxml/
 ## XmlNode::get_InnerXml method
 
 
-يعيد الترميز الذي يمثل فقط العقد الفرعية لهذه العقدة.
+يعيد العلامة التي تمثل فقط العقد الفرعية لهذه العقدة.
 
 ```cpp
 virtual String System::Xml::XmlNode::get_InnerXml()

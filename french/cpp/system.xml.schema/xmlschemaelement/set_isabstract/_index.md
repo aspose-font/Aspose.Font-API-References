@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaelement/set_isabstract/
 ## XmlSchemaElement::set_IsAbstract method
 
 
-Définit des informations indiquant si l'élément peut être utilisé dans un document d'instance.
+Définit les informations indiquant si l'élément peut être utilisé dans un document d'instance.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaElement::set_IsAbstract(bool value)

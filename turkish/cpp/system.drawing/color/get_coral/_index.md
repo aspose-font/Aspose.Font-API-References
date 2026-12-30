@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::get_Coral yöntemi"
+title: "System::Drawing::Color::get_Coral metodu"
 linktitle: "get_Coral"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_Coral yöntemi. C++'ta onaltılık gösterimde ARGB değeri #FFFF7F50 olan bir renk döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_Coral metodu. ARGB değeri onaltılık gösterimde #FFFF7F50 olan bir rengi C++'da döndürür."
 type: docs
 weight: 3800
 url: /tr/cpp/system.drawing/color/get_coral/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Coral()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

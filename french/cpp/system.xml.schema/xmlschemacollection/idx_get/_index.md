@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaCollection::idx_get méthode"
+title: "Méthode System::Xml::Schema::XmlSchemaCollection::idx_get"
 linktitle: "idx_get"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaCollection::idx_get méthode. Retourne le XmlSchema associé à l'URI d'espace de noms fourni en C++."
+description: "Méthode System::Xml::Schema::XmlSchemaCollection::idx_get. Retourne le XmlSchema associé à l'URI d'espace de noms fourni en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.xml.schema/xmlschemacollection/idx_get/
@@ -19,11 +19,11 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::idx_get(const Str
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| ns | const String\& | L'URI d'espace de noms associé au schéma que vous souhaitez retourner. Il s'agit généralement du **targetNamespace** du schéma. |
+| ns | const String\& | L'URI d'espace de noms associé au schéma que vous souhaitez retourner. Ce sera généralement le **targetNamespace** du schéma. |
 
 ### ReturnValue
 
-Le [XmlSchema](../../xmlschema/) associé à l'URI d'espace de noms ; **nullptr** s'il n'existe aucun schéma chargé associé à l'espace de noms donné ou si l'espace de noms est associé à un schéma XDR.
+Le [XmlSchema](../../xmlschema/) associé à l'URI d'espace de noms ; **nullptr** s'il n'existe aucun schéma chargé associé à l'espace de noms fourni ou si l'espace de noms est associé à un schéma XDR.
 
 ## Voir aussi
 

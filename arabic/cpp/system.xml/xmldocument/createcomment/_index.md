@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlDocument::CreateComment"
+title: "System::Xml::XmlDocument::CreateComment طريقة"
 linktitle: "CreateComment"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlDocument::CreateComment. تُنشئ XmlComment يحتوي على البيانات المحددة في C++."
+description: "System::Xml::XmlDocument::CreateComment طريقة. ينشئ XmlComment يحتوي على البيانات المحددة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml/xmldocument/createcomment/
@@ -19,11 +19,11 @@ virtual SharedPtr<XmlComment> System::Xml::XmlDocument::CreateComment(const Stri
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| data | const String\& | محتوى [XmlComment](../../xmlcomment/) الجديد. |
+| data | const String\& | محتوى الـ [XmlComment](../../xmlcomment/) الجديد. |
 
 ### ReturnValue
 
-[XmlComment](../../xmlcomment/) الجديد.
+الـ [XmlComment](../../xmlcomment/) الجديد.
 
 ## انظر أيضًا
 

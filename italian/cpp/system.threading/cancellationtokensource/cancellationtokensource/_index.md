@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Threading::CancellationTokenSource::CancellationTokenSource"
+title: "System::Threading::CancellationTokenSource::CancellationTokenSource costruttore"
 linktitle: "CancellationTokenSource"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Threading::CancellationTokenSource::CancellationTokenSource. Crea un nuovo CancellationTokenSource in C++."
+description: "System::Threading::CancellationTokenSource::CancellationTokenSource costruttore. Costruisce un nuovo CancellationTokenSource in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.threading/cancellationtokensource/cancellationtokensource/
@@ -10,7 +10,7 @@ url: /it/cpp/system.threading/cancellationtokensource/cancellationtokensource/
 ## CancellationTokenSource::CancellationTokenSource constructor
 
 
-Crea un nuovo [CancellationTokenSource](../).
+Costruisce un nuovo [CancellationTokenSource](../).
 
 ```cpp
 System::Threading::CancellationTokenSource::CancellationTokenSource()

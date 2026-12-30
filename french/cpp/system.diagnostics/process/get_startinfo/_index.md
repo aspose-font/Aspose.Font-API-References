@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::Process::get_StartInfo méthode"
+title: "méthode System::Diagnostics::Process::get_StartInfo"
 linktitle: "get_StartInfo"
 second_title: "Aspose.Font pour C++"
-description: "System::Diagnostics::Process::get_StartInfo méthode. Obtient les informations de démarrage du processus en C++."
+description: "méthode System::Diagnostics::Process::get_StartInfo. Obtient les informations de démarrage du processus en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.diagnostics/process/get_startinfo/

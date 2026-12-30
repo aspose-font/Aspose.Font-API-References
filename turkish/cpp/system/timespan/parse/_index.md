@@ -1,8 +1,8 @@
 ---
-title: "System::TimeSpan::Parse metodu"
-linktitle: "Ayrıştır"
-second_title: "Aspose.Font için C++"
-description: "System::TimeSpan::Parse metodu. Dizeyi eşdeğer TimeSpan nesnesine C++'da dönüştürür."
+title: "System::TimeSpan::Parse yöntemi"
+linktitle: "Parse"
+second_title: "Aspose.Font C++ için"
+description: "System::TimeSpan::Parse yöntemi. Dizeyi C++ içinde eşdeğer TimeSpan nesnesine dönüştürür."
 type: docs
 weight: 4200
 url: /tr/cpp/system/timespan/parse/
@@ -27,7 +27,6 @@ Dizeye karşılık gelen zaman aralığı.
 
 ## Ayrıca Bakınız
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
@@ -43,7 +42,6 @@ static TimeSpan System::TimeSpan::Parse(const String &input, const SharedPtr<Glo
 
 ## Ayrıca Bakınız
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
@@ -61,7 +59,6 @@ static TimeSpan System::TimeSpan::Parse(const String &input, const SharedPtr<Glo
 
 ## Ayrıca Bakınız
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
@@ -89,7 +86,6 @@ Dizeye karşılık gelen zaman aralığı.
 
 ## Ayrıca Bakınız
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
@@ -107,7 +103,6 @@ static TimeSpan System::TimeSpan::Parse(const String &input, std::nullptr_t)
 
 ## Ayrıca Bakınız
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Class [TimeSpan](../)
 * Namespace [System](../../)

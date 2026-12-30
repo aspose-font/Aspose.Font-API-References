@@ -10,7 +10,7 @@ url: /de/cpp/system/smartptr/getpointer/
 ## SmartPtr::GetPointer method
 
 
-Gibt das referenzierte Objekt (falls vorhanden) oder nullptr zurück. Gleich wie [get()](../get/).
+Gibt das referenzierte Objekt (falls vorhanden) oder nullptr zurück. Entspricht [get()](../get/).
 
 ```cpp
 Pointee_ * System::SmartPtr<T>::GetPointer() const

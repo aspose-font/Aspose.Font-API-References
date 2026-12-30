@@ -1,16 +1,16 @@
 ---
 title: "System::IComparable sınıfı"
 linktitle: "IComparable"
-second_title: "Aspose.Font için C++"
-description: "System::IComparable sınıfı. İki nesneyi karşılaştıran bir yöntem tanımlar. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu türün örneğini yığıt üzerinde veya new operatörüyle oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr göstericisine sarın ve bu göstericiyi C++'ta fonksiyonlara argüman olarak geçirin."
+second_title: "Aspose.Font C++ için"
+description: "System::IComparable sınıfı. İki nesneyi karşılaştıran bir yöntem tanımlar. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tür bir örneği yığına (stack) ya da operator new ile asla oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirmek için kullanın."
 type: docs
-weight: 3300
+weight: 3600
 url: /tr/cpp/system/icomparable/
 ---
 ## IComparable class
 
 
-İki nesneyi karşılaştıran bir yöntem tanımlar. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../makeobject/) işlevi kullanılarak ayrılmalıdır. Bu türün örneğini yığıt üzerinde veya new operatörüyle oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../smartptr/) göstericisine sarın ve bu göstericiyi fonksiyonlara argüman olarak geçirin.
+İki nesneyi karşılaştıran bir yöntem tanımlar. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tür bir örneği yığına (stack) ya da operator new ile asla oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirmek için kullanın.
 
 ```cpp
 template<typename T>class IComparable : public virtual System::Object
@@ -19,12 +19,12 @@ template<typename T>class IComparable : public virtual System::Object
 
 | Parametre | Açıklama |
 | --- | --- |
-| T | Mevcut nesnenin karşılaştırıldığı nesnelerin türü |
+| T | Geçerli nesnenin karşılaştırıldığı nesnelerin türü |
 ## Yöntemler
 
 | Yöntem | Açıklama |
 | --- | --- |
-| virtual [CompareTo](./compareto/)(T) | Mevcut nesneyi belirtilen nesneyle karşılaştırır. |
+| virtual [CompareTo](./compareto/)(T) | Geçerli nesneyi belirtilen nesneyle karşılaştırır. |
 
 ## Ayrıca Bakınız
 

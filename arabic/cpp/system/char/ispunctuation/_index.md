@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Char::IsPunctuation"
+title: "System::Char::IsPunctuation طريقة"
 linktitle: "IsPunctuation"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Char::IsPunctuation. تحدد ما إذا كان الحرف المحدد مصنفًا كحرف علامات ترقيم في C++."
+description: "System::Char::IsPunctuation طريقة. يحدد ما إذا كان الحرف المحدد مصنفًا كحرف علامات ترقيم في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system/char/ispunctuation/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/char/ispunctuation/
 ## Char::IsPunctuation(char_t) method
 
 
-يحدد ما إذا كان الحرف المحدد يُصنَّف كحرف علامات ترقيم.
+يحدد ما إذا كان الحرف المحدد يُصنّف كحرف علامات ترقيم.
 
 ```cpp
 static bool System::Char::IsPunctuation(char_t c)
@@ -33,7 +33,7 @@ static bool System::Char::IsPunctuation(char_t c)
 ## Char::IsPunctuation(const char_t *, int) method
 
 
-يحدد ما إذا كان الحرف في الفهرس المحدد في المخزن المؤقت للحروف المحدد يُصنَّف كحرف علامات ترقيم.
+يحدد ما إذا كان الحرف في الفهرس المحدد داخل مخزن الأحرف المحدد يُصنّف كحرف علامات ترقيم.
 
 ```cpp
 static bool System::Char::IsPunctuation(const char_t *str, int idx)
@@ -47,7 +47,7 @@ static bool System::Char::IsPunctuation(const char_t *str, int idx)
 
 ### ReturnValue
 
-صحيح إذا كان الحرف عند الفهرس المحدد حرفًا من علامات الترقيم، وإلا - خطأ
+صحيح إذا كان الحرف في الفهرس المحدد حرفًا من علامات الترقيم، وإلا - خطأ
 
 ## انظر أيضًا
 

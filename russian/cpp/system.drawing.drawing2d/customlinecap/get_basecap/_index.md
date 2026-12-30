@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::CustomLineCap::get_BaseCap метод"
 linktitle: "get_BaseCap"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Drawing2D::CustomLineCap::get_BaseCap метод. Возвращает базовый line cap, из которого создаётся эта пользовательская крышка, в C++."
+description: "System::Drawing::Drawing2D::CustomLineCap::get_BaseCap метод. Возвращает базовую line cap, из которой создаётся эта пользовательская крышка, в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.drawing.drawing2d/customlinecap/get_basecap/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/customlinecap/get_basecap/
 ## CustomLineCap::get_BaseCap method
 
 
-Возвращает базовый конечный элемент линии, из которого создан этот пользовательский элемент.
+Возвращает базовое окончание линии, из которого создан этот пользовательский тип.
 
 ```cpp
 LineCap System::Drawing::Drawing2D::CustomLineCap::get_BaseCap() const

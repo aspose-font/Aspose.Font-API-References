@@ -1,16 +1,16 @@
 ---
 title: "System::Runtime::InteropServices::Marshal::PtrToStringUni yöntemi"
 linktitle: "PtrToStringUni"
-second_title: "Aspose.Font için C++"
-description: "System::Runtime::InteropServices::Marshal::PtrToStringUni yöntemi. C++'ta yönetilmeyen sıfır sonlandırmalı unicode dizesinden yönetilen String oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::Runtime::InteropServices::Marshal::PtrToStringUni yöntemi. C++'ta yönetilmeyen sıfır sonlandırmalı Unicode-dizeden yönetilen String oluşturur."
 type: docs
-weight: 700
+weight: 800
 url: /tr/cpp/system.runtime.interopservices/marshal/ptrtostringuni/
 ---
 ## Marshal::PtrToStringUni(IntPtr) method
 
 
-Yönetilmeyen sıfır sonlandırmalı unicode dizesinden yönetilen [String](../../../system/string/) oluşturur.
+Yönetilen bir [String](../../../system/string/) oluşturur, yönetilmeyen sıfır sonlandırmalı Unicode dizesinden.
 
 ```cpp
 static String System::Runtime::InteropServices::Marshal::PtrToStringUni(IntPtr ptr)
@@ -34,7 +34,7 @@ Yönetilen bir dize.
 ## Marshal::PtrToStringUni(IntPtr, int) method
 
 
-Yönetilmeyen unicode dizesinden yönetilen [String](../../../system/string/) oluşturur.
+Yönetilen bir [String](../../../system/string/) oluşturur, yönetilmeyen Unicode dizesinden.
 
 ```cpp
 static String System::Runtime::InteropServices::Marshal::PtrToStringUni(IntPtr ptr, int length)

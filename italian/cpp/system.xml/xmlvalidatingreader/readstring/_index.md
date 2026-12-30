@@ -2,7 +2,7 @@
 title: "System::Xml::XmlValidatingReader::ReadString metodo"
 linktitle: "ReadString"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlValidatingReader::ReadString metodo. Legge il contenuto di un elemento o di un nodo di testo come stringa in C++."
+description: "System::Xml::XmlValidatingReader::ReadString metodo. Legge il contenuto di un elemento o nodo di testo come stringa in C++."
 type: docs
 weight: 4500
 url: /it/cpp/system.xml/xmlvalidatingreader/readstring/

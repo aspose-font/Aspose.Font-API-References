@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPHostEntry::set_AddressList метод"
+title: "Метод System::Net::IPHostEntry::set_AddressList"
 linktitle: "set_AddressList"
 second_title: "Aspose.Font для C++"
-description: "System::Net::IPHostEntry::set_AddressList метод. Устанавливает коллекцию IP‑адресов хоста в C++."
+description: "Метод System::Net::IPHostEntry::set_AddressList. Устанавливает коллекцию IP‑адресов узла в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.net/iphostentry/set_addresslist/
@@ -19,7 +19,7 @@ void System::Net::IPHostEntry::set_AddressList(System::ArrayPtr<System::SharedPt
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::ArrayPtr\<System::SharedPtr\<IPAddress\>\> | Коллекция IP‑адресов, которую необходимо установить. |
+| value | System::ArrayPtr\<System::SharedPtr\<IPAddress\>\> | Коллекция IP‑адресов, которую необходимо установить. |
 
 ## См. также
 

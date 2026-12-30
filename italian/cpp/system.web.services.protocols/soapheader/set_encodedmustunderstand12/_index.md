@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services.protocols/soapheader/set_encodedmustunderstand1
 ## SoapHeader::set_EncodedMustUnderstand12 method
 
 
-Imposta un valore dell'attributo 'mustUnderstand' quando viene utilizzata la versione 1.2 di SOAP.
+Imposta il valore dell'attributo 'mustUnderstand' quando viene utilizzata la versione 1.2 di SOAP.
 
 ```cpp
 void System::Web::Services::Protocols::SoapHeader::set_EncodedMustUnderstand12(String value)

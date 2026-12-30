@@ -1,9 +1,9 @@
 ---
 title: "UnicodePlatformSpecificId"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar unicode-plattformspecifik enumeration."
+description: "Representerar unicode-plattformsspecifik uppräkning."
 type: docs
-weight: 143
+weight: 155
 url: /sv/java/com.aspose.font/unicodeplatformspecificid/
 ---
 **Inheritance:**
@@ -12,16 +12,16 @@ java.lang.Object, java.lang.Enum
 public enum UnicodePlatformSpecificId extends Enum<UnicodePlatformSpecificId>
 ```
 
-Representerar unicode-plattformspecifik enumeration.
+Representerar unicode-plattformsspecifik uppräkning.
 ## Fält
 
 | Fält | Beskrivning |
 | --- | --- |
 | [Default](#Default) | Värde 0 Standardsemantik (Unicode 1.0). |
-| [ISO10646_1993](#ISO10646-1993) | Värde 2 ISO 10646 1993 semantik (föråldrad). |
-| [Unicode1_1](#Unicode1-1) | Värde 1 Unicode 1.1 semantik. |
+| [ISO10646_1993](#ISO10646-1993) | Värde 2 ISO 10646 1993-semantik (föråldrad). |
+| [Unicode1_1](#Unicode1-1) | Värde 1 Unicode 1.1-semantik. |
 | [Unicode2_0](#Unicode2-0) | Värde 3 Unicode 2.0 eller senare semantik. |
-| [Unicode2_0_Full](#Unicode2-0-Full) | Värde 4 Unicode 2.0 och framåt semantik (icke-BMP-tecken tillåtna), Unicode full repertoar. |
+| [Unicode2_0_Full](#Unicode2-0-Full) | Värde 4 Unicode 2.0 och framåt semantik (icke-BMP-tecken tillåtna), Unicode fulla repertoaren. |
 ## Metoder
 
 | Metod | Beskrivning |
@@ -57,7 +57,7 @@ public static final UnicodePlatformSpecificId ISO10646_1993
 ```
 
 
-Värde 2 ISO 10646 1993 semantik (föråldrad).
+Värde 2 ISO 10646 1993-semantik (föråldrad).
 
 ### Unicode1_1 {#Unicode1-1}
 ```
@@ -65,7 +65,7 @@ public static final UnicodePlatformSpecificId Unicode1_1
 ```
 
 
-Värde 1 Unicode 1.1 semantik.
+Värde 1 Unicode 1.1-semantik.
 
 ### Unicode2_0 {#Unicode2-0}
 ```
@@ -81,7 +81,7 @@ public static final UnicodePlatformSpecificId Unicode2_0_Full
 ```
 
 
-Värde 4 Unicode 2.0 och framåt semantik (icke-BMP-tecken tillåtna), Unicode full repertoar.
+Värde 4 Unicode 2.0 och framåt semantik (icke-BMP-tecken tillåtna), Unicode fulla repertoaren.
 
 ### <T>valueOf(Class<T> arg0, String arg1) {#-T-valueOf-java.lang.Class-T--java.lang.String-}
 ```

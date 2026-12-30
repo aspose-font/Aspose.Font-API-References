@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Pens::get_Moccasin"
+title: "System::Drawing::Pens::get_Moccasin metodo"
 linktitle: "get_Moccasin"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Pens::get_Moccasin. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFE4B5 in C++."
+description: "System::Drawing::Pens::get_Moccasin metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFE4B5 in C++."
 type: docs
 weight: 9400
 url: /it/cpp/system.drawing/pens/get_moccasin/

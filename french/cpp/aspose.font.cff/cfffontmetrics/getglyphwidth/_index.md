@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffFontMetrics::GetGlyphWidth méthode"
+title: "Méthode Aspose::Font::Cff::CffFontMetrics::GetGlyphWidth"
 linktitle: "GetGlyphWidth"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Cff::CffFontMetrics::GetGlyphWidth méthode. Retourne la largeur du glyphe. Peut être remplacée par des héritiers d'encodage de Font spécifiques en C++."
+description: "Méthode Aspose::Font::Cff::CffFontMetrics::GetGlyphWidth. Retourne la largeur du glyphe. Peut être remplacée par des héritiers d'encodage de Font spécifiques en C++."
 type: docs
 weight: 700
 url: /fr/cpp/aspose.font.cff/cfffontmetrics/getglyphwidth/
@@ -10,16 +10,16 @@ url: /fr/cpp/aspose.font.cff/cfffontmetrics/getglyphwidth/
 ## CffFontMetrics::GetGlyphWidth method
 
 
-Retourne la largeur du glyphe. Peut être remplacée par des héritiers d'encodage de [Font](../../../aspose.font/font/) spécifiques.
+Retourne la largeur du glyphe. Peut être remplacée par des héritiers d'encodage spécifiques du [Font](../../../aspose.font/font/).
 
 ```cpp
-double Aspose::Font::Cff::CffFontMetrics::GetGlyphWidth(System::SharedPtr<Glyphs::GlyphId> glyphId) override
+double Aspose::Font::Cff::CffFontMetrics::GetGlyphWidth(const System::SharedPtr<Glyphs::GlyphId> &glyphId) override
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| idGlyph | System::SharedPtr\<Glyphs::GlyphId\> | Identifiant du glyphe. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Identifiant du glyphe. |
 
 ### ReturnValue
 

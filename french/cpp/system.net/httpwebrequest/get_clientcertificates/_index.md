@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebRequest::get_ClientCertificates méthode"
-linktitle: "obtenir_ClientCertificates"
+title: "Méthode System::Net::HttpWebRequest::get_ClientCertificates"
+linktitle: "get_ClientCertificates"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::HttpWebRequest::get_ClientCertificates méthode. Obtient la collection des certificats associés à la requête actuelle en C++."
+description: "Méthode System::Net::HttpWebRequest::get_ClientCertificates. Obtient la collection des certificats associés à la requête en cours en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.net/httpwebrequest/get_clientcertificates/
@@ -19,7 +19,7 @@ virtual System::SharedPtr<System::Security::Cryptography::X509Certificates::X509
 
 ### ReturnValue
 
-La collection des certificats associés à la requête actuelle.
+La collection des certificats associés à la requête en cours.
 
 ## Voir aussi
 

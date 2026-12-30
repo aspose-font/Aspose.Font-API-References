@@ -1,8 +1,8 @@
 ---
-title: "Méthode GetEra de System::Globalization::JapaneseCalendar"
+title: "Méthode System::Globalization::JapaneseCalendar::GetEra"
 linktitle: "GetEra"
 second_title: "Aspose.Font pour C++"
-description: "Méthode GetEra de System::Globalization::JapaneseCalendar. Obtient l'ère pour le point temporel spécifié en C++."
+description: "Méthode System::Globalization::JapaneseCalendar::GetEra. Obtient l'ère pour le point temporel spécifié en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.globalization/japanesecalendar/getera/

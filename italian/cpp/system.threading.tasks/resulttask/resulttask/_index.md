@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::ResultTask::ResultTask costruttore"
 linktitle: "ResultTask"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::Tasks::ResultTask::ResultTask costruttore. Implementazione interna. Non destinato al codice utente in C++."
+description: "System::Threading::Tasks::ResultTask::ResultTask costruttore. Implementazione interna. Non per codice utente in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.threading.tasks/resulttask/resulttask/
@@ -28,7 +28,7 @@ Costruttore interno per creare task di risultato non inizializzati
 ## ResultTask::ResultTask(const Func\<T\>\&) constructor
 
 
-Crea un [ResultTask](../) con una funzione che restituisce un valore.
+Costruisce un [ResultTask](../) con una funzione che restituisce un valore.
 
 ```cpp
 System::Threading::Tasks::ResultTask<T>::ResultTask(const Func<T> &function)

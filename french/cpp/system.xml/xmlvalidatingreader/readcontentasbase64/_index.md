@@ -2,7 +2,7 @@
 title: "System::Xml::XmlValidatingReader::ReadContentAsBase64 méthode"
 linktitle: "ReadContentAsBase64"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlValidatingReader::ReadContentAsBase64 method. Lit le contenu et renvoie les octets binaires décodés en Base64 en C++."
+description: "System::Xml::XmlValidatingReader::ReadContentAsBase64 méthode. Lit le contenu et renvoie les octets binaires décodés en Base64 en C++."
 type: docs
 weight: 4100
 url: /fr/cpp/system.xml/xmlvalidatingreader/readcontentasbase64/

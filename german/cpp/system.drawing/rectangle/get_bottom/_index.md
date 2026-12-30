@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/rectangle/get_bottom/
 ## Rectangle::get_Bottom method
 
 
-Gibt die y‑Koordinate der unteren Kante des durch das aktuelle Objekt dargestellten Rechtecks zurück.
+Gibt die y‑Koordinate der unteren Kante des vom aktuellen Objekt dargestellten Rechtecks zurück.
 
 ```cpp
 int System::Drawing::Rectangle::get_Bottom() const

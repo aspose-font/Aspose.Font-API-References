@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Security::Cryptography::RSA::SignData"
+title: "System::Security::Cryptography::RSA::SignData method"
 linktitle: "SignData"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::Cryptography::RSA::SignData. Вычисляет хеш‑значение указанного массива данных, используя указанный алгоритм хеширования и заполнение, и подписывает результат в C++."
+description: "System::Security::Cryptography::RSA::SignData method. Вычисляет хеш-значение указанного массива данных с использованием указанного алгоритма хеширования и заполнения, а затем подписывает результат в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.security.cryptography/rsa/signdata/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography/rsa/signdata/
 ## RSA::SignData(const ByteArrayPtr\&, const HashAlgorithmName\&, const SharedPtr\<RSASignaturePadding\>\&) method
 
 
-Вычисляет хеш-значение указанного массива данных, используя указанный хеш-алгоритм и заполнение, и подписывает результат.
+Вычисляет хеш-значение указанного массива данных, используя указанный алгоритм хеширования и заполнение, и подписывает результат.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::RSA::SignData(const ByteArrayPtr &data, const HashAlgorithmName &hash_algorithm, const SharedPtr<RSASignaturePadding> &padding)
@@ -21,7 +21,7 @@ ByteArrayPtr System::Security::Cryptography::RSA::SignData(const ByteArrayPtr &d
 | --- | --- | --- |
 | данные | const ByteArrayPtr\& | Входной массив данных. |
 | hash_algorithm | const HashAlgorithmName\& | Алгоритм хеширования. |
-| padding | const SharedPtr\<RSASignaturePadding\>\& | Режим заполнения. Возвращает подпись [RSA](../) для входных данных. |
+| padding | const SharedPtr\<RSASignaturePadding\>\& | Режим заполнения. возвращает подпись [RSA](../) для входных данных. |
 
 ## См. также
 
@@ -34,7 +34,7 @@ ByteArrayPtr System::Security::Cryptography::RSA::SignData(const ByteArrayPtr &d
 ## RSA::SignData(const ByteArrayPtr\&, int32_t, int32_t, const HashAlgorithmName\&, const SharedPtr\<RSASignaturePadding\>\&) method
 
 
-Вычисляет хеш-значение указанного массива данных, используя указанный хеш-алгоритм и заполнение, и подписывает результат.
+Вычисляет хеш-значение указанного массива данных, используя указанный алгоритм хеширования и заполнение, и подписывает результат.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::RSA::SignData(const ByteArrayPtr &data, int32_t offset, int32_t count, const HashAlgorithmName &hash_algorithm, const SharedPtr<RSASignaturePadding> &padding)
@@ -47,7 +47,7 @@ ByteArrayPtr System::Security::Cryptography::RSA::SignData(const ByteArrayPtr &d
 | смещение | int32_t | Смещение в **data**. |
 | count | int32_t | Количество байтов, используемых в качестве входных данных. |
 | hash_algorithm | const HashAlgorithmName\& | Алгоритм хеширования. |
-| padding | const SharedPtr\<RSASignaturePadding\>\& | Режим заполнения. Возвращает подпись [RSA](../) для входных данных. |
+| padding | const SharedPtr\<RSASignaturePadding\>\& | Режим заполнения. возвращает подпись [RSA](../) для входных данных. |
 
 ## См. также
 
@@ -71,7 +71,7 @@ ByteArrayPtr System::Security::Cryptography::RSA::SignData(const StreamPtr &stre
 | --- | --- | --- |
 | поток | const StreamPtr\& | Бинарный поток. |
 | hash_algorithm | const HashAlgorithmName\& | Алгоритм хеширования. |
-| padding | const SharedPtr\<RSASignaturePadding\>\& | Режим заполнения. Возвращает подпись [RSA](../) для входных данных. |
+| padding | const SharedPtr\<RSASignaturePadding\>\& | Режим заполнения. возвращает подпись [RSA](../) для входных данных. |
 
 ## См. также
 

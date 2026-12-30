@@ -1,8 +1,8 @@
 ---
 title: "System::IO::TextWriter::WriteLine yöntemi"
 linktitle: "WriteLine"
-second_title: "Aspose.Font için C++"
-description: "System::IO::TextWriter::WriteLine yöntemi. C++'ta akışa satır sonlandırıcı karakterler yazar."
+second_title: "Aspose.Font C++ için"
+description: "System::IO::TextWriter::WriteLine yöntemi. C++'da satır sonu karakterlerini akışa yazar."
 type: docs
 weight: 1000
 url: /tr/cpp/system.io/textwriter/writeline/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.io/textwriter/writeline/
 ## TextWriter::WriteLine() method
 
 
-Satır sonlandırıcı karakterlerini akışa yazar.
+Satır sonu karakterlerini akışa yazar.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine()
@@ -24,7 +24,7 @@ virtual void System::IO::TextWriter::WriteLine()
 ## TextWriter::WriteLine(bool) method
 
 
-Belirtilen boolean değerinin dize temsilini ve ardından satır sonlandırıcı karakterlerini akışa yazar.
+Belirtilen boolean değerinin dize temsilini, ardından satır sonu karakterlerini akışa yazar.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(bool value)
@@ -33,7 +33,7 @@ virtual void System::IO::TextWriter::WriteLine(bool value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | bool | Yazılacak değer |
+| value | bool | Yazılacak değer |
 
 ## Ayrıca Bakınız
 
@@ -43,7 +43,7 @@ virtual void System::IO::TextWriter::WriteLine(bool value)
 ## TextWriter::WriteLine(char_t) method
 
 
-Belirtilen karakteri ve ardından satır sonlandırıcı karakterlerini akışa yazar.
+Belirtilen karakteri, ardından satır sonu karakterlerini akışa yazar.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(char_t value)
@@ -52,7 +52,7 @@ virtual void System::IO::TextWriter::WriteLine(char_t value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | char_t | Yazılacak değer |
+| value | char_t | Yazılacak değer |
 
 ## Ayrıca Bakınız
 
@@ -62,7 +62,7 @@ virtual void System::IO::TextWriter::WriteLine(char_t value)
 ## TextWriter::WriteLine(const ArrayPtr\<char_t\>\&) method
 
 
-Belirtilen diziden tüm karakterleri, satır sonlandırma karakterleriyle birlikte akışa yazar.
+Belirtilen diziden tüm karakterleri, ardından satır sonu karakterlerini akışa yazar.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(const ArrayPtr<char_t> &buffer)
@@ -71,7 +71,7 @@ virtual void System::IO::TextWriter::WriteLine(const ArrayPtr<char_t> &buffer)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Yazılacak karakterleri içeren dizi |
+| tampon | const ArrayPtr\<char_t\>\& | Yazılacak karakterleri içeren dizi |
 
 ## Ayrıca Bakınız
 
@@ -82,7 +82,7 @@ virtual void System::IO::TextWriter::WriteLine(const ArrayPtr<char_t> &buffer)
 ## TextWriter::WriteLine(const ArrayPtr\<char_t\>\&, int32_t, int32_t) method
 
 
-Belirtilen karakter dizisinden belirtilen UTF-16 karakter alt aralığını, satır sonlandırma karakterleriyle birlikte akışa yazar.
+Belirtilen karakter dizisinden UTF-16 karakterlerinin belirtilen alt aralığını, ardından satır sonu karakterlerini akışa yazar.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(const ArrayPtr<char_t> &buffer, int32_t index, int32_t count)
@@ -91,9 +91,9 @@ virtual void System::IO::TextWriter::WriteLine(const ArrayPtr<char_t> &buffer, i
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Yazılacak karakterleri içeren dizi |
-| indeks | int32_t | Yazılacak alt aralığın başladığı **buffer** içindeki 0 tabanlı indeks |
-| count | int32_t | Yazılacak alt aralıktaki karakter sayısı; -1, alt aralığın **buffer** dizisinin bittiği yerde sona erdiğini belirtir |
+| tampon | const ArrayPtr\<char_t\>\& | Yazılacak karakterleri içeren dizi |
+| indeks | int32_t | Yazılacak alt aralığın başladığı **buffer** içindeki öğenin 0 tabanlı indeksi |
+| sayım | int32_t | Yazılacak alt aralıktaki karakter sayısı; -1, alt aralığın **buffer** dizisinin sonuna kadar sürdüğünü belirtir |
 
 ## Ayrıca Bakınız
 
@@ -104,7 +104,7 @@ virtual void System::IO::TextWriter::WriteLine(const ArrayPtr<char_t> &buffer, i
 ## TextWriter::WriteLine(const char_t *) method
 
 
-Belirtilen C dizesini, satır sonlandırma karakterleriyle birlikte akışa yazar.
+Belirtilen c-dizgisini, ardından satır sonu karakterlerini akışa yazar.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(const char_t *value)
@@ -113,7 +113,7 @@ virtual void System::IO::TextWriter::WriteLine(const char_t *value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const char_t * | Yazılacak c-string |
+| value | const char_t * | Yazılacak c-dizgisi |
 
 ## Ayrıca Bakınız
 
@@ -123,7 +123,7 @@ virtual void System::IO::TextWriter::WriteLine(const char_t *value)
 ## TextWriter::WriteLine(const SharedPtr\<Object\>\&) method
 
 
-Belirtilen nesnenin dize temsilini ve ardından satır sonlandırıcı karakterlerini akışa yazar.
+Belirtilen nesnenin dize temsilini, ardından satır sonu karakterlerini akışa yazar.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(const SharedPtr<Object> &value)
@@ -132,19 +132,18 @@ virtual void System::IO::TextWriter::WriteLine(const SharedPtr<Object> &value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const SharedPtr\<Object\>\& | Yazılacak nesne |
+| value | const SharedPtr\<Object\>\& | Yazılacak nesne |
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TextWriter](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TextWriter::WriteLine(const String\&, const TArgs\&...) method
 
 
-Belirtilen değerleri, belirtilen biçime göre biçimlendirerek, satır sonlandırma karakterleriyle birlikte akışa yazar.
+Belirtilen formatta biçimlendirilmiş belirtilen değerleri, ardından satır sonu karakterlerini akışa yazar.
 
 ```cpp
 template<class...> void System::IO::TextWriter::WriteLine(const String &format, const TArgs &... args)
@@ -153,7 +152,7 @@ template<class...> void System::IO::TextWriter::WriteLine(const String &format, 
 
 | Parametre | Açıklama |
 | --- | --- |
-| TArgs | Yazılacak değer türlerinin listesi |
+| TArgs | Yazılacak değerlerin tip listesi |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
@@ -169,7 +168,7 @@ template<class...> void System::IO::TextWriter::WriteLine(const String &format, 
 ## TextWriter::WriteLine(const String\&) method
 
 
-Belirtilen dizeyi ve ardından satır sonlandırıcı karakterlerini akışa yazar.
+Belirtilen dizeyi, ardından satır sonu karakterlerini akışa yazar.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(const String &value)
@@ -178,7 +177,7 @@ virtual void System::IO::TextWriter::WriteLine(const String &value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const String\& | Yazılacak dize |
+| value | const String\& | Yazılacak dize |
 
 ## Ayrıca Bakınız
 
@@ -189,7 +188,7 @@ virtual void System::IO::TextWriter::WriteLine(const String &value)
 ## TextWriter::WriteLine(const TypeInfo\&) method
 
 
-Belirtilen [TypeInfo](../../../system/typeinfo/) nesnesinin dize temsilini, satır sonu karakterlerini takiben akışa yazar.
+Belirtilen [TypeInfo](../../../system/typeinfo/) nesnesinin dize temsilini, satır sonu karakterleriyle birlikte akışa yazar.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(const TypeInfo &value)
@@ -198,7 +197,7 @@ virtual void System::IO::TextWriter::WriteLine(const TypeInfo &value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | const TypeInfo\& | Yazılacak nesne |
+| value | const TypeInfo\& | Yazılacak nesne |
 
 ## Ayrıca Bakınız
 
@@ -209,7 +208,7 @@ virtual void System::IO::TextWriter::WriteLine(const TypeInfo &value)
 ## TextWriter::WriteLine(Decimal) method
 
 
-Belirtilen [Decimal](../../../system/decimal/) nesnesinin dize temsilini, satır sonu karakterlerini takiben akışa yazar.
+Belirtilen [Decimal](../../../system/decimal/) nesnesinin dize temsilini, satır sonu karakterleriyle birlikte akışa yazar.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(Decimal value)
@@ -218,7 +217,7 @@ virtual void System::IO::TextWriter::WriteLine(Decimal value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | Decimal | Yazılacak nesne |
+| value | Decimal | Yazılacak nesne |
 
 ## Ayrıca Bakınız
 
@@ -229,7 +228,7 @@ virtual void System::IO::TextWriter::WriteLine(Decimal value)
 ## TextWriter::WriteLine(double) method
 
 
-Belirtilen çift duyarlıklı kayan nokta değerinin dize temsilini ve ardından satır sonlandırıcı karakterlerini akışa yazar.
+Belirtilen çift duyarlıklı kayan nokta değerinin dize temsilini, satır sonu karakterleriyle birlikte akışa yazar.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(double value)
@@ -238,7 +237,7 @@ virtual void System::IO::TextWriter::WriteLine(double value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | double | Yazılacak değer |
+| value | double | Yazılacak değer |
 
 ## Ayrıca Bakınız
 
@@ -248,7 +247,7 @@ virtual void System::IO::TextWriter::WriteLine(double value)
 ## TextWriter::WriteLine(float) method
 
 
-Belirtilen tek duyarlıklı kayan nokta değerinin dize temsilini ve ardından satır sonlandırıcı karakterlerini akışa yazar.
+Belirtilen tek duyarlıklı kayan nokta değerinin dize temsilini, satır sonu karakterleriyle birlikte akışa yazar.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(float value)
@@ -257,7 +256,7 @@ virtual void System::IO::TextWriter::WriteLine(float value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | float | Yazılacak değer |
+| value | float | Yazılacak değer |
 
 ## Ayrıca Bakınız
 
@@ -267,7 +266,7 @@ virtual void System::IO::TextWriter::WriteLine(float value)
 ## TextWriter::WriteLine(int) method
 
 
-Belirtilen 32-bit tam sayı değerinin dize temsilini ve ardından satır sonlandırıcı karakterlerini akışa yazar.
+Belirtilen 32-bit tam sayı değerinin dize temsilini, satır sonu karakterleriyle birlikte akışa yazar.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(int value)
@@ -276,7 +275,7 @@ virtual void System::IO::TextWriter::WriteLine(int value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | int | Yazılacak değer |
+| value | int | Yazılacak değer |
 
 ## Ayrıca Bakınız
 
@@ -286,7 +285,7 @@ virtual void System::IO::TextWriter::WriteLine(int value)
 ## TextWriter::WriteLine(int64_t) method
 
 
-Belirtilen 64-bit tam sayı değerinin dize temsilini ve ardından satır sonlandırıcı karakterlerini akışa yazar.
+Belirtilen 64-bit tam sayı değerinin dize temsilini, satır sonu karakterleriyle birlikte akışa yazar.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(int64_t value)
@@ -295,7 +294,7 @@ virtual void System::IO::TextWriter::WriteLine(int64_t value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | int64_t | Yazılacak değer |
+| value | int64_t | Yazılacak değer |
 
 ## Ayrıca Bakınız
 
@@ -305,7 +304,7 @@ virtual void System::IO::TextWriter::WriteLine(int64_t value)
 ## TextWriter::WriteLine(uint32_t) method
 
 
-Belirtilen işaretsiz 32-bit tam sayı değerinin dize temsilini ve ardından satır sonlandırıcı karakterlerini akışa yazar.
+Belirtilen işaretsiz 32-bit tam sayı değerinin dize temsilini, satır sonu karakterleriyle birlikte akışa yazar.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(uint32_t value)
@@ -314,7 +313,7 @@ virtual void System::IO::TextWriter::WriteLine(uint32_t value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | uint32_t | Yazılacak değer |
+| value | uint32_t | Yazılacak değer |
 
 ## Ayrıca Bakınız
 
@@ -324,7 +323,7 @@ virtual void System::IO::TextWriter::WriteLine(uint32_t value)
 ## TextWriter::WriteLine(uint64_t) method
 
 
-Belirtilen işaretsiz 64-bit tam sayı değerinin dize temsilini, satır sonlandırma karakterleriyle birlikte akışa yazar.
+Belirtilen işaretsiz 64-bit tam sayı değerinin dize temsilini, satır sonu karakterleriyle birlikte akışa yazar.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(uint64_t value)
@@ -333,7 +332,7 @@ virtual void System::IO::TextWriter::WriteLine(uint64_t value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | uint64_t | Yazılacak değer |
+| value | uint64_t | Yazılacak değer |
 
 ## Ayrıca Bakınız
 

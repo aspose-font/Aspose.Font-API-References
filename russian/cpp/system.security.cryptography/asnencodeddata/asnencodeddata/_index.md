@@ -19,7 +19,7 @@ System::Security::Cryptography::AsnEncodedData::AsnEncodedData(const ByteArrayPt
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| raw_data | const ByteArrayPtr\& | Закодированные данные в необработанном байтовом формате. |
+| raw_data | const ByteArrayPtr\& | Закодированные данные в сыром байтовом формате. |
 
 ## См. также
 
@@ -48,7 +48,6 @@ System::Security::Cryptography::AsnEncodedData::AsnEncodedData(const SharedPtr<A
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [AsnEncodedData](../)
-* Class [AsnEncodedData](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## AsnEncodedData::AsnEncodedData(const SharedPtr\<Oid\>\&, const ByteArrayPtr\&) constructor
@@ -64,7 +63,7 @@ System::Security::Cryptography::AsnEncodedData::AsnEncodedData(const SharedPtr<O
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | oid | const SharedPtr\<Oid\>\& | [Object](../../../system/object/) идентификатор закодированных данных. |
-| raw_data | const ByteArrayPtr\& | Закодированные данные в необработанном байтовом формате. |
+| raw_data | const ByteArrayPtr\& | Закодированные данные в сыром байтовом формате. |
 
 ## См. также
 
@@ -87,7 +86,7 @@ System::Security::Cryptography::AsnEncodedData::AsnEncodedData(const String &oid
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | oid | const String\& | [Object](../../../system/object/) идентификатор закодированных данных. |
-| raw_data | const ByteArrayPtr\& | Закодированные данные в необработанном байтовом формате. |
+| raw_data | const ByteArrayPtr\& | Закодированные данные в сыром байтовом формате. |
 
 ## См. также
 

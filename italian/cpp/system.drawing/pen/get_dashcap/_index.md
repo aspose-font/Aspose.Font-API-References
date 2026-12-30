@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pen::get_DashCap method"
+title: "System::Drawing::Pen::get_DashCap metodo"
 linktitle: "get_DashCap"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pen::get_DashCap method. Restituisce un valore che indica il cappuccio usato alle due estremità di una linea tratteggiata in C++."
+description: "System::Drawing::Pen::get_DashCap metodo. Restituisce un valore che indica il cap usato alle due estremità di una linea tratteggiata in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.drawing/pen/get_dashcap/

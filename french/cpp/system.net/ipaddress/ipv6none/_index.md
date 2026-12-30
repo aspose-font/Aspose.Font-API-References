@@ -1,8 +1,8 @@
 ---
-title: "champ IPv6None de System::Net::IPAddress"
+title: "Champ System::Net::IPAddress::IPv6None"
 linktitle: "IPv6None"
 second_title: "Aspose.Font pour C++"
-description: "champ IPv6None de System::Net::IPAddress. L'adresse IPv6 qui indique si le serveur ne doit pas écouter aucune interface réseau en C++."
+description: "Champ System::Net::IPAddress::IPv6None. L'adresse IPv6 qui indique si le serveur ne doit pas écouter aucune interface réseau en C++."
 type: docs
 weight: 2700
 url: /fr/cpp/system.net/ipaddress/ipv6none/

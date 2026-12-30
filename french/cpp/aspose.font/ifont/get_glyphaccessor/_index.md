@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font/ifont/get_glyphaccessor/
 ## IFont::get_GlyphAccessor method
 
 
-Obtient l'accès aux glyphes de la [Font](../../font/). Récupère les glyphes et les identifiants de glyphes.
+Obtient l'accès aux glyphes du [Font](../../font/). Récupère les glyphes et les identifiants de glyphes.
 
 ```cpp
 virtual System::SharedPtr<Glyphs::IGlyphAccessor> Aspose::Font::IFont::get_GlyphAccessor()=0

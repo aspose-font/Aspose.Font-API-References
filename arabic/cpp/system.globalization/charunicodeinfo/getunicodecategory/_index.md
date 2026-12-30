@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CharUnicodeInfo::GetUnicodeCategory method"
+title: "طريقة System::Globalization::CharUnicodeInfo::GetUnicodeCategory"
 linktitle: "GetUnicodeCategory"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::CharUnicodeInfo::GetUnicodeCategory method. يحصل على فئة Unicode للحرف في C++."
+description: "طريقة System::Globalization::CharUnicodeInfo::GetUnicodeCategory. يحصل على فئة اليونيكود للحرف في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.globalization/charunicodeinfo/getunicodecategory/
@@ -23,7 +23,7 @@ static UnicodeCategory System::Globalization::CharUnicodeInfo::GetUnicodeCategor
 
 ### ReturnValue
 
-فئة Unicode.
+فئة اليونيكود.
 
 ## انظر أيضًا
 
@@ -34,7 +34,7 @@ static UnicodeCategory System::Globalization::CharUnicodeInfo::GetUnicodeCategor
 ## CharUnicodeInfo::GetUnicodeCategory(const String\&, int) method
 
 
-يحصل على فئة Unicode للحرف في الفهرس المحدد في السلسلة.
+يحصل على فئة Unicode للحرف في الفهرس المحدد من السلسلة.
 
 ```cpp
 static UnicodeCategory System::Globalization::CharUnicodeInfo::GetUnicodeCategory(const String &str, int index)
@@ -44,11 +44,11 @@ static UnicodeCategory System::Globalization::CharUnicodeInfo::GetUnicodeCategor
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | str | const String\& | السلسلة التي تحتوي على حرف يونيكود. |
-| الفهرس | int | فهرس الحرف Unicode. |
+| المؤشر | int | فهرس حرف اليونيكود. |
 
 ### ReturnValue
 
-فئة Unicode.
+فئة اليونيكود.
 
 ## انظر أيضًا
 

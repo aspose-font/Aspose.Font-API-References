@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue constructeur"
 linktitle: "ViaHeaderValue"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue. Crée une nouvelle instance en C++."
+description: "System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue constructeur. Construit une nouvelle instance en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net.http.headers/viaheadervalue/viaheadervalue/
@@ -19,8 +19,8 @@ System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue(String protocolVersio
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| protocolVersion | String | La version du protocole. |
-| receivedBy | String | L'hôte et le port auxquels la requête ou la réponse a été reçue. |
+| protocolVersion | Chaîne | La version du protocole. |
+| receivedBy | Chaîne | L'hôte et le port par lesquels la requête ou la réponse a été reçue. |
 
 ## Voir aussi
 
@@ -40,9 +40,9 @@ System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue(String protocolVersio
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| protocolVersion | String | La version du protocole. |
-| receivedBy | String | L'hôte et le port auxquels la requête ou la réponse a été reçue. |
-| nomProtocole | String | Le nom du protocole. |
+| protocolVersion | Chaîne | La version du protocole. |
+| receivedBy | Chaîne | L'hôte et le port par lesquels la requête ou la réponse a été reçue. |
+| protocolName | Chaîne | Le nom du protocole. |
 
 ## Voir aussi
 
@@ -62,10 +62,10 @@ System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue(String protocolVersio
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| protocolVersion | String | La version du protocole. |
-| receivedBy | String | L'hôte et le port auxquels la requête ou la réponse a été reçue. |
-| nomProtocole | String | Le nom du protocole. |
-| commentaire | String | Le commentaire. |
+| protocolVersion | Chaîne | La version du protocole. |
+| receivedBy | Chaîne | L'hôte et le port par lesquels la requête ou la réponse a été reçue. |
+| protocolName | Chaîne | Le nom du protocole. |
+| comment | Chaîne | Le commentaire. |
 
 ## Voir aussi
 

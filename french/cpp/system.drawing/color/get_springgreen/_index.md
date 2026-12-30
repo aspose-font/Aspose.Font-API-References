@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Drawing::Color::get_SpringGreen"
-linktitle: "obtenir_VertPrintemps"
+linktitle: "get_SpringGreen"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Drawing::Color::get_SpringGreen. Retourne une couleur dont la valeur ARGB en notation hexadécimale est #FF00FF7F en C++."
 type: docs
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_SpringGreen()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSet::XmlSchemaSet constructor"
+title: "System::Xml::Schema::XmlSchemaSet::XmlSchemaSet конструктор"
 linktitle: "XmlSchemaSet"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaSet::XmlSchemaSet constructor. Инициализирует новый экземпляр класса XmlSchemaSet в C++."
+description: "System::Xml::Schema::XmlSchemaSet::XmlSchemaSet конструктор. Инициализирует новый экземпляр класса XmlSchemaSet в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml.schema/xmlschemaset/xmlschemaset/
@@ -24,7 +24,7 @@ System::Xml::Schema::XmlSchemaSet::XmlSchemaSet()
 ## XmlSchemaSet::XmlSchemaSet(const SharedPtr\<XmlNameTable\>\&) constructor
 
 
-Инициализирует новый экземпляр класса [XmlSchemaSet](../) с указанным [XmlNameTable](../../../system.xml/xmlnametable/).
+Инициализирует новый экземпляр класса [XmlSchemaSet](../) с указанной [XmlNameTable](../../../system.xml/xmlnametable/).
 
 ```cpp
 System::Xml::Schema::XmlSchemaSet::XmlSchemaSet(const SharedPtr<XmlNameTable> &nameTable)
@@ -33,7 +33,7 @@ System::Xml::Schema::XmlSchemaSet::XmlSchemaSet(const SharedPtr<XmlNameTable> &n
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| nameTable | const SharedPtr\<XmlNameTable\>\& | Объект [XmlNameTable](../../../system.xml/xmlnametable/), который следует использовать. |
+| nameTable | const SharedPtr\<XmlNameTable\>\& | Объект [XmlNameTable](../../../system.xml/xmlnametable/) для использования. |
 
 ## См. также
 

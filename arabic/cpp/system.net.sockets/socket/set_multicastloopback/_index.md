@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::set_MulticastLoopback طريقة"
+title: "طريقة System::Net::Sockets::Socket::set_MulticastLoopback"
 linktitle: "set_MulticastLoopback"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::Socket::set_MulticastLoopback طريقة. يحدد قيمة تشير إلى ما إذا كان المقبس يتلقى حزم البث المتعدد الصادرة في C++."
+description: "طريقة System::Net::Sockets::Socket::set_MulticastLoopback. تُعيّن قيمة تُشير إلى ما إذا كان المقبس يتلقى حزم multicast الصادرة في C++."
 type: docs
 weight: 5500
 url: /ar/cpp/system.net.sockets/socket/set_multicastloopback/
@@ -19,7 +19,7 @@ void System::Net::Sockets::Socket::set_MulticastLoopback(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي يجب تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

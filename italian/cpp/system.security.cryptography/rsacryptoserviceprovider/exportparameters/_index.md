@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSACryptoServiceProvider::ExportParameters metodo"
+title: "System::Security::Cryptography::RSACryptoServiceProvider::ExportParameters method"
 linktitle: "ExportParameters"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::ExportParameters metodo. Esporta i parametri CSP in C++."
+description: "System::Security::Cryptography::RSACryptoServiceProvider::ExportParameters method. Esporta i parametri CSP in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.security.cryptography/rsacryptoserviceprovider/exportparameters/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/rsacryptoserviceprovider/exportparamet
 ## RSACryptoServiceProvider::ExportParameters method
 
 
-Esporta parametri CSP.
+Esporta i parametri CSP.
 
 ```cpp
 RSAParameters System::Security::Cryptography::RSACryptoServiceProvider::ExportParameters(bool include_private_parameters) override

@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::operator-- metodu"
+title: "System::Decimal::operator-- yöntemi"
 linktitle: "operator--"
-second_title: "Aspose.Font için C++"
-description: "System::Decimal::operator-- metodu. C++'da mevcut nesne tarafından temsil edilen değeri bir azaltır."
+second_title: "Aspose.Font C++ için"
+description: "System::Decimal::operator-- yöntemi. C++'ta mevcut nesne tarafından temsil edilen değeri azaltır."
 type: docs
 weight: 1900
 url: /tr/cpp/system/decimal/operator--/
@@ -23,7 +23,6 @@ Kendine referans
 
 ## Ayrıca Bakınız
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

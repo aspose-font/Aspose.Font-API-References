@@ -10,7 +10,7 @@ url: /it/cpp/system/tuplefactory/create/
 ## TupleFactory::Create(Args...) method
 
 
-Crea un nuovo oggetto tupla.
+Crea un nuovo oggetto tuple.
 
 ```cpp
 template<typename ...> static SharedPtr<Tuple<Args...>> System::TupleFactory::Create(Args... args)

@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlReader::Create"
 linktitle: "Create"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReader::Create. تنشئ كائن XmlReader جديد باستخدام الدفق المحدد مع الإعدادات الافتراضية في C++."
+description: "طريقة System::Xml::XmlReader::Create. تنشئ مثيلًا جديدًا من XmlReader باستخدام الدفق المحدد مع الإعدادات الافتراضية في C++."
 type: docs
 weight: 7700
 url: /ar/cpp/system.xml/xmlreader/create/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/create/
 ## XmlReader::Create(const SharedPtr\<IO::Stream\>\&) method
 
 
-تنشئ كائن [XmlReader](../) جديد باستخدام الدفق المحدد مع الإعدادات الافتراضية.
+ينشئ مثيلًا جديدًا من [XmlReader](../) باستخدام الدفق المحدد مع الإعدادات الافتراضية.
 
 ```cpp
 static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::Stream> &input)
@@ -19,7 +19,7 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::S
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| input | const SharedPtr\<IO::Stream\>\& | الدفق الذي يحتوي على بيانات XML. يقوم [XmlReader](../) بمسح البايتات الأولى من الدفق بحثًا عن علامة ترتيب البايت أو أي إشارة أخرى للترميز. عندما يتم تحديد الترميز، يُستخدم الترميز لمتابعة قراءة الدفق، وتستمر المعالجة في تحليل الإدخال كدفق من الأحرف (Unicode). |
+| input | const SharedPtr\<IO::Stream\>\& | الدفق الذي يحتوي على بيانات XML. يقوم [XmlReader](../) بمسح أول بايتات الدفق بحثًا عن علامة ترتيب بايت أو أي إشارة أخرى للترميز. عندما يتم تحديد الترميز، يُستخدم الترميز لمتابعة قراءة الدفق، وتستمر المعالجة في تحليل الإدخال كدفق من الأحرف (Unicode). |
 
 ### ReturnValue
 
@@ -36,7 +36,7 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::S
 ## XmlReader::Create(const SharedPtr\<IO::Stream\>\&, const SharedPtr\<XmlReaderSettings\>\&) method
 
 
-ينشئ كائن [XmlReader](../) جديد باستخدام الدفق المحدد والإعدادات.
+ينشئ مثيلًا جديدًا من [XmlReader](../) باستخدام الدفق والإعدادات المحددين.
 
 ```cpp
 static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::Stream> &input, const SharedPtr<XmlReaderSettings> &settings)
@@ -45,8 +45,8 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::S
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| input | const SharedPtr\<IO::Stream\>\& | الدفق الذي يحتوي على بيانات XML. يقوم [XmlReader](../) بمسح البايتات الأولى من الدفق بحثًا عن علامة ترتيب البايت أو أي إشارة أخرى للترميز. عندما يتم تحديد الترميز، يُستخدم الترميز لمتابعة قراءة الدفق، وتستمر المعالجة في تحليل الإدخال كدفق من الأحرف (Unicode). |
-| settings | const SharedPtr\<XmlReaderSettings\>\& | الإعدادات الخاصة بكائن [XmlReader](../) الجديد. يمكن أن تكون هذه القيمة **nullptr**. |
+| input | const SharedPtr\<IO::Stream\>\& | الدفق الذي يحتوي على بيانات XML. يقوم [XmlReader](../) بمسح أول بايتات الدفق بحثًا عن علامة ترتيب بايت أو أي إشارة أخرى للترميز. عندما يتم تحديد الترميز، يُستخدم الترميز لمتابعة قراءة الدفق، وتستمر المعالجة في تحليل الإدخال كدفق من الأحرف (Unicode). |
+| settings | const SharedPtr\<XmlReaderSettings\>\& | الإعدادات الخاصة بمثيل [XmlReader](../) الجديد. يمكن أن تكون هذه القيمة **nullptr**. |
 
 ### ReturnValue
 
@@ -64,7 +64,7 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::S
 ## XmlReader::Create(const SharedPtr\<IO::Stream\>\&, SharedPtr\<XmlReaderSettings\>, const SharedPtr\<XmlParserContext\>\&) method
 
 
-ينشئ مثيلاً جديدًا من [XmlReader](../) باستخدام الدفق المحدد، والإعدادات، ومعلومات السياق للتحليل.
+ينشئ مثيلًا جديدًا من [XmlReader](../) باستخدام الدفق المحدد، والإعدادات، ومعلومات السياق للتحليل.
 
 ```cpp
 static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::Stream> &input, SharedPtr<XmlReaderSettings> settings, const SharedPtr<XmlParserContext> &inputContext)
@@ -73,9 +73,9 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::S
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| input | const SharedPtr\<IO::Stream\>\& | الدفق الذي يحتوي على بيانات XML. يقوم [XmlReader](../) بمسح البايتات الأولى من الدفق بحثًا عن علامة ترتيب البايت أو أي إشارة أخرى للترميز. عندما يتم تحديد الترميز، يُستخدم الترميز لمتابعة قراءة الدفق، وتستمر المعالجة في تحليل الإدخال كدفق من الأحرف (Unicode). |
-| settings | SharedPtr\<XmlReaderSettings\> | الإعدادات الخاصة بكائن [XmlReader](../) الجديد. يمكن أن تكون هذه القيمة **nullptr**. |
-| inputContext | const SharedPtr\<XmlParserContext\>\& | معلومات السياق المطلوبة لتحليل جزء XML. يمكن أن تشمل معلومات السياق [XmlNameTable](../../xmlnametable/) للاستخدام، الترميز، نطاق مساحة الأسماء، نطاق **xml:lang** و**xml:space** الحالي، عنوان URI الأساسي، وتعريف نوع المستند. يمكن أن تكون هذه القيمة **nullptr**. |
+| input | const SharedPtr\<IO::Stream\>\& | الدفق الذي يحتوي على بيانات XML. يقوم [XmlReader](../) بمسح أول بايتات الدفق بحثًا عن علامة ترتيب بايت أو أي إشارة أخرى للترميز. عندما يتم تحديد الترميز، يُستخدم الترميز لمتابعة قراءة الدفق، وتستمر المعالجة في تحليل الإدخال كدفق من الأحرف (Unicode). |
+| settings | SharedPtr\<XmlReaderSettings\> | الإعدادات الخاصة بمثيل [XmlReader](../) الجديد. يمكن أن تكون هذه القيمة **nullptr**. |
+| inputContext | const SharedPtr\<XmlParserContext\>\& | معلومات السياق المطلوبة لتحليل مقطع XML. يمكن أن تشمل معلومات السياق [XmlNameTable](../../xmlnametable/) للاستخدام، والترميز، ونطاق الاسم، والنطاق الحالي **xml:lang** و **xml:space**، وURI الأساسي، وتعريف نوع المستند. يمكن أن تكون هذه القيمة **nullptr**. |
 
 ### ReturnValue
 
@@ -94,7 +94,7 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::S
 ## XmlReader::Create(const SharedPtr\<IO::Stream\>\&, SharedPtr\<XmlReaderSettings\>, const String\&) method
 
 
-ينشئ مثيلاً جديدًا من [XmlReader](../) باستخدام الدفق المحدد، وعنوان URI الأساسي، والإعدادات.
+ينشئ مثيلًا جديدًا من [XmlReader](../) باستخدام الدفق المحدد، وURI الأساسي، والإعدادات.
 
 ```cpp
 static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::Stream> &input, SharedPtr<XmlReaderSettings> settings, const String &baseUri)
@@ -103,9 +103,9 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::S
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| input | const SharedPtr\<IO::Stream\>\& | الدفق الذي يحتوي على بيانات XML. يقوم [XmlReader](../) بمسح البايتات الأولى من الدفق بحثًا عن علامة ترتيب البايت أو أي إشارة أخرى للترميز. عندما يتم تحديد الترميز، يُستخدم الترميز لمتابعة قراءة الدفق، وتستمر المعالجة في تحليل الإدخال كدفق من الأحرف (Unicode). |
-| settings | SharedPtr\<XmlReaderSettings\> | الإعدادات الخاصة بكائن [XmlReader](../) الجديد. يمكن أن تكون هذه القيمة **nullptr**. |
-| baseUri | const String\& | عنوان URI الأساسي للكيان أو المستند الذي يتم قراءته. يمكن أن تكون هذه القيمة **nullptr**. **[Security](../../../system.security/) ملاحظة** يُستخدم عنوان URI الأساسي لحل عنوان URI النسبي لمستند XML. لا تستخدم عنوان URI أساسي من مصدر غير موثوق. |
+| input | const SharedPtr\<IO::Stream\>\& | الدفق الذي يحتوي على بيانات XML. يقوم [XmlReader](../) بمسح أول بايتات الدفق بحثًا عن علامة ترتيب بايت أو أي إشارة أخرى للترميز. عندما يتم تحديد الترميز، يُستخدم الترميز لمتابعة قراءة الدفق، وتستمر المعالجة في تحليل الإدخال كدفق من الأحرف (Unicode). |
+| settings | SharedPtr\<XmlReaderSettings\> | الإعدادات الخاصة بمثيل [XmlReader](../) الجديد. يمكن أن تكون هذه القيمة **nullptr**. |
+| baseUri | const String\& | URI الأساسي للكيان أو المستند الذي يتم قراءته. يمكن أن تكون هذه القيمة **nullptr**. **[Security](../../../system.security/) ملاحظة** يُستخدم URI الأساسي لحل URI النسبي لوثيقة XML. لا تستخدم URI أساسي من مصدر غير موثوق. |
 
 ### ReturnValue
 
@@ -124,7 +124,7 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::S
 ## XmlReader::Create(const SharedPtr\<IO::TextReader\>\&) method
 
 
-ينشئ مثيلاً جديدًا من [XmlReader](../) باستخدام قارئ النص المحدد.
+ينشئ مثيلًا جديدًا من [XmlReader](../) باستخدام القارئ النصي المحدد.
 
 ```cpp
 static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::TextReader> &input)
@@ -133,7 +133,7 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::T
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | const SharedPtr\<IO::TextReader\>\& | قارئ النص الذي تُقرأ منه بيانات XML. يُعيد قارئ النص دفقًا من الأحرف Unicode، لذا لا يستخدم القارئ XML الترميز المحدد في إعلان XML لفك تشفير دفق البيانات. |
+| الإدخال | const SharedPtr\<IO::TextReader\>\& | القارئ النصي الذي يُقرأ منه بيانات XML. يُعيد القارئ النصي دفقًا من الأحرف Unicode، لذا لا يُستخدم الترميز المحدد في إعلان XML من قبل قارئ XML لفك تشفير دفق البيانات. |
 
 ### ReturnValue
 
@@ -150,7 +150,7 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::T
 ## XmlReader::Create(const SharedPtr\<IO::TextReader\>\&, const SharedPtr\<XmlReaderSettings\>\&) method
 
 
-ينشئ مثيلاً جديدًا من [XmlReader](../) باستخدام قارئ النص المحدد والإعدادات.
+ينشئ مثيلًا جديدًا من [XmlReader](../) باستخدام القارئ النصي المحدد والإعدادات.
 
 ```cpp
 static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::TextReader> &input, const SharedPtr<XmlReaderSettings> &settings)
@@ -159,8 +159,8 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::T
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | const SharedPtr\<IO::TextReader\>\& | قارئ النص الذي تُقرأ منه بيانات XML. يُعيد قارئ النص دفقًا من الأحرف Unicode، لذا لا يستخدم القارئ XML الترميز المحدد في إعلان XML لفك تشفير دفق البيانات. |
-| settings | const SharedPtr\<XmlReaderSettings\>\& | الإعدادات للمثيل الجديد من [XmlReader](../). يمكن أن تكون هذه القيمة **nullptr**. |
+| الإدخال | const SharedPtr\<IO::TextReader\>\& | قارئ النص الذي يُقرأ منه بيانات XML. يُعيد قارئ النص تدفقًا من الأحرف Unicode، لذا لا يتم استخدام الترميز المحدد في إعلان XML بواسطة قارئ XML لفك تشفير تدفق البيانات. |
+| settings | const SharedPtr\<XmlReaderSettings\>\& | الإعدادات للـ [XmlReader](../) الجديد. يمكن أن تكون هذه القيمة **nullptr**. |
 
 ### ReturnValue
 
@@ -178,7 +178,7 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::T
 ## XmlReader::Create(const SharedPtr\<IO::TextReader\>\&, SharedPtr\<XmlReaderSettings\>, const SharedPtr\<XmlParserContext\>\&) method
 
 
-ينشئ مثيلاً جديدًا من [XmlReader](../) باستخدام قارئ النص المحدد، والإعدادات، ومعلومات السياق للتحليل.
+إنشاء نسخة جديدة من [XmlReader](../) باستخدام قارئ النص المحدد، والإعدادات، ومعلومات السياق للتحليل.
 
 ```cpp
 static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::TextReader> &input, SharedPtr<XmlReaderSettings> settings, const SharedPtr<XmlParserContext> &inputContext)
@@ -187,9 +187,9 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::T
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | const SharedPtr\<IO::TextReader\>\& | قارئ النص الذي تُقرأ منه بيانات XML. يُعيد قارئ النص دفقًا من الأحرف Unicode، لذا لا يستخدم القارئ XML الترميز المحدد في إعلان XML لفك تشفير دفق البيانات. |
-| settings | SharedPtr\<XmlReaderSettings\> | الإعدادات الخاصة بكائن [XmlReader](../) الجديد. يمكن أن تكون هذه القيمة **nullptr**. |
-| inputContext | const SharedPtr\<XmlParserContext\>\& | معلومات السياق المطلوبة لتحليل جزء XML. يمكن أن تشمل معلومات السياق [XmlNameTable](../../xmlnametable/) للاستخدام، الترميز، نطاق مساحة الأسماء، نطاق **xml:lang** و**xml:space** الحالي، عنوان URI الأساسي، وتعريف نوع المستند. يمكن أن تكون هذه القيمة **nullptr**. |
+| الإدخال | const SharedPtr\<IO::TextReader\>\& | قارئ النص الذي يُقرأ منه بيانات XML. يُعيد قارئ النص تدفقًا من الأحرف Unicode، لذا لا يتم استخدام الترميز المحدد في إعلان XML بواسطة قارئ XML لفك تشفير تدفق البيانات. |
+| settings | SharedPtr\<XmlReaderSettings\> | الإعدادات الخاصة بمثيل [XmlReader](../) الجديد. يمكن أن تكون هذه القيمة **nullptr**. |
+| inputContext | const SharedPtr\<XmlParserContext\>\& | معلومات السياق المطلوبة لتحليل مقطع XML. يمكن أن تشمل معلومات السياق [XmlNameTable](../../xmlnametable/) للاستخدام، والترميز، ونطاق الاسم، والنطاق الحالي **xml:lang** و **xml:space**، وURI الأساسي، وتعريف نوع المستند. يمكن أن تكون هذه القيمة **nullptr**. |
 
 ### ReturnValue
 
@@ -208,7 +208,7 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::T
 ## XmlReader::Create(const SharedPtr\<IO::TextReader\>\&, SharedPtr\<XmlReaderSettings\>, const String\&) method
 
 
-ينشئ مثيلاً جديدًا من [XmlReader](../) باستخدام قارئ النص المحدد، والإعدادات، وعنوان URI الأساسي.
+إنشاء نسخة جديدة من [XmlReader](../) باستخدام قارئ النص المحدد، والإعدادات، وعنوان URI الأساسي.
 
 ```cpp
 static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::TextReader> &input, SharedPtr<XmlReaderSettings> settings, const String &baseUri)
@@ -217,9 +217,9 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::T
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| input | const SharedPtr\<IO::TextReader\>\& | قارئ النص الذي تُقرأ منه بيانات XML. يُعيد قارئ النص دفقًا من الأحرف Unicode، لذا لا يستخدم [XmlReader](../) الترميز المحدد في إعلان XML لفك تشفير دفق البيانات. |
-| settings | SharedPtr\<XmlReaderSettings\> | الإعدادات الخاصة بكائن [XmlReader](../) الجديد. يمكن أن تكون هذه القيمة **nullptr**. |
-| baseUri | const String\& | عنوان URI الأساسي للكيان أو المستند الذي يتم قراءته. يمكن أن تكون هذه القيمة **nullptr**. **[Security](../../../system.security/) ملاحظة** يُستخدم عنوان URI الأساسي لحل عنوان URI النسبي لمستند XML. لا تستخدم عنوان URI أساسي من مصدر غير موثوق. |
+| input | const SharedPtr\<IO::TextReader\>\& | قارئ النص الذي يُقرأ منه بيانات XML. يُعيد قارئ النص تدفقًا من الأحرف Unicode، لذا لا يتم استخدام الترميز المحدد في إعلان XML بواسطة [XmlReader](../) لفك تشفير تدفق البيانات. |
+| settings | SharedPtr\<XmlReaderSettings\> | الإعدادات الخاصة بمثيل [XmlReader](../) الجديد. يمكن أن تكون هذه القيمة **nullptr**. |
+| baseUri | const String\& | URI الأساسي للكيان أو المستند الذي يتم قراءته. يمكن أن تكون هذه القيمة **nullptr**. **[Security](../../../system.security/) ملاحظة** يُستخدم URI الأساسي لحل URI النسبي لوثيقة XML. لا تستخدم URI أساسي من مصدر غير موثوق. |
 
 ### ReturnValue
 
@@ -238,7 +238,7 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::T
 ## XmlReader::Create(const SharedPtr\<XmlReader\>\&, SharedPtr\<XmlReaderSettings\>) method
 
 
-ينشئ مثيلاً جديدًا من [XmlReader](../) باستخدام قارئ XML المحدد والإعدادات.
+إنشاء نسخة جديدة من [XmlReader](../) باستخدام قارئ XML المحدد والإعدادات.
 
 ```cpp
 static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<XmlReader> &reader, SharedPtr<XmlReaderSettings> settings)
@@ -248,11 +248,11 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<XmlRe
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | قارئ | const SharedPtr\<XmlReader\>\& | الكائن الذي تريد استخدامه كقارئ XML الأساسي. |
-| settings | SharedPtr\<XmlReaderSettings\> | الإعدادات للمثيل الجديد من [XmlReader](../). يجب أن يتطابق مستوى التوافق لكائن [XmlReaderSettings](../../xmlreadersettings/) إما مع مستوى التوافق للقارئ الأساسي، أو يجب ضبطه على [ConformanceLevel::Auto](../../conformancelevel/). |
+| settings | SharedPtr\<XmlReaderSettings\> | الإعدادات للنسخة الجديدة من [XmlReader](../). يجب أن يتطابق مستوى التوافق لكائن [XmlReaderSettings](../../xmlreadersettings/) إما مع مستوى التوافق للقارئ الأساسي، أو يجب ضبطه إلى [ConformanceLevel::Auto](../../conformancelevel/). |
 
 ### ReturnValue
 
-كائن يُلف حول كائن [XmlReader](../) المحدد.
+كائن يتم تغليفه حول كائن [XmlReader](../) المحدد.
 
 ## انظر أيضًا
 
@@ -265,7 +265,7 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<XmlRe
 ## XmlReader::Create(const String\&) method
 
 
-ينشئ مثيلاً جديدًا من [XmlReader](../) بعنوان URI محدد.
+إنشاء نسخة جديدة من [XmlReader](../) باستخدام URI المحدد.
 
 ```cpp
 static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const String &inputUri)
@@ -291,7 +291,7 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const String &inputUr
 ## XmlReader::Create(const String\&, const SharedPtr\<XmlReaderSettings\>\&) method
 
 
-ينشئ مثيلاً جديدًا من [XmlReader](../) باستخدام عنوان URI المحدد والإعدادات.
+إنشاء نسخة جديدة من [XmlReader](../) باستخدام URI والإعدادات المحددين.
 
 ```cpp
 static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const String &inputUri, const SharedPtr<XmlReaderSettings> &settings)
@@ -300,8 +300,8 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const String &inputUr
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| inputUri | const String\& | عنوان URI للملف الذي يحتوي على بيانات XML. يُستخدم كائن [XmlResolver](../../xmlresolver/) الموجود في كائن [XmlReaderSettings](../../xmlreadersettings/) لتحويل المسار إلى تمثيل بيانات قياسي. إذا كانت قيمة XmlReaderSettings::get_XmlResolver هي **nullptr**, يُستخدم كائن جديد من [XmlUrlResolver](../../xmlurlresolver/). |
-| settings | const SharedPtr\<XmlReaderSettings\>\& | الإعدادات الخاصة بكائن [XmlReader](../) الجديد. يمكن أن تكون هذه القيمة **nullptr**. |
+| inputUri | const String\& | عنوان URI للملف الذي يحتوي على بيانات XML. يُستخدم كائن [XmlResolver](../../xmlresolver/) الموجود على كائن [XmlReaderSettings](../../xmlreadersettings/) لتحويل المسار إلى تمثيل بيانات قياسي. إذا كانت قيمة XmlReaderSettings::get_XmlResolver هي **nullptr**، يُستخدم كائن [XmlUrlResolver](../../xmlurlresolver/) جديد. |
+| settings | const SharedPtr\<XmlReaderSettings\>\& | الإعدادات الخاصة بمثيل [XmlReader](../) الجديد. يمكن أن تكون هذه القيمة **nullptr**. |
 
 ### ReturnValue
 
@@ -319,7 +319,7 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const String &inputUr
 ## XmlReader::Create(const String\&, SharedPtr\<XmlReaderSettings\>, const SharedPtr\<XmlParserContext\>\&) method
 
 
-ينشئ مثيلاً جديدًا من [XmlReader](../) باستخدام عنوان URI المحدد، والإعدادات، ومعلومات السياق للتحليل.
+إنشاء نسخة جديدة من [XmlReader](../) باستخدام URI والإعدادات ومعلومات السياق للتحليل.
 
 ```cpp
 static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const String &inputUri, SharedPtr<XmlReaderSettings> settings, const SharedPtr<XmlParserContext> &inputContext)
@@ -328,9 +328,9 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const String &inputUr
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| inputUri | const String\& | عنوان URI للملف الذي يحتوي على بيانات XML. يُستخدم كائن [XmlResolver](../../xmlresolver/) الموجود في كائن [XmlReaderSettings](../../xmlreadersettings/) لتحويل المسار إلى تمثيل بيانات قياسي. إذا كانت قيمة XmlReaderSettings::get_XmlResolver هي **nullptr**, يُستخدم كائن جديد من [XmlUrlResolver](../../xmlurlresolver/). |
-| settings | SharedPtr\<XmlReaderSettings\> | الإعدادات الخاصة بكائن [XmlReader](../) الجديد. يمكن أن تكون هذه القيمة **nullptr**. |
-| inputContext | const SharedPtr\<XmlParserContext\>\& | معلومات السياق المطلوبة لتحليل جزء XML. يمكن أن تشمل معلومات السياق [XmlNameTable](../../xmlnametable/) للاستخدام، الترميز، نطاق مساحة الأسماء، نطاق **xml:lang** و**xml:space** الحالي، عنوان URI الأساسي، وتعريف نوع المستند. يمكن أن تكون هذه القيمة **nullptr**. |
+| inputUri | const String\& | عنوان URI للملف الذي يحتوي على بيانات XML. يُستخدم كائن [XmlResolver](../../xmlresolver/) الموجود على كائن [XmlReaderSettings](../../xmlreadersettings/) لتحويل المسار إلى تمثيل بيانات قياسي. إذا كانت قيمة XmlReaderSettings::get_XmlResolver هي **nullptr**، يُستخدم كائن [XmlUrlResolver](../../xmlurlresolver/) جديد. |
+| settings | SharedPtr\<XmlReaderSettings\> | الإعدادات الخاصة بمثيل [XmlReader](../) الجديد. يمكن أن تكون هذه القيمة **nullptr**. |
+| inputContext | const SharedPtr\<XmlParserContext\>\& | معلومات السياق المطلوبة لتحليل مقطع XML. يمكن أن تشمل معلومات السياق [XmlNameTable](../../xmlnametable/) للاستخدام، والترميز، ونطاق الاسم، والنطاق الحالي **xml:lang** و **xml:space**، وURI الأساسي، وتعريف نوع المستند. يمكن أن تكون هذه القيمة **nullptr**. |
 
 ### ReturnValue
 

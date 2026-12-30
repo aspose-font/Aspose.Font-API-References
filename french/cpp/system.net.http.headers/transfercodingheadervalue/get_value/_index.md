@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::TransferCodingHeaderValue::get_Value méthode"
+title: "Méthode System::Net::Http::Headers::TransferCodingHeaderValue::get_Value"
 linktitle: "get_Value"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::TransferCodingHeaderValue::get_Value méthode. Informations RTTI en C++."
+description: "Méthode System::Net::Http::Headers::TransferCodingHeaderValue::get_Value. Informations RTTI en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.net.http.headers/transfercodingheadervalue/get_value/
@@ -23,7 +23,7 @@ La valeur.
 ## Remarques
 
 
-Renvoie une valeur.
+Retourne une valeur.
 ## Voir aussi
 
 * Class [String](../../../system/string/)

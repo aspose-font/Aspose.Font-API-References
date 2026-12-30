@@ -1,21 +1,21 @@
 ---
 title: "TtcFontFileDefinition"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل تعريف الملف لخط TTC."
 type: docs
-weight: 79
+weight: 87
 url: /ar/java/com.aspose.font/ttcfontfiledefinition/
 ---
 **Inheritance:**
-java.lang.Object، [com.aspose.font.FontFileDefinition](../../com.aspose.font/fontfiledefinition)
+java.lang.Object, [com.aspose.font.FontFileDefinition](../../com.aspose.font/fontfiledefinition)
 ```
 public class TtcFontFileDefinition extends FontFileDefinition
 ```
 
 يمثل تعريف الملف لخط TTC.
-## المنشئات
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
 | [TtcFontFileDefinition(int fontIndex, String fileExtension, StreamSource streamSource, long offset)](#TtcFontFileDefinition-int-java.lang.String-com.aspose.font.StreamSource-long-) | ينشئ تعريف ملف باستخدام محتوى الملف فقط. |
 ## الطرق
@@ -50,7 +50,7 @@ public TtcFontFileDefinition(int fontIndex, String fileExtension, StreamSource s
 | fontIndex | int | فهرس الخط داخل مجموعة خطوط TTC. |
 | fileExtension | java.lang.String | امتداد مجموعة ملفات الخط. |
 | streamSource | [StreamSource](../../com.aspose.font/streamsource) | مصدر مجموعة ملفات الخط. |
-| الإزاحة | long | الإزاحة إلى بيانات الخط في مجموعة ملفات الخط، راجع رأس TTC، جدول الإزاحة في مواصفات ملف الخط OpenType. |
+| offset | long | الإزاحة إلى بيانات الخط في مجموعة ملفات الخط، راجع رأس TTC، جدول الإزاحة في مواصفات ملف OpenType. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -106,7 +106,7 @@ public long getFontIndex()
 يحصل على فهرس الخط داخل TTC Font.
 
 **Returns:**
-long - فهرس الخط داخل TTC Font.
+long - فهرس الخط داخل خط TTC.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()

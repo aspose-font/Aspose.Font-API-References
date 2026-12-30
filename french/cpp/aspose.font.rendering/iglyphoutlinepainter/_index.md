@@ -1,8 +1,8 @@
 ---
-title: "Classe Aspose::Font::Rendering::IGlyphOutlinePainter"
+title: "classe Aspose::Font::Rendering::IGlyphOutlinePainter"
 linktitle: "IGlyphOutlinePainter"
 second_title: "Aspose.Font pour C++"
-description: "Classe Aspose::Font::Rendering::IGlyphOutlinePainter. Définit une façon de contour pour dessiner des glyphes en C++."
+description: "classe Aspose::Font::Rendering::IGlyphOutlinePainter. Définit une méthode de contour pour dessiner des glyphes en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font.rendering/iglyphoutlinepainter/
@@ -21,9 +21,9 @@ class IGlyphOutlinePainter : public Aspose::Font::Rendering::IGlyphPainter
 | Méthode | Description |
 | --- | --- |
 | virtual [ClosePath](./closepath/)() | Traite l'opération ClosePath. |
-| virtual [CurveTo](./curveto/)(System::SharedPtr\<Aspose::Font::RenderingPath::CurveTo\>) | Traite l'opération CurveTo. |
-| virtual [LineTo](./lineto/)(System::SharedPtr\<Aspose::Font::RenderingPath::LineTo\>) | Traite l'opération LineTo. |
-| virtual [MoveTo](./moveto/)(System::SharedPtr\<Aspose::Font::RenderingPath::MoveTo\>) | Traite l'opération MoveTo. |
+| virtual [CurveTo](./curveto/)(const System::SharedPtr\<Aspose::Font::RenderingPath::CurveTo\>\&) | Traite l'opération CurveTo. |
+| virtual [LineTo](./lineto/)(const System::SharedPtr\<Aspose::Font::RenderingPath::LineTo\>\&) | Traite l'opération LineTo. |
+| virtual [MoveTo](./moveto/)(const System::SharedPtr\<Aspose::Font::RenderingPath::MoveTo\>\&) | Traite l'opération MoveTo. |
 ## Voir aussi
 
 * Class [IGlyphPainter](../iglyphpainter/)

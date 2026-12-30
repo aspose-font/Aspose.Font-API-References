@@ -1,8 +1,8 @@
 ---
-title: "Метод System::DefaultBoxedValue::is"
-linktitle: "является"
+title: "System::DefaultBoxedValue::is метод"
+linktitle: "is"
 second_title: "Aspose.Font для C++"
-description: "Метод System::DefaultBoxedValue::is. Определяет, является ли тип упакованного значения, представленного текущим объектом, V в C++."
+description: "System::DefaultBoxedValue::is метод. Определяет, является ли тип упакованного значения, представленного текущим объектом, V в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system/defaultboxedvalue/is/
@@ -19,11 +19,11 @@ template<class V> bool System::DefaultBoxedValue<T>::is() const
 
 | Параметр | Описание |
 | --- | --- |
-| V | Тип, с которым сравнивается тип упакованного значения, представленного текущим объектом |
+| V | Тип, который сравнивается с типом упакованного значения, представленного текущим объектом |
 
 ### ReturnValue
 
-Истина, если тип упакованного значения, представленного текущим объектом, равен **V**, иначе — ложь
+True если тип упакованного значения, представленного текущим объектом, равен **V**, иначе - false
 
 ## См. также
 

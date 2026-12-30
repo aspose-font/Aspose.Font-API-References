@@ -1,8 +1,8 @@
 ---
-title: "metodo System::DateTime::IsLeapYear"
+title: "System::DateTime::IsLeapYear metodo"
 linktitle: "IsLeapYear"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::DateTime::IsLeapYear. Determina se l'anno specificato è un anno bisestile in C++."
+description: "System::DateTime::IsLeapYear metodo. Determina se l'anno specificato è un anno bisestile in C++."
 type: docs
 weight: 6500
 url: /it/cpp/system/datetime/isleapyear/

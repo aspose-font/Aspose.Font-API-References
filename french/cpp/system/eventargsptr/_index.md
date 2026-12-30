@@ -4,7 +4,7 @@ linktitle: "EventArgsPtr"
 second_title: "Aspose.Font pour C++"
 description: "System::EventArgsPtr typedef. Pointeur partagé vers une instance de la classe EventArgs en C++."
 type: docs
-weight: 11400
+weight: 12600
 url: /fr/cpp/system/eventargsptr/
 ---
 ## EventArgsPtr typedef

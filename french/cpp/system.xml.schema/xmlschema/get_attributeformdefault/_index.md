@@ -19,7 +19,7 @@ XmlSchemaForm System::Xml::Schema::XmlSchema::get_AttributeFormDefault()
 
 ### ReturnValue
 
-La valeur [XmlSchemaForm](../../xmlschemaform/) qui indique si les attributs de l'espace de noms cible sont obligés d'être qualifiés avec le préfixe de l'espace de noms. La valeur par défaut est [XmlSchemaForm::None](../../xmlschemaform/).
+La valeur [XmlSchemaForm](../../xmlschemaform/) qui indique si les attributs de l'espace de noms cible doivent être qualifiés avec le préfixe de l'espace de noms. La valeur par défaut est [XmlSchemaForm::None](../../xmlschemaform/).
 
 ## Voir aussi
 

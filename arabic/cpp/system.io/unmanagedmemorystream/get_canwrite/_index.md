@@ -1,8 +1,8 @@
 ---
-title: "System::IO::UnmanagedMemoryStream::get_CanWrite طريقة"
+title: "طريقة System::IO::UnmanagedMemoryStream::get_CanWrite"
 linktitle: "get_CanWrite"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::UnmanagedMemoryStream::get_CanWrite طريقة. يحدد ما إذا كان التدفق قابلًا للكتابة في C++."
+description: "طريقة System::IO::UnmanagedMemoryStream::get_CanWrite. تحدد ما إذا كان التدفق قابلاً للكتابة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.io/unmanagedmemorystream/get_canwrite/

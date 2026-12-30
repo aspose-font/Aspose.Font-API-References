@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHttpClientProtocol::SoapHttpClientProtocol منشئ"
 linktitle: "SoapHttpClientProtocol"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Web::Services::Protocols::SoapHttpClientProtocol::SoapHttpClientProtocol. ينشئ مثيلًا جديدًا في C++."
+description: "System::Web::Services::Protocols::SoapHttpClientProtocol::SoapHttpClientProtocol منشئ. ينشئ مثيلاً جديداً في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.web.services.protocols/soaphttpclientprotocol/soaphttpclientprotocol/

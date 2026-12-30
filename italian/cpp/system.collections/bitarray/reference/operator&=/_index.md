@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Collections::BitArray::Reference::operator&= method"
+title: "Metodo System::Collections::BitArray::Reference::operator&="
 linktitle: "operator&="
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Collections::BitArray::Reference::operator&= method. Operatore di assegnazione finale in C++."
+description: "Metodo System::Collections::BitArray::Reference::operator&=. Operatore di assegnazione &= in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.collections/bitarray/reference/operator&=/
@@ -27,7 +27,6 @@ Questo riferimento.
 
 ## Vedi anche
 
-* Class [Reference](../)
 * Class [Reference](../)
 * Class [BitArray](../../)
 * Namespace [System::Collections](../../../)

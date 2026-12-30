@@ -1,5 +1,5 @@
 ---
-title: "System::Text::Encoding::get_UTF7 метод"
+title: "System::Text::Encoding::get_UTF7 method"
 linktitle: "get_UTF7"
 second_title: "Aspose.Font для C++"
 description: "System::Text::Encoding::get_UTF7 метод. Получает стандартный объект кодировки UTF-7 в C++."

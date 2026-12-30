@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaAnnotation::get_Id"
+title: "System::Xml::Schema::XmlSchemaAnnotation::get_Id method"
 linktitle: "get_Id"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaAnnotation::get_Id. تُرجِع معرّف السلسلة في C++."
+description: "System::Xml::Schema::XmlSchemaAnnotation::get_Id method. يُرجع معرّف السلسلة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.schema/xmlschemaannotation/get_id/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaannotation/get_id/
 ## XmlSchemaAnnotation::get_Id method
 
 
-إرجاع معرف السلسلة.
+يعيد معرف السلسلة.
 
 ```cpp
 String System::Xml::Schema::XmlSchemaAnnotation::get_Id()

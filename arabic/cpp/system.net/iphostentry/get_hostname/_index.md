@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::IPHostEntry::get_HostName"
+title: "System::Net::IPHostEntry::get_HostName طريقة"
 linktitle: "get_HostName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::IPHostEntry::get_HostName. معلومات RTTI في C++."
+description: "System::Net::IPHostEntry::get_HostName طريقة. معلومات RTTI في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net/iphostentry/get_hostname/

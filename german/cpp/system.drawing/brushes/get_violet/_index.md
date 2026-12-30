@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_violet/
 ## Brushes::get_Violet method
 
 
-Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFEE82EE ist.
+Gibt die Vollfüllfarbe zurück, deren hexadezimaler Wert #FFEE82EE ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Violet()

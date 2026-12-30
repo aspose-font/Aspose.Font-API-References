@@ -2,7 +2,7 @@
 title: "System::DynamicWeakPtr::operator= method"
 linktitle: "operator="
 second_title: "Aspose.Font für C++"
-description: "System::DynamicWeakPtr::operator= method. weist den Smart Pointer per Kopie zu in C++."
+description: "System::DynamicWeakPtr::operator= method. Kopiert den Smart Pointer zuweist in C++."
 type: docs
 weight: 200
 url: /de/cpp/system/dynamicweakptr/operator=/
@@ -10,7 +10,7 @@ url: /de/cpp/system/dynamicweakptr/operator=/
 ## DynamicWeakPtr::operator=(const SmartPtr\<Q\>\&) method
 
 
-Copy-zuweist Smart-Pointer.
+Kopiert zuweist einen Smart Pointer.
 
 ```cpp
 template<typename Q> DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(const SmartPtr<Q> &x)
@@ -23,7 +23,7 @@ template<typename Q> DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weak
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x | const SmartPtr\\<Q\\>\\& | Zeiger auf den Wert, von dem per Kopiezuweisung zugewiesen wird. |
+| x | const SmartPtr\<Q\>\& | Zeiger, von dem der Kopierzuweisungswert stammt. |
 
 ### ReturnValue
 
@@ -32,14 +32,13 @@ Selbstreferenz.
 ## Siehe auch
 
 * Typedef [DynamicWeakPtr_](../dynamicweakptr_/)
-* Class [SmartPtr](../../smartptr/)
 * Class [DynamicWeakPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DynamicWeakPtr::operator=(const SmartPtr_\&) method
 
 
-Copy-zuweist Smart-Pointer.
+Kopiert zuweist einen Smart Pointer.
 
 ```cpp
 DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(const SmartPtr_ &x)
@@ -48,7 +47,7 @@ DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(con
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x | const SmartPtr_\\& | Zeiger auf den Wert, von dem per Kopiezuweisung zugewiesen wird. |
+| x | const SmartPtr_\& | Zeiger, von dem der Kopierzuweisungswert stammt. |
 
 ### ReturnValue
 
@@ -64,7 +63,7 @@ Selbstreferenz.
 ## DynamicWeakPtr::operator=(SmartPtr_\&&) method
 
 
-Move-zuweist Smart-Pointer.
+Move‑zuweist einen Smart Pointer.
 
 ```cpp
 DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(SmartPtr_ &&x)
@@ -73,7 +72,7 @@ DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(Sma
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x | SmartPtr_\&& | Zeiger auf den Wert, von dem per Move-Zuweisung zugewiesen wird. |
+| x | SmartPtr_\&& | Zeiger, von dem der Move-Zuweisungswert stammt. |
 
 ### ReturnValue
 
@@ -89,7 +88,7 @@ Selbstreferenz.
 ## DynamicWeakPtr::operator=(std::nullptr_t) method
 
 
-Setzt Smart-Pointer auf Null.
+Setzt Smart-Pointer auf null.
 
 ```cpp
 DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(std::nullptr_t)

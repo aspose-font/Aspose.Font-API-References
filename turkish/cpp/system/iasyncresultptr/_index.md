@@ -1,16 +1,16 @@
 ---
 title: "System::IAsyncResultPtr typedef"
 linktitle: "IAsyncResultPtr"
-second_title: "Aspose.Font için C++"
-description: "System::IAsyncResultPtr typedef. C++'da IAsyncResult için paylaşımlı gösterici."
+second_title: "Aspose.Font C++ için"
+description: "System::IAsyncResultPtr typedef. C++'da IAsyncResult'e ortak gösterici."
 type: docs
-weight: 12200
+weight: 13500
 url: /tr/cpp/system/iasyncresultptr/
 ---
 ## IAsyncResultPtr typedef
 
 
-[IAsyncResult](../iasyncresult/) için paylaşımlı gösterici.
+Ortak gösterici [IAsyncResult](../iasyncresult/) nesnesine.
 
 ```cpp
 typedef SharedPtr<IAsyncResult> System::IAsyncResultPtr

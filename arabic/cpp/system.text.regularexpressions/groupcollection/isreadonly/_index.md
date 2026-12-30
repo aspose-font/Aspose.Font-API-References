@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::GroupCollection::IsReadOnly طريقة"
+title: "طريقة System::Text::RegularExpressions::GroupCollection::IsReadOnly"
 linktitle: "IsReadOnly"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::RegularExpressions::GroupCollection::IsReadOnly طريقة. يحدد المجموعة كقراءة‑فقط في C++."
+description: "طريقة System::Text::RegularExpressions::GroupCollection::IsReadOnly. يحدد المجموعة كقراءة-فقط في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.text.regularexpressions/groupcollection/isreadonly/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text.regularexpressions/groupcollection/isreadonly/
 ## GroupCollection::IsReadOnly method
 
 
-يُعلِّم المجموعة كقراءة فقط.
+يعلّم المجموعة كقراءة فقط.
 
 ```cpp
 bool System::Text::RegularExpressions::GroupCollection::IsReadOnly() const
@@ -19,7 +19,7 @@ bool System::Text::RegularExpressions::GroupCollection::IsReadOnly() const
 
 ### ReturnValue
 
-دائمًا تُعيد true.
+دائمًا يعيد true.
 
 ## انظر أيضًا
 

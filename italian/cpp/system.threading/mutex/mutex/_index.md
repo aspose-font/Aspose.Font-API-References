@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Threading::Mutex::Mutex"
+title: "System::Threading::Mutex::Mutex costruttore"
 linktitle: "Mutex"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Threading::Mutex::Mutex. Informazioni RTTI in C++."
+description: "System::Threading::Mutex::Mutex costruttore. Informazioni RTTI in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.threading/mutex/mutex/
@@ -19,7 +19,7 @@ System::Threading::Mutex::Mutex()
 ## Osservazioni
 
 
-Crea un mutex non posseduto.
+Costruisce un mutex non posseduto.
 ## Vedi anche
 
 * Class [Mutex](../)
@@ -57,7 +57,7 @@ System::Threading::Mutex::Mutex(bool initiallyOwned, const String &name)
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | initiallyOwned | bool | Se true, il mutex in fase di costruzione è posseduto inizialmente. |
-| nome | const String\& | Nome del mutex. |
+| nome | const String\\& | Nome del mutex. |
 
 ## Vedi anche
 

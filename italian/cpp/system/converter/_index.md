@@ -1,10 +1,10 @@
 ---
 title: "System::Converter typedef"
-linktitle: "Converter"
+linktitle: "Convertitore"
 second_title: "Aspose.Font per C++"
 description: "System::Converter typedef. Rappresenta un puntatore all'entità invocabile che accetta un singolo argomento del tipo TInput e restituisce un valore del tipo TOutput in C++."
 type: docs
-weight: 10000
+weight: 11200
 url: /it/cpp/system/converter/
 ---
 ## Converter typedef
@@ -13,7 +13,7 @@ url: /it/cpp/system/converter/
 Rappresenta un puntatore all'entità invocabile che accetta un singolo argomento del tipo **TInput** e restituisce un valore del tipo **TOutput**.
 
 ```cpp
-using System::Converter =  MulticastDelegate<TOutput(TInput)>
+using System::Converter = MulticastDelegate<TOutput(TInput)>
 ```
 
 

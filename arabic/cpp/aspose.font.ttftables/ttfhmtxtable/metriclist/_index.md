@@ -1,8 +1,8 @@
 ---
-title: "الفئة Aspose::Font::TtfTables::TtfHmtxTable::MetricList"
+title: "Aspose::Font::TtfTables::TtfHmtxTable::MetricList فئة"
 linktitle: "MetricList"
 second_title: "Aspose.Font لـ C++"
-description: "الفئة Aspose::Font::TtfTables::TtfHmtxTable::MetricList. تمثل قائمة المقاييس في C++."
+description: "فئة Aspose::Font::TtfTables::TtfHmtxTable::MetricList. تمثل قائمة المقاييس في C++."
 type: docs
 weight: 600
 url: /ar/cpp/aspose.font.ttftables/ttfhmtxtable/metriclist/
@@ -20,8 +20,8 @@ class MetricList : public System::Object
 
 | طريقة | الوصف |
 | --- | --- |
-| [get_Count](./get_count/)() | يحصل على عدد المقاييس. |
-| [idx_get](./idx_get/)(int32_t) | يحصل على المقاييس حسب فهرس الرمز. |
+| [get_Count](./get_count/)() | يسترجع عدد المقاييس. |
+| [idx_get](./idx_get/)(int32_t) | يسترجع المقاييس حسب فهرس الحرف. |
 ## انظر أيضًا
 
 * Class [Object](../../../system/object/)

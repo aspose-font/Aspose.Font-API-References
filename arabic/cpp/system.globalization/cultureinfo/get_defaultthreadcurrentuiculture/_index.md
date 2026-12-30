@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CultureInfo::get_DefaultThreadCurrentUICulture طريقة"
+title: "طريقة System::Globalization::CultureInfo::get_DefaultThreadCurrentUICulture"
 linktitle: "get_DefaultThreadCurrentUICulture"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::CultureInfo::get_DefaultThreadCurrentUICulture طريقة. يحصل على ثقافة واجهة المستخدم الافتراضية في نطاق التطبيق الحالي في C++."
+description: "طريقة System::Globalization::CultureInfo::get_DefaultThreadCurrentUICulture. يحصل على ثقافة واجهة المستخدم الافتراضية في نطاق التطبيق الحالي في C++."
 type: docs
 weight: 3900
 url: /ar/cpp/system.globalization/cultureinfo/get_defaultthreadcurrentuiculture/

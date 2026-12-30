@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/gregoriancalendar/isleapday/
 ## GregorianCalendar::IsLeapDay(int, int, int) const method
 
 
-Prüft, ob der Tag ein Schalttag ist.
+Prüft, ob der Tag ein Schaltjahr ist.
 
 ```cpp
 virtual bool System::Globalization::Calendar::IsLeapDay(int year, int month, int day) const
@@ -25,7 +25,7 @@ virtual bool System::Globalization::Calendar::IsLeapDay(int year, int month, int
 
 ### ReturnValue
 
-True, wenn das angegebene Datum ein Schaltjahr ist, sonst false.
+Wahr, wenn das angegebene Datum ein Schalttag ist, sonst falsch.
 
 ## Siehe auch
 
@@ -35,7 +35,7 @@ True, wenn das angegebene Datum ein Schaltjahr ist, sonst false.
 ## GregorianCalendar::IsLeapDay(int, int, int, int) const method
 
 
-Prüft, ob der Tag ein Schalttag ist.
+Prüft, ob der Tag ein Schaltjahr ist.
 
 ```cpp
 bool System::Globalization::GregorianCalendar::IsLeapDay(int year, int month, int day, int era) const override
@@ -51,7 +51,7 @@ bool System::Globalization::GregorianCalendar::IsLeapDay(int year, int month, in
 
 ### ReturnValue
 
-True, wenn das angegebene Datum ein Schaltjahr ist, sonst false.
+Wahr, wenn das angegebene Datum ein Schalttag ist, sonst falsch.
 
 ## Siehe auch
 

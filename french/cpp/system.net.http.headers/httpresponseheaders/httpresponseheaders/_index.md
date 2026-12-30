@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpResponseHeaders::HttpResponseHeaders constructeur"
+title: "System::Net::Http::Headers::HttpResponseHeaders::HttpResponseHeaders constructor"
 linktitle: "HttpResponseHeaders"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::HttpResponseHeaders constructeur. Crée une nouvelle instance en C++."
+description: "System::Net::Http::Headers::HttpResponseHeaders::HttpResponseHeaders constructor. Construit une nouvelle instance en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net.http.headers/httpresponseheaders/httpresponseheaders/

@@ -3,7 +3,7 @@ title: "Licens"
 second_title: "Aspose.Font för Java API-referens"
 description: "Tillhandahåller metoder för att licensiera komponenten."
 type: docs
-weight: 58
+weight: 61
 url: /sv/java/com.aspose.font/license/
 ---
 **Inheritance:**
@@ -14,10 +14,10 @@ public class License
 
 Tillhandahåller metoder för att licensiera komponenten.
 
-I det här exemplet kommer ett försök att hitta en licensfil med namnet MyLicense.lic i mappen som innehåller komponenten, i mappen som innehåller den anropande samlingen, i mappen för startsamlingen och sedan i de inbäddade resurserna för den anropande samlingen.
+I det här exemplet kommer ett försök att hitta en licensfil med namnet MyLicense.lic i mappen som innehåller komponenten, i mappen som innehåller den anropande samlingen, i mappen för startsamlingen och sedan i de inbäddade resurserna i den anropande samlingen.
 
 License license = new License();
-license.setLicense("MyLicense.lic");
+license.setLicense(\"MyLicense.lic\");
 ## Konstruktörer
 
 | Konstruktor | Beskrivning |
@@ -46,10 +46,10 @@ public License()
 
 Initierar en ny instans av denna klass.
 
-I det här exemplet kommer ett försök att hitta en licensfil med namnet MyLicense.lic i mappen som innehåller komponenten, i mappen som innehåller den anropande samlingen, i mappen för startsamlingen och sedan i de inbäddade resurserna för den anropande samlingen.
+I det här exemplet kommer ett försök att hitta en licensfil med namnet MyLicense.lic i mappen som innehåller komponenten, i mappen som innehåller den anropande samlingen, i mappen för startsamlingen och sedan i de inbäddade resurserna i den anropande samlingen.
 
 License license = new License();
-license.setLicense("MyLicense.lic");
+license.setLicense(\"MyLicense.lic\");
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -120,7 +120,7 @@ license.setLicense(myStream);
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| ström | java.io.InputStream | license Stream |
+| stream | java.io.InputStream | licensström |
 
 ### setLicense(String licenseName) {#setLicense-java.lang.String-}
 ```
@@ -134,17 +134,17 @@ Försöker hitta licensen på följande platser:
 
 1. Explicit sökväg.
 
-2. Mappen för komponentens jar-fil.
+2. Mappen för komponentens jar‑fil.
 
-I det här exemplet kommer ett försök att hitta en licensfil med namnet MyLicense.lic i mappen som innehåller komponenten, i mappen som innehåller den anropande samlingen, i mappen för startsamlingen och sedan i de inbäddade resurserna för den anropande samlingen.
+I det här exemplet kommer ett försök att hitta en licensfil med namnet MyLicense.lic i mappen som innehåller komponenten, i mappen som innehåller den anropande samlingen, i mappen för startsamlingen och sedan i de inbäddade resurserna i den anropande samlingen.
 
 License license = new License();
-license.setLicense("MyLicense.lic");
+license.setLicense(\"MyLicense.lic\");
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| licenseName | java.lang.String | Kan vara ett fullständigt eller kort filnamn eller namn på en inbäddad resurs. Använd en tom sträng för att växla till utvärderingsläge. |
+| licenseName | java.lang.String | Kan vara ett fullständigt eller kort filnamn eller namn på en inbäddad resurs. Använd en tom sträng för att växla till utvärderingsläge |
 
 ### toString() {#toString--}
 ```

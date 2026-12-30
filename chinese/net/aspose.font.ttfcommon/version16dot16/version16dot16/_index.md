@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttfcommon/version16dot16/version16dot16/
 public Version16Dot16()
 ```
 
-### 另见
+### 另请参阅
 
 * class [Version16Dot16](../)
 * namespace [Aspose.Font.TtfCommon](../../../aspose.font.ttfcommon/)
@@ -35,7 +35,7 @@ public Version16Dot16(ushort majorNumber, ushort minorNumber)
 | majorNumber | UInt16 | 主版本号 |
 | minorNumber | UInt16 | 次版本号 |
 
-### 另见
+### 另请参阅
 
 * class [Version16Dot16](../)
 * namespace [Aspose.Font.TtfCommon](../../../aspose.font.ttfcommon/)

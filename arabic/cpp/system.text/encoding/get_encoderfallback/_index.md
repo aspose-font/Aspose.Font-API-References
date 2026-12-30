@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::Encoding::get_EncoderFallback"
+title: "System::Text::Encoding::get_EncoderFallback طريقة"
 linktitle: "get_EncoderFallback"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::Encoding::get_EncoderFallback. يحصل على بديل الترميز في C++."
+description: "System::Text::Encoding::get_EncoderFallback طريقة. يحصل على encoder fallback في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.text/encoding/get_encoderfallback/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/encoding/get_encoderfallback/
 ## Encoding::get_EncoderFallback method
 
 
-يحصل على تعويض المشفر.
+يحصل على بديل الترميز.
 
 ```cpp
 const EncoderFallbackPtr System::Text::Encoding::get_EncoderFallback() const

@@ -1,8 +1,8 @@
 ---
-title: "Metodo get_DataSource di System::Data::SqlClient::SqlConnectionStringBuilder"
+title: "System::Data::SqlClient::SqlConnectionStringBuilder::get_DataSource metodo"
 linktitle: "get_DataSource"
 second_title: "Aspose.Font per C++"
-description: "Metodo get_DataSource di System::Data::SqlClient::SqlConnectionStringBuilder. Ottiene la sorgente dati (ad es. nome host e porta) in C++."
+description: "System::Data::SqlClient::SqlConnectionStringBuilder::get_DataSource metodo. Ottiene la sorgente dati (ad es. nome host e porta) in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.data.sqlclient/sqlconnectionstringbuilder/get_datasource/
@@ -10,7 +10,7 @@ url: /it/cpp/system.data.sqlclient/sqlconnectionstringbuilder/get_datasource/
 ## SqlConnectionStringBuilder::get_DataSource method
 
 
-Ottiene la sorgente dati (ad es. nome host e porta).
+Restituisce la sorgente dati (ad es. nome host e porta).
 
 ```cpp
 String System::Data::SqlClient::SqlConnectionStringBuilder::get_DataSource() const

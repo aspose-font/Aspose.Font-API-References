@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Image::get_VerticalResolution"
+title: "System::Drawing::Image::get_VerticalResolution طريقة"
 linktitle: "get_VerticalResolution"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Image::get_VerticalResolution. تُرجع الدقة العمودية للصورة التي يمثلها الكائن الحالي بوحدة بكسل لكل بوصة في C++."
+description: "System::Drawing::Image::get_VerticalResolution طريقة. تُرجع الدقة العمودية للصورة التي يمثلها الكائن الحالي بوحدة بكسل لكل بوصة في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.drawing/image/get_verticalresolution/

@@ -1,8 +1,8 @@
 ---
-title: "System::Array::begin Methode"
+title: "System::Array::begin-Methode"
 linktitle: "begin"
 second_title: "Aspose.Font für C++"
-description: "System::Array::begin Methode. Gibt einen Iterator auf das erste Element des const-qualifizierten Containers zurück. Ist der Container leer, ist der zurückgegebene Iterator gleich end() in C++."
+description: "System::Array::begin-Methode. Gibt einen Iterator auf das erste Element des const-qualifizierten Containers zurück. Ist der Container leer, ist der zurückgegebene Iterator gleich end() in C++."
 type: docs
 weight: 300
 url: /de/cpp/system/array/begin/

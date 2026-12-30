@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Http::Headers::HttpHeaders::GetParsedValues"
+title: "System::Net::Http::Headers::HttpHeaders::GetParsedValues method"
 linktitle: "GetParsedValues"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::Headers::HttpHeaders::GetParsedValues. Restituisce i valori analizzati per il nome dell'intestazione specificato in C++."
+description: "System::Net::Http::Headers::HttpHeaders::GetParsedValues method. Restituisce i valori analizzati per il nome dell'intestazione specificato in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.net.http.headers/httpheaders/getparsedvalues/
@@ -28,7 +28,6 @@ Valori dell'intestazione analizzati, se presenti, altrimenti nullptr.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [HttpHeaders](../)
 * Namespace [System::Net::Http::Headers](../../)

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Windows::Forms::Control::ControlCollection::SetChildIndex"
+title: "System::Windows::Forms::Control::ControlCollection::SetChildIndex metodo"
 linktitle: "SetChildIndex"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Windows::Forms::Control::ControlCollection::SetChildIndex. Sposta il controllo in una nuova posizione in C++."
+description: "System::Windows::Forms::Control::ControlCollection::SetChildIndex metodo. Sposta il controllo in una nuova posizione in C++."
 type: docs
 weight: 2100
 url: /it/cpp/system.windows.forms/control/controlcollection/setchildindex/

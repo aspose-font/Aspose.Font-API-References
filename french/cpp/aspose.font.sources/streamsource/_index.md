@@ -2,7 +2,7 @@
 title: "Classe Aspose::Font::Sources::StreamSource"
 linktitle: "StreamSource"
 second_title: "Aspose.Font pour C++"
-description: "Classe Aspose::Font::Sources::StreamSource. Définit une méthode pour obtenir un flux de fichier lorsqu'il est nécessaire en C++."
+description: "Classe Aspose::Font::Sources::StreamSource. Définit une façon d'obtenir un flux de fichier lorsqu'il est nécessaire en C++."
 type: docs
 weight: 500
 url: /fr/cpp/aspose.font.sources/streamsource/
@@ -25,7 +25,7 @@ class StreamSource : public System::Object
 | virtual [GetFontStream](./getfontstream/)() | Renvoie le flux [Font](../../aspose.font/font/). |
 | virtual [MustCloseAfterUse](./mustcloseafteruse/)() | Les classes dérivées peuvent empêcher la fermeture du flux. Renvoie true si la source du flux souhaite que le flux soit fermé après utilisation. Sinon, renvoie false. |
 | [set_Offset](./set_offset/)(int64_t) | Définit le décalage à l'intérieur de la source. |
-| [StreamSource](./streamsource/)() | Initialise une instance de la source du flux. |
+| [StreamSource](./streamsource/)() | Initialise l'instance de la source du flux. |
 ## Voir aussi
 
 * Class [Object](../../system/object/)

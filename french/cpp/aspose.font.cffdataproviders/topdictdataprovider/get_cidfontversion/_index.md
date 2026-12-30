@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_cidfontversion
 ## TopDictDataProvider::get_CidFontVersion method
 
 
-Obtient/Définit CIDFontVersion.
+Obtient/definit CIDFontVersion.
 
 ```cpp
 int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::get_CidFontVersion()

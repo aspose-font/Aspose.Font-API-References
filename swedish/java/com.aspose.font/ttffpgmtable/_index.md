@@ -1,9 +1,9 @@
 ---
 title: "TtfFpgmTable"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar fpgm-tabellen i TTF-typsnittsfilen."
+description: "Representerar fpgm-tabell i TTF Font-filen."
 type: docs
-weight: 96
+weight: 105
 url: /sv/java/com.aspose.font/ttffpgmtable/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfFpgmTable extends TtfTableBase
 ```
 
-Representerar "fpgm"-tabell i TTF-typsnittsfilen.
+Representerar "fpgm"-tabellen i TTF-typsnittsfilen.
 ## Metoder
 
 | Metod | Beskrivning |
@@ -21,8 +21,8 @@ Representerar "fpgm"-tabell i TTF-typsnittsfilen.
 | [getClass()](#getClass--) |  |
 | [getOffset()](#getOffset--) | Hämtar förskjutning från början av sfnt. |
 | [getProgram()](#getProgram--) | Hämtar fpgm-program. |
-| [getTag()](#getTag--) | Hämtar tabellens tagg. |
-| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellarkivet. |
+| [getTag()](#getTag--) | Hämtar tabelltagg. |
+| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellens lagringsplats. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -81,17 +81,17 @@ public static String getTag()
 ```
 
 
-Hämtar tabellens tagg.
+Hämtar tabelltagg.
 
 **Returns:**
-java.lang.String - Tabellens tagg.
+java.lang.String - Tabelltagg.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
 ```
 
 
-Referens till TTF-tabellarkivet.
+Referens till TTF-tabellens lagringsplats.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - Reference to TTF table repository.

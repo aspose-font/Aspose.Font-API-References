@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CompareInfo::IsSortable méthode"
+title: "System::Globalization::CompareInfo::IsSortable method"
 linktitle: "IsSortable"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::CompareInfo::IsSortable méthode. Vérifie si un caractère spécifié est triable en C++."
+description: "System::Globalization::CompareInfo::IsSortable method. Vérifie si un caractère spécifié est triable en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.globalization/compareinfo/issortable/
@@ -42,11 +42,11 @@ static bool System::Globalization::CompareInfo::IsSortable(const String &text)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| texte | const String\& | Une chaîne. |
+| text | const String\& | Une chaîne. |
 
 ### ReturnValue
 
-Vrai si **text** n'est pas vide et que tous les caractères de **text** sont triables ; sinon faux.
+Vrai si **text** n'est pas vide et que tous les caractères de **text** sont triables ; sinon faux.
 
 ## Voir aussi
 

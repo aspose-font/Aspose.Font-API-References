@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::FieldInfo classe"
+title: "classe System::Reflection::FieldInfo"
 linktitle: "FieldInfo"
 second_title: "Aspose.Font per C++"
-description: "System::Reflection::FieldInfo classe. Scopre gli attributi di un campo e fornisce l'accesso ai metadati del campo in C++."
+description: "classe System::Reflection::FieldInfo. Scopre gli attributi di un campo e fornisce l'accesso ai metadati del campo in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.reflection/fieldinfo/
@@ -10,7 +10,7 @@ url: /it/cpp/system.reflection/fieldinfo/
 ## FieldInfo class
 
 
-Scopre gli attributi di un campo e fornisce accesso ai metadati del campo.
+Scopre gli attributi di un campo e fornisce l'accesso ai metadati del campo.
 
 ```cpp
 class FieldInfo : public System::Reflection::MemberInfo

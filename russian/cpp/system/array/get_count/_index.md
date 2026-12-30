@@ -1,8 +1,8 @@
 ---
-title: "System::Array::get_Count method"
+title: "Метод System::Array::get_Count"
 linktitle: "get_Count"
 second_title: "Aspose.Font для C++"
-description: "System::Array::get_Count method. Возвращает размер массива в C++."
+description: "Метод System::Array::get_Count. Возвращает размер массива в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system/array/get_count/

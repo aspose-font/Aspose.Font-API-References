@@ -1,5 +1,5 @@
 ---
-title: "typedef System::IO::BasicSystemOStreamWrapper::Mybase"
+title: "Typedef System::IO::BasicSystemOStreamWrapper::Mybase"
 linktitle: "Mybase"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il typedef System::IO::BasicSystemOStreamWrapper::Mybase della classe System::IO::BasicSystemOStreamWrapper in C++."
@@ -13,7 +13,7 @@ url: /it/cpp/system.io/basicsystemostreamwrapper/mybase/
 
 
 ```cpp
-using System::IO::BasicSystemOStreamWrapper< Elem, Traits >::Mybase =  std::basic_ostream<char_type, traits_type>
+using System::IO::BasicSystemOStreamWrapper< Elem, Traits >::Mybase = std::basic_ostream<char_type, traits_type>
 ```
 
 ## Vedi anche

@@ -1,7 +1,7 @@
 ---
 title: "FontDefinition.Open"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة FontDefinition. تُرجِع FontDefinition لملف الخط ونوع الخط"
+description: "طريقة FontDefinition. تُرجع FontDefinition لملف الخط ونوع الخط"
 type: docs
 weight: 20
 url: /ar/net/aspose.font.sources/fontdefinition/open/
@@ -16,14 +16,14 @@ public static FontDefinition Open(string fileName, FontType fontType)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fileName | String | اسم ملف الخط. |
+| fileName | سلسلة | اسم ملف الخط. |
 | fontType | FontType | نوع الخط. |
 
 ### قيمة الإرجاع
 
 FontDefinition.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * enum [FontType](../../../aspose.font/fonttype/)
 * class [FontDefinition](../)
@@ -42,14 +42,14 @@ public static FontDefinition Open(StreamSource source, FontType fontType)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المصدر | StreamSource | مصدر تدفق الخط. |
+| source | StreamSource | مصدر تدفق الخط. |
 | fontType | FontType | نوع الخط. |
 
 ### قيمة الإرجاع
 
 FontDefinition.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [StreamSource](../../streamsource/)
 * enum [FontType](../../../aspose.font/fonttype/)

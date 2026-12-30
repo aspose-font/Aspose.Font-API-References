@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlComment::WriteContentTo method"
+title: "طريقة System::Xml::XmlComment::WriteContentTo"
 linktitle: "WriteContentTo"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlComment::WriteContentTo. تحفظ جميع أبناء العقدة إلى XmlWriter المحدد. لأن عقد التعليق لا تحتوي على أبناء، فإن هذه الطريقة لا تؤثر في C++."
+description: "طريقة System::Xml::XmlComment::WriteContentTo. تحفظ جميع أبناء العقدة إلى XmlWriter المحدد. نظرًا لأن عقد التعليق لا تحتوي على أبناء، فإن هذه الطريقة لا تأثير لها في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml/xmlcomment/writecontentto/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlcomment/writecontentto/
 ## XmlComment::WriteContentTo method
 
 
-يحفظ جميع أبناء العقدة إلى [XmlWriter](../../xmlwriter/) المحدد. لأن عقد التعليق لا تحتوي على أبناء، فإن هذه الطريقة لا تؤثر.
+تحفظ جميع أبناء العقدة إلى [XmlWriter](../../xmlwriter/) المحدد. نظرًا لأن عقد التعليق لا تحتوي على أبناء، فإن هذه الطريقة لا تأثير لها.
 
 ```cpp
 void System::Xml::XmlComment::WriteContentTo(const SharedPtr<XmlWriter> &w) override

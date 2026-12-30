@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::KeyInfoX509Data::get_SubjectKeyIds метод"
+title: "Метод System::Security::Cryptography::Xml::KeyInfoX509Data::get_SubjectKeyIds"
 linktitle: "get_SubjectKeyIds"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод get_SubjectKeyIds класса System::Security::Cryptography::Xml::KeyInfoX509Data в C++."

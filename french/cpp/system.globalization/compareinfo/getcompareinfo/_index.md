@@ -45,7 +45,7 @@ static CompareInfoPtr System::Globalization::CompareInfo::GetCompareInfo(const S
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | nom | const String\& | Nom de la culture. |
-| assembly | const SharedPtr\<Reflection::Assembly\>\& | Assembly qui contient des méthodes de comparaison de chaînes. |
+| assembly | const SharedPtr\<Reflection::Assembly\>\& | Assembly qui contient les méthodes de comparaison de chaînes. |
 
 ### ReturnValue
 
@@ -97,7 +97,7 @@ static CompareInfoPtr System::Globalization::CompareInfo::GetCompareInfo(int cul
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | culture | int | Identifiant de culture (LCID). |
-| assembly | const SharedPtr\<Reflection::Assembly\>\& | Assembly qui contient des méthodes de comparaison de chaînes. |
+| assembly | const SharedPtr\<Reflection::Assembly\>\& | Assembly qui contient les méthodes de comparaison de chaînes. |
 
 ### ReturnValue
 

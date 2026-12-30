@@ -2,7 +2,7 @@
 title: "System::Xml::operator== method"
 linktitle: "operator=="
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::operator== method. يقارن كائنين من نوع XmlQualifiedName في C++."
+description: "System::Xml::operator== method. يقارن كائني XmlQualifiedName في C++."
 type: docs
 weight: 7000
 url: /ar/cpp/system.xml/operator==/
@@ -19,8 +19,8 @@ bool System::Xml::operator==(const SharedPtr<XmlQualifiedName> &a, const SharedP
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| a | const SharedPtr\<XmlQualifiedName\>\& | كائن [XmlQualifiedName](../xmlqualifiedname/) للمقارنة. |
-| b | const SharedPtr\<XmlQualifiedName\>\& | كائن [XmlQualifiedName](../xmlqualifiedname/) للمقارنة. |
+| a | const SharedPtr\<XmlQualifiedName\>\& | عنصر [XmlQualifiedName](../xmlqualifiedname/) للمقارنة. |
+| b | const SharedPtr\<XmlQualifiedName\>\& | عنصر [XmlQualifiedName](../xmlqualifiedname/) للمقارنة. |
 
 ### ReturnValue
 

@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttfmaxptable/tableversion/
 public Version16Dot16 TableVersion { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [Version16Dot16](../../../aspose.font.ttfcommon/version16dot16/)
 * class [TtfMaxpTable](../)

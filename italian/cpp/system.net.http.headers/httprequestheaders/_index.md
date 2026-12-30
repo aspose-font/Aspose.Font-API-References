@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders classe"
 linktitle: "HttpRequestHeaders"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders class. Rappresenta la collezione delle intestazioni ''Request''. Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza tale puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders classe. Rappresenta la collezione delle intestazioni ''Request''. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.net.http.headers/httprequestheaders/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/httprequestheaders/
 ## HttpRequestHeaders class
 
 
-Rappresenta la collezione delle intestazioni 'Request'. Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza tale puntatore per passarlo alle funzioni come argomento.
+Rappresenta la collezione delle intestazioni 'Request'. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/) funzione. Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class HttpRequestHeaders : public System::Net::Http::Headers::HttpHeaders
@@ -20,8 +20,8 @@ class HttpRequestHeaders : public System::Net::Http::Headers::HttpHeaders
 
 | Metodo | Descrizione |
 | --- | --- |
-| [AddHeaders](./addheaders/)(System::SharedPtr\<HttpHeaders\>) override | Concatena l'istanza della classe HttpHeaders specificata con quella corrente. |
-| static [AddKnownHeaders](./addknownheaders/)(System::SharedPtr\<Collections::Generic::HashSet\<String\>\>) | Aggiunge le intestazioni conosciute alla raccolta specificata. |
+| [AddHeaders](./addheaders/)(System::SharedPtr\<HttpHeaders\>) override | Concatena l'istanza HttpHeaders-class specificata con quella corrente. |
+| static [AddKnownHeaders](./addknownheaders/)(System::SharedPtr\<Collections::Generic::HashSet\<String\>\>) | Aggiunge le intestazioni note alla collezione specificata. |
 | [get_Accept](./get_accept/)() | Informazioni RTTI. |
 | [get_AcceptCharset](./get_acceptcharset/)() | Restituisce un valore dell'intestazione 'Accept-Charset'. |
 | [get_AcceptEncoding](./get_acceptencoding/)() | Restituisce un valore dell'intestazione 'Accept-Encoding'. |
@@ -43,7 +43,7 @@ class HttpRequestHeaders : public System::Net::Http::Headers::HttpHeaders
 | [get_MaxForwards](./get_maxforwards/)() | Ottiene un valore dell'intestazione 'Max-Forwards'. |
 | [get_Pragma](./get_pragma/)() | Restituisce un valore dell'intestazione 'Pragma'. |
 | [get_ProxyAuthorization](./get_proxyauthorization/)() | Ottiene un valore dell'intestazione 'Proxy-Authorization'. |
-| [get_Range](./get_range/)() | Ottiene un valore dell'intestazione 'Range'. |
+| [get_Range](./get_range/)() | Ottiene un valore dell'intestazione '[Range](../../system/range/)'. |
 | [get_Referrer](./get_referrer/)() | Ottiene un valore dell'intestazione 'Referer'. |
 | [get_TE](./get_te/)() | Restituisce un valore dell'intestazione 'TE'. |
 | [get_Trailer](./get_trailer/)() | Restituisce un valore dell'intestazione 'Trailer'. |
@@ -66,8 +66,8 @@ class HttpRequestHeaders : public System::Net::Http::Headers::HttpHeaders
 | [set_IfUnmodifiedSince](./set_ifunmodifiedsince/)(Nullable\<DateTimeOffset\>) | Imposta un valore dell'intestazione 'If-Unmodified-Since'. |
 | [set_MaxForwards](./set_maxforwards/)(Nullable\<int32_t\>) | Imposta un valore dell'intestazione 'Max-Forwards'. |
 | [set_ProxyAuthorization](./set_proxyauthorization/)(System::SharedPtr\<AuthenticationHeaderValue\>) | Imposta un valore dell'intestazione 'Proxy-Authorization'. |
-| [set_Range](./set_range/)(System::SharedPtr\<RangeHeaderValue\>) | Imposta un valore dell'intestazione 'Range'. |
-| [set_Referrer](./set_referrer/)(System::SharedPtr\<Uri\>) | Imposta un valore dell'intestazione 'Referer'. |
+| [set_Range](./set_range/)(System::SharedPtr\<RangeHeaderValue\>) | Imposta un valore dell'intestazione '[Range](../../system/range/)'. |
+| [set_Referrer](./set_referrer/)(System::SharedPtr\<Uri\>) | Imposta un valore per l'intestazione 'Referer'. |
 | [set_TransferEncodingChunked](./set_transferencodingchunked/)(Nullable\<bool\>) | Imposta un valore che indica se il valore dell'intestazione 'Transfer-Encoding' contiene 'Chunked'. |
 ## Vedi anche
 

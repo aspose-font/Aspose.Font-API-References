@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObjectCollection::Contains метод"
+title: "System::Xml::Schema::XmlSchemaObjectCollection::Contains method"
 linktitle: "Contains"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaObjectCollection::Contains метод. Указывает, находится ли указанный XmlSchemaObject в XmlSchemaObjectCollection в C++."
+description: "System::Xml::Schema::XmlSchemaObjectCollection::Contains method. Указывает, находится ли указанный XmlSchemaObject в XmlSchemaObjectCollection в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml.schema/xmlschemaobjectcollection/contains/

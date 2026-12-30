@@ -1,7 +1,7 @@
 ---
 title: "CffEncoding"
-second_title: "Справочник API Aspose.Font for Java"
-description: "Представляет кодировку CFF _font."
+second_title: "Справочник API Aspose.Font для Java"
+description: "Представляет CFF _font кодировку."
 type: docs
 weight: 18
 url: /ru/java/com.aspose.font/cffencoding/
@@ -25,16 +25,16 @@ public class CffEncoding implements IFontEncoding, ISupportsNameAddressing
 | [encode(long gid, long charCode)](#encode-long-long-) | Кодирует глиф. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getNameToCharCodeIndex()](#getNameToCharCodeIndex--) | Возвращает карту сопоставления имени с кодом символа. |
-| [getNameToGidIndex()](#getNameToGidIndex--) | Возвращает карту сопоставления имени с кодом символа. |
-| [getNameToSidIndex()](#getNameToSidIndex--) | Возвращает карту сопоставления имени с кодом символа. |
+| [getNameToCharCodeIndex()](#getNameToCharCodeIndex--) | Возвращает отображение имени в код символа. |
+| [getNameToGidIndex()](#getNameToGidIndex--) | Возвращает отображение имени в код символа. |
+| [getNameToSidIndex()](#getNameToSidIndex--) | Возвращает отображение имени в код символа. |
 | [getSidName(int sid)](#getSidName-int-) | Получает имя для указанного SID. |
-| [gidToUnicode(GlyphId gid)](#gidToUnicode-com.aspose.font.GlyphId-) | Декодирует Gid в unicode. |
+| [gidToUnicode(GlyphId gid)](#gidToUnicode-com.aspose.font.GlyphId-) | Декодирует Gid в Unicode. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
-| [unicodeToGid(long unicode)](#unicodeToGid-long-) | Декодирует Unicode и возвращает идентификатор глифа. |
+| [unicodeToGid(long unicode)](#unicodeToGid-long-) | Декодирует символ Unicode и возвращает идентификатор глифа. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
 | [wait(long arg0, int arg1)](#wait-long-int-) |  |
@@ -49,7 +49,7 @@ public GlyphId decodeToGid(long charCode)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| charCode | long | Код символа (CID) для получения идентификатора глифа. |
+| charCode | long | Код символа (CID), для которого требуется получить идентификатор глифа. |
 
 **Returns:**
 [GlyphId](../../com.aspose.font/glyphid) - Glyph identifier related to CID passed.
@@ -65,7 +65,7 @@ public GlyphId decodeToGidParameterized(IEncodingParameters parameters, long cha
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | parameters | [IEncodingParameters](../../com.aspose.font/iencodingparameters) | Реализация интерфейса IEncodingParameters. |
-| charCode | long | Код символа, для которого нужно получить идентификатор глифа. |
+| charCode | long | Код символа, для получения идентификатора глифа. |
 
 **Returns:**
 [GlyphId](../../com.aspose.font/glyphid) - Glyph identifier related to charCode passed.
@@ -80,8 +80,8 @@ public void encode(long gid, long charCode)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| gid | long | Glyph id |
-| charCode | long | CharCode, связанный с glyph id. |
+| gid | long | Идентификатор глифа |
+| charCode | long | CharCode, связанный с идентификатором глифа. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -114,7 +114,7 @@ public NameToCodeMap getNameToCharCodeIndex()
 ```
 
 
-Возвращает отображение имени в кодировку символов. Примечание: код символа не является юникодом. Код символа — это индекс символа в таблице кодировки шрифта "table".
+Возвращает карту соответствия имени и кода символа в кодировке. Примечание: код символа не является юникодом. Код символа — это индекс символа в таблице кодировки шрифта "table".
 
 **Returns:**
 [NameToCodeMap](../../com.aspose.font/nametocodemap) - Name to character code encoding map.
@@ -124,7 +124,7 @@ public NameToCodeMap getNameToGidIndex()
 ```
 
 
-Возвращает отображение имени в кодировку символов. Примечание: код символа не является юникодом. Код символа — это индекс символа в таблице кодировки шрифта "table".
+Возвращает карту соответствия имени и кода символа в кодировке. Примечание: код символа не является юникодом. Код символа — это индекс символа в таблице кодировки шрифта "table".
 
 **Returns:**
 [NameToCodeMap](../../com.aspose.font/nametocodemap) - Name to character code encoding map.
@@ -134,7 +134,7 @@ public NameToCodeMap getNameToSidIndex()
 ```
 
 
-Возвращает отображение имени в кодировку символов. Примечание: код символа не является юникодом. Код символа — это индекс символа в таблице кодировки шрифта "table".
+Возвращает карту соответствия имени и кода символа в кодировке. Примечание: код символа не является юникодом. Код символа — это индекс символа в таблице кодировки шрифта "table".
 
 **Returns:**
 [NameToCodeMap](../../com.aspose.font/nametocodemap) - Name to character code encoding map.
@@ -149,7 +149,7 @@ public String getSidName(int sid)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sid | int | String идентификатор. |
+| sid | int | Строковый идентификатор. |
 
 **Returns:**
 java.lang.String - Имя из String INDEX, если найдено.
@@ -159,7 +159,7 @@ public long gidToUnicode(GlyphId gid)
 ```
 
 
-Декодирует Gid в unicode. Glyph id — уникальный номер глифа, зависящий от типа \_font. Glyph id шрифта CFF может быть экземпляром класса ( GlyphStringId ) или класса ( GlyphUInt32Id ).
+Декодирует Gid в юникод. Glyph id — уникальный номер глифа, зависящий от типа \_font. Glyph id шрифта CFF может быть экземпляром класса ( GlyphStringId ) или класса ( GlyphUInt32Id ).
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -167,7 +167,7 @@ public long gidToUnicode(GlyphId gid)
 | gid | [GlyphId](../../com.aspose.font/glyphid) | Идентификатор глифа символа для декодирования. |
 
 **Returns:**
-long — значение Unicode, связанное с переданным идентификатором глифа.
+long - значение Unicode, связанное с переданным идентификатором глифа.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -210,12 +210,12 @@ public GlyphId unicodeToGid(long unicode)
 ```
 
 
-Декодирует unicode и возвращает glyph id. Glyph id — уникальный номер глифа, зависящий от типа \_font. Glyph id шрифта CFF может быть экземпляром класса ( GlyphStringId ) или класса ( GlyphUInt32Id ).
+Декодирует юникод и возвращает glyph id. Glyph id — уникальный номер глифа, зависящий от типа \_font. Glyph id шрифта CFF может быть экземпляром класса ( GlyphStringId ) или класса ( GlyphUInt32Id ).
 
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| unicode | long | Unicode, для которого нужно получить идентификатор глифа. |
+| unicode | long | Unicode, для получения идентификатора глифа. |
 
 **Returns:**
 [GlyphId](../../com.aspose.font/glyphid) - Glyph identifier related to unicode passed.

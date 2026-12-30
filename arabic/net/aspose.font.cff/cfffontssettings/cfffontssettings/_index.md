@@ -8,13 +8,13 @@ url: /ar/net/aspose.font.cff/cfffontssettings/cfffontssettings/
 ---
 ## CffFontsSettings constructor
 
-الباني
+منشئ
 
 ```csharp
 public CffFontsSettings()
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [CffFontsSettings](../)
 * namespace [Aspose.Font.Cff](../../../aspose.font.cff/)

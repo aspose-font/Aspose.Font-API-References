@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebHeaderCollection::AllKeys طريقة"
+title: "System::Net::WebHeaderCollection::AllKeys method"
 linktitle: "AllKeys"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebHeaderCollection::AllKeys طريقة. يرجع مجموعة من أسماء الرؤوس المخزنة في المجموعة في C++."
+description: "System::Net::WebHeaderCollection::AllKeys method. يرجع مجموعة من أسماء الرؤوس المخزنة في المجموعة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net/webheadercollection/allkeys/

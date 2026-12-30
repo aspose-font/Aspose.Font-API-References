@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_blue/
 ## Brushes::get_Blue method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية #FF0000FF.
+يعيد لون التعبئة الصلب الذي قيمته الست عشرية هي #FF0000FF.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Blue()

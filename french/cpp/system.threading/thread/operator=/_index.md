@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Threading::Thread::operator="
+title: "System::Threading::Thread::operator= method"
 linktitle: "operator="
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Threading::Thread::operator=. Copie les données TLS d'un autre thread en C++."
+description: "System::Threading::Thread::operator= method. Copie les données TLS d'un thread différent en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.threading/thread/operator=/
@@ -19,7 +19,7 @@ Thread & System::Threading::Thread::operator=(const Thread &t)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| t | const Thread\& | [Thread](../) pour copier les données depuis. |
+| t | const Thread\& | [Thread](../) pour copier les données de. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Référence à soi-même.
 
 ## Voir aussi
 
-* Class [Thread](../)
 * Class [Thread](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

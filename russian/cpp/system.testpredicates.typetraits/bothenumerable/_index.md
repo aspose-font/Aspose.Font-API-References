@@ -1,8 +1,8 @@
 ---
-title: "System::TestPredicates::TypeTraits::BothEnumerable typedef"
+title: "typedef System::TestPredicates::TypeTraits::BothEnumerable"
 linktitle: "BothEnumerable"
 second_title: "Aspose.Font для C++"
-description: "System::TestPredicates::TypeTraits::BothEnumerable typedef. Проверяет, являются ли оба аргумента типа IEnumerable. Если да, член value устанавливается в true, иначе — в false в C++."
+description: "typedef System::TestPredicates::TypeTraits::BothEnumerable. Проверяет, являются ли оба аргумента типа IEnumerable. Если да, член value устанавливается в true, иначе — в false в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.testpredicates.typetraits/bothenumerable/
@@ -10,10 +10,10 @@ url: /ru/cpp/system.testpredicates.typetraits/bothenumerable/
 ## BothEnumerable typedef
 
 
-Проверяет, являются ли оба типовых аргумента IEnumerable. Если да, член value устанавливается в true, иначе — false.
+Проверяет, являются ли оба типовых аргумента IEnumerable. Если да, член value устанавливается в true, иначе — в false.
 
 ```cpp
-using System::TestPredicates::TypeTraits::BothEnumerable =  std::integral_constant<bool, IsEnumerable<T1>::value && IsEnumerable<T2>::value>
+using System::TestPredicates::TypeTraits::BothEnumerable = std::integral_constant<bool, IsEnumerable<T1>::value && IsEnumerable<T2>::value>
 ```
 
 

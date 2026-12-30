@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::CancellationToken::ThrowIfCancellationRequested-Methode"
+title: "System::Threading::CancellationToken::ThrowIfCancellationRequested Methode"
 linktitle: "ThrowIfCancellationRequested"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::CancellationToken::ThrowIfCancellationRequested-Methode. Wirft eine OperationCanceledException, wenn in C++ eine Abbruchanforderung gestellt wurde."
+description: "System::Threading::CancellationToken::ThrowIfCancellationRequested Methode. Wirft eine OperationCanceledException, wenn in C++ ein Abbruch angefordert wurde."
 type: docs
 weight: 500
 url: /de/cpp/system.threading/cancellationtoken/throwifcancellationrequested/

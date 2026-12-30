@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::Sort method"
-linktitle: "Сортировать"
+title: "System::Collections::Generic::List::Sort метод"
+linktitle: "Sort"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::List::Sort. Сортирует элементы списка, используя компаратор по умолчанию, в C++."
+description: "System::Collections::Generic::List::Sort метод. Сортирует элементы в списке, используя компаратор по умолчанию в C++."
 type: docs
 weight: 4400
 url: /ru/cpp/system.collections.generic/list/sort/

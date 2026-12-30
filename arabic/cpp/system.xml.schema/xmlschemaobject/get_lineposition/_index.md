@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObject::get_LinePosition طريقة"
+title: "System::Xml::Schema::XmlSchemaObject::get_LinePosition method"
 linktitle: "get_LinePosition"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaObject::get_LinePosition طريقة. يعيد موضع السطر في الملف الذي يشير إليه عنصر المخطط في C++."
+description: "System::Xml::Schema::XmlSchemaObject::get_LinePosition method. يعيد موضع السطر في الملف الذي يشير إليه عنصر المخطط في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.schema/xmlschemaobject/get_lineposition/

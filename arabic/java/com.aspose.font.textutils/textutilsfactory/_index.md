@@ -1,6 +1,6 @@
 ---
 title: "TextUtilsFactory"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يوفر وظائف لاسترجاع منشئي كائنات خدمة النص"
 type: docs
 weight: 10
@@ -13,9 +13,9 @@ public class TextUtilsFactory
 ```
 
 يوفر وظائف لاسترجاع منشئي كائنات خدمة النص
-## المنشئات
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
 | [TextUtilsFactory()](#TextUtilsFactory--) |  |
 ## الطرق

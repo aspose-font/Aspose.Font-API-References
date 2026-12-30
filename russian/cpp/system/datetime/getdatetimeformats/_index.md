@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::GetDateTimeFormats метод"
+title: "Метод System::DateTime::GetDateTimeFormats"
 linktitle: "GetDateTimeFormats"
 second_title: "Aspose.Font для C++"
-description: "System::DateTime::GetDateTimeFormats метод. Возвращает массив строк, где каждый элемент является строковым представлением текущего объекта, отформатированного с помощью одного из стандартных спецификаторов формата даты и времени в C++."
+description: "Метод System::DateTime::GetDateTimeFormats. Возвращает массив строк, где каждый элемент представляет строковое представление текущего объекта, отформатированное с помощью одного из стандартных спецификаторов формата даты и времени в C++."
 type: docs
 weight: 2700
 url: /ru/cpp/system/datetime/getdatetimeformats/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/datetime/getdatetimeformats/
 ## DateTime::GetDateTimeFormats() const method
 
 
-Возвращает массив строк, где каждый элемент представляет строковое представление текущего объекта, отформатированное с помощью одного из стандартных спецификаторов формата даты и времени.
+Возвращает массив строк, где каждый элемент — строковое представление текущего объекта, отформатированное с помощью одного из стандартных спецификаторов формата даты и времени.
 
 ```cpp
 ArrayPtr<String> System::DateTime::GetDateTimeFormats() const
@@ -26,7 +26,7 @@ ArrayPtr<String> System::DateTime::GetDateTimeFormats() const
 ## DateTime::GetDateTimeFormats(char_t) const method
 
 
-Возвращает массив строк, где каждый элемент представляет строковое представление текущего объекта, отформатированное с указанным стандартным спецификатором формата даты и времени.
+Возвращает массив строк, где каждый элемент — строковое представление текущего объекта, отформатированное с указанным стандартным спецификатором формата даты и времени.
 
 ```cpp
 ArrayPtr<String> System::DateTime::GetDateTimeFormats(char_t format) const
@@ -47,7 +47,7 @@ ArrayPtr<String> System::DateTime::GetDateTimeFormats(char_t format) const
 ## DateTime::GetDateTimeFormats(char_t, const SharedPtr\<IFormatProvider\>\&) const method
 
 
-Возвращает массив строк, где каждый элемент представляет строковое представление текущего объекта, отформатированное с указанным стандартным спецификатором формата даты и времени и поставщиком формата.
+Возвращает массив строк, где каждый элемент — строковое представление текущего объекта, отформатированное с указанным стандартным спецификатором формата даты и времени и поставщиком формата.
 
 ```cpp
 ArrayPtr<String> System::DateTime::GetDateTimeFormats(char_t format, const SharedPtr<IFormatProvider> &provider) const
@@ -57,7 +57,7 @@ ArrayPtr<String> System::DateTime::GetDateTimeFormats(char_t format, const Share
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | формат | char_t | Стандартный спецификатор формата даты и времени. |
-| поставщик | const SharedPtr\<IFormatProvider\>\& | Поставщик формата. |
+| provider | const SharedPtr\<IFormatProvider\>\& | Поставщик формата. |
 
 ## См. также
 
@@ -71,7 +71,7 @@ ArrayPtr<String> System::DateTime::GetDateTimeFormats(char_t format, const Share
 ## DateTime::GetDateTimeFormats(const SharedPtr\<IFormatProvider\>\&) const method
 
 
-Возвращает массив строк, где каждый элемент представляет строковое представление текущего объекта, отформатированное с помощью одного из стандартных спецификаторов формата даты и времени и указанного поставщика формата.
+Возвращает массив строк, где каждый элемент — строковое представление текущего объекта, отформатированное с помощью одного из стандартных спецификаторов формата даты и времени и указанного поставщика формата.
 
 ```cpp
 ArrayPtr<String> System::DateTime::GetDateTimeFormats(const SharedPtr<IFormatProvider> &provider) const
@@ -80,7 +80,7 @@ ArrayPtr<String> System::DateTime::GetDateTimeFormats(const SharedPtr<IFormatPro
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| поставщик | const SharedPtr\<IFormatProvider\>\& | Поставщик формата. |
+| provider | const SharedPtr\<IFormatProvider\>\& | Поставщик формата. |
 
 ## См. также
 

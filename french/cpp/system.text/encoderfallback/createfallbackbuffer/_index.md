@@ -2,7 +2,7 @@
 title: "System::Text::EncoderFallback::CreateFallbackBuffer méthode"
 linktitle: "CreateFallbackBuffer"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::EncoderFallback::CreateFallbackBuffer méthode. Obtient le tampon associé à l'algorithme de repli en C++."
+description: "System::Text::EncoderFallback::CreateFallbackBuffer method. Obtient le tampon associé à l'algorithme de repli en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.text/encoderfallback/createfallbackbuffer/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.text/encoderfallback/createfallbackbuffer/
 ## EncoderFallback::CreateFallbackBuffer method
 
 
-Obtient le tampon associé à l'algorithme de repli.
+Obtient le tampon associé à l'algorithme de secours.
 
 ```cpp
 virtual EncoderFallbackBufferPtr System::Text::EncoderFallback::CreateFallbackBuffer()=0

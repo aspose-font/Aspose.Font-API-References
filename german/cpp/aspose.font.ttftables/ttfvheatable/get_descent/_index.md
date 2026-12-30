@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfvheatable/get_descent/
 ## TtfVheaTable::get_Descent method
 
 
-Ruft Descent ab. Abstand in FUnits von der Mittellinie bis zum Aufstieg der nächsten Zeile.
+Gibt Descent zurück. Abstand in FUnits von der Mittellinie bis zum Aufstieg der nächsten Zeile.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfVheaTable::get_Descent()

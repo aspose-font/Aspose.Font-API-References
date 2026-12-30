@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::CspKeyContainerInfo::get_Exportable méthode"
+title: "System::Security::Cryptography::CspKeyContainerInfo::get_Exportable method"
 linktitle: "get_Exportable"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::CspKeyContainerInfo::get_Exportable méthode. Obtient un indicateur indiquant si une clé peut être exportée d'un conteneur en C++."
+description: "System::Security::Cryptography::CspKeyContainerInfo::get_Exportable method. Obtient un indicateur indiquant si une clé peut être exportée d'un conteneur en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.security.cryptography/cspkeycontainerinfo/get_exportable/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/cspkeycontainerinfo/get_exportable/
 ## CspKeyContainerInfo::get_Exportable method
 
 
-Obtient un indicateur indiquant si une clé peut être exportée depuis un conteneur.
+Obtient un indicateur indiquant si une clé peut être exportée d'un conteneur.
 
 ```cpp
 bool System::Security::Cryptography::CspKeyContainerInfo::get_Exportable() const

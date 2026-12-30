@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::JapaneseCalendar::GetDayOfMonth طريقة"
+title: "طريقة System::Globalization::JapaneseCalendar::GetDayOfMonth"
 linktitle: "GetDayOfMonth"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::JapaneseCalendar::GetDayOfMonth طريقة. يحصل على يوم الشهر للنقطة الزمنية المحددة في C++."
+description: "طريقة System::Globalization::JapaneseCalendar::GetDayOfMonth. يحصل على يوم الشهر لنقطة الوقت المحددة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.globalization/japanesecalendar/getdayofmonth/
@@ -23,7 +23,7 @@ int System::Globalization::JapaneseCalendar::GetDayOfMonth(DateTime time) const 
 
 ### ReturnValue
 
-يوم الشهر في النقطة الزمنية الممررة.
+يوم الشهر في نقطة الوقت الممررة.
 
 ## انظر أيضًا
 

@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::LinkedList sınıfı"
+title: "System::Collections::Generic::LinkedList sınıf"
 linktitle: "LinkedList"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::LinkedList sınıfı. C++'ta LinkedList ileri bildirim."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::LinkedList sınıf. C++'ta LinkedList ileri bildirimidir."
 type: docs
-weight: 3100
+weight: 3500
 url: /tr/cpp/system.collections.generic/linkedlist/
 ---
 ## LinkedList class
@@ -29,42 +29,42 @@ template<typename T>class LinkedList : public virtual System::Object,
 
 | Yöntem | Açıklama |
 | --- | --- |
-| [Add](./add/)(const T\&) override | Liste sonuna **element** ekler. |
-| [AddAfter](./addafter/)(const SharedPtr\<LinkedListNode\<T\>\>\&, const T\&) | Liste **node**'dan sonra **element** ekler. |
-| [AddAfter](./addafter/)(const SharedPtr\<LinkedListNode\<T\>\>\&, const SharedPtr\<LinkedListNode\<T\>\>\&) | Liste **node**'dan sonra **newNode** ekler. |
-| [AddBefore](./addbefore/)(const SharedPtr\<LinkedListNode\<T\>\>\&, const T\&) | Liste **node**'dan önce **element** ekler. |
-| [AddBefore](./addbefore/)(const SharedPtr\<LinkedListNode\<T\>\>\&, const SharedPtr\<LinkedListNode\<T\>\>\&) | Liste **node**'dan önce **newNode** ekler. |
-| [AddFirst](./addfirst/)(const T\&) | Liste başına **element** ekler. |
-| [AddFirst](./addfirst/)(const SharedPtr\<LinkedListNode\<T\>\>\&) | Liste başına **newNode** ekler. |
-| [AddLast](./addlast/)(const T\&) | Liste sonuna **element** ekler. |
-| [AddLast](./addlast/)(const SharedPtr\<LinkedListNode\<T\>\>\&) | Liste sonuna **newNode** ekler. |
-| [begin](./begin/)() | Koleksiyonun ilk öğesine yineleyici alır. |
-| [begin](./begin/)() const | const nitelikli koleksiyonun ilk öğesine bir yineleyici alır. |
-| [cbegin](./cbegin/)() const | Koleksiyonun ilk const-nitelikli öğesine bir yineleyici alır. |
-| [cend](./cend/)() const | Koleksiyonun sonundaki mevcut olmayan const-nitelikli bir öğe için yineleyici alır. |
-| [Clear](./clear/)() override | Listedeki tüm elemanları siler. |
-| [Contains](./contains/)(const T\&) const override | Liste içinde **element** bulunup bulunmadığını kontrol eder. |
-| [CopyTo](./copyto/)(ArrayPtr\<T\>, int) override | Konteyner verilerini mevcut dizi elemanlarına kopyalar. |
-| [crbegin](./crbegin/)() const | Koleksiyonun son const-nitelikli elemanına (ters sırada ilk) bir ters yineleyici alır. |
-| [crend](./crend/)() const | Koleksiyonun başlangıcından önceki mevcut olmayan const-nitelikli bir eleman için ters yineleyici alır. |
-| [end](./end/)() | Koleksiyonun sonundaki mevcut olmayan bir öğe için yineleyici alır. |
-| [end](./end/)() const | Const-nitelikli koleksiyonun sonundaki mevcut olmayan bir öğe için yineleyici alır. |
-| [Find](./find/)(const T\&) const | Listedeki bir **element**'i ileri yönde arar. |
-| [FindLast](./findlast/)(const T\&) const | Listedeki bir **element**'i ters yönde arar. |
-| [get_Count](./get_count/)() const override | Listedeki eleman sayısını alır. |
-| [get_First](./get_first/)() const | Listedeki ilk elemanın işaretçisini alır. |
-| [get_Last](./get_last/)() const | Listedeki son elemanın işaretçisini alır. |
-| [GetEnumerator](./getenumerator/)() override | Mevcut [LinkedList](./) içinde yinelemek için enumerator alır. |
-| [LinkedList](./linkedlist/)() | Boş [LinkedList](./) oluşturur. |
+| [Add](./add/)(const T\&) override | **element** öğesini listenin sonuna ekler. |
+| [AddAfter](./addafter/)(const SharedPtr\<LinkedListNode\<T\>\>\&, const T\&) | **element** öğesini listenin **node** öğesinden sonra ekler. |
+| [AddAfter](./addafter/)(const SharedPtr\<LinkedListNode\<T\>\>\&, const SharedPtr\<LinkedListNode\<T\>\>\&) | **newNode**'i listenin **node**'undan sonra ekler. |
+| [AddBefore](./addbefore/)(const SharedPtr\<LinkedListNode\<T\>\>\&, const T\&) | **element**'i listenin **node**'undan önce ekler. |
+| [AddBefore](./addbefore/)(const SharedPtr\<LinkedListNode\<T\>\>\&, const SharedPtr\<LinkedListNode\<T\>\>\&) | **newNode**'i listenin **node**'undan önce ekler. |
+| [AddFirst](./addfirst/)(const T\&) | **element**'i listenin başına ekler. |
+| [AddFirst](./addfirst/)(const SharedPtr\<LinkedListNode\<T\>\>\&) | **newNode**'i listenin başına ekler. |
+| [AddLast](./addlast/)(const T\&) | **element** öğesini listenin sonuna ekler. |
+| [AddLast](./addlast/)(const SharedPtr\<LinkedListNode\<T\>\>\&) | **newNode**'i listenin sonuna ekler. |
+| [begin](./begin/)() | Koleksiyonun ilk öğesine bir yineleyici alır. |
+| [begin](./begin/)() const | Sabit nitelikli koleksiyonun ilk öğesine bir yineleyici alır. |
+| [cbegin](./cbegin/)() const | Koleksiyonun ilk sabit nitelikli öğesine bir yineleyici alır. |
+| [cend](./cend/)() const | Koleksiyonun sonundaki mevcut olmayan sabit nitelikli bir öğe için bir yineleyici alır. |
+| [Clear](./clear/)() override | Listedeki tüm öğeleri siler. |
+| [Contains](./contains/)(const T\&) const override | Listede **element**'in mevcut olup olmadığını kontrol eder. |
+| [CopyTo](./copyto/)(ArrayPtr\<T\>, int) override | Konteyner verilerini mevcut dizi öğelerine kopyalar. |
+| [crbegin](./crbegin/)() const | Koleksiyonun son const nitelikli öğesine (ters sırada ilk) ters bir yineleyici alır. |
+| [crend](./crend/)() const | Koleksiyonun başlangıcından önceki var olmayan const nitelikli bir öğe için ters bir yineleyici alır. |
+| [end](./end/)() | Koleksiyonun sonundan sonraki var olmayan bir öğe için yineleyici alır. |
+| [end](./end/)() const | Const nitelikli koleksiyonun sonundan sonraki var olmayan bir öğe için yineleyici alır. |
+| [Find](./find/)(const T\&) const | Listede bir **element**'i ileri yönde arar. |
+| [FindLast](./findlast/)(const T\&) const | Listede bir **element**'i ters yönde arar. |
+| [get_Count](./get_count/)() const override | Listedeki öğe sayısını alır. |
+| [get_First](./get_first/)() const | Listedeki ilk öğeye işaretçiyi alır. |
+| [get_Last](./get_last/)() const | Listedeki son öğeye işaretçiyi alır. |
+| [GetEnumerator](./getenumerator/)() override | Mevcut [LinkedList](./) üzerinden yineleme yapmak için enumerator alır. |
+| [LinkedList](./linkedlist/)() | Boş bir [LinkedList](./) oluşturur. |
 | [LinkedList](./linkedlist/)(const SharedPtr\<IEnumerable\<T\>\>\&) | Kopya yapıcı. |
-| [rbegin](./rbegin/)() | Koleksiyonun son elemanına (ters sırada ilk) ters yineleyici alır. |
-| [rbegin](./rbegin/)() const | Const-nitelikli koleksiyonun son elemanına (ters sırada ilk) ters yineleyici alır. |
+| [rbegin](./rbegin/)() | Koleksiyonun son öğesine (ters yönde ilk) bir ters yineleyici alır. |
+| [rbegin](./rbegin/)() const | Const nitelikli koleksiyonun son öğesine (ters yönde ilk) bir ters yineleyici alır. |
 | [Remove](./remove/)(const T\&) override | Listeden belirtilen **element**'in ilk oluşumunu kaldırır. |
-| [Remove](./remove/)(const SharedPtr\<LinkedListNode\<T\>\>\&) | Listeden node'u kaldırır. |
-| [RemoveFirst](./removefirst/)() | Listedeki ilk düğümü kaldırır. |
-| [RemoveLast](./removelast/)() | Listedeki son düğümü kaldırır. |
-| [rend](./rend/)() | Koleksiyonun başlangıcından önceki mevcut olmayan bir eleman için ters yineleyici alır. |
-| [rend](./rend/)() const | Const-nitelikli koleksiyonun başlangıcından önceki mevcut olmayan bir eleman için ters yineleyici alır. |
+| [Remove](./remove/)(const SharedPtr\<LinkedListNode\<T\>\>\&) | Listeden düğümü kaldırır. |
+| [RemoveFirst](./removefirst/)() | Listeden ilk düğümü kaldırır. |
+| [RemoveLast](./removelast/)() | Listeden son düğümü kaldırır. |
+| [rend](./rend/)() | Koleksiyonun başlangıcından önceki var olmayan bir öğe için ters yineleyici alır. |
+| [rend](./rend/)() const | Const nitelikli koleksiyonun başlangıcından önceki var olmayan bir öğe için ters yineleyici alır. |
 | [virtualizeBeginConstIterator](./virtualizebeginconstiterator/)() const override | Mevcut kapsayıcı için begin const yineleyicisinin uygulamasını alır. |
 | [virtualizeBeginIterator](./virtualizebeginiterator/)() override | Mevcut kapsayıcı için begin yineleyicisinin uygulamasını alır. |
 | [virtualizeEndConstIterator](./virtualizeendconstiterator/)() const override | Mevcut kapsayıcı için end const yineleyicisinin uygulamasını alır. |
@@ -73,15 +73,15 @@ template<typename T>class LinkedList : public virtual System::Object,
 
 | Typedef | Açıklama |
 | --- | --- |
-| [const_iterator](./const_iterator/) | Const iterator türü. |
-| [const_reverse_iterator](./const_reverse_iterator/) | Const reverse iterator türü. |
-| [iterator](./iterator/) | Iterator türü. |
+| [const_iterator](./const_iterator/) | Const yineleyici türü. |
+| [const_reverse_iterator](./const_reverse_iterator/) | Sabit ters yineleyici türü. |
+| [iterator](./iterator/) | Yineleyici türü. |
 | [list_t](./list_t/) | Temel veri tipi. |
-| [reverse_iterator](./reverse_iterator/) | Reverse iterator türü. |
+| [reverse_iterator](./reverse_iterator/) | Ters yineleyici türü. |
 ## Açıklamalar
 
 
-Bağlantılı liste konteyneri. std::list üzerine bir sarmalayıcı uygular. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tipin örneğini yığına (stack) ya da operator new ile oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../../system/smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirin.
+Bağlantılı liste konteyneri. std::list üzerine bir sarmalayıcı uygular. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tipin örneğini yığına (stack) ya da new operatörüyle oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../../system/smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirin.
 
 
 ```cpp

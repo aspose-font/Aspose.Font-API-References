@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemaattribute/get_form/
 ## XmlSchemaAttribute::get_Form method
 
 
-Restituisce la forma per l'attributo.
+Restituisce la forma dell'attributo.
 
 ```cpp
 XmlSchemaForm System::Xml::Schema::XmlSchemaAttribute::get_Form()

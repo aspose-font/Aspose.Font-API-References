@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNode::get_LastChild() final
 
 ### ReturnValue
 
-Le dernier enfant du nœud. S'il n'existe pas, **nullptr** est renvoyé.
+Le dernier enfant du nœud. S'il n'existe pas de tel nœud, **nullptr** est retourné.
 
 ## Voir aussi
 

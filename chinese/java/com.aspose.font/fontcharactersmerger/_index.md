@@ -1,9 +1,9 @@
 ---
 title: "FontCharactersMerger"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "声明合并不同类型字体的功能。"
 type: docs
-weight: 35
+weight: 36
 url: /zh/java/com.aspose.font/fontcharactersmerger/
 ---
 **Inheritance:**
@@ -24,7 +24,7 @@ public abstract class FontCharactersMerger
 | [hashCode()](#hashCode--) |  |
 | [mergeFonts(GlyphId[] primaryFontGlyphs, GlyphId[] secondaryFontGlyphs, String newFontName)](#mergeFonts-com.aspose.font.GlyphId---com.aspose.font.GlyphId---java.lang.String-) | 根据传入的字形列表合并字体。 |
 | [mergeFonts(int[] primaryFontCharCodes, int[] secondaryFontCharCodes, String newFontName)](#mergeFonts-int---int---java.lang.String-) | 根据传入的字符代码列表合并字体。 |
-| [mergeFonts(Map<Integer,GlyphId> primaryFontDict, Map<Integer,GlyphId> secondaryFontDict, String newFontName)](#mergeFonts-java.util.Map-java.lang.Integer-com.aspose.font.GlyphId--java.util.Map-java.lang.Integer-com.aspose.font.GlyphId--java.lang.String-) | 此方法版本旨在用于您希望显式为结果字体中的字形设置字符代码的情况。 |
+| [mergeFonts(Map<Integer,GlyphId> primaryFontDict, Map<Integer,GlyphId> secondaryFontDict, String newFontName)](#mergeFonts-java.util.Map-java.lang.Integer-com.aspose.font.GlyphId--java.util.Map-java.lang.Integer-com.aspose.font.GlyphId--java.lang.String-) | 此方法 \_version 旨在用于您希望显式设置结果字体中字形的字符代码的情况。 |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
@@ -92,7 +92,7 @@ public abstract Font mergeFonts(GlyphId[] primaryFontGlyphs, GlyphId[] secondary
 ```
 
 
-根据传入的字形列表合并字体。为每个传入的字形搜索字符代码，并将找到的字符代码与相应的字形添加到结果新字体中。
+根据传入的字形列表合并字体。为每个传入的字形搜索字符代码，并将找到的字符代码与对应的字形添加到生成的新字体中。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -109,7 +109,7 @@ public abstract Font mergeFonts(int[] primaryFontCharCodes, int[] secondaryFontC
 ```
 
 
-根据传入的字符代码列表合并字体。要创建期望的结果字体，只需传入您想要包含到结果字体中的原始字体的符号代码。与传入代码相关的字形将自动被找到。例如，如果您想从第一个字体中包含字母 A 和 B 相关的字形，并从第二个字体中包含字母 C 和 D 相关的字形，只需这样调用此方法：`mergeFonts(new uint[] { 'A', 'B' }, new uint[] { 'C', 'D' }, "NewFont")`
+根据传入的字符代码列表合并字体。要创建所需的结果字体，只需传入您希望包含到结果字体中的原始字体的符号代码。与传入代码对应的字形将自动找到。例如，如果您想从第一个字体中包含字母 A 和 B 对应的字形，并从第二个字体中包含字母 C 和 D 对应的字形，只需这样调用此方法：`mergeFonts(new uint[] { 'A', 'B' }, new uint[] { 'C', 'D' }, "NewFont")`
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -126,7 +126,7 @@ public abstract Font mergeFonts(Map<Integer,GlyphId> primaryFontDict, Map<Intege
 ```
 
 
-此方法版本旨在用于您希望显式为结果字体中的字形设置字符代码的情况。并不要求您提供的字形代码必须包含在原始字体中。传入的代码的目的是将其与结果字体中的相应字形标识符关联。因此，处理字典参数 [code, glyph identifier] 所传入的每一对的规则是，仅从原始字体中获取字形标识符，然后将其与结果字体中的相应代码链接。当第一个字体中的某些代码与第二个字体中的相同代码冲突时，这会非常有用。
+此方法 \_version 旨在用于您希望显式设置结果字体中字形的字符代码的情况。并不要求您提供的字形代码必须包含在原始字体中。传入的代码的目的是将其与结果字体中的相应字形标识符关联。因此，处理字典参数 [code, glyph identifier] 中每一对的规则是，仅从原始字体中获取字形标识符，然后将其与结果字体中的对应代码链接。当第一个字体中的某些代码与第二个字体中的相同代码冲突时，这会非常有用。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |

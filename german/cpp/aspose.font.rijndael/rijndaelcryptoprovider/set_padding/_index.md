@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::set_Padding method"
+title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::set_Padding-Methode"
 linktitle: "set_Padding"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::set_Padding method. Setzt das Padding-Flag in C++."
+description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::set_Padding-Methode. Setzt das Padding-Flag in C++."
 type: docs
 weight: 1000
 url: /de/cpp/aspose.font.rijndael/rijndaelcryptoprovider/set_padding/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.rijndael/rijndaelcryptoprovider/set_padding/
 ## RijndaelCryptoProvider::set_Padding method
 
 
-Setzt das Padding-Flag.
+Setzt das Auffüllungs-Flag.
 
 ```cpp
 void Aspose::Font::Rijndael::RijndaelCryptoProvider::set_Padding(bool value)

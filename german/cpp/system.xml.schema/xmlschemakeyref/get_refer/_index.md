@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemakeyref/get_refer/
 ## XmlSchemaKeyref::get_Refer method
 
 
-Gibt den Namen des Schlüssels zurück, auf den diese Beschränkung in einem anderen einfachen oder komplexen Typ verweist.
+Gibt den Namen des Schlüssels zurück, auf den diese Einschränkung in einem anderen einfachen oder komplexen Typ verweist.
 
 ```cpp
 SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaKeyref::get_Refer()

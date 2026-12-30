@@ -13,7 +13,7 @@ url: /it/cpp/system.xml.schema/validationeventargs/ptr/
 Un alias per un puntatore condiviso a un'istanza di questa classe.
 
 ```cpp
-using System::Xml::Schema::ValidationEventArgs::Ptr =  SharedPtr<ValidationEventArgs>
+using System::Xml::Schema::ValidationEventArgs::Ptr = SharedPtr<ValidationEventArgs>
 ```
 
 ## Vedi anche

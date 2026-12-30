@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaWhiteSpaceFacet::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaWhiteSpaceFacet::Ptr typedef. Псевдоним для shared pointer к экземпляру этого класса на C++."
+description: "System::Xml::Schema::XmlSchemaWhiteSpaceFacet::Ptr typedef. Псевдоним для указателя на совместно используемый объект экземпляра этого класса в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml.schema/xmlschemawhitespacefacet/ptr/
@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml.schema/xmlschemawhitespacefacet/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaWhiteSpaceFacet::Ptr =  SharedPtr<XmlSchemaWhiteSpaceFacet>
+using System::Xml::Schema::XmlSchemaWhiteSpaceFacet::Ptr = SharedPtr<XmlSchemaWhiteSpaceFacet>
 ```
 
 ## См. также

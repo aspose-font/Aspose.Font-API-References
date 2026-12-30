@@ -2,15 +2,15 @@
 title: "System::TypeInfo::GetMethod metodo"
 linktitle: "GetMethod"
 second_title: "Aspose.Font per C++"
-description: "System::TypeInfo::GetMethod metodo. Ottiene il metodo con il nome specificato in C++."
+description: "System::TypeInfo::GetMethod metodo. Restituisce il metodo con il nome specificato in C++."
 type: docs
-weight: 3900
+weight: 4100
 url: /it/cpp/system/typeinfo/getmethod/
 ---
 ## TypeInfo::GetMethod method
 
 
-Ottiene il metodo con il nome specificato.
+Restituisce il metodo con il nome specificato.
 
 ```cpp
 SharedPtr<System::Reflection::MethodInfo> System::TypeInfo::GetMethod(const String &name) const
@@ -19,7 +19,7 @@ SharedPtr<System::Reflection::MethodInfo> System::TypeInfo::GetMethod(const Stri
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome | const String\& | Nome del metodo da ottenere. |
+| nome | const String\\& | Nome del metodo da ottenere. |
 
 ### ReturnValue
 

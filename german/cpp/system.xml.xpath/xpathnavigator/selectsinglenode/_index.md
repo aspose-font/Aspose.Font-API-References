@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::SelectSingleNode Methode"
+title: "System::Xml::XPath::XPathNavigator::SelectSingleNode-Methode"
 linktitle: "SelectSingleNode"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::SelectSingleNode Methode. Wählt einen einzelnen Knoten im XPathNavigator aus, indem das angegebene XPathExpression-Objekt in C++ verwendet wird."
+description: "System::Xml::XPath::XPathNavigator::SelectSingleNode-Methode. Wählt einen einzelnen Knoten im XPathNavigator aus, indem das angegebene XPathExpression-Objekt in C++ verwendet wird."
 type: docs
 weight: 7500
 url: /de/cpp/system.xml.xpath/xpathnavigator/selectsinglenode/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathnavigator/selectsinglenode/
 ## XPathNavigator::SelectSingleNode(SharedPtr\<XPathExpression\>) method
 
 
-Wählt einen einzelnen Knoten im [XPathNavigator](../) aus, indem das angegebene [XPathExpression](../../xpathexpression/) Objekt verwendet wird.
+Wählt einen einzelnen Knoten im [XPathNavigator](../) aus, indem das angegebene [XPathExpression](../../xpathexpression/)-Objekt verwendet wird.
 
 ```cpp
 virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::SelectSingleNode(SharedPtr<XPathExpression> expression)
@@ -19,11 +19,11 @@ virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::SelectSing
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| expression | SharedPtr\<XPathExpression\> | Ein [XPathExpression](../../xpathexpression/) Objekt, das die kompilierte [XPath](../../) Abfrage enthält. |
+| expression | SharedPtr\<XPathExpression\> | Ein [XPathExpression](../../xpathexpression/)-Objekt, das die kompilierte [XPath](../../)-Abfrage enthält. |
 
 ### ReturnValue
 
-Ein [XPathNavigator](../) Objekt, das den ersten passenden Knoten für die angegebene [XPath](../../) Abfrage enthält; andernfalls **nullptr**, wenn es keine Abfrageergebnisse gibt.
+Ein [XPathNavigator](../)-Objekt, das den ersten passenden Knoten für die angegebene [XPath](../../)-Abfrage enthält; andernfalls **nullptr**, wenn keine Abfrageergebnisse vorliegen.
 
 ## Siehe auch
 
@@ -36,7 +36,7 @@ Ein [XPathNavigator](../) Objekt, das den ersten passenden Knoten für die angeg
 ## XPathNavigator::SelectSingleNode(String) method
 
 
-Wählt einen einzelnen Knoten im [XPathNavigator](../) aus, indem die angegebene [XPath](../../) Abfrage verwendet wird.
+Wählt einen einzelnen Knoten im [XPathNavigator](../) aus, indem die angegebene [XPath](../../)-Abfrage verwendet wird.
 
 ```cpp
 virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::SelectSingleNode(String xpath)
@@ -45,11 +45,11 @@ virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::SelectSing
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| xpath | String | Ein [String](../../../system/string/) der einen [XPath](../../) Ausdruck darstellt. |
+| xpath | String | Ein [String](../../../system/string/), der einen [XPath](../../)-Ausdruck darstellt. |
 
 ### ReturnValue
 
-Ein [XPathNavigator](../) Objekt, das den ersten passenden Knoten für die angegebene [XPath](../../) Abfrage enthält; andernfalls **nullptr**, wenn es keine Abfrageergebnisse gibt.
+Ein [XPathNavigator](../)-Objekt, das den ersten passenden Knoten für die angegebene [XPath](../../)-Abfrage enthält; andernfalls **nullptr**, wenn keine Abfrageergebnisse vorliegen.
 
 ## Siehe auch
 
@@ -62,7 +62,7 @@ Ein [XPathNavigator](../) Objekt, das den ersten passenden Knoten für die angeg
 ## XPathNavigator::SelectSingleNode(String, SharedPtr\<IXmlNamespaceResolver\>) method
 
 
-Wählt einen einzelnen Knoten im [XPathNavigator](../) Objekt aus, indem die angegebene [XPath](../../) Abfrage zusammen mit dem angegebenen [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) Objekt verwendet wird, um Namensraumpräfixe aufzulösen.
+Wählt einen einzelnen Knoten im [XPathNavigator](../)-Objekt aus, indem die angegebene [XPath](../../)-Abfrage zusammen mit dem angegebenen [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/)-Objekt verwendet wird, um Namensraumpräfixe aufzulösen.
 
 ```cpp
 virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::SelectSingleNode(String xpath, SharedPtr<IXmlNamespaceResolver> resolver)
@@ -71,12 +71,12 @@ virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::SelectSing
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| xpath | String | Ein [String](../../../system/string/) der einen [XPath](../../) Ausdruck darstellt. |
-| resolver | SharedPtr\<IXmlNamespaceResolver\> | Das [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) Objekt, das verwendet wird, um Namensraumpräfixe in der [XPath](../../) Abfrage aufzulösen. |
+| xpath | String | Ein [String](../../../system/string/), der einen [XPath](../../)-Ausdruck darstellt. |
+| resolver | SharedPtr\<IXmlNamespaceResolver\> | Das [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) Objekt, das zum Auflösen von Namensraumpräfixen in der [XPath](../../)-Abfrage verwendet wird. |
 
 ### ReturnValue
 
-Ein [XPathNavigator](../) Objekt, das den ersten passenden Knoten für die angegebene [XPath](../../) Abfrage enthält; andernfalls **nullptr**, wenn es keine Abfrageergebnisse gibt.
+Ein [XPathNavigator](../)-Objekt, das den ersten passenden Knoten für die angegebene [XPath](../../)-Abfrage enthält; andernfalls **nullptr**, wenn keine Abfrageergebnisse vorliegen.
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Object::SetTemplateWeakPtr yöntemi"
+title: "System::Object::SetTemplateWeakPtr metodu"
 linktitle: "SetTemplateWeakPtr"
-second_title: "Aspose.Font için C++"
-description: "System::Object::SetTemplateWeakPtr yöntemi. n'inci şablon argümanını zayıf işaretçi (paylaşımlı yerine) olarak ayarlar. Kapsayıcılardaki işaretçilerin zayıf moda geçmesini C++'ta sağlar."
+second_title: "Aspose.Font C++ için"
+description: "System::Object::SetTemplateWeakPtr metodu. n'inci şablon argümanını zayıf göstergeç (paylaşımlı yerine) olarak ayarlar. C++'ta kapsayıcılardaki göstergeçlerin zayıf moda geçişine izin verir."
 type: docs
 weight: 1400
 url: /tr/cpp/system/object/settemplateweakptr/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/object/settemplateweakptr/
 ## Object::SetTemplateWeakPtr method
 
 
-n'inci şablon argümanını zayıf bir gösterici (paylaşılan yerine) olarak ayarlayın. Kapsayıcılardaki göstericileri zayıf moda geçiş yapmayı sağlar.
+n'inci şablon argümanını zayıf gösterici (paylaşımlı yerine) olarak ayarlayın. Kapsayıcılardaki göstergeleri zayıf moda geçişe izin verir.
 
 ```cpp
 virtual void System::Object::SetTemplateWeakPtr(uint32_t argument)
@@ -19,7 +19,7 @@ virtual void System::Object::SetTemplateWeakPtr(uint32_t argument)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| argüman | uint32_t | Zayıf işaretçi olarak ele alınacak şablon argümanının indeksi. |
+| argument | uint32_t | [Index](../../index/) şablon argümanının zayıf göstergeç olarak ele alınması için. |
 
 ## Ayrıca Bakınız
 

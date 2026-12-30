@@ -1,7 +1,7 @@
 ---
 title: "FontFactory.Open"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة FontFactory. يفتح خطًا باستخدام كائن FontDefinition"
+description: "FontFactory طريقة. يفتح خطًا باستخدام كائن FontDefinition"
 type: docs
 weight: 20
 url: /ar/net/aspose.font/fontfactory/open/
@@ -22,7 +22,7 @@ public Font Open(FontDefinition fontDefinition)
 
 تم تحميل الخط.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Font](../../font/)
 * class [FontDefinition](../../../aspose.font.sources/fontdefinition/)
@@ -34,7 +34,7 @@ public Font Open(FontDefinition fontDefinition)
 
 ## Open(FontType, StreamSource) {#open}
 
-يفتح خطًا باستخدام نوع الخط ومصدر التيار.
+يفتح خطًا، باستخدام نوع الخط ومصدر الدفق.
 
 ```csharp
 public Font Open(FontType fontType, StreamSource fontStreamSource)
@@ -49,7 +49,7 @@ public Font Open(FontType fontType, StreamSource fontStreamSource)
 
 تم تحميل الخط.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Font](../../font/)
 * enum [FontType](../../fonttype/)
@@ -62,7 +62,7 @@ public Font Open(FontType fontType, StreamSource fontStreamSource)
 
 ## Open(FontType, string) {#open_2}
 
-يفتح خطًا باستخدام نوع الخط واسم ملف الخط.
+يفتح خطًا، باستخدام نوع الخط واسم ملف الخط.
 
 ```csharp
 public Font Open(FontType fontType, string fileName)
@@ -71,13 +71,13 @@ public Font Open(FontType fontType, string fileName)
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | fontType | FontType | نوع الخط. |
-| fileName | String | اسم ملف الخط. |
+| fileName | سلسلة | اسم ملف الخط. |
 
 ### قيمة الإرجاع
 
 تم تحميل الخط.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Font](../../font/)
 * enum [FontType](../../fonttype/)
@@ -98,13 +98,13 @@ public Font Open(FontType fontType, byte[] fontData)
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | fontType | FontType | نوع الخط. |
-| fontData | Byte[] | مصفوفة بايت لتحميل الخط منها. |
+| fontData | Byte[] | مصفوفة بايت لتحميل الخط من. |
 
 ### قيمة الإرجاع
 
 تم تحميل الخط.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Font](../../font/)
 * enum [FontType](../../fonttype/)

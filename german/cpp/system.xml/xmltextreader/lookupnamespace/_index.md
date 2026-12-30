@@ -23,7 +23,7 @@ String System::Xml::XmlTextReader::LookupNamespace(const String &prefix) overrid
 
 ### ReturnValue
 
-Der Namespace‑URI, auf den das Präfix abbildet, oder **nullptr**, wenn kein passendes Präfix gefunden wird.
+Der Namespace‑URI, dem das Präfix zugeordnet ist, oder **nullptr**, wenn kein passendes Präfix gefunden wird.
 
 ## Siehe auch
 

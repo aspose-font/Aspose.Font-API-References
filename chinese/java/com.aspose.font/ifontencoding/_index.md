@@ -1,9 +1,9 @@
 ---
 title: "IFontEncoding"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "定义用于字体编码的接口。"
 type: docs
-weight: 124
+weight: 135
 url: /zh/java/com.aspose.font/ifontencoding/
 ---```
 public interface IFontEncoding

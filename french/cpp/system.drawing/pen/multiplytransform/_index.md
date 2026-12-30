@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Pen::MultiplyTransform"
+title: "System::Drawing::Pen::MultiplyTransform méthode"
 linktitle: "MultiplyTransform"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Pen::MultiplyTransform. Multiplie la matrice de transformation de l'objet actuel par la matrice spécifiée en C++."
+description: "System::Drawing::Pen::MultiplyTransform méthode. Multiplie la matrice de transformation de l'objet actuel par la matrice spécifiée en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system.drawing/pen/multiplytransform/

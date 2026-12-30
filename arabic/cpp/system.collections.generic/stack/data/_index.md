@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::Stack::data طريقة"
-linktitle: "البيانات"
+linktitle: "بيانات"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::Stack::data طريقة. موصل بنية البيانات الداخلية في C++."
+description: "System::Collections::Generic::Stack::data طريقة. وصول إلى بنية البيانات الداخلية في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.collections.generic/stack/data/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/stack/data/
 ## Stack::data() method
 
 
-مُستَخدِم بنية البيانات الداخلية.
+مستخرج بنية البيانات الداخلية.
 
 ```cpp
 stack_t & System::Collections::Generic::Stack<T>::data()
@@ -30,7 +30,7 @@ stack_t & System::Collections::Generic::Stack<T>::data()
 ## Stack::data() const method
 
 
-مُستَخدِم بنية البيانات الداخلية.
+مستخرج بنية البيانات الداخلية.
 
 ```cpp
 const stack_t & System::Collections::Generic::Stack<T>::data() const

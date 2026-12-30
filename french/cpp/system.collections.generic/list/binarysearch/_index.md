@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Collections::Generic::List::BinarySearch"
+title: "System::Collections::Generic::List::BinarySearch méthode"
 linktitle: "BinarySearch"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::Generic::List::BinarySearch. Recherche un élément dans une liste triée en C++."
+description: "System::Collections::Generic::List::BinarySearch méthode. Recherche un élément dans une liste triée en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.collections.generic/list/binarysearch/
@@ -23,7 +23,7 @@ int System::Collections::Generic::List<T>::BinarySearch(const T &item) const
 
 ### ReturnValue
 
-Indice de l'élément dans la liste triée ou complément de l'indice le plus proche.
+[Index](../../../system/index/) of the item in sorted list or complement of closest index.
 
 ## Voir aussi
 
@@ -47,7 +47,7 @@ int System::Collections::Generic::List<T>::BinarySearch(const T &item, const Sha
 
 ### ReturnValue
 
-Indice de l'élément dans la liste triée ou complément de l'indice le plus proche.
+[Index](../../../system/index/) of the item in sorted list or complement of closest index.
 
 ## Voir aussi
 
@@ -68,14 +68,14 @@ int System::Collections::Generic::List<T>::BinarySearch(int index, int count, co
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | int | Début de la plage. |
-| count | int | Taille de la plage. |
+| index | int | [Range](../../../system/range/) début. |
+| count | int | [Range](../../../system/range/) taille. |
 | élément | const T\& | Élément à rechercher. |
 | comparer | const SharedPtr\<System::Collections::Generic::IComparer\<T\>\>\& | [Comparer](../../comparer/) à utiliser. |
 
 ### ReturnValue
 
-Indice de l'élément dans la liste triée ou complément de l'indice le plus proche.
+[Index](../../../system/index/) of the item in sorted list or complement of closest index.
 
 ## Voir aussi
 

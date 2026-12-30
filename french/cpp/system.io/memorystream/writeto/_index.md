@@ -1,8 +1,8 @@
 ---
-title: "System::IO::MemoryStream::WriteTo method"
+title: "System::IO::MemoryStream::WriteTo méthode"
 linktitle: "WriteTo"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::MemoryStream::WriteTo method. Écrit le contenu du tampon sous-jacent dans le flux spécifié en C++."
+description: "System::IO::MemoryStream::WriteTo méthode. Écrit le contenu du tampon sous‑jacent dans le flux spécifié en C++."
 type: docs
 weight: 2100
 url: /fr/cpp/system.io/memorystream/writeto/

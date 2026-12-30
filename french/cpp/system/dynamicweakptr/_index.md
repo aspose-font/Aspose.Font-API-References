@@ -1,10 +1,10 @@
 ---
-title: "System::DynamicWeakPtr class"
+title: "Classe System::DynamicWeakPtr"
 linktitle: "DynamicWeakPtr"
 second_title: "Aspose.Font pour C++"
-description: "System::DynamicWeakPtr class. Classe de pointeur intelligent qui suit les modes de pointeur des arguments de modèle de l'objet stocké et les met à jour après chaque affectation. Ce type est un pointeur destiné à gérer la suppression d'un autre objet. Il doit être alloué sur la pile et passé aux fonctions soit par valeur, soit par référence constante en C++."
+description: "Classe System::DynamicWeakPtr. Classe de pointeur intelligent qui suit les modes de pointeur des arguments de modèle de l'objet stocké et les met à jour après chaque affectation. Ce type est un pointeur destiné à gérer la suppression d'un autre objet. Il doit être alloué sur la pile et passé aux fonctions soit par valeur, soit par référence constante en C++."
 type: docs
-weight: 2200
+weight: 2400
 url: /fr/cpp/system/dynamicweakptr/
 ---
 ## DynamicWeakPtr class
@@ -19,8 +19,8 @@ template<typename T,SmartPtrMode,unsigned int ...>class DynamicWeakPtr : public 
 
 | Paramètre | Description |
 | --- | --- |
-| Objet pointé | type. |
-| trunkMode | Mode du pointeur intelligent lui-même, partagé ou faible. |
+| Pointee | type. |
+| trunkMode | Mode du pointeur intelligent lui‑même, partagé ou faible. |
 | weakLeafs | Indices des arguments de modèle du type stocké qui doivent être définis en mode pointeur faible. |
 ## Nested classes
 
@@ -36,17 +36,17 @@ template<typename T,SmartPtrMode,unsigned int ...>class DynamicWeakPtr : public 
 | [DynamicWeakPtr](./dynamicweakptr/)(const DynamicWeakPtr_\&) | Construit par copie le pointeur intelligent. |
 | [DynamicWeakPtr](./dynamicweakptr/)(SmartPtr_\&&) | Construit par déplacement le pointeur intelligent. |
 | [operator=](./operator=/)(SmartPtr_\&&) | Assigne par déplacement le pointeur intelligent. |
-| [operator=](./operator=/)(const SmartPtr_\&) | Assigne par copie le pointeur intelligent. |
-| [operator=](./operator=/)(const SmartPtr\<Q\>\&) | Assigne par copie le pointeur intelligent. |
-| [operator=](./operator=/)(typename SmartPtr_::Pointee_ *) | Assigne le pointeur intelligent. |
-| [operator=](./operator=/)(std::nullptr_t) | Met le pointeur intelligent à nul. |
+| [operator=](./operator=/)(const SmartPtr_\&) | Copie l'affectation du pointeur intelligent. |
+| [operator=](./operator=/)(const SmartPtr\<Q\>\&) | Copie l'affectation du pointeur intelligent. |
+| [operator=](./operator=/)(typename SmartPtr_::Pointee_ *) | Affecte le pointeur intelligent. |
+| [operator=](./operator=/)(std::nullptr_t) | Met le pointeur intelligent à null. |
 | [operator==](./operator==/)(std::nullptr_t) const | Vérifie si le pointeur intelligent est null. |
 ## Typedefs
 
 | Typedef | Description |
 | --- | --- |
-| [DynamicWeakPtr_](./dynamicweakptr_/) | Alias du type lui-même. |
-| [Pointee_](./pointee_/) | Type pointé. |
+| [DynamicWeakPtr_](./dynamicweakptr_/) | Alias de type Self. |
+| [Pointee_](./pointee_/) | Alias de type pointee. |
 | [SmartPtr_](./smartptr_/) | [SmartPtr](../smartptr/) alias de classe de base. |
 
 ## Voir aussi

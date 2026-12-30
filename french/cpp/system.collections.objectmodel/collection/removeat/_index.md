@@ -1,8 +1,8 @@
 ---
-title: "Méthode RemoveAt de System::Collections::ObjectModel::Collection"
-linktitle: "SupprimerÀ"
+title: "System::Collections::ObjectModel::Collection::RemoveAt méthode"
+linktitle: "RemoveAt"
 second_title: "Aspose.Font pour C++"
-description: "Méthode RemoveAt de System::Collections::ObjectModel::Collection. Supprime l'élément à une position spécifique en C++."
+description: "System::Collections::ObjectModel::Collection::RemoveAt méthode. Supprime l'élément à une position spécifique en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system.collections.objectmodel/collection/removeat/
@@ -19,7 +19,7 @@ void System::Collections::ObjectModel::Collection<T>::RemoveAt(int index) overri
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | int | Indice de l'élément à supprimer. |
+| index | int | [Index](../../../system/index/) pour supprimer l'élément à. |
 
 ## Voir aussi
 

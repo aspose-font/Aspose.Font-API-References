@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpRequestMessage::set_Method metodo"
+title: "System::Net::Http::HttpRequestMessage::set_Method method"
 linktitle: "set_Method"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::HttpRequestMessage::set_Method metodo. Imposta il metodo della richiesta HTTP in C++."
+description: "System::Net::Http::HttpRequestMessage::set_Method method. Imposta il metodo della richiesta HTTP in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.net.http/httprequestmessage/set_method/
@@ -19,7 +19,7 @@ void System::Net::Http::HttpRequestMessage::set_Method(System::SharedPtr<HttpMet
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | System::SharedPtr\<HttpMethod\> | Il valore che verrà impostato. |
+| valore | System::SharedPtr\<HttpMethod\> | Il valore che sarà impostato. |
 
 ## Vedi anche
 

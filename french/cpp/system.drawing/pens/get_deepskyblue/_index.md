@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Pens::get_DeepSkyBlue"
-linktitle: "obtenir_BleuCielProfond"
+title: "System::Drawing::Pens::get_DeepSkyBlue méthode"
+linktitle: "get_DeepSkyBlue"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Pens::get_DeepSkyBlue. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF00BFFF en C++."
+description: "System::Drawing::Pens::get_DeepSkyBlue méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF00BFFF en C++."
 type: docs
 weight: 4000
 url: /fr/cpp/system.drawing/pens/get_deepskyblue/

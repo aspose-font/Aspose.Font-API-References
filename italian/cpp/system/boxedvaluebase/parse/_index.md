@@ -1,8 +1,8 @@
 ---
-title: "System::BoxedValueBase::Parse metodo"
+title: "Metodo System::BoxedValueBase::Parse"
 linktitle: "Analizza"
 second_title: "Aspose.Font per C++"
-description: "System::BoxedValueBase::Parse metodo. Boxa il valore della costante di enumerazione dell'enumerazione specificata con il nome specificato in C++."
+description: "Metodo System::BoxedValueBase::Parse. Effettua il boxing del valore della costante di enumerazione dell'enumerazione specificata con il nome specificato in C++."
 type: docs
 weight: 500
 url: /it/cpp/system/boxedvaluebase/parse/
@@ -20,7 +20,7 @@ static SharedPtr<Object> System::BoxedValueBase::Parse(const TypeInfo &type, con
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | tipo | const TypeInfo\& | Specifica il tipo dell'enumerazione |
-| str | const String\& | Il nome della costante di enumerazione, il cui valore deve essere boxato |
+| str | const String\\& | Il nome della costante di enumerazione, il cui valore deve essere boxed |
 
 ### ReturnValue
 
@@ -29,7 +29,6 @@ Un puntatore condiviso all'oggetto che rappresenta il valore boxed della costant
 ## Vedi anche
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Object](../../object/)
 * Class [TypeInfo](../../typeinfo/)
 * Class [String](../../string/)
 * Class [BoxedValueBase](../)
@@ -38,7 +37,7 @@ Un puntatore condiviso all'oggetto che rappresenta il valore boxed della costant
 ## BoxedValueBase::Parse(const TypeInfo\&, const String\&, bool) method
 
 
-Incapsula il valore della costante di enumerazione dell'enumerazione specificata con il nome specificato. Un parametro indica se il case deve essere ignorato durante l'interpretazione della stringa che specifica il nome della costante di enumerazione.
+Incapsula il valore della costante di enumerazione dell'enumerazione specificata con il nome specificato. Un parametro specifica se il caso deve essere ignorato durante l'interpretazione della stringa che specifica il nome della costante di enumerazione.
 
 ```cpp
 static SharedPtr<Object> System::BoxedValueBase::Parse(const TypeInfo &type, const String &str, bool ignoreCase)
@@ -48,8 +47,8 @@ static SharedPtr<Object> System::BoxedValueBase::Parse(const TypeInfo &type, con
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | tipo | const TypeInfo\& | Specifica il tipo dell'enumerazione |
-| str | const String\& | Il nome della costante di enumerazione, il cui valore deve essere boxato |
-| ignoreCase | bool | Specifica se il case deve essere ignorato durante l'interpretazione della stringa che rappresenta il nome della costante di enumerazione |
+| str | const String\\& | Il nome della costante di enumerazione, il cui valore deve essere boxed |
+| ignoreCase | bool | Specifica se il caso deve essere ignorato durante l'interpretazione della stringa che rappresenta il nome della costante di enumerazione |
 
 ### ReturnValue
 
@@ -58,7 +57,6 @@ Un puntatore condiviso all'oggetto che rappresenta il valore boxed della costant
 ## Vedi anche
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Object](../../object/)
 * Class [TypeInfo](../../typeinfo/)
 * Class [String](../../string/)
 * Class [BoxedValueBase](../)

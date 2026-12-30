@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlWriterSettings::get_NamespaceHandling"
+title: "System::Xml::XmlWriterSettings::get_NamespaceHandling طريقة"
 linktitle: "get_NamespaceHandling"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlWriterSettings::get_NamespaceHandling. تُرجع قيمة تشير إلى ما إذا كان يجب على XmlWriter إزالة إعلانات النطاق المتكررة عند كتابة محتوى XML. السلوك الافتراضي هو أن يقوم الكاتب بإخراج جميع إعلانات النطاق الموجودة في محلل النطاق writer''s في C++."
+description: "طريقة System::Xml::XmlWriterSettings::get_NamespaceHandling. تُرجع قيمة تُشير إلى ما إذا كان XmlWriter يجب أن يزيل إعلانات النطاق المتكررة عند كتابة محتوى XML. السلوك الافتراضي هو أن يقوم الكاتب بإخراج جميع إعلانات النطاق الموجودة في محلل النطاق الخاص بالكاتب في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.xml/xmlwritersettings/get_namespacehandling/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlwritersettings/get_namespacehandling/
 ## XmlWriterSettings::get_NamespaceHandling method
 
 
-إرجاع قيمة تشير إلى ما إذا كان [XmlWriter](../../xmlwriter/) يجب أن يزيل إعلانات الفضاء الاسمي المتكررة عند كتابة محتوى XML. السلوك الافتراضي هو أن يقوم الكاتب بإخراج جميع إعلانات الفضاء الاسمي الموجودة في محلل الفضاء الاسمي للكاتب.
+تُرجع قيمة تُشير إلى ما إذا كان [XmlWriter](../../xmlwriter/) يجب أن يزيل إعلانات النطاق المتكررة عند كتابة محتوى XML. السلوك الافتراضي هو أن يقوم الكاتب بإخراج جميع إعلانات النطاق الموجودة في محلل النطاق الخاص بالكاتب.
 
 ```cpp
 System::Xml::NamespaceHandling System::Xml::XmlWriterSettings::get_NamespaceHandling()
@@ -19,7 +19,7 @@ System::Xml::NamespaceHandling System::Xml::XmlWriterSettings::get_NamespaceHand
 
 ### ReturnValue
 
-تعداد [NamespaceHandling](../../namespacehandling/) يُستخدم لتحديد ما إذا كان يجب إزالة إعلانات الفضاء الاسمي المتكررة في [XmlWriter](../../xmlwriter/).
+تعداد [NamespaceHandling](../../namespacehandling/) يُستخدم لتحديد ما إذا كان يجب إزالة إعلانات النطاق المتكررة في [XmlWriter](../../xmlwriter/).
 
 ## انظر أيضًا
 

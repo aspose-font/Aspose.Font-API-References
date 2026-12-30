@@ -2,7 +2,7 @@
 title: "Méthode System::Collections::ObjectModel::Collection::CopyTo"
 linktitle: "CopyTo"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::ObjectModel::Collection::CopyTo. Copie les éléments de la collection dans les éléments de tableau existants en C++."
+description: "Méthode System::Collections::ObjectModel::Collection::CopyTo. Copie les éléments de la collection dans les éléments d'un tableau existant en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.collections.objectmodel/collection/copyto/
@@ -20,7 +20,7 @@ virtual void System::Collections::ObjectModel::Collection<T>::CopyTo(ArrayPtr<T>
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | arr | ArrayPtr\<T\> | Tableau de destination. |
-| indice | int | Indice de départ du tableau de destination. |
+| indice | int | Indice de début du tableau de destination. |
 
 ## Voir aussi
 

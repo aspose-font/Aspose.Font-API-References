@@ -2,7 +2,7 @@
 title: "System::IO::StreamReader::get_EndOfStream Methode"
 linktitle: "get_EndOfStream"
 second_title: "Aspose.Font für C++"
-description: "System::IO::StreamReader::get_EndOfStream Methode. Gibt einen Wert zurück, der anzeigt, ob das Ende des Streams erreicht wurde in C++."
+description: "System::IO::StreamReader::get_EndOfStream Methode. Gibt einen Wert zurück, der anzeigt, ob das Ende des Streams in C++ erreicht wurde."
 type: docs
 weight: 700
 url: /de/cpp/system.io/streamreader/get_endofstream/

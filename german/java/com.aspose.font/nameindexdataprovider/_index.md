@@ -1,9 +1,9 @@
 ---
 title: "NameIndexDataProvider"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt Einstellungen bereit, die für CFF‑Schriftarten gemein sind."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt Einstellungen bereit, die für CFF‑Schriften gemeinsam sind."
 type: docs
-weight: 68
+weight: 71
 url: /de/java/com.aspose.font/nameindexdataprovider/
 ---
 **Inheritance:**
@@ -15,7 +15,7 @@ java.lang.Object
 public abstract class NameIndexDataProvider implements ICffIndexDataProvider
 ```
 
-Stellt Einstellungen bereit, die für CFF‑Schriftarten gemein sind.
+Stellt Einstellungen bereit, die für CFF‑Schriften gemeinsam sind.
 ## Konstruktoren
 
 | Konstruktor | Beschreibung |
@@ -25,13 +25,13 @@ Stellt Einstellungen bereit, die für CFF‑Schriftarten gemein sind.
 
 | Methode | Beschreibung |
 | --- | --- |
-| [addName(String name)](#addName-java.lang.String-) | Fügt einen Schriftartnamen zur Name-INDEX-Struktur hinzu. |
+| [addName(String name)](#addName-java.lang.String-) | Fügt einen Schriftartnamen zur Name‑INDEX‑Struktur hinzu. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [get(int index)](#get-int-) | Liefert den Schriftartnamen am angegebenen Index. |
 | [getClass()](#getClass--) |  |
-| [getCount()](#getCount--) | Liefert die Anzahl der Objekte in der CFF-INDEX-Struktur. |
+| [getCount()](#getCount--) | Liefert die Anzahl der Objekte in der CFF‑INDEX‑Struktur. |
 | [getName(int index)](#getName-int-) | Liefert den Namen der Schriftart am angegebenen Index. |
-| [getRawBytes()](#getRawBytes--) | Liest alle Bytes der CFF INDEX-Struktur. |
+| [getRawBytes()](#getRawBytes--) | Liefert alle Bytes der CFF‑INDEX‑Struktur. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -54,7 +54,7 @@ public abstract void addName(String name)
 ```
 
 
-Fügt einen Schriftartnamen zur Name INDEX-Struktur hinzu. Verwenden Sie diese Methode mit Vorsicht, da jeder Schriftartname in der CFF Name INDEX-Struktur gemäß der CFF-Spezifikation eine entsprechende DICT-Struktur im Top DICT-Index haben muss.
+Fügt einen Schriftartnamen zur Name‑INDEX‑Struktur hinzu. Verwenden Sie diese Methode mit Vorsicht, da jeder Schriftartname in der CFF‑Name‑INDEX‑Struktur gemäß der CFF‑Spezifikation eine entsprechende DICT‑Struktur im Top‑DICT‑Index haben muss.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -87,10 +87,10 @@ Liefert den Schriftartnamen am angegebenen Index.
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Schriftart-Index. |
+| Index | int | Schriftart‑Index. |
 
 **Returns:**
-java.lang.String - Schriftartname.
+java.lang.String - Font‑Name.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -107,7 +107,7 @@ public abstract int getCount()
 ```
 
 
-Liefert die Anzahl der Objekte in der CFF-INDEX-Struktur.
+Liefert die Anzahl der Objekte in der CFF‑INDEX‑Struktur.
 
 **Returns:**
 int
@@ -122,7 +122,7 @@ Liefert den Namen der Schriftart am angegebenen Index.
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Schriftart-Index. |
+| Index | int | Schriftart‑Index. |
 
 **Returns:**
 java.lang.String - Der Schriftartname.
@@ -132,10 +132,10 @@ public abstract byte[] getRawBytes()
 ```
 
 
-Liest alle Bytes der CFF INDEX-Struktur.
+Liefert alle Bytes der CFF‑INDEX‑Struktur.
 
 **Returns:**
-byte[] - Bytes der CFF INDEX-Struktur
+byte[] - Bytes der CFF‑INDEX‑Struktur
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -168,12 +168,12 @@ public abstract void removeName(int index)
 ```
 
 
-Entfernt den Namen am angegebenen Index. Verwenden Sie diese Methode mit Vorsicht, da jeder Schriftartname in der CFF Name INDEX-Struktur gemäß der CFF-Spezifikation eine entsprechende DICT-Struktur im Top DICT-Index haben muss.
+Entfernt den Namen am angegebenen Index. Verwenden Sie diese Methode mit Vorsicht, da jeder Schriftartname in der CFF‑Name‑INDEX‑Struktur gemäß der CFF‑Spezifikation eine entsprechende DICT‑Struktur im Top‑DICT‑Index haben muss.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Schriftart-Index. |
+| Index | int | Schriftart‑Index. |
 
 ### set(int index, String name) {#set-int-java.lang.String-}
 ```
@@ -186,7 +186,7 @@ Gibt den Schriftartnamen am angegebenen Index an.
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Schriftart-Index. |
+| Index | int | Schriftart‑Index. |
 | Name | java.lang.String | Schriftartname. |
 
 ### setName(String name, int index) {#setName-java.lang.String-int-}
@@ -201,7 +201,7 @@ Setzt den Schriftartnamen am angegebenen Index.
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Name | java.lang.String | Schriftartname. |
-| Index | int | Schriftart-Index. |
+| Index | int | Schriftart‑Index. |
 
 ### toString() {#toString--}
 ```

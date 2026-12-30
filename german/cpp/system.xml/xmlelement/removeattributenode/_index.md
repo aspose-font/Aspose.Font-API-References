@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlElement::RemoveAttributeNode Methode"
+title: "System::Xml::XmlElement::RemoveAttributeNode-Methode"
 linktitle: "RemoveAttributeNode"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlElement::RemoveAttributeNode Methode. Entfernt das angegebene XmlAttribute in C++."
+description: "System::Xml::XmlElement::RemoveAttributeNode-Methode. Entfernt das angegebene XmlAttribute in C++."
 type: docs
 weight: 2100
 url: /de/cpp/system.xml/xmlelement/removeattributenode/
@@ -35,7 +35,7 @@ Das entfernte [XmlAttribute](../../xmlattribute/) oder **nullptr**, wenn **oldAt
 ## XmlElement::RemoveAttributeNode(String, String) method
 
 
-Entfernt das [XmlAttribute](../../xmlattribute/) anhand des lokalen Namens und des Namespace-URI. (Hat das entfernte Attribut einen Standardwert, wird dieser sofort ersetzt).
+Entfernt das [XmlAttribute](../../xmlattribute/), das durch den lokalen Namen und den Namespace-URI angegeben ist. (Hat das entfernte Attribut einen Standardwert, wird dieser sofort ersetzt).
 
 ```cpp
 virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::RemoveAttributeNode(String localName, String namespaceURI)
@@ -49,7 +49,7 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::RemoveAttributeNode(Str
 
 ### ReturnValue
 
-Das entfernte [XmlAttribute](../../xmlattribute/) oder **nullptr**, falls das [XmlElement](../) keinen passenden Attributknoten hat.
+Das entfernte [XmlAttribute](../../xmlattribute/) oder **nullptr**, wenn das [XmlElement](../) keinen passenden Attributknoten hat.
 
 ## Siehe auch
 

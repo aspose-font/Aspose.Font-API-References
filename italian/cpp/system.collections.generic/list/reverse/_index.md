@@ -1,8 +1,8 @@
 ---
-title: "Metodo Reverse di System::Collections::Generic::List"
+title: "Metodo System::Collections::Generic::List::Reverse"
 linktitle: "Reverse"
 second_title: "Aspose.Font per C++"
-description: "Metodo Reverse di System::Collections::Generic::List. Inverte l'ordine degli elementi dell'intera lista in C++."
+description: "Metodo System::Collections::Generic::List::Reverse. Inverte l'ordine degli elementi dell'intera lista in C++."
 type: docs
 weight: 4200
 url: /it/cpp/system.collections.generic/list/reverse/
@@ -33,7 +33,7 @@ void System::Collections::Generic::List<T>::Reverse(int index, int count)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice iniziale della porzione. |
+| indice | int | Indice iniziale della slice. |
 | count | int | Dimensione della slice. |
 
 ## Vedi anche

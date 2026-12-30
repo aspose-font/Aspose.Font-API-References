@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::ReadOnlyCollection::IndexOf metodu"
+title: "System::Collections::ObjectModel::ReadOnlyCollection::IndexOf yöntemi"
 linktitle: "IndexOf"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::IndexOf metodu. C++'da koleksiyonda belirli bir öğeyi arar."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::ObjectModel::ReadOnlyCollection::IndexOf yöntemi. Koleksiyonda belirli öğeyi C++'ta arar."
 type: docs
 weight: 800
 url: /tr/cpp/system.collections.objectmodel/readonlycollection/indexof/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.collections.objectmodel/readonlycollection/indexof/
 ## ReadOnlyCollection::IndexOf method
 
 
-Koleksiyonda belirli bir öğeyi arar.
+Koleksiyonda belirli öğeyi arar.
 
 ```cpp
 virtual int System::Collections::ObjectModel::ReadOnlyCollection<T>::IndexOf(const T &item) const override
@@ -23,7 +23,7 @@ virtual int System::Collections::ObjectModel::ReadOnlyCollection<T>::IndexOf(con
 
 ### ReturnValue
 
-Belirtilen öğenin ilk oluşumunun indeksi veya bulunamazsa negatif değer.
+[Index](../../../system/index/) of the first occurrence of specified item or negative value if not found.
 
 ## Ayrıca Bakınız
 

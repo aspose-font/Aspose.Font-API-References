@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Threading::TimerQueue::TimerQueue"
+title: "System::Threading::TimerQueue::TimerQueue constructeur"
 linktitle: "TimerQueue"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Threading::TimerQueue::TimerQueue. Pas de copie en C++."
+description: "System::Threading::TimerQueue::TimerQueue constructeur. Aucune copie en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.threading/timerqueue/timerqueue/
@@ -18,7 +18,6 @@ System::Threading::TimerQueue::TimerQueue(const TimerQueue &)=delete
 
 ## Voir aussi
 
-* Class [TimerQueue](../)
 * Class [TimerQueue](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

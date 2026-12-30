@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/numberformatinfo/getinstance/
 ## NumberFormatInfo::GetInstance method
 
 
-Restituisce il formattatore associato al provider di formattazione.
+Ottiene il formattatore associato al provider di formato.
 
 ```cpp
 static NumberFormatInfoPtr System::Globalization::NumberFormatInfo::GetInstance(const IFormatProviderPtr &provider)
@@ -19,7 +19,7 @@ static NumberFormatInfoPtr System::Globalization::NumberFormatInfo::GetInstance(
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| provider | const IFormatProviderPtr\& | Provider per cui ottenere il formato. |
+| provider | const IFormatProviderPtr\& | Provider per ottenere il formato. |
 
 ### ReturnValue
 

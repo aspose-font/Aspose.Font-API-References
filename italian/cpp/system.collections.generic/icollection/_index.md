@@ -1,16 +1,16 @@
 ---
-title: "classe System::Collections::Generic::ICollection"
+title: "System::Collections::Generic::ICollection class"
 linktitle: "ICollection"
 second_title: "Aspose.Font per C++"
-description: "classe System::Collections::Generic::ICollection. Interfaccia di una collezione di elementi. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarla alle funzioni come argomento in C++."
+description: "System::Collections::Generic::ICollection class. Interfaccia di una collezione di elementi. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarla alle funzioni come argomento in C++."
 type: docs
-weight: 1900
+weight: 2000
 url: /it/cpp/system.collections.generic/icollection/
 ---
 ## ICollection class
 
 
-Interfaccia di una collezione di elementi. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarla alle funzioni come argomento.
+Interfaccia di una collezione di elementi. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 template<typename T>class ICollection : public virtual System::Collections::Generic::IEnumerable<T>
@@ -36,7 +36,7 @@ template<typename T>class ICollection : public virtual System::Collections::Gene
 | virtual [~ICollection](./~icollection/)() | Distruttore. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [ThisType](./thistype/) | Nome del tipo di collezione. |
 | [ValueType](./valuetype/) | Informazioni RTTI. |

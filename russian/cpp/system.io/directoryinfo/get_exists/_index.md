@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::get_Exists method"
+title: "Метод System::IO::DirectoryInfo::get_Exists"
 linktitle: "get_Exists"
 second_title: "Aspose.Font для C++"
-description: "System::IO::DirectoryInfo::get_Exists method. Определяет, указывает ли путь, представляемый текущим объектом, на существующий каталог, в C++."
+description: "Метод System::IO::DirectoryInfo::get_Exists. Определяет, указывает ли путь, представленный текущим объектом, на существующий каталог в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.io/directoryinfo/get_exists/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/directoryinfo/get_exists/
 ## DirectoryInfo::get_Exists method
 
 
-Определяет, указывает ли путь, представляемый текущим объектом, на существующий каталог.
+Определяет, указывает ли путь, представленный текущим объектом, на существующий каталог.
 
 ```cpp
 virtual bool System::IO::DirectoryInfo::get_Exists() override

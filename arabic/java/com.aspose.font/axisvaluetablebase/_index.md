@@ -1,6 +1,6 @@
 ---
 title: "AxisValueTableBase"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "الفئة الأساسية لبنية جدول قيمة المحور."
 type: docs
 weight: 12
@@ -12,7 +12,7 @@ java.lang.Object
 public abstract class AxisValueTableBase
 ```
 
-الفئة الأساسية لهياكل جدول قيم المحور. المواصفة: جداول قيم المحور توفر تفاصيل حول قيمة سمة نمط معينة على محور تصميم محدد، أو مجموعة من قيم محاور التصميم المتغيرة، والعلاقة بين تلك القيم والتسميات المستخدمة كعناصر في أسماء الفروع.
+الفئة الأساسية لهياكل جدول قيم المحور. المواصفة: جداول قيم المحور توفر تفاصيل حول قيمة سمة نمط معينة على محور تصميم معين، أو مجموعة من قيم محاور التصميم، والعلاقة بين تلك القيم والملصقات المستخدمة كعناصر في أسماء الفروع.
 ## الطرق
 
 | طريقة | الوصف |
@@ -20,9 +20,9 @@ public abstract class AxisValueTableBase
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getFlags()](#getFlags--) | يحصل على حقل أعلام جدول قيم المحور. |
-| [getFormat()](#getFormat--) | يحصل على معرف التنسيق (رقم الإصدار). |
-| [getValueName()](#getValueName--) | يحصل على الاسم من جدول 'name' الذي يوفر سلسلة عرض لهذه قيمة السمة. |
-| [getValueNameId()](#getValueNameId--) | يحصل على معرف الاسم للمدخلات في جدول 'name' الذي يوفر سلسلة عرض لهذه قيمة السمة. |
+| [getFormat()](#getFormat--) | يحصل على معرف التنسيق (\_version number). |
+| [getValueName()](#getValueName--) | يحصل على الاسم من جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة. |
+| [getValueNameId()](#getValueNameId--) | يحصل على معرف الاسم للمدخلات في جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -71,17 +71,17 @@ public int getFormat()
 ```
 
 
-يحصل على معرف التنسيق (رقم الإصدار).
+يحصل على معرف التنسيق (\_version number).
 
 **Returns:**
-int - معرف التنسيق (رقم الإصدار).
+int - معرف التنسيق (\_version number).
 ### getValueName() {#getValueName--}
 ```
 public String getValueName()
 ```
 
 
-يحصل على الاسم من جدول 'name' الذي يوفر سلسلة عرض لهذه قيمة السمة.
+يحصل على الاسم من جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة.
 
 **Returns:**
 java.lang.String - الاسم من جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة.
@@ -91,10 +91,10 @@ public int getValueNameId()
 ```
 
 
-يحصل على معرف الاسم للمدخلات في جدول 'name' الذي يوفر سلسلة عرض لهذه قيمة السمة.
+يحصل على معرف الاسم للمدخلات في جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة.
 
 **Returns:**
-int - معرّف الاسم للمدخلات في جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة.
+int - معرّف الاسم للإدخالات في جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

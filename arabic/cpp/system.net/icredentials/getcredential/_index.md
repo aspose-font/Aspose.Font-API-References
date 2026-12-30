@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::ICredentials::GetCredential"
+title: "System::Net::ICredentials::GetCredential طريقة"
 linktitle: "GetCredential"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::ICredentials::GetCredential. معلومات RTTI في C++."
+description: "System::Net::ICredentials::GetCredential طريقة. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net/icredentials/getcredential/
@@ -19,12 +19,12 @@ virtual System::SharedPtr<NetworkCredential> System::Net::ICredentials::GetCrede
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| uri | System::SharedPtr\<Uri\> | URI الذي يتم توفير نوع المصادقة له من قبل العميل. |
-| authType | String | نوع المصادقة. |
+| uri | System::SharedPtr\<Uri\> | معرف URI الذي يتم توفير نوع المصادقة له من قبل العميل. |
+| authType | سلسلة | نوع المصادقة. |
 ## ملاحظات
 
 
-يعيد بيانات الاعتماد للـ URI المحدد ونوع المصادقة.
+يرجع بيانات الاعتماد للـ URI المحدد ونوع المصادقة.
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

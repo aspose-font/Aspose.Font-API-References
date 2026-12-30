@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlEntityReference::set_Value-Methode"
+title: "System::Xml::XmlEntityReference::set_Value Methode"
 linktitle: "set_Value"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlEntityReference::set_Value-Methode. Legt den Wert des Knotens in C++ fest."
+description: "System::Xml::XmlEntityReference::set_Value Methode. Setzt den Wert des Knotens in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.xml/xmlentityreference/set_value/

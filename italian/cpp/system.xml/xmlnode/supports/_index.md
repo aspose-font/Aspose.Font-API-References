@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlnode/supports/
 ## XmlNode::Supports method
 
 
-Verifica se l'implementazione DOM implementa una funzionalità specifica.
+Verifica se l'implementazione DOM supporta una funzionalità specifica.
 
 ```cpp
 virtual bool System::Xml::XmlNode::Supports(String feature, String version)
@@ -31,7 +31,7 @@ virtual bool System::Xml::XmlNode::Supports(String feature, String version)
 
 La tabella seguente descrive le combinazioni che restituiscono **true**. |||
 |-|-|
-| Funzionalità | Versione |
+| Funzionalità | Version |
 | XML | 1.0 |
 | XML | 2.0 |
 

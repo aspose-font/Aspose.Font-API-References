@@ -2,7 +2,7 @@
 title: "System::Drawing::Pen::set_Brush метод"
 linktitle: "set_Brush"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pen::set_Brush method. Устанавливает объект Brush этого пера в C++."
+description: "System::Drawing::Pen::set_Brush метод. Устанавливает объект Brush этого пера в C++."
 type: docs
 weight: 2400
 url: /ru/cpp/system.drawing/pen/set_brush/
@@ -19,7 +19,7 @@ void System::Drawing::Pen::set_Brush(const SharedPtr<Brush> &brush)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| кисть | const SharedPtr\<Brush\>\& | Значение для установки |
+| brush | const SharedPtr\<Brush\>\& | Значение для установки |
 
 ## См. также
 

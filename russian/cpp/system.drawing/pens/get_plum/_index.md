@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_Plum метод"
+title: "Метод System::Drawing::Pens::get_Plum"
 linktitle: "get_Plum"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_Plum метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, значение которого #FFDDA0DD в C++."
+description: "Метод System::Drawing::Pens::get_Plum. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FFDDA0DD в C++."
 type: docs
 weight: 11100
 url: /ru/cpp/system.drawing/pens/get_plum/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_plum/
 ## Pens::get_Plum method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, значение которого #FFDDA0DD.
+Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FFDDA0DD.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Plum()

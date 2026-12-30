@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Uri::get_IsUnc"
+title: "System::Uri::get_IsUnc metodo"
 linktitle: "get_IsUnc"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Uri::get_IsUnc. Determina se l'URI rappresentato dall'oggetto corrente è un percorso UNC in C++."
+description: "System::Uri::get_IsUnc metodo. Determina se l'URI rappresentato dall'oggetto corrente è un percorso UNC in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system/uri/get_isunc/

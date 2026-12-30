@@ -1,10 +1,10 @@
 ---
 title: "System::ValueTuple sınıfı"
 linktitle: "ValueTuple"
-second_title: "Aspose.Font için C++"
-description: "System::ValueTuple sınıfı. C++'da bir ValueTuple veri yapısını temsil eden sınıf."
+second_title: "Aspose.Font C++ için"
+description: "System::ValueTuple sınıfı. C++'ta bir ValueTuple veri yapısını temsil eden sınıf."
 type: docs
-weight: 7100
+weight: 8000
 url: /tr/cpp/system/valuetuple/
 ---
 ## ValueTuple class
@@ -21,18 +21,22 @@ template<typename ...>class ValueTuple : public System::Details::BoxableObjectBa
 | Yöntem | Açıklama |
 | --- | --- |
 | [Equals](./equals/)(SharedPtr\<Object\>) | Geçerli ve belirtilen nesnelerin aynı olup olmadığını belirler. |
-| [Equals](./equals/)(const ValueTuple\&) |  |
+| [Equals](./equals/)(const ValueTuple\&) const |  |
 | [GetHashCode](./gethashcode/)() const |  |
 | [GetType](./gettype/)() const |  |
 | [Item](./item/)() | [ValueTuple](./) nesnesinin bileşeninin değerine referansı alır. |
 | [Item](./item/)() const | [ValueTuple](./) nesnesinin bileşeninin değerini alır. |
+| [operator<](./operator_/)(const ValueTuple\&) const |  |
+| [operator<=](./operator_=/)(const ValueTuple\&) const |  |
 | [operator=](./operator=/)(const ValueTuple\<OtherArgs...\>\&) |  |
 | [operator=](./operator=/)(const SharedPtr\<T\>\&) | Nesneyi bu değer tuple'ına ayırır. |
-| [operator==](./operator==/)(const ValueTuple\&) const |  |
+| [operator==](./operator==/)(const ValueTuple\<OtherArgs...\>\&) const |  |
+| [operator>](./operator_/)(const ValueTuple\&) const |  |
+| [operator>=](./operator_=/)(const ValueTuple\&) const |  |
 | [ToString](./tostring/)() const |  |
 | [tuple](./tuple/)() |  |
 | [tuple](./tuple/)() const |  |
-| static [Type](./type/)() | [ValueTuple](./) sınıf türü bilgisini temsil eden [TypeInfo](../typeinfo/) nesnesine bir referans döndürür. |
+| static [Type](./type/)() | [ValueTuple](./) sınıfı tip bilgilerini temsil eden [TypeInfo](../typeinfo/) nesnesine bir referans döndürür. |
 | [ValueTuple](./valuetuple/)() |  |
 | [ValueTuple](./valuetuple/)(Args...) | Bir tuple nesnesi oluşturur. |
 ## Ayrıca Bakınız

@@ -1,6 +1,6 @@
 ---
 title: "System::Timers::Timer::Close méthode"
-linktitle: "Fermer"
+linktitle: "Close"
 second_title: "Aspose.Font pour C++"
 description: "System::Timers::Timer::Close méthode. Arrête le minuteur, libère les ressources allouées en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.timers/timer/close/
 ## Timer::Close method
 
 
-Arrête la minuterie, libère les ressources allouées.
+Arrête le minuteur, libère les ressources allouées.
 
 ```cpp
 void System::Timers::Timer::Close()

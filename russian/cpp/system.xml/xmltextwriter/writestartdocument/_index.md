@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextWriter::WriteStartDocument метод"
+title: "System::Xml::XmlTextWriter::WriteStartDocument method"
 linktitle: "WriteStartDocument"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlTextWriter::WriteStartDocument метод. Записывает объявление XML с версией \\\"1.0\\\" в C++."
+description: "System::Xml::XmlTextWriter::WriteStartDocument method. Записывает объявление XML с версией \"1.0\" в C++."
 type: docs
 weight: 3700
 url: /ru/cpp/system.xml/xmltextwriter/writestartdocument/
@@ -34,7 +34,7 @@ void System::Xml::XmlTextWriter::WriteStartDocument(bool standalone) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| standalone | bool | Если **true**, записывает \"standalone=yes\"; если **false**, записывает \"standalone=no\". |
+| standalone | bool | Если **true**, записывает "standalone=yes"; если **false**, записывает "standalone=no". |
 
 ## См. также
 

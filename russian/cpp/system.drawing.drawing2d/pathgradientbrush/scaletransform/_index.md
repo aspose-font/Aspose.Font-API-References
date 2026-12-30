@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/pathgradientbrush/scaletransform/
 ## PathGradientBrush::ScaleTransform method
 
 
-Масштабирует локальное геометрическое преобразование на указанные коэффициенты в заданном порядке.
+Масштабирует локальное геометрическое преобразование на указанные коэффициенты в указанном порядке.
 
 ```cpp
 void System::Drawing::Drawing2D::PathGradientBrush::ScaleTransform(float sx, float sy, Drawing2D::MatrixOrder order=Drawing2D::MatrixOrder::Prepend)
@@ -19,9 +19,9 @@ void System::Drawing::Drawing2D::PathGradientBrush::ScaleTransform(float sx, flo
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sx | float | Коэффициент масштабирования, применяемый по оси X |
+| sx | float | Коэффициент масштабирования, используемый для масштабирования по оси X |
 | sy | float | Коэффициент масштабирования, используемый для масштабирования по оси Y |
-| order | Drawing2D::MatrixOrder | Указывает порядок операции |
+| порядок | Drawing2D::MatrixOrder | Указывает порядок операции |
 
 ## См. также
 

@@ -19,7 +19,7 @@ static String System::IO::Directory::GetDirectoryRoot(const String &path)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | Un percorso dal quale ottenere la directory radice |
+| percorso | const String\\& | Un percorso dal quale ottenere una directory radice |
 
 ### ReturnValue
 

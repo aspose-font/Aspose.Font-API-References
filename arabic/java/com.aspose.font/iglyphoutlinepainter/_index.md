@@ -1,9 +1,9 @@
 ---
 title: "IGlyphOutlinePainter"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يحدد طريقة مخططية لرسم الحروف."
 type: docs
-weight: 128
+weight: 139
 url: /ar/java/com.aspose.font/iglyphoutlinepainter/
 ---
 **All Implemented Interfaces:**

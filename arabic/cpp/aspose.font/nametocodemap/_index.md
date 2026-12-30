@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::NameToCodeMap class"
+title: "فئة Aspose::Font::NameToCodeMap"
 linktitle: "NameToCodeMap"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::NameToCodeMap class. يمثل خريطة الاسم إلى الرمز في C++."
+description: "فئة Aspose::Font::NameToCodeMap. تمثل خريطة الاسم إلى الرمز في C++."
 type: docs
 weight: 2900
 url: /ar/cpp/aspose.font/nametocodemap/
@@ -20,10 +20,10 @@ class NameToCodeMap : public System::Object
 
 | طريقة | الوصف |
 | --- | --- |
-| [ContainsKey](./containskey/)(System::String) | يرجع true إذا كان المفتاح موجودًا بالفعل في الخريطة. |
+| [ContainsKey](./containskey/)(const System::String\&) | يرجع true في حالة وجود المفتاح بالفعل في الخريطة. |
 | [get_Count](./get_count/)() | يحصل على عدد أزواج الاسم-الرمز في الخريطة. |
-| [get_Keys](./get_keys/)() | يرجع مجموعة أسماء السلاسل. |
-| [idx_get](./idx_get/)(System::String) | يحصل على الشيفرة بالاسم. |
+| [get_Keys](./get_keys/)() | يرجع مجموعة من أسماء السلاسل. |
+| [idx_get](./idx_get/)(const System::String\&) | يحصل على الرمز حسب الاسم. |
 ## انظر أيضًا
 
 * Class [Object](../../system/object/)

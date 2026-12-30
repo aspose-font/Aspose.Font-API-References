@@ -10,16 +10,16 @@ url: /de/cpp/aspose.font.utils/compressionutils/encodebybrotli/
 ## CompressionUtils::EncodeByBrotli method
 
 
-Komprimiert das gegebene Byte-Array mit dem **Brotli**-Algorithmus.
+Komprimiert das gegebene Byte-Array mit dem **Brotli**‑Algorithmus.
 
 ```cpp
-static System::ArrayPtr<uint8_t> Aspose::Font::Utils::CompressionUtils::EncodeByBrotli(System::ArrayPtr<uint8_t> buff)
+static System::ArrayPtr<uint8_t> Aspose::Font::Utils::CompressionUtils::EncodeByBrotli(const System::ArrayPtr<uint8_t> &buff)
 ```
 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buff | System::ArrayPtr\<uint8_t\> | Der Eingabepuffer zum Komprimieren. |
+| buff | const System::ArrayPtr\<uint8_t\>\& | Der Eingabepuffer zum Komprimieren. |
 
 ### ReturnValue
 

@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlvalidatingreader/get_eof/
 ## XmlValidatingReader::get_EOF method
 
 
-Gibt einen Wert zurück, der angibt, ob der Reader am Ende des Streams positioniert ist.
+Gibt einen Wert zurück, der angibt, ob der Leser am Ende des Streams positioniert ist.
 
 ```cpp
 bool System::Xml::XmlValidatingReader::get_EOF() override

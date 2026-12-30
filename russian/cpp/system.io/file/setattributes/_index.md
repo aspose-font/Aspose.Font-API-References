@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::File::SetAttributes"
+title: "System::IO::File::SetAttributes метод"
 linktitle: "SetAttributes"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::File::SetAttributes. Устанавливает указанные атрибуты для указанного файла в C++."
+description: "System::IO::File::SetAttributes метод. Устанавливает указанные атрибуты для указанного файла в C++."
 type: docs
 weight: 2800
 url: /ru/cpp/system.io/file/setattributes/
@@ -19,8 +19,8 @@ static void System::IO::File::SetAttributes(const String &path, FileAttributes f
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь к файлу, для которого будут установлены атрибуты |
-| fileAttributes | FileAttributes | Битовая комбинация значений [FileAttributes](../../fileattributes/), представляющая устанавливаемые атрибуты |
+| path | const String\& | Путь к файлу, для которого необходимо установить атрибуты |
+| fileAttributes | FileAttributes | Битовая комбинация значений [FileAttributes](../../fileattributes/) , представляющая атрибуты для установки |
 
 ## См. также
 

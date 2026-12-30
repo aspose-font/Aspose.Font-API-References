@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading/mutex/reset/
 ## Mutex::Reset method
 
 
-Réinitialise l'état du mutex. Non implémenté.
+Réinitialise l’état du mutex. Non implémenté.
 
 ```cpp
 virtual bool System::Threading::Mutex::Reset()

@@ -10,7 +10,7 @@ url: /de/cpp/system.text.regularexpressions/regex/tostring/
 ## Regex::ToString method
 
 
-Konvertiert Regex in einen String.
+Konvertiert Regex in eine Zeichenkette.
 
 ```cpp
 String System::Text::RegularExpressions::Regex::ToString() const override

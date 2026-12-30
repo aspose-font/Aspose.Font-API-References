@@ -19,7 +19,7 @@ bool System::Security::Cryptography::DSACryptoServiceProvider::VerifyHash(const 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| rgb_hash | const ByteArrayPtr\& | الهاش المحسوب للبيانات المستلمة. |
+| rgb_hash | const ByteArrayPtr\& | تم حساب التجزئة للبيانات المستلمة. |
 | str | const String\& | اسم خوارزمية التجزئة المستخدمة. |
 | rgb_signature | const ByteArrayPtr\& | التوقيع كما تم استلامه. |
 

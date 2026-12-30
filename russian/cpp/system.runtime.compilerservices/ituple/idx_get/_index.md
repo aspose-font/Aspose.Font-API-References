@@ -19,11 +19,11 @@ virtual SharedPtr<Object> System::Runtime::CompilerServices::ITuple::idx_get(int
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| index | int32_t | у указанного элемента [Tuple](../../../system/tuple/). |
+| index | int32_t | указанного элемента [Tuple](../../../system/tuple/) |
 
 ### ReturnValue
 
-Элемент в позиции index в [Tuple](../../../system/tuple/).
+Элемент в позиции index в [Tuple](../../../system/tuple/)
 ## Примечания
 
 
@@ -31,7 +31,6 @@ virtual SharedPtr<Object> System::Runtime::CompilerServices::ITuple::idx_get(int
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [ITuple](../)
 * Namespace [System::Runtime::CompilerServices](../../)
 * Library [Aspose.Font for C++](../../../)

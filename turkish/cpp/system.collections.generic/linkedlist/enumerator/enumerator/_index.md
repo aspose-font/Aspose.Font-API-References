@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::Enumerator::Enumerator constructor"
-linktitle: "İteratör"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::LinkedList::Enumerator::Enumerator constructor. C++'de yineleyici oluşturur."
+title: "System::Collections::Generic::LinkedList::Enumerator::Enumerator yapıcı"
+linktitle: "Enumerator"
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::LinkedList::Enumerator::Enumerator yapıcı. C++'de yineleyici oluşturur."
 type: docs
 weight: 100
 url: /tr/cpp/system.collections.generic/linkedlist/enumerator/enumerator/
@@ -19,12 +19,11 @@ System::Collections::Generic::LinkedList<T>::Enumerator::Enumerator(const Shared
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| list | const SharedPtr\<LinkedList\<T\>\>\& | [List](../../../list/) üzerinde yinelemek için. |
+| list | const SharedPtr\<LinkedList\<T\>\>\& | [List](../../../list/) yinelemek için. |
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../../system/sharedptr/)
-* Class [LinkedList](../../)
 * Class [Enumerator](../)
 * Class [LinkedList](../../)
 * Namespace [System::Collections::Generic](../../../)

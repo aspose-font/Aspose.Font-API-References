@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_MediumSlateBlue-Methode"
+title: "System::Drawing::Pens::get_MediumSlateBlue Methode"
 linktitle: "get_MediumSlateBlue"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Pens::get_MediumSlateBlue-Methode. Gibt ein Pen-Objekt mit einer Breite von 1 zurück und dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FF7B68EE in C++ hat."
+description: "System::Drawing::Pens::get_MediumSlateBlue Methode. Gibt ein Pen-Objekt mit einer Breite von 1 zurück, dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FF7B68EE in C++ hat."
 type: docs
 weight: 8700
 url: /de/cpp/system.drawing/pens/get_mediumslateblue/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/pens/get_mediumslateblue/
 ## Pens::get_MediumSlateBlue method
 
 
-Gibt ein [Pen](../../pen/) Objekt mit einer Breite von 1 zurück und dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FF7B68EE hat.
+Gibt ein [Pen](../../pen/) Objekt mit einer Breite von 1 zurück, dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FF7B68EE hat.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_MediumSlateBlue()

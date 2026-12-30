@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1MetricFont::get_Style метод"
+title: "Получает [Font](../../../aspose.font/font/) стиль."
 linktitle: "get_Style"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Type1::Type1MetricFont::get_Style метод. Получает стиль шрифта в C++."
+description: "Aspose::Font::Type1::Type1MetricFont::GetGlyphById method"
 type: docs
 weight: 600
 url: /ru/cpp/aspose.font.type1/type1metricfont/get_style/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.type1/type1metricfont/get_style/
 ## Type1MetricFont::get_Style method
 
 
-Получает стиль [Font](../../../aspose.font/font/).
+Aspose::Font::Type1::Type1MetricFont::GetGlyphById method. Возвращает глиф по идентификатору глифа. Не поддерживается для типа Type1MetricFont в C++.
 
 ```cpp
 System::String Aspose::Font::Type1::Type1MetricFont::get_Style() override

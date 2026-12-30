@@ -2,7 +2,7 @@
 title: "System::Net::ServicePointManager::get_ServerCertificateValidationCallback méthode"
 linktitle: "get_ServerCertificateValidationCallback"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::ServicePointManager::get_ServerCertificateValidationCallback méthode. Obtient le rappel utilisé pour valider un certificat serveur en C++."
+description: "System::Net::ServicePointManager::get_ServerCertificateValidationCallback méthode. Obtient le rappel qui est utilisé pour valider un certificat serveur en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.net/servicepointmanager/get_servercertificatevalidationcallback/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/servicepointmanager/get_servercertificatevalidationcallb
 ## ServicePointManager::get_ServerCertificateValidationCallback method
 
 
-Obtient le rappel utilisé pour valider un certificat serveur.
+Obtient le rappel utilisé pour valider un certificat de serveur.
 
 ```cpp
 static Security::RemoteCertificateValidationCallback System::Net::ServicePointManager::get_ServerCertificateValidationCallback()
@@ -19,7 +19,7 @@ static Security::RemoteCertificateValidationCallback System::Net::ServicePointMa
 
 ### ReturnValue
 
-Le rappel utilisé pour valider un certificat serveur.
+Le rappel qui est utilisé pour valider un certificat serveur.
 
 ## Voir aussi
 

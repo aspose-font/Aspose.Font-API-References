@@ -2,7 +2,7 @@
 title: "System::Drawing::Pen::get_StartCap метод"
 linktitle: "get_StartCap"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pen::get_StartCap method. Возвращает значение, указывающее начальную заглушку линии текущего объекта Pen в C++."
+description: "System::Drawing::Pen::get_StartCap метод. Возвращает значение, указывающее начальную заглушку линии текущего объекта Pen в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.drawing/pen/get_startcap/

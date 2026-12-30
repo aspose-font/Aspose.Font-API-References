@@ -23,7 +23,7 @@ FileStreamPtr System::IO::FileInfo::Open(FileMode mode)
 
 ### ReturnValue
 
-Объект [FileStream](../../filestream/), связанный с файлом, представленным текущим объектом
+Объект [FileStream](../../filestream/), связанный с файлом, представляемым текущим объектом
 
 ## См. также
 
@@ -45,11 +45,11 @@ FileStreamPtr System::IO::FileInfo::Open(FileMode mode, FileAccess access)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | режим | FileMode | Указывает режим, в котором открывать файл |
-| access | FileAccess | Запрашиваемый тип доступа |
+| доступ | FileAccess | Запрашиваемый тип доступа |
 
 ### ReturnValue
 
-Объект [FileStream](../../filestream/), связанный с файлом, представленным текущим объектом
+Объект [FileStream](../../filestream/), связанный с файлом, представляемым текущим объектом
 
 ## См. также
 
@@ -72,12 +72,12 @@ FileStreamPtr System::IO::FileInfo::Open(FileMode mode, FileAccess access, FileS
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | режим | FileMode | Указывает режим, в котором открывать файл |
-| access | FileAccess | Запрашиваемый тип доступа |
+| доступ | FileAccess | Запрашиваемый тип доступа |
 | share | FileShare | Тип доступа, который другие объекты [FileStream](../../filestream/) имеют к открытому файлу |
 
 ### ReturnValue
 
-Объект [FileStream](../../filestream/), связанный с файлом, представленным текущим объектом
+Объект [FileStream](../../filestream/), связанный с файлом, представляемым текущим объектом
 
 ## См. также
 

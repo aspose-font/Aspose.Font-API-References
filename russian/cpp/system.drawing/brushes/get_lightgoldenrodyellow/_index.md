@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/brushes/get_lightgoldenrodyellow/
 ## Brushes::get_LightGoldenrodYellow method
 
 
-Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFFAFAD2.
+Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFAFAD2.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_LightGoldenrodYellow()

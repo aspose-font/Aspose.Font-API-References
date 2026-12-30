@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Color::get_Honeydew méthode"
-linktitle: "obtenir_Miel"
+linktitle: "get_Honeydew"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Color::get_Honeydew méthode. Renvoie une couleur dont la valeur ARGB en notation hexadécimale est #FFF0FFF0 en C++."
 type: docs
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Honeydew()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

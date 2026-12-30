@@ -13,7 +13,7 @@ url: /it/cpp/aspose.font.interfaces/ifontglyphfiller/addglyph/
 
 
 ```cpp
-virtual System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Interfaces::IFontGlyphFiller::AddGlyph(System::SharedPtr<Glyphs::Glyph> glyph)=0
+virtual System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Interfaces::IFontGlyphFiller::AddGlyph(const System::SharedPtr<Glyphs::Glyph> &glyph)=0
 ```
 
 ## Vedi anche

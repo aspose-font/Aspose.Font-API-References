@@ -3,7 +3,7 @@ title: "LineTo"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa la operación LineTo."
 type: docs
-weight: 61
+weight: 64
 url: /es/java/com.aspose.font/lineto/
 ---
 **Inheritance:**

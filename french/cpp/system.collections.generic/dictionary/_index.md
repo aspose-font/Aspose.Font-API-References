@@ -1,6 +1,6 @@
 ---
 title: "Classe System::Collections::Generic::Dictionary"
-linktitle: "Dictionnaire"
+linktitle: "Dictionary"
 second_title: "Aspose.Font pour C++"
 description: "Classe System::Collections::Generic::Dictionary. Déclaration anticipée de la classe Dictionary en C++."
 type: docs
@@ -62,15 +62,15 @@ using namespace System::Collections::Generic;
 
 int main()
 {
-  // Créer l'instance de la classe Dictionary.
+  // Créez l'instance de la classe Dictionary.
   auto dictionary = MakeObject<Dictionary<int, String>>();
 
-  // Remplir le dictionnaire.
+  // Remplissez le dictionnaire.
   dictionary->Add(0, u"Foo");
   dictionary->Add(1, u"Bar");
   dictionary->Add(2, u"Baz");
 
-  // Imprimer les éléments du dictionnaire.
+  // Imprimez les éléments du dictionnaire.
   for (const auto &pair: dictionary)
   {
     std::cout << pair.get_Key() << " - " << pair.get_Value() << std::endl;

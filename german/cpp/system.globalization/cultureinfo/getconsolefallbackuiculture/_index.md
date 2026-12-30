@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CultureInfo::GetConsoleFallbackUICulture Methode"
+title: "System::Globalization::CultureInfo::GetConsoleFallbackUICulture-Methode"
 linktitle: "GetConsoleFallbackUICulture"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::CultureInfo::GetConsoleFallbackUICulture Methode. Gibt die alternative Kultur zurück, die für Konsolenanwendungen in C++ geeignet ist."
+description: "System::Globalization::CultureInfo::GetConsoleFallbackUICulture-Methode. Gibt eine alternative Kultur zurück, die für Konsolenanwendungen in C++ geeignet ist."
 type: docs
 weight: 2600
 url: /de/cpp/system.globalization/cultureinfo/getconsolefallbackuiculture/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/cultureinfo/getconsolefallbackuiculture/
 ## CultureInfo::GetConsoleFallbackUICulture method
 
 
-Liefert eine alternative Kultur, die für Konsolenanwendungen geeignet ist.
+Ermittelt eine alternative Kultur, die für Konsolenanwendungen geeignet ist.
 
 ```cpp
 CultureInfoPtr System::Globalization::CultureInfo::GetConsoleFallbackUICulture() const

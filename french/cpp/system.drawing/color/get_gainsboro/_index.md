@@ -19,6 +19,5 @@ static Color System::Drawing::Color::get_Gainsboro()
 ## Voir aussi
 
 * Class [Color](../)
-* Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

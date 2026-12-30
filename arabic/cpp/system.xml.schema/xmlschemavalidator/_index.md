@@ -2,7 +2,7 @@
 title: "الفئة System::Xml::Schema::XmlSchemaValidator"
 linktitle: "XmlSchemaValidator"
 second_title: "Aspose.Font لـ C++"
-description: "الفئة System::Xml::Schema::XmlSchemaValidator. تمثل محرك تحقق من مخططات لغة تعريف مخطط XML (XSD). لا يمكن توريث فئة XmlSchemaValidator في C++."
+description: "الفئة System::Xml::Schema::XmlSchemaValidator. تمثل محرك تحقق من مخطط تعريف مخطط XML (XSD). لا يمكن وراثة فئة XmlSchemaValidator في C++."
 type: docs
 weight: 7000
 url: /ar/cpp/system.xml.schema/xmlschemavalidator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemavalidator/
 ## XmlSchemaValidator class
 
 
-تمثل محرك تحقق من مخطط XML [Schema](../) لغة التعريف (XSD) [Schema](../). لا يمكن توريث الفئة [XmlSchemaValidator](./).
+تمثل محرك تحقق من مخطط تعريف XML [Schema](../) (XSD) [Schema](../). لا يمكن وراثة الفئة [XmlSchemaValidator](./).
 
 ```cpp
 class XmlSchemaValidator : public System::Object
@@ -20,8 +20,8 @@ class XmlSchemaValidator : public System::Object
 
 | طريقة | الوصف |
 | --- | --- |
-| [AddSchema](./addschema/)(const SharedPtr\<XmlSchema\>\&) | يضيف مخطط XML [Schema](../) لغة التعريف (XSD) إلى مجموعة المخططات المستخدمة في التحقق. |
-| [EndValidation](./endvalidation/)() | ينهي عملية التحقق ويفحص قيود الهوية للمستند XML بالكامل. |
+| [AddSchema](./addschema/)(const SharedPtr\<XmlSchema\>\&) | يضيف مخطط XML [Schema](../) (XSD) إلى مجموعة المخططات المستخدمة في التحقق. |
+| [EndValidation](./endvalidation/)() | ينهي عملية التحقق ويفحص قيود الهوية للوثيقة XML بالكامل. |
 | [get_LineInfoProvider](./get_lineinfoprovider/)() | يعيد معلومات رقم السطر لعقدة XML التي يتم التحقق منها. |
 | [get_SourceUri](./get_sourceuri/)() | يعيد عنوان URI المصدر لعقدة XML التي يتم التحقق منها. |
 | [get_ValidationEventSender](./get_validationeventsender/)() | يعيد الكائن المرسل ككائن المرسل لحدث التحقق. |
@@ -35,28 +35,33 @@ class XmlSchemaValidator : public System::Object
 | [set_ValidationEventSender](./set_validationeventsender/)(const SharedPtr\<Object\>\&) | يضبط الكائن المرسل ككائن المرسل لحدث التحقق. |
 | [set_XmlResolver](./set_xmlresolver/)(const SharedPtr\<System::Xml::XmlResolver\>\&) | يضبط كائن [XmlResolver](../../system.xml/xmlresolver/) المستخدم لحل عناصر **xs:import** و **xs:include** وكذلك سمات **xsi:schemaLocation** و **xsi:noNamespaceSchemaLocation**. |
 | [SkipToEndElement](./skiptoendelement/)(const SharedPtr\<XmlSchemaInfo\>\&) | يتخطى التحقق من محتوى العنصر الحالي ويجهز كائن [XmlSchemaValidator](./) للتحقق من المحتوى في سياق العنصر الأب. |
-| [ValidateAttribute](./validateattribute/)(const String\&, const String\&, const String\&, const SharedPtr\<XmlSchemaInfo\>\&) | يتحقق من اسم السمة، ومعرّف مساحة الاسم (URI)، والقيمة في سياق العنصر الحالي. |
-| [ValidateAttribute](./validateattribute/)(const String\&, const String\&, XmlValueGetter, const SharedPtr\<XmlSchemaInfo\>\&) | يتحقق من اسم السمة، ومعرّف مساحة الاسم (URI)، والقيمة في سياق العنصر الحالي. |
+| [ValidateAttribute](./validateattribute/)(const String\&, const String\&, const String\&, const SharedPtr\<XmlSchemaInfo\>\&) | يتحقق من اسم السمة، وعنوان URI للمساحة الاسمية، والقيمة في سياق العنصر الحالي. |
+| [ValidateAttribute](./validateattribute/)(const String\&, const String\&, XmlValueGetter, const SharedPtr\<XmlSchemaInfo\>\&) | يتحقق من اسم السمة، وعنوان URI للمساحة الاسمية، والقيمة في سياق العنصر الحالي. |
 | [ValidateElement](./validateelement/)(const String\&, const String\&, const SharedPtr\<XmlSchemaInfo\>\&) | يتحقق من العنصر في السياق الحالي. |
-| [ValidateElement](./validateelement/)(const String\&, const String\&, const SharedPtr\<XmlSchemaInfo\>\&, const String\&, const String\&, const String\&, const String\&) | يتحقق من العنصر في السياق الحالي مع قيم السمات **xsi:Type**، **xsi:Nil**، **xsi:SchemaLocation**، و**xsi:NoNamespaceSchemaLocation** المحددة. |
-| [ValidateEndElement](./validateendelement/)(const SharedPtr\<XmlSchemaInfo\>\&) | يتحقق مما إذا كان محتوى النص للعنصر صالحًا وفقًا لنوع البيانات الخاص به للعناصر ذات المحتوى البسيط، ويتحقق مما إذا كان محتوى العنصر الحالي مكتملًا للعناصر ذات المحتوى المعقد. |
-| [ValidateEndElement](./validateendelement/)(const SharedPtr\<XmlSchemaInfo\>\&, const SharedPtr\<Object\>\&) | يتحقق مما إذا كان محتوى النص للعنصر المحدد صالحًا وفقًا لنوع البيانات الخاص به. |
+| [ValidateElement](./validateelement/)(const String\&, const String\&, const SharedPtr\<XmlSchemaInfo\>\&, const String\&, const String\&, const String\&, const String\&) | يتحقق من العنصر في السياق الحالي مع قيم السمات **xsi:Type** و **xsi:Nil** و **xsi:SchemaLocation** و **xsi:NoNamespaceSchemaLocation** المحددة. |
+| [ValidateEndElement](./validateendelement/)(const SharedPtr\<XmlSchemaInfo\>\&) | يتحقق مما إذا كان محتوى النص للعنصر صالحًا وفقًا لنوع بياناته للعناصر ذات المحتوى البسيط، ويتحقق مما إذا كان محتوى العنصر الحالي مكتملًا للعناصر ذات المحتوى المعقد. |
+| [ValidateEndElement](./validateendelement/)(const SharedPtr\<XmlSchemaInfo\>\&, const SharedPtr\<Object\>\&) | يتحقق مما إذا كان محتوى النص للعنصر المحدد صالحًا وفقًا لنوع بياناته. |
 | [ValidateEndOfAttributes](./validateendofattributes/)(const SharedPtr\<XmlSchemaInfo\>\&) | يتحقق مما إذا كانت جميع السمات المطلوبة في سياق العنصر موجودة ويجهز كائن [XmlSchemaValidator](./) للتحقق من محتوى العنصر الفرعي. |
-| [ValidateText](./validatetext/)(const String\&) | يتحقق مما إذا كانت **string** النصية المحددة مسموحًا بها في سياق العنصر الحالي، ويجمع النص للتحقق إذا كان العنصر الحالي يحتوي على محتوى بسيط. |
-| [ValidateText](./validatetext/)(XmlValueGetter) | يتحقق مما إذا كان النص الذي تُعيده الكائن [XmlValueGetter](../xmlvaluegetter/) المحدد مسموحًا به في سياق العنصر الحالي، ويجمع النص للتحقق إذا كان العنصر الحالي يحتوي على محتوى بسيط. |
+| [ValidateText](./validatetext/)(const String\&) | يتحقق مما إذا كان النص **string** المحدد مسموحًا به في سياق العنصر الحالي، ويجمع النص للتحقق إذا كان العنصر الحالي يحتوي على محتوى بسيط. |
+| [ValidateText](./validatetext/)(XmlValueGetter) | يتحقق مما إذا كان النص الذي تُعيده كائن [XmlValueGetter](../xmlvaluegetter/) المحدد مسموحًا به في سياق العنصر الحالي، ويجمع النص للتحقق إذا كان العنصر الحالي يحتوي على محتوى بسيط. |
 | [ValidateWhitespace](./validatewhitespace/)(const String\&) | يتحقق مما إذا كانت المسافة البيضاء في **string** المحددة مسموحًا بها في سياق العنصر الحالي، ويجمع المسافة البيضاء للتحقق إذا كان العنصر الحالي يحتوي على محتوى بسيط. |
-| [ValidateWhitespace](./validatewhitespace/)(XmlValueGetter) | يتحقق مما إذا كانت المسافة البيضاء التي تُعيدها الكائن [XmlValueGetter](../xmlvaluegetter/) المحدد مسموحًا بها في سياق العنصر الحالي، ويجمع المسافة البيضاء للتحقق إذا كان العنصر الحالي يحتوي على محتوى بسيط. |
-| [XmlSchemaValidator](./xmlschemavalidator/)(const SharedPtr\<XmlNameTable\>\&, const SharedPtr\<XmlSchemaSet\>\&, const SharedPtr\<IXmlNamespaceResolver\>\&, XmlSchemaValidationFlags) | ينشئ مثيلًا جديدًا للفئة [XmlSchemaValidator](./). |
+| [ValidateWhitespace](./validatewhitespace/)(XmlValueGetter) | يتحقق مما إذا كانت المسافة البيضاء التي تُعيدها كائن [XmlValueGetter](../xmlvaluegetter/) المحدد مسموحًا بها في سياق العنصر الحالي، ويجمع المسافة البيضاء للتحقق إذا كان العنصر الحالي يحتوي على محتوى بسيط. |
+| [XmlSchemaValidator](./xmlschemavalidator/)(const SharedPtr\<XmlNameTable\>\&, const SharedPtr\<XmlSchemaSet\>\&, const SharedPtr\<IXmlNamespaceResolver\>\&, XmlSchemaValidationFlags) | يُهيئ نسخة جديدة من الفئة [XmlSchemaValidator](./). |
+## الحقول
+
+| حقل | الوصف |
+| --- | --- |
+| [ValidationEventHandler](./validationeventhandler/) | معالج حدث ValidationEventHandler الذي يتلقى تحذيرات وأخطاء التحقق من المخطط التي تم مواجهتها أثناء التحقق من المخطط. |
 ## Typedefs
 
 | تعريف نوع | الوصف |
 | --- | --- |
-| [Ptr](./ptr/) | اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة. |
+| [Ptr](./ptr/) | اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة. |
 ## ملاحظات
 
 
 
-يجب تخصيص كائنات هذه الفئة فقط باستخدام دالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء نسخ من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. قم دائمًا بلف هذه الفئة داخل مؤشر [System::SmartPtr](../../system/smartptr/) واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل.
+يجب تخصيص كائنات هذه الفئة فقط باستخدام دالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء مثيلات من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة داخل مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ## انظر أيضًا
 

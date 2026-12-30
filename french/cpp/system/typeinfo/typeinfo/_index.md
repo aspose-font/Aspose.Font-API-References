@@ -1,8 +1,8 @@
 ---
-title: "constructeur System::TypeInfo::TypeInfo"
+title: "System::TypeInfo::TypeInfo constructeur"
 linktitle: "TypeInfo"
 second_title: "Aspose.Font pour C++"
-description: "constructeur System::TypeInfo::TypeInfo. Constructeur par défaut (aucun type n'est défini) en C++."
+description: "System::TypeInfo::TypeInfo constructeur. Constructeur par défaut (aucun type n'est défini) en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system/typeinfo/typeinfo/

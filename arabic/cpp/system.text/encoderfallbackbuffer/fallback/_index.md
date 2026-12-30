@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::EncoderFallbackBuffer::Fallback"
-linktitle: "Fallback"
+title: "System::Text::EncoderFallbackBuffer::Fallback طريقة"
+linktitle: "العودة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::EncoderFallbackBuffer::Fallback. تنفذ إجراء الاحتياطي الفعلي في C++."
+description: "System::Text::EncoderFallbackBuffer::Fallback طريقة. ينفّذ إجراء العودة الفعلي في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.text/encoderfallbackbuffer/fallback/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/encoderfallbackbuffer/fallback/
 ## EncoderFallbackBuffer::Fallback(char_t, int) method
 
 
-تنفذ إجراء الفallback الفعلي.
+ينفّذ إجراء fallback الفعلي.
 
 ```cpp
 virtual bool System::Text::EncoderFallbackBuffer::Fallback(char_t charUnknown, int index)=0
@@ -20,7 +20,7 @@ virtual bool System::Text::EncoderFallbackBuffer::Fallback(char_t charUnknown, i
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | charUnknown | char_t | فشل مشفر الأحرف في الترميز. |
-| الفهرس | int | فهرس الحرف الذي تسبب في الخطأ. |
+| index | int | [Index](../../../system/index/) للرمز الذي تسبب في الخطأ. |
 
 ### ReturnValue
 
@@ -34,7 +34,7 @@ virtual bool System::Text::EncoderFallbackBuffer::Fallback(char_t charUnknown, i
 ## EncoderFallbackBuffer::Fallback(char_t, char_t, int) method
 
 
-تنفذ إجراء الفallback الفعلي.
+ينفّذ إجراء fallback الفعلي.
 
 ```cpp
 virtual bool System::Text::EncoderFallbackBuffer::Fallback(char_t charUnknownHigh, char_t charUnknownLow, int index)=0
@@ -43,9 +43,9 @@ virtual bool System::Text::EncoderFallbackBuffer::Fallback(char_t charUnknownHig
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| charUnknownHigh | char_t | الجزء العالي من زوج البديل الذي تسبب في الخطأ. |
-| charUnknownLow | char_t | الجزء المنخفض من زوج البديل الذي تسبب في الخطأ. |
-| الفهرس | int | فهرس الحرف الذي تسبب في الخطأ. |
+| charUnknownHigh | char_t | الجزء العالي من زوج الاستبدال الذي تسبب في الخطأ. |
+| charUnknownLow | char_t | الجزء المنخفض من زوج الاستبدال الذي تسبب في الخطأ. |
+| index | int | [Index](../../../system/index/) للرمز الذي تسبب في الخطأ. |
 
 ### ReturnValue
 

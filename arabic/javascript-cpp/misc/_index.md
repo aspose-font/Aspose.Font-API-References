@@ -1,7 +1,7 @@
 ---
 title: "دوال متنوعة"
-second_title: "Aspose.Font للـ JavaScript عبر C++"
-description: "دوال ثانوية للعمل مع ملفات Font."
+second_title: "Aspose.Font لـ JavaScript عبر C++"
+description: "دوال ثانوية للعمل مع ملفات الخط."
 type: docs
 url: /ar/javascript-cpp/misc/
 ---
@@ -9,13 +9,13 @@ url: /ar/javascript-cpp/misc/
 
 | الاسم | الوصف |
 | -------------- | -------------- |
-| [AsposeFontAbout](./asposeFontabout/) | الحصول على معلومات حول Product. |
-| [DownloadFile](./downloadfile/) | إنشاء رابط في HTML لتحميل الملف. |
-| [DownloadFileAuto](./downloadfileauto/) | إنشاء رابط في HTML لتحميل الملف وبدء التحميل بعد ثانيتين. |
+| [AsposeFontAbout](./asposeFontabout/) | الحصول على معلومات حول المنتج. |
+| [DownloadFile](./downloadfile/) | إنشاء رابط في HTML لتنزيل الملف. |
+| [DownloadFileAuto](./downloadfileauto/) | إنشاء رابط في HTML لتنزيل الملف وبدء التنزيل بعد ثانيتين. |
 
 ## Detailed Description
 
-دوال ثانوية للعمل مع ملفات Font.
+دوال ثانوية للعمل مع ملفات الخط.
 
 ```js
 /* Web Worker*/

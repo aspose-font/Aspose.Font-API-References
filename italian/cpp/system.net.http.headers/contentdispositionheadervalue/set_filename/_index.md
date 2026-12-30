@@ -19,7 +19,7 @@ void System::Net::Http::Headers::ContentDispositionHeaderValue::set_FileName(Str
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | Stringa | Il valore che verrà impostato. |
+| valore | Stringa | Il valore che sarà impostato. |
 
 ## Vedi anche
 

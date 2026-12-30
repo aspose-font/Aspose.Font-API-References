@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Collections::BitArray::Enumerator"
-linktitle: "المُعدِّد"
+title: "System::Collections::BitArray::Enumerator class"
+linktitle: "Enumerator"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Collections::BitArray::Enumerator. نوع عداد لأغراض التكرار في C++."
+description: "System::Collections::BitArray::Enumerator class. نوع Enumerator لأغراض التكرار في C++."
 type: docs
 weight: 2900
 url: /ar/cpp/system.collections/bitarray/enumerator/
@@ -21,10 +21,10 @@ class Enumerator : public virtual System::Object,
 
 | طريقة | الوصف |
 | --- | --- |
-| [Enumerator](./enumerator/)(const SharedPtr\<BitArray\>\&) | ينشئ مُعدِّد. |
-| [get_Current](./get_current/)() const override | يحصل على البت المحدد في شكل منطقي. |
+| [Enumerator](./enumerator/)(const SharedPtr\<BitArray\>\&) | ينشئ المُعدِّد. |
+| [get_Current](./get_current/)() const override | يسترجع البت المحدد بصيغة منطقية. |
 | [MoveNext](./movenext/)() override | يتحرك إلى البت التالي. |
-| [Reset](./reset/)() override | يعيد ضبط العداد إلى الموضع قبل العنصر الأول. |
+| [Reset](./reset/)() override | يعيد عداد التكرار إلى الموضع قبل العنصر الأول. |
 ## انظر أيضًا
 
 * Class [Object](../../../system/object/)

@@ -1,10 +1,10 @@
 ---
-title: "System::EncodingInfoPtr typedef"
+title: "typedef System::EncodingInfoPtr"
 linktitle: "EncodingInfoPtr"
 second_title: "Aspose.Font per C++"
-description: "System::EncodingInfoPtr typedef. Un alias per un puntatore intelligente che punta a un'istanza della classe System::Text::EncodingInfo in C++."
+description: "typedef System::EncodingInfoPtr. Un alias per un puntatore intelligente che punta a un'istanza della classe System::Text::EncodingInfo in C++."
 type: docs
-weight: 11100
+weight: 12300
 url: /it/cpp/system/encodinginfoptr/
 ---
 ## EncodingInfoPtr typedef

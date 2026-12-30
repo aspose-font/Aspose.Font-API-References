@@ -27,37 +27,37 @@ class NumberFormatInfo : public virtual System::Object,
 | [get_CurrencyDecimalSeparator](./get_currencydecimalseparator/)() const | Возвращает десятичный разделитель валюты. |
 | [get_CurrencyGroupSeparator](./get_currencygroupseparator/)() const | Возвращает разделитель групп валюты. |
 | [get_CurrencyGroupSizes](./get_currencygroupsizes/)() const | Возвращает количество десятичных знаков валюты в группе. |
-| [get_CurrencyNegativePattern](./get_currencynegativepattern/)() const | Получает отрицательный шаблон валюты. |
-| [get_CurrencyPositivePattern](./get_currencypositivepattern/)() const | Получает положительный шаблон валюты. |
-| [get_CurrencySymbol](./get_currencysymbol/)() const | Получает символ валюты. |
-| static [get_CurrentInfo](./get_currentinfo/)() | Получает информацию о числовом формате, определённую культурой текущего потока. |
-| [get_DigitSubstitution](./get_digitsubstitution/)() const | Получает значение, указывающее, как отображать форму цифры. |
-| static [get_InvariantInfo](./get_invariantinfo/)() | Получает информацию о числовом формате, определённую инвариантной культурой. |
+| [get_CurrencyNegativePattern](./get_currencynegativepattern/)() const | Возвращает отрицательный шаблон валюты. |
+| [get_CurrencyPositivePattern](./get_currencypositivepattern/)() const | Возвращает положительный шаблон валюты. |
+| [get_CurrencySymbol](./get_currencysymbol/)() const | Возвращает символ валюты. |
+| static [get_CurrentInfo](./get_currentinfo/)() | Возвращает информацию о формате чисел, определённую культурой текущего потока. |
+| [get_DigitSubstitution](./get_digitsubstitution/)() const | Получает значение, которое указывает, как отображать форму цифры. |
+| static [get_InvariantInfo](./get_invariantinfo/)() | Получает информацию о числовом формате, определённую нейтральной культурой. |
 | [get_IsReadOnly](./get_isreadonly/)() const | Проверяет, является ли формат только для чтения. |
 | [get_NaNSymbol](./get_nansymbol/)() const | Получает символ Not-a-Number. |
 | [get_NativeDigits](./get_nativedigits/)() const | Получает символы цифр (от 0 до 9). |
 | [get_NegativeInfinitySymbol](./get_negativeinfinitysymbol/)() const | Получает символ отрицательной бесконечности. |
-| [get_NegativeSign](./get_negativesign/)() const | Получает знак минуса. |
+| [get_NegativeSign](./get_negativesign/)() const | Получает отрицательный знак. |
 | [get_NumberDecimalDigits](./get_numberdecimaldigits/)() const | Получает количество десятичных знаков. |
 | [get_NumberDecimalSeparator](./get_numberdecimalseparator/)() const | Получает десятичный разделитель. |
 | [get_NumberGroupSeparator](./get_numbergroupseparator/)() const | Получает разделитель групп чисел. |
 | [get_NumberGroupSizes](./get_numbergroupsizes/)() const | Получает количество цифр в группе. |
-| [get_NumberNegativePattern](./get_numbernegativepattern/)() const | Получает отрицательный шаблон числа. |
+| [get_NumberNegativePattern](./get_numbernegativepattern/)() const | Получает шаблон отрицательного числа. |
 | [get_PercentDecimalDigits](./get_percentdecimaldigits/)() const | Получает количество десятичных знаков в процентных значениях. |
 | [get_PercentDecimalSeparator](./get_percentdecimalseparator/)() const | Получает десятичный разделитель в процентных значениях. |
 | [get_PercentGroupSeparator](./get_percentgroupseparator/)() const | Получает разделитель групп в процентных значениях. |
 | [get_PercentGroupSizes](./get_percentgroupsizes/)() const | Получает количество цифр в группе процентных значений. |
-| [get_PercentNegativePattern](./get_percentnegativepattern/)() const | Получает отрицательный шаблон процента. |
-| [get_PercentPositivePattern](./get_percentpositivepattern/)() const | Получает положительный шаблон процента. |
+| [get_PercentNegativePattern](./get_percentnegativepattern/)() const | Получает шаблон отрицательного процента. |
+| [get_PercentPositivePattern](./get_percentpositivepattern/)() const | Получает шаблон положительного процента. |
 | [get_PercentSymbol](./get_percentsymbol/)() const | Получает символ процента. |
 | [get_PerMilleSymbol](./get_permillesymbol/)() const | Получает символ промилле. |
 | [get_PositiveInfinitySymbol](./get_positiveinfinitysymbol/)() const | Получает символ положительной бесконечности. |
 | [get_PositiveSign](./get_positivesign/)() const | Получает положительный знак. |
 | [GetFormat](./getformat/)(const TypeInfo\&) override | Получает форматировщик определённого типа. |
 | static [GetInstance](./getinstance/)(const IFormatProviderPtr\&) | Получает форматировщик, связанный с поставщиком формата. |
-| [NumberFormatInfo](./numberformatinfo/)() | Конструктор по умолчанию (инвариантный [NumberFormatInfo](./)). |
+| [NumberFormatInfo](./numberformatinfo/)() | Конструктор по умолчанию (нейтральный [NumberFormatInfo](./)). |
 | [operator=](./operator=/)(const NumberFormatInfo\&) |  |
-| static [ReadOnly](./readonly/)(NumberFormatInfoPtr) | Получает только‑читаемую версию форматировщика. |
+| static [ReadOnly](./readonly/)(NumberFormatInfoPtr) | Получает только читаемую версию форматировщика. |
 | [set_CurrencyDecimalDigits](./set_currencydecimaldigits/)(int) | Устанавливает количество десятичных знаков валюты. |
 | [set_CurrencyDecimalSeparator](./set_currencydecimalseparator/)(const String\&) | Устанавливает десятичный разделитель валюты. |
 | [set_CurrencyGroupSeparator](./set_currencygroupseparator/)(const String\&) | Устанавливает разделитель групп валюты. |
@@ -69,7 +69,7 @@ class NumberFormatInfo : public virtual System::Object,
 | [set_NaNSymbol](./set_nansymbol/)(const String\&) | Устанавливает символ Not-a-Number. |
 | [set_NativeDigits](./set_nativedigits/)(const ArrayPtr\<String\>\&) | Устанавливает символы цифр (от 0 до 9). |
 | [set_NegativeInfinitySymbol](./set_negativeinfinitysymbol/)(const String\&) | Устанавливает символ отрицательной бесконечности. |
-| [set_NegativeSign](./set_negativesign/)(const String\&) | Устанавливает отрицательный знак. |
+| [set_NegativeSign](./set_negativesign/)(const String\&) | Устанавливает знак минуса. |
 | [set_NumberDecimalDigits](./set_numberdecimaldigits/)(int) | Устанавливает количество десятичных знаков. |
 | [set_NumberDecimalSeparator](./set_numberdecimalseparator/)(const String\&) | Устанавливает десятичный разделитель. |
 | [set_NumberGroupSeparator](./set_numbergroupseparator/)(const String\&) | Устанавливает разделитель групп чисел. |
@@ -78,9 +78,9 @@ class NumberFormatInfo : public virtual System::Object,
 | [set_PercentDecimalDigits](./set_percentdecimaldigits/)(int) | Устанавливает количество десятичных знаков в процентных значениях. |
 | [set_PercentDecimalSeparator](./set_percentdecimalseparator/)(const String\&) | Устанавливает десятичный разделитель в процентных значениях. |
 | [set_PercentGroupSeparator](./set_percentgroupseparator/)(const String\&) | Устанавливает разделитель групп в процентных значениях. |
-| [set_PercentGroupSizes](./set_percentgroupsizes/)(const ArrayPtr\<int\>\&) | Устанавливает количество цифр в группе значений процентов. |
-| [set_PercentNegativePattern](./set_percentnegativepattern/)(int) | Устанавливает отрицательный шаблон процентов. |
-| [set_PercentPositivePattern](./set_percentpositivepattern/)(int) | Устанавливает положительный шаблон процентов. |
+| [set_PercentGroupSizes](./set_percentgroupsizes/)(const ArrayPtr\<int\>\&) | Устанавливает количество цифр в группе процентных значений. |
+| [set_PercentNegativePattern](./set_percentnegativepattern/)(int) | Устанавливает отрицательный шаблон процента. |
+| [set_PercentPositivePattern](./set_percentpositivepattern/)(int) | Устанавливает положительный шаблон процента. |
 | [set_PercentSymbol](./set_percentsymbol/)(const String\&) | Устанавливает символ процента. |
 | [set_PerMilleSymbol](./set_permillesymbol/)(const String\&) | Устанавливает символ промилле. |
 | [set_PositiveInfinitySymbol](./set_positiveinfinitysymbol/)(const String\&) | Устанавливает символ положительной бесконечности. |

@@ -1,16 +1,16 @@
 ---
-title: "System::Net::IWebProxy classe"
+title: "Classe System::Net::IWebProxy"
 linktitle: "IWebProxy"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::IWebProxy classe. Cette interface est utilisée pour l'implémentation de l'accès proxy à la classe WebRequest. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
+description: "Classe System::Net::IWebProxy. Cette interface est utilisée pour implémenter l'accès via proxy à la classe WebRequest. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
 type: docs
-weight: 2700
+weight: 2800
 url: /fr/cpp/system.net/iwebproxy/
 ---
 ## IWebProxy class
 
 
-Cette interface est utilisée pour l'implémentation de l'accès proxy à la classe [WebRequest](../webrequest/). Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans le pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Cette interface est utilisée pour implémenter l'accès via proxy à la classe [WebRequest](../webrequest/). Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
 
 ```cpp
 class IWebProxy : public virtual System::Object

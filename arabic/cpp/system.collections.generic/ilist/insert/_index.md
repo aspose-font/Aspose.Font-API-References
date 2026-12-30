@@ -1,16 +1,16 @@
 ---
-title: "طريقة System::Collections::Generic::IList::Insert"
+title: "System::Collections::Generic::IList::Insert طريقة"
 linktitle: "إدراج"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::IList::Insert. تُدرج عنصرًا في الموضع المحدد، مع إزاحة العناصر الأخرى في C++."
+description: "System::Collections::Generic::IList::Insert طريقة. يُدرج العنصر في الموضع المحدد، مع إزاحة العناصر الأخرى في C++."
 type: docs
-weight: 500
+weight: 600
 url: /ar/cpp/system.collections.generic/ilist/insert/
 ---
 ## IList::Insert method
 
 
-يدرج العنصر في الموضع المحدد، مع إزاحة العناصر الأخرى.
+يدخل العنصر في الموضع المحدد، مع إزاحة العناصر الأخرى.
 
 ```cpp
 virtual void System::Collections::Generic::IList<T>::Insert(int index, const T &item)=0
@@ -19,8 +19,8 @@ virtual void System::Collections::Generic::IList<T>::Insert(int index, const T &
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | الفهرس لإدراج العناصر عنده. |
-| item | const T\& | العنصر لإدراجه عند الفهرس المحدد. |
+| index | int | [الفهرس](../../../system/index/) لإدراج العناصر عليه. |
+| item | const T\& | العنصر لإدراجه في الفهرس المحدد. |
 
 ## انظر أيضًا
 

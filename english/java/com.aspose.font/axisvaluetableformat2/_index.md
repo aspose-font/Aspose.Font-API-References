@@ -26,7 +26,7 @@ Represents Axis value table format 2
 | [getAxisIndex()](#getAxisIndex--) | Gets the Zero-base index in the axis record array identifying the axis of design variation to which the axis value table applies. |
 | [getClass()](#getClass--) |  |
 | [getFlags()](#getFlags--) | Gets axis value table flags field. |
-| [getFormat()](#getFormat--) | Gets format identifier (version number). |
+| [getFormat()](#getFormat--) | Gets format identifier (\_version number). |
 | [getNominalValue()](#getNominalValue--) | A nominal numeric value |
 | [getRangeMaxValue()](#getRangeMaxValue--) | The maximum value for a range associated with the specified name ID. |
 | [getRangeMinValue()](#getRangeMinValue--) | The minimum value for a range associated with the specified name ID. |
@@ -108,10 +108,10 @@ public int getFormat()
 ```
 
 
-Gets format identifier (version number).
+Gets format identifier (\_version number).
 
 **Returns:**
-int - The format identifier (version number).
+int - The format identifier (\_version number).
 ### getNominalValue() {#getNominalValue--}
 ```
 public float getNominalValue()

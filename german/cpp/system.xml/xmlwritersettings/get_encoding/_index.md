@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWriterSettings::get_Encoding method"
+title: "System::Xml::XmlWriterSettings::get_Encoding Methode"
 linktitle: "get_Encoding"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlWriterSettings::get_Encoding method. Gibt den Typ der zu verwendenden Textkodierung in C++ zurück."
+description: "System::Xml::XmlWriterSettings::get_Encoding Methode. Gibt den Typ der zu verwendenden Textkodierung in C++ zurück."
 type: docs
 weight: 700
 url: /de/cpp/system.xml/xmlwritersettings/get_encoding/
@@ -19,7 +19,7 @@ SharedPtr<System::Text::Encoding> System::Xml::XmlWriterSettings::get_Encoding()
 
 ### ReturnValue
 
-Die zu verwendende Textkodierung. Der Standard ist Encoding::get_UTF8.
+Die zu verwendende Textkodierung. Der Standardwert ist Encoding::get_UTF8.
 
 ## Siehe auch
 

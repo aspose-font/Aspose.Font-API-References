@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlQualifiedName::get_Namespace"
+title: "System::Xml::XmlQualifiedName::get_Namespace метод"
 linktitle: "get_Namespace"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlQualifiedName::get_Namespace. Возвращает строковое представление пространства имён XmlQualifiedName в C++."
+description: "System::Xml::XmlQualifiedName::get_Namespace метод. Возвращает строковое представление пространства имён XmlQualifiedName в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml/xmlqualifiedname/get_namespace/

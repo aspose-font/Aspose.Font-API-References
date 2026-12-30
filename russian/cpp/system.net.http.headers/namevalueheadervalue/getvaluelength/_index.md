@@ -19,7 +19,7 @@ static int32_t System::Net::Http::Headers::NameValueHeaderValue::GetValueLength(
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строка для разбора. |
+| ввод | Строка | Строка для разбора. |
 | startIndex | int32_t | Начальная позиция для разбора. |
 
 ### ReturnValue

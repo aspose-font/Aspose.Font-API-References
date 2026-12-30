@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::SignedXml::XmlDecryptionTransformUrl Feld"
+title: "System::Security::Cryptography::Xml::SignedXml::XmlDecryptionTransformUrl-Feld"
 linktitle: "XmlDecryptionTransformUrl"
 second_title: "Aspose.Font für C++"
-description: "Wie man das XmlDecryptionTransformUrl Feld der Klasse System::Security::Cryptography::Xml::SignedXml in C++ verwendet."
+description: "Wie man das XmlDecryptionTransformUrl-Feld der System::Security::Cryptography::Xml::SignedXml-Klasse in C++ verwendet."
 type: docs
 weight: 2000
 url: /de/cpp/system.security.cryptography.xml/signedxml/xmldecryptiontransformurl/

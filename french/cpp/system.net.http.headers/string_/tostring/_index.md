@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::ToString méthode"
 linktitle: "ToString"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::ToString méthode. Analogue de la méthode C# Object.ToString(). Permet de convertir des objets personnalisés en chaîne de caractères en C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::ToString méthode. Analogue de la méthode C# Object.ToString(). Permet de convertir des objets personnalisés en chaîne en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.net.http.headers/string_/tostring/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/string_/tostring/
 ## String >::ToString method
 
 
-Analogue de la méthode C# [Object.ToString()](../../../system/object/tostring/). Permet de convertir des objets personnalisés en chaîne.
+Analogue de la méthode C# [Object.ToString()](../../../system/object/tostring/). Permet de convertir des objets personnalisés en chaîne de caractères.
 
 ```cpp
 virtual String System::Net::Http::Headers::HttpHeaderValueCollection<System::String>::ToString() const override

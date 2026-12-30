@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlWriter::WriteCData"
+title: "System::Xml::XmlWriter::WriteCData metodo"
 linktitle: "WriteCData"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlWriter::WriteCData. Quando viene sovrascritto in una classe derivata, scrive un blocco ... contenente il testo specificato in C++."
+description: "System::Xml::XmlWriter::WriteCData metodo. Quando viene sovrascritto in una classe derivata, scrive un blocco ... contenente il testo specificato in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.xml/xmlwriter/writecdata/

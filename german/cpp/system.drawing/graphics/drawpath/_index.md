@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::DrawPath-Methode"
+title: "System::Drawing::Graphics::DrawPath Methode"
 linktitle: "DrawPath"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::DrawPath-Methode. Zeichnet den angegebenen Pfad mit dem angegebenen Pen in C++."
+description: "System::Drawing::Graphics::DrawPath Methode. Zeichnet den angegebenen Pfad mit dem angegebenen Pen in C++."
 type: docs
 weight: 2300
 url: /de/cpp/system.drawing/graphics/drawpath/
@@ -19,7 +19,7 @@ void System::Drawing::Graphics::DrawPath(const SharedPtr<Pen> &pen, const Shared
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| pen | const SharedPtr\<Pen\>\& | Ein [Pen](../../pen/)-Objekt zum Zeichnen |
+| pen | const SharedPtr\<Pen\>\& | Ein [Pen](../../pen/)-Objekt zum Zeichnen verwenden |
 | Pfad | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Ein Grafikpfad zum Zeichnen |
 
 ## Siehe auch

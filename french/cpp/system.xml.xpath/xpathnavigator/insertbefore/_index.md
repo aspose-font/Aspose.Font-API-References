@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XPath::XPathNavigator::InsertBefore méthode"
-linktitle: "InsérerAvant"
+linktitle: "InsertBefore"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::XPath::XPathNavigator::InsertBefore méthode. Retourne un objet XmlWriter utilisé pour créer un nouveau nœud frère avant le nœud actuellement sélectionné en C++."
 type: docs
@@ -82,7 +82,7 @@ virtual void System::Xml::XPath::XPathNavigator::InsertBefore(String newSibling)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| newSibling | String | La chaîne de données XML pour le nouveau nœud frère. |
+| newSibling | Chaîne | La chaîne de données XML pour le nouveau nœud frère. |
 
 ## Voir aussi
 

@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlattributecollection/insertbefore/
 ## XmlAttributeCollection::InsertBefore method
 
 
-Вставляет указанный атрибут сразу перед указанным атрибутом‑ссылкой.
+Вставляет указанный атрибут сразу перед указанным атрибут‑ссылкой.
 
 ```cpp
 SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::InsertBefore(const SharedPtr<XmlAttribute> &newNode, const SharedPtr<XmlAttribute> &refNode)

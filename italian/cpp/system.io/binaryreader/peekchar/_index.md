@@ -2,7 +2,7 @@
 title: "System::IO::BinaryReader::PeekChar metodo"
 linktitle: "PeekChar"
 second_title: "Aspose.Font per C++"
-description: "System::IO::BinaryReader::PeekChar metodo. Legge un singolo carattere dal flusso di input senza modificare il cursore di lettura del flusso'' in C++."
+description: "System::IO::BinaryReader::PeekChar metodo. Legge un singolo carattere dal flusso di input senza modificare il cursore di lettura del flusso in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.io/binaryreader/peekchar/
@@ -19,7 +19,7 @@ virtual int System::IO::BinaryReader::PeekChar()
 
 ### ReturnValue
 
-Leggi il carattere codificato con la codifica UTF-16; se il carattere letto è rappresentato da due codepoint nella codifica UTF-16, allora viene restituito solo il surragate alto; se non è stato letto alcun carattere, viene restituito -1.
+Leggi il carattere codificato con codifica UTF-16; se il carattere letto è rappresentato da due punti di codice nella codifica UTF-16, viene restituito solo il surragate alto; se non è stato letto alcun carattere, viene restituito -1.
 
 ## Vedi anche
 

@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::CspKeyContainerInfo::get_MachineKeyStore metodo"
 linktitle: "get_MachineKeyStore"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::CspKeyContainerInfo::get_MachineKeyStore metodo. Ottiene un flag che indica se una chiave è caricata dal deposito di chiavi della macchina in C++."
+description: "System::Security::Cryptography::CspKeyContainerInfo::get_MachineKeyStore metodo. Ottiene un flag che indica se una chiave è caricata dal deposito chiavi della macchina in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.security.cryptography/cspkeycontainerinfo/get_machinekeystore/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/cspkeycontainerinfo/get_machinekeystor
 ## CspKeyContainerInfo::get_MachineKeyStore method
 
 
-Ottiene un flag che indica se una chiave è caricata dal deposito chiavi della macchina.
+Restituisce un flag che indica se una chiave è caricata dal deposito di chiavi della macchina.
 
 ```cpp
 bool System::Security::Cryptography::CspKeyContainerInfo::get_MachineKeyStore() const

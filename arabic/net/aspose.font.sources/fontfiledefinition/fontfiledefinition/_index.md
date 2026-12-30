@@ -18,7 +18,7 @@ public FontFileDefinition(StreamSource streamSource)
 | --- | --- | --- |
 | streamSource | StreamSource | مصدر تدفق الخط. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [StreamSource](../../streamsource/)
 * class [FontFileDefinition](../)
@@ -37,10 +37,10 @@ public FontFileDefinition(string fileExtension, StreamSource streamSource)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fileExtension | String | امتداد ملف الخط. |
+| fileExtension | سلسلة | امتداد ملف الخط. |
 | streamSource | StreamSource | مصدر تدفق الخط. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [StreamSource](../../streamsource/)
 * class [FontFileDefinition](../)
@@ -59,11 +59,11 @@ public FontFileDefinition(string fileExtension, StreamSource streamSource, long 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fileExtension | String | امتداد ملف الخط. |
+| fileExtension | سلسلة | امتداد ملف الخط. |
 | streamSource | StreamSource | مصدر تدفق الخط. |
 | offset | Int64 | الإزاحة إلى بيانات الخط في مصدر الدفق. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [StreamSource](../../streamsource/)
 * class [FontFileDefinition](../)
@@ -74,7 +74,7 @@ public FontFileDefinition(string fileExtension, StreamSource streamSource, long 
 
 ## FontFileDefinition(FileInfo) {#constructor_1}
 
-ينشئ تعريف ملف باستخدام ملف الخط (الممثل بواسطة FileInfo) ومحتوى الملف.
+ينشئ تعريف ملف باستخدام ملف الخط (مُمثل بواسطة FileInfo) ومحتوى الملف.
 
 ```csharp
 public FontFileDefinition(FileInfo fontFile)
@@ -84,7 +84,7 @@ public FontFileDefinition(FileInfo fontFile)
 | --- | --- | --- |
 | fontFile | FileInfo | كائن Font FileInfo. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontFileDefinition](../)
 * namespace [Aspose.Font.Sources](../../../aspose.font.sources/)

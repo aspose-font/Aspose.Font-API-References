@@ -1,10 +1,10 @@
 ---
-title: "تعداد System::Net::SecurityProtocolType"
+title: "عدد System::Net::SecurityProtocolType"
 linktitle: "SecurityProtocolType"
 second_title: "Aspose.Font لـ C++"
-description: "تعداد System::Net::SecurityProtocolType. يُعدّ أنواع بروتوكولات الأمان في C++."
+description: "عدد System::Net::SecurityProtocolType. يُعدد أنواع بروتوكولات الأمان في C++."
 type: docs
-weight: 4700
+weight: 4800
 url: /ar/cpp/system.net/securityprotocoltype/
 ---
 ## SecurityProtocolType enum

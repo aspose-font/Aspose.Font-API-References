@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpContentHeaders::get_ContentEncoding طريقة"
 linktitle: "get_ContentEncoding"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::HttpContentHeaders::get_ContentEncoding. تحصل على قيمة رأس ''Content-Encoding'' في C++."
+description: "System::Net::Http::Headers::HttpContentHeaders::get_ContentEncoding طريقة. يحصل على قيمة رأس ''Content-Encoding'' في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net.http.headers/httpcontentheaders/get_contentencoding/

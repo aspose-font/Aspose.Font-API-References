@@ -2,7 +2,7 @@
 title: "حقل System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::continueOnCapturedContext"
 linktitle: "continueOnCapturedContext"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::continueOnCapturedContext. يحدد ما إذا كان يجب المتابعة على سياق المزامنة الملتقط في C++."
+description: "حقل System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::continueOnCapturedContext. يحدد ما إذا كان يجب الاستمرار على سياق المزامنة الملتقطة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.runtime.compilerservices/yieldawaitable/yieldawaiter/continueoncapturedcontext/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.runtime.compilerservices/yieldawaitable/yieldawaiter/continu
 ## continueOnCapturedContext field
 
 
-يحدد ما إذا كان يجب المتابعة على سياق المزامنة الملتقط.
+يحدد ما إذا كان يجب المتابعة على سياق المزامنة الملتقَط.
 
 ```cpp
 static bool System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::continueOnCapturedContext

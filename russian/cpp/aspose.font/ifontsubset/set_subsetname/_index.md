@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font/ifontsubset/set_subsetname/
 ## IFontSubset::set_SubsetName method
 
 
-Имя подмножества. Если задано, заменяет имя оригинального шрифта. В противном случае имя оригинального шрифта будет использовано как имя подмножества.
+Имя подмножества. Если задано, заменяет имя оригинального шрифта. В противном случае будет использовано имя оригинального шрифта в качестве имени подмножества.
 
 ```cpp
 virtual void Aspose::Font::IFontSubset::set_SubsetName(System::String value)=0

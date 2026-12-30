@@ -2,7 +2,7 @@
 title: "System::Threading::Semaphore::WaitOne метод"
 linktitle: "WaitOne"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Semaphore::WaitOne метод. Блокирует семафор. Выполняет неограниченное ожидание, если необходимо, в C++."
+description: "System::Threading::Semaphore::WaitOne метод. Блокирует семафор. Выполняет неограниченное ожидание при необходимости в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.threading/semaphore/waitone/

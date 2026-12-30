@@ -16,10 +16,10 @@ public void SaveToFormat(Stream stream, FontSavingFormats outFormat)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | 流 | 用于保存字体的流 |
+| stream | Stream | 用于保存字体的流 |
 | outFormat | FontSavingFormats | 期望的格式 |
 
-### 另见
+### 另请参阅
 
 * enum [FontSavingFormats](../../fontsavingformats/)
 * class [Font](../)

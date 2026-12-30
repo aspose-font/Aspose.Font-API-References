@@ -2,7 +2,7 @@
 title: "طريقة System::Char::IsSurrogate"
 linktitle: "IsSurrogate"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Char::IsSurrogate. تحدد ما إذا كان الحرف المحدد وحدة شيفرة UTF-16 surrogate في C++."
+description: "طريقة System::Char::IsSurrogate. يحدد ما إذا كان الحرف المحدد وحدة شفرة بديلة UTF-16 في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system/char/issurrogate/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/char/issurrogate/
 ## Char::IsSurrogate(char_t) method
 
 
-يحدد ما إذا كان الحرف المحدد وحدة شفرة UTF-16 بديلة.
+يحدد ما إذا كان الحرف المحدد وحدة شيفرة UTF-16 المستبدل.
 
 ```cpp
 static bool System::Char::IsSurrogate(char_t c)
@@ -23,7 +23,7 @@ static bool System::Char::IsSurrogate(char_t c)
 
 ### ReturnValue
 
-صحيح إذا كان الحرف المحدد وحدة شيفرة UTF-16 surrogate، وإلا - خطأ
+صحيح إذا كان الحرف المحدد وحدة شفرة بديلة UTF-16، وإلا - خطأ
 
 ## انظر أيضًا
 
@@ -33,7 +33,7 @@ static bool System::Char::IsSurrogate(char_t c)
 ## Char::IsSurrogate(const String\&, int) method
 
 
-يحدد ما إذا كان الحرف في الفهرس المحدد في السلسلة المحددة وحدة شفرة UTF-16 بديلة.
+يحدد ما إذا كان الحرف في الفهرس المحدد داخل السلسلة المحددة وحدة شيفرة UTF-16 المستبدل.
 
 ```cpp
 static bool System::Char::IsSurrogate(const String &s, int index)
@@ -42,12 +42,12 @@ static bool System::Char::IsSurrogate(const String &s, int index)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| s | const String\& | سلسلة نصية |
-| الفهرس | int | فهرس الحرف في السلسلة المحددة |
+| s | const String\& | سلسلة |
+| المؤشر | int | فهرس الحرف في السلسلة المحددة |
 
 ### ReturnValue
 
-صحيح إذا كان الحرف في الفهرس المحدد وحدة شيفرة UTF-16 surrogate، وإلا - خطأ
+صحيح إذا كان الحرف في الفهرس المحدد وحدة شفرة بديلة UTF-16، وإلا - خطأ
 
 ## انظر أيضًا
 

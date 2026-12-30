@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpClient::Connect méthode"
-linktitle: "Connect"
+title: "Méthode System::Net::Sockets::TcpClient::Connect"
+linktitle: "Connecter"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::TcpClient::Connect method. Établit une connexion à l'hôte distant spécifié en C++."
+description: "Méthode System::Net::Sockets::TcpClient::Connect. Établit une connexion à l'hôte distant spécifié en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.net.sockets/tcpclient/connect/
@@ -19,7 +19,7 @@ void System::Net::Sockets::TcpClient::Connect(String hostname, int32_t port)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom d'hôte | String | Un nom d'hôte distant à connecter. |
+| nom d'hôte | Chaîne | Un nom d'hôte distant à connecter. |
 | port | int32_t | Un port de l'hôte distant à connecter. |
 
 ## Voir aussi
@@ -63,7 +63,7 @@ void System::Net::Sockets::TcpClient::Connect(System::SharedPtr<IPAddress> addre
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| adresse | System::SharedPtr\<IPAddress\> | L'adresse IP d'un hôte distant. |
+| address | System::SharedPtr\<IPAddress\> | L'adresse IP d'un hôte distant. |
 | port | int32_t | Un port de l'hôte distant à connecter. |
 
 ## Voir aussi

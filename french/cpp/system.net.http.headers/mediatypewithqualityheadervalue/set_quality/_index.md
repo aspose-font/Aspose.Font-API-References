@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::set_Quality"
+title: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::set_Quality méthode"
 linktitle: "set_Quality"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::set_Quality. Définit une valeur de qualité en C++."
+description: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::set_Quality méthode. Définit une valeur de qualité en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.net.http.headers/mediatypewithqualityheadervalue/set_quality/

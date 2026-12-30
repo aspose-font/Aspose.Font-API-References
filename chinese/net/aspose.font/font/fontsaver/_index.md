@@ -14,7 +14,7 @@ url: /zh/net/aspose.font/font/fontsaver/
 public IFontSaver FontSaver { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * interface [IFontSaver](../../ifontsaver/)
 * class [Font](../)

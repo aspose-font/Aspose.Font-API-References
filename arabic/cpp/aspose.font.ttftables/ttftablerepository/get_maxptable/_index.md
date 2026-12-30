@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfTableRepository::get_MaxpTable"
+title: "Aspense::Font::TtfTables::TtfTableRepository::get_MaxpTable طريقة"
 linktitle: "get_MaxpTable"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfTableRepository::get_MaxpTable. يحصل على جدول maxp في C++."
+description: "Aspose::Font::TtfTables::TtfTableRepository::get_MaxpTable طريقة. يحصل على جدول maxp في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/aspose.font.ttftables/ttftablerepository/get_maxptable/

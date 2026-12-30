@@ -19,7 +19,7 @@ const System::Exception & System::ComponentModel::AsyncCompletedEventArgs::get_E
 
 ### ReturnValue
 
-Eine [System.Exception](../../../system/exception/)-Instanz, falls während einer asynchronen Operation ein Fehler aufgetreten ist, andernfalls null.
+Eine [System.Exception](../../../system/exception/) Instanz, wenn ein Fehler während einer asynchronen Operation aufgetreten ist, andernfalls null.
 
 ## Siehe auch
 

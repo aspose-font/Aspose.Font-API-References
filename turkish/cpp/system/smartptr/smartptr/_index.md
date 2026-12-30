@@ -1,43 +1,16 @@
 ---
-title: "System::SmartPtr::SmartPtr constructor"
+title: "System::SmartPtr::SmartPtr yapıcı"
 linktitle: "SmartPtr"
-second_title: "Aspose.Font için C++"
-description: "System::SmartPtr::SmartPtr constructor. Referans verilen dizinin tipini farklı bir tipte yeni dizi oluşturarak dönüştürür. C#'ta bulunan ve C++'ta desteklenmeyen bir dizi tip dönüşümü varsa faydalıdır."
+second_title: "Aspose.Font C++ için"
+description: "System::SmartPtr::SmartPtr yapıcı. ptr'in ilk değeriyle sahiplik bilgisini paylaşan bir SmartPtr oluşturur, ancak C++'da ilişkili olmayan ve yönetilmeyen bir p işaretçisi tutar."
 type: docs
 weight: 100
 url: /tr/cpp/system/smartptr/smartptr/
 ---
-## SmartPtr::SmartPtr(const SmartPtr\<Array\<Y\>\>\&, SmartPtrMode) constructor
-
-
-Referans verilen dizinin tipini, farklı tipte yeni bir dizi oluşturarak dönüştürür. C#'ta desteklenmeyen bir dizi tip dönüşümü C++'ta mevcut olduğunda faydalıdır.
-
-```cpp
-template<typename Y> System::SmartPtr<T>::SmartPtr(const SmartPtr<Array<Y>> &src, SmartPtrMode mode=SmartPtrMode::Shared)
-```
-
-
-| Parametre | Açıklama |
-| --- | --- |
-| Y | Kaynak dizinin tipi. |
-
-| Parametre | Tür | Açıklama |
-| --- | --- | --- |
-| src | const SmartPtr\<Array\<Y\>\>\& | Kopyası oluşturulacak diziye işaretçi, ancak elemanların tipi farklıdır. |
-| mod | SmartPtrMode | İşaretçi modu. |
-
-## Ayrıca Bakınız
-
-* Class [SmartPtr](../)
-* Class [Array](../../array/)
-* Enum [SmartPtrMode](../../smartptrmode/)
-* Class [SmartPtr](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
 ## SmartPtr::SmartPtr(const SmartPtr\<P\>\&, Pointee_ *, SmartPtrMode) constructor
 
 
-ptr'nin ilk değeriyle sahiplik bilgisini paylaşan bir [SmartPtr](../) oluşturur, ancak alakasız ve yönetilmeyen bir p işaretçisi tutar.
+ptr'in ilk değeriyle sahiplik bilgisini paylaşan bir [SmartPtr](../) oluşturur, ancak ilişkili olmayan ve yönetilmeyen bir p işaretçisi tutar.
 
 ```cpp
 template<typename P> System::SmartPtr<T>::SmartPtr(const SmartPtr<P> &ptr, Pointee_ *p, SmartPtrMode mode=SmartPtrMode::Shared)
@@ -52,7 +25,6 @@ template<typename P> System::SmartPtr<T>::SmartPtr(const SmartPtr<P> &ptr, Point
 
 ## Ayrıca Bakınız
 
-* Class [SmartPtr](../)
 * Typedef [Pointee_](../pointee_/)
 * Enum [SmartPtrMode](../../smartptrmode/)
 * Class [SmartPtr](../)
@@ -61,7 +33,7 @@ template<typename P> System::SmartPtr<T>::SmartPtr(const SmartPtr<P> &ptr, Point
 ## SmartPtr::SmartPtr(const SmartPtr\<Q\>\&, SmartPtrMode) constructor
 
 
-Bir [SmartPtr](../) nesnesini kopya yapıcı ile oluşturur. Her iki işaretçi de sonrasında aynı nesneyi gösterir. İzin verildiğinde tip dönüşümü gerçekleştirir.
+[SmartPtr](../) nesnesini kopya yapıcıyla oluşturur. Her iki işaretçi de daha sonra aynı nesneyi gösterir. İzin veriliyorsa tip dönüşümü yapar.
 
 ```cpp
 template<class Q,typename> System::SmartPtr<T>::SmartPtr(const SmartPtr<Q> &x, SmartPtrMode mode=SmartPtrMode::Shared)
@@ -74,12 +46,11 @@ template<class Q,typename> System::SmartPtr<T>::SmartPtr(const SmartPtr<Q> &x, S
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| x | const SmartPtr\\<Q\\>\\& | Kopyalanacak işaretçi. |
+| x | const SmartPtr\<Q\>\& | Kopyalanacak işaretçi. |
 | mod | SmartPtrMode | İşaretçi modu. |
 
 ## Ayrıca Bakınız
 
-* Class [SmartPtr](../)
 * Enum [SmartPtrMode](../../smartptrmode/)
 * Class [SmartPtr](../)
 * Namespace [System](../../)
@@ -87,7 +58,7 @@ template<class Q,typename> System::SmartPtr<T>::SmartPtr(const SmartPtr<Q> &x, S
 ## SmartPtr::SmartPtr(const SmartPtr_\&, SmartPtrMode) constructor
 
 
-Bir [SmartPtr](../) nesnesini kopya yapıcı ile oluşturur. Her iki işaretçi de sonrasında aynı nesneyi gösterir.
+[SmartPtr](../) nesnesini kopya yapıcıyla oluşturur. Her iki işaretçi de daha sonra aynı nesneyi gösterir.
 
 ```cpp
 System::SmartPtr<T>::SmartPtr(const SmartPtr_ &ptr, SmartPtrMode mode=SmartPtrMode::Shared)
@@ -96,7 +67,7 @@ System::SmartPtr<T>::SmartPtr(const SmartPtr_ &ptr, SmartPtrMode mode=SmartPtrMo
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| ptr | const SmartPtr_\\& | Kopyalanacak işaretçi. |
+| ptr | const SmartPtr_\& | Kopyalanacak işaretçi. |
 | mod | SmartPtrMode | İşaretçi modu. |
 
 ## Ayrıca Bakınız
@@ -109,7 +80,7 @@ System::SmartPtr<T>::SmartPtr(const SmartPtr_ &ptr, SmartPtrMode mode=SmartPtrMo
 ## SmartPtr::SmartPtr(const Y\&) constructor
 
 
-Boş bir dizi başlatır. Bazı C# kod yapılarının çevrilmesinde kullanılır.
+Boş dizi başlatır. Bazı C# kod yapılarının çevrilmesinde kullanılır.
 
 ```cpp
 template<typename Y,typename> System::SmartPtr<T>::SmartPtr(const Y &)
@@ -128,7 +99,7 @@ template<typename Y,typename> System::SmartPtr<T>::SmartPtr(const Y &)
 ## SmartPtr::SmartPtr(Pointee_ *, SmartPtrMode) constructor
 
 
-Belirtilen nesneyi işaret eden bir [SmartPtr](../) oluşturur veya ham işaretçiyi [SmartPtr](../)'a dönüştürür.
+Belirtilen nesneyi gösteren bir [SmartPtr](../) oluşturur veya ham işaretçiyi [SmartPtr](../) tipine dönüştürür.
 
 ```cpp
 System::SmartPtr<T>::SmartPtr(Pointee_ *object, SmartPtrMode mode=SmartPtrMode::Shared)
@@ -150,7 +121,7 @@ System::SmartPtr<T>::SmartPtr(Pointee_ *object, SmartPtrMode mode=SmartPtrMode::
 ## SmartPtr::SmartPtr(SmartPtr_\&&, SmartPtrMode) constructor
 
 
-Bir [SmartPtr](../) nesnesini taşıma yapıcı ile oluşturur. Etkili olarak, iki işaretçi aynı modda ise yer değiştirir. x çağrıdan sonra kullanılamaz olabilir.
+[SmartPtr](../) nesnesini taşıma yapıcıyla oluşturur. Etkili olarak, iki işaretçi aynı modda ise yer değiştirir. Çağrıdan sonra x kullanılamaz olabilir.
 
 ```cpp
 System::SmartPtr<T>::SmartPtr(SmartPtr_ &&x, SmartPtrMode mode=SmartPtrMode::Shared) noexcept
@@ -192,7 +163,7 @@ System::SmartPtr<T>::SmartPtr(SmartPtrMode mode)
 ## SmartPtr::SmartPtr(std::nullptr_t, SmartPtrMode) constructor
 
 
-Gerekli modda null işaretçi bir [SmartPtr](../) nesnesi oluşturur.
+Gerekli modda bir null işaretçi [SmartPtr](../) nesnesi oluşturur.
 
 ```cpp
 System::SmartPtr<T>::SmartPtr(std::nullptr_t=nullptr, SmartPtrMode mode=SmartPtrMode::Shared)

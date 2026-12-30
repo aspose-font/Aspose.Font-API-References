@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::get_PercentDecimalDigits طريقة"
+title: "طريقة System::Globalization::NumberFormatInfo::get_PercentDecimalDigits"
 linktitle: "get_PercentDecimalDigits"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::NumberFormatInfo::get_PercentDecimalDigits طريقة. يحصل على عدد المنازل العشرية في قيم النسبة المئوية في C++."
+description: "طريقة System::Globalization::NumberFormatInfo::get_PercentDecimalDigits. يحصل على عدد المنازل العشرية في القيم النسبية في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.globalization/numberformatinfo/get_percentdecimaldigits/
@@ -19,7 +19,7 @@ int System::Globalization::NumberFormatInfo::get_PercentDecimalDigits() const
 
 ### ReturnValue
 
-عدد المنازل العشرية في قيم النسبة المئوية.
+عدد المنازل العشرية في القيم النسبية.
 
 ## انظر أيضًا
 

@@ -1,16 +1,16 @@
 ---
-title: "Méthode System::ObjectExt::UnknownToObject"
+title: "System::ObjectExt::UnknownToObject méthode"
 linktitle: "UnknownToObject"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::ObjectExt::UnknownToObject. Convertit un type inconnu en Object, en gérant les cas de pointeur intelligent et de type valeur en C++."
+description: "System::ObjectExt::UnknownToObject méthode. Convertit un type inconnu en Object, en gérant à la fois les cas de type pointeur intelligent et de type valeur en C++."
 type: docs
-weight: 1900
+weight: 2000
 url: /fr/cpp/system/objectext/unknowntoobject/
 ---
 ## ObjectExt::UnknownToObject(const T\&) method
 
 
-Convertit un type inconnu en [Object](../../object/), en gérant les cas de pointeur intelligent et de type valeur.
+Convertit un type inconnu en [Object](../../object/), en gérant à la fois les cas de type pointeur intelligent et de type valeur.
 
 ```cpp
 template<typename T> static std::enable_if<!IsSmartPtr<T>::value, System::SmartPtr<Object>>::type System::ObjectExt::UnknownToObject(const T &obj)
@@ -27,7 +27,7 @@ template<typename T> static std::enable_if<!IsSmartPtr<T>::value, System::SmartP
 
 ### ReturnValue
 
-Pointeur intelligent vers [Object](../../object/) étant soit le pointeur converti, soit la valeur emballée.
+Pointeur intelligent vers [Object](../../object/) étant soit un pointeur converti, soit une valeur encapsulée.
 
 ## Voir aussi
 
@@ -39,7 +39,7 @@ Pointeur intelligent vers [Object](../../object/) étant soit le pointeur conver
 ## ObjectExt::UnknownToObject(T) method
 
 
-Convertit un type inconnu en [Object](../../object/), en gérant les cas de pointeur intelligent et de type valeur.
+Convertit un type inconnu en [Object](../../object/), en gérant à la fois les cas de type pointeur intelligent et de type valeur.
 
 ```cpp
 template<typename T> static std::enable_if<IsSmartPtr<T>::value, System::SmartPtr<Object>>::type System::ObjectExt::UnknownToObject(T obj)
@@ -56,7 +56,7 @@ template<typename T> static std::enable_if<IsSmartPtr<T>::value, System::SmartPt
 
 ### ReturnValue
 
-Pointeur intelligent vers [Object](../../object/) étant soit le pointeur converti, soit la valeur emballée.
+Pointeur intelligent vers [Object](../../object/) étant soit un pointeur converti, soit une valeur encapsulée.
 
 ## Voir aussi
 

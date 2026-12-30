@@ -1,8 +1,8 @@
 ---
-title: "Methode System::Decimal::GetBits"
+title: "System::Decimal::GetBits Methode"
 linktitle: "GetBits"
 second_title: "Aspose.Font für C++"
-description: "Methode System::Decimal::GetBits. Konvertiert das angegebene Decimal-Objekt in die binäre Darstellung des von ihm repräsentierten Werts in C++."
+description: "System::Decimal::GetBits Methode. Konvertiert das angegebene Decimal-Objekt in die binäre Darstellung des von ihm repräsentierten Wertes in C++."
 type: docs
 weight: 3800
 url: /de/cpp/system/decimal/getbits/
@@ -10,7 +10,7 @@ url: /de/cpp/system/decimal/getbits/
 ## Decimal::GetBits method
 
 
-Konvertiert das angegebene [Decimal](../) Objekt in die binäre Darstellung des von ihm repräsentierten Werts.
+Konvertiert das angegebene [Decimal](../) Objekt in die binäre Darstellung des von ihm repräsentierten Wertes.
 
 ```cpp
 static System::ArrayPtr<int> System::Decimal::GetBits(const Decimal &d)
@@ -19,16 +19,15 @@ static System::ArrayPtr<int> System::Decimal::GetBits(const Decimal &d)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| d | const Decimal\& | Das zu konvertierende [Decimal](../) Objekt |
+| d | const Decimal\& | Das [Decimal](../) Objekt, das konvertiert werden soll |
 
 ### ReturnValue
 
-Ein Array, dessen Elemente unterschiedliche Bits der binären Darstellung des von **d** repräsentierten Werts darstellen.
+Ein Array, dessen Elemente unterschiedliche Bits der binären Darstellung des von **d** dargestellten Wertes repräsentieren
 
 ## Siehe auch
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaDatatype::get_TypeCode metodo"
+title: "Metodo System::Xml::Schema::XmlSchemaDatatype::get_TypeCode"
 linktitle: "get_TypeCode"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaDatatype::get_TypeCode metodo. Restituisce il valore XmlTypeCode per il tipo semplice in C++."
+description: "Metodo System::Xml::Schema::XmlSchemaDatatype::get_TypeCode. Restituisce il valore XmlTypeCode per il tipo semplice in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml.schema/xmlschemadatatype/get_typecode/

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAttribute::set_Form Methode"
 linktitle: "set_Form"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaAttribute::set_Form Methode. Legt die Form für das Attribut in C++ fest."
+description: "System::Xml::Schema::XmlSchemaAttribute::set_Form Methode. Setzt die Form für das Attribut in C++."
 type: docs
 weight: 1500
 url: /de/cpp/system.xml.schema/xmlschemaattribute/set_form/

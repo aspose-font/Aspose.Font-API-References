@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmltextwriter/writeentityref/
 ## XmlTextWriter::WriteEntityRef method
 
 
-Записывает ссылку на сущность как **&name**;.
+Выводит ссылку на сущность в виде **&name**;.
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteEntityRef(const String &name) override
@@ -19,7 +19,7 @@ void System::Xml::XmlTextWriter::WriteEntityRef(const String &name) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const String\& | Имя ссылки на сущность. |
+| name | const String\& | Имя ссылки на сущность. |
 
 ## См. также
 

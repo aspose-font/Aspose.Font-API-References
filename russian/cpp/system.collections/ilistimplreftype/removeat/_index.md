@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IListImplRefType::RemoveAt метод"
+title: "Метод System::Collections::IListImplRefType::RemoveAt"
 linktitle: "RemoveAt"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::IListImplRefType::RemoveAt метод. Удаляет элемент в указанной позиции в C++."
+description: "Метод System::Collections::IListImplRefType::RemoveAt. Удаляет элемент в указанной позиции в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.collections/ilistimplreftype/removeat/
@@ -19,7 +19,7 @@ virtual void System::Collections::IListImplRefType<T>::RemoveAt(int index) overr
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Индекс, в котором удаляется элемент. |
+| index | int | [Index](../../../system/index/) для удаления элемента по индексу. |
 
 ## См. также
 

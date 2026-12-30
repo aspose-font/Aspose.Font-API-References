@@ -20,10 +20,10 @@ class AxisRecord : public System::Object
 
 | Méthode | Description |
 | --- | --- |
-| [AxisRecord](./axisrecord/)(System::String, uint16_t, uint16_t) | Constructeur. |
-| [get_AxisNameId](./get_axisnameid/)() const | Renvoie le champ axisNameID. Spéc.: Le champ axisNameID fournit un ID de nom qui peut être utilisé pour obtenir des chaînes de la table 'name' pouvant être utilisées pour référencer l'axe dans les interfaces utilisateur de l'application. |
-| [get_AxisOrdering](./get_axisordering/)() const | Renvoie le champ axisOrdering. Spéc.: Une valeur que les applications peuvent utiliser pour déterminer le tri principal des noms de police, ou pour l'ordre des libellés lors de la composition des noms de famille ou de police. |
-| [get_Tag](./get_tag/)() const | Renvoie un tag identifiant l'axe de variation de conception. Spéc.: Chaque enregistrement d'axe possède un tag désignant l'axe. Les valeurs de tag doivent suivre les règles des tags d'axe décrites dans le registre OpenType Design-Variation Axis Tag Registry. |
+| [AxisRecord](./axisrecord/)(const System::String\&, uint16_t, uint16_t) | Constructeur. |
+| [get_AxisNameId](./get_axisnameid/)() const | Renvoie le champ axisNameID. Spéc.: Le champ axisNameID fournit un ID de nom qui peut être utilisé pour obtenir des chaînes à partir de la table 'name' qui peuvent être utilisées pour référencer l'axe dans les interfaces utilisateur de l'application. |
+| [get_AxisOrdering](./get_axisordering/)() const | Renvoie le champ axisOrdering. Spéc.: Une valeur que les applications peuvent utiliser pour déterminer le tri principal des noms de faces, ou pour l'ordre des libellés lors de la composition des noms de famille ou de face. |
+| [get_Tag](./get_tag/)() const | Renvoie un tag identifiant l'axe de variation de conception. Spéc.: Chaque enregistrement d'axe possède un tag désignant l'axe. Les valeurs de tag doivent suivre les règles des tags d'axe décrites dans le registre OpenType Design-Variation Axis Tag. |
 ## Voir aussi
 
 * Class [Object](../../../system/object/)

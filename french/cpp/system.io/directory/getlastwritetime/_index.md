@@ -19,11 +19,11 @@ static DateTime System::IO::Directory::GetLastWriteTime(const String &path)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| chemin | const String\& | L'entité dont la dernière date d'écriture doit être récupérée |
+| chemin | const String\& | L'entité dont la date de dernière écriture doit être récupérée |
 
 ### ReturnValue
 
-Un objet [DateTime](../../../system/datetime/) représentant la date et l’heure de la dernière écriture de l’entité spécifiée en heure locale
+Un objet [DateTime](../../../system/datetime/) représentant la date et l'heure de la dernière écriture de l'entité spécifiée en heure locale
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
 title: "System::Nullable::operator- méthode"
-linktitle: "opérateur-"
+linktitle: "operator-"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Nullable::operator- . Soustrait les valeurs nullables en C++."
+description: "System::Nullable::operator- méthode. Soustrait les valeurs nullables en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system/nullable/operator-/
@@ -19,7 +19,7 @@ template<typename T1> System::Nullable<decltype(get_Value() - other.get_Value())
 
 | Paramètre | Description |
 | --- | --- |
-| T1 | Type d’opérande droite. |
+| T1 | Type d'opérande droite. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
@@ -47,7 +47,7 @@ template<typename T1,typename> Nullable<decltype(get_Value() - other)> System::N
 
 | Paramètre | Description |
 | --- | --- |
-| T1 | Type d’opérande droite. |
+| T1 | Type d'opérande droite. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
@@ -60,13 +60,12 @@ Résultat de la soustraction.
 ## Voir aussi
 
 * Class [Nullable](../)
-* Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Nullable::operator-(T1) const method
 
 
-Soustrait les valeurs nullable et null-pointées.
+Soustrait les valeurs nullable et les valeurs null pointées.
 
 ```cpp
 template<typename T1,typename> Nullable<T> System::Nullable<T>::operator-(T1) const
@@ -75,7 +74,7 @@ template<typename T1,typename> Nullable<T> System::Nullable<T>::operator-(T1) co
 
 | Paramètre | Description |
 | --- | --- |
-| T1 | Type du second opérande, doit être nullptr_t. |
+| T1 | Type de l'opérande droit, doit être nullptr_t. |
 
 ### ReturnValue
 
@@ -83,7 +82,6 @@ Objet [Nullable](../) vide.
 
 ## Voir aussi
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

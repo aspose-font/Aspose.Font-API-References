@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSet::get_Count-Methode"
+title: "System::Xml::Schema::XmlSchemaSet::get_Count Methode"
 linktitle: "get_Count"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaSet::get_Count-Methode. Gibt die Anzahl der logischen XML Schema-Definitionssprache (XSD)-Schemata im XmlSchemaSet in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaSet::get_Count Methode. Gibt die Anzahl der logischen XML Schema-Definitionssprache (XSD)-Schemata im XmlSchemaSet in C++ zurück."
 type: docs
 weight: 700
 url: /de/cpp/system.xml.schema/xmlschemaset/get_count/

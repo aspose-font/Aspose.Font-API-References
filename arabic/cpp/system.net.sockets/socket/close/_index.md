@@ -24,7 +24,7 @@ void System::Net::Sockets::Socket::Close()
 ## Socket::Close(int) method
 
 
-يغلق اتصال المقبس مع المهلة المحددة للسماح بإرسال البيانات المصفوفة.
+يغلق اتصال المقبس بالمهلة المحددة للسماح بإرسال البيانات المصفوفة.
 
 ```cpp
 void System::Net::Sockets::Socket::Close(int timeout)

@@ -1,10 +1,10 @@
 ---
-title: "Méthode System::TypeInfo::SetTemplParamType"
+title: "System::TypeInfo::SetTemplParamType méthode"
 linktitle: "SetTemplParamType"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::TypeInfo::SetTemplParamType. Définit le descripteur du type de paramètre de modèle en C++."
+description: "System::TypeInfo::SetTemplParamType méthode. Définit le descripteur du type de paramètre de modèle en C++."
 type: docs
-weight: 5200
+weight: 5600
 url: /fr/cpp/system/typeinfo/settemplparamtype/
 ---
 ## TypeInfo::SetTemplParamType method
@@ -23,7 +23,6 @@ void System::TypeInfo::SetTemplParamType(const TypeInfo &templParam)
 
 ## Voir aussi
 
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

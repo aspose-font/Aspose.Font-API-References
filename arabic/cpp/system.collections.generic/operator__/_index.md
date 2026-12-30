@@ -1,16 +1,16 @@
 ---
-title: "طريقة System::Collections::Generic::operator<<"
+title: "System::Collections::Generic::operator<< method"
 linktitle: "operator<<"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::operator<<. إدراج البيانات في الدفق باستخدام ترميز UTF-8 في C++."
+description: "System::Collections::Generic::operator<< method. إدراج البيانات في الدفق باستخدام ترميز UTF-8 في C++."
 type: docs
-weight: 5400
+weight: 5900
 url: /ar/cpp/system.collections.generic/operator__/
 ---
 ## System::Collections::Generic::operator<<(std::ostream\&, const KeyValuePair\<TKey, TValue\>\&) method
 
 
-إدراج البيانات في الدفق باستخدام ترميز UTF-8.
+أدخل البيانات إلى الدفق باستخدام ترميز UTF-8.
 
 ```cpp
 template<typename TKey,typename TValue> std::ostream & System::Collections::Generic::operator<<(std::ostream &stream, const KeyValuePair<TKey, TValue> &pair)
@@ -24,8 +24,8 @@ template<typename TKey,typename TValue> std::ostream & System::Collections::Gene
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | std::ostream\& | دفق إخراج لإدراج البيانات إليه. |
-| pair | const KeyValuePair\<TKey, TValue\>\& | [Data](../../system.data/) للإدراج. |
+| دفق | std::ostream\& | دفق إخراج لإدخال البيانات إليه. |
+| pair | const KeyValuePair\<TKey, TValue\>\& | [Data](../../system.data/) لإدراج. |
 
 ### ReturnValue
 
@@ -53,8 +53,8 @@ template<typename TKey,typename TValue> std::wostream & System::Collections::Gen
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | std::wostream\& | دفق إخراج لإدراج البيانات إليه. |
-| pair | const KeyValuePair\<TKey, TValue\>\& | [Data](../../system.data/) للإدراج. |
+| دفق | std::wostream\& | دفق إخراج لإدخال البيانات إليه. |
+| pair | const KeyValuePair\<TKey, TValue\>\& | [Data](../../system.data/) لإدراج. |
 
 ### ReturnValue
 

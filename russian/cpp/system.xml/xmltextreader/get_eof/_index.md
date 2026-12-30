@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextReader::get_EOF метод"
 linktitle: "get_EOF"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlTextReader::get_EOF метод. Возвращает значение, указывающее, находится ли читатель в конце потока в C++."
+description: "System::Xml::XmlTextReader::get_EOF метод. Возвращает значение, указывающее, находится ли считыватель в конце потока в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.xml/xmltextreader/get_eof/

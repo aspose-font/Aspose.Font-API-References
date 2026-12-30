@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlText::get_Value طريقة"
+title: "طريقة System::Xml::XmlText::get_Value"
 linktitle: "get_Value"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlText::get_Value طريقة. تُرجع قيمة العقدة في C++."
+description: "طريقة System::Xml::XmlText::get_Value. تُرجع قيمة العقدة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml/xmltext/get_value/

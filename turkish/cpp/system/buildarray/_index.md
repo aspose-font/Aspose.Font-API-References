@@ -1,16 +1,16 @@
 ---
 title: "System::BuildArray yöntemi"
 linktitle: "BuildArray"
-second_title: "Aspose.Font için C++"
-description: "System::BuildArray yöntemi. C++'da bir dizi oluşturun."
+second_title: "Aspose.Font C++ için"
+description: "System::BuildArray yöntemi. C++'ta bir dizi oluşturur."
 type: docs
-weight: 15200
+weight: 16500
 url: /tr/cpp/system/buildarray/
 ---
 ## System::BuildArray method
 
 
-Bir dizi oluşturun.
+Bir dizi oluştur.
 
 ```cpp
 template<typename T> Details::ObjectBuilder<Details::ArrayStorage<T>> System::BuildArray()
@@ -28,7 +28,7 @@ Dizi oluşturma için yapılandırılmış ObjectBuilder
 
 
 
-[ArrayPtr<T>](../arrayptr/) oluşturur ve onun için bir oluşturucu döndürür
+[ArrayPtr<T>](../arrayptr/) oluşturur ve onun için bir builder döndürür
 [Object](../object/) construction must be finished with [Get()](../get/) call 
 
 ## Ayrıca Bakınız

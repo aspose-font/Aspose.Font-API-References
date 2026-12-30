@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpClient::EndConnect طريقة"
+title: "طريقة System::Net::Sockets::TcpClient::EndConnect"
 linktitle: "EndConnect"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::TcpClient::EndConnect طريقة. تنتظر حتى يكتمل عملية الاتصال غير المتزامنة المحددة في C++."
+description: "طريقة System::Net::Sockets::TcpClient::EndConnect. ينتظر حتى يكتمل عملية الاتصال غير المتزامنة المحددة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net.sockets/tcpclient/endconnect/

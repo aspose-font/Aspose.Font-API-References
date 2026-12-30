@@ -1,31 +1,31 @@
 ---
-title: "Aspose::Font::TextUtils::IMorseEncoder::Encode method"
+title: "Aspose::Font::TextUtils::IMorseEncoder::Encode metodu"
 linktitle: "Encode"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::TextUtils::IMorseEncoder::Encode yöntemi. Metni Morse koduyla kodlar. Girdi metninin alfabesini hesaplamak için sezgisel analiz kullanılır. Alfabe, C++'da ilk kelimeye göre seçilir."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::TextUtils::IMorseEncoder::Encode metodu. Metni Morse kodu ile kodlar. Girdi metninin alfabesini hesaplamak için sezgisel analiz kullanılır. Alfabe, C++'deki ilk kelimeye göre seçilir."
 type: docs
 weight: 100
 url: /tr/cpp/aspose.font.textutils/imorseencoder/encode/
 ---
-## IMorseEncoder::Encode(System::String, char16_t, char16_t) method
+## IMorseEncoder::Encode(const System::String\&, char16_t, char16_t) method
 
 
-Metni Morse kodu ile kodlar. Girdi metninin alfabesini hesaplamak için sezgisel analiz kullanılır. Alfabe ilk kelimeye göre seçilir.
+Metni Morse kodu ile kodlar. Girdi metninin alfabesini hesaplamak için sezgisel analiz kullanılır. Alfabe, ilk kelimeye göre seçilir.
 
 ```cpp
-virtual System::String Aspose::Font::TextUtils::IMorseEncoder::Encode(System::String text, char16_t inputSeparator=u' ', char16_t outputSeparator=u'/')=0
+virtual System::String Aspose::Font::TextUtils::IMorseEncoder::Encode(const System::String &text, char16_t inputSeparator=u' ', char16_t outputSeparator=u'/')=0
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| metin | System::String | Morse koduyla kodlanacak metin |
-| inputSeparator | char16_t | Girdi metnindeki kelimeleri ayırmak için kullanılan sembol |
+| text | const System::String\& | Morse kodu ile kodlanacak metin |
+| inputSeparator | char16_t | Girdi metninde kelimeleri ayırmak için kullanılan sembol |
 | outputSeparator | char16_t | Kodlanmış metinde kelimeleri ayırmak için kullanılan sembol |
 
 ### ReturnValue
 
-Kodlanmış metin, örn. "... --- ..." giriş metni "SOS" için
+Kodlanmış metin, yani "... --- ..." giriş metni "SOS" için
 
 ## Ayrıca Bakınız
 
@@ -33,26 +33,26 @@ Kodlanmış metin, örn. "... --- ..." giriş metni "SOS" için
 * Class [IMorseEncoder](../)
 * Namespace [Aspose::Font::TextUtils](../../)
 * Library [Aspose.Font for C++](../../../)
-## IMorseEncoder::Encode(System::String, MorseAlphabets, char16_t, char16_t) method
+## IMorseEncoder::Encode(const System::String\&, MorseAlphabets, char16_t, char16_t) method
 
 
 Metni Morse kodu ile kodlar.
 
 ```cpp
-virtual System::String Aspose::Font::TextUtils::IMorseEncoder::Encode(System::String text, MorseAlphabets alphabet, char16_t inputSeparator=u' ', char16_t outputSeparator=u'/')=0
+virtual System::String Aspose::Font::TextUtils::IMorseEncoder::Encode(const System::String &text, MorseAlphabets alphabet, char16_t inputSeparator=u' ', char16_t outputSeparator=u'/')=0
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| metin | System::String | Morse koduyla kodlanacak metin |
-| alfabe | MorseAlphabets | Morse kodu alfabesi |
-| inputSeparator | char16_t | Girdi metnindeki kelimeleri ayırmak için kullanılan sembol |
+| text | const System::String\& | Morse kodu ile kodlanacak metin |
+| alfabe | MorseAlphabets | Morse kodunun alfabesi |
+| inputSeparator | char16_t | Girdi metninde kelimeleri ayırmak için kullanılan sembol |
 | outputSeparator | char16_t | Kodlanmış metinde kelimeleri ayırmak için kullanılan sembol |
 
 ### ReturnValue
 
-Kodlanmış metin, örn. "... --- ..." giriş metni "SOS" için
+Kodlanmış metin, yani "... --- ..." giriş metni "SOS" için
 
 ## Ayrıca Bakınız
 

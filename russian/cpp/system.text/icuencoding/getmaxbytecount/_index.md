@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/icuencoding/getmaxbytecount/
 ## ICUEncoding::GetMaxByteCount method
 
 
-Получить максимальное количество байтов, необходимое для кодирования указанного количества символов.
+Получить максимальное количество байтов, необходимое для кодирования заданного количества символов.
 
 ```cpp
 int System::Text::ICUEncoding::GetMaxByteCount(int char_count) override
@@ -23,7 +23,7 @@ int System::Text::ICUEncoding::GetMaxByteCount(int char_count) override
 
 ### ReturnValue
 
-Количество байтов, достаточное для кодирования любой строки заданной длины в символах.
+Количество байтов, достаточное для кодирования любой строки заданной длины символов.
 
 ## См. также
 

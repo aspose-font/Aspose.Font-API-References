@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlElement::GetAttributeNode"
+title: "System::Xml::XmlElement::GetAttributeNode méthode"
 linktitle: "GetAttributeNode"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlElement::GetAttributeNode. Retourne le XmlAttribute avec le nom local et l'URI d'espace de noms spécifiés en C++."
+description: "System::Xml::XmlElement::GetAttributeNode méthode. Retourne le XmlAttribute avec le nom local spécifié et l'URI d'espace de noms en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.xml/xmlelement/getattributenode/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlelement/getattributenode/
 ## XmlElement::GetAttributeNode(String, String) method
 
 
-Retourne le [XmlAttribute](../../xmlattribute/) avec le nom local et l'URI d'espace de noms spécifiés.
+Retourne le [XmlAttribute](../../xmlattribute/) avec le nom local spécifié et l'URI d'espace de noms.
 
 ```cpp
 virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::GetAttributeNode(String localName, String namespaceURI)
@@ -19,8 +19,8 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::GetAttributeNode(String
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| localName | String | Le nom local de l'attribut. |
-| namespaceURI | String | L'URI d'espace de noms de l'attribut. |
+| localName | Chaîne | Le nom local de l'attribut. |
+| namespaceURI | Chaîne | L'URI d'espace de noms de l'attribut. |
 
 ### ReturnValue
 
@@ -46,7 +46,7 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::GetAttributeNode(String
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom de l'attribut à récupérer. Il s'agit d'un nom qualifié. Il est comparé à la valeur de **get_Name** du nœud correspondant. |
+| nom | Chaîne | Le nom de l'attribut à récupérer. Il s'agit d'un nom qualifié. Il est comparé à la valeur **get_Name** du nœud correspondant. |
 
 ### ReturnValue
 

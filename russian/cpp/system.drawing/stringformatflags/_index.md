@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::StringFormatFlags перечисление"
+title: "Перечисление System::Drawing::StringFormatFlags"
 linktitle: "StringFormatFlags"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::StringFormatFlags перечисление. Указывает информацию о отображении и расположении строк текста в C++."
+description: "Перечисление System::Drawing::StringFormatFlags. Указывает информацию о отображении и расположении строк текста в C++."
 type: docs
 weight: 3700
 url: /ru/cpp/system.drawing/stringformatflags/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/stringformatflags/
 ## StringFormatFlags enum
 
 
-Указывает информацию о отображении и размещении для строк текста.
+Указывает информацию об отображении и раскладке для строк текста.
 
 ```cpp
 enum class StringFormatFlags
@@ -22,13 +22,13 @@ enum class StringFormatFlags
 | --- | --- | --- |
 | DirectionRightToLeft | 1 | Направление текста справа налево. |
 | DirectionVertical | 2 | [Text](../../system.drawing.text/) выровнен по вертикали. |
-| FitBlackBox | 4 | Части символов могут выступать за пределы области размещения. |
-| DisplayFormatControl | 32 | Управляющие символы отображаются. |
-| NoFontFallback | 1024 | [Font](../font/) резервный шрифт отключён. |
+| FitBlackBox | 4 | Части символов могут выступать за пределы блока размещения. |
+| DisplayFormatControl | 32 | Отображаются управляющие символы. |
+| NoFontFallback | 1024 | Запасной шрифт [Font](../font/) отключён. |
 | MeasureTrailingSpaces | 2048 | Вставляет завершающий пробел в конец каждой строки. |
-| NoWrap | 4096 | [Text](../../system.drawing.text/) перенос отключён. |
+| NoWrap | 4096 | Перенос [Text](../../system.drawing.text/) отключён. |
 | LineLimit | 8192 | Полные строки размещаются в прямоугольнике форматирования. |
-| NoClip | 16384 | Разрешено отображать выступающие части глифов. |
+| NoClip | 16384 | Допускается отображение выступающих частей глифов. |
 
 ## См. также
 

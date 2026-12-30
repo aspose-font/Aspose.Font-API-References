@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::CryptoStream::Write طريقة"
-linktitle: "Write"
+title: "الطريقة System::Security::Cryptography::CryptoStream::Write"
+linktitle: "كتابة"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::CryptoStream::Write طريقة. يكتب البيانات إلى الدفق في C++."
+description: "الطريقة System::Security::Cryptography::CryptoStream::Write. يكتب البيانات إلى التدفق في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.security.cryptography/cryptostream/write/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/cryptostream/write/
 ## CryptoStream::Write(const ArrayPtr\<uint8_t\>\&, int32_t, int32_t) method
 
 
-يكتب البيانات إلى الدفق.
+يكتب البيانات إلى التدفق.
 
 ```cpp
 void System::Security::Cryptography::CryptoStream::Write(const ArrayPtr<uint8_t> &buffer, int32_t offset, int32_t count) override
@@ -19,9 +19,9 @@ void System::Security::Cryptography::CryptoStream::Write(const ArrayPtr<uint8_t>
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | مخزن بيانات المصدر. |
-| إزاحة | int32_t | الإزاحة في مخزن المصدر. |
-| count | int32_t | عدد البايتات للكتابة. |
+| الذاكرة المؤقتة | const ArrayPtr\<uint8_t\>\& | مخزن بيانات المصدر. |
+| الإزاحة | int32_t | الإزاحة في مخزن المصدر. |
+| عدد | int32_t | عدد البايتات للكتابة. |
 
 ## انظر أيضًا
 
@@ -32,7 +32,7 @@ void System::Security::Cryptography::CryptoStream::Write(const ArrayPtr<uint8_t>
 ## CryptoStream::Write(const System::Details::ArrayView\<uint8_t\>\&, int32_t, int32_t) method
 
 
-يكتب البيانات إلى الدفق.
+يكتب البيانات إلى التدفق.
 
 ```cpp
 void System::Security::Cryptography::CryptoStream::Write(const System::Details::ArrayView<uint8_t> &buffer, int32_t offset, int32_t count) override
@@ -41,9 +41,9 @@ void System::Security::Cryptography::CryptoStream::Write(const System::Details::
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const System::Details::ArrayView\<uint8_t\>\& | مخزن بيانات المصدر. |
-| إزاحة | int32_t | الإزاحة في مخزن المصدر. |
-| count | int32_t | عدد البايتات للكتابة. |
+| الذاكرة المؤقتة | const System::Details::ArrayView\<uint8_t\>\& | مخزن بيانات المصدر. |
+| الإزاحة | int32_t | الإزاحة في مخزن المصدر. |
+| عدد | int32_t | عدد البايتات للكتابة. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::EncoderFallback::get_ExceptionFallback"
+title: "System::Text::EncoderFallback::get_ExceptionFallback طريقة"
 linktitle: "get_ExceptionFallback"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::EncoderFallback::get_ExceptionFallback. يحصل على تنفيذ الاحتياطي الافتراضي للاستثناء في C++."
+description: "System::Text::EncoderFallback::get_ExceptionFallback طريقة. يحصل على تنفيذ افتراضي لاستثناء العودة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.text/encoderfallback/get_exceptionfallback/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/encoderfallback/get_exceptionfallback/
 ## EncoderFallback::get_ExceptionFallback method
 
 
-يحصل على تنفيذ الاحتياطي الافتراضي للاستثناء.
+يحصل على تنفيذ الاسترجاع الافتراضي للاستثناء.
 
 ```cpp
 static const EncoderFallbackPtr System::Text::EncoderFallback::get_ExceptionFallback()
@@ -19,7 +19,7 @@ static const EncoderFallbackPtr System::Text::EncoderFallback::get_ExceptionFall
 
 ### ReturnValue
 
-كائن الاحتياطي.
+كائن العودة.
 
 ## انظر أيضًا
 

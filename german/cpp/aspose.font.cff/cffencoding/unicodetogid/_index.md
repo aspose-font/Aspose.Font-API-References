@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffEncoding::UnicodeToGid Methode"
+title: "Aspose::Font::Cff::CffEncoding::UnicodeToGid method"
 linktitle: "UnicodeToGid"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Cff::CffEncoding::UnicodeToGid Methode. Dekodiert ein Unicode und gibt die Glyph‑ID zurück. Die Glyph‑ID ist eine eindeutige Nummer für ein Glyph, die vom Font‑Typ abhängt. Die CFF Font‑Glyph‑ID kann eine Instanz der Klasse (GlyphStringId) oder der Klasse (GlyphUInt32Id) in C++ sein."
+description: "Aspose::Font::Cff::CffEncoding::UnicodeToGid‑Methode. Dekodiert ein Unicode und gibt die Glyph‑ID zurück. Die Glyph‑ID ist eine eindeutige Nummer für ein Glyph, die vom Font‑Typ abhängt. Die CFF‑Font‑Glyph‑ID kann eine Instanz der Klasse (GlyphStringId) oder der Klasse (GlyphUInt32Id) in C++ sein."
 type: docs
 weight: 900
 url: /de/cpp/aspose.font.cff/cffencoding/unicodetogid/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cff/cffencoding/unicodetogid/
 ## CffEncoding::UnicodeToGid method
 
 
-Dekodiert ein Unicode und gibt die Glyph‑ID zurück. Die Glyph‑ID ist eine eindeutige Nummer für ein Glyph, die vom Font‑Typ abhängt. Die CFF [Font](../../../aspose.font/font/) Glyph‑ID kann eine Instanz der ([GlyphStringId](../)) Klasse oder der ([GlyphUInt32Id](../)) Klasse sein.
+Dekodiert ein Unicode und gibt die Glyph‑ID zurück. Die Glyph‑ID ist eine eindeutige Nummer für ein Glyph, die vom Font‑Typ abhängt. CFF [Font](../../../aspose.font/font/) Glyph‑ID kann eine Instanz der Klasse ([GlyphStringId](../)) oder der Klasse ([GlyphUInt32Id](../)) sein.
 
 ```cpp
 System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Cff::CffEncoding::UnicodeToGid(uint32_t unicode) override

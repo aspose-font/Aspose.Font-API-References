@@ -1,8 +1,8 @@
 ---
-title: "Перечисление System::Net::Sockets::AddressFamily"
+title: "System::Net::Sockets::AddressFamily перечисление"
 linktitle: "AddressFamily"
 second_title: "Aspose.Font для C++"
-description: "Перечисление System::Net::Sockets::AddressFamily. Перечисляет семейства адресов в C++."
+description: "System::Net::Sockets::AddressFamily перечисление. Перечисляет семейства адресов в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.net.sockets/addressfamily/
@@ -21,8 +21,8 @@ enum class AddressFamily
 | Имя | Значение | Описание |
 | --- | --- | --- |
 | Неизвестно | -1 | Неизвестное семейство адресов. |
-| Неуказано | 0 | Неуказанное семейство адресов. |
-| Unix | 1 | Unix‑локальное семейство адресов. |
+| Не указано | 0 | Неуказанное семейство адресов. |
+| Unix | 1 | Локальный Unix для хоста семейства адресов. |
 | InterNetwork | 2 | Адрес для IPv4. |
 | ImpLink | 3 | Адрес ARPANET IMP. |
 | Pup | 4 | Адрес для протоколов PUP. |
@@ -31,7 +31,7 @@ enum class AddressFamily
 | Ipx | n/a | Адрес IPX или SPX. |
 | Iso | 7 | Адрес для протоколов ISO. |
 | Osi | n/a | Адрес для протоколов OSI. |
-| Ecma | 8 | Адрес European Computer Manufacturers Association (ECMA). |
+| Ecma | 8 | Адрес Европейской ассоциации производителей компьютеров (ECMA). |
 | DataKit | 9 | Адрес для протоколов Datakit. |
 | Ccitt | 10 | Адреса для протоколов CCITT, например X.25. |
 | Sna | 11 | Адрес IBM SNA. |
@@ -46,10 +46,10 @@ enum class AddressFamily
 | Banyan | 21 | Адрес Banyan. |
 | Atm | 22 | Адрес нативных сервисов ATM. |
 | InterNetworkV6 | 23 | Адрес для IPv6. |
-| Кластер | 24 | Адрес для продуктов Microsoft cluster. |
+| Кластер | 24 | Адрес для кластерных продуктов Microsoft. |
 | Ieee12844 | 25 | Адрес рабочей группы IEEE 1284.4. |
 | Irda | 26 | Адрес IrDA. |
-| NetworkDesigners | 28 | Адрес для протоколов Network Designers OSI, поддерживающих шлюз. |
+| NetworkDesigners | 28 | Адрес для протоколов с поддержкой шлюза OSI от Network Designers. |
 | Max | 29 | Адрес MAX. |
 
 ## См. также

@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::RIPEMD160::Create méthode"
-linktitle: "Créer"
+linktitle: "Create"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::RIPEMD160::Create méthode. Crée une instance d'algorithme de hachage en C++."
 type: docs
@@ -19,12 +19,11 @@ static SharedPtr<RIPEMD160> System::Security::Cryptography::RIPEMD160::Create()
 
 ### ReturnValue
 
-Nouvelle instance de hasher créée.
+Nouvelle instance de hachage créée.
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RIPEMD160](../)
 * Class [RIPEMD160](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -44,12 +43,11 @@ static SharedPtr<RIPEMD160> System::Security::Cryptography::RIPEMD160::Create(co
 
 ### ReturnValue
 
-Nouvelle instance de hasher créée.
+Nouvelle instance de hachage créée.
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RIPEMD160](../)
 * Class [String](../../../system/string/)
 * Class [RIPEMD160](../)
 * Namespace [System::Security::Cryptography](../../)

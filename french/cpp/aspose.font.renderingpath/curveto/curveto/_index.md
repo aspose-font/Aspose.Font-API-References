@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::RenderingPath::CurveTo::CurveTo constructeur"
+title: "Constructeur CurveTo de Aspose::Font::RenderingPath::CurveTo"
 linktitle: "CurveTo"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::RenderingPath::CurveTo::CurveTo constructeur. Initialise un nouvel objet CurveTo en C++."
+description: "Constructeur Aspose::Font::RenderingPath::CurveTo::CurveTo. Initialise un nouvel objet CurveTo en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font.renderingpath/curveto/curveto/

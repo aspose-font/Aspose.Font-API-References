@@ -1,8 +1,8 @@
 ---
-title: "classe System::Security::Cryptography::RSASignaturePadding"
+title: "System::Security::Cryptography::RSASignaturePadding classe"
 linktitle: "RSASignaturePadding"
 second_title: "Aspose.Font pour C++"
-description: "classe System::Security::Cryptography::RSASignaturePadding. Mode de remplissage et paramètres pour la création ou la vérification de signatures RSA en C++."
+description: "System::Security::Cryptography::RSASignaturePadding classe. Mode de remplissage et paramètres pour la création ou la vérification de signatures RSA en C++."
 type: docs
 weight: 3900
 url: /fr/cpp/system.security.cryptography/rsasignaturepadding/
@@ -25,7 +25,7 @@ class RSASignaturePadding : public System::IEquatable<SharedPtr<RSASignaturePadd
 | [get_Mode](./get_mode/)() const | Obtient le mode de remplissage. |
 | static [get_Pkcs1](./get_pkcs1/)() | Informations RTTI. |
 | static [get_Pss](./get_pss/)() | Obtient le mode PSS. |
-| [GetHashCode](./gethashcode/)() const override | Analogue de la méthode C# [Object.GetHashCode()](../../system/object/gethashcode/) . Permet le hachage d'objets personnalisés. |
+| [GetHashCode](./gethashcode/)() const override | Analogue de la méthode C# [Object.GetHashCode()](../../system/object/gethashcode/). Permet le hachage d'objets personnalisés. |
 | [ToString](./tostring/)() const override | Analogue de la méthode C# [Object.ToString()](../../system/object/tostring/). Permet de convertir des objets personnalisés en chaîne. |
 ## Voir aussi
 

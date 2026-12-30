@@ -1,8 +1,8 @@
 ---
-title: "System::Char::IsWhiteSpace méthode"
+title: "System::Char::IsWhiteSpace method"
 linktitle: "IsWhiteSpace"
 second_title: "Aspose.Font pour C++"
-description: "System::Char::IsWhiteSpace méthode. Détermine si le caractère spécifié est classé comme un caractère d'espace blanc en C++."
+description: "System::Char::IsWhiteSpace method. Détermine si le caractère spécifié est classé comme un caractère d'espace blanc en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system/char/iswhitespace/
@@ -23,7 +23,7 @@ static bool System::Char::IsWhiteSpace(char_t c)
 
 ### ReturnValue
 
-Vrai si le caractère spécifié est un caractère d'espace blanc, sinon - false
+Vrai si le caractère spécifié est un caractère d'espace blanc, sinon - faux
 
 ## Voir aussi
 
@@ -47,7 +47,7 @@ static bool System::Char::IsWhiteSpace(const char_t *str, int idx)
 
 ### ReturnValue
 
-Vrai si le caractère à l'index spécifié est un caractère d'espace blanc, sinon - false
+Vrai si le caractère à l'index spécifié est un caractère d'espace blanc, sinon - faux
 
 ## Voir aussi
 
@@ -67,11 +67,11 @@ static bool System::Char::IsWhiteSpace(const String &str, int index)
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | str | const String\& | Une chaîne |
-| indice | int | Un index basé sur zéro dans la chaîne spécifiée |
+| indice | int | Un indice basé sur zéro dans la chaîne spécifiée |
 
 ### ReturnValue
 
-Vrai si le caractère à l'index spécifié est un caractère d'espace blanc, sinon - false
+Vrai si le caractère à l'index spécifié est un caractère d'espace blanc, sinon - faux
 
 ## Voir aussi
 

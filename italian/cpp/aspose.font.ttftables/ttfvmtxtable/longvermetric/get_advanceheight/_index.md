@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfvmtxtable/longvermetric/get_advanceheight/
 ## LongVerMetric::get_AdvanceHeight method
 
 
-Ottiene il valore dell'altezza di avanzamento.
+Restituisce il valore di advance height.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric::get_AdvanceHeight() const

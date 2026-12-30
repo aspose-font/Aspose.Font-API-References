@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlSchemaInfo::set_ContentType méthode"
-linktitle: "définir_ContentType"
+linktitle: "set_ContentType"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::Schema::XmlSchemaInfo::set_ContentType méthode. Définit l'objet XmlSchemaContentType qui correspond au type de contenu de ce nœud XML validé en C++."
 type: docs

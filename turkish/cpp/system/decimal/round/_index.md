@@ -1,8 +1,8 @@
 ---
 title: "System::Decimal::Round yöntemi"
 linktitle: "Yuvarla"
-second_title: "Aspose.Font için C++"
-description: "System::Decimal::Round yöntemi. Belirtilen değeri, belirtilen kesirli basamak sayısına sahip en yakın değere yuvarlar. Bir parametre, belirtilen değer iki en yakın sayıya eşit derecede yakın olduğunda fonksiyonun davranışını C++ içinde belirtir."
+second_title: "Aspose.Font C++ için"
+description: "System::Decimal::Round yöntemi. Belirtilen değeri, belirtilen sayıdaki kesirli basamağa sahip en yakın değere yuvarlar. Bir parametre, belirtilen değer iki en yakın sayıya eşit uzaklıkta olduğunda fonksiyonun davranışını C++'ta belirtir."
 type: docs
 weight: 4400
 url: /tr/cpp/system/decimal/round/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/decimal/round/
 ## Decimal::Round(const Decimal\&, int, MidpointRounding) method
 
 
-Belirtilen değeri, belirtilen ondalık basamak sayısına sahip en yakın değere yuvarlar. Bir parametre, belirtilen değer iki en yakın sayıya eşit uzaklıkta olduğunda fonksiyonun davranışını belirler.
+Belirtilen değer, belirtilen kesirli basamak sayısına sahip en yakın değere yuvarlanır. Bir parametre, belirtilen değer iki en yakın sayıya eşit uzaklıkta olduğunda işlevin davranışını belirtir.
 
 ```cpp
 static Decimal System::Decimal::Round(const Decimal &d, int digits, MidpointRounding mode=MidpointRounding::ToEven)
@@ -21,15 +21,14 @@ static Decimal System::Decimal::Round(const Decimal &d, int digits, MidpointRoun
 | --- | --- | --- |
 | d | const Decimal\& | Yuvarlanacak değer |
 | basamaklar | int | Yuvarlanmış değerdeki kesirli basamak sayısı |
-| mod | MidpointRounding | İki en yakın sayıya **value** eşit derecede yakın olduğunda yuvarlamanın nasıl yapılacağını belirtir. |
+| mod | MidpointRounding | **value** iki en yakın sayıya eşit uzaklıkta olduğunda yuvarlamanın nasıl yapılacağını belirtir. |
 
 ### ReturnValue
 
-Belirtilen basamak sayısına sahip, **value** değerine en yakın sayı
+**value**'e en yakın, belirtilen basamak sayısına sahip sayı
 
 ## Ayrıca Bakınız
 
-* Class [Decimal](../)
 * Enum [MidpointRounding](../../midpointrounding/)
 * Class [Decimal](../)
 * Namespace [System](../../)
@@ -37,7 +36,7 @@ Belirtilen basamak sayısına sahip, **value** değerine en yakın sayı
 ## Decimal::Round(const Decimal\&, MidpointRounding) method
 
 
-Belirtilen değeri en yakın tam sayıya yuvarlar. Bir parametre, belirtilen değer iki en yakın sayıya eşit uzaklıkta olduğunda fonksiyonun davranışını belirler.
+Belirtilen değer en yakın tam sayıya yuvarlanır. Bir parametre, belirtilen değer iki en yakın sayıya eşit uzaklıkta olduğunda işlevin davranışını belirtir.
 
 ```cpp
 static Decimal System::Decimal::Round(const Decimal &d, MidpointRounding mode=MidpointRounding::ToEven)
@@ -47,7 +46,7 @@ static Decimal System::Decimal::Round(const Decimal &d, MidpointRounding mode=Mi
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | d | const Decimal\& | Yuvarlanacak değer |
-| mod | MidpointRounding | İki en yakın sayıya **value** eşit derecede yakın olduğunda yuvarlamanın nasıl yapılacağını belirtir. |
+| mod | MidpointRounding | **value** iki en yakın sayıya eşit uzaklıkta olduğunda yuvarlamanın nasıl yapılacağını belirtir. |
 
 ### ReturnValue
 
@@ -55,7 +54,6 @@ static Decimal System::Decimal::Round(const Decimal &d, MidpointRounding mode=Mi
 
 ## Ayrıca Bakınız
 
-* Class [Decimal](../)
 * Enum [MidpointRounding](../../midpointrounding/)
 * Class [Decimal](../)
 * Namespace [System](../../)

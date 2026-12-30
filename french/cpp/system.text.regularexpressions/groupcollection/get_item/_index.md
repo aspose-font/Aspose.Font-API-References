@@ -1,6 +1,6 @@
 ---
-title: "Méthode System::Text::RegularExpressions::GroupCollection::get_Item"
-linktitle: "obtenir_Élément"
+title: "System::Text::RegularExpressions::GroupCollection::get_Item méthode"
+linktitle: "get_Item"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Text::RegularExpressions::GroupCollection::get_Item. Accesseur de groupe en C++."
 type: docs
@@ -19,7 +19,7 @@ GroupPtr System::Text::RegularExpressions::GroupCollection::get_Item(const Strin
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| name | const String\& | Nom [Group](../../group/). |
+| name | const String\& | Nom du [Group](../../group/). |
 
 ### ReturnValue
 

@@ -4,7 +4,7 @@ linktitle: "GetField"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::TypeInfo::GetField. تبحث عن الحقل المحدد، باستخدام قيود الربط المحددة في C++."
 type: docs
-weight: 3300
+weight: 3500
 url: /ar/cpp/system/typeinfo/getfield/
 ---
 ## TypeInfo::GetField method

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::TimeZoneInfo::TransitionTime::CreateFloatingDateRule"
+title: "System::TimeZoneInfo::TransitionTime::CreateFloatingDateRule méthode"
 linktitle: "CreateFloatingDateRule"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::TimeZoneInfo::TransitionTime::CreateFloatingDateRule. Construit une instance de la classe TransitionTime qui représente une règle à date flottante (changement d'heure qui se produit un jour précis d'une semaine précise d'un mois précis) en C++."
+description: "System::TimeZoneInfo::TransitionTime::CreateFloatingDateRule méthode. Construit une instance de la classe TransitionTime qui représente une règle à date flottante (changement d'heure qui se produit un jour spécifique d'une semaine spécifique d'un mois spécifique) en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system/timezoneinfo/transitiontime/createfloatingdaterule/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/timezoneinfo/transitiontime/createfloatingdaterule/
 ## TransitionTime::CreateFloatingDateRule method
 
 
-Construit une instance de la classe [TransitionTime](../) qui représente une règle à date flottante (changement d'heure qui se produit un jour précis d'une semaine précise d'un mois précis).
+Construit une instance de la classe [TransitionTime](../) qui représente une règle à date flottante (changement d'heure qui se produit un jour spécifique d'une semaine spécifique d'un mois spécifique).
 
 ```cpp
 static TransitionTime System::TimeZoneInfo::TransitionTime::CreateFloatingDateRule(DateTime time_of_day, int month, int week, DayOfWeek day_of_week)
@@ -19,10 +19,10 @@ static TransitionTime System::TimeZoneInfo::TransitionTime::CreateFloatingDateRu
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| time_of_day | DateTime | L'heure précise à laquelle le changement d'heure se produit. |
-| mois | int | Le mois de l'année où le changement d'heure se produit. |
-| semaine | int | La semaine du mois où le changement d'heure se produit. |
-| jour_de_la_semaine | JourDeLaSemaine | Le jour de la semaine où le changement d'heure se produit. |
+| time_of_day | DateTime | L'heure spécifique à laquelle le changement d'heure se produit. |
+| mois | int | Le mois de l'année auquel le changement d'heure se produit. |
+| semaine | int | La semaine du mois à laquelle le changement d'heure se produit. |
+| day_of_week | DayOfWeek | Le jour de la semaine auquel le changement d'heure se produit. |
 
 ### ReturnValue
 
@@ -30,7 +30,6 @@ Une instance de la classe [TransitionTime](../) qui représente le changement d'
 
 ## Voir aussi
 
-* Class [TransitionTime](../)
 * Class [DateTime](../../../datetime/)
 * Enum [DayOfWeek](../../../dayofweek/)
 * Class [TransitionTime](../)

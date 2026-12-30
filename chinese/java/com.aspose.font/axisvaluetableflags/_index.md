@@ -1,6 +1,6 @@
 ---
 title: "TtfStatTable.AxisValueTableFlags"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "指定轴值表标志"
 type: docs
 weight: 10
@@ -17,7 +17,7 @@ public enum TtfStatTable.AxisValueTableFlags extends Enum<TtfStatTable.AxisValue
 
 | 字段 | 描述 |
 | --- | --- |
-| [ElidableAxisValueName](#ElidableAxisValueName) | 如果设置，则表示该轴值代表该轴的 "normal" 值，在组成名称字符串时可以省略。 |
+| [ElidableAxisValueName](#ElidableAxisValueName) | 如果设置，则表示该轴值代表该轴的"正常"值，并且在组合名称字符串时可以省略。 |
 | [OlderSiblingFontAttribute](#OlderSiblingFontAttribute) | 如果设置，此轴值表提供适用于同一字体系列中其他字体的轴值信息。 |
 | [Reserved](#Reserved) | 保留供将来使用 |
 ## 方法
@@ -47,7 +47,7 @@ public static final TtfStatTable.AxisValueTableFlags ElidableAxisValueName
 ```
 
 
-如果设置，则表示该轴值代表该轴的 "normal" 值，在组成名称字符串时可以省略。
+如果设置，则表示该轴值代表该轴的"正常"值，并且在组合名称字符串时可以省略。
 
 ### OlderSiblingFontAttribute {#OlderSiblingFontAttribute}
 ```
@@ -55,7 +55,7 @@ public static final TtfStatTable.AxisValueTableFlags OlderSiblingFontAttribute
 ```
 
 
-如果设置，此轴值表提供适用于同一字体系列中其他字体的轴值信息。如果其他字体较早发布且未包含某些轴的值信息，则使用此表。如果其他字体的较新版本已自行包含这些信息并且已存在，则此表将被忽略。
+如果设置，此轴值表提供适用于同一字体系列中其他字体的轴值信息。如果其他字体较早发布且未包含某些轴的值信息，则使用此表。如果其他字体的更新版本已包含这些信息并且已存在，则此表将被忽略。
 
 ### Reserved {#Reserved}
 ```

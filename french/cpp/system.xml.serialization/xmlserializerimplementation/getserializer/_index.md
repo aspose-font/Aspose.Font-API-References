@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::Serialization::XmlSerializerImplementation::GetSerializer méthode"
+title: "Méthode GetSerializer de System::Xml::Serialization::XmlSerializerImplementation"
 linktitle: "GetSerializer"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode GetSerializer de la classe System::Xml::Serialization::XmlSerializerImplementation en C++."

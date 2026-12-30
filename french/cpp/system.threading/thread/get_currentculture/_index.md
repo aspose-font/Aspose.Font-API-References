@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Thread::get_CurrentCulture méthode"
+title: "Méthode System::Threading::Thread::get_CurrentCulture"
 linktitle: "get_CurrentCulture"
 second_title: "Aspose.Font pour C++"
-description: "System::Threading::Thread::get_CurrentCulture méthode. Obtient la culture du thread en C++."
+description: "Méthode System::Threading::Thread::get_CurrentCulture. Obtient la culture du thread en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.threading/thread/get_currentculture/

@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Net::Http::HttpMessageInvoker::HttpMessageInvoker"
+title: "System::Net::Http::HttpMessageInvoker::HttpMessageInvoker constructeur"
 linktitle: "HttpMessageInvoker"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Net::Http::HttpMessageInvoker::HttpMessageInvoker. Informations RTTI en C++."
+description: "System::Net::Http::HttpMessageInvoker::HttpMessageInvoker constructeur. Informations RTTI en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net.http/httpmessageinvoker/httpmessageinvoker/
@@ -44,7 +44,7 @@ System::Net::Http::HttpMessageInvoker::HttpMessageInvoker(System::SharedPtr<Http
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | gestionnaire | System::SharedPtr\<HttpMessageHandler\> | Le gestionnaire HTTP utilisé pour envoyer les requêtes. |
-| disposeHandler | bool | La valeur indiquant si le gestionnaire doit être libéré lorsque cette instance est libérée. |
+| disposeHandler | bool | La valeur qui indique si le gestionnaire doit être libéré lorsque cette instance est libérée. |
 
 ## Voir aussi
 

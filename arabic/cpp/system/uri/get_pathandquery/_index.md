@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Uri::get_PathAndQuery"
+title: "System::Uri::get_PathAndQuery طريقة"
 linktitle: "get_PathAndQuery"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Uri::get_PathAndQuery. تُرجِع المسار المطلق ومكوّنات الاستعلام للـ URI الممثَّل بواسطة الكائن الحالي مفصولة بعلامة سؤال (?) في C++."
+description: "System::Uri::get_PathAndQuery طريقة. تُرجع المسار المطلق ومكوّنات الاستعلام للـ URI الممثلة بواسطة الكائن الحالي مفصولة بعلامة سؤال (?) في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system/uri/get_pathandquery/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/uri/get_pathandquery/
 ## Uri::get_PathAndQuery method
 
 
-يعيد مسارًا مطلقًا ومكوّنات الاستعلام لـ URI الممثَّل بواسطة الكائن الحالي مفصولًا بعلامة سؤال (؟).
+يرجع مسارًا مطلقًا ومكوّنات الاستعلام لـ URI الممثل بواسطة الكائن الحالي مفصولة بعلامة سؤال (؟).
 
 ```cpp
 String System::Uri::get_PathAndQuery() const

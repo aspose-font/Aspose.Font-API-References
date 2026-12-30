@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphId::GetHashCode طريقة"
-linktitle: "احصل على رمز التجزئة"
+title: "طريقة Aspose::Font::Glyphs::GlyphId::GetHashCode"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Glyphs::GlyphId::GetHashCode طريقة. تُرجع hashcode للعنصر في C++."
+description: "طريقة Aspose::Font::Glyphs::GlyphId::GetHashCode. تُرجع قيمة التجزئة للكائن في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font.glyphs/glyphid/gethashcode/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.glyphs/glyphid/gethashcode/
 ## GlyphId::GetHashCode method
 
 
-يرجع قيمة التجزئة (hashcode) للكائن.
+يعيد قيمة تجزئة (hashcode) للكائن.
 
 ```cpp
 int32_t Aspose::Font::Glyphs::GlyphId::GetHashCode() const override=0
@@ -19,7 +19,7 @@ int32_t Aspose::Font::Glyphs::GlyphId::GetHashCode() const override=0
 
 ### ReturnValue
 
-Hashcode للعنصر.
+قيمة التجزئة للكائن.
 
 ## انظر أيضًا
 

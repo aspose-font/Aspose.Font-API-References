@@ -1,8 +1,8 @@
 ---
-title: "System::IO::MemoryStream::get_Length طريقة"
+title: "طريقة System::IO::MemoryStream::get_Length"
 linktitle: "get_Length"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::MemoryStream::get_Length طريقة. تُرجِع طول الدفق بالبايتات في C++."
+description: "طريقة System::IO::MemoryStream::get_Length. تُرجع طول التدفق بالبايت في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.io/memorystream/get_length/

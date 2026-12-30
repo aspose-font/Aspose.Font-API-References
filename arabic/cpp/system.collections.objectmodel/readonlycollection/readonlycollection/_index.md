@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::ReadOnlyCollection::ReadOnlyCollection منشئ"
+title: "منشئ System::Collections::ObjectModel::ReadOnlyCollection::ReadOnlyCollection"
 linktitle: "ReadOnlyCollection"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::ReadOnlyCollection منشئ. يغلف مجموعة القراءة فقط حول مجموعة محددة في C++."
+description: "منشئ System::Collections::ObjectModel::ReadOnlyCollection::ReadOnlyCollection. يُغلف مجموعة للقراءة فقط حول مجموعة محددة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.objectmodel/readonlycollection/readonlycollection/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.objectmodel/readonlycollection/readonlycollectio
 ## ReadOnlyCollection::ReadOnlyCollection constructor
 
 
-يُغلف مجموعة للقراءة فقط حول مجموعة محددة.
+يلف مجموعة قراءة فقط حول مجموعة محددة.
 
 ```cpp
 System::Collections::ObjectModel::ReadOnlyCollection<T>::ReadOnlyCollection(const SharedPtr<Generic::IList<T>> &list)

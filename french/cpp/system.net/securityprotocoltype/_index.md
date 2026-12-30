@@ -2,15 +2,15 @@
 title: "Énumération System::Net::SecurityProtocolType"
 linktitle: "SecurityProtocolType"
 second_title: "Aspose.Font pour C++"
-description: "Énumération System::Net::SecurityProtocolType. Enumère les types de protocoles de sécurité en C++."
+description: "Énumération System::Net::SecurityProtocolType. Énumère les types de protocoles de sécurité en C++."
 type: docs
-weight: 4700
+weight: 4800
 url: /fr/cpp/system.net/securityprotocoltype/
 ---
 ## SecurityProtocolType enum
 
 
-Énumère les types de protocoles de sécurité.
+Énumère les types de protocole de sécurité.
 
 ```cpp
 enum class SecurityProtocolType

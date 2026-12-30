@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_Gray метод"
 linktitle: "get_Gray"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Color::get_Gray метод. Возвращает цвет, ARGB значение которого в шестнадцатеричной нотации #FF808080 в C++."
+description: "System::Drawing::Color::get_Gray метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FF808080 в C++."
 type: docs
 weight: 7200
 url: /ru/cpp/system.drawing/color/get_gray/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Gray()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/cspkeycontainerinfo/get_uniquekeyconta
 ## CspKeyContainerInfo::get_UniqueKeyContainerName method
 
 
-Ruft einen eindeutigen Behälternamen ab.
+Liefert einen eindeutigen Container-Namen.
 
 ```cpp
 String System::Security::Cryptography::CspKeyContainerInfo::get_UniqueKeyContainerName() const

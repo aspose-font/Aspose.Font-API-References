@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Char::IsUpper"
+title: "System::Char::IsUpper طريقة"
 linktitle: "IsUpper"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Char::IsUpper. تحدد ما إذا كان الحرف المحدد مصنفًا كحرف كبير في C++."
+description: "System::Char::IsUpper طريقة. يحدد ما إذا كان الحرف المحدد مصنفًا كحرف كبير في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system/char/isupper/
@@ -33,7 +33,7 @@ static bool System::Char::IsUpper(char_t c)
 ## Char::IsUpper(const char_t *, int) method
 
 
-يحدد ما إذا كان الحرف الموجود في الفهرس المحدد في المخزن المؤقت للحروف المحدد مصنّفًا كحرف كبير.
+يحدد ما إذا كان الحرف الموجود في الفهرس المحدد داخل المخزن المؤقت المحدد مصنّفًا كحرف كبير.
 
 ```cpp
 static bool System::Char::IsUpper(const char_t *str, int idx)
@@ -47,7 +47,7 @@ static bool System::Char::IsUpper(const char_t *str, int idx)
 
 ### ReturnValue
 
-صحيح إذا كان الحرف عند الفهرس المحدد حرفًا كبيرًا، وإلا - خطأ
+صحيح إذا كان الحرف في الفهرس المحدد حرفًا كبيرًا، وإلا - خطأ
 
 ## انظر أيضًا
 
@@ -57,7 +57,7 @@ static bool System::Char::IsUpper(const char_t *str, int idx)
 ## Char::IsUpper(const String\&, int) method
 
 
-يحدد ما إذا كان الحرف الموجود في الفهرس المحدد في السلسلة المحددة مصنّفًا كحرف كبير.
+يحدد ما إذا كان الحرف الموجود في الفهرس المحدد داخل السلسلة المحددة مصنّفًا كحرف كبير.
 
 ```cpp
 static bool System::Char::IsUpper(const String &str, int idx)
@@ -71,7 +71,7 @@ static bool System::Char::IsUpper(const String &str, int idx)
 
 ### ReturnValue
 
-صحيح إذا كان الحرف عند الفهرس المحدد حرفًا كبيرًا، وإلا - خطأ
+صحيح إذا كان الحرف في الفهرس المحدد حرفًا كبيرًا، وإلا - خطأ
 
 ## انظر أيضًا
 

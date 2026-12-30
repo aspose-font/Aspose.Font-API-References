@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfNameTable::GetNameById метод"
+title: "Aspose::Font::TtfTables::TtfNameTable::GetNameById method"
 linktitle: "GetNameById"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfNameTable::GetNameById метод. Возвращает имя по nameId, если найдено, иначе null в C++."
+description: "Aspose::Font::TtfTables::TtfNameTable::GetNameById method. Возвращает имя по nameId, если найдено, иначе null в C++."
 type: docs
 weight: 800
 url: /ru/cpp/aspose.font.ttftables/ttfnametable/getnamebyid/
@@ -23,7 +23,7 @@ System::String Aspose::Font::TtfTables::TtfNameTable::GetNameById(TtfNameTable::
 
 ### ReturnValue
 
-имя
+name
 
 ## См. также
 

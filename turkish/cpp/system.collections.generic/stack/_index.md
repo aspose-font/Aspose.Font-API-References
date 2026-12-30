@@ -1,10 +1,10 @@
 ---
 title: "System::Collections::Generic::Stack sınıfı"
 linktitle: "Stack"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::Stack sınıfı. C++'da Stack sınıfının ileri bildirimi."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::Stack sınıfı. C++'da Stack sınıfının ileri bildirim (forward declaration)."
 type: docs
-weight: 4600
+weight: 5100
 url: /tr/cpp/system.collections.generic/stack/
 ---
 ## Stack class
@@ -19,7 +19,7 @@ template<typename T>class Stack : public System::Collections::Generic::IEnumerab
 
 | Parametre | Açıklama |
 | --- | --- |
-| T | Eleman tipi. |
+| T | Öğe türü. |
 ## Nested classes
 
 * Class [Enumerator](./enumerator/)
@@ -27,20 +27,20 @@ template<typename T>class Stack : public System::Collections::Generic::IEnumerab
 
 | Yöntem | Açıklama |
 | --- | --- |
-| [AddRange](./addrange/)(IEnumerablePtr) | Öğeleri yığına ekler. |
-| virtual [Clear](./clear/)() | Yığından tüm öğeleri siler. |
+| [AddRange](./addrange/)(IEnumerablePtr) | Elemanları stack'e ekler. |
+| virtual [Clear](./clear/)() | Stack'ten tüm elemanları siler. |
 | virtual [Contains](./contains/)(const T\&) const | Belirli bir öğenin konteynerde bulunup bulunmadığını kontrol eder; karşılaştırma için == operatörünü kullanır. |
-| [data](./data/)() | Dahili veri yapısı erişicisi. |
-| [data](./data/)() const | Dahili veri yapısı erişicisi. |
-| virtual [get_Count](./get_count/)() const | Yığındaki öğe sayısını alır. |
-| [GetEnumerator](./getenumerator/)() override | Mevcut yığını yinelemek için bir enumerator alır. |
-| [Peek](./peek/)() | Yığının tepesindeki öğeyi alır, ancak yığında tutar. |
-| [Pop](./pop/)() | Yığının tepesindeki öğeyi alır. |
-| [Push](./push/)(const T\&) | Yığının tepesindeki öğeyi ekler. |
-| [Stack](./stack/)() | Boş bir yığın oluşturur. |
-| [Stack](./stack/)(int) | Boş bir yığın oluşturur. |
+| [data](./data/)() | İç veri yapısı erişicisi. |
+| [data](./data/)() const | İç veri yapısı erişicisi. |
+| virtual [get_Count](./get_count/)() const | Stack'teki eleman sayısını alır. |
+| [GetEnumerator](./getenumerator/)() override | Mevcut stack üzerinde yineleme yapmak için enumerator alır. |
+| [Peek](./peek/)() | Stack'in tepesindeki elemanı alır, ancak stack içinde tutar. |
+| [Pop](./pop/)() | Stack'in tepesindeki elemanı alır. |
+| [Push](./push/)(const T\&) | Stack'in tepesine eleman koyar. |
+| [Stack](./stack/)() | Boş bir stack oluşturur. |
+| [Stack](./stack/)(int) | Boş bir stack oluşturur. |
 | [Stack](./stack/)(IEnumerablePtr) | Kopya yapıcı. |
-| virtual [ToArray](./toarray/)() | Yığını diziye dönüştürür. |
+| virtual [ToArray](./toarray/)() | Stack'i diziye dönüştürür. |
 | [virtualizeBeginConstIterator](./virtualizebeginconstiterator/)() const override | Mevcut kapsayıcı için begin const yineleyicisinin uygulamasını alır. |
 | [virtualizeBeginIterator](./virtualizebeginiterator/)() override | Mevcut kapsayıcı için begin yineleyicisinin uygulamasını alır. |
 | [virtualizeEndConstIterator](./virtualizeendconstiterator/)() const override | Mevcut kapsayıcı için end const yineleyicisinin uygulamasını alır. |
@@ -49,10 +49,10 @@ template<typename T>class Stack : public System::Collections::Generic::IEnumerab
 
 | Typedef | Açıklama |
 | --- | --- |
-| [IEnumerablePtr](./ienumerableptr/) | Aynı türde öğeler içeren koleksiyon. |
-| [IEnumeratorPtr](./ienumeratorptr/) | [Enumerator](./enumerator/) türü. |
+| [IEnumerablePtr](./ienumerableptr/) | Aynı tipte elemanlar içeren koleksiyon. |
+| [IEnumeratorPtr](./ienumeratorptr/) | [Enumerator](./enumerator/) tipi. |
 | [stack_t](./stack_t/) | RTTI bilgisi. |
-| [ValueType](./valuetype/) | Değer türü. |
+| [ValueType](./valuetype/) | Değer tipi. |
 ## Açıklamalar
 
 
@@ -77,7 +77,7 @@ void PrintItems(const SmartPtr<IEnumerable<int>> &stack)
 
 int main()
 {
-  // Stack-class örneğini oluştur.
+  // Stack-sınıfı örneğini oluştur.
   auto stack = MakeObject<Stack<int>>();
 
   // Yığını doldur.
@@ -85,11 +85,11 @@ int main()
   stack->Push(2);
   stack->Push(3);
 
-  // Yığının son öğesini yazdır. Peek yöntemi, yığından bir öğeyi kaldırmaz.
+  // Yığının son öğesini yazdır. Peek yöntemi yığından bir öğe kaldırmaz.
   std::cout << stack->Peek() << std::endl;
   PrintItems(stack);
 
-  // Yığının son öğesini yazdır. Pop yöntemi, yığından bir öğeyi kaldırır.
+  // Yığının son öğesini yazdır. Pop yöntemi yığından bir öğe kaldırır.
   std::cout << stack->Pop() << std::endl;
   PrintItems(stack);
 

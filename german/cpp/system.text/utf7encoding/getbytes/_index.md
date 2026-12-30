@@ -2,7 +2,7 @@
 title: "System::Text::UTF7Encoding::GetBytes Methode"
 linktitle: "GetBytes"
 second_title: "Aspose.Font für C++"
-description: "System::Text::UTF7Encoding::GetBytes Methode. Gibt die Bytes zurück, die durch das Codieren eines Zeichenpuffers in C++ entstehen."
+description: "System::Text::UTF7Encoding::GetBytes Methode. Gibt die Bytes zurück, die durch das Kodieren eines Zeichenpuffers in C++ entstehen."
 type: docs
 weight: 500
 url: /de/cpp/system.text/utf7encoding/getbytes/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text/utf7encoding/getbytes/
 ## UTF7Encoding::GetBytes(ArrayPtr\<char_t\>) method
 
 
-Ermittelt die Bytes, die durch das Codieren eines Zeichenpuffers entstehen.
+Gibt die Bytes zurück, die durch das Kodieren eines Zeichenpuffers entstehen.
 
 ```cpp
 virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(ArrayPtr<char_t> chars)
@@ -19,7 +19,7 @@ virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(ArrayPtr<char_t> char
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| chars | ArrayPtr\<char_t\> | Zeichen zum Kodieren. |
+| chars | ArrayPtr\<char_t\> | Zu kodierende Zeichen. |
 
 ### ReturnValue
 
@@ -34,7 +34,7 @@ virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(ArrayPtr<char_t> char
 ## UTF7Encoding::GetBytes(ArrayPtr\<char_t\>, int, int, ArrayPtr\<uint8_t\>, int) method
 
 
-Ermittelt die Bytes, die durch das Codieren eines Zeichenpuffers entstehen.
+Gibt die Bytes zurück, die durch das Kodieren eines Zeichenpuffers entstehen.
 
 ```cpp
 int System::Text::UTF7Encoding::GetBytes(ArrayPtr<char_t> chars, int char_index, int char_count, ArrayPtr<uint8_t> bytes, int byte_index) override
@@ -43,11 +43,11 @@ int System::Text::UTF7Encoding::GetBytes(ArrayPtr<char_t> chars, int char_index,
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| chars | ArrayPtr\<char_t\> | Zeichen zum Kodieren. |
+| chars | ArrayPtr\<char_t\> | Zu kodierende Zeichen. |
 | char_index | int | Beginn des Zeichenabschnitts. |
 | char_count | int | Anzahl der zu konvertierenden Zeichen. |
-| bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) zum Ablegen von Zeichen. |
-| byte_index | int | Versatz des Ausgabepuffers. |
+| bytes | ArrayPtr\<uint8_t\> | Zum Einfügen von Zeichen in [Buffer](../../../system/buffer/). |
+| byte_index | int | Offset des Ausgabepuffers. |
 
 ### ReturnValue
 
@@ -62,7 +62,7 @@ Anzahl der geschriebenen Bytes.
 ## UTF7Encoding::GetBytes(ArrayPtr\<char_t\>, int, int) method
 
 
-Ermittelt die Bytes, die durch das Codieren eines Zeichenpuffers entstehen.
+Gibt die Bytes zurück, die durch das Kodieren eines Zeichenpuffers entstehen.
 
 ```cpp
 virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(ArrayPtr<char_t> chars, int index, int count)
@@ -71,9 +71,9 @@ virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(ArrayPtr<char_t> char
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| chars | ArrayPtr\<char_t\> | Zeichen zum Kodieren. |
+| chars | ArrayPtr\<char_t\> | Zu kodierende Zeichen. |
 | Index | int | Beginn des Zeichenabschnitts. |
-| count | int | Anzahl der zu konvertierenden Zeichen. |
+| Anzahl | int | Anzahl der zu konvertierenden Zeichen. |
 
 ### ReturnValue
 
@@ -88,7 +88,7 @@ virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(ArrayPtr<char_t> char
 ## UTF7Encoding::GetBytes(const char_t *, int, uint8_t *, int) method
 
 
-Ermittelt die Bytes, die durch das Codieren eines Zeichenpuffers entstehen.
+Gibt die Bytes zurück, die durch das Kodieren eines Zeichenpuffers entstehen.
 
 ```cpp
 int System::Text::UTF7Encoding::GetBytes(const char_t *chars, int char_count, uint8_t *bytes, int byte_count) override
@@ -97,10 +97,10 @@ int System::Text::UTF7Encoding::GetBytes(const char_t *chars, int char_count, ui
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| chars | const char_t * | Zeichen zum Kodieren. |
+| chars | const char_t * | Zu kodierende Zeichen. |
 | char_count | int | Anzahl der zu konvertierenden Zeichen. |
-| bytes | uint8_t * | [Buffer](../../../system/buffer/) zum Ablegen von Zeichen. |
-| byte_count | int | Größe des Ausgabepuffers. |
+| bytes | uint8_t * | Zum Einfügen von Zeichen in [Buffer](../../../system/buffer/). |
+| byte_count | int | Ausgabepuffergröße. |
 
 ### ReturnValue
 
@@ -114,7 +114,7 @@ Anzahl der geschriebenen Bytes.
 ## UTF7Encoding::GetBytes(const String\&) method
 
 
-Ermittelt die Bytes, die durch das Codieren eines Zeichenpuffers entstehen.
+Gibt die Bytes zurück, die durch das Kodieren eines Zeichenpuffers entstehen.
 
 ```cpp
 virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(const String &s)
@@ -139,7 +139,7 @@ virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(const String &s)
 ## UTF7Encoding::GetBytes(const String\&, int, int, ArrayPtr\<uint8_t\>, int) method
 
 
-Ermittelt die Bytes, die durch das Codieren eines Zeichenpuffers entstehen.
+Gibt die Bytes zurück, die durch das Kodieren eines Zeichenpuffers entstehen.
 
 ```cpp
 int System::Text::UTF7Encoding::GetBytes(const String &s, int char_index, int char_count, ArrayPtr<uint8_t> bytes, int byte_index) override
@@ -151,8 +151,8 @@ int System::Text::UTF7Encoding::GetBytes(const String &s, int char_index, int ch
 | s | const String\& | [String](../../../system/string/) zum Kodieren. |
 | char_index | int | Beginn des Zeichenabschnitts. |
 | char_count | int | Anzahl der zu konvertierenden Zeichen. |
-| bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) zum Ablegen von Zeichen. |
-| byte_index | int | Versatz des Ausgabepuffers. |
+| bytes | ArrayPtr\<uint8_t\> | Zum Einfügen von Zeichen in [Buffer](../../../system/buffer/). |
+| byte_index | int | Offset des Ausgabepuffers. |
 
 ### ReturnValue
 
@@ -168,7 +168,7 @@ Anzahl der geschriebenen Bytes.
 ## UTF7Encoding::GetBytes(const System::Details::ArrayView\<char_t\>\&, int, int) method
 
 
-Ermittelt die Bytes, die durch das Codieren eines Zeichenpuffers entstehen.
+Gibt die Bytes zurück, die durch das Kodieren eines Zeichenpuffers entstehen.
 
 ```cpp
 virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(const System::Details::ArrayView<char_t> &chars, int index, int count)
@@ -177,9 +177,9 @@ virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(const System::Details
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| chars | const System::Details::ArrayView\<char_t\>\& | Zeichen zum Kodieren. |
+| chars | const System::Details::ArrayView\<char_t\>\& | Zu kodierende Zeichen. |
 | Index | int | Beginn des Zeichenabschnitts. |
-| count | int | Anzahl der zu konvertierenden Zeichen. |
+| Anzahl | int | Anzahl der zu konvertierenden Zeichen. |
 
 ### ReturnValue
 
@@ -194,7 +194,7 @@ virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(const System::Details
 ## UTF7Encoding::GetBytes(const System::Details::StackArray\<char_t, N\>\&, int, int) method
 
 
-Ermittelt die Bytes, die durch das Codieren eines Zeichenpuffers entstehen.
+Gibt die Bytes zurück, die durch das Kodieren eines Zeichenpuffers entstehen.
 
 ```cpp
 template<std::size_t> ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(const System::Details::StackArray<char_t, N> &chars, int index, int count)
@@ -203,9 +203,9 @@ template<std::size_t> ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(const S
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| chars | const System::Details::StackArray\<char_t, N\>\& | Zeichen zum Kodieren. |
+| chars | const System::Details::StackArray\<char_t, N\>\& | Zu kodierende Zeichen. |
 | Index | int | Beginn des Zeichenabschnitts. |
-| count | int | Anzahl der zu konvertierenden Zeichen. |
+| Anzahl | int | Anzahl der zu konvertierenden Zeichen. |
 
 ### ReturnValue
 
@@ -220,7 +220,7 @@ template<std::size_t> ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(const S
 ## UTF7Encoding::GetBytes(System::Details::ArrayView\<char_t\>, int, int, System::Details::ArrayView\<uint8_t\>, int) method
 
 
-Ermittelt die Bytes, die durch das Codieren eines Zeichenpuffers entstehen.
+Gibt die Bytes zurück, die durch das Kodieren eines Zeichenpuffers entstehen.
 
 ```cpp
 virtual int System::Text::Encoding::GetBytes(System::Details::ArrayView<char_t> chars, int char_index, int char_count, System::Details::ArrayView<uint8_t> bytes, int byte_index)
@@ -229,11 +229,11 @@ virtual int System::Text::Encoding::GetBytes(System::Details::ArrayView<char_t> 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| chars | System::Details::ArrayView\<char_t\> | Zeichen zum Kodieren. |
+| chars | System::Details::ArrayView\<char_t\> | Zu kodierende Zeichen. |
 | char_index | int | Beginn des Zeichenabschnitts. |
 | char_count | int | Anzahl der zu konvertierenden Zeichen. |
-| bytes | System::Details::ArrayView\<uint8_t\> | [Buffer](../../../system/buffer/) zum Ablegen von Zeichen. |
-| byte_index | int | Versatz des Ausgabepuffers. |
+| bytes | System::Details::ArrayView\<uint8_t\> | Zum Einfügen von Zeichen in [Buffer](../../../system/buffer/). |
+| byte_index | int | Offset des Ausgabepuffers. |
 
 ### ReturnValue
 
@@ -247,7 +247,7 @@ Anzahl der geschriebenen Bytes.
 ## UTF7Encoding::GetBytes(System::Details::StackArray\<char_t, SC\>\&, int, int, System::Details::StackArray\<uint8_t, SB\>\&, int) method
 
 
-Ermittelt die Bytes, die durch das Codieren eines Zeichenpuffers entstehen.
+Gibt die Bytes zurück, die durch das Kodieren eines Zeichenpuffers entstehen.
 
 ```cpp
 template<std::size_t,std::size_t> int System::Text::Encoding::GetBytes(System::Details::StackArray<char_t, SC> &chars, int char_index, int char_count, System::Details::StackArray<uint8_t, SB> &bytes, int byte_index)
@@ -256,11 +256,11 @@ template<std::size_t,std::size_t> int System::Text::Encoding::GetBytes(System::D
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| chars | System::Details::StackArray\<char_t, SC\>\& | Zeichen zum Kodieren. |
+| chars | System::Details::StackArray\<char_t, SC\>\& | Zu kodierende Zeichen. |
 | char_index | int | Beginn des Zeichenabschnitts. |
 | char_count | int | Anzahl der zu konvertierenden Zeichen. |
-| bytes | System::Details::StackArray\<uint8_t, SB\>\& | [Buffer](../../../system/buffer/) zum Ablegen von Zeichen. |
-| byte_index | int | Versatz des Ausgabepuffers. |
+| bytes | System::Details::StackArray\<uint8_t, SB\>\& | Zum Einfügen von Zeichen in [Buffer](../../../system/buffer/). |
+| byte_index | int | Offset des Ausgabepuffers. |
 
 ### ReturnValue
 

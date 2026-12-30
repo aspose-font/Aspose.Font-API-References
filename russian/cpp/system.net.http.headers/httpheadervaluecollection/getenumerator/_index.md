@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::Http::Headers::HttpHeaderValueCollection::GetEnumerator"
+title: "System::Net::Http::Headers::HttpHeaderValueCollection::GetEnumerator метод"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Http::Headers::HttpHeaderValueCollection::GetEnumerator. Получает перечислитель в C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection::GetEnumerator метод. Получает перечислитель в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.net.http.headers/httpheadervaluecollection/getenumerator/
@@ -19,7 +19,7 @@ System::SharedPtr<Collections::Generic::IEnumerator<T>> System::Net::Http::Heade
 
 ### ReturnValue
 
-Указатель на недавно созданный объект перечислителя, который можно использовать для итерации по объекту интерфейса.
+Указатель на только что созданный объект перечислителя, который можно использовать для обхода интерфейсного объекта.
 
 ## См. также
 

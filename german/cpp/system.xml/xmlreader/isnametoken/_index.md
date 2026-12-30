@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::IsNameToken Methode"
 linktitle: "IsNameToken"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlReader::IsNameToken Methode. Gibt einen Wert zurück, der angibt, ob das Zeichenkettenargument ein gültiges XML-Name-Token in C++ ist."
+description: "System::Xml::XmlReader::IsNameToken Methode. Gibt einen Wert zurück, der angibt, ob das Zeichenkettenargument ein gültiges XML‑Namens‑Token in C++ ist."
 type: docs
 weight: 7900
 url: /de/cpp/system.xml/xmlreader/isnametoken/
@@ -19,7 +19,7 @@ static bool System::Xml::XmlReader::IsNameToken(const String &str)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| str | const String\& | Das zu validierende Name-Token. |
+| str | const String\& | Das zu validierende Namens‑Token. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "Metodo Reset di System::Globalization::TextElementEnumerator"
+title: "System::Globalization::TextElementEnumerator::Reset metodo"
 linktitle: "Reset"
 second_title: "Aspose.Font per C++"
-description: "Metodo Reset di System::Globalization::TextElementEnumerator. Imposta l'enumeratore nella posizione iniziale in C++."
+description: "System::Globalization::TextElementEnumerator::Reset method. Imposta l'enumeratore nella posizione iniziale in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.globalization/textelementenumerator/reset/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/textelementenumerator/reset/
 ## TextElementEnumerator::Reset method
 
 
-Imposta l'enumeratore alla posizione iniziale.
+Imposta l'enumeratore nella posizione iniziale.
 
 ```cpp
 void System::Globalization::TextElementEnumerator::Reset()

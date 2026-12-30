@@ -1,10 +1,10 @@
 ---
 title: "System::FileStreamPtr typedef"
 linktitle: "FileStreamPtr"
-second_title: "Aspose.Font için C++"
-description: "System::FileStreamPtr typedef. C++'da System::IO::FileStream sınıfının bir örneğine işaret eden akıllı gösterici için bir takma addır."
+second_title: "Aspose.Font C++ için"
+description: "System::FileStreamPtr typedef. C++'ta System::IO::FileStream sınıfının bir örneğine işaret eden akıllı gösterici için bir takma addır."
 type: docs
-weight: 11900
+weight: 13100
 url: /tr/cpp/system/filestreamptr/
 ---
 ## FileStreamPtr typedef

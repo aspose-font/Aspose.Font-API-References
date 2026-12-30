@@ -2,7 +2,7 @@
 title: "طريقة System::ExceptionWrapper::operator="
 linktitle: "operator="
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::ExceptionWrapper::operator= . عامل الإسناد في C++."
+description: "طريقة System::ExceptionWrapper::operator=. عامل الإسناد في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system/exceptionwrapper/operator=/
@@ -19,15 +19,14 @@ ExceptionWrapper & System::ExceptionWrapper<T>::operator=(const ExceptionWrapper
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| أخرى | const ExceptionWrapper\& | مثال آخر من فئة المغلف الذي يجب إسناده. |
+| أخرى | const ExceptionWrapper\& | مثال آخر من فئة المغلف يجب إسناده. |
 
 ### ReturnValue
 
-كائن بقيمة إسناد جديدة.
+مثال بقيمة إسناد جديدة.
 
 ## انظر أيضًا
 
-* Class [ExceptionWrapper](../)
 * Class [ExceptionWrapper](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,15 +42,14 @@ ExceptionWrapper & System::ExceptionWrapper<T>::operator=(ExceptionWrapper &&oth
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| أخرى | ExceptionWrapper\&& | مثال آخر من فئة المغلف الذي يجب نقله. |
+| أخرى | ExceptionWrapper\&& | مثال آخر من فئة المغلف يجب نقله. |
 
 ### ReturnValue
 
-كائن بقيمة نقل جديدة.
+مثال بقيمة نقل جديدة.
 
 ## انظر أيضًا
 
-* Class [ExceptionWrapper](../)
 * Class [ExceptionWrapper](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

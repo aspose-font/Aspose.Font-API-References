@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Text::StringBuilder::StringBuilder"
+title: "System::Text::StringBuilder::StringBuilder منشئ"
 linktitle: "StringBuilder"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Text::StringBuilder::StringBuilder. المنشئ في C++."
+description: "System::Text::StringBuilder::StringBuilder منشئ. المنشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.text/stringbuilder/stringbuilder/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/stringbuilder/stringbuilder/
 ## StringBuilder::StringBuilder() constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Text::StringBuilder::StringBuilder()
@@ -24,7 +24,7 @@ System::Text::StringBuilder::StringBuilder()
 ## StringBuilder::StringBuilder(const String\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Text::StringBuilder::StringBuilder(const String &str)
@@ -44,7 +44,7 @@ System::Text::StringBuilder::StringBuilder(const String &str)
 ## StringBuilder::StringBuilder(const String\&, int) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Text::StringBuilder::StringBuilder(const String &value, int capacity)
@@ -53,7 +53,7 @@ System::Text::StringBuilder::StringBuilder(const String &value, int capacity)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | القيمة الأولية. |
+| القيمة | const String\& | القيمة الأولية. |
 | السعة | int | سعة السلسلة الأولية. |
 
 ## انظر أيضًا
@@ -65,7 +65,7 @@ System::Text::StringBuilder::StringBuilder(const String &value, int capacity)
 ## StringBuilder::StringBuilder(const String\&, int, int, int) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Text::StringBuilder::StringBuilder(const String &value, int startIndex, int length, int capacity)
@@ -74,8 +74,8 @@ System::Text::StringBuilder::StringBuilder(const String &value, int startIndex, 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | القيمة الأولية. |
-| startIndex | int | فهرس بداية شريحة القيمة الأولية. |
+| القيمة | const String\& | القيمة الأولية. |
+| startIndex | int | [Index](../../../system/index/) فهرس بداية شريحة القيمة الأولية. |
 | الطول | int | طول شريحة القيمة الأولية. |
 | السعة | int | سعة السلسلة الأولية. |
 
@@ -88,7 +88,7 @@ System::Text::StringBuilder::StringBuilder(const String &value, int startIndex, 
 ## StringBuilder::StringBuilder(int) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Text::StringBuilder::StringBuilder(int capacity)

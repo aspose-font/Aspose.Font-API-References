@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::SendTo method"
+title: "System::Net::Sockets::Socket::SendTo метод"
 linktitle: "SendTo"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::Socket::SendTo method. Отправляет указанные данные в указанный конечный пункт в C++."
+description: "System::Net::Sockets::Socket::SendTo метод. Отправляет указанные данные в указанный конечный пункт в C++."
 type: docs
 weight: 4700
 url: /ru/cpp/system.net.sockets/socket/sendto/
@@ -19,7 +19,7 @@ int32_t System::Net::Sockets::Socket::SendTo(System::ArrayPtr<uint8_t> buffer, i
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Данные для отправки. |
+| буфер | System::ArrayPtr\<uint8_t\> | Данные для отправки. |
 | смещение | int32_t | Смещение в байтах в указанном массиве. |
 | size | int32_t | Количество байтов в указанном массиве, начиная с параметра 'offset'. |
 | socketFlags | SocketFlags | Поведение отправки. |
@@ -50,7 +50,7 @@ int32_t System::Net::Sockets::Socket::SendTo(System::ArrayPtr<uint8_t> buffer, i
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Данные для отправки. |
+| буфер | System::ArrayPtr\<uint8_t\> | Данные для отправки. |
 | size | int32_t | Количество байтов в указанном массиве. |
 | socketFlags | SocketFlags | Поведение отправки. |
 | remoteEP | System::SharedPtr\<EndPoint\> | Удалённая конечная точка. |
@@ -80,7 +80,7 @@ int32_t System::Net::Sockets::Socket::SendTo(System::ArrayPtr<uint8_t> buffer, S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Данные для отправки. |
+| буфер | System::ArrayPtr\<uint8_t\> | Данные для отправки. |
 | socketFlags | SocketFlags | Поведение отправки. |
 | remoteEP | System::SharedPtr\<EndPoint\> | Удалённая конечная точка. |
 
@@ -109,7 +109,7 @@ int32_t System::Net::Sockets::Socket::SendTo(System::ArrayPtr<uint8_t> buffer, S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Данные для отправки. |
+| буфер | System::ArrayPtr\<uint8_t\> | Данные для отправки. |
 | remoteEP | System::SharedPtr\<EndPoint\> | Удалённая конечная точка. |
 
 ### ReturnValue
@@ -136,7 +136,7 @@ int32_t System::Net::Sockets::Socket::SendTo(System::Details::ArrayView<uint8_t>
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Данные для отправки. |
+| буфер | System::Details::ArrayView\<uint8_t\> | Данные для отправки. |
 | смещение | int32_t | Смещение в байтах в указанном массиве. |
 | size | int32_t | Количество байтов в указанном массиве, начиная с параметра 'offset'. |
 | socketFlags | SocketFlags | Поведение отправки. |
@@ -166,7 +166,7 @@ int32_t System::Net::Sockets::Socket::SendTo(System::Details::ArrayView<uint8_t>
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Данные для отправки. |
+| буфер | System::Details::ArrayView\<uint8_t\> | Данные для отправки. |
 | size | int32_t | Количество байтов в указанном массиве. |
 | socketFlags | SocketFlags | Поведение отправки. |
 | remoteEP | System::SharedPtr\<EndPoint\> | Удалённая конечная точка. |
@@ -195,7 +195,7 @@ int32_t System::Net::Sockets::Socket::SendTo(System::Details::ArrayView<uint8_t>
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Данные для отправки. |
+| буфер | System::Details::ArrayView\<uint8_t\> | Данные для отправки. |
 | socketFlags | SocketFlags | Поведение отправки. |
 | remoteEP | System::SharedPtr\<EndPoint\> | Удалённая конечная точка. |
 
@@ -223,7 +223,7 @@ int32_t System::Net::Sockets::Socket::SendTo(System::Details::ArrayView<uint8_t>
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Данные для отправки. |
+| буфер | System::Details::ArrayView\<uint8_t\> | Данные для отправки. |
 | remoteEP | System::SharedPtr\<EndPoint\> | Удалённая конечная точка. |
 
 ### ReturnValue
@@ -249,7 +249,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::SendTo(System::Detai
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Данные для отправки. |
+| буфер | System::Details::StackArray\<uint8_t, N\>\& | Данные для отправки. |
 | смещение | int32_t | Смещение в байтах в указанном массиве. |
 | size | int32_t | Количество байтов в указанном массиве, начиная с параметра 'offset'. |
 | socketFlags | SocketFlags | Поведение отправки. |
@@ -279,7 +279,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::SendTo(System::Detai
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Данные для отправки. |
+| буфер | System::Details::StackArray\<uint8_t, N\>\& | Данные для отправки. |
 | size | int32_t | Количество байтов в указанном массиве. |
 | socketFlags | SocketFlags | Поведение отправки. |
 | remoteEP | System::SharedPtr\<EndPoint\> | Удалённая конечная точка. |
@@ -308,7 +308,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::SendTo(System::Detai
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Данные для отправки. |
+| буфер | System::Details::StackArray\<uint8_t, N\>\& | Данные для отправки. |
 | socketFlags | SocketFlags | Поведение отправки. |
 | remoteEP | System::SharedPtr\<EndPoint\> | Удалённая конечная точка. |
 
@@ -336,7 +336,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::SendTo(System::Detai
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Данные для отправки. |
+| буфер | System::Details::StackArray\<uint8_t, N\>\& | Данные для отправки. |
 | remoteEP | System::SharedPtr\<EndPoint\> | Удалённая конечная точка. |
 
 ### ReturnValue

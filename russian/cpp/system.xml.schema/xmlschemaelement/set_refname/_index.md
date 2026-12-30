@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaElement::set_RefName метод"
 linktitle: "set_RefName"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaElement::set_RefName метод. Устанавливает ссылочное имя элемента, объявленного в этой схеме (или в другой схеме, указанной указанным пространством имён) в C++."
+description: "System::Xml::Schema::XmlSchemaElement::set_RefName метод. Устанавливает имя ссылки на элемент, объявленный в этой схеме (или в другой схеме, указанной заданным пространством имён) в C++."
 type: docs
 weight: 2800
 url: /ru/cpp/system.xml.schema/xmlschemaelement/set_refname/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaelement/set_refname/
 ## XmlSchemaElement::set_RefName method
 
 
-Устанавливает ссылочное имя элемента, объявленного в этой схеме (или в другой схеме, указанной заданным пространством имён).
+Устанавливает ссылочное имя элемента, объявленного в этой схеме (или в другой схеме, указанной указанным пространством имён).
 
 ```cpp
 void System::Xml::Schema::XmlSchemaElement::set_RefName(const SharedPtr<XmlQualifiedName> &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaElement::set_RefName(const SharedPtr<XmlQuali
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlQualifiedName\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlQualifiedName\>\& | Значение для установки. |
 
 ## См. также
 

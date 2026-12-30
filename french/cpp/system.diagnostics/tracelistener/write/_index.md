@@ -1,6 +1,6 @@
 ---
 title: "System::Diagnostics::TraceListener::Write méthode"
-linktitle: "Write"
+linktitle: "Écrire"
 second_title: "Aspose.Font pour C++"
 description: "System::Diagnostics::TraceListener::Write méthode. Informations RTTI en C++."
 type: docs

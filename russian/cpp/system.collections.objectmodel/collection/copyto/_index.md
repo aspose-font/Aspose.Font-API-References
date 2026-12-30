@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::Collection::CopyTo метод"
+title: "Метод System::Collections::ObjectModel::Collection::CopyTo"
 linktitle: "CopyTo"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::ObjectModel::Collection::CopyTo метод. Копирует элементы коллекции в существующие элементы массива в C++."
+description: "Метод System::Collections::ObjectModel::Collection::CopyTo. Копирует элементы коллекции в существующие элементы массива в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.collections.objectmodel/collection/copyto/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpContent::ReadAsStream méthode"
+title: "System::Net::Http::HttpContent::ReadAsStream method"
 linktitle: "ReadAsStream"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Http::HttpContent::ReadAsStream. Sérialise le contenu et renvoie un flux en C++."
+description: "System::Net::Http::HttpContent::ReadAsStream method. Sérialise le contenu et retourne un flux en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.net.http/httpcontent/readasstream/

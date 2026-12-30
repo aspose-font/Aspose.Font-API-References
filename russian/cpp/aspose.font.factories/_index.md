@@ -4,7 +4,7 @@ linktitle: "Aspose::Font::Factories"
 second_title: "Aspose.Font для C++"
 description: "Как использовать пространство имён Aspose::Font::Factories в C++."
 type: docs
-weight: 700
+weight: 800
 url: /ru/cpp/aspose.font.factories/
 ---
 
@@ -14,4 +14,4 @@ url: /ru/cpp/aspose.font.factories/
 
 | Класс | Описание |
 | --- | --- |
-| [TextUtilsFactory](./textutilsfactory/) | Предоставляет функциональность для получения создателей объектов сервисов текста. |
+| [TextUtilsFactory](./textutilsfactory/) | Предоставляет функциональность для получения создателей объектов текстовых сервисов. |

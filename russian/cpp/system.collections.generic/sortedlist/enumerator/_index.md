@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::SortedList::Enumerator класс"
-linktitle: "Перечислитель"
+linktitle: "Enumerator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::SortedList::Enumerator класс. Класс‑перечислитель для обхода списка. Объекты этого класса должны выделяться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Collections::Generic::SortedList::Enumerator класс. Класс‑перечислитель для обхода списка. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа на стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/system.collections.generic/sortedlist/enumerator/
@@ -20,10 +20,10 @@ class Enumerator : public System::Collections::Generic::SimpleEnumerator<map_t, 
 
 | Метод | Описание |
 | --- | --- |
-| [Enumerator](./enumerator/)(const Ptr\&) | Создаёт перечислитель, проходящий по конкретному словарю. |
+| [Enumerator](./enumerator/)(const Ptr\&) | Создаёт перечислитель, проходящий конкретный словарь. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [EnumeratorType](./enumeratortype/) | [Enumerator](./) псевдоним типа. |
 ## См. также

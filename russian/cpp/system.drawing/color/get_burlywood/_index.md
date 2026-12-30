@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_BurlyWood метод"
 linktitle: "get_BurlyWood"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Color::get_BurlyWood метод. Возвращает цвет, ARGB значение которого в шестнадцатеричной нотации #FFDEB887 в C++."
+description: "System::Drawing::Color::get_BurlyWood метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FFDEB887 в C++."
 type: docs
 weight: 3400
 url: /ru/cpp/system.drawing/color/get_burlywood/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_BurlyWood()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

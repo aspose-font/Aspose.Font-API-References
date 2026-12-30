@@ -1,21 +1,25 @@
 ---
-title: "System::Security::Cryptography::DSASignatureDeformatter::SetKey méthode"
+title: "Méthode SetKey de System::Security::Cryptography::DSASignatureDeformatter"
 linktitle: "SetKey"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::DSASignatureDeformatter::SetKey méthode. NON IMPLEMENTÉE en C++."
+description: "Méthode SetKey de System::Security::Cryptography::DSASignatureDeformatter. Définit la clé à utiliser pour la vérification en C++."
 type: docs
-weight: 200
+weight: 300
 url: /fr/cpp/system.security.cryptography/dsasignaturedeformatter/setkey/
 ---
 ## DSASignatureDeformatter::SetKey method
 
 
-NON IMPLEMENTÉ.
+Définit la clé à utiliser pour la vérification.
 
 ```cpp
 void System::Security::Cryptography::DSASignatureDeformatter::SetKey(SharedPtr<AsymmetricAlgorithm> key) override
 ```
 
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| key | SharedPtr\<AsymmetricAlgorithm\> | [DSA](../../dsa/) algorithme qui contient la clé publique. |
 
 ## Voir aussi
 

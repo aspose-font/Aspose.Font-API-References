@@ -2,7 +2,7 @@
 title: "Metodo System::Xml::Schema::XmlSchemaComplexContentExtension::get_Particle"
 linktitle: "get_Particle"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaComplexContentExtension::get_Particle metodo. Restituisce una delle classi XmlSchemaGroupRef, XmlSchemaChoice, XmlSchemaAll o XmlSchemaSequence in C++."
+description: "Metodo System::Xml::Schema::XmlSchemaComplexContentExtension::get_Particle. Restituisce una delle classi XmlSchemaGroupRef, XmlSchemaChoice, XmlSchemaAll o XmlSchemaSequence in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.xml.schema/xmlschemacomplexcontentextension/get_particle/

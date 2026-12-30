@@ -2,7 +2,7 @@
 title: "Aspose::Font::Font::get_PostscriptNames طريقة"
 linktitle: "get_PostscriptNames"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Font::get_PostscriptNames طريقة. يحصل على أسماء الخط بوستسكريبت في C++."
+description: "Aspose::Font::Font::get_PostscriptNames طريقة. يحصل على أسماء Font postscript في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/aspose.font/font/get_postscriptnames/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/font/get_postscriptnames/
 ## Font::get_PostscriptNames method
 
 
-يحصل على أسماء الـ [Font](../) بوستسكريبت.
+يحصل على أسماء postscript [Font](../).
 
 ```cpp
 System::SharedPtr<MultiLanguageString> Aspose::Font::Font::get_PostscriptNames() override=0

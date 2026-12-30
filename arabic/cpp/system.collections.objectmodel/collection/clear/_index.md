@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Collections::ObjectModel::Collection::Clear"
-linktitle: "Clear"
+linktitle: "مسح"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Collections::ObjectModel::Collection::Clear. تحذف جميع العناصر في C++."
 type: docs

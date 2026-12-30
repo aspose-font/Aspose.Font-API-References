@@ -1,7 +1,7 @@
 ---
 title: "TtfFont.Style"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TtfFont. يحصل أو يضبط نمط الخط. هذه قيمة سلسلة خام يتم توفيرها بواسطة ملف الخط"
+description: "خاصية TtfFont. تحصل أو تعيّن نمط الخط. هذه قيمة سلسلة خام تُقدَّم من ملف الخط."
 type: docs
 weight: 140
 url: /ar/net/aspose.font.ttf/ttffont/style/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttf/ttffont/style/
 public override string Style { get; set; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfFont](../)
 * namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)

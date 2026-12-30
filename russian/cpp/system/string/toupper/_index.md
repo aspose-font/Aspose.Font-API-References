@@ -1,10 +1,10 @@
 ---
-title: "Метод System::String::ToUpper"
+title: "System::String::ToUpper метод"
 linktitle: "ToUpper"
 second_title: "Aspose.Font для C++"
-description: "Метод System::String::ToUpper. Преобразует все символы string'' в верхний регистр в C++."
+description: "System::String::ToUpper метод. Преобразует все символы строки в верхний регистр в C++."
 type: docs
-weight: 5400
+weight: 5500
 url: /ru/cpp/system/string/toupper/
 ---
 ## String::ToUpper() const method
@@ -24,13 +24,12 @@ String System::String::ToUpper() const
 ## См. также
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::ToUpper(const SharedPtr\<System::Globalization::CultureInfo\>\&) const method
 
 
-Преобразует все символы строки в верхний регистр, используя определённую культуру.
+Преобразует все символы строки в верхний регистр, используя конкретную культуру.
 
 ```cpp
 String System::String::ToUpper(const SharedPtr<System::Globalization::CultureInfo> &cultureInfo) const
@@ -47,7 +46,6 @@ String System::String::ToUpper(const SharedPtr<System::Globalization::CultureInf
 
 ## См. также
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [String](../)

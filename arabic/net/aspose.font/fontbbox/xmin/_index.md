@@ -14,7 +14,7 @@ url: /ar/net/aspose.font/fontbbox/xmin/
 public double XMin { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontBBox](../)
 * namespace [Aspose.Font](../../../aspose.font/)

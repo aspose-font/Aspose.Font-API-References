@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::get_Method-Methode"
+title: "System::Net::WebRequest::get_Method Methode"
 linktitle: "get_Method"
 second_title: "Aspose.Font für C++"
-description: "System::Net::WebRequest::get_Method-Methode. Gibt die HTTP-Methode in C++ zurück."
+description: "System::Net::WebRequest::get_Method Methode. Ermittelt die HTTP-Methode in C++."
 type: docs
 weight: 2000
 url: /de/cpp/system.net/webrequest/get_method/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/webrequest/get_method/
 ## WebRequest::get_Method method
 
 
-Liest die HTTP-Methode.
+Gibt die HTTP-Methode zurück.
 
 ```cpp
 virtual String System::Net::WebRequest::get_Method()=0
@@ -19,7 +19,7 @@ virtual String System::Net::WebRequest::get_Method()=0
 
 ### ReturnValue
 
-Die HTTP-Methode.
+Die HTTP‑Methode.
 
 ## Siehe auch
 

@@ -4,7 +4,7 @@ linktitle: "ZeroFreeGlobalAllocAnsi"
 second_title: "Aspose.Font per C++"
 description: "System::Runtime::InteropServices::Marshal::ZeroFreeGlobalAllocAnsi metodo. Libera il puntatore a stringa non gestita che è stato allocato usando il metodo SecureStringToGlobalAllocAnsi in C++."
 type: docs
-weight: 2100
+weight: 2400
 url: /it/cpp/system.runtime.interopservices/marshal/zerofreeglobalallocansi/
 ---
 ## Marshal::ZeroFreeGlobalAllocAnsi method

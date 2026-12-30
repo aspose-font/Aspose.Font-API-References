@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::TextureBrush::TranslateTransform méthode"
+title: "System::Drawing::TextureBrush::TranslateTransform method"
 linktitle: "TranslateTransform"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::TextureBrush::TranslateTransform méthode. Effectue la translation de la transformation géométrique locale selon les dimensions spécifiées dans l'ordre indiqué en C++."
+description: "Méthode System::Drawing::TextureBrush::TranslateTransform. Effectue la translation de la transformation géométrique locale selon les dimensions spécifiées dans l'ordre spécifié en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.drawing/texturebrush/translatetransform/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/texturebrush/translatetransform/
 ## TextureBrush::TranslateTransform method
 
 
-Déplace la transformation géométrique locale selon les dimensions spécifiées dans l'ordre spécifié.
+Déplace la transformation géométrique locale des dimensions spécifiées dans l'ordre spécifié.
 
 ```cpp
 void System::Drawing::TextureBrush::TranslateTransform(float dx, float dy, Drawing2D::MatrixOrder order=Drawing2D::MatrixOrder::Prepend)
@@ -19,8 +19,8 @@ void System::Drawing::TextureBrush::TranslateTransform(float dx, float dy, Drawi
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| dx | float | La valeur de translation en x |
-| dy | float | La valeur de translation en y |
+| dx | float | La valeur de la translation en x |
+| dy | float | La valeur de la translation en y |
 | ordre | Drawing2D::MatrixOrder | Spécifie l'ordre de l'opération |
 
 ## Voir aussi

@@ -1,8 +1,8 @@
 ---
 title: "System::IO::File::Encrypt-Methode"
-linktitle: "Encrypt"
+linktitle: "Verschlüsseln"
 second_title: "Aspose.Font für C++"
-description: "System::IO::File::Encrypt-Methode. NICHT IMPLEMENTIERT in C++."
+description: "System::IO::File::Encrypt-Methode. NICHT IN C++ IMPLEMENTIERT."
 type: docs
 weight: 900
 url: /de/cpp/system.io/file/encrypt/

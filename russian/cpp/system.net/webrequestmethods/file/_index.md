@@ -1,8 +1,8 @@
 ---
-title: "Класс System::Net::WebRequestMethods::File"
-linktitle: "Файл"
+title: "System::Net::WebRequestMethods::File класс"
+linktitle: "File"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Net::WebRequestMethods::File. Представляет строковые константы для загрузки и выгрузки файла в C++."
+description: "System::Net::WebRequestMethods::File class. Представляет строковые константы для загрузки и выгрузки файла в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net/webrequestmethods/file/

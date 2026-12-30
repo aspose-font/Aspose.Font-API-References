@@ -1,8 +1,8 @@
 ---
 title: "Méthode System::Xml::Schema::XmlSchemaSet::Reprocess"
-linktitle: "Reprocess"
+linktitle: "Reprocesser"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchemaSet::Reprocess. Reprocède un schéma de langage de définition XML Schema (XSD) qui existe déjà dans le XmlSchemaSet en C++."
+description: "Méthode System::Xml::Schema::XmlSchemaSet::Reprocess. Reprocesser un schéma du langage de définition XML Schema (XSD) qui existe déjà dans le XmlSchemaSet en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.xml.schema/xmlschemaset/reprocess/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaset/reprocess/
 ## XmlSchemaSet::Reprocess method
 
 
-Reprocède un schéma de langage de définition XML [Schema](../../) (XSD) qui existe déjà dans le [XmlSchemaSet](../).
+Reprocesser un schéma du langage de définition [Schema](../../) XML (XSD) qui existe déjà dans le [XmlSchemaSet](../).
 
 ```cpp
 SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaSet::Reprocess(SharedPtr<XmlSchema> schema)
@@ -19,7 +19,7 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaSet::Reprocess(SharedPtr<XmlS
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| schéma | SharedPtr\<XmlSchema\> | Le schéma à retraiter. |
+| schéma | SharedPtr\<XmlSchema\> | Le schéma à reprocesser. |
 
 ### ReturnValue
 

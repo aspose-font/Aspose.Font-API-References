@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::RectangleF::get_Top"
 linktitle: "get_Top"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::RectangleF::get_Top. تُرجع إحداثي Y للحد العلوي للمستطيل الذي يمثله الكائن الحالي في C++."
+description: "طريقة System::Drawing::RectangleF::get_Top. تُرجع إحداثي Y للحافة العليا للمستطيل الممثَّل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.drawing/rectanglef/get_top/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/rectanglef/get_top/
 ## RectangleF::get_Top method
 
 
-يعيد إحداثي Y للحافة العلوية للمستطيل الممثل بواسطة الكائن الحالي.
+يعيد إحداثي Y للحافة العليا للمستطيل الممثل بواسطة الكائن الحالي.
 
 ```cpp
 float System::Drawing::RectangleF::get_Top() const

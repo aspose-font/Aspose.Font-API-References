@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_familyname/
 ## TopDictDataProvider::get_FamilyName method
 
 
-Obtient/Définit FamilyName.
+Obtient/definit FamilyName.
 
 ```cpp
 System::String Aspose::Font::CffDataProviders::TopDictDataProvider::get_FamilyName()

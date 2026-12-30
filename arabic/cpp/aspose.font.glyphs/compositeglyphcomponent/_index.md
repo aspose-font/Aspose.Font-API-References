@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::CompositeGlyphComponent class"
+title: "فئة Aspose::Font::Glyphs::CompositeGlyphComponent"
 linktitle: "CompositeGlyphComponent"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Glyphs::CompositeGlyphComponent class. يمثل مكوّن glyph مركب (glyph مع مصفوفة وضع) في C++."
+description: "فئة Aspose::Font::Glyphs::CompositeGlyphComponent. تمثل مكوّن glyph مركّب (glyph مع مصفوفة وضع) في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.glyphs/compositeglyphcomponent/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.glyphs/compositeglyphcomponent/
 ## CompositeGlyphComponent class
 
 
-يمثل مكوّن حرف مركب (حرف مع مصفوفة وضع).
+يمثل مكوّنًا مركبًا للحرف (حرف مع مصفوفة وضع).
 
 ```cpp
 class CompositeGlyphComponent : public System::Object
@@ -20,9 +20,9 @@ class CompositeGlyphComponent : public System::Object
 
 | طريقة | الوصف |
 | --- | --- |
-| [CompareTo](./compareto/)(System::SharedPtr\<CompositeGlyphComponent\>) |  |
+| [CompareTo](./compareto/)(const System::SharedPtr\<CompositeGlyphComponent\>\&) |  |
 | [get_Glyph](./get_glyph/)() const | يحصل على glyph المكوّن. |
-| [get_Matrix](./get_matrix/)() const | يحصل على مصفوفة تحويل المكوّن. |
+| [get_Matrix](./get_matrix/)() const | يحصل على مصفوفة التحويل للمكوّن. |
 ## انظر أيضًا
 
 * Class [Object](../../system/object/)

@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_DispositionType Methode"
 linktitle: "set_DispositionType"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_DispositionType Methode. Legt einen Dispositionstyp in C++ fest."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_DispositionType Methode. Setzt einen Dispositionstyp in C++."
 type: docs
 weight: 1400
 url: /de/cpp/system.net.http.headers/contentdispositionheadervalue/set_dispositiontype/

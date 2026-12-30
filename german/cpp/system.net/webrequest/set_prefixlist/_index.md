@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::set_PrefixList-Methode"
+title: "System::Net::WebRequest::set_PrefixList Methode"
 linktitle: "set_PrefixList"
 second_title: "Aspose.Font für C++"
-description: "System::Net::WebRequest::set_PrefixList-Methode. Legt die Präfixliste in C++ fest."
+description: "System::Net::WebRequest::set_PrefixList Methode. Setzt die Präfixliste in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.net/webrequest/set_prefixlist/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/webrequest/set_prefixlist/
 ## WebRequest::set_PrefixList method
 
 
-Legt die Präfixliste fest.
+Setzt die Präfixliste.
 
 ```cpp
 static void System::Net::WebRequest::set_PrefixList(System::SharedPtr<Collections::Generic::List<System::SharedPtr<WebRequest::WebRequestPrefixElement>>> value)
@@ -19,7 +19,7 @@ static void System::Net::WebRequest::set_PrefixList(System::SharedPtr<Collection
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | System::SharedPtr\<Collections::Generic::List\<System::SharedPtr\<WebRequest::WebRequestPrefixElement\>\>\> | Die zu setzende Präfixliste. |
+| Wert | System::SharedPtr\<Collections::Generic::List\<System::SharedPtr\<WebRequest::WebRequestPrefixElement\>\>\> | Die Präfixliste zum Setzen. |
 
 ## Siehe auch
 

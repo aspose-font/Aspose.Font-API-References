@@ -2,7 +2,7 @@
 title: "Метод System::Collections::ObjectModel::Collection::RemoveAt"
 linktitle: "RemoveAt"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::ObjectModel::Collection::RemoveAt. Удаляет элемент в указанной позиции в C++."
+description: "Метод System::Collections::ObjectModel::Collection::RemoveAt. Удаляет элемент в определённой позиции в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.collections.objectmodel/collection/removeat/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.objectmodel/collection/removeat/
 ## Collection::RemoveAt method
 
 
-Удаляет элемент в указанной позиции.
+Удаляет элемент в определённой позиции.
 
 ```cpp
 void System::Collections::ObjectModel::Collection<T>::RemoveAt(int index) override
@@ -19,7 +19,7 @@ void System::Collections::ObjectModel::Collection<T>::RemoveAt(int index) overri
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Индекс, в котором удалить элемент. |
+| index | int | [Index](../../../system/index/) для удаления элемента. |
 
 ## См. также
 

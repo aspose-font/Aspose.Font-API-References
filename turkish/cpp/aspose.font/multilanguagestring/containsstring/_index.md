@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::MultiLanguageString::ContainsString metodu"
 linktitle: "ContainsString"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::MultiLanguageString::ContainsString metodu. Dize, tüm dil dizelerinde mevcutsa true döndürür."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::MultiLanguageString::ContainsString metodu. Dizenin C++'daki tüm dil dizelerinde mevcut olması durumunda true döndürür."
 type: docs
 weight: 300
 url: /tr/cpp/aspose.font/multilanguagestring/containsstring/
@@ -13,13 +13,13 @@ url: /tr/cpp/aspose.font/multilanguagestring/containsstring/
 Dize tüm dil dizeleri içinde mevcutsa true döndürür.
 
 ```cpp
-bool Aspose::Font::MultiLanguageString::ContainsString(System::String str)
+bool Aspose::Font::MultiLanguageString::ContainsString(const System::String &str)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| str | System::String | Kontrol edilecek dize. |
+| str | const System::String\& | Kontrol edilecek dize. |
 
 ### ReturnValue
 

@@ -25,6 +25,5 @@ static SharedPtr<Stopwatch> System::Diagnostics::Stopwatch::StartNew()
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stopwatch](../)
-* Class [Stopwatch](../)
 * Namespace [System::Diagnostics](../../)
 * Library [Aspose.Font for C++](../../../)

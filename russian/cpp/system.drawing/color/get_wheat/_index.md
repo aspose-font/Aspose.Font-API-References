@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/color/get_wheat/
 ## Color::get_Wheat method
 
 
-Возвращает цвет, ARGB‑значение которого в шестнадцатеричной нотации #FFF5DEB3.
+Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации равно #FFF5DEB3.
 
 ```cpp
 static Color System::Drawing::Color::get_Wheat()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Wheat()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

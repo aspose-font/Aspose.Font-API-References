@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::CryptoStream::get_CanSeek metodo"
 linktitle: "get_CanSeek"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::CryptoStream::get_CanSeek metodo. Verifica se il flusso è ricercabile in C++."
+description: "System::Security::Cryptography::CryptoStream::get_CanSeek metodo. Verifica se lo stream è ricercabile in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.security.cryptography/cryptostream/get_canseek/

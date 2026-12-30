@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ContentDispositionHeaderValue::Equals метод"
 linktitle: "Equals"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::Equals метод. Сравнивает объекты, используя семантику C# Object.Equals в C++."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::Equals метод. Сравнивает объекты, используя семантику C# Object.Equals, в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.net.http.headers/contentdispositionheadervalue/equals/
@@ -19,16 +19,15 @@ bool System::Net::Http::Headers::ContentDispositionHeaderValue::Equals(System::S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | System::SharedPtr\<Object\> | [Object](../../../system/object/) для сравнения с текущим объектом. |
+| obj | System::SharedPtr\<Object\> | [Object](../../../system/object/) для сравнения с текущим. |
 
 ### ReturnValue
 
-Истина, если объекты считаются равными, и ложь в противном случае.
+True, если объекты считаются равными, и false в противном случае.
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [ContentDispositionHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

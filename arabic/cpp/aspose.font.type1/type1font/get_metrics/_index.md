@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.type1/type1font/get_metrics/
 ## Type1Font::get_Metrics method
 
 
-يحصل على مقاييس [Font](../../../aspose.font/font/) .
+يحصل على مقاييس [Font](../../../aspose.font/font/)
 
 ```cpp
 System::SharedPtr<IFontMetrics> Aspose::Font::Type1::Type1Font::get_Metrics() override

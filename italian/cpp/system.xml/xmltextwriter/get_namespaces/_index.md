@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextWriter::get_Namespaces metodo"
+title: "Metodo System::Xml::XmlTextWriter::get_Namespaces"
 linktitle: "get_Namespaces"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlTextWriter::get_Namespaces metodo. Restituisce un valore che indica se abilitare il supporto dei namespace in C++."
+description: "Metodo System::Xml::XmlTextWriter::get_Namespaces. Restituisce un valore che indica se abilitare il supporto dei namespace in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.xml/xmltextwriter/get_namespaces/

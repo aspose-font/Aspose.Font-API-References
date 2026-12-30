@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_BurlyWood méthode"
-linktitle: "obtenir_BoisRobuste"
+linktitle: "get_BurlyWood"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_BurlyWood méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFDEB887 en C++."
 type: docs

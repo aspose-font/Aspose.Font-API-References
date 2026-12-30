@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Graphics::get_TextContrast"
+title: "System::Drawing::Graphics::get_TextContrast method"
 linktitle: "get_TextContrast"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Graphics::get_TextContrast. НЕ РЕАЛИЗОВАН в C++."
+description: "System::Drawing::Graphics::get_TextContrast method. НЕ РЕАЛИЗОВАНО в C++."
 type: docs
 weight: 5500
 url: /ru/cpp/system.drawing/graphics/get_textcontrast/

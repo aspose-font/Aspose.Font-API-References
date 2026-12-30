@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font/fontmetrics/gettypolinegap/
 ## FontMetrics::GetTypoLineGap method
 
 
-Restituisce lo spazio di linea per una dimensione specifica del [Font](../../font/).
+Restituisce lo spazio di interlinea per una dimensione specifica del [Font](../../font/).
 
 ```cpp
 double Aspose::Font::FontMetrics::GetTypoLineGap(double fontSize) override
@@ -19,11 +19,11 @@ double Aspose::Font::FontMetrics::GetTypoLineGap(double fontSize) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| fontSize | double | Dimensione del [Font](../../font/). |
+| fontSize | double | [Font](../../font/) dimensione. |
 
 ### ReturnValue
 
-Valore dello spazio di linea.
+Valore dello spazio di interlinea.
 
 ## Vedi anche
 

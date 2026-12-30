@@ -2,7 +2,7 @@
 title: "System::IO::BasicSTDIStreamWrapper::ThisTypeBaseTypesInfo typedef"
 linktitle: "ThisTypeBaseTypesInfo"
 second_title: "Aspose.Font für C++"
-description: "Wie verwendet man den System::IO::BasicSTDIStreamWrapper::ThisTypeBaseTypesInfo typedef der System::IO::BasicSTDIStreamWrapper Klasse in C++."
+description: "Wie man den System::IO::BasicSTDIStreamWrapper::ThisTypeBaseTypesInfo typedef der System::IO::BasicSTDIStreamWrapper Klasse in C++ verwendet."
 type: docs
 weight: 1200
 url: /de/cpp/system.io/basicstdistreamwrapper/thistypebasetypesinfo/
@@ -13,7 +13,7 @@ url: /de/cpp/system.io/basicstdistreamwrapper/thistypebasetypesinfo/
 
 
 ```cpp
-using System::IO::BasicSTDIStreamWrapper< T, typename >::ThisTypeBaseTypesInfo =  BaseTypesInfo<BaseType>
+using System::IO::BasicSTDIStreamWrapper< T, typename >::ThisTypeBaseTypesInfo = BaseTypesInfo<BaseType>
 ```
 
 ## Siehe auch

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlConvert::ToSByte метод"
 linktitle: "ToSByte"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlConvert::ToSByte метод. Преобразует String в эквивалент SByte в C++."
+description: "Метод System::Xml::XmlConvert::ToSByte. Преобразует String в эквивалент SByte в C++."
 type: docs
 weight: 2200
 url: /ru/cpp/system.xml/xmlconvert/tosbyte/

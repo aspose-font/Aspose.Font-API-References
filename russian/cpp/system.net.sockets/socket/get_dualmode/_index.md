@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.sockets/socket/get_dualmode/
 ## Socket::get_DualMode method
 
 
-Получает значение, указывающее, находится ли сокет в двойном режиме.
+Получает значение, указывающее, находится ли socket в двойном режиме.
 
 ```cpp
 bool System::Net::Sockets::Socket::get_DualMode()
@@ -19,7 +19,7 @@ bool System::Net::Sockets::Socket::get_DualMode()
 
 ### ReturnValue
 
-Значение указывает, находится ли сокет в двойном режиме.
+Значение, указывающее, находится ли сокет в двойном режиме.
 
 ## См. также
 

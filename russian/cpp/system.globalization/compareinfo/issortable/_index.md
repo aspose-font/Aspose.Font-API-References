@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/compareinfo/issortable/
 ## CompareInfo::IsSortable(char16_t) method
 
 
-Проверяет, может ли указанный символ быть отсортирован.
+Проверяет, можно ли сортировать указанный символ.
 
 ```cpp
 static bool System::Globalization::CompareInfo::IsSortable(char16_t ch)
@@ -19,11 +19,11 @@ static bool System::Globalization::CompareInfo::IsSortable(char16_t ch)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ch | char16_t | Юникод-символ. |
+| ch | char16_t | Символ Unicode. |
 
 ### ReturnValue
 
-Истина, если **ch** сортируемый; иначе ложь.
+True, если **ch** является сортируемым; иначе false.
 
 ## См. также
 
@@ -33,7 +33,7 @@ static bool System::Globalization::CompareInfo::IsSortable(char16_t ch)
 ## CompareInfo::IsSortable(const String\&) method
 
 
-Проверяет, может ли указанная строка быть отсортирована.
+Проверяет, можно ли сортировать указанную строку.
 
 ```cpp
 static bool System::Globalization::CompareInfo::IsSortable(const String &text)
@@ -42,11 +42,11 @@ static bool System::Globalization::CompareInfo::IsSortable(const String &text)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| текст | const String\& | Строка. |
+| text | const String\& | Строка. |
 
 ### ReturnValue
 
-Истина, если **text** не пустой и все символы в **text** сортируемы; иначе ложь.
+True, если **text** не пустой и все символы в **text** сортируемы; иначе false.
 
 ## См. также
 

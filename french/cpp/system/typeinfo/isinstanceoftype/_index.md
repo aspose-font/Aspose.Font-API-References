@@ -1,10 +1,10 @@
 ---
-title: "System::TypeInfo::IsInstanceOfType méthode"
+title: "Méthode System::TypeInfo::IsInstanceOfType"
 linktitle: "IsInstanceOfType"
 second_title: "Aspose.Font pour C++"
-description: "System::TypeInfo::IsInstanceOfType méthode. Détermine si l'objet spécifié est une instance du type actuel en C++."
+description: "Méthode System::TypeInfo::IsInstanceOfType. Détermine si l'objet spécifié est une instance du type actuel en C++."
 type: docs
-weight: 4500
+weight: 4800
 url: /fr/cpp/system/typeinfo/isinstanceoftype/
 ---
 ## TypeInfo::IsInstanceOfType method
@@ -23,7 +23,7 @@ bool System::TypeInfo::IsInstanceOfType(const SharedPtr<Object> &obj) const
 
 ### ReturnValue
 
-vrai si le type actuel se trouve dans la hiérarchie d'héritage de l'objet représenté par obj
+true si le type actuel se trouve dans la hiérarchie d'héritage de l'objet représenté par obj
 
 ## Voir aussi
 

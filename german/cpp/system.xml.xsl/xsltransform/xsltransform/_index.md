@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xsl/xsltransform/xsltransform/
 ## XslTransform::XslTransform constructor
 
 
-Initialisiert eine neue Instanz der [XslTransform](../)-Klasse.
+Initialisiert eine neue Instanz der [XslTransform](../) Klasse.
 
 ```cpp
 System::Xml::Xsl::XslTransform::XslTransform()

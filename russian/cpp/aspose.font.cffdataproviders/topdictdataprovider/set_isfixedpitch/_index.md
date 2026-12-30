@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_IsFixedPitch метод"
 linktitle: "set_IsFixedPitch"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_IsFixedPitch метод. Получает/устанавливает значение для поля isFixedPitch в C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_IsFixedPitch метод. Получает/устанавливает значение поля isFixedPitch в C++."
 type: docs
 weight: 3900
 url: /ru/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_isfixedpitch/

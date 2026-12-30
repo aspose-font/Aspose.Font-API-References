@@ -1,10 +1,10 @@
 ---
 title: "System::String::Trim метод"
-linktitle: "Trim"
+linktitle: "Обрезка"
 second_title: "Aspose.Font для C++"
 description: "System::String::Trim метод. Удаляет все пробельные символы как в начале, так и в конце строки в C++."
 type: docs
-weight: 5800
+weight: 5900
 url: /ru/cpp/system/string/trim/
 ---
 ## String::Trim() const method
@@ -23,7 +23,6 @@ String System::String::Trim() const
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -48,7 +47,6 @@ String System::String::Trim(char_t ch) const
 ## См. также
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Trim(const ArrayPtr\<char_t\>\&) const method
@@ -71,7 +69,6 @@ String System::String::Trim(const ArrayPtr<char_t> &anyOf) const
 
 ## См. также
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -96,7 +93,6 @@ String System::String::Trim(const String &anyOf) const
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

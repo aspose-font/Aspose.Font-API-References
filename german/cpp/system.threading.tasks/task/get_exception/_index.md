@@ -4,13 +4,13 @@ linktitle: "get_Exception"
 second_title: "Aspose.Font für C++"
 description: "System::Threading::Tasks::Task::get_Exception Methode. Gibt die ID für die Aufgabe in C++ zurück."
 type: docs
-weight: 1200
+weight: 1300
 url: /de/cpp/system.threading.tasks/task/get_exception/
 ---
 ## Task::get_Exception method
 
 
-Liefert die ID für die Aufgabe.
+Ruft die ID für die Aufgabe ab.
 
 ```cpp
 AggregateException System::Threading::Tasks::Task::get_Exception() const

@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/datetimeformatinfo/set_shortdatepattern/
 ## DateTimeFormatInfo::set_ShortDatePattern method
 
 
-Устанавливает шаблон короткой даты.
+Устанавливает короткий шаблон даты.
 
 ```cpp
 void System::Globalization::DateTimeFormatInfo::set_ShortDatePattern(const String &value)
@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_ShortDatePattern(const Strin
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Строка формата. |
+| value | const String\& | Строка формата. |
 
 ## См. также
 

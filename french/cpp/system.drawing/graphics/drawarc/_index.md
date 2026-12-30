@@ -22,10 +22,10 @@ void System::Drawing::Graphics::DrawArc(const SharedPtr<Pen> &pen, float x, floa
 | stylo | const SharedPtr\<Pen\>\& | Un stylo à utiliser lors du dessin de l'arc |
 | x | float | La coordonnée X du coin supérieur gauche du rectangle qui définit l'ellipse |
 | y | float | La coordonnée Y du coin supérieur gauche du rectangle qui définit l'ellipse |
-| width | float | La largeur du rectangle qui définit l'ellipse |
-| height | float | La hauteur du rectangle qui définit l'ellipse |
-| angleDépart | float | Angle en degrés mesuré dans le sens horaire depuis l'axe X jusqu'au point de départ de l'arc |
-| angleBalayage | float | Angle en degrés mesuré dans le sens horaire depuis le **startAngle** jusqu'au point final de l'arc |
+| largeur | float | La largeur du rectangle qui définit l'ellipse |
+| hauteur | float | La hauteur du rectangle qui définit l'ellipse |
+| startAngle | float | Angle en degrés mesuré dans le sens horaire depuis l'axe X jusqu'au point de départ de l'arc |
+| sweepAngle | float | Angle en degrés mesuré dans le sens horaire depuis le **startAngle** jusqu'au point final de l'arc |
 
 ## Voir aussi
 
@@ -49,10 +49,10 @@ void System::Drawing::Graphics::DrawArc(const SharedPtr<Pen> &pen, int32_t x, in
 | stylo | const SharedPtr\<Pen\>\& | Un stylo à utiliser lors du dessin de l'arc |
 | x | int32_t | La coordonnée X du coin supérieur gauche du rectangle qui définit l'ellipse |
 | y | int32_t | La coordonnée Y du coin supérieur gauche du rectangle qui définit l'ellipse |
-| width | int32_t | La largeur du rectangle qui définit l'ellipse |
-| height | int32_t | La hauteur du rectangle qui définit l'ellipse |
-| angleDépart | int32_t | Angle en degrés mesuré dans le sens horaire depuis l'axe X jusqu'au point de départ de l'arc |
-| angleBalayage | int32_t | Angle en degrés mesuré dans le sens horaire depuis le **startAngle** jusqu'au point final de l'arc |
+| largeur | int32_t | La largeur du rectangle qui définit l'ellipse |
+| hauteur | int32_t | La hauteur du rectangle qui définit l'ellipse |
+| startAngle | int32_t | Angle en degrés mesuré dans le sens horaire depuis l'axe X jusqu'au point de départ de l'arc |
+| sweepAngle | int32_t | Angle en degrés mesuré dans le sens horaire depuis le **startAngle** jusqu'au point final de l'arc |
 
 ## Voir aussi
 
@@ -75,8 +75,8 @@ void System::Drawing::Graphics::DrawArc(const SharedPtr<Pen> &pen, Rectangle rec
 | --- | --- | --- |
 | stylo | const SharedPtr\<Pen\>\& | Un stylo à utiliser lors du dessin de l'arc |
 | rect | Rectangle | Le rectangle qui définit l'ellipse |
-| angleDépart | float | Angle en degrés mesuré dans le sens horaire depuis l'axe X jusqu'au point de départ de l'arc |
-| angleBalayage | float | Angle en degrés mesuré dans le sens horaire depuis le **startAngle** jusqu'au point final de l'arc |
+| startAngle | float | Angle en degrés mesuré dans le sens horaire depuis l'axe X jusqu'au point de départ de l'arc |
+| sweepAngle | float | Angle en degrés mesuré dans le sens horaire depuis le **startAngle** jusqu'au point final de l'arc |
 
 ## Voir aussi
 
@@ -100,8 +100,8 @@ void System::Drawing::Graphics::DrawArc(const SharedPtr<Pen> &pen, RectangleF re
 | --- | --- | --- |
 | stylo | const SharedPtr\<Pen\>\& | Un stylo à utiliser lors du dessin de l'arc |
 | rect | RectangleF | Le rectangle qui définit l'ellipse |
-| angleDépart | float | Angle en degrés mesuré dans le sens horaire depuis l'axe X jusqu'au point de départ de l'arc |
-| angleBalayage | float | Angle en degrés mesuré dans le sens horaire depuis le **startAngle** jusqu'au point final de l'arc |
+| startAngle | float | Angle en degrés mesuré dans le sens horaire depuis l'axe X jusqu'au point de départ de l'arc |
+| sweepAngle | float | Angle en degrés mesuré dans le sens horaire depuis le **startAngle** jusqu'au point final de l'arc |
 
 ## Voir aussi
 

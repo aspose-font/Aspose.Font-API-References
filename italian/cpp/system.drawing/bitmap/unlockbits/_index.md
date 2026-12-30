@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Bitmap::UnlockBits metodo"
+title: "System::Drawing::Bitmap::UnlockBits method"
 linktitle: "UnlockBits"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Bitmap::UnlockBits metodo. Sblocca il bitmap specificato dalla memoria di sistema in C++."
+description: "System::Drawing::Bitmap::UnlockBits method. Sblocca il bitmap specificato dalla memoria di sistema in C++."
 type: docs
 weight: 2300
 url: /it/cpp/system.drawing/bitmap/unlockbits/

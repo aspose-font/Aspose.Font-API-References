@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::Globalization::JapaneseCalendar::GetLeapMonth"
+title: "System::Globalization::JapaneseCalendar::GetLeapMonth méthode"
 linktitle: "GetLeapMonth"
 second_title: "Aspose.Font pour C++"
 description: "System::Globalization::JapaneseCalendar::GetLeapMonth méthode. Obtient le mois intercalaire pour l'année spécifiée en C++."
@@ -19,7 +19,7 @@ virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| année | int | Année pour obtenir le mois intercalaire. |
+| année | int | Année pour laquelle obtenir le mois intercalaire. |
 
 ### ReturnValue
 
@@ -42,7 +42,7 @@ int System::Globalization::JapaneseCalendar::GetLeapMonth(int year, int era) con
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| année | int | Année pour obtenir le mois intercalaire. |
+| année | int | Année pour laquelle obtenir le mois intercalaire. |
 | ère | int | Ère. |
 
 ### ReturnValue

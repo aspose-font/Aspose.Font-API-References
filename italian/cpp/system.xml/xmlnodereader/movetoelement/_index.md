@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNodeReader::MoveToElement metodo"
 linktitle: "MoveToElement"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNodeReader::MoveToElement metodo. Si sposta all'elemento che contiene il nodo attributo corrente in C++."
+description: "System::Xml::XmlNodeReader::MoveToElement metodo. Si sposta sull'elemento che contiene il nodo attributo corrente in C++."
 type: docs
 weight: 2700
 url: /it/cpp/system.xml/xmlnodereader/movetoelement/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlnodereader/movetoelement/
 ## XmlNodeReader::MoveToElement method
 
 
-Si sposta sull'elemento che contiene il nodo attributo corrente.
+Sposta all'elemento che contiene il nodo attributo corrente.
 
 ```cpp
 bool System::Xml::XmlNodeReader::MoveToElement() override

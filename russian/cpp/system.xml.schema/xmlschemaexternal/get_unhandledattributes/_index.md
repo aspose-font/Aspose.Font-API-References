@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaExternal::get_UnhandledAttributes метод"
 linktitle: "get_UnhandledAttributes"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaExternal::get_UnhandledAttributes метод. Возвращает квалифицированные атрибуты, которые не принадлежат целевому пространству имен схемы в C++."
+description: "System::Xml::Schema::XmlSchemaExternal::get_UnhandledAttributes метод. Возвращает квалифицированные атрибуты, которые не принадлежат целевому пространству имён схемы в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml.schema/xmlschemaexternal/get_unhandledattributes/
@@ -19,7 +19,7 @@ ArrayPtr<SharedPtr<XmlAttribute>> System::Xml::Schema::XmlSchemaExternal::get_Un
 
 ### ReturnValue
 
-Квалифицированные атрибуты, принадлежащие другому целевому пространству имен.
+Квалифицированные атрибуты, принадлежащие другому целевому пространству имён.
 
 ## См. также
 

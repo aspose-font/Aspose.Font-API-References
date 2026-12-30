@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Ttf::TtfEncoding::UnicodeToGid-Methode"
+title: "Aspose::Font::Ttf::TtfEncoding::UnicodeToGid Methode"
 linktitle: "UnicodeToGid"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Ttf::TtfEncoding::UnicodeToGid-Methode. Dekodiert ein Unicode und gibt die Glyph-ID in C++ zurück."
+description: "Aspose::Font::Ttf::TtfEncoding::UnicodeToGid Methode. Dekodiert ein Unicode und gibt die Glyph-ID in C++ zurück."
 type: docs
 weight: 500
 url: /de/cpp/aspose.font.ttf/ttfencoding/unicodetogid/

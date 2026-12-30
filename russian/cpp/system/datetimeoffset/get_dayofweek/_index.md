@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::get_DayOfWeek метод"
+title: "Метод System::DateTimeOffset::get_DayOfWeek"
 linktitle: "get_DayOfWeek"
 second_title: "Aspose.Font для C++"
-description: "System::DateTimeOffset::get_DayOfWeek метод. Получает день недели текущего объекта в C++."
+description: "Метод System::DateTimeOffset::get_DayOfWeek. Возвращает день недели текущего объекта в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system/datetimeoffset/get_dayofweek/

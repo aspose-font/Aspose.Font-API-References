@@ -1,16 +1,16 @@
 ---
-title: "System::IsInfinity méthode"
-linktitle: "EstInfini"
+title: "Méthode System::IsInfinity"
+linktitle: "IsInfinity"
 second_title: "Aspose.Font pour C++"
-description: "System::IsInfinity méthode. Détermine si la valeur spécifiée représente l’infini en C++."
+description: "Méthode System::IsInfinity. Détermine si la valeur spécifiée représente l'infini en C++."
 type: docs
-weight: 22700
+weight: 24400
 url: /fr/cpp/system/isinfinity/
 ---
 ## System::IsInfinity method
 
 
-Détermine si la valeur spécifiée représente l’infini.
+Détermine si la valeur spécifiée représente l'infini.
 
 ```cpp
 template<typename T> bool System::IsInfinity(const T &value)
@@ -27,7 +27,7 @@ template<typename T> bool System::IsInfinity(const T &value)
 
 ### ReturnValue
 
-Vrai si **value** représente l’infini, sinon - false
+Vrai si **value** représente l'infini, sinon - faux
 
 ## Voir aussi
 

@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_PaleGoldenrod метод"
 linktitle: "get_PaleGoldenrod"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_PaleGoldenrod метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FFEEE8AA в C++."
+description: "System::Drawing::Pens::get_PaleGoldenrod метод. Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FFEEE8AA в C++."
 type: docs
 weight: 10300
 url: /ru/cpp/system.drawing/pens/get_palegoldenrod/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_palegoldenrod/
 ## Pens::get_PaleGoldenrod method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FFEEE8AA.
+Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FFEEE8AA.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_PaleGoldenrod()

@@ -2,7 +2,7 @@
 title: "طريقة System::IO::BasicSTDIOStreamWrapper::Flush"
 linktitle: "Flush"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::BasicSTDIOStreamWrapper::Flush. يمسح مخازن هذا التيار'' ويكتب جميع البيانات المخزنة مؤقتًا إلى التخزين الأساسي في C++."
+description: "طريقة System::IO::BasicSTDIOStreamWrapper::Flush. يفرغ مخازن هذا التدفق ويكتب جميع البيانات المخزنة مؤقتًا إلى التخزين الأساسي في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.io/basicstdiostreamwrapper/flush/

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::FileWebRequest::get_ContentType"
+title: "System::Net::FileWebRequest::get_ContentType метод"
 linktitle: "get_ContentType"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::FileWebRequest::get_ContentType. Получает MIME-тип запроса в C++."
+description: "System::Net::FileWebRequest::get_ContentType метод. Получает MIME‑тип запроса в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.net/filewebrequest/get_contenttype/

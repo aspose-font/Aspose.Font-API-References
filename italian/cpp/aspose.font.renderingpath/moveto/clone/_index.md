@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::RenderingPath::MoveTo::Clone metodo"
-linktitle: "Clona"
+linktitle: "Clone"
 second_title: "Aspose.Font per C++"
 description: "Aspose::Font::RenderingPath::MoveTo::Clone metodo. Crea un nuovo oggetto che è una copia dell'istanza corrente in C++."
 type: docs

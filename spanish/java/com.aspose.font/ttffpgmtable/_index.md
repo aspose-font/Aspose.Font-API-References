@@ -3,7 +3,7 @@ title: "TtfFpgmTable"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa la tabla fpgm del archivo de fuente TTF."
 type: docs
-weight: 96
+weight: 105
 url: /es/java/com.aspose.font/ttffpgmtable/
 ---
 **Inheritance:**
@@ -19,9 +19,9 @@ Representa la tabla "fpgm" del archivo de fuente TTF.
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getOffset()](#getOffset--) | Obtiene el desplazamiento desde el inicio de sfnt. |
+| [getOffset()](#getOffset--) | Obtiene el desplazamiento desde el comienzo de sfnt. |
 | [getProgram()](#getProgram--) | Obtiene el programa fpgm. |
-| [getTag()](#getTag--) | Obtiene la etiqueta de la tabla. |
+| [getTag()](#getTag--) | Obtiene la etiqueta de tabla. |
 | [getTtfTables()](#getTtfTables--) | Referencia al repositorio de tabla TTF. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -61,10 +61,10 @@ public long getOffset()
 ```
 
 
-Obtiene el desplazamiento desde el inicio de sfnt.
+Obtiene el desplazamiento desde el comienzo de sfnt.
 
 **Returns:**
-long - Desplazamiento desde el inicio de sfnt.
+long - Desplazamiento desde el comienzo de sfnt.
 ### getProgram() {#getProgram--}
 ```
 public byte[] getProgram()
@@ -81,10 +81,10 @@ public static String getTag()
 ```
 
 
-Obtiene la etiqueta de la tabla.
+Obtiene la etiqueta de tabla.
 
 **Returns:**
-java.lang.String - Etiqueta de tabla.
+java.lang.String - etiqueta de tabla.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()

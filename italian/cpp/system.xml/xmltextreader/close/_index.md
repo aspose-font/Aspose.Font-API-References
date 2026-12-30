@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextReader::Close metodo"
 linktitle: "Close"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlTextReader::Close metodo. Modifica XmlReader::get_ReadState a Closed in C++."
+description: "System::Xml::XmlTextReader::Close metodo. Modifica il XmlReader::get_ReadState a Closed in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.xml/xmltextreader/close/

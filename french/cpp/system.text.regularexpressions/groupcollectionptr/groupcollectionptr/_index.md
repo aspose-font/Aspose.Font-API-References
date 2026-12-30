@@ -1,8 +1,8 @@
 ---
-title: "constructeur System::Text::RegularExpressions::GroupCollectionPtr::GroupCollectionPtr"
+title: "System::Text::RegularExpressions::GroupCollectionPtr::GroupCollectionPtr constructeur"
 linktitle: "GroupCollectionPtr"
 second_title: "Aspose.Font pour C++"
-description: "constructeur System::Text::RegularExpressions::GroupCollectionPtr::GroupCollectionPtr. Constructeur de pointeur nul en C++."
+description: "System::Text::RegularExpressions::GroupCollectionPtr::GroupCollectionPtr constructeur. Constructeur de pointeur nul en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.text.regularexpressions/groupcollectionptr/groupcollectionptr/

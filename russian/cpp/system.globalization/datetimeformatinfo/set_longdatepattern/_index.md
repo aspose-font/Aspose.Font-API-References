@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/datetimeformatinfo/set_longdatepattern/
 ## DateTimeFormatInfo::set_LongDatePattern method
 
 
-Устанавливает шаблон длинной даты.
+Устанавливает длинный шаблон даты.
 
 ```cpp
 void System::Globalization::DateTimeFormatInfo::set_LongDatePattern(const String &value)
@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_LongDatePattern(const String
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Строка формата. |
+| value | const String\& | Строка формата. |
 
 ## См. также
 

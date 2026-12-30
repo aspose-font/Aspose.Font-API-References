@@ -10,7 +10,7 @@ url: /ar/cpp/system/char/islower/
 ## Char::IsLower(char_t) method
 
 
-يحدد ما إذا كان الحرف المحدد يُصنَّف كحرف صغير.
+يحدد ما إذا كان الحرف المحدد يُصنّف كحرف صغير.
 
 ```cpp
 static bool System::Char::IsLower(char_t c)
@@ -33,7 +33,7 @@ static bool System::Char::IsLower(char_t c)
 ## Char::IsLower(const char_t *, int) method
 
 
-يحدد ما إذا كان الحرف في الفهرس المحدد في المخزن المؤقت للحروف المحدد يُصنَّف كحرف صغير.
+يحدد ما إذا كان الحرف في الفهرس المحدد داخل مخزن الأحرف المحدد يُصنّف كحرف صغير.
 
 ```cpp
 static bool System::Char::IsLower(const char_t *str, int idx)
@@ -57,7 +57,7 @@ static bool System::Char::IsLower(const char_t *str, int idx)
 ## Char::IsLower(const String\&, int) method
 
 
-يحدد ما إذا كان الحرف في الفهرس المحدد في السلسلة المحددة يُصنَّف كحرف صغير.
+يحدد ما إذا كان الحرف في الفهرس المحدد داخل السلسلة المحددة يُصنّف كحرف صغير.
 
 ```cpp
 static bool System::Char::IsLower(const String &str, int idx)
@@ -66,7 +66,7 @@ static bool System::Char::IsLower(const String &str, int idx)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | const String\& | سلسلة نصية |
+| str | const String\& | سلسلة |
 | idx | int | فهرس يبدأ من الصفر في السلسلة المحددة للاختبار |
 
 ### ReturnValue

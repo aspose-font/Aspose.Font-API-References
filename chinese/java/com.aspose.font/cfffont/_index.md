@@ -1,6 +1,6 @@
 ---
 title: "CffFont"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示紧凑字体格式 CFF。"
 type: docs
 weight: 19
@@ -18,45 +18,46 @@ public class CffFont extends Font
 | 方法 | 描述 |
 | --- | --- |
 | [convert(FontType fontType)](#convert-com.aspose.font.FontType-) | 将 Font 转换为另一种格式。 |
+| [convert(FontType fontType, ConversionOptions options)](#convert-com.aspose.font.FontType-com.aspose.font.ConversionOptions-) | 使用指定的转换选项将字体转换为另一种格式。 |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAllGlyphIds()](#getAllGlyphIds--) | 返回 Font 中可用的所有字形 ID 的数组。 |
+| [getAllGlyphIds()](#getAllGlyphIds--) | 返回字体中所有可用的字形 ID 数组。 |
 | [getClass()](#getClass--) |  |
 | [getCommonFontsSettings()](#getCommonFontsSettings--) | 获取 CFF 字体的通用设置。 |
-| [getEncoding()](#getEncoding--) | 获取 Font 编码。 |
+| [getEncoding()](#getEncoding--) | 获取字体编码。 |
 | [getFontDefinition()](#getFontDefinition--) | 获取字体定义。 |
-| [getFontFamily()](#getFontFamily--) | 获取 Font 家族。 |
-| [getFontName()](#getFontName--) | 获取 Font 字体名称。 |
-| [getFontNames()](#getFontNames--) | 获取 Font 名称。 |
-| [getFontSaver()](#getFontSaver--) | 获取 Font 保存功能。 |
-| [getFontStyle()](#getFontStyle--) | 获取 Font 样式。 |
-| [getFontType()](#getFontType--) | 获取 Font 类型。 |
-| [getGlyphAccessor()](#getGlyphAccessor--) | Font 字形访问器。 |
+| [getFontFamily()](#getFontFamily--) | 获取字体族。 |
+| [getFontName()](#getFontName--) | 获取字体面名称。 |
+| [getFontNames()](#getFontNames--) | 获取字体名称。 |
+| [getFontSaver()](#getFontSaver--) | 获取字体保存功能。 |
+| [getFontStyle()](#getFontStyle--) | 获取字体样式。 |
+| [getFontType()](#getFontType--) | 获取字体类型。 |
+| [getGlyphAccessor()](#getGlyphAccessor--) | 字体字形访问器。 |
 | [getGlyphById(GlyphId id)](#getGlyphById-com.aspose.font.GlyphId-) | 根据字形 ID 返回字形。 |
 | [getGlyphById(String glyphName)](#getGlyphById-java.lang.String-) | 根据字形名称返回字形。 |
 | [getGlyphById(long id)](#getGlyphById-long-) | 根据字形 ID 返回字形。 |
 | [getGlyphIdType()](#getGlyphIdType--) | 获取字形 ID 类型规范。 |
 | [getGlyphsForText(String text)](#getGlyphsForText-java.lang.String-) | 获取文本的字形表示。 |
 | [getIndexDataProvider(CffIndexProviderType indexType)](#getIndexDataProvider-com.aspose.font.CffIndexProviderType-) | 获取指定 CFF INDEX 结构类型的提供程序。 |
-| [getMetrics()](#getMetrics--) | 获取 Font 度量。 |
+| [getMetrics()](#getMetrics--) | 获取字体度量。 |
 | [getNumGlyphs()](#getNumGlyphs--) | 获取字体中的字形数量。 |
 | [getPostscriptNames()](#getPostscriptNames--) | 获取 PostScript 字体名称。 |
-| [getStyle()](#getStyle--) | 获取 Font 样式。 |
+| [getStyle()](#getStyle--) | 获取字体样式。 |
 | [getTopDictDataProvider()](#getTopDictDataProvider--) |  |
 | [hashCode()](#hashCode--) |  |
 | [isCidKeyedFont()](#isCidKeyedFont--) | 获取指示字体为 cid-keyed 的值。 |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [open(FontDefinition fontDefinition)](#open-com.aspose.font.FontDefinition-) | 打开字体，使用 FontDefinition 对象。 |
+| [open(FontDefinition fontDefinition)](#open-com.aspose.font.FontDefinition-) | 使用 FontDefinition 对象打开字体。 |
 | [open(FontType fontType, byte[] fontData)](#open-com.aspose.font.FontType-byte---) | 打开字体，使用字体类型和字体数据字节数组。 |
 | [open(FontType fontType, StreamSource fontStreamSource)](#open-com.aspose.font.FontType-com.aspose.font.StreamSource-) | 打开字体，使用字体类型和流源。 |
 | [open(FontType fontType, String fileName)](#open-com.aspose.font.FontType-java.lang.String-) | 打开字体，使用字体类型和字体文件名。 |
 | [save(OutputStream stream)](#save-java.io.OutputStream-) | 将字体保存为原始格式。 |
 | [save(String fileName)](#save-java.lang.String-) | 将字体保存为原始格式。 |
-| [saveToFormat(OutputStream stream, FontSavingFormats outFormat)](#saveToFormat-java.io.OutputStream-com.aspose.font.FontSavingFormats-) | 将字体保存为指定格式。 |
+| [saveToFormat(OutputStream stream, FontSavingFormats outFormat)](#saveToFormat-java.io.OutputStream-com.aspose.font.FontSavingFormats-) | 将字体保存为指定的格式。 |
 | [setCommonFontsSettings(CffFontsSettings value)](#setCommonFontsSettings-com.aspose.font.CffFontsSettings-) | 指定 CFF 字体的通用设置。 |
-| [setFontFamily(String value)](#setFontFamily-java.lang.String-) | 字体族的设置器尚未实现。 |
-| [setFontName(String value)](#setFontName-java.lang.String-) | 字体面名称的设置器尚未实现。 |
-| [setStyle(String value)](#setStyle-java.lang.String-) | 样式的设置器尚未实现。 |
+| [setFontFamily(String value)](#setFontFamily-java.lang.String-) | 尚未实现 Font family 设置器。 |
+| [setFontName(String value)](#setFontName-java.lang.String-) | 尚未实现 Font face name 设置器。 |
+| [setStyle(String value)](#setStyle-java.lang.String-) | 尚未实现 Style 设置器。 |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -67,7 +68,7 @@ public Font convert(FontType fontType)
 ```
 
 
-将字体转换为其他格式。注意：目前仅支持 TTF 字体类型。
+将 Font 转换为其他格式。注意：目前仅支持 TTF Font 类型。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -76,6 +77,24 @@ public Font convert(FontType fontType)
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font converted into new format.
+### convert(FontType fontType, ConversionOptions options) {#convert-com.aspose.font.FontType-com.aspose.font.ConversionOptions-}
+```
+public FontConversionResult convert(FontType fontType, ConversionOptions options)
+```
+
+
+使用指定的转换选项将字体转换为另一种格式。
+
+注意：目前仅支持 TTF 和 CFF 字体类型。
+
+**Parameters:**
+| 参数 | 类型 | 描述 |
+| --- | --- | --- |
+| fontType | [FontType](../../com.aspose.font/fonttype) | 要转换成的字体格式类型。 |
+| options | [ConversionOptions](../../com.aspose.font/conversionoptions) | 控制转换过程的选项。 |
+
+**Returns:**
+[FontConversionResult](../../com.aspose.font/fontconversionresult) - A conversion result containing the converted font and additional conversion-specific information, if available.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)
@@ -97,7 +116,7 @@ public GlyphId[] getAllGlyphIds()
 ```
 
 
-返回字体中所有可用字形 ID 的数组。字形 ID 是字形的唯一编号，取决于字体类型。CFF 字体的字形 ID 可以是 ( GlyphStringId ) 类的实例或 ( GlyphUInt32Id ) 类的实例。
+返回 Font 中可用的所有字形 ID 的数组。字形 ID 是字形的唯一编号，取决于字体类型。CFF Font 的字形 ID 可以是 ( GlyphStringId ) 类的实例或 ( GlyphUInt32Id ) 类的实例。
 
 **Returns:**
 com.aspose.font.GlyphId[]
@@ -127,7 +146,7 @@ public IFontEncoding getEncoding()
 ```
 
 
-获取 Font 编码。
+获取字体编码。
 
 **Returns:**
 [IFontEncoding](../../com.aspose.font/ifontencoding) - Font encoding.
@@ -147,7 +166,7 @@ public String getFontFamily()
 ```
 
 
-获取 Font 家族。
+获取字体族。
 
 **Returns:**
 java.lang.String - 字体族。
@@ -157,7 +176,7 @@ public String getFontName()
 ```
 
 
-获取 Font 字体名称。
+获取字体面名称。
 
 **Returns:**
 java.lang.String - 字体面名称。
@@ -167,7 +186,7 @@ public MultiLanguageString getFontNames()
 ```
 
 
-获取 Font 名称。
+获取字体名称。
 
 **Returns:**
 [MultiLanguageString](../../com.aspose.font/multilanguagestring) - Font names.
@@ -177,7 +196,7 @@ public IFontSaver getFontSaver()
 ```
 
 
-获取 Font 保存功能。
+获取字体保存功能。
 
 **Returns:**
 [IFontSaver](../../com.aspose.font/ifontsaver) - Font save functionality.
@@ -187,7 +206,7 @@ public int getFontStyle()
 ```
 
 
-获取字体样式。这是一个在通用类型中计算并表示的值。
+获取字体样式。这是一个已计算并以通用类型表示的值。
 
 **Returns:**
 int - 字体样式。通常是 FontStyle 类常量标志值的组合或 0。
@@ -197,7 +216,7 @@ public FontType getFontType()
 ```
 
 
-获取字体类型。返回 FontType.CFF 值。
+获取 Font 类型。返回 FontType.CFF 值。
 
 **Returns:**
 [FontType](../../com.aspose.font/fonttype) - Font type.
@@ -217,7 +236,7 @@ public Glyph getGlyphById(GlyphId id)
 ```
 
 
-根据字形 ID 返回字形。字形 ID 是字形的唯一编号，取决于字体类型。CFF 字体的字形 ID 可以是 ( GlyphStringId ) 类的实例或 ( GlyphInt32Id ) 类的实例。
+根据字形 ID 返回字形。字形 ID 是字形的唯一编号，取决于字体类型。CFF Font 的字形 ID 可以是 ( GlyphStringId ) 类的实例或 ( GlyphInt32Id ) 类的实例。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -302,7 +321,7 @@ public IFontMetrics getMetrics()
 ```
 
 
-获取 Font 度量。
+获取字体度量。
 
 **Returns:**
 [IFontMetrics](../../com.aspose.font/ifontmetrics) - Font metrics.
@@ -332,7 +351,7 @@ public String getStyle()
 ```
 
 
-获取字体样式。这是字体文件提供的原始字符串值。
+获取字体样式。这是由字体文件提供的原始字符串值。
 
 **Returns:**
 java.lang.String - 字体样式。
@@ -365,7 +384,7 @@ public boolean isCidKeyedFont()
 获取指示字体为 cid-keyed 的值。
 
 **Returns:**
-boolean - 指示字体为 cid-keyed 的值。
+boolean - 指示 Font 为 cid-keyed 的值。
 ### notify() {#notify--}
 ```
 public final native void notify()
@@ -388,7 +407,7 @@ public static Font open(FontDefinition fontDefinition)
 ```
 
 
-打开字体，使用 FontDefinition 对象。
+使用 FontDefinition 对象打开字体。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -425,7 +444,7 @@ public static Font open(FontType fontType, StreamSource fontStreamSource)
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | fontType | [FontType](../../com.aspose.font/fonttype) | 字体类型。 |
-| fontStreamSource | [StreamSource](../../com.aspose.font/streamsource) | 字体的流来源。 |
+| fontStreamSource | [StreamSource](../../com.aspose.font/streamsource) | 字体的流源。 |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.
@@ -441,7 +460,7 @@ public static Font open(FontType fontType, String fileName)
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | fontType | [FontType](../../com.aspose.font/fonttype) | 字体类型。 |
-| 文件名 | java.lang.String | 字体文件名。 |
+| fileName | java.lang.String | 字体文件名。 |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.
@@ -466,7 +485,7 @@ public void save(OutputStream stream)
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | java.io.OutputStream | 用于保存字体的流。 |
+| stream | java.io.OutputStream | 用于保存字体的流。 |
 
 ### save(String fileName) {#save-java.lang.String-}
 ```
@@ -489,7 +508,7 @@ public void save(String fileName)
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 文件名 | java.lang.String | 用于保存字体的文件。 |
+| fileName | java.lang.String | 用于保存字体的文件。 |
 
 ### saveToFormat(OutputStream stream, FontSavingFormats outFormat) {#saveToFormat-java.io.OutputStream-com.aspose.font.FontSavingFormats-}
 ```
@@ -497,12 +516,12 @@ public void saveToFormat(OutputStream stream, FontSavingFormats outFormat)
 ```
 
 
-将字体保存为指定格式。
+将字体保存为指定的格式。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | java.io.OutputStream | 用于保存字体的流 |
+| stream | java.io.OutputStream | 用于保存字体的流 |
 | outFormat | [FontSavingFormats](../../com.aspose.font/fontsavingformats) | 期望的格式 |
 
 ### setCommonFontsSettings(CffFontsSettings value) {#setCommonFontsSettings-com.aspose.font.CffFontsSettings-}
@@ -524,7 +543,7 @@ public void setFontFamily(String value)
 ```
 
 
-字体族的设置器尚未实现。
+尚未实现 Font family 设置器。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -537,7 +556,7 @@ public void setFontName(String value)
 ```
 
 
-字体面名称的设置器尚未实现。
+尚未实现 Font face name 设置器。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -550,7 +569,7 @@ public void setStyle(String value)
 ```
 
 
-样式的设置器尚未实现。
+尚未实现 Style 设置器。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |

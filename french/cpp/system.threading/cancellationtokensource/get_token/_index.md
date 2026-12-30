@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading/cancellationtokensource/get_token/
 ## CancellationTokenSource::get_Token method
 
 
-Obtient le jeton d'annulation associé à cette source.
+Obtient le jeton d’annulation associé à cette source.
 
 ```cpp
 CancellationToken System::Threading::CancellationTokenSource::get_Token() const
@@ -23,7 +23,6 @@ Un jeton d'annulation qui peut être transmis aux opérations annulables.
 
 ## Voir aussi
 
-* Class [CancellationToken](../../cancellationtoken/)
 * Class [CancellationTokenSource](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

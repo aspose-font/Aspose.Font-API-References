@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::operator!= méthode"
+title: "Méthode System::Collections::Generic::operator!="
 linktitle: "operator!="
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::operator!= méthode. Compare deux paires clé-valeur en utilisant la sémantique inverse ''equals'' en C++."
+description: "Méthode System::Collections::Generic::operator!=. Compare deux paires clé-valeur en utilisant la sémantique inverse ''equals'' en C++."
 type: docs
-weight: 5300
+weight: 5800
 url: /fr/cpp/system.collections.generic/operator!=/
 ---
 ## System::Collections::Generic::operator!= method
@@ -29,7 +29,7 @@ template<typename TKey,typename TValue> bool System::Collections::Generic::opera
 
 ### ReturnValue
 
-Vrai si les deux clés et valeurs ne correspondent pas, faux sinon.
+Vrai si les clés et les valeurs ne correspondent pas, faux sinon.
 
 ## Voir aussi
 

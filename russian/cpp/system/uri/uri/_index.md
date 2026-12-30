@@ -2,7 +2,7 @@
 title: "System::Uri::Uri конструктор"
 linktitle: "Uri"
 second_title: "Aspose.Font для C++"
-description: "System::Uri::Uri constructor. Создаёт объект Uri из указанных базового и относительного URI в C++."
+description: "System::Uri::Uri конструктор. Создаёт объект Uri из указанных базовых и относительных URI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/uri/uri/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/uri/uri/
 ## Uri::Uri(const SharedPtr\<Uri\>\&, const SharedPtr\<Uri\>\&) constructor
 
 
-Создаёт объект [Uri](../) из указанного базового и относительного URI.
+Создаёт объект [Uri](../) из указанных базового и относительного URI.
 
 ```cpp
 System::Uri::Uri(const SharedPtr<Uri> &baseUri, const SharedPtr<Uri> &relativeUri)
@@ -26,13 +26,12 @@ System::Uri::Uri(const SharedPtr<Uri> &baseUri, const SharedPtr<Uri> &relativeUr
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Uri](../)
-* Class [Uri](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Uri::Uri(const SharedPtr\<Uri\>\&, const String\&) constructor
 
 
-Создаёт объект [Uri](../) из указанного базового и относительного URI.
+Создаёт объект [Uri](../) из указанных базового и относительного URI.
 
 ```cpp
 System::Uri::Uri(const SharedPtr<Uri> &baseUri, const String &relativeUri)
@@ -47,7 +46,6 @@ System::Uri::Uri(const SharedPtr<Uri> &baseUri, const String &relativeUri)
 ## См. также
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Uri](../)
 * Class [String](../../string/)
 * Class [Uri](../)
 * Namespace [System](../../)
@@ -55,7 +53,7 @@ System::Uri::Uri(const SharedPtr<Uri> &baseUri, const String &relativeUri)
 ## Uri::Uri(const SharedPtr\<Uri\>\&, const String\&, bool) constructor
 
 
-Создаёт объект [Uri](../) из указанного объекта [Uri](../), представляющего базовый URI, и строкового представления относительного URI; аргумент указывает, следует ли экранировать URI.
+Создаёт [Uri](../) объект из указанного [Uri](../) объекта, представляющего базовый URI, и строкового представления относительного URI; аргумент указывает, следует ли экранировать URI.
 
 ```cpp
 System::Uri::Uri(const SharedPtr<Uri> &baseUri, const String &relativeUri, bool dontEscape)
@@ -71,7 +69,6 @@ System::Uri::Uri(const SharedPtr<Uri> &baseUri, const String &relativeUri, bool 
 ## См. также
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Uri](../)
 * Class [String](../../string/)
 * Class [Uri](../)
 * Namespace [System](../../)
@@ -88,7 +85,7 @@ System::Uri::Uri(const String &uriString)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| uriString | const String\& | Строковый URI, который будет представлять создаваемый объект |
+| uriString | const String\& | Строка URI, которую должен представлять создаваемый объект |
 
 ## См. также
 
@@ -108,7 +105,7 @@ System::Uri::Uri(const String &uriString, bool dontEscape)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| uriString | const String\& | Строковый URI, который будет представлять создаваемый объект |
+| uriString | const String\& | Строка URI, которую должен представлять создаваемый объект |
 | dontEscape | bool | Указывает, следует ли не экранировать URI |
 
 ## См. также
@@ -120,7 +117,7 @@ System::Uri::Uri(const String &uriString, bool dontEscape)
 ## Uri::Uri(const String\&, UriKind) constructor
 
 
-Создаёт объект [Uri](../), представляющий указанный URI; аргумент указывает тип URI.
+Создаёт объект [Uri](../), представляющий указанный URI; аргумент задаёт тип URI.
 
 ```cpp
 System::Uri::Uri(const String &uriString, UriKind uriKind)
@@ -129,7 +126,7 @@ System::Uri::Uri(const String &uriString, UriKind uriKind)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| uriString | const String\& | Строковый URI, который будет представлять создаваемый объект |
+| uriString | const String\& | Строка URI, которую должен представлять создаваемый объект |
 | uriKind | UriKind | Указывает тип URI |
 
 ## См. также

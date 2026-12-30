@@ -1,16 +1,16 @@
 ---
-title: "System::Collections::IListImplValueType classe"
+title: "classe System::Collections::IListImplValueType"
 linktitle: "IListImplValueType"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::IListImplValueType classe. Stub che implementa l'interfaccia System::Collections::IList su un oggetto System::Collections::Generic::List. Implementazione per i tipi valore in C++."
+description: "classe System::Collections::IListImplValueType. Stub che implementa l'interfaccia System::Collections::IList su un oggetto System::Collections::Generic::List. Implementazione per i tipi valore in C++."
 type: docs
-weight: 1200
+weight: 1300
 url: /it/cpp/system.collections/ilistimplvaluetype/
 ---
 ## IListImplValueType class
 
 
-Stub che implementa l'interfaccia [System::Collections::IList](../ilist/) su un oggetto [System::Collections::Generic::List](../../system.collections.generic/list/) Implementazione per i tipi valore.
+Stub che implementa l'interfaccia [System::Collections::IList](../ilist/) su un oggetto [System::Collections::Generic::List](../../system.collections.generic/list/). Implementazione per i tipi valore.
 
 ```cpp
 template<typename T>class IListImplValueType : public virtual System::Collections::IList
@@ -22,14 +22,14 @@ template<typename T>class IListImplValueType : public virtual System::Collection
 | --- | --- |
 | [Add](./add/)(SharedPtr\<System::Object\>) override | Aggiunge un elemento alla fine della lista. |
 | [Clear](./clear/)() override | Elimina tutti gli elementi. |
-| [Contains](./contains/)(SharedPtr\<System::Object\>) const override | Verifica se l'elemento è presente nell'elenco. |
-| [get_Count](./get_count/)() const override | [ICollection.get_Count()](../icollection/get_count/) implementazione dei metodi Restituisce il numero di elementi nella collezione. |
-| [GetEnumerator](./getenumerator/)() override | [IEnumerable.GetEnumerator()](../ienumerable/getenumerator/) implementazione Restituisce un enumeratore che itera attraverso una collezione. |
-| [idx_get](./idx_get/)(int, int) const override | Restituisce l'elemento all'indice specificato. |
+| [Contains](./contains/)(SharedPtr\<System::Object\>) const override | Verifica se l'elemento è presente nella lista. |
+| [get_Count](./get_count/)() const override | implementazione del metodo [ICollection.get_Count()](../icollection/get_count/) Ottiene il numero di elementi nella collezione. |
+| [GetEnumerator](./getenumerator/)() override | implementazione di [IEnumerable.GetEnumerator()](../ienumerable/getenumerator/) Restituisce un enumeratore che itera attraverso una collezione. |
+| [idx_get](./idx_get/)(int, int) const override | Ottiene l'elemento all'indice specificato. |
 | [IListImplValueType](./ilistimplvaluetype/)(System::SharedPtr\<System::Collections::Generic::IList\<T\>\>) | Crea una nuova istanza di oggetto. |
 | [IndexOf](./indexof/)(System::SharedPtr\<System::Object\>) const override | Restituisce l'indice della prima occorrenza dell'elemento nel contenitore. |
-| [Insert](./insert/)(int, System::SharedPtr\<System::Object\>) override | Inserisce l'elemento nella posizione specificata, spostando gli altri elementi. |
-| [Remove](./remove/)(SharedPtr\<System::Object\>) override | Rimuove la prima istanza dell'elemento specifico dall'elenco. |
+| [Insert](./insert/)(int, System::SharedPtr\<System::Object\>) override | Inserisce un elemento nella posizione specificata, spostando gli altri elementi. |
+| [Remove](./remove/)(SharedPtr\<System::Object\>) override | Rimuove la prima istanza di un elemento specifico dalla lista. |
 | [RemoveAt](./removeat/)(int) override | Rimuove l'elemento alla posizione specificata. |
 ## Vedi anche
 

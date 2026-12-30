@@ -2,15 +2,15 @@
 title: "System::StringHashCompiletime Klasse"
 linktitle: "StringHashCompiletime"
 second_title: "Aspose.Font für C++"
-description: "System::StringHashCompiletime Klasse. Eine Hilfsklasse, die in C++ einen Hashwert aus einem c-String erzeugt."
+description: "System::StringHashCompiletime Klasse. Eine Hilfsklasse, die einen Hashwert aus einem C-String in C++ erzeugt."
 type: docs
-weight: 6000
+weight: 6900
 url: /de/cpp/system/stringhashcompiletime/
 ---
 ## StringHashCompiletime class
 
 
-Hilfsklasse, die einen Hashwert aus einem C‑String erzeugt.
+Eine Hilfsklasse, die einen Hashwert aus einem C‑String erzeugt.
 
 ```cpp
 template<unsigned>class StringHashCompiletime
@@ -24,7 +24,7 @@ template<unsigned>class StringHashCompiletime
 
 | Methode | Beschreibung |
 | --- | --- |
-| static [Hash](./hash/)(uint32_t\&, int, const char_t *) | Erzeugt einen Hashwert aus dem angegebenen c-String der angegebenen Länge. |
+| static [Hash](./hash/)(uint32_t\&, int, const char_t *) | Erzeugt einen Hashwert aus dem angegebenen C-String der angegebenen Länge. |
 
 ## Siehe auch
 

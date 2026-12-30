@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttf/ttffontmetrics/get_typolinegap/
 ## TtfFontMetrics::get_TypoLineGap method
 
 
-Gibt den TypoLineGap-Wert zurück.
+Liefert den TypoLineGap-Wert.
 
 ```cpp
 double Aspose::Font::Ttf::TtfFontMetrics::get_TypoLineGap() override

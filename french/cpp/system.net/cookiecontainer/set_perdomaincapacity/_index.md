@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieContainer::set_PerDomainCapacity méthode"
+title: "Méthode System::Net::CookieContainer::set_PerDomainCapacity"
 linktitle: "set_PerDomainCapacity"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::CookieContainer::set_PerDomainCapacity méthode. Définit la capacité de la collection par domaine en C++."
+description: "Méthode System::Net::CookieContainer::set_PerDomainCapacity. Définit la capacité de la collection par domaine en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.net/cookiecontainer/set_perdomaincapacity/

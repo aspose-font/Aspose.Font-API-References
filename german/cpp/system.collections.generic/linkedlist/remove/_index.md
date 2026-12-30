@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::Remove Methode"
+title: "System::Collections::Generic::LinkedList::Remove-Methode"
 linktitle: "Entfernen"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::LinkedList::Remove Methode. Entfernt den Knoten aus der Liste in C++."
+description: "System::Collections::Generic::LinkedList::Remove-Methode. Entfernt den Knoten aus der Liste in C++."
 type: docs
 weight: 2300
 url: /de/cpp/system.collections.generic/linkedlist/remove/
@@ -44,7 +44,7 @@ bool System::Collections::Generic::LinkedList<T>::Remove(const T &element) overr
 
 ### ReturnValue
 
-Wahr, wenn **element** gefunden und entfernt wurde, sonst falsch.
+Wahr, wenn **Element** gefunden und entfernt wurde, andernfalls falsch.
 
 ## Siehe auch
 

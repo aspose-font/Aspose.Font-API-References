@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::Task::Activate Methode"
+title: "System::Threading::Tasks::Task::Activate method"
 linktitle: "Activate"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::Task::Activate Methode. Aktiviert die Aufgabe zur Ausführung auf einem Scheduler in C++."
+description: "System::Threading::Tasks::Task::Activate method. Aktiviert die Aufgabe zur Ausführung auf einem Scheduler in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.threading.tasks/task/activate/

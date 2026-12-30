@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/linkedlist/const_iterator/
 ## const_iterator typedef
 
 
-Typ des konstanten Iterators.
+Konstanter Iterator-Typ.
 
 ```cpp
 typedef list_t::const_iterator System::Collections::Generic::LinkedList< T >::const_iterator

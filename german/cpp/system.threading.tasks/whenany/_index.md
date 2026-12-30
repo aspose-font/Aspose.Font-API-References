@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::WhenAny-Methode"
+title: "System::Threading::Tasks::WhenAny method"
 linktitle: "WhenAny"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::WhenAny-Methode. Erstellt eine Aufgabe, die abgeschlossen wird, sobald eine der bereitgestellten Aufgaben in C++ abgeschlossen ist."
+description: "System::Threading::Tasks::WhenAny-Methode. Erstellt einen Task, der abgeschlossen ist, sobald einer der übergebenen Tasks in C++ abgeschlossen ist."
 type: docs
 weight: 2800
 url: /de/cpp/system.threading.tasks/whenany/
@@ -10,7 +10,7 @@ url: /de/cpp/system.threading.tasks/whenany/
 ## System::Threading::Tasks::WhenAny(const ArrayPtr\<RTaskPtr\<TResult\>\>\&) method
 
 
-Erstellt eine Aufgabe, die abgeschlossen wird, sobald eine der bereitgestellten Aufgaben abgeschlossen ist.
+Erstellt einen Task, der abgeschlossen ist, sobald einer der übergebenen Tasks abgeschlossen ist.
 
 ```cpp
 template<typename TResult> RTaskPtr<RTaskPtr<TResult>> System::Threading::Tasks::WhenAny(const ArrayPtr<RTaskPtr<TResult>> &tasks)
@@ -23,11 +23,11 @@ template<typename TResult> RTaskPtr<RTaskPtr<TResult>> System::Threading::Tasks:
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Aufgaben | const ArrayPtr\<RTaskPtr\<TResult\>\>\& | Die Tasks, auf die für den Abschluss gewartet wird. |
+| Tasks | const ArrayPtr\<RTaskPtr\<TResult\>\>\& | Die Tasks, auf die gewartet wird, bis sie abgeschlossen sind. |
 
 ### ReturnValue
 
-Eine Aufgabe, die die zuerst abgeschlossene Aufgabe zurückgibt, wenn irgendeine Aufgabe abgeschlossen wird.
+Eine Aufgabe, die die zuerst abgeschlossene Aufgabe zurückgibt, wenn irgendeine Aufgabe abgeschlossen ist.
 
 ## Siehe auch
 
@@ -38,7 +38,7 @@ Eine Aufgabe, die die zuerst abgeschlossene Aufgabe zurückgibt, wenn irgendeine
 ## System::Threading::Tasks::WhenAny(const ArrayPtr\<TaskPtr\>\&) method
 
 
-Erstellt eine Aufgabe, die abgeschlossen wird, sobald eine der bereitgestellten Aufgaben abgeschlossen ist.
+Erstellt einen Task, der abgeschlossen ist, sobald einer der übergebenen Tasks abgeschlossen ist.
 
 ```cpp
 RTaskPtr<TaskPtr> System::Threading::Tasks::WhenAny(const ArrayPtr<TaskPtr> &tasks)
@@ -47,7 +47,7 @@ RTaskPtr<TaskPtr> System::Threading::Tasks::WhenAny(const ArrayPtr<TaskPtr> &tas
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Aufgaben | const ArrayPtr\<TaskPtr\>\& | Die Tasks, auf die für den Abschluss gewartet wird. |
+| Tasks | const ArrayPtr\<TaskPtr\>\& | Die Tasks, auf die gewartet wird, bis sie abgeschlossen sind. |
 
 ### ReturnValue
 
@@ -63,7 +63,7 @@ Eine Aufgabe, die den Abschluss einer der bereitgestellten Aufgaben darstellt.
 ## System::Threading::Tasks::WhenAny(const SharedPtr\<Collections::Generic::IEnumerable\<RTaskPtr\<TResult\>\>\>\&) method
 
 
-Erstellt eine Aufgabe, die abgeschlossen wird, sobald eine der bereitgestellten Aufgaben abgeschlossen ist.
+Erstellt einen Task, der abgeschlossen ist, sobald einer der übergebenen Tasks abgeschlossen ist.
 
 ```cpp
 template<typename TResult> RTaskPtr<RTaskPtr<TResult>> System::Threading::Tasks::WhenAny(const SharedPtr<Collections::Generic::IEnumerable<RTaskPtr<TResult>>> &tasks)
@@ -76,11 +76,11 @@ template<typename TResult> RTaskPtr<RTaskPtr<TResult>> System::Threading::Tasks:
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Aufgaben | const SharedPtr\<Collections::Generic::IEnumerable\<RTaskPtr\<TResult\>\>\>\& | Die Tasks, auf die für den Abschluss gewartet wird. |
+| Tasks | const SharedPtr\<Collections::Generic::IEnumerable\<RTaskPtr\<TResult\>\>\>\& | Die Tasks, auf die gewartet wird, bis sie abgeschlossen sind. |
 
 ### ReturnValue
 
-Eine Aufgabe, die die zuerst abgeschlossene Aufgabe zurückgibt, wenn irgendeine Aufgabe abgeschlossen wird.
+Eine Aufgabe, die die zuerst abgeschlossene Aufgabe zurückgibt, wenn irgendeine Aufgabe abgeschlossen ist.
 
 ## Siehe auch
 
@@ -92,7 +92,7 @@ Eine Aufgabe, die die zuerst abgeschlossene Aufgabe zurückgibt, wenn irgendeine
 ## System::Threading::Tasks::WhenAny(const SharedPtr\<Collections::Generic::IEnumerable\<TaskPtr\>\>\&) method
 
 
-Erstellt eine Aufgabe, die abgeschlossen wird, sobald eine der bereitgestellten Aufgaben abgeschlossen ist.
+Erstellt einen Task, der abgeschlossen ist, sobald einer der übergebenen Tasks abgeschlossen ist.
 
 ```cpp
 RTaskPtr<TaskPtr> System::Threading::Tasks::WhenAny(const SharedPtr<Collections::Generic::IEnumerable<TaskPtr>> &tasks)
@@ -101,7 +101,7 @@ RTaskPtr<TaskPtr> System::Threading::Tasks::WhenAny(const SharedPtr<Collections:
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Aufgaben | const SharedPtr\<Collections::Generic::IEnumerable\<TaskPtr\>\>\& | Die Tasks, auf die für den Abschluss gewartet wird. |
+| Tasks | const SharedPtr\<Collections::Generic::IEnumerable\<TaskPtr\>\>\& | Die Tasks, auf die gewartet wird, bis sie abgeschlossen sind. |
 
 ### ReturnValue
 

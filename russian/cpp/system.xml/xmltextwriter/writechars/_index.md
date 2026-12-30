@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmltextwriter/writechars/
 ## XmlTextWriter::WriteChars method
 
 
-Записывает текст буфер за буфером.
+Записывает текст по одному буферу за раз.
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteChars(ArrayPtr<char16_t> buffer, int32_t index, int32_t count) override
@@ -19,7 +19,7 @@ void System::Xml::XmlTextWriter::WriteChars(ArrayPtr<char16_t> buffer, int32_t i
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | ArrayPtr\<char16_t\> | Массив символов, содержащий текст для записи. |
+| буфер | ArrayPtr\<char16_t\> | Массив символов, содержащий текст для записи. |
 | индекс | int32_t | Позиция в буфере, указывающая начало текста для записи. |
 | count | int32_t | Количество символов для записи. |
 

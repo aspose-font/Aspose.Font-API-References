@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::WriteCharEntity метод"
 linktitle: "WriteCharEntity"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlTextWriter::WriteCharEntity метод. Принудительно генерирует символьную сущность для указанного значения Unicode‑символа в C++."
+description: "Метод System::Xml::XmlTextWriter::WriteCharEntity. Принудительно генерирует символьную сущность для указанного значения Unicode‑символа в C++."
 type: docs
 weight: 2200
 url: /ru/cpp/system.xml/xmltextwriter/writecharentity/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmltextwriter/writecharentity/
 ## XmlTextWriter::WriteCharEntity method
 
 
-Принудительно генерирует символьную сущность для указанного значения Unicode‑символа.
+Принудительно генерирует символьную сущность для указанного значения символа Unicode.
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteCharEntity(char16_t ch) override
@@ -19,7 +19,7 @@ void System::Xml::XmlTextWriter::WriteCharEntity(char16_t ch) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ch | char16_t | Unicode‑символ, для которого нужно сгенерировать символьную сущность. |
+| ch | char16_t | Unicode‑символ, для которого необходимо сгенерировать символьную сущность. |
 
 ## См. также
 

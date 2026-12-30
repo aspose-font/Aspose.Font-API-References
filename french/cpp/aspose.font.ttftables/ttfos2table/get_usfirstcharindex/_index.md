@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfOs2Table::get_USFirstCharIndex method"
+title: "Aspose::Font::TtfTables::TtfOs2Table::get_USFirstCharIndex méthode"
 linktitle: "get_USFirstCharIndex"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfOs2Table::get_USFirstCharIndex method. Obtient la valeur USFirstCharIndex en C++."
+description: "Aspose::Font::TtfTables::TtfOs2Table::get_USFirstCharIndex méthode. Obtient la valeur USFirstCharIndex en C++."
 type: docs
 weight: 1700
 url: /fr/cpp/aspose.font.ttftables/ttfos2table/get_usfirstcharindex/

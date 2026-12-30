@@ -1,8 +1,8 @@
 ---
-title: "classe System::Xml::XmlText"
+title: "System::Xml::XmlText class"
 linktitle: "XmlText"
 second_title: "Aspose.Font pour C++"
-description: "classe System::Xml::XmlText. Représente le contenu texte d'un élément ou d'un attribut en C++."
+description: "Classe System::Xml::XmlText. Représente le contenu texte d'un élément ou d'un attribut en C++."
 type: docs
 weight: 3800
 url: /fr/cpp/system.xml/xmltext/
@@ -27,7 +27,7 @@ class XmlText : public System::Xml::XmlCharacterData
 | [get_PreviousText](./get_previoustext/)() override | Renvoie le nœud texte qui précède immédiatement ce nœud. |
 | [get_Value](./get_value/)() override | Renvoie la valeur du nœud. |
 | [set_Value](./set_value/)(String) override | Définit la valeur du nœud. |
-| virtual [SplitText](./splittext/)(int32_t) | Divise le nœud en deux nœuds à l'offset spécifié, en conservant les deux dans l'arbre comme frères. |
+| virtual [SplitText](./splittext/)(int32_t) | Divise le nœud en deux nœuds à l'offset spécifié, en conservant les deux comme frères dans l'arbre. |
 | [WriteContentTo](./writecontentto/)(const SharedPtr\<XmlWriter\>\&) override | Enregistre tous les enfants du nœud dans le [XmlWriter](../xmlwriter/) spécifié. Les nœuds [XmlText](./) n'ont pas d'enfants, donc cette méthode n'a aucun effet. |
 | [WriteTo](./writeto/)(const SharedPtr\<XmlWriter\>\&) override | Enregistre le nœud dans le [XmlWriter](../xmlwriter/) spécifié. |
 ## Typedefs
@@ -39,7 +39,7 @@ class XmlText : public System::Xml::XmlCharacterData
 
 
 
-Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ## Voir aussi
 

@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::SymmetricAlgorithm::get_BlockSize méthode"
-linktitle: "obtenir_TailleBloc"
+linktitle: "get_BlockSize"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::SymmetricAlgorithm::get_BlockSize méthode. Obtient la taille du bloc de l'opération cryptographique en C++."
 type: docs

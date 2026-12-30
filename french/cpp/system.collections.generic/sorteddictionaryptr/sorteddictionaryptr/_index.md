@@ -33,7 +33,7 @@ System::Collections::Generic::SortedDictionaryPtr<T, V>::SortedDictionaryPtr(con
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| obj | const SharedPtr\<SortedDictionary\<T, V\>\>\& | [Dictionary](../../dictionary/) à pointer vers. |
+| obj | const SharedPtr\<SortedDictionary\<T, V\>\>\& | [Dictionary](../../dictionary/) pour pointer vers. |
 
 ## Voir aussi
 

@@ -1,10 +1,10 @@
 ---
-title: "System::String::Format метод"
-linktitle: "Формат"
+title: "Метод System::String::Format"
+linktitle: "Format"
 second_title: "Aspose.Font для C++"
-description: "System::String::Format метод. Форматирует строку в стиле C# в C++."
+description: "Метод System::String::Format. Форматирует строку в стиле C# в C++."
 type: docs
-weight: 6600
+weight: 6700
 url: /ru/cpp/system/string/format/
 ---
 ## String::Format(const SharedPtr\<IFormatProvider\>\&, const String\&, const Args\&...) method
@@ -29,7 +29,6 @@ template<class...> String System::String::Format(const SharedPtr<IFormatProvider
 
 ## См. также
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
 * Class [String](../)
@@ -57,7 +56,6 @@ template<class...> String System::String::Format(const String &format, const Arg
 ## См. также
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Format(const String\&, const System::ArrayPtr\<T\>\&) method
@@ -81,7 +79,6 @@ template<class T> String System::String::Format(const String &format, const Syst
 
 ## См. также
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -108,7 +105,6 @@ template<std::size_t,class...> String System::String::Format(std::nullptr_t, con
 ## См. также
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Format(std::nullptr_t, const String\&, const Args\&...) method
@@ -132,7 +128,6 @@ template<class...> String System::String::Format(std::nullptr_t, const String &f
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

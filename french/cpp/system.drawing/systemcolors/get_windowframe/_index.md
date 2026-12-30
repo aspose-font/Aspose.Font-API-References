@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::SystemColors::get_WindowFrame méthode"
-linktitle: "obtenir_WindowFrame"
+linktitle: "get_WindowFrame"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::SystemColors::get_WindowFrame méthode. Retourne un objet Color qui représente la couleur d'un cadre de fenêtre en C++."
 type: docs

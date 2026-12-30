@@ -19,7 +19,7 @@ void System::Collections::ObjectModel::Collection<T>::RemoveAt(int index) overri
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice da cui rimuovere l'elemento. |
+| index | int | [Index](../../../system/index/) per rimuovere l'elemento a. |
 
 ## Vedi anche
 

@@ -2,7 +2,7 @@
 title: "Aspose::Font::Sources::FontDefinition::get_FontType Methode"
 linktitle: "get_FontType"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Sources::FontDefinition::get_FontType Methode. Gibt den Font-Typ in C++ zurück."
+description: "Aspose::Font::Sources::FontDefinition::get_FontType Methode. Ruft den Font-Typ in C++ ab."
 type: docs
 weight: 500
 url: /de/cpp/aspose.font.sources/fontdefinition/get_fonttype/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.sources/fontdefinition/get_fonttype/
 ## FontDefinition::get_FontType method
 
 
-Gibt den [Font](../../../aspose.font/font/) Typ zurück.
+Ermittelt den [Font](../../../aspose.font/font/) Typ.
 
 ```cpp
 Aspose::Font::FontType Aspose::Font::Sources::FontDefinition::get_FontType() const

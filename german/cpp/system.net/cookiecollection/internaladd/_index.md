@@ -10,7 +10,7 @@ url: /de/cpp/system.net/cookiecollection/internaladd/
 ## CookieCollection::InternalAdd method
 
 
-Fügt das angegebene Cookie der Sammlung hinzu.
+Fügt das angegebene Cookie zur Sammlung hinzu.
 
 ```cpp
 int32_t System::Net::CookieCollection::InternalAdd(System::SharedPtr<Cookie> cookie, bool isStrict)
@@ -19,8 +19,8 @@ int32_t System::Net::CookieCollection::InternalAdd(System::SharedPtr<Cookie> coo
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Cookie | System::SharedPtr\<Cookie\> | Der Cookie, der hinzugefügt werden soll. |
-| isStrict | bool | True, wenn das angegebene Cookie das alte ersetzen muss, andernfalls false. |
+| Cookie | System::SharedPtr\<Cookie\> | Das Cookie zum Hinzufügen. |
+| isStrict | bool | Wahr, wenn das angegebene Cookie das alte ersetzen muss, andernfalls falsch. |
 
 ### ReturnValue
 

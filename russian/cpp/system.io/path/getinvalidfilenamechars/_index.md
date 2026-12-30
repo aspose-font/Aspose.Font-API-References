@@ -2,7 +2,7 @@
 title: "System::IO::Path::GetInvalidFileNameChars метод"
 linktitle: "GetInvalidFileNameChars"
 second_title: "Aspose.Font для C++"
-description: "System::IO::Path::GetInvalidFileNameChars метод. Возвращает массив, содержащий символы, которые не допускаются в именах файлов в C++."
+description: "System::IO::Path::GetInvalidFileNameChars метод. Возвращает массив, содержащий символы, недопустимые в именах файлов в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.io/path/getinvalidfilenamechars/

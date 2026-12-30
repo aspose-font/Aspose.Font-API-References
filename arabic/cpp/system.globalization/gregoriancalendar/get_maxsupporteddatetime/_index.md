@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::GregorianCalendar::get_MaxSupportedDateTime"
+title: "System::Globalization::GregorianCalendar::get_MaxSupportedDateTime طريقة"
 linktitle: "get_MaxSupportedDateTime"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::GregorianCalendar::get_MaxSupportedDateTime. الحد الأقصى للنقطة الزمنية التي يدعمها التقويم في C++."
+description: "System::Globalization::GregorianCalendar::get_MaxSupportedDateTime طريقة. الحد الأقصى للنقطة الزمنية التي يدعمها التقويم في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.globalization/gregoriancalendar/get_maxsupporteddatetime/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/gregoriancalendar/get_maxsupporteddatetime/
 ## GregorianCalendar::get_MaxSupportedDateTime method
 
 
-النقطة الزمنية القصوى التي يدعمها التقويم.
+أقصى نقطة زمنية يدعمها التقويم.
 
 ```cpp
 DateTime System::Globalization::GregorianCalendar::get_MaxSupportedDateTime() const override

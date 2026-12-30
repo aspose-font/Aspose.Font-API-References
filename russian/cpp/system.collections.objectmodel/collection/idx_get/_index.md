@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::ObjectModel::Collection::idx_get метод"
+title: "Метод System::Collections::ObjectModel::Collection::idx_get"
 linktitle: "idx_get"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Collections::ObjectModel::Collection::idx_get. Получает значение по указанному индексу в C++."
@@ -19,7 +19,7 @@ virtual T System::Collections::ObjectModel::Collection<T>::idx_get(int index) co
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Индекс, из которого получать значение. |
+| index | int | [Index](../../../system/index/) для получения значения. |
 
 ### ReturnValue
 

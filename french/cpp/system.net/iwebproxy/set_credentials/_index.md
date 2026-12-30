@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::IWebProxy::set_Credentials"
+title: "System::Net::IWebProxy::set_Credentials méthode"
 linktitle: "set_Credentials"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::IWebProxy::set_Credentials. Définit les informations d'identification pour l'authentification sur le serveur proxy en C++."
+description: "System::Net::IWebProxy::set_Credentials méthode. Définit les informations d'identification pour l'authentification sur le serveur proxy en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.net/iwebproxy/set_credentials/

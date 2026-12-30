@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::Xml::DataObject::get_Data méthode"
-linktitle: "obtenir_Données"
+linktitle: "get_Data"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode get_Data de la classe System::Security::Cryptography::Xml::DataObject en C++."
 type: docs

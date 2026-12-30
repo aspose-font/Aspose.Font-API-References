@@ -1,9 +1,9 @@
 ---
 title: "FileSystemStreamSource"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل مصدر تدفق يعتمد على نظام الملفات."
 type: docs
-weight: 31
+weight: 32
 url: /ar/java/com.aspose.font/filesystemstreamsource/
 ---
 **Inheritance:**
@@ -13,9 +13,9 @@ public class FileSystemStreamSource extends StreamSource
 ```
 
 يمثل مصدر تدفق يعتمد على نظام الملفات.
-## المنشئات
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
 | [FileSystemStreamSource(String fileName)](#FileSystemStreamSource-java.lang.String-) | يُهيئ كائن FileSystemStreamSource جديد. |
 ## الطرق
@@ -26,7 +26,7 @@ public class FileSystemStreamSource extends StreamSource
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getFileName()](#getFileName--) | يحصل على اسم الملف. |
-| [getFontStream()](#getFontStream--) | يعيد تدفق ملف الخط. |
+| [getFontStream()](#getFontStream--) | يرجع تدفق ملف الخط. |
 | [getOffset()](#getOffset--) | يحصل على الإزاحة داخل المصدر. |
 | [hashCode()](#hashCode--) |  |
 | [mustCloseAfterUse()](#mustCloseAfterUse--) | قد يمنع الورثة إغلاق الدفق. |
@@ -102,7 +102,7 @@ public InputStream getFontStream()
 ```
 
 
-يعيد تدفق ملف الخط. لا تنس إغلاق التدفق بعد الاستخدام.
+يرجع تدفق ملف الخط. لا تنس إغلاق التدفق بعد الاستخدام.
 
 **Returns:**
 java.io.InputStream - تدفق ملف الخط.
@@ -132,10 +132,10 @@ public boolean mustCloseAfterUse()
 ```
 
 
-قد يمنع الورثة إغلاق الدفق. يُعيد true إذا كان مصدر الدفق يرغب في إغلاق الدفق بعد الاستخدام. وإلا يُعيد false.
+قد يمنع الورثة إغلاق الدفق. يعيد true إذا كان مصدر الدفق يريد إغلاق الدفق بعد الاستخدام. وإلا يعيد false.
 
 **Returns:**
-boolean - True إذا كان مصدر الدفق يرغب في إغلاق الدفق بعد الاستخدام، وإلا false.
+boolean - True إذا كان مصدر الدفق يريد إغلاق الدفق بعد الاستخدام، وإلا false.
 ### notify() {#notify--}
 ```
 public final native void notify()

@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::List::BinarySearch metodu"
 linktitle: "BinarySearch"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::List::BinarySearch metodu. C++'de sıralı bir listede öğeyi arar."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::List::BinarySearch metodu. C++'da sıralı bir listede öğeyi arar."
 type: docs
 weight: 800
 url: /tr/cpp/system.collections.generic/list/binarysearch/
@@ -23,7 +23,7 @@ int System::Collections::Generic::List<T>::BinarySearch(const T &item) const
 
 ### ReturnValue
 
-Sıralı listedeki öğenin indeksi ya da en yakın indeksin tamamlayıcısı.
+[Index](../../../system/index/) of the item in sorted list or complement of closest index.
 
 ## Ayrıca Bakınız
 
@@ -43,11 +43,11 @@ int System::Collections::Generic::List<T>::BinarySearch(const T &item, const Sha
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | öğe | const T\& | Aranacak öğe. |
-| comparer | const SharedPtr\<System::Collections::Generic::IComparer\<T\>\>\& | [Comparer](../../comparer/) kullanmak için. |
+| comparer | const SharedPtr\<System::Collections::Generic::IComparer\<T\>\>\& | [Comparer](../../comparer/) kullanılacak. |
 
 ### ReturnValue
 
-Sıralı listedeki öğenin indeksi ya da en yakın indeksin tamamlayıcısı.
+[Index](../../../system/index/) of the item in sorted list or complement of closest index.
 
 ## Ayrıca Bakınız
 
@@ -68,14 +68,14 @@ int System::Collections::Generic::List<T>::BinarySearch(int index, int count, co
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Aralık başlangıcı. |
-| count | int | Aralık boyutu. |
+| index | int | [Range](../../../system/range/) başlangıcı. |
+| count | int | [Range](../../../system/range/) boyutu. |
 | öğe | const T\& | Aranacak öğe. |
-| comparer | const SharedPtr\<System::Collections::Generic::IComparer\<T\>\>\& | [Comparer](../../comparer/) kullanmak için. |
+| comparer | const SharedPtr\<System::Collections::Generic::IComparer\<T\>\>\& | [Comparer](../../comparer/) kullanılacak. |
 
 ### ReturnValue
 
-Sıralı listedeki öğenin indeksi ya da en yakın indeksin tamamlayıcısı.
+[Index](../../../system/index/) of the item in sorted list or complement of closest index.
 
 ## Ayrıca Bakınız
 

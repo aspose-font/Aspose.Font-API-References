@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::GroupCollection::AddGroup метод"
+title: "Метод System::Text::RegularExpressions::GroupCollection::AddGroup"
 linktitle: "AddGroup"
 second_title: "Aspose.Font для C++"
-description: "System::Text::RegularExpressions::GroupCollection::AddGroup метод. Добавляет группу в коллекцию в C++."
+description: "Метод System::Text::RegularExpressions::GroupCollection::AddGroup. Добавляет группу в коллекцию в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.text.regularexpressions/groupcollection/addgroup/
@@ -19,7 +19,7 @@ void System::Text::RegularExpressions::GroupCollection::AddGroup(const GroupPtr 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const GroupPtr\& | Элемент для добавления. |
+| item | const GroupPtr\& | Элемент для добавления. |
 
 ## См. также
 

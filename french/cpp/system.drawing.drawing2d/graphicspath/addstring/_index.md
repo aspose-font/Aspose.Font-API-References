@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::GraphicsPath::AddString méthode"
 linktitle: "AddString"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Drawing2D::GraphicsPath::AddString. Ajoute une chaîne de texte au chemin représenté par l'objet actuel en C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::AddString méthode. Ajoute une chaîne de texte au chemin représenté par l'objet actuel en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.drawing.drawing2d/graphicspath/addstring/
@@ -19,11 +19,11 @@ void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, con
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| texte | const String\& | Le texte à ajouter |
+| text | const String\& | Le texte à ajouter |
 | famille | const SharedPtr\<FontFamily\>\& | La famille de polices utilisée pour dessiner le texte |
 | style | int | Une valeur d'énumération [FontStyle](../../../system.drawing/fontstyle/) qui spécifie le style de police à utiliser |
 | emSize | float | La hauteur de la boîte carrée em qui encadre chaque caractère de la chaîne |
-| origine | Point | Spécifie l'emplacement où le texte commence |
+| origin | Point | Spécifie l'emplacement où le texte commence |
 | stringFormat | const SharedPtr\<StringFormat\>\& | Le format de la chaîne |
 
 ## Voir aussi
@@ -48,11 +48,11 @@ void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, con
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| texte | const String\& | Le texte à ajouter |
+| text | const String\& | Le texte à ajouter |
 | famille | const SharedPtr\<FontFamily\>\& | La famille de polices utilisée pour dessiner le texte |
 | style | int | Une valeur d'énumération [FontStyle](../../../system.drawing/fontstyle/) qui spécifie le style de police à utiliser |
 | emSize | float | La hauteur de la boîte carrée em qui encadre chaque caractère de la chaîne |
-| origine | PointF | Spécifie l'emplacement où le texte commence |
+| origin | PointF | Spécifie l'emplacement où le texte commence |
 | stringFormat | const SharedPtr\<StringFormat\>\& | Le format de la chaîne |
 
 ## Voir aussi
@@ -77,7 +77,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, con
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| texte | const String\& | Le texte à ajouter |
+| text | const String\& | Le texte à ajouter |
 | famille | const SharedPtr\<FontFamily\>\& | La famille de polices utilisée pour dessiner le texte |
 | style | int | Une valeur d'énumération [FontStyle](../../../system.drawing/fontstyle/) qui spécifie le style de police à utiliser |
 | emSize | float | La hauteur de la boîte carrée em qui encadre chaque caractère de la chaîne |
@@ -106,7 +106,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, con
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| texte | const String\& | Le texte à ajouter |
+| text | const String\& | Le texte à ajouter |
 | famille | const SharedPtr\<FontFamily\>\& | La famille de polices utilisée pour dessiner le texte |
 | style | int | Une valeur d'énumération [FontStyle](../../../system.drawing/fontstyle/) qui spécifie le style de police à utiliser |
 | emSize | float | La hauteur de la boîte carrée em qui encadre chaque caractère de la chaîne |

@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::Schema::XmlSchemaSimpleTypeList::get_BaseItemType"
 linktitle: "get_BaseItemType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaSimpleTypeList::get_BaseItemType. تُرجع XmlSchemaSimpleType الذي يمثل نوع عنصر simpleType بناءً على قيم XmlSchemaSimpleTypeList::get_ItemType و XmlSchemaSimpleTypeList::get_ItemTypeName للنوع البسيط في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaSimpleTypeList::get_BaseItemType. تُرجع XmlSchemaSimpleType التي تمثّل نوع عنصر simpleType استنادًا إلى قيم XmlSchemaSimpleTypeList::get_ItemType و XmlSchemaSimpleTypeList::get_ItemTypeName للنوع البسيط في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.schema/xmlschemasimpletypelist/get_baseitemtype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemasimpletypelist/get_baseitemtype/
 ## XmlSchemaSimpleTypeList::get_BaseItemType method
 
 
-تُرجع [XmlSchemaSimpleType](../../xmlschemasimpletype/) الذي يمثل نوع عنصر **simpleType** بناءً على قيم [XmlSchemaSimpleTypeList::get_ItemType](../get_itemtype/) و [XmlSchemaSimpleTypeList::get_ItemTypeName](../get_itemtypename/) للنوع البسيط.
+تُرجع [XmlSchemaSimpleType](../../xmlschemasimpletype/) التي تمثّل نوع العنصر **simpleType** استنادًا إلى قيم [XmlSchemaSimpleTypeList::get_ItemType](../get_itemtype/) و[XmlSchemaSimpleTypeList::get_ItemTypeName](../get_itemtypename/) للنوع البسيط.
 
 ```cpp
 SharedPtr<XmlSchemaSimpleType> System::Xml::Schema::XmlSchemaSimpleTypeList::get_BaseItemType()
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaSimpleType> System::Xml::Schema::XmlSchemaSimpleTypeList::get
 
 ### ReturnValue
 
-الـ [XmlSchemaSimpleType](../../xmlschemasimpletype/) الذي يمثل نوع عنصر **simpleType**.
+الـ[XmlSchemaSimpleType](../../xmlschemasimpletype/) التي تمثّل نوع العنصر **simpleType**.
 
 ## انظر أيضًا
 

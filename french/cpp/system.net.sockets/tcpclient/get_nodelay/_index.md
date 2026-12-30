@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpClient::get_NoDelay méthode"
+title: "Méthode System::Net::Sockets::TcpClient::get_NoDelay"
 linktitle: "get_NoDelay"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::TcpClient::get_NoDelay méthode. Obtient une valeur qui indique si l'instance actuelle utilise l'algorithme de Nagle en C++."
+description: "Méthode System::Net::Sockets::TcpClient::get_NoDelay. Obtient une valeur qui indique si l'instance actuelle utilise l'algorithme de Nagle en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.net.sockets/tcpclient/get_nodelay/

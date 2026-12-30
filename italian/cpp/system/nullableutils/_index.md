@@ -4,7 +4,7 @@ linktitle: "NullableUtils"
 second_title: "Aspose.Font per C++"
 description: "System::NullableUtils class. Rappresenta la classe statica C# System.Nullable (senza argomenti di tipo). Impossibile utilizzare il nome originale a causa dell'impossibilità di sovraccaricare i template di classe in C++. Supporta un tipo valore che può essere assegnato a null. Questa classe non può essere ereditata in C++."
 type: docs
-weight: 4700
+weight: 5300
 url: /it/cpp/system/nullableutils/
 ---
 ## NullableUtils class

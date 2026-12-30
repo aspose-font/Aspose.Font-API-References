@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebRequest::set_Headers метод"
 linktitle: "set_Headers"
 second_title: "Aspose.Font для C++"
-description: "System::Net::HttpWebRequest::set_Headers метод. Устанавливает коллекцию HTTP‑заголовков в C++."
+description: "System::Net::HttpWebRequest::set_Headers метод. Устанавливает коллекцию HTTP-заголовков в C++."
 type: docs
 weight: 4700
 url: /ru/cpp/system.net/httpwebrequest/set_headers/
@@ -19,7 +19,7 @@ void System::Net::HttpWebRequest::set_Headers(System::SharedPtr<WebHeaderCollect
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<WebHeaderCollection\> | Коллекция HTTP‑заголовков для установки. |
+| value | System::SharedPtr\<WebHeaderCollection\> | Коллекция HTTP-заголовков для установки. |
 
 ## См. также
 

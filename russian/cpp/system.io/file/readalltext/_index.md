@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::File::ReadAllText"
+title: "System::IO::File::ReadAllText метод"
 linktitle: "ReadAllText"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::File::ReadAllText. Считывает содержимое указанного текстового файла в один объект String, используя указанную кодировку символов, в C++."
+description: "System::IO::File::ReadAllText метод. Считывает содержимое указанного текстового файла в один объект String, используя указанную кодировку символов в C++."
 type: docs
 weight: 2500
 url: /ru/cpp/system.io/file/readalltext/
@@ -19,7 +19,7 @@ static String System::IO::File::ReadAllText(const String &path, const EncodingPt
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь к файлу, который нужно прочитать |
+| path | const String\& | Путь к файлу для чтения |
 | encoding | const EncodingPtr\& | Кодировка символов, которую следует использовать |
 
 ### ReturnValue

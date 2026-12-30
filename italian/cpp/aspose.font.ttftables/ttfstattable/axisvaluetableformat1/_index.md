@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat1 class"
+title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat1 classe"
 linktitle: "AxisValueTableFormat1"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat1 class. Rappresenta il formato 1 della tabella dei valori dell'asse in C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat1 classe. Rappresenta il formato della tabella dei valori dell'asse 1 in C++."
 type: docs
 weight: 1600
 url: /it/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat1/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat1/
 ## AxisValueTableFormat1 class
 
 
-Rappresenta il formato 1 della tabella dei valori dell'asse.
+Rappresenta il formato della tabella dei valori dell'asse 1.
 
 ```cpp
 class AxisValueTableFormat1 : public Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase

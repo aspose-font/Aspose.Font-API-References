@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadOuterXml metodo"
+title: "Metodo System::Xml::XmlReader::ReadOuterXml"
 linktitle: "ReadOuterXml"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlReader::ReadOuterXml metodo. Quando sovrascritto in una classe derivata, legge il contenuto, inclusi i markup, che rappresentano questo nodo e tutti i suoi figli in C++."
+description: "Metodo System::Xml::XmlReader::ReadOuterXml. Quando sovrascritto in una classe derivata, legge il contenuto, inclusi i markup, che rappresentano questo nodo e tutti i suoi figli in C++."
 type: docs
 weight: 6700
 url: /it/cpp/system.xml/xmlreader/readouterxml/

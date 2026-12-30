@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaIdentityConstraint::set_Name метод"
+title: "Метод System::Xml::Schema::XmlSchemaIdentityConstraint::set_Name"
 linktitle: "set_Name"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaIdentityConstraint::set_Name метод. Устанавливает имя ограничения идентичности в C++."
+description: "Метод System::Xml::Schema::XmlSchemaIdentityConstraint::set_Name. Устанавливает имя ограничения идентичности на C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml.schema/xmlschemaidentityconstraint/set_name/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaIdentityConstraint::set_Name(const String &va
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Значение для установки. |
+| value | const String\& | Значение для установки. |
 
 ## См. также
 

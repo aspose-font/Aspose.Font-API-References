@@ -13,7 +13,7 @@ url: /it/cpp/system.xml.schema/xmlschemaobjectcollection/ptr/
 Un alias per un puntatore condiviso a un'istanza di questa classe.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaObjectCollection::Ptr =  SharedPtr<XmlSchemaObjectCollection>
+using System::Xml::Schema::XmlSchemaObjectCollection::Ptr = SharedPtr<XmlSchemaObjectCollection>
 ```
 
 ## Vedi anche

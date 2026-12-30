@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap12::Element::FaultReason Feld"
 linktitle: "FaultReason"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Soap12::Element::FaultReason Feld. Die Zeichenkettenrepräsentation des ''Reason''-Elementsnamens in C++."
+description: "System::Web::Services::Soap12::Element::FaultReason Feld. Die Zeichenkettenrepräsentation des ''Reason''-Elementnamens in C++."
 type: docs
 weight: 600
 url: /de/cpp/system.web.services/soap12/element/faultreason/

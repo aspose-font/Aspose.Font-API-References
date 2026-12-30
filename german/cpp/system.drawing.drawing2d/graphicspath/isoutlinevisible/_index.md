@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::IsOutlineVisible-Methode"
+title: "System::Drawing::Drawing2D::GraphicsPath::IsOutlineVisible Methode"
 linktitle: "IsOutlineVisible"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::IsOutlineVisible-Methode. Gibt an, ob der angegebene Punkt innerhalb (unter) der Kontur dieses GraphicsPath liegt, wenn er mit dem angegebenen Pen gezeichnet wird. NICHT IMPLEMENTIERT in C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::IsOutlineVisible Methode. Gibt an, ob der angegebene Punkt innerhalb (unter) der Kontur dieses GraphicsPath liegt, wenn er mit dem angegebenen Pen gezeichnet wird. NICHT IMPLEMENTIERT in C++."
 type: docs
 weight: 3000
 url: /de/cpp/system.drawing.drawing2d/graphicspath/isoutlinevisible/

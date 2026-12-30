@@ -19,7 +19,7 @@ bool System::Globalization::DateTimeFormatInfo::get_IsReadOnly() const
 
 ### ReturnValue
 
-Vero se il formattatore è di sola lettura, falso altrimenti.
+True se il formattatore è di sola lettura, false altrimenti.
 
 ## Vedi anche
 

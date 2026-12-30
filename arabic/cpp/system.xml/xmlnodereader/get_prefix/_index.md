@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlNodeReader::get_Prefix"
 linktitle: "get_Prefix"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlNodeReader::get_Prefix. تُرجع بادئة النطاق المرتبطة بالعقدة الحالية في C++."
+description: "طريقة System::Xml::XmlNodeReader::get_Prefix. تُرجع بادئة مساحة الاسم المرتبطة بالعقدة الحالية في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.xml/xmlnodereader/get_prefix/
@@ -19,7 +19,7 @@ String System::Xml::XmlNodeReader::get_Prefix() override
 
 ### ReturnValue
 
-بادئة النطاق المرتبطة بالعقدة الحالية.
+بادئة مساحة الاسم المرتبطة بالعقدة الحالية.
 
 ## انظر أيضًا
 

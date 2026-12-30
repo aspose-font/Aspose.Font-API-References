@@ -10,7 +10,7 @@ url: /de/cpp/system/string/get_length/
 ## String::get_Length method
 
 
-Gibt die Länge der Zeichenkette zurück.
+Ermittelt die Länge der Zeichenkette.
 
 ```cpp
 int System::String::get_Length() const

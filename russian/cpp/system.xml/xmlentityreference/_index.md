@@ -1,8 +1,8 @@
 ---
-title: "Класс System::Xml::XmlEntityReference"
+title: "System::Xml::XmlEntityReference класс"
 linktitle: "XmlEntityReference"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Xml::XmlEntityReference. Представляет узел ссылки на сущность в C++."
+description: "System::Xml::XmlEntityReference класс. Представляет узел ссылки на сущность в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system.xml/xmlentityreference/
@@ -21,7 +21,7 @@ class XmlEntityReference : public System::Xml::XmlLinkedNode
 | Метод | Описание |
 | --- | --- |
 | [CloneNode](./clonenode/)(bool) override | Создаёт дубликат этого узла. |
-| [get_BaseURI](./get_baseuri/)() override | Возвращает базовый Унифицированный идентификатор ресурса (URI) текущего узла. |
+| [get_BaseURI](./get_baseuri/)() override | Возвращает базовый универсальный идентификатор ресурса (URI) текущего узла. |
 | [get_IsReadOnly](./get_isreadonly/)() override | Возвращает значение, указывающее, является ли узел только для чтения. |
 | [get_LocalName](./get_localname/)() override | Возвращает локальное имя узла. |
 | [get_Name](./get_name/)() override | Возвращает имя узла. |
@@ -32,14 +32,14 @@ class XmlEntityReference : public System::Xml::XmlLinkedNode
 | [WriteTo](./writeto/)(const SharedPtr\<XmlWriter\>\&) override | Сохраняет узел в указанный [XmlWriter](../xmlwriter/). |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## Примечания
 
 
 
-Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с использованием оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ## См. также
 

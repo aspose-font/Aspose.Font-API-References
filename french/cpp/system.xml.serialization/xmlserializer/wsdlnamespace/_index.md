@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::XmlSerializer::WsdlNamespace champ"
+title: "champ WsdlNamespace de System::Xml::Serialization::XmlSerializer"
 linktitle: "WsdlNamespace"
 second_title: "Aspose.Font pour C++"
-description: "Champ System::Xml::Serialization::XmlSerializer::WsdlNamespace. RTTI en C++."
+description: "champ WsdlNamespace de System::Xml::Serialization::XmlSerializer. RTTI en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.xml.serialization/xmlserializer/wsdlnamespace/
@@ -19,7 +19,7 @@ static const String System::Xml::Serialization::XmlSerializer::WsdlNamespace
 ## Remarques
 
 
-Nom d'espace de noms WSDL.
+Nom de l'espace de noms WSDL.
 ## Voir aussi
 
 * Class [XmlSerializer](../)

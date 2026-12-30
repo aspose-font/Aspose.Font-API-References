@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.type1/type1metricfont/fontname/
 public override string FontName { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Type1MetricFont](../)
 * namespace [Aspose.Font.Type1](../../../aspose.font.type1/)

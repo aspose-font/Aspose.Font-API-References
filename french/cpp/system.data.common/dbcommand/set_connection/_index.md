@@ -1,6 +1,6 @@
 ---
 title: "System::Data::Common::DbCommand::set_Connection méthode"
-linktitle: "définir_Connection"
+linktitle: "set_Connection"
 second_title: "Aspose.Font pour C++"
 description: "System::Data::Common::DbCommand::set_Connection méthode. Obtient la connexion à la base de données associée à la commande en C++."
 type: docs

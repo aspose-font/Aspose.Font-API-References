@@ -21,8 +21,8 @@ void Aspose::Font::TransformationMatrix::UnTransform(double x1, double y1, doubl
 | --- | --- | --- |
 | x1 | double | Koordinate x1. |
 | y1 | double | Koordinate y1. |
-| x | double\& | Koordinate x zurück transformiert. |
-| y | double\& | Koordinate y zurück transformiert. |
+| x | double\& | Koordinate x zurücktransformiert. |
+| y | double\& | Koordinate y zurücktransformiert. |
 
 ## Siehe auch
 

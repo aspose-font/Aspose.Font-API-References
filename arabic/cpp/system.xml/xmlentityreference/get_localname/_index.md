@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlEntityReference::get_LocalName طريقة"
+title: "طريقة System::Xml::XmlEntityReference::get_LocalName"
 linktitle: "get_LocalName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlEntityReference::get_LocalName طريقة. تُرجِع الاسم المحلي للعقدة في C++."
+description: "طريقة System::Xml::XmlEntityReference::get_LocalName. تُرجع الاسم المحلي للعقدة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml/xmlentityreference/get_localname/
@@ -19,7 +19,7 @@ String System::Xml::XmlEntityReference::get_LocalName() override
 
 ### ReturnValue
 
-بالنسبة لعقد [XmlEntityReference](../)، تُرجِع هذه الطريقة اسم الكيان المشار إليه.
+بالنسبة لعقد [XmlEntityReference](../)، تُرجع هذه الطريقة اسم الكيان المشار إليه.
 
 ## انظر أيضًا
 

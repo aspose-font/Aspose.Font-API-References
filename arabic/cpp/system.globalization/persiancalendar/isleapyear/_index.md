@@ -1,8 +1,8 @@
 ---
-title: "طريقة IsLeapYear في System::Globalization::PersianCalendar"
+title: "طريقة System::Globalization::PersianCalendar::IsLeapYear"
 linktitle: "IsLeapYear"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة IsLeapYear في System::Globalization::PersianCalendar. تتحقق مما إذا كانت السنة كبيسة في C++."
+description: "طريقة System::Globalization::PersianCalendar::IsLeapYear. يتحقق مما إذا كانت السنة كبيسة في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.globalization/persiancalendar/isleapyear/
@@ -23,7 +23,7 @@ virtual bool System::Globalization::Calendar::IsLeapYear(int year) const
 
 ### ReturnValue
 
-صحيح إذا كانت السنة المحددة كبيسة، خطأ وإلا.
+True إذا كان العام المحدد سنة كبيسة، false غير ذلك.
 
 ## انظر أيضًا
 
@@ -47,7 +47,7 @@ bool System::Globalization::PersianCalendar::IsLeapYear(int year, int era) const
 
 ### ReturnValue
 
-صحيح إذا كانت السنة المحددة كبيسة، خطأ وإلا.
+True إذا كان العام المحدد سنة كبيسة، false غير ذلك.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::Schema::XmlSchemaValidator::get_LineInfoProvider"
+title: "System::Xml::Schema::XmlSchemaValidator::get_LineInfoProvider metodo"
 linktitle: "get_LineInfoProvider"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::Schema::XmlSchemaValidator::get_LineInfoProvider. Restituisce le informazioni sul numero di riga per il nodo XML in fase di convalida in C++."
+description: "System::Xml::Schema::XmlSchemaValidator::get_LineInfoProvider metodo. Restituisce le informazioni sul numero di riga per il nodo XML in fase di convalida in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.xml.schema/xmlschemavalidator/get_lineinfoprovider/

@@ -1,7 +1,7 @@
 ---
 title: "System::ComponentModel::BackgroundWorker::RunWorkerAsync yöntemi"
 linktitle: "RunWorkerAsync"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::ComponentModel::BackgroundWorker::RunWorkerAsync yöntemi. C++'ta bir arka plan işleminin yürütülmesini başlatır."
 type: docs
 weight: 500
@@ -33,7 +33,7 @@ void System::ComponentModel::BackgroundWorker::RunWorkerAsync(const System::Shar
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| argüman | const System::SharedPtr\<System::Object\>\& | Arka plan işlemi tarafından **System::ComponentModel::BackgroundWorker::DoWork** olay işleyicisinde yürütülmek üzere kullanılacak bir parametre. |
+| argument | const System::SharedPtr\<System::Object\>\& | Arka plan işlemi tarafından kullanılmak üzere, [System::ComponentModel::BackgroundWorker::DoWork](../dowork/) olay işleyicisinde yürütülecek bir parametre. |
 
 ## Ayrıca Bakınız
 

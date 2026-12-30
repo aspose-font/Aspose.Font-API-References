@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::String::IndexOf"
+title: "System::String::IndexOf طريقة"
 linktitle: "IndexOf"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::String::IndexOf. بحث أمامي عن حرف في سلسلة فرعية في C++."
+description: "System::String::IndexOf طريقة. البحث الأمامي عن حرف في سلسلة فرعية في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system/string/indexof/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/string/indexof/
 ## String::IndexOf(char_t, int, int) const method
 
 
-البحث الأمامي عن الحرف في السلسلة الفرعية.
+بحث أمامي عن حرف في المقطع الفرعي.
 
 ```cpp
 int System::String::IndexOf(char_t c, int startIndex, int count) const
@@ -20,12 +20,12 @@ int System::String::IndexOf(char_t c, int startIndex, int count) const
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | c | char_t | الحرف المراد البحث عنه. |
-| startIndex | int | الفهرس للبدء بالبحث عنده. |
-| count | int | عدد الأحرف للبحث عبرها. |
+| startIndex | int | [Index](../../index/) للبدء في البحث عند. |
+| عدد | int | عدد الأحرف للبحث عبرها. |
 
 ### ReturnValue
 
-فهرس موضع الحرف الأول منذ startIndex أو -1 إذا لم يتم العثور عليه.
+[Index](../../index/) of first character position since startIndex or -1 if not found.
 
 ## انظر أيضًا
 
@@ -35,7 +35,7 @@ int System::String::IndexOf(char_t c, int startIndex, int count) const
 ## String::IndexOf(char_t, int) const method
 
 
-البحث الأمامي عن الحرف.
+بحث أمامي عن حرف.
 
 ```cpp
 int System::String::IndexOf(char_t c, int startIndex=0) const
@@ -45,11 +45,11 @@ int System::String::IndexOf(char_t c, int startIndex=0) const
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | c | char_t | الحرف المراد البحث عنه. |
-| startIndex | int | الفهرس للبدء بالبحث عنده. |
+| startIndex | int | [Index](../../index/) للبدء في البحث عند. |
 
 ### ReturnValue
 
-فهرس موضع الحرف الأول منذ startIndex أو -1 إذا لم يتم العثور عليه.
+[Index](../../index/) of first character position since startIndex or -1 if not found.
 
 ## انظر أيضًا
 
@@ -59,7 +59,7 @@ int System::String::IndexOf(char_t c, int startIndex=0) const
 ## String::IndexOf(const String\&, int, int) const method
 
 
-بحث أمامي عن الجزء الفرعي.
+بحث أمامي في المقطع الفرعي.
 
 ```cpp
 int System::String::IndexOf(const String &str, int startIndex, int count) const
@@ -68,24 +68,23 @@ int System::String::IndexOf(const String &str, int startIndex, int count) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | const String\& | الجزء الفرعي المراد البحث عنه. |
-| startIndex | int | الموضع في سلسلة المصدر للبدء بالبحث عبره. |
-| count | int | عدد الأحرف للبحث خلالها. |
+| str | const String\& | المقطع الفرعي المراد البحث عنه. |
+| startIndex | int | الموضع في السلسلة المصدر للبدء في البحث عبره. |
+| عدد | int | عدد الأحرف للبحث خلالها. |
 
 ### ReturnValue
 
-فهرس أول سلسلة فرعية تم العثور عليها أو -1 إذا لم يتم العثور. بالنسبة لسلسلة البحث الفارغة، دائمًا يُرجع startIndex.
+[Index](../../index/) of first found substring or -1 if not found. For empty lookup string, always returns startIndex.
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::IndexOf(const String\&, int, System::StringComparison) const method
 
 
-بحث أمامي عن الجزء الفرعي.
+بحث أمامي في المقطع الفرعي.
 
 ```cpp
 int System::String::IndexOf(const String &str, int startIndex, System::StringComparison comparison_type) const
@@ -94,17 +93,16 @@ int System::String::IndexOf(const String &str, int startIndex, System::StringCom
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | const String\& | الجزء الفرعي المراد البحث عنه. |
-| startIndex | int | الموضع في سلسلة المصدر للبدء بالبحث عبره. |
-| comparison_type | System::StringComparison | وضع [Comparison](../../comparison/). |
+| str | const String\& | المقطع الفرعي المراد البحث عنه. |
+| startIndex | int | الموضع في السلسلة المصدر للبدء في البحث عبره. |
+| comparison_type | System::StringComparison | [Comparison](../../comparison/) وضع. |
 
 ### ReturnValue
 
-فهرس أول سلسلة فرعية تم العثور عليها أو -1 إذا لم يتم العثور. بالنسبة لسلسلة البحث الفارغة، دائمًا يُرجع startIndex.
+[Index](../../index/) of first found substring or -1 if not found. For empty lookup string, always returns startIndex.
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -112,7 +110,7 @@ int System::String::IndexOf(const String &str, int startIndex, System::StringCom
 ## String::IndexOf(const String\&, int) const method
 
 
-بحث أمامي عن الجزء الفرعي.
+بحث أمامي في المقطع الفرعي.
 
 ```cpp
 int System::String::IndexOf(const String &str, int startIndex=0) const
@@ -121,23 +119,22 @@ int System::String::IndexOf(const String &str, int startIndex=0) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | const String\& | الجزء الفرعي المراد البحث عنه. |
-| startIndex | int | الموضع في سلسلة المصدر للبدء بالبحث عبره. |
+| str | const String\& | المقطع الفرعي المراد البحث عنه. |
+| startIndex | int | الموضع في السلسلة المصدر للبدء في البحث عبره. |
 
 ### ReturnValue
 
-فهرس أول سلسلة فرعية تم العثور عليها أو -1 إذا لم يتم العثور. بالنسبة لسلسلة البحث الفارغة، دائمًا يُرجع startIndex.
+[Index](../../index/) of first found substring or -1 if not found. For empty lookup string, always returns startIndex.
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::IndexOf(const String\&, System::StringComparison) const method
 
 
-بحث أمامي عن الجزء الفرعي.
+بحث أمامي في المقطع الفرعي.
 
 ```cpp
 int System::String::IndexOf(const String &str, System::StringComparison comparison_type) const
@@ -146,16 +143,15 @@ int System::String::IndexOf(const String &str, System::StringComparison comparis
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | const String\& | الجزء الفرعي المراد البحث عنه. |
-| comparison_type | System::StringComparison | وضع [Comparison](../../comparison/). |
+| str | const String\& | المقطع الفرعي المراد البحث عنه. |
+| comparison_type | System::StringComparison | [Comparison](../../comparison/) وضع. |
 
 ### ReturnValue
 
-فهرس أول سلسلة فرعية تم العثور عليها أو -1 إذا لم يتم العثور. بالنسبة لسلسلة البحث الفارغة، دائمًا يُرجع 0.
+[Index](../../index/) of first found substring or -1 if not found. For empty lookup string, always returns 0.
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -163,7 +159,7 @@ int System::String::IndexOf(const String &str, System::StringComparison comparis
 ## String::IndexOf(const String\&, int, int, System::StringComparison) const method
 
 
-بحث أمامي عن الجزء الفرعي.
+بحث أمامي في المقطع الفرعي.
 
 ```cpp
 int System::String::IndexOf(const String &value, int startIndex, int count, System::StringComparison comparisonType) const
@@ -172,18 +168,17 @@ int System::String::IndexOf(const String &value, int startIndex, int count, Syst
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | الجزء الفرعي المراد البحث عنه. |
-| startIndex | int | الموضع في سلسلة المصدر للبدء بالبحث عبره. |
-| count | int | عدد الأحرف للبحث خلالها. |
-| comparisonType | System::StringComparison | وضع [Comparison](../../comparison/). |
+| القيمة | const String\& | المقطع الفرعي المراد البحث عنه. |
+| startIndex | int | الموضع في السلسلة المصدر للبدء في البحث عبره. |
+| عدد | int | عدد الأحرف للبحث خلالها. |
+| comparisonType | System::StringComparison | [Comparison](../../comparison/) وضع. |
 
 ### ReturnValue
 
-فهرس أول سلسلة فرعية تم العثور عليها أو -1 إذا لم يتم العثور. بالنسبة لسلسلة البحث الفارغة، دائمًا يُرجع startIndex.
+[Index](../../index/) of first found substring or -1 if not found. For empty lookup string, always returns startIndex.
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)

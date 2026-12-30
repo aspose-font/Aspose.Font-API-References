@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_LightPink метод"
 linktitle: "get_LightPink"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_LightPink метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, значение которого #FFFFB6C1 в C++."
+description: "System::Drawing::Pens::get_LightPink метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FFFFB6C1 в C++."
 type: docs
 weight: 7000
 url: /ru/cpp/system.drawing/pens/get_lightpink/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_lightpink/
 ## Pens::get_LightPink method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, значение которого #FFFFB6C1.
+Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FFFFB6C1.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_LightPink()

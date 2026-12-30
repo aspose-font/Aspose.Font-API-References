@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::Metered::SetMeteredKey"
+title: "Aspose::Font::Metered::SetMeteredKey méthode"
 linktitle: "SetMeteredKey"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::Metered::SetMeteredKey. Définit les clés publiques et privées mesurées en C++."
+description: "Aspose::Font::Metered::SetMeteredKey méthode. Définit la clé publique et privée mesurée en C++."
 type: docs
 weight: 200
 url: /fr/cpp/aspose.font/metered/setmeteredkey/
@@ -13,14 +13,14 @@ url: /fr/cpp/aspose.font/metered/setmeteredkey/
 Définit la clé publique et privée mesurée.
 
 ```cpp
-void Aspose::Font::Metered::SetMeteredKey(System::String publicKey, System::String privateKey)
+void Aspose::Font::Metered::SetMeteredKey(const System::String &publicKey, const System::String &privateKey)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| publicKey | System::String | clé publique |
-| privateKey | System::String | clé privée |
+| publicKey | const System::String\& | clé publique |
+| privateKey | const System::String\& | clé privée |
 
 ## Voir aussi
 

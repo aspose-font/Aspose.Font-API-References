@@ -1,10 +1,10 @@
 ---
 title: "System::Threading::WaitCallback typedef"
 linktitle: "WaitCallback"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::WaitCallback typedef. C++'de bir yer açıldığında yürütülecek geri arama öğesi."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::WaitCallback typedef. C++'da bir yer olduğunda yürütülecek geri çağırma öğesi."
 type: docs
-weight: 2600
+weight: 2900
 url: /tr/cpp/system.threading/waitcallback/
 ---
 ## WaitCallback typedef
@@ -13,7 +13,7 @@ url: /tr/cpp/system.threading/waitcallback/
 Bir yer olduğunda yürütülecek geri arama öğesi.
 
 ```cpp
-using System::Threading::WaitCallback =  System::MulticastDelegate<void(System::SharedPtr<System::Object>)>
+using System::Threading::WaitCallback = System::MulticastDelegate<void(System::SharedPtr<System::Object>)>
 ```
 
 ## Ayrıca Bakınız

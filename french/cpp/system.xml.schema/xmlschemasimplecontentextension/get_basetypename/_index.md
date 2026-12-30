@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleContentExtension::get_BaseTypeName méthode"
+title: "Méthode System::Xml::Schema::XmlSchemaSimpleContentExtension::get_BaseTypeName"
 linktitle: "get_BaseTypeName"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaSimpleContentExtension::get_BaseTypeName méthode. Retourne le nom d'un type de données intégré ou d'un type simple à partir duquel ce type est étendu en C++."
+description: "Méthode System::Xml::Schema::XmlSchemaSimpleContentExtension::get_BaseTypeName. Retourne le nom d'un type de données intégré ou d'un type simple à partir duquel ce type est étendu en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.xml.schema/xmlschemasimplecontentextension/get_basetypename/

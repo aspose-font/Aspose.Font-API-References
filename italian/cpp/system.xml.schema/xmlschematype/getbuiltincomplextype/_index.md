@@ -45,7 +45,7 @@ static SharedPtr<XmlSchemaComplexType> System::Xml::Schema::XmlSchemaType::GetBu
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| typeCode | XmlTypeCode | Uno dei valori [XmlTypeCode](../../xmltypecode/) che rappresentano il tipo complesso. |
+| typeCode | XmlTypeCode | Uno dei valori di [XmlTypeCode](../../xmltypecode/) che rappresentano il tipo complesso. |
 
 ### ReturnValue
 

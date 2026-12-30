@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Collections::Generic::Queue::Clear"
-linktitle: "Clear"
+linktitle: "مسح"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::Queue::Clear. يحذف جميع العناصر في الطابور في C++."
+description: "طريقة System::Collections::Generic::Queue::Clear. تحذف جميع العناصر في الطابور في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections.generic/queue/clear/

@@ -2,7 +2,7 @@
 title: "Aspose::Font::NameToCodeMap класс"
 linktitle: "NameToCodeMap"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::NameToCodeMap класс. Представляет отображение имени в код в C++."
+description: "Класс Aspose::Font::NameToCodeMap. Представляет отображение имени в код в C++."
 type: docs
 weight: 2900
 url: /ru/cpp/aspose.font/nametocodemap/
@@ -20,10 +20,10 @@ class NameToCodeMap : public System::Object
 
 | Метод | Описание |
 | --- | --- |
-| [ContainsKey](./containskey/)(System::String) | Возвращает true, если ключ уже присутствует в карте. |
+| [ContainsKey](./containskey/)(const System::String\&) | Возвращает true, если ключ уже присутствует в карте. |
 | [get_Count](./get_count/)() | Получает количество пар имя‑код в карте. |
-| [get_Keys](./get_keys/)() | Возвращает коллекцию строковых имен. |
-| [idx_get](./idx_get/)(System::String) | Получает код по имени. |
+| [get_Keys](./get_keys/)() | Возвращает коллекцию строковых имён. |
+| [idx_get](./idx_get/)(const System::String\&) | Получает код по имени. |
 ## См. также
 
 * Class [Object](../../system/object/)

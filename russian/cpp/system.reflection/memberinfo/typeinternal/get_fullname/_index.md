@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::MemberInfo::TypeInternal::get_FullName метод"
+title: "Метод System::Reflection::MemberInfo::TypeInternal::get_FullName"
 linktitle: "get_FullName"
 second_title: "Aspose.Font для C++"
-description: "System::Reflection::MemberInfo::TypeInternal::get_FullName метод. Получает полное имя типа в C++."
+description: "Метод System::Reflection::MemberInfo::TypeInternal::get_FullName. Получает полное имя типа в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.reflection/memberinfo/typeinternal/get_fullname/

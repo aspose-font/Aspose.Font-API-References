@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ISet::~ISet méthode"
+title: "Méthode System::Collections::Generic::ISet::~ISet"
 linktitle: "~ISet"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::ISet::~ISet méthode. Destructeur en C++."
+description: "Méthode System::Collections::Generic::ISet::~ISet. Destructeur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections.generic/iset/~iset/

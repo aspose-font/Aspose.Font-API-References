@@ -2,7 +2,7 @@
 title: "Метод Aspose::Font::RenderingPath::LineTo::get_X"
 linktitle: "get_X"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::RenderingPath::LineTo::get_X. Получает координату x в C++."
+description: "Метод Aspose::Font::RenderingPath::LineTo::get_X. Возвращает координату x в C++."
 type: docs
 weight: 500
 url: /ru/cpp/aspose.font.renderingpath/lineto/get_x/

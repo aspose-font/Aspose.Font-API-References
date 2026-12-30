@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/pens/get_darkseagreen/
 ## Pens::get_DarkSeaGreen method
 
 
-Gibt ein [Pen](../../pen/) Objekt mit einer Breite von 1 zurück, dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FF8FBC8F hat.
+Gibt ein [Pen](../../pen/) Objekt mit einer Breite von 1 zurück und dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FF8FBC8F hat.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_DarkSeaGreen()

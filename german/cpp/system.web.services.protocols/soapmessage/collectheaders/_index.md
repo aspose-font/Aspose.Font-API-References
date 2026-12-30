@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soapmessage/collectheaders/
 ## SoapMessage::CollectHeaders method
 
 
-Setzt die interne Sammlung der SOAP‑Header.
+Legt die interne Sammlung der SOAP-Header fest.
 
 ```cpp
 void System::Web::Services::Protocols::SoapMessage::CollectHeaders(System::SharedPtr<Object> target, System::ArrayPtr<System::SharedPtr<SoapHeaderMapping>> headers, SoapHeaderDirection direction)
@@ -26,7 +26,6 @@ void System::Web::Services::Protocols::SoapMessage::CollectHeaders(System::Share
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Enum [SoapHeaderDirection](../../soapheaderdirection/)
 * Class [SoapMessage](../)

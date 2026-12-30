@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::FileVersionInfo::get_ProductVersion Methode"
+title: "System::Diagnostics::FileVersionInfo::get_ProductVersion-Methode"
 linktitle: "get_ProductVersion"
 second_title: "Aspose.Font für C++"
-description: "System::Diagnostics::FileVersionInfo::get_ProductVersion Methode. Ruft das Produktversionsfeld in C++ ab."
+description: "System::Diagnostics::FileVersionInfo::get_ProductVersion-Methode. Gibt das Produktversionsfeld in C++ zurück."
 type: docs
 weight: 200
 url: /de/cpp/system.diagnostics/fileversioninfo/get_productversion/
@@ -10,7 +10,7 @@ url: /de/cpp/system.diagnostics/fileversioninfo/get_productversion/
 ## FileVersionInfo::get_ProductVersion method
 
 
-Gibt das Produktversionsfeld zurück.
+Gibt das Feld der Produktversion zurück.
 
 ```cpp
 String System::Diagnostics::FileVersionInfo::get_ProductVersion() const
@@ -19,7 +19,7 @@ String System::Diagnostics::FileVersionInfo::get_ProductVersion() const
 
 ### ReturnValue
 
-Produktversionszeichenkette.
+Produktversionszeichenfolge.
 
 ## Siehe auch
 

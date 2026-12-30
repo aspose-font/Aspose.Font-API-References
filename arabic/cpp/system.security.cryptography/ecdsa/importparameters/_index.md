@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::ECDsa::ImportParameters"
+title: "System::Security::Cryptography::ECDsa::ImportParameters طريقة"
 linktitle: "ImportParameters"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::ECDsa::ImportParameters. يستورد جميع المعلمات من هيكل البيانات في C++."
+description: "System::Security::Cryptography::ECDsa::ImportParameters طريقة. يستورد جميع المعلمات من بنية البيانات في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.security.cryptography/ecdsa/importparameters/
@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::ECDsa::ImportParameters(const ECPar
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| معلمات | const ECParameters\& | الهيكل لاستيراد المعلمات منه. |
+| معلمات | const ECParameters\& | بنية لاستيراد المعلمات منها. |
 
 ## انظر أيضًا
 

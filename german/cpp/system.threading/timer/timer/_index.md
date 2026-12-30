@@ -19,7 +19,7 @@ System::Threading::Timer::Timer(TimerCallback callback)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Rückruf | TimerCallback | Funktion, die vom Timer aufgerufen wird. |
+| Callback | TimerCallback | Funktion, die vom Timer aufgerufen wird. |
 
 ## Siehe auch
 
@@ -39,9 +39,9 @@ System::Threading::Timer::Timer(TimerCallback callback, const System::SharedPtr<
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Rückruf | TimerCallback | Funktion, die vom Timer aufgerufen wird. |
+| Callback | TimerCallback | Funktion, die vom Timer aufgerufen wird. |
 | Zustand | const System::SharedPtr\<System::Object\>\& | Argument der Callback-Funktion. |
-| dueTime | int64_t | [Timeout](../../timeout/) vor dem ersten Aufruf der Rückruffunktion, in Millisekunden; negative Werte planen den Timer nach der Erstellung nicht, sodass er später neu geplant werden kann. |
+| dueTime | int64_t | [Timeout](../../timeout/) vor dem ersten Aufruf der Callback-Funktion, in Millisekunden; negative Werte planen den Timer nach der Erstellung nicht, sodass er später neu geplant werden kann. |
 | period | int64_t | [Timeout](../../timeout/) zwischen aufeinanderfolgenden Aufrufen der Callback-Funktion, in Millisekunden; nicht-positive Werte bedeuten, dass der Timer nur einmal ausgeführt werden soll. |
 
 ## Siehe auch
@@ -64,9 +64,9 @@ System::Threading::Timer::Timer(TimerCallback callback, const System::SharedPtr<
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Rückruf | TimerCallback | Funktion, die vom Timer aufgerufen wird. |
+| Callback | TimerCallback | Funktion, die vom Timer aufgerufen wird. |
 | Zustand | const System::SharedPtr\<System::Object\>\& | Argument der Callback-Funktion. |
-| dueTime | System::TimeSpan | [Timeout](../../timeout/) vor dem ersten Aufruf der Rückruffunktion; negative Werte planen den Timer nach der Erstellung nicht, sodass er später neu geplant werden kann. |
+| dueTime | System::TimeSpan | [Timeout](../../timeout/) vor dem ersten Aufruf der Callback-Funktion; negative Werte planen den Timer nach der Erstellung nicht, sodass er später neu geplant werden kann. |
 | period | System::TimeSpan | [Timeout](../../timeout/) zwischen aufeinanderfolgenden Aufrufen der Callback-Funktion; nicht-positive Werte bedeuten, dass der Timer nur einmal ausgeführt werden soll. |
 
 ## Siehe auch

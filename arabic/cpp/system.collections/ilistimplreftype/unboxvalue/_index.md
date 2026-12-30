@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IListImplRefType::UnboxValue طريقة"
+title: "طريقة System::Collections::IListImplRefType::UnboxValue"
 linktitle: "UnboxValue"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::IListImplRefType::UnboxValue طريقة. تحويل قيمة الكائن إلى مرجع نوع معين في C++."
+description: "طريقة System::Collections::IListImplRefType::UnboxValue. تحويل قيمة الكائن إلى مرجع نوع معين في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.collections/ilistimplreftype/unboxvalue/

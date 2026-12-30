@@ -10,7 +10,7 @@ url: /de/cpp/system/typeinfo/boxedvalue/boxedvalue/
 ## BoxedValue::BoxedValue constructor
 
 
-Füllt den entsprechenden Typnamen.
+Füllt den entsprechenden Typnamen aus.
 
 ```cpp
 System::TypeInfo::BoxedValue<T>::BoxedValue()

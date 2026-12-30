@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.sockets/networkstream/endwrite/
 ## NetworkStream::EndWrite method
 
 
-Termine une opération d'écriture asynchrone. Attend jusqu'à ce que l'opération d'écriture asynchrone spécifiée soit terminée.
+Termine une opération d'écriture asynchrone. Attend que l'opération d'écriture asynchrone spécifiée se termine.
 
 ```cpp
 void System::Net::Sockets::NetworkStream::EndWrite(System::SharedPtr<IAsyncResult> asyncResult) override

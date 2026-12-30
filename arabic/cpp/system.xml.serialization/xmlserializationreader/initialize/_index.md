@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::XmlSerializationReader::Initialize طريقة"
-linktitle: "Initialize"
+title: "طريقة System::Xml::Serialization::XmlSerializationReader::Initialize"
+linktitle: "تهيئة"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Serialization::XmlSerializationReader::Initialize طريقة. يهيئ فئة XmlSerializationReader في C++."
+description: "طريقة System::Xml::Serialization::XmlSerializationReader::Initialize. يهيئ فئة XmlSerializationReader في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.serialization/xmlserializationreader/initialize/
@@ -20,7 +20,7 @@ void System::Xml::Serialization::XmlSerializationReader::Initialize(System::Shar
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | قارئ | System::SharedPtr\<XmlReader\> | القارئ للاستخدام. |
-| eventSource | System::SharedPtr\<XmlSerializer\> | [Event](../../../system/event/) المصدر للاستخدام. |
+| eventSource | System::SharedPtr\<XmlSerializer\> | مصدر [Event](../../../system/event/) للاستخدام. |
 
 ## انظر أيضًا
 

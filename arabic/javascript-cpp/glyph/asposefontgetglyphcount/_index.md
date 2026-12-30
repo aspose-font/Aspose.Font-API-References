@@ -1,7 +1,7 @@
 ---
 title: "AsposeFontGetGlyphCount"
-second_title: "Aspose.Font للـ JavaScript عبر C++"
-description: "الحصول على معلومات (metadata) من ملف Font-file."
+second_title: "Aspose.Font لـ JavaScript عبر C++"
+description: "الحصول على معلومات (بيانات تعريفية) من ملف الخط."
 type: docs
 url: /ar/javascript-cpp/glyph/asposefontgetglyphcount/
 ---
@@ -28,7 +28,7 @@ function AsposeFontGetGlyphCount(
 | ----- | ----------- |
 |  | errorCode | رمز الخطأ (0 لا خطأ) |
 |  | errorText | نص الخطأ ("" لا خطأ) |
-|  | عدد الرموز | عدد الرموز |
+|  | glyphCount | عدد الرموز |
 
 ### أمثلة
 

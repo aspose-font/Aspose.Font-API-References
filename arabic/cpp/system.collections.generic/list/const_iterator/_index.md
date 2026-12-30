@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::const_iterator تعريف نوع"
+title: "System::Collections::Generic::List::const_iterator typedef"
 linktitle: "const_iterator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::List::const_iterator تعريف نوع. نوع المؤشر الثابت في C++."
+description: "System::Collections::Generic::List::const_iterator typedef. نوع مؤشر ثابت في C++."
 type: docs
 weight: 5300
 url: /ar/cpp/system.collections.generic/list/const_iterator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/list/const_iterator/
 ## const_iterator typedef
 
 
-نوع المكرر الثابت.
+نوع المكرِّر الثابت.
 
 ```cpp
 typedef vector_t::const_iterator System::Collections::Generic::List< T >::const_iterator

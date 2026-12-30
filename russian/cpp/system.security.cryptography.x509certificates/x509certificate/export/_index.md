@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::Export method"
-linktitle: "Export"
+linktitle: "Экспорт"
 second_title: "Aspose.Font для C++"
 description: "System::Security::Cryptography::X509Certificates::X509Certificate::Export method. Экспортирует текущий объект в массив байтов, используя указанный формат. НЕ РЕАЛИЗОВАНО в C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography.x509certificates/x509certificate/expor
 ## X509Certificate::Export(X509ContentType) const method
 
 
-Экспортирует текущий объект в массив байтов с использованием указанного формата. НЕ РЕАЛИЗОВАНО.
+Экспортирует текущий объект в массив байтов, используя указанный формат. НЕ РЕАЛИЗОВАНО.
 
 ```cpp
 virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certificate::Export(X509ContentType content_type) const
@@ -35,7 +35,7 @@ virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certi
 ## X509Certificate::Export(X509ContentType, const SecureStringPtr\&) const method
 
 
-Экспортирует текущий объект в массив байтов с использованием указанного формата. НЕ РЕАЛИЗОВАНО.
+Экспортирует текущий объект в массив байтов, используя указанный формат. НЕ РЕАЛИЗОВАНО.
 
 ```cpp
 virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certificate::Export(X509ContentType content_type, const SecureStringPtr &password) const
@@ -45,7 +45,7 @@ virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certi
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | content_type | X509ContentType | Указывает, как форматировать выходные данные. |
-| password | const SecureStringPtr\& | Пароль, необходимый для доступа к данным сертификата. |
+| пароль | const SecureStringPtr\& | Пароль, необходимый для доступа к данным сертификата. |
 
 ### ReturnValue
 
@@ -62,7 +62,7 @@ virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certi
 ## X509Certificate::Export(X509ContentType, const String\&) const method
 
 
-Экспортирует текущий объект в массив байтов с использованием указанного формата. НЕ РЕАЛИЗОВАНО.
+Экспортирует текущий объект в массив байтов, используя указанный формат. НЕ РЕАЛИЗОВАНО.
 
 ```cpp
 virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certificate::Export(X509ContentType content_type, const String &password) const
@@ -72,7 +72,7 @@ virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certi
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | content_type | X509ContentType | Указывает, как форматировать выходные данные. |
-| password | const String\& | Пароль, необходимый для доступа к данным сертификата. |
+| пароль | const String\& | Пароль, необходимый для доступа к данным сертификата. |
 
 ### ReturnValue
 

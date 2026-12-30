@@ -10,7 +10,7 @@ url: /ar/cpp/system.reflection/methodbase/getcurrentmethod/
 ## MethodBase::GetCurrentMethod method
 
 
-تسمح هذه الطريقة بالحصول على اسم الطريقة الحالية. يقوم المترجم باستبدال ASPOSE_CURRENT_FUNCTION كمعامل تلقائيًا.
+هذه الطريقة تسمح بالحصول على اسم الطريقة الحالية. يقوم المترجم باستبدال ASPOSE_CURRENT_FUNCTION كمعامل تلقائيًا.
 
 ```cpp
 static System::SharedPtr<MemberInfo> System::Reflection::MethodBase::GetCurrentMethod(const String &full_name)
@@ -19,7 +19,6 @@ static System::SharedPtr<MemberInfo> System::Reflection::MethodBase::GetCurrentM
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [MemberInfo](../../memberinfo/)
 * Class [String](../../../system/string/)
 * Class [MethodBase](../)
 * Namespace [System::Reflection](../../)

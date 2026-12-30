@@ -2,18 +2,18 @@
 title: "System::Converter typedef"
 linktitle: "Converter"
 second_title: "Aspose.Font لـ C++"
-description: "System::Converter typedef. يمثل مؤشرًا إلى الكيان القابل للاستدعاء الذي يقبل وسيطًا واحدًا من نوع TInput ويعيد قيمة من نوع TOutput في C++."
+description: "System::Converter typedef. يمثل مؤشرًا إلى الكيان القابل للاستدعاء الذي يقبل معاملًا واحدًا من نوع TInput ويعيد قيمة من نوع TOutput في C++."
 type: docs
-weight: 10000
+weight: 11200
 url: /ar/cpp/system/converter/
 ---
 ## Converter typedef
 
 
-يمثل مؤشرًا إلى الكيان القابل للاستدعاء الذي يقبل معاملًا واحدًا من النوع **TInput** ويعيد قيمة من النوع **TOutput**.
+يمثل مؤشرًا إلى الكيان القابل للاستدعاء الذي يقبل وسيطًا واحدًا من نوع **TInput** ويعيد قيمة من نوع **TOutput**.
 
 ```cpp
-using System::Converter =  MulticastDelegate<TOutput(TInput)>
+using System::Converter = MulticastDelegate<TOutput(TInput)>
 ```
 
 

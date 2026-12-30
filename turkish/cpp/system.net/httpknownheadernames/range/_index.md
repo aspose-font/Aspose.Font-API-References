@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpKnownHeaderNames::Range alan"
-linktitle: "Range"
-second_title: "Aspose.Font için C++"
-description: "System::Net::HttpKnownHeaderNames::Range alan. ''Range'' başlık adı C++'da."
+title: "System::Net::HttpKnownHeaderNames::Range alanı"
+linktitle: "Aralık"
+second_title: "Aspose.Font C++ için"
+description: "System::Net::HttpKnownHeaderNames::Range alanı. C++'ta ''Range'' başlık adı."
 type: docs
 weight: 4300
 url: /tr/cpp/system.net/httpknownheadernames/range/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.net/httpknownheadernames/range/
 ## Range field
 
 
-'Range' başlık adı.
+'[Range](../../../system/range/)' başlık adı.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::Range

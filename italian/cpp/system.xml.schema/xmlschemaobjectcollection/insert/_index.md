@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlSchemaObjectCollection::Insert metodo"
-linktitle: "Insert"
+linktitle: "Inserisci"
 second_title: "Aspose.Font per C++"
 description: "System::Xml::Schema::XmlSchemaObjectCollection::Insert metodo. Inserisce un XmlSchemaObject nella XmlSchemaObjectCollection in C++."
 type: docs
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaObjectCollection::Insert(int32_t index, const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int32_t | L'indice a base zero al quale un elemento dovrebbe essere inserito. |
+| indice | int32_t | L'indice basato su zero al quale un elemento dovrebbe essere inserito. |
 | item | const SharedPtr\<XmlSchemaObject\>\& | Il [XmlSchemaObject](../../xmlschemaobject/) da inserire. |
 
 ## Vedi anche

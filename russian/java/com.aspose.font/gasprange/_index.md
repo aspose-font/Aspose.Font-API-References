@@ -1,9 +1,9 @@
 ---
 title: "GaspRange"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Массив записей GaspRange предоставляет рекомендуемое поведение для различных размеров ppem"
 type: docs
-weight: 48
+weight: 50
 url: /ru/java/com.aspose.font/gasprange/
 ---
 **Inheritance:**

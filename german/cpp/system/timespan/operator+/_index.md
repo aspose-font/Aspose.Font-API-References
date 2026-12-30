@@ -2,7 +2,7 @@
 title: "System::TimeSpan::operator+ Methode"
 linktitle: "operator+"
 second_title: "Aspose.Font für C++"
-description: "System::TimeSpan::operator+ Methode. Gibt sich selbst in C++ zurück."
+description: "System::TimeSpan::operator+ Methode. Gibt sich selbst zurück in C++."
 type: docs
 weight: 2100
 url: /de/cpp/system/timespan/operator+/
@@ -19,7 +19,6 @@ TimeSpan System::TimeSpan::operator+() const
 ## Siehe auch
 
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::operator+(TimeSpan) const method
@@ -34,7 +33,7 @@ TimeSpan System::TimeSpan::operator+(TimeSpan value) const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| value | TimeSpan | Das [TimeSpan](../)-Objekt, das das hinzuzufügende Zeitintervall darstellt. |
+| value | TimeSpan | Das [TimeSpan](../)-Objekt, das das hinzuzufügende Zeitintervall darstellt |
 
 ### ReturnValue
 
@@ -42,7 +41,6 @@ Eine neue Instanz der [TimeSpan](../)-Klasse, die ein Zeitintervall darstellt, d
 
 ## Siehe auch
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

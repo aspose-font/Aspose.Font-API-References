@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::get_Constraints-Methode"
+title: "System::Xml::Schema::XmlSchemaElement::get_Constraints Methode"
 linktitle: "get_Constraints"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaElement::get_Constraints-Methode. Gibt die Sammlung von Einschränkungen für das Element in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaElement::get_Constraints Methode. Gibt die Sammlung von Einschränkungen für das Element in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/system.xml.schema/xmlschemaelement/get_constraints/

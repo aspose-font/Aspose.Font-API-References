@@ -1,16 +1,16 @@
 ---
-title: "System::String::Join method"
+title: "System::String::Join-Methode"
 linktitle: "Join"
 second_title: "Aspose.Font für C++"
-description: "System::String::Join method. Verbindet ein Array, wobei der String als Trennzeichen verwendet wird in C++."
+description: "System::String::Join-Methode. Fügt ein Array zusammen, wobei der String als Trennzeichen in C++ verwendet wird."
 type: docs
-weight: 7300
+weight: 7400
 url: /de/cpp/system/string/join/
 ---
 ## String::Join(const String\&, const ArrayPtr\<SharedPtr\<Object\>\>\&) method
 
 
-Verbindet ein Array unter Verwendung eines Strings als Trennzeichen.
+Verbindet ein Array unter Verwendung einer Zeichenkette als Trennzeichen.
 
 ```cpp
 static String System::String::Join(const String &separator, const ArrayPtr<SharedPtr<Object>> &parts)
@@ -19,8 +19,8 @@ static String System::String::Join(const String &separator, const ArrayPtr<Share
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| separator | const String\& | [String](../) zum Einfügen zwischen Array-Elementen beim Zusammenfügen. |
-| parts | const ArrayPtr\<SharedPtr\<Object\>\>\& | [Array](../../array/) von Teilen, die zusammengefügt werden sollen. |
+| separator | const String\& | [String](../) zum Einfügen zwischen Array-Elemente beim Zusammenführen. |
+| parts | const ArrayPtr\<SharedPtr\<Object\>\>\& | [Array](../../array/) von Teilen, die zusammengeführt werden sollen. |
 
 ### ReturnValue
 
@@ -28,17 +28,15 @@ static String System::String::Join(const String &separator, const ArrayPtr<Share
 
 ## Siehe auch
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Object](../../object/)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Join(const String\&, const ArrayPtr\<String\>\&, int, int) method
 
 
-Verbindet ein Array unter Verwendung eines Strings als Trennzeichen.
+Verbindet ein Array unter Verwendung einer Zeichenkette als Trennzeichen.
 
 ```cpp
 static String System::String::Join(const String &separator, const ArrayPtr<String> &parts, int startIndex=0, int count=-1)
@@ -47,10 +45,10 @@ static String System::String::Join(const String &separator, const ArrayPtr<Strin
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| separator | const String\& | [String](../) zum Einfügen zwischen Array-Elementen beim Zusammenfügen. |
-| parts | const ArrayPtr\<String\>\& | [Array](../../array/) von Teilen, die zusammengefügt werden sollen. |
-| startIndex | int | Erster Index im Array, ab dem das Zusammenfügen beginnt. |
-| count | int | Anzahl der Array-Elemente, die zusammengefügt werden sollen. -1 bedeutet 'bis zum Ende des Arrays'. |
+| separator | const String\& | [String](../) zum Einfügen zwischen Array-Elemente beim Zusammenführen. |
+| parts | const ArrayPtr\<String\>\& | [Array](../../array/) von Teilen, die zusammengeführt werden sollen. |
+| startIndex | int | Erster Index im Array, ab dem das Zusammenführen beginnt. |
+| Anzahl | int | Anzahl der Array-Elemente, die zusammengeführt werden sollen. -1 bedeutet 'bis zum Ende des Arrays'. |
 
 ### ReturnValue
 
@@ -58,7 +56,6 @@ static String System::String::Join(const String &separator, const ArrayPtr<Strin
 
 ## Siehe auch
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -66,7 +63,7 @@ static String System::String::Join(const String &separator, const ArrayPtr<Strin
 ## String::Join(const String\&, const SharedPtr\<System::Collections::Generic::IEnumerable\<String\>\>\&) method
 
 
-Verbindet ein Array unter Verwendung eines Strings als Trennzeichen.
+Verbindet ein Array unter Verwendung einer Zeichenkette als Trennzeichen.
 
 ```cpp
 static String System::String::Join(const String &separator, const SharedPtr<System::Collections::Generic::IEnumerable<String>> &parts)
@@ -75,7 +72,7 @@ static String System::String::Join(const String &separator, const SharedPtr<Syst
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| separator | const String\& | [String](../) zum Einfügen zwischen Array-Elementen beim Zusammenfügen. |
+| separator | const String\& | [String](../) zum Einfügen zwischen Array-Elemente beim Zusammenführen. |
 | Teile | const SharedPtr\<System::Collections::Generic::IEnumerable\<String\>\>\& | - aufzählbares Objekt von Teilen |
 
 ### ReturnValue
@@ -84,7 +81,6 @@ static String System::String::Join(const String &separator, const SharedPtr<Syst
 
 ## Siehe auch
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Class [String](../)
@@ -93,7 +89,7 @@ static String System::String::Join(const String &separator, const SharedPtr<Syst
 ## String::Join(const String\&, const System::Details::ArrayView\<String\>\&, int, int) method
 
 
-Verbindet ein Array unter Verwendung eines Strings als Trennzeichen.
+Verbindet ein Array unter Verwendung einer Zeichenkette als Trennzeichen.
 
 ```cpp
 static String System::String::Join(const String &separator, const System::Details::ArrayView<String> &parts, int startIndex=0, int count=-1)
@@ -102,10 +98,10 @@ static String System::String::Join(const String &separator, const System::Detail
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| separator | const String\& | [String](../) zum Einfügen zwischen Array-Elementen beim Zusammenfügen. |
-| Teile | const System::Details::ArrayView\<String\>\& | ArrayView von Teilen, die zusammengefügt werden sollen. |
-| startIndex | int | Erster Index im Array, ab dem das Zusammenfügen beginnt. |
-| count | int | Anzahl der Array-Elemente, die zusammengefügt werden sollen. -1 bedeutet 'bis zum Ende des Arrays'. |
+| separator | const String\& | [String](../) zum Einfügen zwischen Array-Elemente beim Zusammenführen. |
+| Teile | const System::Details::ArrayView\<String\>\& | ArrayView von Teilen, die zusammengeführt werden sollen. |
+| startIndex | int | Erster Index im Array, ab dem das Zusammenführen beginnt. |
+| Anzahl | int | Anzahl der Array-Elemente, die zusammengeführt werden sollen. -1 bedeutet 'bis zum Ende des Arrays'. |
 
 ### ReturnValue
 
@@ -113,7 +109,6 @@ static String System::String::Join(const String &separator, const System::Detail
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

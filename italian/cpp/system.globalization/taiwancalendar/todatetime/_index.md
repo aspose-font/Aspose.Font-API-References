@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::TaiwanCalendar::ToDateTime"
+title: "System::Globalization::TaiwanCalendar::ToDateTime metodo"
 linktitle: "ToDateTime"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::TaiwanCalendar::ToDateTime. Costruisce un oggetto DateTime dai componenti in C++."
+description: "System::Globalization::TaiwanCalendar::ToDateTime metodo. Crea un oggetto DateTime dai componenti in C++."
 type: docs
 weight: 2000
 url: /it/cpp/system.globalization/taiwancalendar/todatetime/

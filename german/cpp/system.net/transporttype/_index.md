@@ -1,10 +1,10 @@
 ---
-title: "System::Net::TransportType enum"
+title: "System::Net::TransportType Enum"
 linktitle: "TransportType"
 second_title: "Aspose.Font für C++"
-description: "System::Net::TransportType enum. Definiert den für den Socket in C++ zulässigen Transporttyp."
+description: "System::Net::TransportType Enum. Definiert den für den Socket in C++ zulässigen Transporttyp."
 type: docs
-weight: 4800
+weight: 4900
 url: /de/cpp/system.net/transporttype/
 ---
 ## TransportType enum

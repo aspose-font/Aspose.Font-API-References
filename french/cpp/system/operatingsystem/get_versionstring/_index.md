@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::OperatingSystem::get_VersionString"
+title: "System::OperatingSystem::get_VersionString méthode"
 linktitle: "get_VersionString"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::OperatingSystem::get_VersionString. Retourne la représentation sous forme de chaîne de la version du système d'exploitation représenté par l'objet actuel en C++."
+description: "System::OperatingSystem::get_VersionString méthode. Retourne la représentation sous forme de chaîne de la version du système d'exploitation représenté par l'objet actuel en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system/operatingsystem/get_versionstring/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/operatingsystem/get_versionstring/
 ## OperatingSystem::get_VersionString method
 
 
-Renvoie la représentation sous forme de chaîne de caractères de la version du système d'exploitation représenté par l'objet actuel.
+Renvoie la représentation sous forme de chaîne de la version du système d'exploitation représenté par l'objet actuel.
 
 ```cpp
 String System::OperatingSystem::get_VersionString() const

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::WriteAllText Methode"
+title: "System::IO::File::WriteAllText-Methode"
 linktitle: "WriteAllText"
 second_title: "Aspose.Font für C++"
-description: "System::IO::File::WriteAllText Methode. Erstellt eine neue Textdatei oder überschreibt die vorhandene und schreibt den Inhalt der angegebenen Zeichenkette mit der angegebenen Kodierung in C++."
+description: "System::IO::File::WriteAllText-Methode. Erstellt eine neue Textdatei oder überschreibt die vorhandene und schreibt den Inhalt der angegebenen Zeichenkette mit der angegebenen Kodierung in C++."
 type: docs
 weight: 3700
 url: /de/cpp/system.io/file/writealltext/
@@ -19,8 +19,8 @@ static void System::IO::File::WriteAllText(const String &path, const String &con
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Pfad | const String\& | Die Datei, die erstellt oder überschrieben werden soll |
-| Inhalte | const String\& | Ein Zeichenketten‑Array |
+| Pfad | const String\& | Die zu erstellende oder zu überschreibende Datei |
+| Inhalt | const String\& | Ein Zeichenketten-Array |
 | encoding | const EncodingPtr\& | Die zu verwendende Zeichenkodierung |
 
 ## Siehe auch

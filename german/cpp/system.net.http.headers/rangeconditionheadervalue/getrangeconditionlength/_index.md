@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::RangeConditionHeaderValue::GetRangeConditionLength Methode"
 linktitle: "GetRangeConditionLength"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::RangeConditionHeaderValue::GetRangeConditionLength Methode. Konvertiert einen übergebenen String ab dem angegebenen Index in eine Instanz der Klasse RangeConditionHeaderValue in C++."
+description: "System::Net::Http::Headers::RangeConditionHeaderValue::GetRangeConditionLength Methode. Konvertiert einen übergebenen String ab dem angegebenen Index in eine Instanz der RangeConditionHeaderValue-Klasse in C++."
 type: docs
 weight: 700
 url: /de/cpp/system.net.http.headers/rangeconditionheadervalue/getrangeconditionlength/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/rangeconditionheadervalue/getrangecondition
 ## RangeConditionHeaderValue::GetRangeConditionLength method
 
 
-Konvertiert einen übergebenen String ab dem angegebenen Index in eine Instanz der Klasse [RangeConditionHeaderValue](../).
+Konvertiert einen übergebenen String ab dem angegebenen Index in eine Instanz der [RangeConditionHeaderValue](../)-Klasse.
 
 ```cpp
 static int32_t System::Net::Http::Headers::RangeConditionHeaderValue::GetRangeConditionLength(String input, int32_t startIndex, System::SharedPtr<Object> &parsedValue)
@@ -31,7 +31,6 @@ Gibt die Länge eines geparsten Teilstrings zurück, andernfalls 0.
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [RangeConditionHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

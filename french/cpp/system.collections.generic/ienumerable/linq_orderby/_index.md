@@ -4,7 +4,7 @@ linktitle: "LINQ_OrderBy"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode LINQ_OrderBy de la classe System::Collections::Generic::IEnumerable en C++."
 type: docs
-weight: 2300
+weight: 2500
 url: /fr/cpp/system.collections.generic/ienumerable/linq_orderby/
 ---
 ## IEnumerable::LINQ_OrderBy(const Func\<Source, Key\>\&) method
@@ -27,7 +27,7 @@ template<typename Key> SharedPtr<Linq::IOrderedEnumerable<Source>> System::Colle
 ## IEnumerable::LINQ_OrderBy(const Func\<T, Key\>\&) method
 
 
-Trie les éléments d'une séquence par ordre croissant selon les valeurs de clé sélectionnées par keySelector.
+Trie les éléments d'une séquence par ordre croissant selon les valeurs clés sélectionnées par keySelector.
 
 ```cpp
 template<typename Key> SharedPtr<Linq::IOrderedEnumerable<T>> System::Collections::Generic::IEnumerable<T>::LINQ_OrderBy(const Func<T, Key> &keySelector)
@@ -36,7 +36,7 @@ template<typename Key> SharedPtr<Linq::IOrderedEnumerable<T>> System::Collection
 
 | Paramètre | Description |
 | --- | --- |
-| keySelector | Une fonction permettant d'extraire une clé d'un élément. |
+| keySelector | Une fonction pour extraire une clé d'un élément. |
 
 ### ReturnValue
 

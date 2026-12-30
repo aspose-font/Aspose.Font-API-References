@@ -1,10 +1,10 @@
 ---
-title: "Метод System::String::StartsWith"
+title: "System::String::StartsWith метод"
 linktitle: "StartsWith"
 second_title: "Aspose.Font для C++"
-description: "Метод System::String::StartsWith. Проверяет, начинается ли строка с указанной подстрокой в C++."
+description: "System::String::StartsWith метод. Проверяет, начинается ли строка с указанной подстроки в C++."
 type: docs
-weight: 4400
+weight: 4500
 url: /ru/cpp/system/string/startswith/
 ---
 ## String::StartsWith(const String\&) const method
@@ -19,15 +19,14 @@ bool System::String::StartsWith(const String &value) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Строка поиска. |
+| value | const String\& | Строка поиска. |
 
 ### ReturnValue
 
-true, если строка начинается с указанной подстрокой, иначе false.
+true, если строка начинается с указанной подстроки, иначе false.
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,17 +42,16 @@ bool System::String::StartsWith(const String &value, bool ignoreCase, const Shar
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Строка поиска. |
+| value | const String\& | Строка поиска. |
 | ignoreCase | bool | Указывает, является ли сравнение нечувствительным к регистру. |
 | культура | const SharedPtr\<System::Globalization::CultureInfo\>\& | Культура, используемая при выполнении сравнения строк. |
 
 ### ReturnValue
 
-true, если строка начинается с указанной подстрокой, иначе false.
+true, если строка начинается с указанной подстроки, иначе false.
 
 ## См. также
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [String](../)
@@ -71,16 +69,15 @@ bool System::String::StartsWith(const String &value, System::StringComparison co
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Строка поиска. |
-| comparisonType | System::StringComparison | [Сравнение](../../comparison/) режим, см. [System::StringComparison](../../stringcomparison/) для деталей. |
+| value | const String\& | Строка поиска. |
+| comparisonType | System::StringComparison | [Comparison](../../comparison/) режим, см. [System::StringComparison](../../stringcomparison/) для подробностей. |
 
 ### ReturnValue
 
-true, если строка начинается с указанной подстрокой, иначе false.
+true, если строка начинается с указанной подстроки, иначе false.
 
 ## См. также
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::AddClosedCurve Methode"
+title: "System::Drawing::Drawing2D::GraphicsPath::AddClosedCurve method"
 linktitle: "AddClosedCurve"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::AddClosedCurve Methode. Fügt die angegebene geschlossene Kurve zum Pfad hinzu, der vom aktuellen Objekt in C++ repräsentiert wird."
+description: "System::Drawing::Drawing2D::GraphicsPath::AddClosedCurve method. Fügt die angegebene geschlossene Kurve zum Pfad hinzu, der vom aktuellen Objekt in C++ dargestellt wird."
 type: docs
 weight: 600
 url: /de/cpp/system.drawing.drawing2d/graphicspath/addclosedcurve/
@@ -19,8 +19,8 @@ void System::Drawing::Drawing2D::GraphicsPath::AddClosedCurve(const ArrayPtr<Poi
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Punkte | const ArrayPtr\<Point\>\& | Punkte, die die Kurve definieren |
-| tension | float | Gibt an, wie stark die Kurve zwischen den Kontrollpunkten gebogen wird |
+| points | const ArrayPtr\<Point\>\& | Punkte, die die Kurve angeben |
+| Spannung | float | Gibt an, wie stark die Kurve zwischen den Steuerpunkten gebogen wird |
 
 ## Siehe auch
 
@@ -41,8 +41,8 @@ void System::Drawing::Drawing2D::GraphicsPath::AddClosedCurve(const ArrayPtr<Poi
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Punkte | const ArrayPtr\<PointF\>\& | Punkte, die die Kurve definieren |
-| tension | float | Gibt an, wie stark die Kurve zwischen den Kontrollpunkten gebogen wird |
+| points | const ArrayPtr\<PointF\>\& | Punkte, die die Kurve angeben |
+| Spannung | float | Gibt an, wie stark die Kurve zwischen den Steuerpunkten gebogen wird |
 
 ## Siehe auch
 

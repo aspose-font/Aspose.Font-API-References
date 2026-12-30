@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAll::get_Items Methode"
 linktitle: "get_Items"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaAll::get_Items Methode. Gibt die Sammlung von XmlSchemaElement-Elementen zurück, die im all-Kompositor in C++ enthalten sind."
+description: "System::Xml::Schema::XmlSchemaAll::get_Items Methode. Gibt die Sammlung von XmlSchemaElement-Elementen zurück, die im all-Kompositor enthalten sind, in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.xml.schema/xmlschemaall/get_items/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaall/get_items/
 ## XmlSchemaAll::get_Items method
 
 
-Gibt die Sammlung von [XmlSchemaElement](../../xmlschemaelement/) Elementen zurück, die im **all**-Kompositor enthalten sind.
+Gibt die Sammlung von [XmlSchemaElement](../../xmlschemaelement/) Elementen zurück, die im **all** Kompositor enthalten sind.
 
 ```cpp
 SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaAll::get_Items() override

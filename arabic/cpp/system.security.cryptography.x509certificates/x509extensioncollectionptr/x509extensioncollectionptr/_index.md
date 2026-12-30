@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::X509ExtensionCollectionPtr"
+title: "System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::X509ExtensionCollectionPtr constructor"
 linktitle: "X509ExtensionCollectionPtr"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::X509ExtensionCollectionPtr. منشئ مؤشر فارغ في C++."
+description: "System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::X509ExtensionCollectionPtr constructor. مُنشئ مؤشر فارغ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography.x509certificates/x509extensioncollectionptr/x509extensioncollectionptr/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/x509extensioncollecti
 ## X509ExtensionCollectionPtr::X509ExtensionCollectionPtr() constructor
 
 
-منشئ مؤشر فارغ.
+منشئ المؤشر الفارغ.
 
 ```cpp
 System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::X509ExtensionCollectionPtr()=default
@@ -24,7 +24,7 @@ System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::X5
 ## X509ExtensionCollectionPtr::X509ExtensionCollectionPtr(const SharedPtr\<X509ExtensionCollection\>\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::X509ExtensionCollectionPtr(const SharedPtr<X509ExtensionCollection> &obj)
@@ -33,7 +33,7 @@ System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::X5
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | const SharedPtr\<X509ExtensionCollection\>\& | مجموعة الشهادات التي يجب الإشارة إليها. |
+| obj | const SharedPtr\<X509ExtensionCollection\>\& | مجموعة الشهادات التي سيتم الإشارة إليها. |
 
 ## انظر أيضًا
 

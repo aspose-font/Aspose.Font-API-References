@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/point/gethashcode/
 ## Point::GetHashCode method
 
 
-Возвращает хеш‑код текущего объекта.
+Возвращает хеш-код текущего объекта.
 
 ```cpp
 int System::Drawing::Point::GetHashCode() const

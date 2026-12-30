@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Collections::Generic::ReverseEnumerator::ReverseEnumerator"
+title: "System::Collections::Generic::ReverseEnumerator::ReverseEnumerator costruttore"
 linktitle: "ReverseEnumerator"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Collections::Generic::ReverseEnumerator::ReverseEnumerator. Inizializza l'iteratore in C++."
+description: "System::Collections::Generic::ReverseEnumerator::ReverseEnumerator costruttore. Inizializza l'iteratore in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.collections.generic/reverseenumerator/reverseenumerator/
@@ -20,7 +20,7 @@ System::Collections::Generic::ReverseEnumerator<Container, Element>::ReverseEnum
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | proprietario | const Object::ptr\& | Puntatore al contenitore proprietario. |
-| cont | Container\& | Riferimento all'implementazione reale del contenitore. |
+| cont | Contenitore\& | Riferimento all'implementazione reale del contenitore. |
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::ServicePoint::get_ConnectionLimit méthode"
-linktitle: "obtenir_ConnectionLimit"
+title: "Méthode System::Net::ServicePoint::get_ConnectionLimit"
+linktitle: "get_ConnectionLimit"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::ServicePoint::get_ConnectionLimit méthode. Obtient le nombre maximal de connexions autorisées par l'instance actuelle en C++."
+description: "Méthode System::Net::ServicePoint::get_ConnectionLimit. Obtient le nombre maximal de connexions autorisées par l'instance actuelle en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.net/servicepoint/get_connectionlimit/

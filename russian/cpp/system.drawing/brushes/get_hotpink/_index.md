@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_HotPink метод"
 linktitle: "get_HotPink"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_HotPink метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFF69B4, в C++."
+description: "System::Drawing::Brushes::get_HotPink метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFF69B4 в C++."
 type: docs
 weight: 5500
 url: /ru/cpp/system.drawing/brushes/get_hotpink/

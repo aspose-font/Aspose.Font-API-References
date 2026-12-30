@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::KeyInfoX509Data::AddSubjectKeyId méthode"
+title: "Méthode System::Security::Cryptography::Xml::KeyInfoX509Data::AddSubjectKeyId"
 linktitle: "AddSubjectKeyId"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode AddSubjectKeyId de la classe System::Security::Cryptography::Xml::KeyInfoX509Data en C++."

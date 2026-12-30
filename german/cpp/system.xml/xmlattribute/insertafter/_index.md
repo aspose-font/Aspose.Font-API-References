@@ -19,12 +19,12 @@ SharedPtr<XmlNode> System::Xml::XmlAttribute::InsertAfter(SharedPtr<XmlNode> new
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| newChild | SharedPtr\<XmlNode\> | Der zu einzufügende [XmlNode](../../xmlnode/). |
+| newChild | SharedPtr\<XmlNode\> | Der [XmlNode](../../xmlnode/) zum Einfügen. |
 | refChild | SharedPtr\<XmlNode\> | Der [XmlNode](../../xmlnode/), der der Referenzknoten ist. Der **newChild** wird nach dem **refChild** platziert. |
 
 ### ReturnValue
 
-Der eingefügte [XmlNode](../../xmlnode/).
+Der [XmlNode](../../xmlnode/) eingefügt.
 
 ## Siehe auch
 

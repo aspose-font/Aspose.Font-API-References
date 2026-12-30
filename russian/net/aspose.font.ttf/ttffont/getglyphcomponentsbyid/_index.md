@@ -1,14 +1,14 @@
 ---
-title: GetGlyphComponentsById
-second_title: Справочник по API Aspose.Font для .NET
-description: Получает глиф по переданному идентификатору глифа и заполняет переданный список идентификаторов глифа компонентами этого глифа. Идентификатор глифа  это уникальный номер для глифа который зависит от типа шрифта. TTF Идентификатор глифа шрифта может быть экземпляром GlyphStringIdaspose.font.glyphs/glyphstringid класс или GlyphUInt32Idaspose.font.glyphs/glyphuint32id  class. Адресация глифов имени строки поддерживается для шрифтов TTF через сопоставление таблицы Post. В случае если шрифт CFF внутри структуры CFF используются для адресации глифов по имени.
+title: "TtfFont.GetGlyphComponentsById"
+second_title: "Справочник API Aspose.Font для .NET"
+description: "Метод TtfFont. Получает глиф по переданному идентификатору глифа и заполняет переданный список идентификаторов глифов компонентами этого глифа. Идентификатор глифа — уникальный номер глифа, зависящий от типа шрифта. Идентификатор глифа TTF‑шрифта может быть экземпляром класса GlyphStringId или класса GlyphUInt32Id. Адресация глифов по строковому имени поддерживается для TTF‑шрифтов через сопоставление таблицы Post. В случае CFF‑шрифта внутри используются структуры CFF для адресации глифов по имени."
 type: docs
 weight: 190
 url: /ru/net/aspose.font.ttf/ttffont/getglyphcomponentsbyid/
 ---
 ## GetGlyphComponentsById(GlyphId, GlyphIdList) {#getglyphcomponentsbyid}
 
-Получает глиф по переданному идентификатору глифа и заполняет переданный список идентификаторов глифа компонентами этого глифа. Идентификатор глифа — это уникальный номер для глифа, который зависит от типа шрифта. TTF Идентификатор глифа шрифта может быть экземпляром ([`GlyphStringId`](../../../aspose.font.glyphs/glyphstringid)) класс или ([`GlyphUInt32Id`](../../../aspose.font.glyphs/glyphuint32id) ) class. Адресация глифов имени (строки) поддерживается для шрифтов TTF через сопоставление таблицы Post. В случае, если шрифт CFF внутри, структуры CFF используются для адресации глифов по имени.
+Получает глиф по переданному идентификатору глифа и заполняет переданный список идентификаторов глифов его компонентами. Идентификатор глифа — уникальный номер глифа, зависящий от типа шрифта. Идентификатор глифа TTF‑шрифта может быть экземпляром класса ([`GlyphStringId`](../../../aspose.font.glyphs/glyphstringid/)) или класса ([`GlyphUInt32Id`](../../../aspose.font/glyphs/glyphuint32id/)). Адресация глифов по строковому имени поддерживается для TTF‑шрифтов через сопоставление таблицы Post. В случае CFF‑шрифта внутри используются структуры CFF для адресации глифов по имени.
 
 ```csharp
 public virtual void GetGlyphComponentsById(GlyphId id, GlyphIdList componentsToPopulate)
@@ -19,23 +19,23 @@ public virtual void GetGlyphComponentsById(GlyphId id, GlyphIdList componentsToP
 | id | GlyphId | Идентификатор глифа. |
 | componentsToPopulate | GlyphIdList | Список идентификаторов глифов для заполнения. |
 
-### Примечания
+## Примечания
 
-Необходимо передать пустую коллекцию componentsToPopulate, которая будет содержать список идентификаторов компонентов глифов.
+Необходимо передать пустую коллекцию componentsToPopulate, которая будет содержать список идентификаторов компонентов глифа.
 
-### Смотрите также
+### См. также
 
-* class [GlyphId](../../../aspose.font.glyphs/glyphid)
-* class [GlyphIdList](../../../aspose.font.glyphs/glyphidlist)
-* class [TtfFont](../../ttffont)
-* пространство имен [Aspose.Font.Ttf](../../ttffont)
-* сборка [Aspose.Font](../../../)
+* class [GlyphId](../../../aspose.font.glyphs/glyphid/)
+* class [GlyphIdList](../../../aspose.font.glyphs/glyphidlist/)
+* class [TtfFont](../)
+* namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## GetGlyphComponentsById(string, GlyphIdList) {#getglyphcomponentsbyid_1}
 
-Получает глиф по переданному имени глифа и заполняет переданный список идентификаторов глифа компонентами этого глифа.
+Получает глиф по переданному имени глифа и заполняет переданный список идентификаторов глифов компонентами этого глифа.
 
 ```csharp
 public void GetGlyphComponentsById(string glyphName, GlyphIdList componentsToPopulate)
@@ -46,22 +46,22 @@ public void GetGlyphComponentsById(string glyphName, GlyphIdList componentsToPop
 | glyphName | String | Имя глифа. |
 | componentsToPopulate | GlyphIdList | Список идентификаторов глифов для заполнения. |
 
-### Примечания
+## Примечания
 
-Необходимо передать пустую коллекцию componentsToPopulate, которая будет содержать список идентификаторов компонентов глифов.
+Необходимо передать пустую коллекцию componentsToPopulate, которая будет содержать список идентификаторов компонентов глифа.
 
-### Смотрите также
+### См. также
 
-* class [GlyphIdList](../../../aspose.font.glyphs/glyphidlist)
-* class [TtfFont](../../ttffont)
-* пространство имен [Aspose.Font.Ttf](../../ttffont)
-* сборка [Aspose.Font](../../../)
+* class [GlyphIdList](../../../aspose.font.glyphs/glyphidlist/)
+* class [TtfFont](../)
+* namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## GetGlyphComponentsById(uint, GlyphIdList) {#getglyphcomponentsbyid_2}
 
-Получает глиф по переданному индексу глифа и заполняет переданный список идентификаторов глифа компонентами этого глифа.
+Получает глиф по переданному индексу глифа и заполняет переданный список идентификаторов глифов компонентами этого глифа.
 
 ```csharp
 public void GetGlyphComponentsById(uint id, GlyphIdList componentsToPopulate)
@@ -72,15 +72,15 @@ public void GetGlyphComponentsById(uint id, GlyphIdList componentsToPopulate)
 | id | UInt32 | Индекс глифа. |
 | componentsToPopulate | GlyphIdList | Список идентификаторов глифов для заполнения. |
 
-### Примечания
+## Примечания
 
-Необходимо передать пустую коллекцию componentsToPopulate, которая будет содержать список идентификаторов компонентов глифов.
+Необходимо передать пустую коллекцию componentsToPopulate, которая будет содержать список идентификаторов компонентов глифа.
 
-### Смотрите также
+### См. также
 
-* class [GlyphIdList](../../../aspose.font.glyphs/glyphidlist)
-* class [TtfFont](../../ttffont)
-* пространство имен [Aspose.Font.Ttf](../../ttffont)
-* сборка [Aspose.Font](../../../)
+* class [GlyphIdList](../../../aspose.font.glyphs/glyphidlist/)
+* class [TtfFont](../)
+* namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)
+* assembly [Aspose.Font](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+

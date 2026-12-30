@@ -2,15 +2,15 @@
 title: "طريقة System::Comparison::operator()"
 linktitle: "operator()"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Comparison::operator(). تستدعي الكائن القابل للاستدعاء الذي يشير إليه الكائن الحالي في C++."
+description: "طريقة System::Comparison::operator() . يستدعي الكائن القابل للاستدعاء المشار إليه من قبل الكائن الحالي في C++."
 type: docs
-weight: 200
+weight: 100
 url: /ar/cpp/system/comparison/operator()/
 ---
 ## Comparison::operator() method
 
 
-ينفذ الكائن القابل للاستدعاء الذي يشير إليه الكائن الحالي.
+ينفّذ الكائن القابل للاستدعاء الذي يشير إليه الكائن الحالي.
 
 ```cpp
 bool System::Comparison<T>::operator()(T a, T b)
@@ -19,7 +19,7 @@ bool System::Comparison<T>::operator()(T a, T b)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| أ | T | المقارن الأول |
+| a | T | المقارن الأول |
 | b | T | المقارن الثاني |
 
 ### ReturnValue

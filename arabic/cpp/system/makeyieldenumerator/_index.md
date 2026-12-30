@@ -1,16 +1,16 @@
 ---
 title: "طريقة System::MakeYieldEnumerator"
-linktitle: "MakeYieldEnumerator"
+linktitle: "إنشاء عداد الإنتاج"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::MakeYieldEnumerator. تنشئ IEnumerator من دالة yield في C++."
+description: "طريقة System::MakeYieldEnumerator. تنشئ IEnumerator من دالة إرجاع (yield) في C++."
 type: docs
-weight: 25500
+weight: 27500
 url: /ar/cpp/system/makeyieldenumerator/
 ---
 ## System::MakeYieldEnumerator method
 
 
-ينشئ IEnumerator من دالة yield.
+ينشئ IEnumerator من دالة إرجاع (yield).
 
 ```cpp
 template<typename T> SharedPtr<Collections::Generic::IEnumerator<T>> System::MakeYieldEnumerator(const Details::YieldFunction<T> &fnc)
@@ -23,7 +23,7 @@ template<typename T> SharedPtr<Collections::Generic::IEnumerator<T>> System::Mak
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fnc | const Details::YieldFunction\<T\>\& | دالة الـ yield للتنفيذ |
+| fnc | const Details::YieldFunction\<T\>\& | دالة yield للتنفيذ |
 
 ### ReturnValue
 

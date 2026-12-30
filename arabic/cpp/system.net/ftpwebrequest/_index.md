@@ -2,15 +2,15 @@
 title: "الفئة System::Net::FtpWebRequest"
 linktitle: "FtpWebRequest"
 second_title: "Aspose.Font لـ C++"
-description: "الفئة System::Net::FtpWebRequest. تنفّذ عميل بروتوكول نقل الملفات (FTP). فئة تجريبية تجعل ربط الشيفرة المترجمة بمراجع FtpWebRequest ممكنًا، لكنها لا تُنفّذ. لا تحتوي على أي أعضاء مُنفّذين بشكل صحيح في C++."
+description: "الفئة System::Net::FtpWebRequest. تنفّذ عميل بروتوكول نقل الملفات (FTP). فئة وهمية تجعل ربط الشيفرة المترجمة بمراجع FtpWebRequest ممكنًا، لكنها لا تُنفّذ. لا تحتوي على أي أعضاء مُنفّذين بشكل صحيح في C++."
 type: docs
-weight: 1200
+weight: 1300
 url: /ar/cpp/system.net/ftpwebrequest/
 ---
 ## FtpWebRequest class
 
 
-تنفّذ عميل بروتوكول نقل الملفات (FTP). فئة تجريبية تجعل ربط الشيفرة المترجمة بمراجع [FtpWebRequest](./) ممكنًا، لكنها لا تُنفّذ. لا تحتوي على أي أعضاء مُنفّذين بشكل صحيح.
+تنفّذ عميل بروتوكول نقل الملفات (FTP). فئة وهمية تجعل ربط الشيفرة المترجمة بمراجع [FtpWebRequest](./) ممكنًا، لكنها لا تُنفّذ. لا تحتوي على أي أعضاء مُنفّذين بشكل صحيح.
 
 ```cpp
 class FtpWebRequest : public System::Net::WebRequest

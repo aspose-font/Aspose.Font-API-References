@@ -23,7 +23,7 @@ int System::Collections::Specialized::StringCollection::IndexOf(const System::St
 
 ### ReturnValue
 
-Indice della prima occorrenza della stringa specificata o -1 se non trovata.
+[Index](../../../system/index/) of first occurrence of specified string or -1 if not found.
 
 ## Vedi anche
 

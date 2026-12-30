@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::CffDataProviders::NameIndexDataProvider::RemoveName"
+title: "Aspose::Font::CffDataProviders::NameIndexDataProvider::RemoveName طريقة"
 linktitle: "RemoveName"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::CffDataProviders::NameIndexDataProvider::RemoveName method. يزيل الاسم في الفهرس المحدد. استخدم هذه الطريقة بحذر لأن كل اسم خط في بنية CFF Name INDEX يجب أن يكون له بنية DICT مقابلة في فهرس Top DICT وفقًا لمواصفات CFF في C++."
+description: "Aspose::Font::CffDataProviders::NameIndexDataProvider::RemoveName طريقة. يزيل الاسم في الفهرس المحدد. استخدم هذه الطريقة بحذر لأن كل اسم خط في بنية CFF Name INDEX يجب أن يكون له بنية DICT مقابلة في الفهرس Top DICT وفقًا لمواصفات CFF في C++."
 type: docs
 weight: 700
 url: /ar/cpp/aspose.font.cffdataproviders/nameindexdataprovider/removename/

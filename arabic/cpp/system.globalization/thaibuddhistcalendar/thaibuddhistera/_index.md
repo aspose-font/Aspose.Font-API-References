@@ -1,8 +1,8 @@
 ---
-title: "حقل ThaiBuddhistEra في System::Globalization::ThaiBuddhistCalendar"
+title: "System::Globalization::ThaiBuddhistCalendar::ThaiBuddhistEra حقل"
 linktitle: "ThaiBuddhistEra"
 second_title: "Aspose.Font لـ C++"
-description: "حقل ThaiBuddhistEra في System::Globalization::ThaiBuddhistCalendar. العصر البوذي التايلاندي الحالي في C++."
+description: "System::Globalization::ThaiBuddhistCalendar::ThaiBuddhistEra حقل. العصر البوذي التايلاندي الحالي في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.globalization/thaibuddhistcalendar/thaibuddhistera/

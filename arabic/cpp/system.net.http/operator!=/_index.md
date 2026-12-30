@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::operator!= الطريقة"
+title: "System::Net::Http::operator!= method"
 linktitle: "operator!="
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة operator!= للصف في C++."
+description: "كيفية استخدام طريقة operator!= للفئة في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.net.http/operator!=/

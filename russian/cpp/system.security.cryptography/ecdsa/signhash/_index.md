@@ -19,11 +19,11 @@ virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignHash(const ByteA
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| hash | const ByteArrayPtr\& | Хеш-значение данных, которые необходимо подписать. |
+| хеш | const ByteArrayPtr\& | Хеш-значение данных для подписи. |
 
 ### ReturnValue
 
-Подпись ECDSA для указанного хеша.
+ECDSA подпись для указанного хеша.
 
 ## См. также
 

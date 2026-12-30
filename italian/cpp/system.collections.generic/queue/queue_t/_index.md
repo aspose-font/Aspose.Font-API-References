@@ -19,7 +19,7 @@ typedef std::list<T, ASPOSE_COLLECTION_ALLOCATOR_TYPE> System::Collections::Gene
 ## Osservazioni
 
 
-Tipo di dato sottostante.
+Tipo di dati sottostante.
 ## Vedi anche
 
 * Class [Queue](../)

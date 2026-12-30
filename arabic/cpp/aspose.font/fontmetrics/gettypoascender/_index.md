@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::FontMetrics::GetTypoAscender"
+title: "Aspose::Font::FontMetrics::GetTypoAscender طريقة"
 linktitle: "GetTypoAscender"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::FontMetrics::GetTypoAscender. تُعيد قيمة النازل لحجم الخط المحدد في C++."
+description: "Aspose::Font::FontMetrics::GetTypoAscender طريقة. يرجع قيمة النزول لحجم الخط المحدد في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/aspose.font/fontmetrics/gettypoascender/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/fontmetrics/gettypoascender/
 ## FontMetrics::GetTypoAscender method
 
 
-يُرجع النزول لحجم [Font](../../font/) المحدد.
+يعيد النزول لحجم [Font](../../font/) المحدد.
 
 ```cpp
 double Aspose::Font::FontMetrics::GetTypoAscender(double fontSize) override
@@ -19,7 +19,7 @@ double Aspose::Font::FontMetrics::GetTypoAscender(double fontSize) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fontSize | double | حجم [Font](../../font/). |
+| fontSize | double | [Font](../../font/) حجم. |
 
 ### ReturnValue
 

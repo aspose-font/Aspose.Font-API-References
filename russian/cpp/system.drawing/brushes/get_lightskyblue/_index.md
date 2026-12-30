@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/brushes/get_lightskyblue/
 ## Brushes::get_LightSkyBlue method
 
 
-Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FF87CEFA.
+Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF87CEFA.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_LightSkyBlue()

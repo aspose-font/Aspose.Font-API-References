@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::XmlDsigC14NTransform::GetDigestedOutput طريقة"
+title: "طريقة System::Security::Cryptography::Xml::XmlDsigC14NTransform::GetDigestedOutput"
 linktitle: "GetDigestedOutput"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة GetDigestedOutput لفئة System::Security::Cryptography::Xml::XmlDsigC14NTransform في C++."

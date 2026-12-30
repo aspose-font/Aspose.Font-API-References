@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::Metered::Metered Konstruktor"
-linktitle: "Metered"
+linktitle: "Messbasiert"
 second_title: "Aspose.Font für C++"
 description: "Aspose::Font::Metered::Metered Konstruktor. Initialisiert eine neue Instanz dieser Klasse in C++."
 type: docs

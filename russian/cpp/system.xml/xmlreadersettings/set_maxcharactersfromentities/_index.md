@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlreadersettings/set_maxcharactersfromentities/
 ## XmlReaderSettings::set_MaxCharactersFromEntities method
 
 
-Устанавливает значение, указывающее максимальное допустимое количество символов в документе, получаемое при расширении сущностей.
+Устанавливает значение, указывающее максимальное допустимое количество символов в документе, получаемое в результате раскрытия сущностей.
 
 ```cpp
 void System::Xml::XmlReaderSettings::set_MaxCharactersFromEntities(int64_t value)
@@ -19,7 +19,7 @@ void System::Xml::XmlReaderSettings::set_MaxCharactersFromEntities(int64_t value
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int64_t | Значение для установки. |
+| value | int64_t | Значение для установки. |
 
 ## См. также
 

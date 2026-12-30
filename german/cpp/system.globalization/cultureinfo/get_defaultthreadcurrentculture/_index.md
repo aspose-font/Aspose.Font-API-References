@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CultureInfo::get_DefaultThreadCurrentCulture-Methode"
+title: "System::Globalization::CultureInfo::get_DefaultThreadCurrentCulture Methode"
 linktitle: "get_DefaultThreadCurrentCulture"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::CultureInfo::get_DefaultThreadCurrentCulture-Methode. Gibt die Standardkultur in der aktuellen Anwendungsdomäne in C++ zurück."
+description: "System::Globalization::CultureInfo::get_DefaultThreadCurrentCulture Methode. Gibt die Standardkultur im aktuellen Anwendungsdomäne in C++ zurück."
 type: docs
 weight: 3800
 url: /de/cpp/system.globalization/cultureinfo/get_defaultthreadcurrentculture/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/cultureinfo/get_defaultthreadcurrentculture/
 ## CultureInfo::get_DefaultThreadCurrentCulture method
 
 
-Gibt die Standardkultur im aktuellen Anwendungsdomäne zurück.
+Ermittelt die Standardkultur in der aktuellen Anwendungsdomäne.
 
 ```cpp
 static CultureInfoPtr System::Globalization::CultureInfo::get_DefaultThreadCurrentCulture()

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::set_PercentDecimalSeparator metodo"
+title: "Metodo System::Globalization::NumberFormatInfo::set_PercentDecimalSeparator"
 linktitle: "set_PercentDecimalSeparator"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::NumberFormatInfo::set_PercentDecimalSeparator metodo. Imposta il separatore decimale nei valori percentuali in C++."
+description: "Metodo System::Globalization::NumberFormatInfo::set_PercentDecimalSeparator. Imposta il separatore decimale nei valori percentuali in C++."
 type: docs
 weight: 5100
 url: /it/cpp/system.globalization/numberformatinfo/set_percentdecimalseparator/
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_PercentDecimalSeparator(const 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| value | const String\& | [Decimal](../../../system/decimal/) separatore nei valori percentuali. |
+| value | const String\& | Separatore [Decimal](../../../system/decimal/) nei valori percentuali. |
 
 ## Vedi anche
 

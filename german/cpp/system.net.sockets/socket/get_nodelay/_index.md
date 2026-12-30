@@ -10,7 +10,7 @@ url: /de/cpp/system.net.sockets/socket/get_nodelay/
 ## Socket::get_NoDelay method
 
 
-Gibt einen Wert zurück, der anzeigt, ob der Socket den Nagle-Algorithmus verwendet.
+Ermittelt einen Wert, der angibt, ob der Socket den Nagle-Algorithmus verwendet.
 
 ```cpp
 bool System::Net::Sockets::Socket::get_NoDelay()

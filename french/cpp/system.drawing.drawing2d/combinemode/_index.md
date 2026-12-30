@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Drawing2D::CombineMode énumération"
+title: "System::Drawing::Drawing2D::CombineMode enum"
 linktitle: "CombineMode"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Drawing2D::CombineMode enum. Spécifie comment les régions de découpage sont combinées en C++."
@@ -21,7 +21,7 @@ enum class CombineMode
 | Nom | Valeur | Description |
 | --- | --- | --- |
 | Remplacer | 0 | Une région de découpage est remplacée par une autre. |
-| Intersect | 1 | Les deux régions de découpage sont combinées en prenant leur intersection. |
+| Intersection | 1 | Les deux régions de découpage sont combinées en prenant leur intersection. |
 | Union | 2 | Les deux régions de découpage sont combinées en prenant l'union des deux. |
 | Xor | 3 | Les deux régions de découpage sont combinées en ne prenant que la zone enfermée par l'une ou l'autre des régions, mais pas les deux. |
 | Exclure | 4 | Deux régions de découpage sont combinées en prenant la zone de la première région qui n'intersecte pas la seconde. |

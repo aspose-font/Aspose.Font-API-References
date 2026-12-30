@@ -19,11 +19,11 @@ int32_t System::Net::Sockets::Socket::ReceiveMessageFrom(System::ArrayPtr<uint8_
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | System::ArrayPtr\<uint8_t\> | Le tableau d'octets où les données reçues seront affectées. |
+| tampon | System::ArrayPtr\<uint8_t\> | Le tableau d'octets où les données reçues seront assignées. |
 | décalage | int32_t | Le décalage en octets dans le tableau spécifié. |
-| taille | int32_t | Le nombre d'octets à recevoir qui seront affectés au tableau d'octets spécifié à partir de l'index 'offset'. |
+| size | int32_t | Le nombre d'octets à recevoir qui seront assignés au tableau d'octets spécifié à partir de l'index « offset ». |
 | socketFlags | SocketFlags\& | Le comportement de réception. |
-| remoteEP | System::SharedPtr\<EndPoint\>\& | L'endpoint distant. |
+| remoteEP | System::SharedPtr\<EndPoint\>\& | L'extrémité distante. |
 | ipPacketInformation | IPPacketInformation\& | Le paramètre de sortie où les informations sur le paquet seront assignées. |
 
 ### ReturnValue
@@ -52,11 +52,11 @@ int32_t System::Net::Sockets::Socket::ReceiveMessageFrom(System::Details::ArrayV
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | System::Details::ArrayView\<uint8_t\> | Le tableau d'octets où les données reçues seront affectées. |
+| tampon | System::Details::ArrayView\<uint8_t\> | Le tableau d'octets où les données reçues seront assignées. |
 | décalage | int32_t | Le décalage en octets dans le tableau spécifié. |
-| taille | int32_t | Le nombre d'octets à recevoir qui seront affectés au tableau d'octets spécifié à partir de l'index 'offset'. |
+| size | int32_t | Le nombre d'octets à recevoir qui seront assignés au tableau d'octets spécifié à partir de l'index « offset ». |
 | socketFlags | SocketFlags\& | Le comportement de réception. |
-| remoteEP | System::SharedPtr\<EndPoint\>\& | L'endpoint distant. |
+| remoteEP | System::SharedPtr\<EndPoint\>\& | L'extrémité distante. |
 | ipPacketInformation | IPPacketInformation\& | Le paramètre de sortie où les informations sur le paquet seront assignées. |
 
 ### ReturnValue
@@ -84,11 +84,11 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::ReceiveMessageFrom(S
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | System::Details::StackArray\<uint8_t, N\>\& | Le tableau d'octets où les données reçues seront affectées. |
+| tampon | System::Details::StackArray\<uint8_t, N\>\& | Le tableau d'octets où les données reçues seront assignées. |
 | décalage | int32_t | Le décalage en octets dans le tableau spécifié. |
-| taille | int32_t | Le nombre d'octets à recevoir qui seront affectés au tableau d'octets spécifié à partir de l'index 'offset'. |
+| size | int32_t | Le nombre d'octets à recevoir qui seront assignés au tableau d'octets spécifié à partir de l'index « offset ». |
 | socketFlags | SocketFlags\& | Le comportement de réception. |
-| remoteEP | System::SharedPtr\<EndPoint\>\& | L'endpoint distant. |
+| remoteEP | System::SharedPtr\<EndPoint\>\& | L'extrémité distante. |
 | ipPacketInformation | IPPacketInformation\& | Le paramètre de sortie où les informations sur le paquet seront assignées. |
 
 ### ReturnValue

@@ -1,8 +1,8 @@
 ---
-title: "metodo System::Threading::Semaphore::Reset"
+title: "System::Threading::Semaphore::Reset metodo"
 linktitle: "Reset"
 second_title: "Aspose.Font per C++"
-description: "metodo System::Threading::Semaphore::Reset. Imposta il semaforo nello stato non segnalato. Non supportato in C++."
+description: "System::Threading::Semaphore::Reset metodo. Imposta il semaforo nello stato non segnalato. Non supportato in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.threading/semaphore/reset/
@@ -10,7 +10,7 @@ url: /it/cpp/system.threading/semaphore/reset/
 ## Semaphore::Reset method
 
 
-Imposta il semaforo nello stato non segnalato. Non supportato.
+Imposta il semaforo in stato non segnalato. Non supportato.
 
 ```cpp
 virtual bool System::Threading::Semaphore::Reset()

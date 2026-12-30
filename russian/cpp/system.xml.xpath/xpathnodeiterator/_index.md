@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNodeIterator class"
+title: "System::Xml::XPath::XPathNodeIterator класс"
 linktitle: "XPathNodeIterator"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XPath::XPathNodeIterator class. Предоставляет итератор по выбранному набору узлов в C++."
+description: "System::Xml::XPath::XPathNodeIterator класс. Предоставляет итератор по выбранному набору узлов в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml.xpath/xpathnodeiterator/
@@ -25,11 +25,11 @@ class XPathNodeIterator : public System::Collections::Generic::IEnumerable<Share
 | virtual [get_Current](./get_current/)() | При переопределении в производном классе получает объект [XPathNavigator](../xpathnavigator/) для этого [XPathNodeIterator](./), расположенный на текущем контекстном узле. |
 | virtual [get_CurrentPosition](./get_currentposition/)() | При переопределении в производном классе получает индекс текущей позиции в выбранном наборе узлов. |
 | [GetEnumerator](./getenumerator/)() override | Возвращает объект IEnumerator для перебора выбранного набора узлов. |
-| virtual [MoveNext](./movenext/)() | При переопределении в производном классе перемещает объект [XPathNavigator](../xpathnavigator/), возвращённый методом [XPathNodeIterator::get_Current](./get_current/), к следующему узлу в выбранном наборе узлов. |
+| virtual [MoveNext](./movenext/)() | При переопределении в производном классе перемещает объект [XPathNavigator](../xpathnavigator/), возвращаемый методом [XPathNodeIterator::get_Current](./get_current/), к следующему узлу в выбранном наборе узлов. |
 | [XPathNodeIterator](./xpathnodeiterator/)() | Инициализирует новый экземпляр класса [XPathNodeIterator](./). |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## См. также

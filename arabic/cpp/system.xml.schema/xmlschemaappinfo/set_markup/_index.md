@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAppInfo::set_Markup طريقة"
+title: "طريقة System::Xml::Schema::XmlSchemaAppInfo::set_Markup"
 linktitle: "set_Markup"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaAppInfo::set_Markup طريقة. يضبط مصفوفة من كائنات XmlNode تمثِّل العقد الفرعية appinfo في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaAppInfo::set_Markup. تحدد مصفوفة من كائنات XmlNode التي تمثل العقد الفرعية **appinfo** في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.schema/xmlschemaappinfo/set_markup/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaappinfo/set_markup/
 ## XmlSchemaAppInfo::set_Markup method
 
 
-يضبط مصفوفة من كائنات [XmlNode](../../../system.xml/xmlnode/) تمثِّل العقد الفرعية **appinfo**.
+تحدد مصفوفة من كائنات [XmlNode](../../../system.xml/xmlnode/) التي تمثل العقد الفرعية **appinfo**.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaAppInfo::set_Markup(const ArrayPtr<SharedPtr<XmlNode>> &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaAppInfo::set_Markup(const ArrayPtr<SharedPtr<
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const ArrayPtr\<SharedPtr\<XmlNode\>\>\& | القيمة التي سيتم تعيينها. |
+| القيمة | const ArrayPtr\<SharedPtr\<XmlNode\>\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

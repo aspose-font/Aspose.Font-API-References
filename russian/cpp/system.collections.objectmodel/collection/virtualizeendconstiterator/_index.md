@@ -2,7 +2,7 @@
 title: "Метод System::Collections::ObjectModel::Collection::virtualizeEndConstIterator"
 linktitle: "virtualizeEndConstIterator"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::ObjectModel::Collection::virtualizeEndConstIterator. Получает реализацию константного итератора end для текущего контейнера в C++."
+description: "Метод System::Collections::ObjectModel::Collection::virtualizeEndConstIterator. Получает реализацию константного конечного итератора для текущего контейнера в C++."
 type: docs
 weight: 2300
 url: /ru/cpp/system.collections.objectmodel/collection/virtualizeendconstiterator/

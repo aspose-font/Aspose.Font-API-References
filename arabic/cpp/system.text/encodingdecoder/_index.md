@@ -1,10 +1,10 @@
 ---
-title: "الفئة System::Text::EncodingDecoder"
+title: "فئة System::Text::EncodingDecoder"
 linktitle: "EncodingDecoder"
 second_title: "Aspose.Font لـ C++"
-description: "الفئة System::Text::EncodingDecoder. مفكك ترميز يستخدم كائن الترميز للفك. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject() function. لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيسبب أخطاء وقت التشغيل أو أخطاء تأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "فئة System::Text::EncodingDecoder. المُفكّك الذي يستخدم كائن الترميز لفك الترميز. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيسبب أخطاء وقت التشغيل أو أعطال التأكيد. احرص دائمًا على تغليف هذه الفئة داخل مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
-weight: 1700
+weight: 1800
 url: /ar/cpp/system.text/encodingdecoder/
 ---
 ## EncodingDecoder class

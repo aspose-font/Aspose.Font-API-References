@@ -16,9 +16,9 @@ public override GlyphId[] GetAllGlyphIds()
 
 ### 返回值
 
-所有可在字体中使用的字形标识符。
+所有可在字体中使用的 glyph 标识符。
 
-### 另见
+### 另请参阅
 
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
 * class [Type1MetricFont](../)

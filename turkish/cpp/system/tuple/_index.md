@@ -1,16 +1,16 @@
 ---
 title: "System::Tuple sınıfı"
 linktitle: "Tuple"
-second_title: "Aspose.Font için C++"
-description: "System::Tuple sınıfı. Bir tuple veri yapısını temsil eden sınıf. C++'ta maksimum öğe sayısı 8'dir."
+second_title: "Aspose.Font C++ için"
+description: "System::Tuple sınıfı. Bir tuple veri yapısını temsil eden sınıf. C++'de maksimum öğe sayısı 8'dir."
 type: docs
-weight: 6400
+weight: 7300
 url: /tr/cpp/system/tuple/
 ---
 ## Tuple class
 
 
-Bir demet (tuple) veri yapısını temsil eden sınıf. Azami öğe sayısı 8'tir.
+Bir tuple veri yapısını temsil eden sınıf. Azami öğe sayısı 8'tir.
 
 ```cpp
 template<typename ...>class Tuple : public System::Runtime::CompilerServices::ITuple
@@ -19,7 +19,7 @@ template<typename ...>class Tuple : public System::Runtime::CompilerServices::IT
 
 | Parametre | Açıklama |
 | --- | --- |
-| Args | Tuple öğelerinin tipleri. |
+| Argümanlar | Tuple öğelerinin tipleri. |
 ## Yöntemler
 
 | Yöntem | Açıklama |

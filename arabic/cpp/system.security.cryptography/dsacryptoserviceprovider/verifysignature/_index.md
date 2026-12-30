@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::DSACryptoServiceProvider::VerifySignature طريقة"
+title: "طريقة System::Security::Cryptography::DSACryptoServiceProvider::VerifySignature"
 linktitle: "VerifySignature"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::DSACryptoServiceProvider::VerifySignature طريقة. تحقق من توقيع DSA للبيانات المحددة في C++."
+description: "طريقة System::Security::Cryptography::DSACryptoServiceProvider::VerifySignature. تحقق من توقيع DSA للبيانات المحددة في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.security.cryptography/dsacryptoserviceprovider/verifysignature/
@@ -19,7 +19,7 @@ bool System::Security::Cryptography::DSACryptoServiceProvider::VerifySignature(B
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| rgb_hash | ByteArrayPtr | [Data](../../../system.data/) موقّع بـ **rgb_signature**. |
+| rgb_hash | ByteArrayPtr | [Data](../../../system.data/) موقّعة باستخدام **rgb_signature**. |
 | rgb_signature | ByteArrayPtr | توقيع [DSA](../../dsa/). |
 
 ### ReturnValue

@@ -1,9 +1,9 @@
 ---
 title: "WoffFormatException"
-second_title: "Справочник API Aspose.Font for Java"
-description: "Представляет исключение, связанное с обработкой шрифта WOFF."
+second_title: "Справочник API Aspose.Font для Java"
+description: "Представляет исключение, связанное с обработкой шрифтов WOFF."
 type: docs
-weight: 119
+weight: 130
 url: /ru/java/com.aspose.font/woffformatexception/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class WoffFormatException extends IllegalStateException
 ```
 
-Представляет исключение, связанное с обработкой шрифта WOFF.
+Представляет исключение, связанное с обработкой шрифтов WOFF.
 ## Конструкторы
 
 | Конструктор | Описание |
@@ -78,7 +78,7 @@ public WoffFormatException(String message, RuntimeException innerException)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | message | java.lang.String | Сообщение, описывающее ошибку. |
-| innerException | java.lang.RuntimeException | Исключение, являющееся причиной текущего исключения. |
+| innerException | java.lang.RuntimeException | Исключение, которое является причиной текущего исключения. |
 
 ### addSuppressed(Throwable arg0) {#addSuppressed-java.lang.Throwable-}
 ```

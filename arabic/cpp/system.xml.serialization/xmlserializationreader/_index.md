@@ -1,8 +1,8 @@
 ---
-title: "الفئة System::Xml::Serialization::XmlSerializationReader"
+title: "فئة System::Xml::Serialization::XmlSerializationReader"
 linktitle: "XmlSerializationReader"
 second_title: "Aspose.Font لـ C++"
-description: "الفئة System::Xml::Serialization::XmlSerializationReader. فئة خدمة تحسّن تجربة XmlReader في C++."
+description: "فئة System::Xml::Serialization::XmlSerializationReader. فئة خدمة تُحسّن تجربة XmlReader في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.serialization/xmlserializationreader/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.serialization/xmlserializationreader/
 ## XmlSerializationReader class
 
 
-فئة خدمة تحسّن تجربة [XmlReader](../../system.xml/xmlreader/).
+فئة خدمة تُحسّن تجربة [XmlReader](../../system.xml/xmlreader/).
 
 ```cpp
 class XmlSerializationReader : public System::Object

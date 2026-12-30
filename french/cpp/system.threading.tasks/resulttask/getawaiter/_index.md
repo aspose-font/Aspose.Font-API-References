@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::ResultTask::GetAwaiter méthode"
+title: "Méthode System::Threading::Tasks::ResultTask::GetAwaiter"
 linktitle: "GetAwaiter"
 second_title: "Aspose.Font pour C++"
-description: "System::Threading::Tasks::ResultTask::GetAwaiter méthode. Obtient un awaiter pour cette tâche de résultat à utiliser avec Await en C++."
+description: "Méthode System::Threading::Tasks::ResultTask::GetAwaiter. Obtient un awaiter pour cette tâche de résultat à utiliser avec Await en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.threading.tasks/resulttask/getawaiter/
@@ -24,7 +24,7 @@ Runtime::CompilerServices::ResultTaskAwaiter<T> System::Threading::Tasks::Result
 
 
 
-Lorsqu'il est attendu, la coroutine reprendra avec la valeur du résultat disponible
+Lorsqu'il est attendu, la coroutine reprendra avec la valeur de résultat disponible
 
 ## Voir aussi
 

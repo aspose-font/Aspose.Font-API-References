@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::FrameDimensionPtr typedef"
+title: "typedef System::Drawing::Imaging::FrameDimensionPtr"
 linktitle: "FrameDimensionPtr"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::FrameDimensionPtr typedef. Un alias pour un pointeur partagé vers une instance de la classe FrameDimension en C++."
+description: "typedef System::Drawing::Imaging::FrameDimensionPtr. Un alias pour un pointeur partagé vers une instance de la classe FrameDimension en C++."
 type: docs
 weight: 3400
 url: /fr/cpp/system.drawing.imaging/framedimensionptr/

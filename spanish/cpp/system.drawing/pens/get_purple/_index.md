@@ -1,0 +1,25 @@
+---
+title: "Método System::Drawing::Pens::get_Purple"
+linktitle: "get_Purple"
+second_title: "Aspose.Font para C++"
+description: "System::Drawing::Pens::get_Purple método. Devuelve un objeto Pen con un ancho de 1 y cuyo color ARGB en notación hexadecimal tiene el valor #FF800080 en C++."
+type: docs
+weight: 11300
+url: /es/cpp/system.drawing/pens/get_purple/
+---
+## Pens::get_Purple method
+
+
+Devuelve un objeto [Pen](../../pen/) con un ancho de 1 y cuyo color ARGB en notación hexadecimal tiene el valor #FF800080.
+
+```cpp
+static SharedPtr<Pen> System::Drawing::Pens::get_Purple()
+```
+
+## Ver también
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [Pen](../../pen/)
+* Class [Pens](../)
+* Namespace [System::Drawing](../../)
+* Library [Aspose.Font for C++](../../../)

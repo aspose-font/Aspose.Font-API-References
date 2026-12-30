@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::RectangleF::Intersect metodo"
+title: "Metodo System::Drawing::RectangleF::Intersect"
 linktitle: "Intersect"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::RectangleF::Intersect metodo. Sostituisce il rettangolo rappresentato dall'oggetto corrente con il rettangolo che risulta dalla sua intersezione con il rettangolo rappresentato dall'oggetto specificato in C++."
+description: "Metodo System::Drawing::RectangleF::Intersect. Sostituisce il rettangolo rappresentato dall'oggetto corrente con il rettangolo che risulta dalla sua intersezione con il rettangolo rappresentato dall'oggetto specificato in C++."
 type: docs
 weight: 1700
 url: /it/cpp/system.drawing/rectanglef/intersect/
@@ -23,7 +23,6 @@ void System::Drawing::RectangleF::Intersect(const RectangleF &rect)
 
 ## Vedi anche
 
-* Class [RectangleF](../)
 * Class [RectangleF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -48,7 +47,6 @@ Il risultato dell'intersezione di **a** con **b**
 
 ## Vedi anche
 
-* Class [RectangleF](../)
 * Class [RectangleF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

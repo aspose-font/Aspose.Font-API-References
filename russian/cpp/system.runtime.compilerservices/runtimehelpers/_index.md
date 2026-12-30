@@ -1,16 +1,16 @@
 ---
-title: "класс System::Runtime::CompilerServices::RuntimeHelpers"
+title: "Класс System::Runtime::CompilerServices::RuntimeHelpers"
 linktitle: "RuntimeHelpers"
 second_title: "Aspose.Font для C++"
-description: "класс System::Runtime::CompilerServices::RuntimeHelpers. Вспомогательный класс для получения некоторой информации об объекте во время выполнения в C++."
+description: "Класс System::Runtime::CompilerServices::RuntimeHelpers. Предоставляет набор статических методов и свойств, которые поддерживают компиляторы в C++."
 type: docs
-weight: 800
+weight: 900
 url: /ru/cpp/system.runtime.compilerservices/runtimehelpers/
 ---
 ## RuntimeHelpers class
 
 
-Вспомогательный класс для получения некоторой информации об объекте во время выполнения.
+Предоставляет набор статических методов и свойств, обеспечивающих поддержку компиляторов.
 
 ```cpp
 class RuntimeHelpers
@@ -20,7 +20,7 @@ class RuntimeHelpers
 
 | Метод | Описание |
 | --- | --- |
-| static [GetHashCode](./gethashcode/)(SmartPtr\<T\> const\&) | Получает хеш-код для произвольного типа. Вызывает [Object::GetHashCode()](../../system/object/gethashcode/) для этого. |
+| static [GetHashCode](./gethashcode/)(SmartPtr\<T\> const\&) | Получает хеш-код произвольного типа. Вызывает [Object::GetHashCode()](../../system/object/gethashcode/) для этого. |
 ## См. также
 
 * Namespace [System::Runtime::CompilerServices](../)

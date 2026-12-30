@@ -2,7 +2,7 @@
 title: "System::Drawing::TextureBrush::TextureBrush costruttore"
 linktitle: "TextureBrush"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::TextureBrush::TextureBrush costruttore. Crea una nuova istanza della classe TextureBrush che utilizza l'immagine specificata in C++."
+description: "System::Drawing::TextureBrush::TextureBrush costruttore. Costruisce una nuova istanza della classe TextureBrush che utilizza l'immagine specificata in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.drawing/texturebrush/texturebrush/
@@ -19,7 +19,7 @@ System::Drawing::TextureBrush::TextureBrush(const SharedPtr<Image> &image, Drawi
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| immagine | const SharedPtr\<Image\>\& | Un'immagine usata dal pennello per riempire l'interno di una forma |
+| immagine | const SharedPtr\<Image\>\& | Un'immagine utilizzata dal pennello per riempire l'interno di una forma |
 | wrap_mode | Drawing2D::WrapMode | Specifica come l'oggetto pennello è ripetuto |
 | dst_rect | Rectangle | Specifica il rettangolo di delimitazione per il pennello |
 
@@ -44,7 +44,7 @@ System::Drawing::TextureBrush::TextureBrush(const SharedPtr<Image> &image, Drawi
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| immagine | const SharedPtr\<Image\>\& | Un'immagine usata dal pennello per riempire l'interno di una forma |
+| immagine | const SharedPtr\<Image\>\& | Un'immagine utilizzata dal pennello per riempire l'interno di una forma |
 | wrap_mode | Drawing2D::WrapMode | Specifica come l'oggetto pennello è ripetuto |
 | dst_rect | RectangleF | Specifica il rettangolo di delimitazione per il pennello |
 
@@ -69,7 +69,7 @@ System::Drawing::TextureBrush::TextureBrush(const SharedPtr<Image> &image, Drawi
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| immagine | const SharedPtr\<Image\>\& | Un'immagine usata dal pennello per riempire l'interno di una forma |
+| immagine | const SharedPtr\<Image\>\& | Un'immagine utilizzata dal pennello per riempire l'interno di una forma |
 | wrap_mode | Drawing2D::WrapMode | Specifica come l'oggetto pennello è ripetuto |
 
 ## Vedi anche
@@ -92,7 +92,7 @@ System::Drawing::TextureBrush::TextureBrush(const SharedPtr<Image> &image, Recta
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| immagine | const SharedPtr\<Image\>\& | Un'immagine usata dal pennello per riempire l'interno di una forma |
+| immagine | const SharedPtr\<Image\>\& | Un'immagine utilizzata dal pennello per riempire l'interno di una forma |
 | dst_rect | Rectangle | Specifica il rettangolo di delimitazione per il pennello |
 | image_attrs | const SharedPtr\<Imaging::ImageAttributes\>\& | Gli attributi dell'immagine |
 
@@ -117,7 +117,7 @@ System::Drawing::TextureBrush::TextureBrush(const SharedPtr<Image> &image, Recta
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| immagine | const SharedPtr\<Image\>\& | Un'immagine usata dal pennello per riempire l'interno di una forma |
+| immagine | const SharedPtr\<Image\>\& | Un'immagine utilizzata dal pennello per riempire l'interno di una forma |
 | dst_rect | RectangleF | Specifica il rettangolo di delimitazione per il pennello |
 | image_attrs | const SharedPtr\<Imaging::ImageAttributes\>\& | Gli attributi dell'immagine |
 

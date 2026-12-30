@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::Queue::Enqueue"
-linktitle: "Поместить"
+title: "System::Collections::Generic::Queue::Enqueue метод"
+linktitle: "Как использовать метод Enqueue класса System::Text::Json::ValueQueue в C++."
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::Queue::Enqueue. Помещает элемент в конец очереди в C++."
+description: "System::Collections::Generic::Queue::Enqueue метод. Помещает элемент в конец очереди в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.collections.generic/queue/enqueue/
@@ -19,7 +19,7 @@ void System::Collections::Generic::Queue<T>::Enqueue(const T &item)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const T\& | Элемент для добавления. |
+| item | const T\& | Элемент для добавления. |
 
 ## См. также
 

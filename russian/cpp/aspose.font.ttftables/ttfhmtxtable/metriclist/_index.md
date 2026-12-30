@@ -1,8 +1,8 @@
 ---
-title: "Представляет список метрик."
-linktitle: "Получает количество метрик."
+title: "Aspose::Font::TtfTables::TtfHmtxTable::MetricList класс"
+linktitle: "MetricList"
 second_title: "Aspose.Font для C++"
-description: "Получает метрики по индексу глифа."
+description: "Aspose::Font::TtfTables::TtfHmtxTable::MetricList класс. Представляет список метрик в C++."
 type: docs
 weight: 600
 url: /ru/cpp/aspose.font.ttftables/ttfhmtxtable/metriclist/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttftables/ttfhmtxtable/metriclist/
 ## MetricList class
 
 
-Aspose::Font::TtfTables::TtfHmtxTable::get_LeftSidebearings метод
+Представляет список метрик.
 
 ```cpp
 class MetricList : public System::Object
@@ -20,8 +20,8 @@ class MetricList : public System::Object
 
 | Метод | Описание |
 | --- | --- |
-| [get_Count](./get_count/)() | get_LeftSidebearings |
-| [idx_get](./idx_get/)(int32_t) | Aspose::Font::TtfTables::TtfHmtxTable::get_LeftSidebearings метод. Получает левый боковой отступ в C++. |
+| [get_Count](./get_count/)() | Получает количество метрик. |
+| [idx_get](./idx_get/)(int32_t) | Получает метрики по индексу глифа. |
 ## См. также
 
 * Class [Object](../../../system/object/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedDictionaryPtr::SortedDictionaryPtr منشئ"
+title: "منشئ System::Collections::Generic::SortedDictionaryPtr::SortedDictionaryPtr"
 linktitle: "SortedDictionaryPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::SortedDictionaryPtr::SortedDictionaryPtr منشئ. ينشئ مؤشرًا فارغًا في C++."
+description: "منشئ System::Collections::Generic::SortedDictionaryPtr::SortedDictionaryPtr. ينشئ مؤشرًا فارغًا في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/sorteddictionaryptr/sorteddictionaryptr/

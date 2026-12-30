@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IListImplRefType::Contains Methode"
+title: "System::Collections::IListImplRefType::Contains-Methode"
 linktitle: "Contains"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::IListImplRefType::Contains Methode. Prüft, ob das Element in der Liste in C++ vorhanden ist."
+description: "System::Collections::IListImplRefType::Contains-Methode. Prüft, ob das Element in der Liste in C++ vorhanden ist."
 type: docs
 weight: 400
 url: /de/cpp/system.collections/ilistimplreftype/contains/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections/ilistimplreftype/contains/
 ## IListImplRefType::Contains method
 
 
-Überprüft, ob das Element in der Liste vorhanden ist.
+Prüft, ob ein Element in der Liste vorhanden ist.
 
 ```cpp
 virtual bool System::Collections::IListImplRefType<T>::Contains(SharedPtr<System::Object> item) const override
@@ -19,7 +19,7 @@ virtual bool System::Collections::IListImplRefType<T>::Contains(SharedPtr<System
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Element | SharedPtr\<System::Object\> | Zu suchendes Element. |
+| Element | SharedPtr\<System::Object\> | Element, nach dem gesucht werden soll. |
 
 ### ReturnValue
 

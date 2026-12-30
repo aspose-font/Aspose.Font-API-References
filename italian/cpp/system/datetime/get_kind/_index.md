@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::DateTime::get_Kind"
+title: "System::DateTime::get_Kind method"
 linktitle: "get_Kind"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::DateTime::get_Kind. Restituisce il valore che indica se la data e l'ora rappresentate dall'oggetto corrente sono una data e ora locale, UTC o nessuna delle due in C++."
+description: "System::DateTime::get_Kind method. Restituisce il valore che indica se la data e ora rappresentate dall'oggetto corrente è locale, UTC o nessuna delle due in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system/datetime/get_kind/

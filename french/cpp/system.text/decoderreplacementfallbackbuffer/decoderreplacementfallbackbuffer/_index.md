@@ -19,7 +19,7 @@ System::Text::DecoderReplacementFallbackBuffer::DecoderReplacementFallbackBuffer
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| repli | const DecoderReplacementFallbackPtr\& | Repli pour obtenir des informations de. |
+| repli | const DecoderReplacementFallbackPtr\& | Repli pour obtenir des informations depuis. |
 
 ## Voir aussi
 

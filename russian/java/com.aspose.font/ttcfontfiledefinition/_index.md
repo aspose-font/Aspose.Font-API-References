@@ -1,9 +1,9 @@
 ---
 title: "TtcFontFileDefinition"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет определение файла для шрифта TTC."
 type: docs
-weight: 79
+weight: 87
 url: /ru/java/com.aspose.font/ttcfontfiledefinition/
 ---
 **Inheritance:**
@@ -47,10 +47,10 @@ public TtcFontFileDefinition(int fontIndex, String fileExtension, StreamSource s
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| fontIndex | int | Индекс шрифта в коллекции TTC шрифтов. |
+| fontIndex | int | Индекс шрифта внутри коллекции шрифтов TTC. |
 | fileExtension | java.lang.String | Расширение коллекции файлов шрифтов. |
 | streamSource | [StreamSource](../../com.aspose.font/streamsource) | Источник коллекции файлов шрифтов. |
-| смещение | long | Смещение к данным шрифта в коллекции файлов шрифтов, см. заголовок TTC, таблицу смещений в спецификации файла шрифта OpenType |
+| offset | long | Смещение к данным шрифта в коллекции файлов шрифтов, см. заголовок TTC, таблицу смещений в спецификации файла OpenType Font. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -86,7 +86,7 @@ public String getFileExtension()
 Получает расширение файла.
 
 **Returns:**
-java.lang.String — расширение файла.
+java.lang.String - Расширение файла.
 ### getFileName() {#getFileName--}
 ```
 public String getFileName()
@@ -96,7 +96,7 @@ public String getFileName()
 Получает имя файла.
 
 **Returns:**
-java.lang.String — имя файла.
+java.lang.String - Имя файла.
 ### getFontIndex() {#getFontIndex--}
 ```
 public long getFontIndex()
@@ -106,7 +106,7 @@ public long getFontIndex()
 Получает индекс шрифта внутри TTC Font.
 
 **Returns:**
-long — индекс шрифта внутри TTC.
+long - Индекс шрифта внутри TTC Font.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
@@ -116,7 +116,7 @@ public long getOffset()
 Получает смещение внутри потока.
 
 **Returns:**
-long — смещение внутри потока.
+long - Смещение внутри потока.
 ### getStreamSource() {#getStreamSource--}
 ```
 public StreamSource getStreamSource()

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::RenderingPath::SegmentPath classe"
+title: "classe Aspose::Font::RenderingPath::SegmentPath"
 linktitle: "SegmentPath"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::RenderingPath::SegmentPath classe. Rappresenta il percorso di rendering in C++."
+description: "classe Aspose::Font::RenderingPath::SegmentPath. Rappresenta il percorso di rendering in C++."
 type: docs
 weight: 700
 url: /it/cpp/aspose.font.renderingpath/segmentpath/
@@ -20,7 +20,7 @@ class SegmentPath : public System::ICloneable
 
 | Metodo | Descrizione |
 | --- | --- |
-| [Clone](./clone/)() override | Clona Path. |
+| [Clone](./clone/)() override | Clona il percorso. |
 | [get_Segments](./get_segments/)() const | Ottiene i segmenti del percorso. |
 ## Vedi anche
 

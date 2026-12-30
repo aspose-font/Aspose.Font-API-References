@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Collections::Generic::ICollection::Add"
-linktitle: "Add"
+linktitle: "إضافة"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::ICollection::Add method. يضيف العنصر إلى المجموعة في C++."
+description: "طريقة System::Collections::Generic::ICollection::Add. تضيف عنصرًا إلى المجموعة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.collections.generic/icollection/add/

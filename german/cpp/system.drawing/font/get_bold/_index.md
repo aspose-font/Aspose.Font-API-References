@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Font::get_Bold-Methode"
+title: "System::Drawing::Font::get_Bold Methode"
 linktitle: "get_Bold"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Font::get_Bold-Methode. Bestimmt, ob die vom aktuellen Objekt dargestellte Schriftart den Fettdruckstil in C++ angewendet hat."
+description: "System::Drawing::Font::get_Bold Methode. Bestimmt, ob die vom aktuellen Objekt dargestellte Schriftart den Fettdruckstil in C++ angewendet hat."
 type: docs
 weight: 500
 url: /de/cpp/system.drawing/font/get_bold/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/font/get_bold/
 ## Font::get_Bold method
 
 
-Bestimmt, ob die vom aktuellen Objekt dargestellte Schrift den Fettdruckstil angewendet hat.
+Bestimmt, ob die vom aktuellen Objekt dargestellte Schriftart den fetten Stil angewendet hat.
 
 ```cpp
 bool System::Drawing::Font::get_Bold()

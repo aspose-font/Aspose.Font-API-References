@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::DateTimeFormatInfo::get_ShortestDayNames"
+title: "System::Globalization::DateTimeFormatInfo::get_ShortestDayNames طريقة"
 linktitle: "get_ShortestDayNames"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::DateTimeFormatInfo::get_ShortestDayNames. يحصل على أقصر أسماء أيام ممكنة في C++."
+description: "System::Globalization::DateTimeFormatInfo::get_ShortestDayNames طريقة. يحصل على أقصر أسماء الأيام الممكنة في C++."
 type: docs
 weight: 2300
 url: /ar/cpp/system.globalization/datetimeformatinfo/get_shortestdaynames/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/datetimeformatinfo/get_shortestdaynames/
 ## DateTimeFormatInfo::get_ShortestDayNames method
 
 
-يحصل على أقصر أسماء الأيام الممكنة.
+يحصل على أقصر أسماء أيام ممكنة.
 
 ```cpp
 ArrayPtr<String> System::Globalization::DateTimeFormatInfo::get_ShortestDayNames() const

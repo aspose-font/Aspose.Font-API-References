@@ -1,5 +1,5 @@
 ---
-title: "Metodo System::Security::Cryptography::Xml::Transform::get_OutputTypes"
+title: "System::Security::Cryptography::Xml::Transform::get_OutputTypes metodo"
 linktitle: "get_OutputTypes"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo get_OutputTypes della classe System::Security::Cryptography::Xml::Transform in C++."

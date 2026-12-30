@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleContentExtension::Ptr typedef"
+title: "Typedef System::Xml::Schema::XmlSchemaSimpleContentExtension::Ptr"
 linktitle: "Ptr"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaSimpleContentExtension::Ptr typedef. Un alias pour un pointeur partagé vers une instance de cette classe en C++."
+description: "Typedef System::Xml::Schema::XmlSchemaSimpleContentExtension::Ptr. Un alias pour un pointeur partagé vers une instance de cette classe en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.xml.schema/xmlschemasimplecontentextension/ptr/
@@ -13,7 +13,7 @@ url: /fr/cpp/system.xml.schema/xmlschemasimplecontentextension/ptr/
 Un alias pour un pointeur partagé vers une instance de cette classe.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaSimpleContentExtension::Ptr =  SharedPtr<XmlSchemaSimpleContentExtension>
+using System::Xml::Schema::XmlSchemaSimpleContentExtension::Ptr = SharedPtr<XmlSchemaSimpleContentExtension>
 ```
 
 ## Voir aussi

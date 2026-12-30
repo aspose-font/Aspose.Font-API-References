@@ -2,7 +2,7 @@
 title: "Aspose::Font::Utils::CompressionUtils::DecodeByBrotli طريقة"
 linktitle: "DecodeByBrotli"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Utils::CompressionUtils::DecodeByBrotli. تقوم بفك ضغط مصفوفة البايتات المضغوطة بـ Brotli المعطاة في C++."
+description: "Aspose::Font::Utils::CompressionUtils::DecodeByBrotli طريقة. يفك ضغط مصفوفة البايتات المضغوطة بـ Brotli في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.utils/compressionutils/decodebybrotli/
@@ -10,20 +10,20 @@ url: /ar/cpp/aspose.font.utils/compressionutils/decodebybrotli/
 ## CompressionUtils::DecodeByBrotli method
 
 
-يفك ضغط مصفوفة البايتات المضغوطة بـ Brotli المعطاة.
+يفك ضغط مصفوفة البايتات المضغوطة بـ **Brotli** المعطاة.
 
 ```cpp
-static System::ArrayPtr<uint8_t> Aspose::Font::Utils::CompressionUtils::DecodeByBrotli(System::ArrayPtr<uint8_t> input)
+static System::ArrayPtr<uint8_t> Aspose::Font::Utils::CompressionUtils::DecodeByBrotli(const System::ArrayPtr<uint8_t> &input)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | System::ArrayPtr\<uint8_t\> | البيانات المضغوطة. |
+| الإدخال | const System::ArrayPtr\<uint8_t\>\& | البيانات المضغوطة. |
 
 ### ReturnValue
 
-مصفوفة البايتات المفكوكة.
+مصفوفة البايتات غير المضغوطة.
 
 ## انظر أيضًا
 

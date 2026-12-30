@@ -2,7 +2,7 @@
 title: "System::Text::Encoding::GetByteCount Methode"
 linktitle: "GetByteCount"
 second_title: "Aspose.Font für C++"
-description: "System::Text::Encoding::GetByteCount Methode. Gibt die Anzahl der Zeichen zurück, die zum Codieren eines Zeichenpuffers in C++ benötigt werden."
+description: "System::Text::Encoding::GetByteCount Methode. Gibt die Anzahl der Zeichen zurück, die zum Kodieren eines Zeichenpuffers in C++ erforderlich sind."
 type: docs
 weight: 1700
 url: /de/cpp/system.text/encoding/getbytecount/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text/encoding/getbytecount/
 ## Encoding::GetByteCount(ArrayPtr\<char_t\>) method
 
 
-Ermittelt die Anzahl der Zeichen, die zum Codieren eines Zeichenpuffers benötigt werden.
+Gibt die Anzahl der Zeichen zurück, die zum Kodieren eines Zeichenpuffers benötigt werden.
 
 ```cpp
 virtual int System::Text::Encoding::GetByteCount(ArrayPtr<char_t> chars)
@@ -34,7 +34,7 @@ Erforderliche Puffergröße.
 ## Encoding::GetByteCount(ArrayPtr\<char_t\>, int, int) method
 
 
-Ermittelt die Anzahl der Zeichen, die zum Codieren eines Zeichenpuffers benötigt werden.
+Gibt die Anzahl der Zeichen zurück, die zum Kodieren eines Zeichenpuffers benötigt werden.
 
 ```cpp
 virtual int System::Text::Encoding::GetByteCount(ArrayPtr<char_t> chars, int index, int count)
@@ -44,8 +44,8 @@ virtual int System::Text::Encoding::GetByteCount(ArrayPtr<char_t> chars, int ind
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | chars | ArrayPtr\<char_t\> | Zeichenpuffer. |
-| Index | int | Slice-Start. |
-| count | int | Slice-Größe. |
+| Index | int | Slice-Beginn. |
+| Anzahl | int | Abschnittsgröße. |
 
 ### ReturnValue
 
@@ -60,7 +60,7 @@ Erforderliche Puffergröße.
 ## Encoding::GetByteCount(const char_t *, int) method
 
 
-Ermittelt die Anzahl der Zeichen, die zum Codieren eines Zeichenpuffers benötigt werden.
+Gibt die Anzahl der Zeichen zurück, die zum Kodieren eines Zeichenpuffers benötigt werden.
 
 ```cpp
 virtual int System::Text::Encoding::GetByteCount(const char_t *chars, int count)
@@ -84,7 +84,7 @@ Erforderliche Puffergröße.
 ## Encoding::GetByteCount(const String\&) method
 
 
-Ermittelt die Anzahl der Zeichen, die zum Kodieren einer Zeichenfolge benötigt werden.
+Ermittelt die Anzahl der Zeichen, die zum Codieren einer Zeichenkette benötigt werden.
 
 ```cpp
 virtual int System::Text::Encoding::GetByteCount(const String &s)
@@ -108,7 +108,7 @@ Erforderliche Puffergröße.
 ## Encoding::GetByteCount(const System::Details::StackArray\<char_t, N\>\&, int, int) method
 
 
-Ermittelt die Anzahl der Zeichen, die zum Codieren eines Zeichenpuffers benötigt werden.
+Gibt die Anzahl der Zeichen zurück, die zum Kodieren eines Zeichenpuffers benötigt werden.
 
 ```cpp
 template<std::size_t> int System::Text::Encoding::GetByteCount(const System::Details::StackArray<char_t, N> &chars, int index, int count)
@@ -118,8 +118,8 @@ template<std::size_t> int System::Text::Encoding::GetByteCount(const System::Det
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | chars | const System::Details::StackArray\<char_t, N\>\& | Zeichenpuffer. |
-| Index | int | Slice-Start. |
-| count | int | Slice-Größe. |
+| Index | int | Slice-Beginn. |
+| Anzahl | int | Abschnittsgröße. |
 
 ### ReturnValue
 
@@ -133,7 +133,7 @@ Erforderliche Puffergröße.
 ## Encoding::GetByteCount(System::Details::ArrayView\<char_t\>, int, int) method
 
 
-Ermittelt die Anzahl der Zeichen, die zum Codieren eines Zeichenpuffers benötigt werden.
+Gibt die Anzahl der Zeichen zurück, die zum Kodieren eines Zeichenpuffers benötigt werden.
 
 ```cpp
 virtual int System::Text::Encoding::GetByteCount(System::Details::ArrayView<char_t> chars, int index, int count)
@@ -143,8 +143,8 @@ virtual int System::Text::Encoding::GetByteCount(System::Details::ArrayView<char
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | chars | System::Details::ArrayView\<char_t\> | Zeichenpuffer. |
-| Index | int | Slice-Start. |
-| count | int | Slice-Größe. |
+| Index | int | Slice-Beginn. |
+| Anzahl | int | Abschnittsgröße. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::Schema::XmlSchemaObjectCollection::Remove"
+title: "System::Xml::Schema::XmlSchemaObjectCollection::Remove metodo"
 linktitle: "Rimuovi"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::Schema::XmlSchemaObjectCollection::Remove. Rimuove un XmlSchemaObject dalla XmlSchemaObjectCollection in C++."
+description: "System::Xml::Schema::XmlSchemaObjectCollection::Remove metodo. Rimuove un XmlSchemaObject dalla XmlSchemaObjectCollection in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.xml.schema/xmlschemaobjectcollection/remove/

@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaSimpleContent
 
 ### ReturnValue
 
-Die Sammlung von Attributen für das **simpleType** Element.
+Die Sammlung von Attributen für das **simpleType**‑Element.
 
 ## Siehe auch
 

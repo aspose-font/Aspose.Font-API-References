@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebProxy::GetDefaultProxy طريقة"
+title: "طريقة System::Net::WebProxy::GetDefaultProxy"
 linktitle: "GetDefaultProxy"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebProxy::GetDefaultProxy طريقة. يُرجِع الوكيل الذي يستخدم إعدادات إنترنت إكسبلورر غير الديناميكية في C++."
+description: "طريقة System::Net::WebProxy::GetDefaultProxy. تُرجع الوكيل الذي يستخدم إعدادات إنترنت إكسبلورر غير الديناميكية في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.net/webproxy/getdefaultproxy/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/webproxy/getdefaultproxy/
 ## WebProxy::GetDefaultProxy method
 
 
-يعيد البروكسي الذي يستخدم إعدادات Internet Explorer غير الديناميكية.
+يرجع الوكيل الذي يستخدم إعدادات إنترنت إكسبلورر غير الديناميكية.
 
 ```cpp
 static System::SharedPtr<WebProxy> System::Net::WebProxy::GetDefaultProxy()
@@ -24,7 +24,6 @@ static System::SharedPtr<WebProxy> System::Net::WebProxy::GetDefaultProxy()
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WebProxy](../)
 * Class [WebProxy](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

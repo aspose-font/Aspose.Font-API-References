@@ -1,19 +1,19 @@
 ---
-title: "typedef System::AsyncCallback"
+title: "System::AsyncCallback typedef"
 linktitle: "AsyncCallback"
 second_title: "Aspose.Font для C++"
-description: "typedef System::AsyncCallback. Тип делегата, представляющий метод, вызываемый при завершении асинхронной операции в C++."
+description: "System::AsyncCallback typedef. Тип делегата, представляющий метод, который будет вызван после завершения асинхронной операции в C++."
 type: docs
-weight: 9700
+weight: 10900
 url: /ru/cpp/system/asynccallback/
 ---
 ## AsyncCallback typedef
 
 
-Тип делегата, представляющий метод, который будет вызван при завершении асинхронной операции.
+Тип делегата, представляющий метод, вызываемый по завершении асинхронной операции.
 
 ```cpp
-typedef MulticastDelegate< void(SharedPtr< IAsyncResult >)> System::AsyncCallback =  System::MulticastDelegate<void(SharedPtr<IAsyncResult>)>
+typedef MulticastDelegate< void(SharedPtr< IAsyncResult >)> System::AsyncCallback = System::MulticastDelegate<void(SharedPtr<IAsyncResult>)>
 ```
 
 ## См. также

@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHeader::get_DidUnderstand méthode"
 linktitle: "get_DidUnderstand"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Protocols::SoapHeader::get_DidUnderstand méthode. Obtient une valeur qui indique si l’en-tête SOAP est correctement traité en C++."
+description: "System::Web::Services::Protocols::SoapHeader::get_DidUnderstand méthode. Obtient une valeur qui indique si l'en-tête SOAP est correctement traité en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.web.services.protocols/soapheader/get_didunderstand/
@@ -19,7 +19,7 @@ bool System::Web::Services::Protocols::SoapHeader::get_DidUnderstand()
 
 ### ReturnValue
 
-Une valeur qui indique si l’en-tête SOAP est correctement traité.
+Une valeur qui indique si l'en-tête SOAP est correctement traité.
 
 ## Voir aussi
 

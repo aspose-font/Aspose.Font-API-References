@@ -13,7 +13,7 @@ url: /ru/cpp/system.io/basicstdostreamwrapper/thistypebasetypesinfo/
 
 
 ```cpp
-using System::IO::BasicSTDOStreamWrapper< T, typename >::ThisTypeBaseTypesInfo =  BaseTypesInfo<BaseType>
+using System::IO::BasicSTDOStreamWrapper< T, typename >::ThisTypeBaseTypesInfo = BaseTypesInfo<BaseType>
 ```
 
 ## См. также

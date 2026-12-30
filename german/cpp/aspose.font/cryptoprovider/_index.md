@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CryptoProvider Klasse"
+title: "Aspose::Font::CryptoProvider class"
 linktitle: "CryptoProvider"
 second_title: "Aspose.Font für C++"
-description: "Wie man die Aspose::Font::CryptoProvider Klasse in C++ verwendet."
+description: "Wie man die Aspose::Font::CryptoProvider class in C++ verwendet."
 type: docs
 weight: 300
 url: /de/cpp/aspose.font/cryptoprovider/
@@ -20,7 +20,7 @@ class CryptoProvider : public System::Object
 
 | Methode | Beschreibung |
 | --- | --- |
-| static [Crypt](./crypt/)(System::SharedPtr\<System::IO::FileStream\>, bool) |  |
+| static [Crypt](./crypt/)(const System::SharedPtr\<System::IO::FileStream\>\&, bool) |  |
 ## Siehe auch
 
 * Class [Object](../../system/object/)

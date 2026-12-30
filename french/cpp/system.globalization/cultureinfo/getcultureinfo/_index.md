@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::CultureInfo::GetCultureInfo"
+title: "System::Globalization::CultureInfo::GetCultureInfo méthode"
 linktitle: "GetCultureInfo"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::CultureInfo::GetCultureInfo. Obtient la culture par son nom. Identique à CreateSpecificCulture en C++."
+description: "System::Globalization::CultureInfo::GetCultureInfo méthode. Obtient la culture par son nom. Identique à CreateSpecificCulture en C++."
 type: docs
 weight: 4200
 url: /fr/cpp/system.globalization/cultureinfo/getcultureinfo/
@@ -45,11 +45,11 @@ static CultureInfoPtr System::Globalization::CultureInfo::GetCultureInfo(const S
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | nom | const String\& | Nom de la culture. |
-| text_and_compare_culture_name | const String\& | Nom de la culture utilisé pour les objets [TextInfo](../../textinfo/) et [CompareInfo](../../compareinfo/). |
+| text_and_compare_culture_name | const String\& | Nom de culture utilisé pour les objets [TextInfo](../../textinfo/) et [CompareInfo](../../compareinfo/). |
 
 ### ReturnValue
 
-Objet de culture.
+Objet Culture.
 
 ## Voir aussi
 

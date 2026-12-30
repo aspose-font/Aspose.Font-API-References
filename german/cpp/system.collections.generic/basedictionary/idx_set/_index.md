@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseDictionary::idx_set-Methode"
+title: "System::Collections::Generic::BaseDictionary::idx_set Methode"
 linktitle: "idx_set"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::BaseDictionary::idx_set-Methode. Schlüsselbasierte Setter‑Funktion. Ändert oder erstellt ein Element in C++."
+description: "System::Collections::Generic::BaseDictionary::idx_set Methode. Schlüsselbasierte Setter‑Funktion. Ändert oder erstellt ein Element in C++."
 type: docs
 weight: 1700
 url: /de/cpp/system.collections.generic/basedictionary/idx_set/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/basedictionary/idx_set/
 ## BaseDictionary::idx_set method
 
 
-Schlüsselbasierte Setter-Funktion. Ändert oder erstellt ein Element.
+Schlüsselbasierte Setter‑Funktion. Ändert oder erstellt ein Element.
 
 ```cpp
 void System::Collections::Generic::BaseDictionary<Map>::idx_set(const key_t &key, mapped_t value) override

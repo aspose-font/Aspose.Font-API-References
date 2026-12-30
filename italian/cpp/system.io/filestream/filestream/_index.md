@@ -19,7 +19,6 @@ System::IO::FileStream::FileStream(const FileStream &)=delete
 ## Vedi anche
 
 * Class [FileStream](../)
-* Class [FileStream](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## FileStream::FileStream(const String\&, FileMode) constructor
@@ -34,8 +33,8 @@ System::IO::FileStream::FileStream(const String &path, FileMode mode)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | Il percorso del file da aprire. |
-| mode | FileMode | Specifica la modalità con cui aprire il file. |
+| percorso | const String\\& | Il percorso del file da aprire. |
+| modalità | FileMode | Specifica la modalità con cui aprire il file. |
 
 ## Vedi anche
 
@@ -56,11 +55,11 @@ System::IO::FileStream::FileStream(const String &path, FileMode mode, FileAccess
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | Il percorso del file da aprire. |
-| mode | FileMode | Specifica la modalità con cui aprire il file. |
+| percorso | const String\\& | Il percorso del file da aprire. |
+| modalità | FileMode | Specifica la modalità con cui aprire il file. |
 | access | FileAccess | Il tipo di accesso richiesto. |
 | share | FileShare | Il tipo di accesso che altri oggetti [FileStream](../) hanno sul file aperto. |
-| buffer_size | int32_t | Il numero di byte bufferizzati durante le operazioni di lettura e scrittura. |
+| buffer_size | int32_t | Il numero di byte memorizzati nel buffer durante le operazioni di lettura e scrittura. |
 | useAsync | bool | Specifica se utilizzare I/O asincrono o I/O sincrono. |
 ## Osservazioni
 
@@ -89,12 +88,12 @@ System::IO::FileStream::FileStream(const String &path, FileMode mode, FileAccess
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | Il percorso del file da aprire. |
-| mode | FileMode | Specifica la modalità con cui aprire il file. |
+| percorso | const String\\& | Il percorso del file da aprire. |
+| modalità | FileMode | Specifica la modalità con cui aprire il file. |
 | access | FileAccess | Il tipo di accesso richiesto. |
 | share | FileShare | Il tipo di accesso che altri oggetti [FileStream](../) hanno sul file aperto. |
-| buffer_size | int32_t | Il numero di byte bufferizzati durante le operazioni di lettura e scrittura. |
-| opzioni | FileOptions | Opzioni aggiuntive. |
+| buffer_size | int32_t | Il numero di byte memorizzati nel buffer durante le operazioni di lettura e scrittura. |
+| options | FileOptions | Opzioni aggiuntive. |
 
 ## Vedi anche
 

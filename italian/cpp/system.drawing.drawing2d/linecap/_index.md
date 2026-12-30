@@ -20,17 +20,17 @@ enum class LineCap
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| Piatto | 0 | Cappuccio di linea piatto. |
-| Quadrato | 1 | Cappuccio di linea quadrato. |
+| Flat | 0 | Cappuccio di linea piatto. |
+| Square | 1 | Cappuccio di linea quadrato. |
 | Round | 2 | Cappuccio di linea rotondo. |
-| Triangolo | 3 | Cappuccio di linea triangolare. |
+| Triangle | 3 | Cappuccio di linea triangolare. |
 | NoAnchor | 16 | Nessuna ancora. |
-| SquareAnchor | 17 | Cap di linea con ancora quadrata. |
-| RoundAnchor | 18 | Cap di linea con ancora rotonda. |
-| DiamondAnchor | 19 | Cap di linea con ancora a diamante. |
-| ArrowAnchor | 20 | Cap di linea con ancora a freccia. |
+| SquareAnchor | 17 | Cap di linea di ancora quadrata. |
+| RoundAnchor | 18 | Cap di linea di ancora rotonda. |
+| DiamondAnchor | 19 | Cap di linea di ancora a diamante. |
+| ArrowAnchor | 20 | Cap di linea di ancora a freccia. |
 | AnchorMask | 240 | Una maschera usata per verificare se un cap di linea è un cap di ancora. |
-| Personalizzato | 255 | Cap personalizzato. |
+| Custom | 255 | Cap personalizzato. |
 
 ## Vedi anche
 

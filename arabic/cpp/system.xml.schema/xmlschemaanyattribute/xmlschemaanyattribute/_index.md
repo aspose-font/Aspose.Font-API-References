@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Xml::Schema::XmlSchemaAnyAttribute::XmlSchemaAnyAttribute"
+title: "System::Xml::Schema::XmlSchemaAnyAttribute::XmlSchemaAnyAttribute منشئ"
 linktitle: "XmlSchemaAnyAttribute"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Xml::Schema::XmlSchemaAnyAttribute::XmlSchemaAnyAttribute. يهيئ مثيلاً جديداً من الفئة XmlSchemaAnyAttribute في C++."
+description: "منشئ System::Xml::Schema::XmlSchemaAnyAttribute::XmlSchemaAnyAttribute. يهيئ مثالًا جديدًا من فئة XmlSchemaAnyAttribute في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.schema/xmlschemaanyattribute/xmlschemaanyattribute/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaanyattribute/xmlschemaanyattribute/
 ## XmlSchemaAnyAttribute::XmlSchemaAnyAttribute constructor
 
 
-يهيئ مثيلاً جديداً من الفئة [XmlSchemaAnyAttribute](../).
+يهيئ مثالًا جديدًا من فئة [XmlSchemaAnyAttribute](../).
 
 ```cpp
 System::Xml::Schema::XmlSchemaAnyAttribute::XmlSchemaAnyAttribute()

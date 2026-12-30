@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::Assembly::get_CodeBase метод"
+title: "System::Reflection::Assembly::get_CodeBase method"
 linktitle: "get_CodeBase"
 second_title: "Aspose.Font для C++"
-description: "System::Reflection::Assembly::get_CodeBase метод. Получает каталог текущей сборки. Поддержка ограничена в C++."
+description: "System::Reflection::Assembly::get_CodeBase method. Получает каталог текущей сборки. Поддержка ограничена в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.reflection/assembly/get_codebase/

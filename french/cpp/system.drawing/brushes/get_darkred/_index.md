@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Brushes::get_DarkRed"
-linktitle: "obtenir_DarkRed"
+title: "System::Drawing::Brushes::get_DarkRed méthode"
+linktitle: "get_DarkRed"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Brushes::get_DarkRed. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FF8B0000 en C++."
+description: "System::Drawing::Brushes::get_DarkRed méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF8B0000 en C++."
 type: docs
 weight: 3200
 url: /fr/cpp/system.drawing/brushes/get_darkred/

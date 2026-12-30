@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::get_CompositingQuality طريقة"
+title: "طريقة System::Drawing::Graphics::get_CompositingQuality"
 linktitle: "get_CompositingQuality"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Graphics::get_CompositingQuality طريقة. تُرجِع قيمة تُظهر مستوى الجودة المستخدم عند دمج الصور في C++."
+description: "طريقة System::Drawing::Graphics::get_CompositingQuality. تُرجع قيمة تشير إلى مستوى الجودة المستخدم عند دمج الصور في C++."
 type: docs
 weight: 4400
 url: /ar/cpp/system.drawing/graphics/get_compositingquality/

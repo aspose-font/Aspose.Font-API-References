@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection::X509ExtensionCollection constructor"
+title: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection::X509ExtensionCollection منشئ"
 linktitle: "X509ExtensionCollection"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection::X509ExtensionCollection constructor. ينشئ مجموعة فارغة في C++."
+description: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection::X509ExtensionCollection منشئ. يُنشئ مجموعة فارغة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography.x509certificates/x509extensioncollection/x509extensioncollection/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/x509extensioncollecti
 ## X509ExtensionCollection::X509ExtensionCollection constructor
 
 
-يبني مجموعة فارغة.
+ينشئ مجموعة فارغة.
 
 ```cpp
 System::Security::Cryptography::X509Certificates::X509ExtensionCollection::X509ExtensionCollection()=default

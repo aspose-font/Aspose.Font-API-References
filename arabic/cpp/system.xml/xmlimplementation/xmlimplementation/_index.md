@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlImplementation::XmlImplementation منشئ"
+title: "منشئ System::Xml::XmlImplementation::XmlImplementation"
 linktitle: "XmlImplementation"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlImplementation::XmlImplementation منشئ. يهيئ مثالًا جديدًا من الفئة XmlImplementation في C++."
+description: "منشئ System::Xml::XmlImplementation::XmlImplementation. يهيئ مثيلاً جديداً من الفئة XmlImplementation في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml/xmlimplementation/xmlimplementation/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlimplementation/xmlimplementation/
 ## XmlImplementation::XmlImplementation() constructor
 
 
-يهيئ مثالًا جديدًا من الفئة [XmlImplementation](../).
+يُهيئ مثيلاً جديداً من الفئة [XmlImplementation](../).
 
 ```cpp
 System::Xml::XmlImplementation::XmlImplementation()
@@ -24,7 +24,7 @@ System::Xml::XmlImplementation::XmlImplementation()
 ## XmlImplementation::XmlImplementation(const SharedPtr\<XmlNameTable\>\&) constructor
 
 
-يهيئ مثالًا جديدًا من الفئة [XmlImplementation](../) مع [XmlNameTable](../../xmlnametable/) المحدد.
+يُهيئ مثيلاً جديداً من الفئة [XmlImplementation](../) مع تحديد [XmlNameTable](../../xmlnametable/).
 
 ```cpp
 System::Xml::XmlImplementation::XmlImplementation(const SharedPtr<XmlNameTable> &nt)
@@ -33,7 +33,7 @@ System::Xml::XmlImplementation::XmlImplementation(const SharedPtr<XmlNameTable> 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| nt | const SharedPtr\<XmlNameTable\>\& | كائن [XmlNameTable](../../xmlnametable/). |
+| nt | const SharedPtr\<XmlNameTable\>\& | كائن من نوع [XmlNameTable](../../xmlnametable/). |
 
 ## انظر أيضًا
 

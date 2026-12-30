@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaobject/get_namespaces/
 ## XmlSchemaObject::get_Namespaces method
 
 
-Gibt die XmlSerializerNamespaces zurück, die mit diesem Schema‑Objekt verwendet werden sollen.
+Gibt die XmlSerializerNamespaces zurück, die mit diesem Schemaobjekt verwendet werden sollen.
 
 ```cpp
 SharedPtr<System::Xml::Serialization::XmlSerializerNamespaces> System::Xml::Schema::XmlSchemaObject::get_Namespaces()

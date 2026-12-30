@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Imaging::ColorMatrix::get_Matrix23"
 linktitle: "get_Matrix23"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Imaging::ColorMatrix::get_Matrix23. إرجاع قيمة في الصف الثاني والعمود الثالث في C++."
+description: "طريقة System::Drawing::Imaging::ColorMatrix::get_Matrix23. تُرجع قيمة في الصف الثاني والعمود الثالث في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.drawing.imaging/colormatrix/get_matrix23/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/colormatrix/get_matrix23/
 ## ColorMatrix::get_Matrix23 method
 
 
-إرجاع قيمة في الصف الثاني والعمود الثالث.
+يعيد قيمة في الصف 2 والعمود 3.
 
 ```cpp
 float System::Drawing::Imaging::ColorMatrix::get_Matrix23() const

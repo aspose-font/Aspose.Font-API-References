@@ -2,7 +2,7 @@
 title: "System::IO::SearchOption enum"
 linktitle: "SearchOption"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::SearchOption enum. Spécifie qu'une recherche doit être effectuée uniquement dans le répertoire actuel, ou dans le répertoire actuel et tous ses sous‑répertoires en C++."
+description: "System::IO::SearchOption enum. Spécifie qu’une recherche doit être effectuée uniquement dans le répertoire actuel, ou dans le répertoire actuel et tous ses sous‑répertoires en C++."
 type: docs
 weight: 3400
 url: /fr/cpp/system.io/searchoption/
@@ -20,8 +20,8 @@ enum class SearchOption
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| AllDirectories | 0 | Rechercher dans le répertoire actuel et tous ses sous‑répertoires. |
-| TopDirectoryOnly | 1 | Rechercher uniquement dans le répertoire actuel. |
+| AllDirectories | 0 | Recherche dans le répertoire actuel et tous ses sous‑répertoires. |
+| TopDirectoryOnly | 1 | Recherche uniquement dans le répertoire actuel. |
 
 ## Voir aussi
 

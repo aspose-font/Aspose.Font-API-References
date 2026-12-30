@@ -2,7 +2,7 @@
 title: "طريقة System::Guid::ToByteArray"
 linktitle: "ToByteArray"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Guid::ToByteArray. تحول الـ GUID الممثلة بواسطة الكائن الحالي إلى مصفوفة من البايتات في C++."
+description: "طريقة System::Guid::ToByteArray. يحول GUID الممثَّل بواسطة الكائن الحالي إلى مصفوفة بايتات في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system/guid/tobytearray/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/guid/tobytearray/
 ## Guid::ToByteArray method
 
 
-يحوّل GUID الممثلة بواسطة الكائن الحالي إلى مصفوفة من البايتات.
+يحوّل GUID الممثل بواسطة الكائن الحالي إلى مصفوفة من البايتات.
 
 ```cpp
 ArrayPtr<uint8_t> System::Guid::ToByteArray() const
@@ -19,7 +19,7 @@ ArrayPtr<uint8_t> System::Guid::ToByteArray() const
 
 ### ReturnValue
 
-مصفوفة بايتات تحتوي على البايتات التي تشكل الـ GUID الممثل بواسطة الكائن الحالي
+مصفوفة بايت تحتوي على البايتات التي تشكّل GUID الممثَّل بواسطة الكائن الحالي
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::NameIndexDataProvider::idx_set méthode"
 linktitle: "idx_set"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::CffDataProviders::NameIndexDataProvider::idx_set method. Obtient/definit le nom de la police à l'index spécifié en C++."
+description: "Aspose::Font::CffDataProviders::NameIndexDataProvider::idx_set méthode. Obtient/definit le nom de la police à l'index spécifié en C++."
 type: docs
 weight: 600
 url: /fr/cpp/aspose.font.cffdataproviders/nameindexdataprovider/idx_set/

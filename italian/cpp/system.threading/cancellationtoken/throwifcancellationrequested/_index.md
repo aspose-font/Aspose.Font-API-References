@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::CancellationToken::ThrowIfCancellationRequested metodo"
+title: "Metodo System::Threading::CancellationToken::ThrowIfCancellationRequested"
 linktitle: "ThrowIfCancellationRequested"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::CancellationToken::ThrowIfCancellationRequested metodo. Lancia una OperationCanceledException se l'annullamento è stato richiesto in C++."
+description: "Metodo System::Threading::CancellationToken::ThrowIfCancellationRequested. Lancia un'OperationCanceledException se la cancellazione è stata richiesta in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.threading/cancellationtoken/throwifcancellationrequested/
@@ -20,7 +20,7 @@ void System::Threading::CancellationToken::ThrowIfCancellationRequested() const
 
 
 
-Questo metodo fornisce un modo comodo per verificare l'annullamento in punti specifici del tuo codice dove è sicuro lanciare un'eccezione.
+Questo metodo fornisce un modo comodo per verificare la cancellazione in punti specifici del tuo codice dove è sicuro lanciare un'eccezione.
 
 ## Vedi anche
 

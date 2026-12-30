@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection::idx_get metodo"
 linktitle: "idx_get"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection::idx_get metodo. Accessor. Non implementato in C++."
+description: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection::idx_get metodo. Accessore. Non implementato in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.security.cryptography.x509certificates/x509extensioncollection/idx_get/
@@ -19,7 +19,7 @@ SharedPtr<X509Extension> System::Security::Cryptography::X509Certificates::X509E
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| chiave | const String\& | Chiave per ottenere l'estensione. |
+| key | const String\\& | Chiave per ottenere l'estensione. |
 
 ### ReturnValue
 

@@ -10,7 +10,7 @@ url: /fr/cpp/system.diagnostics/stopwatch/get_elapsedticks/
 ## Stopwatch::get_ElapsedTicks method
 
 
-Obtient le temps total écoulé mesuré par l'instance actuelle, en ticks du minuteur.
+Obtient le temps écoulé total mesuré par l'instance actuelle, en ticks du minuteur.
 
 ```cpp
 int64_t System::Diagnostics::Stopwatch::get_ElapsedTicks() const

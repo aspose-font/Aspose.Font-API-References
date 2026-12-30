@@ -2,7 +2,7 @@
 title: "System::ExceptionWrapper::operator= méthode"
 linktitle: "operator="
 second_title: "Aspose.Font pour C++"
-description: "System::ExceptionWrapper::operator= méthode. Opérateur d’affectation en C++."
+description: "System::ExceptionWrapper::operator= méthode. Opérateur d'affectation en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system/exceptionwrapper/operator=/
@@ -28,7 +28,6 @@ Instance avec une nouvelle valeur assignée.
 ## Voir aussi
 
 * Class [ExceptionWrapper](../)
-* Class [ExceptionWrapper](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ExceptionWrapper::operator=(ExceptionWrapper\&&) method
@@ -51,7 +50,6 @@ Instance avec une nouvelle valeur déplacée.
 
 ## Voir aussi
 
-* Class [ExceptionWrapper](../)
 * Class [ExceptionWrapper](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

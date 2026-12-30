@@ -19,7 +19,7 @@ SharedPtr<XmlAtomicValue> System::Xml::Schema::XmlAtomicValue::Clone()
 
 ### ReturnValue
 
-Une copie de l'objet [XmlAtomicValue](../) de cet objet [XmlAtomicValue](../).
+Une copie d'objet [XmlAtomicValue](../) de cet objet [XmlAtomicValue](../).
 
 ## Voir aussi
 

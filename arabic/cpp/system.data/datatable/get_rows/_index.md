@@ -1,8 +1,8 @@
 ---
-title: "System::Data::DataTable::get_Rows طريقة"
+title: "طريقة System::Data::DataTable::get_Rows"
 linktitle: "get_Rows"
 second_title: "Aspose.Font لـ C++"
-description: "System::Data::DataTable::get_Rows طريقة. معلومات RTTI في C++."
+description: "طريقة System::Data::DataTable::get_Rows. معلومات RTTI في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.data/datatable/get_rows/

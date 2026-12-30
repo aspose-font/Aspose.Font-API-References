@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfHelpers::HelpersFactory::GetFontCharactersMerger Methode"
 linktitle: "GetFontCharactersMerger"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfHelpers::HelpersFactory::GetFontCharactersMerger Methode. Erstellt eine IFontCharactersMerger Instanz in C++."
+description: "Aspose::Font::TtfHelpers::HelpersFactory::GetFontCharactersMerger Methode. Erstellt eine IFontCharactersMerger-Instanz in C++."
 type: docs
 weight: 100
 url: /de/cpp/aspose.font.ttfhelpers/helpersfactory/getfontcharactersmerger/
@@ -13,14 +13,14 @@ url: /de/cpp/aspose.font.ttfhelpers/helpersfactory/getfontcharactersmerger/
 Erstellt eine [IFontCharactersMerger](../../ifontcharactersmerger/) Instanz.
 
 ```cpp
-static System::SharedPtr<IFontCharactersMerger> Aspose::Font::TtfHelpers::HelpersFactory::GetFontCharactersMerger(System::SharedPtr<Ttf::TtfFont> font1, System::SharedPtr<Ttf::TtfFont> font2)
+static System::SharedPtr<IFontCharactersMerger> Aspose::Font::TtfHelpers::HelpersFactory::GetFontCharactersMerger(const System::SharedPtr<Ttf::TtfFont> &font1, const System::SharedPtr<Ttf::TtfFont> &font2)
 ```
 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| font1 | System::SharedPtr\<Ttf::TtfFont\> | Erste Schriftart zum Zusammenführen, diese Schriftart wird als primäre Schriftart betrachtet. |
-| font2 | System::SharedPtr\<Ttf::TtfFont\> | Zweite Schriftart zum Zusammenführen |
+| font1 | const System::SharedPtr\\<Ttf::TtfFont\\>\\& | Erste Schrift zum Zusammenführen, diese Schrift wird als primäre Schrift betrachtet |
+| font2 | const System::SharedPtr\\<Ttf::TtfFont\\>\\& | Zweite Schrift zum Zusammenführen |
 
 ### ReturnValue
 

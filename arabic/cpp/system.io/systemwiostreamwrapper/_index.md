@@ -13,7 +13,7 @@ url: /ar/cpp/system.io/systemwiostreamwrapper/
 تخصيصات [BasicSystemIOStreamWrapper](../basicsystemiostreamwrapper/) لأنواع الأحرف wchar_t.
 
 ```cpp
-using System::IO::SystemWIOStreamWrapper =  BasicSystemIOStreamWrapper<wchar_t, std::char_traits<wchar_t>>
+using System::IO::SystemWIOStreamWrapper = BasicSystemIOStreamWrapper<wchar_t, std::char_traits<wchar_t>>
 ```
 
 ## انظر أيضًا

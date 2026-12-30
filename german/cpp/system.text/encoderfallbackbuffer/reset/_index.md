@@ -1,6 +1,6 @@
 ---
 title: "System::Text::EncoderFallbackBuffer::Reset Methode"
-linktitle: "Zurücksetzen"
+linktitle: "Reset"
 second_title: "Aspose.Font für C++"
 description: "System::Text::EncoderFallbackBuffer::Reset Methode. Setzt den Puffer in C++ auf den Ausgangszustand zurück."
 type: docs

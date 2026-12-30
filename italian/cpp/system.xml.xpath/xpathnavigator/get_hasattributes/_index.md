@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.xpath/xpathnavigator/get_hasattributes/
 ## XPathNavigator::get_HasAttributes method
 
 
-Restituisce un valore che indica se il nodo corrente possiede attributi.
+Restituisce un valore che indica se il nodo corrente ha attributi.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::get_HasAttributes()

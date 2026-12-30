@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Bitmap::LockBits méthode"
+title: "Méthode System::Drawing::Bitmap::LockBits"
 linktitle: "LockBits"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Bitmap::LockBits méthode. Verrouille un Bitmap dans la mémoire système en C++."
+description: "Méthode System::Drawing::Bitmap::LockBits. Verrouille un Bitmap dans la mémoire système en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.drawing/bitmap/lockbits/
@@ -20,12 +20,12 @@ Imaging::BitmapDataPtr System::Drawing::Bitmap::LockBits(const Rectangle &rect, 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | rect | const Rectangle\& | Un rectangle qui spécifie la région de l'image à verrouiller |
-| indicateurs | Imaging::ImageLockMode | Spécifie le niveau d'accès au bitmap |
-| format | Imagerie::FormatPixel | Le format de données de ce bitmap |
+| drapeaux | Imaging::ImageLockMode | Spécifie le niveau d'accès au bitmap |
+| format | Imaging::PixelFormat | Le format de données de ce bitmap |
 
 ### ReturnValue
 
-Un pointeur partagé vers un objet BitmapData contenant des informations sur l'opération de verrouillage effectuée
+Un pointeur partagé vers un objet BitmapData qui contient des informations sur l'opération de verrouillage effectuée
 
 ## Voir aussi
 
@@ -49,13 +49,13 @@ Imaging::BitmapDataPtr System::Drawing::Bitmap::LockBits(const Rectangle &rect, 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | rect | const Rectangle\& | Un rectangle qui spécifie la région de l'image à verrouiller |
-| indicateurs | Imaging::ImageLockMode | Spécifie le niveau d'accès au bitmap |
-| format | Imagerie::FormatPixel | Le format de données de ce bitmap |
+| drapeaux | Imaging::ImageLockMode | Spécifie le niveau d'accès au bitmap |
+| format | Imaging::PixelFormat | Le format de données de ce bitmap |
 | bitmap_data | const Imaging::BitmapDataPtr\& | Contient des informations sur l'opération de verrouillage |
 
 ### ReturnValue
 
-Un pointeur partagé vers un objet BitmapData contenant des informations sur l'opération de verrouillage effectuée
+Un pointeur partagé vers un objet BitmapData qui contient des informations sur l'opération de verrouillage effectuée
 
 ## Voir aussi
 

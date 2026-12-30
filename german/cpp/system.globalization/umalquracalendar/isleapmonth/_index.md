@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::UmAlQuraCalendar::IsLeapMonth-Methode"
+title: "System::Globalization::UmAlQuraCalendar::IsLeapMonth Methode"
 linktitle: "IsLeapMonth"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::UmAlQuraCalendar::IsLeapMonth-Methode. Prüft, ob der Monat ein Schaltmonat ist in C++."
+description: "System::Globalization::UmAlQuraCalendar::IsLeapMonth Methode. Prüft, ob der Monat ein Schaltmonat ist in C++."
 type: docs
 weight: 1000
 url: /de/cpp/system.globalization/umalquracalendar/isleapmonth/

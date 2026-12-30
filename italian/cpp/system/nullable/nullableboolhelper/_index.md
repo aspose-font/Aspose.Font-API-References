@@ -1,8 +1,8 @@
 ---
-title: "System::Nullable::NullableBoolHelper method"
+title: "System::Nullable::NullableBoolHelper metodo"
 linktitle: "NullableBoolHelper"
 second_title: "Aspose.Font per C++"
-description: "System::Nullable::NullableBoolHelper method. Funzione di supporto per verificare se this e other sono entrambi non null e chiamare una lambda se così è. Usata nelle implementazioni in C++."
+description: "Metodo System::Nullable::NullableBoolHelper. Funzione di supporto per verificare se **this** e **other** sono entrambi non null e chiamare una lambda in tal caso. Utilizzata nelle implementazioni in C++."
 type: docs
 weight: 800
 url: /it/cpp/system/nullable/nullableboolhelper/
@@ -24,12 +24,12 @@ template<typename T1> bool System::Nullable<T>::NullableBoolHelper(const T1 &oth
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | altro | const T1\& | Altro valore nullable da confrontare. |
-| f | const std::function\<bool()>\& | Lambda da chiamare se sia **this** che **other** non sono null. |
+| f | const std::function\<bool()>\& | Lambda da chiamare se entrambi **this** e **other** non sono null. |
 | default_if_both_are_null | bool | Valore restituito se entrambi i valori sono null. |
 
 ### ReturnValue
 
-falso se **this** o **other** è null; **default_if_both_are_null** se entrambi sono null; risultato della chiamata **f** se entrambi non sono null.
+false se **this** o **other** è null; **default_if_both_are_null** se entrambi sono null; risultato della chiamata **f** se entrambi non sono null.
 
 ## Vedi anche
 

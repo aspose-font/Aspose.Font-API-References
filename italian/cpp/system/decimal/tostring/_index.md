@@ -10,7 +10,7 @@ url: /it/cpp/system/decimal/tostring/
 ## Decimal::ToString() const method
 
 
-Restituisce la rappresentazione stringa del valore rappresentato dall'oggetto.
+Restituisce la rappresentazione testuale del valore rappresentato dall'oggetto.
 
 ```cpp
 String System::Decimal::ToString() const
@@ -34,7 +34,6 @@ String System::Decimal::ToString(const Decimal &value, std::nullptr_t) const
 ## Vedi anche
 
 * Class [String](../../string/)
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -75,7 +74,7 @@ String System::Decimal::ToString(const SharedPtr<Globalization::NumberFormatInfo
 ## Decimal::ToString(const SharedPtr\<IFormatProvider\>\&) const method
 
 
-Converte l'oggetto corrente in stringa utilizzando le informazioni di formattazione specifiche della cultura.
+Converte l'oggetto corrente in una stringa usando le informazioni di formattazione specifiche della cultura.
 
 ```cpp
 String System::Decimal::ToString(const SharedPtr<IFormatProvider> &provider) const
@@ -144,7 +143,7 @@ String System::Decimal::ToString(const String &format, const SharedPtr<IFormatPr
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| formato | const String\& | Il formato stringa. |
+| formato | const String\\& | Il formato stringa. |
 | provider | const SharedPtr\<IFormatProvider\>\& | L'oggetto [IFormatProvider](../../iformatprovider/) che fornisce le informazioni di formattazione specifiche per la cultura. |
 
 ### ReturnValue

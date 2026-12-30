@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNotation::get_InnerXml-Methode"
+title: "System::Xml::XmlNotation::get_InnerXml Methode"
 linktitle: "get_InnerXml"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNotation::get_InnerXml-Methode. Gibt das Markup zurück, das die Kinder dieses Knotens in C++ darstellt."
+description: "System::Xml::XmlNotation::get_InnerXml Methode. Gibt das Markup zurück, das die Kinder dieses Knotens in C++ darstellt."
 type: docs
 weight: 200
 url: /de/cpp/system.xml/xmlnotation/get_innerxml/

@@ -1,10 +1,10 @@
 ---
-title: "System::IFormatProviderPtr تعريف النوع"
+title: "تعريف النوع System::IFormatProviderPtr"
 linktitle: "IFormatProviderPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::IFormatProviderPtr تعريف النوع. اسم مستعار لمؤشر ذكي يشير إلى نسخة من فئة System::IFormatProvider في C++."
+description: "تعريف النوع System::IFormatProviderPtr. اسم مستعار لمؤشر ذكي يشير إلى نسخة من فئة System::IFormatProvider في C++."
 type: docs
-weight: 12300
+weight: 13600
 url: /ar/cpp/system/iformatproviderptr/
 ---
 ## IFormatProviderPtr typedef

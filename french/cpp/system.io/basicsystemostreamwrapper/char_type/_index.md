@@ -1,5 +1,5 @@
 ---
-title: "typedef System::IO::BasicSystemOStreamWrapper::char_type"
+title: "System::IO::BasicSystemOStreamWrapper::char_type typedef"
 linktitle: "char_type"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser le typedef System::IO::BasicSystemOStreamWrapper::char_type de la classe System::IO::BasicSystemOStreamWrapper en C++."
@@ -13,7 +13,7 @@ url: /fr/cpp/system.io/basicsystemostreamwrapper/char_type/
 
 
 ```cpp
-using System::IO::BasicSystemOStreamWrapper< Elem, Traits >::char_type =  Elem
+using System::IO::BasicSystemOStreamWrapper< Elem, Traits >::char_type = Elem
 ```
 
 ## Voir aussi

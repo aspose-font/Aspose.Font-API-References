@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNamespaceManager::LookupPrefix metodo"
 linktitle: "LookupPrefix"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNamespaceManager::LookupPrefix metodo. Trova il prefisso dichiarato per il determinato URI dello spazio dei nomi in C++."
+description: "System::Xml::XmlNamespaceManager::LookupPrefix metodo. Trova il prefisso dichiarato per il dato URI dello spazio dei nomi in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.xml/xmlnamespacemanager/lookupprefix/
@@ -19,7 +19,7 @@ String System::Xml::XmlNamespaceManager::LookupPrefix(const String &uri) overrid
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| uri | const String\& | Lo spazio dei nomi da risolvere per il prefisso. |
+| uri | const String\\& | Lo spazio dei nomi da risolvere per il prefisso. |
 
 ### ReturnValue
 

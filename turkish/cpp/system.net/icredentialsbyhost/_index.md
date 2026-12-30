@@ -1,16 +1,16 @@
 ---
 title: "System::Net::ICredentialsByHost sınıfı"
 linktitle: "ICredentialsByHost"
-second_title: "Aspose.Font için C++"
-description: "System::Net::ICredentialsByHost sınıfı. Bir ana bilgisayar, bağlantı noktası ve kimlik doğrulama türü için kimlik bilgilerini almak üzere kimlik doğrulama arayüzü sağlar. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak tahsis edilmelidir. Yığın üzerinde veya new operatörüyle bu tipin örneğini oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisiyle sarmalayın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirin."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::ICredentialsByHost sınıfı. Bir ana bilgisayar, bağlantı noktası ve kimlik doğrulama türü için kimlik bilgilerini almayı sağlayan kimlik doğrulama arayüzünü sunar. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu türün örneğini yığına (stack) ya da operator new ile oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına neden olur. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirmek için kullanın."
 type: docs
-weight: 2300
+weight: 2400
 url: /tr/cpp/system.net/icredentialsbyhost/
 ---
 ## ICredentialsByHost class
 
 
-Bir ana bilgisayar, bağlantı noktası ve kimlik doğrulama türü için kimlik bilgilerini almak üzere kimlik doğrulama arayüzü sağlar. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) işlevi kullanılarak tahsis edilmelidir. Yığın üzerinde veya new operatörüyle bu tipin örneğini oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../../system/smartptr/) işaretçisiyle sarmalayın ve bu işaretçiyi fonksiyonlara argüman olarak geçirin.
+Bir ana bilgisayar, bağlantı noktası ve kimlik doğrulama türü için kimlik bilgilerini almayı sağlayan kimlik doğrulama arayüzünü sunar. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../../system/makeobject/) işlevi kullanılarak ayrılmalıdır. Bu türün örneğini yığına (stack) ya da operator new ile oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına neden olur. Bu sınıfı her zaman [System::SmartPtr](../../system/smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirmek için kullanın.
 
 ```cpp
 class ICredentialsByHost : public virtual System::Object

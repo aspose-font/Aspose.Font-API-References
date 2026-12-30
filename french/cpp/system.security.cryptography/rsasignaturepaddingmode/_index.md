@@ -1,8 +1,8 @@
 ---
-title: "énumération System::Security::Cryptography::RSASignaturePaddingMode"
+title: "System::Security::Cryptography::RSASignaturePaddingMode énum"
 linktitle: "RSASignaturePaddingMode"
 second_title: "Aspose.Font pour C++"
-description: "énumération System::Security::Cryptography::RSASignaturePaddingMode. Mode de remplissage utilisé avec la création ou la vérification de signatures RSA en C++."
+description: "System::Security::Cryptography::RSASignaturePaddingMode énum. Mode de remplissage utilisé avec les opérations de création ou de vérification de signatures RSA en C++."
 type: docs
 weight: 6100
 url: /fr/cpp/system.security.cryptography/rsasignaturepaddingmode/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/rsasignaturepaddingmode/
 ## RSASignaturePaddingMode enum
 
 
-Mode de remplissage utilisé avec la création ou la vérification de signatures [RSA](../rsa/).
+Mode de remplissage utilisé avec les opérations de création ou de vérification de signatures [RSA](../rsa/).
 
 ```cpp
 enum class RSASignaturePaddingMode

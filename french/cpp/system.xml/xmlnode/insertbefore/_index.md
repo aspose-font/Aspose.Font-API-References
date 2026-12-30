@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XmlNode::InsertBefore méthode"
-linktitle: "InsérerAvant"
+linktitle: "InsertBefore"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::XmlNode::InsertBefore méthode. Insère le nœud spécifié immédiatement avant le nœud de référence spécifié en C++."
 type: docs
@@ -19,8 +19,8 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNode::InsertBefore(SharedPtr<XmlNode>
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nouvelEnfant | SharedPtr\\<XmlNode\\> | Le nœud à insérer. |
-| réfEnfant | SharedPtr\\<XmlNode\\> | Le nœud de référence. **newChild** est placé avant ce nœud. |
+| newChild | SharedPtr\<XmlNode\> | Le nœud à insérer. |
+| refChild | SharedPtr\<XmlNode\> | Le nœud de référence. **newChild** est placé avant ce nœud. |
 
 ### ReturnValue
 

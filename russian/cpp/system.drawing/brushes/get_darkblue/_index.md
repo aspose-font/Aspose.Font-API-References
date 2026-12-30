@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_DarkBlue метод"
 linktitle: "get_DarkBlue"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_DarkBlue метод. Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FF00008B в C++."
+description: "System::Drawing::Brushes::get_DarkBlue метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF00008B в C++."
 type: docs
 weight: 2200
 url: /ru/cpp/system.drawing/brushes/get_darkblue/

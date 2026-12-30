@@ -19,7 +19,7 @@ SharedPtr<System::Text::Encoding> System::Xml::XmlTextReader::get_Encoding()
 
 ### ReturnValue
 
-Der Kodierungswert. Wenn kein Encoding‑Attribut vorhanden ist und kein Byte‑Order‑Mark vorhanden ist, wird standardmäßig UTF‑8 verwendet.
+Der Kodierungswert. Wenn kein Encoding‑Attribut vorhanden ist und kein Byte‑Order‑Mark (BOM) existiert, wird standardmäßig UTF-8 verwendet.
 
 ## Siehe auch
 

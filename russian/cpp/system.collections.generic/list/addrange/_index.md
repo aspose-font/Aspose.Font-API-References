@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::List::AddRange метод"
 linktitle: "AddRange"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::List::AddRange метод. Добавляет все элементы из коллекции (или из самого себя) в конец текущего списка в C++."
+description: "System::Collections::Generic::List::AddRange метод. Добавляет все элементы из коллекции (или из себя) в конец текущего списка в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.collections.generic/list/addrange/

@@ -4,7 +4,7 @@ linktitle: "GetConstructor"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::TypeInfo::GetConstructor. Cerca un costruttore di istanza pubblico i cui parametri corrispondono ai tipi nell'array specificato in C++."
 type: docs
-weight: 2800
+weight: 3000
 url: /it/cpp/system/typeinfo/getconstructor/
 ---
 ## TypeInfo::GetConstructor method
@@ -21,7 +21,6 @@ SharedPtr<System::Reflection::ConstructorInfo> System::TypeInfo::GetConstructor(
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [ConstructorInfo](../../../system.reflection/constructorinfo/)
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

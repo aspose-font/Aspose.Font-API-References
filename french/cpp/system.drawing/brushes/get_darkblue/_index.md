@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Brushes::get_DarkBlue méthode"
-linktitle: "obtenir_BleuFoncé"
+linktitle: "get_DarkBlue"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Brushes::get_DarkBlue méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FF00008B en C++."
+description: "System::Drawing::Brushes::get_DarkBlue méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF00008B en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.drawing/brushes/get_darkblue/

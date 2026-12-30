@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::BitArray::Add метод"
-linktitle: "Add"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::BitArray::Add метод. Добавляет значение в конец контейнера в C++."
 type: docs
@@ -19,7 +19,7 @@ void System::Collections::BitArray::Add(const bool &item) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const bool\& | Значение для добавления. |
+| item | const bool\& | Значение для добавления. |
 
 ## См. также
 

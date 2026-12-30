@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchema::set_TargetNamespace méthode"
 linktitle: "set_TargetNamespace"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchema::set_TargetNamespace méthode. Définit l'identifiant uniforme de ressource (URI) de l'espace de noms cible du schéma en C++."
+description: "System::Xml::Schema::XmlSchema::set_TargetNamespace méthode. Définit l'Uniform Resource Identifier (URI) du namespace cible du schéma en C++."
 type: docs
 weight: 2500
 url: /fr/cpp/system.xml.schema/xmlschema/set_targetnamespace/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschema/set_targetnamespace/
 ## XmlSchema::set_TargetNamespace method
 
 
-Définit l'Uniform Resource Identifier (URI) de l'espace de noms cible du schéma.
+Définit l'identifiant de ressource uniforme (URI) de l'espace de noms cible du schéma.
 
 ```cpp
 void System::Xml::Schema::XmlSchema::set_TargetNamespace(const String &value)

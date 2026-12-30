@@ -2,7 +2,7 @@
 title: "System::Xml::Serialization::XmlSerializationReader::Initialize метод"
 linktitle: "Инициализировать"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Serialization::XmlSerializationReader::Initialize метод. Инициализирует класс XmlSerializationReader на C++."
+description: "System::Xml::Serialization::XmlSerializationReader::Initialize метод. Инициализирует класс XmlSerializationReader в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml.serialization/xmlserializationreader/initialize/
@@ -19,8 +19,8 @@ void System::Xml::Serialization::XmlSerializationReader::Initialize(System::Shar
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| читалка | System::SharedPtr\<XmlReader\> | Читатель для использования. |
-| eventSource | System::SharedPtr\<XmlSerializer\> | Источник [Event](../../../system/event/) для использования. |
+| чтец | System::SharedPtr\<XmlReader\> | Читатель для использования. |
+| eventSource | System::SharedPtr\<XmlSerializer\> | [Event](../../../system/event/) источник для использования. |
 
 ## См. также
 

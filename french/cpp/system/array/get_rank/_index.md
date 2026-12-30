@@ -1,8 +1,8 @@
 ---
-title: "System::Array::get_Rank méthode"
+title: "Méthode System::Array::get_Rank"
 linktitle: "get_Rank"
 second_title: "Aspose.Font pour C++"
-description: "System::Array::get_Rank méthode. NON IMPLEMENTÉ en C++."
+description: "Méthode System::Array::get_Rank. NON IMPLEMENTÉ en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system/array/get_rank/

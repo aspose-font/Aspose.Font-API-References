@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ECDsaBotan::FromXmlString méthode"
 linktitle: "FromXmlString"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::ECDsaBotan::FromXmlString méthode. Initialise l'objet en utilisant des paramètres encodés en XML. Non implémenté en C++."
+description: "System::Security::Cryptography::ECDsaBotan::FromXmlString méthode. Initialise l'objet à l'aide de paramètres encodés en XML. Non implémenté en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.security.cryptography/ecdsabotan/fromxmlstring/
@@ -41,7 +41,7 @@ void System::Security::Cryptography::ECDsaBotan::FromXmlString(String xml_string
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| xml_string | String | Paramètres au format XML. |
+| xml_string | Chaîne | Paramètres au format XML. |
 
 ## Voir aussi
 

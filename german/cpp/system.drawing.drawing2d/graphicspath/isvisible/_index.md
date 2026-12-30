@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::GraphicsPath::IsVisible Methode"
 linktitle: "IsVisible"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::IsVisible Methode. Bestimmt, ob der angegebene Punkt innerhalb des Pfads liegt, der vom aktuellen Objekt in C++ repräsentiert wird."
+description: "System::Drawing::Drawing2D::GraphicsPath::IsVisible Methode. Bestimmt, ob der angegebene Punkt innerhalb des Pfads liegt, der durch das aktuelle Objekt in C++ dargestellt wird."
 type: docs
 weight: 3100
 url: /de/cpp/system.drawing.drawing2d/graphicspath/isvisible/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.drawing2d/graphicspath/isvisible/
 ## GraphicsPath::IsVisible(const PointF\&) method
 
 
-Bestimmt, ob der angegebene Punkt innerhalb des Pfads liegt, der vom aktuellen Objekt dargestellt wird.
+Bestimmt, ob der angegebene Punkt innerhalb des Pfads liegt, der durch das aktuelle Objekt dargestellt wird.
 
 ```cpp
 bool System::Drawing::Drawing2D::GraphicsPath::IsVisible(const PointF &point)
@@ -30,7 +30,7 @@ bool System::Drawing::Drawing2D::GraphicsPath::IsVisible(const PointF &point)
 ## GraphicsPath::IsVisible(float, float) method
 
 
-Bestimmt, ob der angegebene Punkt innerhalb des Pfads liegt, der vom aktuellen Objekt dargestellt wird.
+Bestimmt, ob der angegebene Punkt innerhalb des Pfads liegt, der durch das aktuelle Objekt dargestellt wird.
 
 ```cpp
 bool System::Drawing::Drawing2D::GraphicsPath::IsVisible(float x, float y)
@@ -39,8 +39,8 @@ bool System::Drawing::Drawing2D::GraphicsPath::IsVisible(float x, float y)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x | float | Die X-Koordinate des zu prüfenden Punktes |
-| y | float | Die Y-Koordinate des zu prüfenden Punktes |
+| x | float | Die X‑Koordinate des zu prüfenden Punktes |
+| y | float | Die Y‑Koordinate des zu prüfenden Punktes |
 
 ## Siehe auch
 

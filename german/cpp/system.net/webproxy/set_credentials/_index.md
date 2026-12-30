@@ -19,7 +19,7 @@ void System::Net::WebProxy::set_Credentials(System::SharedPtr<ICredentials> valu
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | System::SharedPtr\<ICredentials\> | Die Anmeldeinformationen zum Festlegen. |
+| Wert | System::SharedPtr\<ICredentials\> | Die zu setzenden Anmeldeinformationen. |
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlAttribute::get_BaseURI-Methode"
+title: "System::Xml::XmlAttribute::get_BaseURI Methode"
 linktitle: "get_BaseURI"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlAttribute::get_BaseURI-Methode. Gibt den Basis-Uniform Resource Identifier (URI) des Knotens in C++ zurück."
+description: "System::Xml::XmlAttribute::get_BaseURI Methode. Gibt den Basis-Uniform Resource Identifier (URI) des Knotens in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.xml/xmlattribute/get_baseuri/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlattribute/get_baseuri/
 ## XmlAttribute::get_BaseURI method
 
 
-Gibt den Basis‑Uniform‑Resource‑Identifier (URI) des Knotens zurück.
+Gibt den Basis-Uniform Resource Identifier (URI) des Knotens zurück.
 
 ```cpp
 String System::Xml::XmlAttribute::get_BaseURI() override

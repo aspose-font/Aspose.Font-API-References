@@ -1,10 +1,10 @@
 ---
 title: "System::Collections::Generic::IList::Insert yöntemi"
 linktitle: "Ekle"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::IList::Insert yöntemi. Belirtilen konuma bir eleman ekler, diğer elemanları C++'de kaydırır."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::IList::Insert yöntemi. Belirtilen konuma öğe ekler, diğer öğeleri kaydırır C++'da."
 type: docs
-weight: 500
+weight: 600
 url: /tr/cpp/system.collections.generic/ilist/insert/
 ---
 ## IList::Insert method
@@ -19,8 +19,8 @@ virtual void System::Collections::Generic::IList<T>::Insert(int index, const T &
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Öğelerin ekleneceği indeks. |
-| öğe | const T\& | Belirtilen indekse eklenecek öğe. |
+| index | int | [Index](../../../system/index/) öğeleri eklemek için. |
+| öğe | const T\& | Belirtilen indekste eklenecek öğe. |
 
 ## Ayrıca Bakınız
 

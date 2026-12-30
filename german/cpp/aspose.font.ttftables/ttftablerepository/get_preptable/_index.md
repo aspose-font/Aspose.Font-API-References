@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfTableRepository::get_PrepTable Methode"
 linktitle: "get_PrepTable"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfTableRepository::get_PrepTable Methode. Gibt die Prep‑Tabelle in C++ zurück."
+description: "Aspose::Font::TtfTables::TtfTableRepository::get_PrepTable Methode. Gibt die prep-Tabelle in C++ zurück."
 type: docs
 weight: 1600
 url: /de/cpp/aspose.font.ttftables/ttftablerepository/get_preptable/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttftablerepository/get_preptable/
 ## TtfTableRepository::get_PrepTable method
 
 
-Ruft die prep-Tabelle ab.
+Liefert die prep-Tabelle.
 
 ```cpp
 System::SharedPtr<TtfPrepTable> Aspose::Font::TtfTables::TtfTableRepository::get_PrepTable() const

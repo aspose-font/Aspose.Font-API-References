@@ -1,8 +1,8 @@
 ---
-title: "System::Array::get_Length method"
+title: "Méthode System::Array::get_Length"
 linktitle: "get_Length"
 second_title: "Aspose.Font pour C++"
-description: "System::Array::get_Length method. Retourne un entier 32 bits qui représente le nombre total de tous les éléments dans toutes les dimensions du tableau en C++."
+description: "Méthode System::Array::get_Length. Retourne un entier 32 bits qui représente le nombre total de tous les éléments dans toutes les dimensions du tableau en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system/array/get_length/
@@ -13,7 +13,7 @@ url: /fr/cpp/system/array/get_length/
 Renvoie un entier 32 bits qui représente le nombre total de tous les éléments dans toutes les dimensions du tableau.
 
 ```cpp
-int32_t System::Array<T>::get_Length() const
+int32_t System::Array<T>::get_Length() const override
 ```
 
 

@@ -1,9 +1,9 @@
 ---
 title: "SvgConversionException"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет исключение преобразования шрифта для формата SVG."
 type: docs
-weight: 76
+weight: 84
 url: /ru/java/com.aspose.font/svgconversionexception/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class SvgConversionException extends FontException
 ```
 
-Представляет исключение конвертации шрифта для формата SVG. Исключение может быть выброшено в случае ошибок во время процесса конвертации шрифта.
+Представляет исключение преобразования шрифта для формата SVG. Исключение может быть выброшено в случае ошибок во время процесса преобразования шрифта.
 ## Конструкторы
 
 | Конструктор | Описание |
@@ -78,7 +78,7 @@ public SvgConversionException(String message, RuntimeException innerException)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | message | java.lang.String | Сообщение, описывающее ошибку. |
-| innerException | java.lang.RuntimeException | Исключение, являющееся причиной текущего исключения. |
+| innerException | java.lang.RuntimeException | Исключение, которое является причиной текущего исключения. |
 
 ### addSuppressed(Throwable arg0) {#addSuppressed-java.lang.Throwable-}
 ```

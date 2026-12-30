@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Extensions طريقة"
 linktitle: "get_Extensions"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Extensions طريقة. يسترجع مجموعة من كائنات الامتداد المرتبطة بالشهادة في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Extensions طريقة. يحصل على مجموعة من كائنات الامتداد المرتبطة بالشهادة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate2/get_extensions/

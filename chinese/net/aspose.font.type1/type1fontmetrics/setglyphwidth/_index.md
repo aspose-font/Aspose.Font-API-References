@@ -1,14 +1,14 @@
 ---
 title: "Type1FontMetrics.SetGlyphWidth"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Type1FontMetrics 方法。设置字形宽度"
+description: "Type1FontMetrics 方法。设置字形宽度。目前不支持"
 type: docs
 weight: 160
 url: /zh/net/aspose.font.type1/type1fontmetrics/setglyphwidth/
 ---
 ## Type1FontMetrics.SetGlyphWidth method
 
-设置字形宽度。
+设置字形宽度。目前不支持。
 
 ```csharp
 public override void SetGlyphWidth(GlyphId glyphId, double value)
@@ -17,9 +17,9 @@ public override void SetGlyphWidth(GlyphId glyphId, double value)
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | glyphId | GlyphId | 字形标识符。 |
-| 值 | Double | 新宽度 |
+| 值 | 双精度 | 新宽度 |
 
-### 另见
+### 另请参阅
 
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
 * class [Type1FontMetrics](../)

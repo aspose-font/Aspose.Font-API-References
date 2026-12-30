@@ -1,6 +1,6 @@
 ---
 title: "TtfVmtxTable.LongVerMetric"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет запись вертикальных метрик."
 type: docs
 weight: 10

@@ -10,7 +10,7 @@ url: /de/cpp/system.net.sockets/tcpclient/get_sendtimeout/
 ## TcpClient::get_SendTimeout method
 
 
-Gibt einen Wert zurück, der eine Zeitdauer angibt, nach der das Senden von Daten abläuft.
+Ermittelt einen Wert, der eine Zeitdauer angibt, nach der das Senden von Daten abläuft.
 
 ```cpp
 int32_t System::Net::Sockets::TcpClient::get_SendTimeout()

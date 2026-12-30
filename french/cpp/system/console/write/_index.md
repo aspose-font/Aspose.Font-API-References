@@ -1,10 +1,10 @@
 ---
 title: "méthode System::Console::Write"
-linktitle: "Write"
+linktitle: "Écrire"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Console::Write. Affiche la représentation sous forme de chaîne de la valeur booléenne vers le flux de sortie standard en C++."
+description: "méthode System::Console::Write. Produit la représentation sous forme de chaîne de la valeur bool vers le flux de sortie standard en C++."
 type: docs
-weight: 1000
+weight: 1100
 url: /fr/cpp/system/console/write/
 ---
 ## Console::Write(bool) method
@@ -68,7 +68,7 @@ static void System::Console::Write(const ArrayPtr<char_t> &buffer)
 ## Console::Write(const ArrayPtr\<char_t\>\&, int32_t, int32_t) method
 
 
-Affiche la représentation sous forme de chaîne de la plage spécifiée du tableau de caractères spécifié vers le flux de sortie standard.
+Affiche la représentation sous forme de chaîne de la plage spécifiée du tableau de caractères spécifié sur le flux de sortie standard.
 
 ```cpp
 static void System::Console::Write(const ArrayPtr<char_t> &buffer, int32_t index, int32_t count)
@@ -78,7 +78,7 @@ static void System::Console::Write(const ArrayPtr<char_t> &buffer, int32_t index
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | tampon | const ArrayPtr\<char_t\>\& | Le tableau de caractères |
-| indice | int32_t | L'index dans le tableau à partir duquel la plage à afficher commence |
+| indice | int32_t | L'index dans le tableau où commence la plage à afficher |
 | count | int32_t | Le nombre d'éléments dans la plage à afficher |
 
 ## Voir aussi
@@ -113,7 +113,7 @@ static void System::Console::Write(const char_t *value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | const char_t * | La c-string à afficher |
+| valeur | const char_t * | La chaîne C à afficher |
 
 ## Voir aussi
 
@@ -123,7 +123,7 @@ static void System::Console::Write(const char_t *value)
 ## Console::Write(const Decimal\&) method
 
 
-Affiche la représentation sous forme de chaîne de la valeur [Decimal](../../decimal/) vers le flux de sortie standard.
+Produit la représentation sous forme de chaîne de la valeur [Decimal](../../decimal/) vers le flux de sortie standard.
 
 ```cpp
 static void System::Console::Write(const Decimal &value)
@@ -167,7 +167,7 @@ template<class T> static void System::Console::Write(const SharedPtr<T> &object)
 ## Console::Write(const String\&, Args\&&...) method
 
 
-Affiche la représentation sous forme de chaîne des arguments spécifiés formatés selon le format spécifié vers le flux de sortie standard.
+Affiche la représentation sous forme de chaîne des arguments spécifiés formatés selon le format spécifié sur le flux de sortie standard.
 
 ```cpp
 template<class...> static void System::Console::Write(const String &format, Args &&... args)
@@ -201,7 +201,7 @@ static void System::Console::Write(const String &value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | const String\& | L'objet string à afficher |
+| valeur | const String\& | L'objet chaîne à afficher |
 
 ## Voir aussi
 
@@ -212,7 +212,7 @@ static void System::Console::Write(const String &value)
 ## Console::Write(const TypeInfo\&) method
 
 
-Affiche la représentation sous forme de chaîne de la valeur [TypeInfo](../../typeinfo/) vers le flux de sortie standard.
+Produit la représentation sous forme de chaîne de la valeur [TypeInfo](../../typeinfo/) vers le flux de sortie standard.
 
 ```cpp
 static void System::Console::Write(const TypeInfo &value)

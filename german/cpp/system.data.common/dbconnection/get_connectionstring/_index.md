@@ -2,7 +2,7 @@
 title: "System::Data::Common::DbConnection::get_ConnectionString Methode"
 linktitle: "get_ConnectionString"
 second_title: "Aspose.Font für C++"
-description: "System::Data::Common::DbConnection::get_ConnectionString Methode. RTTI-Informationen in C++."
+description: "System::Data::Common::DbConnection::get_ConnectionString Methode. RTTI‑Informationen in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.data.common/dbconnection/get_connectionstring/
@@ -23,7 +23,7 @@ Verbindungszeichenfolge.
 ## Hinweise
 
 
-Liefert Verbindungsinformationen (z. B. Server und Port).
+Erhält Verbindungsinformationen (z. B. Server und Port).
 ## Siehe auch
 
 * Class [String](../../../system/string/)

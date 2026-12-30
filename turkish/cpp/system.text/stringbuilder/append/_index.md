@@ -1,8 +1,8 @@
 ---
 title: "System::Text::StringBuilder::Append yöntemi"
 linktitle: "Ekle"
-second_title: "Aspose.Font için C++"
-description: "System::Text::StringBuilder::Append yöntemi. C++'ta oluşturucuya karakter ekler."
+second_title: "Aspose.Font C++ için"
+description: "System::Text::StringBuilder::Append yöntemi. C++'ta karakteri oluşturucuya ekler."
 type: docs
 weight: 300
 url: /tr/cpp/system.text/stringbuilder/append/
@@ -23,11 +23,10 @@ StringBuilder * System::Text::StringBuilder::Append(char_t c)
 
 ### ReturnValue
 
-Bu gösterici.
+Bu işaretçi.
 
 ## Ayrıca Bakınız
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -44,15 +43,14 @@ StringBuilder * System::Text::StringBuilder::Append(char_t c, int count)
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | c | char_t | Karakter değeri. |
-| count | int | Eklenecek karakterin kaç kez tekrarlanacağı. |
+| sayım | int | Eklenecek karakterin kaç kez tekrarlanacağı. |
 
 ### ReturnValue
 
-Bu gösterici.
+Bu işaretçi.
 
 ## Ayrıca Bakınız
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -72,11 +70,10 @@ StringBuilder * System::Text::StringBuilder::Append(const ArrayPtr<char_t> &arr)
 
 ### ReturnValue
 
-Bu gösterici.
+Bu işaretçi.
 
 ## Ayrıca Bakınız
 
-* Class [StringBuilder](../)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -99,11 +96,10 @@ StringBuilder * System::Text::StringBuilder::Append(const ArrayPtr<char_t> &arr,
 
 ### ReturnValue
 
-Bu gösterici.
+Bu işaretçi.
 
 ## Ayrıca Bakınız
 
-* Class [StringBuilder](../)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -111,7 +107,7 @@ Bu gösterici.
 ## StringBuilder::Append(const SharedPtr\<StringBuilder\>\&) method
 
 
-Yapıcıya başka bir yapıcının içeriğini ekler.
+Yapıcıya yapıcının içeriğini ekler.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(const SharedPtr<StringBuilder> &builder)
@@ -120,15 +116,14 @@ StringBuilder * System::Text::StringBuilder::Append(const SharedPtr<StringBuilde
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| oluşturucu | const SharedPtr\<StringBuilder\>\& | İçerik eklemek için oluşturucu. |
+| oluşturucu | const SharedPtr\<StringBuilder\>\& | İçerik eklenecek oluşturucu. |
 
 ### ReturnValue
 
-Bu gösterici.
+Bu işaretçi.
 
 ## Ayrıca Bakınız
 
-* Class [StringBuilder](../)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -136,7 +131,7 @@ Bu gösterici.
 ## StringBuilder::Append(const SharedPtr\<T\>\&) method
 
 
-Yapıcıya nesnenin dize temsilini ekler.
+Yapıcıya nesnenin dize temsili ekler.
 
 ```cpp
 template<class T> StringBuilder * System::Text::StringBuilder::Append(const SharedPtr<T> &obj)
@@ -149,15 +144,14 @@ template<class T> StringBuilder * System::Text::StringBuilder::Append(const Shar
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| obj | const SharedPtr\<T\>\& | [Object](../../../system/object/) serileştirilecek ve eklenecek. |
+| obj | const SharedPtr\<T\>\& | [Object](../../../system/object/) serileştirmek ve eklemek için. |
 
 ### ReturnValue
 
-Bu gösterici.
+Bu işaretçi.
 
 ## Ayrıca Bakınız
 
-* Class [StringBuilder](../)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -178,11 +172,10 @@ StringBuilder * System::Text::StringBuilder::Append(const String &str)
 
 ### ReturnValue
 
-Bu gösterici.
+Bu işaretçi.
 
 ## Ayrıca Bakınız
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -205,11 +198,10 @@ StringBuilder * System::Text::StringBuilder::Append(const String &str, int start
 
 ### ReturnValue
 
-Bu gösterici.
+Bu işaretçi.
 
 ## Ayrıca Bakınız
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -230,18 +222,17 @@ StringBuilder * System::Text::StringBuilder::Append(double df)
 
 ### ReturnValue
 
-Bu gösterici.
+Bu işaretçi.
 
 ## Ayrıca Bakınız
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Append(E) method
 
 
-Builder'a enum değeri dize temsili ekler.
+Yapıcıya enum değeri dize temsilini ekler.
 
 ```cpp
 template<class E> std::enable_if<std::is_enum<E>::value, StringBuilder *>::type System::Text::StringBuilder::Append(E e)
@@ -258,11 +249,10 @@ template<class E> std::enable_if<std::is_enum<E>::value, StringBuilder *>::type 
 
 ### ReturnValue
 
-Bu gösterici.
+Bu işaretçi.
 
 ## Ayrıca Bakınız
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -282,18 +272,17 @@ StringBuilder * System::Text::StringBuilder::Append(float f)
 
 ### ReturnValue
 
-Bu gösterici.
+Bu işaretçi.
 
 ## Ayrıca Bakınız
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Append(int) method
 
 
-Builder'a tam sayı değeri ekler.
+Yapıcıya tam sayı değerini ekler.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(int i)
@@ -306,18 +295,17 @@ StringBuilder * System::Text::StringBuilder::Append(int i)
 
 ### ReturnValue
 
-Bu gösterici.
+Bu işaretçi.
 
 ## Ayrıca Bakınız
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Append(T) method
 
 
-Builder'a aritmetik değer ekler.
+Yapıcıya aritmetik değeri ekler.
 
 ```cpp
 template<typename T> std::enable_if<std::is_arithmetic<T>::value, StringBuilder *>::type System::Text::StringBuilder::Append(T value)
@@ -330,15 +318,14 @@ template<typename T> std::enable_if<std::is_arithmetic<T>::value, StringBuilder 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | T | Serileştirilecek ve eklenecek değer. |
+| value | T | Serileştirilecek ve eklenecek değer. |
 
 ### ReturnValue
 
-Bu gösterici.
+Bu işaretçi.
 
 ## Ayrıca Bakınız
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

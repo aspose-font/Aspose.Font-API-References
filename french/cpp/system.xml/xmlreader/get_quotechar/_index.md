@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlreader/get_quotechar/
 ## XmlReader::get_QuoteChar method
 
 
-Lorsqu'il est remplacé dans une classe dérivée, obtient le caractère de guillemet utilisé pour encadrer la valeur d'un nœud d'attribut.
+Lorsqu'elle est remplacée dans une classe dérivée, obtient le caractère de guillemet utilisé pour entourer la valeur d'un nœud d'attribut.
 
 ```cpp
 virtual char16_t System::Xml::XmlReader::get_QuoteChar()

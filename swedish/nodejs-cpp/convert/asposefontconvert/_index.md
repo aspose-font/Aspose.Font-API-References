@@ -1,14 +1,14 @@
 ---
 title: "AsposeFontConvert"
 second_title: "Aspose.Font för Node.js via C++"
-description: "Konverterar teckensnittet till ett annat format"
+description: "Konverterar typsnittet till ett annat format"
 type: docs
 weight: 10
 url: /sv/nodejs-cpp/convert/asposefontconvert/
 ---
 ## AsposeFontConvert function
 
-Konverterar teckensnittet till ett annat format.
+Konverterar typsnittet till ett annat format.
 
 ```js
 function AsposeFontConvert(
@@ -21,21 +21,21 @@ function AsposeFontConvert(
 | Parameter | Typ | Beskrivning |
 | --------- | ---- | ----------- |
 | fileName | string | Filnamn. |
-| fontType | FontType | Teckensnittstyp att konvertera. |
-| fontSavingFormat | FontSavingFormats | Teckensnittformat att konvertera till. |
+| fontType | FontType | Typsnittstyp att konvertera. |
+| fontSavingFormat | FontSavingFormats | Typsnittformat att konvertera till. |
 
 ### Returvärde
 
 JSON-objekt
 | Fält | Beskrivning |
 | ----- | ----------- |
-|  | errorCode | felkod (0 inget fel) |
-|  | errorText | textfel ("" inget fel) |
+|  | errorCode | felkod (0 ingen fel) |
+|  | errorText | feltext ("" ingen fel) |
 |  | fileNameResult | resultatfilnamn |
 
 ### Anmärkningar
 
-Obs: TTF-teckensnittstyp stöds nu endast.
+Obs: TTF Font-typ stöds nu endast.
 
 ### Exempel
 

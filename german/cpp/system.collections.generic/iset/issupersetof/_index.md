@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ISet::IsSupersetOf Methode"
+title: "System::Collections::Generic::ISet::IsSupersetOf-Methode"
 linktitle: "IsSupersetOf"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::ISet::IsSupersetOf Methode. Prüft, ob das aktuelle Set eine Obermenge des anderen Containers in C++ ist."
+description: "System::Collections::Generic::ISet::IsSupersetOf-Methode. Prüft, ob das aktuelle Set eine Obermenge eines anderen Containers in C++ ist."
 type: docs
 weight: 700
 url: /de/cpp/system.collections.generic/iset/issupersetof/
@@ -19,7 +19,7 @@ virtual bool System::Collections::Generic::ISet<T>::IsSupersetOf(IEnumerablePtr 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| andere | IEnumerablePtr | Teilmenge, gegen die geprüft wird. |
+| anderes | IEnumerablePtr | Teilmenge, gegen die geprüft wird. |
 
 ### ReturnValue
 

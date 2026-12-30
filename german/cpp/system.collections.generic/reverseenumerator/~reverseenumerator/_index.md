@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::ReverseEnumerator::~ReverseEnumerator method"
+title: "System::Collections::Generic::ReverseEnumerator::~ReverseEnumerator Methode"
 linktitle: "~ReverseEnumerator"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::Generic::ReverseEnumerator::~ReverseEnumerator Methode. Destruktor in C++."

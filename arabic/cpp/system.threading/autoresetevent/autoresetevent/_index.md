@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Threading::AutoResetEvent::AutoResetEvent"
+title: "System::Threading::AutoResetEvent::AutoResetEvent منشئ"
 linktitle: "AutoResetEvent"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Threading::AutoResetEvent::AutoResetEvent. معلومات RTTI في C++."
+description: "System::Threading::AutoResetEvent::AutoResetEvent منشئ. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.threading/autoresetevent/autoresetevent/
@@ -23,7 +23,7 @@ System::Threading::AutoResetEvent::AutoResetEvent(bool initialState)
 ## ملاحظات
 
 
-المُنشئ.
+منشئ.
 ## انظر أيضًا
 
 * Class [AutoResetEvent](../)

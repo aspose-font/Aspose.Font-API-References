@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::~Matrix метод"
+title: "Метод System::Drawing::Drawing2D::Matrix::~Matrix"
 linktitle: "~Matrix"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Drawing2D::Matrix::~Matrix метод. Деструктор в C++."
+description: "Метод System::Drawing::Drawing2D::Matrix::~Matrix. Деструктор в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.drawing.drawing2d/matrix/~matrix/

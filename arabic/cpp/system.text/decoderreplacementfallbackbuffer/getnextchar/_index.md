@@ -2,7 +2,7 @@
 title: "طريقة System::Text::DecoderReplacementFallbackBuffer::GetNextChar"
 linktitle: "GetNextChar"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::DecoderReplacementFallbackBuffer::GetNextChar. يحصل على الحرف المتاح التالي في C++."
+description: "طريقة System::Text::DecoderReplacementFallbackBuffer::GetNextChar. يحصل على الحرف التالي المتاح في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.text/decoderreplacementfallbackbuffer/getnextchar/

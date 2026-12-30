@@ -10,10 +10,10 @@ url: /ar/cpp/system.xml.schema/xmlschemacontent/ptr/
 ## Ptr typedef
 
 
-اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة.
+اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaContent::Ptr =  SharedPtr<XmlSchemaContent>
+using System::Xml::Schema::XmlSchemaContent::Ptr = SharedPtr<XmlSchemaContent>
 ```
 
 ## انظر أيضًا

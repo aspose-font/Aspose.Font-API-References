@@ -1,8 +1,8 @@
 ---
-title: "حقل System::TimeSpan::Zero"
+title: "System::TimeSpan::Zero حقل"
 linktitle: "صفر"
 second_title: "Aspose.Font لـ C++"
-description: "System::TimeSpan::Zero حقل. كائن TimeSpan الذي يمثل فاصلًا صفرًا في C++."
+description: "System::TimeSpan::Zero حقل. كائن TimeSpan الذي يمثل الفاصل الصفري في C++."
 type: docs
 weight: 5400
 url: /ar/cpp/system/timespan/zero/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/timespan/zero/
 ## Zero field
 
 
-كائن [TimeSpan](../) الذي يمثل فاصلًا صفرًا.
+كائن [TimeSpan](../) الذي يمثل الفاصل الصفري.
 
 ```cpp
 static const TimeSpan System::TimeSpan::Zero

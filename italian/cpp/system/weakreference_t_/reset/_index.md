@@ -1,5 +1,5 @@
 ---
-title: "Metodo System::WeakReference< T >::reset"
+title: "Metodo reset di System::WeakReference< T >"
 linktitle: "reset"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo reset della classe System::WeakReference< T > in C++."

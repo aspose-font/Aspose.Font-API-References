@@ -1,5 +1,5 @@
 ---
-title: "Metodo System::Char::ConvertFromUtf32"
+title: "System::Char::ConvertFromUtf32 metodo"
 linktitle: "ConvertFromUtf32"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Char::ConvertFromUtf32. Converte l'unità di codice UTF-32 in un'istanza della classe System::String in C++."

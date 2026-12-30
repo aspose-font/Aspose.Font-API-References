@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::PointF::Equals Methode"
-linktitle: "Gleich"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::PointF::Equals Methode. Bestimmt, ob das aktuelle Objekt und das angegebene Objekt gleich sind, d. h. dass sie dasselbe Paar von X‑ und Y‑Koordinatenwerten in C++ darstellen."
+description: "System::Drawing::PointF::Equals Methode. Bestimmt, ob das aktuelle Objekt und das angegebene Objekt gleich sind, d. h. dass sie dasselbe Paar von X‑ und Y‑Koordinatenwerten in C++ repräsentieren."
 type: docs
 weight: 200
 url: /de/cpp/system.drawing/pointf/equals/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/pointf/equals/
 ## PointF::Equals method
 
 
-Bestimmt, ob das aktuelle Objekt und das angegebene Objekt gleich sind, d. h. das gleiche Paar von X‑ und Y‑Koordinatenwerten darstellen.
+Bestimmt, ob das aktuelle Objekt und das angegebene Objekt gleich sind, d. h. dass sie dasselbe Paar von X‑ und Y‑Koordinatenwerten repräsentieren.
 
 ```cpp
 bool System::Drawing::PointF::Equals(const PointF &point) const
@@ -27,7 +27,6 @@ Wahr, wenn die Objekte gleich sind, sonst - falsch
 
 ## Siehe auch
 
-* Class [PointF](../)
 * Class [PointF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

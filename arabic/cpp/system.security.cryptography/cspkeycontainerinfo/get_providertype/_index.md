@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::CspKeyContainerInfo::get_ProviderType طريقة"
+title: "طريقة System::Security::Cryptography::CspKeyContainerInfo::get_ProviderType"
 linktitle: "get_ProviderType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::CspKeyContainerInfo::get_ProviderType طريقة. يحصل على نوع الموفر في C++."
+description: "طريقة System::Security::Cryptography::CspKeyContainerInfo::get_ProviderType. يحصل على نوع الموفر في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.security.cryptography/cspkeycontainerinfo/get_providertype/

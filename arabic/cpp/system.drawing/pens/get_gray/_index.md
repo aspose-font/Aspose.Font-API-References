@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Pens::get_Gray"
 linktitle: "get_Gray"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Pens::get_Gray. تُرجع كائن Pen بعرض 1 ولون ARGB في الترميز السداسي عشري له القيمة #FF808080 في C++."
+description: "طريقة System::Drawing::Pens::get_Gray. تُرجع كائن Pen بعرض 1 ولون ARGB بصيغة سداسية عشرية قيمته #FF808080 في C++."
 type: docs
 weight: 5100
 url: /ar/cpp/system.drawing/pens/get_gray/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pens/get_gray/
 ## Pens::get_Gray method
 
 
-تُرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB في الترميز السداسي عشري له القيمة #FF808080.
+تُرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB بصيغة سداسية عشرية قيمته #FF808080.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Gray()

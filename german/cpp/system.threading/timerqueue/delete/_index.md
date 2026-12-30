@@ -19,7 +19,7 @@ bool System::Threading::TimerQueue::Delete(Timer *timer)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| timer | Timer * | [Timer](../../timer/) zum Löschen. |
+| timer | Timer * | [Timer](../../timer/) zu löschen. |
 
 ### ReturnValue
 

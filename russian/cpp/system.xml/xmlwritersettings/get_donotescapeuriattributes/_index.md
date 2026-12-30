@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriterSettings::get_DoNotEscapeUriAttributes метод"
 linktitle: "get_DoNotEscapeUriAttributes"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlWriterSettings::get_DoNotEscapeUriAttributes метод. Возвращает значение, указывающее, не экранирует ли XmlWriter атрибуты URI в C++."
+description: "System::Xml::XmlWriterSettings::get_DoNotEscapeUriAttributes метод. Возвращает значение, указывающее, будет ли XmlWriter не экранировать атрибуты URI в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml/xmlwritersettings/get_donotescapeuriattributes/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlwritersettings/get_donotescapeuriattributes/
 ## XmlWriterSettings::get_DoNotEscapeUriAttributes method
 
 
-Возвращает значение, указывающее, не экранирует ли [XmlWriter](../../xmlwriter/) атрибуты URI.
+Возвращает значение, указывающее, будет ли [XmlWriter](../../xmlwriter/) не экранировать атрибуты URI.
 
 ```cpp
 bool System::Xml::XmlWriterSettings::get_DoNotEscapeUriAttributes()

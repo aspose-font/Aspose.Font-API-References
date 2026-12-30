@@ -19,7 +19,7 @@ bool System::Threading::Tasks::ResultValueTask<T>::get_IsFaulted() const
 
 ### ReturnValue
 
-bool True если задача находится в состоянии ошибки; иначе false.
+bool True, если задача завершилась с ошибкой; иначе — false.
 ## Примечания
 
 

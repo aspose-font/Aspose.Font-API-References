@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Drawing2D::GraphicsPath::AddLines méthode"
-linktitle: "AjouterLignes"
+linktitle: "AddLines"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Drawing2D::GraphicsPath::AddLines méthode. Ajoute la série spécifiée de segments de ligne connectés au chemin représenté par l'objet actuel en C++."
 type: docs

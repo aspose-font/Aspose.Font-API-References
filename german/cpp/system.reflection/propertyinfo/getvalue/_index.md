@@ -2,7 +2,7 @@
 title: "System::Reflection::PropertyInfo::GetValue Methode"
 linktitle: "GetValue"
 second_title: "Aspose.Font für C++"
-description: "System::Reflection::PropertyInfo::GetValue Methode. Ermittelt den Eigenschaftswert von einem bestimmten Objekt in C++."
+description: "System::Reflection::PropertyInfo::GetValue Methode. Ruft den Eigenschaftswert von einem bestimmten Objekt in C++ ab."
 type: docs
 weight: 400
 url: /de/cpp/system.reflection/propertyinfo/getvalue/
@@ -10,7 +10,7 @@ url: /de/cpp/system.reflection/propertyinfo/getvalue/
 ## PropertyInfo::GetValue(System::SharedPtr\<System::Object\>) method
 
 
-Ruft den Eigenschaftswert aus einem bestimmten Objekt ab.
+Liest den Eigenschaftswert von einem bestimmten Objekt.
 
 ```cpp
 System::SharedPtr<System::Object> System::Reflection::PropertyInfo::GetValue(System::SharedPtr<System::Object> obj)
@@ -35,7 +35,7 @@ Wert der angegebenen Eigenschaft für das angegebene Objekt.
 ## PropertyInfo::GetValue(System::SharedPtr\<System::Object\>, System::ArrayPtr\<System::SharedPtr\<System::Object\>\>) method
 
 
-Ruft den Eigenschaftswert aus einem bestimmten Objekt ab.
+Liest den Eigenschaftswert von einem bestimmten Objekt.
 
 ```cpp
 System::SharedPtr<System::Object> System::Reflection::PropertyInfo::GetValue(System::SharedPtr<System::Object> obj, System::ArrayPtr<System::SharedPtr<System::Object>> indexer)

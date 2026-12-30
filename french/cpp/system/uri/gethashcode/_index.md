@@ -2,7 +2,7 @@
 title: "Méthode System::Uri::GetHashCode"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font pour C++"
-description: "System::Uri::GetHashCode method. Obtient le code de hachage pour l'URI en C++."
+description: "Méthode System::Uri::GetHashCode. Obtient le code de hachage de l'URI en C++."
 type: docs
 weight: 2600
 url: /fr/cpp/system/uri/gethashcode/

@@ -1,10 +1,10 @@
 ---
 title: "System::Less yöntemi"
-linktitle: "Less"
-second_title: "Aspose.Font için C++"
-description: "System::Less yöntemi. C++'da ''<'' göreli desen çevirisini uygular."
+linktitle: "Küçük"
+second_title: "Aspose.Font C++ için"
+description: "System::Less yöntemi. C++'ta ''<'' göreli desen çevirisini uygular."
 type: docs
-weight: 24000
+weight: 25800
 url: /tr/cpp/system/less/
 ---
 ## System::Less method
@@ -19,17 +19,17 @@ template<class ExpressionT,class ConstantT> bool System::Less(const ExpressionT 
 
 | Parametre | Açıklama |
 | --- | --- |
-| ExpressionT | sol ifade türü. |
-| ConstantT | sabit ifadenin türü. |
+| ExpressionT | sol ifade tipi. |
+| ConstantT | sabit ifade türü. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | sol | const ExpressionT\& | denetlenecek ifade. |
-| sabit | const ConstantT\& | soldaki ile karşılaştırılacak ifade. |
+| sabit | const ConstantT\& | sol ifadeyle karşılaştırılacak ifade. |
 
 ### ReturnValue
 
-tip kontrolü başarılıysa true, aksi takdirde false.
+tip denetimi başarılıysa true, aksi takdirde false.
 
 ## Ayrıca Bakınız
 

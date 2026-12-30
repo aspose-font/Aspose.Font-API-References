@@ -19,7 +19,7 @@ static TimeSpan System::TimeSpan::Parse(const String &input)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | Входная строка. |
+| ввод | const String\& | Входная строка. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ static TimeSpan System::TimeSpan::Parse(const String &input)
 
 ## См. также
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
@@ -43,7 +42,6 @@ static TimeSpan System::TimeSpan::Parse(const String &input, const SharedPtr<Glo
 
 ## См. также
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
@@ -61,7 +59,6 @@ static TimeSpan System::TimeSpan::Parse(const String &input, const SharedPtr<Glo
 
 ## См. также
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
@@ -80,8 +77,8 @@ static TimeSpan System::TimeSpan::Parse(const String &input, const SharedPtr<IFo
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | Входная строка. |
-| поставщик | const SharedPtr\<IFormatProvider\>\& | Поставщик формата, предоставляющий информацию о форматировании, специфичную для культуры. |
+| ввод | const String\& | Входная строка. |
+| provider | const SharedPtr\<IFormatProvider\>\& | Поставщик формата, предоставляющий информацию о форматировании, специфичную для культуры. |
 
 ### ReturnValue
 
@@ -89,7 +86,6 @@ static TimeSpan System::TimeSpan::Parse(const String &input, const SharedPtr<IFo
 
 ## См. также
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
@@ -107,7 +103,6 @@ static TimeSpan System::TimeSpan::Parse(const String &input, std::nullptr_t)
 
 ## См. также
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Class [TimeSpan](../)
 * Namespace [System](../../)

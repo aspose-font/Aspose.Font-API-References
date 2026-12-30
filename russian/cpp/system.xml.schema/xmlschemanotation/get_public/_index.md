@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlSchemaNotation::get_Public()
 
 ### ReturnValue
 
-Идентификатор **public**. Значение должно быть корректным Uniform Resource Identifier (URI).
+Идентификатор **public**. Значение должно быть корректным унифицированным идентификатором ресурса (URI).
 
 ## См. также
 

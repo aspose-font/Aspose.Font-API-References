@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::Pointee_ typedef"
+title: "Typedef System::SmartPtr::Pointee_"
 linktitle: "Pointee_"
 second_title: "Aspose.Font per C++"
-description: "System::SmartPtr::Pointee_ typedef. Tipo puntato in C++."
+description: "Typedef System::SmartPtr::Pointee_. Tipo puntato in C++."
 type: docs
 weight: 3900
 url: /it/cpp/system/smartptr/pointee_/

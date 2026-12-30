@@ -10,7 +10,7 @@ url: /de/cpp/system/bitconverter/toboolean/
 ## BitConverter::ToBoolean(const System::ArrayPtr\<uint8_t\>\&, int) method
 
 
-Konvertiert ein Byte aus dem angegebenen Array, beginnend am angegebenen Index, in einen booleschen Wert.
+Konvertiert ein Byte aus dem angegebenen Array, beginnend am angegebenen Index, in einen Boolean-Wert.
 
 ```cpp
 static bool System::BitConverter::ToBoolean(const System::ArrayPtr<uint8_t> &value, int startIndex)
@@ -20,7 +20,7 @@ static bool System::BitConverter::ToBoolean(const System::ArrayPtr<uint8_t> &val
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | value | const System::ArrayPtr\<uint8_t\>\& | [Array](../../array/) das Bytes zum Konvertieren enthält |
-| startIndex | int | Index im Array, an dem die Bytes für die Konvertierung entnommen werden sollen |
+| startIndex | int | [Index](../../index/) im Array, an dem das Entnehmen von Bytes für die Konvertierung beginnt |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ static bool System::BitConverter::ToBoolean(const System::ArrayPtr<uint8_t> &val
 ## BitConverter::ToBoolean(const System::Details::ArrayView\<uint8_t\>\&, int) method
 
 
-Konvertiert ein Byte aus dem angegebenen Array, beginnend am angegebenen Index, in einen booleschen Wert.
+Konvertiert ein Byte aus dem angegebenen Array, beginnend am angegebenen Index, in einen Boolean-Wert.
 
 ```cpp
 static bool System::BitConverter::ToBoolean(const System::Details::ArrayView<uint8_t> &value, int startIndex)
@@ -45,7 +45,7 @@ static bool System::BitConverter::ToBoolean(const System::Details::ArrayView<uin
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Wert | const System::Details::ArrayView\<uint8_t\>\& | ArrayView, das Bytes zum Konvertieren enthält |
-| startIndex | int | Index im Array, an dem die Bytes für die Konvertierung entnommen werden sollen |
+| startIndex | int | [Index](../../index/) im Array, an dem das Entnehmen von Bytes für die Konvertierung beginnt |
 
 ### ReturnValue
 

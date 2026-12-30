@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Rectangle::set_X Methode"
+title: "System::Drawing::Rectangle::set_X method"
 linktitle: "set_X"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Rectangle::set_X Methode. Legt die X‑Koordinate der oberen linken Ecke des vom aktuellen Objekt dargestellten Rechtecks in C++ fest."
+description: "System::Drawing::Rectangle::set_X method. Setzt die X-Koordinate der oberen linken Ecke des vom aktuellen Objekt dargestellten Rechtecks in C++."
 type: docs
 weight: 2700
 url: /de/cpp/system.drawing/rectangle/set_x/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/rectangle/set_x/
 ## Rectangle::set_X method
 
 
-Legt die X‑Koordinate der oberen linken Ecke des vom aktuellen Objekt dargestellten Rechtecks fest.
+Setzt die X-Koordinate der oberen linken Ecke des vom aktuellen Objekt dargestellten Rechtecks.
 
 ```cpp
 void System::Drawing::Rectangle::set_X(int value)

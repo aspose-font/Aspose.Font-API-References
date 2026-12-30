@@ -1,6 +1,6 @@
 ---
 title: "System::Globalization::DateTimeFormatInfo::get_MonthNames méthode"
-linktitle: "obtenir_NomsMois"
+linktitle: "get_MonthNames"
 second_title: "Aspose.Font pour C++"
 description: "System::Globalization::DateTimeFormatInfo::get_MonthNames méthode. Obtient les noms des mois en C++."
 type: docs

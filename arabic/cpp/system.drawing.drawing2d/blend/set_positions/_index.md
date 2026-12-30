@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Blend::set_Positions method"
+title: "طريقة System::Drawing::Drawing2D::Blend::set_Positions"
 linktitle: "set_Positions"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::Blend::set_Positions method. يحدد مصفوفة مواضع المزج للمتدرج في C++."
+description: "طريقة System::Drawing::Drawing2D::Blend::set_Positions. تحدد مصفوفة مواضع المزج للتدرج في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.drawing.drawing2d/blend/set_positions/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/blend/set_positions/
 ## Blend::set_Positions method
 
 
-يضبط المصفوفة التي تحتوي على مواضع الدمج للمتدرج.
+يضبط مصفوفة مواضع المزج للمتدرج.
 
 ```cpp
 void System::Drawing::Drawing2D::Blend::set_Positions(const ArrayPtr<float> &value)
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::Blend::set_Positions(const ArrayPtr<float> &val
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const ArrayPtr\<float\>\& | المصفوفة المراد تعيينها |
+| القيمة | const ArrayPtr\<float\>\& | المصفوفة المراد تعيينها |
 
 ## انظر أيضًا
 

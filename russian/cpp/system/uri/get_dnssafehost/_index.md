@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::get_DnsSafeHost метод"
+title: "Метод System::Uri::get_DnsSafeHost"
 linktitle: "get_DnsSafeHost"
 second_title: "Aspose.Font для C++"
-description: "System::Uri::get_DnsSafeHost метод. Возвращает необработанное имя хоста в C++."
+description: "Метод System::Uri::get_DnsSafeHost. Возвращает неэкранированное имя хоста в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system/uri/get_dnssafehost/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/uri/get_dnssafehost/
 ## Uri::get_DnsSafeHost method
 
 
-Возвращает необработанное имя хоста.
+Возвращает неэкранированное имя хоста.
 
 ```cpp
 String System::Uri::get_DnsSafeHost() const

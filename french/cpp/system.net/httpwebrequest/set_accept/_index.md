@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebRequest::set_Accept méthode"
 linktitle: "set_Accept"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::HttpWebRequest::set_Accept méthode. Définit la valeur de l’en-tête HTTP ''Accept'' en C++."
+description: "System::Net::HttpWebRequest::set_Accept méthode. Définit la valeur de l'en-tête HTTP ''Accept'' en C++."
 type: docs
 weight: 3600
 url: /fr/cpp/system.net/httpwebrequest/set_accept/
@@ -19,7 +19,7 @@ void System::Net::HttpWebRequest::set_Accept(String value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | La valeur qui doit être définie. |
+| valeur | Chaîne | La valeur qui doit être définie. |
 
 ## Voir aussi
 

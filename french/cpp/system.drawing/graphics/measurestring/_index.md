@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Graphics::MeasureString"
+title: "System::Drawing::Graphics::MeasureString méthode"
 linktitle: "MeasureString"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Graphics::MeasureString. Retourne la taille de la chaîne spécifiée lorsqu'elle est dessinée avec la police spécifiée dans le format spécifié en C++."
+description: "System::Drawing::Graphics::MeasureString méthode. Retourne la taille de la chaîne spécifiée lorsqu'elle est dessinée avec la police spécifiée dans le format spécifié en C++."
 type: docs
 weight: 6500
 url: /fr/cpp/system.drawing/graphics/measurestring/
@@ -20,8 +20,8 @@ SizeF System::Drawing::Graphics::MeasureString(String const &str, System::Shared
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | str | String const\& | La chaîne dont la taille doit être calculée |
-| police | System::SharedPtr\<Font\> const\& | La police utilisée pour dessiner la chaîne |
-| width | int | La largeur maximale de la chaîne |
+| font | System::SharedPtr\<Font\> const\& | La police utilisée pour dessiner la chaîne |
+| largeur | int | La largeur maximale de la chaîne |
 | stringFormat | System::SharedPtr\<StringFormat\> const\& | Spécifie le format de la chaîne |
 
 ### ReturnValue
@@ -33,7 +33,6 @@ Un objet [SizeF](../../sizef/) qui représente la taille de la chaîne dans les 
 * Class [SizeF](../../sizef/)
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../font/)
 * Class [StringFormat](../../stringformat/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
@@ -51,8 +50,8 @@ SizeF System::Drawing::Graphics::MeasureString(String const &str, System::Shared
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | str | String const\& | La chaîne dont la taille doit être calculée |
-| police | System::SharedPtr\<Font\> const\& | La police utilisée pour dessiner la chaîne |
-| origine | PointF const\& | Spécifie l'emplacement du coin supérieur gauche de la chaîne |
+| font | System::SharedPtr\<Font\> const\& | La police utilisée pour dessiner la chaîne |
+| origin | PointF const\& | Spécifie l'emplacement du coin supérieur gauche de la chaîne |
 | stringFormat | System::SharedPtr\<StringFormat\> const\& | Spécifie le format de la chaîne |
 
 ### ReturnValue
@@ -64,7 +63,6 @@ Un objet [SizeF](../../sizef/) qui représente la taille de la chaîne dans les 
 * Class [SizeF](../../sizef/)
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../font/)
 * Class [PointF](../../pointf/)
 * Class [StringFormat](../../stringformat/)
 * Class [Graphics](../)
@@ -85,7 +83,6 @@ SizeF System::Drawing::Graphics::MeasureString(String const &str, System::Shared
 * Class [SizeF](../../sizef/)
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../font/)
 * Class [StringFormat](../../stringformat/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
@@ -103,8 +100,8 @@ SizeF System::Drawing::Graphics::MeasureString(String const &str, System::Shared
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | str | String const\& | La chaîne dont la taille doit être calculée |
-| police | System::SharedPtr\<Font\> const\& | La police utilisée pour dessiner la chaîne |
-| layoutArea | SizeF const\& | La zone maximale de mise en page de la chaîne |
+| font | System::SharedPtr\<Font\> const\& | La police utilisée pour dessiner la chaîne |
+| layoutArea | SizeF const\& | La zone de mise en page maximale de la chaîne |
 | stringFormat | System::SharedPtr\<StringFormat\> const\& | Spécifie le format de la chaîne |
 
 ### ReturnValue
@@ -116,7 +113,6 @@ Un objet [SizeF](../../sizef/) qui représente la taille de la chaîne dans les 
 * Class [SizeF](../../sizef/)
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../font/)
 * Class [StringFormat](../../stringformat/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)

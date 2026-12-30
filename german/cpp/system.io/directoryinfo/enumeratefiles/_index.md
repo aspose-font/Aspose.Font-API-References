@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::EnumerateFiles method"
+title: "System::IO::DirectoryInfo::EnumerateFiles Methode"
 linktitle: "EnumerateFiles"
 second_title: "Aspose.Font für C++"
-description: "System::IO::DirectoryInfo::EnumerateFiles method. Gibt eine aufzählbare Sammlung zurück, die alle Dateien enthält, die sich im vom aktuellen Objekt repräsentierten Verzeichnis in C++ befinden."
+description: "System::IO::DirectoryInfo::EnumerateFiles Methode. Gibt eine aufzählbare Sammlung zurück, die alle Dateien enthält, die sich im vom aktuellen Objekt in C++ repräsentierten Verzeichnis befinden."
 type: docs
 weight: 600
 url: /de/cpp/system.io/directoryinfo/enumeratefiles/
@@ -19,7 +19,6 @@ SharedPtr<IEnumerable<FileInfoPtr>> System::IO::DirectoryInfo::EnumerateFiles()
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Typedef [FileInfoPtr](../../../system/fileinfoptr/)
 * Class [DirectoryInfo](../)
 * Namespace [System::IO](../../)
@@ -40,12 +39,11 @@ SharedPtr<IEnumerable<FileInfoPtr>> System::IO::DirectoryInfo::EnumerateFiles(co
 
 ### ReturnValue
 
-Die aufzählbare Sammlung von Shared-Pointern auf [FileInfo](../../fileinfo/)-Objekte, die die gefundenen Dateien darstellen, deren Namen **searchPattern** entsprechen.
+Die aufzählbare Sammlung von Shared-Pointern auf [FileInfo](../../fileinfo/)-Objekte, die die gefundenen Dateien darstellen, deren Namen mit **searchPattern** übereinstimmen
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Typedef [FileInfoPtr](../../../system/fileinfoptr/)
 * Class [String](../../../system/string/)
 * Class [DirectoryInfo](../)
@@ -64,16 +62,15 @@ SharedPtr<IEnumerable<FileInfoPtr>> System::IO::DirectoryInfo::EnumerateFiles(co
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | searchPattern | const String\& | Das Namensmuster der zu suchenden Dateien |
-| searchOption | SearchOption | Gibt an, ob die Suche nur im Verzeichnis, das vom aktuellen Objekt repräsentiert wird, oder im gesamten Verzeichnisbaum, der im Verzeichnis des aktuellen Objekts verwurzelt ist, durchgeführt werden muss. |
+| searchOption | SearchOption | Gibt an, ob die Suche nur im vom aktuellen Objekt repräsentierten Verzeichnis oder im gesamten Verzeichnisbaum, der im vom aktuellen Objekt repräsentierten Verzeichnis verwurzelt ist, durchgeführt werden muss |
 
 ### ReturnValue
 
-Die aufzählbare Sammlung von Shared-Pointern auf [FileInfo](../../fileinfo/)-Objekte, die die gefundenen Dateien darstellen, deren Namen **searchPattern** entsprechen.
+Die aufzählbare Sammlung von Shared-Pointern auf [FileInfo](../../fileinfo/)-Objekte, die die gefundenen Dateien darstellen, deren Namen mit **searchPattern** übereinstimmen
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Typedef [FileInfoPtr](../../../system/fileinfoptr/)
 * Class [String](../../../system/string/)
 * Enum [SearchOption](../../searchoption/)

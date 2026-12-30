@@ -1,6 +1,6 @@
 ---
 title: "System::Globalization::KoreanLunisolarCalendar::Clone طريقة"
-linktitle: "استنساخ"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
 description: "System::Globalization::KoreanLunisolarCalendar::Clone طريقة. معلومات RTTI في C++."
 type: docs

@@ -1,8 +1,8 @@
 ---
-title: "Metodo get_InitialCatalog di System::Data::SqlClient::SqlConnectionStringBuilder"
+title: "System::Data::SqlClient::SqlConnectionStringBuilder::get_InitialCatalog metodo"
 linktitle: "get_InitialCatalog"
 second_title: "Aspose.Font per C++"
-description: "Metodo get_InitialCatalog di System::Data::SqlClient::SqlConnectionStringBuilder. Ottiene il nome del database associato alla connessione in C++."
+description: "System::Data::SqlClient::SqlConnectionStringBuilder::get_InitialCatalog metodo. Ottiene il nome del database associato alla connessione in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.data.sqlclient/sqlconnectionstringbuilder/get_initialcatalog/
@@ -10,7 +10,7 @@ url: /it/cpp/system.data.sqlclient/sqlconnectionstringbuilder/get_initialcatalog
 ## SqlConnectionStringBuilder::get_InitialCatalog method
 
 
-Ottiene il nome del database associato alla connessione.
+Restituisce il nome del database associato alla connessione.
 
 ```cpp
 String System::Data::SqlClient::SqlConnectionStringBuilder::get_InitialCatalog() const

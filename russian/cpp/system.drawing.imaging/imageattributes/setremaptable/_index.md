@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ImageAttributes::SetRemapTable метод"
 linktitle: "SetRemapTable"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::ImageAttributes::SetRemapTable метод. НЕ РЕАЛИЗОВАН в C++."
+description: "System::Drawing::Imaging::ImageAttributes::SetRemapTable метод. НЕ РЕАЛИЗОВАНО в C++."
 type: docs
 weight: 2200
 url: /ru/cpp/system.drawing.imaging/imageattributes/setremaptable/

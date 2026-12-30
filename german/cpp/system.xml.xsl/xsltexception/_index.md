@@ -2,7 +2,7 @@
 title: "System::Xml::Xsl::XsltException typedef"
 linktitle: "XsltException"
 second_title: "Aspose.Font für C++"
-description: "So verwenden Sie den System::Xml::Xsl::XsltException typedef in C++."
+description: "Wie man den System::Xml::Xsl::XsltException typedef in C++ verwendet."
 type: docs
 weight: 900
 url: /de/cpp/system.xml.xsl/xsltexception/
@@ -13,7 +13,7 @@ url: /de/cpp/system.xml.xsl/xsltexception/
 
 
 ```cpp
-using System::Xml::Xsl::XsltException =  System::ExceptionWrapper<Details_XsltException>
+using System::Xml::Xsl::XsltException = System::ExceptionWrapper<Details_XsltException>
 ```
 
 ## Siehe auch

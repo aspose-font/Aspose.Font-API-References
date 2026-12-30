@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services.protocols/httpwebclientprotocol/get_allowautore
 ## HttpWebClientProtocol::get_AllowAutoRedirect method
 
 
-يحصل على قيمة تشير إلى ما إذا كان العميل يتبع إعادة توجيه الخادم.
+يحصل على قيمة تُشير إلى ما إذا كان العميل يتبع إعادة توجيه الخادم.
 
 ```cpp
 bool System::Web::Services::Protocols::HttpWebClientProtocol::get_AllowAutoRedirect()

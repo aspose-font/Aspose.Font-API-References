@@ -2,7 +2,7 @@
 title: "System::Drawing::Image::get_PropertyItems метод"
 linktitle: "get_PropertyItems"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Image::get_PropertyItems метод. Получает все элементы свойств (части метаданных), хранящиеся в этом изображении в C++."
+description: "System::Drawing::Image::get_PropertyItems метод. Получает все элементы свойств (части метаданных), хранящиеся в этом изображении, в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.drawing/image/get_propertyitems/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/image/get_propertyitems/
 ## Image::get_PropertyItems method
 
 
-Получает все элементы свойств (части метаданных), хранящиеся в этом изображении.
+Получает все элементы свойств (фрагменты метаданных), хранящиеся в этом изображении.
 
 ```cpp
 virtual ArrayPtr<SharedPtr<Imaging::PropertyItem>> System::Drawing::Image::get_PropertyItems() const

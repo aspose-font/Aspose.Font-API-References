@@ -2,7 +2,7 @@
 title: "System::Collections::Concurrent::ConcurrentDictionary Klasse"
 linktitle: "ConcurrentDictionary"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Concurrent::ConcurrentDictionary Klasse. Thread-sichere Wörterbuch-Implementierung. Objekte dieser Klasse sollten nur mit der Funktion System::MakeObject() alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr-Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Collections::Concurrent::ConcurrentDictionary Klasse. Thread‑sichere Wörterbuch‑Implementierung. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse stets in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
 weight: 100
 url: /de/cpp/system.collections.concurrent/concurrentdictionary/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.concurrent/concurrentdictionary/
 ## ConcurrentDictionary class
 
 
-Thread-sichere Wörterbuch-Implementierung. Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in den [System::SmartPtr](../../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
+Thread‑sichere Wörterbuch‑Implementierung. Objekte dieser Klasse sollten nur über die Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse stets in einen [System::SmartPtr](../../system/smartptr/)‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ```cpp
 template<class TKey,class TValue>class ConcurrentDictionary : public System::Collections::Generic::Dictionary<TKey, TValue>
@@ -27,14 +27,14 @@ template<class TKey,class TValue>class ConcurrentDictionary : public System::Col
 | --- | --- |
 | [Add](./add/)(const TKey\&, const TValue\&) override | Fügt einen Wert zum Wörterbuch hinzu. |
 | [Clear](./clear/)() override | Löscht alle Elemente im Container. |
-| [CopyTo](./copyto/)(ArrayPtr\<System::Collections::Generic::KeyValuePair\<TKey, TValue\>\>, int) override | Kopiert Container‑Elemente in vorhandene Array‑Elemente. |
-| [get_KeysInternal](./get_keysinternal/)() const override | Erhält die Wrapper-Sammlung, um auf die Wörterbuchschlüssel zuzugreifen. |
+| [CopyTo](./copyto/)(ArrayPtr\<System::Collections::Generic::KeyValuePair\<TKey, TValue\>\>, int) override | Kopiert Container-Elemente in vorhandene Array-Elemente. |
+| [get_KeysInternal](./get_keysinternal/)() const override | Erhält die Wrapper‑Sammlung zum Zugriff auf die Wörterbuch‑Schlüssel. |
 | [idx_set](./idx_set/)(const TKey\&, TValue) override | RTTI-Informationen. |
 | [Remove](./remove/)(const TKey\&) override | Entfernt ein Element aus dem Container. |
-| [TryAdd](./tryadd/)(const TKey\&, const TValue\&) | Versucht, ein Schlüssel/Wert-Paar zum Wörterbuch hinzuzufügen. |
+| [TryAdd](./tryadd/)(const TKey\&, const TValue\&) | Versucht, ein Schlüssel‑/Wert‑Paar zum Wörterbuch hinzuzufügen. |
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
 | [BaseType](./basetype/) | Implementierungstyp. |
 | [ThisType](./thistype/) | Dieser Typ. |
@@ -53,7 +53,7 @@ int main()
 {
   const int itemsCount = 32;
 
-  // Erstelle die Instanz der ConcurrentDictionary-Klasse.
+  // Erstelle eine Instanz der ConcurrentDictionary‑Klasse.
   auto concurrentDictionary = MakeObject<ConcurrentDictionary<int, int>>();
 
   // Fülle das ConcurrentDictionary.

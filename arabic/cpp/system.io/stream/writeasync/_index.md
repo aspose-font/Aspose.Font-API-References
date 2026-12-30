@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Stream::WriteAsync طريقة"
+title: "System::IO::Stream::WriteAsync method"
 linktitle: "WriteAsync"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::Stream::WriteAsync طريقة. يكتب بشكل غير متزامن تسلسلًا من البايتات إلى الدفق الحالي، يقدّم الموضع الحالي داخل هذا الدفق بعدد البايتات المكتوبة، ويراقب طلبات الإلغاء في C++."
+description: "System::IO::Stream::WriteAsync method. يكتب بشكل غير متزامن تسلسلًا من البايتات إلى الدفق الحالي، ويُحَرّك الموضع الحالي داخل هذا الدفق بعدد البايتات المكتوبة، ويراقب طلبات الإلغاء في C++."
 type: docs
 weight: 2700
 url: /ar/cpp/system.io/stream/writeasync/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/stream/writeasync/
 ## Stream::WriteAsync(const ArrayPtr\<uint8_t\>\&, int32_t, int32_t) method
 
 
-يكتب بشكل غير متزامن تسلسلًا من البايتات إلى الدفق الحالي، ويقدم الموضع الحالي داخل هذا الدفق بعدد البايتات المكتوبة، ويراقب طلبات الإلغاء.
+يكتب بشكل غير متزامن تسلسلًا من البايتات إلى الدفق الحالي، ويُحَرّك الموضع الحالي داخل هذا الدفق بعدد البايتات المكتوبة، ويراقب طلبات الإلغاء.
 
 ```cpp
 TaskPtr System::IO::Stream::WriteAsync(const ArrayPtr<uint8_t> &buffer, int32_t offset, int32_t count)
@@ -19,9 +19,9 @@ TaskPtr System::IO::Stream::WriteAsync(const ArrayPtr<uint8_t> &buffer, int32_t 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | المصفوفة التي تحتوي على البايتات للكتابة. |
-| إزاحة | int32_t | فهرس يبدأ من الصفر للعنصر في **buffer** حيث يبدأ النطاق الفرعي للكتابة. |
-| count | int32_t | عدد العناصر في النطاق الفرعي للكتابة. |
+| الذاكرة المؤقتة | const ArrayPtr\<uint8_t\>\& | المصفوفة التي تحتوي على البايتات للكتابة. |
+| الإزاحة | int32_t | فهرس يبدأ من الصفر للعنصر في **buffer** الذي يبدأ منه النطاق الفرعي للكتابة. |
+| عدد | int32_t | عدد العناصر في النطاق الفرعي للكتابة. |
 
 ### ReturnValue
 
@@ -37,7 +37,7 @@ TaskPtr System::IO::Stream::WriteAsync(const ArrayPtr<uint8_t> &buffer, int32_t 
 ## Stream::WriteAsync(const ArrayPtr\<uint8_t\>\&, int32_t, int32_t, const Threading::CancellationToken\&) method
 
 
-يكتب بشكل غير متزامن تسلسلًا من البايتات إلى الدفق الحالي، ويقدم الموضع الحالي داخل هذا الدفق بعدد البايتات المكتوبة، ويراقب طلبات الإلغاء.
+يكتب بشكل غير متزامن تسلسلًا من البايتات إلى الدفق الحالي، ويُحَرّك الموضع الحالي داخل هذا الدفق بعدد البايتات المكتوبة، ويراقب طلبات الإلغاء.
 
 ```cpp
 virtual TaskPtr System::IO::Stream::WriteAsync(const ArrayPtr<uint8_t> &buffer, int32_t offset, int32_t count, const Threading::CancellationToken &cancellationToken)
@@ -46,10 +46,10 @@ virtual TaskPtr System::IO::Stream::WriteAsync(const ArrayPtr<uint8_t> &buffer, 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | المصفوفة التي تحتوي على البايتات للكتابة. |
-| إزاحة | int32_t | فهرس يبدأ من الصفر للعنصر في **buffer** حيث يبدأ النطاق الفرعي للكتابة. |
-| count | int32_t | عدد العناصر في النطاق الفرعي للكتابة. |
-| cancellationToken | const Threading::CancellationToken\& | الرمز المميز لمراقبة طلبات الإلغاء. |
+| الذاكرة المؤقتة | const ArrayPtr\<uint8_t\>\& | المصفوفة التي تحتوي على البايتات للكتابة. |
+| الإزاحة | int32_t | فهرس يبدأ من الصفر للعنصر في **buffer** الذي يبدأ منه النطاق الفرعي للكتابة. |
+| عدد | int32_t | عدد العناصر في النطاق الفرعي للكتابة. |
+| cancellationToken | const Threading::CancellationToken\& | الرمز لمراقبة طلبات الإلغاء. |
 
 ### ReturnValue
 

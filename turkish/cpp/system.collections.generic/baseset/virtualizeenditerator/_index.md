@@ -1,10 +1,10 @@
 ---
 title: "System::Collections::Generic::BaseSet::virtualizeEndIterator method"
 linktitle: "virtualizeEndIterator"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::BaseSet::virtualizeEndIterator method. C++'de geçerli kapsayıcı için son yineleyicinin uygulamasını alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::BaseSet::virtualizeEndIterator method. Mevcut konteyner için son yineleyicinin uygulamasını C++'de alır."
 type: docs
-weight: 1800
+weight: 1900
 url: /tr/cpp/system.collections.generic/baseset/virtualizeenditerator/
 ---
 ## BaseSet::virtualizeEndIterator method

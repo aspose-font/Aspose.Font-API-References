@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_familyblue
 ## PrivateDictDataProvider::get_FamilyBlues method
 
 
-Liest/Schreibt FamilyBlues.
+Liest/Setzt FamilyBlues.
 
 ```cpp
 System::ArrayPtr<int32_t> Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_FamilyBlues()

@@ -19,7 +19,7 @@ String System::Xml::XmlDeclaration::get_InnerText() override
 
 ### ReturnValue
 
-القيم المتسلسلة لـ [XmlDeclaration](../) (أي كل شيء بين **<?xml** و **?>**).
+القيم المتسلسلة لـ [XmlDeclaration](../) (أي كل ما بين **<?xml** و **?>**).
 
 ## انظر أيضًا
 

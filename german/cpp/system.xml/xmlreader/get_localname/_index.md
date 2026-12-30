@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreader/get_localname/
 ## XmlReader::get_LocalName method
 
 
-Wenn in einer abgeleiteten Klasse überschrieben, gibt den lokalen Namen des aktuellen Knotens zurück.
+Wird in einer abgeleiteten Klasse überschrieben, gibt den lokalen Namen des aktuellen Knotens zurück.
 
 ```cpp
 virtual String System::Xml::XmlReader::get_LocalName()=0

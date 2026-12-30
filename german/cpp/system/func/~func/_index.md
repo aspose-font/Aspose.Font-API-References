@@ -1,5 +1,5 @@
 ---
-title: "System::Func::~Func-Methode"
+title: "System::Func::~Func Methode"
 linktitle: "~Func"
 second_title: "Aspose.Font für C++"
 description: "System::Func::~Func Methode. Destruktor in C++."

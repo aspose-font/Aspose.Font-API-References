@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XmlDataType enum"
+title: "عدد System::Xml::XPath::XmlDataType"
 linktitle: "XmlDataType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XmlDataType enum. يحدد نوع البيانات المستخدم لتحديد ترتيب الفرز في C++."
+description: "عدد System::Xml::XPath::XmlDataType. يحدد نوع البيانات المستخدم لتحديد ترتيب الفرز في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.xml.xpath/xmldatatype/
@@ -20,8 +20,8 @@ enum class XmlDataType
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| Text | 1 | القيم مرتبة أبجديًا. |
-| عدد | 2 | القيم مرتبة رقميًا. |
+| Text | 1 | يتم فرز القيم أبجديًا. |
+| عدد | 2 | يتم فرز القيم رقميًا. |
 
 ## انظر أيضًا
 

@@ -19,8 +19,8 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectA
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom local des nœuds ancêtres. |
-| namespaceURI | String | L'URI d'espace de noms des nœuds ancêtres. |
+| nom | Chaîne | Le nom local des nœuds ancêtres. |
+| namespaceURI | Chaîne | L'URI d'espace de noms des nœuds ancêtres. |
 | matchSelf | bool | Pour inclure le nœud de contexte dans la sélection, **true** ; sinon, **false**. |
 
 ### ReturnValue

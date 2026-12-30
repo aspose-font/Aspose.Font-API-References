@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::ColorTranslator::FromHtml"
 linktitle: "FromHtml"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::ColorTranslator::FromHtml طريقة. تقوم بتحويل تمثيل اللون HTML المحدد إلى كائن Color المكافئ في C++."
+description: "طريقة System::Drawing::ColorTranslator::FromHtml. يحوّل تمثيل اللون HTML المحدد إلى كائن Color المكافئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing/colortranslator/fromhtml/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/colortranslator/fromhtml/
 ## ColorTranslator::FromHtml method
 
 
-يقوم بتحويل تمثيل اللون HTML المحدد إلى كائن [Color](../../color/) المكافئ.
+يحوّل تمثيل اللون HTML المحدد إلى كائن [Color](../../color/) المكافئ.
 
 ```cpp
 static Color System::Drawing::ColorTranslator::FromHtml(const System::String &name)

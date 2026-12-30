@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::HashAlgorithm::get_HashSize"
 linktitle: "get_HashSize"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::HashAlgorithm::get_HashSize method. يحصل على حجم قيمة التجزئة المحسوبة بالبايت في C++."
+description: "طريقة System::Security::Cryptography::HashAlgorithm::get_HashSize. يحصل على حجم قيمة التجزئة المحسوبة بالبايت في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.security.cryptography/hashalgorithm/get_hashsize/

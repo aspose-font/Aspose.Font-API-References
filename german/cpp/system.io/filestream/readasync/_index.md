@@ -19,14 +19,14 @@ RTaskPtr<int32_t> System::IO::FileStream::ReadAsync(const ArrayPtr<uint8_t> &buf
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Das Byte-Array, in das die gelesenen Bytes geschrieben werden sollen. |
-| Offset | int32_t | Eine 0-basierte Position in **buffer**, an der das Schreiben beginnen soll. |
-| count | int32_t | Die Anzahl der zu lesenden Bytes. |
+| Puffer | const ArrayPtr\<uint8_t\>\& | Das Byte-Array, in das die gelesenen Bytes geschrieben werden sollen. |
+| Versatz | int32_t | Eine nullbasierte Position in **buffer**, an der das Schreiben beginnen soll. |
+| Anzahl | int32_t | Die Anzahl der zu lesenden Bytes. |
 | cancellationToken | const Threading::CancellationToken\& | Das Token, das auf Abbruchanforderungen überwacht wird. |
 
 ### ReturnValue
 
-Ein Task, der den asynchronen Lesevorgang repräsentiert. Der Wert des TResult-Parameters enthält die Gesamtzahl der in den Puffer gelesenen Bytes. Der Ergebniswert kann kleiner sein als die angeforderte Byte-Anzahl, wenn die derzeit verfügbare Byte-Anzahl kleiner ist als die angeforderte, oder er kann 0 (null) sein, wenn das Ende des Streams erreicht wurde.
+Ein Task, der die asynchrone Leseoperation repräsentiert. Der Wert des TResult-Parameters enthält die Gesamtzahl der in den Puffer gelesenen Bytes. Der Ergebniswert kann kleiner sein als die angeforderte Byte-Anzahl, wenn die derzeit verfügbaren Bytes weniger als die angeforderte Menge sind, oder er kann 0 (null) sein, wenn das Ende des Streams erreicht wurde.
 
 ## Siehe auch
 

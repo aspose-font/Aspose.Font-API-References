@@ -13,7 +13,7 @@ url: /fr/cpp/system.io/basicsystemiostreamwrapper/char_type/
 
 
 ```cpp
-using System::IO::BasicSystemIOStreamWrapper< Elem, Traits >::char_type =  Elem
+using System::IO::BasicSystemIOStreamWrapper< Elem, Traits >::char_type = Elem
 ```
 
 ## Voir aussi

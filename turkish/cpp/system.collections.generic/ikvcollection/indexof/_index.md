@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IKVCollection::IndexOf metodu"
+title: "System::Collections::Generic::IKVCollection::IndexOf yöntemi"
 linktitle: "IndexOf"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::IKVCollection::IndexOf metodu. C++'ta konteynerdeki öğenin dizinini alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::IKVCollection::IndexOf yöntemi. C++'da kapsayıcıdaki öğenin indeksini alır."
 type: docs
 weight: 900
 url: /tr/cpp/system.collections.generic/ikvcollection/indexof/
@@ -23,7 +23,7 @@ virtual int System::Collections::Generic::IKVCollection<T>::IndexOf(const T &ite
 
 ### ReturnValue
 
-Konteynerdeki öğenin dizini.
+[Index](../../../system/index/) of item in container.
 
 ## Ayrıca Bakınız
 

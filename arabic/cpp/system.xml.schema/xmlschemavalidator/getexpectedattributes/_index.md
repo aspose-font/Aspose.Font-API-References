@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::Schema::XmlSchemaValidator::GetExpectedAttributes"
 linktitle: "GetExpectedAttributes"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaValidator::GetExpectedAttributes. تُرجع السمات المتوقعة لسياق العنصر الحالي في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaValidator::GetExpectedAttributes. تُرجع الخصائص المتوقعة لسياق العنصر الحالي في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml.schema/xmlschemavalidator/getexpectedattributes/
@@ -19,7 +19,7 @@ ArrayPtr<SharedPtr<XmlSchemaAttribute>> System::Xml::Schema::XmlSchemaValidator:
 
 ### ReturnValue
 
-مصفوفة من كائنات [XmlSchemaAttribute](../../xmlschemaattribute/) أو مصفوفة فارغة إذا لم تكن هناك سمات متوقعة.
+مصفوفة من كائنات [XmlSchemaAttribute](../../xmlschemaattribute/) أو مصفوفة فارغة إذا لم تكن هناك خصائص متوقعة.
 
 ## انظر أيضًا
 

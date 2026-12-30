@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::EndReceive method"
+title: "System::Net::Sockets::Socket::EndReceive-Methode"
 linktitle: "EndReceive"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::Socket::EndReceive method. Wartet, bis die angegebene asynchrone Empfangsoperation in C++ abgeschlossen ist."
+description: "System::Net::Sockets::Socket::EndReceive-Methode. Wartet, bis die angegebene asynchrone Empfangsoperation in C++ abgeschlossen ist."
 type: docs
 weight: 1500
 url: /de/cpp/system.net.sockets/socket/endreceive/
@@ -19,7 +19,7 @@ int32_t System::Net::Sockets::Socket::EndReceive(System::SharedPtr<IAsyncResult>
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| asyncResult | System::SharedPtr\<IAsyncResult\> | Ein [IAsyncResult](../../../system/iasyncresult/) Objekt, das eine asynchrone Empfangsoperation darstellt. |
+| asyncResult | System::SharedPtr\<IAsyncResult\> | Ein [IAsyncResult](../../../system/iasyncresult/)-Objekt, das eine asynchrone Empfangsoperation darstellt. |
 
 ### ReturnValue
 
@@ -44,8 +44,8 @@ int32_t System::Net::Sockets::Socket::EndReceive(System::SharedPtr<IAsyncResult>
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| asyncResult | System::SharedPtr\<IAsyncResult\> | Ein [IAsyncResult](../../../system/iasyncresult/) Objekt, das eine asynchrone Empfangsoperation darstellt. |
-| errorCode | SocketError\& | Der Ausgabeparameter, dem der Fehlercode zugewiesen wird, wenn der Empfangsvorgang fehlschlägt. |
+| asyncResult | System::SharedPtr\<IAsyncResult\> | Ein [IAsyncResult](../../../system/iasyncresult/)-Objekt, das eine asynchrone Empfangsoperation darstellt. |
+| errorCode | SocketError\& | Der Ausgabewert, dem der Fehlercode zugewiesen wird, wenn der Empfangsvorgang fehlschlägt. |
 
 ### ReturnValue
 

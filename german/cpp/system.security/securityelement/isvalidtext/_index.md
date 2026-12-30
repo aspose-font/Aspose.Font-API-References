@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecurityElement::IsValidText-Methode"
+title: "System::Security::SecurityElement::IsValidText Methode"
 linktitle: "IsValidText"
 second_title: "Aspose.Font für C++"
-description: "System::Security::SecurityElement::IsValidText-Methode. Prüft, ob der Text in C++ gültig ist."
+description: "System::Security::SecurityElement::IsValidText Methode. Prüft, ob der Text in C++ gültig ist."
 type: docs
 weight: 2300
 url: /de/cpp/system.security/securityelement/isvalidtext/
@@ -23,7 +23,7 @@ static bool System::Security::SecurityElement::IsValidText(const String &text)
 
 ### ReturnValue
 
-True, wenn der Text gültig ist, sonst false.
+Wahr, wenn der Text gültig ist, sonst falsch.
 
 ## Siehe auch
 

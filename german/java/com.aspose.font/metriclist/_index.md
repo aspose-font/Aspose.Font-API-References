@@ -1,7 +1,7 @@
 ---
 title: "TtfHmtxTable.MetricList"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt eine Liste von Metriken dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt eine Liste von Metriken dar"
 type: docs
 weight: 11
 url: /de/java/com.aspose.font/ttfhmtxtable.metriclist/
@@ -12,7 +12,7 @@ java.lang.Object
 public static class TtfHmtxTable.MetricList
 ```
 
-Stellt eine Liste von Metriken dar.
+Stellt eine Liste von Metriken dar
 ## Methoden
 
 | Methode | Beschreibung |

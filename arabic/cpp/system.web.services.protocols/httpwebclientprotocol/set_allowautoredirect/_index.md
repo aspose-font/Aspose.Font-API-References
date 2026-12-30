@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::HttpWebClientProtocol::set_AllowAutoRedirect طريقة"
 linktitle: "set_AllowAutoRedirect"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Protocols::HttpWebClientProtocol::set_AllowAutoRedirect طريقة. تعيين قيمة تشير إلى ما إذا كان العميل يتبع عمليات إعادة توجيه الخادم في C++."
+description: "System::Web::Services::Protocols::HttpWebClientProtocol::set_AllowAutoRedirect طريقة. يحدد قيمة تشير إلى ما إذا كان العميل يتبع عمليات إعادة توجيه الخادم في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.web.services.protocols/httpwebclientprotocol/set_allowautoredirect/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services.protocols/httpwebclientprotocol/set_allowautore
 ## HttpWebClientProtocol::set_AllowAutoRedirect method
 
 
-يضبط قيمة تشير إلى ما إذا كان العميل يتبع إعادة توجيه الخادم.
+يضبط قيمة تُشير إلى ما إذا كان العميل يتبع إعادة توجيه الخادم.
 
 ```cpp
 void System::Web::Services::Protocols::HttpWebClientProtocol::set_AllowAutoRedirect(bool value)
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::HttpWebClientProtocol::set_AllowAutoRedir
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي يجب تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::TransferCodingWithQualityHeaderValue конструктор"
+title: "Конструктор System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::TransferCodingWithQualityHeaderValue"
 linktitle: "TransferCodingWithQualityHeaderValue"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::TransferCodingWithQualityHeaderValue конструктор. Создаёт новый экземпляр в C++."
+description: "Конструктор System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::TransferCodingWithQualityHeaderValue. Создаёт новый экземпляр в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net.http.headers/transfercodingwithqualityheadervalue/transfercodingwithqualityheadervalue/
@@ -33,7 +33,7 @@ System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::TransferCoding
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Значение заголовка. |
+| value | Строка | Значение заголовка. |
 
 ## См. также
 
@@ -53,7 +53,7 @@ System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::TransferCoding
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Значение заголовка. |
+| value | Строка | Значение заголовка. |
 | качество | double | Значение качества заголовка 'Accept-Encoding'. |
 
 ## См. также

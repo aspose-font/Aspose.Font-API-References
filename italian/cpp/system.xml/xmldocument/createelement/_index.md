@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::CreateElement metodo"
+title: "metodo System::Xml::XmlDocument::CreateElement"
 linktitle: "CreateElement"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlDocument::CreateElement metodo. Crea un elemento con il nome specificato in C++."
+description: "metodo System::Xml::XmlDocument::CreateElement. Crea un elemento con il nome specificato in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.xml/xmldocument/createelement/
@@ -19,7 +19,7 @@ SharedPtr<XmlElement> System::Xml::XmlDocument::CreateElement(const String &name
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| name | const String\& | Il nome qualificato dell'elemento. Se il nome contiene due punti, il valore [XmlNode::get_Prefix](../../xmlnode/get_prefix/) riflette la parte del nome precedente i due punti e il valore [XmlDocument::get_LocalName](../get_localname/) riflette la parte del nome successiva ai due punti. Il nome qualificato non può includere un prefisso **xmlns**. |
+| name | const String\& | Il nome qualificato dell'elemento. Se il nome contiene due punti, il valore [XmlNode::get_Prefix](../../xmlnode/get_prefix/) riflette la parte del nome precedente i due punti e il valore [XmlDocument::get_LocalName](../get_localname/) riflette la parte del nome successiva ai due punti. Il nome qualificato non può includere un prefisso di **xmlns**. |
 
 ### ReturnValue
 
@@ -36,7 +36,7 @@ Il nuovo [XmlElement](../../xmlelement/).
 ## XmlDocument::CreateElement(const String\&, const String\&, const String\&) method
 
 
-Crea un elemento con il [XmlNode::get_Prefix](../../xmlnode/get_prefix/) specificato, il [XmlDocument::get_LocalName](../get_localname/) e il [XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/).
+Crea un elemento con il [XmlNode::get_Prefix](../../xmlnode/get_prefix/), il [XmlDocument::get_LocalName](../get_localname/) e il [XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/) specificati.
 
 ```cpp
 virtual SharedPtr<XmlElement> System::Xml::XmlDocument::CreateElement(const String &prefix, const String &localName, const String &namespaceURI)
@@ -46,7 +46,7 @@ virtual SharedPtr<XmlElement> System::Xml::XmlDocument::CreateElement(const Stri
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | prefix | const String\& | Il prefisso del nuovo elemento (se presente). [String::Empty](../../../system/string/empty/) e **nullptr** sono equivalenti. |
-| localName | const String\& | Il nome locale del nuovo elemento. |
+| localName | const String\\& | Il nome locale del nuovo elemento. |
 | namespaceURI | const String\& | L'URI dello spazio dei nomi del nuovo elemento (se presente). [String::Empty](../../../system/string/empty/) e **nullptr** sono equivalenti. |
 
 ### ReturnValue
@@ -73,8 +73,8 @@ SharedPtr<XmlElement> System::Xml::XmlDocument::CreateElement(const String &qual
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| qualifiedName | const String\& | Il nome qualificato dell'elemento. Se il nome contiene due punti, il valore di [XmlNode::get_Prefix](../../xmlnode/get_prefix/) rifletterà la parte del nome precedente i due punti e il valore di [XmlDocument::get_LocalName](../get_localname/) rifletterà la parte del nome successiva ai due punti. Il nome qualificato non può includere un prefisso **xmlns**. |
-| namespaceURI | const String\& | L'URI dello spazio dei nomi dell'elemento. |
+| qualifiedName | const String\& | Il nome qualificato dell'elemento. Se il nome contiene due punti, il valore [XmlNode::get_Prefix](../../xmlnode/get_prefix/) rifletterà la parte del nome precedente i due punti e il valore [XmlDocument::get_LocalName](../get_localname/) rifletterà la parte del nome successiva ai due punti. Il nome qualificato non può includere un prefisso di **xmlns**. |
+| namespaceURI | const String\\& | L'URI dello spazio dei nomi dell'elemento. |
 
 ### ReturnValue
 

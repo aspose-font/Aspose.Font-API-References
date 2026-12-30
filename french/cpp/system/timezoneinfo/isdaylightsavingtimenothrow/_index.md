@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::TimeZoneInfo::IsDaylightSavingTimeNoThrow"
+title: "System::TimeZoneInfo::IsDaylightSavingTimeNoThrow méthode"
 linktitle: "IsDaylightSavingTimeNoThrow"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::TimeZoneInfo::IsDaylightSavingTimeNoThrow. Vérifie si la date et l'heure spécifiées se situent dans la période d'heure d'été en C++."
+description: "System::TimeZoneInfo::IsDaylightSavingTimeNoThrow méthode. Vérifie si la date et l'heure spécifiées se situent dans la période d'heure d'été en C++."
 type: docs
 weight: 2900
 url: /fr/cpp/system/timezoneinfo/isdaylightsavingtimenothrow/
@@ -23,7 +23,7 @@ bool System::TimeZoneInfo::IsDaylightSavingTimeNoThrow(DateTime date_time) const
 
 ### ReturnValue
 
-Vrai si date_time est une heure d'été.
+Vrai si date_time est en heure d'été.
 
 ## Voir aussi
 

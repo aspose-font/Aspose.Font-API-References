@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XPath::XPathItem::get_ValueAsDateTime"
-linktitle: "obtenir_ValeurEnDateHeure"
+title: "System::Xml::XPath::XPathItem::get_ValueAsDateTime méthode"
+linktitle: "get_ValueAsDateTime"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XPath::XPathItem::get_ValueAsDateTime. Lorsqu'elle est remplacée dans une classe dérivée, récupère la valeur de l'élément comme un DateTime en C++."
+description: "System::Xml::XPath::XPathItem::get_ValueAsDateTime méthode. Lorsqu'elle est remplacée dans une classe dérivée, renvoie la valeur de l'élément'' en tant que DateTime en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.xml.xpath/xpathitem/get_valueasdatetime/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.xpath/xpathitem/get_valueasdatetime/
 ## XPathItem::get_ValueAsDateTime method
 
 
-Lorsqu'elle est remplacée dans une classe dérivée, récupère la valeur de l'élément comme un [DateTime](../../../system/datetime/).
+Lorsqu'il est remplacé dans une classe dérivée, obtient la valeur de l'élément en tant que [DateTime](../../../system/datetime/).
 
 ```cpp
 virtual DateTime System::Xml::XPath::XPathItem::get_ValueAsDateTime()=0
@@ -19,7 +19,7 @@ virtual DateTime System::Xml::XPath::XPathItem::get_ValueAsDateTime()=0
 
 ### ReturnValue
 
-La valeur de l'élément comme un [DateTime](../../../system/datetime/).
+La valeur de l'élément en tant que [DateTime](../../../system/datetime/).
 
 ## Voir aussi
 

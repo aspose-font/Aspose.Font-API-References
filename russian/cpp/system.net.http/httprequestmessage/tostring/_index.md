@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpRequestMessage::ToString метод"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::HttpRequestMessage::ToString метод. Аналог метода C# Object.ToString(). Позволяет преобразовывать пользовательские объекты в строку в C++."
+description: "System::Net::Http::HttpRequestMessage::ToString метод. Аналог метода Object.ToString() в C#. Позволяет преобразовывать пользовательские объекты в строку в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.net.http/httprequestmessage/tostring/

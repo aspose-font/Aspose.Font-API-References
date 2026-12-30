@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_FloralWhite Methode"
 linktitle: "get_FloralWhite"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Pens::get_FloralWhite Methode. Gibt ein Pen-Objekt mit einer Breite von 1 zurück, dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FFFFFAF0 in C++ hat."
+description: "System::Drawing::Pens::get_FloralWhite Methode. Gibt ein Pen‑Objekt mit einer Breite von 1 zurück, dessen ARGB‑Farbe in hexadezimaler Schreibweise den Wert #FFFFFAF0 in C++ hat."
 type: docs
 weight: 4400
 url: /de/cpp/system.drawing/pens/get_floralwhite/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/pens/get_floralwhite/
 ## Pens::get_FloralWhite method
 
 
-Gibt ein [Pen](../../pen/) Objekt mit einer Breite von 1 zurück, dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FFFFFAF0 hat.
+Gibt ein [Pen](../../pen/) Objekt mit einer Breite von 1 zurück, dessen ARGB‑Farbe in hexadezimaler Schreibweise den Wert #FFFFFAF0 hat.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_FloralWhite()

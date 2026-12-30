@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileStream::Read méthode"
-linktitle: "Read"
+title: "Méthode System::IO::FileStream::Read"
+linktitle: "Lire"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::FileStream::Read méthode. Lit le nombre spécifié d'octets du flux et les écrit dans le tableau d'octets spécifié en C++."
+description: "Méthode System::IO::FileStream::Read. Lit le nombre spécifié d'octets du flux et les écrit dans le tableau d'octets spécifié en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.io/filestream/read/
@@ -19,8 +19,8 @@ int32_t System::IO::FileStream::Read(const ArrayPtr<uint8_t> &buffer, int32_t of
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | const ArrayPtr\<uint8_t\>\& | Le tableau d’octets dans lequel écrire les octets lus. |
-| décalage | int32_t | Une position à base zéro dans **buffer** où commencer l'écriture. |
+| tampon | const ArrayPtr\<uint8_t\>\& | Le tableau d'octets où écrire les octets lus. |
+| décalage | int32_t | Une position basée sur zéro dans **buffer** où commencer l'écriture. |
 | count | int32_t | Le nombre d'octets à lire. |
 
 ### ReturnValue
@@ -46,7 +46,7 @@ int32_t System::IO::FileStream::Read(const System::Details::ArrayView<uint8_t> &
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | tampon | const System::Details::ArrayView\<uint8_t\>\& | La vue du tableau d'octets où écrire les octets lus. |
-| décalage | int32_t | Une position à base zéro dans **buffer** où commencer l'écriture. |
+| décalage | int32_t | Une position basée sur zéro dans **buffer** où commencer l'écriture. |
 | count | int32_t | Le nombre d'octets à lire. |
 
 ### ReturnValue

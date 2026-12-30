@@ -1,9 +1,9 @@
 ---
 title: "TtfHheaTable"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل جدول hhea لملف الخط TTF."
 type: docs
-weight: 100
+weight: 109
 url: /ar/java/com.aspose.font/ttfhheatable/
 ---
 **Inheritance:**
@@ -33,7 +33,7 @@ public class TtfHheaTable extends TtfTableBase
 | [getOffset()](#getOffset--) | يحصل على الإزاحة من بداية sfnt. |
 | [getTag()](#getTag--) | يحصل على علامة الجدول. |
 | [getTtfTables()](#getTtfTables--) | مرجع إلى مستودع جدول TTF. |
-| [getVersion()](#getVersion--) | يحصل على الإصدار. |
+| [getVersion()](#getVersion--) | يحصل على \_version. |
 | [getXMaxExtent()](#getXMaxExtent--) | يحصل على قيمة XMaxExtent. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -76,7 +76,7 @@ public short getAscent()
 يحصل على الصعود.
 
 **Returns:**
-short - ال ascent.
+short - الـ الصعود.
 ### getCaretOffset() {#getCaretOffset--}
 ```
 public short getCaretOffset()
@@ -86,7 +86,7 @@ public short getCaretOffset()
 يحصل على إزاحة caret.
 
 **Returns:**
-short - ال offset of the caret.
+short - إزاحة الـ caret.
 ### getCaretSlopeRise() {#getCaretSlopeRise--}
 ```
 public short getCaretSlopeRise()
@@ -96,7 +96,7 @@ public short getCaretSlopeRise()
 يحصل على ارتفاع انحدار caret.
 
 **Returns:**
-short - ال caret slop rise.
+short - ارتفاع انحدار الـ caret.
 ### getCaretSlopeRun() {#getCaretSlopeRun--}
 ```
 public short getCaretSlopeRun()
@@ -106,7 +106,7 @@ public short getCaretSlopeRun()
 يحصل على امتداد انحدار caret.
 
 **Returns:**
-short - ال caret slop run.
+short - امتداد انحدار الـ caret.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -126,7 +126,7 @@ public short getDescent()
 يحصل على النزول.
 
 **Returns:**
-short - النزول.
+short - الهبوط.
 ### getLineGap() {#getLineGap--}
 ```
 public short getLineGap()
@@ -136,7 +136,7 @@ public short getLineGap()
 يحصل على الفجوة بين السطور.
 
 **Returns:**
-short - الفجوة بين السطور.
+short - الفجوة lineGap.
 ### getMetricDataFormat() {#getMetricDataFormat--}
 ```
 public short getMetricDataFormat()
@@ -186,7 +186,7 @@ public long getOffset()
 يحصل على الإزاحة من بداية sfnt.
 
 **Returns:**
-long - إزاحة من بداية sfnt.
+long - الإزاحة من بداية sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
@@ -213,10 +213,10 @@ public float getVersion()
 ```
 
 
-يحصل على الإصدار.
+يحصل على \_version.
 
 **Returns:**
-float - نسخة تنسيق الجدول.
+float - تنسيق الجدول \_version.
 ### getXMaxExtent() {#getXMaxExtent--}
 ```
 public short getXMaxExtent()

@@ -2,7 +2,7 @@
 title: "طريقة System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::OnCompleted"
 linktitle: "OnCompleted"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::OnCompleted. يُجدول إجراء المتابعة عندما تكتمل عملية الـ yield في C++."
+description: "طريقة System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::OnCompleted. تُجدول إجراء الاستمرار عندما تكتمل عملية الإيقاف المؤقت في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.runtime.compilerservices/yieldawaitable/yieldawaiter/oncompleted/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.runtime.compilerservices/yieldawaitable/yieldawaiter/oncompl
 ## YieldAwaiter::OnCompleted method
 
 
-يُجدول إجراء المتابعة عندما تكتمل عملية الـ yield.
+يُجدول إجراء المتابعة عندما تكتمل عملية الإيقاف المؤقت.
 
 ```cpp
 void System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::OnCompleted(const Action<> &continuation)
@@ -19,7 +19,7 @@ void System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::OnComplete
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| متابعة | const Action<>\& | الإجراء الذي يتم استدعاؤه عندما يكتمل الـ yield. |
+| استمرار | const Action<>\& | الإجراء الذي يجب استدعاؤه عندما يكتمل الإيقاف المؤقت. |
 
 ## انظر أيضًا
 

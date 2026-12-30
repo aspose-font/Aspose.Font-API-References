@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Resolvers::XmlPreloadedResolver::ResolveUri method"
+title: "Metodo System::Xml::Resolvers::XmlPreloadedResolver::ResolveUri"
 linktitle: "ResolveUri"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Resolvers::XmlPreloadedResolver::ResolveUri method. Risolve l'URI assoluto a partire dagli URI base e relativo in C++."
+description: "Metodo System::Xml::Resolvers::XmlPreloadedResolver::ResolveUri. Risolve l'URI assoluto a partire dagli URI base e relativo in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.xml.resolvers/xmlpreloadedresolver/resolveuri/
@@ -19,12 +19,12 @@ SharedPtr<Uri> System::Xml::Resolvers::XmlPreloadedResolver::ResolveUri(SharedPt
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| baseUri | SharedPtr\<Uri\> | L'URI base utilizzato per risolvere l'URI relativo. |
+| baseUri | SharedPtr\<Uri\> | L'URI base usato per risolvere l'URI relativo. |
 | relativeUri | Stringa | L'URI da risolvere. L'URI può essere assoluto o relativo. Se è assoluto, questo valore sostituisce effettivamente il valore **baseUri**. Se è relativo, si combina con il **baseUri** per creare un URI assoluto. |
 
 ### ReturnValue
 
-Il [Uri](../../../system/uri/) che rappresenta l'URI assoluto o **nullptr** se l'URI relativo non può essere risolto.
+L'[Uri](../../../system/uri/) che rappresenta l'URI assoluto o **nullptr** se l'URI relativo non può essere risolto.
 
 ## Vedi anche
 

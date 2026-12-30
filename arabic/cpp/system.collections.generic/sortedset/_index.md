@@ -4,7 +4,7 @@ linktitle: "SortedSet"
 second_title: "Aspose.Font لـ C++"
 description: "فئة System::Collections::Generic::SortedSet. إعلان مسبق لفئة SortedSet في C++."
 type: docs
-weight: 4400
+weight: 4900
 url: /ar/cpp/system.collections.generic/sortedset/
 ---
 ## SortedSet class
@@ -23,7 +23,7 @@ template<typename T>class SortedSet : public System::Collections::Generic::BaseS
 | [get_Max](./get_max/)() const | يحصل على القيمة القصوى في [SortedSet](./). |
 | [SortedSet](./sortedset/)() | معلومات RTTI. |
 | [SortedSet](./sortedset/)(int) | ينشئ مجموعة فارغة بسعة محددة. |
-| [SortedSet](./sortedset/)(const SharedPtr\<IComparer\<T\>\>\&) | ينشئ مجموعة فارغة تستخدم مُقارن المساواة المحدد. |
+| [SortedSet](./sortedset/)(const SharedPtr\<IComparer\<T\>\>\&) | ينشئ مجموعة فارغة تستخدم المقارن المتساوي المحدد. |
 | [SortedSet](./sortedset/)(const SharedPtr\<IEnumerable\<T\>\>\&) | ينشئ [SortedSet](./) بناءً على قيم قابلة للتعداد. |
 ## Typedefs
 
@@ -35,7 +35,7 @@ template<typename T>class SortedSet : public System::Collections::Generic::BaseS
 ## ملاحظات
 
 
-تنفيذ مجموعة من الكائنات المرتبة. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم أبدًا بإنشاء مثال من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة داخل مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
+تنفيذ مجموعة من الكائنات المرتبة. يجب تخصيص كائنات هذه الفئة فقط باستخدام دالة [System::MakeObject()](../../system/makeobject/). لا تقم أبدًا بإنشاء مثيل لهذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة داخل مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ## انظر أيضًا
 

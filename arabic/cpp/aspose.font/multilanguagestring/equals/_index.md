@@ -2,7 +2,7 @@
 title: "طريقة Aspose::Font::MultiLanguageString::Equals"
 linktitle: "يساوي"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::MultiLanguageString::Equals. تُعيد true إذا تم اعتبار الكائنات متساوية في C++."
+description: "طريقة Aspose::Font::MultiLanguageString::Equals. تُرجع true إذا تم اعتبار الكائنات متساوية في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font/multilanguagestring/equals/

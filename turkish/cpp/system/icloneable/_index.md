@@ -1,16 +1,16 @@
 ---
 title: "System::ICloneable sınıfı"
 linktitle: "ICloneable"
-second_title: "Aspose.Font için C++"
-description: "System::ICloneable sınıfı. Nesne kopyalamayı - bir nesnenin kopyasını oluşturmayı sağlayan bir yöntemi tanımlar. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu türün örneğini yığına (stack) ya da operator new ile asla oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve C++'da fonksiyonlara argüman olarak geçirmek için bu işaretçiyi kullanın."
+second_title: "Aspose.Font C++ için"
+description: "System::ICloneable sınıfı. Nesne kopyalama - bir nesnenin kopyasını oluşturmayı sağlayan bir yöntem tanımlar. Bu sınıfın nesneleri yalnızca System::MakeObject() fonksiyonu kullanılarak ayrılmalıdır. Bu türden bir örnek asla yığına (stack) ya da operator new ile oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'da fonksiyonlara argüman olarak geçirmek için kullanın."
 type: docs
-weight: 3200
+weight: 3500
 url: /tr/cpp/system/icloneable/
 ---
 ## ICloneable class
 
 
-Nesne kopyalamayı - bir nesnenin kopyasını oluşturmayı sağlayan bir yöntemi tanımlar. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../makeobject/) işlevi kullanılarak ayrılmalıdır. Bu türün örneğini yığına (stack) ya da operator new ile asla oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirmek için kullanın.
+Nesne kopyalamayı sağlayan bir yöntemi reddeder - bir nesnenin kopyasını oluşturur. Bu sınıfın nesneleri yalnızca [System::MakeObject()](../makeobject/) işlevi kullanılarak ayrılmalıdır. Bu tür bir örnek hiçbir zaman stack ya da operator new ile oluşturulmamalıdır, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman [System::SmartPtr](../smartptr/) işaretçisine sarın ve bu işaretçiyi fonksiyonlara argüman olarak geçirin.
 
 ```cpp
 class ICloneable : public virtual System::Object

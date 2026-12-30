@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::FromBase64Transform::FromBase64Transform конструктор"
+title: "System::Security::Cryptography::FromBase64Transform::FromBase64Transform constructor"
 linktitle: "FromBase64Transform"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::FromBase64Transform::FromBase64Transform конструктор. Конструктор в C++."
+description: "System::Security::Cryptography::FromBase64Transform::FromBase64Transform constructor. Конструктор в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography/frombase64transform/frombase64transform/
@@ -33,7 +33,7 @@ System::Security::Cryptography::FromBase64Transform::FromBase64Transform(FromBas
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| пробелы | FromBase64TransformMode | Указывает, включён ли режим обработки пробелов |
+| пробелы | FromBase64TransformMode | Указывает, включён ли режим обработки пробельных символов |
 
 ## См. также
 

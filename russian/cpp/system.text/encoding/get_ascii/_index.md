@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Text::Encoding::get_ASCII"
+title: "System::Text::Encoding::get_ASCII method"
 linktitle: "get_ASCII"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Text::Encoding::get_ASCII. Получает кодировку ASCII в C++."
+description: "System::Text::Encoding::get_ASCII method. Получает кодировку ASCII в C++."
 type: docs
 weight: 3100
 url: /ru/cpp/system.text/encoding/get_ascii/

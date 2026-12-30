@@ -2,7 +2,7 @@
 title: "Metodo System::Xml::Schema::XmlSchemaInference::InferSchema"
 linktitle: "InferSchema"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaInference::InferSchema metodo. Inferisce uno schema XML Schema Definition Language (XSD) dal documento XML contenuto nell'oggetto XmlReader specificato in C++."
+description: "Metodo System::Xml::Schema::XmlSchemaInference::InferSchema. Inferisce uno schema XML Schema Definition Language (XSD) dal documento XML contenuto nell'oggetto XmlReader specificato in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.xml.schema/xmlschemainference/inferschema/
@@ -46,7 +46,7 @@ SharedPtr<XmlSchemaSet> System::Xml::Schema::XmlSchemaInference::InferSchema(con
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | instanceDocument | const SharedPtr\<XmlReader\>\& | Un oggetto [XmlReader](../../../system.xml/xmlreader/) contenente il documento XML da cui inferire uno schema. |
-| schemas | SharedPtr\<XmlSchemaSet\> | Un oggetto [XmlSchemaSet](../../xmlschemaset/) contenente uno schema esistente usato per perfezionare lo schema inferito. |
+| schemas | SharedPtr\<XmlSchemaSet\> | Un oggetto [XmlSchemaSet](../../xmlschemaset/) contenente uno schema esistente usato per affinare lo schema inferito. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::ResultTask::ContinueWith метод"
+title: "System::Threading::Tasks::ResultTask::ContinueWith method"
 linktitle: "ContinueWith"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Tasks::ResultTask::ContinueWith метод. Создаёт продолжение, которое выполняется, когда задача-результат завершается в C++."
+description: "System::Threading::Tasks::ResultTask::ContinueWith method. Создает продолжение, которое выполняется, когда задача результата завершается в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.threading.tasks/resulttask/continuewith/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.threading.tasks/resulttask/continuewith/
 ## ResultTask::ContinueWith(const Action\<RTaskPtr\<T\>\>\&) method
 
 
-Создаёт продолжение, которое выполняется, когда задача результата завершается.
+Создаёт продолжение, которое выполняется при завершении результирующего задания.
 
 ```cpp
 TaskPtr System::Threading::Tasks::ResultTask<T>::ContinueWith(const Action<RTaskPtr<T>> &continuationAction)
@@ -19,7 +19,7 @@ TaskPtr System::Threading::Tasks::ResultTask<T>::ContinueWith(const Action<RTask
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| continuationAction | const Action\<RTaskPtr\<T\>\>\& | [Action](../../../system/action/) для выполнения, когда эта задача завершается, получая эту задачу-результат |
+| continuationAction | const Action\<RTaskPtr\<T\>\>\& | [Action](../../../system/action/) для выполнения, когда эта задача завершается, получая эту задачу результата |
 
 ### ReturnValue
 
@@ -41,7 +41,7 @@ TaskPtr System::Threading::Tasks::ResultTask<T>::ContinueWith(const Action<RTask
 ## ResultTask::ContinueWith(const Action\<TaskPtr\>\&) method
 
 
-Создаёт продолжение, которое выполняется, когда задача завершается.
+Создаёт продолжение, которое выполняется при завершении задания.
 
 ```cpp
 TaskPtr System::Threading::Tasks::Task::ContinueWith(const Action<TaskPtr> &continuationAction)
@@ -66,7 +66,7 @@ TaskPtr System::Threading::Tasks::Task::ContinueWith(const Action<TaskPtr> &cont
 ## ResultTask::ContinueWith(const Func\<RTaskPtr\<T\>, TNewResult\>\&) method
 
 
-Создаёт продолжение, которое выполняется, когда задача результата завершается.
+Создаёт продолжение, которое выполняется при завершении результирующего задания.
 
 ```cpp
 template<typename TNewResult> RTaskPtr<TNewResult> System::Threading::Tasks::ResultTask<T>::ContinueWith(const Func<RTaskPtr<T>, TNewResult> &continuationFunction)
@@ -79,7 +79,7 @@ template<typename TNewResult> RTaskPtr<TNewResult> System::Threading::Tasks::Res
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| continuationFunction | const Func\<RTaskPtr\<T\>, TNewResult\>\& | Функция для получения результата продолжения, когда эта задача завершается, получая эту задачу-результат |
+| continuationFunction | const Func\<RTaskPtr\<T\>, TNewResult\>\& | Функция для получения результата продолжения, когда эта задача завершается, получая эту задачу результата |
 
 ### ReturnValue
 
@@ -88,7 +88,7 @@ template<typename TNewResult> RTaskPtr<TNewResult> System::Threading::Tasks::Res
 
 
 
-Функция продолжения получает этот [ResultTask](../), чтобы получить значение результата
+Функция продолжения получает этот [ResultTask](../) для доступа к значению результата
 
 ## См. также
 
@@ -100,7 +100,7 @@ template<typename TNewResult> RTaskPtr<TNewResult> System::Threading::Tasks::Res
 ## ResultTask::ContinueWith(const Func\<TaskPtr, TResult\>\&) method
 
 
-Создаёт продолжение, которое выполняется, когда задача завершается.
+Создаёт продолжение, которое выполняется при завершении задания.
 
 ```cpp
 template<typename TResult> RTaskPtr<TResult> System::Threading::Tasks::Task::ContinueWith(const Func<TaskPtr, TResult> &continuationFunction)
@@ -113,7 +113,7 @@ template<typename TResult> RTaskPtr<TResult> System::Threading::Tasks::Task::Con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| continuationFunction | const Func\<TaskPtr, TResult\>\& | Функция получения результата, когда эта задача завершается |
+| continuationFunction | const Func\<TaskPtr, TResult\>\& | Функция для получения результата, когда эта задача завершается |
 
 ### ReturnValue
 

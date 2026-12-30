@@ -1,5 +1,5 @@
 ---
-title: "System::Security::SecurityElement::AddChild metodo"
+title: "Metodo System::Security::SecurityElement::AddChild"
 linktitle: "AddChild"
 second_title: "Aspose.Font per C++"
 description: "System::Security::SecurityElement::AddChild metodo. Aggiunge un tag figlio in C++."
@@ -23,7 +23,6 @@ void System::Security::SecurityElement::AddChild(SecurityElement child)
 
 ## Vedi anche
 
-* Class [SecurityElement](../)
 * Class [SecurityElement](../)
 * Namespace [System::Security](../../)
 * Library [Aspose.Font for C++](../../../)

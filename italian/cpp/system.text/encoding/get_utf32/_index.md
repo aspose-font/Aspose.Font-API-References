@@ -1,5 +1,5 @@
 ---
-title: "System::Text::Encoding::get_UTF32 metodo"
+title: "Metodo System::Text::Encoding::get_UTF32"
 linktitle: "get_UTF32"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo get_UTF32 della classe System::Text::Encoding in C++."

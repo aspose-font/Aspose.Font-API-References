@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::Assembly::GetManifestResourceStream méthode"
+title: "Méthode System::Reflection::Assembly::GetManifestResourceStream"
 linktitle: "GetManifestResourceStream"
 second_title: "Aspose.Font pour C++"
-description: "System::Reflection::Assembly::GetManifestResourceStream méthode. Obtient le flux connecté à la ressource manifeste en C++."
+description: "Méthode System::Reflection::Assembly::GetManifestResourceStream. Obtient le flux connecté à la ressource manifeste en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.reflection/assembly/getmanifestresourcestream/
@@ -19,7 +19,7 @@ virtual System::SharedPtr<System::IO::Stream> System::Reflection::Assembly::GetM
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Nom de la ressource. |
+| nom | Chaîne | Nom de la ressource. |
 
 ### ReturnValue
 

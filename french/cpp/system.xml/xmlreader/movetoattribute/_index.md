@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlreader/movetoattribute/
 ## XmlReader::MoveToAttribute(int32_t) method
 
 
-Lorsqu'elle est remplacée dans une classe dérivée, se déplace vers l'attribut à l'index spécifié.
+Lorsqu'il est remplacé dans une classe dérivée, se déplace vers l'attribut avec l'index spécifié.
 
 ```cpp
 virtual void System::Xml::XmlReader::MoveToAttribute(int32_t i)
@@ -38,7 +38,7 @@ virtual bool System::Xml::XmlReader::MoveToAttribute(String name)=0
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom qualifié de l'attribut. |
+| nom | Chaîne | Le nom qualifié de l'attribut. |
 
 ### ReturnValue
 
@@ -62,8 +62,8 @@ virtual bool System::Xml::XmlReader::MoveToAttribute(String name, String ns)=0
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom local de l'attribut. |
-| ns | String | L'URI d'espace de noms de l'attribut. |
+| nom | Chaîne | Le nom local de l'attribut. |
+| ns | Chaîne | L'URI d'espace de noms de l'attribut. |
 
 ### ReturnValue
 

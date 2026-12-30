@@ -25,6 +25,5 @@ static SharedPtr<XsltSettings> System::Xml::Xsl::XsltSettings::get_TrustedXslt()
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XsltSettings](../)
-* Class [XsltSettings](../)
 * Namespace [System::Xml::Xsl](../../)
 * Library [Aspose.Font for C++](../../../)

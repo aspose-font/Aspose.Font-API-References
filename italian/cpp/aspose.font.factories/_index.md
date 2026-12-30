@@ -4,7 +4,7 @@ linktitle: "Aspose::Font::Factories"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il namespace Aspose::Font::Factories in C++."
 type: docs
-weight: 700
+weight: 800
 url: /it/cpp/aspose.font.factories/
 ---
 

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphIdList::Clear metodo"
-linktitle: "Clear"
+title: "Metodo Clear di Aspose::Font::Glyphs::GlyphIdList"
+linktitle: "Cancella"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Glyphs::GlyphIdList::Clear metodo. Svuota l'elenco in C++."
+description: "Metodo Clear di Aspose::Font::Glyphs::GlyphIdList. Cancella la lista in C++."
 type: docs
 weight: 200
 url: /it/cpp/aspose.font.glyphs/glyphidlist/clear/

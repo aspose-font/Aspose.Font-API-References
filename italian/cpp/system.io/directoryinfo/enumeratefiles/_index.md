@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::EnumerateFiles method"
+title: "System::IO::DirectoryInfo::EnumerateFiles metodo"
 linktitle: "EnumerateFiles"
 second_title: "Aspose.Font per C++"
-description: "System::IO::DirectoryInfo::EnumerateFiles method. Restituisce una collezione enumerabile contenente tutti i file situati nella directory rappresentata dall'oggetto corrente in C++."
+description: "System::IO::DirectoryInfo::EnumerateFiles metodo. Restituisce una collezione enumerabile contenente tutti i file situati nella directory rappresentata dall'oggetto corrente in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.io/directoryinfo/enumeratefiles/
@@ -19,7 +19,6 @@ SharedPtr<IEnumerable<FileInfoPtr>> System::IO::DirectoryInfo::EnumerateFiles()
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Typedef [FileInfoPtr](../../../system/fileinfoptr/)
 * Class [DirectoryInfo](../)
 * Namespace [System::IO](../../)
@@ -36,7 +35,7 @@ SharedPtr<IEnumerable<FileInfoPtr>> System::IO::DirectoryInfo::EnumerateFiles(co
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| searchPattern | const String\& | Il modello di nome dei file da cercare |
+| searchPattern | const String\\& | Il modello di nome dei file da cercare |
 
 ### ReturnValue
 
@@ -45,7 +44,6 @@ La collezione enumerabile di puntatori condivisi a oggetti [FileInfo](../../file
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Typedef [FileInfoPtr](../../../system/fileinfoptr/)
 * Class [String](../../../system/string/)
 * Class [DirectoryInfo](../)
@@ -54,7 +52,7 @@ La collezione enumerabile di puntatori condivisi a oggetti [FileInfo](../../file
 ## DirectoryInfo::EnumerateFiles(const String\&, SearchOption) method
 
 
-Cerca i file che soddisfano i criteri di ricerca specificati sia nella directory rappresentata dall'oggetto corrente sia nell'intero albero delle directory radicato nella directory rappresentata dall'oggetto corrente.
+Cerca i file che soddisfano i criteri di ricerca specificati sia nella directory rappresentata dall'oggetto corrente sia nell'intero albero di directory radicato nella directory rappresentata dall'oggetto corrente.
 
 ```cpp
 SharedPtr<IEnumerable<FileInfoPtr>> System::IO::DirectoryInfo::EnumerateFiles(const String &searchPattern, SearchOption searchOption)
@@ -63,7 +61,7 @@ SharedPtr<IEnumerable<FileInfoPtr>> System::IO::DirectoryInfo::EnumerateFiles(co
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| searchPattern | const String\& | Il modello di nome dei file da cercare |
+| searchPattern | const String\\& | Il modello di nome dei file da cercare |
 | searchOption | SearchOption | Specifica se la ricerca deve essere eseguita solo nella directory rappresentata dall'oggetto corrente o nell'intero albero di directory radicato nella directory rappresentata dall'oggetto corrente |
 
 ### ReturnValue
@@ -73,7 +71,6 @@ La collezione enumerabile di puntatori condivisi a oggetti [FileInfo](../../file
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Typedef [FileInfoPtr](../../../system/fileinfoptr/)
 * Class [String](../../../system/string/)
 * Enum [SearchOption](../../searchoption/)

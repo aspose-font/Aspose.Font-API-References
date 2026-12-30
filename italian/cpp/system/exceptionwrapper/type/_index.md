@@ -1,8 +1,8 @@
 ---
-title: "System::ExceptionWrapper::Type metodo"
+title: "Metodo Type di System::ExceptionWrapper"
 linktitle: "Tipo"
 second_title: "Aspose.Font per C++"
-description: "System::ExceptionWrapper::Type metodo. Scorciatoia per ottenere l'oggetto System::TypeInfo per il tipo Exception in C++."
+description: "Metodo Type di System::ExceptionWrapper. Scorciatoia per ottenere l'oggetto System::TypeInfo per il tipo Exception in C++."
 type: docs
 weight: 700
 url: /it/cpp/system/exceptionwrapper/type/
@@ -19,7 +19,7 @@ static const System::TypeInfo & System::ExceptionWrapper<T>::Type()
 
 ### ReturnValue
 
-Riferimento costante alla struttura [TypeInfo](../../typeinfo/) che descrive il tipo [Exception](../../exception/).
+Riferimento const alla struttura [TypeInfo](../../typeinfo/) che descrive il tipo [Exception](../../exception/).
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "Класс System::Globalization::CultureInfo"
+title: "System::Globalization::CultureInfo class"
 linktitle: "CultureInfo"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::CultureInfo класс. Коллекция значений и алгоритмов, специфичных для культуры. Операции установки доступны только для объектов, не являющихся только для чтения. Объекты этого класса должны выделяться только с помощью функции System::MakeObject() . Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Globalization::CultureInfo class. Набор значений и алгоритмов, специфичных для культуры. Операции установки доступны только для объектов, не являющихся только для чтения. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.globalization/cultureinfo/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/cultureinfo/
 ## CultureInfo class
 
 
-Коллекция значений и алгоритмов, специфичных для культуры. Операции установки доступны только для объектов, не являющихся только для чтения. Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Набор значений и алгоритмов, специфичных для культуры. Операции установки доступны только для объектов, не являющихся только для чтения. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 class CultureInfo : public virtual System::Object,
@@ -29,7 +29,7 @@ class CultureInfo : public virtual System::Object,
 | [CultureInfo](./cultureinfo/)(int, bool) | Конструктор. |
 | explicit [CultureInfo](./cultureinfo/)(const String\&) | Конструктор. |
 | [CultureInfo](./cultureinfo/)(const String\&, bool) | Конструктор. |
-| [CultureInfo](./cultureinfo/)(std::nullptr_t) | Всегда генерирует ArgumentNullException. |
+| [CultureInfo](./cultureinfo/)(std::nullptr_t) | Всегда бросает ArgumentNullException. |
 | [Equals](./equals/)(SharedPtr\<Object\>) override | Сравнивает объекты. |
 | virtual [get_Calendar](./get_calendar/)() const | Получает календарь, используемый культурой. |
 | virtual [get_CompareInfo](./get_compareinfo/)() const | Получает сравниватель строк, соответствующий правилам культуры. |
@@ -41,7 +41,7 @@ class CultureInfo : public virtual System::Object,
 | static [get_DefaultThreadCurrentUICulture](./get_defaultthreadcurrentuiculture/)() | Получает UI‑культуру по умолчанию в текущем домене приложения. |
 | virtual [get_DisplayName](./get_displayname/)() const | Получает отображаемое имя культуры. |
 | virtual [get_EnglishName](./get_englishname/)() const | Получает английское имя культуры. |
-| [get_IetfLanguageTag](./get_ietflanguagetag/)() const | Получает имя RFC 4646 для языка. |
+| [get_IetfLanguageTag](./get_ietflanguagetag/)() const | Получает имя по RFC 4646 для языка. |
 | static [get_InstalledUICulture](./get_installeduiculture/)() | Получает культуру, установленную в операционной системе. |
 | static [get_InvariantCulture](./get_invariantculture/)() | Получает инвариантную культуру. |
 | virtual [get_IsNeutralCulture](./get_isneutralculture/)() const | Проверяет, является ли культура нейтральной. |
@@ -49,9 +49,9 @@ class CultureInfo : public virtual System::Object,
 | virtual [get_KeyboardLayoutId](./get_keyboardlayoutid/)() const | Получает идентификатор активной локали ввода. |
 | virtual [get_LCID](./get_lcid/)() const | Получает идентификатор культуры. |
 | virtual [get_Name](./get_name/)() const | Получает имя культуры. |
-| virtual [get_NativeName](./get_nativename/)() const | Получает родное название культуры. |
+| virtual [get_NativeName](./get_nativename/)() const | Получает родное имя культуры. |
 | virtual [get_NumberFormat](./get_numberformat/)() const | Получает информацию о формате чисел. |
-| virtual [get_OptionalCalendars](./get_optionalcalendars/)() const | Список календарей, которые можно использовать с этой культурой. |
+| virtual [get_OptionalCalendars](./get_optionalcalendars/)() const | Список календарей, которые можно использовать с культурой. |
 | virtual [get_Parent](./get_parent/)() const | Получает родительскую культуру. |
 | virtual [get_TextInfo](./get_textinfo/)() const | Получает текстовые параметры, используемые культурой. |
 | virtual [get_ThreeLetterISOLanguageName](./get_threeletterisolanguagename/)() const | Получает трехбуквенный код языка ISO 639-2. |
@@ -63,13 +63,13 @@ class CultureInfo : public virtual System::Object,
 | static [GetCultureInfo](./getcultureinfo/)(const String\&, const String\&) | Получает культуру по её имени. |
 | static [GetCultureInfo](./getcultureinfo/)(int32_t) | Получает культуру по идентификатору. |
 | static [GetCultureInfoByIetfLanguageTag](./getcultureinfobyietflanguagetag/)(const String\&) | Устарело. Получает только для чтения объект [CultureInfo](./) по указанному языковому тегу RFC 4646. |
-| static [GetCultures](./getcultures/)(CultureTypes) | Получает культуры, соответствующие указанным типам. |
+| static [GetCultures](./getcultures/)(CultureTypes) | Получает культуры, относящиеся к указанным типам. |
 | [GetFormat](./getformat/)(const TypeInfo\&) override | Получает объект формата для конкретного типа. |
 | [GetHashCode](./gethashcode/)() const override | Возвращает хеш-код объекта. |
 | [IsInherited](./isinherited/)() const | Получает флаг наследования. ДЛЯ ВНУТРЕННЕГО ИСПОЛЬЗОВАНИЯ. |
 | [operator=](./operator=/)(const CultureInfo\&) |  |
 | [operator==](./operator==/)(const CultureInfo\&) const | Сравнивает параметры культуры. |
-| static [ReadOnly](./readonly/)(const CultureInfoPtr\&) | Возвращает только‑читаемую версию культуры. |
+| static [ReadOnly](./readonly/)(const CultureInfoPtr\&) | Получает только читаемую версию культуры. |
 | static [set_CurrentCulture](./set_currentculture/)(const CultureInfoPtr\&) | Устанавливает культуру для текущего потока. |
 | static [set_CurrentUICulture](./set_currentuiculture/)(const CultureInfoPtr\&) | Устанавливает UI-культуру текущего потока. |
 | virtual [set_DateTimeFormat](./set_datetimeformat/)(DateTimeFormatInfoPtr) | Устанавливает информацию о формате даты. |

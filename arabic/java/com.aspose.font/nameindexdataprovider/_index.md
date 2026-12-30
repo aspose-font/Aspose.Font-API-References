@@ -1,9 +1,9 @@
 ---
 title: "NameIndexDataProvider"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يوفر إعدادات شائعة لخطوط CFF."
 type: docs
-weight: 68
+weight: 71
 url: /ar/java/com.aspose.font/nameindexdataprovider/
 ---
 **Inheritance:**
@@ -16,9 +16,9 @@ public abstract class NameIndexDataProvider implements ICffIndexDataProvider
 ```
 
 يوفر إعدادات شائعة لخطوط CFF.
-## المنشئات
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
 | [NameIndexDataProvider()](#NameIndexDataProvider--) |  |
 ## الطرق
@@ -27,17 +27,17 @@ public abstract class NameIndexDataProvider implements ICffIndexDataProvider
 | --- | --- |
 | [addName(String name)](#addName-java.lang.String-) | يضيف اسم خط إلى بنية Name INDEX. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [get(int index)](#get-int-) | يحصل على اسم الخط عند الفهرس المحدد. |
+| [get(int index)](#get-int-) | يحصل على اسم الخط في الفهرس المحدد. |
 | [getClass()](#getClass--) |  |
 | [getCount()](#getCount--) | يحصل على عدد الكائنات في بنية CFF INDEX. |
-| [getName(int index)](#getName-int-) | يحصل على اسم الخط عند الفهرس المحدد. |
+| [getName(int index)](#getName-int-) | يحصل على اسم الخط في الفهرس المحدد. |
 | [getRawBytes()](#getRawBytes--) | يحصل على جميع بايتات بنية CFF INDEX. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [removeName(int index)](#removeName-int-) | يزيل الاسم عند الفهرس المحدد. |
-| [set(int index, String name)](#set-int-java.lang.String-) | يحدد اسم الخط عند الفهرس المحدد. |
-| [setName(String name, int index)](#setName-java.lang.String-int-) | يضبط اسم الخط عند الفهرس المحدد. |
+| [removeName(int index)](#removeName-int-) | يزيل الاسم في الفهرس المحدد. |
+| [set(int index, String name)](#set-int-java.lang.String-) | يحدد اسم الخط في الفهرس المحدد. |
+| [setName(String name, int index)](#setName-java.lang.String-int-) | يضبط اسم الخط في الفهرس المحدد. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -54,7 +54,7 @@ public abstract void addName(String name)
 ```
 
 
-يضيف اسم خط إلى بنية Name INDEX. استخدم هذه الطريقة بحذر لأن كل اسم خط في بنية CFF Name INDEX يجب أن يكون له بنية DICT مطابقة في فهرس Top DICT وفقًا لمواصفة CFF.
+يضيف اسم خط إلى بنية Name INDEX. استخدم هذه الطريقة بحذر لأن كل اسم خط في بنية CFF Name INDEX يجب أن يكون له بنية DICT مطابقة في فهرس Top DICT وفقًا لمواصفات CFF.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -82,7 +82,7 @@ public abstract String get(int index)
 ```
 
 
-يحصل على اسم الخط عند الفهرس المحدد.
+يحصل على اسم الخط في الفهرس المحدد.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -117,7 +117,7 @@ public abstract String getName(int index)
 ```
 
 
-يحصل على اسم الخط عند الفهرس المحدد.
+يحصل على اسم الخط في الفهرس المحدد.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -168,7 +168,7 @@ public abstract void removeName(int index)
 ```
 
 
-يزيل الاسم عند الفهرس المحدد. استخدم هذه الطريقة بحذر لأن كل اسم خط في بنية CFF Name INDEX يجب أن يكون له بنية DICT مطابقة في فهرس Top DICT وفقًا لمواصفة CFF.
+يزيل الاسم في الفهرس المحدد. استخدم هذه الطريقة بحذر لأن كل اسم خط في بنية CFF Name INDEX يجب أن يكون له بنية DICT مطابقة في فهرس Top DICT وفقًا لمواصفات CFF.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -181,7 +181,7 @@ public abstract void set(int index, String name)
 ```
 
 
-يحدد اسم الخط عند الفهرس المحدد.
+يحدد اسم الخط في الفهرس المحدد.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -195,7 +195,7 @@ public abstract void setName(String name, int index)
 ```
 
 
-يضبط اسم الخط عند الفهرس المحدد.
+يضبط اسم الخط في الفهرس المحدد.
 
 **Parameters:**
 | معامل | نوع | الوصف |

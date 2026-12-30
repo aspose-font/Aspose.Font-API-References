@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::get_Elements طريقة"
+title: "System::Drawing::Drawing2D::Matrix::get_Elements method"
 linktitle: "get_Elements"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Drawing2D::Matrix::get_Elements. تُرجع مصفوفة تحتوي على عناصر المصفوفة بالترتيب التالي: m11, m12, m21, m22, dx, dy في C++."
+description: "System::Drawing::Drawing2D::Matrix::get_Elements method. يُرجع مصفوفة تحتوي على عناصر المصفوفة بالترتيب التالي: m11، m12، m21، m22، dx، dy في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.drawing.drawing2d/matrix/get_elements/

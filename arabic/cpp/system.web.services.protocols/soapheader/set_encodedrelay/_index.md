@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Web::Services::Protocols::SoapHeader::set_EncodedRelay"
+title: "System::Web::Services::Protocols::SoapHeader::set_EncodedRelay method"
 linktitle: "set_EncodedRelay"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Web::Services::Protocols::SoapHeader::set_EncodedRelay. يحدد تمثيلًا نصيًا لقيمة السمة ''relay'' في C++."
+description: "System::Web::Services::Protocols::SoapHeader::set_EncodedRelay method. يحدد تمثيلًا نصيًا لقيمة السمة ''relay'' في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.web.services.protocols/soapheader/set_encodedrelay/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services.protocols/soapheader/set_encodedrelay/
 ## SoapHeader::set_EncodedRelay method
 
 
-يضبط تمثيلًا نصيًا لقيمة السمة 'relay'.
+يضبط تمثيلًا نصيًا لقيمة سمة 'relay'.
 
 ```cpp
 void System::Web::Services::Protocols::SoapHeader::set_EncodedRelay(String value)
@@ -19,12 +19,12 @@ void System::Web::Services::Protocols::SoapHeader::set_EncodedRelay(String value
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي يجب تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 ## ملاحظات
 
 
 
-القيم المحتملة: '0'، 'false'، '1' و 'true'.
+القيم الممكنة: '0', 'false', '1' و 'true'.
 
 ## انظر أيضًا
 

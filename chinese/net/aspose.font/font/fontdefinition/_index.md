@@ -14,7 +14,7 @@ url: /zh/net/aspose.font/font/fontdefinition/
 public abstract FontDefinition FontDefinition { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [FontDefinition](../../../aspose.font.sources/fontdefinition/)
 * class [Font](../)

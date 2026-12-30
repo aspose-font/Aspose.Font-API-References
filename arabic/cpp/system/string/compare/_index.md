@@ -1,16 +1,16 @@
 ---
 title: "طريقة System::String::Compare"
-linktitle: "Compare"
+linktitle: "قارن"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::String::Compare. المقارنة بأقل-مساوي-أكبر تقارن سلسلتين في C++."
+description: "طريقة System::String::Compare. مقارنة أقل-يساوي-أكبر لسلسلتين في C++."
 type: docs
-weight: 6200
+weight: 6300
 url: /ar/cpp/system/string/compare/
 ---
 ## String::Compare(const String\&, const String\&, bool, const SharedPtr\<System::Globalization::CultureInfo\>\&) method
 
 
-Less-equal-greater-يقارن سلسلتين.
+يقارن أقل-يساوي-أكبر بين سلسلتين.
 
 ```cpp
 static int System::String::Compare(const String &strA, const String &strB, bool ignoreCase, const SharedPtr<System::Globalization::CultureInfo> &ci)
@@ -26,11 +26,10 @@ static int System::String::Compare(const String &strA, const String &strB, bool 
 
 ### ReturnValue
 
-قيمة سالبة إذا كان الجزء الفرعي الأول أصغر من الثاني، صفر إذا كانا متطابقين، قيمة موجبة خلاف ذلك.
+قيمة سلبية إذا كان الجزء الفرعي الأول أصغر من الثاني، صفر إذا كانا متطابقين، قيمة إيجابية خلاف ذلك.
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [String](../)
@@ -39,7 +38,7 @@ static int System::String::Compare(const String &strA, const String &strB, bool 
 ## String::Compare(const String\&, const String\&, bool) method
 
 
-Less-equal-greater-يقارن سلسلتين.
+يقارن أقل-يساوي-أكبر بين سلسلتين.
 
 ```cpp
 static int System::String::Compare(const String &strA, const String &strB, bool ignoreCase=false)
@@ -54,18 +53,17 @@ static int System::String::Compare(const String &strA, const String &strB, bool 
 
 ### ReturnValue
 
-قيمة سالبة إذا كان الجزء الفرعي الأول أصغر من الثاني، صفر إذا كانا متطابقين، قيمة موجبة خلاف ذلك.
+قيمة سلبية إذا كان الجزء الفرعي الأول أصغر من الثاني، صفر إذا كانا متطابقين، قيمة إيجابية خلاف ذلك.
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Compare(const String\&, const String\&, System::StringComparison) method
 
 
-Less-equal-greater-يقارن سلسلتين.
+يقارن أقل-يساوي-أكبر بين سلسلتين.
 
 ```cpp
 static int System::String::Compare(const String &strA, const String &strB, System::StringComparison comparison_type)
@@ -76,15 +74,14 @@ static int System::String::Compare(const String &strA, const String &strB, Syste
 | --- | --- | --- |
 | strA | const String\& | السلسلة الأولى للمقارنة. |
 | strB | const String\& | السلسلة الثانية للمقارنة. |
-| comparison_type | System::StringComparison | وضع [Comparison](../../comparison/). |
+| comparison_type | System::StringComparison | [Comparison](../../comparison/) وضع. |
 
 ### ReturnValue
 
-قيمة سالبة إذا كان الجزء الفرعي الأول أصغر من الثاني، صفر إذا كانا متطابقين، قيمة موجبة خلاف ذلك.
+قيمة سلبية إذا كان الجزء الفرعي الأول أصغر من الثاني، صفر إذا كانا متطابقين، قيمة إيجابية خلاف ذلك.
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -92,7 +89,7 @@ static int System::String::Compare(const String &strA, const String &strB, Syste
 ## String::Compare(const String\&, int, const String\&, int, int, bool, const SharedPtr\<System::Globalization::CultureInfo\>\&) method
 
 
-Less-equal-greater-يقارن سلسلتين فرعيتين.
+يقارن أقل-يساوي-أكبر بين جزئين فرعيين.
 
 ```cpp
 static int System::String::Compare(const String &strA, int indexA, const String &strB, int indexB, int length, bool ignoreCase, const SharedPtr<System::Globalization::CultureInfo> &ci)
@@ -105,17 +102,16 @@ static int System::String::Compare(const String &strA, int indexA, const String 
 | indexA | int | بداية الجزء الفرعي الأول من السلسلة. |
 | strB | const String\& | السلسلة الثانية للمقارنة. |
 | indexB | int | بداية الجزء الفرعي الثاني من السلسلة. |
-| الطول | int | عدد الأحرف للمقارنة. |
+| الطول | int | عدد الأحرف التي سيتم مقارنتها. |
 | ignoreCase | bool | يحدد ما إذا كان المقارنة غير حساسة لحالة الأحرف. |
 | ci | const SharedPtr\<System::Globalization::CultureInfo\>\& | الثقافة المستخدمة للمقارنة. |
 
 ### ReturnValue
 
-قيمة سالبة إذا كان الجزء الفرعي الأول أصغر من الثاني، صفر إذا كانا متطابقين، قيمة موجبة خلاف ذلك.
+قيمة سلبية إذا كان الجزء الفرعي الأول أصغر من الثاني، صفر إذا كانا متطابقين، قيمة إيجابية خلاف ذلك.
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [String](../)
@@ -124,7 +120,7 @@ static int System::String::Compare(const String &strA, int indexA, const String 
 ## String::Compare(const String\&, int, const String\&, int, int, bool) method
 
 
-Less-equal-greater-يقارن سلسلتين فرعيتين.
+يقارن أقل-يساوي-أكبر بين جزئين فرعيين.
 
 ```cpp
 static int System::String::Compare(const String &strA, int indexA, const String &strB, int indexB, int length, bool ignoreCase=false)
@@ -137,23 +133,22 @@ static int System::String::Compare(const String &strA, int indexA, const String 
 | indexA | int | بداية الجزء الفرعي الأول من السلسلة. |
 | strB | const String\& | السلسلة الثانية للمقارنة. |
 | indexB | int | بداية الجزء الفرعي الثاني من السلسلة. |
-| الطول | int | عدد الأحرف للمقارنة. |
+| الطول | int | عدد الأحرف التي سيتم مقارنتها. |
 | ignoreCase | bool | يحدد ما إذا كان المقارنة غير حساسة لحالة الأحرف. |
 
 ### ReturnValue
 
-قيمة سالبة إذا كان الجزء الفرعي الأول أصغر من الثاني، صفر إذا كانا متطابقين، قيمة موجبة خلاف ذلك.
+قيمة سلبية إذا كان الجزء الفرعي الأول أصغر من الثاني، صفر إذا كانا متطابقين، قيمة إيجابية خلاف ذلك.
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Compare(const String\&, int, const String\&, int, int, System::StringComparison) method
 
 
-Less-equal-greater-يقارن سلسلتين.
+يقارن أقل-يساوي-أكبر بين سلسلتين.
 
 ```cpp
 static int System::String::Compare(const String &strA, int indexA, const String &strB, int indexB, int length, System::StringComparison comparison_type)
@@ -166,16 +161,15 @@ static int System::String::Compare(const String &strA, int indexA, const String 
 | indexA | int | بداية الجزء الفرعي الأول من السلسلة. |
 | strB | const String\& | السلسلة الثانية للمقارنة. |
 | indexB | int | بداية الجزء الفرعي الثاني من السلسلة. |
-| الطول | int | عدد الأحرف للمقارنة. |
-| comparison_type | System::StringComparison | وضع [Comparison](../../comparison/). |
+| الطول | int | عدد الأحرف التي سيتم مقارنتها. |
+| comparison_type | System::StringComparison | [Comparison](../../comparison/) وضع. |
 
 ### ReturnValue
 
-قيمة سالبة إذا كان الجزء الفرعي الأول أصغر من الثاني، صفر إذا كانا متطابقين، قيمة موجبة خلاف ذلك.
+قيمة سلبية إذا كان الجزء الفرعي الأول أصغر من الثاني، صفر إذا كانا متطابقين، قيمة إيجابية خلاف ذلك.
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)

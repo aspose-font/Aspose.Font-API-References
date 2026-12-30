@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml.xpath/xpathnavigator/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::XPath::XPathNavigator::Ptr =  SharedPtr<XPathNavigator>
+using System::Xml::XPath::XPathNavigator::Ptr = SharedPtr<XPathNavigator>
 ```
 
 ## См. также

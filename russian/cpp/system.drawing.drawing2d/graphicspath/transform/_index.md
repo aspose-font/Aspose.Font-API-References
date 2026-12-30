@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/graphicspath/transform/
 ## GraphicsPath::Transform(const MatrixPtr\&) method
 
 
-Преобразует путь, представленный текущим объектом, применяя к нему указанную матрицу преобразования.
+Преобразует путь, представляемый текущим объектом, применяя к нему указанную матрицу преобразования.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::Transform(const MatrixPtr &matrix)
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::GraphicsPath::Transform(const MatrixPtr &matrix
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| matrix | const MatrixPtr\& | Матрица преобразования, задающая трансформацию |
+| матрица | const MatrixPtr\& | Матрица преобразования, задающая трансформацию |
 
 ## См. также
 

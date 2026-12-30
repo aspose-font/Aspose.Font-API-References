@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::Metafile::GetMetafileHeader метод"
 linktitle: "GetMetafileHeader"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::Metafile::GetMetafileHeader метод. Возвращает заголовок, связанный с текущим объектом в C++."
+description: "System::Drawing::Imaging::Metafile::GetMetafileHeader метод. Возвращает заголовок, связанный с текущим объектом, в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.drawing.imaging/metafile/getmetafileheader/

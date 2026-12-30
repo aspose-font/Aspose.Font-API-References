@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::CollectionBase::ListImpl::Remove-Methode"
+title: "System::Collections::CollectionBase::ListImpl::Remove method"
 linktitle: "Entfernen"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::CollectionBase::ListImpl::Remove-Methode. Entfernt das erste Vorkommen eines bestimmten Elements aus der Sammlung in C++."
+description: "System::Collections::CollectionBase::ListImpl::Remove method. Entfernt das erste Vorkommen eines bestimmten Elements aus der Sammlung in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.collections/collectionbase/listimpl/remove/

@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Type1::Type1MetricFont::get_NumGlyphs méthode"
-linktitle: "obtenir_NbGlyphes"
+linktitle: "get_NumGlyphs"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Type1::Type1MetricFont::get_NumGlyphs méthode. Obtient le nombre de glyphes dans la police en C++."
+description: "Aspose::Font::Type1::Type1MetricFont::get_NumGlyphs méthode. Obtient le nombre de glyphes dans le Font en C++."
 type: docs
 weight: 500
 url: /fr/cpp/aspose.font.type1/type1metricfont/get_numglyphs/

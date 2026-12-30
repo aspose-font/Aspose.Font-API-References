@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfCMapFormats::TtfCMapFormat12Table class"
+title: "فئة Aspose::Font::TtfCMapFormats::TtfCMapFormat12Table"
 linktitle: "TtfCMapFormat12Table"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfCMapFormats::TtfCMapFormat12Table class. تمثّل جدول فرعي Format8 CMap من ملف الخط TTF في C++."
+description: "فئة Aspose::Font::TtfCMapFormats::TtfCMapFormat12Table. تمثل جدول فرعي Format8 CMap لملف الخط TTF في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font.ttfcmapformats/ttfcmapformat12table/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttfcmapformats/ttfcmapformat12table/
 ## TtfCMapFormat12Table class
 
 
-تمثّل جدول فرعي Format8 CMap من ملف [Font](../../aspose.font/font/) TTF.
+تمثل جدولًا فرعيًا Format8 CMap لملف الخط TTF [Font](../../aspose.font/font/).
 
 ```cpp
 class TtfCMapFormat12Table : public Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable

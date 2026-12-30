@@ -1,10 +1,10 @@
 ---
-title: "System::Tuple class"
+title: "Класс System::Tuple"
 linktitle: "Tuple"
 second_title: "Aspose.Font для C++"
-description: "System::Tuple class. Класс, представляющий структуру данных кортежа. Максимальное количество элементов — 8 в C++."
+description: "Класс System::Tuple. Класс, представляющий структуру кортежа. Максимальное количество элементов — 8 в C++."
 type: docs
-weight: 6400
+weight: 7300
 url: /ru/cpp/system/tuple/
 ---
 ## Tuple class

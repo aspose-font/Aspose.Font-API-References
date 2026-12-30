@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Queue::Contains metodo"
+title: "System::Collections::Generic::Queue::Contains method"
 linktitle: "Contains"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::Queue::Contains metodo. Verifica se la coda contiene un elemento specifico usando l'operatore == per confrontare gli elementi in C++."
+description: "System::Collections::Generic::Queue::Contains method. Verifica se la coda contiene un elemento specifico usando l'operatore == per confrontare gli elementi in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.collections.generic/queue/contains/

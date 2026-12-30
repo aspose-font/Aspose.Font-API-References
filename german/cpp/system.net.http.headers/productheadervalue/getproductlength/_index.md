@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ProductHeaderValue::GetProductLength Methode"
 linktitle: "GetProductLength"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::ProductHeaderValue::GetProductLength Methode. Konvertiert einen übergebenen String ab dem angegebenen Index in eine Instanz der ProductHeaderValue‑Klasse in C++."
+description: "System::Net::Http::Headers::ProductHeaderValue::GetProductLength Methode. Konvertiert einen übergebenen String ab dem angegebenen Index in eine Instanz der ProductHeaderValue Klasse in C++."
 type: docs
 weight: 700
 url: /de/cpp/system.net.http.headers/productheadervalue/getproductlength/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/productheadervalue/getproductlength/
 ## ProductHeaderValue::GetProductLength method
 
 
-Konvertiert einen übergebenen String ab dem angegebenen Index in eine Instanz der [ProductHeaderValue](../)-Klasse.
+Konvertiert einen übergebenen String ab dem angegebenen Index in eine Instanz der [ProductHeaderValue](../) Klasse.
 
 ```cpp
 static int32_t System::Net::Http::Headers::ProductHeaderValue::GetProductLength(String input, int32_t startIndex, System::SharedPtr<ProductHeaderValue> &parsedValue)
@@ -31,7 +31,6 @@ Gibt die Länge eines geparsten Teilstrings zurück, andernfalls 0.
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ProductHeaderValue](../)
 * Class [ProductHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

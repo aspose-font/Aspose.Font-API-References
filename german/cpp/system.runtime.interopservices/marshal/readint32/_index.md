@@ -2,15 +2,15 @@
 title: "System::Runtime::InteropServices::Marshal::ReadInt32-Methode"
 linktitle: "ReadInt32"
 second_title: "Aspose.Font für C++"
-description: "System::Runtime::InteropServices::Marshal::ReadInt32 Methode. Liest einen int aus dem Speicher in C++."
+description: "System::Runtime::InteropServices::Marshal::ReadInt32-Methode. Liest int aus dem Speicher in C++."
 type: docs
-weight: 1100
+weight: 1200
 url: /de/cpp/system.runtime.interopservices/marshal/readint32/
 ---
 ## Marshal::ReadInt32 method
 
 
-Liest ein Int aus dem Speicher.
+Liest int aus Speicher.
 
 ```cpp
 static int32_t System::Runtime::InteropServices::Marshal::ReadInt32(IntPtr ptr, int offset=0)
@@ -19,8 +19,8 @@ static int32_t System::Runtime::InteropServices::Marshal::ReadInt32(IntPtr ptr, 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| ptr | IntPtr | Speicherpuffer. |
-| Offset | int | Versatz zum Speicherpuffer. |
+| ptr | IntPtr | [Memory](../../../system/memory/) Puffer. |
+| Versatz | int | Versatz zum Speicherpuffer. |
 
 ### ReturnValue
 

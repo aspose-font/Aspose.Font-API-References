@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpContentHeaders::get_ContentLength Methode"
 linktitle: "get_ContentLength"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpContentHeaders::get_ContentLength Methode. Erhält einen Wert des ''Content-Length''-Headers in C++."
+description: "System::Net::Http::Headers::HttpContentHeaders::get_ContentLength Methode. Ermittelt einen Wert des ''Content-Length''-Headers in C++."
 type: docs
 weight: 600
 url: /de/cpp/system.net.http.headers/httpcontentheaders/get_contentlength/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/httpcontentheaders/get_contentlength/
 ## HttpContentHeaders::get_ContentLength method
 
 
-Ruft einen Wert des 'Content-Length'-Headers ab.
+Liest den Wert des 'Content-Length'-Headers.
 
 ```cpp
 Nullable<int64_t> System::Net::Http::Headers::HttpContentHeaders::get_ContentLength()

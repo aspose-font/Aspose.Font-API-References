@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/namevalueheadervalue/getvaluelength/
 ## NameValueHeaderValue::GetValueLength method
 
 
-Gibt die Länge eines Werts ab dem angegebenen Index zurück.
+Gibt die Länge eines Wertes ab dem angegebenen Index zurück.
 
 ```cpp
 static int32_t System::Net::Http::Headers::NameValueHeaderValue::GetValueLength(String input, int32_t startIndex)

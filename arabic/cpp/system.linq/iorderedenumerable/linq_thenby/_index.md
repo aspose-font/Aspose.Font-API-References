@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Linq::IOrderedEnumerable::LINQ_ThenBy"
+title: "System::Linq::IOrderedEnumerable::LINQ_ThenBy method"
 linktitle: "LINQ_ThenBy"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة LINQ_ThenBy من الفئة System::Linq::IOrderedEnumerable في C++."
@@ -19,7 +19,6 @@ template<typename Key> SharedPtr<IOrderedEnumerable<Source>> System::Linq::IOrde
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IOrderedEnumerable](../)
 * Class [Func](../../../system/func/)
 * Class [IOrderedEnumerable](../)
 * Namespace [System::Linq](../../)
@@ -36,7 +35,7 @@ template<typename Key> SharedPtr<IOrderedEnumerable<T>> System::Linq::IOrderedEn
 
 | معامل | الوصف |
 | --- | --- |
-| المفتاح | نوع المفتاح الذي تُعيده الدالة keySelector. |
+| Key | نوع المفتاح الذي تُعيده الدالة keySelector. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
@@ -49,7 +48,6 @@ template<typename Key> SharedPtr<IOrderedEnumerable<T>> System::Linq::IOrderedEn
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IOrderedEnumerable](../)
 * Class [Func](../../../system/func/)
 * Class [IOrderedEnumerable](../)
 * Namespace [System::Linq](../../)

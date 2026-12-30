@@ -2,7 +2,7 @@
 title: "System::ObjectExt::BoxEnum Methode"
 linktitle: "BoxEnum"
 second_title: "Aspose.Font für C++"
-description: "System::ObjectExt::BoxEnum Methode. Verpackt Enum‑Typen, damit sie als Object in C++ weitergegeben werden können."
+description: "System::ObjectExt::BoxEnum-Methode. Verpackt Aufzählungstypen, damit sie als Object in C++ propagiert werden."
 type: docs
 weight: 300
 url: /de/cpp/system/objectext/boxenum/
@@ -10,7 +10,7 @@ url: /de/cpp/system/objectext/boxenum/
 ## ObjectExt::BoxEnum method
 
 
-Verpackt Enum‑Typen, damit sie als [Object](../../object/) weitergegeben werden.
+Verpackt Aufzählungstypen, damit sie als [Object](../../object/) propagiert werden.
 
 ```cpp
 template<typename T> static SmartPtr<System::BoxedValueBase> System::ObjectExt::BoxEnum(T enumValue)
@@ -27,7 +27,7 @@ template<typename T> static SmartPtr<System::BoxedValueBase> System::ObjectExt::
 
 ### ReturnValue
 
-Gepackter Enum-Wert.
+Verpackter Aufzählungswert.
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Remove طريقة"
-linktitle: "Remove"
+title: "طريقة System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Remove"
+linktitle: "إزالة"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Remove طريقة. يحذف العنصر من المجموعة في C++."
+description: "طريقة System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Remove. تحذف العنصر من المجموعة في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.net.http.headers/string_/remove/

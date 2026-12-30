@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Xml::XmlNodeReader::XmlNodeReader"
+title: "System::Xml::XmlNodeReader::XmlNodeReader costruttore"
 linktitle: "XmlNodeReader"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Xml::XmlNodeReader::XmlNodeReader. Crea un'istanza della classe XmlNodeReader utilizzando lo XmlNode specificato in C++."
+description: "System::Xml::XmlNodeReader::XmlNodeReader costruttore. Crea un'istanza della classe XmlNodeReader utilizzando lo XmlNode specificato in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.xml/xmlnodereader/xmlnodereader/

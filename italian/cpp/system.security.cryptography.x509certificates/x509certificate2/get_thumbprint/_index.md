@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography.x509certificates/x509certificate2/get_
 ## X509Certificate2::get_Thumbprint method
 
 
-Ottiene l'impronta digitale del certificato.
+Restituisce l'impronta digitale del certificato.
 
 ```cpp
 String System::Security::Cryptography::X509Certificates::X509Certificate2::get_Thumbprint() const

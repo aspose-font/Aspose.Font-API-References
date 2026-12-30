@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Diagnostics::TraceListener::Write"
-linktitle: "Write"
+title: "System::Diagnostics::TraceListener::Write metodo"
+linktitle: "Scrivi"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Diagnostics::TraceListener::Write. Informazioni RTTI in C++."
+description: "System::Diagnostics::TraceListener::Write metodo. Informazioni RTTI in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.diagnostics/tracelistener/write/
@@ -19,7 +19,7 @@ virtual void System::Diagnostics::TraceListener::Write(System::String message)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| message | System::String | Messaggio da scrivere. |
+| messaggio | System::String | Messaggio da scrivere. |
 ## Osservazioni
 
 

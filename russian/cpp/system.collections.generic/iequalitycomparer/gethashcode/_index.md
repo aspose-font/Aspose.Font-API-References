@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/iequalitycomparer/gethashcode/
 ## IEqualityComparer::GetHashCode method
 
 
-Получает хеш-код для некоторого объекта.
+Получает хеш‑код для некоторого объекта.
 
 ```cpp
 virtual int System::Collections::Generic::IEqualityComparer<T>::GetHashCode(T obj) const =0

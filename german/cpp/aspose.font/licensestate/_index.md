@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::LicenseState Aufzählung"
+title: "Aspose::Font::LicenseState Enum"
 linktitle: "LicenseState"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::LicenseState Aufzählung. Stellt mögliche Lizenzzustände in C++ dar."
+description: "Aspose::Font::LicenseState Enum. Stellt mögliche Lizenzzustände in C++ dar."
 type: docs
 weight: 3500
 url: /de/cpp/aspose.font/licensestate/

@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::IEnumerable::end method"
-linktitle: "fin"
+linktitle: "end"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Generic::IEnumerable::end method. Obtient un itérateur pointant juste après le dernier élément (le cas échéant) de la collection. Cet itérateur ne peut pas être utilisé pour modifier un objet référencé parce que GetEnumerator() renvoie un objet copie de T en C++."
 type: docs
@@ -30,7 +30,7 @@ Un itérateur pointant juste après le dernier élément (le cas échéant) de l
 ## IEnumerable::end() const method
 
 
-Obtient un itérateur pointant juste après le dernier élément (s'il existe) de l'instance const-qualified de la collection.
+Obtient un itérateur pointant juste après le dernier élément (le cas échéant) de l'instance qualifiée const de la collection.
 
 ```cpp
 const_iterator System::Collections::Generic::IEnumerable<T>::end() const
@@ -39,7 +39,7 @@ const_iterator System::Collections::Generic::IEnumerable<T>::end() const
 
 ### ReturnValue
 
-Un itérateur pointant juste après le dernier élément (le cas échéant) de l'instance de la collection qualifiée const
+Un itérateur pointant juste après le dernier élément (le cas échéant) de l'instance const-qualified de la collection
 
 ## Voir aussi
 

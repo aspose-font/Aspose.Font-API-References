@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexType::get_ContentModel-Methode"
+title: "System::Xml::Schema::XmlSchemaComplexType::get_ContentModel Methode"
 linktitle: "get_ContentModel"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaComplexType::get_ContentModel-Methode. Gibt das nach der Kompilierung ermittelte XmlSchemaContentModel dieses komplexen Typs in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaComplexType::get_ContentModel Methode. Gibt das nach der Kompilierung erstellte XmlSchemaContentModel dieses komplexen Typs in C++ zurück."
 type: docs
 weight: 800
 url: /de/cpp/system.xml.schema/xmlschemacomplextype/get_contentmodel/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemacomplextype/get_contentmodel/
 ## XmlSchemaComplexType::get_ContentModel method
 
 
-Gibt das nach der Kompilierung ermittelte [XmlSchemaContentModel](../../xmlschemacontentmodel/) dieses komplexen Typs zurück.
+Gibt das nach der Kompilierung erstellte [XmlSchemaContentModel](../../xmlschemacontentmodel/) dieses komplexen Typs zurück.
 
 ```cpp
 SharedPtr<XmlSchemaContentModel> System::Xml::Schema::XmlSchemaComplexType::get_ContentModel()

@@ -1,8 +1,8 @@
 ---
 title: "System::TypeInfo::AddAttribute yöntemi"
 linktitle: "AddAttribute"
-second_title: "Aspose.Font için C++"
-description: "System::TypeInfo::AddAttribute yöntemi. Belirtilen özniteliği C++'ta tipin öznitelikleri listesine ekler."
+second_title: "Aspose.Font C++ için"
+description: "System::TypeInfo::AddAttribute yöntemi. Belirtilen özniteliği tipin öznitelik listesine ekler C++'ta."
 type: docs
 weight: 500
 url: /tr/cpp/system/typeinfo/addattribute/
@@ -19,11 +19,10 @@ void System::TypeInfo::AddAttribute(const ObjectPtr &attribute)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| attribute | const ObjectPtr\& | Eklenecek bir özniteliği temsil eden nesneye sabit bir referans |
+| öznitelik | const ObjectPtr\& | Eklenecek bir özniteliği temsil eden nesneye sabit bir referans |
 
 ## Ayrıca Bakınız
 
-* Class [SmartPtr](../../smartptr/)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "تعداد System::Security::Cryptography::PaddingMode"
+title: "System::Security::Cryptography::PaddingMode تعداد"
 linktitle: "PaddingMode"
 second_title: "Aspose.Font لـ C++"
-description: "تعداد System::Security::Cryptography::PaddingMode. يحدد كيفية معالجة الرسائل التي تكون أقصر من الكتلة المطلوبة لعملية التشفير في C++."
+description: "System::Security::Cryptography::PaddingMode تعداد. يحدد كيفية معالجة الرسائل التي تكون أقصر من الكتلة المطلوبة لعملية التشفير في C++."
 type: docs
 weight: 5900
 url: /ar/cpp/system.security.cryptography/paddingmode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/paddingmode/
 ## PaddingMode enum
 
 
-يحدد كيفية معالجة الرسائل التي تكون أقصر من الكتلة المطلوبة بواسطة عملية التشفير.
+يحدد كيفية معالجة الرسائل التي تكون أقصر من الكتلة المطلوبة لعملية التشفير.
 
 ```cpp
 enum class PaddingMode
@@ -20,11 +20,11 @@ enum class PaddingMode
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| None | 1 | بدون حشو. |
+| بدون | 1 | بدون حشو. |
 | PKCS7 | 2 | استخدم سلسلة حشو PKCS #7. |
-| الأصفار | 3 | استخدم بايتات صفرية. |
-| ANSIX923 | 4 | استخدم سلسلة الحشو ANSIX923. |
-| ISO10126 | 5 | استخدم سلسلة الحشو ISO10126. |
+| Zeros | 3 | استخدم بايتات صفرية. |
+| ANSIX923 | 4 | استخدم سلسلة حشو ANSIX923. |
+| ISO10126 | 5 | استخدم سلسلة حشو ISO10126. |
 
 ## انظر أيضًا
 

@@ -1,16 +1,16 @@
 ---
-title: "System::Net::IPEndPoint classe"
+title: "Classe System::Net::IPEndPoint"
 linktitle: "IPEndPoint"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::IPEndPoint classe. Représente un point de terminaison réseau qui contient une adresse IP et un port. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
+description: "Classe System::Net::IPEndPoint. Représente un point de terminaison réseau contenant une adresse IP et un port. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour la transmettre aux fonctions en tant qu'argument en C++."
 type: docs
-weight: 2500
+weight: 2600
 url: /fr/cpp/system.net/ipendpoint/
 ---
 ## IPEndPoint class
 
 
-Représente un point de terminaison réseau qui contient une adresse IP et un port. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Représente un point de terminaison réseau contenant une adresse IP et un port. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans le pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour la transmettre aux fonctions en tant qu'argument.
 
 ```cpp
 class IPEndPoint : public System::Net::EndPoint
@@ -25,7 +25,7 @@ class IPEndPoint : public System::Net::EndPoint
 | [get_Address](./get_address/)() | Obtient l'adresse du point de terminaison. |
 | [get_AddressFamily](./get_addressfamily/)() override | Informations RTTI. |
 | [get_Port](./get_port/)() | Obtient le numéro de port. |
-| [GetHashCode](./gethashcode/)() const override | Analogue de la méthode C# [Object.GetHashCode()](../../system/object/gethashcode/) . Permet le hachage d'objets personnalisés. |
+| [GetHashCode](./gethashcode/)() const override | Analogue de la méthode C# [Object.GetHashCode()](../../system/object/gethashcode/). Permet le hachage d'objets personnalisés. |
 | [GetImpl](./getimpl/)() const override | Renvoie un pointeur vers l'implémentation. |
 | [IPEndPoint](./ipendpoint/)(int64_t, int32_t) | Construit une nouvelle instance. |
 | [IPEndPoint](./ipendpoint/)(System::SharedPtr\<IPAddress\>, int32_t) | Construit une nouvelle instance. |
@@ -36,9 +36,9 @@ class IPEndPoint : public System::Net::EndPoint
 
 | Champ | Description |
 | --- | --- |
-| static [Any](./any/) | Le point de terminaison pour n'importe quelle adresse IPv4 et n'importe quel port. |
-| static [AnyPort](./anyport/) | Une valeur qui indique si n'importe quel port peut être utilisé. |
-| static [IPv6Any](./ipv6any/) | Le point de terminaison pour n'importe quelle adresse IPv6 et n'importe quel port. |
+| static [Any](./any/) | Le point de terminaison pour toute adresse IPv4 et tout port. |
+| static [AnyPort](./anyport/) | Une valeur indiquant si n'importe quel port peut être utilisé. |
+| static [IPv6Any](./ipv6any/) | Le point de terminaison pour toute adresse IPv6 et tout port. |
 | static [MaxPort](./maxport/) | Le numéro de port maximal. |
 | static [MinPort](./minport/) | Informations RTTI. |
 ## Voir aussi

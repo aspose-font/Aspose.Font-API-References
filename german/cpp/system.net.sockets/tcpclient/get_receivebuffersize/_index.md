@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpClient::get_ReceiveBufferSize Methode"
+title: "System::Net::Sockets::TcpClient::get_ReceiveBufferSize method"
 linktitle: "get_ReceiveBufferSize"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::TcpClient::get_ReceiveBufferSize Methode. Gibt die Größe des Puffers zurück, der zum Empfangen von Daten in C++ verwendet wird."
+description: "System::Net::Sockets::TcpClient::get_ReceiveBufferSize method. Gibt die Größe des Puffers zurück, der zum Empfangen von Daten in C++ verwendet wird."
 type: docs
 weight: 1300
 url: /de/cpp/system.net.sockets/tcpclient/get_receivebuffersize/

@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Web::HttpResponse::End"
-linktitle: "End"
+linktitle: "نهاية"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Web::HttpResponse::End. غير مُنفذة في C++."
+description: "طريقة System::Web::HttpResponse::End. غير مُنفّذة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.web/httpresponse/end/

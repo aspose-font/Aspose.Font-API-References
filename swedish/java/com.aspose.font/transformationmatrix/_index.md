@@ -1,9 +1,9 @@
 ---
-title: "Transformationsmatris"
+title: "TransformationMatrix"
 second_title: "Aspose.Font för Java API-referens"
 description: "Representerar 3x3-matris  A   B   0   C   D   0   TX  TY  1 ."
 type: docs
-weight: 78
+weight: 86
 url: /sv/java/com.aspose.font/transformationmatrix/
 ---
 **Inheritance:**
@@ -25,13 +25,13 @@ Representerar 3x3-matris | A B 0 | | C D 0 | | TX TY 1 |. Transformerar koordina
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [get(int index)](#get-int-) | Tillhandahåller åtkomst till underliggande array. |
-| [getA()](#getA--) | Hämtar värdet A i transformationsmatrisen. |
-| [getB()](#getB--) | Hämtar värdet B i transformationsmatrisen. |
-| [getC()](#getC--) | Hämtar värdet C i transformationsmatrisen. |
+| [getA()](#getA--) | Hämtar A-transformationmatrisvärde. |
+| [getB()](#getB--) | Hämtar B-transformationmatrisvärde. |
+| [getC()](#getC--) | Hämtar C-transformationmatrisvärde. |
 | [getClass()](#getClass--) |  |
-| [getD()](#getD--) | Hämtar värdet D i transformationsmatrisen. |
-| [getTX()](#getTX--) | Hämtar värdet TX i transformationsmatrisen. |
-| [getTY()](#getTY--) | Hämtar värdet TY i transformationsmatrisen. |
+| [getD()](#getD--) | Hämtar D-transformationmatrisvärde. |
+| [getTX()](#getTX--) | Hämtar TX-transformationmatrisvärde. |
+| [getTY()](#getTY--) | Hämtar TY-transformationmatrisvärde. |
 | [hashCode()](#hashCode--) |  |
 | [multiply(TransformationMatrix matrix)](#multiply-com.aspose.font.TransformationMatrix-) | Multiplicerar med en annan transformationsmatris. |
 | [notify()](#notify--) |  |
@@ -108,7 +108,7 @@ public double getA()
 ```
 
 
-Hämtar värdet A i transformationsmatrisen.
+Hämtar A-transformationmatrisvärde.
 
 **Returns:**
 double - Ett transformationsmatrisvärde.
@@ -118,7 +118,7 @@ public double getB()
 ```
 
 
-Hämtar värdet B i transformationsmatrisen.
+Hämtar B-transformationmatrisvärde.
 
 **Returns:**
 double - B transformationsmatrisvärde.
@@ -128,7 +128,7 @@ public double getC()
 ```
 
 
-Hämtar värdet C i transformationsmatrisen.
+Hämtar C-transformationmatrisvärde.
 
 **Returns:**
 double - C transformationsmatrisvärde.
@@ -148,7 +148,7 @@ public double getD()
 ```
 
 
-Hämtar värdet D i transformationsmatrisen.
+Hämtar D-transformationmatrisvärde.
 
 **Returns:**
 double - D transformationsmatrisvärde.
@@ -158,7 +158,7 @@ public double getTX()
 ```
 
 
-Hämtar värdet TX i transformationsmatrisen.
+Hämtar TX-transformationmatrisvärde.
 
 **Returns:**
 double - TX transformationsmatrisvärde.
@@ -168,7 +168,7 @@ public double getTY()
 ```
 
 
-Hämtar värdet TY i transformationsmatrisen.
+Hämtar TY-transformationmatrisvärde.
 
 **Returns:**
 double - TY transformationsmatrisvärde.

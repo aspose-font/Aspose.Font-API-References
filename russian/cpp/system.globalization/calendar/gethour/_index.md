@@ -23,7 +23,7 @@ virtual int System::Globalization::Calendar::GetHour(DateTime time) const
 
 ### ReturnValue
 
-Часы в указанной точке времени прошли.
+Часы в переданном моменте времени.
 
 ## См. также
 

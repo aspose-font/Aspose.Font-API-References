@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::Delete méthode"
+title: "Méthode System::IO::DirectoryInfo::Delete"
 linktitle: "Supprimer"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::DirectoryInfo::Delete méthode. Supprime le répertoire référencé par le chemin représenté par l'objet actuel si le répertoire est vide en C++."
+description: "Méthode System::IO::DirectoryInfo::Delete. Supprime le répertoire référencé par le chemin représenté par l'objet actuel si le répertoire est vide en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.io/directoryinfo/delete/

@@ -1,10 +1,10 @@
 ---
 title: "System::Collections::Generic::IList::Insert метод"
-linktitle: "Вставить"
+linktitle: "Insert"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::IList::Insert метод. Вставляет элемент в указанную позицию, сдвигая остальные элементы в C++."
+description: "System::Collections::Generic::IList::Insert метод. Вставляет элемент в указанную позицию, сдвигая другие элементы в C++."
 type: docs
-weight: 500
+weight: 600
 url: /ru/cpp/system.collections.generic/ilist/insert/
 ---
 ## IList::Insert method
@@ -19,8 +19,8 @@ virtual void System::Collections::Generic::IList<T>::Insert(int index, const T &
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Индекс, в который вставляются элементы. |
-| элемент | const T\& | Элемент для вставки в указанный индекс. |
+| index | int | [Index](../../../system/index/) для вставки элементов. |
+| item | const T\& | Элемент для вставки в указанный индекс. |
 
 ## См. также
 

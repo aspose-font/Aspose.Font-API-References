@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlParserContext::get_NameTable méthode"
+title: "Méthode System::Xml::XmlParserContext::get_NameTable"
 linktitle: "get_NameTable"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlParserContext::get_NameTable méthode. Retourne le XmlNameTable utilisé pour atomiser les chaînes. Pour plus d'informations sur les chaînes atomisées, voir XmlNameTable en C++."
+description: "Méthode System::Xml::XmlParserContext::get_NameTable. Retourne le XmlNameTable utilisé pour atomiser les chaînes. Pour plus d'informations sur les chaînes atomisées, voir XmlNameTable en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.xml/xmlparsercontext/get_nametable/

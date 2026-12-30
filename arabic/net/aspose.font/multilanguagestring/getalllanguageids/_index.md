@@ -8,7 +8,7 @@ url: /ar/net/aspose.font/multilanguagestring/getalllanguageids/
 ---
 ## MultiLanguageString.GetAllLanguageIds method
 
-يحصل على معرفات اللغات لجميع السلاسل أو مصفوفة فارغة إذا لم توجد سلاسل.
+يحصل على معرفات اللغة لجميع السلاسل أو مصفوفة فارغة إذا لم تكن هناك سلاسل.
 
 ```csharp
 public int[] GetAllLanguageIds()
@@ -18,7 +18,7 @@ public int[] GetAllLanguageIds()
 
 مصفوفة بمعرفات اللغات أو مصفوفة فارغة إذا لم توجد سلاسل
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [MultiLanguageString](../)
 * namespace [Aspose.Font](../../../aspose.font/)

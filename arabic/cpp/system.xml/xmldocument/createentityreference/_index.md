@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlDocument::CreateEntityReference"
 linktitle: "CreateEntityReference"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlDocument::CreateEntityReference. تنشئ XmlEntityReference بالاسم المحدد في C++."
+description: "طريقة System::Xml::XmlDocument::CreateEntityReference. تُنشئ XmlEntityReference بالاسم المحدد في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.xml/xmldocument/createentityreference/
@@ -23,7 +23,7 @@ virtual SharedPtr<XmlEntityReference> System::Xml::XmlDocument::CreateEntityRefe
 
 ### ReturnValue
 
-الـ [XmlEntityReference](../../xmlentityreference/) الجديد.
+مرجع [XmlEntityReference](../../xmlentityreference/) الجديد.
 
 ## انظر أيضًا
 

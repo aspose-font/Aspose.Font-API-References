@@ -19,7 +19,7 @@ void System::Drawing::Text::PrivateFontCollection::AddFont(const System::ArrayPt
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| البيانات | const System::ArrayPtr\<uint8_t\>\& | مصفوفة بايت تحتوي على بيانات الخط |
+| بيانات | const System::ArrayPtr\<uint8_t\>\& | مصفوفة بايت تحتوي على بيانات الخط |
 | len | int | حجم المخزن المؤقت **data** بالبايت |
 
 ## انظر أيضًا

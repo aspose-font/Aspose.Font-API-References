@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/datetimeformatinfo/getinstance/
 ## DateTimeFormatInfo::GetInstance method
 
 
-Restituisce il formattatore associato al provider di formattazione.
+Ottiene il formattatore associato al provider di formato.
 
 ```cpp
 static DateTimeFormatInfoPtr System::Globalization::DateTimeFormatInfo::GetInstance(const IFormatProviderPtr &provider)
@@ -19,7 +19,7 @@ static DateTimeFormatInfoPtr System::Globalization::DateTimeFormatInfo::GetInsta
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| provider | const IFormatProviderPtr\& | Provider per cui ottenere il formato. |
+| provider | const IFormatProviderPtr\& | Provider per ottenere il formato. |
 
 ### ReturnValue
 

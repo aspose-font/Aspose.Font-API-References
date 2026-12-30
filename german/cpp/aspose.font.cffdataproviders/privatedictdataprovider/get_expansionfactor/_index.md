@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_expansionf
 ## PrivateDictDataProvider::get_ExpansionFactor method
 
 
-Liest/Schreibt ExpansionFactor.
+Liest/Setzt ExpansionFactor.
 
 ```cpp
 double Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_ExpansionFactor()

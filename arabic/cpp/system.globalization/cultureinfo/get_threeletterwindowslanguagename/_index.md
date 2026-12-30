@@ -2,7 +2,7 @@
 title: "System::Globalization::CultureInfo::get_ThreeLetterWindowsLanguageName طريقة"
 linktitle: "get_ThreeLetterWindowsLanguageName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::CultureInfo::get_ThreeLetterWindowsLanguageName طريقة. يحصل على رمز اللغة المكوّن من ثلاثة أحرف كما هو معرف في واجهة برمجة تطبيقات Windows في C++."
+description: "System::Globalization::CultureInfo::get_ThreeLetterWindowsLanguageName طريقة. يحصل على رمز اللغة المكوّن من ثلاثة أحرف كما هو معرف في Windows API بلغة C++."
 type: docs
 weight: 2300
 url: /ar/cpp/system.globalization/cultureinfo/get_threeletterwindowslanguagename/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/cultureinfo/get_threeletterwindowslanguagename
 ## CultureInfo::get_ThreeLetterWindowsLanguageName method
 
 
-يحصل على رمز اللغة المكوّن من ثلاثة أحرف كما هو معرف في واجهة برمجة تطبيقات [Windows](../../../system.windows/) API.
+يحصل على رمز اللغة المكوّن من ثلاثة أحرف كما هو معرف في [Windows](../../../system.windows/) API.
 
 ```cpp
 virtual String System::Globalization::CultureInfo::get_ThreeLetterWindowsLanguageName() const

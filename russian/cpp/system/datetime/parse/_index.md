@@ -1,8 +1,8 @@
 ---
-title: "Метод System::DateTime::Parse"
+title: "System::DateTime::Parse method"
 linktitle: "Разбор"
 second_title: "Aspose.Font для C++"
-description: "Метод System::DateTime::Parse. Преобразует указанное строковое представление значения даты и времени в эквивалентный объект DateTime в C++."
+description: "System::DateTime::Parse method. Преобразует указанное строковое представление значения даты и времени в эквивалентный объект DateTime в C++."
 type: docs
 weight: 6600
 url: /ru/cpp/system/datetime/parse/
@@ -23,11 +23,10 @@ static DateTime System::DateTime::Parse(const String &s)
 
 ### ReturnValue
 
-Новый экземпляр класса [DateTime](../), представляющий значение даты и времени, эквивалентное тому, которое представлено указанной строкой.
+Новый экземпляр класса [DateTime](../), представляющий дату и время, эквивалентные тем, которые представлены указанной строкой.
 
 ## См. также
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Class [DateTime](../)
 * Namespace [System](../../)
@@ -43,7 +42,6 @@ static DateTime System::DateTime::Parse(const String &s, const SharedPtr<Globali
 
 ## См. также
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
@@ -62,7 +60,6 @@ static DateTime System::DateTime::Parse(const String &s, const SharedPtr<Globali
 
 ## См. также
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
@@ -73,7 +70,7 @@ static DateTime System::DateTime::Parse(const String &s, const SharedPtr<Globali
 ## DateTime::Parse(const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles) method
 
 
-Преобразует указанное строковое представление значения даты и времени в эквивалентный объект [DateTime](../), используя сведения о культуре и формате.
+Преобразует указанное строковое представление значения даты и времени в эквивалентный объект [DateTime](../), используя информацию о формате, специфичном для культуры.
 
 ```cpp
 static DateTime System::DateTime::Parse(const String &s, const SharedPtr<IFormatProvider> &provider, Globalization::DateTimeStyles styles=Globalization::DateTimeStyles::None)
@@ -88,11 +85,10 @@ static DateTime System::DateTime::Parse(const String &s, const SharedPtr<IFormat
 
 ### ReturnValue
 
-Новый экземпляр класса [DateTime](../), представляющий значение даты и времени, эквивалентное тому, которое представлено указанной строкой.
+Новый экземпляр класса [DateTime](../), представляющий дату и время, эквивалентные тем, которые представлены указанной строкой.
 
 ## См. также
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
@@ -111,7 +107,6 @@ static DateTime System::DateTime::Parse(const String &s, std::nullptr_t, Globali
 
 ## См. также
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
 * Class [DateTime](../)

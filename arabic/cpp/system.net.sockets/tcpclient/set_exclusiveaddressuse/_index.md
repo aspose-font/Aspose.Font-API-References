@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpClient::set_ExclusiveAddressUse طريقة"
+title: "طريقة System::Net::Sockets::TcpClient::set_ExclusiveAddressUse"
 linktitle: "set_ExclusiveAddressUse"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::TcpClient::set_ExclusiveAddressUse طريقة. تُعيّن قيمة تُشير إلى ما إذا كان المثيل الحالي يسمح لعميل واحد فقط باستخدام منفذ في C++."
+description: "طريقة System::Net::Sockets::TcpClient::set_ExclusiveAddressUse. تحدد قيمة تشير إلى ما إذا كانت النسخة الحالية تسمح لعميل واحد فقط باستخدام المنفذ في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.net.sockets/tcpclient/set_exclusiveaddressuse/
@@ -19,7 +19,7 @@ void System::Net::Sockets::TcpClient::set_ExclusiveAddressUse(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي يجب تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

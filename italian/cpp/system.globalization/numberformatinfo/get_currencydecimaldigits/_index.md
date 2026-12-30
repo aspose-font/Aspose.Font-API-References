@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::NumberFormatInfo::get_CurrencyDecimalDigits"
+title: "System::Globalization::NumberFormatInfo::get_CurrencyDecimalDigits method"
 linktitle: "get_CurrencyDecimalDigits"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::NumberFormatInfo::get_CurrencyDecimalDigits. Ottiene il numero di cifre decimali della valuta in C++."
+description: "System::Globalization::NumberFormatInfo::get_CurrencyDecimalDigits method. Ottiene il numero di cifre decimali della valuta in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.globalization/numberformatinfo/get_currencydecimaldigits/

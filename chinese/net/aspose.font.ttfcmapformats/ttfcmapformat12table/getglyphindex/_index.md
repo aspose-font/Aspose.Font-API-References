@@ -22,7 +22,7 @@ public override uint GetGlyphIndex(uint charCode)
 
 字形索引。
 
-### 另见
+### 另请参阅
 
 * class [TtfCMapFormat12Table](../)
 * namespace [Aspose.Font.TtfCMapFormats](../../../aspose.font.ttfcmapformats/)

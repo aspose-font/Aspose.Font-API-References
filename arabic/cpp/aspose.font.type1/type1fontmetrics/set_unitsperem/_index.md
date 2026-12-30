@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1FontMetrics::set_UnitsPerEM طريقة"
+title: "طريقة Aspose::Font::Type1::Type1FontMetrics::set_UnitsPerEM"
 linktitle: "set_UnitsPerEM"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Type1::Type1FontMetrics::set_UnitsPerEM طريقة. يحصل على قيمة UnitsPerEM للتسطير في C++."
+description: "طريقة Aspose::Font::Type1::Type1FontMetrics::set_UnitsPerEM. يحصل على قيمة UnitsPerEM للخط السفلي في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/aspose.font.type1/type1fontmetrics/set_unitsperem/

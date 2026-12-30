@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/brushes/get_lightgray/
 ## Brushes::get_LightGray method
 
 
-Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFD3D3D3.
+Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFD3D3D3.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_LightGray()

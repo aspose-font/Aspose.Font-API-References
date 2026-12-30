@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::StringCollection::data طريقة"
-linktitle: "البيانات"
+title: "طريقة System::Collections::Specialized::StringCollection::data"
+linktitle: "بيانات"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Specialized::StringCollection::data طريقة. موصل إلى بنية البيانات الداخلية في C++."
+description: "طريقة System::Collections::Specialized::StringCollection::data. مُستخرج بنية البيانات الداخلية في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.collections.specialized/stringcollection/data/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.specialized/stringcollection/data/
 ## StringCollection::data() method
 
 
-مُستَخدِم بنية البيانات الداخلية.
+مستخرج بنية البيانات الداخلية.
 
 ```cpp
 std::vector<System::String> & System::Collections::Specialized::StringCollection::data()
@@ -30,7 +30,7 @@ std::vector<System::String> & System::Collections::Specialized::StringCollection
 ## StringCollection::data() const method
 
 
-مُستَخدِم بنية البيانات الداخلية.
+مستخرج بنية البيانات الداخلية.
 
 ```cpp
 const std::vector<System::String> & System::Collections::Specialized::StringCollection::data() const

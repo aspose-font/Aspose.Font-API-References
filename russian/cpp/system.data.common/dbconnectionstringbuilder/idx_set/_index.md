@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Data::Common::DbConnectionStringBuilder::idx_set"
+title: "System::Data::Common::DbConnectionStringBuilder::idx_set метод"
 linktitle: "idx_set"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Data::Common::DbConnectionStringBuilder::idx_set. Устанавливает именованное значение в C++."
+description: "System::Data::Common::DbConnectionStringBuilder::idx_set метод. Устанавливает именованное значение в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.data.common/dbconnectionstringbuilder/idx_set/
@@ -19,8 +19,8 @@ virtual Object::ptr System::Data::Common::DbConnectionStringBuilder::idx_set(Str
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключевое слово | String | Имя свойства. |
-| значение | Object::ptr | Упакованное значение именованного свойства. |
+| ключевое слово | Строка | Имя свойства. |
+| value | Object::ptr | Упакованное значение именованного свойства. |
 
 ## См. также
 

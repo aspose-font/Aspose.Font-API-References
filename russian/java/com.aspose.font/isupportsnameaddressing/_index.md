@@ -1,9 +1,9 @@
 ---
 title: "ISupportsNameAddressing"
-second_title: "Справочник API Aspose.Font for Java"
-description: "Определяет члены, специфичные для кодировок, поддерживающих адресацию по имени глифа"
+second_title: "Справочник API Aspose.Font для Java"
+description: "Определяет члены, специфичные для кодировок, поддерживающих адресацию по именам глифов"
 type: docs
-weight: 132
+weight: 143
 url: /ru/java/com.aspose.font/isupportsnameaddressing/
 ---```
 public interface ISupportsNameAddressing

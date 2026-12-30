@@ -1,10 +1,10 @@
 ---
-title: "System::Diagnostics::TraceLevel enumı"
+title: "System::Diagnostics::TraceLevel enum"
 linktitle: "TraceLevel"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Diagnostics::TraceLevel enum. C++'ta System.Diagnostics.Debug, System.Diagnostics.Trace ve System.Diagnostics.TraceSwitch sınıfları için hangi mesajların çıktılanacağını belirtir."
 type: docs
-weight: 1100
+weight: 1200
 url: /tr/cpp/system.diagnostics/tracelevel/
 ---
 ## TraceLevel enum
@@ -16,15 +16,15 @@ url: /tr/cpp/system.diagnostics/tracelevel/
 enum class TraceLevel
 ```
 
-### Değerler
+### Values
 
-| Ad | Değer | Açıklama |
+| Name | Value | Açıklama |
 | --- | --- | --- |
-| Kapalı | 0 | İzleme ve hata ayıklama mesajı üretmez. |
-| Hata | 1 | Hata işleme mesajları üretir. |
-| Warning | 2 | Uyarı ve hata işleme mesajları üretir. |
-| Bilgi | 3 | Bilgi mesajları, uyarılar ve hata işleme mesajları üretir. |
-| Ayrıntılı | 4 | Tüm hata ayıklama ve izleme mesajlarını çıktıya gönder. |
+| Kapalı | 0 | İzleme ve hata ayıklama mesajları çıkmaz. |
+| Hata | 1 | Hata işleme mesajları çıkarır. |
+| Warning | 2 | Uyarı ve hata işleme mesajlarını çıkarır. |
+| Bilgi | 3 | Bilgi mesajları, uyarılar ve hata işleme mesajlarını çıkarır. |
+| Ayrıntılı | 4 | Tüm hata ayıklama ve izleme mesajlarını çıkarır. |
 
 ## Ayrıca Bakınız
 

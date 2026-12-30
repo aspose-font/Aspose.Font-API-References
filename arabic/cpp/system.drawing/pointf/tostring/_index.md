@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::PointF::ToString"
+title: "System::Drawing::PointF::ToString طريقة"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::PointF::ToString. تُرجع تمثيل السلسلة للزوج من قيم إحداثيات X و Y التي يمثلها الكائن الحالي في C++."
+description: "System::Drawing::PointF::ToString طريقة. تُعيد تمثيل السلسلة للزوج من قيم إحداثيات X و Y التي يمثلها الكائن الحالي في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.drawing/pointf/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pointf/tostring/
 ## PointF::ToString method
 
 
-يرجع تمثيلًا نصيًا لزوج قيم إحداثيات X و Y التي يمثلها الكائن الحالي.
+يعيد تمثيل السلسلة للزوج من قيم إحداثيات X و Y التي يمثلها الكائن الحالي.
 
 ```cpp
 System::String System::Drawing::PointF::ToString() const

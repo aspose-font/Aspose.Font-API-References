@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::UmAlQuraCalendar::IsLeapYear-Methode"
+title: "System::Globalization::UmAlQuraCalendar::IsLeapYear Methode"
 linktitle: "IsLeapYear"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::UmAlQuraCalendar::IsLeapYear-Methode. Prüft, ob das Jahr ein Schaltjahr ist in C++."
+description: "System::Globalization::UmAlQuraCalendar::IsLeapYear Methode. Prüft, ob das Jahr ein Schaltjahr ist in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.globalization/umalquracalendar/isleapyear/
@@ -23,7 +23,7 @@ virtual bool System::Globalization::Calendar::IsLeapYear(int year) const
 
 ### ReturnValue
 
-Wahr, wenn das angegebene Jahr ein Schaltjahr ist, andernfalls falsch.
+Wahr, wenn das angegebene Jahr ein Schaltjahr ist, sonst falsch.
 
 ## Siehe auch
 
@@ -47,7 +47,7 @@ bool System::Globalization::UmAlQuraCalendar::IsLeapYear(int year, int era) cons
 
 ### ReturnValue
 
-Wahr, wenn das angegebene Jahr ein Schaltjahr ist, andernfalls falsch.
+Wahr, wenn das angegebene Jahr ein Schaltjahr ist, sonst falsch.
 
 ## Siehe auch
 

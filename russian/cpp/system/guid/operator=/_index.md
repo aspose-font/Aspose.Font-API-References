@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Guid::operator="
+title: "System::Guid::operator= метод"
 linktitle: "operator="
 second_title: "Aspose.Font для C++"
-description: "Метод System::Guid::operator=. Присваивает текущему объекту значение GUID, представленное указанным объектом Guid, в C++."
+description: "System::Guid::operator= метод. Присваивает текущему объекту значение GUID, представленное указанным объектом Guid в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system/guid/operator=/
@@ -27,7 +27,6 @@ Guid & System::Guid::operator=(const Guid &guid)
 
 ## См. также
 
-* Class [Guid](../)
 * Class [Guid](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::SetValue method"
+title: "System::Xml::XPath::XPathNavigator::SetValue metodo"
 linktitle: "SetValue"
 second_title: "Aspose.Font per C++"
 description: "System::Xml::XPath::XPathNavigator::SetValue method. Imposta il valore del nodo corrente in C++."

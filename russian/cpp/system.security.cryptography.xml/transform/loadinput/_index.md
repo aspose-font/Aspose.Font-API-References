@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::Transform::LoadInput метод"
+title: "Метод System::Security::Cryptography::Xml::Transform::LoadInput"
 linktitle: "LoadInput"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод LoadInput класса System::Security::Cryptography::Xml::Transform в C++."
@@ -19,7 +19,6 @@ virtual void System::Security::Cryptography::Xml::Transform::LoadInput(SharedPtr
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Transform](../)
 * Namespace [System::Security::Cryptography::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

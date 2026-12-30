@@ -20,7 +20,7 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::SignHash(
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | hash | ByteArrayPtr | Valore hash. |
-| hash_algorithm | HashAlgorithmName | Algoritmo hash. |
+| hash_algorithm | HashAlgorithmName | Algoritmo di hash. |
 | padding | SharedPtr\<RSASignaturePadding\> | Modalità di padding. restituisce la firma [RSA](../../rsa/) per l'hash specificato. |
 
 ## Vedi anche
@@ -44,7 +44,7 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::SignHash(
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | rgb_hash | const ByteArrayPtr\& | Valore hash dei dati da firmare. |
-| str | const String\& | Identificatore dell'algoritmo hash usato per creare l'hash. |
+| str | const String\\& | Identificatore dell'algoritmo hash utilizzato per creare l'hash. |
 
 ### ReturnValue
 

@@ -2,11 +2,41 @@
 title: "Метод System::StaticCast"
 linktitle: "StaticCast"
 second_title: "Aspose.Font для C++"
-description: "Метод System::StaticCast. Выполняет статическое приведение типов для объектов, не являющихся указателями, в C++."
+description: "Метод System::StaticCast. Выполняет статическое приведение типов объектов Exception в C++."
 type: docs
-weight: 38600
+weight: 40600
 url: /ru/cpp/system/staticcast/
 ---
+## System::StaticCast(const TFrom\&) method
+
+
+Выполняет статическое приведение типов объектов [Exception](../exception/).
+
+```cpp
+template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::value &&IsExceptionWrapper<TTo>::value &&(std::is_convertible<TTo, TFrom>::value||std::is_base_of<TTo, TFrom>::value), TTo>::type System::StaticCast(const TFrom &obj)
+```
+
+
+| Параметр | Описание |
+| --- | --- |
+| TTo | Целевой тип [Exception](../exception/). |
+| TFrom | Исходный тип [Exception](../exception/). |
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| obj | const TFrom\& | Указатель источника. |
+
+### ReturnValue
+
+Результат приведения, если приведение разрешено.
+
+## Deprecated
+Оставлено для обратной совместимости. Вместо этого используйте ExplicitCast.
+
+## См. также
+
+* Namespace [System](../)
+* Library [Aspose.Font for C++](../../)
 ## System::StaticCast(const TFrom\&) method
 
 
@@ -19,8 +49,8 @@ template<typename TTo,typename TFrom> std::enable_if<!std::is_same<TFrom, System
 
 | Параметр | Описание |
 | --- | --- |
-| TTo | Целевой тип. |
-| TFrom | Исходный тип. |
+| TTo | Тип назначения. |
+| TFrom | Тип источника. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -38,36 +68,6 @@ template<typename TTo,typename TFrom> std::enable_if<!std::is_same<TFrom, System
 * Class [String](../string/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
-## System::StaticCast(const TFrom\&) method
-
-
-Выполняет статическое приведение объектов [Exception](../exception/).
-
-```cpp
-template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::value &&IsExceptionWrapper<TTo>::value &&(std::is_convertible<TTo, TFrom>::value||std::is_base_of<TTo, TFrom>::value), TTo>::type System::StaticCast(const TFrom &obj)
-```
-
-
-| Параметр | Описание |
-| --- | --- |
-| TTo | Тип целевого [Exception](../exception/). |
-| TFrom | Тип исходного [Exception](../exception/). |
-
-| Параметр | Тип | Описание |
-| --- | --- | --- |
-| obj | const TFrom\& | Указатель на источник. |
-
-### ReturnValue
-
-Результат приведения, если приведение разрешено.
-
-## Deprecated
-Оставлено для обратной совместимости. Вместо этого используйте ExplicitCast.
-
-## См. также
-
-* Namespace [System](../)
-* Library [Aspose.Font for C++](../../)
 ## System::StaticCast(const TFrom *) method
 
 
@@ -77,6 +77,10 @@ template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::
 template<typename TTo,typename TFrom> std::enable_if<std::is_arithmetic<TFrom>::value, TTo>::type System::StaticCast(const TFrom *value)
 ```
 
+
+## Deprecated
+
+
 ## См. также
 
 * Namespace [System](../)
@@ -84,7 +88,7 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_arithmetic<TFrom>::
 ## System::StaticCast(SmartPtr\<TFrom\> const\&) method
 
 
-Выполняет статическое приведение для объектов [SmartPtr](../smartptr/).
+Выполняет статическое приведение типов объектов [SmartPtr](../smartptr/).
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::value, typenameCastResult<TTo>::type>::type System::StaticCast(SmartPtr<TFrom> const &obj)
@@ -93,12 +97,12 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 
 | Параметр | Описание |
 | --- | --- |
-| TTo | Тип целевого объекта, на который указывает указатель. |
-| TFrom | Тип исходного объекта, на который указывает указатель. |
+| TTo | Тип целевого указываемого объекта. |
+| TFrom | Тип исходного указываемого объекта. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | SmartPtr\<TFrom\> const\& | Указатель на источник. |
+| obj | SmartPtr\<TFrom\> const\& | Указатель источника. |
 
 ### ReturnValue
 
@@ -115,7 +119,7 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 ## System::StaticCast(SmartPtr\<TFrom\>) method
 
 
-Выполняет статическое приведение объектов к объектам [Exception](../exception/).
+Выполняет статическое приведение Objects к объектам [Exception](../exception/).
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object, TFrom>::value &&IsExceptionWrapper<TTo>::value, TTo>::type System::StaticCast(SmartPtr<TFrom> obj) noexcept
@@ -124,12 +128,12 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object
 
 | Параметр | Описание |
 | --- | --- |
-| TTo | Тип целевого [Exception](../exception/). |
+| TTo | Целевой тип [Exception](../exception/). |
 | TFrom | Тип [Object](../object/). |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | SmartPtr\<TFrom\> | Указатель на источник. |
+| obj | SmartPtr\<TFrom\> | Указатель источника. |
 
 ### ReturnValue
 
@@ -156,7 +160,7 @@ template<typename TTo> CastResult<TTo>::type System::StaticCast(std::nullptr_t)
 
 | Параметр | Описание |
 | --- | --- |
-| TTo | Тип целевого объекта, на который указывает указатель. |
+| TTo | Тип целевого указываемого объекта. |
 
 ### ReturnValue
 
@@ -178,6 +182,10 @@ nullptr.
 template<typename TTo,typename TFrom> std::enable_if<std::is_arithmetic<TFrom>::value, TTo>::type System::StaticCast(TFrom value)
 ```
 
+
+## Deprecated
+
+
 ## См. также
 
 * Namespace [System](../)
@@ -185,11 +193,15 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_arithmetic<TFrom>::
 ## System::StaticCast(TTo) method
 
 
-Обработать приведение из [String](../string/) в [String](../string/).
+Обрабатывает приведение из [String](../string/) в [String](../string/).
 
 ```cpp
 template<typename TTo> std::enable_if<std::is_same<TTo, System::String>::value, TTo>::type System::StaticCast(TTo value)
 ```
+
+
+## Deprecated
+
 
 ## См. также
 
@@ -208,12 +220,12 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::StaticCast(W
 
 | Параметр | Описание |
 | --- | --- |
-| TTo | Тип целевого объекта, на который указывает указатель. |
-| TFrom | Тип исходного объекта, на который указывает указатель. |
+| TTo | Тип целевого указываемого объекта. |
+| TFrom | Тип исходного указываемого объекта. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | WeakPtr\<TFrom\> const\& | Указатель на источник. |
+| obj | WeakPtr\<TFrom\> const\& | Указатель источника. |
 
 ### ReturnValue
 

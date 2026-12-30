@@ -19,9 +19,9 @@ virtual SharedPtr<XmlNode> System::Xml::XmlDocument::CreateNode(const String &no
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nodeTypeString | const String\& | Versione [String](../../../system/string/) del [XmlNodeType](../../xmlnodetype/) del nuovo nodo. Questo parametro deve essere uno dei valori elencati nella tabella seguente. |
+| nodeTypeString | const String\& | Versione [String](../../../system/string/) del [XmlNodeType](../../xmlnodetype/) del nuovo nodo. Questo parametro deve essere uno dei valori elencati nella tabella sottostante. |
 | name | const String\& | Il nome qualificato del nuovo nodo. Se il nome contiene due punti, viene analizzato in componenti [XmlNode::get_Prefix](../../xmlnode/get_prefix/) e [XmlDocument::get_LocalName](../get_localname/). |
-| namespaceURI | const String\& | L'URI dello spazio dei nomi del nuovo nodo. |
+| namespaceURI | const String\\& | Il URI dello spazio dei nomi del nuovo nodo. |
 
 ### ReturnValue
 
@@ -33,18 +33,18 @@ Il nuovo [XmlNode](../../xmlnode/).
 Il parametro **nodeTypeString** è sensibile al maiuscolo/minuscolo e deve essere uno dei valori nella tabella seguente: |||
 |-|-|
 | nodeTypeString | XmlNodeType |
-| attribute | Attribute |
+| attribute | Attributo |
 | cdatasection | CDATA |
 | comment | Comment |
-| documento | Document |
-| frammentodocumento | DocumentFragment |
-| tipodocumento | DocumentType |
-| elemento | Element |
-| riferimentoentità | EntityReference |
-| istruzioneelaborazione | ProcessingInstruction |
-| spaziobianco significativo | SignificantWhitespace |
+| document | Document |
+| documentfragment | DocumentFragment |
+| documenttype | DocumentType |
+| element | Elemento |
+| entityreference | EntityReference |
+| processinginstruction | ProcessingInstruction |
+| significantwhitespace | SignificantWhitespace |
 | testo | Text |
-| spaziobianco | Whitespace |
+| whitespace | Whitespace |
 
 ## Vedi anche
 
@@ -68,7 +68,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlDocument::CreateNode(XmlNodeType type
 | --- | --- | --- |
 | type | XmlNodeType | Il [XmlNodeType](../../xmlnodetype/) del nuovo nodo. |
 | name | const String\& | Il nome qualificato del nuovo nodo. Se il nome contiene due punti, viene analizzato nei componenti [XmlNode::get_Prefix](../../xmlnode/get_prefix/) e [XmlDocument::get_LocalName](../get_localname/). |
-| namespaceURI | const String\& | L'URI dello spazio dei nomi del nuovo nodo. |
+| namespaceURI | const String\\& | Il URI dello spazio dei nomi del nuovo nodo. |
 
 ### ReturnValue
 
@@ -96,9 +96,9 @@ virtual SharedPtr<XmlNode> System::Xml::XmlDocument::CreateNode(XmlNodeType type
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | type | XmlNodeType | Il [XmlNodeType](../../xmlnodetype/) del nuovo nodo. |
-| prefisso | const String\& | Il prefisso del nuovo nodo. |
-| nome | const String\& | Il nome locale del nuovo nodo. |
-| namespaceURI | const String\& | L'URI dello spazio dei nomi del nuovo nodo. |
+| prefisso | const String\\& | Il prefisso del nuovo nodo. |
+| nome | const String\\& | Il nome locale del nuovo nodo. |
+| namespaceURI | const String\\& | Il URI dello spazio dei nomi del nuovo nodo. |
 
 ### ReturnValue
 

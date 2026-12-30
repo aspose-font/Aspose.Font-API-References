@@ -1,8 +1,8 @@
 ---
-title: "System::Net::ServicePointManager::SetTcpKeepAlive method"
+title: "طريقة System::Net::ServicePointManager::SetTcpKeepAlive"
 linktitle: "SetTcpKeepAlive"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::ServicePointManager::SetTcpKeepAlive method. يضبط القيمة التي تشير إلى ما إذا كان خيار ''Keep-Alive'' مفعلاً في C++."
+description: "طريقة System::Net::ServicePointManager::SetTcpKeepAlive. تحدد القيمة التي تشير إلى ما إذا كان خيار ''Keep-Alive'' مفعلاً في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/system.net/servicepointmanager/settcpkeepalive/
@@ -19,9 +19,9 @@ static void System::Net::ServicePointManager::SetTcpKeepAlive(bool enabled, int3
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مفعّل | bool | قيمة تشير إلى ما إذا كان خيار 'Keep-Alive' مفعلاً. |
-| keepAliveTime | int32_t | مهلة بالميليثانية بعد إرسال أول حزمة 'Keep-Alive'. |
-| keepAliveInterval | int32_t | مهلة بالميليثانية بين إرسال حزم 'Keep-Alive'. |
+| مفعل | bool | قيمة تشير إلى ما إذا كان خيار 'Keep-Alive' مفعلاً. |
+| keepAliveTime | int32_t | مهلة بالمللي ثانية يتم بعده إرسال أول حزمة 'Keep-Alive'. |
+| keepAliveInterval | int32_t | مهلة بالمللي ثانية بين إرسال حزم 'Keep-Alive'. |
 
 ## انظر أيضًا
 

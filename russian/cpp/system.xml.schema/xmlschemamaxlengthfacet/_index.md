@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaMaxLengthFacet класс"
+title: "Класс System::Xml::Schema::XmlSchemaMaxLengthFacet"
 linktitle: "XmlSchemaMaxLengthFacet"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaMaxLengthFacet класс. Представляет элемент maxLength из XML Schema, как указано World Wide Web Consortium (W3C). Этот класс можно использовать для указания ограничения максимальной длины значения данных элемента simpleType. Длина должна быть меньше значения элемента maxLength в C++."
+description: "Класс System::Xml::Schema::XmlSchemaMaxLengthFacet. Представляет элемент maxLength из XML Schema в соответствии с World Wide Web Consortium (W3C). Этот класс можно использовать для задания ограничения максимальной длины значения данных элемента simpleType. Длина должна быть меньше значения элемента maxLength в C++."
 type: docs
 weight: 4400
 url: /ru/cpp/system.xml.schema/xmlschemamaxlengthfacet/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemamaxlengthfacet/
 ## XmlSchemaMaxLengthFacet class
 
 
-Представляет элемент **maxLength** из XML [Schema](../) в соответствии с World Wide [Web](../../system.web/) Consortium (W3C). Этот класс можно использовать для указания ограничения максимальной длины значения данных элемента **simpleType**. Длина должна быть меньше значения элемента **maxLength**.
+Представляет элемент **maxLength** из XML [Schema](../) в соответствии с World Wide [Web](../../system.web/) Consortium (W3C). Этот класс можно использовать для задания ограничения максимальной длины значения данных элемента **simpleType**. Длина должна быть меньше значения элемента **maxLength**.
 
 ```cpp
 class XmlSchemaMaxLengthFacet : public System::Xml::Schema::XmlSchemaNumericFacet
@@ -23,14 +23,14 @@ class XmlSchemaMaxLengthFacet : public System::Xml::Schema::XmlSchemaNumericFace
 | [XmlSchemaMaxLengthFacet](./xmlschemamaxlengthfacet/)() | Инициализирует новый экземпляр класса [XmlSchemaMaxLengthFacet](./). |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## Примечания
 
 
 
-Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с использованием оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ## См. также
 

@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::Authorization حقل"
 linktitle: "Authorization"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpKnownHeaderNames::Authorization حقل. اسم رأس ''Authorization'' في C++."
+description: "System::Net::HttpKnownHeaderNames::Authorization حقل. اسم الترويسة ''Authorization'' في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.net/httpknownheadernames/authorization/

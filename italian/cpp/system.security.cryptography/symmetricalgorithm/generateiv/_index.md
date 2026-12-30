@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::Cryptography::SymmetricAlgorithm::GenerateIV"
+title: "System::Security::Cryptography::SymmetricAlgorithm::GenerateIV method"
 linktitle: "GenerateIV"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::SymmetricAlgorithm::GenerateIV. Genera un valore iniziale casuale per l'algoritmo. Sovrascrive quello esistente (se presente) in C++."
+description: "System::Security::Cryptography::SymmetricAlgorithm::GenerateIV method. Genera un valore iniziale casuale per l'algoritmo. Sovrascrive quello esistente (se presente) in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.security.cryptography/symmetricalgorithm/generateiv/

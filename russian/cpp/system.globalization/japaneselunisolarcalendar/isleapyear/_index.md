@@ -23,7 +23,7 @@ virtual bool System::Globalization::Calendar::IsLeapYear(int year) const
 
 ### ReturnValue
 
-True, если указанный год високосный, иначе false.
+True, если указанный год является високосным, false в противном случае.
 
 ## См. также
 
@@ -47,7 +47,7 @@ bool System::Globalization::JapaneseLunisolarCalendar::IsLeapYear(int year, int 
 
 ### ReturnValue
 
-True, если указанный год високосный, иначе false.
+True, если указанный год является високосным, false в противном случае.
 
 ## См. также
 

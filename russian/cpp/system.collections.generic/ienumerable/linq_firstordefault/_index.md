@@ -2,9 +2,9 @@
 title: "Метод System::Collections::Generic::IEnumerable::LINQ_FirstOrDefault"
 linktitle: "LINQ_FirstOrDefault"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::IEnumerable::LINQ_FirstOrDefault. Возвращает первый элемент последовательности или значение по умолчанию, если последовательность пуста в C++."
+description: "Метод System::Collections::Generic::IEnumerable::LINQ_FirstOrDefault. Возвращает первый элемент последовательности или значение по умолчанию, если последовательность пуста, в C++."
 type: docs
-weight: 1600
+weight: 1800
 url: /ru/cpp/system.collections.generic/ienumerable/linq_firstordefault/
 ---
 ## IEnumerable::LINQ_FirstOrDefault() method
@@ -29,7 +29,7 @@ T System::Collections::Generic::IEnumerable<T>::LINQ_FirstOrDefault()
 ## IEnumerable::LINQ_FirstOrDefault(std::function\<bool(T)>) method
 
 
-Возвращает первый элемент последовательности, который удовлетворяет условию, или значение по умолчанию, если такой элемент не найден.
+Возвращает первый элемент последовательности, удовлетворяющий условию, или значение по умолчанию, если такой элемент не найден.
 
 ```cpp
 T System::Collections::Generic::IEnumerable<T>::LINQ_FirstOrDefault(std::function<bool(T)> predicate)
@@ -38,7 +38,7 @@ T System::Collections::Generic::IEnumerable<T>::LINQ_FirstOrDefault(std::functio
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| предикат | std::function\\<bool(T)> | Функция для проверки каждого элемента на соответствие условию. |
+| предикат | std::function\<bool(T)> | Функция для проверки каждого элемента на условие. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Text::ICUDecoder::Reset‑Methode"
-linktitle: "Zurücksetzen"
+title: "System::Text::ICUDecoder::Reset Methode"
+linktitle: "Reset"
 second_title: "Aspose.Font für C++"
-description: "System::Text::ICUDecoder::Reset‑Methode. Setzt interne Variablen auf den Anfangszustand in C++."
+description: "System::Text::ICUDecoder::Reset Methode. Setzt interne Variablen auf den Anfangszustand in C++."
 type: docs
 weight: 600
 url: /de/cpp/system.text/icudecoder/reset/

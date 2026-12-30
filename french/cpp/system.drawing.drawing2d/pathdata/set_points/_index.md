@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::PathData::set_Points méthode"
+title: "Méthode System::Drawing::Drawing2D::PathData::set_Points"
 linktitle: "set_Points"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::PathData::set_Points méthode. Définit un tableau contenant les points qui composent un chemin en C++."
+description: "Méthode System::Drawing::Drawing2D::PathData::set_Points. Définit un tableau contenant les points qui composent un chemin en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.drawing.drawing2d/pathdata/set_points/

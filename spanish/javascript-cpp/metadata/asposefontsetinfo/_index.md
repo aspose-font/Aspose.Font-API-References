@@ -23,15 +23,15 @@ function AsposeFontSetInfo(
 
 | Parámetro | Tipo | Descripción |
 | --------- | ---- | ----------- |
-| fileBlob | Objeto Blob | Contenido de la fuente de origen para convertir. |
+| fileBlob | Objeto Blob | Contenido de la fuente de origen para la conversión. |
 | fileName | string | Nombre de archivo. |
 | nameId | TtfNameTableNameId | Identificador de nombre, categoría lógica de cadena, especificado por la enumeración [`NameId`](../../enumerations/ttfnametablenameid/) |
 |  | platformId | TtfNameTablePlatformId | Identificador de plataforma |
-| platformSpecificId | int | Identificador de codificación específico de la plataforma. Por favor, use un valor de una de estas enumeraciones - [`UnicodePlatformSpecificId`](../../enumerations/ttfnametableunicodeplatformspecificid/), [`MacPlatformSpecificId`](../../ttfnametable.macplatformspecificid/), [`MSPlatformSpecificId`](../../enumerations/ttfnametablemsplatformspecificid/). La enumeración a usar se define por el contexto (parámetro *platformId*) |
-| languageId | int | Identificador de idioma. Por favor, use un valor de las enumeraciones [`MSLanguageId`](../../enumerations/ttfnametablemslanguageid/) o [`MacLanguageId`](../../enumerations/ttfnametablemaclanguageid/). Las enumeraciones dependen del contexto, definido por el parámetro *platformId*. |
-|  | texto | string | Datos de cadena reales |
+| platformSpecificId | int | Identificador de codificación específico de la plataforma. Por favor, use un valor de una de estas enumeraciones: [`UnicodePlatformSpecificId`](../../enumerations/ttfnametableunicodeplatformspecificid/), [`MacPlatformSpecificId`](../../ttfnametable.macplatformspecificid/), [`MSPlatformSpecificId`](../../enumerations/ttfnametablemsplatformspecificid/). La enumeración a usar se define por el contexto (*platformId* parámetro). |
+| languageId | int | Identificador de idioma. Por favor, use un valor de las enumeraciones [`MSLanguageId`](../../enumerations/ttfnametablemslanguageid/) o [`MacLanguageId`](../../enumerations/ttfnametablemaclanguageid/) que dependen del contexto, definido por el parámetro *platformId*. |
+|  | texto | string | Datos reales de la cadena |
 
-### Valor de retorno
+### Valor devuelto
 
 Objeto JSON
 | Campo | Descripción |

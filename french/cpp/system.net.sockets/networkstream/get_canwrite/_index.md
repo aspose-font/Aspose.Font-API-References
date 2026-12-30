@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Sockets::NetworkStream::get_CanWrite"
+title: "System::Net::Sockets::NetworkStream::get_CanWrite méthode"
 linktitle: "get_CanWrite"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Sockets::NetworkStream::get_CanWrite. Détermine si le flux est écrivable en C++."
+description: "System::Net::Sockets::NetworkStream::get_CanWrite méthode. Détermine si le flux est écrivable en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.net.sockets/networkstream/get_canwrite/

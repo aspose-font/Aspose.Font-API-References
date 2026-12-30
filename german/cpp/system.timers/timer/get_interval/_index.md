@@ -10,7 +10,7 @@ url: /de/cpp/system.timers/timer/get_interval/
 ## Timer::get_Interval method
 
 
-Liest das Timer-Intervall.
+Ermittelt das Timer-Intervall.
 
 ```cpp
 double System::Timers::Timer::get_Interval() const

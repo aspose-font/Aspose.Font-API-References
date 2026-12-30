@@ -1,8 +1,8 @@
 ---
-title: "метод System::Xml::XmlWriter::WriteStartAttribute"
+title: "System::Xml::XmlWriter::WriteStartAttribute метод"
 linktitle: "WriteStartAttribute"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlWriter::WriteStartAttribute. Записывает начало атрибута с указанным локальным именем в C++."
+description: "System::Xml::XmlWriter::WriteStartAttribute метод. Записывает начало атрибута с указанным локальным именем в C++."
 type: docs
 weight: 3000
 url: /ru/cpp/system.xml/xmlwriter/writestartattribute/
@@ -51,7 +51,7 @@ void System::Xml::XmlWriter::WriteStartAttribute(const String &localName, const 
 ## XmlWriter::WriteStartAttribute(const String\&, const String\&, const String\&) method
 
 
-При переопределении в производном классе, записывает начало атрибута с указанным префиксом, локальным именем и URI пространства имён.
+При переопределении в производном классе записывает начало атрибута с указанным префиксом, локальным именем и URI пространства имён.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteStartAttribute(const String &prefix, const String &localName, const String &ns)=0
@@ -60,7 +60,7 @@ virtual void System::Xml::XmlWriter::WriteStartAttribute(const String &prefix, c
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| префикс | const String\& | Префикс пространства имен атрибута. |
+| prefix | const String\& | Префикс пространства имен атрибута. |
 | localName | const String\& | Локальное имя атрибута. |
 | ns | const String\& | URI пространства имён для атрибута. |
 

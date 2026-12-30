@@ -1,5 +1,5 @@
 ---
-title: "méthode System::ScopedCulture::~ScopedCulture"
+title: "System::ScopedCulture::~ScopedCulture méthode"
 linktitle: "~ScopedCulture"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode ~ScopedCulture de la classe System::ScopedCulture en C++."

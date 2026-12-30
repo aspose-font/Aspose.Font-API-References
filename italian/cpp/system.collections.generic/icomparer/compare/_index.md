@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IComparer::Compare metodo"
+title: "Metodo System::Collections::Generic::IComparer::Compare"
 linktitle: "Compare"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::IComparer::Compare metodo. Funzione di confronto in C++."
+description: "Metodo System::Collections::Generic::IComparer::Compare. Funzione di confronto in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.collections.generic/icomparer/compare/

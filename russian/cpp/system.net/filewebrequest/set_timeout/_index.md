@@ -19,7 +19,7 @@ void System::Net::FileWebRequest::set_Timeout(int timeout) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| тайм-аут | int | Тайм‑аут для установки. |
+| тайм-аут | int | Тайм-аут для установки. |
 ## Примечания
 
 

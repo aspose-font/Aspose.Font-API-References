@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebRequest::set_SendChunked method"
+title: "System::Net::HttpWebRequest::set_SendChunked метод"
 linktitle: "set_SendChunked"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::HttpWebRequest::set_SendChunked. Устанавливает значение, указывающее, следует ли отправлять данные сегментами в C++."
+description: "System::Net::HttpWebRequest::set_SendChunked метод. Устанавливает значение, указывающее, должны ли данные отправляться сегментами в C++."
 type: docs
 weight: 5500
 url: /ru/cpp/system.net/httpwebrequest/set_sendchunked/
@@ -19,7 +19,7 @@ virtual void System::Net::HttpWebRequest::set_SendChunked(bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение, которое должно быть установлено. |
+| value | bool | Значение, которое должно быть установлено. |
 
 ## См. также
 

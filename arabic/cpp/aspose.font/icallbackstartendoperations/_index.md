@@ -2,7 +2,7 @@
 title: "فئة Aspose::Font::ICallbackStartEndOperations"
 linktitle: "ICallbackStartEndOperations"
 second_title: "Aspose.Font لـ C++"
-description: "فئة Aspose::Font::ICallbackStartEndOperations. صممت لتستخدم في السيناريوهات التي يجب فيها تنفيذ بعض المنطق قبل بدء الطريقة وبعد انتهاءها. يجب تعريف المعلمات لـ StartCallbackOperation(ICallbackOperationParams) و EndCallbackOperation(ICallbackOperationParams) بواسطة الفئات التي يجب أن ترث واجهة ICallbackOperationParams في C++."
+description: "فئة Aspose::Font::ICallbackStartEndOperations. صُممت لتُستخدم في السيناريوهات التي يجب فيها تنفيذ بعض المنطق قبل بدء الطريقة وبعد انتهاءها. يجب أن تُعرّف الفئات التي تحتاج إلى وراثة واجهة ICallbackOperationParams في C++ المعلمات للعمليات StartCallbackOperation(ICallbackOperationParams) و EndCallbackOperation(ICallbackOperationParams)."
 type: docs
 weight: 1000
 url: /ar/cpp/aspose.font/icallbackstartendoperations/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/icallbackstartendoperations/
 ## ICallbackStartEndOperations class
 
 
-صممت لتستخدم في السيناريوهات التي يجب فيها تنفيذ بعض المنطق قبل بدء الطريقة وبعد انتهاءها. يجب تعريف المعلمات لـ [StartCallbackOperation(ICallbackOperationParams)](../) و [EndCallbackOperation(ICallbackOperationParams)](../) بواسطة الفئات التي يجب أن ترث واجهة [ICallbackOperationParams](../icallbackoperationparams/).
+صُممت لتُستخدم في السيناريوهات التي يجب فيها تنفيذ بعض المنطق قبل بدء الطريقة وبعد انتهاءها. يجب أن تُعرّف الفئات التي تحتاج إلى وراثة واجهة [ICallbackOperationParams](../icallbackoperationparams/) المعلمات للعمليات [StartCallbackOperation(ICallbackOperationParams)](../) و [EndCallbackOperation(ICallbackOperationParams)](../).
 
 ```cpp
 class ICallbackStartEndOperations : public virtual System::Object
@@ -20,8 +20,8 @@ class ICallbackStartEndOperations : public virtual System::Object
 
 | طريقة | الوصف |
 | --- | --- |
-| virtual [EndCallbackOperation](./endcallbackoperation/)(System::SharedPtr\<ICallbackOperationParams\>) |  |
-| virtual [StartCallbackOperation](./startcallbackoperation/)(System::SharedPtr\<ICallbackOperationParams\>) |  |
+| virtual [EndCallbackOperation](./endcallbackoperation/)(const System::SharedPtr\<ICallbackOperationParams\>\&) |  |
+| virtual [StartCallbackOperation](./startcallbackoperation/)(const System::SharedPtr\<ICallbackOperationParams\>\&) |  |
 ## انظر أيضًا
 
 * Class [Object](../../system/object/)

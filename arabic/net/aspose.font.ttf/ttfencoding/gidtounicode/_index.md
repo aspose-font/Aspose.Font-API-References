@@ -1,14 +1,14 @@
 ---
 title: "TtfEncoding.GidToUnicode"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة TtfEncoding. تقوم بفك ترميز معرف glyph إلى يونيكود. معرف glyph هو رقم فريد للglyph يعتمد على نوع الخط. على سبيل المثال، معرف Type1 هو اسم glyph من فئة GlyphStringId. ومعرف TTF هو فهرس عدد صحيح من فئة GlyphUInt32Id."
+description: "طريقة TtfEncoding. تفك شفرة معرف الرمز إلى يونيكود. معرف الرمز هو رقم فريد للرمز يعتمد على نوع الخط. على سبيل المثال معرف Type1 هو اسم رمز من فئة GlyphStringId. معرف TTF هو فهرس عدد صحيح من فئة GlyphUInt32Id."
 type: docs
 weight: 40
 url: /ar/net/aspose.font.ttf/ttfencoding/gidtounicode/
 ---
 ## TtfEncoding.GidToUnicode method
 
-يقوم بفك ترميز معرف glyph إلى يونيكود. معرف glyph هو رقم فريد للglyph، وهو يعتمد على نوع الخط. على سبيل المثال: معرف Type1 هو اسم glyph، مثال على فئة ([`GlyphStringId`](../../../aspose.font.glyphs/glyphstringid/)) . معرف TTF هو فهرس عدد صحيح، مثال على فئة ([`GlyphUInt32Id`](../../../aspose.font/glyphuint32id/)) .
+يفك شفرة معرف الرمز إلى يونيكود. معرف الرمز هو رقم فريد للرمز، يعتمد على نوع الخط. على سبيل المثال: معرف Type1 هو اسم رمز، وهو مثال على الفئة ([`GlyphStringId`](../../../aspose.font.glyphs/glyphstringid/)) فئة. معرف TTF هو فهرس عدد صحيح، وهو مثال على الفئة ([`GlyphUInt32Id`](../../../aspose.font.glyphs/glyphuint32id/)) فئة.
 
 ```csharp
 public uint GidToUnicode(GlyphId glyphId)
@@ -16,13 +16,13 @@ public uint GidToUnicode(GlyphId glyphId)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphId | GlyphId | معرف glyph للرمز المراد فك تشفيره. |
+| glyphId | GlyphId | معرف الرمز للرمز المراد فك شفرةه. |
 
 ### قيمة الإرجاع
 
-قيمة يونيكود المتعلقة بمعرف glyph الممررة.
+قيمة Unicode المتعلقة بمعرف glyph الممررة.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
 * class [TtfEncoding](../)

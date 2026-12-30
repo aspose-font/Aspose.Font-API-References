@@ -2,9 +2,9 @@
 title: "System::DateTimeKind enum"
 linktitle: "DateTimeKind"
 second_title: "Aspose.Font для C++"
-description: "System::DateTimeKind enum. Значения перечисления, которые представляют типы даты и времени в C++."
+description: "System::DateTimeKind enum. Значения перечисления представляют типы даты и времени в C++."
 type: docs
-weight: 8000
+weight: 8900
 url: /ru/cpp/system/datetimekind/
 ---
 ## DateTimeKind enum
@@ -20,7 +20,7 @@ enum class DateTimeKind
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| Неуказано | 0 | Неуказанный тип. |
+| Не указано | 0 | Неуказанный тип. |
 | Utc | 1 | Время UTC. |
 | Local | 2 | Местное время. |
 

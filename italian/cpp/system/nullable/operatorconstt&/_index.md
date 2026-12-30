@@ -2,7 +2,7 @@
 title: "System::Nullable::operator const T & metodo"
 linktitle: "operator const T &"
 second_title: "Aspose.Font per C++"
-description: "System::Nullable::operator const T & metodo. Restituisce un riferimento costante al valore rappresentato dall'oggetto corrente in C++."
+description: "System::Nullable::operator const T & method. Restituisce un riferimento costante al valore rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 900
 url: /it/cpp/system/nullable/operatorconstt&/

@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::Xsl::XsltMessageEncounteredEventHandler typedef"
 linktitle: "XsltMessageEncounteredEventHandler"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::Xsl::XsltMessageEncounteredEventHandler typedef. C++ içinde XsltArgumentList::XsltMessageEncountered olayını işleyecek yöntemi temsil eder."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::Xsl::XsltMessageEncounteredEventHandler typedef. C++'da XsltArgumentList::XsltMessageEncountered olayını işleyecek yöntemi temsil eder."
 type: docs
 weight: 1000
 url: /tr/cpp/system.xml.xsl/xsltmessageencounteredeventhandler/
@@ -10,10 +10,10 @@ url: /tr/cpp/system.xml.xsl/xsltmessageencounteredeventhandler/
 ## XsltMessageEncounteredEventHandler typedef
 
 
-**XsltArgumentList::XsltMessageEncountered** olayını işleyecek yöntemi temsil eder.
+[XsltArgumentList::XsltMessageEncountered](../xsltargumentlist/xsltmessageencountered/) olayını işleyecek yöntemi temsil eder.
 
 ```cpp
-using System::Xml::Xsl::XsltMessageEncounteredEventHandler =  System::MulticastDelegate<void(SharedPtr<Object> , SharedPtr<XsltMessageEncounteredEventArgs> )>
+using System::Xml::Xsl::XsltMessageEncounteredEventHandler = System::MulticastDelegate<void(SharedPtr<Object> , SharedPtr<XsltMessageEncounteredEventArgs> )>
 ```
 
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::Encoding::get_EncodingName"
+title: "System::Text::Encoding::get_EncodingName طريقة"
 linktitle: "get_EncodingName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::Encoding::get_EncodingName. يحصل على اسم الترميز القابل للقراءة للإنسان في C++."
+description: "System::Text::Encoding::get_EncodingName طريقة. يحصل على اسم الترميز القابل للقراءة للإنسان في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.text/encoding/get_encodingname/

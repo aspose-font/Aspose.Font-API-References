@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Cookie::set_Path"
+title: "System::Net::Cookie::set_Path طريقة"
 linktitle: "set_Path"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Cookie::set_Path. تعيين قيمة السمة ''Path'' في C++."
+description: "طريقة System::Net::Cookie::set_Path. تعيين قيمة الخاصية ''Path'' في C++."
 type: docs
 weight: 3400
 url: /ar/cpp/system.net/cookie/set_path/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/cookie/set_path/
 ## Cookie::set_Path method
 
 
-يضبط قيمة سمة 'Path'.
+يضبط قيمة الخاصية 'Path'.
 
 ```cpp
 void System::Net::Cookie::set_Path(String value)
@@ -19,7 +19,7 @@ void System::Net::Cookie::set_Path(String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي يجب تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

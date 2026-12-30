@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::Cff::CffEncoding::GetNameToCharCodeIndex"
+title: "Aspose::Font::Cff::CffEncoding::GetNameToCharCodeIndex méthode"
 linktitle: "GetNameToCharCodeIndex"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::Cff::CffEncoding::GetNameToCharCodeIndex. Retourne la table de correspondance du nom au code de caractère. Remarque : le code de caractère n’est pas un Unicode. Le code de caractère est un indice de caractère dans la police d’encodage \"table\" en C++."
+description: "Aspose::Font::Cff::CffEncoding::GetNameToCharCodeIndex méthode. Retourne la table de correspondance du nom au code de caractère. Remarque : le code de caractère n’est pas un unicode. Le code de caractère est un indice de caractère dans la \\\"table\\\" d’encodage de la police Font en C++."
 type: docs
 weight: 400
 url: /fr/cpp/aspose.font.cff/cffencoding/getnametocharcodeindex/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.cff/cffencoding/getnametocharcodeindex/
 ## CffEncoding::GetNameToCharCodeIndex method
 
 
-Retourne la table de correspondance du nom au code de caractère. Remarque : le code de caractère n’est pas un Unicode. Le code de caractère est un indice de caractère dans l’encodage [Font](../../../aspose.font/font/) "table".
+Retourne la table de correspondance du nom au code de caractère. Remarque : le code de caractère n’est pas un unicode. Le code de caractère est un indice de caractère dans la \"table\" d’encodage du [Font](../../../aspose.font/font/).
 
 ```cpp
 System::SharedPtr<NameToCodeMap> Aspose::Font::Cff::CffEncoding::GetNameToCharCodeIndex() override
@@ -19,7 +19,7 @@ System::SharedPtr<NameToCodeMap> Aspose::Font::Cff::CffEncoding::GetNameToCharCo
 
 ### ReturnValue
 
-Table de correspondance du nom au code de caractère.
+Table de correspondance du nom vers le code de caractère.
 
 ## Voir aussi
 

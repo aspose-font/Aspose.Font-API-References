@@ -2,7 +2,7 @@
 title: "System::Decimal::Remainder метод"
 linktitle: "Остаток"
 second_title: "Aspose.Font для C++"
-description: "System::Decimal::Remainder метод. Вычисляет остаток от деления двух значений Decimal в C++."
+description: "System::Decimal::Remainder метод. Вычисляет остаток после деления двух значений Decimal в C++."
 type: docs
 weight: 4300
 url: /ru/cpp/system/decimal/remainder/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/decimal/remainder/
 ## Decimal::Remainder method
 
 
-Вычисляет остаток от деления двух значений [Decimal](../).
+Вычисляет остаток после деления двух значений [Decimal](../).
 
 ```cpp
 static Decimal System::Decimal::Remainder(const Decimal &d1, const Decimal &d2)
@@ -24,11 +24,10 @@ static Decimal System::Decimal::Remainder(const Decimal &d1, const Decimal &d2)
 
 ### ReturnValue
 
-Остаток от деления **d1** на **d2**.
+Остаток после деления **d1** на **d2**.
 
 ## См. также
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

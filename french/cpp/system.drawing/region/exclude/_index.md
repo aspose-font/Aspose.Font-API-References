@@ -2,7 +2,7 @@
 title: "System::Drawing::Region::Exclude méthode"
 linktitle: "Exclure"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Region::Exclude méthode. Remplace la région représentée par l'objet actuel par le résultat de l'exclusion de la région définie par le rectangle spécifié à partir de celle-ci en C++."
+description: "System::Drawing::Region::Exclude méthode. Remplace la région représentée par l'objet actuel par le résultat de l'exclusion de la région définie par le rectangle spécifié de celle-ci en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.drawing/region/exclude/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/region/exclude/
 ## Region::Exclude(const Rectangle\&) method
 
 
-Remplace la région représentée par l'objet actuel par le résultat de l'exclusion de la région définie par le rectangle spécifié.
+Remplace la région représentée par l'objet actuel par le résultat de l'exclusion de la région définie par le rectangle spécifié de celle-ci.
 
 ```cpp
 void System::Drawing::Region::Exclude(const Rectangle &rect)
@@ -30,7 +30,7 @@ void System::Drawing::Region::Exclude(const Rectangle &rect)
 ## Region::Exclude(const RectangleF\&) method
 
 
-Remplace la région représentée par l'objet actuel par le résultat de l'exclusion de la région définie par le rectangle spécifié.
+Remplace la région représentée par l'objet actuel par le résultat de l'exclusion de la région définie par le rectangle spécifié de celle-ci.
 
 ```cpp
 void System::Drawing::Region::Exclude(const RectangleF &rect)
@@ -50,7 +50,7 @@ void System::Drawing::Region::Exclude(const RectangleF &rect)
 ## Region::Exclude(const SharedPtr\<Drawing2D::GraphicsPath\>\&) method
 
 
-Remplace la région représentée par l'objet actuel par le résultat de l'exclusion de la région définie par le chemin spécifié.
+Remplace la région représentée par l'objet actuel par le résultat de l'exclusion de la région définie par le chemin spécifié de celle-ci.
 
 ```cpp
 void System::Drawing::Region::Exclude(const SharedPtr<Drawing2D::GraphicsPath> &path)
@@ -71,7 +71,7 @@ void System::Drawing::Region::Exclude(const SharedPtr<Drawing2D::GraphicsPath> &
 ## Region::Exclude(const SharedPtr\<Region\>\&) method
 
 
-Remplace la région représentée par l'objet actuel par le résultat de l'exclusion de la région spécifiée.
+Remplace la région représentée par l'objet actuel par le résultat de l'exclusion de la région spécifiée de celle-ci.
 
 ```cpp
 void System::Drawing::Region::Exclude(const SharedPtr<Region> &region)
@@ -85,7 +85,6 @@ void System::Drawing::Region::Exclude(const SharedPtr<Region> &region)
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

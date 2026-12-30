@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_YellowGreen méthode"
-linktitle: "get_VertJaune"
+linktitle: "get_YellowGreen"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_YellowGreen méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF9ACD32 en C++."
 type: docs

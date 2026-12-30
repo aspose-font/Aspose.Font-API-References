@@ -19,7 +19,7 @@ System::Net::IPEndPoint::IPEndPoint(int64_t address, int32_t port)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indirizzo | int64_t | L'indirizzo IP dell'host. |
+| address | int64_t | L'indirizzo IP host. |
 | porta | int32_t | Il numero di porta. |
 
 ## Vedi anche
@@ -39,7 +39,7 @@ System::Net::IPEndPoint::IPEndPoint(System::SharedPtr<IPAddress> address, int32_
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indirizzo | System::SharedPtr\<IPAddress\> | L'indirizzo IP dell'host. |
+| address | System::SharedPtr\<IPAddress\> | L'indirizzo IP host. |
 | porta | int32_t | Il numero di porta. |
 
 ## Vedi anche

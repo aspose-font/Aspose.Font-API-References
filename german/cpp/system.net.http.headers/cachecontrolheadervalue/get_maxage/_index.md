@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/cachecontrolheadervalue/get_maxage/
 ## CacheControlHeaderValue::get_MaxAge method
 
 
-Gibt den maximalen Alterswert in Sekunden zurück, der die Zeit bestimmt, während der der Client eine Antwort akzeptiert.
+Ermittelt den maximalen Alterswert in Sekunden, der den Zeitraum bestimmt, in dem der Client eine Antwort akzeptiert.
 
 ```cpp
 Nullable<TimeSpan> System::Net::Http::Headers::CacheControlHeaderValue::get_MaxAge()

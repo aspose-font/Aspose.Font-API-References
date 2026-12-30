@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.printing/papersize/get_kind/
 ## PaperSize::get_Kind method
 
 
-يحصل على نوع الورقة.
+يحصل على نوع الورق.
 
 ```cpp
 PaperKind System::Drawing::Printing::PaperSize::get_Kind() const

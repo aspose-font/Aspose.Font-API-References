@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_DarkGray méthode"
-linktitle: "obtenir_GrisSombre"
+linktitle: "get_DarkGray"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_DarkGray méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFA9A9A9 en C++."
 type: docs

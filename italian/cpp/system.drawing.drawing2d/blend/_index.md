@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::Blend class"
 linktitle: "Blend"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::Blend class. Rappresenta un modello di fusione per un oggetto LinearGradientBrush. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare questo puntatore per passarla alle funzioni come argomento in C++."
+description: "System::Drawing::Drawing2D::Blend class. Rappresenta un modello di fusione per un oggetto LinearGradientBrush. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.drawing.drawing2d/blend/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.drawing2d/blend/
 ## Blend class
 
 
-Rappresenta un modello di fusione per un oggetto [LinearGradientBrush](../lineargradientbrush/). Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare questo puntatore per passarla alle funzioni come argomento.
+Rappresenta un modello di fusione per un oggetto [LinearGradientBrush](../lineargradientbrush/). Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class Blend : public System::Object

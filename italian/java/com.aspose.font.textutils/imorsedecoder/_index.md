@@ -1,7 +1,7 @@
 ---
 title: "IMorseDecoder"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Dichiara la funzionalità di decifrare il codice Morse."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Dichiara la funzionalità per decifrare il codice Morse."
 type: docs
 weight: 13
 url: /it/java/com.aspose.font.textutils/imorsedecoder/

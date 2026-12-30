@@ -26,8 +26,8 @@ function AsposeFontGetGlyphCount(
 JSON 对象
 | 字段 | 描述 |
 | ----- | ----------- |
-|  | errorCode | 错误代码（0 表示无错误） |
-|  | errorText | 错误文本（"" 表示无错误） |
+|  | errorCode | 错误代码 (0 表示无错误) |
+|  | errorText | 错误文本 (\"\" 表示无错误) |
 |  | glyphCount | 字形计数 |
 
 ### 示例

@@ -1,8 +1,8 @@
 ---
 title: "Méthode System::Net::Http::Headers::HttpHeaders::RemoveParsedValue"
-linktitle: "SupprimerValeurAnalysée"
+linktitle: "RemoveParsedValue"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Http::Headers::HttpHeaders::RemoveParsedValue. Obtient un en-tête par le nom spécifié et supprime une valeur analysée de l’en-tête en C++."
+description: "Méthode System::Net::Http::Headers::HttpHeaders::RemoveParsedValue. Obtient un en-tête par le nom spécifié et supprime une valeur analysée de l'en-tête en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.net.http.headers/httpheaders/removeparsedvalue/
@@ -19,7 +19,7 @@ bool System::Net::Http::Headers::HttpHeaders::RemoveParsedValue(String name, Sys
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom de l'en-tête. |
+| nom | Chaîne | Le nom de l'en-tête. |
 | valeur | System::SharedPtr\<Object\> | La valeur qui doit être supprimée. |
 
 ### ReturnValue
@@ -30,7 +30,6 @@ Vrai lorsque la valeur a été supprimée avec succès, sinon faux.
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HttpHeaders](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

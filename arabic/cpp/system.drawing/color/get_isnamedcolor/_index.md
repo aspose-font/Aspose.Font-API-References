@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Color::get_IsNamedColor"
+title: "System::Drawing::Color::get_IsNamedColor طريقة"
 linktitle: "get_IsNamedColor"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Color::get_IsNamedColor. تُرجع قيمة تحدد ما إذا كان هيكل Color يمثل لونًا مسمى أو عضوًا في تعداد KnownColor في C++."
+description: "System::Drawing::Color::get_IsNamedColor طريقة. تُرجع قيمة تحدد ما إذا كان هيكل Color يمثل لونًا مسمىً أو عضوًا في تعداد KnownColor في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.drawing/color/get_isnamedcolor/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/color/get_isnamedcolor/
 ## Color::get_IsNamedColor method
 
 
-تُرجع قيمة تحدد ما إذا كان هيكل [Color](../) يمثل لونًا مسمى أو عضوًا في تعداد [KnownColor](../../knowncolor/).
+تُرجع قيمة تحدد ما إذا كان هيكل [Color](../) يمثل لونًا مسمىً أو عضوًا في تعداد [KnownColor](../../knowncolor/).
 
 ```cpp
 bool System::Drawing::Color::get_IsNamedColor() const
@@ -19,7 +19,7 @@ bool System::Drawing::Color::get_IsNamedColor() const
 
 ### ReturnValue
 
-صحيح إذا تم إنشاء [Color](../) باستخدام إما طريقة FromName(String) أو طريقة [FromKnownColor(KnownColor)](../fromknowncolor/)؛ وإلا تُرجع خطأ.
+صحيح إذا تم إنشاء [Color](../) باستخدام إما طريقة FromName(String) أو طريقة [FromKnownColor(KnownColor)](../fromknowncolor/)؛ وإلا، تُرجع خطأ.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::EditionType enum"
+title: "تعداد Aspose::Font::EditionType"
 linktitle: "EditionType"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::EditionType enum. يحدد نوع الإصدار للترخيص في C++."
+description: "تعداد Aspose::Font::EditionType. يحدد نوع إصدار الترخيص في C++."
 type: docs
 weight: 3100
 url: /ar/cpp/aspose.font/editiontype/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/editiontype/
 ## EditionType enum
 
 
-يحدد نوع إصدار الترخيص.
+يحدد نوع نسخة الترخيص.
 
 ```cpp
 enum class EditionType
@@ -21,7 +21,7 @@ enum class EditionType
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
 | محترف | 0 |  |
-| مؤسسة | 1 |  |
+| مؤسسي | 1 |  |
 
 ## انظر أيضًا
 

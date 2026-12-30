@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::get_ElidedFallbackNameId метод"
+title: "Метод Aspose::Font::TtfTables::TtfStatTable::get_ElidedFallbackNameId"
 linktitle: "get_ElidedFallbackNameId"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::get_ElidedFallbackNameId метод. Спецификация: идентификатор имени, используемый как резервный, когда проекция имен в конкретную модель шрифта приводит к названию подсемейства, содержащему только устраняемые элементы в C++."
+description: "Метод Aspose::Font::TtfTables::TtfStatTable::get_ElidedFallbackNameId. Спецификация: идентификатор имени, используемый в качестве резервного, когда проекция имен в конкретную модель шрифта приводит к названию подсемейства, содержащему только удаляемые элементы, на C++."
 type: docs
 weight: 1100
 url: /ru/cpp/aspose.font.ttftables/ttfstattable/get_elidedfallbacknameid/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttftables/ttfstattable/get_elidedfallbacknameid/
 ## TtfStatTable::get_ElidedFallbackNameId method
 
 
-Спецификация: идентификатор имени, используемый как резервный, когда проекция имён в конкретную модель шрифта приводит к названию подсемейства, содержащему только удаляемые элементы.
+Spec: идентификатор имени, используемый в качестве резервного, когда проекция имён в конкретную модель шрифта приводит к названию подсемейства, содержащему только опускаемые элементы.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfStatTable::get_ElidedFallbackNameId()

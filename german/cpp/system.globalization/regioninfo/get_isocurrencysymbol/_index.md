@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::RegionInfo::get_ISOCurrencySymbol Methode"
+title: "System::Globalization::RegionInfo::get_ISOCurrencySymbol-Methode"
 linktitle: "get_ISOCurrencySymbol"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::RegionInfo::get_ISOCurrencySymbol Methode. Gibt das ISO‑Währungssymbol in C++ zurück."
+description: "System::Globalization::RegionInfo::get_ISOCurrencySymbol Methode. Gibt das ISO-Währungssymbol in C++ zurück."
 type: docs
 weight: 1000
 url: /de/cpp/system.globalization/regioninfo/get_isocurrencysymbol/

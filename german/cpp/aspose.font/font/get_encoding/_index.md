@@ -2,7 +2,7 @@
 title: "Aspose::Font::Font::get_Encoding Methode"
 linktitle: "get_Encoding"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Font::get_Encoding Methode. Ermittelt die Font-Codierung in C++."
+description: "Aspose::Font::Font::get_Encoding Methode. Ermittelt die Kodierung der Schrift in C++."
 type: docs
 weight: 200
 url: /de/cpp/aspose.font/font/get_encoding/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/font/get_encoding/
 ## Font::get_Encoding method
 
 
-Ermittelt die [Font](../)-Codierung.
+Ermittelt die Kodierung der [Font](../).
 
 ```cpp
 System::SharedPtr<IFontEncoding> Aspose::Font::Font::get_Encoding() override=0

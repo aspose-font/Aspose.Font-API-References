@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::X509Certificates::X509Certificate2::get_SignatureAlgorithm"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_SignatureAlgorithm طريقة"
 linktitle: "get_SignatureAlgorithm"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::X509Certificates::X509Certificate2::get_SignatureAlgorithm. يحصل على الخوارزمية المستخدمة لإنشاء توقيع شهادة في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_SignatureAlgorithm طريقة. يحصل على الخوارزمية المستخدمة لإنشاء توقيع شهادة في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate2/get_signaturealgorithm/

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlWriterSettings::get_CheckCharacters"
+title: "System::Xml::XmlWriterSettings::get_CheckCharacters طريقة"
 linktitle: "get_CheckCharacters"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlWriterSettings::get_CheckCharacters. تُرجِع قيمة تُشير إلى ما إذا كان كاتب XML يجب أن يتحقق لضمان أن جميع الأحرف في المستند تتوافق مع القسم \"2.2 Characters\" من W3C في C++."
+description: "System::Xml::XmlWriterSettings::get_CheckCharacters طريقة. يعيد قيمة تشير إلى ما إذا كان كاتب XML يجب أن يتحقق لضمان أن جميع الأحرف في المستند تتوافق مع القسم \"2.2 Characters\" من W3C في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml/xmlwritersettings/get_checkcharacters/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlwritersettings/get_checkcharacters/
 ## XmlWriterSettings::get_CheckCharacters method
 
 
-يرجع قيمة تشير إلى ما إذا كان كاتب XML يجب أن يتحقق لضمان أن جميع الأحرف في المستند تتطابق مع القسم "2.2 Characters" من توصية W3C [XML 1.0 Recommendation](https://www.w3.org/TR/REC-xml/#charsets).
+يرجع قيمة تشير إلى ما إذا كان يجب على كاتب XML التحقق لضمان أن جميع الأحرف في المستند تتوافق مع القسم \"2.2 Characters\" من توصية W3C [XML 1.0 Recommendation](https://www.w3.org/TR/REC-xml/#charsets).
 
 ```cpp
 bool System::Xml::XmlWriterSettings::get_CheckCharacters()

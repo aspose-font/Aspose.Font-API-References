@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Timers::Timer::Stop"
-linktitle: "Arrêter"
+title: "System::Timers::Timer::Stop method"
+linktitle: "Arrêt"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Timers::Timer::Stop. Arrête le minuteur en C++."
+description: "System::Timers::Timer::Stop method. Arrête le minuteur en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.timers/timer/stop/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.timers/timer/stop/
 ## Timer::Stop method
 
 
-Arrête la minuterie.
+Arrête le minuteur.
 
 ```cpp
 void System::Timers::Timer::Stop()

@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::StackPtr classe"
 linktitle: "StackPtr"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::StackPtr class. Pointeur de pile. Ce type est un pointeur pour gérer la suppression d''autre object''s. Il doit être alloué sur la pile et passé aux fonctions soit par valeur, soit par référence constante en C++."
+description: "System::Collections::Generic::StackPtr classe. Pointeur de pile. Ce type est un pointeur pour gérer la suppression d'un autre objet''. Il doit être alloué sur la pile et passé aux fonctions soit par valeur, soit par référence constante en C++."
 type: docs
-weight: 4700
+weight: 5200
 url: /fr/cpp/system.collections.generic/stackptr/
 ---
 ## StackPtr class

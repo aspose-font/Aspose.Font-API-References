@@ -2,7 +2,7 @@
 title: "System::Text::EncodingInfo::get_DisplayName Methode"
 linktitle: "get_DisplayName"
 second_title: "Aspose.Font für C++"
-description: "System::Text::EncodingInfo::get_DisplayName Methode. Ermittelt den vollständig lokaliserten Namen der Codierung in C++."
+description: "System::Text::EncodingInfo::get_DisplayName Methode. Gibt den vollständig lokaliserten Codierungsnamen in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.text/encodinginfo/get_displayname/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text/encodinginfo/get_displayname/
 ## EncodingInfo::get_DisplayName method
 
 
-Liefert den vollständig lokalisierten Kodierungsnamen.
+Liefert den vollständig lokaliserten Kodierungsnamen.
 
 ```cpp
 const String & System::Text::EncodingInfo::get_DisplayName() const

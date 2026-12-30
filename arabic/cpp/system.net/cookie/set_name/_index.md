@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::set_Name طريقة"
 linktitle: "set_Name"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Cookie::set_Name طريقة. يضبط اسم ملف تعريف الارتباط في C++."
+description: "System::Net::Cookie::set_Name طريقة. يحدد اسم cookie''s في C++."
 type: docs
 weight: 3300
 url: /ar/cpp/system.net/cookie/set_name/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/cookie/set_name/
 ## Cookie::set_Name method
 
 
-يضبط اسم الكوكي.
+يضبط اسم ملف تعريف الارتباط.
 
 ```cpp
 void System::Net::Cookie::set_Name(String value)
@@ -19,7 +19,7 @@ void System::Net::Cookie::set_Name(String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي يجب تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

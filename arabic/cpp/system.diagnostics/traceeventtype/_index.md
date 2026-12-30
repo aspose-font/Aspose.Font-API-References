@@ -2,9 +2,9 @@
 title: "تعداد System::Diagnostics::TraceEventType"
 linktitle: "TraceEventType"
 second_title: "Aspose.Font لـ C++"
-description: "تعداد System::Diagnostics::TraceEventType. يحدد نوع الحدث الذي تسبب في التتبع في C++."
+description: "System::Diagnostics::TraceEventType enum. يحدد نوع الحدث الذي تسبب في التتبع في C++."
 type: docs
-weight: 1000
+weight: 1100
 url: /ar/cpp/system.diagnostics/traceeventtype/
 ---
 ## TraceEventType enum
@@ -24,10 +24,10 @@ enum class TraceEventType
 | Error | 2 | خطأ قابل للاسترداد. |
 | Warning | 4 | مشكلة غير حرجة. |
 | معلومات | 8 | رسالة معلوماتية. |
-| Verbose | 16 | تتبع تصحيح الأخطاء. |
-| ابدأ | 256 | بدء عملية منطقية. |
+| مفصل | 16 | تتبع تصحيح الأخطاء. |
+| Start | 256 | بدء عملية منطقية. |
 | إيقاف | 512 | إيقاف عملية منطقية. |
-| إيقاف مؤقت | 1024 | إيقاف مؤقت لعملية منطقية. |
+| تعليق | 1024 | تعليق عملية منطقية. |
 | استئناف | 2048 | استئناف عملية منطقية. |
 | نقل | 4096 | تغيير هوية الارتباط. |
 

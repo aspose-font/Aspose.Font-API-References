@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::HttpWebClientProtocol::get_UnsafeAuthenticatedConnectionSharing Methode"
 linktitle: "get_UnsafeAuthenticatedConnectionSharing"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::HttpWebClientProtocol::get_UnsafeAuthenticatedConnectionSharing Methode. Gibt einen Wert zurück, der angibt, ob die Verbindungsfreigabe aktiviert ist, wenn der Client NTLM-Authentifizierung in C++ verwendet."
+description: "System::Web::Services::Protocols::HttpWebClientProtocol::get_UnsafeAuthenticatedConnectionSharing Methode. Ermittelt einen Wert, der angibt, ob die Verbindungsfreigabe aktiviert ist, wenn der Client NTLM-Authentifizierung in C++ verwendet."
 type: docs
 weight: 700
 url: /de/cpp/system.web.services.protocols/httpwebclientprotocol/get_unsafeauthenticatedconnectionsharing/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/httpwebclientprotocol/get_unsafeauthe
 ## HttpWebClientProtocol::get_UnsafeAuthenticatedConnectionSharing method
 
 
-Ermittelt einen Wert, der angibt, ob die Verbindungsfreigabe aktiviert ist, wenn der Client NTLM-Authentifizierung verwendet.
+Gibt einen Wert zurück, der angibt, ob die Verbindungsfreigabe aktiviert ist, wenn der Client NTLM-Authentifizierung verwendet.
 
 ```cpp
 bool System::Web::Services::Protocols::HttpWebClientProtocol::get_UnsafeAuthenticatedConnectionSharing()

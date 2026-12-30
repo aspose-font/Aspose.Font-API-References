@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/calendar/addyears/
 ## Calendar::AddYears method
 
 
-يضيف سنوات إلى نقطة الزمن.
+يضيف سنوات إلى نقطة الوقت.
 
 ```cpp
 virtual DateTime System::Globalization::Calendar::AddYears(DateTime time, int years) const
@@ -19,12 +19,12 @@ virtual DateTime System::Globalization::Calendar::AddYears(DateTime time, int ye
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الوقت | DateTime | قيمة النقطة الزمنية الأصلية. |
+| الوقت | DateTime | قيمة نقطة الوقت الأصلية. |
 | سنوات | int | عدد السنوات للإضافة. |
 
 ### ReturnValue
 
-النقطة الزمنية بعد إتمام الحساب.
+نقطة الوقت بعد إتمام الحساب.
 
 ## انظر أيضًا
 

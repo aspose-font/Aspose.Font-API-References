@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Brushes::get_SlateGray méthode"
-linktitle: "get_ArdoiseGris"
+linktitle: "get_SlateGray"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Brushes::get_SlateGray méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF708090 en C++."
+description: "System::Drawing::Brushes::get_SlateGray méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FF708090 en C++."
 type: docs
 weight: 12600
 url: /fr/cpp/system.drawing/brushes/get_slategray/

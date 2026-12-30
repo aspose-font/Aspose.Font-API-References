@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltArgumentList::Clear Methode"
-linktitle: "Clear"
+title: "System::Xml::Xsl::XsltArgumentList::Clear method"
+linktitle: "Löschen"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Xsl::XsltArgumentList::Clear Methode. Entfernt alle Parameter und Erweiterungsobjekte aus der XsltArgumentList in C++."
+description: "System::Xml::Xsl::XsltArgumentList::Clear-Methode. Entfernt alle Parameter und Erweiterungsobjekte aus der XsltArgumentList in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.xml.xsl/xsltargumentlist/clear/

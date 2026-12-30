@@ -1,5 +1,5 @@
 ---
-title: "System::TimeSpan::operator!= метод"
+title: "Метод System::TimeSpan::operator!="
 linktitle: "operator!="
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод operator!= класса System::TimeSpan в C++."
@@ -33,15 +33,14 @@ bool System::TimeSpan::operator!=(TimeSpan value) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| value | TimeSpan | Объект [TimeSpan](../), с которым сравнивается текущий объект |
+| value | TimeSpan | Объект [TimeSpan](../) для сравнения с текущим объектом |
 
 ### ReturnValue
 
-Истина, если текущий объект и указанный объект представляют разные временные интервалы, иначе — false
+True если текущий объект и указанный объект представляют разные интервалы времени, иначе — false
 
 ## См. также
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

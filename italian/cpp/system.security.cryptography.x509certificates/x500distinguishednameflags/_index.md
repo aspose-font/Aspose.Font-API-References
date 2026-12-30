@@ -4,7 +4,7 @@ linktitle: "X500DistinguishedNameFlags"
 second_title: "Aspose.Font per C++"
 description: "System::Security::Cryptography::X509Certificates::X500DistinguishedNameFlags enum. Regole di formattazione del nome distinto del certificato X509 in C++."
 type: docs
-weight: 1700
+weight: 2000
 url: /it/cpp/system.security.cryptography.x509certificates/x500distinguishednameflags/
 ---
 ## X500DistinguishedNameFlags enum
@@ -20,7 +20,7 @@ enum class X500DistinguishedNameFlags
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| None | 0 | Nessuna caratteristica speciale. |
+| Nessuno | 0 | Nessuna caratteristica speciale. |
 | Invertito | 1 | Il nome è riservato. |
 | UseSemicolons | 16 | Usa i punti e virgola. |
 | DoNotUsePlusSign | 32 | Il nome non utilizza il segno più. |

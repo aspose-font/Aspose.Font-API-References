@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::Cryptography::X509Certificates::X509Certificate::GetIssuerName"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetIssuerName metodo"
 linktitle: "GetIssuerName"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::X509Certificates::X509Certificate::GetIssuerName. Ottiene il nome dell'autorità di certificazione che ha emesso il certificato corrente in C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetIssuerName metodo. Ottiene il nome dell'autorità di certificazione che ha emesso il certificato corrente in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.security.cryptography.x509certificates/x509certificate/getissuername/

@@ -2,7 +2,7 @@
 title: "System::Net::WebRequestMethods::Ftp::DeleteFile حقل"
 linktitle: "DeleteFile"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebRequestMethods::Ftp::DeleteFile حقل. تمثيل النص لسلسلة الطريقة ''DELE'' لبروتوكول FTP في C++."
+description: "System::Net::WebRequestMethods::Ftp::DeleteFile حقل. التمثيل النصي للطريقة ''DELE'' لبروتوكول FTP في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net/webrequestmethods/ftp/deletefile/

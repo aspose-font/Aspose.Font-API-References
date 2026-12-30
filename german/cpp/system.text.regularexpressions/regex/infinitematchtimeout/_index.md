@@ -10,7 +10,7 @@ url: /de/cpp/system.text.regularexpressions/regex/infinitematchtimeout/
 ## InfiniteMatchTimeout field
 
 
-Spezieller Timeout‑Wert, um das Abbrechen von Übereinstimmungen durch Timeout zu deaktivieren.
+Spezieller Timeout-Wert, um das Abbrechen des Matchings durch Timeout zu deaktivieren.
 
 ```cpp
 static TimeSpan System::Text::RegularExpressions::Regex::InfiniteMatchTimeout

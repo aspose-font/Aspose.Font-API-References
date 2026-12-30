@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::HashSet::BaseType typedef'i"
+title: "System::Collections::Generic::HashSet::BaseType typedef"
 linktitle: "BaseType"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::HashSet::BaseType typedef'i. C++'de temel tür."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::HashSet::BaseType typedef. C++'de temel tip."
 type: docs
 weight: 200
 url: /tr/cpp/system.collections.generic/hashset/basetype/
@@ -13,7 +13,7 @@ url: /tr/cpp/system.collections.generic/hashset/basetype/
 Temel tip.
 
 ```cpp
-using System::Collections::Generic::HashSet< T >::BaseType =  BaseSet<T, std::unordered_set<T, EqualityComparerHashAdapter<T>, EqualityComparerAdapter<T>, typename System::Details::CollectionHelpers::ContainerPointerMode<T>::allocator_type>>
+using System::Collections::Generic::HashSet< T >::BaseType = BaseSet<T, std::unordered_set<T, EqualityComparerHashAdapter<T>, EqualityComparerAdapter<T>, typename System::Details::CollectionHelpers::ContainerPointerMode<T>::allocator_type>>
 ```
 
 ## Ayrıca Bakınız

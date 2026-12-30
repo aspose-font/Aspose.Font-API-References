@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::RegionInfo::get_CurrencyNativeName"
+title: "метод System::Globalization::RegionInfo::get_CurrencyNativeName"
 linktitle: "get_CurrencyNativeName"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::RegionInfo::get_CurrencyNativeName. Получает родное название валюты в C++."
+description: "метод System::Globalization::RegionInfo::get_CurrencyNativeName. Получает родное название валюты в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.globalization/regioninfo/get_currencynativename/

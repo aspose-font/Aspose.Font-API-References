@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Regex::Match method"
+title: "System::Text::RegularExpressions::Regex::Match метод"
 linktitle: "Match"
 second_title: "Aspose.Font для C++"
-description: "System::Text::RegularExpressions::Regex::Match method. Сопоставляет регулярное выражение со строкой в C++."
+description: "System::Text::RegularExpressions::Regex::Match метод. Сопоставляет регулярное выражение со строкой в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.text.regularexpressions/regex/match/
@@ -19,7 +19,7 @@ MatchPtr System::Text::RegularExpressions::Regex::Match(const String &input)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | Целевая строка. |
+| ввод | const String\& | Целевая строка. |
 
 ### ReturnValue
 
@@ -44,7 +44,7 @@ MatchPtr System::Text::RegularExpressions::Regex::Match(const String &input, int
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | Целевая строка. |
+| ввод | const String\& | Целевая строка. |
 | startat | int | Начальный индекс. |
 | длина | int | Количество символов для просмотра (0 — просмотреть всю строку). |
 
@@ -71,9 +71,9 @@ static MatchPtr System::Text::RegularExpressions::Regex::Match(const String &inp
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | Входная строка. |
-| шаблон | const String\& | Шаблон регулярного выражения. |
-| опции | RegexOptions | Параметры сопоставления. |
+| ввод | const String\& | Входная строка. |
+| pattern | const String\& | Шаблон регулярного выражения. |
+| options | RegexOptions | Опции сопоставления. |
 | matchTimeout | TimeSpan | Тайм‑аут. |
 | startat | int | [Match](../../match/) начальная позиция. |
 | длина | int | Количество символов для просмотра (0 отключает ограничение). |

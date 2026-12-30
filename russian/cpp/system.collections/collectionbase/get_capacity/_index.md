@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::CollectionBase::get_Capacity метод"
+title: "System::Collections::CollectionBase::get_Capacity method"
 linktitle: "get_Capacity"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::CollectionBase::get_Capacity метод. Возвращает количество элементов, которое может содержать коллекция в C++."
+description: "System::Collections::CollectionBase::get_Capacity method. Возвращает количество элементов, которое может содержать коллекция в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.collections/collectionbase/get_capacity/

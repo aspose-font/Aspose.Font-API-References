@@ -19,11 +19,11 @@ static bool System::IO::Path::HasExtension(const String &path)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | Un percorso da verificare |
+| percorso | const String\\& | Un percorso da verificare |
 
 ### ReturnValue
 
-True se **path** fa riferimento a un file con estensione, altrimenti - false
+Vero se **path** fa riferimento a un file con estensione, altrimenti - falso
 
 ## Vedi anche
 

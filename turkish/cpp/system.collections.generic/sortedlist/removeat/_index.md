@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedList::RemoveAt metodu"
+title: "System::Collections::Generic::SortedList::RemoveAt method"
 linktitle: "RemoveAt"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::SortedList::RemoveAt metodu. Belirtilen konumdaki öğeyi C++'ta kaldırır."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::SortedList::RemoveAt method. C++'de belirtilen konumdaki öğeyi kaldırır."
 type: docs
 weight: 1100
 url: /tr/cpp/system.collections.generic/sortedlist/removeat/
@@ -19,7 +19,7 @@ void System::Collections::Generic::SortedList<TKey, TValue>::RemoveAt(int index)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Öğenin kaldırılacağı indeks. |
+| index | int | [Index](../../../system/index/) öğeyi kaldırmak için. |
 
 ## Ayrıca Bakınız
 

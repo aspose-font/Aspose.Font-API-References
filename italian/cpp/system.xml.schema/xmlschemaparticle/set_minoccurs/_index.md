@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaParticle::set_MinOccurs metodo"
+title: "System::Xml::Schema::XmlSchemaParticle::set_MinOccurs method"
 linktitle: "set_MinOccurs"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaParticle::set_MinOccurs metodo. Imposta il numero minimo di volte in cui la particella può verificarsi in C++."
+description: "System::Xml::Schema::XmlSchemaParticle::set_MinOccurs method. Imposta il numero minimo di volte in cui la particella può verificarsi in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.xml.schema/xmlschemaparticle/set_minoccurs/

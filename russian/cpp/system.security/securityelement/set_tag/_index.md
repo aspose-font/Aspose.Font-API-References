@@ -19,7 +19,7 @@ void System::Security::SecurityElement::set_Tag(const String &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Имя тега. |
+| value | const String\& | Имя тега. |
 
 ## См. также
 

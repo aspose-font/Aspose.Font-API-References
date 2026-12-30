@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadContentAsBoolean طريقة"
+title: "طريقة System::Xml::XmlReader::ReadContentAsBoolean"
 linktitle: "ReadContentAsBoolean"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlReader::ReadContentAsBoolean طريقة. تقرأ محتوى النص في الموضع الحالي كقيمة منطقية في C++."
+description: "طريقة System::Xml::XmlReader::ReadContentAsBoolean. تقرأ محتوى النص في الموضع الحالي كقيمة منطقية Boolean في C++."
 type: docs
 weight: 4200
 url: /ar/cpp/system.xml/xmlreader/readcontentasboolean/

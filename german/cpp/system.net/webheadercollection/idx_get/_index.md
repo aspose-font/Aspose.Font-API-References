@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebHeaderCollection::idx_get-Methode"
+title: "System::Net::WebHeaderCollection::idx_get Methode"
 linktitle: "idx_get"
 second_title: "Aspose.Font für C++"
-description: "System::Net::WebHeaderCollection::idx_get-Methode. Holt den Headerwert unter Verwendung des angegebenen request''s Headers in C++."
+description: "System::Net::WebHeaderCollection::idx_get Methode. Ruft den Headerwert unter Verwendung des angegebenen Headers der Anforderung in C++ ab."
 type: docs
 weight: 800
 url: /de/cpp/system.net/webheadercollection/idx_get/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/webheadercollection/idx_get/
 ## WebHeaderCollection::idx_get(HttpRequestHeader) method
 
 
-Ermittelt den Header‑Wert anhand des angegebenen Request‑Headers.
+Ermittelt den Headerwert anhand des angegebenen Request-Headers.
 
 ```cpp
 String System::Net::WebHeaderCollection::idx_get(HttpRequestHeader header)
@@ -35,7 +35,7 @@ Der Headerwert unter Verwendung des angegebenen Headers.
 ## WebHeaderCollection::idx_get(HttpResponseHeader) method
 
 
-Ermittelt den Header‑Wert anhand des angegebenen Response‑Headers.
+Ermittelt den Headerwert anhand des angegebenen Response-Headers.
 
 ```cpp
 String System::Net::WebHeaderCollection::idx_get(HttpResponseHeader header)
@@ -60,7 +60,7 @@ Der Headerwert unter Verwendung des angegebenen Headers.
 ## WebHeaderCollection::idx_get(String) method
 
 
-Ermittelt den Header‑Wert anhand des angegebenen Header‑Namens.
+Ermittelt den Headerwert anhand des angegebenen Headernamens.
 
 ```cpp
 String System::Net::WebHeaderCollection::idx_get(String name)

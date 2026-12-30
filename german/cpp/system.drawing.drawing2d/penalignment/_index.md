@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::PenAlignment Enum"
+title: "System::Drawing::Drawing2D::PenAlignment enum"
 linktitle: "PenAlignment"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::PenAlignment Enum. Gibt die Ausrichtung eines Pen-Objekts relativ zu einer abstrakten Referenzlinie mit Breite 0 in C++ an."
+description: "System::Drawing::Drawing2D::PenAlignment enum. Gibt die Ausrichtung eines Pen‑Objekts relativ zu einer abstrakten Referenzlinie mit 0‑Breite in C++ an."
 type: docs
 weight: 2900
 url: /de/cpp/system.drawing.drawing2d/penalignment/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.drawing2d/penalignment/
 ## PenAlignment enum
 
 
-Gibt die Ausrichtung eines [Pen](../../system.drawing/pen/) Objekts relativ zu einer abstrakten Referenzlinie mit Breite 0 an.
+Gibt die Ausrichtung eines [Pen](../../system.drawing/pen/)‑Objekts relativ zu einer abstrakten Referenzlinie mit Breite 0 an.
 
 ```cpp
 enum class PenAlignment

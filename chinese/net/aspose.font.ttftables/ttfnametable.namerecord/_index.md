@@ -3,7 +3,7 @@ title: "类 TtfNameTable.NameRecord"
 second_title: "Aspose.Font for .NET API 参考"
 description: "Aspose.Font.TtfTables.TtfNameTableNameRecord 类。表示 name 表的 NameRecord 结构"
 type: docs
-weight: 1240
+weight: 1280
 url: /zh/net/aspose.font.ttftables/ttfnametable.namerecord/
 ---
 ## TtfNameTable.NameRecord class
@@ -30,7 +30,7 @@ public class NameRecord
 | [PlatformSpecificId](../../aspose.font.ttftables/ttfnametable.namerecord/platformspecificid) { get; } | 平台特定编码标识符 |
 | [String](../../aspose.font.ttftables/ttfnametable.namerecord/string) { get; } | 与此名称记录相关的字符串存储中的字符串。 |
 
-### 另见
+### 另请参阅
 
 * class [TtfNameTable](../ttfnametable/)
 * namespace [Aspose.Font.TtfTables](../../aspose.font.ttftables/)

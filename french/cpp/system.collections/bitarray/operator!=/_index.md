@@ -2,7 +2,7 @@
 title: "System::Collections::BitArray::operator!= méthode"
 linktitle: "operator!="
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::BitArray::operator!= méthode. Opérateur de comparaison bit à bit en C++."
+description: "System::Collections::BitArray::operator!= méthode. Opérateur de comparaison binaire en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.collections/bitarray/operator!=/
@@ -27,7 +27,6 @@ false si les tailles et tous les bits correspondent, true sinon.
 
 ## Voir aussi
 
-* Class [BitArray](../)
 * Class [BitArray](../)
 * Namespace [System::Collections](../../)
 * Library [Aspose.Font for C++](../../../)

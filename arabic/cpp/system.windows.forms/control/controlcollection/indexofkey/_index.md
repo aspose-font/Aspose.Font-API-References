@@ -10,7 +10,7 @@ url: /ar/cpp/system.windows.forms/control/controlcollection/indexofkey/
 ## ControlCollection::IndexOfKey method
 
 
-يبحث عن التحكم المسمى في المجموعة.
+يبحث عن عنصر التحكم المسمى في المجموعة.
 
 ```cpp
 virtual int System::Windows::Forms::Control::ControlCollection::IndexOfKey(System::String key) const

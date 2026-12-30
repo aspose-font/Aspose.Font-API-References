@@ -13,7 +13,7 @@ url: /it/cpp/system.io/directory/stringenumerableptr/
 Un alias per un puntatore condiviso a un oggetto IEnumerable che enumera un insieme di oggetti [String](../../../system/string/).
 
 ```cpp
-using System::IO::Directory::StringEnumerablePtr =  SharedPtr<Collections::Generic::IEnumerable<String>>
+using System::IO::Directory::StringEnumerablePtr = SharedPtr<Collections::Generic::IEnumerable<String>>
 ```
 
 ## Vedi anche

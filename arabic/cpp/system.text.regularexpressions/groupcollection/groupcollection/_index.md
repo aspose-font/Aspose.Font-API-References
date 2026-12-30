@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::GroupCollection::GroupCollection منشئ"
+title: "منشئ System::Text::RegularExpressions::GroupCollection::GroupCollection"
 linktitle: "GroupCollection"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::RegularExpressions::GroupCollection::GroupCollection منشئ. المنشئ في C++."
+description: "منشئ System::Text::RegularExpressions::GroupCollection::GroupCollection. المنشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.text.regularexpressions/groupcollection/groupcollection/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text.regularexpressions/groupcollection/groupcollection/
 ## GroupCollection::GroupCollection constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Text::RegularExpressions::GroupCollection::GroupCollection(const WeakPtr<Match> &match)

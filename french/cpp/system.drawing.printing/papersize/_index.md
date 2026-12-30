@@ -2,7 +2,7 @@
 title: "System::Drawing::Printing::PaperSize classe"
 linktitle: "PaperSize"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Printing::PaperSize class. Spécifie la taille d'une feuille de papier en C++."
+description: "System::Drawing::Printing::PaperSize classe. Spécifie la taille d’une feuille de papier en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.drawing.printing/papersize/
@@ -32,7 +32,7 @@ class PaperSize : public System::Object
 | [set_PaperName](./set_papername/)(System::String) | Définit le nom du type de papier. |
 | [set_RawKind](./set_rawkind/)(int32_t) | Définit un entier représentant l'une des valeurs de [System::Drawing::Printing::PaperSize](./) ou une valeur personnalisée. |
 | [set_Width](./set_width/)(int32_t) | Définit la largeur du papier, en centièmes de pouce. |
-| [ToString](./tostring/)() const override | Fournit des informations sur [System::Drawing::Printing::PaperSize](./) sous forme de chaîne. |
+| [ToString](./tostring/)() const override | Fournit des informations sur le [System::Drawing::Printing::PaperSize](./) sous forme de chaîne. |
 ## Voir aussi
 
 * Class [Object](../../system/object/)

@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlreader/readelementstring/
 ## XmlReader::ReadElementString() method
 
 
-Lit un élément texte uniquement. Cependant, il est recommandé d'utiliser la méthode [XmlReader::ReadElementContentAsString](../readelementcontentasstring/) à la place, car elle offre une façon plus simple de gérer cette opération.
+Lit un élément contenant uniquement du texte. Cependant, il est recommandé d'utiliser la méthode [XmlReader::ReadElementContentAsString](../readelementcontentasstring/) à la place, car elle offre une façon plus simple de gérer cette opération.
 
 ```cpp
 virtual String System::Xml::XmlReader::ReadElementString()
@@ -30,7 +30,7 @@ Le texte contenu dans l'élément qui a été lu. Une chaîne vide si l'élémen
 ## XmlReader::ReadElementString(String, String) method
 
 
-Vérifie que les valeurs [XmlReader::get_LocalName](../get_localname/) et [XmlReader::get_NamespaceURI](../get_namespaceuri/) de l'élément trouvé correspondent aux chaînes fournies avant de lire un élément texte uniquement. Cependant, il est recommandé d'utiliser la méthode [XmlReader::ReadElementContentAsString](../readelementcontentasstring/) à la place, car elle offre une façon plus simple de gérer cette opération.
+Vérifie que les valeurs [XmlReader::get_LocalName](../get_localname/) et [XmlReader::get_NamespaceURI](../get_namespaceuri/) de l'élément trouvé correspondent aux chaînes fournies avant de lire un élément contenant uniquement du texte. Cependant, il est recommandé d'utiliser la méthode [XmlReader::ReadElementContentAsString](../readelementcontentasstring/) à la place, car elle offre une façon plus simple de gérer cette opération.
 
 ```cpp
 virtual String System::Xml::XmlReader::ReadElementString(String localname, String ns)
@@ -39,8 +39,8 @@ virtual String System::Xml::XmlReader::ReadElementString(String localname, Strin
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| localname | String | Le nom local à vérifier. |
-| ns | String | L'URI d'espace de noms à vérifier. |
+| localname | Chaîne | Le nom local à vérifier. |
+| ns | Chaîne | L'URI d'espace de noms à vérifier. |
 
 ### ReturnValue
 
@@ -55,7 +55,7 @@ Le texte contenu dans l'élément qui a été lu. Une chaîne vide si l'élémen
 ## XmlReader::ReadElementString(String) method
 
 
-Vérifie que la valeur [XmlReader::get_Name](../get_name/) de l'élément trouvé correspond à la chaîne fournie avant de lire un élément texte uniquement. Cependant, il est recommandé d'utiliser la méthode [XmlReader::ReadElementContentAsString](../readelementcontentasstring/) à la place, car elle offre une façon plus simple de gérer cette opération.
+Vérifie que la valeur [XmlReader::get_Name](../get_name/) de l'élément trouvé correspond à la chaîne fournie avant de lire un élément contenant uniquement du texte. Cependant, il est recommandé d'utiliser la méthode [XmlReader::ReadElementContentAsString](../readelementcontentasstring/) à la place, car elle offre une façon plus simple de gérer cette opération.
 
 ```cpp
 virtual String System::Xml::XmlReader::ReadElementString(String name)
@@ -64,7 +64,7 @@ virtual String System::Xml::XmlReader::ReadElementString(String name)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom à vérifier. |
+| nom | Chaîne | Le nom à vérifier. |
 
 ### ReturnValue
 

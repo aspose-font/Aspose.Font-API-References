@@ -4,13 +4,13 @@ linktitle: "ToUtf8String"
 second_title: "Aspose.Font für C++"
 description: "System::String::ToUtf8String Methode. Konvertiert Zeichenkette zu std::string. Verwendet UTF-8-Kodierung in C++."
 type: docs
-weight: 5600
+weight: 5700
 url: /de/cpp/system/string/toutf8string/
 ---
 ## String::ToUtf8String method
 
 
-Konvertiert die Zeichenkette zu std::string. Verwendet UTF-8-Kodierung.
+Konvertiert Zeichenkette zu std::string. Verwendet UTF-8-Kodierung.
 
 ```cpp
 std::string System::String::ToUtf8String() const

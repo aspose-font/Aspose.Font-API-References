@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::DateTimeFormatInfo::set_LongTimePattern-Methode"
+title: "System::Globalization::DateTimeFormatInfo::set_LongTimePattern Methode"
 linktitle: "set_LongTimePattern"
 second_title: "Aspose.Font für C++"
 description: "System::Globalization::DateTimeFormatInfo::set_LongTimePattern-Methode. Legt das lange Zeitformat in C++ fest."

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffEncoding::GetSidName Methode"
+title: "Aspose::Font::Cff::CffEncoding::GetSidName method"
 linktitle: "GetSidName"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Cff::CffEncoding::GetSidName Methode. Gibt den Namen für die angegebene SID in C++ zurück."
+description: "Aspose::Font::Cff::CffEncoding::GetSidName‑Methode. Gibt den Namen für die angegebene SID in C++ zurück."
 type: docs
 weight: 700
 url: /de/cpp/aspose.font.cff/cffencoding/getsidname/

@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.cff/cfffont/get_metrics/
 ## CffFont::get_Metrics method
 
 
-يحصل على مقاييس [Font](../../../aspose.font/font/) .
+يحصل على مقاييس [Font](../../../aspose.font/font/)
 
 ```cpp
 System::SharedPtr<IFontMetrics> Aspose::Font::Cff::CffFont::get_Metrics() override

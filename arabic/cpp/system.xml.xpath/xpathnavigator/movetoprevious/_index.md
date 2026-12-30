@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::MoveToPrevious method"
+title: "طريقة System::Xml::XPath::XPathNavigator::MoveToPrevious"
 linktitle: "MoveToPrevious"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XPath::XPathNavigator::MoveToPrevious. عند تجاوزها في فئة مشتقة، تحرك الـ XPathNavigator إلى العقدة الشقيقة السابقة للعقدة الحالية في C++."
+description: "طريقة System::Xml::XPath::XPathNavigator::MoveToPrevious. عند تجاوزها في فئة مشتقة، تنقل الـ XPathNavigator إلى العقدة الشقيقة السابقة للعقدة الحالية في C++."
 type: docs
 weight: 6400
 url: /ar/cpp/system.xml.xpath/xpathnavigator/movetoprevious/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/movetoprevious/
 ## XPathNavigator::MoveToPrevious method
 
 
-عند تجاوزها في فئة مشتقة، تحرك الـ [XPathNavigator](../) إلى العقدة الشقيقة السابقة للعقدة الحالية.
+عند تجاوزها في فئة مشتقة، تنقل الـ [XPathNavigator](../) إلى العقدة الشقيقة السابقة للعقدة الحالية.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToPrevious()=0

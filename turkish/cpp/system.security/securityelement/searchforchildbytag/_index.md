@@ -1,8 +1,8 @@
 ---
 title: "System::Security::SecurityElement::SearchForChildByTag yöntemi"
 linktitle: "SearchForChildByTag"
-second_title: "Aspose.Font için C++"
-description: "System::Security::SecurityElement::SearchForChildByTag yöntemi. C++'ta isimle alt etiketi alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Security::SecurityElement::SearchForChildByTag yöntemi. C++'ta alt etiketi ada göre alır."
 type: docs
 weight: 1100
 url: /tr/cpp/system.security/securityelement/searchforchildbytag/
@@ -27,7 +27,6 @@ Bulunamazsa alt öğe veya null.
 
 ## Ayrıca Bakınız
 
-* Class [SecurityElement](../)
 * Class [String](../../../system/string/)
 * Class [SecurityElement](../)
 * Namespace [System::Security](../../)

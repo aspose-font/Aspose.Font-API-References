@@ -1,7 +1,7 @@
 ---
-title: "Aufzählung TtfNameTableMSLanguageId"
+title: "Enum TtfNameTableMSLanguageId"
 second_title: "Aspose.Font für JavaScript über C++"
-description: "Aspose.Font.TtfNameTableMSLanguageId enum. Gibt MSLanguageId an."
+description: "Aspose.Font.TtfNameTableMSLanguageId Enum. Gibt MSLanguageId an."
 type: docs
 weight: 150
 url: /de/javascript-cpp/enumerations/ttfnametablemslanguageid/
@@ -35,31 +35,31 @@ Stellt die MSLanguageId‑Aufzählung dar.
 |  | Arabic_Qatar | `0x4001` | Arabisch (Region: Katar) LanguageId‑Wert |
 |  | Arabic_Saudi_Arabia | `0x0401` | Arabisch (Region: Saudi-Arabien) LanguageId‑Wert |
 |  | Arabic_Syria | `0x2801` | Arabisch (Region: Syrien) LanguageId‑Wert |
-|  | Arabic_Tunisia | `0x1C01` | Arabisch (Region: Tunesien) LanguageId-Wert |
-|  | Arabic_U_A_E | `0x3801` | Arabisch (Region: VAE) LanguageId-Wert |
-|  | Arabic_Yemen | `0x2401` | Arabisch (Region: Jemen) LanguageId-Wert |
-|  | Armenian | `0x042B` | Armenisch (Region: Armenien) LanguageId-Wert |
-|  | Assamese | `0x044D` | Assamesisch (Region: Indien) LanguageId-Wert |
-|  | Azeri_Cyrillic | `0x082C` | Aserbaidschanisch (Kyrillisch, Region: Aserbaidschan) LanguageId-Wert |
-|  | Azeri_Latin | `0x042C` | Aserbaidschanisch (Lateinisch, Region: Aserbaidschan) LanguageId-Wert |
-|  | Bashkir | `0x046D` | Baschkirisch (Region: Russland) LanguageId-Wert |
-|  | Basque | `0x042D` | Baskisch (Region: Baskenland, EUQ) LanguageId-Wert |
-|  | Belarusian | `0x0423` | Weißrussisch (Region: Belarus, BEL) LanguageId-Wert |
-|  | Bengali_Bangladesh | `0x0845` | Bengalisch (Region: Bangladesch) LanguageId-Wert |
-|  | Bengali_India | `0x0445` | Bengalisch (Region: Indien) LanguageId-Wert |
-|  | Bosnian_Cyrillic | `0x201A` | Bosnisch (Kyrillisch, Region: Bosnien und Herzegowina) LanguageId-Wert |
-|  | Bosnian_Latin | `0x141A` | Bosnisch (Lateinisch, Region: Bosnien und Herzegowina) LanguageId-Wert |
-|  | Breton | `0x047E` | Bretonisch (Region: Frankreich) LanguageId-Wert |
-|  | Bulgarian | `0x0402` | Bulgarisch (Region: Bulgarien, BGR) LanguageId-Wert |
-|  | Catalan | `0x0403` | Katalanisch (Region: Katalonien, CAT) LanguageId-Wert |
-|  | Chinese_Hong_Kong | `0x0C04` | Chinesisch (Region: Hongkong SAR) LanguageId-Wert |
-|  | Chinese_Macao | `0x1404` | Chinesisch (Region: Macau SAR) LanguageId-Wert |
-|  | Chinese_PRC | `0x0804` | Chinesisch (Region: Volksrepublik China) LanguageId-Wert |
-|  | Chinese_Singapore | `0x1004` | Chinesisch (Region: Singapur) LanguageId-Wert |
-|  | Chinese_Taiwan | `0x0404` | Chinesisch (Region: Taiwan) LanguageId-Wert |
-|  | Corsican | `0x0483` | Korsisch (Region: Frankreich) LanguageId-Wert |
-|  | Croatian | `0x041A` | Kroatisch (Region: Kroatien, SHL) LanguageId-Wert |
-|  | Croatian_Latin | `0x101A` | Kroatisch (Lateinisch, Region: Bosnien und Herzegowina) LanguageId-Wert |
+|  | Arabic_Tunisia | `0x1C01` | Arabisch (Region: Tunesien) LanguageId‑Wert |
+|  | Arabic_U_A_E | `0x3801` | Arabisch (Region: V.A.E.) LanguageId‑Wert |
+|  | Arabic_Yemen | `0x2401` | Arabisch (Region: Jemen) LanguageId‑Wert |
+|  | Armenian | `0x042B` | Armenisch (Region: Armenien) LanguageId Wert |
+|  | Assamese | `0x044D` | Assamesisch (Region: Indien) LanguageId Wert |
+|  | Azeri_Cyrillic | `0x082C` | Aserbaidschanisch (Kyrillisch, Region: Aserbaidschan) LanguageId Wert |
+|  | Azeri_Latin | `0x042C` | Aserbaidschanisch (Lateinisch, Region: Aserbaidschan) LanguageId Wert |
+|  | Bashkir | `0x046D` | Baschkirisch (Region: Russland) LanguageId Wert |
+|  | Basque | `0x042D` | Baskisch (Region: Baskenland, EUQ) LanguageId Wert |
+|  | Belarusian | `0x0423` | Belarussisch (Region: Belarus, BEL) LanguageId Wert |
+|  | Bengali_Bangladesh | `0x0845` | Bengalisch (Region: Bangladesch) LanguageId Wert |
+|  | Bengali_India | `0x0445` | Bengalisch (Region: Indien) LanguageId Wert |
+|  | Bosnian_Cyrillic | `0x201A` | Bosnisch (Kyrillisch, Region: Bosnien und Herzegowina) LanguageId Wert |
+|  | Bosnian_Latin | `0x141A` | Bosnisch (Lateinisch, Region: Bosnien und Herzegowina) LanguageId Wert |
+|  | Breton | `0x047E` | Bretonisch (Region: Frankreich) LanguageId Wert |
+|  | Bulgarian | `0x0402` | Bulgarisch (Region: Bulgarien, BGR) LanguageId Wert |
+|  | Catalan | `0x0403` | Katalanisch (Region: Katalonien, CAT) LanguageId Wert |
+|  | Chinese_Hong_Kong | `0x0C04` | Chinesisch (Region: Hongkong SAR) LanguageId Wert |
+|  | Chinese_Macao | `0x1404` | Chinesisch (Region: Macau SAR) LanguageId Wert |
+|  | Chinese_PRC | `0x0804` | Chinesisch (Region: Volksrepublik China) LanguageId Wert |
+|  | Chinese_Singapore | `0x1004` | Chinesisch (Region: Singapur) LanguageId Wert |
+|  | Chinese_Taiwan | `0x0404` | Chinesisch (Region: Taiwan) LanguageId Wert |
+|  | Corsican | `0x0483` | Korsisch (Region: Frankreich) LanguageId Wert |
+|  | Croatian | `0x041A` | Kroatisch (Region: Kroatien, SHL) LanguageId Wert |
+|  | Croatian_Latin | `0x101A` | Kroatisch (Lateinisch, Region: Bosnien und Herzegowina) LanguageId Wert |
 |  | Czech | `0x0405` | Tschechisch (Region: Tschechien, CSY) LanguageId Wert |
 |  | Danish | `0x0406` | Dänisch (Region: Dänemark, DAN) LanguageId Wert |
 |  | Dari | `0x048C` | Dari (Region: Afghanistan) LanguageId Wert |
@@ -83,136 +83,136 @@ Stellt die MSLanguageId‑Aufzählung dar.
 |  | English_United_States | `0x0409` | Englisch (Amerikanisch, Region: Vereinigte Staaten, ENU) LanguageId Wert |
 |  | English_Zimbabwe | `0x3009` | Englisch (Region: Simbabwe) LanguageId Wert |
 |  | Estonian | `0x0425` | Estnisch (Region: Estland, ETI) LanguageId Wert |
-|  | Faroese | `0x0438` | Färöisch (Region: Färöer) LanguageId Wert |
-|  | Filipino | `0x0464` | Filipino (Region: Philippinen) LanguageId Wert |
-|  | Finnish | `0x040B` | Finnisch (Region: Finland, FIN) LanguageId-Wert |
-|  | French_Belgium | `0x080C` | Französisch (Belgisch, Region: Belgium, FRB) LanguageId-Wert |
-|  | French_Canada | `0x0C0C` | Französisch (Kanadisch, Region: Canada, FRC) LanguageId-Wert |
-|  | French_France | `0x040C` | Französisch (Standard, Region: France, FRA) LanguageId-Wert |
-|  | French_Luxembourg | `0x140c` | Französisch (Region: Luxembourg, FRL) LanguageId-Wert |
-|  | French_MC | `0x180C` | Französisch (Region: Fürstentum Monaco, MC) LanguageId-Wert |
-|  | French_Switzerland | `0x100C` | Französisch (Schweizerisch, Region: Switzerland, FRS) LanguageId-Wert |
-|  | Frisian | `0x0462` | Friesisch (Region: Netherlands, NLD) LanguageId-Wert |
-|  | Galician | `0x0456` | Galicisch (Region: Galician) LanguageId-Wert |
-|  | Georgian | `0x0437` | Georgisch (Region: Georgia) LanguageId-Wert |
-|  | German_Austria | `0x0C07` | Deutsch (Österreichisch, Region: Austria, DEA) LanguageId-Wert |
-|  | German_Germany | `0x0407` | Deutsch (Standard, Region: Germany, DEU) LanguageId-Wert |
-|  | German_Liechtenstein | `0x1407` | Deutsch (Region: Liechtenstein, DEC) LanguageId-Wert |
-|  | German_Luxembourg | `0x1007` | Deutsch (Region: Luxembourg, DEL) LanguageId-Wert |
-|  | German_Switzerland | `0x0807` | Deutsch (Schweizerisch, Region: Switzerland, DES) LanguageId-Wert |
-|  | Greek | `0x0408` | Griechisch (Region: Greece, ELL) LanguageId-Wert |
-|  | Greenlandic | `0x046F` | Grönländisch (Region: Greenland) LanguageId-Wert |
-|  | Gujarati | `0x0447` | Gujarati (Region: India) LanguageId-Wert |
-|  | Hausa | `0x0468` | Hausa (Lateinisch, Region: Nigeria) LanguageId-Wert |
-|  | Hebrew | `0x040D` | Hebräisch (Region: Israel) LanguageId-Wert |
-|  | Hindi | `0x0439` | Hindi (Region: India) LanguageId-Wert |
-|  | Hungarian | `0x040E` | Ungarisch (Region: Hungary, HUN) LanguageId-Wert |
-|  | Icelandic | `0x040F` | Isländisch (Region: Iceland, ISL) LanguageId-Wert |
-|  | Igbo | `0x0470` | Igbo (Region: Nigeria) LanguageId-Wert |
-|  | Indonesian | `0x0421` | Indonesisch (Region: Indonesia) LanguageId-Wert |
+|  | Faroese | `0x0438` | Färöisch (Region: Färöer-Inseln) LanguageId Wert |
+|  | Filipino | `0x0464` | Filipinisch (Region: Philippinen) LanguageId Wert |
+|  | Finnish | `0x040B` | Finnisch (Region: Finnland, FIN) LanguageId Wert |
+|  | French_Belgium | `0x080C` | Französisch (Belgisch, Region: Belgien, FRB) LanguageId Wert |
+|  | French_Canada | `0x0C0C` | Französisch (Kanadisch, Region: Kanada, FRC) LanguageId Wert |
+|  | French_France | `0x040C` | Französisch (Standard, Region: Frankreich, FRA) LanguageId Wert |
+|  | French_Luxembourg | `0x140c` | Französisch (Region: Luxemburg, FRL) LanguageId Wert |
+|  | French_MC | `0x180C` | Französisch (Region: Fürstentum Monaco, MC) LanguageId Wert |
+|  | French_Switzerland | `0x100C` | Französisch (Schweizerisch, Region: Schweiz, FRS) LanguageId Wert |
+|  | Frisian | `0x0462` | Friesisch (Region: Niederlande, NLD) LanguageId Wert |
+|  | Galician | `0x0456` | Galicisch (Region: Galicien) LanguageId Wert |
+|  | Georgian | `0x0437` | Georgisch (Region: Georgien) LanguageId Wert |
+|  | German_Austria | `0x0C07` | Deutsch (Österreichisch, Region: Österreich, DEA) LanguageId Wert |
+|  | German_Germany | `0x0407` | Deutsch (Standard, Region: Deutschland, DEU) LanguageId Wert |
+|  | German_Liechtenstein | `0x1407` | Deutsch (Region: Liechtenstein, DEC) LanguageId Wert |
+|  | German_Luxembourg | `0x1007` | Deutsch (Region: Luxemburg, DEL) LanguageId Wert |
+|  | German_Switzerland | `0x0807` | Deutsch (Schweizerisch, Region: Schweiz, DES) LanguageId Wert |
+|  | Greek | `0x0408` | Griechisch (Region: Griechenland, ELL) LanguageId Wert |
+|  | Greenlandic | `0x046F` | Grönländisch (Region: Grönland) LanguageId Wert |
+|  | Gujarati | `0x0447` | Gujarati (Region: Indien) LanguageId Wert |
+|  | Hausa | `0x0468` | Hausa (Lateinisch, Region: Nigeria) LanguageId Wert |
+|  | Hebrew | `0x040D` | Hebräisch (Region: Israel) LanguageId Wert |
+|  | Hindi | `0x0439` | Hindi (Region: Indien) LanguageId Wert |
+|  | Hungarian | `0x040E` | Ungarisch (Region: Ungarn, HUN) LanguageId Wert |
+|  | Icelandic | `0x040F` | Isländisch (Region: Island, ISL) LanguageId Wert |
+|  | Igbo | `0x0470` | Igbo (Region: Nigeria) LanguageId Wert |
+|  | Indonesian | `0x0421` | Indonesisch (Region: Indonesien) LanguageId Wert |
 |  | Inuktitut | `0x045D` | Inuktitut (Region: Kanada) LanguageId Wert |
-|  | Inuktitut_Latin | `0x085D` | Inuktitut (Latein, Region: Kanada) LanguageId Wert |
+|  | Inuktitut_Latin | `0x085D` | Inuktitut (Lateinisch, Region: Kanada) LanguageId Wert |
 |  | Irish | `0x083C` | Irisch (Region: Irland) LanguageId Wert |
-|  | isiXhosa | `0x0434` | isiXhosa (Region: Südafrika, SA) LanguageId Wert |
-|  | isiZulu | `0x0435` | isiZulu (Region: Südafrika, SA) LanguageId Wert |
-|  | Italian_Italy | `0x0410` | Italienisch (Standard, Region: Italien, ITA) LanguageId Wert |
-|  | Italian_Switzerland | `0x0810` | Italienisch (Schweiz, Region: Schweiz, ITS) LanguageId Wert |
-|  | Japanese | `0x0411` | Japanisch (Region: Japan) LanguageId Wert |
-|  | Kannada | `0x044B` | Kannada (Region: Indien) LanguageId Wert |
-|  | Kazakh | `0x043F` | Kasachisch (Region: Kasachstan) LanguageId Wert |
-|  | Khmer | `0x0453` | Khmer (Region: Kambodscha) LanguageId Wert |
-|  | Kiche | `0x0486` | K�iche (Region: Guatemala) LanguageId Wert |
-|  | Kinyarwanda | `0x0487` | Kinyarwanda (Region: Ruanda) LanguageId Wert |
-|  | Kiswahili | `0x0441` | Kiswahili (Region: Kenia) LanguageId Wert |
-|  | Konkani | `0x0457` | Konkani (Region: Indien) LanguageId Wert |
-|  | Korean | `0x0412` | Koreanisch (Region: Korea) LanguageId Wert |
-|  | Kyrgyz | `0x0440` | Kirgisisch (Region: Kirgisistan) LanguageId Wert |
-|  | Lao | `0x0454` | Laotisch (Region: Laos) LanguageId Wert |
-|  | Latvian | `0x0426` | Lettisch (Region: Lettland, LVI) LanguageId Wert |
-|  | Lithuanian | `0x0427` | Litauisch (Region: Litauen, LTH) LanguageId Wert |
-|  | Lower_Sorbian | `0x082E` | Niedersorbisch (Region: Deutschland) LanguageId Wert |
-|  | Luxembourgish | `0x046E` | Luxemburgisch (Region: Luxemburg) LanguageId Wert |
-|  | Macedonian | `0x042F` | Mazedonisch (Region: Nordmazedonien) LanguageId Wert |
-|  | Malay_Brunei_Darussalam | `0x083E` | Malaiisch (Region: Brunei Darussalam) LanguageId Wert |
-|  | Malay_Malaysia | `0x043E` | Malaiisch (Region: Malaysia) LanguageId Wert |
-|  | Malayalam | `0x044C` | Malayalam (Region: Indien) LanguageId Wert |
-|  | Maltese | `0x043A` | Maltesisch (Region: Malta) LanguageId Wert |
-|  | Maori | `0x0481` | Maori (Region: Neuseeland) LanguageId Wert |
-|  | Mapudungun | `0x047A` | Mapudungun (Region: Chile) LanguageId Wert |
-|  | Marathi | `0x044E` | Marathi (Region: Indien) LanguageId Wert |
-|  | Mohawk | `0x047C` | Mohawk (Region: Mohawk) LanguageId Wert |
-|  | Mongolian_Cyrillic | `0x0450` | Mongolisch (Kyrillisch, Region: Mongolei) LanguageId Wert |
-|  | Mongolian_Traditional | `0x0850` | Mongolisch (Traditionell, Region: Volksrepublik China) LanguageId Wert |
-|  | Nepali | `0x0461` | Nepali (Region: Nepal) LanguageId Wert |
-|  | Norwegian_Bokmal | `0x0414` | Norwegisch (Bokmål, Region: Norwegen, NOR) LanguageId Wert |
-|  | Norwegian_Nynorsk | `0x0814` | Norwegisch (Nynorsk, Region: Norwegen, NON) LanguageId Wert |
-|  | Occitan | `0x0482` | Okzitanisch (Region: Frankreich) LanguageId Wert |
-|  | Odia | `0x0448` | Odia (früher Oriya, Region: Indien) LanguageId Wert |
-|  | Pashto | `0x0463` | Paschtunisch (Region: Afghanistan) LanguageId Wert |
-|  | Polish | `0x0415` | Polnisch (Region: Polen, PLK) LanguageId Wert |
-|  | Portuguese_Brazil | `0x0416` | Portugiesisch (Brasilianisch, Region: Brasilien, PTB) LanguageId Wert |
-|  | Portuguese_Portugal | `0x0816` | Portugiesisch (Standard, Region: Portugal, PTG) LanguageId Wert |
-|  | Punjabi | `0x0446` | Punjabi (Region: Indien) LanguageId Wert |
-|  | Quechua_Bolivia | `0x046B` | Quechua (Region: Bolivien) LanguageId Wert |
-|  | Quechua_Ecuador | `0x086B` | Quechua (Region: Ecuador) LanguageId Wert |
-|  | Quechua_Peru | `0x0C6B` | Quechua (Region: Peru) LanguageId Wert |
-|  | Romanian | `0x0418` | Rumänisch (Region: Rumänien, ROM) LanguageId Wert |
-|  | Romansh | `0x0417` | Rätoromanisch (Region: Schweiz) LanguageId Wert |
-|  | Russian | `0x0419` | Russisch (Region: Russland, RUS) LanguageId Wert |
-|  | Sami_Inari | `0x243B` | Samisch (Inari, Region: Finnland) LanguageId Wert |
+|  | isiXhosa | `0x0434` | isiXhosa (Region: Südafrika, SA) LanguageId-Wert |
+|  | isiZulu | `0x0435` | isiZulu (Region: Südafrika, SA) LanguageId-Wert |
+|  | Italian_Italy | `0x0410` | Italienisch (Standard, Region: Italien, ITA) LanguageId-Wert |
+|  | Italian_Switzerland | `0x0810` | Italienisch (Schweizerisch, Region: Schweiz, ITS) LanguageId-Wert |
+|  | Japanese | `0x0411` | Japanisch (Region: Japan) LanguageId-Wert |
+|  | Kannada | `0x044B` | Kannada (Region: Indien) LanguageId-Wert |
+|  | Kazakh | `0x043F` | Kasachisch (Region: Kasachstan) LanguageId-Wert |
+|  | Khmer | `0x0453` | Khmer (Region: Kambodscha) LanguageId-Wert |
+|  | Kiche | `0x0486` | K�iche (Region: Guatemala) LanguageId-Wert |
+|  | Kinyarwanda | `0x0487` | Kinyarwanda (Region: Ruanda) LanguageId-Wert |
+|  | Kiswahili | `0x0441` | Kiswahili (Region: Kenia) LanguageId-Wert |
+|  | Konkani | `0x0457` | Konkani (Region: Indien) LanguageId-Wert |
+|  | Korean | `0x0412` | Koreanisch (Region: Korea) LanguageId-Wert |
+|  | Kyrgyz | `0x0440` | Kirgisisch (Region: Kirgisistan) LanguageId-Wert |
+|  | Lao | `0x0454` | Laotisch (Region: Lao P.D.R.) LanguageId-Wert |
+|  | Latvian | `0x0426` | Lettisch (Region: Lettland, LVI) LanguageId-Wert |
+|  | Lithuanian | `0x0427` | Litauisch (Region: Litauen, LTH) LanguageId-Wert |
+|  | Lower_Sorbian | `0x082E` | Niedersorbisch (Region: Deutschland) LanguageId-Wert |
+|  | Luxembourgish | `0x046E` | Luxemburgisch (Region: Luxemburg) LanguageId-Wert |
+|  | Macedonian | `0x042F` | Mazedonisch (Region: Nordmazedonien) LanguageId-Wert |
+|  | Malay_Brunei_Darussalam | `0x083E` | Malaiisch (Region: Brunei Darussalam) LanguageId-Wert |
+|  | Malay_Malaysia | `0x043E` | Malaiisch (Region: Malaysia) LanguageId-Wert |
+|  | Malayalam | `0x044C` | Malayalam (Region: Indien) LanguageId-Wert |
+|  | Maltese | `0x043A` | Maltesisch (Region: Malta) LanguageId-Wert |
+|  | Maori | `0x0481` | Maori (Region: Neuseeland) LanguageId-Wert |
+|  | Mapudungun | `0x047A` | Mapudungun (Region: Chile) LanguageId-Wert |
+|  | Marathi | `0x044E` | Marathi (Region: Indien) LanguageId-Wert |
+|  | Mohawk | `0x047C` | Mohawk (Region: Mohawk) LanguageId-Wert |
+|  | Mongolian_Cyrillic | `0x0450` | Mongolisch (Kyrillisch, Region: Mongolei) LanguageId-Wert |
+|  | Mongolian_Traditional | `0x0850` | Mongolisch (Traditionell, Region: Volksrepublik China) LanguageId-Wert |
+|  | Nepali | `0x0461` | Nepali (Region: Nepal) LanguageId-Wert |
+|  | Norwegian_Bokmal | `0x0414` | Norwegisch (Bokmål, Region: Norwegen, NOR) LanguageId-Wert |
+|  | Norwegian_Nynorsk | `0x0814` | Norwegisch (Nynorsk, Region: Norwegen, NON) LanguageId-Wert |
+|  | Occitan | `0x0482` | Okzitanisch (Region: Frankreich) LanguageId-Wert |
+|  | Odia | `0x0448` | Odia (früher Oriya, Region: Indien) LanguageId-Wert |
+|  | Pashto | `0x0463` | Paschtunisch (Region: Afghanistan) LanguageId-Wert |
+|  | Polish | `0x0415` | Polnisch (Region: Polen, PLK) LanguageId-Wert |
+|  | Portuguese_Brazil | `0x0416` | Portugiesisch (Brasilianisch, Region: Brasilien, PTB) LanguageId-Wert |
+|  | Portuguese_Portugal | `0x0816` | Portugiesisch (Standard, Region: Portugal, PTG) LanguageId-Wert |
+|  | Punjabi | `0x0446` | Punjabi (Region: Indien) LanguageId-Wert |
+|  | Quechua_Bolivia | `0x046B` | Quechua (Region: Bolivien) LanguageId-Wert |
+|  | Quechua_Ecuador | `0x086B` | Quechua (Region: Ecuador) LanguageId-Wert |
+|  | Quechua_Peru | `0x0C6B` | Quechua (Region: Peru) LanguageId-Wert |
+|  | Romanian | `0x0418` | Rumänisch (Region: Rumänien, ROM) LanguageId-Wert |
+|  | Romansh | `0x0417` | Rätoromanisch (Region: Schweiz) LanguageId-Wert |
+|  | Russian | `0x0419` | Russisch (Region: Russland, RUS) LanguageId-Wert |
+|  | Sami_Inari | `0x243B` | Sami (Inari, Region: Finnland) LanguageId-Wert |
 |  | Sami_Lule_Norway | `0x103B` | Sami (Lule, Region: Norwegen) LanguageId-Wert |
 |  | Sami_Lule_Sweden | `0x143B` | Sami (Lule, Region: Schweden) LanguageId-Wert |
-|  | Sami_Northern_Finland | `0x0C3B` | Sami (Northern, Region: Finnland) LanguageId-Wert |
-|  | Sami_Northern_Norway | `0x043B` | Sami (Northern, Region: Norwegen) LanguageId-Wert |
-|  | Sami_Northern_Sweden | `0x083B` | Sami (Northern, Region: Norwegen) LanguageId-Wert |
-|  | Sami_Skolt | `0x203B` | Sami (Skolt, Region: Finnland) LanguageId-Wert |
-|  | Sami_Southern_Norway | `0x183B` | Sami (Southern, Region: Norwegen) LanguageId-Wert |
-|  | Sami_Southern_Sweden | `0x1C3B` | Sami (Southern, Region: Schweden) LanguageId-Wert |
-|  | Sanskrit | `0x044F` | Sanskrit (Region: Indien) LanguageId-Wert |
-|  | Serbian_Cyrillic_BIH | `0x1C1A` | Serbisch (Kyrillisch, Region: Bosnien und Herzegowina) LanguageId-Wert |
-|  | Serbian_Cyrillic_Serbia | `0x0C1A` | Serbisch (Kyrillisch, Region: Serbien) LanguageId-Wert |
-|  | Serbian_Latin_BIH | `0x181A` | Serbisch (Lateinisch, Region: Bosnien und Herzegowina) LanguageId-Wert |
-|  | Serbian_Latin_Serbia | `0x081A` | Serbisch (Lateinisch, Region: Serbien) LanguageId-Wert |
-|  | Sesotho_Sa_Leboa | `0x046C` | Sesotho sa Leboa (Northern Sotho, Region: Südafrika, SA) LanguageId-Wert |
-|  | Setswana | `0x0432` | Setswana (Region: Südafrika, SA) LanguageId-Wert |
-|  | Sinhala | `0x045B` | Sinhala (Region: Sri Lanka) LanguageId-Wert |
-|  | Slovak | `0x041B` | Slowakisch (Region: Slowakei, SKY) LanguageId-Wert |
-|  | Slovenian | `0x0424` | Slowenisch (Region: Slowenien, SLV) LanguageId-Wert |
-|  | Spanish_Argentina | `0x2C0A` | Spanisch (Region: Argentinien) LanguageId-Wert |
-|  | Spanish_Bolivia | `0x400A` | Spanisch (Region: Bolivien) LanguageId-Wert |
-|  | Spanish_Chile | `0x340A` | Spanisch (Region: Chile) LanguageId-Wert |
-|  | Spanish_Colombia | `0x240A` | Spanisch (Region: Kolumbien) LanguageId-Wert |
-|  | Spanish_Costa_Rica | `0x140A` | Spanisch (Region: Costa Rica) LanguageId-Wert |
-|  | Spanish_Dominican_Republic | `0x1C0A` | Spanisch (Region: Dominikanische Republik) LanguageId-Wert |
-|  | Spanish_Ecuador | `0x300A` | Spanisch (Region: Dominikanische Republik) LanguageId-Wert |
-|  | Spanish_El_Salvador | `0x440A` | Spanisch (Region: Dominikanische Republik) LanguageId-Wert |
-|  | Spanish_Guatemala | `0x100A` | Spanisch (Region: Guatemala) LanguageId-Wert |
-|  | Spanish_Honduras | `0x480A` | Spanisch (Region: Honduras) LanguageId-Wert |
+|  | Sami_Northern_Finland | `0x0C3B` | Sami (Nord, Region: Finnland) LanguageId-Wert |
+|  | Sami_Northern_Norway | `0x043B` | Sami (Nordisch, Region: Norwegen) LanguageId Wert |
+|  | Sami_Northern_Sweden | `0x083B` | Sami (Nordisch, Region: Norwegen) LanguageId Wert |
+|  | Sami_Skolt | `0x203B` | Sami (Skolt, Region: Finnland) LanguageId Wert |
+|  | Sami_Southern_Norway | `0x183B` | Sami (Südlich, Region: Norwegen) LanguageId Wert |
+|  | Sami_Southern_Sweden | `0x1C3B` | Sami (Südlich, Region: Schweden) LanguageId Wert |
+|  | Sanskrit | `0x044F` | Sanskrit (Region: Indien) LanguageId Wert |
+|  | Serbian_Cyrillic_BIH | `0x1C1A` | Serbisch (Kyrillisch, Region: Bosnien und Herzegowina) LanguageId Wert |
+|  | Serbian_Cyrillic_Serbia | `0x0C1A` | Serbisch (Kyrillisch, Region: Serbien) LanguageId Wert |
+|  | Serbian_Latin_BIH | `0x181A` | Serbisch (Lateinisch, Region: Bosnien und Herzegowina) LanguageId Wert |
+|  | Serbian_Latin_Serbia | `0x081A` | Serbisch (Lateinisch, Region: Serbien) LanguageId Wert |
+|  | Sesotho_Sa_Leboa | `0x046C` | Sesotho sa Leboa (Nord-Sotho, Region: Südafrika, SA) LanguageId Wert |
+|  | Setswana | `0x0432` | Setswana (Region: Südafrika, SA) LanguageId Wert |
+|  | Sinhala | `0x045B` | Sinhala (Region: Sri Lanka) LanguageId Wert |
+|  | Slovak | `0x041B` | Slowakisch (Region: Slowakei, SKY) LanguageId Wert |
+|  | Slovenian | `0x0424` | Slowenisch (Region: Slowenien, SLV) LanguageId Wert |
+|  | Spanish_Argentina | `0x2C0A` | Spanisch (Region: Argentinien) LanguageId Wert |
+|  | Spanish_Bolivia | `0x400A` | Spanisch (Region: Bolivien) LanguageId Wert |
+|  | Spanish_Chile | `0x340A` | Spanisch (Region: Chile) LanguageId Wert |
+|  | Spanish_Colombia | `0x240A` | Spanisch (Region: Kolumbien) LanguageId Wert |
+|  | Spanish_Costa_Rica | `0x140A` | Spanisch (Region: Costa Rica) LanguageId Wert |
+|  | Spanish_Dominican_Republic | `0x1C0A` | Spanisch (Region: Dominikanische Republik) LanguageId Wert |
+|  | Spanish_Ecuador | `0x300A` | Spanisch (Region: Dominikanische Republik) LanguageId Wert |
+|  | Spanish_El_Salvador | `0x440A` | Spanisch (Region: Dominikanische Republik) LanguageId Wert |
+|  | Spanish_Guatemala | `0x100A` | Spanisch (Region: Guatemala) LanguageId Wert |
+|  | Spanish_Honduras | `0x480A` | Spanisch (Region: Honduras) LanguageId Wert |
 |  | Spanish_Mexico | `0x080A` | Spanisch (Mexikanisch, Region: Mexiko, ESM) LanguageId Wert |
 |  | Spanish_Nicaragua | `0x4C0A` | Spanisch (Region: Nicaragua) LanguageId Wert |
 |  | Spanish_Panama | `0x180A` | Spanisch (Region: Panama) LanguageId Wert |
-|  | Spanish_Paraguay | `0x3C0A` | Spanisch (Region: Paraguay) LanguageId Wert |
-|  | Spanish_Peru | `0x280A` | Spanisch (Region: Peru) LanguageId Wert |
-|  | Spanish_Puerto_Rico | `0x500A` | Spanisch (Region: Puerto Rico) LanguageId Wert |
-|  | Spanish_Modern_Sort | `0x0C0A` | Spanisch (Moderne Sortierung, Region: Spanien, ESN) LanguageId Wert |
-|  | Spanish_Traditional_Sort | `0x040A` | Spanisch (Traditionelle Sortierung, Region: Spanien, ESP) LanguageId Wert |
-|  | Spanish_United_States | `0x540A` | Spanisch (Region: Vereinigte Staaten) LanguageId Wert |
-|  | Spanish_Uruguay | `0x380A` | Spanisch (Region: Uruguay) LanguageId Wert |
-|  | Spanish_Venezuela | `0x200A` | Spanisch (Region: Venezuela) LanguageId Wert |
-|  | Swedish_Finland | `0x081D` | Schwedisch (Region: Finnland) LanguageId Wert |
-|  | Swedish_Sweden | `0x041D` | Schwedisch (Region: Schweden, SVE) LanguageId Wert |
-|  | Syriac | `0x045A` | Syrisch (Region: Syrien) LanguageId Wert |
-|  | Tajik | `0x0428` | Tadschikisch (Kyrillisch, Region: Tadschikistan) LanguageId Wert |
-|  | Tamazight | `0x085F` | Tamazight (Lateinisch, Region: Algerien) LanguageId Wert |
-|  | Tamil | `0x0449` | Tamil (Region: Indien) LanguageId Wert |
-|  | Tatar | `0x0444` | Tatarisch (Region: Russland) LanguageId Wert |
-|  | Telugu | `0x044A` | Telugu (Region: Indien) LanguageId Wert |
-|  | Thai | `0x041E` | Thailändisch (Region: Thailand) LanguageId Wert |
-|  | Tibetan | `0x0451` | Tibetisch (Region: PRC) LanguageId Wert |
-|  | Turkish | `0x041F` | Türkisch (Region: Türkei, TRK) LanguageId Wert |
-|  | Turkmen | `0x0442` | Turkmenisch (Region: Turkmenistan) LanguageId Wert |
-|  | Uighur | `0x0480` | Uigurisch (Region: PRC) LanguageId Wert |
-|  | Ukrainian | `0x0422` | Ukrainisch (Region: Ukraine, UKR) LanguageId Wert |
+|  | Spanish_Paraguay | `0x3C0A` | Spanisch (Region: Paraguay) LanguageId-Wert |
+|  | Spanish_Peru | `0x280A` | Spanisch (Region: Peru) LanguageId-Wert |
+|  | Spanish_Puerto_Rico | `0x500A` | Spanisch (Region: Puerto Rico) LanguageId-Wert |
+|  | Spanish_Modern_Sort | `0x0C0A` | Spanisch (Moderne Sortierung, Region: Spanien, ESN) LanguageId-Wert |
+|  | Spanish_Traditional_Sort | `0x040A` | Spanisch (Traditionelle Sortierung, Region: Spanien, ESP) LanguageId-Wert |
+|  | Spanish_United_States | `0x540A` | Spanisch (Region: Vereinigte Staaten) LanguageId-Wert |
+|  | Spanish_Uruguay | `0x380A` | Spanisch (Region: Uruguay) LanguageId-Wert |
+|  | Spanish_Venezuela | `0x200A` | Spanisch (Region: Venezuela) LanguageId-Wert |
+|  | Swedish_Finland | `0x081D` | Schwedisch (Region: Finnland) LanguageId-Wert |
+|  | Swedish_Sweden | `0x041D` | Schwedisch (Region: Schweden, SVE) LanguageId-Wert |
+|  | Syriac | `0x045A` | Syrisch (Region: Syrien) LanguageId-Wert |
+|  | Tajik | `0x0428` | Tadschikisch (Kyrillisch, Region: Tadschikistan) LanguageId-Wert |
+|  | Tamazight | `0x085F` | Tamazight (Lateinisch, Region: Algerien) LanguageId-Wert |
+|  | Tamil | `0x0449` | Tamilisch (Region: Indien) LanguageId-Wert |
+|  | Tatar | `0x0444` | Tatarisch (Region: Russland) LanguageId-Wert |
+|  | Telugu | `0x044A` | Telugu (Region: Indien) LanguageId-Wert |
+|  | Thai | `0x041E` | Thailändisch (Region: Thailand) LanguageId-Wert |
+|  | Tibetan | `0x0451` | Tibetisch (Region: VR China) LanguageId-Wert |
+|  | Turkish | `0x041F` | Türkisch (Region: Türkei, TRK) LanguageId-Wert |
+|  | Turkmen | `0x0442` | Turkmenisch (Region: Turkmenistan) LanguageId-Wert |
+|  | Uighur | `0x0480` | Uigurisch (Region: VR China) LanguageId-Wert |
+|  | Ukrainian | `0x0422` | Ukrainisch (Region: Ukraine, UKR) LanguageId-Wert |
 |  | Upper_Sorbian | `0x042E` | Obersorbisch (Region: Deutschland) LanguageId-Wert |
 |  | Urdu | `0x0420` | Urdu (Region: Islamische Republik Pakistan) LanguageId-Wert |
 |  | Uzbek_Cyrillic | `0x0843` | Usbekisch (Kyrillisch, Region: Usbekistan) LanguageId-Wert |

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaIdentityConstraint::set_Selector metodo"
+title: "Metodo System::Xml::Schema::XmlSchemaIdentityConstraint::set_Selector"
 linktitle: "set_Selector"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaIdentityConstraint::set_Selector metodo. Imposta l'elemento selettore dell'espressione XPath in C++."
+description: "Metodo System::Xml::Schema::XmlSchemaIdentityConstraint::set_Selector. Imposta l'elemento selettore dell'espressione XPath in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.xml.schema/xmlschemaidentityconstraint/set_selector/

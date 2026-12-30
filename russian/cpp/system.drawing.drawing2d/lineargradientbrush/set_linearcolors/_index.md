@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::LinearGradientBrush::set_LinearColors метод"
 linktitle: "set_LinearColors"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Drawing2D::LinearGradientBrush::set_LinearColors метод. Устанавливает начальные и конечные цвета этого градиента в C++."
+description: "System::Drawing::Drawing2D::LinearGradientBrush::set_LinearColors метод. Устанавливает начальный и конечный цвета этого градиента в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.drawing.drawing2d/lineargradientbrush/set_linearcolors/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/lineargradientbrush/set_linearcolors/
 ## LinearGradientBrush::set_LinearColors method
 
 
-Устанавливает начальные и конечные цвета этого градиента.
+Устанавливает начальный и конечный цвета этого градиента.
 
 ```cpp
 void System::Drawing::Drawing2D::LinearGradientBrush::set_LinearColors(const ArrayPtr<Color> &value)

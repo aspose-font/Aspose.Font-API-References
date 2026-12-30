@@ -10,7 +10,7 @@ url: /it/cpp/system.net/socketaddress/idx_set/
 ## SocketAddress::idx_set method
 
 
-Imposta un valore del buffer sottostante all'indice specificato.
+Imposta un valore nel buffer sottostante all'indice specificato.
 
 ```cpp
 void System::Net::SocketAddress::idx_set(int32_t offset, uint8_t value)

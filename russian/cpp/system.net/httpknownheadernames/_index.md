@@ -4,7 +4,7 @@ linktitle: "HttpKnownHeaderNames"
 second_title: "Aspose.Font для C++"
 description: "System::Net::HttpKnownHeaderNames класс. Содержит строковые значения известных имён заголовков в C++."
 type: docs
-weight: 1500
+weight: 1600
 url: /ru/cpp/system.net/httpknownheadernames/
 ---
 ## HttpKnownHeaderNames class
@@ -26,31 +26,31 @@ class HttpKnownHeaderNames
 | Поле | Описание |
 | --- | --- |
 | static [Accept](./accept/) | Имя заголовка 'Accept'. |
-| static [AcceptCharset](./acceptcharset/) | Заголовок 'Accept-Charset'. |
-| static [AcceptEncoding](./acceptencoding/) | Заголовок 'Accept-Encoding'. |
-| static [AcceptLanguage](./acceptlanguage/) | Заголовок 'Accept-Language'. |
-| static [AcceptRanges](./acceptranges/) | Заголовок 'Accept-Ranges'. |
-| static [Age](./age/) | Заголовок 'Age'. |
-| static [Allow](./allow/) | Заголовок 'Allow'. |
-| static [Authorization](./authorization/) | Заголовок 'Authorization'. |
-| static [CacheControl](./cachecontrol/) | Заголовок 'Cache-Control'. |
-| static [Connection](./connection/) | Заголовок 'Connection'. |
-| static [ContentDisposition](./contentdisposition/) | Заголовок 'Content-Disposition'. |
-| static [ContentEncoding](./contentencoding/) | Заголовок 'Content-Encoding'. |
-| static [ContentLanguage](./contentlanguage/) | Заголовок 'Content-Language'. |
-| static [ContentLength](./contentlength/) | Заголовок 'Content-Length'. |
-| static [ContentLocation](./contentlocation/) | Заголовок 'Content-Location'. |
-| static [ContentMD5](./contentmd5/) | Заголовок 'Content-MD5'. |
-| static [ContentRange](./contentrange/) | Заголовок 'Content-Range'. |
-| static [ContentType](./contenttype/) | Заголовок 'Content-Type'. |
-| static [Cookie](./cookie/) | Заголовок '[Cookie](../cookie/)'. |
-| static [Cookie2](./cookie2/) | Заголовок 'Cookie2'. |
-| static [Date](./date/) | Заголовок 'Date'. |
-| static [ETag](./etag/) | Заголовок 'ETag'. |
-| static [Expect](./expect/) | Заголовок 'Expect'. |
-| static [Expires](./expires/) | Заголовок 'Expires'. |
-| static [From](./from/) | Заголовок 'From'. |
-| static [Host](./host/) | Заголовок 'Host'. |
+| static [AcceptCharset](./acceptcharset/) | Имя заголовка 'Accept-Charset'. |
+| static [AcceptEncoding](./acceptencoding/) | Имя заголовка 'Accept-Encoding'. |
+| static [AcceptLanguage](./acceptlanguage/) | Имя заголовка 'Accept-Language'. |
+| static [AcceptRanges](./acceptranges/) | Имя заголовка 'Accept-Ranges'. |
+| static [Age](./age/) | Имя заголовка 'Age'. |
+| static [Allow](./allow/) | Имя заголовка 'Allow'. |
+| static [Authorization](./authorization/) | Имя заголовка 'Authorization'. |
+| static [CacheControl](./cachecontrol/) | Имя заголовка 'Cache-Control'. |
+| static [Connection](./connection/) | Имя заголовка 'Connection'. |
+| static [ContentDisposition](./contentdisposition/) | Имя заголовка 'Content-Disposition'. |
+| static [ContentEncoding](./contentencoding/) | Имя заголовка 'Content-Encoding'. |
+| static [ContentLanguage](./contentlanguage/) | Имя заголовка 'Content-Language'. |
+| static [ContentLength](./contentlength/) | Имя заголовка 'Content-Length'. |
+| static [ContentLocation](./contentlocation/) | Имя заголовка 'Content-Location'. |
+| static [ContentMD5](./contentmd5/) | Имя заголовка 'Content-MD5'. |
+| static [ContentRange](./contentrange/) | Имя заголовка 'Content-Range'. |
+| static [ContentType](./contenttype/) | Имя заголовка 'Content-Type'. |
+| static [Cookie](./cookie/) | Имя заголовка '[Cookie](../cookie/)' . |
+| static [Cookie2](./cookie2/) | Имя заголовка 'Cookie2'. |
+| static [Date](./date/) | Имя заголовка 'Date'. |
+| static [ETag](./etag/) | Имя заголовка 'ETag'. |
+| static [Expect](./expect/) | Имя заголовка 'Expect'. |
+| static [Expires](./expires/) | Имя заголовка 'Expires'. |
+| static [From](./from/) | Имя заголовка 'From'. |
+| static [Host](./host/) | Имя заголовка 'Host'. |
 | static [IfMatch](./ifmatch/) | Имя заголовка 'If-Match'. |
 | static [IfModifiedSince](./ifmodifiedsince/) | Имя заголовка 'If-Modified-Since'. |
 | static [IfNoneMatch](./ifnonematch/) | Имя заголовка 'If-None-Match'. |
@@ -66,7 +66,7 @@ class HttpKnownHeaderNames
 | static [ProxyAuthenticate](./proxyauthenticate/) | Имя заголовка 'Proxy-Authenticate'. |
 | static [ProxyAuthorization](./proxyauthorization/) | Имя заголовка 'Proxy-Authorization'. |
 | static [ProxyConnection](./proxyconnection/) | Имя заголовка 'Proxy-Connection'. |
-| static [Range](./range/) | Имя заголовка 'Range'. |
+| static [Range](./range/) | Имя заголовка '[Range](../../system/range/)'. |
 | static [Referer](./referer/) | Имя заголовка 'Referer'. |
 | static [RetryAfter](./retryafter/) | Имя заголовка 'Retry-After'. |
 | static [SecWebSocketAccept](./secwebsocketaccept/) | Имя заголовка 'Sec-WebSocket-Accept'. |

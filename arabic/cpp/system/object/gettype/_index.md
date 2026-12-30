@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Object::GetType"
+title: "System::Object::GetType method"
 linktitle: "GetType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Object::GetType. يحصل على النوع الفعلي للكائن. مشابه لاستدعاء C# System.Object.GetType() في C++."
+description: "System::Object::GetType method. يحصل على النوع الفعلي للكائن. مماثل لاستدعاء C# System.Object.GetType() في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system/object/gettype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/object/gettype/
 ## Object::GetType method
 
 
-يحصل على النوع الفعلي للكائن. مشابه لاستدعاء C# [System.Object.GetType()](./).
+يحصل على النوع الفعلي للكائن. مماثل لاستدعاء C# [System.Object.GetType()](./).
 
 ```cpp
 virtual const TypeInfo & System::Object::GetType() const

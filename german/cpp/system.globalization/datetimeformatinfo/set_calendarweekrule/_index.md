@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::set_CalendarWeekRule Methode"
 linktitle: "set_CalendarWeekRule"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::DateTimeFormatInfo::set_CalendarWeekRule Methode. Legt die dem Formatierer zugeordnete Kalenderwochenregel in C++ fest."
+description: "System::Globalization::DateTimeFormatInfo::set_CalendarWeekRule Methode. Legt die Kalenderwochenregel fest, die mit dem Formatierer in C++ verknüpft ist."
 type: docs
 weight: 4700
 url: /de/cpp/system.globalization/datetimeformatinfo/set_calendarweekrule/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/datetimeformatinfo/set_calendarweekrule/
 ## DateTimeFormatInfo::set_CalendarWeekRule method
 
 
-Legt die Kalenderwochenregel fest, die dem Formatter zugeordnet ist.
+Setzt die dem Formatierer zugeordnete Kalenderwochenregel.
 
 ```cpp
 void System::Globalization::DateTimeFormatInfo::set_CalendarWeekRule(CalendarWeekRule value)
@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_CalendarWeekRule(CalendarWee
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | CalendarWeekRule | Kalenderwochenregel. |
+| Wert | CalendarWeekRule | Wochenregel. |
 
 ## Siehe auch
 

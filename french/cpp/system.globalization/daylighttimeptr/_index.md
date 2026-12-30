@@ -2,7 +2,7 @@
 title: "System::Globalization::DaylightTimePtr typedef"
 linktitle: "DaylightTimePtr"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::DaylightTimePtr typedef. type de pointeur DaylightTime en C++."
+description: "System::Globalization::DaylightTimePtr typedef. Type de pointeur DaylightTime en C++."
 type: docs
 weight: 4600
 url: /fr/cpp/system.globalization/daylighttimeptr/

@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_Version méthode"
 linktitle: "get_Version"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_Version méthode. Obtient/definit la version en C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_Version méthode. Obtient/definit version en C++."
 type: docs
 weight: 2400
 url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_version/

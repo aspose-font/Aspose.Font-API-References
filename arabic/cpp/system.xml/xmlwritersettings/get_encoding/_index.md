@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWriterSettings::get_Encoding طريقة"
+title: "طريقة System::Xml::XmlWriterSettings::get_Encoding"
 linktitle: "get_Encoding"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlWriterSettings::get_Encoding طريقة. تُرجع نوع ترميز النص لاستخدامه في C++."
+description: "طريقة System::Xml::XmlWriterSettings::get_Encoding. تُرجع نوع ترميز النص لاستخدامه في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml/xmlwritersettings/get_encoding/

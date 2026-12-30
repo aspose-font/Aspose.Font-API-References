@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider class"
 linktitle: "PrivateDictDataProvider"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider class. Dichiarazione della funzionalità per leggere/aggiornare la struttura CFF Private DICT in C++."
+description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider class. Dichiarazione delle funzionalità per leggere/aggiornare la struttura CFF Private DICT in C++."
 type: docs
 weight: 600
 url: /it/cpp/aspose.font.cffdataproviders/privatedictdataprovider/
@@ -40,20 +40,20 @@ class PrivateDictDataProvider : public System::Object
 | [set_BlueFuzz](./set_bluefuzz/)(int32_t) | Ottiene/imposta BlueFuzz. |
 | [set_BlueScale](./set_bluescale/)(double) | Ottiene/imposta BlueScale. |
 | [set_BlueShift](./set_blueshift/)(int32_t) | Ottiene/imposta BlueShift. |
-| [set_BlueValues](./set_bluevalues/)(System::ArrayPtr\<int32_t\>) | Ottiene/imposta BlueValues. |
+| [set_BlueValues](./set_bluevalues/)(const System::ArrayPtr\<int32_t\>\&) | Ottiene/imposta BlueValues. |
 | [set_DefaultWidthX](./set_defaultwidthx/)(int32_t) | Ottiene/imposta defaultWidthX. |
 | [set_ExpansionFactor](./set_expansionfactor/)(double) | Ottiene/imposta ExpansionFactor. |
-| [set_FamilyBlues](./set_familyblues/)(System::ArrayPtr\<int32_t\>) | Ottiene/imposta FamilyBlues. |
-| [set_FamilyOtherBlues](./set_familyotherblues/)(System::ArrayPtr\<int32_t\>) | Ottiene/imposta FamilyOtherBlues. |
+| [set_FamilyBlues](./set_familyblues/)(const System::ArrayPtr\<int32_t\>\&) | Ottiene/imposta FamilyBlues. |
+| [set_FamilyOtherBlues](./set_familyotherblues/)(const System::ArrayPtr\<int32_t\>\&) | Ottiene/imposta FamilyOtherBlues. |
 | [set_ForceBold](./set_forcebold/)(bool) | Ottiene/imposta ForceBold. |
 | [set_InitialRandomSeed](./set_initialrandomseed/)(int32_t) | Ottiene/imposta initialRandomSeed. |
 | [set_LanguageGroup](./set_languagegroup/)(int32_t) | Ottiene/imposta LanguageGroup. |
 | [set_NominalWidthX](./set_nominalwidthx/)(int32_t) | Ottiene/imposta nominalWidthX. |
-| [set_OtherBlues](./set_otherblues/)(System::ArrayPtr\<int32_t\>) | Ottiene/imposta OtherBlues. |
+| [set_OtherBlues](./set_otherblues/)(const System::ArrayPtr\<int32_t\>\&) | Ottiene/imposta OtherBlues. |
 | [set_StdHW](./set_stdhw/)(int32_t) | Ottiene/imposta StdHW. |
 | [set_StdVW](./set_stdvw/)(int32_t) | Ottiene/imposta StdVW. |
-| [set_StemSnapH](./set_stemsnaph/)(System::ArrayPtr\<int32_t\>) | Ottiene/imposta StemSnapH. |
-| [set_StemSnapV](./set_stemsnapv/)(System::ArrayPtr\<int32_t\>) | Ottiene/imposta StemSnapV. |
+| [set_StemSnapH](./set_stemsnaph/)(const System::ArrayPtr\<int32_t\>\&) | Ottiene/imposta StemSnapH. |
+| [set_StemSnapV](./set_stemsnapv/)(const System::ArrayPtr\<int32_t\>\&) | Ottiene/imposta StemSnapV. |
 ## Vedi anche
 
 * Class [Object](../../system/object/)

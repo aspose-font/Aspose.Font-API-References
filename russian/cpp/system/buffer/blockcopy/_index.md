@@ -26,8 +26,8 @@ template<typename TSrc,typename TDst> static void System::Buffer::BlockCopy(cons
 | --- | --- | --- |
 | src | const SharedPtr\<Array\<TSrc\>\>\& | Исходный массив |
 | srcOffset | int | Смещение в байтах в исходном массиве, с которого начинается копирование |
-| dst | const SharedPtr\<Array\<TDst\>\>\& | Целевой массив |
-| dstOffset | int | Смещение в байтах в целевом массиве, с которого начинается вставка данных |
+| dst | const SharedPtr\<Array\<TDst\>\>\& | Массив назначения |
+| dstOffset | int | Смещение в байтах в массиве назначения, с которого начинается вставка данных |
 | count | int | Количество байтов для копирования |
 
 ## См. также
@@ -50,14 +50,14 @@ template<typename TSrc,typename TDst> static void System::Buffer::BlockCopy(cons
 | Параметр | Описание |
 | --- | --- |
 | TSrc | Тип элементов исходного массива |
-| TDst | Тип элементов представления целевого массива |
+| TDst | Тип элементов представления массива назначения |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | src | const SharedPtr\<Array\<TSrc\>\>\& | Исходный массив |
 | srcOffset | int | Смещение в байтах в исходном массиве, с которого начинается копирование |
-| dst | const System::Details::ArrayView\<TDst\>\& | Представление целевого массива |
-| dstOffset | int | Смещение в байтах в представлении целевого массива, с которого начинается вставка данных |
+| dst | const System::Details::ArrayView\<TDst\>\& | Представление массива назначения |
+| dstOffset | int | Смещение в байтах в представлении массива назначения, с которого начинается вставка данных |
 | count | int | Количество байтов для копирования |
 
 ## См. также
@@ -80,21 +80,46 @@ template<typename TSrc,typename TDst,std::size_t> static void System::Buffer::Bl
 | Параметр | Описание |
 | --- | --- |
 | TSrc | Тип элементов исходного массива |
-| TDst | Тип элементов целевого стекового массива |
-| ND | Размер целевого стекового массива |
+| TDst | Тип элементов стека массива назначения |
+| ND | Размер стека массива назначения |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | src | const SharedPtr\<Array\<TSrc\>\>\& | Исходный массив |
 | srcOffset | int | Смещение в байтах в исходном массиве, с которого начинается копирование |
-| dst | const System::Details::StackArray\<TDst, ND\>\& | Целевой стековый массив |
-| dstOffset | int | Смещение в байтах в целевом стековом массиве, с которого начинается вставка данных |
+| dst | const System::Details::StackArray\<TDst, ND\>\& | Стековый массив назначения |
+| dstOffset | int | Смещение в байтах в стековом массиве назначения, с которого начинается вставка данных |
 | count | int | Количество байтов для копирования |
 
 ## См. также
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Array](../../array/)
+* Class [Buffer](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## Buffer::BlockCopy(const SharedPtr\<ArrayBase\>\&, int, const SharedPtr\<ArrayBase\>\&, int, int) method
+
+
+Интерпретирует два указанных массива как необработанные массивы байтов и копирует данные из одного в другой.
+
+```cpp
+static void System::Buffer::BlockCopy(const SharedPtr<ArrayBase> &src, int srcOffset, const SharedPtr<ArrayBase> &dst, int dstOffset, int count)
+```
+
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| src | const SharedPtr\<ArrayBase\>\& | Исходный массив |
+| srcOffset | int | Смещение в байтах в исходном массиве, с которого начинается копирование |
+| dst | const SharedPtr\<ArrayBase\>\& | Массив назначения |
+| dstOffset | int | Смещение в байтах в массиве назначения, с которого начинается вставка данных |
+| count | int | Количество байтов для копирования |
+
+## См. также
+
+* Typedef [SharedPtr](../../sharedptr/)
+* Class [ArrayBase](../../arraybase/)
 * Class [Buffer](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -117,8 +142,8 @@ template<typename TSrc,typename TDst> static void System::Buffer::BlockCopy(cons
 | --- | --- | --- |
 | src | const System::Details::ArrayView\<TSrc\>\& | Представление исходного массива |
 | srcOffset | int | Смещение в байтах в представлении исходного массива, с которого начинается копирование |
-| dst | const SharedPtr\<Array\<TDst\>\>\& | Целевой массив |
-| dstOffset | int | Смещение в байтах в целевом массиве, с которого начинается вставка данных |
+| dst | const SharedPtr\<Array\<TDst\>\>\& | Массив назначения |
+| dstOffset | int | Смещение в байтах в массиве назначения, с которого начинается вставка данных |
 | count | int | Количество байтов для копирования |
 
 ## См. также
@@ -141,14 +166,14 @@ template<typename TSrc,typename TDst> static void System::Buffer::BlockCopy(cons
 | Параметр | Описание |
 | --- | --- |
 | TSrc | Тип элементов представления исходного массива |
-| TDst | Тип элементов представления целевого массива |
+| TDst | Тип элементов представления массива назначения |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | src | const System::Details::ArrayView\<TSrc\>\& | Представление исходного массива |
 | srcOffset | int | Смещение в байтах в представлении исходного массива, с которого начинается копирование |
-| dst | const System::Details::ArrayView\<TDst\>\& | Представление целевого массива |
-| dstOffset | int | Смещение в байтах в представлении целевого массива, с которого начинается вставка данных |
+| dst | const System::Details::ArrayView\<TDst\>\& | Представление массива назначения |
+| dstOffset | int | Смещение в байтах в представлении массива назначения, с которого начинается вставка данных |
 | count | int | Количество байтов для копирования |
 
 ## См. также
@@ -168,16 +193,16 @@ template<typename TSrc,std::size_t,typename TDst> static void System::Buffer::Bl
 
 | Параметр | Описание |
 | --- | --- |
-| TSrc | Тип элементов исходного стекового массива |
-| NS | Размер исходного стекового массива |
+| TSrc | Тип элементов стека исходного массива |
+| NS | Размер стека исходного массива |
 | TDst | Тип элементов целевого массива |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| src | const System::Details::StackArray\<TSrc, NS\>\& | Исходный стековый массив |
-| srcOffset | int | Смещение в байтах в исходном стековом массиве, с которого начинается копирование |
-| dst | const SharedPtr\<Array\<TDst\>\>\& | Целевой массив |
-| dstOffset | int | Смещение в байтах в целевом массиве, с которого начинается вставка данных |
+| src | const System::Details::StackArray\<TSrc, NS\>\& | Исходный массив стека |
+| srcOffset | int | Смещение в байтах в исходном массиве стека, с которого начинается копирование |
+| dst | const SharedPtr\<Array\<TDst\>\>\& | Массив назначения |
+| dstOffset | int | Смещение в байтах в массиве назначения, с которого начинается вставка данных |
 | count | int | Количество байтов для копирования |
 
 ## См. также
@@ -199,17 +224,17 @@ template<typename TSrc,std::size_t,typename TDst,std::size_t> static void System
 
 | Параметр | Описание |
 | --- | --- |
-| TSrc | Тип элементов исходного стекового массива |
-| NS | Размер исходного стекового массива |
-| TDst | Тип элементов целевого стекового массива |
-| ND | Размер целевого стекового массива |
+| TSrc | Тип элементов стека исходного массива |
+| NS | Размер стека исходного массива |
+| TDst | Тип элементов стека массива назначения |
+| ND | Размер стека массива назначения |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| src | const System::Details::StackArray\<TSrc, NS\>\& | Исходный стековый массив |
-| srcOffset | int | Смещение в байтах в исходном стековом массиве, с которого начинается копирование |
-| dst | const System::Details::StackArray\<TDst, ND\>\& | Целевой стековый массив |
-| dstOffset | int | Смещение в байтах в целевом стековом массиве, с которого начинается вставка данных |
+| src | const System::Details::StackArray\<TSrc, NS\>\& | Исходный массив стека |
+| srcOffset | int | Смещение в байтах в исходном массиве стека, с которого начинается копирование |
+| dst | const System::Details::StackArray\<TDst, ND\>\& | Стековый массив назначения |
+| dstOffset | int | Смещение в байтах в стековом массиве назначения, с которого начинается вставка данных |
 | count | int | Количество байтов для копирования |
 
 ## См. также

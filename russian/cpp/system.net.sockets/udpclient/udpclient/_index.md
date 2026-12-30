@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::UdpClient::UdpClient constructor"
+title: "System::Net::Sockets::UdpClient::UdpClient конструктор"
 linktitle: "UdpClient"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::UdpClient::UdpClient constructor. Инициализирует новый экземпляр класса UdpClient в C++."
+description: "System::Net::Sockets::UdpClient::UdpClient конструктор. Инициализирует новый экземпляр класса UdpClient в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net.sockets/udpclient/udpclient/
@@ -33,7 +33,7 @@ System::Net::Sockets::UdpClient::UdpClient(AddressFamily family)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| family | AddressFamily | значение, указывающее схему адресации сокета. |
+| семейство | AddressFamily | значение, определяющее схему адресации сокета. |
 
 ## См. также
 
@@ -53,7 +53,7 @@ System::Net::Sockets::UdpClient::UdpClient(int32_t port)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| port | int32_t | локальный номер порта, из которого вы планируете общаться. |
+| порт | int32_t | локальный номер порта, из которого вы планируете взаимодействовать. |
 
 ## См. также
 
@@ -72,8 +72,8 @@ System::Net::Sockets::UdpClient::UdpClient(int32_t port, AddressFamily family)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| port | int32_t | локальный номер порта, из которого вы планируете общаться. |
-| family | AddressFamily | значение, указывающее схему адресации сокета. |
+| порт | int32_t | локальный номер порта, из которого вы планируете взаимодействовать. |
+| семейство | AddressFamily | значение, определяющее схему адресации сокета. |
 
 ## См. также
 
@@ -93,8 +93,8 @@ System::Net::Sockets::UdpClient::UdpClient(String hostname, int32_t port)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| hostname | String | Имя удалённого DNS‑хоста, к которому вы планируете подключиться. |
-| port | int32_t | Локальный номер порта, из которого вы планируете общаться. |
+| имя хоста | Строка | Имя удалённого DNS‑хоста, к которому вы планируете подключиться. |
+| порт | int32_t | Локальный номер порта, из которого вы планируете взаимодействовать. |
 
 ## См. также
 

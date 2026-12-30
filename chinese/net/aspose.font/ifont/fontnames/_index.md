@@ -14,7 +14,7 @@ url: /zh/net/aspose.font/ifont/fontnames/
 public MultiLanguageString FontNames { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [MultiLanguageString](../../multilanguagestring/)
 * interface [IFont](../)

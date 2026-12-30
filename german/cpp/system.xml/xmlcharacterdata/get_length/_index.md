@@ -19,7 +19,7 @@ virtual int32_t System::Xml::XmlCharacterData::get_Length()
 
 ### ReturnValue
 
-Die Länge, in Zeichen, der Zeichenkette im Ergebnis von [XmlCharacterData::get_Data](../get_data/). Die Länge kann null sein; das heißt, Character Data-Knoten können leer sein.
+Die Länge, in Zeichen, der Zeichenkette im Ergebnis von [XmlCharacterData::get_Data](../get_data/). Die Länge kann null sein; das heißt, CharacterData‑Knoten können leer sein.
 
 ## Siehe auch
 

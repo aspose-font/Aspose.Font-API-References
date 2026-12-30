@@ -1,8 +1,8 @@
 ---
-title: "فئة Aspose::Font::Renderers::IGlyphRenderer"
+title: "Aspose::Font::Renderers::IGlyphRenderer class"
 linktitle: "IGlyphRenderer"
 second_title: "Aspose.Font لـ C++"
-description: "فئة Aspose::Font::Renderers::IGlyphRenderer. واجهة تُستخدم لتصيير الحروف في C++."
+description: "Aspose::Font::Renderers::IGlyphRenderer class. واجهة تُستخدم لرسم glyphs في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font.renderers/iglyphrenderer/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.renderers/iglyphrenderer/
 ## IGlyphRenderer class
 
 
-واجهة تُستخدم لتصيير الحروف.
+واجهة تُستخدم لتصوير الرموز.
 
 ```cpp
 class IGlyphRenderer : public virtual System::Object
@@ -20,12 +20,12 @@ class IGlyphRenderer : public virtual System::Object
 
 | طريقة | الوصف |
 | --- | --- |
-| virtual [RenderGlyph](./renderglyph/)(System::SharedPtr\<IFont\>, uint32_t) | يرسم الرمز. |
-| virtual [RenderGlyph](./renderglyph/)(System::SharedPtr\<IFont\>, uint32_t, System::SharedPtr\<TransformationMatrix\>) | يرسم الرمز. |
-| virtual [RenderGlyph](./renderglyph/)(System::SharedPtr\<IFont\>, System::SharedPtr\<Glyphs::GlyphId\>) | يرسم الرمز. |
-| virtual [RenderGlyph](./renderglyph/)(System::SharedPtr\<IFont\>, System::SharedPtr\<Glyphs::GlyphId\>, System::SharedPtr\<TransformationMatrix\>) | يرسم الرمز. |
-| virtual [RenderGlyph](./renderglyph/)(System::SharedPtr\<IFont\>, System::SharedPtr\<Glyphs::GlyphId\>, System::SharedPtr\<Glyphs::Glyph\>, System::SharedPtr\<TransformationMatrix\>) | يرسم الرمز، وهو هدف هذه النسخة المحملة الزائدة - لاستخدامها مع ذاكرة التخزين المؤقت للرموز. |
-| virtual [RenderIndependentGlyphPath](./renderindependentglyphpath/)(System::SharedPtr\<IFont\>, System::SharedPtr\<Glyphs::GlyphId\>, System::SharedPtr\<Glyphs::Glyph\>, System::SharedPtr\<TransformationMatrix\>) | يرسم الرمز باستخدام مسار رمز مستقل. عائلة الدوال [RenderGlyph()](./renderglyph/) تغير مسار الرمز عند العرض. يؤدي ذلك إلى ضرورة إعادة تحميل هذا الرمز مرة أخرى. تستخدم هذه الدالة نسخة من مسار الرمز ولا تغير مسار الرمز الأصلي، لذا يمكن إعادة استخدام نفس الرمز عدة مرات. تم تصميم هذه النسخة من الدالة للاستخدام مع ذاكرة التخزين المؤقت للرموز. |
+| virtual [RenderGlyph](./renderglyph/)(const System::SharedPtr\<IFont\>\&, uint32_t) | يرسم glyph. |
+| virtual [RenderGlyph](./renderglyph/)(const System::SharedPtr\<IFont\>\&, uint32_t, const System::SharedPtr\<TransformationMatrix\>\&) | يرسم glyph. |
+| virtual [RenderGlyph](./renderglyph/)(const System::SharedPtr\<IFont\>\&, const System::SharedPtr\<Glyphs::GlyphId\>\&) | يرسم glyph. |
+| virtual [RenderGlyph](./renderglyph/)(const System::SharedPtr\<IFont\>\&, const System::SharedPtr\<Glyphs::GlyphId\>\&, const System::SharedPtr\<TransformationMatrix\>\&) | يرسم glyph. |
+| virtual [RenderGlyph](./renderglyph/)(const System::SharedPtr\<IFont\>\&, const System::SharedPtr\<Glyphs::GlyphId\>\&, const System::SharedPtr\<Glyphs::Glyph\>\&, const System::SharedPtr\<TransformationMatrix\>\&) | يرسم glyph، وهو هدف هذا الإصدار المحمل - لاستخدامه مع ذاكرة التخزين المؤقت للـ glyphs. |
+| virtual [RenderIndependentGlyphPath](./renderindependentglyphpath/)(const System::SharedPtr\<IFont\>\&, const System::SharedPtr\<Glyphs::GlyphId\>\&, const System::SharedPtr\<Glyphs::Glyph\>\&, const System::SharedPtr\<TransformationMatrix\>\&) | يرسم glyph باستخدام مسار glyph مستقل. عائلة الدوال [RenderGlyph()](./renderglyph/) تغير مسار glyph عند الرسم. يؤدي ذلك إلى ضرورة إعادة تحميل هذا glyph مرة أخرى. تستخدم هذه الدالة نسخة من مسار glyph ولا تغير مسار glyph الأصلي، لذا يمكن إعادة استخدام نفس glyph عدة مرات. يُقصد بهذا الإصدار من الدالة الاستخدام مع ذاكرة التخزين المؤقت للـ glyphs. |
 ## انظر أيضًا
 
 * Class [Object](../../system/object/)

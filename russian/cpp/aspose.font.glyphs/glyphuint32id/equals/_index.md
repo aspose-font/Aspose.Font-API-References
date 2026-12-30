@@ -19,7 +19,7 @@ bool Aspose::Font::Glyphs::GlyphUInt32Id::Equals(System::SharedPtr<System::Objec
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | System::SharedPtr\<System::Object\> | идентификатор глифа для сравнения с |
+| obj | System::SharedPtr\<System::Object\> | идентификатор глифа для сравнения |
 
 ### ReturnValue
 

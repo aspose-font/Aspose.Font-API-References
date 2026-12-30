@@ -4,7 +4,7 @@ linktitle: "DecoderFallbackPtr"
 second_title: "Aspose.Font pour C++"
 description: "System::DecoderFallbackPtr typedef. Un alias pour un pointeur intelligent qui pointe vers une instance de la classe System::Text::DecoderFallback en C++."
 type: docs
-weight: 10200
+weight: 11400
 url: /fr/cpp/system/decoderfallbackptr/
 ---
 ## DecoderFallbackPtr typedef

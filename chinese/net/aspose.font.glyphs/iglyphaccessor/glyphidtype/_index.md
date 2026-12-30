@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.glyphs/iglyphaccessor/glyphidtype/
 public GlyphIdType GlyphIdType { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * enum [GlyphIdType](../../glyphidtype/)
 * interface [IGlyphAccessor](../)

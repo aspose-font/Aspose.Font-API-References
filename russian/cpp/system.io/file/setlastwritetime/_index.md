@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::File::SetLastWriteTime"
+title: "System::IO::File::SetLastWriteTime метод"
 linktitle: "SetLastWriteTime"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::File::SetLastWriteTime. Устанавливает время последней записи указанного объекта как локальное время в C++."
+description: "System::IO::File::SetLastWriteTime метод. Устанавливает время последней записи указанного объекта как локальное время в C++."
 type: docs
 weight: 3300
 url: /ru/cpp/system.io/file/setlastwritetime/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/file/setlastwritetime/
 ## File::SetLastWriteTime method
 
 
-Устанавливает время последней записи указанного объекта в локальном времени.
+Устанавливает время последней записи указанной сущности как локальное время.
 
 ```cpp
 static void System::IO::File::SetLastWriteTime(const String &path, DateTime lastWriteTime)
@@ -19,8 +19,8 @@ static void System::IO::File::SetLastWriteTime(const String &path, DateTime last
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Объект, время последней записи которого нужно установить |
-| lastWriteTime | DateTime | Объект [DateTime](../../../system/datetime/) представляющий время, которое нужно установить как локальное |
+| path | const String\& | Объект, время последней записи которого необходимо установить |
+| lastWriteTime | DateTime | Объект [DateTime](../../../system/datetime/) представляющий время, которое следует установить как локальное |
 
 ## См. также
 

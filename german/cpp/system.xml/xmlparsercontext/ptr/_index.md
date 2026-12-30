@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlParserContext::Ptr typedef"
+title: "System::Xml::XmlParserContext::Ptr-Typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlParserContext::Ptr typedef. Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse in C++."
+description: "System::Xml::XmlParserContext::Ptr typedef. Ein Alias für einen gemeinsamen Zeiger auf eine Instanz dieser Klasse in C++."
 type: docs
 weight: 2200
 url: /de/cpp/system.xml/xmlparsercontext/ptr/
@@ -13,7 +13,7 @@ url: /de/cpp/system.xml/xmlparsercontext/ptr/
 Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse.
 
 ```cpp
-using System::Xml::XmlParserContext::Ptr =  SharedPtr<XmlParserContext>
+using System::Xml::XmlParserContext::Ptr = SharedPtr<XmlParserContext>
 ```
 
 ## Siehe auch

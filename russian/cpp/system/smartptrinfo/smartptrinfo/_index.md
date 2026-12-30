@@ -33,7 +33,7 @@ template<typename T> System::SmartPtrInfo::SmartPtrInfo(const SmartPtr<T> &ptr)
 
 | Параметр | Описание |
 | --- | --- |
-| T | Тип указателя. |
+| T | Тип указываемого объекта. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |

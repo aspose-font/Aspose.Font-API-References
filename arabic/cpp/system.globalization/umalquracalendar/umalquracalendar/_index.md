@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Globalization::UmAlQuraCalendar::UmAlQuraCalendar"
+title: "System::Globalization::UmAlQuraCalendar::UmAlQuraCalendar منشئ"
 linktitle: "UmAlQuraCalendar"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Globalization::UmAlQuraCalendar::UmAlQuraCalendar. منشئ في C++."
+description: "System::Globalization::UmAlQuraCalendar::UmAlQuraCalendar منشئ. المنشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.globalization/umalquracalendar/umalquracalendar/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/umalquracalendar/umalquracalendar/
 ## UmAlQuraCalendar::UmAlQuraCalendar constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Globalization::UmAlQuraCalendar::UmAlQuraCalendar()

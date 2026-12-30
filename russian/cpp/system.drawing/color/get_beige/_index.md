@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_Beige метод"
 linktitle: "get_Beige"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Color::get_Beige метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации равно #FFF5F5DC в C++."
+description: "System::Drawing::Color::get_Beige метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FFF5F5DC в C++."
 type: docs
 weight: 2700
 url: /ru/cpp/system.drawing/color/get_beige/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/color/get_beige/
 ## Color::get_Beige method
 
 
-Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FFF5F5DC.
+Возвращает цвет, значение ARGB которого в шестнадцатеричной записи равно #FFF5F5DC.
 
 ```cpp
 static Color System::Drawing::Color::get_Beige()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Beige()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

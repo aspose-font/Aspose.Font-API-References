@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml/xmldocumentfragment/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::XmlDocumentFragment::Ptr =  SharedPtr<XmlDocumentFragment>
+using System::Xml::XmlDocumentFragment::Ptr = SharedPtr<XmlDocumentFragment>
 ```
 
 ## См. также

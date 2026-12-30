@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.xpath/xpathitem/get_value/
 ## XPathItem::get_Value method
 
 
-Quando sovrascritto in una classe derivata, ottiene il valore **string** dell'elemento.
+Quando sovrascritto in una classe derivata, restituisce il valore **string** dell'elemento.
 
 ```cpp
 virtual String System::Xml::XPath::XPathItem::get_Value()=0

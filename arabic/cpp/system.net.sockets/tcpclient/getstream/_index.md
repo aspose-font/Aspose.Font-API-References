@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpClient::GetStream طريقة"
+title: "طريقة System::Net::Sockets::TcpClient::GetStream"
 linktitle: "GetStream"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::TcpClient::GetStream طريقة. تُرجِع الدفق الذي يُستخدم لإرسال واستقبال البيانات في C++."
+description: "طريقة System::Net::Sockets::TcpClient::GetStream. تُرجع الدفق المستخدم لإرسال واستقبال البيانات في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.net.sockets/tcpclient/getstream/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.sockets/tcpclient/getstream/
 ## TcpClient::GetStream method
 
 
-يرجع الدفق الذي يُستخدم لإرسال واستقبال البيانات.
+يعيد الدفق المستخدم لإرسال واستلام البيانات.
 
 ```cpp
 System::SharedPtr<NetworkStream> System::Net::Sockets::TcpClient::GetStream()
@@ -19,7 +19,7 @@ System::SharedPtr<NetworkStream> System::Net::Sockets::TcpClient::GetStream()
 
 ### ReturnValue
 
-الدفق الذي يُستخدم لإرسال واستقبال البيانات.
+الدفق المستخدم لإرسال واستقبال البيانات.
 
 ## انظر أيضًا
 

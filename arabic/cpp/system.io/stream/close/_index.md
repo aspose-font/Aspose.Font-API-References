@@ -2,7 +2,7 @@
 title: "System::IO::Stream::Close طريقة"
 linktitle: "Close"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::Stream::Close طريقة. يغلق التدفق في C++."
+description: "System::IO::Stream::Close طريقة. يغلق الـ stream في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.io/stream/close/

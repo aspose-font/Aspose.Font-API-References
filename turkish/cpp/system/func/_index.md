@@ -1,16 +1,16 @@
 ---
-title: "System::Func class"
+title: "System::Func sınıfı"
 linktitle: "Func"
-second_title: "Aspose.Font için C++"
-description: "System::Func class. Fonksiyon temsilcisi. Bu tür yığına tahsis edilmeli ve fonksiyonlara değer ya da referans olarak geçirilmelidir. C++'ta bu tür nesneleri yönetmek için System::SmartPtr sınıfını asla kullanmayın."
+second_title: "Aspose.Font C++ için"
+description: "System::Func sınıfı. Fonksiyon temsilcisi. Bu tür, yığıt üzerinde tahsis edilmeli ve fonksiyonlara değer olarak ya da referansla geçirilmelidir. C++'ta bu türün nesnelerini yönetmek için System::SmartPtr sınıfını asla kullanmayın."
 type: docs
-weight: 2800
+weight: 3000
 url: /tr/cpp/system/func/
 ---
 ## Func class
 
 
-Fonksiyon temsilcisi. Bu tür yığına tahsis edilmeli ve fonksiyonlara değer ya da referans olarak geçirilmelidir. Bu tür nesneleri yönetmek için asla [System::SmartPtr](../smartptr/) sınıfını kullanmayın.
+Fonksiyon temsilcisi. Bu tür, yığıt üzerinde tahsis edilmeli ve fonksiyonlara değer olarak ya da referansla geçirilmelidir. Bu türün nesnelerini yönetmek için [System::SmartPtr](../smartptr/) sınıfını asla kullanmayın.
 
 ```cpp
 template<typename...>class Func : public System::MulticastDelegate<::System::Detail::FuncArgsReorderer<void(), Args...>::type>
@@ -19,7 +19,7 @@ template<typename...>class Func : public System::MulticastDelegate<::System::Det
 
 | Parametre | Açıklama |
 | --- | --- |
-| Args | Çağrı argümanları, ardından zorunlu dönüş tipi. |
+| Argümanlar | Argümanları çağır, ardından zorunlu dönüş tipi. |
 ## Yöntemler
 
 | Yöntem | Açıklama |
@@ -27,7 +27,7 @@ template<typename...>class Func : public System::MulticastDelegate<::System::Det
 | [Func](./func/)() | null-Func oluşturan varsayılan yapıcı. |
 | [Func](./func/)(T\&&) | [Func](./) nesnesini oluşturan ve ona değer (gerçek geri çağırma ya da nullptr) atayan yapıcı. |
 | [Func](./func/)(const Func\&) | Kopya yapıcı. |
-| [Func](./func/)(Func\&&) | Taşıma kurucusu. |
+| [Func](./func/)(Func\&&) | Taşıma yapıcı. |
 | [operator=](./operator=/)(const Func\&) | Kopya atama. |
 | [operator=](./operator=/)(Func\&&) | Taşıma atama. |
 | [~Func](./~func/)() | Yıkıcı. |
@@ -39,7 +39,7 @@ template<typename...>class Func : public System::MulticastDelegate<::System::Det
 #include "system/func.h"
 #include <iostream>
 
-// Bu işlev, bir parametre olarak System::Func temsilcisinin bir örneğini kabul eder.
+// Bu işlev, parametre olarak System::Func temsilcisinin bir örneğini kabul eder.
 void Print(int x, const System::Func<int, int> &func)
 {
   std::cout << func(x) << std::endl;
@@ -53,7 +53,7 @@ int main()
     return x * x;
   });
 
-  // Oluşturulan örneği bir işlev argümanı olarak geçir.
+  // Oluşturulan örneği bir işlev argümanı olarak geç.
   Print(1, func);
   Print(2, func);
   Print(3, func);

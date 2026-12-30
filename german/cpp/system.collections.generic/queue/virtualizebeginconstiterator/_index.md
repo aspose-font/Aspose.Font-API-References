@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::Queue::virtualizeBeginConstIterator Methode"
 linktitle: "virtualizeBeginConstIterator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::Queue::virtualizeBeginConstIterator Methode. Gibt die Implementierung des Begin-Const-Iterators für den aktuellen Container in C++ zurück."
+description: "System::Collections::Generic::Queue::virtualizeBeginConstIterator Methode. Gibt die Implementierung des begin const Iterators für den aktuellen Container in C++ zurück."
 type: docs
 weight: 1000
 url: /de/cpp/system.collections.generic/queue/virtualizebeginconstiterator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/queue/virtualizebeginconstiterator/
 ## Queue::virtualizeBeginConstIterator method
 
 
-Liefert die Implementierung des begin‑const‑Iterators für den aktuellen Container.
+Gibt die Implementierung des begin const-Iterators für den aktuellen Container zurück.
 
 ```cpp
 System::Details::VirtualizedIteratorBase<T> * System::Collections::Generic::Queue<T>::virtualizeBeginConstIterator() const override

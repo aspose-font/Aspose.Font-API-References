@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/numberformatinfo/get_currencygroupseparator/
 ## NumberFormatInfo::get_CurrencyGroupSeparator method
 
 
-Obtient le séparateur de groupe monétaire.
+Obtient le séparateur de groupe de la monnaie.
 
 ```cpp
 String System::Globalization::NumberFormatInfo::get_CurrencyGroupSeparator() const

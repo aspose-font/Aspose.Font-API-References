@@ -1,10 +1,10 @@
 ---
-title: "System::WeakReference<> classe"
+title: "System::WeakReference<> class"
 linktitle: "WeakReference<>"
 second_title: "Aspose.Font pour C++"
-description: "System::WeakReference<> classe. Représente une référence faible, qui référence un objet tout en permettant que cet objet soit supprimé en C++."
+description: "Classe System::WeakReference<>. Représente une référence faible, qui référence un objet tout en permettant que cet objet soit supprimé en C++."
 type: docs
-weight: 7800
+weight: 8700
 url: /fr/cpp/system/weakreference__/
 ---
 ## WeakReference<> class
@@ -20,7 +20,7 @@ class WeakReference<> : public System::WeakReference<System::Object>
 
 | Méthode | Description |
 | --- | --- |
-| [get_IsAlive](./get_isalive/)() const | Obtient une indication si l'objet référencé par l'objet [WeakReference](../weakreference/) actuel a été supprimé. |
+| [get_IsAlive](./get_isalive/)() const | Obtient une indication indiquant si l'objet référencé par l'objet [WeakReference](../weakreference/) actuel a été supprimé. |
 | [get_Target](./get_target/)() const | Obtient l'objet (la cible) référencé par l'objet [WeakReference](../weakreference/) actuel. |
 | [set_Target](./set_target/)(const SmartPtr\<Object\>\&) | Définit l'objet (la cible) référencé par l'objet [WeakReference](../weakreference/) actuel. |
 | [WeakReference](./weakreference/)() | Constructeur par défaut. |

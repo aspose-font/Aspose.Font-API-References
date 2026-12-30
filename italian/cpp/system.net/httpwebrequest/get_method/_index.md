@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebRequest::get_Method metodo"
+title: "System::Net::HttpWebRequest::get_Method method"
 linktitle: "get_Method"
 second_title: "Aspose.Font per C++"
-description: "System::Net::HttpWebRequest::get_Method metodo. Ottiene il metodo HTTP in C++."
+description: "System::Net::HttpWebRequest::get_Method method. Ottiene il metodo HTTP in C++."
 type: docs
 weight: 2300
 url: /it/cpp/system.net/httpwebrequest/get_method/

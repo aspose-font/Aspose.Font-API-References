@@ -19,7 +19,7 @@ FileStreamPtr System::IO::FileInfo::OpenRead()
 
 ### ReturnValue
 
-Un objet [FileStream](../../filestream/) associé au fichier ouvert.
+Un objet [FileStream](../../filestream/) associé au fichier ouvert
 
 ## Voir aussi
 

@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::KVPairIterator::operator++ metodo"
+title: "System::Collections::Generic::KVPairIterator::operator++ method"
 linktitle: "operator++"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo operator++ della classe System::Collections::Generic::KVPairIterator in C++."
@@ -19,7 +19,6 @@ KVPairIterator & System::Collections::Generic::KVPairIterator<KVPair, Container>
 ## Vedi anche
 
 * Class [KVPairIterator](../)
-* Class [KVPairIterator](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)
 ## KVPairIterator::operator++(int) method
@@ -33,7 +32,6 @@ KVPairIterator System::Collections::Generic::KVPairIterator<KVPair, Container>::
 
 ## Vedi anche
 
-* Class [KVPairIterator](../)
 * Class [KVPairIterator](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

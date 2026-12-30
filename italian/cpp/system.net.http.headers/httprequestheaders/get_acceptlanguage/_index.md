@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::get_AcceptLanguage method"
+title: "System::Net::Http::Headers::HttpRequestHeaders::get_AcceptLanguage metodo"
 linktitle: "get_AcceptLanguage"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_AcceptLanguage method. Restituisce un valore dell'intestazione ''Accept-Language'' in C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_AcceptLanguage metodo. Restituisce un valore dell'intestazione ''Accept-Language'' in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.net.http.headers/httprequestheaders/get_acceptlanguage/

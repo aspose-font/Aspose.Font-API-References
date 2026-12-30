@@ -1,10 +1,10 @@
 ---
-title: "classe System::Text::ICUEncoder"
+title: "Classe System::Text::ICUEncoder"
 linktitle: "ICUEncoder"
 second_title: "Aspose.Font pour C++"
-description: "classe System::Text::ICUEncoder. Encodeur qui utilise ICU pour le codage. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
+description: "Classe System::Text::ICUEncoder. Encodeur qui utilise ICU pour l'encodage. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject() . Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour la transmettre aux fonctions en tant qu'argument en C++."
 type: docs
-weight: 2100
+weight: 2300
 url: /fr/cpp/system.text/icuencoder/
 ---
 ## ICUEncoder class
@@ -24,8 +24,8 @@ class ICUEncoder : public System::Text::Encoder
 | virtual [Convert](./convert/)(const char_t *, int, uint8_t *, int, bool, int\&, int\&, bool\&) | Convertit les caractères en octets. |
 | virtual [GetByteCount](./getbytecount/)(ArrayPtr\<char_t\>, int, int, bool) | Obtient le nombre d'octets nécessaires pour encoder un tampon. |
 | virtual [GetByteCount](./getbytecount/)(const char_t *, int, bool) | Obtient le nombre d'octets nécessaires pour encoder un tampon. |
-| virtual [GetBytes](./getbytes/)(ArrayPtr\<char_t\>, int, int, ArrayPtr\<uint8_t\>, int, bool) | Obtenez les octets résultant de l'encodage d'un tampon. |
-| virtual [GetBytes](./getbytes/)(const char_t *, int, uint8_t *, int, bool) | Obtenez les octets résultant de l'encodage d'un tampon. |
+| virtual [GetBytes](./getbytes/)(ArrayPtr\<char_t\>, int, int, ArrayPtr\<uint8_t\>, int, bool) | Obtient les octets résultant de l'encodage d'un tampon. |
+| virtual [GetBytes](./getbytes/)(const char_t *, int, uint8_t *, int, bool) | Obtient les octets résultant de l'encodage d'un tampon. |
 | [ICUEncoder](./icuencoder/)(ICUEncoding *) | Constructeur. |
 | virtual [Reset](./reset/)() | Réinitialise les variables internes à leur état initial. |
 | [~ICUEncoder](./~icuencoder/)() | Destructeur. |
@@ -33,7 +33,7 @@ class ICUEncoder : public System::Text::Encoder
 
 | Typedef | Description |
 | --- | --- |
-| [Base](./base/) | Type [Base](./base/). |
+| [Base](./base/) | [Base](./base/) type. |
 ## Voir aussi
 
 * Class [Encoder](../encoder/)

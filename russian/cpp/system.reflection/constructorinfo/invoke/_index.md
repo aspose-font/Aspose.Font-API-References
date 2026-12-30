@@ -1,8 +1,8 @@
 ---
-title: "метод System::Reflection::ConstructorInfo::Invoke"
+title: "System::Reflection::ConstructorInfo::Invoke метод"
 linktitle: "Invoke"
 second_title: "Aspose.Font для C++"
-description: "метод System::Reflection::ConstructorInfo::Invoke. Вызывает метод или конструктор, представленный текущим экземпляром, используя указанные параметры в C++."
+description: "System::Reflection::ConstructorInfo::Invoke метод. Вызывает метод или конструктор, представленный текущим экземпляром, используя указанные параметры в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.reflection/constructorinfo/invoke/

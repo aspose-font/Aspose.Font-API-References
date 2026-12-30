@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Text::Encoder::GetByteCount"
+title: "System::Text::Encoder::GetByteCount méthode"
 linktitle: "GetByteCount"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Text::Encoder::GetByteCount. Obtient le nombre d’octets nécessaires pour encoder un tampon en C++."
+description: "System::Text::Encoder::GetByteCount méthode. Obtient le nombre d'octets nécessaires pour encoder un tampon en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.text/encoder/getbytecount/
@@ -26,7 +26,7 @@ virtual int System::Text::Encoder::GetByteCount(ArrayPtr<char_t> chars, int inde
 
 ### ReturnValue
 
-Nombre d’octets requis pour encoder le tampon.
+Nombre d'octets requis pour encoder le tampon.
 
 ## Voir aussi
 
@@ -52,7 +52,7 @@ virtual int System::Text::Encoder::GetByteCount(const char_t *chars, int count, 
 
 ### ReturnValue
 
-Nombre d’octets requis pour encoder le tampon.
+Nombre d'octets requis pour encoder le tampon.
 
 ## Voir aussi
 

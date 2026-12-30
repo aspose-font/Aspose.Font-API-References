@@ -2,7 +2,7 @@
 title: "System::Drawing::Size::set_Height metodo"
 linktitle: "set_Height"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Size::set_Height metodo. Imposta il valore dell'altezza rappresentato dall'oggetto corrente in C++."
+description: "System::Drawing::Size::set_Height metodo. Imposta il valore di altezza rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.drawing/size/set_height/

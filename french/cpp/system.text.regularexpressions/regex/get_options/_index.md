@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Regex::get_Options méthode"
+title: "System::Text::RegularExpressions::Regex::get_Options method"
 linktitle: "get_Options"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::RegularExpressions::Regex::get_Options méthode. Obtient les options regex en C++."
+description: "System::Text::RegularExpressions::Regex::get_Options method. Obtient les options de l'expression régulière en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.text.regularexpressions/regex/get_options/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.text.regularexpressions/regex/get_options/
 ## Regex::get_Options method
 
 
-Obtient les options de l'expression régulière.
+Obtient les options de regex.
 
 ```cpp
 RegexOptions System::Text::RegularExpressions::Regex::get_Options()
@@ -19,7 +19,7 @@ RegexOptions System::Text::RegularExpressions::Regex::get_Options()
 
 ### ReturnValue
 
-Options regex utilisées lors de la création.
+Options avec lesquelles l'expression régulière est créée.
 
 ## Voir aussi
 

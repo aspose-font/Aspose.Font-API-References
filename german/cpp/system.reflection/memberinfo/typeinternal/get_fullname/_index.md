@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::MemberInfo::TypeInternal::get_FullName Methode"
+title: "System::Reflection::MemberInfo::TypeInternal::get_FullName-Methode"
 linktitle: "get_FullName"
 second_title: "Aspose.Font für C++"
-description: "System::Reflection::MemberInfo::TypeInternal::get_FullName Methode. Gibt den vollständigen Typnamen in C++ zurück."
+description: "System::Reflection::MemberInfo::TypeInternal::get_FullName-Methode. Gibt vollständigen Typnamen in C++ zurück."
 type: docs
 weight: 100
 url: /de/cpp/system.reflection/memberinfo/typeinternal/get_fullname/
@@ -10,7 +10,7 @@ url: /de/cpp/system.reflection/memberinfo/typeinternal/get_fullname/
 ## TypeInternal::get_FullName method
 
 
-Ermittelt den vollständigen Typnamen.
+Gibt den vollständigen Namen des Typs zurück.
 
 ```cpp
 const String & System::Reflection::MemberInfo::TypeInternal::get_FullName() const

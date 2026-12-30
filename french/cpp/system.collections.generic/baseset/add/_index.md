@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseSet::Add méthode"
-linktitle: "Add"
+title: "System::Collections::Generic::BaseSet::Add method"
+linktitle: "Ajouter"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::BaseSet::Add méthode. Ajoute un élément dans l'ensemble en C++."
+description: "System::Collections::Generic::BaseSet::Add method. Ajoute un élément dans l'ensemble en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.collections.generic/baseset/add/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/baseset/add/
 ## BaseSet::Add method
 
 
-Ajoute un élément dans l’ensemble.
+Ajoute un élément dans l'ensemble.
 
 ```cpp
 void System::Collections::Generic::BaseSet<T, SET_T>::Add(const T &item) override

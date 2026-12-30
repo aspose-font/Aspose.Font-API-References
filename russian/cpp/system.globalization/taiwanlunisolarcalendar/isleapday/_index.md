@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TaiwanLunisolarCalendar::IsLeapDay метод"
+title: "Метод System::Globalization::TaiwanLunisolarCalendar::IsLeapDay"
 linktitle: "IsLeapDay"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::TaiwanLunisolarCalendar::IsLeapDay метод. Проверяет, является ли день високосным в C++."
+description: "Метод System::Globalization::TaiwanLunisolarCalendar::IsLeapDay. Проверяет, является ли день високосным в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.globalization/taiwanlunisolarcalendar/isleapday/
@@ -25,7 +25,7 @@ virtual bool System::Globalization::Calendar::IsLeapDay(int year, int month, int
 
 ### ReturnValue
 
-True, если указанная дата является високосной, false в противном случае.
+True, если указанная дата является високосной, иначе false.
 
 ## См. также
 
@@ -51,7 +51,7 @@ bool System::Globalization::TaiwanLunisolarCalendar::IsLeapDay(int year, int mon
 
 ### ReturnValue
 
-True, если указанная дата является високосной, false в противном случае.
+True, если указанная дата является високосной, иначе false.
 
 ## См. также
 

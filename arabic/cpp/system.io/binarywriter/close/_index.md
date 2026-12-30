@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BinaryWriter::Close طريقة"
+title: "System::IO::BinaryWriter::Close method"
 linktitle: "Close"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::BinaryWriter::Close طريقة. يغلق كائن BinaryWriter الحالي والدفق الأساسي للإخراج في C++."
+description: "طريقة System::IO::BinaryWriter::Close. تغلق كائن BinaryWriter الحالي والدفق الأساسي للإخراج في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.io/binarywriter/close/

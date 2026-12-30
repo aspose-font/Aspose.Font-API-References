@@ -1,16 +1,16 @@
 ---
 title: "طريقة System::ForceStaticCast"
-linktitle: "فرض تحويل ثابت"
+linktitle: "فرض_تحويل_ثابت"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::ForceStaticCast. تقوم بإجراء تحويل ثابت حقيقي على كائنات SmartPtr في C++."
 type: docs
-weight: 20500
+weight: 22000
 url: /ar/cpp/system/forcestaticcast/
 ---
 ## System::ForceStaticCast method
 
 
-تقوم بإجراء تحويل ثابت حقيقي على كائنات [SmartPtr](../smartptr/).
+يقوم بإجراء تحويل ثابت حقيقي على كائنات [SmartPtr](../smartptr/).
 
 ```cpp
 template<typename TTo,typename TFrom> CastResult<TTo>::type System::ForceStaticCast(SmartPtr<TFrom> const &obj)
@@ -19,7 +19,7 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::ForceStaticC
 
 | معامل | الوصف |
 | --- | --- |
-| TTo | نوع العنصر المستهدف. |
+| TTo | نوع العنصر المشار إليه. |
 | TFrom | نوع العنصر المصدر. |
 
 | معامل | نوع | الوصف |
@@ -28,7 +28,7 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::ForceStaticC
 
 ### ReturnValue
 
-نتيجة التحويل إذا كان التحويل مسموحًا، وإلا فإن السلوك غير معرف.
+إرجاع نتيجة التحويل إذا كان التحويل مسموحًا، وإلا فإن السلوك غير معرف.
 
 ## انظر أيضًا
 

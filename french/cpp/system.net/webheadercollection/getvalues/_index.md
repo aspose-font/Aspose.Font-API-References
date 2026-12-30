@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/webheadercollection/getvalues/
 ## WebHeaderCollection::GetValues method
 
 
-Renvoie la collection des valeurs d'en‑tête.
+Renvoie la collection des valeurs d'en-tête.
 
 ```cpp
 System::ArrayPtr<System::String> System::Net::WebHeaderCollection::GetValues(String header)
@@ -19,7 +19,7 @@ System::ArrayPtr<System::String> System::Net::WebHeaderCollection::GetValues(Str
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| en-tête | String | L'en-tête pour lequel les valeurs doivent être retournées. |
+| en-tête | Chaîne | L'en-tête pour lequel les valeurs doivent être retournées. |
 
 ### ReturnValue
 

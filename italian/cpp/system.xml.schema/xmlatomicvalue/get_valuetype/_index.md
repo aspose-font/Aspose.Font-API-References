@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlAtomicValue::get_ValueType metodo"
 linktitle: "get_ValueType"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlAtomicValue::get_ValueType metodo. Restituisce il tipo dell'elemento XML convalidato o dell'attributo in C++."
+description: "System::Xml::Schema::XmlAtomicValue::get_ValueType metodo. Restituisce il tipo dell'elemento XML o dell'attributo convalidato in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.xml.schema/xmlatomicvalue/get_valuetype/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlatomicvalue/get_valuetype/
 ## XmlAtomicValue::get_ValueType method
 
 
-Restituisce il tipo dell'elemento XML o dell'attributo convalidato.
+Restituisce il tipo dell'elemento XML convalidato o dell'attributo.
 
 ```cpp
 TypeInfo System::Xml::Schema::XmlAtomicValue::get_ValueType() override
@@ -19,7 +19,7 @@ TypeInfo System::Xml::Schema::XmlAtomicValue::get_ValueType() override
 
 ### ReturnValue
 
-Il tipo dell'elemento XML convalidato o dell'attributo. Il valore predefinito è [String](../../../system/string/).
+Il tipo dell'elemento XML o dell'attributo convalidato. Il valore predefinito è [String](../../../system/string/).
 
 ## Vedi anche
 

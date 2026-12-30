@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSACryptoServiceProvider::get_KeyExchangeAlgorithm Methode"
+title: "System::Security::Cryptography::RSACryptoServiceProvider::get_KeyExchangeAlgorithm method"
 linktitle: "get_KeyExchangeAlgorithm"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::get_KeyExchangeAlgorithm Methode. Prüft den Schlüssel­austauschalgorithmus, der dem Objekt in C++ zugeordnet ist."
+description: "System::Security::Cryptography::RSACryptoServiceProvider::get_KeyExchangeAlgorithm method. Überprüft den Schlüsselaustauschalgorithmus, der dem Objekt in C++ zugeordnet ist."
 type: docs
 weight: 800
 url: /de/cpp/system.security.cryptography/rsacryptoserviceprovider/get_keyexchangealgorithm/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/rsacryptoserviceprovider/get_keyexchan
 ## RSACryptoServiceProvider::get_KeyExchangeAlgorithm method
 
 
-Prüft den mit dem Objekt verbundenen Schlüsselaustausch‑Algorithmus.
+Prüft den Schlüsselaustauschalgorithmus, der dem Objekt zugeordnet ist.
 
 ```cpp
 String System::Security::Cryptography::RSACryptoServiceProvider::get_KeyExchangeAlgorithm() override

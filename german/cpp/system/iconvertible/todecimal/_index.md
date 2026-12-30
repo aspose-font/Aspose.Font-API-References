@@ -1,8 +1,8 @@
 ---
-title: "System::IConvertible::ToDecimal Methode"
+title: "System::IConvertible::ToDecimal-Methode"
 linktitle: "ToDecimal"
 second_title: "Aspose.Font für C++"
-description: "System::IConvertible::ToDecimal Methode. Konvertiert den Wert dieser Instanz in eine äquivalente System::Decimal‑Zahl unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen in C++."
+description: "System::IConvertible::ToDecimal-Methode. Konvertiert den Wert dieser Instanz in eine entsprechende System::Decimal‑Zahl unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen in C++."
 type: docs
 weight: 600
 url: /de/cpp/system/iconvertible/todecimal/
@@ -10,7 +10,7 @@ url: /de/cpp/system/iconvertible/todecimal/
 ## IConvertible::ToDecimal method
 
 
-Konvertiert den Wert dieser Instanz in eine äquivalente [System::Decimal](../../decimal/) Zahl unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen.
+Konvertiert den Wert dieser Instanz in eine entsprechende [System::Decimal](../../decimal/)-Zahl unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen.
 
 ```cpp
 virtual System::Decimal System::IConvertible::ToDecimal(System::SharedPtr<System::IFormatProvider> provider)=0
@@ -23,7 +23,7 @@ virtual System::Decimal System::IConvertible::ToDecimal(System::SharedPtr<System
 
 ### ReturnValue
 
-Eine [System::Decimal](../../decimal/) Zahl, die dem Wert dieser Instanz entspricht.
+Eine [System::Decimal](../../decimal/)-Zahl, die dem Wert dieser Instanz entspricht.
 
 ## Siehe auch
 

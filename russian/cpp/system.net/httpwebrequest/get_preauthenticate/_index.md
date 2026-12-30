@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpwebrequest/get_preauthenticate/
 ## HttpWebRequest::get_PreAuthenticate method
 
 
-Получает значение, указывающее, должен ли запрос быть предварительно аутентифицирован.
+Возвращает значение, указывающее, должен ли запрос быть предварительно аутентифицирован.
 
 ```cpp
 bool System::Net::HttpWebRequest::get_PreAuthenticate() override
@@ -19,7 +19,7 @@ bool System::Net::HttpWebRequest::get_PreAuthenticate() override
 
 ### ReturnValue
 
-Значение, указывающее, должно ли запрос быть предварительно аутентифицирован.
+Значение, указывающее, должен ли запрос быть предварительно аутентифицирован.
 
 ## См. также
 

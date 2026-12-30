@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlNode::SelectNodes Methode"
+title: "System::Xml::XmlNode::SelectNodes method"
 linktitle: "SelectNodes"
 second_title: "Aspose.Font für C++"
 description: "System::Xml::XmlNode::SelectNodes Methode. Wählt eine Liste von Knoten aus, die dem XPath-Ausdruck in C++ entsprechen."
@@ -19,11 +19,11 @@ SharedPtr<XmlNodeList> System::Xml::XmlNode::SelectNodes(const String &xpath)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| xpath | const String\& | Der [XPath](../../../system.xml.xpath/) Ausdruck. |
+| xpath | const String\& | Der [XPath](../../../system.xml.xpath/)-Ausdruck. |
 
 ### ReturnValue
 
-Eine [XmlNodeList](../../xmlnodelist/) die eine Sammlung von Knoten enthält, die der [XPath](../../../system.xml.xpath/) Abfrage entsprechen.
+Ein [XmlNodeList](../../xmlnodelist/) enthält eine Sammlung von Knoten, die der [XPath](../../../system.xml.xpath/) Abfrage entsprechen.
 
 ## Siehe auch
 
@@ -45,12 +45,12 @@ SharedPtr<XmlNodeList> System::Xml::XmlNode::SelectNodes(const String &xpath, co
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| xpath | const String\& | Der [XPath](../../../system.xml.xpath/) Ausdruck. |
-| nsmgr | const SharedPtr\<XmlNamespaceManager\>\& | Ein [XmlNamespaceManager](../../xmlnamespacemanager/) zum Auflösen von Namespaces für Präfixe im [XPath](../../../system.xml.xpath/) Ausdruck. |
+| xpath | const String\& | Der [XPath](../../../system.xml.xpath/)-Ausdruck. |
+| nsmgr | const SharedPtr\<XmlNamespaceManager\>\& | Ein [XmlNamespaceManager](../../xmlnamespacemanager/), der zum Auflösen von Namespaces für Präfixe im [XPath](../../../system.xml.xpath/)-Ausdruck verwendet wird. |
 
 ### ReturnValue
 
-Eine [XmlNodeList](../../xmlnodelist/) die eine Sammlung von Knoten enthält, die der [XPath](../../../system.xml.xpath/) Abfrage entsprechen.
+Ein [XmlNodeList](../../xmlnodelist/) enthält eine Sammlung von Knoten, die der [XPath](../../../system.xml.xpath/) Abfrage entsprechen.
 
 ## Siehe auch
 

@@ -1,10 +1,10 @@
 ---
-title: "classe System::Boolean"
+title: "System::Boolean class"
 linktitle: "Booleano"
 second_title: "Aspose.Font per C++"
-description: "classe System::Boolean. Classe che conserva i membri statici del tipo System.Boolean .Net in C++."
+description: "System::Boolean class. Classe che conserva i membri statici del tipo System.Boolean .Net in C++."
 type: docs
-weight: 600
+weight: 800
 url: /it/cpp/system/boolean/
 ---
 ## Boolean class
@@ -26,8 +26,8 @@ class Boolean
 
 | Campo | Descrizione |
 | --- | --- |
-| static [FalseString](./falsestring/) | Rappresentazione [String](../string/) del valore booleano 'false'. |
-| static [TrueString](./truestring/) | Rappresentazione [String](../string/) del valore booleano 'true'. |
+| static [FalseString](./falsestring/) | [String](../string/) rappresentazione del valore booleano 'false'. |
+| static [TrueString](./truestring/) | [String](../string/) rappresentazione del valore booleano 'true'. |
 ## Osservazioni
 
 
@@ -39,7 +39,7 @@ using namespace System;
 
 int main()
 {
-  // Crea la variabile booleana.
+  // Crea la variabile boolean.
   bool isWeekend = false;
 
   // Analizza la stringa di input e stampa il risultato.

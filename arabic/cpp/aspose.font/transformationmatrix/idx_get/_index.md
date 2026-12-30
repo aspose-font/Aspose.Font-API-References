@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/transformationmatrix/idx_get/
 ## TransformationMatrix::idx_get method
 
 
-يوفر الوصول إلى المصفوفة الأساسية.
+يوفر وصولًا إلى المصفوفة الأساسية.
 
 ```cpp
 double Aspose::Font::TransformationMatrix::idx_get(int32_t index)
@@ -19,7 +19,7 @@ double Aspose::Font::TransformationMatrix::idx_get(int32_t index)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int32_t | الفهرس في مصفوفة مصفوفة التحويل. |
+| المؤشر | int32_t | الفهرس في مصفوفة مصفوفة التحويل. |
 
 ## انظر أيضًا
 

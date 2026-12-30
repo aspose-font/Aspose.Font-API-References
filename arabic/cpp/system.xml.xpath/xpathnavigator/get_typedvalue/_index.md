@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/get_typedvalue/
 ## XPathNavigator::get_TypedValue method
 
 
-يعيد العقدة الحالية ككائن معبأ من النوع الأنسب.
+يرجع العقدة الحالية ككائن مغلق من النوع الأنسب.
 
 ```cpp
 SharedPtr<Object> System::Xml::XPath::XPathNavigator::get_TypedValue() override
@@ -24,7 +24,6 @@ SharedPtr<Object> System::Xml::XPath::XPathNavigator::get_TypedValue() override
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XPathNavigator](../)
 * Namespace [System::Xml::XPath](../../)
 * Library [Aspose.Font for C++](../../../)

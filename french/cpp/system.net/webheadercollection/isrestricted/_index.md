@@ -2,7 +2,7 @@
 title: "System::Net::WebHeaderCollection::IsRestricted méthode"
 linktitle: "IsRestricted"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::WebHeaderCollection::IsRestricted méthode. Vérifie si l’en-tête HTTP spécifié peut être défini pour la requête dans C++."
+description: "System::Net::WebHeaderCollection::IsRestricted méthode. Vérifie si l’en-tête HTTP spécifié peut être défini pour la requête en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.net/webheadercollection/isrestricted/

@@ -1,13 +1,13 @@
 ---
 title: "AsposeFontSetInfo"
 second_title: "Aspose.Font för JavaScript via C++"
-description: "Sätt information (metadata) i en Font-fil."
+description: "Ställ in information (metadata) i en Font‑fil."
 type: docs
 url: /sv/javascript-cpp/metadata/asposefontsetinfo/
 ---
 ## AsposeFontSetInfo function
 
-_Sätt information (metadata) i en Font-fil._
+_Ställ in information (metadata) i en Font-fil._
 
 ```js
 function AsposeFontSetInfo(
@@ -23,21 +23,21 @@ function AsposeFontSetInfo(
 
 | Parameter | Typ | Beskrivning |
 | --------- | ---- | ----------- |
-| fileBlob | Blob-objekt | Innehåll i källfont för konvertering. |
-| fileName | string | Filnamn. |
-| nameId | TtfNameTableNameId | Namnidentifierare, logisk strängkategori, specificerad av [`NameId`](../../enumerations/ttfnametablenameid/) enumeration |
-|  | platformId | TtfNameTablePlatformId | Plattformsidentifierare |
-| platformSpecificId | int | Plattformspecifik kodningsidentifierare. Använd värde från någon av dessa enumerationer – [`UnicodePlatformSpecificId`](../../enumerations/ttfnametableunicodeplatformspecificid/), [`MacPlatformSpecificId`](../../ttfnametable.macplatformspecificid/), [`MSPlatformSpecificId`](../../enumerations/ttfnametablemsplatformspecificid/). Vilken enumeration som ska användas definieras av kontexten (*platformId*-parameter). |
-| languageId | int | Språkidentifierare. Använd värde från [`MSLanguageId`](../../enumerations/ttfnametablemslanguageid/) eller [`MacLanguageId`](../../enumerations/ttfnametablemaclanguageid/) enumerationer beroende på kontext, definierad av *platformId*-parameter. |
-|  | text | string | Faktisk strängdata |
+| fileBlob | Blob-objekt | Innehåll för källteckensnitt för konvertering. |
+| fileName | sträng | Filnamn. |
+| nameId | TtfNameTableNameId | Namnet identifierare, logisk strängkategori, specificerad av [`NameId`](../../enumerations/ttfnametablenameid/)‑enumerationen |
+|  | platformId | TtfNameTablePlatformId | Plattformidentifierare |
+| platformSpecificId | int | Plattformspecifik kodningsidentifierare. Använd ett värde från någon av dessa enumerations – [`UnicodePlatformSpecificId`](../../enumerations/ttfnametableunicodeplatformspecificid/), [`MacPlatformSpecificId`](../../ttfnametable.macplatformspecificid/), [`MSPlatformSpecificId`](../../enumerations/ttfnametablemsplatformspecificid/). Vilken enumeration som ska användas definieras av kontext (*platformId*-parameter). |
+| languageId | int | Språkidentifierare. Använd ett värde från [`MSLanguageId`](../../enumerations/ttfnametablemslanguageid/) eller [`MacLanguageId`](../../enumerations/ttfnametablemaclanguageid/)‑enumerationer beroende på kontext, definierad av *platformId*-parameter. |
+|  | text | sträng | Faktisk strängdata |
 
 ### Returvärde
 
-JSON‑objekt
+JSON-objekt
 | Fält | Beskrivning |
 | ----- | ----------- |
-|  | errorCode | kodfel (0 inget fel) |
-|  | errorText | textfel (\"\" inget fel) |
+|  | errorCode | felkod (0 inget fel) |
+|  | errorText | feltext ("" inget fel) |
 |  | fileNameResult | resultatfilnamn |
 
 ### Exempel

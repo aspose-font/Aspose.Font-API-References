@@ -2,9 +2,9 @@
 title: "System::String::ToAsciiString метод"
 linktitle: "ToAsciiString"
 second_title: "Aspose.Font для C++"
-description: "System::String::ToAsciiString метод. Преобразует строку в std::string. Использует кодировку ASCII в C++."
+description: "System::String::ToAsciiString метод. Преобразует строку в std::string. Использует ASCII‑кодировку в C++."
 type: docs
-weight: 4600
+weight: 4700
 url: /ru/cpp/system/string/toasciistring/
 ---
 ## String::ToAsciiString method

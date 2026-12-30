@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/cachecontrolheadervalue/set_notransform/
 ## CacheControlHeaderValue::set_NoTransform method
 
 
-Définit la valeur qui détermine si un cache ou un proxy ne doit modifier aucune partie du corps de l'entité.
+Définit la valeur qui détermine si un cache ou un proxy ne doit pas modifier aucune partie du corps de l’entité.
 
 ```cpp
 void System::Net::Http::Headers::CacheControlHeaderValue::set_NoTransform(bool value)

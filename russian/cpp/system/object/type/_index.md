@@ -1,8 +1,8 @@
 ---
-title: "System::Object::Type method"
+title: "Метод System::Object::Type"
 linktitle: "Тип"
 second_title: "Aspose.Font для C++"
-description: "System::Object::Type method. Реализует конструкцию C# typeof(System.Object) в C++."
+description: "Метод System::Object::Type. Реализует конструкцию C# typeof(System.Object) в C++."
 type: docs
 weight: 2200
 url: /ru/cpp/system/object/type/

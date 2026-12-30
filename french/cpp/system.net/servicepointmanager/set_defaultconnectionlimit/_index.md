@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/servicepointmanager/set_defaultconnectionlimit/
 ## ServicePointManager::set_DefaultConnectionLimit method
 
 
-Définit le nombre maximal de connexions simultanées autorisées par les instances de la classe ServicePoint-class.
+Définit le nombre maximal de connexions simultanées autorisées par les instances de la classe ServicePoint.
 
 ```cpp
 static void System::Net::ServicePointManager::set_DefaultConnectionLimit(int32_t value)

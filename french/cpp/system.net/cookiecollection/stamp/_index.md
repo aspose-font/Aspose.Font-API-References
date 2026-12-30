@@ -1,8 +1,8 @@
 ---
-title: "Énumération System::Net::CookieCollection::Stamp"
-linktitle: "Stamp"
+title: "System::Net::CookieCollection::Stamp énum"
+linktitle: "Tampon"
 second_title: "Aspose.Font pour C++"
-description: "Énumération System::Net::CookieCollection::Stamp. Informations RTTI en C++."
+description: "System::Net::CookieCollection::Stamp énum. Informations RTTI en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system.net/cookiecollection/stamp/
@@ -20,7 +20,7 @@ enum class Stamp
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Check | 0 | Ne rien faire. |
+| Vérifier | 0 | Ne rien faire. |
 | Set | 1 | Définir la date et l'heure actuelles. |
 | SetToUnused | 2 | Définir la valeur minimale. |
 | SetToMaxUsed | 3 | Définir la valeur maximale. |

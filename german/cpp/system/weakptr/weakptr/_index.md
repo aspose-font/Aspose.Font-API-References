@@ -19,15 +19,14 @@ template<class Q,typename> System::WeakPtr<T>::WeakPtr(const SmartPtr<Q> &x)
 
 | Parameter | Beschreibung |
 | --- | --- |
-| Q | Zeigertyp des Quellzeigers. |
+| Q | Pointee-Typ des Quellzeigers. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x | const SmartPtr\\<Q\\>\\& | Zeiger, von dem der Wert des Zeigers kopiert wird. |
+| x | const SmartPtr\<Q\>\& | Zeiger, von dem der Pointee-Wert kopiert wird. |
 
 ## Siehe auch
 
-* Class [SmartPtr](../../smartptr/)
 * Class [WeakPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,7 +42,7 @@ System::WeakPtr<T>::WeakPtr(const SmartPtr_ &ptr)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| ptr | const SmartPtr_\\& | Zeiger, von dem der Wert des Zeigers kopiert wird. |
+| ptr | const SmartPtr_\& | Zeiger, von dem der Pointee-Wert kopiert wird. |
 
 ## Siehe auch
 
@@ -54,7 +53,7 @@ System::WeakPtr<T>::WeakPtr(const SmartPtr_ &ptr)
 ## WeakPtr::WeakPtr(const WeakPtr\<Q\>\&) constructor
 
 
-Kopiert den Weak‑Zeiger (Copy‑Konstruktion).
+Kopiert den Weak‑Zeiger (Copy‑Konstruktor).
 
 ```cpp
 template<class Q,typename> System::WeakPtr<T>::WeakPtr(const WeakPtr<Q> &x)
@@ -67,18 +66,17 @@ template<class Q,typename> System::WeakPtr<T>::WeakPtr(const WeakPtr<Q> &x)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x | const WeakPtr\\<Q\\>\\& | Zeiger, von dem der Wert des Zeigers kopiert wird. |
+| x | const WeakPtr\<Q\>\& | Zeiger, von dem der Pointee-Wert kopiert wird. |
 
 ## Siehe auch
 
-* Class [WeakPtr](../)
 * Class [WeakPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## WeakPtr::WeakPtr(const WeakPtr_\&) constructor
 
 
-Kopiert den Weak‑Zeiger (Copy‑Konstruktion).
+Kopiert den Weak‑Zeiger (Copy‑Konstruktor).
 
 ```cpp
 System::WeakPtr<T>::WeakPtr(const WeakPtr_ &ptr)
@@ -87,7 +85,7 @@ System::WeakPtr<T>::WeakPtr(const WeakPtr_ &ptr)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| ptr | const WeakPtr_\\& | Zeiger, von dem der Wert des Zeigers kopiert wird. |
+| ptr | const WeakPtr_\& | Zeiger, von dem der Pointee-Wert kopiert wird. |
 
 ## Siehe auch
 
@@ -107,7 +105,7 @@ System::WeakPtr<T>::WeakPtr(Pointee_ *object)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| object | Pointee_ * | [Object](../../object/) zum Erstellen eines schwachen Zeigers zu. |
+| object | Pointee_ * | [Object](../../object/) um einen schwachen Zeiger zu erstellen. |
 
 ## Siehe auch
 
@@ -118,7 +116,7 @@ System::WeakPtr<T>::WeakPtr(Pointee_ *object)
 ## WeakPtr::WeakPtr(SmartPtr_\&&) constructor
 
 
-Verschiebt den Weak‑Zeiger (Move‑Konstruktion).
+Verschiebt den Weak‑Zeiger (Move‑Konstruktor).
 
 ```cpp
 System::WeakPtr<T>::WeakPtr(SmartPtr_ &&x)
@@ -127,7 +125,7 @@ System::WeakPtr<T>::WeakPtr(SmartPtr_ &&x)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x | SmartPtr_\&& | Zeiger, von dem der Wert des Zeigenden verschoben wird. |
+| x | SmartPtr_\&& | Zeiger, um den Wert des Zeigenden zu verschieben. |
 
 ## Siehe auch
 

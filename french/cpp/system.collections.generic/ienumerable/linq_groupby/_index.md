@@ -4,7 +4,7 @@ linktitle: "LINQ_GroupBy"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode LINQ_GroupBy de la classe System::Collections::Generic::IEnumerable en C++."
 type: docs
-weight: 1700
+weight: 1900
 url: /fr/cpp/system.collections.generic/ienumerable/linq_groupby/
 ---
 ## IEnumerable::LINQ_GroupBy(System::Func\<Source, Key\>) method
@@ -55,11 +55,11 @@ template<typename Key> System::SharedPtr<IEnumerable<System::SharedPtr<System::L
 
 | Paramètre | Description |
 | --- | --- |
-| Clé | Le type de la clé retournée par keyPredicate |
+| Key | Le type de la clé retournée par keyPredicate |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| keyPredicate | System::Func\<T, Key\> | Une fonction permettant d'extraire la clé pour chaque élément. |
+| keyPredicate | System::Func\<T, Key\> | Une fonction pour extraire la clé de chaque élément. |
 
 ### ReturnValue
 
@@ -86,13 +86,13 @@ template<typename Key,typename Element> System::SharedPtr<IEnumerable<System::Sh
 
 | Paramètre | Description |
 | --- | --- |
-| Clé | Le type de la clé retournée par keyPredicate |
-| Élément | Le type de l'élément retourné par elementSelector |
+| Key | Le type de la clé retournée par keyPredicate |
+| Element | Le type de l'élément retourné par elementSelector |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| keyPredicate | System::Func\<T, Key\> | Une fonction permettant d'extraire la clé pour chaque élément. |
-| elementSelector | System::Func\<T, Element\> | Une fonction permettant d'extraire la clé de valeur pour chaque élément. |
+| keyPredicate | System::Func\<T, Key\> | Une fonction pour extraire la clé de chaque élément. |
+| elementSelector | System::Func\<T, Element\> | Une fonction pour extraire la clé de valeur pour chaque élément. |
 
 ### ReturnValue
 

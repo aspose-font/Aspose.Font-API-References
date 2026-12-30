@@ -1,16 +1,16 @@
 ---
-title: "طريقة System::Runtime::InteropServices::Marshal::ReadInt32"
+title: "System::Runtime::InteropServices::Marshal::ReadInt32 طريقة"
 linktitle: "ReadInt32"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Runtime::InteropServices::Marshal::ReadInt32. تقرأ عددًا صحيحًا من الذاكرة في C++."
+description: "System::Runtime::InteropServices::Marshal::ReadInt32 طريقة. يقرأ int من الذاكرة في C++."
 type: docs
-weight: 1100
+weight: 1200
 url: /ar/cpp/system.runtime.interopservices/marshal/readint32/
 ---
 ## Marshal::ReadInt32 method
 
 
-يقرأ عدد صحيح (int) من الذاكرة.
+يقرأ int من الذاكرة.
 
 ```cpp
 static int32_t System::Runtime::InteropServices::Marshal::ReadInt32(IntPtr ptr, int offset=0)
@@ -19,8 +19,8 @@ static int32_t System::Runtime::InteropServices::Marshal::ReadInt32(IntPtr ptr, 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| ptr | IntPtr | مخزن الذاكرة. |
-| إزاحة | int | الإزاحة إلى مخزن الذاكرة. |
+| ptr | IntPtr | [الذاكرة](../../../system/memory/) مخزن. |
+| الإزاحة | int | الإزاحة إلى مخزن الذاكرة. |
 
 ### ReturnValue
 

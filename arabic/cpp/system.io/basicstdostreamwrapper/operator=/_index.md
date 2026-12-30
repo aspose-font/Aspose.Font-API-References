@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSTDOStreamWrapper::operator= طريقة"
+title: "طريقة System::IO::BasicSTDOStreamWrapper::operator="
 linktitle: "operator="
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::BasicSTDOStreamWrapper::operator= طريقة. عامل إسناد نسخة. محذوف في C++."
+description: "طريقة System::IO::BasicSTDOStreamWrapper::operator= . مشغل الإسناد النسخي. محذوف في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.io/basicstdostreamwrapper/operator=/
@@ -18,7 +18,6 @@ BasicSTDOStreamWrapper & System::IO::BasicSTDOStreamWrapper<T, typename>::operat
 
 ## انظر أيضًا
 
-* Class [BasicSTDOStreamWrapper](../)
 * Class [BasicSTDOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlConvert::IsWhitespaceChar Methode"
 linktitle: "IsWhitespaceChar"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlConvert::IsWhitespaceChar Methode. Prüft, ob das übergebene Zeichen ein gültiges XML-Whitespace-Zeichen in C++ ist."
+description: "System::Xml::XmlConvert::IsWhitespaceChar Methode. Prüft, ob das übergebene Zeichen ein gültiges XML‑Whitespace‑Zeichen in C++ ist."
 type: docs
 weight: 800
 url: /de/cpp/system.xml/xmlconvert/iswhitespacechar/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlconvert/iswhitespacechar/
 ## XmlConvert::IsWhitespaceChar method
 
 
-Prüft, ob das übergebene Zeichen ein gültiges XML‑Leerzeichen‑Zeichen ist.
+Prüft, ob das übergebene Zeichen ein gültiges XML‑Leerzeichenzeichen ist.
 
 ```cpp
 static bool System::Xml::XmlConvert::IsWhitespaceChar(char16_t ch)

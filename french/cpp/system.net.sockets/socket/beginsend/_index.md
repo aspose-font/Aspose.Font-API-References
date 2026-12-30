@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::BeginSend méthode"
 linktitle: "BeginSend"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::Socket::BeginSend méthode. Initialise une opération d'envoi asynchrone en C++."
+description: "System::Net::Sockets::Socket::BeginSend méthode. Lance une opération d'envoi asynchrone en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.net.sockets/socket/beginsend/
@@ -19,12 +19,12 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::Socket::BeginSend(System::
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | System::ArrayPtr\<uint8_t\> | Un tampon pour lire les données. |
+| tampon | System::ArrayPtr\<uint8_t\> | Un tampon à partir duquel lire les données. |
 | décalage | int32_t | Le décalage en octets dans le tableau spécifié. |
-| taille | int32_t | Le nombre d'octets dans le tableau spécifié à partir du paramètre 'offset'. |
+| size | int32_t | Le nombre d'octets dans le tableau spécifié à partir du paramètre 'offset'. |
 | socketFlags | SocketFlags | Le comportement d'envoi. |
-| rappel | AsyncCallback | Un callback qui sera appelé lorsque l'opération se termine. |
-| état | System::SharedPtr\<Object\> | Données fournies par l'utilisateur utilisées pour identifier de manière unique chaque opération d'envoi asynchrone. |
+| rappel | AsyncCallback | Un rappel qui sera appelé lorsque l'opération se termine. |
+| state | System::SharedPtr\<Object\> | Données fournies par l'utilisateur utilisées pour identifier de manière unique chaque opération d'envoi asynchrone. |
 
 ### ReturnValue
 
@@ -37,7 +37,6 @@ Un objet [IAsyncResult](../../../system/iasyncresult/) représentant l'opératio
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Enum [SocketFlags](../../socketflags/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)

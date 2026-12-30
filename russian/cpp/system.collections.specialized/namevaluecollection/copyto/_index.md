@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::NameValueCollection::CopyTo метод"
+title: "Метод System::Collections::Specialized::NameValueCollection::CopyTo"
 linktitle: "CopyTo"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Specialized::NameValueCollection::CopyTo метод. Копирует элементы коллекции в существующие элементы массива в C++."
+description: "Метод System::Collections::Specialized::NameValueCollection::CopyTo. Копирует элементы коллекции в существующие элементы массива в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.collections.specialized/namevaluecollection/copyto/
@@ -19,7 +19,7 @@ void System::Collections::Specialized::NameValueCollection::CopyTo(System::Array
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| array | System::ArrayPtr\<String\> | Массив назначения. |
+| массив | System::ArrayPtr\<String\> | Массив назначения. |
 | arrayIndex | int32_t | Начальный индекс массива назначения. |
 
 ## См. также

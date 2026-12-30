@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.security/sslstream/get_cipherstrength/
 ## SslStream::get_CipherStrength method
 
 
-Возвращает силу используемого алгоритма шифрования.
+Возвращает степень силы используемого алгоритма шифрования.
 
 ```cpp
 virtual int32_t System::Net::Security::SslStream::get_CipherStrength()

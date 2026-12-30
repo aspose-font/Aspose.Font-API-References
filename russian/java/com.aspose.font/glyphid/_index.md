@@ -1,9 +1,9 @@
 ---
 title: "GlyphId"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет идентификаторы глифов, доступные в шрифте."
 type: docs
-weight: 50
+weight: 52
 url: /ru/java/com.aspose.font/glyphid/
 ---
 **Inheritance:**
@@ -12,20 +12,20 @@ java.lang.Object
 public abstract class GlyphId
 ```
 
-Представляет идентификаторы глифов, доступные в шрифте. Идентификатор глифа — уникальный номер глифа, зависящий от типа шрифта. Например: идентификатор Type1 представляет собой имя глифа, экземпляр класса ( GlyphStringId ). Идентификатор TTF — это целочисленный индекс, экземпляр класса ( GlyphUInt32Id ).
+Представляет идентификаторы глифов, доступные в шрифте. Идентификатор глифа — уникальный номер глифа, зависящий от типа шрифта. Например: идентификатор Type1 представляет собой имя глифа, экземпляр класса ( GlyphStringId ). Идентификатор TTF — целочисленный индекс, экземпляр класса ( GlyphUInt32Id ).
 ## Методы
 
 | Метод | Описание |
 | --- | --- |
-| [equals(Object obj)](#equals-java.lang.Object-) | Возвращает true, если два идентификатора глифов не равны. |
+| [equals(Object obj)](#equals-java.lang.Object-) | Возвращает true, если два glyph id не равны. |
 | [getClass()](#getClass--) |  |
-| [hashCode()](#hashCode--) | Возвращает хеш-код объекта. |
+| [hashCode()](#hashCode--) | Возвращает хэш-код объекта. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [op_Equality(GlyphId obj1, Object obj2)](#op-Equality-com.aspose.font.GlyphId-java.lang.Object-) | Возвращает true, если два идентификатора глифов равны. |
-| [op_Inequality(GlyphId obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphId-java.lang.Object-) | Возвращает true, если два идентификатора глифов не равны. |
+| [op_Equality(GlyphId obj1, Object obj2)](#op-Equality-com.aspose.font.GlyphId-java.lang.Object-) | Возвращает true, если два glyph id равны. |
+| [op_Inequality(GlyphId obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphId-java.lang.Object-) | Возвращает true, если два glyph id не равны. |
 | [toGlyphStringId()](#toGlyphStringId--) | Виртуальное приведение к GlyphStringId. |
-| [toGlyphUInt32Id()](#toGlyphUInt32Id--) | Виртуальное преобразование в GlyphUInt32Id. |
+| [toGlyphUInt32Id()](#toGlyphUInt32Id--) | Виртуальное преобразование к GlyphUInt32Id. |
 | [toString()](#toString--) | Возвращает строковое представление идентификатора глифа. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -36,7 +36,7 @@ public boolean equals(Object obj)
 ```
 
 
-Возвращает true, если два идентификатора глифов не равны.
+Возвращает true, если два glyph id не равны.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -61,10 +61,10 @@ public abstract int hashCode()
 ```
 
 
-Возвращает хеш-код объекта.
+Возвращает хэш-код объекта.
 
 **Returns:**
-int - Хеш-код объекта.
+int — хэш-код объекта.
 ### notify() {#notify--}
 ```
 public final native void notify()
@@ -87,7 +87,7 @@ public static boolean op_Equality(GlyphId obj1, Object obj2)
 ```
 
 
-Возвращает true, если два идентификатора глифов равны.
+Возвращает true, если два glyph id равны.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -103,7 +103,7 @@ public static boolean op_Inequality(GlyphId obj1, Object obj2)
 ```
 
 
-Возвращает true, если два идентификатора глифов не равны.
+Возвращает true, если два glyph id не равны.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -119,7 +119,7 @@ public GlyphStringId toGlyphStringId()
 ```
 
 
-Виртуальное приведение к GlyphStringId. GlyphStringId переопределяет, чтобы вернуть экземпляр.
+Виртуальное приведение к GlyphStringId. GlyphStringId переопределяет метод, чтобы возвращать экземпляр.
 
 **Returns:**
 [GlyphStringId](../../com.aspose.font/glyphstringid) - null
@@ -129,7 +129,7 @@ public GlyphUInt32Id toGlyphUInt32Id()
 ```
 
 
-Виртуальное преобразование в GlyphUInt32Id. GlyphUInt32Id переопределяет метод для возврата экземпляра.
+Виртуальное приведение к GlyphUInt32Id. GlyphUInt32Id переопределяется для возврата экземпляра.
 
 **Returns:**
 [GlyphUInt32Id](../../com.aspose.font/glyphuint32id) - null
@@ -142,7 +142,7 @@ public abstract String toString()
 Возвращает строковое представление идентификатора глифа.
 
 **Returns:**
-java.lang.String — идентификатор глифа
+java.lang.String - идентификатор глифа
 ### wait() {#wait--}
 ```
 public final void wait()

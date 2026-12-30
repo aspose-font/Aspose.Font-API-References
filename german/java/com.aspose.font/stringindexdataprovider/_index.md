@@ -1,9 +1,9 @@
 ---
 title: "StringIndexDataProvider"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Deklariert Funktionalität zum Zugriff auf die CFF String INDEX Struktur."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Deklariert Funktionalität zum Zugriff auf die CFF-String-INDEX-Struktur."
 type: docs
-weight: 75
+weight: 83
 url: /de/java/com.aspose.font/stringindexdataprovider/
 ---
 **Inheritance:**
@@ -15,7 +15,7 @@ java.lang.Object
 public abstract class StringIndexDataProvider implements ICffIndexDataProvider
 ```
 
-Deklariert Funktionalität zum Zugriff auf die CFF String INDEX Struktur.
+Deklariert Funktionalität zum Zugriff auf die CFF-String-INDEX-Struktur.
 ## Konstruktoren
 
 | Konstruktor | Beschreibung |
@@ -30,7 +30,7 @@ Deklariert Funktionalität zum Zugriff auf die CFF String INDEX Struktur.
 | [get(int index)](#get-int-) | Liest/setzt Zeichenfolge am angegebenen Index. |
 | [getClass()](#getClass--) |  |
 | [getCount()](#getCount--) | Die Anzahl der Objekte in der CFF INDEX-Struktur. |
-| [getRawBytes()](#getRawBytes--) | Liest alle Bytes der CFF INDEX-Struktur. |
+| [getRawBytes()](#getRawBytes--) | Liefert alle Bytes der CFF‑INDEX‑Struktur. |
 | [getString(int index)](#getString-int-) | Liest Zeichenfolge am angegebenen Index aus der CFF String INDEX-Struktur. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -87,10 +87,10 @@ Liest/setzt Zeichenfolge am angegebenen Index.
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Index der Zeichenfolge, Index bedeutet eine Ordnungszahl in der CFF INDEX-Struktur, nicht SID. |
+| Index | int | Index der Zeichenfolge, Index bedeutet eine Ordnungszahl in der CFF INDEX-Struktur, nicht SID |
 
 **Returns:**
-java.lang.String - String
+java.lang.String - Zeichenfolge
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -117,10 +117,10 @@ public abstract byte[] getRawBytes()
 ```
 
 
-Liest alle Bytes der CFF INDEX-Struktur.
+Liefert alle Bytes der CFF‑INDEX‑Struktur.
 
 **Returns:**
-byte[] - Bytes der CFF INDEX-Struktur
+byte[] - Bytes der CFF‑INDEX‑Struktur
 ### getString(int index) {#getString-int-}
 ```
 public abstract String getString(int index)
@@ -132,10 +132,10 @@ Liest Zeichenfolge am angegebenen Index aus der CFF String INDEX-Struktur.
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Index der Zeichenfolge, Index bedeutet Ordnungszahl in der CFF INDEX-Struktur, nicht SID. |
+| Index | int | Index der Zeichenfolge, Index bedeutet Ordnungszahl in der CFF INDEX-Struktur, nicht SID |
 
 **Returns:**
-java.lang.String - String
+java.lang.String - Zeichenfolge
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -173,7 +173,7 @@ Entfernt Zeichenfolge aus der CFF String Index-Struktur am angegebenen Index.
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Index der Zeichenfolge, Index bedeutet eine Ordnungszahl in der CFF INDEX-Struktur, nicht SID. |
+| Index | int | Index der Zeichenfolge, Index bedeutet eine Ordnungszahl in der CFF INDEX-Struktur, nicht SID |
 
 ### set(int index, String value) {#set-int-java.lang.String-}
 ```
@@ -201,7 +201,7 @@ Setzt Zeichenfolge in der CFF String Index-Struktur am angegebenen Index.
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Wert | java.lang.String | String-Wert |
-| Index | int | Index der Zeichenfolge, Index bedeutet Ordnungszahl in der CFF INDEX-Struktur, nicht SID. |
+| Index | int | Index der Zeichenfolge, Index bedeutet Ordnungszahl in der CFF INDEX-Struktur, nicht SID |
 
 ### toString() {#toString--}
 ```

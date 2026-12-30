@@ -2,7 +2,7 @@
 title: "طريقة System::IO::Directory::SetCreationTime"
 linktitle: "SetCreationTime"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::Directory::SetCreationTime. تُعيّن وقت الإنشاء للكيان المحدد كوقت محلي في C++."
+description: "طريقة System::IO::Directory::SetCreationTime. تحدد وقت الإنشاء للكيان المحدد كوقت محلي في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.io/directory/setcreationtime/
@@ -19,7 +19,7 @@ static void System::IO::Directory::SetCreationTime(const String &path, DateTime 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مسار | const String\& | الكيان الذي سيتم تعيين وقت إنشائه |
+| مسار | const String\& | الكيان الذي يُحدد وقت إنشائه |
 | date | DateTime | كائن [DateTime](../../../system/datetime/) يمثل الوقت الذي سيتم تعيينه كوقت محلي |
 
 ## انظر أيضًا

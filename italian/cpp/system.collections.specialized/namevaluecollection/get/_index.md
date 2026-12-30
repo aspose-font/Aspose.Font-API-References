@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::NameValueCollection::Get metodo"
-linktitle: "Ottieni"
+title: "Metodo System::Collections::Specialized::NameValueCollection::Get"
+linktitle: "Get"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Specialized::NameValueCollection::Get metodo. Ottiene i valori associati alla chiave specificata in C++."
+description: "Metodo System::Collections::Specialized::NameValueCollection::Get. Ottiene i valori associati alla chiave specificata in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.collections.specialized/namevaluecollection/get/

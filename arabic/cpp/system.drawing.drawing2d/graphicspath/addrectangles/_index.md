@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::GraphicsPath::AddRectangles method"
 linktitle: "AddRectangles"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::AddRectangles method. يضيف سلسلة المستطيلات المحددة إلى المسار الذي يمثله الكائن الحالي في C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::AddRectangles method. يضيف السلسلة المحددة من المستطيلات إلى المسار الممثل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.drawing.drawing2d/graphicspath/addrectangles/
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddRectangles(const ArrayPtr<Rect
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| rects | const ArrayPtr\<Rectangle\>\& | مصفوفة من كائنات [Rectangle](../../../system.drawing/rectangle/) التي تمثل المستطيلات المراد إضافتها |
+| rects | const ArrayPtr\<Rectangle\>\& | مصفوفة من كائنات [Rectangle](../../../system.drawing/rectangle/) تمثل المستطيلات التي سيتم إضافتها |
 
 ## انظر أيضًا
 
@@ -40,7 +40,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddRectangles(const ArrayPtr<Rect
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| rects | const ArrayPtr\<RectangleF\>\& | مصفوفة من كائنات [RectangleF](../../../system.drawing/rectanglef/) التي تمثل المستطيلات المراد إضافتها |
+| rects | const ArrayPtr\<RectangleF\>\& | مصفوفة من كائنات [RectangleF](../../../system.drawing/rectanglef/) تمثل المستطيلات التي سيتم إضافتها |
 
 ## انظر أيضًا
 

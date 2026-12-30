@@ -1,8 +1,8 @@
 ---
-title: "Konstruktor System::Decimal::Decimal"
+title: "System::Decimal::Decimal Konstruktor"
 linktitle: "Decimal"
 second_title: "Aspose.Font für C++"
-description: "Konstruktor System::Decimal::Decimal. Erstellt eine Instanz, die 0 in C++ repräsentiert."
+description: "System::Decimal::Decimal Konstruktor. Erstellt eine Instanz, die 0 in C++ darstellt."
 type: docs
 weight: 100
 url: /de/cpp/system/decimal/decimal/
@@ -24,7 +24,7 @@ System::Decimal::Decimal()
 ## Decimal::Decimal(const ArrayPtr\<int32_t\>\&) constructor
 
 
-Erstellt eine Instanz der Klasse [Decimal](../) aus einem Integer-Array, das eine binäre Darstellung enthält.
+Erstellt eine Instanz der [Decimal](../) Klasse aus einem Integer-Array, das eine binäre Darstellung enthält.
 
 ```cpp
 System::Decimal::Decimal(const ArrayPtr<int32_t> &bits)
@@ -44,7 +44,7 @@ System::Decimal::Decimal(const ArrayPtr<int32_t> &bits)
 ## Decimal::Decimal(const Decimal\&) constructor
 
 
-Erstellt eine Instanz der Klasse [Decimal](../), die dieselbe Zahl wie das angegebene [Decimal](../) Objekt repräsentiert.
+Konstruiert eine Instanz der Klasse [Decimal](../), die dieselbe Zahl wie das angegebene [Decimal](../)-Objekt darstellt.
 
 ```cpp
 System::Decimal::Decimal(const Decimal &d)
@@ -53,18 +53,17 @@ System::Decimal::Decimal(const Decimal &d)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| d | const Decimal\& | Ein [Decimal](../) Objekt, aus dem der Wert kopiert werden soll |
+| d | const Decimal\& | Ein [Decimal](../)-Objekt, aus dem der Wert kopiert werden soll |
 
 ## Siehe auch
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Decimal::Decimal(const number_type\&) constructor
 
 
-Erstellt eine Instanz der Klasse [Decimal](../), die den angegebenen Wert repräsentiert.
+Konstruiert eine Instanz der Klasse [Decimal](../), die den angegebenen Wert darstellt.
 
 ```cpp
 System::Decimal::Decimal(const number_type &value)
@@ -73,7 +72,7 @@ System::Decimal::Decimal(const number_type &value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const number_type\& | Eine konstante Referenz auf den Wert, der durch das zu konstruierende Objekt repräsentiert werden soll |
+| Wert | const number_type\& | Eine konstante Referenz auf den Wert, der vom zu konstruierenden Objekt dargestellt werden soll. |
 
 ## Siehe auch
 
@@ -84,7 +83,7 @@ System::Decimal::Decimal(const number_type &value)
 ## Decimal::Decimal(const std::string\&) constructor
 
 
-Konstruiert eine Instanz, die einen Wert darstellt, dessen Zeichenkettenrepräsentation als Instanz der std::string Klasse angegeben ist.
+Konstruiert eine Instanz, die einen Wert darstellt, dessen String-Darstellung als Instanz der std::string-Klasse angegeben ist.
 
 ```cpp
 System::Decimal::Decimal(const std::string &str)
@@ -107,7 +106,7 @@ System::Decimal::Decimal(double d)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| d | double | Der double-precision Fließkommawert, der vom zu konstruierenden [Decimal](../) Objekt repräsentiert werden soll |
+| d | double | Der double-precision Fließkommawert, der vom zu konstruierenden [Decimal](../)-Objekt dargestellt werden soll. |
 
 ## Siehe auch
 
@@ -126,7 +125,7 @@ System::Decimal::Decimal(float f)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| f | float | Der single-precision Fließkommawert, der vom zu konstruierenden [Decimal](../) Objekt repräsentiert werden soll |
+| f | float | Der single-precision Fließkommawert, der vom zu konstruierenden [Decimal](../)-Objekt dargestellt werden soll. |
 
 ## Siehe auch
 
@@ -136,7 +135,7 @@ System::Decimal::Decimal(float f)
 ## Decimal::Decimal(int32_t, int32_t, int32_t, bool, uint8_t) constructor
 
 
-Erstellt ein [Decimal](../) Objekt aus den angegebenen Komponenten.
+Konstruiert ein [Decimal](../)-Objekt aus den angegebenen Komponenten.
 
 ```cpp
 System::Decimal::Decimal(int32_t lo, int32_t mid, int32_t hi, bool isNegative, uint8_t scale)
@@ -145,11 +144,11 @@ System::Decimal::Decimal(int32_t lo, int32_t mid, int32_t hi, bool isNegative, u
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| lo | int32_t | Die niedrigen 32 Bits des Werts |
-| mid | int32_t | Die mittleren 32 Bits des Wertes |
-| hallo | int32_t | Die hohen 32 Bits des Wertes |
-| isNegative | bool | Gibt an, ob der Wert negativ ist |
-| Skalierung | uint8_t | Eine Potenz von 10 im Bereich von 0 bis 28 |
+| lo | int32_t | Die niedrigen 32 Bits des Wertes. |
+| mid | int32_t | Die mittleren 32 Bits des Wertes. |
+| hi | int32_t | Die hohen 32 Bits des Wertes. |
+| isNegative | bool | Gibt an, ob der Wert negativ ist. |
+| scale | uint8_t | Eine Potenz von 10 im Bereich von 0 bis 28. |
 
 ## Siehe auch
 
@@ -168,7 +167,7 @@ System::Decimal::Decimal(std::int16_t i)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| i | std::int16_t | 16‑Bit‑Ganzzahlwert, der vom zu erstellenden [Decimal](../)-Objekt dargestellt wird |
+| i | std::int16_t | 16‑Bit‑Ganzzahlwert, der vom zu konstruierenden [Decimal](../)-Objekt dargestellt werden soll. |
 
 ## Siehe auch
 
@@ -187,7 +186,7 @@ System::Decimal::Decimal(std::int32_t i)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| i | std::int32_t | 32‑Bit‑Ganzzahlwert, der vom zu erstellenden [Decimal](../)-Objekt dargestellt wird |
+| i | std::int32_t | 32‑Bit‑Ganzzahlwert, der vom zu konstruierenden [Decimal](../)-Objekt dargestellt werden soll. |
 
 ## Siehe auch
 
@@ -206,7 +205,7 @@ System::Decimal::Decimal(std::int64_t i)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| i | std::int64_t | 64‑Bit‑Ganzzahlwert, der vom zu erstellenden [Decimal](../)-Objekt dargestellt wird |
+| i | std::int64_t | 64‑Bit‑Ganzzahlwert, der vom zu konstruierenden [Decimal](../)-Objekt dargestellt werden soll. |
 
 ## Siehe auch
 
@@ -225,7 +224,7 @@ System::Decimal::Decimal(std::int8_t i)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| i | std::int8_t | 8‑Bit‑Ganzzahlwert, der vom zu erstellenden [Decimal](../)-Objekt dargestellt wird |
+| i | std::int8_t | 8‑Bit‑Ganzzahlwert, der vom zu konstruierenden [Decimal](../)-Objekt dargestellt werden soll. |
 
 ## Siehe auch
 
@@ -235,7 +234,7 @@ System::Decimal::Decimal(std::int8_t i)
 ## Decimal::Decimal(std::nullptr_t) constructor
 
 
-Wirft stets ArgumentNullException.
+Wirft immer ArgumentNullException.
 
 ```cpp
 System::Decimal::Decimal(std::nullptr_t bits)
@@ -258,7 +257,7 @@ System::Decimal::Decimal(std::uint16_t i)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| i | std::uint16_t | Vorzeichenloser 16‑Bit‑Ganzzahlwert, der vom zu erstellenden [Decimal](../)-Objekt dargestellt wird |
+| i | std::uint16_t | Vorzeichenloser 16‑Bit‑Ganzzahlwert, der vom zu konstruierenden [Decimal](../)-Objekt dargestellt werden soll. |
 
 ## Siehe auch
 
@@ -277,7 +276,7 @@ System::Decimal::Decimal(std::uint32_t i)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| i | std::uint32_t | Vorzeichenloser 32‑Bit‑Ganzzahlwert, der vom zu erstellenden [Decimal](../)-Objekt dargestellt wird |
+| i | std::uint32_t | Vorzeichenloser 32‑Bit‑Ganzzahlwert, der vom zu konstruierenden [Decimal](../)-Objekt dargestellt werden soll. |
 
 ## Siehe auch
 
@@ -296,7 +295,7 @@ System::Decimal::Decimal(std::uint64_t i)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| i | std::uint64_t | Vorzeichenloser 64‑Bit‑Ganzzahlwert, der vom zu erstellenden [Decimal](../)-Objekt dargestellt wird |
+| i | std::uint64_t | Vorzeichenloser 64‑Bit‑Ganzzahlwert, der vom zu konstruierenden [Decimal](../)-Objekt dargestellt werden soll. |
 
 ## Siehe auch
 
@@ -315,7 +314,7 @@ System::Decimal::Decimal(std::uint8_t i)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| i | std::uint8_t | Vorzeichenloser 8‑Bit‑Ganzzahlwert, der vom zu erstellenden [Decimal](../)-Objekt dargestellt wird |
+| i | std::uint8_t | Unsigned 8‑Bit‑Ganzzahlwert, der vom zu erstellenden [Decimal](../)-Objekt dargestellt werden soll |
 
 ## Siehe auch
 

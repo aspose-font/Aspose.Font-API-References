@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::Process::GetOutputText طريقة"
+title: "طريقة System::Diagnostics::Process::GetOutputText"
 linktitle: "GetOutputText"
 second_title: "Aspose.Font لـ C++"
-description: "System::Diagnostics::Process::GetOutputText طريقة. يحصل على نص مخرجات العملية في C++."
+description: "طريقة System::Diagnostics::Process::GetOutputText. يحصل على نص إخراج العملية في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.diagnostics/process/getoutputtext/

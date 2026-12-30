@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::get_BaseURI طريقة"
+title: "طريقة System::Xml::XmlNode::get_BaseURI"
 linktitle: "get_BaseURI"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlNode::get_BaseURI طريقة. تُرجع عنوان URI الأساسي للعقدة الحالية في C++."
+description: "طريقة System::Xml::XmlNode::get_BaseURI. تُرجع عنوان URI الأساسي للعقدة الحالية في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml/xmlnode/get_baseuri/

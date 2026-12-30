@@ -10,7 +10,7 @@ url: /ru/cpp/system.runtime.serialization/formatterconverter/tosingle/
 ## FormatterConverter::ToSingle method
 
 
-Преобразует значение в float.
+Преобразует значение в тип float.
 
 ```cpp
 float System::Runtime::Serialization::FormatterConverter::ToSingle(System::SharedPtr<Object> value) override
@@ -19,7 +19,7 @@ float System::Runtime::Serialization::FormatterConverter::ToSingle(System::Share
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<Object\> | Объект, который нужно преобразовать. |
+| value | System::SharedPtr\<Object\> | Объект, который будет преобразован. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ float System::Runtime::Serialization::FormatterConverter::ToSingle(System::Share
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

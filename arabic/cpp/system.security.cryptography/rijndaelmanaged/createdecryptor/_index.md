@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::RijndaelManaged::CreateDecryptor"
+title: "System::Security::Cryptography::RijndaelManaged::CreateDecryptor طريقة"
 linktitle: "CreateDecryptor"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::RijndaelManaged::CreateDecryptor. ينشئ كائن فك تشفير مع المعلمات المحددة بواسطة كائن الخوارزمية في C++."
+description: "System::Security::Cryptography::RijndaelManaged::CreateDecryptor طريقة. ينشئ كائن فك تشفير مع المعلمات المحددة بواسطة كائن الخوارزمية في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography/rijndaelmanaged/createdecryptor/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/rijndaelmanaged/createdecryptor/
 ## RijndaelManaged::CreateDecryptor() method
 
 
-ينشئ كائن فك التشفير مع معلمات محددة بواسطة كائن الخوارزمية.
+ينشئ كائن فك تشفير مع معلمات محددة بواسطة كائن الخوارزمية.
 
 ```cpp
 virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlgorithm::CreateDecryptor()
@@ -26,7 +26,7 @@ virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlg
 ## RijndaelManaged::CreateDecryptor(System::ArrayPtr\<uint8_t\>, System::ArrayPtr\<uint8_t\>) method
 
 
-ينشئ كائن فك التشفير مع معلمات صريحة.
+ينشئ كائن فك تشفير مع معلمات صريحة.
 
 ```cpp
 SharedPtr<ICryptoTransform> System::Security::Cryptography::RijndaelManaged::CreateDecryptor(System::ArrayPtr<uint8_t> rgbKey, System::ArrayPtr<uint8_t> rgbIV) override

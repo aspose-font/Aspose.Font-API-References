@@ -1,8 +1,8 @@
 ---
-title: "Classe Aspose::Font::TtfTables::TtfVmtxTable"
+title: "classe Aspose::Font::TtfTables::TtfVmtxTable"
 linktitle: "TtfVmtxTable"
 second_title: "Aspose.Font pour C++"
-description: "Classe Aspose::Font::TtfTables::TtfVmtxTable. Représente la table \\\"vmtx\\\" du fichier de police TTF en C++."
+description: "classe Aspose::Font::TtfTables::TtfVmtxTable. Représente la table \\\"vmtx\\\" du fichier de police TTF en C++."
 type: docs
 weight: 2100
 url: /fr/cpp/aspose.font.ttftables/ttfvmtxtable/

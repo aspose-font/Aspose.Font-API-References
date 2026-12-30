@@ -2,7 +2,7 @@
 title: "طريقة System::IAsyncResult::get_CompletedSynchronously"
 linktitle: "get_CompletedSynchronously"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IAsyncResult::get_CompletedSynchronously. تُرجع قيمة تُشير إلى ما إذا كانت العملية غير المتزامنة قد اكتملت بشكل متزامن في C++."
+description: "طريقة System::IAsyncResult::get_CompletedSynchronously. تُرجِع قيمة تُظهر ما إذا كانت العملية غير المتزامنة قد اكتملت بشكل متزامن في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system/iasyncresult/get_completedsynchronously/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/iasyncresult/get_completedsynchronously/
 ## IAsyncResult::get_CompletedSynchronously method
 
 
-يرجع قيمة تشير إلى ما إذا كانت العملية غير المتزامنة قد اكتملت بشكل متزامن.
+يعيد قيمة تشير إلى ما إذا كانت العملية غير المتزامنة قد اكتملت بشكل متزامن.
 
 ```cpp
 virtual bool System::IAsyncResult::get_CompletedSynchronously()=0

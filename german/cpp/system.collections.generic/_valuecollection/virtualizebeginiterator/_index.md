@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::_ValueCollection::virtualizeBeginIterator Methode"
+title: "System::Collections::Generic::_ValueCollection::virtualizeBeginIterator-Methode"
 linktitle: "virtualizeBeginIterator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::_ValueCollection::virtualizeBeginIterator Methode. Gibt die Implementierung des begin-Iterators für den aktuellen Container in C++ zurück."
+description: "System::Collections::Generic::_ValueCollection::virtualizeBeginIterator-Methode. Gibt die Implementierung des begin-Iterators für den aktuellen Container in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/system.collections.generic/_valuecollection/virtualizebeginiterator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/_valuecollection/virtualizebeginiterator
 ## _ValueCollection::virtualizeBeginIterator method
 
 
-Liefert die Implementierung des begin‑Iterators für den aktuellen Container.
+Gibt die Implementierung des begin-Iterators für den aktuellen Container zurück.
 
 ```cpp
 System::Details::VirtualizedIteratorBase<TValue> * System::Collections::Generic::_ValueCollection<Dict>::virtualizeBeginIterator() override

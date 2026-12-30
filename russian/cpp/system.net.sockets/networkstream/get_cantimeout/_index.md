@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::Sockets::NetworkStream::get_CanTimeout"
+title: "System::Net::Sockets::NetworkStream::get_CanTimeout метод"
 linktitle: "get_CanTimeout"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Sockets::NetworkStream::get_CanTimeout. Получает значение, определяющее, может ли текущий поток завершить работу по тайм‑ауту в C++."
+description: "System::Net::Sockets::NetworkStream::get_CanTimeout метод. Возвращает значение, определяющее, может ли текущий поток завершать работу по тайм-ауту в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.net.sockets/networkstream/get_cantimeout/
@@ -19,7 +19,7 @@ bool System::Net::Sockets::NetworkStream::get_CanTimeout() const override
 
 ### ReturnValue
 
-True, когда текущий поток может завершить работу по тайм‑ауту, иначе — false.
+True, когда текущий поток может завершать работу по тайм-ауту, иначе — false.
 
 ## См. также
 

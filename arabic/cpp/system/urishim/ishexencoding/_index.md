@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::UriShim::IsHexEncoding"
+title: "System::UriShim::IsHexEncoding طريقة"
 linktitle: "IsHexEncoding"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::UriShim::IsHexEncoding. تتحقق مما إذا كان النمط المعطى صيغة سداسية عشرية مُهربة في C++."
+description: "System::UriShim::IsHexEncoding طريقة. يتحقق مما إذا كان النمط المعطى هو شكل سداسي عشري مُهرب في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system/urishim/ishexencoding/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/urishim/ishexencoding/
 ## UriShim::IsHexEncoding method
 
 
-يتحقق مما إذا كان النمط المعطى في شكل سداسي عشري مُهَرَّب.
+يتحقق مما إذا كان النمط المعطى بصيغة سداسية عشرية مُهربة.
 
 ```cpp
 static bool System::UriShim::IsHexEncoding(const String &pattern, int32_t index)
@@ -19,12 +19,12 @@ static bool System::UriShim::IsHexEncoding(const String &pattern, int32_t index)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| pattern | const String\& | [String](../../string/) لقراءة الصيغة السداسية العشرية المُهربة من. |
-| الفهرس | int32_t | الإزاحة في السلسلة المعطاة. |
+| pattern | const String\& | [String](../../string/) لقراءة الشكل السداسي العشري المُهرب من. |
+| المؤشر | int32_t | الإزاحة في السلسلة المعطاة. |
 
 ### ReturnValue
 
-صحيح إذا كان هناك نمط سداسي عشري مُهرب في الموضع المعطى، وإلا خطأ.
+صحيح إذا كان هناك نمط سداسي عشري مُهرب في الموضع المحدد، وإلا خاطئ.
 
 ## انظر أيضًا
 

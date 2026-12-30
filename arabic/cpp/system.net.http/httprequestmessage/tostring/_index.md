@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpRequestMessage::ToString طريقة"
+title: "طريقة System::Net::Http::HttpRequestMessage::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::HttpRequestMessage::ToString طريقة. نظير طريقة C# Object.ToString(). يتيح تحويل الكائنات المخصصة إلى سلسلة نصية في C++."
+description: "طريقة System::Net::Http::HttpRequestMessage::ToString. هي نظير طريقة C# Object.ToString(). تمكّن من تحويل الكائنات المخصصة إلى سلسلة نصية في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.net.http/httprequestmessage/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http/httprequestmessage/tostring/
 ## HttpRequestMessage::ToString method
 
 
-تمثيل لطريقة C# [Object.ToString()](../../../system/object/tostring/) . يتيح تحويل الكائنات المخصصة إلى سلسلة.
+نظير طريقة C# [Object.ToString()](../../../system/object/tostring/). يتيح تحويل الكائنات المخصصة إلى سلسلة.
 
 ```cpp
 String System::Net::Http::HttpRequestMessage::ToString() const override

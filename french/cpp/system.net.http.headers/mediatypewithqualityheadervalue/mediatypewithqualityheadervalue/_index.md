@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::MediaTypeWithQualityHeaderValue"
+title: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::MediaTypeWithQualityHeaderValue constructeur"
 linktitle: "MediaTypeWithQualityHeaderValue"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::MediaTypeWithQualityHeaderValue. Construit une nouvelle instance en C++."
+description: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::MediaTypeWithQualityHeaderValue constructeur. Construit une nouvelle instance en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net.http.headers/mediatypewithqualityheadervalue/mediatypewithqualityheadervalue/
@@ -33,7 +33,7 @@ System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::MediaTypeWithQualit
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| typeMédia | String | Une représentation sous forme de chaîne de la valeur de l’en-tête de type média. |
+| mediaType | Chaîne | Une représentation sous forme de chaîne de la valeur de l’en-tête media-type. |
 
 ## Voir aussi
 
@@ -53,7 +53,7 @@ System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::MediaTypeWithQualit
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| typeMédia | String | Une représentation sous forme de chaîne de la valeur de l’en-tête de type média. |
+| mediaType | Chaîne | Une représentation sous forme de chaîne de la valeur de l’en-tête media-type. |
 | qualité | double | Une valeur de qualité. |
 
 ## Voir aussi

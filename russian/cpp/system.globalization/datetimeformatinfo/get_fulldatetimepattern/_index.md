@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::get_FullDateTimePattern метод"
 linktitle: "get_FullDateTimePattern"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::DateTimeFormatInfo::get_FullDateTimePattern метод. Получает полный шаблон даты и времени в C++."
+description: "System::Globalization::DateTimeFormatInfo::get_FullDateTimePattern метод. Возвращает полный шаблон даты и времени в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.globalization/datetimeformatinfo/get_fulldatetimepattern/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/datetimeformatinfo/get_fulldatetimepattern/
 ## DateTimeFormatInfo::get_FullDateTimePattern method
 
 
-Получает полный шаблон даты и времени.
+Возвращает полный шаблон даты и времени.
 
 ```cpp
 String System::Globalization::DateTimeFormatInfo::get_FullDateTimePattern() const

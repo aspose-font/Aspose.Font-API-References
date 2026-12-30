@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedList::rbegin метод"
+title: "System::Collections::Generic::SortedList::rbegin method"
 linktitle: "rbegin"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::SortedList::rbegin метод. Возвращает обратный итератор к последнему элементу const‑квалифицированной коллекции (первый в обратном порядке) в C++."
+description: "System::Collections::Generic::SortedList::rbegin method. Возвращает обратный итератор к последнему элементу константно‑квалифицированной коллекции (первый в обратном порядке) в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.collections.generic/sortedlist/rbegin/
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Generic::SortedList<TKey, TValue>::r
 
 ### ReturnValue
 
-Обратный итератор, указывающий на последний элемент в константно‑квалифицированной карте (первый в обратном порядке).
+Обратный итератор, указывающий на последний элемент в константно-квалифицированной карте (первый в обратном порядке).
 
 ## См. также
 

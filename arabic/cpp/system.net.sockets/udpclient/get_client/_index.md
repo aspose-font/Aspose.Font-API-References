@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::UdpClient::get_Client method"
 linktitle: "get_Client"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::UdpClient::get_Client method. معلومات RTTI في C++."
+description: "طريقة System::Net::Sockets::UdpClient::get_Client. معلومات RTTI في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net.sockets/udpclient/get_client/
@@ -19,7 +19,7 @@ System::SharedPtr<Socket> System::Net::Sockets::UdpClient::get_Client()
 
 ### ReturnValue
 
-مقبس الشبكة الأساسي.
+المقبس الشبكي الأساسي.
 ## ملاحظات
 
 

@@ -1,10 +1,10 @@
 ---
-title: "System::Drawing::Image::set_Palette yöntemi"
+title: "System::Drawing::Image::set_Palette metodu"
 linktitle: "set_Palette"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Image::set_Palette yöntemi. C++'ta mevcut nesne tarafından temsil edilen görüntü tarafından kullanılan renk paletini ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Image::set_Palette metodu. C++'da geçerli nesne tarafından temsil edilen görüntüde kullanılan renk paletini ayarlar."
 type: docs
-weight: 2500
+weight: 2600
 url: /tr/cpp/system.drawing/image/set_palette/
 ---
 ## Image::set_Palette method
@@ -19,7 +19,7 @@ virtual void System::Drawing::Image::set_Palette(Imaging::ColorPalettePtr value)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | Imaging::ColorPalettePtr | Ayarlanacak değer |
+| value | Imaging::ColorPalettePtr | Ayarlanacak değer |
 
 ## Ayrıca Bakınız
 

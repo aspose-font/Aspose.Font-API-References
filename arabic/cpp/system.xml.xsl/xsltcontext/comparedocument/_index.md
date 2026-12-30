@@ -19,8 +19,8 @@ virtual int32_t System::Xml::Xsl::XsltContext::CompareDocument(String baseUri, S
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| baseUri | String | معرف URI الأساسي للمستند الأول للمقارنة. |
-| nextbaseUri | String | معرف URI الأساسي للمستند الثاني للمقارنة. |
+| baseUri | سلسلة | معرف URI الأساسي للمستند الأول للمقارنة. |
+| nextbaseUri | سلسلة | معرف URI الأساسي للمستند الثاني للمقارنة. |
 
 ### ReturnValue
 

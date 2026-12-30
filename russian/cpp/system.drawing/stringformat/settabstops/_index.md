@@ -2,7 +2,7 @@
 title: "System::Drawing::StringFormat::SetTabStops метод"
 linktitle: "SetTabStops"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::StringFormat::SetTabStops метод. Устанавливает позиции табуляции для текущего объекта StringFormat в C++."
+description: "System::Drawing::StringFormat::SetTabStops метод. Устанавливает табуляцию для текущего объекта StringFormat в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system.drawing/stringformat/settabstops/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/stringformat/settabstops/
 ## StringFormat::SetTabStops method
 
 
-Устанавливает позиции табуляции для текущего объекта [StringFormat](../).
+Устанавливает табуляцию для текущего объекта [StringFormat](../).
 
 ```cpp
 void System::Drawing::StringFormat::SetTabStops(float first_tab_offset, const ArrayPtr<float> &tab_stops)
@@ -19,8 +19,8 @@ void System::Drawing::StringFormat::SetTabStops(float first_tab_offset, const Ar
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| first_tab_offset | float | Количество пробелов между началом строки текста и первой позицией табуляции |
-| tab_stops | const ArrayPtr\<float\>\& | Массив, содержащий значения, представляющие количество пробелов между позициями табуляции. |
+| first_tab_offset | float | Количество пробелов между началом строки текста и первой табуляцией |
+| tab_stops | const ArrayPtr\<float\>\& | Массив, содержащий значения, представляющие количество пробелов между табуляциями. |
 
 ## См. также
 

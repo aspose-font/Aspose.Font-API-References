@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Diagnostics::Stopwatch::~Stopwatch"
+title: "System::Diagnostics::Stopwatch::~Stopwatch طريقة"
 linktitle: "~Stopwatch"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Diagnostics::Stopwatch::~Stopwatch. المُدمّر في C++."
+description: "System::Diagnostics::Stopwatch::~Stopwatch طريقة. المُدمّر في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.diagnostics/stopwatch/~stopwatch/

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::ReadOnlyCollection::CopyTo طريقة"
+title: "طريقة System::Collections::ObjectModel::ReadOnlyCollection::CopyTo"
 linktitle: "CopyTo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::CopyTo طريقة. ينسخ عناصر الحاوية إلى عناصر المصفوفة الموجودة في C++."
+description: "طريقة System::Collections::ObjectModel::ReadOnlyCollection::CopyTo. ينسخ عناصر الحاوية إلى عناصر المصفوفة الموجودة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.collections.objectmodel/readonlycollection/copyto/
@@ -19,8 +19,8 @@ virtual void System::Collections::ObjectModel::ReadOnlyCollection<T>::CopyTo(Sys
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مصفوفة | System::ArrayPtr\<T\> | مصفوفة الوجهة. |
-| الفهرس | int | فهرس بداية مصفوفة الوجهة. |
+| مصفوفة | System::ArrayPtr\<T\> | المصفوفة الوجهة. |
+| المؤشر | int | فهرس بداية المصفوفة الوجهة. |
 
 ## انظر أيضًا
 

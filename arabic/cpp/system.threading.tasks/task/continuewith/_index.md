@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Threading::Tasks::Task::ContinueWith"
+title: "System::Threading::Tasks::Task::ContinueWith طريقة"
 linktitle: "ContinueWith"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Tasks::Task::ContinueWith. تُنشئ استمرارية تُنفّذ عندما تكتمل المهمة في C++."
+description: "System::Threading::Tasks::Task::ContinueWith طريقة. ينشئ استمرارية يتم تنفيذها عندما تكتمل المهمة في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.threading.tasks/task/continuewith/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading.tasks/task/continuewith/
 ## Task::ContinueWith(const Action\<TaskPtr\>\&) method
 
 
-ينشئ متابعة تُنفّذ عندما تُكمل المهمة.
+ينشئ متابعة تُنفّذ عندما تكتمل المهمة.
 
 ```cpp
 TaskPtr System::Threading::Tasks::Task::ContinueWith(const Action<TaskPtr> &continuationAction)
@@ -35,7 +35,7 @@ TaskPtr System::Threading::Tasks::Task::ContinueWith(const Action<TaskPtr> &cont
 ## Task::ContinueWith(const Func\<TaskPtr, TResult\>\&) method
 
 
-ينشئ متابعة تُنفّذ عندما تُكمل المهمة.
+ينشئ متابعة تُنفّذ عندما تكتمل المهمة.
 
 ```cpp
 template<typename TResult> RTaskPtr<TResult> System::Threading::Tasks::Task::ContinueWith(const Func<TaskPtr, TResult> &continuationFunction)

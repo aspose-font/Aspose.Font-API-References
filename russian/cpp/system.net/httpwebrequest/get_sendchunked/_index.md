@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpwebrequest/get_sendchunked/
 ## HttpWebRequest::get_SendChunked method
 
 
-Получает значение, указывающее, должны ли данные отправляться сегментами.
+Возвращает значение, указывающее, должны ли данные отправляться сегментами.
 
 ```cpp
 virtual bool System::Net::HttpWebRequest::get_SendChunked()

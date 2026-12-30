@@ -2,7 +2,7 @@
 title: "منشئ System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush"
 linktitle: "PathGradientBrush"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush. يُنشئ نسخة جديدة من فئة PathGradientBrush في C++."
+description: "منشئ System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush. إنشاء نسخة جديدة من فئة PathGradientBrush في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing.drawing2d/pathgradientbrush/pathgradientbrush/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/pathgradientbrush/pathgradientbrush/
 ## PathGradientBrush::PathGradientBrush(const ArrayPtr\<Point\>\&, WrapMode) constructor
 
 
-يُنشئ نسخة جديدة من فئة [PathGradientBrush](../).
+إنشاء نسخة جديدة من فئة [PathGradientBrush](../).
 
 ```cpp
 System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush(const ArrayPtr<Point> &points, WrapMode wrapMode=WrapMode::Clamp)
@@ -19,8 +19,8 @@ System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush(const ArrayPtr<
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| النقاط | const ArrayPtr\<Point\>\& | مصفوفة تحتوي على رؤوس المسار |
-| wrapMode | WrapMode | يحدد كيفية تكرار التعبئات المرسومة بفرشاة تمثل الكائن الذي يتم إنشاؤه |
+| points | const ArrayPtr\<Point\>\& | مصفوفة تحتوي على رؤوس المسار |
+| wrapMode | WrapMode | تحديد كيفية تكرار التعبئات التي يرسمها فرشاة ممثلة بواسطة الكائن الذي يتم إنشاؤه |
 
 ## انظر أيضًا
 
@@ -42,12 +42,12 @@ System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush(const ArrayPtr<
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| النقاط | const ArrayPtr\<PointF\>\& | مصفوفة تحتوي على رؤوس المسار |
-| wrapMode | WrapMode | يحدد كيفية تكرار التعبئات المرسومة بفرشاة تمثل الكائن الذي يتم إنشاؤه |
+| points | const ArrayPtr\\<PointF\\>\\& | مصفوفة تحتوي على رؤوس المسار |
+| wrapMode | WrapMode | تحديد كيفية تكرار التعبئات التي يرسمها فرشاة ممثلة بواسطة الكائن الذي يتم إنشاؤه |
 ## ملاحظات
 
 
-يُنشئ نسخة جديدة من فئة [PathGradientBrush](../).
+إنشاء نسخة جديدة من فئة [PathGradientBrush](../).
 ## انظر أيضًا
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
@@ -59,7 +59,7 @@ System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush(const ArrayPtr<
 ## PathGradientBrush::PathGradientBrush(const SharedPtr\<GraphicsPath\>\&) constructor
 
 
-يُنشئ نسخة جديدة من فئة [PathGradientBrush](../).
+إنشاء نسخة جديدة من فئة [PathGradientBrush](../).
 
 ```cpp
 System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush(const SharedPtr<GraphicsPath> &path)
@@ -68,7 +68,7 @@ System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush(const SharedPtr
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | const SharedPtr\<GraphicsPath\>\& | كائن [GraphicsPath](../../graphicspath/) يحدد مسارًا مملوءًا بواسطة الكائن الذي يتم إنشاؤه |
+| path | const SharedPtr\<GraphicsPath\>\& | كائن [GraphicsPath](../../graphicspath/) يحدد مسارًا يملأه الكائن الذي يتم إنشاؤه |
 
 ## انظر أيضًا
 

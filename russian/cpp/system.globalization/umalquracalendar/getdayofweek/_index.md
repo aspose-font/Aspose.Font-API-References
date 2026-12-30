@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::UmAlQuraCalendar::GetDayOfWeek"
+title: "System::Globalization::UmAlQuraCalendar::GetDayOfWeek метод"
 linktitle: "GetDayOfWeek"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::UmAlQuraCalendar::GetDayOfWeek. Получает день недели для указанной точки времени в C++."
+description: "System::Globalization::UmAlQuraCalendar::GetDayOfWeek метод. Получает день недели для указанного момента времени в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.globalization/umalquracalendar/getdayofweek/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/umalquracalendar/getdayofweek/
 ## UmAlQuraCalendar::GetDayOfWeek method
 
 
-Получает день недели для указанной точки во времени.
+Возвращает день недели для указанного момента времени.
 
 ```cpp
 DayOfWeek System::Globalization::UmAlQuraCalendar::GetDayOfWeek(DateTime time) const override

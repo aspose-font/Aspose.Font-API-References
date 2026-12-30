@@ -1,8 +1,8 @@
 ---
-title: "System::Char::IsSeparator method"
+title: "طريقة System::Char::IsSeparator"
 linktitle: "IsSeparator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Char::IsSeparator method. يحدد ما إذا كان الحرف المحدد مصنفًا كحرف فاصل في C++."
+description: "طريقة System::Char::IsSeparator. تحدد ما إذا كان الحرف المحدد مصنفًا كحرف فاصل في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system/char/isseparator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/char/isseparator/
 ## Char::IsSeparator(char_t) method
 
 
-يحدد ما إذا كان الحرف المحدد يُصنَّف كحرف فاصل.
+يحدد ما إذا كان الحرف المحدد يُصنّف كحرف فاصل.
 
 ```cpp
 static bool System::Char::IsSeparator(char_t c)
@@ -33,7 +33,7 @@ static bool System::Char::IsSeparator(char_t c)
 ## Char::IsSeparator(const char_t *, int) method
 
 
-يحدد ما إذا كان الحرف في الفهرس المحدد في المخزن المؤقت للحروف المحدد يُصنَّف كحرف فاصل.
+يحدد ما إذا كان الحرف في الفهرس المحدد داخل مخزن الأحرف المحدد يُصنّف كحرف فاصل.
 
 ```cpp
 static bool System::Char::IsSeparator(const char_t *str, int idx)
@@ -47,7 +47,7 @@ static bool System::Char::IsSeparator(const char_t *str, int idx)
 
 ### ReturnValue
 
-صحيح إذا كان الحرف في الفهرس المحدد حرفًا فاصلًا، وإلا - خطأ
+صحيح إذا كان الحرف عند الفهرس المحدد حرفًا فاصلًا، وإلا - خطأ
 
 ## انظر أيضًا
 

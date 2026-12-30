@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::ProcessStartInfo::get_FileName metodo"
+title: "Metodo System::Diagnostics::ProcessStartInfo::get_FileName"
 linktitle: "get_FileName"
 second_title: "Aspose.Font per C++"
-description: "System::Diagnostics::ProcessStartInfo::get_FileName metodo. Ottiene il nome file del processo in C++."
+description: "Metodo System::Diagnostics::ProcessStartInfo::get_FileName. Ottiene il nome file del processo in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.diagnostics/processstartinfo/get_filename/

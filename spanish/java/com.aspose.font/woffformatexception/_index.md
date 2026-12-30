@@ -1,9 +1,9 @@
 ---
 title: "WoffFormatException"
 second_title: "Referencia de API de Aspose.Font para Java"
-description: "Representa la excepción relacionada con el procesamiento de fuentes WOFF."
+description: "Representa una excepción relacionada con el procesamiento de fuentes WOFF."
 type: docs
-weight: 119
+weight: 130
 url: /es/java/com.aspose.font/woffformatexception/
 ---
 **Inheritance:**
@@ -12,14 +12,14 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class WoffFormatException extends IllegalStateException
 ```
 
-Representa la excepción relacionada con el procesamiento de fuentes WOFF.
+Representa una excepción relacionada con el procesamiento de fuentes WOFF.
 ## Constructores
 
 | Constructor | Descripción |
 | --- | --- |
-| [WoffFormatException()](#WoffFormatException--) | Inicializa un nuevo objeto  WoffFormatException  . |
-| [WoffFormatException(String message)](#WoffFormatException-java.lang.String-) | Inicializa un nuevo objeto  WoffFormatException  . |
-| [WoffFormatException(String message, RuntimeException innerException)](#WoffFormatException-java.lang.String-java.lang.RuntimeException-) | Inicializa un nuevo objeto  WoffFormatException  . |
+| [WoffFormatException()](#WoffFormatException--) | Inicializa un nuevo objeto WoffFormatException. |
+| [WoffFormatException(String message)](#WoffFormatException-java.lang.String-) | Inicializa un nuevo objeto WoffFormatException. |
+| [WoffFormatException(String message, RuntimeException innerException)](#WoffFormatException-java.lang.String-java.lang.RuntimeException-) | Inicializa un nuevo objeto WoffFormatException. |
 ## Métodos
 
 | Método | Descripción |
@@ -51,7 +51,7 @@ public WoffFormatException()
 ```
 
 
-Inicializa un nuevo objeto  WoffFormatException  .
+Inicializa un nuevo objeto WoffFormatException.
 
 ### WoffFormatException(String message) {#WoffFormatException-java.lang.String-}
 ```
@@ -59,7 +59,7 @@ public WoffFormatException(String message)
 ```
 
 
-Inicializa un nuevo objeto  WoffFormatException  .
+Inicializa un nuevo objeto WoffFormatException.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
@@ -72,7 +72,7 @@ public WoffFormatException(String message, RuntimeException innerException)
 ```
 
 
-Inicializa un nuevo objeto  WoffFormatException  .
+Inicializa un nuevo objeto WoffFormatException.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |

@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlwritersettings/get_outputmethod/
 ## XmlWriterSettings::get_OutputMethod method
 
 
-Gibt die Methode zurück, die verwendet wird, um die [XmlWriter](../../xmlwriter/) Ausgabe zu serialisieren.
+Gibt die Methode zurück, die verwendet wird, um die [XmlWriter](../../xmlwriter/)-Ausgabe zu serialisieren.
 
 ```cpp
 XmlOutputMethod System::Xml::XmlWriterSettings::get_OutputMethod()
@@ -19,7 +19,7 @@ XmlOutputMethod System::Xml::XmlWriterSettings::get_OutputMethod()
 
 ### ReturnValue
 
-Einer der Werte von [XmlOutputMethod](../../xmloutputmethod/). Der Standardwert ist [XmlOutputMethod::Xml](../../xmloutputmethod/).
+Einer der [XmlOutputMethod](../../xmloutputmethod/) Werte. Der Standard ist [XmlOutputMethod::Xml](../../xmloutputmethod/).
 
 ## Siehe auch
 

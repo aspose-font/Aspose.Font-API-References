@@ -1,6 +1,6 @@
 ---
-title: "конструктор System::Web::Services::Soap12::Code::Code"
-linktitle: "Code"
+title: "System::Web::Services::Soap12::Code::Code конструктор"
+linktitle: "Код"
 second_title: "Aspose.Font для C++"
 description: "System::Web::Services::Soap12::Code::Code конструктор. Конструктор по умолчанию удалён в C++."
 type: docs

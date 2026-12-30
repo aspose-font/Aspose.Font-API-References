@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_OtherBlues méthode"
-linktitle: "obtenir_OtherBlues"
+linktitle: "get_OtherBlues"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_OtherBlues méthode. Obtient/définit OtherBlues en C++."
 type: docs

@@ -1,10 +1,10 @@
 ---
-title: "System::UriShim فئة"
+title: "فئة System::UriShim"
 linktitle: "UriShim"
 second_title: "Aspose.Font لـ C++"
-description: "System::UriShim فئة. فئة خدمة في C++."
+description: "فئة System::UriShim. فئة خدمة في C++."
 type: docs
-weight: 7000
+weight: 7900
 url: /ar/cpp/system/urishim/
 ---
 ## UriShim class
@@ -20,10 +20,10 @@ class UriShim
 
 | طريقة | الوصف |
 | --- | --- |
-| static [EscapeAsciiChar](./escapeasciichar/)(char16_t, const System::ArrayPtr\<char16_t\>\&, int32_t\&) | يحوّل الحرف إلى الشكل السداسي العشري المُهَرَّب. |
-| static [HexEscape](./hexescape/)(char16_t) | يحوّل الحرف إلى الشكل السداسي العشري المُهَرَّب. |
-| static [HexUnescape](./hexunescape/)(const String\&, int32_t\&) | يحوّل الحرف من الشكل السداسي العشري المُهَرَّب. |
-| static [IsHexEncoding](./ishexencoding/)(const String\&, int32_t) | يتحقق مما إذا كان النمط المعطى في شكل سداسي عشري مُهَرَّب. |
+| static [EscapeAsciiChar](./escapeasciichar/)(char16_t, const System::ArrayPtr\<char16_t\>\&, int32_t\&) | يحوّل الحرف إلى صيغة سداسية عشرية مُهربة. |
+| static [HexEscape](./hexescape/)(char16_t) | يحوّل الحرف إلى صيغة سداسية عشرية مُهربة. |
+| static [HexUnescape](./hexunescape/)(const String\&, int32_t\&) | يحوّل الحرف من صيغة سداسية عشرية مُهربة. |
+| static [IsHexEncoding](./ishexencoding/)(const String\&, int32_t) | يتحقق مما إذا كان النمط المعطى بصيغة سداسية عشرية مُهربة. |
 ## انظر أيضًا
 
 * Namespace [System](../)

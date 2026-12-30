@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::RSACryptoServiceProvider::get_PersistKeyInCsp méthode"
-linktitle: "obtenir_PersistKeyInCsp"
+linktitle: "get_PersistKeyInCsp"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::RSACryptoServiceProvider::get_PersistKeyInCsp méthode. Vérifie si la clé est persistée dans l'objet CSP en C++."
 type: docs

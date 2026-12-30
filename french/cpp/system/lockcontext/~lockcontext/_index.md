@@ -1,8 +1,8 @@
 ---
-title: "System::LockContext::~LockContext méthode"
+title: "Méthode System::LockContext::~LockContext"
 linktitle: "~LockContext"
 second_title: "Aspose.Font pour C++"
-description: "System::LockContext::~LockContext méthode. Déverrouille l’objet s’il n’est pas encore verrouillé en C++."
+description: "Méthode System::LockContext::~LockContext. Déverrouille l'objet s'il n'est pas déjà verrouillé en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system/lockcontext/~lockcontext/

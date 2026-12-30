@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_Binding طريقة"
 linktitle: "set_Binding"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_Binding طريقة. يحدد الربط الذي تنفذ من أجله طريقة خدمة ويب XML عملية في C++."
+description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_Binding طريقة. يضبط الربط الذي تنفذ من أجله طريقة خدمة ويب XML عملية في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.web.services.protocols/soapdocumentmethodattribute/set_binding/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services.protocols/soapdocumentmethodattribute/set_bindi
 ## SoapDocumentMethodAttribute::set_Binding method
 
 
-يضبط الربط الذي تنفّذ من خلاله طريقة خدمة الويب XML عملية.
+يضبط الربط الذي تنفّذ من أجله طريقة خدمة الويب XML عملية.
 
 ```cpp
 void System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_Binding(String value)
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_Binding(
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي يجب تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

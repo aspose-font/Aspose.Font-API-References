@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_Khaki метод"
 linktitle: "get_Khaki"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_Khaki метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, значение которого #FFF0E68C в C++."
+description: "Метод System::Drawing::Pens::get_Khaki. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FFF0E68C в C++."
 type: docs
 weight: 5900
 url: /ru/cpp/system.drawing/pens/get_khaki/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_khaki/
 ## Pens::get_Khaki method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, значение которого #FFF0E68C.
+Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FFF0E68C.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Khaki()

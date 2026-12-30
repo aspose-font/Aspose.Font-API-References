@@ -19,7 +19,7 @@ bool System::Text::UnicodeEncoding::Equals(SharedPtr<Object> obj) override
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| obj | SharedPtr\<Object\> | [Object](../../../system/object/) à comparer. |
+| obj | SharedPtr\<Object\> | [Object](../../../system/object/) à comparer à. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ Vrai si les deux objets ont le même encodage, faux sinon.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [UnicodeEncoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

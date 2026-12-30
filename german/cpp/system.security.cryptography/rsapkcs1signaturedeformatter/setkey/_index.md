@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSAPKCS1SignatureDeformatter::SetKey Methode"
+title: "System::Security::Cryptography::RSAPKCS1SignatureDeformatter::SetKey-Methode"
 linktitle: "SetKey"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::RSAPKCS1SignatureDeformatter::SetKey Methode. Setzt den Schlüsselwert. Nicht in C++ implementiert."
+description: "System::Security::Cryptography::RSAPKCS1SignatureDeformatter::SetKey method. Setzt den Schlüsselwert. Nicht in C++ implementiert."
 type: docs
 weight: 300
 url: /de/cpp/system.security.cryptography/rsapkcs1signaturedeformatter/setkey/

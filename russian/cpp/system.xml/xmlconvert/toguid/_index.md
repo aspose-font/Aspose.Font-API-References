@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlConvert::ToGuid"
+title: "System::Xml::XmlConvert::ToGuid метод"
 linktitle: "ToGuid"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlConvert::ToGuid. Преобразует String в эквивалент Guid в C++."
+description: "System::Xml::XmlConvert::ToGuid метод. Преобразует String в эквивалент Guid в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.xml/xmlconvert/toguid/

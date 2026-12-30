@@ -1,10 +1,10 @@
 ---
-title: "Aspose::Font::TextUtils namespace"
+title: "Aspose::Font::TextUtils ad alanı"
 linktitle: "Aspose::Font::TextUtils"
-second_title: "Aspose.Font için C++"
-description: "C++'ta Aspose::Font::TextUtils ad alanını nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "C++'ta Aspose::Font::TextUtils ad alanının nasıl kullanılacağı."
 type: docs
-weight: 1600
+weight: 1800
 url: /tr/cpp/aspose.font.textutils/
 ---
 
@@ -14,11 +14,11 @@ url: /tr/cpp/aspose.font.textutils/
 
 | Sınıf | Açıklama |
 | --- | --- |
-| [IFontMorseDecoder](./ifontmorsedecoder/) | Belirtilen yazı tipinin gliflerine Morse kodunu çözmek için işlevselliği bildirir. |
-| [IFontMorseEncoder](./ifontmorseencoder/) | Metni Morse koduyla kodlamak ve sonucu yazı tipi glifleri olarak elde etmek için işlevselliği bildirir. |
-| [IMorseDecoder](./imorsedecoder/) | Morse kodunu çözmek için işlevselliği bildirir. |
-| [IMorseDictionaryProvider](./imorsedictionaryprovider/) | Morse sözlüklerini almak için işlevselliği bildirir. |
-| [IMorseEncoder](./imorseencoder/) | Metni Morse koduyla kodlamak için işlevselliği bildirir. |
+| [IFontMorseDecoder](./ifontmorsedecoder/) | Belirtilen yazı tipindeki gliflere Morse kodunu çözmek için işlevsellik bildirir. |
+| [IFontMorseEncoder](./ifontmorseencoder/) | Metni Morse koduyla kodlamak ve sonucu yazı tipi glifleri olarak almak için işlevsellik bildirir. |
+| [IMorseDecoder](./imorsedecoder/) | Morse kodunu çözmek için işlevsellik bildirir. |
+| [IMorseDictionaryProvider](./imorsedictionaryprovider/) | Morse sözlüklerini almak için işlevsellik bildirir. |
+| [IMorseEncoder](./imorseencoder/) | Metni Morse koduyla kodlamak için işlevsellik bildirir. |
 ## Enums
 
 | Enum | Açıklama |

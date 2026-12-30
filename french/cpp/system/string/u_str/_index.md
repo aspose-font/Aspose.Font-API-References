@@ -1,16 +1,16 @@
 ---
-title: "System::String::u_str méthode"
+title: "Méthode System::String::u_str"
 linktitle: "u_str"
 second_title: "Aspose.Font pour C++"
-description: "System::String::u_str méthode. Retourne un tampon nul-terminé de style ICU. Peut réallouer la chaîne en C++."
+description: "Méthode System::String::u_str. Retourne un tampon nul-terminé de style ICU. Peut réallouer la chaîne en C++."
 type: docs
-weight: 6100
+weight: 6200
 url: /fr/cpp/system/string/u_str/
 ---
 ## String::u_str method
 
 
-Renvoie un tampon nul-terminé de style ICU. Peut réallouer la chaîne.
+Renvoie un tampon nul‑terminé de style ICU. Peut réallouer la chaîne.
 
 ```cpp
 const UChar * System::String::u_str() const

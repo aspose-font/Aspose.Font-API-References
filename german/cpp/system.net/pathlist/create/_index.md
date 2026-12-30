@@ -25,6 +25,5 @@ Eine neu erstellte Instanz.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [PathList](../)
-* Class [PathList](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

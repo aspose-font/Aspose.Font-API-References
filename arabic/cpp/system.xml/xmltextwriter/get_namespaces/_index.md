@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlTextWriter::get_Namespaces"
 linktitle: "get_Namespaces"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlTextWriter::get_Namespaces. تُرجع قيمة تشير إلى ما إذا كان سيتم دعم النطاقات في C++."
+description: "طريقة System::Xml::XmlTextWriter::get_Namespaces. تُرجع قيمة تشير إلى ما إذا كان سيتم دعم المساحات الاسمية في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.xml/xmltextwriter/get_namespaces/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmltextwriter/get_namespaces/
 ## XmlTextWriter::get_Namespaces method
 
 
-يعيد قيمة تشير إلى ما إذا كان يجب دعم النطاقات.
+يرجع قيمة تشير إلى ما إذا كان يجب دعم المساحات الاسمية.
 
 ```cpp
 bool System::Xml::XmlTextWriter::get_Namespaces()

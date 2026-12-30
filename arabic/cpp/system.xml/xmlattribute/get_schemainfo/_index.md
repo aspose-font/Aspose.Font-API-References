@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlAttribute::get_SchemaInfo"
+title: "System::Xml::XmlAttribute::get_SchemaInfo طريقة"
 linktitle: "get_SchemaInfo"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlAttribute::get_SchemaInfo. تُرجع مجموعة معلومات ما بعد التحقق من المخطط التي تم تعيينها لهذه العقدة نتيجة للتحقق من المخطط في C++."
+description: "System::Xml::XmlAttribute::get_SchemaInfo طريقة. تُرجِع post-schema-validation-infoset التي تم تعيينها لهذا العقد نتيجة التحقق من المخطط في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.xml/xmlattribute/get_schemainfo/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlattribute/get_schemainfo/
 ## XmlAttribute::get_SchemaInfo method
 
 
-يعيد مجموعة معلومات ما بعد التحقق من المخطط (post-schema-validation-infoset) التي تم تعيينها لهذه العقدة نتيجة للتحقق من المخطط.
+يعيد مجموعة المعلومات بعد التحقق من المخطط (post-schema-validation-infoset) التي تم تعيينها لهذه العقدة نتيجة للتحقق من المخطط.
 
 ```cpp
 SharedPtr<Schema::IXmlSchemaInfo> System::Xml::XmlAttribute::get_SchemaInfo() override
@@ -19,7 +19,7 @@ SharedPtr<Schema::IXmlSchemaInfo> System::Xml::XmlAttribute::get_SchemaInfo() ov
 
 ### ReturnValue
 
-IXmlSchemaInfo يحتوي على مجموعة معلومات ما بعد التحقق من المخطط لهذه العقدة.
+IXmlSchemaInfo يحتوي على post-schema-validation-infoset لهذا العقد.
 
 ## انظر أيضًا
 

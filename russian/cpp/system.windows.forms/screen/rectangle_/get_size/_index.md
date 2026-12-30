@@ -19,7 +19,7 @@ System::Drawing::Size System::Windows::Forms::Screen::Rectangle_::get_Size() con
 
 ### ReturnValue
 
-Объект размера.
+Объект Size.
 
 ## См. также
 

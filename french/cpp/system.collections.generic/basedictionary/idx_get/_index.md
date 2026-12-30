@@ -19,7 +19,7 @@ mapped_t System::Collections::Generic::BaseDictionary<Map>::idx_get(const key_t 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| clé | const key_t\& | Clé pour obtenir la valeur. |
+| key | const key_t\& | Clé pour obtenir la valeur. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Printing::PrintEventArgs::get_PrintAction"
+title: "System::Drawing::Printing::PrintEventArgs::get_PrintAction metodo"
 linktitle: "get_PrintAction"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Printing::PrintEventArgs::get_PrintAction. Restituisce un valore che specifica un'azione di stampa rappresentata dall'oggetto corrente in C++."
+description: "System::Drawing::Printing::PrintEventArgs::get_PrintAction metodo. Restituisce un valore che specifica un'azione di stampa rappresentata dall'oggetto corrente in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.drawing.printing/printeventargs/get_printaction/

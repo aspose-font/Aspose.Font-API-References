@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::PersianCalendar::get_MinSupportedDateTime"
+title: "System::Globalization::PersianCalendar::get_MinSupportedDateTime метод"
 linktitle: "get_MinSupportedDateTime"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::PersianCalendar::get_MinSupportedDateTime. Минимальная точка во времени, поддерживаемая календарем, в C++."
+description: "System::Globalization::PersianCalendar::get_MinSupportedDateTime метод. Минимальная точка во времени, поддерживаемая календарем, в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.globalization/persiancalendar/get_minsupporteddatetime/

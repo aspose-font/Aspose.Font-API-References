@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::SortedDictionary Klasse"
+title: "Klasse System::Collections::Generic::SortedDictionary"
 linktitle: "SortedDictionary"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::SortedDictionary Klasse. Vorwärtsdeklaration des Typs SortedDictionary in C++."
+description: "Klasse System::Collections::Generic::SortedDictionary. Vorwärtsdeklaration des Typs SortedDictionary in C++."
 type: docs
-weight: 4000
+weight: 4500
 url: /de/cpp/system.collections.generic/sorteddictionary/
 ---
 ## SortedDictionary class
@@ -28,39 +28,39 @@ template<typename TKey,typename TValue>class SortedDictionary : public System::C
 
 | Methode | Beschreibung |
 | --- | --- |
-| [crbegin](./crbegin/)() const | Gibt einen Reverse‑Iterator auf das letzte const‑qualifizierte Element der Sammlung zurück (erstes im Reverse). |
-| [crend](./crend/)() const | Gibt einen Reverse‑Iterator für ein nicht vorhandenes const‑qualifiziertes Element vor dem Beginn der Sammlung zurück. |
-| [get_Comparer](./get_comparer/)() const | Holt den [IComparer<TKey>](../icomparer/), der verwendet wird, um die Elemente des SortedDictionary<TKey,TValue> zu sortieren. |
-| static [GetDefaultKeyComparer](./getdefaultkeycomparer/)() | Singleton‑Zugriffsfunktion. |
-| [GetEnumerator](./getenumerator/)() override | Holt den Enumerator, um das aktuelle Wörterbuch zu durchlaufen. |
-| [rbegin](./rbegin/)() | Gibt einen Reverse‑Iterator auf das letzte Element der Sammlung zurück (erstes im Reverse). |
-| [rbegin](./rbegin/)() const | Gibt einen Reverse‑Iterator auf das letzte Element der const‑qualifizierten Sammlung zurück (erstes im Reverse). |
-| [rend](./rend/)() | Gibt einen Reverse‑Iterator für ein nicht vorhandenes Element vor dem Beginn der Sammlung zurück. |
-| [rend](./rend/)() const | Gibt einen Reverse‑Iterator für ein nicht vorhandenes Element vor dem Beginn der const‑qualifizierten Sammlung zurück. |
-| [SortedDictionary](./sorteddictionary/)() | Konstruiert ein leeres Wörterbuch. |
-| [SortedDictionary](./sorteddictionary/)(const SharedPtr\<IComparer\<typename BasePointerType\<TKey\>::type\>\>\&) | Konstruiert ein leeres Wörterbuch. |
+| [crbegin](./crbegin/)() const | Ruft einen Reverse-Iterator zum letzten const-qualifizierten Element der Sammlung ab (erstes im Reverse). |
+| [crend](./crend/)() const | Ruft einen Reverse-Iterator für ein nicht vorhandenes const-qualifiziertes Element vor dem Beginn der Sammlung ab. |
+| [get_Comparer](./get_comparer/)() const | Gibt den [IComparer<TKey>](../icomparer/) zurück, der zum Ordnen der Elemente des SortedDictionary<TKey,TValue> verwendet wird. |
+| static [GetDefaultKeyComparer](./getdefaultkeycomparer/)() | Singleton-Zugriffsfunktion. |
+| [GetEnumerator](./getenumerator/)() override | Gibt den Enumerator zurück, um durch das aktuelle Wörterbuch zu iterieren. |
+| [rbegin](./rbegin/)() | Erhält einen Rückwärts-Iterator zum letzten Element der Sammlung (erstes im Rückwärtsmodus). |
+| [rbegin](./rbegin/)() const | Erhält einen Rückwärts-Iterator zum letzten Element der const-qualifizierten Sammlung (erstes im Rückwärtsmodus). |
+| [rend](./rend/)() | Erhält einen Rückwärts-Iterator für ein nicht vorhandenes Element vor dem Beginn der Sammlung. |
+| [rend](./rend/)() const | Erhält einen Rückwärts-Iterator für ein nicht vorhandenes Element vor dem Beginn der const-qualifizierten Sammlung. |
+| [SortedDictionary](./sorteddictionary/)() | Erstellt ein leeres Wörterbuch. |
+| [SortedDictionary](./sorteddictionary/)(const SharedPtr\<IComparer\<typename BasePointerType\<TKey\>::type\>\>\&) | Erstellt ein leeres Wörterbuch. |
 | [SortedDictionary](./sorteddictionary/)(const SharedPtr\<IDictionary\<TKey, TValue\>\>\&) | Kopierkonstruktor. |
 | [SortedDictionary](./sorteddictionary/)(const SharedPtr\<IDictionary\<TKey, TValue\>\>\&, const SharedPtr\<IComparer\<typename BasePointerType\<TKey\>::type\>\>\&) | Kopierkonstruktor. |
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
-| [const_iterator](./const_iterator/) | Typ des konstanten Iterators. |
-| [const_reverse_iterator](./const_reverse_iterator/) | Typ des konstanten Reverse-Iterators. |
+| [const_iterator](./const_iterator/) | Konstanter Iterator-Typ. |
+| [const_reverse_iterator](./const_reverse_iterator/) | Konstanter Reverse-Iterator-Typ. |
 | [IEnumerablePtr](./ienumerableptr/) | Sammlung gleicher Elemente. |
 | [IEnumeratorPtr](./ienumeratorptr/) | [Enumerator](./enumerator/) Typ. |
-| [iterator](./iterator/) | Iteratortyp. |
-| [KeyCollection](./keycollection/) | Schlüssel‑Sammlungstyp. |
-| [KVPair](./kvpair/) | Typ für Schlüssel‑Wert‑Paar. |
+| [iterator](./iterator/) | Iterator-Typ. |
+| [KeyCollection](./keycollection/) | Typ der Schlüsselsammlung. |
+| [KVPair](./kvpair/) | Typ des Schlüssel‑Wert‑Paares. |
 | [map_t](./map_t/) | Zugrundeliegender Datentyp. |
 | [Ptr](./ptr/) | Zeigertyp. |
-| [reverse_iterator](./reverse_iterator/) | Reverse-Iteratortyp. |
+| [reverse_iterator](./reverse_iterator/) | Reverse-Iterator-Typ. |
 | [this_t](./this_t/) | Selbsttyp. |
-| [ValueCollection](./valuecollection/) | Typ für Wertsammlung. |
+| [ValueCollection](./valuecollection/) | Typ der Wertsammlung. |
 ## Hinweise
 
 
-Sortierte Wörterbuch‑Klasse, die STL‑map kapselt. Objekte dieser Klasse sollten nur über die Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse stets in einen [System::SmartPtr](../../system/smartptr/)‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
+SortedDictionary‑Klasse, die STL‑map umschließt. Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse stets in einen [System::SmartPtr](../../system/smartptr/) Zeiger und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ## Siehe auch
 

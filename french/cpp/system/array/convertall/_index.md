@@ -1,10 +1,10 @@
 ---
-title: "System::Array::ConvertAll method"
+title: "Méthode System::Array::ConvertAll"
 linktitle: "ConvertAll"
 second_title: "Aspose.Font pour C++"
-description: "System::Array::ConvertAll method. Construit un nouvel objet Array et le remplit avec les éléments du tableau spécifié convertis en type OutputType à l'aide du délégué de conversion spécifié en C++."
+description: "Méthode System::Array::ConvertAll. Construit un nouvel objet Array et le remplit avec les éléments du tableau spécifié convertis en type **OutputType** à l'aide du délégué de conversion spécifié en C++."
 type: docs
-weight: 4800
+weight: 5000
 url: /fr/cpp/system/array/convertall/
 ---
 ## Array::ConvertAll(ArrayPtr\<InputType\>, Converter\<InputType, OutputType\>) method
@@ -41,7 +41,7 @@ Un nouveau tableau contenant des valeurs du type **OutputType** équivalentes au
 ## Array::ConvertAll(ArrayPtr\<InputType\>, std::function\<OutputType(InputType)>) method
 
 
-Construit un nouvel objet [Array](../) et le remplit avec les éléments du tableau spécifié convertis en type **OutputType** à l'aide de l'objet fonction de conversion spécifié.
+Construit un nouvel objet [Array](../) et le remplit avec les éléments du tableau spécifié convertis au type **OutputType** à l'aide de l'objet fonction de convertisseur spécifié.
 
 ```cpp
 template<typename InputType,typename OutputType> static ArrayPtr<OutputType> System::Array<T>::ConvertAll(ArrayPtr<InputType> input_array, std::function<OutputType(InputType)> converter)

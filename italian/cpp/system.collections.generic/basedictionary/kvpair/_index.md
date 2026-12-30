@@ -1,8 +1,8 @@
 ---
-title: "typedef System::Collections::Generic::BaseDictionary::KVPair"
+title: "System::Collections::Generic::BaseDictionary::KVPair typedef"
 linktitle: "KVPair"
 second_title: "Aspose.Font per C++"
-description: "typedef System::Collections::Generic::BaseDictionary::KVPair. Tipo di coppia chiave-valore in C++."
+description: "System::Collections::Generic::BaseDictionary::KVPair typedef. Tipo di coppia chiave-valore in C++."
 type: docs
 weight: 3000
 url: /it/cpp/system.collections.generic/basedictionary/kvpair/

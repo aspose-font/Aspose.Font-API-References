@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::end метод"
+title: "Метод System::Collections::Generic::List::end"
 linktitle: "end"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::List::end метод. Получает итератор для несуществующего элемента за концом константно-квалифицированной коллекции в C++."
+description: "Метод System::Collections::Generic::List::end. Получает итератор для несуществующего элемента за концом константно-квалифицированной коллекции в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.collections.generic/list/end/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/list/end/
 ## List::end() const method
 
 
-Получает итератор для несуществующего элемента за пределами константно-квалифицированной коллекции.
+Получает итератор для несуществующего элемента за концом константно-квалифицированной коллекции.
 
 ```cpp
 const_iterator System::Collections::Generic::List<T>::end() const noexcept
@@ -30,7 +30,7 @@ const_iterator System::Collections::Generic::List<T>::end() const noexcept
 ## List::end() method
 
 
-Получает итератор для несуществующего элемента за пределами коллекции.
+Получает итератор для несуществующего элемента за концом коллекции.
 
 ```cpp
 iterator System::Collections::Generic::List<T>::end() noexcept

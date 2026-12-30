@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::LingerOption classe"
 linktitle: "LingerOption"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::LingerOption classe. Specifica se un socket rimarrà connesso dopo una chiamata ai metodi Close() o Close(). Specifica inoltre il periodo durante il quale il socket rimarrà connesso se la trasmissione dei dati continua. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Net::Sockets::LingerOption classe. Specifica se un socket rimarrà connesso dopo una chiamata ai metodi Close() o Close(). Specifica inoltre il periodo durante il quale il socket rimarrà connesso se la trasmissione dei dati continua. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.net.sockets/lingeroption/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.sockets/lingeroption/
 ## LingerOption class
 
 
-Specificare se un socket rimarrà connesso dopo una chiamata ai metodi Close() o Close(). Specificare inoltre il periodo durante il quale il socket rimarrà connesso se la trasmissione dei dati continua. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usare questo puntatore per passarlo alle funzioni come argomento.
+Specificare se un socket rimarrà connesso dopo una chiamata ai metodi Close() o Close(). Specifica inoltre il periodo durante il quale il socket rimarrà connesso se la trasmissione dei dati continua. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class LingerOption : public System::Object

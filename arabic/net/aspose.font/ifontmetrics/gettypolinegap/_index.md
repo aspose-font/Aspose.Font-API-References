@@ -8,7 +8,7 @@ url: /ar/net/aspose.font/ifontmetrics/gettypolinegap/
 ---
 ## IFontMetrics.GetTypoLineGap method
 
-يعيد الفجوة بين السطور لحجم الخط المحدد.
+يعيد الفجوة بين السطور لحجم خط محدد.
 
 ```csharp
 public double GetTypoLineGap(double fontSize)
@@ -22,7 +22,7 @@ public double GetTypoLineGap(double fontSize)
 
 قيمة الفجوة بين السطور.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFontMetrics](../)
 * namespace [Aspose.Font](../../../aspose.font/)

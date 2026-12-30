@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_Orange méthode"
-linktitle: "obtenir_Orange"
+linktitle: "get_Orange"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_Orange méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFFFA500 en C++."
 type: docs

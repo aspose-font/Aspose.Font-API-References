@@ -19,7 +19,7 @@ virtual String System::Collections::Specialized::StringDictionary::idx_get(const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| clé | const String\& | Clé à examiner. |
+| key | const String\& | Clé à examiner. |
 
 ### ReturnValue
 

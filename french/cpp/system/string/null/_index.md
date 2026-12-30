@@ -1,10 +1,10 @@
 ---
-title: "Champ Null de System::String"
+title: "Champ System::String::Null"
 linktitle: "Null"
 second_title: "Aspose.Font pour C++"
-description: "Champ Null de System::String. Chaîne nulle en C++."
+description: "Champ System::String::Null. Chaîne nulle en C++."
 type: docs
-weight: 7500
+weight: 7600
 url: /fr/cpp/system/string/null/
 ---
 ## Null field

@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/contentrangeheadervalue/get_length/
 ## ContentRangeHeaderValue::get_Length method
 
 
-Obtient la longueur du corps de l’entité.
+Obtient la longueur du corps d'une entité.
 
 ```cpp
 Nullable<int64_t> System::Net::Http::Headers::ContentRangeHeaderValue::get_Length()

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CompareInfo::get_Version method"
+title: "Metodo System::Globalization::CompareInfo::get_Version"
 linktitle: "get_Version"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::CompareInfo::get_Version method. Ottiene informazioni sulla versione di ordinamento in C++."
+description: "Metodo System::Globalization::CompareInfo::get_Version. Ottiene informazioni sulla versione di ordinamento in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.globalization/compareinfo/get_version/

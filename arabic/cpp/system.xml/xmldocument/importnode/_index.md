@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlDocument::ImportNode"
+title: "System::Xml::XmlDocument::ImportNode method"
 linktitle: "ImportNode"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlDocument::ImportNode. تستورد عقدة من مستند آخر إلى المستند الحالي في C++."
+description: "System::Xml::XmlDocument::ImportNode method. يستورد عقدة من مستند آخر إلى المستند الحالي في C++."
 type: docs
 weight: 3300
 url: /ar/cpp/system.xml/xmldocument/importnode/
@@ -19,8 +19,8 @@ virtual SharedPtr<XmlNode> System::Xml::XmlDocument::ImportNode(SharedPtr<XmlNod
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العقدة | SharedPtr\<XmlNode\> | العقدة التي يتم استيرادها. |
-| deep | bool | **true** لإجراء استنساخ عميق؛ وإلا **false**. |
+| node | SharedPtr\<XmlNode\> | العقدة التي يتم استيرادها. |
+| عميق | bool | **true** لإجراء استنساخ عميق؛ وإلا **false**. |
 
 ### ReturnValue
 

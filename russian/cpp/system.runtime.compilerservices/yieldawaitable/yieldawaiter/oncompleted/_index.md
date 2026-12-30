@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::OnCompleted"
+title: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::OnCompleted метод"
 linktitle: "OnCompleted"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::OnCompleted. Планирует действие продолжения для момента завершения операции yield в C++."
+description: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::OnCompleted метод. Планирует действие продолжения для момента завершения операции yield в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.runtime.compilerservices/yieldawaitable/yieldawaiter/oncompleted/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.runtime.compilerservices/yieldawaitable/yieldawaiter/oncompl
 ## YieldAwaiter::OnCompleted method
 
 
-Планирует действие продолжения для момента завершения операции yield.
+Запланировать действие продолжения для момента завершения операции yield.
 
 ```cpp
 void System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::OnCompleted(const Action<> &continuation)
@@ -19,7 +19,7 @@ void System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::OnComplete
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| продолжение | const Action<>\& | Действие, которое будет вызвано при завершении yield. |
+| продолжение | const Action<>\& | Действие, которое следует вызвать, когда завершится yield. |
 
 ## См. также
 

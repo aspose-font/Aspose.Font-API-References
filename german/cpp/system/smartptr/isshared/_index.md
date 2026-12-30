@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::IsShared-Methode"
+title: "System::SmartPtr::IsShared Methode"
 linktitle: "IsShared"
 second_title: "Aspose.Font für C++"
-description: "System::SmartPtr::IsShared-Methode. Prüft, ob der Zeiger im Shared-Modus in C++ ist."
+description: "System::SmartPtr::IsShared Methode. Prüft, ob der Zeiger im Shared-Modus ist in C++."
 type: docs
 weight: 2100
 url: /de/cpp/system/smartptr/isshared/
@@ -10,7 +10,7 @@ url: /de/cpp/system/smartptr/isshared/
 ## SmartPtr::IsShared method
 
 
-Prüft, ob der Zeiger im Shared-Modus ist.
+Prüft, ob der Zeiger im Shared‑Modus ist.
 
 ```cpp
 bool System::SmartPtr<T>::IsShared() const

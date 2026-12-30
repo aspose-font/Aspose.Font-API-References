@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::Stack::Stack Konstruktor"
-linktitle: "Stack"
+linktitle: "Stapel"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::Generic::Stack::Stack Konstruktor. Erstellt einen leeren Stack in C++."
 type: docs

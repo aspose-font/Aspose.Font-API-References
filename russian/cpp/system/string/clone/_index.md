@@ -1,8 +1,8 @@
 ---
-title: "Метод System::String::Clone"
-linktitle: "Клонировать"
+title: "System::String::Clone метод"
+linktitle: "Clone"
 second_title: "Aspose.Font для C++"
-description: "Метод System::String::Clone. Создаёт копию текущей строки в C++."
+description: "System::String::Clone метод. Создаёт копию текущей строки в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system/string/clone/
@@ -23,7 +23,6 @@ String System::String::Clone() const
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

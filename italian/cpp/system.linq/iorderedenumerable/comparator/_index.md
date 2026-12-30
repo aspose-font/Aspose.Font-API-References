@@ -13,7 +13,7 @@ url: /it/cpp/system.linq/iorderedenumerable/comparator/
 Informazioni RTTI.
 
 ```cpp
-using System::Linq::IOrderedEnumerable< T >::Comparator =  std::function<bool(const T&, const T&)>
+using System::Linq::IOrderedEnumerable< T >::Comparator = std::function<bool(const T&, const T&)>
 ```
 
 ## Vedi anche

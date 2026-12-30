@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_Orchid méthode"
-linktitle: "obtenir_Orchidée"
+linktitle: "get_Orchid"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_Orchid méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFDA70D6 en C++."
 type: docs

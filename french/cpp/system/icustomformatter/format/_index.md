@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::ICustomFormatter::Format"
+title: "System::ICustomFormatter::Format méthode"
 linktitle: "Format"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::ICustomFormatter::Format. Retourne une représentation sous forme de chaîne d'une valeur représentée par l'objet actuel en utilisant le format spécifié en C++."
+description: "System::ICustomFormatter::Format méthode. Retourne une représentation sous forme de chaîne d'une valeur représentée par l'objet actuel en utilisant le format spécifié en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/icustomformatter/format/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/icustomformatter/format/
 ## ICustomFormatter::Format method
 
 
-Renvoie une représentation sous forme de chaîne d’une valeur représentée par l’objet actuel en utilisant le format spécifié.
+Renvoie une représentation sous forme de chaîne d'une valeur représentée par l'objet actuel en utilisant le format spécifié.
 
 ```cpp
 virtual System::String System::ICustomFormatter::Format(System::String format, System::SharedPtr<System::Object> arg, System::SharedPtr<System::IFormatProvider> formatProvider)=0

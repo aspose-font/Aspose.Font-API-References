@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Bitmap::Clone méthode"
+title: "Méthode System::Drawing::Bitmap::Clone"
 linktitle: "Clone"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Drawing::Bitmap::Clone. Crée une copie de l'objet actuel en C++."
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/bitmap/clone/
 ## Bitmap::Clone() method
 
 
-Crée une copie de l'objet actuel.
+Crée une copie de l’objet actuel.
 
 ```cpp
 virtual SharedPtr<Image> System::Drawing::Bitmap::Clone() override
@@ -50,7 +50,6 @@ L'objet [Bitmap](../) créé
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Bitmap](../)
 * Class [Rectangle](../../rectangle/)
 * Enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * Class [Bitmap](../)
@@ -78,7 +77,6 @@ L'objet [Bitmap](../) créé
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Bitmap](../)
 * Class [RectangleF](../../rectanglef/)
 * Enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * Class [Bitmap](../)

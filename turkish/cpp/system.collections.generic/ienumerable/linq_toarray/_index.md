@@ -1,16 +1,16 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_ToArray yöntemi"
+title: "System::Collections::Generic::IEnumerable::LINQ_ToArray metodu"
 linktitle: "LINQ_ToArray"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_ToArray yöntemi. C++'ta bir diziden bir dizi oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::IEnumerable::LINQ_ToArray metodu. C++'ta bir diziden bir dizi oluşturur."
 type: docs
-weight: 2900
+weight: 3600
 url: /tr/cpp/system.collections.generic/ienumerable/linq_toarray/
 ---
 ## IEnumerable::LINQ_ToArray method
 
 
-Bir diziden bir dizi oluşturur.
+Bir diziden dizi oluşturur.
 
 ```cpp
 System::ArrayPtr<T> System::Collections::Generic::IEnumerable<T>::LINQ_ToArray()

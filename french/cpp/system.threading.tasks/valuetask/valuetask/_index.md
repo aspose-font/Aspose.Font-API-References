@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Threading::Tasks::ValueTask::ValueTask"
+title: "constructeur System::Threading::Tasks::ValueTask::ValueTask"
 linktitle: "ValueTask"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Threading::Tasks::ValueTask::ValueTask. Construit un ValueTask vide et non initialisé en C++."
+description: "constructeur System::Threading::Tasks::ValueTask::ValueTask. Construit un ValueTask vide et non initialisé en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.threading.tasks/valuetask/valuetask/

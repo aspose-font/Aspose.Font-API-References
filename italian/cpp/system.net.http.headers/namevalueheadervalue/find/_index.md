@@ -1,6 +1,6 @@
 ---
-title: "System::Net::Http::Headers::NameValueHeaderValue::Find metodo"
-linktitle: "Trova"
+title: "System::Net::Http::Headers::NameValueHeaderValue::Find method"
+linktitle: "Find"
 second_title: "Aspose.Font per C++"
 description: "System::Net::Http::Headers::NameValueHeaderValue::Find method. Trova l'istanza della classe NameValueHeaderValue in una collezione per il nome specificato in C++."
 type: docs
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/namevalueheadervalue/find/
 ## NameValueHeaderValue::Find method
 
 
-Trova l'istanza della classe NameValueHeaderValue in una collezione per il nome specificato.
+Trova l'istanza della classe NameValueHeaderValue in una raccolta per il nome specificato.
 
 ```cpp
 static System::SharedPtr<NameValueHeaderValue> System::Net::Http::Headers::NameValueHeaderValue::Find(System::SharedPtr<ObjectCollection<System::SharedPtr<NameValueHeaderValue>>> values, String name)
@@ -29,7 +29,6 @@ L'istanza della classe NameValueHeaderValue quando viene trovata, altrimenti nul
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NameValueHeaderValue](../)
 * Class [ObjectCollection](../../objectcollection/)
 * Class [String](../../../system/string/)
 * Class [NameValueHeaderValue](../)

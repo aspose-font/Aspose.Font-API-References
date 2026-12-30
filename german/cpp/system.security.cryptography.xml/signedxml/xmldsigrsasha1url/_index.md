@@ -1,8 +1,8 @@
 ---
-title: "Feld System::Security::Cryptography::Xml::SignedXml::XmlDsigRSASHA1Url"
+title: "System::Security::Cryptography::Xml::SignedXml::XmlDsigRSASHA1Url Feld"
 linktitle: "XmlDsigRSASHA1Url"
 second_title: "Aspose.Font für C++"
-description: "Wie man das Feld XmlDsigRSASHA1Url der Klasse System::Security::Cryptography::Xml::SignedXml in C++ verwendet."
+description: "Wie man das XmlDsigRSASHA1Url Feld der System::Security::Cryptography::Xml::SignedXml Klasse in C++ verwendet."
 type: docs
 weight: 3300
 url: /de/cpp/system.security.cryptography.xml/signedxml/xmldsigrsasha1url/

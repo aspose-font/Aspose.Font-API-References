@@ -1,8 +1,8 @@
 ---
-title: "System::Byte::Parse metodo"
+title: "Metodo System::Byte::Parse"
 linktitle: "Analizza"
 second_title: "Aspose.Font per C++"
-description: "System::Byte::Parse metodo. Converte la stringa specificata contenente la rappresentazione testuale di un numero nell'intero senza segno a 8 bit equivalente in C++."
+description: "Metodo System::Byte::Parse. Converte la stringa specificata contenente la rappresentazione stringa di un numero nell'intero senza segno a 8 bit equivalente in C++."
 type: docs
 weight: 100
 url: /it/cpp/system/byte/parse/
@@ -19,7 +19,7 @@ static uint8_t System::Byte::Parse(const String &value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | La stringa da convertire. |
+| valore | const String\\& | La stringa da convertire. |
 
 ### ReturnValue
 
@@ -77,7 +77,7 @@ static uint8_t System::Byte::Parse(const String &value, const SharedPtr<IFormatP
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | La stringa da convertire. |
+| valore | const String\\& | La stringa da convertire. |
 | provider | const SharedPtr\<IFormatProvider\>\& | Un puntatore a un oggetto che contiene le informazioni sul formato della stringa. |
 
 ### ReturnValue
@@ -140,8 +140,8 @@ static uint8_t System::Byte::Parse(const String &value, Globalization::NumberSty
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | La stringa da convertire. |
-| stili | Globalization::NumberStyles | Una combinazione bitwise dei valori dell'enumerazione NumberStyles che specifica lo stile consentito della rappresentazione testuale di un numero. |
+| valore | const String\\& | La stringa da convertire. |
+| styles | Globalization::NumberStyles | Una combinazione bitwise dei valori dell'enumerazione NumberStyles che specifica lo stile consentito della rappresentazione stringa di un numero. |
 | provider | const SharedPtr\<IFormatProvider\>\& | Un puntatore a un oggetto che contiene le informazioni sul formato della stringa. |
 
 ### ReturnValue

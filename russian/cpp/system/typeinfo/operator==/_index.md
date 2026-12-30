@@ -1,10 +1,10 @@
 ---
-title: "Метод System::TypeInfo::operator=="
+title: "System::TypeInfo::operator== method"
 linktitle: "operator=="
 second_title: "Aspose.Font для C++"
-description: "System::TypeInfo::operator== метод. Определяет, равны ли текущий и указанный объекты TypeInfo в C++."
+description: "System::TypeInfo::operator== method. Определяет, равны ли текущий и указанный объекты TypeInfo в C++."
 type: docs
-weight: 4800
+weight: 5100
 url: /ru/cpp/system/typeinfo/operator==/
 ---
 ## TypeInfo::operator==(const TypeInfo\&) const method
@@ -23,11 +23,10 @@ bool System::TypeInfo::operator==(const TypeInfo &info) const
 
 ### ReturnValue
 
-Истина, если хэши объектов равны, иначе — ложь
+True, если хэши объектов равны, иначе — false
 
 ## См. также
 
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

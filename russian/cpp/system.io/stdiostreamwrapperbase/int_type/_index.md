@@ -1,5 +1,5 @@
 ---
-title: "System::IO::STDIOStreamWrapperBase::int_type typedef"
+title: "Типовое определение System::IO::STDIOStreamWrapperBase::int_type"
 linktitle: "int_type"
 second_title: "Aspose.Font для C++"
 description: "Как использовать typedef System::IO::STDIOStreamWrapperBase::int_type класса System::IO::STDIOStreamWrapperBase в C++."
@@ -13,7 +13,7 @@ url: /ru/cpp/system.io/stdiostreamwrapperbase/int_type/
 
 
 ```cpp
-using System::IO::STDIOStreamWrapperBase< T, typename >::int_type =  typename T::int_type
+using System::IO::STDIOStreamWrapperBase< T, typename >::int_type = typename T::int_type
 ```
 
 ## См. также

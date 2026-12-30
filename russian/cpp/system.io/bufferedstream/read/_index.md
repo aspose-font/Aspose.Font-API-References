@@ -2,7 +2,7 @@
 title: "System::IO::BufferedStream::Read метод"
 linktitle: "Read"
 second_title: "Aspose.Font для C++"
-description: "System::IO::BufferedStream::Read метод. Считывает указанное количество байтов из внутреннего потока и записывает их в указанный массив байтов в C++."
+description: "System::IO::BufferedStream::Read метод. Считывает указанное количество байтов из базового потока и записывает их в указанный массив байтов в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.io/bufferedstream/read/
@@ -19,7 +19,7 @@ virtual int32_t System::IO::BufferedStream::Read(const ArrayPtr<uint8_t> &buffer
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Массив байтов, в который записываются считанные байты |
+| буфер | const ArrayPtr\<uint8_t\>\& | Массив байтов, в который записываются считанные байты |
 | смещение | int32_t | Нулевая позиция в **buffer**, с которой начинать запись |
 | count | int32_t | Количество байтов для чтения |
 
@@ -45,7 +45,7 @@ virtual int32_t System::IO::BufferedStream::Read(const System::Details::ArrayVie
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const System::Details::ArrayView\<uint8_t\>\& | Массив байтов, в который записываются считанные байты |
+| буфер | const System::Details::ArrayView\<uint8_t\>\& | Массив байтов, в который записываются считанные байты |
 | смещение | int32_t | Нулевая позиция в **buffer**, с которой начинать запись |
 | count | int32_t | Количество байтов для чтения |
 

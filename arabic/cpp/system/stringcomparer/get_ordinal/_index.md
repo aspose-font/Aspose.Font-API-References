@@ -2,7 +2,7 @@
 title: "طريقة System::StringComparer::get_Ordinal"
 linktitle: "get_Ordinal"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::StringComparer::get_Ordinal. كائن مفرد لمقارن ترتيبي في C++."
+description: "طريقة System::StringComparer::get_Ordinal. كائن فريد لمقارن الترتيب في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system/stringcomparer/get_ordinal/
@@ -19,7 +19,7 @@ static StringComparerPtr System::StringComparer::get_Ordinal()
 
 ### ReturnValue
 
-مؤشر إلى مُقارن ترتيبي.
+مؤشر إلى مقارن الترتيب.
 
 ## انظر أيضًا
 

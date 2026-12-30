@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::ComponentModel::AsyncCompletedEventArgs::AsyncCompletedEventArgs"
+title: "System::ComponentModel::AsyncCompletedEventArgs::AsyncCompletedEventArgs constructor"
 linktitle: "AsyncCompletedEventArgs"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::ComponentModel::AsyncCompletedEventArgs::AsyncCompletedEventArgs. منشئ في C++."
+description: "System::ComponentModel::AsyncCompletedEventArgs::AsyncCompletedEventArgs constructor. مُنشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.componentmodel/asynccompletedeventargs/asynccompletedeventargs/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.componentmodel/asynccompletedeventargs/asynccompletedeventar
 ## AsyncCompletedEventArgs::AsyncCompletedEventArgs() constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::ComponentModel::AsyncCompletedEventArgs::AsyncCompletedEventArgs()
@@ -24,7 +24,7 @@ System::ComponentModel::AsyncCompletedEventArgs::AsyncCompletedEventArgs()
 ## AsyncCompletedEventArgs::AsyncCompletedEventArgs(const System::Exception\&, bool, const System::SharedPtr\<System::Object\>\&) constructor
 
 
-يُهيئ مثيلاً جديداً من الفئة [System.ComponentModel.AsyncCompletedEventArgs](../).
+يُنشئ مثيلاً جديداً من الفئة [System.ComponentModel.AsyncCompletedEventArgs](../).
 
 ```cpp
 System::ComponentModel::AsyncCompletedEventArgs::AsyncCompletedEventArgs(const System::Exception &error, bool canceled, const System::SharedPtr<System::Object> &userState)
@@ -34,8 +34,8 @@ System::ComponentModel::AsyncCompletedEventArgs::AsyncCompletedEventArgs(const S
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | خطأ | const System::Exception\& | أي خطأ حدث أثناء العملية غير المتزامنة. |
-| ملغاة | bool | قيمة تشير إلى ما إذا كانت العملية غير المتزامنة قد أُلغيت. |
-| userState | const System::SharedPtr\<System::Object\>\& | كائن الحالة الاختياري المقدم من المستخدم والذي يُمرّر إلى طريقة [System.ComponentModel.BackgroundWorker.RunWorkerAsync](../../backgroundworker/runworkerasync/)([System.Object](../../../system/object/)) |
+| ملغى | bool | قيمة تشير إلى ما إذا تم إلغاء العملية غير المتزامنة. |
+| userState | const System::SharedPtr\<System::Object\>\& | كائن الحالة الاختياري المزوّد من قبل المستخدم والذي يُمرَّر إلى طريقة [System.ComponentModel.BackgroundWorker.RunWorkerAsync](../../backgroundworker/runworkerasync/)([System.Object](../../../system/object/)). |
 
 ## انظر أيضًا
 

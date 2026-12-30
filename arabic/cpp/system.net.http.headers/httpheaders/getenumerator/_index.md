@@ -2,7 +2,7 @@
 title: "طريقة System::Net::Http::Headers::HttpHeaders::GetEnumerator"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::HttpHeaders::GetEnumerator. يحصل على المُعدِّد في C++."
+description: "طريقة System::Net::Http::Headers::HttpHeaders::GetEnumerator. يحصل على المُعدِّد في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.net.http.headers/httpheaders/getenumerator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httpheaders/getenumerator/
 ## HttpHeaders::GetEnumerator method
 
 
-يحصل على المُعدِّد.
+يحصل على المُعدِّد.
 
 ```cpp
 System::SharedPtr<Collections::Generic::IEnumerator<Collections::Generic::KeyValuePair<String, System::SharedPtr<Collections::Generic::IEnumerable<String>>>>> System::Net::Http::Headers::HttpHeaders::GetEnumerator() override
@@ -19,7 +19,7 @@ System::SharedPtr<Collections::Generic::IEnumerator<Collections::Generic::KeyVal
 
 ### ReturnValue
 
-مؤشر إلى كائن المُعدِّد الذي تم إنشاؤه حديثًا ويمكن استخدامه للتنقل عبر الكائن المتفاعل.
+مؤشر إلى كائن المُعدِّد الذي تم إنشاؤه حديثًا والذي يمكن استخدامه للتنقل عبر الكائن المتفاعل.
 
 ## انظر أيضًا
 

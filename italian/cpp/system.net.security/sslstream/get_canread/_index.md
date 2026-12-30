@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Security::SslStream::get_CanRead method"
+title: "System::Net::Security::SslStream::get_CanRead metodo"
 linktitle: "get_CanRead"
 second_title: "Aspose.Font per C++"
 description: "System::Net::Security::SslStream::get_CanRead metodo. Determina se il flusso è leggibile in C++."

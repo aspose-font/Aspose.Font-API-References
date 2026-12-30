@@ -2,7 +2,7 @@
 title: "Aspose::Font::Type1::Type1Font::get_Metrics Methode"
 linktitle: "get_Metrics"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Type1::Type1Font::get_Metrics Methode. Gibt Schriftmetriken in C++ zurück."
+description: "Aspose::Font::Type1::Type1Font::get_Metrics Methode. Ruft die Font-Metriken in C++ ab."
 type: docs
 weight: 1000
 url: /de/cpp/aspose.font.type1/type1font/get_metrics/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.type1/type1font/get_metrics/
 ## Type1Font::get_Metrics method
 
 
-Ruft die [Font](../../../aspose.font/font/) Metriken ab.
+Liest die [Font](../../../aspose.font/font/) Metriken.
 
 ```cpp
 System::SharedPtr<IFontMetrics> Aspose::Font::Type1::Type1Font::get_Metrics() override

@@ -1,8 +1,8 @@
 ---
-title: "Класс System::Drawing::Brushes"
+title: "System::Drawing::Brushes класс"
 linktitle: "Кисти"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Drawing::Brushes. Предоставляет набор заранее созданных объектов SolidBrush. Это статический тип без сервисов экземпляров. Вы никогда не должны создавать его экземпляры каким-либо способом в C++."
+description: "System::Drawing::Brushes класс. Предоставляет набор заранее созданных объектов SolidBrush. Это статический тип без сервисов экземпляров. Вы никогда не должны создавать его экземпляры каким-либо способом в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.drawing/brushes/
@@ -26,10 +26,10 @@ class Brushes
 | static [get_Aquamarine](./get_aquamarine/)() | Возвращает сплошной цвет заливки с шестнадцатеричным значением #FF7FFFD4. |
 | static [get_Azure](./get_azure/)() | Возвращает сплошной цвет заливки с шестнадцатеричным значением #FFF0FFFF. |
 | static [get_Beige](./get_beige/)() | Возвращает сплошной цвет заливки с шестнадцатеричным значением #FFF5F5DC. |
-| static [get_Bisque](./get_bisque/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFFE4C4. |
-| static [get_Black](./get_black/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF000000. |
-| static [get_BlanchedAlmond](./get_blanchedalmond/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFFEBCD. |
-| static [get_Blue](./get_blue/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF0000FF. |
+| static [get_Bisque](./get_bisque/)() | Возвращает сплошной цвет заливки с шестнадцатеричным значением #FFFFE4C4. |
+| static [get_Black](./get_black/)() | Возвращает сплошной цвет заливки с шестнадцатеричным значением #FF000000. |
+| static [get_BlanchedAlmond](./get_blanchedalmond/)() | Возвращает сплошной цвет заливки с шестнадцатеричным значением #FFFFEBCD. |
+| static [get_Blue](./get_blue/)() | Возвращает сплошной цвет заливки с шестнадцатеричным значением #FF0000FF. |
 | static [get_BlueViolet](./get_blueviolet/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF8A2BE2. |
 | static [get_Brown](./get_brown/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFA52A2A. |
 | static [get_BurlyWood](./get_burlywood/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFDEB887. |
@@ -77,32 +77,32 @@ class Brushes
 | static [get_HotPink](./get_hotpink/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFF69B4. |
 | static [get_IndianRed](./get_indianred/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFCD5C5C. |
 | static [get_Indigo](./get_indigo/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF4B0082. |
-| static [get_Ivory](./get_ivory/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFFFFFF0. |
-| static [get_Khaki](./get_khaki/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFF0E68C. |
-| static [get_Lavender](./get_lavender/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFE6E6FA. |
-| static [get_LavenderBlush](./get_lavenderblush/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFFFF0F5. |
-| static [get_LawnGreen](./get_lawngreen/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FF7CFC00. |
-| static [get_LemonChiffon](./get_lemonchiffon/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFFFFACD. |
-| static [get_LightBlue](./get_lightblue/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFADD8E6. |
-| static [get_LightCoral](./get_lightcoral/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFF08080. |
-| static [get_LightCyan](./get_lightcyan/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFE0FFFF. |
-| static [get_LightGoldenrodYellow](./get_lightgoldenrodyellow/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFFAFAD2. |
-| static [get_LightGray](./get_lightgray/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFD3D3D3. |
-| static [get_LightGreen](./get_lightgreen/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FF90EE90. |
-| static [get_LightPink](./get_lightpink/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFFFB6C1. |
-| static [get_LightSalmon](./get_lightsalmon/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFFFA07A. |
-| static [get_LightSeaGreen](./get_lightseagreen/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FF20B2AA. |
-| static [get_LightSkyBlue](./get_lightskyblue/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FF87CEFA. |
-| static [get_LightSlateGray](./get_lightslategray/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FF778899. |
-| static [get_LightSteelBlue](./get_lightsteelblue/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFB0C4DE. |
-| static [get_LightYellow](./get_lightyellow/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFFFFFE0. |
-| static [get_Lime](./get_lime/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FF00FF00. |
-| static [get_LimeGreen](./get_limegreen/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FF32CD32. |
-| static [get_Linen](./get_linen/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFFAF0E6. |
+| static [get_Ivory](./get_ivory/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFFFFF0. |
+| static [get_Khaki](./get_khaki/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFF0E68C. |
+| static [get_Lavender](./get_lavender/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFE6E6FA. |
+| static [get_LavenderBlush](./get_lavenderblush/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFFF0F5. |
+| static [get_LawnGreen](./get_lawngreen/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF7CFC00. |
+| static [get_LemonChiffon](./get_lemonchiffon/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFFFACD. |
+| static [get_LightBlue](./get_lightblue/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFADD8E6. |
+| static [get_LightCoral](./get_lightcoral/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFF08080. |
+| static [get_LightCyan](./get_lightcyan/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFE0FFFF. |
+| static [get_LightGoldenrodYellow](./get_lightgoldenrodyellow/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFAFAD2. |
+| static [get_LightGray](./get_lightgray/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFD3D3D3. |
+| static [get_LightGreen](./get_lightgreen/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF90EE90. |
+| static [get_LightPink](./get_lightpink/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFFB6C1. |
+| static [get_LightSalmon](./get_lightsalmon/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFFA07A. |
+| static [get_LightSeaGreen](./get_lightseagreen/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF20B2AA. |
+| static [get_LightSkyBlue](./get_lightskyblue/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF87CEFA. |
+| static [get_LightSlateGray](./get_lightslategray/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF778899. |
+| static [get_LightSteelBlue](./get_lightsteelblue/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFB0C4DE. |
+| static [get_LightYellow](./get_lightyellow/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFFFFE0. |
+| static [get_Lime](./get_lime/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF00FF00. |
+| static [get_LimeGreen](./get_limegreen/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF32CD32. |
+| static [get_Linen](./get_linen/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFAF0E6. |
 | static [get_Magenta](./get_magenta/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFF00FF. |
-| static [get_Maroon](./get_maroon/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FF800000. |
-| static [get_MediumAquamarine](./get_mediumaquamarine/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FF66CDAA. |
-| static [get_MediumBlue](./get_mediumblue/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FF0000CD. |
+| static [get_Maroon](./get_maroon/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF800000. |
+| static [get_MediumAquamarine](./get_mediumaquamarine/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF66CDAA. |
+| static [get_MediumBlue](./get_mediumblue/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF0000CD. |
 | static [get_MediumOrchid](./get_mediumorchid/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFBA55D3. |
 | static [get_MediumPurple](./get_mediumpurple/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF9370DB. |
 | static [get_MediumSeaGreen](./get_mediumseagreen/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF3CB371. |
@@ -153,14 +153,14 @@ class Brushes
 | static [get_Teal](./get_teal/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF008080. |
 | static [get_Thistle](./get_thistle/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFD8BFD8. |
 | static [get_Tomato](./get_tomato/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFF6347. |
-| static [get_Transparent](./get_transparent/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #00FFFFFF. |
-| static [get_Turquoise](./get_turquoise/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FF40E0D0. |
-| static [get_Violet](./get_violet/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFEE82EE. |
-| static [get_Wheat](./get_wheat/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFF5DEB3. |
-| static [get_White](./get_white/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFFFFFFF. |
-| static [get_WhiteSmoke](./get_whitesmoke/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFF5F5F5. |
-| static [get_Yellow](./get_yellow/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFFFFF00. |
-| static [get_YellowGreen](./get_yellowgreen/)() | Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FF9ACD32. |
+| static [get_Transparent](./get_transparent/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #00FFFFFF. |
+| static [get_Turquoise](./get_turquoise/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF40E0D0. |
+| static [get_Violet](./get_violet/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFEE82EE. |
+| static [get_Wheat](./get_wheat/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFF5DEB3. |
+| static [get_White](./get_white/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFFFFFF. |
+| static [get_WhiteSmoke](./get_whitesmoke/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFF5F5F5. |
+| static [get_Yellow](./get_yellow/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFFFF00. |
+| static [get_YellowGreen](./get_yellowgreen/)() | Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF9ACD32. |
 ## См. также
 
 * Namespace [System::Drawing](../)

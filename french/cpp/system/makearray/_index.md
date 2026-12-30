@@ -1,10 +1,10 @@
 ---
-title: "méthode System::MakeArray"
-linktitle: "CréerTableau"
+title: "Méthode System::MakeArray"
+linktitle: "MakeArray"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::MakeArray. Une fonction de fabrique qui construit un nouvel objet Array en transmettant les arguments spécifiés à son constructeur en C++."
 type: docs
-weight: 24100
+weight: 25900
 url: /fr/cpp/system/makearray/
 ---
 ## System::MakeArray(Args\&&...) method
@@ -23,7 +23,7 @@ template<class T,class...> ArrayPtr<T> System::MakeArray(Args &&... args)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| args | Args\&&... | Les arguments qui sont passés au constructeur de l'objet [Array](../array/) en cours de construction |
+| args | Args\&&... | Les arguments qui sont transmis au constructeur de l'objet [Array](../array/) en cours de construction |
 
 ### ReturnValue
 
@@ -47,12 +47,12 @@ template<class T,class Integral,class...> std::enable_if<std::is_integral<Integr
 | Paramètre | Description |
 | --- | --- |
 | T | Le type des éléments de l'objet [Array](../array/) que la fonction construit |
-| Entier | Type de la taille du tableau. |
+| Intégral | Type de la taille du tableau. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| taille | Entier | Taille du tableau en cours de création. |
-| args | Args\&&... | Les arguments qui sont passés au constructeur de l'objet [Array](../array/) en cours de construction |
+| size | Intégral | Taille du tableau en cours de création. |
+| args | Args\&&... | Les arguments qui sont transmis au constructeur de l'objet [Array](../array/) en cours de construction |
 
 ### ReturnValue
 

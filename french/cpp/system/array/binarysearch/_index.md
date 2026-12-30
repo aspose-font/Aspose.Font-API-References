@@ -1,10 +1,10 @@
 ---
-title: "System::Array::BinarySearch méthode"
+title: "Méthode System::Array::BinarySearch"
 linktitle: "BinarySearch"
 second_title: "Aspose.Font pour C++"
-description: "System::Array::BinarySearch méthode. Effectue une recherche binaire dans le tableau trié en C++."
+description: "Méthode System::Array::BinarySearch. Effectue une recherche binaire dans le tableau trié en C++."
 type: docs
-weight: 4600
+weight: 4800
 url: /fr/cpp/system/array/binarysearch/
 ---
 ## Array::BinarySearch(System::ArrayPtr\<T\>, const T\&) method
@@ -24,7 +24,7 @@ static int System::Array<T>::BinarySearch(System::ArrayPtr<T> arr, const T &item
 
 ### ReturnValue
 
-Indice de l'élément recherché s'il est trouvé, sinon un entier négatif qui est le complément à un de l'indice de l'élément suivant plus grand que l'élément recherché ou, s'il n'existe aucun élément plus grand, le complément à un du nombre d'éléments du tableau.
+[Index](../../index/) of the searched item if one is found, otherwise, a negative integer that is the bitwise complement of the index of the next item greater than searched item or, if there is no greater item, the bitwise complement of the number of elements in the array.
 
 ## Voir aussi
 

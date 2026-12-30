@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::LinkedList::Clear метод"
-linktitle: "Clear"
+linktitle: "Очистить"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Generic::LinkedList::Clear метод. Удаляет все элементы списка в C++."
 type: docs

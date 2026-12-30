@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::idx_get Methode"
+title: "System::Xml::XmlNode::idx_get-Methode"
 linktitle: "idx_get"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNode::idx_get Methode. Gibt das erste Kind-Element mit den angegebenen XmlNode::get_LocalName‑ und XmlNode::get_NamespaceURI‑Werten in C++ zurück."
+description: "System::Xml::XmlNode::idx_get-Methode. Gibt das erste Kind-Element mit den angegebenen XmlNode::get_LocalName- und XmlNode::get_NamespaceURI-Werten in C++ zurück."
 type: docs
 weight: 3000
 url: /de/cpp/system.xml/xmlnode/idx_get/
@@ -50,7 +50,7 @@ virtual SharedPtr<XmlElement> System::Xml::XmlNode::idx_get(String name)
 
 ### ReturnValue
 
-Das erste [XmlElement](../../xmlelement/) das dem angegebenen Namen entspricht. Es gibt **nullptr** zurück, wenn keine Übereinstimmung gefunden wird.
+Das erste [XmlElement](../../xmlelement/), das dem angegebenen Namen entspricht. Es gibt **nullptr** zurück, wenn keine Übereinstimmung gefunden wird.
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::UnmanagedMemoryStream::get_Length طريقة"
+title: "طريقة System::IO::UnmanagedMemoryStream::get_Length"
 linktitle: "get_Length"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::UnmanagedMemoryStream::get_Length طريقة. تُرجع طول التدفق بالبايتات في C++."
+description: "طريقة System::IO::UnmanagedMemoryStream::get_Length. تُرجع طول الدفق بالبايتات في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.io/unmanagedmemorystream/get_length/

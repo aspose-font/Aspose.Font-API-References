@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::TransferCodingHeaderValue::GetTransferCodingLength طريقة"
 linktitle: "GetTransferCodingLength"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::TransferCodingHeaderValue::GetTransferCodingLength طريقة. يحول سلسلة مُمرَّرة من الفهرس المحدد إلى نسخة من الفئة TransferCodingHeaderValue في C++."
+description: "System::Net::Http::Headers::TransferCodingHeaderValue::GetTransferCodingLength طريقة. يحول سلسلة مُمرَّرة من الفهرس المحدد إلى نسخة من فئة TransferCodingHeaderValue في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.net.http.headers/transfercodingheadervalue/gettransfercodinglength/
@@ -19,21 +19,20 @@ static int32_t System::Net::Http::Headers::TransferCodingHeaderValue::GetTransfe
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | String | سلسلة للتحليل. |
+| الإدخال | سلسلة | سلسلة للتحليل. |
 | startIndex | int32_t | موضع بدء للتحليل. |
-| parsedValue | const HeaderFunc\<System::SharedPtr\<TransferCodingHeaderValue\>\>\& | نسخة حيث سيتم تعيين كائن مُحلَّل. |
+| parsedValue | const HeaderFunc\<System::SharedPtr\<TransferCodingHeaderValue\>\>\& | نسخة حيث سيتم تعيين كائن تم تحليله. |
 | transferCodingCreator | System::SharedPtr\<TransferCodingHeaderValue\>\& | المندوب الذي يُستخدم لإنشاء نسخ من الفئة [TransferCodingHeaderValue](../). |
 
 ### ReturnValue
 
-يعيد طول الجزء الفرعي المُحلل، وإلا 0.
+يعيد طول الجزء الفرعي المُحلَّل، وإلا 0.
 
 ## انظر أيضًا
 
 * Class [String](../../../system/string/)
 * Typedef [HeaderFunc](../../headerfunc/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TransferCodingHeaderValue](../)
 * Class [TransferCodingHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

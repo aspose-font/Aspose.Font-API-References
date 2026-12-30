@@ -39,7 +39,7 @@ const set_t & System::Collections::Generic::BaseSet<T, SET_T>::data() const
 
 ### ReturnValue
 
-Konstante Referenz auf die zugrundeliegende Datenstruktur.
+Konstante Referenz auf die zugrunde liegende Datenstruktur.
 
 ## Siehe auch
 

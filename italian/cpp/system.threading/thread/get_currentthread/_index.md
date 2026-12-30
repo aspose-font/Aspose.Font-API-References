@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::Thread::get_CurrentThread"
+title: "System::Threading::Thread::get_CurrentThread metodo"
 linktitle: "get_CurrentThread"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::Thread::get_CurrentThread. Restituisce l'oggetto che descrive il thread corrente in C++."
+description: "System::Threading::Thread::get_CurrentThread metodo. Ottiene l'oggetto che descrive il thread corrente in C++."
 type: docs
 weight: 2100
 url: /it/cpp/system.threading/thread/get_currentthread/
@@ -24,7 +24,6 @@ static System::SharedPtr<Thread> System::Threading::Thread::get_CurrentThread()
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Thread](../)
 * Class [Thread](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

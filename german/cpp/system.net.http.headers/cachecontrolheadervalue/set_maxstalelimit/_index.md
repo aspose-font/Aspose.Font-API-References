@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::set_MaxStaleLimit Methode"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::set_MaxStaleLimit-Methode"
 linktitle: "set_MaxStaleLimit"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::set_MaxStaleLimit Methode. Legt den Wert in Sekunden fest, der die Zeit bestimmt, während der der Client abgelaufene Antworten akzeptiert, in C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::set_MaxStaleLimit-Methode. Legt den Wert in Sekunden fest, der die Zeit bestimmt, während der der Client abgelaufene Antworten akzeptiert, in C++."
 type: docs
 weight: 2200
 url: /de/cpp/system.net.http.headers/cachecontrolheadervalue/set_maxstalelimit/

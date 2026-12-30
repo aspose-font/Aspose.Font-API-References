@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::rbegin طريقة"
+title: "طريقة System::Collections::Generic::LinkedList::rbegin"
 linktitle: "rbegin"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::LinkedList::rbegin طريقة. يحصل على مكرر عكسي إلى العنصر الأخير من المجموعة المؤهلة كـ const (الأول في العكس) في C++."
+description: "طريقة System::Collections::Generic::LinkedList::rbegin. يحصل على مكرر عكسي إلى العنصر الأخير من المجموعة المؤهلة بالثابت (الأول في الاتجاه العكسي) في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system.collections.generic/linkedlist/rbegin/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/linkedlist/rbegin/
 ## LinkedList::rbegin() const method
 
 
-يحصل على مكرر عكسي للعنصر الأخير في المجموعة المؤهلة كـ const (الأول في الاتجاه العكسي).
+يحصل على مكرّر عكسي للعنصر الأخير في المجموعة المؤهلة كـ const (الأول في الاتجاه العكسي).
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::LinkedList<T>::rbegin() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Generic::LinkedList<T>::rbegin() con
 
 ### ReturnValue
 
-مكرر عكسي يشير إلى العنصر الأخير في القائمة المرتبطة المؤهلة كـ const (الأول في العكس).
+مكرر عكسي يشير إلى العنصر الأخير في القائمة المرتبطة المؤهلة بالثابت (الأول في الاتجاه العكسي).
 
 ## انظر أيضًا
 
@@ -30,7 +30,7 @@ const_reverse_iterator System::Collections::Generic::LinkedList<T>::rbegin() con
 ## LinkedList::rbegin() method
 
 
-يحصل على مكرر عكسي للعنصر الأخير في المجموعة (الأول في الاتجاه العكسي).
+يحصل على مكرّر عكسي للعنصر الأخير في المجموعة (الأول في الاتجاه العكسي).
 
 ```cpp
 reverse_iterator System::Collections::Generic::LinkedList<T>::rbegin() noexcept
@@ -39,7 +39,7 @@ reverse_iterator System::Collections::Generic::LinkedList<T>::rbegin() noexcept
 
 ### ReturnValue
 
-مؤشر عكسي يشير إلى العنصر الأخير في القائمة المرتبطة (الأول في الاتجاه العكسي).
+مكرر عكسي يشير إلى العنصر الأخير في القائمة المرتبطة (الأول في الاتجاه العكسي).
 
 ## انظر أيضًا
 

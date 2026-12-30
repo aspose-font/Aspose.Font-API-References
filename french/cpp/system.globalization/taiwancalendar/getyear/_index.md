@@ -23,7 +23,7 @@ int System::Globalization::TaiwanCalendar::GetYear(DateTime time) const override
 
 ### ReturnValue
 
-Année dans le point temporel fourni.
+Année dans le point temporel passé.
 
 ## Voir aussi
 

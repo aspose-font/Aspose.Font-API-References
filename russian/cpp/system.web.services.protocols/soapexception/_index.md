@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapException typedef"
 linktitle: "SoapException"
 second_title: "Aspose.Font для C++"
-description: "Как использовать System::Web::Services::Protocols::SoapException typedef в C++."
+description: "Как использовать typedef System::Web::Services::Protocols::SoapException в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.web.services.protocols/soapexception/
@@ -13,7 +13,7 @@ url: /ru/cpp/system.web.services.protocols/soapexception/
 
 
 ```cpp
-using System::Web::Services::Protocols::SoapException =  System::ExceptionWrapper<Details_SoapException>
+using System::Web::Services::Protocols::SoapException = System::ExceptionWrapper<Details_SoapException>
 ```
 
 ## См. также

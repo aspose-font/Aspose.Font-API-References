@@ -1,8 +1,8 @@
 ---
-title: "Metodo Aspose::Font::TransformationMatrix::get_TY"
+title: "Aspose::Font::TransformationMatrix::get_TY metodo"
 linktitle: "get_TY"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::TransformationMatrix::get_TY. Ottiene il valore TY della matrice di trasformazione in C++."
+description: "Aspose::Font::TransformationMatrix::get_TY metodo. Ottiene il valore della matrice di trasformazione TY in C++."
 type: docs
 weight: 700
 url: /it/cpp/aspose.font/transformationmatrix/get_ty/

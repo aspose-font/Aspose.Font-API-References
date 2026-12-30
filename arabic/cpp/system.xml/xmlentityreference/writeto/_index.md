@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlEntityReference::WriteTo"
+title: "System::Xml::XmlEntityReference::WriteTo طريقة"
 linktitle: "WriteTo"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlEntityReference::WriteTo. يحفظ العقدة إلى XmlWriter المحدد في C++."
+description: "System::Xml::XmlEntityReference::WriteTo طريقة. يحفظ العقدة إلى XmlWriter المحدد في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.xml/xmlentityreference/writeto/

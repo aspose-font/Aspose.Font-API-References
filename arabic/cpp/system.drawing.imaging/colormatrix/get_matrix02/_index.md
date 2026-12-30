@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Imaging::ColorMatrix::get_Matrix02"
+title: "System::Drawing::Imaging::ColorMatrix::get_Matrix02 طريقة"
 linktitle: "get_Matrix02"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Imaging::ColorMatrix::get_Matrix02. تُرجع قيمة في الصف صفر والعمود الثاني في C++."
+description: "System::Drawing::Imaging::ColorMatrix::get_Matrix02 طريقة. تُرجع قيمة في الصف صفر والعمود الثاني في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.drawing.imaging/colormatrix/get_matrix02/

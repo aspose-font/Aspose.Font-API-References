@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::GraphicsPath::AddString method"
 linktitle: "AddString"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::AddString method. يضيف سلسلة نصية إلى المسار الذي يمثله الكائن الحالي في C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::AddString method. يضيف سلسلة نصية إلى المسار الممثل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.drawing.drawing2d/graphicspath/addstring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/graphicspath/addstring/
 ## GraphicsPath::AddString(const String\&, const SharedPtr\<FontFamily\>\&, int, float, Point, const SharedPtr\<StringFormat\>\&) method
 
 
-يضيف سلسلة نصية إلى المسار الممثل بواسطة الكائن الحالي.
+يضيف سلسلة من النص إلى المسار الممثل بواسطة الكائن الحالي.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, const SharedPtr<FontFamily> &family, int style, float emSize, Point origin, const SharedPtr<StringFormat> &stringFormat)
@@ -21,7 +21,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, con
 | --- | --- | --- |
 | نص | const String\& | النص المراد إضافته |
 | العائلة | const SharedPtr\<FontFamily\>\& | عائلة الخط المستخدمة لرسم النص |
-| style | int | قيمة تعداد [FontStyle](../../../system.drawing/fontstyle/) التي تحدد نمط الخط للاستخدام |
+| style | int | قيمة تعداد [FontStyle](../../../system.drawing/fontstyle/) التي تحدد نمط الخط لاستخدامه |
 | emSize | float | ارتفاع صندوق المربع em الذي يحد كل حرف من السلسلة |
 | origin | Point | يحدد الموقع الذي يبدأ منه النص |
 | stringFormat | const SharedPtr\<StringFormat\>\& | تنسيق السلسلة |
@@ -39,7 +39,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, con
 ## GraphicsPath::AddString(const String\&, const SharedPtr\<FontFamily\>\&, int, float, PointF, const SharedPtr\<StringFormat\>\&) method
 
 
-يضيف سلسلة نصية إلى المسار الممثل بواسطة الكائن الحالي.
+يضيف سلسلة من النص إلى المسار الممثل بواسطة الكائن الحالي.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, const SharedPtr<FontFamily> &family, int style, float emSize, PointF origin, const SharedPtr<StringFormat> &stringFormat)
@@ -50,7 +50,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, con
 | --- | --- | --- |
 | نص | const String\& | النص المراد إضافته |
 | العائلة | const SharedPtr\<FontFamily\>\& | عائلة الخط المستخدمة لرسم النص |
-| style | int | قيمة تعداد [FontStyle](../../../system.drawing/fontstyle/) التي تحدد نمط الخط للاستخدام |
+| style | int | قيمة تعداد [FontStyle](../../../system.drawing/fontstyle/) التي تحدد نمط الخط لاستخدامه |
 | emSize | float | ارتفاع صندوق المربع em الذي يحد كل حرف من السلسلة |
 | origin | PointF | يحدد الموقع الذي يبدأ منه النص |
 | stringFormat | const SharedPtr\<StringFormat\>\& | تنسيق السلسلة |
@@ -68,7 +68,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, con
 ## GraphicsPath::AddString(const String\&, const SharedPtr\<FontFamily\>\&, int, float, Rectangle, const SharedPtr\<StringFormat\>\&) method
 
 
-يضيف سلسلة نصية إلى المسار الممثل بواسطة الكائن الحالي.
+يضيف سلسلة من النص إلى المسار الممثل بواسطة الكائن الحالي.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, const SharedPtr<FontFamily> &family, int style, float emSize, Rectangle layoutRect, const SharedPtr<StringFormat> &stringFormat)
@@ -79,7 +79,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, con
 | --- | --- | --- |
 | نص | const String\& | النص المراد إضافته |
 | العائلة | const SharedPtr\<FontFamily\>\& | عائلة الخط المستخدمة لرسم النص |
-| style | int | قيمة تعداد [FontStyle](../../../system.drawing/fontstyle/) التي تحدد نمط الخط للاستخدام |
+| style | int | قيمة تعداد [FontStyle](../../../system.drawing/fontstyle/) التي تحدد نمط الخط لاستخدامه |
 | emSize | float | ارتفاع صندوق المربع em الذي يحد كل حرف من السلسلة |
 | layoutRect | مستطيل | مستطيل يحد النص |
 | stringFormat | const SharedPtr\<StringFormat\>\& | تنسيق السلسلة |
@@ -97,7 +97,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, con
 ## GraphicsPath::AddString(const String\&, const SharedPtr\<FontFamily\>\&, int, float, RectangleF, const SharedPtr\<StringFormat\>\&) method
 
 
-يضيف سلسلة نصية إلى المسار الممثل بواسطة الكائن الحالي.
+يضيف سلسلة من النص إلى المسار الممثل بواسطة الكائن الحالي.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, const SharedPtr<FontFamily> &family, int style, float emSize, RectangleF layoutRect, const SharedPtr<StringFormat> &stringFormat)
@@ -108,7 +108,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, con
 | --- | --- | --- |
 | نص | const String\& | النص المراد إضافته |
 | العائلة | const SharedPtr\<FontFamily\>\& | عائلة الخط المستخدمة لرسم النص |
-| style | int | قيمة تعداد [FontStyle](../../../system.drawing/fontstyle/) التي تحدد نمط الخط للاستخدام |
+| style | int | قيمة تعداد [FontStyle](../../../system.drawing/fontstyle/) التي تحدد نمط الخط لاستخدامه |
 | emSize | float | ارتفاع صندوق المربع em الذي يحد كل حرف من السلسلة |
 | layoutRect | RectangleF | مستطيل يحد النص |
 | stringFormat | const SharedPtr\<StringFormat\>\& | تنسيق السلسلة |

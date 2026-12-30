@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services.protocols/soapdocumentserviceattribute/get_rout
 ## SoapDocumentServiceAttribute::get_RoutingStyle method
 
 
-يحصل على قيمة تُظهر كيفية توجيه رسائل SOAP إلى الخدمة.
+يحصل على قيمة توضح كيفية توجيه رسائل SOAP إلى الخدمة.
 
 ```cpp
 SoapServiceRoutingStyle System::Web::Services::Protocols::SoapDocumentServiceAttribute::get_RoutingStyle()

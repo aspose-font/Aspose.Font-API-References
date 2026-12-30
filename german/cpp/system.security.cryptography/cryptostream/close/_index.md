@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::CryptoStream::Close Methode"
+title: "System::Security::Cryptography::CryptoStream::Close-Methode"
 linktitle: "Close"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::CryptoStream::Close Methode. Schließt die Verbindung in C++."
+description: "System::Security::Cryptography::CryptoStream::Close-Methode. Schließt die Verbindung in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.security.cryptography/cryptostream/close/

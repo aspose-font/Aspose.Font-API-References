@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWriter::WriteRaw Methode"
+title: "System::Xml::XmlWriter::WriteRaw‑Methode"
 linktitle: "WriteRaw"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlWriter::WriteRaw Methode. Wenn in einer abgeleiteten Klasse überschrieben, schreibt es rohes Markup manuell aus einem Zeichenpuffer in C++."
+description: "System::Xml::XmlWriter::WriteRaw‑Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, schreibt sie rohes Markup manuell aus einem Zeichenpuffer in C++."
 type: docs
 weight: 2900
 url: /de/cpp/system.xml/xmlwriter/writeraw/
@@ -19,9 +19,9 @@ virtual void System::Xml::XmlWriter::WriteRaw(ArrayPtr<char16_t> buffer, int32_t
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | ArrayPtr\<char16_t\> | Zeichenarray, das den zu schreibenden Text enthält. |
+| Puffer | ArrayPtr\<char16_t\> | Zeichenarray, das den zu schreibenden Text enthält. |
 | Index | int32_t | Die Position im Puffer, die den Beginn des zu schreibenden Textes angibt. |
-| count | int32_t | Die Anzahl der zu schreibenden Zeichen. |
+| Anzahl | int32_t | Die Anzahl der zu schreibenden Zeichen. |
 
 ## Siehe auch
 
@@ -32,7 +32,7 @@ virtual void System::Xml::XmlWriter::WriteRaw(ArrayPtr<char16_t> buffer, int32_t
 ## XmlWriter::WriteRaw(const String\&) method
 
 
-Wenn in einer abgeleiteten Klasse überschrieben, schreibt rohes Markup manuell aus einem String.
+Wenn in einer abgeleiteten Klasse überschrieben, schreibt rohes Markup manuell aus einer Zeichenkette.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteRaw(const String &data)=0

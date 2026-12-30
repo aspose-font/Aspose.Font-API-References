@@ -1,16 +1,16 @@
 ---
-title: "System::Greater طريقة"
-linktitle: "أكبر من"
+title: "طريقة System::Greater"
+linktitle: "أكبر"
 second_title: "Aspose.Font لـ C++"
-description: "System::Greater طريقة. ينفذ ترجمة النمط النسبي ''>'' في C++."
+description: "طريقة System::Greater. تُنفّذ ترجمة النمط النسبي ''>'' في C++."
 type: docs
-weight: 21800
+weight: 23500
 url: /ar/cpp/system/greater/
 ---
 ## System::Greater method
 
 
-ينفذ ترجمة النمط النسبي '>'.
+تُنفّذ ترجمة النمط النسبي '>'.
 
 ```cpp
 template<class ExpressionT,class ConstantT> bool System::Greater(const ExpressionT &left, const ConstantT &constant)
@@ -24,8 +24,8 @@ template<class ExpressionT,class ConstantT> bool System::Greater(const Expressio
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| يسار | const ExpressionT\& | التعبير الذي سيتم فحصه. |
-| ثابت | const ConstantT\& | التعبير الذي سيتم مقارنته بالجانب الأيسر. |
+| اليسار | const ExpressionT\& | التعبير الذي سيتم فحصه. |
+| ثابت | const ConstantT\& | التعبير الذي سيتم مقارنته مع التعبير الأيسر. |
 
 ### ReturnValue
 

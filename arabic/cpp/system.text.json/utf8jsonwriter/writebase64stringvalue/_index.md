@@ -1,0 +1,24 @@
+---
+title: "طريقة System::Text::Json::Utf8JsonWriter::WriteBase64StringValue"
+linktitle: "WriteBase64StringValue"
+second_title: "Aspose.Font لـ C++"
+description: "كيفية استخدام طريقة WriteBase64StringValue في فئة System::Text::Json::Utf8JsonWriter في C++."
+type: docs
+weight: 1100
+url: /ar/cpp/system.text.json/utf8jsonwriter/writebase64stringvalue/
+---
+## Utf8JsonWriter::WriteBase64StringValue method
+
+
+
+
+```cpp
+void System::Text::Json::Utf8JsonWriter::WriteBase64StringValue(ReadOnlySpan<uint8_t> bytes)
+```
+
+## انظر أيضًا
+
+* Class [ReadOnlySpan](../../../system/readonlyspan/)
+* Class [Utf8JsonWriter](../)
+* Namespace [System::Text::Json](../../)
+* Library [Aspose.Font for C++](../../../)

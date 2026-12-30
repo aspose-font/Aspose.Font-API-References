@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::FindHeader method"
+title: "System::Web::Services::Protocols::SoapMessage::FindHeader metodo"
 linktitle: "FindHeader"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Protocols::SoapMessage::FindHeader method. Trova la mappatura dell'intestazione per il tipo di intestazione specificato in C++."
+description: "System::Web::Services::Protocols::SoapMessage::FindHeader metodo. Trova la mappatura dell'intestazione per il tipo di intestazione specificato in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.web.services.protocols/soapmessage/findheader/

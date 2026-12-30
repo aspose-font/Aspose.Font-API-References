@@ -29,7 +29,6 @@ Fragment HTML encodé.
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HttpUtility](../)
 * Namespace [System::Web](../../)
 * Library [Aspose.Font for C++](../../../)

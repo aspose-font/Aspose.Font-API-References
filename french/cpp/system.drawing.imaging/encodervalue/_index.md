@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::EncoderValue enum"
+title: "énumération System::Drawing::Imaging::EncoderValue"
 linktitle: "EncoderValue"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::EncoderValue enum. Spécifie la valeur du paramètre passée à un encodeur d'image JPEG ou TIFF en C++."
+description: "Énumération System::Drawing::Imaging::EncoderValue. Spécifie la valeur du paramètre transmise à un encodeur d'image JPEG ou TIFF en C++."
 type: docs
 weight: 2100
 url: /fr/cpp/system.drawing.imaging/encodervalue/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.imaging/encodervalue/
 ## EncoderValue enum
 
 
-Spécifie la valeur du paramètre passée à un encodeur d'image JPEG ou TIFF.
+Spécifie la valeur du paramètre transmise à un encodeur d'image JPEG ou TIFF.
 
 ```cpp
 enum class EncoderValue
@@ -35,7 +35,7 @@ enum class EncoderValue
 | RenderNonProgressive | 12 | Mode non progressif. |
 | TransformRotate90 | 13 | Spécifie une rotation sans perte de 90 degrés dans le sens horaire pour une image JPEG. |
 | TransformRotate180 | 14 | Spécifie une rotation sans perte de 180 degrés pour une image JPEG. |
-| TransformRotate270 | 15 | Spécifie une rotation sans perte de 270 degrés dans le sens des aiguilles d'une montre pour une image JPEG. |
+| TransformRotate270 | 15 | Spécifie une rotation sans perte de 270 degrés dans le sens horaire pour une image JPEG. |
 | TransformFlipHorizontal | 16 | Spécifie un retournement horizontal sans perte pour une image JPEG. |
 | TransformFlipVertical | 17 | Spécifie un retournement vertical sans perte pour une image JPEG. |
 | MultiFrame | 18 | Encodage multiframe. |

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlEntity::WriteContentTo طريقة"
 linktitle: "WriteContentTo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlEntity::WriteContentTo طريقة. يحفظ جميع أبناء العقدة إلى XmlWriter المحدد. بالنسبة لعقد XmlEntity، لا يكون لهذه الطريقة أي تأثير في C++."
+description: "System::Xml::XmlEntity::WriteContentTo طريقة. تحفظ جميع أبناء العقدة إلى XmlWriter المحدد. بالنسبة لعقد XmlEntity، لا يكون لهذه الطريقة أي تأثير في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.xml/xmlentity/writecontentto/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlentity/writecontentto/
 ## XmlEntity::WriteContentTo method
 
 
-يحفظ جميع أبناء العقدة إلى [XmlWriter](../../xmlwriter/) المحدد. بالنسبة لعقد [XmlEntity](../)، لا يكون لهذه الطريقة أي تأثير.
+تحفظ جميع أبناء العقدة إلى [XmlWriter](../../xmlwriter/) المحدد. بالنسبة لعقد [XmlEntity](../)، لا يكون لهذه الطريقة أي تأثير.
 
 ```cpp
 void System::Xml::XmlEntity::WriteContentTo(const SharedPtr<XmlWriter> &w) override

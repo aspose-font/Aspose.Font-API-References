@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlAttribute::ReplaceChild"
 linktitle: "ReplaceChild"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlAttribute::ReplaceChild. تستبدل العقدة الفرعية المحددة بالعقدة الفرعية الجديدة المحددة في C++."
+description: "طريقة System::Xml::XmlAttribute::ReplaceChild. يستبدل عقدة الطفل المحددة بعقدة الطفل الجديدة المحددة في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.xml/xmlattribute/replacechild/
@@ -19,12 +19,12 @@ SharedPtr<XmlNode> System::Xml::XmlAttribute::ReplaceChild(SharedPtr<XmlNode> ne
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| newChild | SharedPtr\<XmlNode\> | العقدة الفرعية الجديدة [XmlNode](../../xmlnode/). |
-| oldChild | SharedPtr\<XmlNode\> | العقدة [XmlNode](../../xmlnode/) المراد استبدالها. |
+| newChild | SharedPtr\<XmlNode\> | العنصر الفرعي الجديد [XmlNode](../../xmlnode/). |
+| oldChild | SharedPtr\<XmlNode\> | [XmlNode](../../xmlnode/) المراد استبداله. |
 
 ### ReturnValue
 
-العقدة [XmlNode](../../xmlnode/) المستبدلة.
+[XmlNode](../../xmlnode/) المستبدل.
 
 ## انظر أيضًا
 

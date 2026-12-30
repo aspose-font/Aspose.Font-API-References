@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::GregorianCalendar::GetMonthsInYear"
+title: "System::Globalization::GregorianCalendar::GetMonthsInYear طريقة"
 linktitle: "GetMonthsInYear"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::GregorianCalendar::GetMonthsInYear. معلومات RTTI في C++."
+description: "System::Globalization::GregorianCalendar::GetMonthsInYear طريقة. معلومات RTTI في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.globalization/gregoriancalendar/getmonthsinyear/
@@ -33,12 +33,12 @@ int System::Globalization::GregorianCalendar::GetMonthsInYear(int year, int era)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| السنة | int | السنة للحصول على عدد الأشهر فيها. |
+| السنة | int | السنة التي يتم الحصول على عدد الأشهر فيها. |
 | العصر | int | العصر. |
 
 ### ReturnValue
 
-عدد الأشهر في السنة المحددة للحقبة المحددة.
+عدد الأشهر في السنة المحددة من العصر المحدد.
 
 ## انظر أيضًا
 

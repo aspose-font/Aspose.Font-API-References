@@ -1,5 +1,5 @@
 ---
-title: "System::SmartPtr::cend méthode"
+title: "Méthode System::SmartPtr::cend"
 linktitle: "cend"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::SmartPtr::cend. Accesseur de la méthode cend() d'une collection sous-jacente. Ne compile que si SmartPtr_ est un type de spécialisation avec la méthode cend() en C++."
@@ -19,7 +19,7 @@ template<typename Q> decltype(std::declval<const Q>().cend()) System::SmartPtr<T
 
 ### ReturnValue
 
-itérateur vers la fin de la collection
+Itérateur vers la fin de la collection
 
 ## Voir aussi
 

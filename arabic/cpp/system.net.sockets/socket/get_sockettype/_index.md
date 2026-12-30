@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Sockets::Socket::get_SocketType"
+title: "System::Net::Sockets::Socket::get_SocketType طريقة"
 linktitle: "get_SocketType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Sockets::Socket::get_SocketType. تُرجع نوع المقبس في C++."
+description: "System::Net::Sockets::Socket::get_SocketType طريقة. تُرجِع نوع المقبس في C++."
 type: docs
 weight: 3600
 url: /ar/cpp/system.net.sockets/socket/get_sockettype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.sockets/socket/get_sockettype/
 ## Socket::get_SocketType method
 
 
-يرجع نوع socket.
+يعيد نوع المقبس.
 
 ```cpp
 System::Net::Sockets::SocketType System::Net::Sockets::Socket::get_SocketType()

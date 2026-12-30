@@ -1,8 +1,8 @@
 ---
-title: "Метод get_MaxSupportedDateTime класса System::Globalization::PersianCalendar"
+title: "System::Globalization::PersianCalendar::get_MaxSupportedDateTime метод"
 linktitle: "get_MaxSupportedDateTime"
 second_title: "Aspose.Font для C++"
-description: "Метод get_MaxSupportedDateTime класса System::Globalization::PersianCalendar. Максимальный момент времени, поддерживаемый календарём в C++."
+description: "System::Globalization::PersianCalendar::get_MaxSupportedDateTime метод. Максимальная точка во времени, поддерживаемая календарем, в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.globalization/persiancalendar/get_maxsupporteddatetime/

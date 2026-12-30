@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::StringWithQualityHeaderValue::TryParse method"
+title: "System::Net::Http::Headers::StringWithQualityHeaderValue::TryParse metodo"
 linktitle: "TryParse"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::StringWithQualityHeaderValue::TryParse method. Tenta di convertire una stringa fornita in un'istanza della classe StringWithQualityHeaderValue in C++."
+description: "System::Net::Http::Headers::StringWithQualityHeaderValue::TryParse metodo. Tenta di convertire una stringa fornita in un'istanza della classe StringWithQualityHeaderValue in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.net.http.headers/stringwithqualityheadervalue/tryparse/
@@ -30,7 +30,6 @@ Vero quando l'analisi è completata con successo, altrimenti falso.
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [StringWithQualityHeaderValue](../)
 * Class [StringWithQualityHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::TransferCodingHeaderValue::TryParse metodu"
+title: "System::Net::Http::Headers::TransferCodingHeaderValue::TryParse method"
 linktitle: "TryParse"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Http::Headers::TransferCodingHeaderValue::TryParse metodu. Verilen bir dizeyi C++'ta TransferCodingHeaderValue sınıfının bir örneğine dönüştürmeye çalışır."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Http::Headers::TransferCodingHeaderValue::TryParse yöntemi. Geçilen bir dizeyi C++'da TransferCodingHeaderValue sınıfının bir örneğine dönüştürmeye çalışır."
 type: docs
 weight: 900
 url: /tr/cpp/system.net.http.headers/transfercodingheadervalue/tryparse/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.net.http.headers/transfercodingheadervalue/tryparse/
 ## TransferCodingHeaderValue::TryParse method
 
 
-Verilen bir dizeyi [TransferCodingHeaderValue](../) sınıfının bir örneğine dönüştürmeye çalışır.
+Geçilen bir dizeyi [TransferCodingHeaderValue](../) sınıfının bir örneğine dönüştürür.
 
 ```cpp
 static bool System::Net::Http::Headers::TransferCodingHeaderValue::TryParse(String input, System::SharedPtr<TransferCodingHeaderValue> &parsedValue)
@@ -24,13 +24,12 @@ static bool System::Net::Http::Headers::TransferCodingHeaderValue::TryParse(Stri
 
 ### ReturnValue
 
-Ayrıştırma başarılı bir şekilde tamamlandığında doğru, aksi takdirde yanlış.
+Ayrıştırma başarıyla tamamlandığında doğru, aksi takdirde yanlış.
 
 ## Ayrıca Bakınız
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TransferCodingHeaderValue](../)
 * Class [TransferCodingHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

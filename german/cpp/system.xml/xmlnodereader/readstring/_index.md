@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNodeReader::ReadString-Methode"
+title: "System::Xml::XmlNodeReader::ReadString Methode"
 linktitle: "ReadString"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNodeReader::ReadString-Methode. Liest den Inhalt eines Elements oder Textknotens als Zeichenkette in C++."
+description: "System::Xml::XmlNodeReader::ReadString Methode. Liest den Inhalt eines Elements oder Textknotens als Zeichenkette in C++."
 type: docs
 weight: 3600
 url: /de/cpp/system.xml/xmlnodereader/readstring/
@@ -19,7 +19,7 @@ String System::Xml::XmlNodeReader::ReadString() override
 
 ### ReturnValue
 
-Der Inhalt des Elements oder eines textähnlichen Knotens (dies kann CDATA, [Text](../../../system.text/)-Knoten und Ähnliches umfassen). Dies kann eine leere Zeichenkette sein, wenn der Reader auf etwas anderes als ein Element oder Textknoten positioniert ist oder wenn kein weiterer Textinhalt im aktuellen Kontext zurückzugeben ist. Hinweis: Der Textknoten kann entweder ein Element- oder ein Attribut-Textknoten sein.
+Der Inhalt des Elements oder eines textähnlichen Knotens (dies kann CDATA, [Text](../../../system.text/) Knoten und dergleichen umfassen). Dies kann eine leere Zeichenkette sein, wenn der Reader auf etwas anderes als ein Element oder Textknoten positioniert ist oder wenn im aktuellen Kontext kein weiterer Textinhalt mehr zurückzugeben ist. Hinweis: Der Textknoten kann entweder ein Element- oder ein Attribut-Textknoten sein.
 
 ## Siehe auch
 

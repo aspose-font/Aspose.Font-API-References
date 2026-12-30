@@ -1,10 +1,10 @@
 ---
-title: "classe System::Threading::EventWaitHandle"
+title: "System::Threading::EventWaitHandle classe"
 linktitle: "EventWaitHandle"
 second_title: "Aspose.Font per C++"
-description: "classe System::Threading::EventWaitHandle. Evento che può essere inviato a un thread in attesa. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Threading::EventWaitHandle classe. Evento che può essere inviato a un thread in attesa. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
-weight: 500
+weight: 700
 url: /it/cpp/system.threading/eventwaithandle/
 ---
 ## EventWaitHandle class
@@ -21,8 +21,8 @@ class EventWaitHandle : public System::Threading::WaitHandle
 | Metodo | Descrizione |
 | --- | --- |
 | [EventWaitHandle](./eventwaithandle/)(bool, EventResetMode) | Informazioni RTTI. |
-| virtual [Reset](./reset/)() | Imposta l'evento nello stato non segnalante. |
-| virtual [Set](./set/)() | Imposta l'evento nello stato segnalante. |
+| virtual [Reset](./reset/)() | Imposta l'evento in stato non segnalante. |
+| virtual [Set](./set/)() | Imposta l'evento nello stato di segnalazione. |
 | [~EventWaitHandle](./~eventwaithandle/)() | Distruttore. |
 ## Campi
 

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::StringHashCompiletime::Hash"
+title: "System::StringHashCompiletime::Hash metodo"
 linktitle: "Hash"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::StringHashCompiletime::Hash. Genera un valore hash dalla c-string specificata della lunghezza specificata in C++."
+description: "System::StringHashCompiletime::Hash metodo. Genera un valore hash dalla c-string specificata della lunghezza specificata in C++."
 type: docs
 weight: 100
 url: /it/cpp/system/stringhashcompiletime/hash/

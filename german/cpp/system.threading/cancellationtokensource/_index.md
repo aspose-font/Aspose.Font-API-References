@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::CancellationTokenSource-Klasse"
+title: "System::Threading::CancellationTokenSource Klasse"
 linktitle: "CancellationTokenSource"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::CancellationTokenSource-Klasse. Eine Cancellation‑Token‑Quelle, die verwendet werden kann, um Abbruch‑Benachrichtigungen in C++ auszulösen."
+description: "System::Threading::CancellationTokenSource Klasse. Eine Abbruch-Token-Quelle, die verwendet werden kann, um Abbruchbenachrichtigungen in C++ auszulösen."
 type: docs
-weight: 400
+weight: 500
 url: /de/cpp/system.threading/cancellationtokensource/
 ---
 ## CancellationTokenSource class
@@ -20,16 +20,16 @@ class CancellationTokenSource : public System::IDisposable
 
 | Methode | Beschreibung |
 | --- | --- |
-| [Cancel](./cancel/)() | Übermittelt eine Abbruchanforderung. |
+| [Cancel](./cancel/)() | Kommuniziert eine Anforderung zum Abbruch. |
 | [CancellationTokenSource](./cancellationtokensource/)() | Konstruiert eine neue [CancellationTokenSource](./). |
 | static [CreateLinkedTokenSource](./createlinkedtokensource/)(const CancellationToken\&, const CancellationToken\&) | Erstellt eine verknüpfte Token-Quelle, die abbricht, wenn einer der bereitgestellten Tokens abbricht. |
-| [Dispose](./dispose/)() override | Gibt alle von der [CancellationTokenSource](./) verwendeten Ressourcen frei. |
-| [get_IsCancellationRequested](./get_iscancellationrequested/)() const | Ermittelt, ob eine Abbruchanforderung gestellt wurde. |
-| [get_Token](./get_token/)() const | Ermittelt das mit dieser Quelle verknüpfte Abbruch-Token. |
+| [Dispose](./dispose/)() override | Gibt alle von der [CancellationTokenSource](./) genutzten Ressourcen frei. |
+| [get_IsCancellationRequested](./get_iscancellationrequested/)() const | Ermittelt, ob ein Abbruch angefordert wurde. |
+| [get_Token](./get_token/)() const | Ermittelt das mit dieser Quelle verbundene Abbruch-Token. |
 ## Hinweise
 
 
-Stellt Mechanismen zum Erstellen und Steuern von Abbruch‑Tokens für die kooperative Abbruch von Vorgängen bereit.
+Stellt Mechanismen zum Erzeugen und Steuern von Abbruch-Token für kooperative Abbrüche von Vorgängen bereit.
 ## Siehe auch
 
 * Class [IDisposable](../../system/idisposable/)

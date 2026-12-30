@@ -2,7 +2,7 @@
 title: "System::Net::ServicePoint::get_ReceiveBufferSize метод"
 linktitle: "get_ReceiveBufferSize"
 second_title: "Aspose.Font для C++"
-description: "System::Net::ServicePoint::get_ReceiveBufferSize метод. Получает размер буфера приёма в C++."
+description: "System::Net::ServicePoint::get_ReceiveBufferSize метод. Получает размер буфера получения в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.net/servicepoint/get_receivebuffersize/
@@ -19,7 +19,7 @@ int32_t System::Net::ServicePoint::get_ReceiveBufferSize()
 
 ### ReturnValue
 
-Размер буфера приёма.
+Размер буфера получения.
 
 ## См. также
 

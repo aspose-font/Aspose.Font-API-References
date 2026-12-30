@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_LightSalmon méthode"
-linktitle: "obtenir_SaumonClair"
+linktitle: "get_LightSalmon"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_LightSalmon méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFA07A en C++."
 type: docs

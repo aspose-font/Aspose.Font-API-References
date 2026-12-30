@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPAddress::get_ScopeId طريقة"
+title: "طريقة System::Net::IPAddress::get_ScopeId"
 linktitle: "get_ScopeId"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::IPAddress::get_ScopeId طريقة. يحصل على معرف النطاق لعنوان IPv6 في C++."
+description: "طريقة System::Net::IPAddress::get_ScopeId. تحصل على معرف النطاق لعنوان IPv6 في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.net/ipaddress/get_scopeid/

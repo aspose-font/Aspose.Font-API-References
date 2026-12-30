@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::Add метод"
-linktitle: "Add"
+title: "Метод System::DateTimeOffset::Add"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
-description: "System::DateTimeOffset::Add метод. Добавляет указанный интервал времени к объекту DateTimeOffset в C++."
+description: "Метод System::DateTimeOffset::Add. Добавляет указанный интервал времени к объекту DateTimeOffset в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system/datetimeoffset/add/
@@ -19,7 +19,7 @@ DateTimeOffset System::DateTimeOffset::Add(TimeSpan value) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | TimeSpan | Положительный или отрицательный временной интервал. |
+| value | TimeSpan | Положительный или отрицательный интервал времени. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ DateTimeOffset System::DateTimeOffset::Add(TimeSpan value) const
 
 ## См. также
 
-* Class [DateTimeOffset](../)
 * Class [TimeSpan](../../timespan/)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

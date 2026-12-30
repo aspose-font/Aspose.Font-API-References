@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Dictionary::KeyCollection typedef"
+title: "System::Collections::Generic::Dictionary::KeyCollection Typedef"
 linktitle: "KeyCollection"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::Dictionary::KeyCollection typedef. RTTI‑Informationen in C++."
+description: "System::Collections::Generic::Dictionary::KeyCollection Typedef. RTTI-Informationen in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.collections.generic/dictionary/keycollection/

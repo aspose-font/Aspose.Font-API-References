@@ -2,42 +2,15 @@
 title: "System::SmartPtr::SmartPtr Konstruktor"
 linktitle: "SmartPtr"
 second_title: "Aspose.Font für C++"
-description: "System::SmartPtr::SmartPtr Konstruktor. Konvertiert den Typ des referenzierten Arrays, indem ein neues Array eines anderen Typs erstellt wird. Nützlich, wenn es in C# einen Array-Typumwandlung gibt, die in C++ nicht unterstützt wird."
+description: "System::SmartPtr::SmartPtr Konstruktor. Erstellt ein SmartPtr, das Besitzinformationen mit dem Anfangswert von ptr teilt, aber in C++ einen nicht verwandten und nicht verwalteten Zeiger p hält."
 type: docs
 weight: 100
 url: /de/cpp/system/smartptr/smartptr/
 ---
-## SmartPtr::SmartPtr(const SmartPtr\<Array\<Y\>\>\&, SmartPtrMode) constructor
-
-
-Konvertiert den Typ des referenzierten Arrays, indem ein neues Array eines anderen Typs erstellt wird. Nützlich, wenn es in C# einen Array‑Typumwandlungsoperator gibt, der in C++ nicht unterstützt wird.
-
-```cpp
-template<typename Y> System::SmartPtr<T>::SmartPtr(const SmartPtr<Array<Y>> &src, SmartPtrMode mode=SmartPtrMode::Shared)
-```
-
-
-| Parameter | Beschreibung |
-| --- | --- |
-| Y | Typ des Quellarrays. |
-
-| Parameter | Typ | Beschreibung |
-| --- | --- | --- |
-| src | const SmartPtr\<Array\<Y\>\>\& | Zeiger auf das Array, von dem eine Kopie erstellt werden soll, jedoch mit einem anderen Elementtyp. |
-| mode | SmartPtrMode | Zeigermodus. |
-
-## Siehe auch
-
-* Class [SmartPtr](../)
-* Class [Array](../../array/)
-* Enum [SmartPtrMode](../../smartptrmode/)
-* Class [SmartPtr](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
 ## SmartPtr::SmartPtr(const SmartPtr\<P\>\&, Pointee_ *, SmartPtrMode) constructor
 
 
-Konstruiert ein [SmartPtr](../), das die Besitzinformationen des ursprünglichen Werts von ptr teilt, aber einen nicht verwandten und nicht verwalteten Zeiger p hält.
+Erstellt ein [SmartPtr](../), das Besitzinformationen mit dem Anfangswert von ptr teilt, aber einen nicht verwandten und nicht verwalteten Zeiger p hält.
 
 ```cpp
 template<typename P> System::SmartPtr<T>::SmartPtr(const SmartPtr<P> &ptr, Pointee_ *p, SmartPtrMode mode=SmartPtrMode::Shared)
@@ -46,13 +19,12 @@ template<typename P> System::SmartPtr<T>::SmartPtr(const SmartPtr<P> &ptr, Point
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| ptr | const SmartPtr\<P\>\& | Ein weiterer Smart Pointer, um das Eigentum vom Eigentümer zu teilen. |
+| ptr | const SmartPtr\<P\>\& | Ein weiterer Smart Pointer, um das Eigentum mit dem Eigentum von zu teilen. |
 | p | Pointee_ * | Zeiger auf ein zu verwaltendes Objekt. |
-| mode | SmartPtrMode | Zeigermodus. |
+| Modus | SmartPtrMode | Zeigermodus. |
 
 ## Siehe auch
 
-* Class [SmartPtr](../)
 * Typedef [Pointee_](../pointee_/)
 * Enum [SmartPtrMode](../../smartptrmode/)
 * Class [SmartPtr](../)
@@ -61,7 +33,7 @@ template<typename P> System::SmartPtr<T>::SmartPtr(const SmartPtr<P> &ptr, Point
 ## SmartPtr::SmartPtr(const SmartPtr\<Q\>\&, SmartPtrMode) constructor
 
 
-Kopiert ein [SmartPtr](../)-Objekt. Beide Zeiger zeigen danach auf dasselbe Objekt. Führt eine Typkonvertierung durch, falls erlaubt.
+Kopiert ein [SmartPtr](../)-Objekt. Beide Zeiger zeigen danach auf dasselbe Objekt. Führt, falls erlaubt, eine Typumwandlung durch.
 
 ```cpp
 template<class Q,typename> System::SmartPtr<T>::SmartPtr(const SmartPtr<Q> &x, SmartPtrMode mode=SmartPtrMode::Shared)
@@ -74,12 +46,11 @@ template<class Q,typename> System::SmartPtr<T>::SmartPtr(const SmartPtr<Q> &x, S
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x | const SmartPtr\\<Q\\>\\& | Zeiger zum Kopieren. |
-| mode | SmartPtrMode | Zeigermodus. |
+| x | const SmartPtr\<Q\>\& | Zeiger zum Kopieren. |
+| Modus | SmartPtrMode | Zeigermodus. |
 
 ## Siehe auch
 
-* Class [SmartPtr](../)
 * Enum [SmartPtrMode](../../smartptrmode/)
 * Class [SmartPtr](../)
 * Namespace [System](../../)
@@ -96,8 +67,8 @@ System::SmartPtr<T>::SmartPtr(const SmartPtr_ &ptr, SmartPtrMode mode=SmartPtrMo
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| ptr | const SmartPtr_\\& | Zeiger zum Kopieren. |
-| mode | SmartPtrMode | Zeigermodus. |
+| ptr | const SmartPtr_\& | Zeiger zum Kopieren. |
+| Modus | SmartPtrMode | Zeigermodus. |
 
 ## Siehe auch
 
@@ -138,7 +109,7 @@ System::SmartPtr<T>::SmartPtr(Pointee_ *object, SmartPtrMode mode=SmartPtrMode::
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Objekt | Pointee_ * | Pointee. |
-| mode | SmartPtrMode | Zeigermodus. |
+| Modus | SmartPtrMode | Zeigermodus. |
 
 ## Siehe auch
 
@@ -160,7 +131,7 @@ System::SmartPtr<T>::SmartPtr(SmartPtr_ &&x, SmartPtrMode mode=SmartPtrMode::Sha
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | x | SmartPtr_\&& | Zeiger zum Verschieben. |
-| mode | SmartPtrMode | Zeigermodus. |
+| Modus | SmartPtrMode | Zeigermodus. |
 
 ## Siehe auch
 
@@ -172,7 +143,7 @@ System::SmartPtr<T>::SmartPtr(SmartPtr_ &&x, SmartPtrMode mode=SmartPtrMode::Sha
 ## SmartPtr::SmartPtr(SmartPtrMode) constructor
 
 
-Erstellt ein [SmartPtr](../)-Objekt im erforderlichen Modus.
+Erstellt ein [SmartPtr](../)-Objekt des erforderlichen Modus.
 
 ```cpp
 System::SmartPtr<T>::SmartPtr(SmartPtrMode mode)
@@ -181,7 +152,7 @@ System::SmartPtr<T>::SmartPtr(SmartPtrMode mode)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| mode | SmartPtrMode | Zeigermodus. |
+| Modus | SmartPtrMode | Zeigermodus. |
 
 ## Siehe auch
 
@@ -192,7 +163,7 @@ System::SmartPtr<T>::SmartPtr(SmartPtrMode mode)
 ## SmartPtr::SmartPtr(std::nullptr_t, SmartPtrMode) constructor
 
 
-Erstellt ein Nullzeiger-[SmartPtr](../)-Objekt im erforderlichen Modus.
+Erstellt ein Nullzeiger-[SmartPtr](../)-Objekt des erforderlichen Modus.
 
 ```cpp
 System::SmartPtr<T>::SmartPtr(std::nullptr_t=nullptr, SmartPtrMode mode=SmartPtrMode::Shared)
@@ -201,7 +172,7 @@ System::SmartPtr<T>::SmartPtr(std::nullptr_t=nullptr, SmartPtrMode mode=SmartPtr
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| mode | std::nullptr_t | Zeigermodus. |
+| Modus | std::nullptr_t | Zeigermodus. |
 
 ## Siehe auch
 

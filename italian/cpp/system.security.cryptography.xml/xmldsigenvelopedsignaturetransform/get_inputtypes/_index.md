@@ -1,5 +1,5 @@
 ---
-title: "Metodo get_InputTypes di System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform."
+title: "Metodo System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform::get_InputTypes"
 linktitle: "get_InputTypes"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo get_InputTypes della classe System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform in C++."

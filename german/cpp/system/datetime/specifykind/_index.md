@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::SpecifyKind Methode"
+title: "System::DateTime::SpecifyKind-Methode"
 linktitle: "SpecifyKind"
 second_title: "Aspose.Font für C++"
-description: "System::DateTime::SpecifyKind Methode. Erstellt ein neues DateTime-Objekt, das die gleiche Anzahl von Ticks wie das angegebene DateTime-Objekt darstellt und lokale Zeit, UTC-Zeit oder weder noch repräsentiert, wie durch das Argument **kind** in C++ angegeben."
+description: "System::DateTime::SpecifyKind-Methode. Erstellt ein neues DateTime-Objekt, das die gleiche Anzahl von Ticks wie das angegebene DateTime-Objekt enthält und lokale Zeit, UTC-Zeit oder weder noch darstellt, wie durch das Argument kind in C++ angegeben."
 type: docs
 weight: 6800
 url: /de/cpp/system/datetime/specifykind/
@@ -10,7 +10,7 @@ url: /de/cpp/system/datetime/specifykind/
 ## DateTime::SpecifyKind method
 
 
-Erstellt ein neues [DateTime](../)-Objekt, das die gleiche Anzahl von Ticks wie das angegebene [DateTime](../)-Objekt darstellt und lokale Zeit, UTC-Zeit oder weder noch repräsentiert, wie durch das Argument **kind** angegeben.
+Erstellt ein neues [DateTime](../)-Objekt, das die gleiche Anzahl von Ticks wie das angegebene [DateTime](../)-Objekt enthält und lokale Zeit, UTC-Zeit oder weder noch darstellt, wie durch das Argument **kind** angegeben.
 
 ```cpp
 static DateTime System::DateTime::SpecifyKind(DateTime value, DateTimeKind kind)
@@ -24,11 +24,10 @@ static DateTime System::DateTime::SpecifyKind(DateTime value, DateTimeKind kind)
 
 ### ReturnValue
 
-Ein neues [DateTime](../)-Objekt, das die gleiche Anzahl von Ticks wie **value** darstellt und den durch **kind** angegebenen [DateTimeKind](../../datetimekind/)-Wert.
+Ein neues [DateTime](../)-Objekt, das die gleiche Anzahl von Ticks wie **value** und den [DateTimeKind](../../datetimekind/)-Wert, der durch **kind** angegeben ist, darstellt.
 
 ## Siehe auch
 
-* Class [DateTime](../)
 * Enum [DateTimeKind](../../datetimekind/)
 * Class [DateTime](../)
 * Namespace [System](../../)

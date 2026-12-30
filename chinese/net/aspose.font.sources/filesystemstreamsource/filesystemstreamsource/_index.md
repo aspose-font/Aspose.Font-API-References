@@ -18,7 +18,7 @@ public FileSystemStreamSource(string fileName)
 | --- | --- | --- |
 | fileName | String | 文件名。 |
 
-### 另见
+### 另请参阅
 
 * class [FileSystemStreamSource](../)
 * namespace [Aspose.Font.Sources](../../../aspose.font.sources/)

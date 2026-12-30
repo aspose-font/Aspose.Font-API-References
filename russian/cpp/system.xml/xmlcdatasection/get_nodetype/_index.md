@@ -2,7 +2,7 @@
 title: "System::Xml::XmlCDataSection::get_NodeType метод"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlCDataSection::get_NodeType метод. Возвращает тип текущего узла на C++."
+description: "System::Xml::XmlCDataSection::get_NodeType метод. Возвращает тип текущего узла в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.xml/xmlcdatasection/get_nodetype/
@@ -19,7 +19,7 @@ XmlNodeType System::Xml::XmlCDataSection::get_NodeType() override
 
 ### ReturnValue
 
-Тип узла. Для CDATA‑узлов значение — [XmlNodeType::CDATA](../../xmlnodetype/).
+Тип узла. Для CDATA‑узлов значение равно [XmlNodeType::CDATA](../../xmlnodetype/).
 
 ## См. также
 

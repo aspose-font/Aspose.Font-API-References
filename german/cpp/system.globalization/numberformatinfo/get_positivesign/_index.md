@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::get_PositiveSign Methode"
+title: "System::Globalization::NumberFormatInfo::get_PositiveSign-Methode"
 linktitle: "get_PositiveSign"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::NumberFormatInfo::get_PositiveSign Methode. Ermittelt das positive Vorzeichen in C++."
+description: "System::Globalization::NumberFormatInfo::get_PositiveSign-Methode. Gibt das positive Vorzeichen in C++ zurück."
 type: docs
 weight: 3000
 url: /de/cpp/system.globalization/numberformatinfo/get_positivesign/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/get_positivesign/
 ## NumberFormatInfo::get_PositiveSign method
 
 
-Gibt das positive Vorzeichen zurück.
+Ermittelt das positive Vorzeichen.
 
 ```cpp
 String System::Globalization::NumberFormatInfo::get_PositiveSign() const

@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Security::SslStream::Write method"
-linktitle: "Write"
+linktitle: "Scrivi"
 second_title: "Aspose.Font per C++"
 description: "System::Net::Security::SslStream::Write method. Scrive l'array di byte specificato nello stream in C++."
 type: docs
@@ -30,7 +30,7 @@ void System::Net::Security::SslStream::Write(const ArrayPtr<uint8_t> &buffer)
 ## SslStream::Write(const ArrayPtr\<uint8_t\>\&, int32_t, int32_t) method
 
 
-Scrive l'intervallo specificato di byte dall'array di byte specificato nel flusso.
+Scrive l'intervallo specificato di byte dall'array di byte specificato nello stream.
 
 ```cpp
 void System::Net::Security::SslStream::Write(const ArrayPtr<uint8_t> &buffer, int32_t offset, int32_t count) override
@@ -40,7 +40,7 @@ void System::Net::Security::SslStream::Write(const ArrayPtr<uint8_t> &buffer, in
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | buffer | const ArrayPtr\<uint8_t\>\& | L'array contenente i byte da scrivere |
-| offset | int32_t | Un indice a base zero dell'elemento in **buffer** al quale inizia il sottointervallo da scrivere |
+| offset | int32_t | Un indice basato su 0 dell'elemento in **buffer** al quale inizia il sottointervallo da scrivere |
 | count | int32_t | Il numero di elementi nel sottointervallo da scrivere |
 
 ## Vedi anche
@@ -71,7 +71,7 @@ void System::Net::Security::SslStream::Write(const System::Details::ArrayView<ui
 ## SslStream::Write(const System::Details::ArrayView\<uint8_t\>\&, int32_t, int32_t) method
 
 
-Scrive l'intervallo specificato di byte dall'array di byte specificato nel flusso.
+Scrive l'intervallo specificato di byte dall'array di byte specificato nello stream.
 
 ```cpp
 void System::Net::Security::SslStream::Write(const System::Details::ArrayView<uint8_t> &buffer, int32_t offset, int32_t count) override
@@ -81,7 +81,7 @@ void System::Net::Security::SslStream::Write(const System::Details::ArrayView<ui
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | buffer | const System::Details::ArrayView\<uint8_t\>\& | L'array contenente i byte da scrivere |
-| offset | int32_t | Un indice a base zero dell'elemento in **buffer** al quale inizia il sottointervallo da scrivere |
+| offset | int32_t | Un indice basato su 0 dell'elemento in **buffer** al quale inizia il sottointervallo da scrivere |
 | count | int32_t | Il numero di elementi nel sottointervallo da scrivere |
 
 ## Vedi anche

@@ -10,7 +10,7 @@ url: /it/cpp/system.net.cache/httprequestcachepolicy/get_internalcachesyncdateut
 ## HttpRequestCachePolicy::get_InternalCacheSyncDateUtc method
 
 
-Ottiene l'ora in formato UTC in cui le risorse memorizzate nella cache devono essere rivalutate. Solo per uso interno.
+Restituisce l'ora in formato UTC in cui le risorse memorizzate nella cache devono essere rivalutate. Solo per uso interno.
 
 ```cpp
 DateTime System::Net::Cache::HttpRequestCachePolicy::get_InternalCacheSyncDateUtc() const

@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Drawing2D::HatchBrush::get_ForegroundColor méthode"
-linktitle: "obtenir_CouleurPremierPlan"
+linktitle: "get_ForegroundColor"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Drawing2D::HatchBrush::get_ForegroundColor méthode. Retourne une valeur qui indique la couleur de premier plan de ce pinceau en C++."
 type: docs

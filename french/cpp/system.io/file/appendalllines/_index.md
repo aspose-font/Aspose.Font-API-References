@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::IO::File::AppendAllLines"
+title: "System::IO::File::AppendAllLines méthode"
 linktitle: "AppendAllLines"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::File::AppendAllLines. Ajoute des chaînes de la collection de chaînes spécifiée au fichier indiqué en utilisant l'encodage spécifié, en écrivant chaque chaîne sur une nouvelle ligne. Si le fichier spécifié n'existe pas, il est créé. Le fichier est fermé après l'écriture de toutes les chaînes en C++."
+description: "System::IO::File::AppendAllLines méthode. Ajoute des chaînes de la collection de chaînes spécifiée au fichier indiqué en utilisant l'encodage spécifié, en écrivant chaque chaîne sur une nouvelle ligne. Si le fichier spécifié n'existe pas, il est créé. Le fichier est fermé après l'écriture de toutes les chaînes en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.io/file/appendalllines/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/file/appendalllines/
 ## File::AppendAllLines method
 
 
-Ajoute des chaînes provenant de la collection de chaînes spécifiée au fichier spécifié en utilisant l'encodage spécifié en écrivant chaque chaîne sur une nouvelle ligne. Si le fichier spécifié n'existe pas, il est créé. Le fichier est fermé après l'écriture de toutes les chaînes.
+Ajoute les chaînes de la collection de chaînes spécifiée au fichier spécifié en utilisant l'encodage spécifié, en écrivant chaque chaîne sur une nouvelle ligne. Si le fichier spécifié n'existe pas, il est créé. Le fichier est fermé après l'écriture de toutes les chaînes.
 
 ```cpp
 static void System::IO::File::AppendAllLines(const String &path, const SharedPtr<Collections::Generic::IEnumerable<String>> &contents, const EncodingPtr &encoding=Text::Encoding::get_UTF8Unmarked())
@@ -21,7 +21,7 @@ static void System::IO::File::AppendAllLines(const String &path, const SharedPtr
 | --- | --- | --- |
 | chemin | const String\& | Le chemin du fichier auquel ajouter les chaînes |
 | contenu | const SharedPtr\<Collections::Generic::IEnumerable\<String\>\>\& | Les chaînes à écrire dans le fichier |
-| encoding | const EncodingPtr\& | L'encodage de caractères à utiliser |
+| encoding | const EncodingPtr\& | Le codage des caractères à utiliser |
 
 ## Voir aussi
 

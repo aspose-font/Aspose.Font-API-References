@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/systemcolors/get_infotext/
 ## SystemColors::get_InfoText method
 
 
-Gibt ein [Color](../../color/) Objekt zurück, das die Farbe des Textes eines ToolTip darstellt.
+Gibt ein [Color](../../color/) Objekt zurück, das die Farbe des Textes eines ToolTips darstellt.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_InfoText()

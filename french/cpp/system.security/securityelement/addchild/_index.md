@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecurityElement::AddChild méthode"
+title: "Méthode System::Security::SecurityElement::AddChild"
 linktitle: "AddChild"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::SecurityElement::AddChild méthode. Ajoute une balise enfant en C++."
+description: "Méthode System::Security::SecurityElement::AddChild. Ajoute une balise enfant en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.security/securityelement/addchild/
@@ -19,11 +19,10 @@ void System::Security::SecurityElement::AddChild(SecurityElement child)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| enfant | SecurityElement | Balise à ajouter comme enfant. |
+| enfant | SecurityElement | Balise à ajouter en tant qu'enfant. |
 
 ## Voir aussi
 
-* Class [SecurityElement](../)
 * Class [SecurityElement](../)
 * Namespace [System::Security](../../)
 * Library [Aspose.Font for C++](../../../)

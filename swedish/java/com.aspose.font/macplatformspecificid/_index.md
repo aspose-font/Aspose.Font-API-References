@@ -1,9 +1,9 @@
 ---
 title: "MacPlatformSpecificId"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar Macintosh-plattformens PlatformSpecificId-enumeration."
+description: "Representerar Macintosh-plattformens PlatformSpecificId-uppräkning."
 type: docs
-weight: 140
+weight: 151
 url: /sv/java/com.aspose.font/macplatformspecificid/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Enum
 public enum MacPlatformSpecificId extends Enum<MacPlatformSpecificId>
 ```
 
-Representerar Macintosh-plattformens PlatformSpecificId-enumeration.
+Representerar Macintosh-plattformens PlatformSpecificId-uppräkning.
 ## Fält
 
 | Fält | Beskrivning |
@@ -28,27 +28,27 @@ Representerar Macintosh-plattformens PlatformSpecificId-enumeration.
 | [Gujarati](#Gujarati) | Gujarati plattformspecifikt värde. |
 | [Gurmukhi](#Gurmukhi) | Gurmukhi plattformspecifikt värde. |
 | [Hebrew](#Hebrew) | Hebreiskt plattformspecifikt värde. |
-| [Japanese](#Japanese) | Japanskt plattformsspecifikt värde. |
+| [Japanese](#Japanese) | Japanskt plattformspecifikt värde. |
 | [Kannada](#Kannada) | Kannada plattformspecifikt värde. |
 | [Khmer](#Khmer) | Khmer plattformspecifikt värde. |
-| [Korean](#Korean) | Koreanskt plattformsspecifikt värde. |
-| [Laotian](#Laotian) | Laotiskt plattformspecifikt värde. |
+| [Korean](#Korean) | Koreanskt plattformspecifikt värde. |
+| [Laotian](#Laotian) | Laotisk plattformspecifikt värde. |
 | [Malayalam](#Malayalam) | Malayalam plattformspecifikt värde. |
-| [Mongolian](#Mongolian) | Mongoliskt plattformspecifikt värde. |
+| [Mongolian](#Mongolian) | Mongolisk plattformspecifikt värde. |
 | [Oriya](#Oriya) | Oriya plattformspecifikt värde. |
-| [RSymbol](#RSymbol) | RSymbol plattformsspecifikt värde. |
-| [Roman](#Roman) | Romerskt plattformsspecifikt värde. |
-| [Russian](#Russian) | Ryskt plattformsspecifikt värde. |
+| [RSymbol](#RSymbol) | RSymbol plattformspecifikt värde. |
+| [Roman](#Roman) | Romerskt plattformspecifikt värde. |
+| [Russian](#Russian) | Ryskt plattformspecifikt värde. |
 | [Simplified_Chinese](#Simplified-Chinese) | Förenklad kinesisk plattformspecifikt värde. |
-| [Sindhi](#Sindhi) | Sindhi-plattformspecifikt värde. |
+| [Sindhi](#Sindhi) | Sindhi plattformspecifikt värde. |
 | [Sinhalese](#Sinhalese) | Singalesisk plattformspecifikt värde. |
 | [Slavic](#Slavic) | Slavisk plattformspecifikt värde. |
 | [Tamil](#Tamil) | Tamil plattformspecifikt värde. |
 | [Telugu](#Telugu) | Telugu plattformspecifikt värde. |
 | [Thai](#Thai) | Thailändskt plattformspecifikt värde. |
-| [Tibetan](#Tibetan) | Tibetiskt plattformspecifikt värde. |
-| [Traditional_Chinese](#Traditional-Chinese) | Traditionellt kinesiskt plattformspecifikt värde. |
-| [Uninterpreted](#Uninterpreted) | Otolkat plattformspecifikt värde. |
+| [Tibetan](#Tibetan) | Tibetansk plattformspecifikt värde. |
+| [Traditional_Chinese](#Traditional-Chinese) | Traditionell kinesisk plattformspecifikt värde. |
+| [Uninterpreted](#Uninterpreted) | Otolkad plattformspecifikt värde. |
 | [Vietnamese](#Vietnamese) | Vietnamesiskt plattformspecifikt värde. |
 ## Metoder
 
@@ -165,7 +165,7 @@ public static final MacPlatformSpecificId Japanese
 ```
 
 
-Japanskt plattformsspecifikt värde.
+Japanskt plattformspecifikt värde.
 
 ### Kannada {#Kannada}
 ```
@@ -189,7 +189,7 @@ public static final MacPlatformSpecificId Korean
 ```
 
 
-Koreanskt plattformsspecifikt värde.
+Koreanskt plattformspecifikt värde.
 
 ### Laotian {#Laotian}
 ```
@@ -197,7 +197,7 @@ public static final MacPlatformSpecificId Laotian
 ```
 
 
-Laotiskt plattformspecifikt värde.
+Laotisk plattformspecifikt värde.
 
 ### Malayalam {#Malayalam}
 ```
@@ -213,7 +213,7 @@ public static final MacPlatformSpecificId Mongolian
 ```
 
 
-Mongoliskt plattformspecifikt värde.
+Mongolisk plattformspecifikt värde.
 
 ### Oriya {#Oriya}
 ```
@@ -229,7 +229,7 @@ public static final MacPlatformSpecificId RSymbol
 ```
 
 
-RSymbol plattformsspecifikt värde.
+RSymbol plattformspecifikt värde.
 
 ### Roman {#Roman}
 ```
@@ -237,7 +237,7 @@ public static final MacPlatformSpecificId Roman
 ```
 
 
-Romerskt plattformsspecifikt värde.
+Romerskt plattformspecifikt värde.
 
 ### Russian {#Russian}
 ```
@@ -245,7 +245,7 @@ public static final MacPlatformSpecificId Russian
 ```
 
 
-Ryskt plattformsspecifikt värde.
+Ryskt plattformspecifikt värde.
 
 ### Simplified_Chinese {#Simplified-Chinese}
 ```
@@ -261,7 +261,7 @@ public static final MacPlatformSpecificId Sindhi
 ```
 
 
-Sindhi-plattformspecifikt värde.
+Sindhi plattformspecifikt värde.
 
 ### Sinhalese {#Sinhalese}
 ```
@@ -309,7 +309,7 @@ public static final MacPlatformSpecificId Tibetan
 ```
 
 
-Tibetiskt plattformspecifikt värde.
+Tibetansk plattformspecifikt värde.
 
 ### Traditional_Chinese {#Traditional-Chinese}
 ```
@@ -317,7 +317,7 @@ public static final MacPlatformSpecificId Traditional_Chinese
 ```
 
 
-Traditionellt kinesiskt plattformspecifikt värde.
+Traditionell kinesisk plattformspecifikt värde.
 
 ### Uninterpreted {#Uninterpreted}
 ```
@@ -325,7 +325,7 @@ public static final MacPlatformSpecificId Uninterpreted
 ```
 
 
-Otolkat plattformspecifikt värde.
+Otolkad plattformspecifikt värde.
 
 ### Vietnamese {#Vietnamese}
 ```

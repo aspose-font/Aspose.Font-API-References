@@ -19,7 +19,7 @@ String System::Xml::XmlDeclaration::get_Value() override
 
 ### ReturnValue
 
-Содержимое [XmlDeclaration](../) (то есть всё между **<?xml** и **?>**).
+Содержимое [XmlDeclaration](../) (то есть всё, что находится между **<?xml** и **?>**).
 
 ## См. также
 

@@ -1,16 +1,16 @@
 ---
-title: "System::String::Replace metodu"
+title: "System::String::Replace yöntemi"
 linktitle: "Değiştir"
-second_title: "Aspose.Font için C++"
-description: "System::String::Replace metodu. C++'ta dizedeki karakterin tüm görünümlerini değiştirir."
+second_title: "Aspose.Font C++ için"
+description: "System::String::Replace yöntemi. C++'ta dizedeki karakterin tüm görünümlerini değiştirir."
 type: docs
-weight: 4000
+weight: 4100
 url: /tr/cpp/system/string/replace/
 ---
 ## String::Replace(char_t, char_t) const method
 
 
-Dizgedeki karakterin tüm görünümlerini değiştirir.
+Dizedeki karakterin tüm görünümlerini değiştirir.
 
 ```cpp
 String System::String::Replace(char_t oldValue, char_t newValue) const
@@ -29,7 +29,6 @@ String System::String::Replace(char_t oldValue, char_t newValue) const
 ## Ayrıca Bakınız
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Replace(const String\&, const String\&) const method
@@ -44,7 +43,7 @@ String System::String::Replace(const String &oldValue, const String &newValue) c
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| oldValue | const String\& | [String](../) yerine. |
+| oldValue | const String\& | [String](../) değiştirilecek. |
 | newValue | const String\& | yerine koyma dizesi. |
 
 ### ReturnValue
@@ -53,7 +52,6 @@ String System::String::Replace(const String &oldValue, const String &newValue) c
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,9 +2,9 @@
 title: "typedef System::DecoderPtr"
 linktitle: "DecoderPtr"
 second_title: "Aspose.Font для C++"
-description: "typedef System::DecoderPtr. Псевдоним умного указателя, указывающего на экземпляр класса System::Text::Decoder в C++."
+description: "System::DecoderPtr typedef. Псевдоним умного указателя, указывающего на экземпляр класса System::Text::Decoder в C++."
 type: docs
-weight: 10300
+weight: 11500
 url: /ru/cpp/system/decoderptr/
 ---
 ## DecoderPtr typedef

@@ -4,13 +4,13 @@ linktitle: "StringToHGlobalAuto"
 second_title: "Aspose.Font для C++"
 description: "System::Runtime::InteropServices::Marshal::StringToHGlobalAuto метод. Копирует содержимое указанной строки в неуправляемую память, преобразуя в формат ANSI при необходимости в C++."
 type: docs
-weight: 1500
+weight: 1700
 url: /ru/cpp/system.runtime.interopservices/marshal/stringtohglobalauto/
 ---
 ## Marshal::StringToHGlobalAuto method
 
 
-Копирует содержимое указанной строки в неуправляемую память, преобразуя в формат ANSI при необходимости.
+Копирует содержимое указанной строки в неуправляемую память, при необходимости преобразуя в формат ANSI.
 
 ```cpp
 static IntPtr System::Runtime::InteropServices::Marshal::StringToHGlobalAuto(const String &s)

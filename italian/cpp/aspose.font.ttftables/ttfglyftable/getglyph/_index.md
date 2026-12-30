@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfglyftable/getglyph/
 ## TtfGlyfTable::GetGlyph method
 
 
-Restituisce un glifo per indice di glifo.
+Restituisce un glifo tramite l'indice del glifo.
 
 ```cpp
 virtual System::SharedPtr<Glyphs::Glyph> Aspose::Font::TtfTables::TtfGlyfTable::GetGlyph(uint32_t glyphIndex)

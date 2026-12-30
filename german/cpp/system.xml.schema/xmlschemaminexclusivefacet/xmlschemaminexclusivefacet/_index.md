@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaMinExclusiveFacet::XmlSchemaMinExclusiveFacet-Konstruktor"
+title: "System::Xml::Schema::XmlSchemaMinExclusiveFacet::XmlSchemaMinExclusiveFacet Konstruktor"
 linktitle: "XmlSchemaMinExclusiveFacet"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaMinExclusiveFacet::XmlSchemaMinExclusiveFacet-Konstruktor. Initialisiert eine neue Instanz der XmlSchemaMinExclusiveFacet-Klasse in C++."
+description: "System::Xml::Schema::XmlSchemaMinExclusiveFacet::XmlSchemaMinExclusiveFacet Konstruktor. Initialisiert eine neue Instanz der XmlSchemaMinExclusiveFacet-Klasse in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.schema/xmlschemaminexclusivefacet/xmlschemaminexclusivefacet/

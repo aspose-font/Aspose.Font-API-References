@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Dictionary::Enumerator::Enumerator constructor"
-linktitle: "Énumérateur"
+title: "Constructeur System::Collections::Generic::Dictionary::Enumerator::Enumerator"
+linktitle: "Enumerator"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::Dictionary::Enumerator::Enumerator constructor. Crée un itérateur en C++."
+description: "Constructeur System::Collections::Generic::Dictionary::Enumerator::Enumerator. Crée un énumérateur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections.generic/dictionary/enumerator/enumerator/

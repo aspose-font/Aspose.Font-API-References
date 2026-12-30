@@ -2,15 +2,15 @@
 title: "System::IComparable class"
 linktitle: "IComparable"
 second_title: "Aspose.Font لـ C++"
-description: "System::IComparable class. يعرّف طريقة تقارن كائنين. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبدًا بإنشاء مثال من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيسبّب أخطاءً وقت التشغيل أو أخطاءً في التأكيد. احرص دائمًا على تغليف هذه الفئة داخل مؤشر System::SmartPtr واستخدم هذا المؤشر لتمريرها إلى الدوال كمعامل في C++."
+description: "System::IComparable class. يعرّف طريقة تقارن كائنين. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبداً بإنشاء مثال من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أخطاء تأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريرها إلى الدوال كمعامل في C++."
 type: docs
-weight: 3300
+weight: 3600
 url: /ar/cpp/system/icomparable/
 ---
 ## IComparable class
 
 
-يعرّف طريقة تقارن كائنين. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../makeobject/). لا تقم أبدًا بإنشاء مثال من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيسبّب أخطاءً وقت التشغيل أو أخطاءً في التأكيد. احرص دائمًا على تغليف هذه الفئة داخل مؤشر [System::SmartPtr](../smartptr/) واستخدم هذا المؤشر لتمريرها إلى الدوال كمعامل.
+يعرّف طريقة تقارن كائنين. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../makeobject/). لا تقم أبداً بإنشاء مثال من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أخطاء تأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر [System::SmartPtr](../smartptr/) واستخدام هذا المؤشر لتمريرها إلى الدوال كمعامل.
 
 ```cpp
 template<typename T>class IComparable : public virtual System::Object
@@ -24,7 +24,7 @@ template<typename T>class IComparable : public virtual System::Object
 
 | طريقة | الوصف |
 | --- | --- |
-| virtual [CompareTo](./compareto/)(T) | يقارن الكائن الحالي مع الكائن المحدد. |
+| virtual [CompareTo](./compareto/)(T) | يقارن الكائن الحالي بالكائن المحدد. |
 
 ## انظر أيضًا
 

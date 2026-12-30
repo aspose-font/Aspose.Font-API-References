@@ -10,7 +10,7 @@ url: /de/cpp/system.threading/interlocked/increment/
 ## Interlocked::Increment(int32_t\&) method
 
 
-Inkrementiert den Wert atomar.
+Erhöht den Wert atomar.
 
 ```cpp
 static int32_t System::Threading::Interlocked::Increment(int32_t &location)
@@ -23,7 +23,7 @@ static int32_t System::Threading::Interlocked::Increment(int32_t &location)
 
 ### ReturnValue
 
-Wert der Variablen unmittelbar nach dem Inkrementieren.
+Wert der Variablen unmittelbar nachdem sie inkrementiert wurde.
 
 ## Siehe auch
 
@@ -33,7 +33,7 @@ Wert der Variablen unmittelbar nach dem Inkrementieren.
 ## Interlocked::Increment(int64_t\&) method
 
 
-Inkrementiert den Wert atomar.
+Erhöht den Wert atomar.
 
 ```cpp
 static int64_t System::Threading::Interlocked::Increment(int64_t &location)
@@ -46,7 +46,7 @@ static int64_t System::Threading::Interlocked::Increment(int64_t &location)
 
 ### ReturnValue
 
-Wert der Variablen unmittelbar nach dem Inkrementieren.
+Wert der Variablen unmittelbar nachdem sie inkrementiert wurde.
 
 ## Siehe auch
 

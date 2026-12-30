@@ -1,8 +1,8 @@
 ---
-title: "System::Data::SqlClient::SqlConnectionStringBuilder::set_TrustServerCertificate method"
+title: "System::Data::SqlClient::SqlConnectionStringBuilder::set_TrustServerCertificate metodo"
 linktitle: "set_TrustServerCertificate"
 second_title: "Aspose.Font per C++"
-description: "System::Data::SqlClient::SqlConnectionStringBuilder::set_TrustServerCertificate method. Determina se la connessione è protetta utilizzando il certificato di fiducia del server in C++."
+description: "System::Data::SqlClient::SqlConnectionStringBuilder::set_TrustServerCertificate metodo. Determina se la connessione è protetta usando il certificato server di fiducia in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.data.sqlclient/sqlconnectionstringbuilder/set_trustservercertificate/
@@ -10,7 +10,7 @@ url: /it/cpp/system.data.sqlclient/sqlconnectionstringbuilder/set_trustservercer
 ## SqlConnectionStringBuilder::set_TrustServerCertificate method
 
 
-Determina se la connessione è protetta utilizzando il certificato di fiducia del server.
+Determina se la connessione è protetta usando il certificato di fiducia del server.
 
 ```cpp
 void System::Data::SqlClient::SqlConnectionStringBuilder::set_TrustServerCertificate(bool value)
@@ -19,7 +19,7 @@ void System::Data::SqlClient::SqlConnectionStringBuilder::set_TrustServerCertifi
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | bool | Se vero, abilita l'uso del certificato di fiducia del server, altrimenti lo disabilita. |
+| valore | bool | Se vero, abilita l'uso del certificato server di fiducia, altrimenti lo disabilita. |
 
 ## Vedi anche
 

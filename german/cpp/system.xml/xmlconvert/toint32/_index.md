@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlConvert::ToInt32-Methode"
+title: "System::Xml::XmlConvert::ToInt32 Methode"
 linktitle: "ToInt32"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlConvert::ToInt32-Methode. Konvertiert die String in ein Int32‑Äquivalent in C++."
+description: "System::Xml::XmlConvert::ToInt32 Methode. Konvertiert den String in ein Int32‑Äquivalent in C++."
 type: docs
 weight: 2000
 url: /de/cpp/system.xml/xmlconvert/toint32/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlconvert/toint32/
 ## XmlConvert::ToInt32 method
 
 
-Konvertiert die [String](../../../system/string/) in ein [Int32](../../../system/int32/) Äquivalent.
+Konvertiert den [String](../../../system/string/) in ein [Int32](../../../system/int32/)-Äquivalent.
 
 ```cpp
 static int32_t System::Xml::XmlConvert::ToInt32(const String &s)
@@ -19,11 +19,11 @@ static int32_t System::Xml::XmlConvert::ToInt32(const String &s)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| s | const String\& | Die Zeichenkette zum Konvertieren. |
+| s | const String\& | Die zu konvertierende Zeichenkette. |
 
 ### ReturnValue
 
-Ein [Int32](../../../system/int32/) Äquivalent des Strings.
+Ein [Int32](../../../system/int32/)-Äquivalent des Strings.
 
 ## Siehe auch
 

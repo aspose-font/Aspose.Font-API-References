@@ -1,10 +1,10 @@
 ---
-title: "System::StringSplitOptions enum"
+title: "System::StringSplitOptions enum'ı"
 linktitle: "StringSplitOptions"
-second_title: "Aspose.Font için C++"
-description: "System::StringSplitOptions enum. C++'da dize bölme davranışını belirler."
+second_title: "Aspose.Font C++ için"
+description: "System::StringSplitOptions enum'ı. C++'da dize bölme davranışını belirler."
 type: docs
-weight: 8700
+weight: 9700
 url: /tr/cpp/system/stringsplitoptions/
 ---
 ## StringSplitOptions enum
@@ -16,12 +16,12 @@ Dize bölme davranışını belirler.
 enum class StringSplitOptions
 ```
 
-### Değerler
+### Values
 
-| Ad | Değer | Açıklama |
+| Name | Value | Açıklama |
 | --- | --- | --- |
-| Yok | 0 | Dizeyi bölürken boş dizeleri tut. |
-| RemoveEmptyEntries | 1 | Dizeyi bölürken boş dizeleri göz ardı et. |
+| Hiçbiri | 0 | Dizeyi bölerken boş dizeleri tut. |
+| RemoveEmptyEntries | 1 | Dizeyi bölerken boş dizeleri at. |
 
 ## Ayrıca Bakınız
 

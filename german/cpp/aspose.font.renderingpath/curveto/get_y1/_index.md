@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.renderingpath/curveto/get_y1/
 ## CurveTo::get_Y1 method
 
 
-Liest Koordinate y1.
+Liefert die Koordinate y1.
 
 ```cpp
 double Aspose::Font::RenderingPath::CurveTo::get_Y1() const

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlValidatingReader::get_Encoding metodo"
 linktitle: "get_Encoding"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlValidatingReader::get_Encoding metodo. Restituisce l'attributo di codifica per il documento in C++."
+description: "Metodo System::Xml::XmlValidatingReader::get_Encoding. Restituisce l'attributo di codifica per il documento in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.xml/xmlvalidatingreader/get_encoding/
@@ -19,7 +19,7 @@ SharedPtr<System::Text::Encoding> System::Xml::XmlValidatingReader::get_Encoding
 
 ### ReturnValue
 
-Il valore di codifica. Se non esiste alcun attributo di codifica e non è presente un marcatore di ordine dei byte, il valore predefinito è UTF-8.
+Il valore di codifica. Se non esiste alcun attributo di codifica e non è presente un byte-order mark, il valore predefinito è UTF-8.
 
 ## Vedi anche
 

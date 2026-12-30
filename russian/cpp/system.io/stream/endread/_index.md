@@ -19,7 +19,7 @@ virtual int System::IO::Stream::EndRead(System::SharedPtr<System::IAsyncResult> 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| asyncResult | System::SharedPtr\<System::IAsyncResult\> | Объект [IAsyncResult](../../../system/iasyncresult/), представляющий асинхронную операцию чтения. |
+| asyncResult | System::SharedPtr\<System::IAsyncResult\> | Объект [IAsyncResult](../../../system/iasyncresult/), представляющий асинхронную операцию чтения |
 
 ### ReturnValue
 

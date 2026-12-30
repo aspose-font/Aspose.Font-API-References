@@ -1,8 +1,8 @@
 ---
-title: "System::Array::data_ptr method"
+title: "Metodo System::Array::data_ptr"
 linktitle: "data_ptr"
 second_title: "Aspose.Font per C++"
-description: "System::Array::data_ptr method. Restituisce un puntatore grezzo all'inizio del buffer di memoria dove sono memorizzati gli elementi dell'array in C++."
+description: "Metodo System::Array::data_ptr. Restituisce un puntatore grezzo all'inizio del buffer di memoria dove sono memorizzati gli elementi dell'array in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system/array/data_ptr/

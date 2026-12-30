@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchema::Write metodo"
-linktitle: "Write"
+title: "Metodo System::Xml::Schema::XmlSchema::Write"
+linktitle: "Scrivi"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchema::Write metodo. Scrive lo Schema XML nel flusso di dati fornito in C++."
+description: "Metodo System::Xml::Schema::XmlSchema::Write. Scrive lo Schema XML nel flusso di dati fornito in C++."
 type: docs
 weight: 2800
 url: /it/cpp/system.xml.schema/xmlschema/write/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchema::Write(const SharedPtr<IO::Stream> &stream)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | const SharedPtr\<IO::Stream\>\& | Il flusso di dati fornito. |
+| flusso | const SharedPtr\<IO::Stream\>\& | Il flusso di dati fornito. |
 
 ## Vedi anche
 
@@ -40,7 +40,7 @@ void System::Xml::Schema::XmlSchema::Write(const SharedPtr<IO::Stream> &stream, 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | const SharedPtr\<IO::Stream\>\& | Il flusso di dati fornito. |
+| flusso | const SharedPtr\<IO::Stream\>\& | Il flusso di dati fornito. |
 | namespaceManager | const SharedPtr\<XmlNamespaceManager\>\& | Lo [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/). |
 
 ## Vedi anche

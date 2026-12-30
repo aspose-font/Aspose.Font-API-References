@@ -1,7 +1,7 @@
 ---
 title: "CompositeGlyphComponent"
 second_title: "Referencia de API de Aspose.Font para Java"
-description: "Representa un glifo componente compuesto con una matriz de colocación."
+description: "Representa un composite glyph component glyph con una matriz de colocación."
 type: docs
 weight: 26
 url: /es/java/com.aspose.font/compositeglyphcomponent/
@@ -12,15 +12,15 @@ java.lang.Object
 public class CompositeGlyphComponent
 ```
 
-Representa el componente de glifo compuesto (glifo con matriz de colocación).
+Representa un componente de glifo compuesto (glifo con matriz de colocación).
 ## Métodos
 
 | Método | Descripción |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getGlyph()](#getGlyph--) | Obtiene el glifo componente. |
-| [getMatrix()](#getMatrix--) | Obtiene la matriz de transformación del componente. |
+| [getGlyph()](#getGlyph--) | Obtiene el component glyph. |
+| [getMatrix()](#getMatrix--) | Obtiene el component transformation matrix. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -59,7 +59,7 @@ public Glyph getGlyph()
 ```
 
 
-Obtiene el glifo componente.
+Obtiene el component glyph.
 
 **Returns:**
 [Glyph](../../com.aspose.font/glyph) - The component glyph.
@@ -69,7 +69,7 @@ public TransformationMatrix getMatrix()
 ```
 
 
-Obtiene la matriz de transformación del componente.
+Obtiene el component transformation matrix.
 
 **Returns:**
 [TransformationMatrix](../../com.aspose.font/transformationmatrix) - The component transformation matrix.

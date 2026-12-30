@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Image::get_HorizontalResolution-Methode"
+title: "System::Drawing::Image::get_HorizontalResolution method"
 linktitle: "get_HorizontalResolution"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Image::get_HorizontalResolution-Methode. Gibt die horizontale Auflösung des Bildes zurück, das durch das aktuelle Objekt in Pixeln pro Zoll in C++ dargestellt wird."
+description: "System::Drawing::Image::get_HorizontalResolution method. Gibt die horizontale Auflösung des durch das aktuelle Objekt dargestellten Bildes in Pixeln pro Zoll in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/system.drawing/image/get_horizontalresolution/

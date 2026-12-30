@@ -4,7 +4,7 @@ linktitle: "operator+"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::String::operator+. Aggiunge un carattere alla fine della stringa in C++."
 type: docs
-weight: 2800
+weight: 2900
 url: /it/cpp/system/string/operator+/
 ---
 ## String::operator+(char_t) const method
@@ -28,7 +28,6 @@ String System::String::operator+(char_t x) const
 ## Vedi anche
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::operator+(const String\&) const method
@@ -43,7 +42,7 @@ String System::String::operator+(const String &str) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | [String](../) da aggiungere alla fine di quello corrente. |
+| str | const String\& | [String](../) da aggiungere alla fine di quella corrente. |
 
 ### ReturnValue
 
@@ -51,7 +50,6 @@ Stringa concatenata.
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -80,6 +78,32 @@ Stringa concatenata.
 ## Vedi anche
 
 * Class [String](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## String::operator+(const T\&) const method
+
+
+Aggiunge la rappresentazione stringa dell'oggetto di tipo valore alla fine della stringa.
+
+```cpp
+template<typename T,std::enable_if_t<!IsSmartPtr< T >::value &&!std::is_scalar< T >::value &&!std::is_array< T >::value > *> String System::String::operator+(const T &value) const
+```
+
+
+| Parametro | Descrizione |
+| --- | --- |
+| T | Tipo di valore su cui chiamare [ToString()](../tostring/). |
+
+| Parametro | Tipo | Descrizione |
+| --- | --- | --- |
+| value | const T\& | [Object](../../object/) da convertire in stringa usando la chiamata [ToString()](../tostring/) e da aggiungere alla stringa corrente. |
+
+### ReturnValue
+
+[String](../) concatenation result.
+
+## Vedi anche
+
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -95,11 +119,11 @@ template<typename T,std::enable_if_t< IsSmartPtr< T >::value > *> String System:
 
 | Parametro | Descrizione |
 | --- | --- |
-| T | tipo puntatore. |
+| T | Tipo puntatore. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| value | const T\& | [Object](../../object/) per convertire in stringa usando la chiamata [ToString()](../tostring/) e aggiungere alla stringa corrente. |
+| value | const T\& | [Object](../../object/) da convertire in stringa usando la chiamata [ToString()](../tostring/) e da aggiungere alla stringa corrente. |
 
 ### ReturnValue
 
@@ -107,35 +131,6 @@ template<typename T,std::enable_if_t< IsSmartPtr< T >::value > *> String System:
 
 ## Vedi anche
 
-* Class [String](../)
-* Class [String](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## String::operator+(const T\&) const method
-
-
-Aggiunge la rappresentazione stringa dell'oggetto di tipo valore alla fine della stringa.
-
-```cpp
-template<typename T,std::enable_if_t<!IsSmartPtr< T >::value &&!std::is_scalar< T >::value &&!std::is_array< T >::value > *> String System::String::operator+(const T &value) const
-```
-
-
-| Parametro | Descrizione |
-| --- | --- |
-| T | Tipo valore su cui chiamare [ToString()](../tostring/). |
-
-| Parametro | Tipo | Descrizione |
-| --- | --- | --- |
-| value | const T\& | [Object](../../object/) per convertire in stringa usando la chiamata [ToString()](../tostring/) e aggiungere alla stringa corrente. |
-
-### ReturnValue
-
-[String](../) concatenation result.
-
-## Vedi anche
-
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -151,7 +146,7 @@ String System::String::operator+(double d) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| d | double | Valore da convertire in stringa e aggiungere. |
+| d | double | Valore da convertire in stringa e da aggiungere. |
 
 ### ReturnValue
 
@@ -159,7 +154,6 @@ String System::String::operator+(double d) const
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -175,7 +169,7 @@ String System::String::operator+(int i) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| i | int | Valore intero da convertire in stringa e aggiungere. |
+| i | int | Valore intero da convertire in stringa e da aggiungere. |
 
 ### ReturnValue
 
@@ -183,7 +177,6 @@ String System::String::operator+(int i) const
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -199,7 +192,7 @@ String System::String::operator+(int64_t v) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| v | int64_t | Valore da convertire in stringa e aggiungere di nuovo. |
+| v | int64_t | Valore da convertire in stringa e da aggiungere da aggiungere. |
 
 ### ReturnValue
 
@@ -207,7 +200,6 @@ String System::String::operator+(int64_t v) const
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -223,11 +215,11 @@ template<typename T,std::enable_if_t< std::is_same< T, bool >::value > *> String
 
 | Parametro | Descrizione |
 | --- | --- |
-| T | Tipo valore da concatenare con la stringa. Deve essere bool. |
+| T | Tipo valore da concatenare con la stringa. Deve essere bool |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| arg | T | [Boolean](../../boolean/) valore da convertire in stringa e aggiungere. |
+| arg | T | [Boolean](../../boolean/) valore da convertire in stringa e da aggiungere. |
 
 ### ReturnValue
 
@@ -235,7 +227,6 @@ template<typename T,std::enable_if_t< std::is_same< T, bool >::value > *> String
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -251,7 +242,7 @@ String System::String::operator+(uint32_t i) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| i | uint32_t | Valore da convertire in stringa e aggiungere. |
+| i | uint32_t | Valore da convertire in stringa e da aggiungere. |
 
 ### ReturnValue
 
@@ -259,7 +250,6 @@ String System::String::operator+(uint32_t i) const
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

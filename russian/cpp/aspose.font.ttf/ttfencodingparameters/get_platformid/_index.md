@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Ttf::TtfEncodingParameters::get_PlatformId метод"
+title: "Метод Aspose::Font::Ttf::TtfEncodingParameters::get_PlatformId"
 linktitle: "get_PlatformId"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Ttf::TtfEncodingParameters::get_PlatformId метод. Получает значение PlatformId в C++."
+description: "Метод Aspose::Font::Ttf::TtfEncodingParameters::get_PlatformId. Получает значение PlatformId в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font.ttf/ttfencodingparameters/get_platformid/

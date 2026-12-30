@@ -2,7 +2,7 @@
 title: "طريقة Aspose::Font::Glyphs::GlyphStringId::Equals"
 linktitle: "يساوي"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Glyphs::GlyphStringId::Equals. تُعيد true إذا كانت معرفات السلسلة متساوية في C++."
+description: "طريقة Aspose::Font::Glyphs::GlyphStringId::Equals. تُعيد true إذا كانت معرّفات السلاسل متساوية في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font.glyphs/glyphstringid/equals/
@@ -19,7 +19,7 @@ bool Aspose::Font::Glyphs::GlyphStringId::Equals(System::SharedPtr<System::Objec
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | System::SharedPtr\<System::Object\> | معرف سلسلة [Glyph](../../glyph/) للمقارنة معه. |
+| obj | System::SharedPtr\<System::Object\> | معرّف سلسلة [Glyph](../../glyph/) للمقارنة معه. |
 
 ### ReturnValue
 

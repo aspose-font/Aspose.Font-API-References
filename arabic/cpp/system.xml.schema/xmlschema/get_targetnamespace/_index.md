@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchema::get_TargetNamespace طريقة"
+title: "طريقة System::Xml::Schema::XmlSchema::get_TargetNamespace"
 linktitle: "get_TargetNamespace"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchema::get_TargetNamespace طريقة. تُرجِع معرف الموارد الموحد (URI) لنطاق اسم الهدف للمخطط في C++."
+description: "طريقة System::Xml::Schema::XmlSchema::get_TargetNamespace. تُرجع معرف المورد الموحد (URI) لمساحة الاسم المستهدفة للمخطط في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.xml.schema/xmlschema/get_targetnamespace/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschema/get_targetnamespace/
 ## XmlSchema::get_TargetNamespace method
 
 
-يعيد معرف الموارد الموحد (URI) لمساحة الاسم الهدف للمخطط.
+يعيد معرف المورد الموحد (URI) لمجال اسم هدف المخطط.
 
 ```cpp
 String System::Xml::Schema::XmlSchema::get_TargetNamespace()
@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlSchema::get_TargetNamespace()
 
 ### ReturnValue
 
-نطاق اسم الهدف للمخطط.
+مساحة الاسم المستهدفة للمخطط.
 
 ## انظر أيضًا
 

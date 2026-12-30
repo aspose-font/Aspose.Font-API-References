@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphIdList::Add metodo"
-linktitle: "Add"
+title: "Metodo Add di Aspose::Font::Glyphs::GlyphIdList"
+linktitle: "Aggiungi"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Glyphs::GlyphIdList::Add metodo. Aggiunge l'ID glifo all'elenco in C++."
+description: "Metodo Add di Aspose::Font::Glyphs::GlyphIdList. Aggiunge l'ID del glifo alla lista in C++."
 type: docs
 weight: 100
 url: /it/cpp/aspose.font.glyphs/glyphidlist/add/

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::SignedXml::GetXml Methode"
+title: "System::Security::Cryptography::Xml::SignedXml::GetXml-Methode"
 linktitle: "GetXml"
 second_title: "Aspose.Font für C++"
-description: "Wie man die GetXml Methode der Klasse System::Security::Cryptography::Xml::SignedXml in C++ verwendet."
+description: "Wie man die GetXml-Methode der System::Security::Cryptography::Xml::SignedXml-Klasse in C++ verwendet."
 type: docs
 weight: 1500
 url: /de/cpp/system.security.cryptography.xml/signedxml/getxml/

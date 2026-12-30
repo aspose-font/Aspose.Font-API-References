@@ -2,7 +2,7 @@
 title: "System::Globalization::JapaneseCalendar::GetEra Methode"
 linktitle: "GetEra"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::JapaneseCalendar::GetEra Methode. Ermittelt die Ära für den angegebenen Zeitpunkt in C++."
+description: "System::Globalization::JapaneseCalendar::GetEra Methode. Gibt die Ära für den angegebenen Zeitpunkt in C++ zurück."
 type: docs
 weight: 1200
 url: /de/cpp/system.globalization/japanesecalendar/getera/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/japanesecalendar/getera/
 ## JapaneseCalendar::GetEra method
 
 
-Liefert die Ära für den angegebenen Zeitpunkt.
+Ermittelt die Ära für den angegebenen Zeitpunkt.
 
 ```cpp
 int System::Globalization::JapaneseCalendar::GetEra(DateTime time) const override

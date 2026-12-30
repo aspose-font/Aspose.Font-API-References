@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpMethod::ToString méthode"
 linktitle: "ToString"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::HttpMethod::ToString méthode. Analogue de la méthode C# Object.ToString(). Permet de convertir des objets personnalisés en chaîne en C++."
+description: "System::Net::Http::HttpMethod::ToString méthode. Analogue de la méthode C# Object.ToString(). Permet de convertir des objets personnalisés en chaîne de caractères en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.net.http/httpmethod/tostring/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http/httpmethod/tostring/
 ## HttpMethod::ToString method
 
 
-Analogue de la méthode C# [Object.ToString()](../../../system/object/tostring/). Permet de convertir des objets personnalisés en chaîne.
+Analogue de la méthode C# [Object.ToString()](../../../system/object/tostring/). Permet de convertir des objets personnalisés en chaîne de caractères.
 
 ```cpp
 String System::Net::Http::HttpMethod::ToString() const override

@@ -1,6 +1,6 @@
 ---
-title: "حقل System::Int16::MinValue"
-linktitle: "القيمة الصغرى"
+title: "System::Int16::MinValue field"
+linktitle: "MinValue"
 second_title: "Aspose.Font لـ C++"
 description: "حقل System::Int16::MinValue. أصغر قيمة ممكنة في C++."
 type: docs

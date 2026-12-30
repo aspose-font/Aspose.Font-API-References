@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::ResultTask::set_Result method"
+title: "System::Threading::Tasks::ResultTask::set_Result-Methode"
 linktitle: "set_Result"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::ResultTask::set_Result-Methode. Setzt den Ergebniswert für die Aufgabe in C++."
+description: "System::Threading::Tasks::ResultTask::set_Result method. Setzt den Ergebniswert für die Aufgabe in C++."
 type: docs
 weight: 700
 url: /de/cpp/system.threading.tasks/resulttask/set_result/

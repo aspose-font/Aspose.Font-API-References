@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaAnyAttribute> System::Xml::Schema::XmlSchemaAttributeGroup::g
 
 ### ReturnValue
 
-Le consortium World Wide [Web](../../../system.web/) (W3C) **anyAttribute** élément.
+L'élément **anyAttribute** du consortium World Wide [Web](../../../system.web/) (W3C).
 
 ## Voir aussi
 

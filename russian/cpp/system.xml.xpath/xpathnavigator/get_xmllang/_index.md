@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.xpath/xpathnavigator/get_xmllang/
 ## XPathNavigator::get_XmlLang method
 
 
-Возвращает область **xml:lang** для текущего узла.
+Возвращает область действия **xml:lang** для текущего узла.
 
 ```cpp
 virtual String System::Xml::XPath::XPathNavigator::get_XmlLang()
@@ -19,7 +19,7 @@ virtual String System::Xml::XPath::XPathNavigator::get_XmlLang()
 
 ### ReturnValue
 
-Объект [String](../../../system/string/) содержащий значение области **xml:lang**, или [String::Empty](../../../system/string/empty/), если у текущего узла нет значения области **xml:lang** для возврата.
+[String](../../../system/string/) содержащая значение области **xml:lang**, или [String::Empty](../../../system/string/empty/) если у текущего узла нет значения области **xml:lang** для возврата.
 
 ## См. также
 

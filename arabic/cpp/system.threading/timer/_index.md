@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::Timer فئة"
+title: "الفئة System::Threading::Timer"
 linktitle: "Timer"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Timer فئة. فئة المؤقت التي تنفّذ عنصر العمل في خيط منفصل بعد التأخير. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم بإنشاء مثيل لهذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل أو أعطال التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "الفئة System::Threading::Timer. فئة المؤقت التي تنفذ عنصر العمل في خيط منفصل بعد التأخير. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم بإنشاء مثيل لهذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل أو أعطال التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
-weight: 1500
+weight: 1800
 url: /ar/cpp/system.threading/timer/
 ---
 ## Timer class
@@ -23,9 +23,9 @@ class Timer : public System::Object
 | [Change](./change/)(int64_t, int64_t) | يعيد جدولة المؤقت أو يلغيه. |
 | [Change](./change/)(System::TimeSpan, System::TimeSpan) | يعيد جدولة المؤقت أو يلغيه. |
 | [Dispose](./dispose/)() | يلغي جدولة المؤقت. |
-| [Timer](./timer/)(TimerCallback) | المُنشئ. |
-| [Timer](./timer/)(TimerCallback, const System::SharedPtr\<System::Object\>\&, int64_t, int64_t) | المُنشئ. |
-| [Timer](./timer/)(TimerCallback, const System::SharedPtr\<System::Object\>\&, System::TimeSpan, System::TimeSpan) | المُنشئ. |
+| [Timer](./timer/)(TimerCallback) | منشئ. |
+| [Timer](./timer/)(TimerCallback, const System::SharedPtr\<System::Object\>\&, int64_t, int64_t) | منشئ. |
+| [Timer](./timer/)(TimerCallback, const System::SharedPtr\<System::Object\>\&, System::TimeSpan, System::TimeSpan) | منشئ. |
 ## ملاحظات
 
 

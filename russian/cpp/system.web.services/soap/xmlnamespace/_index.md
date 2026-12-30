@@ -1,8 +1,8 @@
 ---
-title: "Поле System::Web::Services::Soap::XmlNamespace"
+title: "System::Web::Services::Soap::XmlNamespace поле"
 linktitle: "XmlNamespace"
 second_title: "Aspose.Font для C++"
-description: "Поле System::Web::Services::Soap::XmlNamespace. Значение атрибута ''namespace'' в C++."
+description: "System::Web::Services::Soap::XmlNamespace поле. Значение атрибута ''namespace'' в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.web.services/soap/xmlnamespace/

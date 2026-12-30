@@ -1,16 +1,16 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2::GetNameInfo method"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2::GetNameInfo metodo"
 linktitle: "GetNameInfo"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::GetNameInfo method. Ottiene il nome del soggetto o dell'emittente dal certificato in C++."
+description: "Metodo System::Security::Cryptography::X509Certificates::X509Certificate2::GetNameInfo. Ottiene il nome del soggetto o dell'emittente dal certificato in C++."
 type: docs
-weight: 2100
+weight: 1700
 url: /it/cpp/system.security.cryptography.x509certificates/x509certificate2/getnameinfo/
 ---
 ## X509Certificate2::GetNameInfo method
 
 
-Ottiene il nome del soggetto o dell'emittente dal certificato.
+Restituisce il nome del soggetto o dell'emittente dal certificato.
 
 ```cpp
 String System::Security::Cryptography::X509Certificates::X509Certificate2::GetNameInfo(X509NameType name_type, bool for_issuer) const
@@ -20,7 +20,7 @@ String System::Security::Cryptography::X509Certificates::X509Certificate2::GetNa
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | name_type | X509NameType | Opzioni di formattazione del nome. |
-| for_issuer | bool | Se vero, restituisce il nome dell'emittente, altrimenti restituisce il nome del soggetto. |
+| for_issuer | bool | Se true, restituisce il nome dell'emittente, altrimenti restituisce il nome del soggetto. |
 
 ### ReturnValue
 

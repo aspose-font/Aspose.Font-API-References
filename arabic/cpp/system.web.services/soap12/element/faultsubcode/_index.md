@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap12::Element::FaultSubcode حقل"
+title: "حقل System::Web::Services::Soap12::Element::FaultSubcode"
 linktitle: "FaultSubcode"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Soap12::Element::FaultSubcode حقل. تمثيل السلسلة لاسم العنصر ''Subcode'' في C++."
+description: "حقل System::Web::Services::Soap12::Element::FaultSubcode. تمثيل السلسلة النصية لاسم العنصر ''Subcode'' في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.web.services/soap12/element/faultsubcode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services/soap12/element/faultsubcode/
 ## FaultSubcode field
 
 
-التمثيل النصي لاسم العنصر 'Subcode'.
+التمثيل النصي لاسم العنصر 'Subcode'
 
 ```cpp
 static const String System::Web::Services::Soap12::Element::FaultSubcode

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlNotation::get_OuterXml"
+title: "System::Xml::XmlNotation::get_OuterXml méthode"
 linktitle: "get_OuterXml"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlNotation::get_OuterXml. Retourne le balisage représentant ce nœud et tous ses enfants en C++."
+description: "System::Xml::XmlNotation::get_OuterXml méthode. Retourne le balisage représentant ce nœud et tous ses enfants en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.xml/xmlnotation/get_outerxml/

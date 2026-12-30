@@ -20,7 +20,7 @@ enum class AuthenticationLevel
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Aucun | 0 | Aucune authentification n'est requise pour le client et le serveur. |
+| None | 0 | Aucune authentification n'est requise pour le client et le serveur. |
 | MutualAuthRequested | 1 | La requête ne échoue pas si le serveur n'est pas authentifié. |
 | MutualAuthRequired | 2 | L'application actuelle recevra 'IOException' lorsque le serveur n'est pas authentifié. |
 

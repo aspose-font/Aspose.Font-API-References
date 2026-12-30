@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextReader::GetRemainder Methode"
+title: "System::Xml::XmlTextReader::GetRemainder-Methode"
 linktitle: "GetRemainder"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlTextReader::GetRemainder Methode. Gibt den Rest des gepufferten XML in C++ zurück."
+description: "System::Xml::XmlTextReader::GetRemainder-Methode. Gibt den Rest des gepufferten XML in C++ zurück."
 type: docs
 weight: 3500
 url: /de/cpp/system.xml/xmltextreader/getremainder/

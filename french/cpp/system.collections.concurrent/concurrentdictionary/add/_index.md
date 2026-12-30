@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Concurrent::ConcurrentDictionary::Add méthode"
-linktitle: "Add"
+title: "System::Collections::Concurrent::ConcurrentDictionary::Add method"
+linktitle: "Ajouter"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Concurrent::ConcurrentDictionary::Add méthode. Ajoute une valeur dans le dictionnaire en C++."
+description: "System::Collections::Concurrent::ConcurrentDictionary::Add method. Ajoute une valeur dans le dictionnaire en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections.concurrent/concurrentdictionary/add/
@@ -19,7 +19,7 @@ virtual void System::Collections::Concurrent::ConcurrentDictionary<TKey, TValue>
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| clé | const TKey\& | Clé à ajouter. |
+| key | const TKey\& | Clé à ajouter. |
 | valeur | const TValue\& | Valeur à ajouter. |
 
 ## Voir aussi

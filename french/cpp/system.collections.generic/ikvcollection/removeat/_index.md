@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IKVCollection::RemoveAt méthode"
-linktitle: "SupprimerÀ"
+title: "méthode System::Collections::Generic::IKVCollection::RemoveAt"
+linktitle: "RemoveAt"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::IKVCollection::RemoveAt méthode. Supprime l'élément à la position spécifiée en C++."
+description: "méthode System::Collections::Generic::IKVCollection::RemoveAt. Supprime l'élément à la position spécifiée en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.collections.generic/ikvcollection/removeat/
@@ -19,7 +19,7 @@ virtual void System::Collections::Generic::IKVCollection<T>::RemoveAt(int index)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | int | Indice à partir duquel supprimer l'élément. |
+| index | int | [Index](../../../system/index/) à partir duquel supprimer l'élément. |
 
 ## Voir aussi
 

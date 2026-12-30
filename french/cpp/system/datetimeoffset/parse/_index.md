@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::DateTimeOffset::Parse"
+title: "System::DateTimeOffset::Parse méthode"
 linktitle: "Analyser"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::DateTimeOffset::Parse. Convertit la chaîne spécifiée en équivalent DateTimeOffset en C++."
+description: "System::DateTimeOffset::Parse méthode. Convertit la chaîne spécifiée en équivalent DateTimeOffset en C++."
 type: docs
 weight: 5500
 url: /fr/cpp/system/datetimeoffset/parse/
@@ -27,7 +27,6 @@ static DateTimeOffset System::DateTimeOffset::Parse(const String &input)
 
 ## Voir aussi
 
-* Class [DateTimeOffset](../)
 * Class [String](../../string/)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
@@ -54,7 +53,6 @@ static DateTimeOffset System::DateTimeOffset::Parse(const String &input, const S
 
 ## Voir aussi
 
-* Class [DateTimeOffset](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)

@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/rangeconditionheadervalue/rangeconditionhea
 ## RangeConditionHeaderValue::RangeConditionHeaderValue(DateTimeOffset) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::RangeConditionHeaderValue::RangeConditionHeaderValue(DateTimeOffset date)
@@ -30,7 +30,7 @@ System::Net::Http::Headers::RangeConditionHeaderValue::RangeConditionHeaderValue
 ## RangeConditionHeaderValue::RangeConditionHeaderValue(String) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::RangeConditionHeaderValue::RangeConditionHeaderValue(String entityTag)
@@ -50,7 +50,7 @@ System::Net::Http::Headers::RangeConditionHeaderValue::RangeConditionHeaderValue
 ## RangeConditionHeaderValue::RangeConditionHeaderValue(System::SharedPtr\<EntityTagHeaderValue\>) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::RangeConditionHeaderValue::RangeConditionHeaderValue(System::SharedPtr<EntityTagHeaderValue> entityTag)

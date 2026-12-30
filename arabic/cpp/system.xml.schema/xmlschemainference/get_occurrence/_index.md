@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaInference::get_Occurrence"
+title: "System::Xml::Schema::XmlSchemaInference::get_Occurrence method"
 linktitle: "get_Occurrence"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaInference::get_Occurrence. تُرجِع قيمة XmlSchemaInference::InferenceOption التي تؤثر على إعلانات تكرار المخطط المستنتجة من مستند XML في C++."
+description: "System::Xml::Schema::XmlSchemaInference::get_Occurrence method. يُرجع قيمة XmlSchemaInference::InferenceOption التي تؤثر على إعلانات التكرار في المخطط المستنتجة من مستند XML في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.schema/xmlschemainference/get_occurrence/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemainference/get_occurrence/
 ## XmlSchemaInference::get_Occurrence method
 
 
-تُرجِع قيمة [XmlSchemaInference::InferenceOption](../inferenceoption/) التي تؤثر على إعلانات تكرار المخطط المستنتجة من مستند XML.
+يرجع قيمة [XmlSchemaInference::InferenceOption](../inferenceoption/) التي تؤثر على إعلانات التكرار في المخطط المستنتجة من مستند XML.
 
 ```cpp
 XmlSchemaInference::InferenceOption System::Xml::Schema::XmlSchemaInference::get_Occurrence()

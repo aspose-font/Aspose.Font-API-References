@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::SizeF::SizeF costruttore"
+title: "Costruttore System::Drawing::SizeF::SizeF"
 linktitle: "SizeF"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::SizeF::SizeF costruttore. Costruisce un nuovo oggetto SizeF e inizializza i suoi valori di larghezza e altezza a 0 in C++."
+description: "Costruttore System::Drawing::SizeF::SizeF. Costruisce un nuovo oggetto SizeF e inizializza i suoi valori di larghezza e altezza a 0 in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.drawing/sizef/sizef/

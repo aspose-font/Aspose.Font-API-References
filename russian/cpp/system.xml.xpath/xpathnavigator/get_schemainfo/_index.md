@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::get_SchemaInfo метод"
+title: "Метод System::Xml::XPath::XPathNavigator::get_SchemaInfo"
 linktitle: "get_SchemaInfo"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XPath::XPathNavigator::get_SchemaInfo метод. Возвращает информацию схемы, назначенную текущему узлу в результате проверки схемы в C++."
+description: "Метод System::Xml::XPath::XPathNavigator::get_SchemaInfo. Возвращает информацию схемы, назначенную текущему узлу в результате проверки схемы в C++."
 type: docs
 weight: 2700
 url: /ru/cpp/system.xml.xpath/xpathnavigator/get_schemainfo/

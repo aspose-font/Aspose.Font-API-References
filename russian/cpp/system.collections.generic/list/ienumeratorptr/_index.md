@@ -1,8 +1,8 @@
 ---
-title: "typedef System::Collections::Generic::List::IEnumeratorPtr"
+title: "System::Collections::Generic::List::IEnumeratorPtr typedef"
 linktitle: "IEnumeratorPtr"
 second_title: "Aspose.Font для C++"
-description: "typedef System::Collections::Generic::List::IEnumeratorPtr. Тип перечислителя в C++."
+description: "System::Collections::Generic::List::IEnumeratorPtr typedef. Тип перечислителя в C++."
 type: docs
 weight: 5600
 url: /ru/cpp/system.collections.generic/list/ienumeratorptr/

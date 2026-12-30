@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNamespaceManager::get_NameTable méthode"
+title: "System::Xml::XmlNamespaceManager::get_NameTable method"
 linktitle: "get_NameTable"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNamespaceManager::get_NameTable méthode. Retourne le XmlNameTable associé à cet objet en C++."
+description: "System::Xml::XmlNamespaceManager::get_NameTable method. Retourne le XmlNameTable associé à cet objet en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.xml/xmlnamespacemanager/get_nametable/

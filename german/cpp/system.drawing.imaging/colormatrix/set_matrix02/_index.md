@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/colormatrix/set_matrix02/
 ## ColorMatrix::set_Matrix02 method
 
 
-Setzt einen Wert in Zeile 0 und Spalte 2.
+Setzt einen Wert in der 0. Zeile und 2. Spalte.
 
 ```cpp
 void System::Drawing::Imaging::ColorMatrix::set_Matrix02(float value)

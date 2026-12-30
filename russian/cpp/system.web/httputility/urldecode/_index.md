@@ -1,8 +1,8 @@
 ---
-title: "System::Web::HttpUtility::UrlDecode метод"
+title: "Метод System::Web::HttpUtility::UrlDecode"
 linktitle: "UrlDecode"
 second_title: "Aspose.Font для C++"
-description: "System::Web::HttpUtility::UrlDecode метод. Декодирует фрагмент URI из массива байтов в C++."
+description: "Метод System::Web::HttpUtility::UrlDecode. Декодирует фрагмент URI из массива байтов в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.web/httputility/urldecode/
@@ -48,8 +48,8 @@ static String System::Web::HttpUtility::UrlDecode(const System::ArrayPtr<uint8_t
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | байты | const System::ArrayPtr\<uint8_t\>\& | Закодированный фрагмент URI. |
-| смещение | int32_t | Смещение в данном массиве байтов. |
-| count | int32_t | Количество байтов для чтения. |
+| смещение | int32_t | Смещение в указанном массиве байтов. |
+| count | int32_t | Количество байтов для чтения из. |
 | e | const System::SharedPtr\<Text::Encoding\>\& | Кодировка для использования. |
 
 ### ReturnValue
@@ -77,7 +77,7 @@ static String System::Web::HttpUtility::UrlDecode(String str)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| str | String | Закодированный фрагмент URI. |
+| str | Строка | Закодированный фрагмент URI. |
 
 ### ReturnValue
 
@@ -101,7 +101,7 @@ static String System::Web::HttpUtility::UrlDecode(String str, System::SharedPtr<
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| str | String | Закодированный фрагмент URI. |
+| str | Строка | Закодированный фрагмент URI. |
 | e | System::SharedPtr\<Text::Encoding\> | Кодировка для использования. |
 
 ### ReturnValue

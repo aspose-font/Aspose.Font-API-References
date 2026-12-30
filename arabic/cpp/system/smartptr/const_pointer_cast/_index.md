@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::SmartPtr::const_pointer_cast"
-linktitle: "const_pointer_cast"
+title: "System::SmartPtr::const_pointer_cast طريقة"
+linktitle: "تحويل_مؤشر_ثابت"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::SmartPtr::const_pointer_cast . تحول المؤشر إلى نوع مختلف باستخدام const_cast على الكائن المشار إليه في C++."
+description: "طريقة System::SmartPtr::const_pointer_cast. تحول المؤشر إلى نوع مختلف باستخدام const_cast على الكائن المشار إليه في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system/smartptr/const_pointer_cast/
@@ -23,11 +23,10 @@ template<class Y> SmartPtr<Y> System::SmartPtr<T>::const_pointer_cast() const
 
 ### ReturnValue
 
-مؤشر من نوع متغيّر يكون دائمًا في وضع المشاركة.
+مؤشر من نوع متغير يكون دائمًا في وضع المشاركة.
 
 ## انظر أيضًا
 
-* Class [SmartPtr](../)
 * Class [SmartPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

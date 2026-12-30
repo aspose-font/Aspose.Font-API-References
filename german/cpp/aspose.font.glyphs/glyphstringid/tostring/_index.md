@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.glyphs/glyphstringid/tostring/
 ## GlyphStringId::ToString method
 
 
-Gibt den String-Wert der Glyph-ID zurück.
+Gibt den Zeichenkettenwert der Glyphen-ID zurück.
 
 ```cpp
 System::String Aspose::Font::Glyphs::GlyphStringId::ToString() const override

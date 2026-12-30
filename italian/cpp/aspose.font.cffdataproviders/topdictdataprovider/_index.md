@@ -31,7 +31,7 @@ class TopDictDataProvider : public System::Object
 | [get_FontMatrix](./get_fontmatrix/)() | Ottiene/imposta FontMatrix. |
 | [get_FontName](./get_fontname/)() | Ottiene/imposta FontName. |
 | [get_FullName](./get_fullname/)() | Ottiene/imposta FullName. |
-| [get_IsFixedPitch](./get_isfixedpitch/)() | Ottiene/imposta valore per il campo isFixedPitch. |
+| [get_IsFixedPitch](./get_isfixedpitch/)() | Ottiene/imposta il valore per il campo isFixedPitch. |
 | [get_ItalicAngle](./get_italicangle/)() | Ottiene/imposta ItalicAngle. |
 | [get_Notice](./get_notice/)() | Ottiene/imposta Notice. |
 | [get_PaintType](./get_painttype/)() | Ottiene/imposta PaintType. |
@@ -46,53 +46,53 @@ class TopDictDataProvider : public System::Object
 | [get_Version](./get_version/)() | Ottiene/imposta version. |
 | [get_Weight](./get_weight/)() | Ottiene/imposta Weight. |
 | [get_Xuid](./get_xuid/)() | Ottiene/imposta XUID. |
-| [GetRos](./getros/)(System::String\&, System::String\&, int32_t\&) | Ottiene i valori del campo ROS(Registry Ordering Supplement) (operatore). |
-| [GetRos](./getros/)(int32_t\&, int32_t\&, int32_t\&) | Ottiene i valori del campo ROS(Registry Ordering Supplement) (operatore). Gli identificatori di stringa (SID) sono usati per i tipi di stringa di output. |
-| [set_BaseFontName](./set_basefontname/)(System::String) | Ottiene/imposta BaseFontName. |
+| [GetRos](./getros/)(System::String\&, System::String\&, int32_t\&) | Ottiene i valori del campo ROS(Registry Ordering Supplement) (operator). |
+| [GetRos](./getros/)(int32_t\&, int32_t\&, int32_t\&) | Ottiene i valori del campo ROS(Registry Ordering Supplement) (operator). Gli identificatori di stringa (SID) sono usati per i tipi di stringa di output. |
+| [set_BaseFontName](./set_basefontname/)(const System::String\&) | Ottiene/imposta BaseFontName. |
 | [set_CidCount](./set_cidcount/)(int32_t) | Ottiene/imposta CIDCount. |
 | [set_CidFontRevision](./set_cidfontrevision/)(int32_t) | Ottiene/imposta CIDFontRevision. |
 | [set_CidFontType](./set_cidfonttype/)(int32_t) | Ottiene/imposta CIDFontType. |
 | [set_CidFontVersion](./set_cidfontversion/)(int32_t) | Ottiene/imposta CIDFontVersion. |
-| [set_Copyright](./set_copyright/)(System::String) | Ottiene/imposta Copyright. |
-| [set_FamilyName](./set_familyname/)(System::String) | Ottiene/imposta FamilyName. |
-| [set_FontBBox](./set_fontbbox/)(System::SharedPtr\<Aspose::Font::FontBBox\>) | Ottiene/imposta [FontBBox](../../aspose.font/fontbbox/). |
-| [set_FontMatrix](./set_fontmatrix/)(System::SharedPtr\<TransformationMatrix\>) | Ottiene/imposta FontMatrix. |
-| [set_FontName](./set_fontname/)(System::String) | Ottiene/imposta FontName. |
-| [set_FullName](./set_fullname/)(System::String) | Ottiene/imposta FullName. |
-| [set_IsFixedPitch](./set_isfixedpitch/)(bool) | Ottiene/imposta valore per il campo isFixedPitch. |
+| [set_Copyright](./set_copyright/)(const System::String\&) | Ottiene/imposta Copyright. |
+| [set_FamilyName](./set_familyname/)(const System::String\&) | Ottiene/imposta FamilyName. |
+| [set_FontBBox](./set_fontbbox/)(const System::SharedPtr\<Aspose::Font::FontBBox\>\&) | Ottiene/imposta [FontBBox](../../aspose.font/fontbbox/). |
+| [set_FontMatrix](./set_fontmatrix/)(const System::SharedPtr\<TransformationMatrix\>\&) | Ottiene/imposta FontMatrix. |
+| [set_FontName](./set_fontname/)(const System::String\&) | Ottiene/imposta FontName. |
+| [set_FullName](./set_fullname/)(const System::String\&) | Ottiene/imposta FullName. |
+| [set_IsFixedPitch](./set_isfixedpitch/)(bool) | Ottiene/imposta il valore per il campo isFixedPitch. |
 | [set_ItalicAngle](./set_italicangle/)(int32_t) | Ottiene/imposta ItalicAngle. |
-| [set_Notice](./set_notice/)(System::String) | Ottiene/imposta Notice. |
+| [set_Notice](./set_notice/)(const System::String\&) | Ottiene/imposta Notice. |
 | [set_PaintType](./set_painttype/)(int32_t) | Ottiene/imposta PaintType. |
-| [set_PostScript](./set_postscript/)(System::String) | Ottiene/imposta PostScript. |
+| [set_PostScript](./set_postscript/)(const System::String\&) | Ottiene/imposta PostScript. |
 | [set_StrokeWidth](./set_strokewidth/)(int32_t) | Ottiene/imposta StrokeWidth. |
 | [set_SyntheticBase](./set_syntheticbase/)(int32_t) | Ottiene/imposta SyntheticBase. |
 | [set_UidBase](./set_uidbase/)(int32_t) | Ottiene/imposta UIDBase. |
 | [set_UnderlinePosition](./set_underlineposition/)(int32_t) | Ottiene/imposta UnderlinePosition. |
 | [set_UnderlineThickness](./set_underlinethickness/)(int32_t) | Ottiene/imposta UnderlineThickness. |
 | [set_UniqueId](./set_uniqueid/)(int32_t) | Ottiene/imposta UniqueID. |
-| [set_Version](./set_version/)(System::String) | Ottiene/imposta version. |
-| [set_Weight](./set_weight/)(System::String) | Ottiene/imposta Weight. |
-| [set_Xuid](./set_xuid/)(System::ArrayPtr\<double\>) | Ottiene/imposta XUID. |
-| [SetBaseFontName](./setbasefontname/)(System::String) | Imposta il valore stringa per il campo BaseFontName e restituisce il SID associato al nuovo valore stringa impostato. |
-| [SetBaseFontNameSid](./setbasefontnamesid/)(int32_t) | Aggiorna il valore SID (identificatore di stringa) per il campo BaseFontName nei dati CFF Top DICT. |
-| [SetCopyright](./setcopyright/)(System::String) | Imposta il valore stringa per il campo Copyright e restituisce il SID associato al nuovo valore stringa impostato. |
-| [SetCopyrightSid](./setcopyrightsid/)(int32_t) | Aggiorna il valore SID (identificatore di stringa) per il campo Copyright nei dati CFF Top DICT. |
-| [SetFamilyName](./setfamilyname/)(System::String) | Imposta il valore stringa per il campo FamilyName e restituisce il SID associato al nuovo valore stringa impostato. |
-| [SetFamilyNameSid](./setfamilynamesid/)(int32_t) | Aggiorna il valore SID (identificatore di stringa) per il campo FamilyName nei dati CFF Top DICT. |
-| [SetFontName](./setfontname/)(System::String) | Imposta il valore stringa per il campo FontName e restituisce il SID associato al nuovo valore stringa impostato. |
-| [SetFontNameSid](./setfontnamesid/)(int32_t) | Aggiorna il valore SID (identificatore di stringa) per il campo FontName nei dati CFF Top DICT. |
-| [SetFullName](./setfullname/)(System::String) | Imposta il valore stringa per il campo FullName e restituisce il SID associato al nuovo valore stringa impostato. |
-| [SetFullNameSid](./setfullnamesid/)(int32_t) | Aggiorna il valore SID (identificatore di stringa) per il campo FullName nei dati CFF Top DICT. |
-| [SetNotice](./setnotice/)(System::String) | Imposta il valore stringa per il campo Notice (operatore) e restituisce il SID associato al nuovo valore stringa impostato. |
-| [SetNoticeSid](./setnoticesid/)(int32_t) | Aggiorna il valore SID (identificatore di stringa) per il campo Notice (operatore) nei dati CFF Top DICT. |
-| [SetPostScript](./setpostscript/)(System::String) | Imposta il valore stringa per il campo PostScript e restituisce il SID associato al nuovo valore stringa impostato. |
-| [SetPostScriptSid](./setpostscriptsid/)(int32_t) | Aggiorna il valore SID (identificatore di stringa) per il campo PostScript nei dati CFF Top DICT. |
-| [SetRos](./setros/)(System::String, System::String, int32_t) | Imposta i valori per il campo ROS(Registry Ordering Supplement) (operatore). |
+| [set_Version](./set_version/)(const System::String\&) | Ottiene/imposta version. |
+| [set_Weight](./set_weight/)(const System::String\&) | Ottiene/imposta Weight. |
+| [set_Xuid](./set_xuid/)(const System::ArrayPtr\<double\>\&) | Ottiene/imposta XUID. |
+| [SetBaseFontName](./setbasefontname/)(const System::String\&) | Imposta il valore della stringa per il campo BaseFontName e restituisce il SID associato al nuovo valore della stringa impostato. |
+| [SetBaseFontNameSid](./setbasefontnamesid/)(int32_t) | Aggiorna il valore SID(string identifier) per il campo BaseFontName nei dati CFF Top DICT. |
+| [SetCopyright](./setcopyright/)(const System::String\&) | Imposta il valore della stringa per il campo Copyright e restituisce il SID associato al nuovo valore della stringa impostato. |
+| [SetCopyrightSid](./setcopyrightsid/)(int32_t) | Aggiorna il valore SID(string identifier) per il campo Copyright nei dati CFF Top DICT. |
+| [SetFamilyName](./setfamilyname/)(const System::String\&) | Imposta il valore della stringa per il campo FamilyName e restituisce il SID associato al nuovo valore della stringa impostato. |
+| [SetFamilyNameSid](./setfamilynamesid/)(int32_t) | Aggiorna il valore SID(string identifier) per il campo FamilyName nei dati CFF Top DICT. |
+| [SetFontName](./setfontname/)(const System::String\&) | Imposta il valore della stringa per il campo FontName e restituisce il SID associato al nuovo valore della stringa impostato. |
+| [SetFontNameSid](./setfontnamesid/)(int32_t) | Aggiorna il valore SID(string identifier) per il campo FontName nei dati CFF Top DICT. |
+| [SetFullName](./setfullname/)(const System::String\&) | Imposta il valore della stringa per il campo FullName e restituisce il SID associato al nuovo valore della stringa impostato. |
+| [SetFullNameSid](./setfullnamesid/)(int32_t) | Aggiorna il valore SID(string identifier) per il campo FullName nei dati CFF Top DICT. |
+| [SetNotice](./setnotice/)(const System::String\&) | Imposta il valore della stringa per il campo Notice (operator) e restituisce il SID associato al nuovo valore della stringa impostato. |
+| [SetNoticeSid](./setnoticesid/)(int32_t) | Aggiorna il valore SID(string identifier) per il campo Notice (operator) nei dati CFF Top DICT. |
+| [SetPostScript](./setpostscript/)(const System::String\&) | Imposta il valore della stringa per il campo PostScript e restituisce il SID associato al nuovo valore della stringa impostato. |
+| [SetPostScriptSid](./setpostscriptsid/)(int32_t) | Aggiorna il valore SID(string identifier) per il campo PostScript nei dati CFF Top DICT. |
+| [SetRos](./setros/)(const System::String\&, const System::String\&, int32_t) | Imposta i valori per il campo ROS(Registry Ordering Supplement) (operator). |
 | [SetRos](./setros/)(int32_t, int32_t, int32_t) | Imposta i valori per il campo ROS(Registry Ordering Supplement) (operatore). Gli identificatori di stringa (SID) dovrebbero essere usati per i parametri di registro e di ordinamento. |
-| [SetVersion](./setversion/)(System::String) | Imposta il valore stringa per il campo version (operatore) e restituisce il SID associato al valore stringa appena impostato. |
-| [SetVersionSid](./setversionsid/)(int32_t) | Aggiorna il valore SID (identificatore stringa) per il campo version (operatore) nei dati CFF Top DICT. |
-| [SetWeight](./setweight/)(System::String) | Imposta il valore stringa per il campo Weight e restituisce il SID associato al valore stringa appena impostato. |
-| [SetWeightSid](./setweightsid/)(int32_t) | Aggiorna il valore SID (identificatore stringa) per il campo Weight nei dati CFF Top DICT. |
+| [SetVersion](./setversion/)(const System::String\&) | Imposta il valore stringa per il campo version (operatore) e restituisce il SID associato al nuovo valore stringa impostato. |
+| [SetVersionSid](./setversionsid/)(int32_t) | Aggiorna il valore SID (identificatore di stringa) per il campo version (operatore) nei dati CFF Top DICT. |
+| [SetWeight](./setweight/)(const System::String\&) | Imposta il valore stringa per il campo Weight e restituisce il SID associato al nuovo valore stringa impostato. |
+| [SetWeightSid](./setweightsid/)(int32_t) | Aggiorna il valore SID (identificatore di stringa) per il campo Weight nei dati CFF Top DICT. |
 ## Vedi anche
 
 * Class [Object](../../system/object/)

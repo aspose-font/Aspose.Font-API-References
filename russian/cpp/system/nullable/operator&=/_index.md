@@ -2,7 +2,7 @@
 title: "System::Nullable::operator&= метод"
 linktitle: "operator&="
 second_title: "Aspose.Font для C++"
-description: "Метод System::Nullable::operator&= . Применяет operator&=() к значению, представленному текущим объектом, используя указанное значение в качестве правого аргумента в C++."
+description: "System::Nullable::operator&= метод. Применяет operator&=() к значению, представленному текущим объектом, используя указанное значение в качестве правого аргумента в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system/nullable/operator&=/
@@ -19,11 +19,11 @@ template<typename T1> std::enable_if<std::is_same<T1, bool>::value, Nullable<T>>
 
 | Параметр | Описание |
 | --- | --- |
-| T1 | Параметр шаблона, необходимый для работы SFINAE. |
+| T1 | Параметр шаблона, позволяющий SFINAE работать. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | bool | Булево значение, используемое в качестве правого аргумента [operator&=()](./), применяемого к значению, представленному текущим объектом. |
+| other | bool | Булево значение, которое используется в качестве правой части оператора [operator&=()](./), применяемого к значению, представленному текущим объектом. |
 
 ### ReturnValue
 
@@ -31,7 +31,6 @@ template<typename T1> std::enable_if<std::is_same<T1, bool>::value, Nullable<T>>
 
 ## См. также
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

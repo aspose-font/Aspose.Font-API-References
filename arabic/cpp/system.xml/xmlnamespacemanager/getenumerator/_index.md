@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNamespaceManager::GetEnumerator method"
+title: "طريقة System::Xml::XmlNamespaceManager::GetEnumerator"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlNamespaceManager::GetEnumerator method. تُرجع كائن تعداد لاستخدامه في التكرار عبر مساحات الاسم في XmlNamespaceManager في C++."
+description: "طريقة System::Xml::XmlNamespaceManager::GetEnumerator. تُرجع عدّادًا لاستخدامه في التكرار عبر مساحات الاسم في XmlNamespaceManager في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml/xmlnamespacemanager/getenumerator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnamespacemanager/getenumerator/
 ## XmlNamespaceManager::GetEnumerator method
 
 
-تُرجع كائن تعداد لاستخدامه في التكرار عبر مساحات الاسم في [XmlNamespaceManager](../).
+إرجاع مُعدِّد لاستخدامه في التكرار عبر المساحات الاسمية في [XmlNamespaceManager](../).
 
 ```cpp
 SharedPtr<Collections::Generic::IEnumerator<String>> System::Xml::XmlNamespaceManager::GetEnumerator() override
@@ -19,7 +19,7 @@ SharedPtr<Collections::Generic::IEnumerator<String>> System::Xml::XmlNamespaceMa
 
 ### ReturnValue
 
-IEnumerator يحتوي على البادئات المخزنة بواسطة [XmlNamespaceManager](../).
+كائن IEnumerator يحتوي على البادئات المخزنة بواسطة [XmlNamespaceManager](../).
 
 ## انظر أيضًا
 

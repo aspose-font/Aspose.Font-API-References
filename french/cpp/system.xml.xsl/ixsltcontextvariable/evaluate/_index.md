@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::Xsl::IXsltContextVariable::Evaluate méthode"
-linktitle: "Évaluer"
+linktitle: "Evaluate"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Xsl::IXsltContextVariable::Evaluate méthode. Évalue la variable à l'exécution et renvoie un objet qui représente la valeur de la variable en C++."
+description: "System::Xml::Xsl::IXsltContextVariable::Evaluate méthode. Évalue la variable à l’exécution et retourne un objet qui représente la valeur de la variable en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml.xsl/ixsltcontextvariable/evaluate/
@@ -23,12 +23,11 @@ virtual SharedPtr<Object> System::Xml::Xsl::IXsltContextVariable::Evaluate(Share
 
 ### ReturnValue
 
-Un [Object](../../../system/object/) représentant la valeur de la variable. Les types de retour possibles incluent number, string, [Boolean](../../../system/boolean/), fragment de document ou ensemble de nœuds.
+Un [Object](../../../system/object/) représentant la valeur de la variable. Les types de retour possibles incluent nombre, chaîne, [Boolean](../../../system/boolean/), fragment de document ou ensemble de nœuds.
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XsltContext](../../xsltcontext/)
 * Class [IXsltContextVariable](../)
 * Namespace [System::Xml::Xsl](../../)

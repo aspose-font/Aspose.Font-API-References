@@ -1,6 +1,6 @@
 ---
 title: "System::IO::FileInfo::Encrypt Methode"
-linktitle: "Encrypt"
+linktitle: "Verschlüsseln"
 second_title: "Aspose.Font für C++"
 description: "System::IO::FileInfo::Encrypt Methode. NICHT IMPLEMENTIERT in C++."
 type: docs

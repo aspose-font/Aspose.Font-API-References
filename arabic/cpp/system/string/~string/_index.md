@@ -1,8 +1,8 @@
 ---
-title: "System::String::~String طريقة"
+title: "طريقة System::String::~String"
 linktitle: "~String"
 second_title: "Aspose.Font لـ C++"
-description: "System::String::~String طريقة. المدمر في C++."
+description: "طريقة System::String::~String. المُدمّر في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system/string/~string/

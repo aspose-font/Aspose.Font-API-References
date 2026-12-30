@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::Stopwatch::get_Elapsed méthode"
+title: "Méthode System::Diagnostics::Stopwatch::get_Elapsed"
 linktitle: "get_Elapsed"
 second_title: "Aspose.Font pour C++"
-description: "System::Diagnostics::Stopwatch::get_Elapsed méthode. Obtient le temps écoulé total mesuré par l'instance actuelle en C++."
+description: "Méthode System::Diagnostics::Stopwatch::get_Elapsed. Obtient le temps écoulé total mesuré par l'instance actuelle en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.diagnostics/stopwatch/get_elapsed/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.diagnostics/stopwatch/get_elapsed/
 ## Stopwatch::get_Elapsed method
 
 
-Obtient le temps total écoulé mesuré par l'instance actuelle.
+Obtient le temps écoulé total mesuré par l'instance actuelle.
 
 ```cpp
 TimeSpan System::Diagnostics::Stopwatch::get_Elapsed() const

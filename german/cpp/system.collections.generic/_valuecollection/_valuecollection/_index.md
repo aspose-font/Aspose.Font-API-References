@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::_ValueCollection::_ValueCollection Konstruktor"
+title: "System::Collections::Generic::_ValueCollection::_ValueCollection-Konstruktor"
 linktitle: "_ValueCollection"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::_ValueCollection::_ValueCollection Konstruktor. Initialisiert die Sammlung, die auf das angegebene Wörterbuch verweist, in C++."
+description: "System::Collections::Generic::_ValueCollection::_ValueCollection-Konstruktor. Initialisiert die Sammlung, die auf das angegebene Wörterbuch verweist, in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.collections.generic/_valuecollection/_valuecollection/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/_valuecollection/_valuecollection/
 ## _ValueCollection::_ValueCollection constructor
 
 
-Initialisiert die Sammlung, die auf das angegebene Wörterbuch verweist.
+Initialisiert die Sammlung, die das angegebene Wörterbuch referenziert.
 
 ```cpp
 System::Collections::Generic::_ValueCollection<Dict>::_ValueCollection(const typename Dict::Ptr &dict)

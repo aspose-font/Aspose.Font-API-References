@@ -19,8 +19,8 @@ System::Threading::SynchronizationContext::SynchronizationContext()
 ## Hinweise
 
 
-Erstellt eine neue Instanz von [SynchronizationContext](../).
-Erstellt einen Standard‑Synchronisationskontext. Das genaue Verhalten hängt von der Plattformimplementierung ab.
+Konstruiert eine neue Instanz von [SynchronizationContext](../).
+Erstellt einen Standard‑Synchronisationskontext. Das spezifische Verhalten hängt von der Plattformimplementierung ab.
 
 ## Siehe auch
 

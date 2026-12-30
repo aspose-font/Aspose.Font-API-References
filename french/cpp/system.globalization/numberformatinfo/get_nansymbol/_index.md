@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/numberformatinfo/get_nansymbol/
 ## NumberFormatInfo::get_NaNSymbol method
 
 
-Obtient le symbole NaN.
+Obtient le symbole Not-a-Number.
 
 ```cpp
 String System::Globalization::NumberFormatInfo::get_NaNSymbol() const

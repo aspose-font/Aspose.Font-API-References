@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Glyphs::IGlyphAccessor::GetGlyphsForText metodu"
 linktitle: "GetGlyphsForText"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Glyphs::IGlyphAccessor::GetGlyphsForText metodu. Metin için glyph temsili C++'da alınır."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Glyphs::IGlyphAccessor::GetGlyphsForText metodu. C++'de metin için glif temsillerini alır."
 type: docs
 weight: 400
 url: /tr/cpp/aspose.font.glyphs/iglyphaccessor/getglyphsfortext/
@@ -10,16 +10,16 @@ url: /tr/cpp/aspose.font.glyphs/iglyphaccessor/getglyphsfortext/
 ## IGlyphAccessor::GetGlyphsForText method
 
 
-Metin için glif temsili al.
+Metin için glif temsillerini al.
 
 ```cpp
-virtual System::ArrayPtr<System::SharedPtr<GlyphId>> Aspose::Font::Glyphs::IGlyphAccessor::GetGlyphsForText(System::String text)=0
+virtual System::ArrayPtr<System::SharedPtr<GlyphId>> Aspose::Font::Glyphs::IGlyphAccessor::GetGlyphsForText(const System::String &text)=0
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| metin | System::String | Girdi metni. |
+| text | const System::String\& | Girdi metni. |
 
 ### ReturnValue
 

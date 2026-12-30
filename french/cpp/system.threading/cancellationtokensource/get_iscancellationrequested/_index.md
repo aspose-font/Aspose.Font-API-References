@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading/cancellationtokensource/get_iscancellationrequeste
 ## CancellationTokenSource::get_IsCancellationRequested method
 
 
-Obtient si une annulation a été demandée.
+Obtient si l’annulation a été demandée.
 
 ```cpp
 bool System::Threading::CancellationTokenSource::get_IsCancellationRequested() const

@@ -1,7 +1,7 @@
 ---
 title: "Type1Font.Convert"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة Type1Font. تحول الخط إلى تنسيق آخر."
+description: "طريقة Type1Font. تقوم بتحويل الخط إلى تنسيق آخر"
 type: docs
 weight: 130
 url: /ar/net/aspose.font.type1/type1font/convert/
@@ -26,7 +26,7 @@ public override Font Convert(FontType fontType)
 
 ملاحظة: نوع خط TTF مدعوم الآن فقط.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Font](../../../aspose.font/font/)
 * enum [FontType](../../../aspose.font/fonttype/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Char::IsSurrogatePair طريقة"
+title: "System::Char::IsSurrogatePair method"
 linktitle: "IsSurrogatePair"
 second_title: "Aspose.Font لـ C++"
-description: "System::Char::IsSurrogatePair طريقة. يحدد ما إذا كان الحرفان المحددان يشكلان زوجًا من المستبدلات UTF-16 في C++."
+description: "System::Char::IsSurrogatePair method. يحدد ما إذا كان الحرفان المحددان يشكلان surrogate pair في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system/char/issurrogatepair/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/char/issurrogatepair/
 ## Char::IsSurrogatePair(char_t, char_t) method
 
 
-يحدد ما إذا كان الحرفان المحددان لزوج UTF-16 بديل.
+يحدد ما إذا كان الحرفان المحددان لتكوين زوج بديل UTF-16.
 
 ```cpp
 static bool System::Char::IsSurrogatePair(char_t highSurrogate, char_t lowSurrogate)
@@ -19,12 +19,12 @@ static bool System::Char::IsSurrogatePair(char_t highSurrogate, char_t lowSurrog
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| highSurrogate | char_t | حرف يتم اختباره ليكون مستبدلًا عاليًا |
-| lowSurrogate | char_t | حرف يتم اختباره ليكون مستبدلًا منخفضًا |
+| highSurrogate | char_t | حرف يتم اختباره ليكون high surrogate |
+| lowSurrogate | char_t | حرف يتم اختباره ليكون low surrogate |
 
 ### ReturnValue
 
-صحيح إذا كانت الأحرف المحددة تشكل زوجًا بديلًا، وإلا - خطأ
+صحيح إذا كان الحرفان المحددان يشكلان surrogate pair، وإلا - خطأ
 
 ## انظر أيضًا
 
@@ -34,7 +34,7 @@ static bool System::Char::IsSurrogatePair(char_t highSurrogate, char_t lowSurrog
 ## Char::IsSurrogatePair(const String\&, int) method
 
 
-يحدد ما إذا كان حرفان متتاليان في المخزن المؤقت للحروف المحدد يشكلان زوجًا بديلًا.
+يحدد ما إذا كان الحرفان المتتابعان في المخزن المؤقت المحدد يشكلان زوجًا بديلًا.
 
 ```cpp
 static bool System::Char::IsSurrogatePair(const String &str, int index)
@@ -43,8 +43,8 @@ static bool System::Char::IsSurrogatePair(const String &str, int index)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | const String\& | سلسلة نصية |
-| الفهرس | int | فهرس يبدأ من الصفر في الـ buffer المحدد حيث يبدأ تسلسل الأحرف للاختبار |
+| str | const String\& | سلسلة |
+| المؤشر | int | فهرس يبدأ من الصفر في الذاكرة المحددة حيث يبدأ تسلسل الأحرف للاختبار |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::ICustomFormatter::Format"
-linktitle: "Формат"
+title: "System::ICustomFormatter::Format метод"
+linktitle: "Format"
 second_title: "Aspose.Font для C++"
-description: "Метод System::ICustomFormatter::Format. Возвращает строковое представление значения, представленного текущим объектом, с использованием указанного формата в C++."
+description: "System::ICustomFormatter::Format метод. Возвращает строковое представление значения, представленного текущим объектом, с использованием указанного формата в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/icustomformatter/format/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/icustomformatter/format/
 ## ICustomFormatter::Format method
 
 
-Возвращает строковое представление значения, представленного текущим объектом, используя указанный формат.
+Возвращает строковое представление значения, представленного текущим объектом, с использованием указанного формата.
 
 ```cpp
 virtual System::String System::ICustomFormatter::Format(System::String format, System::SharedPtr<System::Object> arg, System::SharedPtr<System::IFormatProvider> formatProvider)=0

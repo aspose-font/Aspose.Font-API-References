@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::RSAEncryptionPaddingMode énumération"
+title: "System::Security::Cryptography::RSAEncryptionPaddingMode enum"
 linktitle: "RSAEncryptionPaddingMode"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::RSAEncryptionPaddingMode enum. Mode de remplissage utilisé avec les opérations de chiffrement ou de déchiffrement RSA en C++."
@@ -21,7 +21,7 @@ enum class RSAEncryptionPaddingMode
 | Nom | Valeur | Description |
 | --- | --- | --- |
 | Pkcs1 | 0 | PKCS #1 v1.5. |
-| Oaep | 1 | Remplissage asymétrique optimal pour le chiffrement. |
+| Oaep | 1 | Remplissage asymétrique optimal. |
 
 ## Voir aussi
 

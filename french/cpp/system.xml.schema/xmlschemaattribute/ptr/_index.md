@@ -13,7 +13,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaattribute/ptr/
 Un alias pour un pointeur partagé vers une instance de cette classe.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaAttribute::Ptr =  SharedPtr<XmlSchemaAttribute>
+using System::Xml::Schema::XmlSchemaAttribute::Ptr = SharedPtr<XmlSchemaAttribute>
 ```
 
 ## Voir aussi

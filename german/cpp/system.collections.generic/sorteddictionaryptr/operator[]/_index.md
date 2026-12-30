@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedDictionaryPtr::operator[] Methode"
 linktitle: "operator[]"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::SortedDictionaryPtr::operator[] Methode. Zugriffs‑Funktion in C++."
+description: "System::Collections::Generic::SortedDictionaryPtr::operator[] Methode. Zugriffsfunktion in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.collections.generic/sorteddictionaryptr/operator[]/

@@ -1,10 +1,10 @@
 ---
 title: "System::const_pointer_cast yöntemi"
-linktitle: "const_pointer_cast"
-second_title: "Aspose.Font için C++"
+linktitle: "const_pointer_dönüştür"
+second_title: "Aspose.Font C++ için"
 description: "System::const_pointer_cast yöntemi. C++'da const_cast kullanarak akıllı işaretçileri dönüştürür."
 type: docs
-weight: 16100
+weight: 17500
 url: /tr/cpp/system/const_pointer_cast/
 ---
 ## System::const_pointer_cast method
@@ -24,7 +24,7 @@ template<class Y,class X> SmartPtr<Y> System::const_pointer_cast(SmartPtr<X> con
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| x | SmartPtr\\<X\\> const\\& | Kaynak işaretçisi. |
+| x | SmartPtr\<X\> const\& | Kaynak gösterici. |
 
 ### ReturnValue
 

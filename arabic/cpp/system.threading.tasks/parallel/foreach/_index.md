@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Threading::Tasks::Parallel::ForEach"
+title: "System::Threading::Tasks::Parallel::ForEach method"
 linktitle: "ForEach"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Tasks::Parallel::ForEach. تنفّذ عملية foreach على IEnumerable حيث يمكن أن تُجرى التكرارات بالتوازي في C++."
+description: "System::Threading::Tasks::Parallel::ForEach method. تنفّذ عملية foreach على IEnumerable حيث يمكن أن تُجرى التكرارات بالتوازي في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.threading.tasks/parallel/foreach/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading.tasks/parallel/foreach/
 ## Parallel::ForEach(const SharedPtr\<Collections::Generic::IEnumerable\<TSource\>\>\&, const Action\<TSource\>\&) method
 
 
-ينفّذ عملية foreach على IEnumerable حيث يمكن أن تُجرى التكرارات بشكل متوازي.
+ينفّذ عملية foreach على IEnumerable حيث قد تُجرى التكرارات بشكل متوازي.
 
 ```cpp
 template<typename TSource> static ParallelLoopResult System::Threading::Tasks::Parallel::ForEach(const SharedPtr<Collections::Generic::IEnumerable<TSource>> &source, const Action<TSource> &body)
@@ -24,7 +24,7 @@ template<typename TSource> static ParallelLoopResult System::Threading::Tasks::P
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | المصدر | const SharedPtr\<Collections::Generic::IEnumerable\<TSource\>\>\& | مصدر بيانات قابل للتعداد. |
-| body | const Action\<TSource\>\& | المندوب (delegate) الذي يُستدعى مرة واحدة لكل تكرار. |
+| body | const Action\<TSource\>\& | المندوب الذي يُستدعى مرة واحدة لكل تكرار. |
 
 ### ReturnValue
 
@@ -46,7 +46,7 @@ template<typename TSource> static ParallelLoopResult System::Threading::Tasks::P
 ## Parallel::ForEach(const SharedPtr\<Collections::Generic::IEnumerable\<TSource\>\>\&, const SharedPtr\<ParallelOptions\>\&, const Action\<TSource\>\&) method
 
 
-ينفّذ عملية foreach على IEnumerable حيث يمكن أن تُجرى التكرارات بشكل متوازي.
+ينفّذ عملية foreach على IEnumerable حيث قد تُجرى التكرارات بشكل متوازي.
 
 ```cpp
 template<typename TSource> static ParallelLoopResult System::Threading::Tasks::Parallel::ForEach(const SharedPtr<Collections::Generic::IEnumerable<TSource>> &source, const SharedPtr<ParallelOptions> &parallelOptions, const Action<TSource> &body)
@@ -61,7 +61,7 @@ template<typename TSource> static ParallelLoopResult System::Threading::Tasks::P
 | --- | --- | --- |
 | المصدر | const SharedPtr\<Collections::Generic::IEnumerable\<TSource\>\>\& | مصدر بيانات قابل للتعداد. |
 | parallelOptions | const SharedPtr\<ParallelOptions\>\& | كائن يكوّن سلوك هذه العملية. |
-| body | const Action\<TSource\>\& | المندوب (delegate) الذي يُستدعى مرة واحدة لكل تكرار. |
+| body | const Action\<TSource\>\& | المندوب الذي يُستدعى مرة واحدة لكل تكرار. |
 
 ### ReturnValue
 
@@ -70,7 +70,7 @@ template<typename TSource> static ParallelLoopResult System::Threading::Tasks::P
 
 
 
-تقسّم هذه الطريقة المصدر القابل للتعداد وتنفّذ المندوب (delegate) body على عدة خيوط في وقت واحد.
+تقسّم هذه الطريقة المصدر القابل للتعداد وتنفّذ مندوب body على عدة خيوط في وقت واحد.
 ## انظر أيضًا
 
 * Class [ParallelLoopResult](../../parallelloopresult/)

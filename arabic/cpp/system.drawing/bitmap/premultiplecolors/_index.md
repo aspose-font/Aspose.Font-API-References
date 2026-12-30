@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Bitmap::PremultipleColors"
+title: "System::Drawing::Bitmap::PremultipleColors طريقة"
 linktitle: "PremultipleColors"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Bitmap::PremultipleColors. تقوم بعملية الضرب المسبق لألوان بكسلات الصورة التي يمثلها الكائن الحالي في C++."
+description: "System::Drawing::Bitmap::PremultipleColors طريقة. يقوم بعملية الضرب المسبق لألوان بكسلات الصورة الممثلة بالكائن الحالي في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.drawing/bitmap/premultiplecolors/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/bitmap/premultiplecolors/
 ## Bitmap::PremultipleColors method
 
 
-يقوم بالضرب المسبق لألوان بكسلات الصورة التي يمثلها الكائن الحالي.
+يطبق الضرب المسبق لألوان بكسلات الصورة التي يمثلها الكائن الحالي.
 
 ```cpp
 void System::Drawing::Bitmap::PremultipleColors()

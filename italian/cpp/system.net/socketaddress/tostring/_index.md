@@ -10,7 +10,7 @@ url: /it/cpp/system.net/socketaddress/tostring/
 ## SocketAddress::ToString method
 
 
-Analogo del metodo C# [Object.ToString()](../../../system/object/tostring/) . Consente la conversione di oggetti personalizzati in stringa.
+Analogo del metodo C# [Object.ToString()](../../../system/object/tostring/). Consente la conversione di oggetti personalizzati in stringa.
 
 ```cpp
 String System::Net::SocketAddress::ToString() const override

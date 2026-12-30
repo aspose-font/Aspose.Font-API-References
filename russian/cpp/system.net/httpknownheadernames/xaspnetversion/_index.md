@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::XAspNetVersion поле"
 linktitle: "XAspNetVersion"
 second_title: "Aspose.Font для C++"
-description: "System::Net::HttpKnownHeaderNames::XAspNetVersion поле. Имя заголовка ''X-AspNet-Version'' в C++."
+description: "System::Net::HttpKnownHeaderNames::XAspNetVersion поле. ''X-AspNet-Version'' имя заголовка в C++."
 type: docs
 weight: 6300
 url: /ru/cpp/system.net/httpknownheadernames/xaspnetversion/

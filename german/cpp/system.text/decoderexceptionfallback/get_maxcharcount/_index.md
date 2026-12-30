@@ -1,8 +1,8 @@
 ---
-title: "System::Text::DecoderExceptionFallback::get_MaxCharCount Methode"
+title: "System::Text::DecoderExceptionFallback::get_MaxCharCount-Methode"
 linktitle: "get_MaxCharCount"
 second_title: "Aspose.Font für C++"
-description: "System::Text::DecoderExceptionFallback::get_MaxCharCount Methode. Gibt die maximale Anzahl von Zeichen zurück, die die Instanz in C++ zurückgeben kann."
+description: "System::Text::DecoderExceptionFallback::get_MaxCharCount-Methode. Gibt die maximale Anzahl von Zeichen zurück, die die Instanz in C++ zurückgeben kann."
 type: docs
 weight: 200
 url: /de/cpp/system.text/decoderexceptionfallback/get_maxcharcount/

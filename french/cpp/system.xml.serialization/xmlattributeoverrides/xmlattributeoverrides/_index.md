@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Xml::Serialization::XmlAttributeOverrides::XmlAttributeOverrides"
+title: "System::Xml::Serialization::XmlAttributeOverrides::XmlAttributeOverrides constructeur"
 linktitle: "XmlAttributeOverrides"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Xml::Serialization::XmlAttributeOverrides::XmlAttributeOverrides. Constructeur en C++."
+description: "System::Xml::Serialization::XmlAttributeOverrides::XmlAttributeOverrides constructeur. Constructeur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml.serialization/xmlattributeoverrides/xmlattributeoverrides/

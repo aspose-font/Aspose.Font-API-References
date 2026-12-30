@@ -2,7 +2,7 @@
 title: "System::IO::TextWriter::set_NewLine metodo"
 linktitle: "set_NewLine"
 second_title: "Aspose.Font per C++"
-description: "System::IO::TextWriter::set_NewLine metodo. Imposta una stringa terminatore di riga in C++."
+description: "System::IO::TextWriter::set_NewLine metodo. Imposta una stringa di terminazione di riga in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.io/textwriter/set_newline/

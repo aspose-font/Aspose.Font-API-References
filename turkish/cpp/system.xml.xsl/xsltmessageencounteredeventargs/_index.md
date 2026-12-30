@@ -1,7 +1,7 @@
 ---
 title: "System::Xml::Xsl::XsltMessageEncounteredEventArgs sınıfı"
 linktitle: "XsltMessageEncounteredEventArgs"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Xml::Xsl::XsltMessageEncounteredEventArgs sınıfı. C++'ta XsltArgumentList::XsltMessageEncountered olayı için veri sağlar."
 type: docs
 weight: 600
@@ -10,7 +10,7 @@ url: /tr/cpp/system.xml.xsl/xsltmessageencounteredeventargs/
 ## XsltMessageEncounteredEventArgs class
 
 
-**XsltArgumentList::XsltMessageEncountered** olayı için veri sağlar.
+[XsltArgumentList::XsltMessageEncountered](../xsltargumentlist/xsltmessageencountered/) olayı için veri sağlar.
 
 ```cpp
 class XsltMessageEncounteredEventArgs : public System::EventArgs
@@ -25,12 +25,12 @@ class XsltMessageEncounteredEventArgs : public System::EventArgs
 
 | Alan | Açıklama |
 | --- | --- |
-| static [Empty](../../system/eventargs/empty/) | Boş bir [EventArgs](../../system/eventargs/) paylaşımlı işaretçiyi (null-pointer) temsil eden statik bir üye. |
+| static [Empty](../../system/eventargs/empty/) | Boş bir [EventArgs](../../system/eventargs/) paylaşımlı işaretçiyi (null işaretçi) temsil eden statik bir üye. |
 ## Typedefs
 
 | Typedef | Açıklama |
 | --- | --- |
-| [Ptr](./ptr/) | Bu sınıfın bir örneğine ortak gösterici için bir takma ad. |
+| [Ptr](./ptr/) | Bu sınıfın bir örneğine yönelik paylaşımlı işaretçi için bir takma ad. |
 ## Ayrıca Bakınız
 
 * Class [EventArgs](../../system/eventargs/)

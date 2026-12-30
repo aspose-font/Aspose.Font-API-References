@@ -1,9 +1,9 @@
 ---
 title: "UnicodePlatformSpecificId"
 second_title: "Referencia de API de Aspose.Font para Java"
-description: "Representa la enumeración específica de la plataforma Unicode."
+description: "Representa la enumeración específica de plataforma Unicode."
 type: docs
-weight: 143
+weight: 155
 url: /es/java/com.aspose.font/unicodeplatformspecificid/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Enum
 public enum UnicodePlatformSpecificId extends Enum<UnicodePlatformSpecificId>
 ```
 
-Representa la enumeración específica de la plataforma Unicode.
+Representa la enumeración específica de plataforma Unicode.
 ## Campos
 
 | Campo | Descripción |
@@ -20,8 +20,8 @@ Representa la enumeración específica de la plataforma Unicode.
 | [Default](#Default) | Valor 0 Semántica predeterminada (Unicode 1.0). |
 | [ISO10646_1993](#ISO10646-1993) | Valor 2 Semántica ISO 10646 1993 (obsoleta). |
 | [Unicode1_1](#Unicode1-1) | Valor 1 Semántica Unicode 1.1. |
-| [Unicode2_0](#Unicode2-0) | Valor 3 Semántica Unicode 2.0 o posterior. |
-| [Unicode2_0_Full](#Unicode2-0-Full) | Valor 4 Semántica Unicode 2.0 en adelante (se permiten caracteres fuera del BMP), repertorio completo de Unicode. |
+| [Unicode2_0](#Unicode2-0) | Valor 3 semántica Unicode 2.0 o posterior. |
+| [Unicode2_0_Full](#Unicode2-0-Full) | Valor 4 semántica Unicode 2.0 y posteriores (se permiten caracteres fuera del BMP), repertorio completo Unicode. |
 ## Métodos
 
 | Método | Descripción |
@@ -73,7 +73,7 @@ public static final UnicodePlatformSpecificId Unicode2_0
 ```
 
 
-Valor 3 Semántica Unicode 2.0 o posterior. Solo BMP de Unicode.
+Valor 3 semántica Unicode 2.0 o posterior. Solo BMP Unicode.
 
 ### Unicode2_0_Full {#Unicode2-0-Full}
 ```
@@ -81,7 +81,7 @@ public static final UnicodePlatformSpecificId Unicode2_0_Full
 ```
 
 
-Valor 4 Semántica Unicode 2.0 en adelante (se permiten caracteres fuera del BMP), repertorio completo de Unicode.
+Valor 4 semántica Unicode 2.0 y posteriores (se permiten caracteres fuera del BMP), repertorio completo Unicode.
 
 ### <T>valueOf(Class<T> arg0, String arg1) {#-T-valueOf-java.lang.Class-T--java.lang.String-}
 ```

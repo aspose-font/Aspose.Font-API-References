@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::set_MulticastLoopback метод"
 linktitle: "set_MulticastLoopback"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::Socket::set_MulticastLoopback метод. Устанавливает значение, указывающее, получает ли сокет исходящие мультикастовые пакеты в C++."
+description: "System::Net::Sockets::Socket::set_MulticastLoopback метод. Устанавливает значение, указывающее, принимает ли сокет исходящие мультикастовые пакеты в C++."
 type: docs
 weight: 5500
 url: /ru/cpp/system.net.sockets/socket/set_multicastloopback/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.sockets/socket/set_multicastloopback/
 ## Socket::set_MulticastLoopback method
 
 
-Устанавливает значение, указывающее, получает ли сокет исходящие мультикастовые пакеты.
+Устанавливает значение, указывающее, получает ли сокет исходящие мультикаст‑пакеты.
 
 ```cpp
 void System::Net::Sockets::Socket::set_MulticastLoopback(bool value)
@@ -19,7 +19,7 @@ void System::Net::Sockets::Socket::set_MulticastLoopback(bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение, которое должно быть установлено. |
+| value | bool | Значение, которое должно быть установлено. |
 
 ## См. также
 

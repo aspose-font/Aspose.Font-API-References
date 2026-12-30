@@ -8,13 +8,13 @@ url: /zh/net/aspose.font.ttftables/ttfhheatable/version/
 ---
 ## TtfHheaTable.Version property
 
-获取版本。
+获取 version。
 
 ```csharp
 public float Version { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfHheaTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

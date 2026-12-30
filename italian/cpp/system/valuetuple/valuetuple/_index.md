@@ -27,13 +27,13 @@ System::ValueTuple<Args>::ValueTuple()
 Costruisce un oggetto tuple.
 
 ```cpp
-template<typename> System::ValueTuple<Args>::ValueTuple(Args... args)
+template<std::size_t,typename> System::ValueTuple<Args>::ValueTuple(Args... args)
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| args | Args... | Gli argomenti che vengono passati al costruttore dell'oggetto [ValueTuple](../) in fase di costruzione |
+| args | Args... | Gli argomenti passati al costruttore dell'oggetto [ValueTuple](../) in fase di costruzione |
 
 ## Vedi anche
 

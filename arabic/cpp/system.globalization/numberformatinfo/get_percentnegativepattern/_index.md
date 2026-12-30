@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::get_PercentNegativePattern طريقة"
 linktitle: "get_PercentNegativePattern"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::NumberFormatInfo::get_PercentNegativePattern طريقة. يحصل على نمط النسبة السالبة في C++."
+description: "System::Globalization::NumberFormatInfo::get_PercentNegativePattern طريقة. يحصل على نمط السالب للنسبة المئوية في C++."
 type: docs
 weight: 2500
 url: /ar/cpp/system.globalization/numberformatinfo/get_percentnegativepattern/
@@ -19,7 +19,7 @@ int System::Globalization::NumberFormatInfo::get_PercentNegativePattern() const
 
 ### ReturnValue
 
-فهرس النمط في المصفوفة {"-n %", "-n%", "-%n", "%-n", "%n-", "n-%", "n%-", "-% n", "n %-", "% n-", "% -n", "n- %"}، حيث "n" هو الرقم، و"%" هو علامة النسبة المئوية، و"-" هو علامة الطرح.
+[Index](../../../system/index/) of the pattern in array {"-n %", "-n%", "-%n", "%-n", "%n-", "n-%", "n%-", "-% n", "n %-", "% n-", "% -n", "n- %"}, where "n" is number, "%" is percent sign and "-" is minus sign.
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaInference::InferSchema метод"
 linktitle: "InferSchema"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaInference::InferSchema метод. Выводит схему XML Schema Definition Language (XSD) из XML‑документа, содержащегося в объекте XmlReader, указанном в C++."
+description: "System::Xml::Schema::XmlSchemaInference::InferSchema метод. Выводит схему XML Schema Definition Language (XSD) из XML‑документа, содержащегося в указанном объекте XmlReader в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.xml.schema/xmlschemainference/inferschema/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemainference/inferschema/
 ## XmlSchemaInference::InferSchema(const SharedPtr\<XmlReader\>\&) method
 
 
-Выводит схему XML [Schema](../../) Definition Language (XSD) из XML‑документа, содержащегося в объекте [XmlReader](../../../system.xml/xmlreader/), указанном.
+Выводит схему XML [Schema](../../) Definition Language (XSD) из XML‑документа, содержащегося в указанном объекте [XmlReader](../../../system.xml/xmlreader/).
 
 ```cpp
 SharedPtr<XmlSchemaSet> System::Xml::Schema::XmlSchemaInference::InferSchema(const SharedPtr<XmlReader> &instanceDocument)
@@ -19,11 +19,11 @@ SharedPtr<XmlSchemaSet> System::Xml::Schema::XmlSchemaInference::InferSchema(con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| instanceDocument | const SharedPtr\<XmlReader\>\& | Объект [XmlReader](../../../system.xml/xmlreader/), содержащий XML‑документ, из которого будет выводиться схема. |
+| instanceDocument | const SharedPtr\<XmlReader\>\& | [XmlReader](../../../system.xml/xmlreader/) объект, содержащий XML‑документ, из которого будет выводиться схема. |
 
 ### ReturnValue
 
-Объект [XmlSchemaSet](../../xmlschemaset/), содержащий выведенные схемы.
+[XmlSchemaSet](../../xmlschemaset/) объект, содержащий выведенные схемы.
 
 ## См. также
 
@@ -36,7 +36,7 @@ SharedPtr<XmlSchemaSet> System::Xml::Schema::XmlSchemaInference::InferSchema(con
 ## XmlSchemaInference::InferSchema(const SharedPtr\<XmlReader\>\&, SharedPtr\<XmlSchemaSet\>) method
 
 
-Выводит схему XML [Schema](../../) Definition Language (XSD) из XML‑документа, содержащегося в объекте [XmlReader](../../../system.xml/xmlreader/), указанном, и уточняет полученную схему, используя существующую схему в объекте [XmlSchemaSet](../../xmlschemaset/), указанном с тем же целевым пространством имён.
+Выводит схему XML [Schema](../../) Definition Language (XSD) из XML‑документа, содержащегося в указанном объекте [XmlReader](../../../system.xml/xmlreader/), и уточняет выведенную схему, используя существующую схему в указанном объекте [XmlSchemaSet](../../xmlschemaset/) с тем же целевым пространством имён.
 
 ```cpp
 SharedPtr<XmlSchemaSet> System::Xml::Schema::XmlSchemaInference::InferSchema(const SharedPtr<XmlReader> &instanceDocument, SharedPtr<XmlSchemaSet> schemas)
@@ -45,12 +45,12 @@ SharedPtr<XmlSchemaSet> System::Xml::Schema::XmlSchemaInference::InferSchema(con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| instanceDocument | const SharedPtr\<XmlReader\>\& | Объект [XmlReader](../../../system.xml/xmlreader/), содержащий XML‑документ, из которого будет выводиться схема. |
-| schemas | SharedPtr\<XmlSchemaSet\> | Объект [XmlSchemaSet](../../xmlschemaset/), содержащий существующую схему, используемую для уточнения выведенной схемы. |
+| instanceDocument | const SharedPtr\<XmlReader\>\& | [XmlReader](../../../system.xml/xmlreader/) объект, содержащий XML‑документ, из которого будет выводиться схема. |
+| schemas | SharedPtr\<XmlSchemaSet\> | Объект [XmlSchemaSet](../../xmlschemaset/) содержащий существующую схему, используемую для уточнения выводимой схемы. |
 
 ### ReturnValue
 
-Объект [XmlSchemaSet](../../xmlschemaset/), содержащий выведенные схемы.
+[XmlSchemaSet](../../xmlschemaset/) объект, содержащий выведенные схемы.
 
 ## См. также
 

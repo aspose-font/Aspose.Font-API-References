@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::FillMode enum"
+title: "System::Drawing::Drawing2D::FillMode تعداد"
 linktitle: "FillMode"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::FillMode enum. يحدد كيفية ملء داخل مسار مغلق في C++."
+description: "System::Drawing::Drawing2D::FillMode تعداد. يحدد كيفية ملء داخل مسار مغلق في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.drawing.drawing2d/fillmode/

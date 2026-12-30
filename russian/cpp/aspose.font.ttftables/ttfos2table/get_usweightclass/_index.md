@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfOs2Table::get_USWeightClass метод"
+title: "Метод Aspose::Font::TtfTables::TtfOs2Table::get_USWeightClass"
 linktitle: "get_USWeightClass"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfOs2Table::get_USWeightClass метод. Указывает визуальный вес (степень черноты или толщины штрихов) символов в Font в C++."
+description: "Метод Aspose::Font::TtfTables::TtfOs2Table::get_USWeightClass. Указывает визуальный вес (степень черноты или толщины штрихов) символов в Font в C++."
 type: docs
 weight: 2200
 url: /ru/cpp/aspose.font.ttftables/ttfos2table/get_usweightclass/

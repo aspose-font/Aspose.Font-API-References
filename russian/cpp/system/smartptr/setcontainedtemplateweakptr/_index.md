@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::SetContainedTemplateWeakPtr метод"
+title: "Метод System::SmartPtr::SetContainedTemplateWeakPtr"
 linktitle: "SetContainedTemplateWeakPtr"
 second_title: "Aspose.Font для C++"
-description: "System::SmartPtr::SetContainedTemplateWeakPtr метод. Вызывает метод SetTemplateWeakPtr() у указываемого объекта (если он существует) в C++."
+description: "Метод System::SmartPtr::SetContainedTemplateWeakPtr. Вызывает метод SetTemplateWeakPtr() у указательного объекта (если он существует) в C++."
 type: docs
 weight: 3400
 url: /ru/cpp/system/smartptr/setcontainedtemplateweakptr/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/smartptr/setcontainedtemplateweakptr/
 ## SmartPtr::SetContainedTemplateWeakPtr method
 
 
-Вызывает метод SetTemplateWeakPtr() у указанного объекта (если он есть).
+Вызывает метод SetTemplateWeakPtr() у указного объекта (если он есть).
 
 ```cpp
 void System::SmartPtr<T>::SetContainedTemplateWeakPtr(uint32_t argument) const
@@ -19,7 +19,7 @@ void System::SmartPtr<T>::SetContainedTemplateWeakPtr(uint32_t argument) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| аргумент | uint32_t | Аргумент метода SetTemplateWeakPtr, вызываемого у ссылочного объекта. |
+| аргумент | uint32_t | Аргумент метода SetTemplateWeakPtr вызван у ссылочного объекта. |
 ## Примечания
 
 

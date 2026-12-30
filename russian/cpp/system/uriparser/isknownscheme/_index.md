@@ -23,7 +23,7 @@ static bool System::UriParser::IsKnownScheme(const String &schemeName)
 
 ### ReturnValue
 
-True, если **schemeName** был зарегистрирован; иначе false
+Истина, если **schemeName** был зарегистрирован; иначе — ложь
 
 ## См. также
 

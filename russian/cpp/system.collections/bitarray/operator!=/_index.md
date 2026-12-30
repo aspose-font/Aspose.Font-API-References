@@ -19,15 +19,14 @@ bool System::Collections::BitArray::operator!=(const BitArray &other) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| другой | const BitArray\& | Операнд RHS. |
+| другой | const BitArray\& | Операнд справа. |
 
 ### ReturnValue
 
-false, если размеры и все биты совпадают, иначе true.
+false, если размеры и все биты совпадают, true в противном случае.
 
 ## См. также
 
-* Class [BitArray](../)
 * Class [BitArray](../)
 * Namespace [System::Collections](../../)
 * Library [Aspose.Font for C++](../../../)

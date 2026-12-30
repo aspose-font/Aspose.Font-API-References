@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cff/cfffont/convert/
 ## CffFont::Convert method
 
 
-Konvertiert den [Font](../../../aspose.font/font/) in ein anderes Format.
+Konvertiert das [Font](../../../aspose.font/font/) in ein anderes Format.
 
 ```cpp
 System::SharedPtr<Font> Aspose::Font::Cff::CffFont::Convert(Aspose::Font::FontType fontType) override
@@ -19,7 +19,7 @@ System::SharedPtr<Font> Aspose::Font::Cff::CffFont::Convert(Aspose::Font::FontTy
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| fontType | Aspose::Font::FontType | Formattyp des [Font](../../../aspose.font/font/), in den konvertiert werden soll. |
+| fontType | Aspose::Font::FontType | Das [Font](../../../aspose.font/font/)-Format, in das konvertiert werden soll. |
 
 ### ReturnValue
 
@@ -27,12 +27,11 @@ System::SharedPtr<Font> Aspose::Font::Cff::CffFont::Convert(Aspose::Font::FontTy
 ## Hinweise
 
 
-Hinweis: Der TTF [Font](../../../aspose.font/font/) Typ wird derzeit nur unterstützt.
+Hinweis: Der TTF [Font](../../../aspose.font/font/) Typ wird jetzt nur noch unterstützt.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../../aspose.font/font/)
 * Enum [FontType](../../../aspose.font/fonttype/)
 * Class [CffFont](../)
 * Namespace [Aspose::Font::Cff](../../)

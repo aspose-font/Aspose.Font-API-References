@@ -1,9 +1,9 @@
 ---
 title: "IEncodingParameters"
 second_title: "Referencia de API de Aspose.Font para Java"
-description: "Interfaz común para admitir parámetros de codificación."
+description: "Interfaz común para soportar parámetros de codificación."
 type: docs
-weight: 121
+weight: 132
 url: /es/java/com.aspose.font/iencodingparameters/
 ---```
 public interface IEncodingParameters

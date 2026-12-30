@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Match::get_Empty méthode"
-linktitle: "obtenir_Vide"
+title: "Méthode System::Text::RegularExpressions::Match::get_Empty"
+linktitle: "get_Empty"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::RegularExpressions::Match::get_Empty méthode. Accesseur de correspondance vide en C++."
+description: "Méthode System::Text::RegularExpressions::Match::get_Empty. Accesseur de correspondance vide en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.text.regularexpressions/match/get_empty/

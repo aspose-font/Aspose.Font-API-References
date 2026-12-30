@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::Ceiling метод"
+title: "Метод System::Decimal::Ceiling"
 linktitle: "Ceiling"
 second_title: "Aspose.Font для C++"
-description: "System::Decimal::Ceiling метод. Возвращает наименьшее целое значение, которое больше или равно указанному значению в C++."
+description: "Метод System::Decimal::Ceiling. Возвращает наименьшее целое значение, которое больше или равно указанному значению в C++."
 type: docs
 weight: 3300
 url: /ru/cpp/system/decimal/ceiling/
@@ -27,7 +27,6 @@ static Decimal System::Decimal::Ceiling(const Decimal &d)
 
 ## См. также
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

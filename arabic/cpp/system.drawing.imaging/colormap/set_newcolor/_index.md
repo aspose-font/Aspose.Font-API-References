@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Imaging::ColorMap::set_NewColor"
+title: "System::Drawing::Imaging::ColorMap::set_NewColor طريقة"
 linktitle: "set_NewColor"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Imaging::ColorMap::set_NewColor. تُعيّن كائن Color الجديد الذي يمثل اللون الذي سيتم التحويل إليه في C++."
+description: "System::Drawing::Imaging::ColorMap::set_NewColor طريقة. يحدد كائن Color الجديد الذي يمثل اللون الذي سيتم التحويل إليه في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.drawing.imaging/colormap/set_newcolor/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/colormap/set_newcolor/
 ## ColorMap::set_NewColor method
 
 
-يُعيّن كائن [Color](../../../system.drawing/color/) الجديد الذي يمثل اللون الذي سيتم التحويل إليه.
+يحدد الكائن الجديد [Color](../../../system.drawing/color/) الذي يمثل اللون الذي سيتم التحويل إليه.
 
 ```cpp
 void System::Drawing::Imaging::ColorMap::set_NewColor(const Color &value)
@@ -19,7 +19,7 @@ void System::Drawing::Imaging::ColorMap::set_NewColor(const Color &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const Color\& | القيمة المراد تعيينها |
+| القيمة | const Color\& | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

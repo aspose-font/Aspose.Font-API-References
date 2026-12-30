@@ -1,9 +1,9 @@
 ---
 title: "TtfVmtxTable"
-second_title: "Aspose.Font für Java API-Referenz"
+second_title: "Aspose.Font für Java API‑Referenz"
 description: "Stellt die vmtx-Tabelle der TTF-Schriftdatei dar."
 type: docs
-weight: 113
+weight: 124
 url: /de/java/com.aspose.font/ttfvmtxtable/
 ---
 **Inheritance:**
@@ -19,11 +19,11 @@ Stellt die "vmtx"-Tabelle der TTF-Schriftdatei dar.
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getOffset()](#getOffset--) | Liefert den Offset vom Anfang des sfnt. |
-| [getTag()](#getTag--) | Liest das Tabellen-Tag. |
-| [getTopSideBearings()](#getTopSideBearings--) | Liefert die oberen Seitenabstände. |
+| [getOffset()](#getOffset--) | Ermittelt den Versatz vom Anfang des sfnt. |
+| [getTag()](#getTag--) | Gibt den Tabellentag zurück. |
+| [getTopSideBearings()](#getTopSideBearings--) | Ermittelt Top Side Bearings. |
 | [getTtfTables()](#getTtfTables--) | Verweis auf das TTF-Tabellen-Repository. |
-| [getVMetrics()](#getVMetrics--) | Liefert vertikale Metriken. |
+| [getVMetrics()](#getVMetrics--) | Ermittelt vertikale Metriken. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -62,30 +62,30 @@ public long getOffset()
 ```
 
 
-Liefert den Offset vom Anfang des sfnt.
+Ermittelt den Versatz vom Anfang des sfnt.
 
 **Returns:**
-long - Offset vom Anfang des sfnt.
+long - Versatz vom Anfang des sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
 ```
 
 
-Liest das Tabellen-Tag.
+Gibt den Tabellentag zurück.
 
 **Returns:**
-java.lang.String - Das Tabellen-Tag.
+java.lang.String - Das Tabellentag.
 ### getTopSideBearings() {#getTopSideBearings--}
 ```
 public short[] getTopSideBearings()
 ```
 
 
-Liefert die oberen Seitenabstände. Array der oberen Seitenabstände des Glyphen.
+Ermittelt Top Side Bearings. Array der oberen Seitenabstände des Glyphen.
 
 **Returns:**
-short[] - Die oberen Seitenlager.
+short[] - Die Top Side Bearings.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
@@ -102,7 +102,7 @@ public TtfVmtxTable.LongVerMetric[] getVMetrics()
 ```
 
 
-Liefert vertikale Metriken.
+Ermittelt vertikale Metriken.
 
 **Returns:**
 com.aspose.font.TtfVmtxTable.LongVerMetric[] - Die vertikalen Metriken.

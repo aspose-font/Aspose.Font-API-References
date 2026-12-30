@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::set_Method method"
+title: "System::Net::WebRequest::set_Method metodo"
 linktitle: "set_Method"
 second_title: "Aspose.Font per C++"
-description: "System::Net::WebRequest::set_Method method. Imposta il metodo HTTP in C++."
+description: "System::Net::WebRequest::set_Method metodo. Imposta il metodo HTTP in C++."
 type: docs
 weight: 3400
 url: /it/cpp/system.net/webrequest/set_method/

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::get_LightGoldenrodYellow yöntemi"
+title: "System::Drawing::Color::get_LightGoldenrodYellow method"
 linktitle: "get_LightGoldenrodYellow"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Color::get_LightGoldenrodYellow yöntemi. #FFFAFAD2 onaltılık gösterimde ARGB değerine sahip bir rengi C++'da döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Color::get_LightGoldenrodYellow method. ARGB değeri onaltılık gösterimde #FFFAFAD2 olan bir rengi C++'da döndürür."
 type: docs
 weight: 8800
 url: /tr/cpp/system.drawing/color/get_lightgoldenrodyellow/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_LightGoldenrodYellow()
 
 ## Ayrıca Bakınız
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

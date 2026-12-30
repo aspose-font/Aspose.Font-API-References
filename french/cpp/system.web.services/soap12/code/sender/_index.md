@@ -1,6 +1,6 @@
 ---
 title: "System::Web::Services::Soap12::Code::Sender champ"
-linktitle: "Expéditeur"
+linktitle: "Sender"
 second_title: "Aspose.Font pour C++"
 description: "System::Web::Services::Soap12::Code::Sender champ. La représentation sous forme de chaîne du code SOAP version 1.2 ''Sender'' en C++."
 type: docs

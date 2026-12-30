@@ -2,7 +2,7 @@
 title: "System::Net::CookieCollection::virtualizeBeginIterator Methode"
 linktitle: "virtualizeBeginIterator"
 second_title: "Aspose.Font für C++"
-description: "System::Net::CookieCollection::virtualizeBeginIterator Methode. Holt die Implementierung des Begin-Iterators für den aktuellen Container in C++."
+description: "System::Net::CookieCollection::virtualizeBeginIterator Methode. Gibt die Implementierung des Begin-Iterators für den aktuellen Container in C++ zurück."
 type: docs
 weight: 1500
 url: /de/cpp/system.net/cookiecollection/virtualizebeginiterator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/cookiecollection/virtualizebeginiterator/
 ## CookieCollection::virtualizeBeginIterator method
 
 
-Liefert die Implementierung des begin‑Iterators für den aktuellen Container.
+Gibt die Implementierung des begin-Iterators für den aktuellen Container zurück.
 
 ```cpp
 System::Details::VirtualizedIteratorBase<System::SharedPtr<Cookie>> * System::Net::CookieCollection::virtualizeBeginIterator() override

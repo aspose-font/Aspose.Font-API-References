@@ -2,7 +2,7 @@
 title: "System::Net::CookieContainer::GetCookieHeader метод"
 linktitle: "GetCookieHeader"
 second_title: "Aspose.Font для C++"
-description: "System::Net::CookieContainer::GetCookieHeader метод. Возвращает HTTP-заголовок, содержащий cookie, связанные с указанным URI в C++."
+description: "System::Net::CookieContainer::GetCookieHeader метод. Возвращает HTTP-заголовок, содержащий cookies, связанные с указанным URI в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.net/cookiecontainer/getcookieheader/
@@ -23,7 +23,7 @@ String System::Net::CookieContainer::GetCookieHeader(System::SharedPtr<Uri> uri)
 
 ### ReturnValue
 
-HTTP-заголовок, содержащий cookie, связанные с указанным URI.
+HTTP-заголовок, содержащий cookies, связанные с указанным URI.
 
 ## См. также
 
@@ -50,7 +50,7 @@ String System::Net::CookieContainer::GetCookieHeader(System::SharedPtr<Uri> uri,
 
 ### ReturnValue
 
-HTTP-заголовок, содержащий cookie, связанные с указанным URI.
+HTTP-заголовок, содержащий cookies, связанные с указанным URI.
 
 ## См. также
 

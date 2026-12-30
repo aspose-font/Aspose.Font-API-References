@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfPostTable::get_ItalicAngle metodo"
+title: "Metodo Aspose::Font::TtfTables::TtfPostTable::get_ItalicAngle"
 linktitle: "get_ItalicAngle"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfPostTable::get_ItalicAngle metodo. Ottiene l'italicAngle fisso (angolo italic) in gradi in C++."
+description: "Metodo Aspose::Font::TtfTables::TtfPostTable::get_ItalicAngle. Ottiene l'angolo italicAngle fisso in gradi in C++."
 type: docs
 weight: 500
 url: /it/cpp/aspose.font.ttftables/ttfposttable/get_italicangle/

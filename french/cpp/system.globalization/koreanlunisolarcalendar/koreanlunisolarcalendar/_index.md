@@ -1,6 +1,6 @@
 ---
 title: "System::Globalization::KoreanLunisolarCalendar::KoreanLunisolarCalendar constructeur"
-linktitle: "CalendrierLunaireCoréen"
+linktitle: "KoreanLunisolarCalendar"
 second_title: "Aspose.Font pour C++"
 description: "System::Globalization::KoreanLunisolarCalendar::KoreanLunisolarCalendar constructeur. Constructeur en C++."
 type: docs

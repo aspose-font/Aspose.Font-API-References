@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::Calendar::AddMilliseconds méthode"
-linktitle: "AjouterMillisecondes"
+title: "Méthode System::Globalization::Calendar::AddMilliseconds"
+linktitle: "AddMilliseconds"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::Calendar::AddMilliseconds méthode. Ajoute des millisecondes au point temporel en C++."
+description: "Méthode System::Globalization::Calendar::AddMilliseconds. Ajoute des millisecondes au point temporel en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.globalization/calendar/addmilliseconds/

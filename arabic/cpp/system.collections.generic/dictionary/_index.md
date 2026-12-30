@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Collections::Generic::Dictionary"
+title: "System::Collections::Generic::Dictionary فئة"
 linktitle: "Dictionary"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Collections::Generic::Dictionary. إعلان مسبق لفئة Dictionary في C++."
+description: "System::Collections::Generic::Dictionary فئة. إعلان مسبق لفئة Dictionary في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.collections.generic/dictionary/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/dictionary/
 ## Dictionary class
 
 
-إعلان مسبق لفئة [Dictionary](./).
+إعلان مسبق لفئة [Dictionary](./) .
 
 ```cpp
 template<typename TKey,typename TValue>class Dictionary : public System::Collections::Generic::BaseDictionary<std::unordered_map<TKey, TValue, EqualityComparerHashAdapter<TKey>, EqualityComparerAdapter<TKey>, ASPOSE_MAP_ALLOCATOR_TYPE(TKey, TValue)>>
@@ -30,7 +30,7 @@ template<typename TKey,typename TValue>class Dictionary : public System::Collect
 | --- | --- |
 | [Dictionary](./dictionary/)() | ينشئ قاموسًا فارغًا. |
 | [Dictionary](./dictionary/)(const map_t\&) | ينسخ البيانات من الخريطة. |
-| [Dictionary](./dictionary/)(int) | تجاوز الذي يتCorrespond إلى إنشاء قاموس مُخصص مسبقًا؛ لا يقوم بأي تخصيص فعليًا. |
+| [Dictionary](./dictionary/)(int) | الإصدار الزائد الذي يتطابق مع إنشاء قاموس مُخصص مسبقًا؛ لا يقوم بأي تخصيص فعليًا. |
 | [Dictionary](./dictionary/)(const SharedPtr\<IDictionary\<TKey, TValue\>\>\&) | منشئ النسخ. |
 | [Dictionary](./dictionary/)(const SharedPtr\<IDictionary\<TKey, TValue\>\>\&, const SharedPtr\<IEqualityComparer\<TKey\>\>\&) | منشئ النسخ. |
 | [Dictionary](./dictionary/)(const SharedPtr\<IEqualityComparer\<TKey\>\>\&) | ينشئ قاموسًا فارغًا. |
@@ -41,12 +41,12 @@ template<typename TKey,typename TValue>class Dictionary : public System::Collect
 | تعريف نوع | الوصف |
 | --- | --- |
 | [IEnumerablePtr](./ienumerableptr/) | مؤشر إلى واجهة قابلة للتعداد. |
-| [IEnumeratorPtr](./ienumeratorptr/) | مؤشر إلى المكرّر. |
+| [IEnumeratorPtr](./ienumeratorptr/) | مؤشر إلى المُعدِّد. |
 | [KeyCollection](./keycollection/) | معلومات RTTI. |
-| [KVPair](./kvpair/) | نوع زوج المفتاح والقيمة. |
+| [KVPair](./kvpair/) | نوع زوج المفتاح-القيمة. |
 | [map_t](./map_t/) | نوع البيانات الأساسي. |
 | [Ptr](./ptr/) | نوع المؤشر. |
-| [ValueCollection](./valuecollection/) | مجموعة القيم لاستخراجها. |
+| [ValueCollection](./valuecollection/) | مجموعة من القيم لاستخراجها. |
 ## ملاحظات
 
 
@@ -62,7 +62,7 @@ using namespace System::Collections::Generic;
 
 int main()
 {
-  // إنشاء مثال فئة Dictionary.
+  // إنشاء مثيل فئة Dictionary.
   auto dictionary = MakeObject<Dictionary<int, String>>();
 
   // املأ القاموس.

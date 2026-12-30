@@ -1,8 +1,8 @@
 ---
-title: "System::Nullable::operator< method"
+title: "System::Nullable::operator< метод"
 linktitle: "operator<"
 second_title: "Aspose.Font для C++"
-description: "System::Nullable::operator< method. Определяет, меньше ли значение, представленное текущим объектом, чем значение, представленное указанным объектом Nullable, путем применения operator<() к этим значениям в C++."
+description: "System::Nullable::operator< метод. Определяет, меньше ли значение, представленное текущим объектом, чем значение, представленное указанным объектом Nullable, путем применения operator<() к этим значениям в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system/nullable/operator_/
@@ -19,19 +19,18 @@ template<typename T1> bool System::Nullable<T>::operator<(const Nullable<T1> &ot
 
 | Параметр | Описание |
 | --- | --- |
-| T1 | Базовый тип объекта [Nullable](../) для сравнения |
+| T1 | Базовый тип объекта [Nullable](../), с которым сравнивают |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | const Nullable\<T1\>\& | Константная ссылка на объект [Nullable](../) для сравнения |
+| other | const Nullable\<T1\>\& | Константная ссылка на объект [Nullable](../), с которым сравнивают |
 
 ### ReturnValue
 
-True, если значение, представленное текущим объектом, меньше значения, представленное указанным объектом [Nullable](../), иначе - false
+True если значение, представленное текущим объектом, меньше значения, представленное указанным объектом [Nullable](../), иначе — false
 
 ## См. также
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -55,7 +54,7 @@ template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System:
 
 ### ReturnValue
 
-True, если значение, представленное текущим объектом, меньше указанного значения, иначе - false
+True если значение, представленное текущим объектом, меньше указанного значения, иначе — false
 
 ## См. также
 
@@ -78,17 +77,17 @@ bool System::Nullable<T>::operator<(std::nullptr_t) const
 * Library [Aspose.Font for C++](../../../)
 ---
 title: System::Nullable::operator> метод
-linktitle: operator>
+заголовок ссылки: operator>
 второй_заголовок: Aspose.Font для C++
-description: 'System::Nullable::operator> метод. Определяет, больше ли значение, представленное текущим объектом, чем значение, представленное указанным объектом Nullable, путем применения operator>() к этим значениям в C++.'
-тип: docs
-weight: 2000
+description: 'System::Nullable::operator> метод. Определяет, больше ли значение, представленное текущим объектом, чем значение, представленное указанным объектом Nullable, путем применения operator>() к этим значениям в C++.','weight: 2000
+тип: документы
 url: /cpp/system/nullable/operator_/
+Определяет, больше ли значение, представленное текущим объектом, чем значение, представленное указанным объектом [Nullable](../), путем применения [operator>()](./) к этим значениям.
 ---
 ## Nullable::operator>(const Nullable\<T1\>\&) const method
 
 
-Определяет, больше ли значение, представленное текущим объектом, чем значение, представленное указанным объектом [Nullable](../), путем применения [operator>()](./) к этим значениям.
+True если значение, представленное текущим объектом, больше значения, представленное указанным объектом [Nullable](../), иначе — false
 
 ```cpp
 template<typename T1> bool System::Nullable<T>::operator>(const Nullable<T1> &other) const
@@ -97,26 +96,25 @@ template<typename T1> bool System::Nullable<T>::operator>(const Nullable<T1> &ot
 
 | Параметр | Описание |
 | --- | --- |
-| T1 | Базовый тип объекта [Nullable](../) для сравнения |
+| T1 | Базовый тип объекта [Nullable](../), с которым сравнивают |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | const Nullable\<T1\>\& | Константная ссылка на объект [Nullable](../) для сравнения |
+| other | const Nullable\<T1\>\& | Константная ссылка на объект [Nullable](../), с которым сравнивают |
 
 ### ReturnValue
 
-True, если значение, представленное текущим объектом, больше значения, представленного указанным объектом [Nullable](../), иначе — false
+Определяет, больше ли значение, представленное текущим объектом, чем указанное значение, путем применения [operator>()](./) к этим значениям.
 
 ## См. также
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Nullable::operator>(const T1\&) const method
 
 
-Определяет, больше ли значение, представленное текущим объектом, чем указанное значение, путем применения [operator>()](./) к этим значениям.
+True если значение, представленное текущим объектом, больше указанного значения, иначе — false
 
 ```cpp
 template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System::Nullable<T>::operator>(const T1 &other) const
@@ -133,7 +131,7 @@ template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System:
 
 ### ReturnValue
 
-True, если значение, представленное текущим объектом, больше указанного значения, иначе — false
+System::Nullable::operator const T & метод
 
 ## См. также
 

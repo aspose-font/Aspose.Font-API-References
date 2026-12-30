@@ -1,14 +1,14 @@
 ---
-title: FontDefinition
-second_title: Справочник по API Aspose.Font для .NET
-description: Создает однофайловое определение шрифта.
+title: "FontDefinition.FontDefinition"
+second_title: "Справочник API Aspose.Font для .NET"
+description: "Конструктор FontDefinition. Создаёт определение шрифта из одного файла"
 type: docs
 weight: 10
 url: /ru/net/aspose.font.sources/fontdefinition/fontdefinition/
 ---
 ## FontDefinition(FontType, string, StreamSource) {#constructor_3}
 
-Создает однофайловое определение шрифта.
+Создаёт определение шрифта в виде одного файла.
 
 ```csharp
 public FontDefinition(FontType fontType, string fileExtension, StreamSource streamSource)
@@ -18,21 +18,21 @@ public FontDefinition(FontType fontType, string fileExtension, StreamSource stre
 | --- | --- | --- |
 | fontType | FontType | Тип шрифта. |
 | fileExtension | String | Расширение файла шрифта. |
-| streamSource | StreamSource | Источник потока шрифтов. |
+| streamSource | StreamSource | Источник потока шрифта. |
 
-### Смотрите также
+### См. также
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [StreamSource](../../streamsource)
-* class [FontDefinition](../../fontdefinition)
-* пространство имен [Aspose.Font.Sources](../../fontdefinition)
-* сборка [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [StreamSource](../../streamsource/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## FontDefinition(FontType, StreamSource) {#constructor_2}
 
-Создает однофайловое определение шрифта.
+Создаёт определение шрифта в виде одного файла.
 
 ```csharp
 public FontDefinition(FontType fontType, StreamSource streamSource)
@@ -41,21 +41,21 @@ public FontDefinition(FontType fontType, StreamSource streamSource)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | fontType | FontType | Тип шрифта. |
-| streamSource | StreamSource | Источник потока шрифтов. |
+| streamSource | StreamSource | Источник потока шрифта. |
 
-### Смотрите также
+### См. также
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [StreamSource](../../streamsource)
-* class [FontDefinition](../../fontdefinition)
-* пространство имен [Aspose.Font.Sources](../../fontdefinition)
-* сборка [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [StreamSource](../../streamsource/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## FontDefinition(string, FontType, string, StreamSource) {#constructor_7}
 
-Создает однофайловое определение шрифта.
+Создаёт определение шрифта в виде одного файла.
 
 ```csharp
 public FontDefinition(string fontName, FontType fontType, string fileExtension, 
@@ -64,24 +64,24 @@ public FontDefinition(string fontName, FontType fontType, string fileExtension,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| fontName | String | Название шрифта. |
+| fontName | String | Имя шрифта. |
 | fontType | FontType | Тип шрифта. |
 | fileExtension | String | Расширение файла шрифта. |
-| streamSource | StreamSource | Источник потока шрифтов. |
+| streamSource | StreamSource | Источник потока шрифта. |
 
-### Смотрите также
+### См. также
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [StreamSource](../../streamsource)
-* class [FontDefinition](../../fontdefinition)
-* пространство имен [Aspose.Font.Sources](../../fontdefinition)
-* сборка [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [StreamSource](../../streamsource/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## FontDefinition(FontType, FontFileDefinition) {#constructor}
 
-Создает однофайловое определение шрифта.
+Создаёт определение шрифта в виде одного файла.
 
 ```csharp
 public FontDefinition(FontType fontType, FontFileDefinition fileDefinition)
@@ -90,21 +90,21 @@ public FontDefinition(FontType fontType, FontFileDefinition fileDefinition)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | fontType | FontType | Тип шрифта. |
-| fileDefinition | FontFileDefinition | Определение файла шрифта. |
+| fileDefinition | FontFileDefinition | FontFileDefinition. |
 
-### Смотрите также
+### См. также
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [FontFileDefinition](../../fontfiledefinition)
-* class [FontDefinition](../../fontdefinition)
-* пространство имен [Aspose.Font.Sources](../../fontdefinition)
-* сборка [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [FontFileDefinition](../../fontfiledefinition/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## FontDefinition(string, FontType, FontFileDefinition) {#constructor_6}
 
-Создает однофайловое определение шрифта.
+Создаёт определение шрифта в виде одного файла.
 
 ```csharp
 public FontDefinition(string fontName, FontType fontType, FontFileDefinition fileDefinition)
@@ -112,23 +112,23 @@ public FontDefinition(string fontName, FontType fontType, FontFileDefinition fil
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| fontName | String | Название шрифта. |
+| fontName | String | Имя шрифта. |
 | fontType | FontType | Тип шрифта. |
-| fileDefinition | FontFileDefinition | Определение файла шрифта. |
+| fileDefinition | FontFileDefinition | FontFileDefinition. |
 
-### Смотрите также
+### См. также
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [FontFileDefinition](../../fontfiledefinition)
-* class [FontDefinition](../../fontdefinition)
-* пространство имен [Aspose.Font.Sources](../../fontdefinition)
-* сборка [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [FontFileDefinition](../../fontfiledefinition/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## FontDefinition(string, string, FontType, FontFileDefinition) {#constructor_8}
 
-Создает однофайловое определение шрифта.
+Создаёт определение шрифта в виде одного файла.
 
 ```csharp
 public FontDefinition(string fontName, string postscriptName, FontType fontType, 
@@ -137,24 +137,24 @@ public FontDefinition(string fontName, string postscriptName, FontType fontType,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| fontName | String | Название шрифта. |
-| postscriptName | String | Имя шрифта постскриптума. |
+| fontName | String | Имя шрифта. |
+| postscriptName | String | Postscript Font имя. |
 | fontType | FontType | Тип шрифта. |
-| fileDefinition | FontFileDefinition | Определение файла шрифта. |
+| fileDefinition | FontFileDefinition | FontFileDefinition. |
 
-### Смотрите также
+### См. также
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [FontFileDefinition](../../fontfiledefinition)
-* class [FontDefinition](../../fontdefinition)
-* пространство имен [Aspose.Font.Sources](../../fontdefinition)
-* сборка [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [FontFileDefinition](../../fontfiledefinition/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## FontDefinition(FontType, FontFileDefinition[]) {#constructor_1}
 
-Создает многофайловое определение шрифта.
+Создаёт определение шрифта, состоящее из нескольких файлов.
 
 ```csharp
 public FontDefinition(FontType fontType, FontFileDefinition[] fileDefinitions)
@@ -163,21 +163,21 @@ public FontDefinition(FontType fontType, FontFileDefinition[] fileDefinitions)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | fontType | FontType | Тип шрифта. |
-| fileDefinitions | FontFileDefinition[] | Массив объектов FontFileDefinition. |
+| fileDefinitions | FontFileDefinition[] | Массив FontFileDefinition объектов. |
 
-### Смотрите также
+### См. также
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [FontFileDefinition](../../fontfiledefinition)
-* class [FontDefinition](../../fontdefinition)
-* пространство имен [Aspose.Font.Sources](../../fontdefinition)
-* сборка [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [FontFileDefinition](../../fontfiledefinition/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## FontDefinition(string, string, FontType, FontFileDefinition[]) {#constructor_9}
 
-Создает многофайловое определение шрифта.
+Создаёт определение шрифта, состоящее из нескольких файлов.
 
 ```csharp
 public FontDefinition(string fontName, string postscriptName, FontType fontType, 
@@ -186,24 +186,24 @@ public FontDefinition(string fontName, string postscriptName, FontType fontType,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| fontName | String | Название шрифта. |
-| postscriptName | String | Имя шрифта постскриптума. |
+| fontName | String | Имя шрифта. |
+| postscriptName | String | Postscript Font имя. |
 | fontType | FontType | Тип шрифта. |
-| fileDefinitions | FontFileDefinition[] | Массив объектов FontFileDefinition. |
+| fileDefinitions | FontFileDefinition[] | Массив FontFileDefinition объектов. |
 
-### Смотрите также
+### См. также
 
-* enum [FontType](../../../aspose.font/fonttype)
-* class [FontFileDefinition](../../fontfiledefinition)
-* class [FontDefinition](../../fontdefinition)
-* пространство имен [Aspose.Font.Sources](../../fontdefinition)
-* сборка [Aspose.Font](../../../)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [FontFileDefinition](../../fontfiledefinition/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## FontDefinition(MultiLanguageString, MultiLanguageString, FontType, FontFileDefinition) {#constructor_4}
 
-Создает многофайловое определение шрифта.
+Создаёт определение шрифта, состоящее из нескольких файлов.
 
 ```csharp
 public FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscriptNames, 
@@ -212,25 +212,25 @@ public FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscr
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| fontNames | MultiLanguageString | Названия шрифтов. |
-| postscriptNames | MultiLanguageString | Названия шрифтов постскриптума. |
+| fontNames | MultiLanguageString | Font имена. |
+| postscriptNames | MultiLanguageString | Postscript Font имена. |
 | fontType | FontType | Тип шрифта. |
-| fileDefinition | FontFileDefinition | Определение файла шрифта. |
+| fileDefinition | FontFileDefinition | FontFileDefinition. |
 
-### Смотрите также
+### См. также
 
-* class [MultiLanguageString](../../../aspose.font/multilanguagestring)
-* enum [FontType](../../../aspose.font/fonttype)
-* class [FontFileDefinition](../../fontfiledefinition)
-* class [FontDefinition](../../fontdefinition)
-* пространство имен [Aspose.Font.Sources](../../fontdefinition)
-* сборка [Aspose.Font](../../../)
+* class [MultiLanguageString](../../../aspose.font/multilanguagestring/)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [FontFileDefinition](../../fontfiledefinition/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## FontDefinition(MultiLanguageString, MultiLanguageString, FontType, FontFileDefinition[]) {#constructor_5}
 
-Создает многофайловое определение шрифта.
+Создаёт определение шрифта, состоящее из нескольких файлов.
 
 ```csharp
 public FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscriptNames, 
@@ -239,18 +239,18 @@ public FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscr
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| fontNames | MultiLanguageString | Названия шрифтов. |
-| postscriptNames | MultiLanguageString | Названия шрифтов постскриптума. |
+| fontNames | MultiLanguageString | Font имена. |
+| postscriptNames | MultiLanguageString | Postscript Font имена. |
 | fontType | FontType | Тип шрифта. |
-| fileDefinitions | FontFileDefinition[] | Массив объектов FontFileDefinition. |
+| fileDefinitions | FontFileDefinition[] | Массив FontFileDefinition объектов. |
 
-### Смотрите также
+### См. также
 
-* class [MultiLanguageString](../../../aspose.font/multilanguagestring)
-* enum [FontType](../../../aspose.font/fonttype)
-* class [FontFileDefinition](../../fontfiledefinition)
-* class [FontDefinition](../../fontdefinition)
-* пространство имен [Aspose.Font.Sources](../../fontdefinition)
-* сборка [Aspose.Font](../../../)
+* class [MultiLanguageString](../../../aspose.font/multilanguagestring/)
+* enum [FontType](../../../aspose.font/fonttype/)
+* class [FontFileDefinition](../../fontfiledefinition/)
+* class [FontDefinition](../)
+* namespace [Aspose.Font.Sources](../../../aspose.font.sources/)
+* assembly [Aspose.Font](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+

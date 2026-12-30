@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Timers::Timer::get_Interval"
+title: "System::Timers::Timer::get_Interval طريقة"
 linktitle: "get_Interval"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Timers::Timer::get_Interval. يحصل على فترة المؤقت في C++."
+description: "System::Timers::Timer::get_Interval طريقة. يحصل على فترة المؤقت في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.timers/timer/get_interval/
@@ -19,7 +19,7 @@ double System::Timers::Timer::get_Interval() const
 
 ### ReturnValue
 
-الفاصل الزمني بين استدعاءات المؤقت المتتالية أو بين بدء المؤقت والاستدعاء الأول، بالمللي ثانية.
+الفترة بين استدعاءات المؤقت المتتالية أو بين بدء المؤقت والاستدعاء الأول، بالمللي ثانية.
 
 ## انظر أيضًا
 

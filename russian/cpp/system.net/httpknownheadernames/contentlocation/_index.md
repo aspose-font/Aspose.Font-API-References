@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpknownheadernames/contentlocation/
 ## ContentLocation field
 
 
-Заголовок 'Content-Location'.
+Имя заголовка 'Content-Location'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::ContentLocation

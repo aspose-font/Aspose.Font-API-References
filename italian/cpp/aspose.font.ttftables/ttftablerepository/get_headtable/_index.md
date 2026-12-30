@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfTableRepository::get_HeadTable metodo"
+title: "Metodo Aspose::Font::TtfTables::TtfTableRepository::get_HeadTable"
 linktitle: "get_HeadTable"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfTableRepository::get_HeadTable metodo. Ottiene la tabella head in C++."
+description: "Metodo Aspose::Font::TtfTables::TtfTableRepository::get_HeadTable. Ottiene la tabella head in C++."
 type: docs
 weight: 700
 url: /it/cpp/aspose.font.ttftables/ttftablerepository/get_headtable/

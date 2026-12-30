@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfTableBase::get_Offset method"
+title: "Aspose::Font::TtfTables::TtfTableBase::get_Offset метод"
 linktitle: "get_Offset"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfTableBase::get_Offset method. Получает смещение от начала sfnt в C++."
+description: "Aspose::Font::TtfTables::TtfTableBase::get_Offset метод. Получает смещение от начала sfnt в C++."
 type: docs
 weight: 100
 url: /ru/cpp/aspose.font.ttftables/ttftablebase/get_offset/

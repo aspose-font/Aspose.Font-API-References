@@ -1,7 +1,7 @@
 ---
 title: "TopDictDataProvider.SetWeightSid"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة TopDictDataProvider. تقوم بتحديث قيمة معرف السلسلة SIDstring لحقل Weight في بيانات CFF Top DICT"
+description: "طريقة TopDictDataProvider. تُحدّث قيمة معرف SIDstring لحقل Weight في بيانات CFF Top DICT"
 type: docs
 weight: 460
 url: /ar/net/aspose.font.cffdataproviders/topdictdataprovider/setweightsid/
@@ -16,9 +16,9 @@ public void SetWeightSid(int sid)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| sid | Int32 | قيمة SID الجديدة لحقل الوزن (المشغل) |
+| sid | Int32 | قيمة SID جديدة لحقل Weight (المعامل) |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TopDictDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

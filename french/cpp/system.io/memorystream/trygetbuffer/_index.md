@@ -19,7 +19,7 @@ bool System::IO::MemoryStream::TryGetBuffer(ArraySegment<uint8_t> &buffer)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | ArraySegment\<uint8_t\>\& | tableau d'octets - paramètre de sortie. Lorsque cette méthode renvoie true, le segment de tableau d'octets à partir duquel ce flux a été créé ; lorsque cette méthode renvoie false, ce paramètre est réinitialisé à la valeur par défaut. |
+| tampon | ArraySegment\<uint8_t\>\& | tableau d'octets - paramètre de sortie. Lorsque cette méthode renvoie true, le segment de tableau d'octets à partir duquel ce flux a été créé ; lorsque cette méthode renvoie false, ce paramètre est défini à la valeur par défaut. |
 
 ### ReturnValue
 

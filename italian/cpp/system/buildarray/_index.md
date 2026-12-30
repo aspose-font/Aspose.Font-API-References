@@ -2,9 +2,9 @@
 title: "Metodo System::BuildArray"
 linktitle: "BuildArray"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::BuildArray. Costruisci un array in C++."
+description: "Metodo System::BuildArray. Costruisce un array in C++."
 type: docs
-weight: 15200
+weight: 16500
 url: /it/cpp/system/buildarray/
 ---
 ## System::BuildArray method
@@ -23,7 +23,7 @@ template<typename T> Details::ObjectBuilder<Details::ArrayStorage<T>> System::Bu
 
 ### ReturnValue
 
-ObjectBuilder configurato per la costruzione di array
+ObjectBuilder configurato per la costruzione dell'array
 ## Osservazioni
 
 

@@ -20,12 +20,11 @@ static SharedPtr<Oid> System::Security::Cryptography::Oid::FromFriendlyName(cons
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | friendly_name | const String\& | Удобочитаемое имя объекта. |
-| group | OidGroup | Группа OID для поиска. |
+| group | OidGroup | Группа OID, в которой выполнять поиск. |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Oid](../)
 * Class [String](../../../system/string/)
 * Enum [OidGroup](../../oidgroup/)
 * Class [Oid](../)

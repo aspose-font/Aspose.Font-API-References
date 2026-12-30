@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::TryParse‑Methode"
+title: "System::Decimal::TryParse Methode"
 linktitle: "TryParse"
 second_title: "Aspose.Font für C++"
-description: "System::Decimal::TryParse‑Methode. Konvertiert die angegebene Zeichenkette, die die Zeichenkettenrepräsentation einer Zahl enthält, in den entsprechenden Decimal‑Wert in C++."
+description: "System::Decimal::TryParse Methode. Konvertiert die angegebene Zeichenkette, die die Zeichenkettenrepräsentation einer Zahl enthält, in den entsprechenden Decimal-Wert in C++."
 type: docs
 weight: 5800
 url: /de/cpp/system/decimal/tryparse/
@@ -20,23 +20,22 @@ static bool System::Decimal::TryParse(const String &value, Decimal &result)
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Wert | const String\& | Die zu konvertierende Zeichenkette |
-| result | Decimal\& | Die Referenz auf eine [Decimal](../)-Variable, in die das Ergebnis der Konvertierung geschrieben wird |
+| result | Decimal\& | Der Verweis auf eine [Decimal](../)-Variable, in die das Ergebnis der Konvertierung geschrieben wird |
 
 ### ReturnValue
 
-Wahr, wenn die Konvertierung erfolgreich war, andernfalls – falsch.
+Wahr, wenn die Konvertierung erfolgreich war, andernfalls - falsch
 
 ## Siehe auch
 
 * Class [String](../../string/)
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Decimal::TryParse(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&, Decimal\&) method
 
 
-Konvertiert die angegebene Zeichenkette, die die Zeichenkettenrepräsentation einer Zahl enthält, in den entsprechenden [Decimal](../)-Wert unter Verwendung der bereitgestellten Formatierungsinformationen und des Zahlenstils.
+Konvertiert die angegebene Zeichenkette, die die Stringdarstellung einer Zahl enthält, in den entsprechenden [Decimal](../)-Wert unter Verwendung der bereitgestellten Formatierungsinformationen und des Zahlenstils.
 
 ```cpp
 static bool System::Decimal::TryParse(const String &value, Globalization::NumberStyles styles, const SharedPtr<IFormatProvider> &provider, Decimal &result)
@@ -46,13 +45,13 @@ static bool System::Decimal::TryParse(const String &value, Globalization::Number
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Wert | const String\& | Die zu konvertierende Zeichenkette |
-| Stile | Globalization::NumberStyles | Eine bitweise Kombination von Werten des NumberStyles‑Enums, die den zulässigen Stil der Zeichenkettenrepräsentation einer Zahl festlegt. |
-| Anbieter | const SharedPtr\<IFormatProvider\>\& | Ein Zeiger auf ein Objekt, das die Zeichenkettenformatinformationen enthält |
-| result | Decimal\& | Ein Ausgabeparameter; enthält das Ergebnis der Konvertierung |
+| styles | Globalization::NumberStyles | Eine bitweise Kombination von Werten des NumberStyles‑Enums, die den zulässigen Stil der Stringdarstellung einer Zahl angibt |
+| Provider | const SharedPtr\<IFormatProvider\>\& | Ein Zeiger auf ein Objekt, das die Stringformatinformationen enthält |
+| Ergebnis | Decimal\& | Ein Ausgabeargument; enthält das Ergebnis der Konvertierung |
 
 ### ReturnValue
 
-Wahr, wenn die Konvertierung erfolgreich war, andernfalls – falsch.
+Wahr, wenn die Konvertierung erfolgreich war, andernfalls - falsch
 
 ## Siehe auch
 
@@ -60,7 +59,6 @@ Wahr, wenn die Konvertierung erfolgreich war, andernfalls – falsch.
 * Enum [NumberStyles](../../../system.globalization/numberstyles/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

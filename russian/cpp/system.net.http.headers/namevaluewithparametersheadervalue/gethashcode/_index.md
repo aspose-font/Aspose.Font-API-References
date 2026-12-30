@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::GetHashCode метод"
+title: "Метод System::Net::Http::Headers::NameValueWithParametersHeaderValue::GetHashCode"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::GetHashCode метод. Аналог метода C# Object.GetHashCode(). Позволяет хешировать пользовательские объекты в C++."
+description: "Метод System::Net::Http::Headers::NameValueWithParametersHeaderValue::GetHashCode. Аналог метода C# Object.GetHashCode(). Позволяет хешировать пользовательские объекты в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.net.http.headers/namevaluewithparametersheadervalue/gethashcode/

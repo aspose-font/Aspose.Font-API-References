@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::get_Schemas метод"
+title: "System::Xml::XmlValidatingReader::get_Schemas method"
 linktitle: "get_Schemas"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlValidatingReader::get_Schemas метод. Возвращает XmlSchemaCollection для использования при проверке в C++."
+description: "System::Xml::XmlValidatingReader::get_Schemas method. Возвращает XmlSchemaCollection для использования при проверке в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/system.xml/xmlvalidatingreader/get_schemas/
@@ -19,7 +19,7 @@ SharedPtr<Schema::XmlSchemaCollection> System::Xml::XmlValidatingReader::get_Sch
 
 ### ReturnValue
 
-XmlSchemaCollection, используемый для проверки.
+XmlSchemaCollection, используемая для проверки.
 
 ## См. также
 

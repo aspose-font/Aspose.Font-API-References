@@ -2,7 +2,7 @@
 title: "classe System::Collections::Generic::_ValueCollection"
 linktitle: "_ValueCollection"
 second_title: "Aspose.Font pour C++"
-description: "classe System::Collections::Generic::_ValueCollection. Collection des valeurs du Dictionary. Référence la collection, ne copie rien. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
+description: "classe System::Collections::Generic::_ValueCollection. Collection des valeurs du Dictionary. Référence la collection, ne copie rien. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject() . Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en argument en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.collections.generic/_valuecollection/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/_valuecollection/
 ## _ValueCollection class
 
 
-Collection des valeurs du [Dictionary](../dictionary/). Référence la collection, ne copie rien. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Collection des valeurs du [Dictionary](../dictionary/). Référence la collection, ne copie rien. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans le pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en argument.
 
 ```cpp
 template<typename Dict>class _ValueCollection : public System::Collections::Generic::BaseKVCollection<Dict, Dict::map_t::mapped_type>

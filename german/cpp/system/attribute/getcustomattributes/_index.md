@@ -2,7 +2,7 @@
 title: "System::Attribute::GetCustomAttributes Methode"
 linktitle: "GetCustomAttributes"
 second_title: "Aspose.Font für C++"
-description: "System::Attribute::GetCustomAttributes Methode. Gibt alle benutzerdefinierten Attribute zurück, die auf den angegebenen Typ in C++ angewendet werden."
+description: "System::Attribute::GetCustomAttributes Methode. Gibt alle benutzerdefinierten Attribute zurück, die auf den angegebenen Typ angewendet werden in C++."
 type: docs
 weight: 200
 url: /de/cpp/system/attribute/getcustomattributes/
@@ -10,7 +10,7 @@ url: /de/cpp/system/attribute/getcustomattributes/
 ## Attribute::GetCustomAttributes method
 
 
-Gibt alle benutzerdefinierten Attribute zurück, die auf den angegebenen Typ angewendet wurden.
+Gibt alle benutzerdefinierten Attribute zurück, die auf den angegebenen Typ angewendet werden.
 
 ```cpp
 static ArrayPtr<Object::ptr> System::Attribute::GetCustomAttributes(const TypeInfo &type)

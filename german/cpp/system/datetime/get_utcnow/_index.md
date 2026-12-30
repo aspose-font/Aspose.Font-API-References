@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::get_UtcNow-Methode"
+title: "System::DateTime::get_UtcNow‑Methode"
 linktitle: "get_UtcNow"
 second_title: "Aspose.Font für C++"
-description: "System::DateTime::get_UtcNow-Methode. Gibt eine Instanz der DateTime-Klasse zurück, die die aktuelle Zeit als UTC in C++ darstellt."
+description: "System::DateTime::get_UtcNow‑Methode. Gibt eine Instanz der DateTime‑Klasse zurück, die die aktuelle Zeit als UTC in C++ darstellt."
 type: docs
 weight: 6400
 url: /de/cpp/system/datetime/get_utcnow/
@@ -18,7 +18,6 @@ static DateTime System::DateTime::get_UtcNow()
 
 ## Siehe auch
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

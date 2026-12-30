@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexContentRestriction::set_BaseTypeName metodo"
+title: "Metodo System::Xml::Schema::XmlSchemaComplexContentRestriction::set_BaseTypeName"
 linktitle: "set_BaseTypeName"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaComplexContentRestriction::set_BaseTypeName metodo. Imposta il nome di un tipo complesso da cui questo tipo è derivato per restrizione in C++."
+description: "Metodo System::Xml::Schema::XmlSchemaComplexContentRestriction::set_BaseTypeName. Imposta il nome di un tipo complesso da cui questo tipo è derivato per restrizione in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/set_basetypename/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/set_basetypena
 ## XmlSchemaComplexContentRestriction::set_BaseTypeName method
 
 
-Imposta il nome di un tipo complesso da cui questo tipo è derivato mediante restrizione.
+Imposta il nome di un tipo complesso da cui questo tipo è derivato per restrizione.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaComplexContentRestriction::set_BaseTypeName(const SharedPtr<XmlQualifiedName> &value)

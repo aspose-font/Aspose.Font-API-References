@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::_KeyCollection::Enumerator classe"
 linktitle: "Enumerator"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::_KeyCollection::Enumerator classe. Enumeratore per iterare le chiavi in C++."
+description: "Classe System::Collections::Generic::_KeyCollection::Enumerator. Enumeratore per iterare attraverso le chiavi in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.collections.generic/_keycollection/enumerator/
@@ -20,8 +20,8 @@ class Enumerator : public System::Collections::Generic::BaseEnumerator<Dict::map
 
 | Metodo | Descrizione |
 | --- | --- |
-| [Enumerator](./enumerator/)(const typename Dict::Ptr\&) | Crea enumeratore di chiavi per il dizionario specificato. |
-| [get_Current](./get_current/)() const override | Ottiene la chiave corrente. |
+| [Enumerator](./enumerator/)(const typename Dict::Ptr\&) | Crea un enumeratore di chiavi per il dizionario specificato. |
+| [get_Current](./get_current/)() const override | Restituisce la chiave corrente. |
 ## Vedi anche
 
 * Class [BaseEnumerator](../../baseenumerator/)

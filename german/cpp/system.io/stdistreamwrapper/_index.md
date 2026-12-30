@@ -1,8 +1,8 @@
 ---
-title: "System::IO::STDIStreamWrapper Typedef"
+title: "System::IO::STDIStreamWrapper‑Typedef"
 linktitle: "STDIStreamWrapper"
 second_title: "Aspose.Font für C++"
-description: "System::IO::STDIStreamWrapper Typedef. Spezialisierungen von BasicSTDIStreamWrapper für char‑Zeichentypen in C++."
+description: "System::IO::STDIStreamWrapper typedef. Spezialisierungen von BasicSTDIStreamWrapper für char-Zeichentypen in C++."
 type: docs
 weight: 4300
 url: /de/cpp/system.io/stdistreamwrapper/
@@ -10,10 +10,10 @@ url: /de/cpp/system.io/stdistreamwrapper/
 ## STDIStreamWrapper typedef
 
 
-Spezialisierungen von [BasicSTDIStreamWrapper](../basicstdistreamwrapper/) für char‑Zeichentypen.
+Spezialisierungen von [BasicSTDIStreamWrapper](../basicstdistreamwrapper/) für char-Zeichentypen.
 
 ```cpp
-using System::IO::STDIStreamWrapper =  BasicSTDIStreamWrapper<std::istream>
+using System::IO::STDIStreamWrapper = BasicSTDIStreamWrapper<std::istream>
 ```
 
 ## Siehe auch

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IListImplRefType::RemoveAt yöntemi"
+title: "System::Collections::IListImplRefType::RemoveAt metodu"
 linktitle: "RemoveAt"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::IListImplRefType::RemoveAt yöntemi. Belirtilen konumdaki öğeyi C++'ta kaldırır."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::IListImplRefType::RemoveAt metodu. C++'de belirtilen konumdaki öğeyi kaldırır."
 type: docs
 weight: 1100
 url: /tr/cpp/system.collections/ilistimplreftype/removeat/
@@ -19,7 +19,7 @@ virtual void System::Collections::IListImplRefType<T>::RemoveAt(int index) overr
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Öğenin silineceği indeks. |
+| index | int | [Index](../../../system/index/) öğeyi silmek için. |
 
 ## Ayrıca Bakınız
 

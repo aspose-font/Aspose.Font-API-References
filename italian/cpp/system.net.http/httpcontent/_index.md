@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpContent classe"
 linktitle: "HttpContent"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::HttpContent class. Rappresenta il contenuto di un'entità HTTP. Object of this class should only be allocated using System::MakeObject() function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into System::SmartPtr pointer and use this pointer to pass it to functions as argument in C++."
+description: "System::Net::Http::HttpContent classe. Rappresenta il contenuto di un'entità HTTP. L'oggetto di questa classe deve essere allocato solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarla alle funzioni come argomento in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.net.http/httpcontent/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http/httpcontent/
 ## HttpContent class
 
 
-Rappresenta il contenuto di un'entità HTTP. [Object](../../system/object/) di questa classe deve essere allocato solo usando la funzione [System::MakeObject()](../../system/makeobject/). Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../../system/smartptr/) pointer and use this pointer to pass it to functions as argument.
+Rappresenta il contenuto di un'entità HTTP. [Object](../../system/object/) di questa classe deve essere allocato solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class HttpContent : public System::IDisposable
@@ -27,7 +27,7 @@ class HttpContent : public System::IDisposable
 | [ReadAsByteArray](./readasbytearray/)() | Serializza il contenuto e restituisce un array di byte. |
 | [ReadAsStream](./readasstream/)() | Serializza il contenuto e restituisce uno stream. |
 | [ReadAsString](./readasstring/)() | Serializza il contenuto e restituisce una stringa. |
-| virtual [TryComputeLength](./trycomputelength/)(int64_t\&) | Prova a calcolare la dimensione del contenuto. |
+| virtual [TryComputeLength](./trycomputelength/)(int64_t\&) | Cerca di calcolare la dimensione del contenuto. |
 ## Campi
 
 | Campo | Descrizione |

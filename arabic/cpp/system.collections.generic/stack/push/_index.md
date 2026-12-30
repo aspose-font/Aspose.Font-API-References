@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::Stack::Push"
-linktitle: "دفع"
+title: "System::Collections::Generic::Stack::Push طريقة"
+linktitle: "Push"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::Stack::Push. يضع العنصر في أعلى المكدس في C++."
+description: "System::Collections::Generic::Stack::Push طريقة. يضع العنصر في أعلى المكدس في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.collections.generic/stack/push/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/stack/push/
 ## Stack::Push method
 
 
-يضع عنصرًا في أعلى المكدس.
+يضع العنصر في أعلى المكدس.
 
 ```cpp
 void System::Collections::Generic::Stack<T>::Push(const T &item)

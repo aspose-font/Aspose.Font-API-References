@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/symmetricalgorithm/generatekey/
 ## SymmetricAlgorithm::GenerateKey method
 
 
-ينشئ مفتاحًا عشوائيًا للخوارزمية. يستبدل المفتاح الموجود (إن وجدت).
+يولد مفتاحًا عشوائيًا للخوارزمية. يستبدل المفتاح الحالي (إن وجدت).
 
 ```cpp
 virtual void System::Security::Cryptography::SymmetricAlgorithm::GenerateKey()=0

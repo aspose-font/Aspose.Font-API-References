@@ -4,7 +4,7 @@ linktitle: "Ref"
 second_title: "Aspose.Font für C++"
 description: "System::Ref Methode. Wrapper, um sicherzustellen, dass Ref(std::ref(DynamicWeakPtr)) in C++ funktioniert."
 type: docs
-weight: 36700
+weight: 38700
 url: /de/cpp/system/ref/
 ---
 ## System::Ref(const std::reference_wrapper\<T\>\&) method
@@ -23,7 +23,7 @@ template<typename T> decltype(Ref(std::declval<T &>())) System::Ref(const std::r
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wrapper | const std::reference_wrapper\<T\>\& | std Wrapper zum Entpacken. |
+| Wrapper | const std::reference_wrapper\<T\>\& | std-Wrapper zum Entpacken. |
 
 ### ReturnValue
 
@@ -45,17 +45,17 @@ template<typename T,SmartPtrMode,unsigned int ...> DynamicWeakPtr<T, trunkMode, 
 
 | Parameter | Beschreibung |
 | --- | --- |
-| T | Typ des Zeigenden. |
-| trunkMode | Modus des Smart‑Pointers selbst. |
-| weakLeafs | Indizes der Template‑Argumente, für die die SetTemplateWeakPtr‑Methode aufgerufen werden muss. |
+| T | Typ des Zeigers. |
+| trunkMode | Modus des Smart-Pointers selbst. |
+| weakLeafs | Indizes der Template-Argumente, für die die SetTemplateWeakPtr-Methode aufgerufen werden muss. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| ptr | DynamicWeakPtr\<T, trunkMode, weakLeafs...\>\& | Smart‑Pointer, um eine Referenz zu erstellen. |
+| ptr | DynamicWeakPtr\<T, trunkMode, weakLeafs...\>\& | Smart-Pointer, um eine Referenz zu erstellen. |
 
 ### ReturnValue
 
-Smart‑Pointer‑Referenz.
+Smart-Pointer-Referenz.
 
 ## Siehe auch
 
@@ -82,7 +82,7 @@ template<typename T> T & System::Ref(T &value)
 
 ### ReturnValue
 
-Referenz auf den an diese Funktion übergebenen Wert.
+Verweis auf den an diese Funktion übergebenen Wert.
 
 ## Siehe auch
 

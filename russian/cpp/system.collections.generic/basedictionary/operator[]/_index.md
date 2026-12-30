@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseDictionary::operator[] метод"
+title: "System::Collections::Generic::BaseDictionary::operator[] method"
 linktitle: "operator[]"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::BaseDictionary::operator[] метод. Функция доступа в C++."
+description: "System::Collections::Generic::BaseDictionary::operator[] method. Функция доступа в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.collections.generic/basedictionary/operator[]/
@@ -19,11 +19,11 @@ virtual mapped_t & System::Collections::Generic::BaseDictionary<Map>::operator[]
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| key | const key_t\& | Ключ [Dictionary](../../dictionary/) для доступа. |
+| key | const key_t\& | [Dictionary](../../dictionary/) ключ для доступа. |
 
 ### ReturnValue
 
-Ссылка на существующее (или созданное) значение, индексируемое **key**.
+Ссылка на существующее (или созданное) значение, индексируемое по **key**.
 
 ## См. также
 

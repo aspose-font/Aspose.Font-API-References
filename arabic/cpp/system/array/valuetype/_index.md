@@ -4,7 +4,7 @@ linktitle: "ValueType"
 second_title: "Aspose.Font لـ C++"
 description: "System::Array::ValueType typedef. اسم مستعار لنوع عناصر المصفوفة في C++."
 type: docs
-weight: 6700
+weight: 6900
 url: /ar/cpp/system/array/valuetype/
 ---
 ## ValueType typedef
@@ -13,7 +13,7 @@ url: /ar/cpp/system/array/valuetype/
 اسم مستعار لنوع عناصر المصفوفة.
 
 ```cpp
-using System::Array< T >::ValueType =  T
+using System::Array< T >::ValueType = T
 ```
 
 ## انظر أيضًا

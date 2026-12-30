@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::get_IV méthode"
-linktitle: "obtenir_IV"
+linktitle: "get_IV"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::get_IV method. Obtient la valeur du vecteur en C++."
+description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::get_IV méthode. Obtient la valeur du vecteur en C++."
 type: docs
 weight: 400
 url: /fr/cpp/aspose.font.rijndael/rijndaelcryptoprovider/get_iv/

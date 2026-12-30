@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleContent::get_Content طريقة"
+title: "System::Xml::Schema::XmlSchemaSimpleContent::get_Content method"
 linktitle: "get_Content"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaSimpleContent::get_Content طريقة. تُرجع أحد XmlSchemaSimpleContentRestriction أو XmlSchemaSimpleContentExtension في C++."
+description: "System::Xml::Schema::XmlSchemaSimpleContent::get_Content method. يرجع أحد XmlSchemaSimpleContentRestriction أو XmlSchemaSimpleContentExtension في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.schema/xmlschemasimplecontent/get_content/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemasimplecontent/get_content/
 ## XmlSchemaSimpleContent::get_Content method
 
 
-تُرجع أحد [XmlSchemaSimpleContentRestriction](../../xmlschemasimplecontentrestriction/) أو [XmlSchemaSimpleContentExtension](../../xmlschemasimplecontentextension/).
+يرجع أحد [XmlSchemaSimpleContentRestriction](../../xmlschemasimplecontentrestriction/) أو [XmlSchemaSimpleContentExtension](../../xmlschemasimplecontentextension/).
 
 ```cpp
 SharedPtr<XmlSchemaContent> System::Xml::Schema::XmlSchemaSimpleContent::get_Content() override
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaContent> System::Xml::Schema::XmlSchemaSimpleContent::get_Con
 
 ### ReturnValue
 
-المحتوى الموجود داخل الفئة [XmlSchemaSimpleContentRestriction](../../xmlschemasimplecontentrestriction/) أو [XmlSchemaSimpleContentExtension](../../xmlschemasimplecontentextension/).
+المحتوى الموجود داخل فئة [XmlSchemaSimpleContentRestriction](../../xmlschemasimplecontentrestriction/) أو [XmlSchemaSimpleContentExtension](../../xmlschemasimplecontentextension/).
 
 ## انظر أيضًا
 

@@ -1,10 +1,10 @@
 ---
-title: "System::Runtime::InteropServices::Marshal::GetHRForException yöntemi"
+title: "System::Runtime::InteropServices::Marshal::GetHRForException metodu"
 linktitle: "GetHRForException"
-second_title: "Aspose.Font için C++"
-description: "System::Runtime::InteropServices::Marshal::GetHRForException yöntemi. C++'ta istisna üzerinden HResult alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Runtime::InteropServices::Marshal::GetHRForException metodu. C++'de bir istisna üzerinden HResult alır."
 type: docs
-weight: 400
+weight: 500
 url: /tr/cpp/system.runtime.interopservices/marshal/gethrforexception/
 ---
 ## Marshal::GetHRForException method
@@ -19,7 +19,7 @@ static int32_t System::Runtime::InteropServices::Marshal::GetHRForException(cons
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| exc | const System::Exception\& | [Exception](../../../system/exception/) için HResult alınır. |
+| exc | const System::Exception\& | [Exception](../../../system/exception/) için HResult almak. |
 
 ### ReturnValue
 

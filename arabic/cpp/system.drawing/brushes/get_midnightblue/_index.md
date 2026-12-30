@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_midnightblue/
 ## Brushes::get_MidnightBlue method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية العشرية هو #FF191970.
+إرجاع لون التعبئة الصلب الذي قيمته السداسية عشرية هي #FF191970.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_MidnightBlue()

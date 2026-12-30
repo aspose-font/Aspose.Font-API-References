@@ -1,16 +1,16 @@
 ---
-title: "Метод System::LEqual"
+title: "System::LEqual метод"
 linktitle: "LEqual"
 second_title: "Aspose.Font для C++"
-description: "Метод System::LEqual. Реализует относительный перевод шаблона ''<='' в C++."
+description: "System::LEqual метод. Реализует перевод относительного шаблона ''<='' в C++."
 type: docs
-weight: 23900
+weight: 25700
 url: /ru/cpp/system/lequal/
 ---
 ## System::LEqual method
 
 
-Реализует относительный перевод шаблона '<='.
+Реализует перевод относительного шаблона '<='.
 
 ```cpp
 template<class ExpressionT,class ConstantT> bool System::LEqual(const ExpressionT &left, const ConstantT &constant)
@@ -24,7 +24,7 @@ template<class ExpressionT,class ConstantT> bool System::LEqual(const Expression
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| лево | const ExpressionT\& | выражение, которое будет проверяться. |
+| левый | const ExpressionT\& | выражение, которое будет проверено. |
 | константа | const ConstantT\& | выражение, которое будет сравниваться с левым. |
 
 ### ReturnValue

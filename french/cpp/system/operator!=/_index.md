@@ -4,7 +4,7 @@ linktitle: "operator!="
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode operator!= de la classe en C++."
 type: docs
-weight: 25900
+weight: 27900
 url: /fr/cpp/system/operator!=/
 ---
 ## System::operator!=(ArraySegment\<T\>, ArraySegment\<T\>) method
@@ -33,11 +33,11 @@ template<class Chars,typename std::enable_if< IsStringLiteral< Chars, char_t >::
 
 | Paramètre | Description |
 | --- | --- |
-| Chars | Type littéral [String](../string/). |
+| Chars | type littéral [String](../string/). |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| left | Chars\& | Littéral [String](../string/) à comparer. |
+| left | Chars\& | littéral [String](../string/) à comparer. |
 | right | const String\& | [String](../string/) à comparer. |
 
 ### ReturnValue
@@ -61,12 +61,12 @@ bool System::operator!=(const SharedPtr<Object> &left, const String &right)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| left | const SharedPtr\<Object\>\& | [Object](../object/) à convertir en chaîne et à comparer. |
+| left | const SharedPtr\<Object\>\& | [Object](../object/) pour convertir en chaîne et comparer. |
 | right | const String\& | [String](../string/) à comparer. |
 
 ### ReturnValue
 
-false si la représentation chaîne de l’objet est égale à la chaîne, true sinon.
+false si la représentation chaîne de l'objet est égale à la chaîne, true sinon.
 
 ## Voir aussi
 
@@ -87,8 +87,8 @@ bool System::operator!=(const SharedPtr<Uri> &uri1, const SharedPtr<Uri> &uri2)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| uri1 | const SharedPtr\<Uri\>\& | Premier objet [Uri](../uri/) à comparer |
-| uri2 | const SharedPtr\<Uri\>\& | Deuxième objet [Uri](../uri/) à comparer |
+| uri1 | const SharedPtr\<Uri\>\& | Le premier objet [Uri](../uri/) à comparer |
+| uri2 | const SharedPtr\<Uri\>\& | Le deuxième objet [Uri](../uri/) à comparer |
 
 ### ReturnValue
 
@@ -103,7 +103,7 @@ True si les URI ne sont pas égaux, sinon - false
 ## System::operator!=(const SmartPtr\<X\>\&, const SmartPtr\<Y\>\&) method
 
 
-Non‑equal compare deux pointeurs intelligents.
+Compare deux pointeurs intelligents pour la non-égalité.
 
 ```cpp
 template<class X,class Y> bool System::operator!=(const SmartPtr<X> &x, const SmartPtr<Y> &y)
@@ -112,8 +112,8 @@ template<class X,class Y> bool System::operator!=(const SmartPtr<X> &x, const Sm
 
 | Paramètre | Description |
 | --- | --- |
-| X | Type pointé du premier pointeur. |
-| Y | Type d'objet pointé du deuxième pointeur. |
+| X | Type de l'objet pointé du premier pointeur. |
+| Y | Type de l'objet pointé du deuxième pointeur. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
@@ -122,7 +122,7 @@ template<class X,class Y> bool System::operator!=(const SmartPtr<X> &x, const Sm
 
 ### ReturnValue
 
-Faux si les pointeurs correspondent, vrai sinon.
+False si les pointeurs correspondent, true sinon.
 
 ## Voir aussi
 
@@ -132,7 +132,7 @@ Faux si les pointeurs correspondent, vrai sinon.
 ## System::operator!=(const SmartPtr\<X\>\&, const Y *) method
 
 
-Comparaison d'inégalité du pointeur intelligent avec un pointeur simple (C).
+Comparaison d'inégalité du pointeur intelligent contre un pointeur simple (C).
 
 ```cpp
 template<class X,class Y> std::enable_if<std::is_base_of<Object, Y>::value &&detail::has_no_operator_equal<X, Y>::value, bool>::type System::operator!=(const SmartPtr<X> &x, const Y *y)
@@ -151,7 +151,7 @@ template<class X,class Y> std::enable_if<std::is_base_of<Object, Y>::value &&det
 
 ### ReturnValue
 
-Faux si les pointeurs correspondent, vrai sinon.
+False si les pointeurs correspondent, true sinon.
 
 ## Voir aussi
 
@@ -171,17 +171,17 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 
 | Paramètre | Description |
 | --- | --- |
-| T1 | Le type de la première valeur comparande |
-| T2 | Le type sous-jacent de l'objet [Nullable](../nullable/) qui représente la deuxième valeur comparande |
+| T1 | Le type de la première valeur comparée |
+| T2 | Le type sous-jacent de l'objet [Nullable](../nullable/) qui représente la valeur du deuxième comparand |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| quelques | const T1\& | Une référence constante à la valeur qui doit être utilisée comme première comparande |
-| other | const Nullable\<T2\>\& | Une référence constante à l'objet [Nullable](../nullable/) dont la valeur représentée doit être utilisée comme deuxième comparande |
+| quelques | const T1\& | Une référence constante à la valeur qui doit être utilisée comme premier comparand |
+| other | const Nullable\<T2\>\& | Une référence constante à l'objet [Nullable](../nullable/) dont la valeur représentée doit être utilisée comme deuxième comparand |
 
 ### ReturnValue
 
-Vrai si les comparandes ne sont pas égales, sinon - faux
+Vrai si les comparands ne sont pas égaux, sinon - faux
 
 ## Voir aussi
 
@@ -191,7 +191,7 @@ Vrai si les comparandes ne sont pas égales, sinon - faux
 ## System::operator!=(const X *, const SmartPtr\<Y\>\&) method
 
 
-Comparaison d'égalité du pointeur intelligent avec un pointeur simple (C).
+Comparaison d'égalité du pointeur intelligent contre un pointeur simple (C).
 
 ```cpp
 template<class X,class Y> std::enable_if<std::is_base_of<Object, X>::value &&detail::has_no_operator_equal<X, Y>::value, bool>::type System::operator!=(const X *x, const SmartPtr<Y> &y)
@@ -210,7 +210,7 @@ template<class X,class Y> std::enable_if<std::is_base_of<Object, X>::value &&det
 
 ### ReturnValue
 
-Faux si les pointeurs correspondent, vrai sinon.
+False si les pointeurs correspondent, true sinon.
 
 ## Voir aussi
 
@@ -230,11 +230,11 @@ template<class X> bool System::operator!=(SmartPtr<X> const &x, std::nullptr_t)
 
 | Paramètre | Description |
 | --- | --- |
-| X | Type d'objet pointé du pointeur. |
+| X | Type pointé du pointeur. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| x | SmartPtr\\<X\\> const\\& | Pointeur à vérifier. |
+| x | SmartPtr\<X\> const\& | Pointeur à vérifier. |
 
 ### ReturnValue
 
@@ -262,7 +262,7 @@ bool System::operator!=(std::nullptr_t, const DateTimeOffset &)
 ## System::operator!=(std::nullptr_t, const Nullable\<T\>\&) method
 
 
-Détermine si l'objet [Nullable](../nullable/) spécifié représente une valeur différente de null.
+Détermine si l'objet [Nullable](../nullable/) spécifié représente une valeur qui n'est pas égale à null.
 
 ```cpp
 template<typename T> bool System::operator!=(std::nullptr_t, const Nullable<T> &other)
@@ -331,7 +331,7 @@ template<class X> bool System::operator!=(std::nullptr_t, SmartPtr<X> const &x)
 
 | Paramètre | Description |
 | --- | --- |
-| X | Type d'objet pointé du pointeur. |
+| X | Type pointé du pointeur. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |

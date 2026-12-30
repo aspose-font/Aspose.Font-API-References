@@ -1,8 +1,8 @@
 ---
-title: "System::Text::DecoderFallback::get_StandardSafeFallback method"
+title: "System::Text::DecoderFallback::get_StandardSafeFallback طريقة"
 linktitle: "get_StandardSafeFallback"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::DecoderFallback::get_StandardSafeFallback method. يحصل على تنفيذ الاحتياطي الآمن القياسي الافتراضي في C++."
+description: "System::Text::DecoderFallback::get_StandardSafeFallback طريقة. يحصل على تنفيذ افتراضي آمن للعودة القياسية في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.text/decoderfallback/get_standardsafefallback/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/decoderfallback/get_standardsafefallback/
 ## DecoderFallback::get_StandardSafeFallback method
 
 
-يحصل على تنفيذ الاحتياطي الافتراضي القياسي الآمن.
+يحصل على تنفيذ الاسترجاع الافتراضي القياسي الآمن.
 
 ```cpp
 static const DecoderFallbackPtr System::Text::DecoderFallback::get_StandardSafeFallback()
@@ -19,7 +19,7 @@ static const DecoderFallbackPtr System::Text::DecoderFallback::get_StandardSafeF
 
 ### ReturnValue
 
-كائن الاحتياطي.
+كائن العودة.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cookie::set_Path metodo"
+title: "Metodo System::Net::Cookie::set_Path"
 linktitle: "set_Path"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Cookie::set_Path metodo. Imposta il valore dell'attributo ''Path'' in C++."
+description: "Metodo System::Net::Cookie::set_Path. Imposta il valore dell'attributo ''Path'' in C++."
 type: docs
 weight: 3400
 url: /it/cpp/system.net/cookie/set_path/

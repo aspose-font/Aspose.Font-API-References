@@ -1,8 +1,8 @@
 ---
-title: "Поле System::Byte::MaxValue"
+title: "System::Byte::MaxValue поле"
 linktitle: "MaxValue"
 second_title: "Aspose.Font для C++"
-description: "Поле System::Byte::MaxValue. Наибольшее возможное значение в C++."
+description: "System::Byte::MaxValue поле. Наибольшее возможное значение в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system/byte/maxvalue/

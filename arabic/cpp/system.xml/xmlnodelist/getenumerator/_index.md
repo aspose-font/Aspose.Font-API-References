@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlNodeList::GetEnumerator"
+title: "System::Xml::XmlNodeList::GetEnumerator طريقة"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlNodeList::GetEnumerator. توفر دعمًا للتكرار عبر مجموعة العقد في XmlNodeList في C++."
+description: "System::Xml::XmlNodeList::GetEnumerator طريقة. تُوفر دعمًا للتكرار عبر مجموعة العقد في XmlNodeList في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml/xmlnodelist/getenumerator/
@@ -19,7 +19,7 @@ SharedPtr<Collections::Generic::IEnumerator<SharedPtr<XmlNode>>> System::Xml::Xm
 
 ### ReturnValue
 
-كائن عدّاد.
+كائن مُعدِّد.
 
 ## انظر أيضًا
 

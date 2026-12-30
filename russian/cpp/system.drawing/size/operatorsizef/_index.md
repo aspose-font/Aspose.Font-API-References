@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Size::operator SizeF метод"
-linktitle: "operator SizeF"
+linktitle: "оператор SizeF"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::Size::operator SizeF метод. Создает экземпляр объекта SizeF и инициализирует его значениями ширины и высоты текущего объекта Size в C++."
 type: docs

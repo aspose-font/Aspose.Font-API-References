@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWriterSettings::set_ConformanceLevel طريقة"
+title: "طريقة System::Xml::XmlWriterSettings::set_ConformanceLevel"
 linktitle: "set_ConformanceLevel"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlWriterSettings::set_ConformanceLevel طريقة. يحدد مستوى الامتثال الذي يتحقق منه كاتب XML للنتيجة XML في C++."
+description: "طريقة System::Xml::XmlWriterSettings::set_ConformanceLevel. يحدد مستوى التوافق الذي يتحقق منه كاتب XML للنتيجة XML في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.xml/xmlwritersettings/set_conformancelevel/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlwritersettings/set_conformancelevel/
 ## XmlWriterSettings::set_ConformanceLevel method
 
 
-يضبط مستوى التوافق الذي يتحقق منه كاتب XML في ناتج XML.
+يضبط مستوى التوافق الذي يتحقق منه كاتب XML لإخراج XML.
 
 ```cpp
 void System::Xml::XmlWriterSettings::set_ConformanceLevel(System::Xml::ConformanceLevel value)
@@ -19,7 +19,7 @@ void System::Xml::XmlWriterSettings::set_ConformanceLevel(System::Xml::Conforman
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::Xml::ConformanceLevel | القيمة التي سيتم تعيينها. |
+| القيمة | System::Xml::ConformanceLevel | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

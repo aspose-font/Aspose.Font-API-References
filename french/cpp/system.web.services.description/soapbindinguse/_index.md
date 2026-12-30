@@ -21,7 +21,7 @@ enum class SoapBindingUse
 | Nom | Valeur | Description |
 | --- | --- | --- |
 | Default | 0 | Spécifie une valeur chaîne vide pour l'attribut XML 'use' correspondant. |
-| Encodé | 1 | Les parties du message sont encodées en utilisant les règles d'encodage fournies. |
+| Encodé | 1 | Les parties du message sont encodées selon les règles d'encodage fournies. |
 | Littéral | 2 | Les parties du message représentent un schéma spécifique. |
 
 ## Voir aussi

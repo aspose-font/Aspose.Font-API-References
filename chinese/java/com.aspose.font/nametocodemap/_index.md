@@ -1,9 +1,9 @@
 ---
 title: "NameToCodeMap"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示名称到代码的映射。"
 type: docs
-weight: 70
+weight: 73
 url: /zh/java/com.aspose.font/nametocodemap/
 ---
 **Inheritance:**

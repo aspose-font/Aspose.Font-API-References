@@ -2,15 +2,15 @@
 title: "System::Console::WriteLine metodo"
 linktitle: "WriteLine"
 second_title: "Aspose.Font per C++"
-description: "System::Console::WriteLine metodo. Emette il terminatore di riga corrente sullo stream di output standard in C++."
+description: "System::Console::WriteLine metodo. Scrive il terminatore di riga corrente sullo stream di output standard in C++."
 type: docs
-weight: 1100
+weight: 1200
 url: /it/cpp/system/console/writeline/
 ---
 ## Console::WriteLine() method
 
 
-Stampa il terminatore di riga corrente sullo stream di output standard.
+Stampa il terminatore di riga corrente sul flusso di output standard.
 
 ```cpp
 static void System::Console::WriteLine()
@@ -24,7 +24,7 @@ static void System::Console::WriteLine()
 ## Console::WriteLine(bool) method
 
 
-Stampa la rappresentazione stringa del valore bool seguita dal terminatore di riga corrente sullo stream di output standard.
+Stampa la rappresentazione stringa del valore bool seguita dal terminatore di riga corrente sul flusso di output standard.
 
 ```cpp
 static void System::Console::WriteLine(bool value)
@@ -33,7 +33,7 @@ static void System::Console::WriteLine(bool value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | bool | Il valore da emettere |
+| valore | bool | Il valore da stampare |
 
 ## Vedi anche
 
@@ -43,7 +43,7 @@ static void System::Console::WriteLine(bool value)
 ## Console::WriteLine(char_t) method
 
 
-Stampa il valore carattere specificato seguito dal terminatore di riga corrente sullo stream di output standard.
+Stampa il valore del carattere specificato seguito dal terminatore di riga corrente sul flusso di output standard.
 
 ```cpp
 static void System::Console::WriteLine(char_t value)
@@ -52,7 +52,7 @@ static void System::Console::WriteLine(char_t value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | char_t | Il valore da emettere |
+| valore | char_t | Il valore da stampare |
 
 ## Vedi anche
 
@@ -62,7 +62,7 @@ static void System::Console::WriteLine(char_t value)
 ## Console::WriteLine(const ArrayPtr\<char_t\>\&) method
 
 
-Stampa la rappresentazione stringa dell'array di caratteri specificato seguita dal terminatore di riga corrente sullo stream di output standard.
+Stampa la rappresentazione stringa dell'array di caratteri specificato seguita dal terminatore di riga corrente sul flusso di output standard.
 
 ```cpp
 static void System::Console::WriteLine(const ArrayPtr<char_t> &buffer)
@@ -71,7 +71,7 @@ static void System::Console::WriteLine(const ArrayPtr<char_t> &buffer)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | L'array da emettere |
+| buffer | const ArrayPtr\<char_t\>\& | L'array da stampare |
 
 ## Vedi anche
 
@@ -92,8 +92,8 @@ static void System::Console::WriteLine(const ArrayPtr<char_t> &buffer, int index
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | buffer | const ArrayPtr\<char_t\>\& | L'array di caratteri |
-| indice | int | L'indice nell'array in cui inizia l'intervallo da emettere |
-| count | int | Il numero di elementi nell'intervallo da emettere |
+| indice | int | L'indice nell'array in cui inizia l'intervallo da stampare |
+| count | int | Il numero di elementi nell'intervallo da stampare |
 
 ## Vedi anche
 
@@ -118,7 +118,7 @@ static void System::Console::WriteLine(const char *)=delete
 ## Console::WriteLine(const char_t *) method
 
 
-Restituisce la c-string specificata seguita dal terminatore di riga corrente allo stream di output standard.
+Restituisce la c-stringa specificata seguita dal terminatore di riga corrente allo stream di output standard.
 
 ```cpp
 static void System::Console::WriteLine(const char_t *value)
@@ -127,7 +127,7 @@ static void System::Console::WriteLine(const char_t *value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const char_t * | La c-string da emettere |
+| valore | const char_t * | La c-string da stampare |
 
 ## Vedi anche
 
@@ -137,7 +137,7 @@ static void System::Console::WriteLine(const char_t *value)
 ## Console::WriteLine(const Decimal\&) method
 
 
-Emette la rappresentazione stringa del valore [Decimal](../../decimal/) seguita dal terminatore di riga corrente sullo stream di output standard.
+Stampa la rappresentazione stringa del valore [Decimal](../../decimal/) seguita dal terminatore di riga corrente sullo stream di output standard.
 
 ```cpp
 static void System::Console::WriteLine(const Decimal &value)
@@ -146,7 +146,7 @@ static void System::Console::WriteLine(const Decimal &value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const Decimal\& | Il valore da emettere |
+| valore | const Decimal\& | Il valore da stampare |
 
 ## Vedi anche
 
@@ -157,7 +157,7 @@ static void System::Console::WriteLine(const Decimal &value)
 ## Console::WriteLine(const Exception\&) method
 
 
-Emette la rappresentazione stringa dell'oggetto [Exception](../../exception/) specificato seguita dal terminatore di riga corrente sullo stream di output standard.
+Stampa la rappresentazione stringa dell'oggetto [Exception](../../exception/) specificato seguita dal terminatore di riga corrente sullo stream di output standard.
 
 ```cpp
 static void System::Console::WriteLine(const Exception &e)
@@ -166,7 +166,7 @@ static void System::Console::WriteLine(const Exception &e)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| e | const Exception\& | Il valore da emettere |
+| e | const Exception\& | Il valore da stampare |
 
 ## Vedi anche
 
@@ -177,7 +177,7 @@ static void System::Console::WriteLine(const Exception &e)
 ## Console::WriteLine(const SharedPtr\<T\>\&) method
 
 
-Stampa la rappresentazione stringa dell'oggetto specificato seguita dal terminatore di riga corrente sullo stream di output standard.
+Stampa la rappresentazione stringa dell'oggetto specificato seguita dal terminatore di riga corrente sul flusso di output standard.
 
 ```cpp
 template<class T> static void System::Console::WriteLine(const SharedPtr<T> &object)
@@ -186,11 +186,11 @@ template<class T> static void System::Console::WriteLine(const SharedPtr<T> &obj
 
 | Parametro | Descrizione |
 | --- | --- |
-| T | Tipo dell'oggetto da emettere |
+| T | Tipo dell'oggetto da stampare |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| object | const SharedPtr\<T\>\& | [Object](../../object/) da emettere |
+| object | const SharedPtr\<T\>\& | [Object](../../object/) da stampare |
 
 ## Vedi anche
 
@@ -210,12 +210,12 @@ template<class...> static void System::Console::WriteLine(const String &format, 
 
 | Parametro | Descrizione |
 | --- | --- |
-| Il | tipi dei valori da emettere |
+| Il | tipi dei valori da stampare |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| formato | const String\& | Il formato della stringa |
-| argomenti | Args\&&... | I valori da emettere |
+| formato | const String\\& | Il formato della stringa |
+| args | Args\&&... | I valori da stampare |
 
 ## Vedi anche
 
@@ -226,7 +226,7 @@ template<class...> static void System::Console::WriteLine(const String &format, 
 ## Console::WriteLine(const String\&) method
 
 
-Stampa l'oggetto stringa specificato seguito dal terminatore di riga corrente sullo stream di output standard.
+Restituisce l'oggetto stringa specificato seguita dal terminatore di riga corrente allo stream di output standard.
 
 ```cpp
 static void System::Console::WriteLine(const String &value)
@@ -235,7 +235,7 @@ static void System::Console::WriteLine(const String &value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | L'oggetto stringa da emettere |
+| valore | const String\\& | L'oggetto stringa da stampare |
 
 ## Vedi anche
 
@@ -246,7 +246,7 @@ static void System::Console::WriteLine(const String &value)
 ## Console::WriteLine(const TypeInfo\&) method
 
 
-Emette la rappresentazione stringa del valore [TypeInfo](../../typeinfo/) seguita dal terminatore di riga corrente sullo stream di output standard.
+Outputta la rappresentazione stringa del valore [TypeInfo](../../typeinfo/) seguita dal terminatore di riga corrente sullo stream di output standard.
 
 ```cpp
 static void System::Console::WriteLine(const TypeInfo &value)
@@ -255,7 +255,7 @@ static void System::Console::WriteLine(const TypeInfo &value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const TypeInfo\& | Il valore da emettere |
+| valore | const TypeInfo\& | Il valore da stampare |
 
 ## Vedi anche
 
@@ -266,7 +266,7 @@ static void System::Console::WriteLine(const TypeInfo &value)
 ## Console::WriteLine(double) method
 
 
-Stampa la rappresentazione stringa del valore a virgola mobile a doppia precisione seguita dal terminatore di riga corrente sullo stream di output standard.
+Stampa la rappresentazione stringa del valore a virgola mobile a doppia precisione seguita dal terminatore di riga corrente sul flusso di output standard.
 
 ```cpp
 static void System::Console::WriteLine(double value)
@@ -275,7 +275,7 @@ static void System::Console::WriteLine(double value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | double | Il valore da emettere |
+| valore | double | Il valore da stampare |
 
 ## Vedi anche
 
@@ -285,7 +285,7 @@ static void System::Console::WriteLine(double value)
 ## Console::WriteLine(float) method
 
 
-Stampa la rappresentazione stringa del valore a virgola mobile a precisione singola seguita dal terminatore di riga corrente sullo stream di output standard.
+Stampa la rappresentazione stringa del valore a virgola mobile a precisione singola seguita dal terminatore di riga corrente sul flusso di output standard.
 
 ```cpp
 static void System::Console::WriteLine(float value)
@@ -294,7 +294,7 @@ static void System::Console::WriteLine(float value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | float | Il valore da emettere |
+| valore | float | Il valore da stampare |
 
 ## Vedi anche
 
@@ -304,7 +304,7 @@ static void System::Console::WriteLine(float value)
 ## Console::WriteLine(int32_t) method
 
 
-Stampa la rappresentazione stringa del valore intero a 32 bit seguita dal terminatore di riga corrente sullo stream di output standard.
+Stampa la rappresentazione stringa del valore intero a 32 bit seguita dal terminatore di riga corrente sul flusso di output standard.
 
 ```cpp
 static void System::Console::WriteLine(int32_t value)
@@ -313,7 +313,7 @@ static void System::Console::WriteLine(int32_t value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | int32_t | Il valore da emettere |
+| valore | int32_t | Il valore da stampare |
 
 ## Vedi anche
 
@@ -323,7 +323,7 @@ static void System::Console::WriteLine(int32_t value)
 ## Console::WriteLine(int64_t) method
 
 
-Stampa la rappresentazione stringa del valore intero a 64 bit seguita dal terminatore di riga corrente sullo stream di output standard.
+Restituisce la rappresentazione stringa del valore intero a 64 bit seguita dal terminatore di riga corrente allo stream di output standard.
 
 ```cpp
 static void System::Console::WriteLine(int64_t value)
@@ -332,7 +332,7 @@ static void System::Console::WriteLine(int64_t value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | int64_t | Il valore da emettere |
+| valore | int64_t | Il valore da stampare |
 
 ## Vedi anche
 
@@ -351,7 +351,7 @@ static void System::Console::WriteLine(uint32_t value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | uint32_t | Il valore da emettere |
+| valore | uint32_t | Il valore da stampare |
 
 ## Vedi anche
 
@@ -370,7 +370,7 @@ static void System::Console::WriteLine(uint64_t value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | uint64_t | Il valore da emettere |
+| valore | uint64_t | Il valore da stampare |
 
 ## Vedi anche
 

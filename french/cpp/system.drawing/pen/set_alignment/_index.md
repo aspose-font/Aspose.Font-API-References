@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Pen::set_Alignment"
+title: "System::Drawing::Pen::set_Alignment méthode"
 linktitle: "set_Alignment"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Pen::set_Alignment. Définit l'alignement de l'objet Pen actuel en C++."
+description: "System::Drawing::Pen::set_Alignment méthode. Définit l'alignement de l'objet Pen actuel en C++."
 type: docs
 weight: 2300
 url: /fr/cpp/system.drawing/pen/set_alignment/

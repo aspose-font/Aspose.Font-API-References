@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlElement::CloneNode méthode"
+title: "Méthode System::Xml::XmlElement::CloneNode"
 linktitle: "CloneNode"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Xml::XmlElement::CloneNode. Crée un duplicata de ce nœud en C++."

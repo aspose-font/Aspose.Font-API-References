@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlreader/movetonextattribute/
 ## XmlReader::MoveToNextAttribute method
 
 
-Quando sovrascritto in una classe derivata, si sposta sull'attributo successivo.
+Quando sovrascritto in una classe derivata, si sposta al prossimo attributo.
 
 ```cpp
 virtual bool System::Xml::XmlReader::MoveToNextAttribute()=0

@@ -1,9 +1,9 @@
 ---
 title: "TtfGlyfTable"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل جدول glyf لملف الخط TTF."
 type: docs
-weight: 98
+weight: 107
 url: /ar/java/com.aspose.font/ttfglyftable/
 ---
 **Inheritance:**
@@ -17,10 +17,10 @@ public class TtfGlyfTable extends TtfTableBase
 
 | طريقة | الوصف |
 | --- | --- |
-| [containsGlyph(int glyphIndex)](#containsGlyph-int-) | يرجع true في حال كان الجدول يحتوي على glyph مع glyphIndex. |
+| [containsGlyph(int glyphIndex)](#containsGlyph-int-) | يرجع true في حال كان الجدول يحتوي على رمز glyph مع glyphIndex. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getGlyph(long glyphIndex)](#getGlyph-long-) | يرجع glyph حسب فهرس glyph. |
+| [getGlyph(long glyphIndex)](#getGlyph-long-) | يرجع رمز glyph حسب فهرس glyph. |
 | [getOffset()](#getOffset--) | يحصل على الإزاحة من بداية sfnt. |
 | [getTag()](#getTag--) | يحصل على علامة الجدول. |
 | [getTtfTables()](#getTtfTables--) | مرجع إلى مستودع جدول TTF. |
@@ -37,15 +37,15 @@ public boolean containsGlyph(int glyphIndex)
 ```
 
 
-يرجع true في حال كان الجدول يحتوي على glyph مع glyphIndex.
+يرجع true في حال كان الجدول يحتوي على رمز glyph مع glyphIndex.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphIndex | int | فهرس الرمز. |
+| glyphIndex | int | فهرس Glyph. |
 
 **Returns:**
-boolean - True إذا كان الجدول يحتوي على glyph للفهرس المحدد، false غير ذلك.
+boolean - True إذا كان الجدول يحتوي على glyph للفهرس المحدد، false otherwise.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)
@@ -77,12 +77,12 @@ public Glyph getGlyph(long glyphIndex)
 ```
 
 
-يرجع glyph حسب فهرس glyph.
+يرجع رمز glyph حسب فهرس glyph.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphIndex | long | فهرس الرمز. |
+| glyphIndex | long | فهرس Glyph. |
 
 **Returns:**
 [Glyph](../../com.aspose.font/glyph) - Glyph Glyph related to index specified.
@@ -95,7 +95,7 @@ public long getOffset()
 يحصل على الإزاحة من بداية sfnt.
 
 **Returns:**
-long - إزاحة من بداية sfnt.
+long - الإزاحة من بداية sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()

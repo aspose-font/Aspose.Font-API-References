@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::ToSByte-Methode"
+title: "System::Decimal::ToSByte‑Methode"
 linktitle: "ToSByte"
 second_title: "Aspose.Font für C++"
-description: "System::Decimal::ToSByte-Methode. Konvertiert den Decimal‑Wert in einen vorzeichenbehafteten 8‑Bit‑Ganzzahlwert in C++."
+description: "System::Decimal::ToSByte‑Methode. Konvertiert den Decimal‑Wert in einen vorzeichenbehafteten 8‑Bit‑Ganzzahlwert in C++."
 type: docs
 weight: 5200
 url: /de/cpp/system/decimal/tosbyte/
@@ -18,7 +18,6 @@ static int8_t System::Decimal::ToSByte(Decimal value)
 
 ## Siehe auch
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

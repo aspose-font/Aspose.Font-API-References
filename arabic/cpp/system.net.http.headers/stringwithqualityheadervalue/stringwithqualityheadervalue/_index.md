@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Net::Http::Headers::StringWithQualityHeaderValue::StringWithQualityHeaderValue"
+title: "System::Net::Http::Headers::StringWithQualityHeaderValue::StringWithQualityHeaderValue منشئ"
 linktitle: "StringWithQualityHeaderValue"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Net::Http::Headers::StringWithQualityHeaderValue::StringWithQualityHeaderValue. ينشئ نسخة جديدة في C++."
+description: "System::Net::Http::Headers::StringWithQualityHeaderValue::StringWithQualityHeaderValue منشئ. يُنشئ نسخة جديدة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.http.headers/stringwithqualityheadervalue/stringwithqualityheadervalue/
@@ -19,7 +19,7 @@ System::Net::Http::Headers::StringWithQualityHeaderValue::StringWithQualityHeade
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة. |
+| القيمة | سلسلة | القيمة. |
 
 ## انظر أيضًا
 
@@ -39,8 +39,8 @@ System::Net::Http::Headers::StringWithQualityHeaderValue::StringWithQualityHeade
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة. |
-| الجودة | double | الجودة. |
+| القيمة | سلسلة | القيمة. |
+| جودة | double | الجودة. |
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "System::Globalization::TaiwanCalendar::get_Eras Methode"
 linktitle: "get_Eras"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::TaiwanCalendar::get_Eras Methode. Gibt die Liste der im Kalender vorhandenen Äras in C++ zurück."
+description: "System::Globalization::TaiwanCalendar::get_Eras Methode. Ermittelt die Liste der im Kalender vorhandenen Äras in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.globalization/taiwancalendar/get_eras/

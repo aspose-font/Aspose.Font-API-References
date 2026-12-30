@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::CookieComparer::get_Instance"
+title: "System::Net::CookieComparer::get_Instance طريقة"
 linktitle: "get_Instance"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::CookieComparer::get_Instance. معلومات RTTI في C++."
+description: "System::Net::CookieComparer::get_Instance طريقة. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net/cookiecomparer/get_instance/
@@ -19,15 +19,14 @@ static System::SharedPtr<CookieComparer> System::Net::CookieComparer::get_Instan
 
 ### ReturnValue
 
-نفس نسخة هذه الفئة.
+نفس المثيل لهذا الصنف.
 ## ملاحظات
 
 
-تنفيذ 'singleton'. دائمًا يُعيد نفس نسخة هذه الفئة.
+تنفيذ 'singleton'. دائمًا يُعيد نفس المثيل لهذا الصنف.
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [CookieComparer](../)
 * Class [CookieComparer](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

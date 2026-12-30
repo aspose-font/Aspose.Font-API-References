@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cookie::set_Domain method"
+title: "System::Net::Cookie::set_Domain méthode"
 linktitle: "set_Domain"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Cookie::set_Domain method. Définit la valeur de l'attribut ''Domain'' en C++."
+description: "System::Net::Cookie::set_Domain méthode. Définit la valeur de l'attribut ''Domain'' en C++."
 type: docs
 weight: 2800
 url: /fr/cpp/system.net/cookie/set_domain/
@@ -19,7 +19,7 @@ void System::Net::Cookie::set_Domain(String value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | La valeur qui doit être définie. |
+| valeur | Chaîne | La valeur qui doit être définie. |
 
 ## Voir aussi
 

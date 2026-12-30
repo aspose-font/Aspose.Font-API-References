@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::HttpWebClientProtocol::CheckForCookies méthode"
 linktitle: "CheckForCookies"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Protocols::HttpWebClientProtocol::CheckForCookies méthode. Ajoute les cookies de la requête spécifiée au conteneur de cookies interne en C++."
+description: "System::Web::Services::Protocols::HttpWebClientProtocol::CheckForCookies méthode. Ajoute les cookies de la requête spécifiée au conteneur interne de cookies en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.web.services.protocols/httpwebclientprotocol/checkforcookies/
@@ -19,7 +19,7 @@ virtual void System::Web::Services::Protocols::HttpWebClientProtocol::CheckForCo
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| réponse | System::SharedPtr\<Net::HttpWebResponse\> | La réponse à partir de laquelle les cookies seront récupérés. |
+| réponse | System::SharedPtr\<Net::HttpWebResponse\> | La réponse à partir de laquelle les cookies seront extraits. |
 
 ## Voir aussi
 

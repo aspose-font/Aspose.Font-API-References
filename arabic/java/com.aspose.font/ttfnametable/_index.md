@@ -1,9 +1,9 @@
 ---
 title: "TtfNameTable"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل جدول الأسماء لملف الخط TTF."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل جدول الأسماء لملف خط TTF."
 type: docs
-weight: 105
+weight: 114
 url: /ar/java/com.aspose.font/ttfnametable/
 ---
 **Inheritance:**
@@ -17,20 +17,20 @@ public class TtfNameTable extends TtfTableBase
 
 | طريقة | الوصف |
 | --- | --- |
-| [addMultiLanguageNames(MultiLanguageString mlNames, PlatformId platformId, int platformSpecificId, NameId nameId)](#addMultiLanguageNames-com.aspose.font.MultiLanguageString-com.aspose.font.PlatformId-int-com.aspose.font.NameId-) | يستخرج جميع السلاسل متعددة اللغات من كائن  mlNames  الممرّر وينشئ بنية NameRecord المقابلة لكل سلسلة مستخرجة باستخدام المعلمات الممررة  platformId ,  platformSpecificId  و  nameId . |
-| [addName(NameId nameId, PlatformId platformId, int platformSpecificId, int languageId, String name)](#addName-com.aspose.font.NameId-com.aspose.font.PlatformId-int-int-java.lang.String-) | يضيف إدخالًا إلى الجدول. |
+| [addMultiLanguageNames(MultiLanguageString mlNames, PlatformId platformId, int platformSpecificId, NameId nameId)](#addMultiLanguageNames-com.aspose.font.MultiLanguageString-com.aspose.font.PlatformId-int-com.aspose.font.NameId-) | يستخرج جميع السلاسل متعددة اللغات من كائن  mlNames  الممرَّر ويُنشئ بنية NameRecord المقابلة لكل سلسلة مستخرجة باستخدام المعلمات الممرَّرة  platformId ,  platformSpecificId  و  nameId . |
+| [addName(NameId nameId, PlatformId platformId, int platformSpecificId, int languageId, String name)](#addName-com.aspose.font.NameId-com.aspose.font.PlatformId-int-int-java.lang.String-) | يضيف مدخلاً إلى الجدول. |
 | [deleteRecords(PlatformId platformId, int platformSpecificId)](#deleteRecords-com.aspose.font.PlatformId-int-) | يحذف جميع السجلات المتعلقة بالمنصة المحددة |
-| [deleteRecords(PlatformId platformId, int platformSpecificId, NameId nameId)](#deleteRecords-com.aspose.font.PlatformId-int-com.aspose.font.NameId-) | يحذف جميع السجلات المتعلقة بالمعلمات الممررة |
-| [deleteRecords(PlatformId platformId, int platformSpecificId, NameId nameId, int languageId)](#deleteRecords-com.aspose.font.PlatformId-int-com.aspose.font.NameId-int-) | يحذف السجل/السجلات المتعلقة بالمعلمات المحددة |
+| [deleteRecords(PlatformId platformId, int platformSpecificId, NameId nameId)](#deleteRecords-com.aspose.font.PlatformId-int-com.aspose.font.NameId-) | يحذف جميع السجلات المتعلقة بالمعلمات الممرَّرة |
+| [deleteRecords(PlatformId platformId, int platformSpecificId, NameId nameId, int languageId)](#deleteRecords-com.aspose.font.PlatformId-int-com.aspose.font.NameId-int-) | يحذف السجل(السجلات) المتعلقة بالمعلمات المحددة |
 | [deleteRecordsByNameId(NameId nameId)](#deleteRecordsByNameId-com.aspose.font.NameId-) |  |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getAllNameRecords()](#getAllNameRecords--) | يرجع جميع هياكل  NameRecord  من الجدول. |
 | [getClass()](#getClass--) |  |
 | [getMultiLanguageNameById(NameId nameId)](#getMultiLanguageNameById-com.aspose.font.NameId-) | يرجع اسمًا حسب nameId |
-| [getMultiLanguageNameById(NameId nameId, PlatformId platformId)](#getMultiLanguageNameById-com.aspose.font.NameId-com.aspose.font.PlatformId-) | يرجع اسمًا حسب nameId باستخدام معرف المنصة الممرّر. |
+| [getMultiLanguageNameById(NameId nameId, PlatformId platformId)](#getMultiLanguageNameById-com.aspose.font.NameId-com.aspose.font.PlatformId-) | يرجع اسمًا حسب nameId باستخدام معرف المنصة الممرَّر. |
 | [getMultiLanguageNameById(NameId nameId, PlatformId platformId, int platformSpecificId)](#getMultiLanguageNameById-com.aspose.font.NameId-com.aspose.font.PlatformId-int-) | يرجع اسمًا ككائن من النوع  MultiLanguageString . |
-| [getNameById(NameId nameId)](#getNameById-com.aspose.font.NameId-) | يرجع اسمًا حسب nameId إذا وجد، وإلا null. |
-| [getNameRecordsByNameId(NameId nameId)](#getNameRecordsByNameId-com.aspose.font.NameId-) | يرجع جميع هياكل  NameRecord  التي يكون حقل NameId فيها مساويًا للقيمة الممررة  nameId . |
+| [getNameById(NameId nameId)](#getNameById-com.aspose.font.NameId-) | يرجع اسمًا حسب nameId إذا وجد، وإلا يكون null. |
+| [getNameRecordsByNameId(NameId nameId)](#getNameRecordsByNameId-com.aspose.font.NameId-) | يرجع جميع هياكل  NameRecord  التي يكون حقل NameId فيها مساويًا للقيمة الممرَّرة  nameId . |
 | [getOffset()](#getOffset--) | يحصل على الإزاحة من بداية sfnt. |
 | [getTag()](#getTag--) | يحصل على علامة الجدول. |
 | [getTtfTables()](#getTtfTables--) | مرجع إلى مستودع جدول TTF. |
@@ -38,8 +38,8 @@ public class TtfNameTable extends TtfTableBase
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
-| [updateName(PlatformId platformId, int platformSpecificId, NameId nameId, int languageId, String newName)](#updateName-com.aspose.font.PlatformId-int-com.aspose.font.NameId-int-java.lang.String-) | يقوم بتحديث الاسم في السجل/السجلات المتعلقة بالمنصة المحددة (مجموعة platformId و platformSpecificId)، الفئة (nameId) واللغة (languageId). |
-| [updateNamesByNameId(NameId nameId, String newName)](#updateNamesByNameId-com.aspose.font.NameId-java.lang.String-) | يختار جميع السجلات المتعلقة بفئة السلسلة المنطقية، المحددة بواسطة المعامل nameId، ويُحدّث حقل الاسم (بيانات السلسلة) في هذه السجلات. |
+| [updateName(PlatformId platformId, int platformSpecificId, NameId nameId, int languageId, String newName)](#updateName-com.aspose.font.PlatformId-int-com.aspose.font.NameId-int-java.lang.String-) | يحدّث الاسم في السجل(السجلات) المتعلقة بالمنصة المحددة (توليفة platformId و platformSpecificId)، الفئة (nameId) واللغة (languageId). |
+| [updateNamesByNameId(NameId nameId, String newName)](#updateNamesByNameId-com.aspose.font.NameId-java.lang.String-) | يختار جميع السجلات المتعلقة بفئة السلسلة المنطقية، المحددة بالمعامل nameId، ويحدّث حقل الاسم (بيانات السلسلة) في هذه السجلات. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
 | [wait(long arg0, int arg1)](#wait-long-int-) |  |
@@ -49,7 +49,7 @@ public void addMultiLanguageNames(MultiLanguageString mlNames, PlatformId platfo
 ```
 
 
-يستخرج جميع السلاسل متعددة اللغات من كائن  mlNames  الممرّر وينشئ بنية NameRecord المقابلة لكل سلسلة مستخرجة باستخدام المعلمات الممررة  platformId ,  platformSpecificId  و  nameId . يتم استخراج قيمة الحقل languageID من كائن  mlNames . يتم إضافة السجل الذي تم إنشاؤه حديثًا إلى الجدول. إذا تم العثور على سجل يتطابق مع السجل الذي تم إنشاؤه حديثًا بواسطة الحقول platformID و platformSpecificID و nameID و languageId ، فلن يتم إضافة السجل الجديد وسيتم تحديث بيانات السلسلة فقط للسجل الموجود.
+يستخرج جميع السلاسل متعددة اللغات من كائن  mlNames  الممرَّر ويُنشئ بنية NameRecord المقابلة لكل سلسلة مستخرجة باستخدام المعلمات الممرَّرة  platformId ,  platformSpecificId  و  nameId . يتم استخراج قيمة الحقل languageID من كائن  mlNames . يُضاف السجل الذي تم إنشاؤه حديثًا إلى الجدول. إذا تم العثور على سجل يتطابق مع السجل المُنشأ حديثًا بواسطة الحقول platformID، platformSpecificID، nameID و languageId، فلن يُضاف السجل الجديد وسيتم تحديث بيانات السلسلة فقط للسجل الموجود.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -57,7 +57,7 @@ public void addMultiLanguageNames(MultiLanguageString mlNames, PlatformId platfo
 | mlNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | سلسلة متعددة اللغات |
 | platformId | [PlatformId](../../com.aspose.font/platformid) | معرف المنصة |
 | platformSpecificId | int | معرف الترميز الخاص بالمنصة |
-| nameId | [NameId](../../com.aspose.font/nameid) | معرف الاسم، فئة السلسلة المنطقية، المحددة بواسطة تعداد  NameId . |
+| nameId | [NameId](../../com.aspose.font/nameid) | معرف الاسم، فئة السلسلة المنطقية، المحددة بتعداد  NameId  |
 
 ### addName(NameId nameId, PlatformId platformId, int platformSpecificId, int languageId, String name) {#addName-com.aspose.font.NameId-com.aspose.font.PlatformId-int-int-java.lang.String-}
 ```
@@ -65,15 +65,15 @@ public void addName(NameId nameId, PlatformId platformId, int platformSpecificId
 ```
 
 
-يضيف إدخالًا إلى الجدول. فئة بيانات السلسلة التي سيتم إضافتها محددة بواسطة معامل الاسم.
+يضيف مدخلاً إلى الجدول. فئة بيانات السلسلة التي ستُضاف محددة بالمعامل  name .
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| nameId | [NameId](../../com.aspose.font/nameid) | معرف الاسم، فئة السلسلة المنطقية، محدد بواسطة تعداد [NameId](../../com.aspose.font/nameid). |
-| platformId | [PlatformId](../../com.aspose.font/platformid) | معرف النظام الأساسي. |
-| platformSpecificId | int | معرف الترميز الخاص بالنظام الأساسي. يرجى استخدام قيمة من أحد هذه التعدادات - UnicodePlatformSpecificId ، MacPlatformSpecificId ، MSPlatformSpecificId. يتم تحديد أي تعداد يُستخدم بناءً على السياق (معامل platformId). |
-| languageId | int | معرف اللغة. يرجى استخدام قيمة من تعداد MSLanguageId أو MacLanguageId حسب السياق، المحدد بواسطة معامل platformId. |
+| nameId | [NameId](../../com.aspose.font/nameid) | معرف الاسم، فئة السلسلة المنطقية، المحددة بتعداد [NameId](../../com.aspose.font/nameid). |
+| platformId | [PlatformId](../../com.aspose.font/platformid) | معرف المنصة. |
+| platformSpecificId | int | معرف الترميز الخاص بالمنصة. يرجى استخدام قيمة من أحد هذه التعدادات -  UnicodePlatformSpecificId ,  MacPlatformSpecificId ,  MSPlatformSpecificId . يتم تحديد أي تعداد يُستخدم بناءً على السياق (معامل platformId). |
+| languageId | int | معرف اللغة. يرجى استخدام قيمة من تعداد  MSLanguageId  أو  MacLanguageId  حسب السياق، المحدد بواسطة معامل  platformId . |
 | الاسم | java.lang.String | بيانات السلسلة الفعلية. |
 
 ### deleteRecords(PlatformId platformId, int platformSpecificId) {#deleteRecords-com.aspose.font.PlatformId-int-}
@@ -96,14 +96,14 @@ public void deleteRecords(PlatformId platformId, int platformSpecificId, NameId 
 ```
 
 
-يحذف جميع السجلات المتعلقة بالمعلمات الممررة
+يحذف جميع السجلات المتعلقة بالمعلمات الممرَّرة
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | platformId | [PlatformId](../../com.aspose.font/platformid) | معرف المنصة |
 | platformSpecificId | int | معرف الترميز الخاص بالمنصة |
-| nameId | [NameId](../../com.aspose.font/nameid) | معرف الاسم، فئة السلسلة المنطقية، المحددة بواسطة تعداد  NameId . |
+| nameId | [NameId](../../com.aspose.font/nameid) | معرف الاسم، فئة السلسلة المنطقية، المحددة بتعداد  NameId  |
 
 ### deleteRecords(PlatformId platformId, int platformSpecificId, NameId nameId, int languageId) {#deleteRecords-com.aspose.font.PlatformId-int-com.aspose.font.NameId-int-}
 ```
@@ -111,14 +111,14 @@ public void deleteRecords(PlatformId platformId, int platformSpecificId, NameId 
 ```
 
 
-يحذف السجل/السجلات المتعلقة بالمعلمات المحددة
+يحذف السجل(السجلات) المتعلقة بالمعلمات المحددة
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | platformId | [PlatformId](../../com.aspose.font/platformid) | معرف المنصة |
 | platformSpecificId | int | معرف الترميز الخاص بالمنصة |
-| nameId | [NameId](../../com.aspose.font/nameid) | معرف الاسم، فئة السلسلة المنطقية، المحددة بواسطة تعداد  NameId . |
+| nameId | [NameId](../../com.aspose.font/nameid) | معرف الاسم، فئة السلسلة المنطقية، المحددة بتعداد  NameId  |
 | languageId | int | معرف اللغة |
 
 ### deleteRecordsByNameId(NameId nameId) {#deleteRecordsByNameId-com.aspose.font.NameId-}
@@ -158,7 +158,7 @@ public NameRecord[] getAllNameRecords()
 يرجع جميع هياكل  NameRecord  من الجدول.
 
 **Returns:**
-com.aspose.font.NameRecord[] - جميع هياكل NameRecord من الجدول.
+com.aspose.font.NameRecord[] - جميع هياكل  NameRecord  من الجدول.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -190,7 +190,7 @@ public MultiLanguageString getMultiLanguageNameById(NameId nameId, PlatformId pl
 ```
 
 
-يرجع اسمًا حسب nameId باستخدام معرف المنصة الممرّر.
+يرجع اسمًا حسب nameId باستخدام معرف المنصة الممرَّر.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -206,14 +206,14 @@ public MultiLanguageString getMultiLanguageNameById(NameId nameId, PlatformId pl
 ```
 
 
-يعيد اسمًا ككائن من النوع MultiLanguageString. تجمع الطريقة جميع هياكل NameRecord التي تتطابق مع المعاملات nameId و platformId و platformSpecificId الممررة، ثم تُنشئ الكائن الناتج بناءً على قائمة هذه الهياكل.
+يرجع اسمًا ككائن من النوع MultiLanguageString. تجمع الطريقة جميع هياكل NameRecord التي تتطابق مع المعلمات الممررة nameId و platformId و platformSpecificId ثم تُنشئ الكائن الناتج بناءً على قائمة هذه الهياكل.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | nameId | [NameId](../../com.aspose.font/nameid) | معرف الاسم. |
 | platformId | [PlatformId](../../com.aspose.font/platformid) | معرف المنصة. |
-| platformSpecificId | int | معرف خاص بالنظام الأساسي. |
+| platformSpecificId | int | معرف المنصة المحدد. |
 
 **Returns:**
 [MultiLanguageString](../../com.aspose.font/multilanguagestring) - Name.
@@ -223,7 +223,7 @@ public String getNameById(NameId nameId)
 ```
 
 
-يرجع اسمًا حسب nameId إذا وجد، وإلا null.
+يرجع اسمًا حسب nameId إذا وجد، وإلا يكون null.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -238,7 +238,7 @@ public NameRecord[] getNameRecordsByNameId(NameId nameId)
 ```
 
 
-يعيد جميع هياكل NameRecord التي يكون حقل NameId فيها مساويًا للقيمة nameId الممررة. إذا لم تُعثر على سجلات، سيتم إرجاع مصفوفة فارغة.
+يرجع جميع هياكل NameRecord التي يكون حقل NameId مساويًا للقيمة nameId الممررة. إذا لم يتم العثور على سجلات، سيتم إرجاع مصفوفة فارغة.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -256,7 +256,7 @@ public long getOffset()
 يحصل على الإزاحة من بداية sfnt.
 
 **Returns:**
-long - إزاحة من بداية sfnt.
+long - الإزاحة من بداية sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
@@ -319,14 +319,14 @@ public void updateName(PlatformId platformId, int platformSpecificId, NameId nam
 ```
 
 
-يقوم بتحديث الاسم في السجل/السجلات المتعلقة بالمنصة المحددة (مجموعة platformId و platformSpecificId)، الفئة (nameId) واللغة (languageId).
+يحدّث الاسم في السجل(السجلات) المتعلقة بالمنصة المحددة (توليفة platformId و platformSpecificId)، الفئة (nameId) واللغة (languageId).
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | platformId | [PlatformId](../../com.aspose.font/platformid) | معرف المنصة |
 | platformSpecificId | int | معرف الترميز الخاص بالمنصة |
-| nameId | [NameId](../../com.aspose.font/nameid) | معرف الاسم، فئة السلسلة المنطقية، المحددة بواسطة تعداد  NameId . |
+| nameId | [NameId](../../com.aspose.font/nameid) | معرف الاسم، فئة السلسلة المنطقية، المحددة بتعداد  NameId  |
 | languageId | int | معرف اللغة |
 | newName | java.lang.String | اسم جديد أو بيانات سلسلة جديدة |
 
@@ -336,12 +336,12 @@ public void updateNamesByNameId(NameId nameId, String newName)
 ```
 
 
-يختار جميع السجلات المرتبطة بفئة السلسلة المنطقية، المحددة بواسطة المعامل nameId، ويحدّث حقل الاسم (بيانات السلسلة) في هذه السجلات. الحقول المتعلقة بالنظام الأساسي (platformID، Platform-specific encoding ID) واللغة (Language ID) لا تتأثر بهذه الطريقة. يتم استبدال بيانات السلسلة الخاصة بالاسم فقط باسم جديد. استخدم هذه الطريقة بحذر، لأنها ستحل محل الأسماء الأصلية لجميع الأنظمة الأساسية واللغات المرتبطة بـ nameId. قد يسبب ذلك تعارضات في الحالات التي كان فيها للأسماء الأصلية قيم مختلفة، حيث إن عملية الاستبدال تغير جميع هذه القيم إلى قيمة واحدة جديدة. وقد يكون لهذه القيمة الجديدة عدم توافق منطقي مع بعض الأنظمة الأساسية واللغات. هذه الطريقة مفيدة في الحالات التي يكون فيها الاسم الأصلي له تمثيل واحد لجميع الأنظمة الأساسية واللغات، على سبيل المثال عندما تكون بيانات اسم السلسلة باللغة الإنجليزية.
+تختار جميع السجلات المتعلقة بفئة السلسلة المنطقية، المحددة بواسطة المعامل nameId، وتحدّث حقل الاسم (بيانات السلسلة) في هذه السجلات. الحقول المتعلقة بالمنصة (platformID، معرف الترميز الخاص بالمنصة) واللغة (Language ID) لا تتأثر بهذه الطريقة. يتم استبدال بيانات اسم السلسلة فقط باسم جديد. استخدم هذه الطريقة بحذر، لأنها ستحل محل الأسماء الأصلية لجميع المنصات واللغات المرتبطة بـ nameId. قد يسبب ذلك تعارضات في الحالات التي كان فيها للأسماء الأصلية قيم مختلفة، حيث إن عملية الاستبدال تغير جميع هذه القيم إلى قيمة واحدة جديدة. وقد يكون لهذه القيمة الجديدة عدم اتساق منطقي مع بعض المنصات واللغات. هذه الطريقة مفيدة في الحالات التي يكون فيها الاسم الأصلي تمثيلًا واحدًا لجميع المنصات واللغات، على سبيل المثال عندما تكون بيانات اسم السلسلة باللغة الإنجليزية.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| nameId | [NameId](../../com.aspose.font/nameid) | معرف الاسم، فئة السلسلة المنطقية، المحددة بواسطة تعداد  NameId . |
+| nameId | [NameId](../../com.aspose.font/nameid) | معرف الاسم، فئة السلسلة المنطقية، المحددة بتعداد  NameId  |
 | newName | java.lang.String | اسم جديد أو بيانات سلسلة جديدة |
 
 ### wait() {#wait--}

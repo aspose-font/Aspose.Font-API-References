@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetCertHashString метод"
 linktitle: "GetCertHashString"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetCertHashString метод. Получает SHA1‑хеш текущего объекта в виде шестнадцатеричной строки в C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetCertHashString метод. Получает SHA1‑хеш для текущего объекта в виде шестнадцатеричной строки в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.security.cryptography.x509certificates/x509certificate/getcerthashstring/

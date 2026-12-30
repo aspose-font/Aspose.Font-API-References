@@ -2,7 +2,7 @@
 title: "System::SmartPtr::dynamic_pointer_cast Methode"
 linktitle: "dynamic_pointer_cast"
 second_title: "Aspose.Font für C++"
-description: "System::SmartPtr::dynamic_pointer_cast Methode. Wandelt den Zeiger mit dynamic_cast auf das referenzierte Objekt in einen anderen Typ um, in C++."
+description: "System::SmartPtr::dynamic_pointer_cast Methode. Castet den Zeiger zu einem anderen Typ mittels dynamic_cast auf das referenzierte Objekt in C++."
 type: docs
 weight: 800
 url: /de/cpp/system/smartptr/dynamic_pointer_cast/
@@ -10,7 +10,7 @@ url: /de/cpp/system/smartptr/dynamic_pointer_cast/
 ## SmartPtr::dynamic_pointer_cast method
 
 
-Wandelt den Pointer mittels dynamic_cast auf das referenzierte Objekt in einen anderen Typ um.
+Wandelt den Zeiger mit dynamic_cast in einen anderen Typ um, basierend auf dem referenzierten Objekt.
 
 ```cpp
 template<class Y> SmartPtr<Y> System::SmartPtr<T>::dynamic_pointer_cast() const
@@ -23,11 +23,10 @@ template<class Y> SmartPtr<Y> System::SmartPtr<T>::dynamic_pointer_cast() const
 
 ### ReturnValue
 
-Zeiger des geänderten Typs, der immer im Shared-Modus ist.
+Zeiger des geänderten Typs, der stets im Shared‑Modus ist.
 
 ## Siehe auch
 
-* Class [SmartPtr](../)
 * Class [SmartPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -10,7 +10,7 @@ url: /de/cpp/system.security/securestringmarshal/securestringtoglobalallocansi/
 ## SecureStringMarshal::SecureStringToGlobalAllocAnsi method
 
 
-Kopiert den Inhalt der angegebenen SecureString in nicht verwalteten Speicher und konvertiert ihn in das ANSI-Format.
+Kopiert den Inhalt des angegebenen SecureString in nicht verwalteten Speicher und konvertiert ihn in das ANSI-Format.
 
 ```cpp
 static IntPtr System::Security::SecureStringMarshal::SecureStringToGlobalAllocAnsi(const SharedPtr<Security::SecureString> &s)

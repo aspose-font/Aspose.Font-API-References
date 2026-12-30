@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::SetWrapMode méthode"
-linktitle: "DéfinirModeEnroulement"
+title: "Méthode System::Drawing::Imaging::ImageAttributes::SetWrapMode"
+linktitle: "SetWrapMode"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::ImageAttributes::SetWrapMode méthode. Définit le mode d'enveloppement et la couleur utilisés pour décider comment répéter une texture sur une forme, ou aux limites de la forme en C++."
+description: "Méthode System::Drawing::Imaging::ImageAttributes::SetWrapMode. Définit le mode d'enroulement et la couleur utilisés pour déterminer comment répéter une texture sur une forme, ou aux limites de la forme en C++."
 type: docs
 weight: 2400
 url: /fr/cpp/system.drawing.imaging/imageattributes/setwrapmode/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.imaging/imageattributes/setwrapmode/
 ## ImageAttributes::SetWrapMode method
 
 
-Définit le mode d'enveloppement et la couleur utilisés pour décider comment carreler une texture sur une forme, ou aux limites de la forme.
+Définit le mode d'enveloppement et la couleur utilisés pour déterminer comment répéter une texture sur une forme, ou aux limites de la forme.
 
 ```cpp
 void System::Drawing::Imaging::ImageAttributes::SetWrapMode(Drawing2D::WrapMode mode, Color color=Color(), bool clamp=false)

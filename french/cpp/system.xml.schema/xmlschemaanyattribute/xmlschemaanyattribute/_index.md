@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAnyAttribute::XmlSchemaAnyAttribute constructeur"
-linktitle: "AttributQuelconqueXmlSchema"
+title: "System::Xml::Schema::XmlSchemaAnyAttribute::XmlSchemaAnyAttribute constructor"
+linktitle: "XmlSchemaAnyAttribute"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaAnyAttribute::XmlSchemaAnyAttribute constructeur. Initialise une nouvelle instance de la classe XmlSchemaAnyAttribute en C++."
+description: "Constructeur System::Xml::Schema::XmlSchemaAnyAttribute::XmlSchemaAnyAttribute. Initialise une nouvelle instance de la classe XmlSchemaAnyAttribute en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml.schema/xmlschemaanyattribute/xmlschemaanyattribute/

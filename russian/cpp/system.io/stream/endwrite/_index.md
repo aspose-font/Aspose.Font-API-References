@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Stream::EndWrite метод"
+title: "Метод System::IO::Stream::EndWrite"
 linktitle: "EndWrite"
 second_title: "Aspose.Font для C++"
-description: "System::IO::Stream::EndWrite метод. Завершает асинхронную операцию записи. Ожидает завершения указанной асинхронной операции записи в C++."
+description: "Метод System::IO::Stream::EndWrite. Завершает асинхронную операцию записи. Ожидает завершения указанной асинхронной операции записи в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.io/stream/endwrite/

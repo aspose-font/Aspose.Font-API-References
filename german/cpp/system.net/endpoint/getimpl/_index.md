@@ -1,8 +1,8 @@
 ---
-title: "System::Net::EndPoint::GetImpl-Methode"
+title: "System::Net::EndPoint::GetImpl Methode"
 linktitle: "GetImpl"
 second_title: "Aspose.Font für C++"
-description: "System::Net::EndPoint::GetImpl-Methode. Gibt einen Zeiger auf die Implementierung in C++ zurück."
+description: "System::Net::EndPoint::GetImpl Methode. Gibt einen Zeiger auf die Implementierung in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.net/endpoint/getimpl/

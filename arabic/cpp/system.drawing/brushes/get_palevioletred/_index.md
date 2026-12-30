@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_palevioletred/
 ## Brushes::get_PaleVioletRed method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية العشرية هو #FFDB7093.
+إرجاع لون التعبئة الصلب الذي قيمته السداسية عشرية هي #FFDB7093.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_PaleVioletRed()

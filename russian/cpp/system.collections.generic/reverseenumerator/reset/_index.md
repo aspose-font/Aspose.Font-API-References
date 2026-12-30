@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/reverseenumerator/reset/
 ## ReverseEnumerator::Reset method
 
 
-Сбрасывает перечислитель, позволяя повторно перечислять элементы.
+Сбрасывает перечислитель, чтобы позволить повторно перечислять элементы.
 
 ```cpp
 void System::Collections::Generic::ReverseEnumerator<Container, Element>::Reset() override

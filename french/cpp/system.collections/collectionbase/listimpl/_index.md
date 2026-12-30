@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::CollectionBase::ListImpl classe"
+title: "classe System::Collections::CollectionBase::ListImpl"
 linktitle: "ListImpl"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::CollectionBase::ListImpl classe. Fournit une interface pour accéder aux éléments de la collection en C++."
+description: "classe System::Collections::CollectionBase::ListImpl. Fournit une interface pour accéder aux éléments de la collection en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.collections/collectionbase/listimpl/

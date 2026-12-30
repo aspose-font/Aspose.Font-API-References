@@ -32,11 +32,11 @@ template<typename T>class CollectionBase : public virtual System::Collections::G
 | [get_Count](./get_count/)() | Gibt die Anzahl der in der Sammlungsinstanz enthaltenen Elemente zurück. Diese Methode kann nicht überschrieben werden. |
 | [GetEnumerator](./getenumerator/)() override | Gibt einen Enumerator zurück, der durch die Sammlungsinstanz iteriert. |
 | [RemoveAt](./removeat/)(int32_t) | Entfernt das Element am angegebenen Index der Sammlungsinstanz. Diese Methode ist nicht überschreibbar. |
-| [set_Capacity](./set_capacity/)(int32_t) | Setzt die Anzahl der Elemente, die die Sammlung enthalten kann. |
-| [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | Setzt das n‑te Template-Argument auf einen schwachen Zeiger (statt eines geteilten). Ermöglicht das Umschalten von Zeigern in Containern in den Weak‑Modus. |
+| [set_Capacity](./set_capacity/)(int32_t) | Legt die Anzahl der Elemente fest, die die Sammlung enthalten kann. |
+| [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | Setzt das n'te Template-Argument auf einen schwachen Zeiger (statt eines geteilten). Ermöglicht das Umschalten von Zeigern in Containern in den schwachen Modus. |
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
 | [Ptr](./ptr/) | Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse. |
 

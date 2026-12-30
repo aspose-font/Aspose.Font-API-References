@@ -1,10 +1,10 @@
 ---
 title: "Méthode System::IsPositiveInfinity"
-linktitle: "EstInfiniPositif"
+linktitle: "IsPositiveInfinity"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::IsPositiveInfinity. Détermine si la valeur spécifiée représente l'infini positif en C++."
 type: docs
-weight: 23000
+weight: 24800
 url: /fr/cpp/system/ispositiveinfinity/
 ---
 ## System::IsPositiveInfinity method

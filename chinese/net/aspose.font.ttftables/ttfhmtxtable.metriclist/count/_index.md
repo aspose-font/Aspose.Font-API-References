@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttfhmtxtable.metriclist/count/
 public int Count { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [MetricList](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

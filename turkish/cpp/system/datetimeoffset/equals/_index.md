@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::Equals yöntemi"
+title: "System::DateTimeOffset::Equals metodu"
 linktitle: "Eşittir"
-second_title: "Aspose.Font için C++"
-description: "System::DateTimeOffset::Equals yöntemi. C++'da iki DateTimeOffset nesnesinin aynı zaman noktasını temsil edip etmediğini kontrol eder."
+second_title: "Aspose.Font C++ için"
+description: "System::DateTimeOffset::Equals metodu. İki DateTimeOffset nesnesinin aynı zaman noktasını temsil edip etmediğini C++'ta kontrol eder."
 type: docs
 weight: 1200
 url: /tr/cpp/system/datetimeoffset/equals/
@@ -19,15 +19,14 @@ bool System::DateTimeOffset::Equals(const DateTimeOffset &other) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | const DateTimeOffset\& | [Object](../../object/) karşılaştırma için. |
+| other | const DateTimeOffset\& | Karşılaştırma için [Object](../../object/). |
 
 ### ReturnValue
 
-Geçerli nesne **other**'a eşitse true, aksi takdirde false.
+true if mevcut nesne **other**'a eşitse, aksi takdirde - false.
 
 ## Ayrıca Bakınız
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,11 +42,11 @@ bool System::DateTimeOffset::Equals(const SharedPtr<Object> &obj) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| obj | const SharedPtr\<Object\>\& | [Object](../../object/) karşılaştırma için. |
+| obj | const SharedPtr\<Object\>\& | Karşılaştırma için [Object](../../object/). |
 
 ### ReturnValue
 
-geçerli nesne **obj** ile eşitse true, aksi takdirde - false.
+true if mevcut nesne **obj**'a eşitse, aksi takdirde - false.
 
 ## Ayrıca Bakınız
 
@@ -59,7 +58,7 @@ geçerli nesne **obj** ile eşitse true, aksi takdirde - false.
 ## DateTimeOffset::Equals(const DateTimeOffset\&, const DateTimeOffset\&) method
 
 
-İki [DateTimeOffset](../) nesnenin aynı zaman noktasını temsil edip etmediğini denetler.
+İki [DateTimeOffset](../) nesnesinin aynı zaman noktasını temsil edip etmediğini kontrol eder.
 
 ```cpp
 static bool System::DateTimeOffset::Equals(const DateTimeOffset &first, const DateTimeOffset &second)
@@ -69,15 +68,14 @@ static bool System::DateTimeOffset::Equals(const DateTimeOffset &first, const Da
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | ilk | const DateTimeOffset\& | Karşılaştırılacak ilk nesne. |
-| saniye | const DateTimeOffset\& | Karşılaştırılacak ikinci nesne. |
+| ikinci | const DateTimeOffset\& | Karşılaştırılacak ikinci nesne. |
 
 ### ReturnValue
 
-**first** **second** ile eşitse true, aksi takdirde - false.
+true if **first** **second**'e eşitse, aksi takdirde - false.
 
 ## Ayrıca Bakınız
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

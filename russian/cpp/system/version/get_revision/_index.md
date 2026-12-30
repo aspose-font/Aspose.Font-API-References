@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Version::get_Revision"
+title: "System::Version::get_Revision метод"
 linktitle: "get_Revision"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Version::get_Revision. Возвращает номер ревизии в C++."
+description: "System::Version::get_Revision метод. Возвращает номер ревизии в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system/version/get_revision/

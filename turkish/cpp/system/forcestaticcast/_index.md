@@ -1,16 +1,16 @@
 ---
 title: "System::ForceStaticCast yöntemi"
-linktitle: "ZorlaStatikDönüştürme"
-second_title: "Aspose.Font için C++"
-description: "System::ForceStaticCast yöntemi. C++'ta SmartPtr nesneleri üzerinde gerçek statik dönüşüm gerçekleştirir."
+linktitle: "ZorlaStatikDönüştür"
+second_title: "Aspose.Font C++ için"
+description: "System::ForceStaticCast yöntemi. C++'ta SmartPtr nesneleri üzerinde gerçek static cast gerçekleştirir."
 type: docs
-weight: 20500
+weight: 22000
 url: /tr/cpp/system/forcestaticcast/
 ---
 ## System::ForceStaticCast method
 
 
-Gerçek statik dönüşümü [SmartPtr](../smartptr/) nesneleri üzerinde gerçekleştirir.
+[SmartPtr](../smartptr/) nesneleri üzerinde gerçek static cast gerçekleştirir.
 
 ```cpp
 template<typename TTo,typename TFrom> CastResult<TTo>::type System::ForceStaticCast(SmartPtr<TFrom> const &obj)
@@ -19,16 +19,16 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::ForceStaticC
 
 | Parametre | Açıklama |
 | --- | --- |
-| TTo | Hedef işaretlenen tür. |
-| TFrom | Kaynak işaretlenen tür. |
+| TTo | Hedef işaret edilen tür. |
+| TFrom | Kaynak işaret edilen tür. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| obj | SmartPtr\<TFrom\> const\& | Kaynak işaretçisi. |
+| obj | SmartPtr\<TFrom\> const\& | Kaynak gösterici. |
 
 ### ReturnValue
 
-Dönüşüm izinliyse dönüşüm sonucunu al, aksi takdirde davranış tanımsızdır.
+Dönüştürme izinliyse sonucu dönüştür, aksi takdirde davranış tanımsızdır.
 
 ## Ayrıca Bakınız
 

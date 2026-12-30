@@ -1,6 +1,6 @@
 ---
 title: "System::Web::Services::Protocols::WebClientProtocol::set_Uri méthode"
-linktitle: "définir_Uri"
+linktitle: "set_Uri"
 second_title: "Aspose.Font pour C++"
 description: "System::Web::Services::Protocols::WebClientProtocol::set_Uri méthode. Définit l'URI du service Web XML en C++."
 type: docs

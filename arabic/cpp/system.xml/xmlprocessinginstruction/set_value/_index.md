@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlProcessingInstruction::set_Value طريقة"
+title: "طريقة System::Xml::XmlProcessingInstruction::set_Value"
 linktitle: "set_Value"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlProcessingInstruction::set_Value طريقة. يضبط قيمة العقدة في C++."
+description: "طريقة System::Xml::XmlProcessingInstruction::set_Value. تُحدد قيمة العقدة في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.xml/xmlprocessinginstruction/set_value/
@@ -19,7 +19,7 @@ void System::Xml::XmlProcessingInstruction::set_Value(String value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي سيتم تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

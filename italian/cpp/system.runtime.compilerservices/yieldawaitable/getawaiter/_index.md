@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Runtime::CompilerServices::YieldAwaitable::GetAwaiter"
+title: "System::Runtime::CompilerServices::YieldAwaitable::GetAwaiter metodo"
 linktitle: "GetAwaiter"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Runtime::CompilerServices::YieldAwaitable::GetAwaiter. Ottiene l'awaiter per questo awaitable in C++."
+description: "System::Runtime::CompilerServices::YieldAwaitable::GetAwaiter metodo. Ottiene l'awaiter per questo awaitable in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.runtime.compilerservices/yieldawaitable/getawaiter/

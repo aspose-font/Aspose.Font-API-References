@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Bitmap::IsMultiImage method"
+title: "System::Drawing::Bitmap::IsMultiImage метод"
 linktitle: "IsMultiImage"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Bitmap::IsMultiImage method. Возвращает, является ли исходный формат мультиизображением в C++."
+description: "Метод System::Drawing::Bitmap::IsMultiImage. Возвращает, является ли исходный формат мультиизображением, в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.drawing/bitmap/ismultiimage/

@@ -1,6 +1,6 @@
 ---
-title: "System::Net::Http::HttpMessageHandler::Send méthode"
-linktitle: "Envoyer"
+title: "System::Net::Http::HttpMessageHandler::Send method"
+linktitle: "Send"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::HttpMessageHandler::Send method. Informations RTTI en C++."
 type: docs

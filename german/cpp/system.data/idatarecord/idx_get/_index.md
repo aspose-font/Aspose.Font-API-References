@@ -10,7 +10,7 @@ url: /de/cpp/system.data/idatarecord/idx_get/
 ## IDataRecord::idx_get method
 
 
-Liefert den Wert am angegebenen Index.
+Gibt den Wert am angegebenen Index zurück.
 
 ```cpp
 virtual System::SharedPtr<System::Object> System::Data::IDataRecord::idx_get(const int32_t index)=0
@@ -19,7 +19,7 @@ virtual System::SharedPtr<System::Object> System::Data::IDataRecord::idx_get(con
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | const int32_t | Index, um den Feldwert abzurufen. |
+| index | const int32_t | [Index](../../../system/index/) zum Abrufen des Feldwerts bei. |
 
 ### ReturnValue
 

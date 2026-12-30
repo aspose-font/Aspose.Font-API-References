@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapMessage::SoapMessage constructeur"
 linktitle: "SoapMessage"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Protocols::SoapMessage::SoapMessage constructeur. Construit une nouvelle instance en C++."
+description: "System::Web::Services::Protocols::SoapMessage::SoapMessage constructeur. Crée une nouvelle instance en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.web.services.protocols/soapmessage/soapmessage/

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::DaylightTime::get_End"
+title: "System::Globalization::DaylightTime::get_End метод"
 linktitle: "get_End"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::DaylightTime::get_End. Возвращает дату и время окончания летнего времени в C++."
+description: "System::Globalization::DaylightTime::get_End метод. Получает дату и время, когда заканчивается переход на летнее время в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.globalization/daylighttime/get_end/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/daylighttime/get_end/
 ## DaylightTime::get_End method
 
 
-Получает дату и время окончания летнего времени.
+Возвращает дату и время окончания летнего времени.
 
 ```cpp
 DateTime System::Globalization::DaylightTime::get_End() const
@@ -19,7 +19,7 @@ DateTime System::Globalization::DaylightTime::get_End() const
 
 ### ReturnValue
 
-Дата и время окончания летнего времени (значение в локальном времени).
+Дата и время, когда заканчивается переход на летнее время (значение в локальном времени).
 
 ## См. также
 

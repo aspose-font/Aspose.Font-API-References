@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Font::get_FontStyle method"
+title: "طريقة Aspose::Font::Font::get_FontStyle"
 linktitle: "get_FontStyle"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Font::get_FontStyle method. يحصل على نمط الخط. هذه قيمة محسوبة وممثلة بنوع عام في C++."
+description: "طريقة Aspose::Font::Font::get_FontStyle. يحصل على نمط Font. هذه قيمة محسوبة وممثلة بنوع عام في C++."
 type: docs
 weight: 800
 url: /ar/cpp/aspose.font/font/get_fontstyle/

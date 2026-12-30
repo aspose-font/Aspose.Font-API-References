@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequestMethods::File-Klasse"
-linktitle: "Datei"
+title: "System::Net::WebRequestMethods::File Klasse"
+linktitle: "File"
 second_title: "Aspose.Font für C++"
-description: "System::Net::WebRequestMethods::File-Klasse. Stellt die Zeichenkettenkonstanten für das Herunterladen und Hochladen einer Datei in C++ dar."
+description: "System::Net::WebRequestMethods::File Klasse. Stellt die Zeichenkettenkonstanten für das Herunterladen und Hochladen einer Datei in C++ dar."
 type: docs
 weight: 100
 url: /de/cpp/system.net/webrequestmethods/file/

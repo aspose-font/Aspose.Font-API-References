@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaxpath/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaXPath::Ptr =  SharedPtr<XmlSchemaXPath>
+using System::Xml::Schema::XmlSchemaXPath::Ptr = SharedPtr<XmlSchemaXPath>
 ```
 
 ## См. также

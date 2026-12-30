@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Regex::Match Methode"
+title: "System::Text::RegularExpressions::Regex::Match-Methode"
 linktitle: "Match"
 second_title: "Aspose.Font für C++"
-description: "System::Text::RegularExpressions::Regex::Match Methode. Führt einen Abgleich des regulären Ausdrucks mit einem String in C++ durch."
+description: "System::Text::RegularExpressions::Regex::Match-Methode. Führt einen Abgleich des regulären Ausdrucks mit einer Zeichenfolge in C++ durch."
 type: docs
 weight: 600
 url: /de/cpp/system.text.regularexpressions/regex/match/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text.regularexpressions/regex/match/
 ## Regex::Match(const String\&) method
 
 
-Führt einen Abgleich des Regex mit einer Zeichenkette durch.
+Führt einen Regex-Abgleich gegen die Zeichenkette durch.
 
 ```cpp
 MatchPtr System::Text::RegularExpressions::Regex::Match(const String &input)
@@ -19,7 +19,7 @@ MatchPtr System::Text::RegularExpressions::Regex::Match(const String &input)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Eingabe | const String\& | Zielstring. |
+| Eingabe | const String\& | Zielzeichenfolge. |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ MatchPtr System::Text::RegularExpressions::Regex::Match(const String &input)
 ## Regex::Match(const String\&, int, int) method
 
 
-Führt einen Abgleich des Regex mit einer Zeichenkette durch.
+Führt einen Regex-Abgleich gegen die Zeichenkette durch.
 
 ```cpp
 MatchPtr System::Text::RegularExpressions::Regex::Match(const String &input, int startat, int length=0)
@@ -44,9 +44,9 @@ MatchPtr System::Text::RegularExpressions::Regex::Match(const String &input, int
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Eingabe | const String\& | Zielstring. |
+| Eingabe | const String\& | Zielzeichenfolge. |
 | startat | int | Startindex. |
-| Länge | int | Anzahl der zu durchsuchenden Zeichen (0, um den gesamten String zu durchsuchen). |
+| Länge | int | Anzahl der zu durchsuchenden Zeichen (0, um die gesamte Zeichenfolge zu durchsuchen). |
 
 ### ReturnValue
 
@@ -73,14 +73,14 @@ static MatchPtr System::Text::RegularExpressions::Regex::Match(const String &inp
 | --- | --- | --- |
 | Eingabe | const String\& | Eingabezeichenkette. |
 | Muster | const String\& | Regexp-Muster. |
-| Optionen | RegexOptions | Abgleichoptionen. |
-| matchTimeout | TimeSpan | Zeitlimit. |
-| startat | int | [Match](../../match/) Anfangsposition. |
-| Länge | int | Anzahl der zu durchsuchenden Zeichen (0 deaktiviert das Limit). |
+| options | RegexOptions | Matching-Optionen. |
+| matchTimeout | TimeSpan | Timeout. |
+| startat | int | [Match](../../match/) Startposition. |
+| Länge | int | Anzahl der zu durchsuchenden Zeichen (0 deaktiviert die Begrenzung). |
 
 ### ReturnValue
 
-Erster gefundener Treffer.
+Erste gefundene Übereinstimmung.
 
 ## Siehe auch
 

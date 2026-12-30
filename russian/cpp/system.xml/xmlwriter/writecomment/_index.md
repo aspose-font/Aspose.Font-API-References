@@ -1,8 +1,8 @@
 ---
-title: "метод System::Xml::XmlWriter::WriteComment"
+title: "System::Xml::XmlWriter::WriteComment метод"
 linktitle: "WriteComment"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlWriter::WriteComment. При переопределении в производном классе выводит комментарий, содержащий указанный текст, в C++."
+description: "System::Xml::XmlWriter::WriteComment метод. При переопределении в производном классе записывает комментарий, содержащий указанный текст, в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.xml/xmlwriter/writecomment/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlwriter/writecomment/
 ## XmlWriter::WriteComment method
 
 
-При переопределении в производном классе, записывает комментарий ****, содержащий указанный текст.
+При переопределении в производном классе записывает комментарий ****, содержащий указанный текст.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteComment(String text)=0

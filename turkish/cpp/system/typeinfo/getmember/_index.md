@@ -1,10 +1,10 @@
 ---
 title: "System::TypeInfo::GetMember yöntemi"
 linktitle: "GetMember"
-second_title: "Aspose.Font için C++"
-description: "System::TypeInfo::GetMember yöntemi. C++'da belirtilen isimdeki üyelerin listesini alır."
+second_title: "Aspose.Font C++ için"
+description: "System::TypeInfo::GetMember yöntemi. Belirtilen ada sahip üyelerin listesini C++'da alır."
 type: docs
-weight: 3800
+weight: 4000
 url: /tr/cpp/system/typeinfo/getmember/
 ---
 ## TypeInfo::GetMember method
@@ -19,7 +19,7 @@ ArrayPtr<SharedPtr<System::Reflection::MemberInfo>> System::TypeInfo::GetMember(
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| ad | const String\& | Alınacak üyenin adı. |
+| name | const String\& | Alınacak üyenin adı. |
 
 ### ReturnValue
 

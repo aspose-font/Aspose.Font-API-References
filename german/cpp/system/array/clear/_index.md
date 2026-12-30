@@ -1,8 +1,8 @@
 ---
-title: "System::Array::Clear Methode"
-linktitle: "Clear"
+title: "System::Array::Clear-Methode"
+linktitle: "Löschen"
 second_title: "Aspose.Font für C++"
-description: "System::Array::Clear Methode. Nicht unterstützt, weil das vom aktuellen Objekt dargestellte Array in C++ schreibgeschützt ist."
+description: "System::Array::Clear-Methode. Nicht unterstützt, weil das vom aktuellen Objekt dargestellte Array in C++ schreibgeschützt ist."
 type: docs
 weight: 600
 url: /de/cpp/system/array/clear/
@@ -39,8 +39,8 @@ template<typename Type> static void System::Array<T>::Clear(const ArrayPtr<Type>
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | arr | const ArrayPtr\<Type\>\& | Ziel-Array |
-| startIndex | int | Index, an dem das Ersetzen der Elemente begonnen werden soll |
-| count | int | Anzahl der zu ersetzenden Elemente |
+| startIndex | int | [Index](../../index/) bei dem das Ersetzen der Elemente beginnen soll |
+| Anzahl | int | Die Anzahl der zu ersetzenden Elemente |
 
 ## Siehe auch
 

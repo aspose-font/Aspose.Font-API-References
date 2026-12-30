@@ -2,9 +2,9 @@
 title: "طريقة System::String::TrimStart"
 linktitle: "TrimStart"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::String::TrimStart. تزيل جميع أحرف المسافات البيضاء من بداية السلسلة في C++."
+description: "طريقة System::String::TrimStart. يزيل جميع أحرف المسافات البيضاء من بداية السلسلة في C++."
 type: docs
-weight: 6000
+weight: 6100
 url: /ar/cpp/system/string/trimstart/
 ---
 ## String::TrimStart() const method
@@ -23,7 +23,6 @@ String System::String::TrimStart() const
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -48,7 +47,6 @@ String System::String::TrimStart(char_t ch) const
 ## انظر أيضًا
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::TrimStart(const ArrayPtr\<char_t\>\&) const method
@@ -71,7 +69,6 @@ String System::String::TrimStart(const ArrayPtr<char_t> &anyOf) const
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -88,7 +85,7 @@ String System::String::TrimStart(const String &anyOf) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| anyOf | const String\& | [String](../) من الأحرف للإزالة. |
+| anyOf | const String\& | [String](../) من الأحرف لإزالتها. |
 
 ### ReturnValue
 
@@ -96,7 +93,6 @@ String System::String::TrimStart(const String &anyOf) const
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

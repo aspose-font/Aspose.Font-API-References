@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlSchemaElement::get_DefaultValue()
 
 ### ReturnValue
 
-La valeur par défaut de l'élément. La valeur par défaut est **nullptr**. Optionnel.
+La valeur par défaut de l'élément. La valeur par défaut est **nullptr**. Facultatif.
 
 ## Voir aussi
 

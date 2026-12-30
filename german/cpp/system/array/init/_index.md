@@ -2,7 +2,7 @@
 title: "System::Array::Init Methode"
 linktitle: "Init"
 second_title: "Aspose.Font für C++"
-description: "System::Array::Init Methode. Füllt das durch das aktuelle Objekt repräsentierte Array mit den Werten aus dem angegebenen Array in C++."
+description: "System::Array::Init Methode. Füllt das vom aktuellen Objekt repräsentierte Array mit den Werten aus dem angegebenen Array in C++."
 type: docs
 weight: 3000
 url: /de/cpp/system/array/init/
@@ -10,7 +10,7 @@ url: /de/cpp/system/array/init/
 ## Array::Init method
 
 
-Füllt das vom aktuellen Objekt dargestellte Array mit den Werten aus dem angegebenen Array.
+Füllt das vom aktuellen Objekt repräsentierte Array mit den Werten aus dem angegebenen Array.
 
 ```cpp
 ArrayPtr<T> System::Array<T>::Init(const T inits[])
@@ -19,7 +19,7 @@ ArrayPtr<T> System::Array<T>::Init(const T inits[])
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| initialisiert | const T | Das Array, aus dem die Werte kopiert werden sollen |
+| inits | const T | Das Array, aus dem die Werte kopiert werden sollen |
 
 ### ReturnValue
 

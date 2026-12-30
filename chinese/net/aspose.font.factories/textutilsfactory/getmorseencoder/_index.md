@@ -18,7 +18,7 @@ public IMorseEncoder GetMorseEncoder()
 
 [`IMorseEncoder`](../../../aspose.font.textutils/imorseencoder/)instance
 
-### 另见
+### 另请参阅
 
 * interface [IMorseEncoder](../../../aspose.font.textutils/imorseencoder/)
 * class [TextUtilsFactory](../)

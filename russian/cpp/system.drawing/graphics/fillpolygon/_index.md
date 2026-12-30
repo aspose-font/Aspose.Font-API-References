@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::FillPolygon метод"
 linktitle: "FillPolygon"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::FillPolygon метод. Заполняет внутренние области указанного многоугольника, используя указанную кисть, в C++."
+description: "System::Drawing::Graphics::FillPolygon метод. Заполняет внутреннюю часть указанного многоугольника, используя указанную кисть в C++."
 type: docs
 weight: 3600
 url: /ru/cpp/system.drawing/graphics/fillpolygon/
@@ -19,8 +19,8 @@ void System::Drawing::Graphics::FillPolygon(const SharedPtr<Brush> &brush, const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | Объект [Brush](../../brush/) задает параметры заполнения |
-| точки | const ArrayPtr\<Point\>\& | Массив, содержащий точки, определяющие многоугольник |
+| brush | const SharedPtr\<Brush\>\& | Объект [Brush](../../brush/), который задает параметры заполнения |
+| points | const ArrayPtr\<Point\>\& | Массив, содержащий точки, определяющие многоугольник |
 | fillMode | Drawing2D::FillMode | Режим заполнения |
 
 ## См. также
@@ -45,8 +45,8 @@ void System::Drawing::Graphics::FillPolygon(const SharedPtr<Brush> &brush, const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | Объект [Brush](../../brush/) задает параметры заполнения |
-| точки | const ArrayPtr\<PointF\>\& | Массив, содержащий точки, определяющие многоугольник |
+| brush | const SharedPtr\<Brush\>\& | Объект [Brush](../../brush/), который задает параметры заполнения |
+| points | const ArrayPtr\<PointF\>\& | Массив, содержащий точки, определяющие многоугольник |
 | fillMode | Drawing2D::FillMode | Режим заполнения |
 
 ## См. также

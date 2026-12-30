@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaders::GetParsedValues metodu"
+title: "System::Net::Http::Headers::HttpHeaders::GetParsedValues yöntemi"
 linktitle: "GetParsedValues"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Http::Headers::HttpHeaders::GetParsedValues metodu. Belirtilen başlık adıyla ayrıştırılmış değerleri C++'ta döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Http::Headers::HttpHeaders::GetParsedValues yöntemi. Belirtilen başlık adıyla ayrıştırılmış değerleri C++'ta döndürür."
 type: docs
 weight: 1000
 url: /tr/cpp/system.net.http.headers/httpheaders/getparsedvalues/
@@ -19,16 +19,15 @@ System::SharedPtr<Object> System::Net::Http::Headers::HttpHeaders::GetParsedValu
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| ad | Dize | Başlık adı. |
+| name | Dize | Başlık adı. |
 
 ### ReturnValue
 
-Varsa ayrıştırılmış başlık değerleri, aksi takdirde nullptr.
+Eğer varsa ayrıştırılmış başlık değerleri, aksi takdirde nullptr.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [HttpHeaders](../)
 * Namespace [System::Net::Http::Headers](../../)

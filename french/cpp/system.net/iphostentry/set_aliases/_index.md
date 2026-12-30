@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPHostEntry::set_Aliases méthode"
+title: "méthode System::Net::IPHostEntry::set_Aliases"
 linktitle: "set_Aliases"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::IPHostEntry::set_Aliases méthode. Définit une collection d'alias de l'hôte en C++."
+description: "méthode System::Net::IPHostEntry::set_Aliases. Définit une collection d'alias de l'hôte en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.net/iphostentry/set_aliases/

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::KeySizes::get_SkipSize"
+title: "System::Security::Cryptography::KeySizes::get_SkipSize طريقة"
 linktitle: "get_SkipSize"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::KeySizes::get_SkipSize. تسترجع خطوة حجم المفتاح الصالحة في C++."
+description: "System::Security::Cryptography::KeySizes::get_SkipSize طريقة. يحصل على خطوة حجم المفتاح الصالح في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.security.cryptography/keysizes/get_skipsize/
@@ -19,7 +19,7 @@ int System::Security::Cryptography::KeySizes::get_SkipSize() const
 
 ### ReturnValue
 
-خطوة حجم المفتاح الصالح، بالبتات.
+خطوة حجم المفتاح الصالح، بالبت.
 
 ## انظر أيضًا
 

@@ -1,10 +1,10 @@
 ---
-title: "System::String::Split méthode"
+title: "Méthode System::String::Split"
 linktitle: "Diviser"
 second_title: "Aspose.Font pour C++"
-description: "System::String::Split méthode. Divise la chaîne par caractère en C++."
+description: "Méthode System::String::Split. Divise la chaîne par caractère en C++."
 type: docs
-weight: 4300
+weight: 4400
 url: /fr/cpp/system/string/split/
 ---
 ## String::Split(char_t, int32_t, StringSplitOptions) const method
@@ -19,7 +19,7 @@ ArrayPtr<String> System::String::Split(char_t separator, int32_t count, StringSp
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| séparateur | char_t | Caractère utilisé pour diviser la chaîne. |
+| separator | char_t | Caractère utilisé pour diviser la chaîne. |
 | count | int32_t | Le nombre maximal de sous-chaînes à retourner. |
 | opt | StringSplitOptions | Options de division. |
 
@@ -30,7 +30,6 @@ ArrayPtr<String> System::String::Split(char_t separator, int32_t count, StringSp
 ## Voir aussi
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -47,7 +46,7 @@ ArrayPtr<String> System::String::Split(char_t separator=u' ', StringSplitOptions
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| séparateur | char_t | Caractère utilisé pour diviser la chaîne. |
+| separator | char_t | Caractère utilisé pour diviser la chaîne. |
 | opt | StringSplitOptions | Options de division. |
 
 ### ReturnValue
@@ -57,7 +56,6 @@ ArrayPtr<String> System::String::Split(char_t separator=u' ', StringSplitOptions
 ## Voir aussi
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -85,7 +83,6 @@ ArrayPtr<String> System::String::Split(char_t separatorA, char_t separatorB, Str
 ## Voir aussi
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -113,7 +110,6 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<char_t> &separators, int32
 ## Voir aussi
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -140,7 +136,6 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<char_t> &separators, Strin
 ## Voir aussi
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -148,7 +143,7 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<char_t> &separators, Strin
 ## String::Split(const ArrayPtr\<String\>\&, int, StringSplitOptions) const method
 
 
-Divise la chaîne par sous-chaîne. Actuellement, ne prend en charge qu'un tableau de séparateurs contenant zéro ou un élément.
+Divise la chaîne par sous‑chaîne. Actuellement, ne prend en charge qu'un tableau de séparateurs contenant zéro ou un élément.
 
 ```cpp
 ArrayPtr<String> System::String::Split(const ArrayPtr<String> &separators, int count, StringSplitOptions opt=StringSplitOptions::None) const
@@ -158,7 +153,7 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<String> &separators, int c
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | separators | const ArrayPtr\<String\>\& | [Array](../../array/) de chaînes séparatrices. Si vide, aucune division n'est effectuée. |
-| count | int | Nombre maximal d'éléments dans le tableau des divisions. |
+| count | int | Nombre maximal d'éléments dans le tableau de divisions. |
 | opt | StringSplitOptions | Options de division. |
 
 ### ReturnValue
@@ -168,7 +163,6 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<String> &separators, int c
 ## Voir aussi
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -176,7 +170,7 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<String> &separators, int c
 ## String::Split(const ArrayPtr\<String\>\&, StringSplitOptions) const method
 
 
-Divise la chaîne par sous-chaîne.
+Divise la chaîne par sous‑chaîne.
 
 ```cpp
 ArrayPtr<String> System::String::Split(const ArrayPtr<String> &separators, StringSplitOptions opt=StringSplitOptions::None) const
@@ -195,7 +189,6 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<String> &separators, Strin
 ## Voir aussi
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -203,7 +196,7 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<String> &separators, Strin
 ## String::Split(const String\&, int, StringSplitOptions) const method
 
 
-Divise la chaîne par sous-chaîne.
+Divise la chaîne par sous‑chaîne.
 
 ```cpp
 ArrayPtr<String> System::String::Split(const String &separator, int count, StringSplitOptions opt=StringSplitOptions::None) const
@@ -212,8 +205,8 @@ ArrayPtr<String> System::String::Split(const String &separator, int count, Strin
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| séparateur | const String\& | Sous-chaîne agissant comme séparateur. Si vide, le caractère d'espace agit comme séparateur. |
-| count | int | Nombre maximal d'éléments dans le tableau des divisions. |
+| separator | const String\& | Sous-chaîne agissant comme séparateur. Si vide, le caractère d'espace agit comme séparateur. |
+| count | int | Nombre maximal d'éléments dans le tableau de divisions. |
 | opt | StringSplitOptions | Options de division. |
 
 ### ReturnValue
@@ -223,7 +216,6 @@ ArrayPtr<String> System::String::Split(const String &separator, int count, Strin
 ## Voir aussi
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -231,7 +223,7 @@ ArrayPtr<String> System::String::Split(const String &separator, int count, Strin
 ## String::Split(const String\&, StringSplitOptions) const method
 
 
-Divise la chaîne par sous-chaîne.
+Divise la chaîne par sous‑chaîne.
 
 ```cpp
 ArrayPtr<String> System::String::Split(const String &separator, StringSplitOptions opt=StringSplitOptions::None) const
@@ -240,7 +232,7 @@ ArrayPtr<String> System::String::Split(const String &separator, StringSplitOptio
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| séparateur | const String\& | Sous-chaîne agissant comme séparateur. Si vide, le caractère d'espace agit comme séparateur. |
+| separator | const String\& | Sous-chaîne agissant comme séparateur. Si vide, le caractère d'espace agit comme séparateur. |
 | opt | StringSplitOptions | Options de division. |
 
 ### ReturnValue
@@ -250,7 +242,6 @@ ArrayPtr<String> System::String::Split(const String &separator, StringSplitOptio
 ## Voir aussi
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)

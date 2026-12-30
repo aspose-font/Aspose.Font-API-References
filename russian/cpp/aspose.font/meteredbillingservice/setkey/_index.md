@@ -1,8 +1,8 @@
 ---
-title: "Метод Setkey класса Aspose::Font::MeteredBillingService"
+title: "метод Aspose::Font::MeteredBillingService::Setkey"
 linktitle: "Setkey"
 second_title: "Aspose.Font для C++"
-description: "Метод Setkey класса Aspose::Font::MeteredBillingService. Устанавливает публичный и приватный ключ подписки в C++."
+description: "Метод Aspose::Font::MeteredBillingService::Setkey. Устанавливает публичный и приватный ключ подписки в C++."
 type: docs
 weight: 900
 url: /ru/cpp/aspose.font/meteredbillingservice/setkey/
@@ -13,14 +13,14 @@ url: /ru/cpp/aspose.font/meteredbillingservice/setkey/
 Устанавливает публичный и приватный ключ подписки.
 
 ```cpp
-bool Aspose::Font::MeteredBillingService::Setkey(System::String subscriptionPublicKey, System::String subscriptionPrivateKey)
+bool Aspose::Font::MeteredBillingService::Setkey(const System::String &subscriptionPublicKey, const System::String &subscriptionPrivateKey)
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| subscriptionPublicKey | System::String | публичный ключ подписки |
-| subscriptionPrivateKey | System::String | приватный ключ подписки |
+| subscriptionPublicKey | const System::String\& | публичный ключ подписки |
+| subscriptionPrivateKey | const System::String\& | приватный ключ подписки |
 
 ### ReturnValue
 

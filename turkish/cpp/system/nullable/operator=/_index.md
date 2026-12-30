@@ -1,8 +1,8 @@
 ---
-title: "System::Nullable::operator= yöntemi"
+title: "System::Nullable::operator= metodu"
 linktitle: "operator="
-second_title: "Aspose.Font için C++"
-description: "System::Nullable::operator= yöntemi. Nesnenin'' şu anda temsil edilen değerini C++'ta belirtilen değerle değiştirir."
+second_title: "Aspose.Font C++ için"
+description: "System::Nullable::operator= metodu. C++'da nesnenin şu anda temsil edilen değerini belirtilen değerle değiştirir."
 type: docs
 weight: 1800
 url: /tr/cpp/system/nullable/operator=/
@@ -19,7 +19,7 @@ template<typename T1> Nullable<T> & System::Nullable<T>::operator=(const Nullabl
 
 | Parametre | Açıklama |
 | --- | --- |
-| Bu | Geçerli nesne tarafından temsil edilecek yeni değerin türü |
+| Bu | Geçerli nesne tarafından temsil edilecek yeni değerin tipi |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
@@ -31,7 +31,6 @@ Kendine bir referans
 
 ## Ayrıca Bakınız
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -47,7 +46,7 @@ template<typename T1> std::enable_if<!IsNullable<T1>::value &&!std::is_null_poin
 
 | Parametre | Açıklama |
 | --- | --- |
-| Bu | Geçerli nesne tarafından temsil edilecek yeni değerin türü |
+| Bu | Geçerli nesne tarafından temsil edilecek yeni değerin tipi |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
@@ -59,7 +58,6 @@ Kendine bir referans
 
 ## Ayrıca Bakınız
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -75,11 +73,10 @@ template<typename T1,typename> Nullable<T> System::Nullable<T>::operator=(std::n
 
 ### ReturnValue
 
-Null-değeri temsil eden bir [Nullable](../) nesnesi.
+Null değeri temsil eden bir [Nullable](../) nesne.
 
 ## Ayrıca Bakınız
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

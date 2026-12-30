@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSequence::get_Items method"
+title: "System::Xml::Schema::XmlSchemaSequence::get_Items طريقة"
 linktitle: "get_Items"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaSequence::get_Items method. العناصر الموجودة داخل المُركّب. مجموعة من XmlSchemaElement و XmlSchemaGroupRef و XmlSchemaChoice و XmlSchemaSequence أو XmlSchemaAny في C++."
+description: "System::Xml::Schema::XmlSchemaSequence::get_Items طريقة. العناصر المحتواة داخل المُركّب. مجموعة من XmlSchemaElement و XmlSchemaGroupRef و XmlSchemaChoice و XmlSchemaSequence أو XmlSchemaAny في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.schema/xmlschemasequence/get_items/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemasequence/get_items/
 ## XmlSchemaSequence::get_Items method
 
 
-العناصر الموجودة داخل المُركّب. مجموعة من [XmlSchemaElement](../../xmlschemaelement/)، [XmlSchemaGroupRef](../../xmlschemagroupref/)، [XmlSchemaChoice](../../xmlschemachoice/)، [XmlSchemaSequence](../)، أو [XmlSchemaAny](../../xmlschemaany/).
+العناصر المحتواة داخل المُركّب. مجموعة من [XmlSchemaElement](../../xmlschemaelement/)، [XmlSchemaGroupRef](../../xmlschemagroupref/)، [XmlSchemaChoice](../../xmlschemachoice/)، [XmlSchemaSequence](../)، أو [XmlSchemaAny](../../xmlschemaany/).
 
 ```cpp
 SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaSequence::get_Items() override
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaSequence::get
 
 ### ReturnValue
 
-العناصر الموجودة داخل المُركّب.
+العناصر المحتواة داخل المُركّب.
 
 ## انظر أيضًا
 

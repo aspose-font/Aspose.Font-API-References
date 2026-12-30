@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttf/ttffontmetrics/get_unitsperem/
 ## TtfFontMetrics::get_UnitsPerEM method
 
 
-Restituisce il valore UnitsPerEM.
+Ottiene il valore UnitsPerEM.
 
 ```cpp
 uint32_t Aspose::Font::Ttf::TtfFontMetrics::get_UnitsPerEM() override

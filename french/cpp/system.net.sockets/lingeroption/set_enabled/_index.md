@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::LingerOption::set_Enabled méthode"
-linktitle: "définir_Enabled"
+title: "Méthode System::Net::Sockets::LingerOption::set_Enabled"
+linktitle: "set_Enabled"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::LingerOption::set_Enabled method. Définit une valeur qui indique si le socket retardera la fermeture afin d'essayer d'envoyer toutes les données en attente en C++."
+description: "Méthode System::Net::Sockets::LingerOption::set_Enabled. Définit une valeur qui indique si le socket retardera la fermeture afin d’essayer d’envoyer toutes les données en attente en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.net.sockets/lingeroption/set_enabled/

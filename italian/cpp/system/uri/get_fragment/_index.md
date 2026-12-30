@@ -10,7 +10,7 @@ url: /it/cpp/system/uri/get_fragment/
 ## Uri::get_Fragment method
 
 
-Restituisce il frammento URI codificato.
+Restituisce il frammento URI escaped.
 
 ```cpp
 String System::Uri::get_Fragment() const

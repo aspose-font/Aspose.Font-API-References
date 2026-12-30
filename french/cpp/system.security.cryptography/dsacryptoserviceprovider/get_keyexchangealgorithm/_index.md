@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Security::Cryptography::DSACryptoServiceProvider::get_KeyExchangeAlgorithm"
+title: "System::Security::Cryptography::DSACryptoServiceProvider::get_KeyExchangeAlgorithm méthode"
 linktitle: "get_KeyExchangeAlgorithm"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Security::Cryptography::DSACryptoServiceProvider::get_KeyExchangeAlgorithm. Vérifie l'algorithme d'échange de clés associé à l'objet en C++."
+description: "System::Security::Cryptography::DSACryptoServiceProvider::get_KeyExchangeAlgorithm méthode. Vérifie l'algorithme d'échange de clés associé à l'objet en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.security.cryptography/dsacryptoserviceprovider/get_keyexchangealgorithm/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/dsacryptoserviceprovider/get_keyexchan
 ## DSACryptoServiceProvider::get_KeyExchangeAlgorithm method
 
 
-Vérifie l'algorithme d'échange de clés associé à l'objet.
+Vérifie l'algorithme d'échange de clé associé à l'objet.
 
 ```cpp
 String System::Security::Cryptography::DSACryptoServiceProvider::get_KeyExchangeAlgorithm() override

@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::TripleDESManaged::CreateDecryptor metodo"
 linktitle: "CreateDecryptor"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::TripleDESManaged::CreateDecryptor metodo. Crea un oggetto decryptor con i parametri definiti dall'oggetto algorithm in C++."
+description: "System::Security::Cryptography::TripleDESManaged::CreateDecryptor metodo. Crea un oggetto decryptor con i parametri definiti dall'oggetto algoritmo in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.security.cryptography/tripledesmanaged/createdecryptor/
@@ -40,7 +40,7 @@ SharedPtr<ICryptoTransform> System::Security::Cryptography::TripleDESManaged::Cr
 
 ### ReturnValue
 
-Oggetto decryptor appena creato.
+Nuovo oggetto decryptor creato.
 
 ## Vedi anche
 

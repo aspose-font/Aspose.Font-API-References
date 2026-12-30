@@ -4,7 +4,7 @@ linktitle: "KeyIterator"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Generic::KeyIterator класс. Итератор словаря, предоставляющий доступ к ключам в C++."
 type: docs
-weight: 2800
+weight: 3200
 url: /ru/cpp/system.collections.generic/keyiterator/
 ---
 ## KeyIterator class

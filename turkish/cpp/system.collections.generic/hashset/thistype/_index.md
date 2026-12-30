@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::HashSet::ThisType typedef'i"
+title: "System::Collections::Generic::HashSet::ThisType typedef"
 linktitle: "ThisType"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::HashSet::ThisType typedef'i. C++'de kendi türü."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::HashSet::ThisType typedef. C++'da kendi tipi."
 type: docs
 weight: 400
 url: /tr/cpp/system.collections.generic/hashset/thistype/
@@ -10,10 +10,10 @@ url: /tr/cpp/system.collections.generic/hashset/thistype/
 ## ThisType typedef
 
 
-Kendi türü.
+Kendi tipi.
 
 ```cpp
-using System::Collections::Generic::HashSet< T >::ThisType =  System::Collections::Generic::HashSet<T>
+using System::Collections::Generic::HashSet< T >::ThisType = System::Collections::Generic::HashSet<T>
 ```
 
 ## Ayrıca Bakınız

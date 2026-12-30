@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::IDictionary::GetValueOrNull"
+title: "System::Collections::Generic::IDictionary::GetValueOrNull метод"
 linktitle: "GetValueOrNull"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::IDictionary::GetValueOrNull. Возвращает значение, если найдено; иначе null, имеет смысл только для ссылочных типов в C++."
+description: "System::Collections::Generic::IDictionary::GetValueOrNull метод. Возвращает значение, если найдено; иначе null, имеет смысл только для ссылочных типов в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.collections.generic/idictionary/getvalueornull/

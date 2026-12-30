@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAny::set_Namespace méthode"
 linktitle: "set_Namespace"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaAny::set_Namespace méthode. Définit les espaces de noms contenant les éléments qui peuvent être utilisés en C++."
+description: "System::Xml::Schema::XmlSchemaAny::set_Namespace méthode. Définit les espaces de noms contenant les éléments pouvant être utilisés en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.xml.schema/xmlschemaany/set_namespace/

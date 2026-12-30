@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHeadTable::get_XMax méthode. Obtient le xMax de FWord pour toutes les boîtes englobantes des glyphes en C++."
-linktitle: "Aspose::Font::TtfTables::TtfHeadTable::get_XMin méthode"
+title: "Aspose::Font::TtfTables::TtfHeadTable::get_XMax méthode"
+linktitle: "get_XMax"
 second_title: "Aspose.Font pour C++"
-description: "get_XMin"
+description: "Aspose::Font::TtfTables::TtfHeadTable::get_XMax méthode. Obtient le FWord xMax pour toutes les boîtes englobantes des glyphes en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/aspose.font.ttftables/ttfheadtable/get_xmax/

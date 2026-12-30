@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschematype/set_ismixed/
 ## XmlSchemaType::set_IsMixed method
 
 
-Устанавливает значение, указывающее, имеет ли этот тип смешанную модель содержимого. Этот вызов допустим только в сложном типе.
+Устанавливает значение, указывающее, имеет ли этот тип смешанную модель содержимого. Этот вызов допустим только для сложного типа.
 
 ```cpp
 virtual void System::Xml::Schema::XmlSchemaType::set_IsMixed(bool value)
@@ -19,7 +19,7 @@ virtual void System::Xml::Schema::XmlSchemaType::set_IsMixed(bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение для установки. |
+| value | bool | Значение для установки. |
 
 ## См. также
 

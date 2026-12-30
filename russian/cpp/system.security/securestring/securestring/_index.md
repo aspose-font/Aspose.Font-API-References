@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecureString::SecureString constructor"
+title: "System::Security::SecureString::SecureString конструктор"
 linktitle: "SecureString"
 second_title: "Aspose.Font для C++"
-description: "System::Security::SecureString::SecureString constructor. Информация RTTI в C++."
+description: "System::Security::SecureString::SecureString конструктор. Информация RTTI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security/securestring/securestring/
@@ -37,7 +37,7 @@ System::Security::SecureString::SecureString(const char16_t *value, int32_t leng
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const char16_t * | Указатель на массив символов. |
+| value | const char16_t * | Указатель на массив символов. |
 | длина | int32_t | Количество элементов в массиве **value**. |
 
 ## См. также
@@ -56,7 +56,6 @@ System::Security::SecureString::SecureString(const SecureString &)=delete
 
 ## См. также
 
-* Class [SecureString](../)
 * Class [SecureString](../)
 * Namespace [System::Security](../../)
 * Library [Aspose.Font for C++](../../../)

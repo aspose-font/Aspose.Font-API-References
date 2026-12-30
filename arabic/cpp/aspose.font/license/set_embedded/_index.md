@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::License::set_Embedded طريقة"
+title: "طريقة Aspose::Font::License::set_Embedded"
 linktitle: "set_Embedded"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::License::set_Embedded طريقة. تم إضافة رقم الترخيص كموارد مدمجة في C++."
+description: "طريقة Aspose::Font::License::set_Embedded. تم إضافة رقم الترخيص كمورد مدمج في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font/license/set_embedded/

@@ -1,16 +1,16 @@
 ---
-title: "System::Collections::Generic::BaseSet::virtualizeEndIterator method"
+title: "System::Collections::Generic::BaseSet::virtualizeEndIterator Methode"
 linktitle: "virtualizeEndIterator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::BaseSet::virtualizeEndIterator method. Gibt die Implementierung des End-Iterators für den aktuellen Container in C++ zurück."
+description: "System::Collections::Generic::BaseSet::virtualizeEndIterator Methode. Gibt die Implementierung des End-Iterators für den aktuellen Container in C++ zurück."
 type: docs
-weight: 1800
+weight: 1900
 url: /de/cpp/system.collections.generic/baseset/virtualizeenditerator/
 ---
 ## BaseSet::virtualizeEndIterator method
 
 
-Liefert die Implementierung des end‑Iterators für den aktuellen Container.
+Gibt die Implementierung des end-Iterators für den aktuellen Container zurück.
 
 ```cpp
 System::Details::VirtualizedIteratorBase<T> * System::Collections::Generic::BaseSet<T, SET_T>::virtualizeEndIterator() override

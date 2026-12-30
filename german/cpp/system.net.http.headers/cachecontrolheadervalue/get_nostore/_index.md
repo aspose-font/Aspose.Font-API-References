@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::get_NoStore Methode"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::get_NoStore-Methode"
 linktitle: "get_NoStore"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::get_NoStore Methode. Gibt den Wert zurück, der bestimmt, ob ein Cache keinen Teil einer HTTP-Anfrage oder -Antwort in C++ speichern darf."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::get_NoStore-Methode. Gibt den Wert zurück, der bestimmt, ob ein Cache keinen Teil einer HTTP-Anfrage oder -Antwort speichern darf, in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.net.http.headers/cachecontrolheadervalue/get_nostore/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/cachecontrolheadervalue/get_nostore/
 ## CacheControlHeaderValue::get_NoStore method
 
 
-Ermittelt den Wert, der bestimmt, ob ein Cache keinen Teil einer HTTP-Anforderung oder -Antwort speichern darf.
+Ermittelt den Wert, der festlegt, ob ein Cache keinen Teil einer HTTP-Anfrage oder -Antwort speichern darf.
 
 ```cpp
 bool System::Net::Http::Headers::CacheControlHeaderValue::get_NoStore()

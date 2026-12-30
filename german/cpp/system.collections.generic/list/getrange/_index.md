@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::GetRange Methode"
+title: "System::Collections::Generic::List::GetRange-Methode"
 linktitle: "GetRange"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::List::GetRange Methode. Erstellt einen Ausschnitt der Liste in C++."
+description: "System::Collections::Generic::List::GetRange-Methode. Erstellt einen Ausschnitt der Liste in C++."
 type: docs
 weight: 2800
 url: /de/cpp/system.collections.generic/list/getrange/
@@ -19,8 +19,8 @@ ThisPtr System::Collections::Generic::List<T>::GetRange(int index, int count)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Startindex des Bereichs. |
-| count | int | Bereichsgröße. |
+| index | int | [Range](../../../system/range/) Startindex. |
+| count | int | [Range](../../../system/range/) Größe. |
 
 ### ReturnValue
 

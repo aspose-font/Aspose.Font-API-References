@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpResponseMessage::get_Content метод"
 linktitle: "get_Content"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::HttpResponseMessage::get_Content метод. Получает содержимое HTTP-ответа в C++."
+description: "System::Net::Http::HttpResponseMessage::get_Content метод. Получает содержимое HTTP‑ответа в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.net.http/httpresponsemessage/get_content/
@@ -19,7 +19,7 @@ System::SharedPtr<HttpContent> System::Net::Http::HttpResponseMessage::get_Conte
 
 ### ReturnValue
 
-Содержимое HTTP-ответа.
+Содержимое HTTP‑ответа.
 
 ## См. также
 

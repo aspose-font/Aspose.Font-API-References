@@ -37,12 +37,11 @@ System::Security::Cryptography::Oid::Oid(const SharedPtr<Oid> &oid)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| oid | const SharedPtr\<Oid\>\& | Identifiant à copier les données depuis. |
+| oid | const SharedPtr\<Oid\>\& | Identifiant dont copier les données. |
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Oid](../)
 * Class [Oid](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -79,7 +78,7 @@ System::Security::Cryptography::Oid::Oid(const String &value, const String &frie
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | value | const String\& | [String](../../../system/string/) valeur de l'identifiant d'objet. |
-| friendly_name | const String\& | Nom convivial de l'objet. |
+| friendly_name | const String\& | Nom d'objet convivial. |
 
 ## Voir aussi
 

@@ -1,9 +1,9 @@
 ---
 title: "IFontEncoding"
 second_title: "Aspose.Font för Java API-referens"
-description: "Definierar ett gränssnitt för teckensnittskodning."
+description: "Definierar ett gränssnitt för typsnittskodning."
 type: docs
-weight: 124
+weight: 135
 url: /sv/java/com.aspose.font/ifontencoding/
 ---```
 public interface IFontEncoding

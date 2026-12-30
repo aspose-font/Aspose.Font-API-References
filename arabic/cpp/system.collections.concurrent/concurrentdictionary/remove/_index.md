@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Concurrent::ConcurrentDictionary::Remove طريقة"
-linktitle: "Remove"
+linktitle: "إزالة"
 second_title: "Aspose.Font لـ C++"
 description: "System::Collections::Concurrent::ConcurrentDictionary::Remove طريقة. يزيل العنصر من الحاوية في C++."
 type: docs
@@ -19,7 +19,7 @@ virtual bool System::Collections::Concurrent::ConcurrentDictionary<TKey, TValue>
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المفتاح | const TKey\& | المفتاح لإزالة العنصر عنده. |
+| key | const TKey\& | المفتاح لإزالة العنصر عند. |
 
 ### ReturnValue
 

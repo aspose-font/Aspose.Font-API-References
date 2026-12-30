@@ -1,8 +1,8 @@
 ---
-title: "Méthode GetValues de System::EnumValuesBase"
+title: "Méthode System::EnumValuesBase::GetValues"
 linktitle: "GetValues"
 second_title: "Aspose.Font pour C++"
-description: "Méthode GetValues de System::EnumValuesBase. Retourne un tableau contenant toutes les valeurs du type d'énumération spécifié en C++."
+description: "Méthode System::EnumValuesBase::GetValues. Retourne un tableau contenant toutes les valeurs du type d’énumération spécifié en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system/enumvaluesbase/getvalues/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/enumvaluesbase/getvalues/
 ## EnumValuesBase::GetValues method
 
 
-Renvoie un tableau contenant toutes les valeurs du type d’énumération spécifié.
+Renvoie un tableau contenant toutes les valeurs du type d'énumération spécifié.
 
 ```cpp
 static ArrayPtr<int64_t> System::EnumValuesBase::GetValues(const TypeInfo &type)
@@ -19,11 +19,11 @@ static ArrayPtr<int64_t> System::EnumValuesBase::GetValues(const TypeInfo &type)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| type | const TypeInfo\& | L'objet [TypeInfo](../../typeinfo/) représentant le type de l'énumération dont les valeurs doivent être retournées |
+| type | const TypeInfo\& | L’objet [TypeInfo](../../typeinfo/) représentant le type de l’énumération dont les valeurs doivent être retournées |
 
 ### ReturnValue
 
-Un tableau contenant les valeurs de toutes les constantes d'énumération du type d'énumération spécifié par **type**.
+Un tableau contenant les valeurs de toutes les constantes d’énumération du type d’énumération spécifié par **type**.
 
 ## Voir aussi
 

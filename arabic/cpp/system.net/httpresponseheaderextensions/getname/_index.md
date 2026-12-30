@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpResponseHeaderExtensions::GetName طريقة"
+title: "طريقة System::Net::HttpResponseHeaderExtensions::GetName"
 linktitle: "GetName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpResponseHeaderExtensions::GetName طريقة. معلومات RTTI في C++."
+description: "طريقة System::Net::HttpResponseHeaderExtensions::GetName. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net/httpresponseheaderextensions/getname/
@@ -19,7 +19,7 @@ static String System::Net::HttpResponseHeaderExtensions::GetName(HttpResponseHea
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رأس | HttpResponseHeader | الرأس الذي يجب إرجاع اسمه. |
+| الرأس | HttpResponseHeader | الرأس الذي يجب إرجاع اسمه. |
 
 ### ReturnValue
 

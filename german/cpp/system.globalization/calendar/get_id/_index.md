@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/calendar/get_id/
 ## Calendar::get_ID method
 
 
-Ermittelt die Kalenderkennung.
+Ermittelt den Kalenderidentifikator.
 
 ```cpp
 virtual Details::CalendarId System::Globalization::Calendar::get_ID() const

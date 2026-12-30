@@ -1,8 +1,8 @@
 ---
-title: "System::Version::GetHashCode Methode"
-linktitle: "HashCodeAbrufen"
+title: "System::Version::GetHashCode-Methode"
+linktitle: "GetHashCode"
 second_title: "Aspose.Font für C++"
-description: "System::Version::GetHashCode Methode. Gibt einen Hashcode für das aktuelle Objekt in C++ zurück."
+description: "System::Version::GetHashCode-Methode. Gibt einen Hashcode für das aktuelle Objekt in C++ zurück."
 type: docs
 weight: 1000
 url: /de/cpp/system/version/gethashcode/

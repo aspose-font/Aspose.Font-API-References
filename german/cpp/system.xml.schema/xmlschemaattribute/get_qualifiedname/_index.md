@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttribute::get_QualifiedName Methode"
+title: "System::Xml::Schema::XmlSchemaAttribute::get_QualifiedName-Methode"
 linktitle: "get_QualifiedName"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaAttribute::get_QualifiedName Methode. Gibt den qualifizierten Namen für das Attribut in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaAttribute::get_QualifiedName-Methode. Gibt den qualifizierten Namen für das Attribut in C++ zurück."
 type: docs
 weight: 800
 url: /de/cpp/system.xml.schema/xmlschemaattribute/get_qualifiedname/

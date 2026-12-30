@@ -20,11 +20,11 @@ SharedPtr<Uri> System::Xml::Resolvers::XmlPreloadedResolver::ResolveUri(SharedPt
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | baseUri | SharedPtr\<Uri\> | L’URI de base utilisée pour résoudre l’URI relative. |
-| relativeUri | String | L’URI à résoudre. L’URI peut être absolue ou relative. Si elle est absolue, cette valeur remplace effectivement la valeur **baseUri**. Si elle est relative, elle se combine avec **baseUri** pour former une URI absolue. |
+| relativeUri | Chaîne | L’URI à résoudre. L’URI peut être absolue ou relative. Si elle est absolue, cette valeur remplace effectivement la valeur de **baseUri**. Si elle est relative, elle se combine avec **baseUri** pour créer une URI absolue. |
 
 ### ReturnValue
 
-Le [Uri](../../../system/uri/) représentant l’URI absolu ou **nullptr** si l’URI relatif ne peut pas être résolu.
+Le [Uri](../../../system/uri/) représentant l’URI absolu ou **nullptr** si l’URI relative ne peut pas être résolue.
 
 ## Voir aussi
 

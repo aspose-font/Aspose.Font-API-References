@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_IndianRed Methode"
 linktitle: "get_IndianRed"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_IndianRed Methode. Gibt die feste Füllfarbe zurück, deren hexadezimaler Wert #FFCD5C5C in C++ ist."
+description: "System::Drawing::Brushes::get_IndianRed Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFCD5C5C in C++ ist."
 type: docs
 weight: 5600
 url: /de/cpp/system.drawing/brushes/get_indianred/

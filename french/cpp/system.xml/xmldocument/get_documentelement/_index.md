@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlDocument::get_DocumentElement"
+title: "System::Xml::XmlDocument::get_DocumentElement méthode"
 linktitle: "get_DocumentElement"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlDocument::get_DocumentElement. Retourne l'XmlElement racine du document en C++."
+description: "System::Xml::XmlDocument::get_DocumentElement méthode. Retourne l'XmlElement racine du document en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system.xml/xmldocument/get_documentelement/

@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschematype/get_typecode/
 ## XmlSchemaType::get_TypeCode method
 
 
-Restituisce l'[XmlTypeCode](../../xmltypecode/) del tipo.
+Restituisce il [XmlTypeCode](../../xmltypecode/) del tipo.
 
 ```cpp
 XmlTypeCode System::Xml::Schema::XmlSchemaType::get_TypeCode()
@@ -19,7 +19,7 @@ XmlTypeCode System::Xml::Schema::XmlSchemaType::get_TypeCode()
 
 ### ReturnValue
 
-Uno dei valori [XmlTypeCode](../../xmltypecode/).
+Uno dei valori di [XmlTypeCode](../../xmltypecode/).
 
 ## Vedi anche
 

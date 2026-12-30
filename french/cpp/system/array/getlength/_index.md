@@ -1,8 +1,8 @@
 ---
-title: "System::Array::GetLength méthode"
+title: "Méthode System::Array::GetLength"
 linktitle: "GetLength"
 second_title: "Aspose.Font pour C++"
-description: "System::Array::GetLength méthode. Retourne le nombre d'éléments dans la dimension spécifiée en C++."
+description: "Méthode System::Array::GetLength. Retourne le nombre d'éléments dans la dimension spécifiée en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system/array/getlength/

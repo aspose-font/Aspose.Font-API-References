@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::NetworkStream::get_Socket Methode"
 linktitle: "get_Socket"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::NetworkStream::get_Socket Methode. Ruft den zugrunde liegenden Socket in C++ ab."
+description: "System::Net::Sockets::NetworkStream::get_Socket Methode. Gibt das zugrunde liegende Socket in C++ zurück."
 type: docs
 weight: 1700
 url: /de/cpp/system.net.sockets/networkstream/get_socket/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.sockets/networkstream/get_socket/
 ## NetworkStream::get_Socket method
 
 
-Ruft den zugrunde liegenden [Socket](../../socket/) ab.
+Gibt das zugrunde liegende [Socket](../../socket/) zurück.
 
 ```cpp
 System::SharedPtr<System::Net::Sockets::Socket> System::Net::Sockets::NetworkStream::get_Socket()
@@ -19,7 +19,7 @@ System::SharedPtr<System::Net::Sockets::Socket> System::Net::Sockets::NetworkStr
 
 ### ReturnValue
 
-Ein [Socket](../../socket/)-Objekt, das die zugrunde liegende Netzwerkverbindung darstellt.
+Ein [Socket](../../socket/) Objekt, das die zugrunde liegende Netzwerkverbindung darstellt.
 
 ## Siehe auch
 

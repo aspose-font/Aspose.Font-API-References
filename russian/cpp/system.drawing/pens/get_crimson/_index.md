@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_Crimson метод"
 linktitle: "get_Crimson"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_Crimson метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FFDC143C в C++."
+description: "System::Drawing::Pens::get_Crimson метод. Возвращает объект Pen шириной 1 и цветом ARGB в шестнадцатеричной записи со значением #FFDC143C в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system.drawing/pens/get_crimson/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_crimson/
 ## Pens::get_Crimson method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FFDC143C.
+Возвращает объект [Pen](../../pen/) шириной 1 и цветом ARGB в шестнадцатеричной записи со значением #FFDC143C.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Crimson()

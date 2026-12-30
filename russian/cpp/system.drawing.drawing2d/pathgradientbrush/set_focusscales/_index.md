@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::PathGradientBrush::set_FocusScales(const PointF
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const PointF\& | Значение для установки |
+| value | const PointF\& | Значение для установки |
 
 ## См. также
 

@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::StringCollection::cend metodo"
 linktitle: "cend"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Specialized::StringCollection::cend metodo. Restituisce un iteratore all'elemento successivo all'ultimo elemento del contenitore. Questo elemento funge da segnaposto; tentare di accedervi provoca un comportamento non definito in C++."
+description: "System::Collections::Specialized::StringCollection::cend metodo. Restituisce un iteratore all'elemento successivo all'ultimo elemento del contenitore. Questo elemento funge da segnaposto; tentare di accedervi provoca un comportamento indefinito in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.collections.specialized/stringcollection/cend/

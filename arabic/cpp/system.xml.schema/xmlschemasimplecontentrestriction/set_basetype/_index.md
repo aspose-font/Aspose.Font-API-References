@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemasimplecontentrestriction/set_basetype/
 ## XmlSchemaSimpleContentRestriction::set_BaseType method
 
 
-يضبط قيمة الأساس للنوع البسيط.
+يضبط قيمة القاعدة للنوع البسيط.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaSimpleContentRestriction::set_BaseType(const SharedPtr<XmlSchemaSimpleType> &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaSimpleContentRestriction::set_BaseType(const 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<XmlSchemaSimpleType\>\& | القيمة التي سيتم تعيينها. |
+| القيمة | const SharedPtr\<XmlSchemaSimpleType\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapHeaderAttribute::set_Direction(SoapHe
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | SoapHeaderDirection | القيمة التي يجب تعيينها. |
+| القيمة | SoapHeaderDirection | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

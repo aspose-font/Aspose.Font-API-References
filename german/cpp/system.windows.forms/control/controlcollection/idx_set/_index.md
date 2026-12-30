@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::Control::ControlCollection::idx_set Methode"
+title: "System::Windows::Forms::Control::ControlCollection::idx_set-Methode"
 linktitle: "idx_set"
 second_title: "Aspose.Font für C++"
-description: "System::Windows::Forms::Control::ControlCollection::idx_set Methode. Indexbasierter Zugriff in C++."
+description: "System::Windows::Forms::Control::ControlCollection::idx_set-Methode. Zugriff per Index in C++."
 type: docs
 weight: 1400
 url: /de/cpp/system.windows.forms/control/controlcollection/idx_set/
@@ -10,7 +10,7 @@ url: /de/cpp/system.windows.forms/control/controlcollection/idx_set/
 ## ControlCollection::idx_set(int, System::SharedPtr\<Control\>) method
 
 
-Zugriff per Index.
+Zugriff nach Index.
 
 ```cpp
 virtual void System::Windows::Forms::Control::ControlCollection::idx_set(int index, System::SharedPtr<Control> value) override
@@ -27,7 +27,7 @@ virtual void System::Windows::Forms::Control::ControlCollection::idx_set(int ind
 ## ControlCollection::idx_set(System::String, System::SharedPtr\<Control\>) method
 
 
-Zugriff per Name.
+Zugriff nach Name.
 
 ```cpp
 virtual void System::Windows::Forms::Control::ControlCollection::idx_set(System::String key, System::SharedPtr<Control> value)

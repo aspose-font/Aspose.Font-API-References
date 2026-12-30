@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3::get_LinkedValue method"
+title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3::get_LinkedValue طريقة"
 linktitle: "get_LinkedValue"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3::get_LinkedValue method. القيمة الرقمية لتعيين مرتبط بنمط من هذه القيمة في C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3::get_LinkedValue طريقة. القيمة الرقمية لتعيين مرتبط بالنمط من هذه القيمة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat3/get_linkedvalue/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat3/get_linked
 ## AxisValueTableFormat3::get_LinkedValue method
 
 
-القيمة الرقمية لتعيين مرتبط بالنمط من هذه القيمة.
+القيمة الرقمية لتخطيط مرتبط بالنمط من هذه القيمة.
 
 ```cpp
 float Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3::get_LinkedValue() const

@@ -19,7 +19,7 @@ void System::Xml::XmlTextWriter::set_Namespaces(bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение для установки. |
+| value | bool | Значение для установки. |
 
 ## См. также
 

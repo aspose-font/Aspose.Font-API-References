@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::DrawRectangles метод"
+title: "System::Drawing::Graphics::DrawRectangles method"
 linktitle: "DrawRectangles"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::DrawRectangles метод. Рисует серию прямоугольников, используя указанное перо в C++."
+description: "System::Drawing::Graphics::DrawRectangles метод. Рисует серию прямоугольников, используя указанное перо, в C++."
 type: docs
 weight: 2700
 url: /ru/cpp/system.drawing/graphics/drawrectangles/
@@ -20,7 +20,7 @@ void System::Drawing::Graphics::DrawRectangles(const SharedPtr<Pen> &pen, const 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | перо | const SharedPtr\<Pen\>\& | Перо, используемое при рисовании прямоугольников |
-| rects | const ArrayPtr\<Rectangle\>\& | [Array](../../../system/array/) прямоугольников для рисования |
+| rects | const ArrayPtr\<Rectangle\>\& | [Array](../../../system/array/) массив прямоугольников для рисования |
 
 ## См. также
 
@@ -44,7 +44,7 @@ void System::Drawing::Graphics::DrawRectangles(const SharedPtr<Pen> &pen, const 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | перо | const SharedPtr\<Pen\>\& | Перо, используемое при рисовании прямоугольников |
-| rects | const ArrayPtr\<RectangleF\>\& | [Array](../../../system/array/) прямоугольников для рисования |
+| rects | const ArrayPtr\<RectangleF\>\& | [Array](../../../system/array/) массив прямоугольников для рисования |
 
 ## См. также
 

@@ -1,5 +1,5 @@
 ---
-title: "System::TimeZoneInfo::GetAdjustmentRules طريقة"
+title: "طريقة System::TimeZoneInfo::GetAdjustmentRules"
 linktitle: "GetAdjustmentRules"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::TimeZoneInfo::GetAdjustmentRules. تُرجع مصفوفة تتكون من كائنات AdjustmentRule التي تمثل قواعد التعديل التي تُطبق على كائن TimeZoneInfo الحالي في C++."

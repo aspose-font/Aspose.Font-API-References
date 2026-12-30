@@ -2,7 +2,7 @@
 title: "System::SmartPtr::Pointee_ typedef"
 linktitle: "Pointee_"
 second_title: "Aspose.Font für C++"
-description: "System::SmartPtr::Pointee_ typedef. Zeigertyp in C++."
+description: "System::SmartPtr::Pointee_ typedef. Gepointerter Typ in C++."
 type: docs
 weight: 3900
 url: /de/cpp/system/smartptr/pointee_/
@@ -10,7 +10,7 @@ url: /de/cpp/system/smartptr/pointee_/
 ## Pointee_ typedef
 
 
-Typ, auf den gezeigt wird.
+Referenzierter Typ.
 
 ```cpp
 typedef T System::SmartPtr< T >::Pointee_

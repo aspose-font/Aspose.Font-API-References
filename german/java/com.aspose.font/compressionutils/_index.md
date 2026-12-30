@@ -1,7 +1,7 @@
 ---
 title: "CompressionUtils"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Bietet Hilfsmethoden für Kompression und Dekompression."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt Dienstprogrammmethoden für Kompression und Dekompression bereit."
 type: docs
 weight: 28
 url: /de/java/com.aspose.font/compressionutils/
@@ -12,7 +12,7 @@ java.lang.Object
 public class CompressionUtils
 ```
 
-Bietet Hilfsmethoden für Kompression und Dekompression.
+Stellt Dienstprogrammmethoden für Kompression und Dekompression bereit.
 ## Konstruktoren
 
 | Konstruktor | Beschreibung |
@@ -22,8 +22,8 @@ Bietet Hilfsmethoden für Kompression und Dekompression.
 
 | Methode | Beschreibung |
 | --- | --- |
-| [decodeByBrotli(byte[] input)](#decodeByBrotli-byte---) | Dekomprimiert das angegebene Brotli-komprimierte Byte-Array. |
-| [encodeByBrotli(byte[] buff, int buffLength)](#encodeByBrotli-byte---int-) | Komprimiert das angegebene Byte-Array mit dem Brotli-Algorithmus. |
+| [decodeByBrotli(byte[] input)](#decodeByBrotli-byte---) | Dekomprimiert das gegebene Brotli‑komprimierte Byte‑Array. |
+| [encodeByBrotli(byte[] buff, int buffLength)](#encodeByBrotli-byte---int-) | Komprimiert das gegebene Byte‑Array mit dem Brotli‑Algorithmus. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [hashCode()](#hashCode--) |  |
@@ -45,22 +45,22 @@ public static byte[] decodeByBrotli(byte[] input)
 ```
 
 
-Dekomprimiert das angegebene Brotli-komprimierte Byte-Array.
+Dekomprimiert das gegebene Brotli‑komprimierte Byte‑Array.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Eingabe | byte[] | Die komprimierten Daten. |
+| input | byte[] | Die komprimierten Daten. |
 
 **Returns:**
-byte[] - Das dekomprimierte Byte-Array.
+byte[] – Das dekomprimierte Byte‑Array.
 ### encodeByBrotli(byte[] buff, int buffLength) {#encodeByBrotli-byte---int-}
 ```
 public static byte[] encodeByBrotli(byte[] buff, int buffLength)
 ```
 
 
-Komprimiert das angegebene Byte-Array mit dem Brotli-Algorithmus.
+Komprimiert das gegebene Byte‑Array mit dem Brotli‑Algorithmus.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -69,7 +69,7 @@ Komprimiert das angegebene Byte-Array mit dem Brotli-Algorithmus.
 | buffLength | int | Die Länge der zu komprimierenden Daten. |
 
 **Returns:**
-byte[] - Das komprimierte Byte-Array.
+byte[] – Das komprimierte Byte‑Array.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)

@@ -1,10 +1,10 @@
 ---
-title: "Aspose::Font::Exceptions Namespace"
+title: "Namespace Aspose::Font::Exceptions"
 linktitle: "Aspose::Font::Exceptions"
 second_title: "Aspose.Font für C++"
-description: "Wie man das Aspose::Font::Exceptions Namespace in C++ verwendet."
+description: "Wie man das Namespace Aspose::Font::Exceptions in C++ verwendet."
 type: docs
-weight: 600
+weight: 700
 url: /de/cpp/aspose.font.exceptions/
 ---
 
@@ -12,7 +12,7 @@ url: /de/cpp/aspose.font.exceptions/
 
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
 | [EncodingException](./encodingexception/) |  |
 | [FontAgrumentException](./fontagrumentexception/) |  |

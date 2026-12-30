@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::set_InnerText طريقة"
+title: "طريقة System::Xml::XmlDocument::set_InnerText"
 linktitle: "set_InnerText"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlDocument::set_InnerText طريقة. تُطلق استثناء InvalidOperationException في جميع الحالات في C++."
+description: "طريقة System::Xml::XmlDocument::set_InnerText. تُطلق استثناء InvalidOperationException في جميع الحالات في C++."
 type: docs
 weight: 3800
 url: /ar/cpp/system.xml/xmldocument/set_innertext/
@@ -19,7 +19,7 @@ void System::Xml::XmlDocument::set_InnerText(String value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي سيتم تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

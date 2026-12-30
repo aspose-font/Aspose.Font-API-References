@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection::idx_get method"
+title: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection::idx_get метод"
 linktitle: "idx_get"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection::idx_get method. Аксессор. Не реализовано в C++."
+description: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection::idx_get метод. Аксессор. Не реализовано в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.security.cryptography.x509certificates/x509extensioncollection/idx_get/
@@ -19,7 +19,7 @@ SharedPtr<X509Extension> System::Security::Cryptography::X509Certificates::X509E
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключ | const String\& | Ключ для получения расширения. |
+| key | const String\& | Ключ для получения расширения. |
 
 ### ReturnValue
 

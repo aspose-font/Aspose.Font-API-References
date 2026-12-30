@@ -2,7 +2,7 @@
 title: "System::Diagnostics::ProcessStartInfo::get_WorkingDirectory طريقة"
 linktitle: "get_WorkingDirectory"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Diagnostics::ProcessStartInfo::get_WorkingDirectory. يحصل على دليل العمل للعملية في C++."
+description: "System::Diagnostics::ProcessStartInfo::get_WorkingDirectory طريقة. يحصل على دليل العمل للعملية في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.diagnostics/processstartinfo/get_workingdirectory/

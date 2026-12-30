@@ -1,10 +1,10 @@
 ---
 title: "System::Text::StringBuilder::Insert метод"
-linktitle: "Вставить"
+linktitle: "Insert"
 second_title: "Aspose.Font для C++"
-description: "System::Text::StringBuilder::Insert метод. Вставляет символы в фиксированную позицию builder''s в C++."
+description: "System::Text::StringBuilder::Insert метод. Вставляет символы в фиксированную позицию builder'а в C++."
 type: docs
-weight: 1200
+weight: 1300
 url: /ru/cpp/system.text/stringbuilder/insert/
 ---
 ## StringBuilder::Insert(int, const System::ArrayPtr\<char_t\>\&, int, int) method
@@ -30,7 +30,6 @@ StringBuilder * System::Text::StringBuilder::Insert(int index, const System::Arr
 
 ## См. также
 
-* Class [StringBuilder](../)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -57,7 +56,6 @@ StringBuilder * System::Text::StringBuilder::Insert(int startIndex, char_t ch)
 ## См. также
 
 * Class [StringBuilder](../)
-* Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Insert(int, const String\&) method
@@ -81,7 +79,6 @@ StringBuilder * System::Text::StringBuilder::Insert(int startIndex, const String
 
 ## См. также
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -103,7 +100,7 @@ template<typename T> std::enable_if<std::is_arithmetic<T>::value, StringBuilder 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | startIndex | int | Позиция, в которую вставляются символы. |
-| значение | T | Значение для форматирования и вставки. |
+| value | T | Значение для форматирования и вставки. |
 
 ### ReturnValue
 
@@ -111,7 +108,6 @@ template<typename T> std::enable_if<std::is_arithmetic<T>::value, StringBuilder 
 
 ## См. также
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -137,7 +133,6 @@ StringBuilder * System::Text::StringBuilder::Insert(int32_t index, const String 
 
 ## См. также
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)

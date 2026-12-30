@@ -1,16 +1,16 @@
 ---
-title: "System::EventArgsPtr typedef"
+title: "typedef System::EventArgsPtr"
 linktitle: "EventArgsPtr"
 second_title: "Aspose.Font для C++"
-description: "System::EventArgsPtr typedef. Умный указатель на экземпляр класса EventArgs в C++."
+description: "typedef System::EventArgsPtr. Разделяемый указатель на экземпляр класса EventArgs в C++."
 type: docs
-weight: 11400
+weight: 12600
 url: /ru/cpp/system/eventargsptr/
 ---
 ## EventArgsPtr typedef
 
 
-Умный указатель на экземпляр класса [EventArgs](../eventargs/).
+Разделяемый указатель на экземпляр класса [EventArgs](../eventargs/).
 
 ```cpp
 typedef SharedPtr<EventArgs> System::EventArgsPtr

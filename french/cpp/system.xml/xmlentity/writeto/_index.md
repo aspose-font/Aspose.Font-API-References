@@ -2,7 +2,7 @@
 title: "Méthode System::Xml::XmlEntity::WriteTo"
 linktitle: "WriteTo"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlEntity::WriteTo. Enregistre le nœud dans le XmlWriter spécifié. Pour les nœuds XmlEntity, cette méthode n'a aucun effet en C++."
+description: "Méthode System::Xml::XmlEntity::WriteTo. Enregistre le nœud dans le XmlWriter spécifié. Pour les nœuds XmlEntity, cette méthode n’a aucun effet en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.xml/xmlentity/writeto/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlentity/writeto/
 ## XmlEntity::WriteTo method
 
 
-Enregistre le nœud dans le [XmlWriter](../../xmlwriter/) spécifié. Pour les nœuds [XmlEntity](../), cette méthode n'a aucun effet.
+Enregistre le nœud dans le [XmlWriter](../../xmlwriter/) spécifié. Pour les nœuds [XmlEntity](../), cette méthode n’a aucun effet.
 
 ```cpp
 void System::Xml::XmlEntity::WriteTo(const SharedPtr<XmlWriter> &w) override

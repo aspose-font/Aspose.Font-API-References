@@ -10,7 +10,7 @@ url: /ar/cpp/system/timezone/get_standardname/
 ## TimeZone::get_StandardName method
 
 
-يرجع اسم التوقيت القياسي للمنطقة الزمنية التي تمثلها الكائن الحالي.
+يعيد اسماً لتوقيت القياسي للمنطقة الزمنية التي تمثلها الكائن الحالي.
 
 ```cpp
 virtual String System::TimeZone::get_StandardName() const =0

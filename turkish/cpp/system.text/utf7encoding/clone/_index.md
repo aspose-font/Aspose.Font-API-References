@@ -1,8 +1,8 @@
 ---
 title: "System::Text::UTF7Encoding::Clone yöntemi"
-linktitle: "Klonla"
-second_title: "Aspose.Font için C++"
-description: "System::Text::UTF7Encoding::Clone yöntemi. C++'da kodlama nesnesini klonlar."
+linktitle: "Clone"
+second_title: "Aspose.Font C++ için"
+description: "System::Text::UTF7Encoding::Clone metodu. C++'ta kodlama nesnesini kopyalar."
 type: docs
 weight: 200
 url: /tr/cpp/system.text/utf7encoding/clone/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.text/utf7encoding/clone/
 ## UTF7Encoding::Clone method
 
 
-Kodlama nesnesini kopyalar.
+Kodlama nesnesini klonlar.
 
 ```cpp
 SharedPtr<Object> System::Text::UTF7Encoding::Clone() override
@@ -24,7 +24,6 @@ SharedPtr<Object> System::Text::UTF7Encoding::Clone() override
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [UTF7Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

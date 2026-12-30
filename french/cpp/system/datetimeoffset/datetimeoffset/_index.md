@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::DateTimeOffset::DateTimeOffset"
-linktitle: "DécalageDateHeure"
+title: "System::DateTimeOffset::DateTimeOffset constructeur"
+linktitle: "DateTimeOffset"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::DateTimeOffset::DateTimeOffset. Constructeur par défaut en C++."
+description: "System::DateTimeOffset::DateTimeOffset constructeur. Constructeur par défaut en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/datetimeoffset/datetimeoffset/
@@ -77,7 +77,7 @@ System::DateTimeOffset::DateTimeOffset(int year, int month, int day, int hour, i
 | --- | --- | --- |
 | année | int | Année. |
 | mois | int | Mois (1 à 12). |
-| jour | int | Jour (1 au nombre de jours dans le mois). |
+| jour | int | Jour (1 jusqu'au nombre de jours du mois). |
 | heure | int | Heure (0 à 23). |
 | minute | int | Minute (0 à 59). |
 | seconde | int | Seconde (0 à 59). |
@@ -107,7 +107,7 @@ System::DateTimeOffset::DateTimeOffset(int year, int month, int day, int hour, i
 | --- | --- | --- |
 | année | int | Année (1 à 9999). |
 | mois | int | Mois (1 à 12). |
-| jour | int | Jour (1 au nombre de jours dans le mois). |
+| jour | int | Jour (1 jusqu'au nombre de jours du mois). |
 | heure | int | Heure (0 à 23). |
 | minute | int | Minute (0 à 59). |
 | seconde | int | Seconde (0 à 59). |
@@ -134,7 +134,7 @@ System::DateTimeOffset::DateTimeOffset(int year, int month, int day, int hour, i
 | --- | --- | --- |
 | année | int | Année (1 à 9999). |
 | mois | int | Mois (1 à 12). |
-| jour | int | Jour (1 au nombre de jours dans le mois). |
+| jour | int | Jour (1 jusqu'au nombre de jours du mois). |
 | heure | int | Heure (0 à 23). |
 | minute | int | Minute (0 à 59). |
 | seconde | int | Seconde (0 à 59). |

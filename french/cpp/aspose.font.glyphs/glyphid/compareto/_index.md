@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphId::CompareTo méthode"
+title: "Méthode Aspose::Font::Glyphs::GlyphId::CompareTo"
 linktitle: "CompareTo"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode CompareTo de la classe Aspose::Font::Glyphs::GlyphId en C++."
@@ -19,7 +19,6 @@ virtual int32_t Aspose::Font::Glyphs::GlyphId::CompareTo(System::SharedPtr<Glyph
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [GlyphId](../)
 * Class [GlyphId](../)
 * Namespace [Aspose::Font::Glyphs](../../)
 * Library [Aspose.Font for C++](../../../)

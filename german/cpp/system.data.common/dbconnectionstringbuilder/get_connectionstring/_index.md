@@ -2,7 +2,7 @@
 title: "System::Data::Common::DbConnectionStringBuilder::get_ConnectionString Methode"
 linktitle: "get_ConnectionString"
 second_title: "Aspose.Font für C++"
-description: "System::Data::Common::DbConnectionStringBuilder::get_ConnectionString Methode. Liefert die gesamte Verbindungszeichenfolge in C++."
+description: "System::Data::Common::DbConnectionStringBuilder::get_ConnectionString Methode. Gibt die gesamte Verbindungszeichenfolge in C++ zurück."
 type: docs
 weight: 100
 url: /de/cpp/system.data.common/dbconnectionstringbuilder/get_connectionstring/

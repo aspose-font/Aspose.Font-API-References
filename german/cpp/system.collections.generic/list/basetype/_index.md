@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::BaseType-Typedef"
+title: "System::Collections::Generic::List::BaseType Typedef"
 linktitle: "BaseType"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::List::BaseType-Typedef. Schnittstellentyp in C++."
+description: "System::Collections::Generic::List::BaseType Typedef. Schnittstellentyp in C++."
 type: docs
 weight: 5200
 url: /de/cpp/system.collections.generic/list/basetype/

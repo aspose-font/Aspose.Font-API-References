@@ -4,7 +4,7 @@ linktitle: "StopwatchPtr"
 second_title: "Aspose.Font pour C++"
 description: "System::Diagnostics::StopwatchPtr typedef. Type de pointeur en C++."
 type: docs
-weight: 1200
+weight: 1300
 url: /fr/cpp/system.diagnostics/stopwatchptr/
 ---
 ## StopwatchPtr typedef

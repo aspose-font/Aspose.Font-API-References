@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::ValueTask classe"
+title: "Classe System::Threading::Tasks::ValueTask"
 linktitle: "ValueTask"
 second_title: "Aspose.Font pour C++"
-description: "System::Threading::Tasks::ValueTask classe. Fournit un résultat awaitable d'une opération asynchrone en C++."
+description: "Classe System::Threading::Tasks::ValueTask. Fournit un résultat awaitable d'une opération asynchrone en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.threading.tasks/valuetask/

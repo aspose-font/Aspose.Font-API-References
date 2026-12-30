@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::ToOADate-Methode"
+title: "System::DateTime::ToOADate‑Methode"
 linktitle: "ToOADate"
 second_title: "Aspose.Font für C++"
-description: "System::DateTime::ToOADate-Methode. Gibt den vom aktuellen Objekt dargestellten Datums- und Zeitwert als OLE-Automation-Datum in C++ zurück."
+description: "System::DateTime::ToOADate‑Methode. Gibt den vom aktuellen Objekt repräsentierten Datums‑ und Uhrzeitwert als OLE‑Automation‑Datum in C++ zurück."
 type: docs
 weight: 4900
 url: /de/cpp/system/datetime/tooadate/

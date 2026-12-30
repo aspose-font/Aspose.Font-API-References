@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetVersion metodo"
 linktitle: "SetVersion"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetVersion metodo. Imposta il valore stringa per il campo versione (operatore) e restituisce il SID associato al nuovo valore stringa impostato in C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetVersion metodo. Imposta il valore di stringa per il campo version (operatore) e restituisce il SID associato al nuovo valore di stringa impostato in C++."
 type: docs
 weight: 6800
 url: /it/cpp/aspose.font.cffdataproviders/topdictdataprovider/setversion/
@@ -10,20 +10,20 @@ url: /it/cpp/aspose.font.cffdataproviders/topdictdataprovider/setversion/
 ## TopDictDataProvider::SetVersion method
 
 
-Imposta il valore stringa per il campo version (operatore) e restituisce il SID associato al valore stringa appena impostato.
+Imposta il valore stringa per il campo version (operatore) e restituisce il SID associato al nuovo valore stringa impostato.
 
 ```cpp
-int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetVersion(System::String value)
+int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetVersion(const System::String &value)
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | System::String | Valore stringa per il campo versione (operatore) |
+| valore | const System::String\& | Valore di stringa per il campo version (operatore) |
 
 ### ReturnValue
 
-SID versione (identificatore stringa)
+version SID (identificatore di stringa)
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::List::data"
-linktitle: "البيانات"
+title: "System::Collections::Generic::List::data طريقة"
+linktitle: "بيانات"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::List::data. دالة الوصول إلى بنية البيانات الأساسية في C++."
+description: "System::Collections::Generic::List::data طريقة. وظيفة وصول إلى بنية البيانات الأساسية في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.collections.generic/list/data/
@@ -19,7 +19,7 @@ vector_t & System::Collections::Generic::List<T>::data()
 
 ### ReturnValue
 
-مرجع إلى المتجه الأساسي.
+إشارة إلى المتجه الأساسي.
 
 ## انظر أيضًا
 
@@ -39,7 +39,7 @@ const vector_t & System::Collections::Generic::List<T>::data() const
 
 ### ReturnValue
 
-مرجع ثابت إلى المتجه الأساسي.
+إشارة ثابتة إلى المتجه الأساسي.
 
 ## انظر أيضًا
 

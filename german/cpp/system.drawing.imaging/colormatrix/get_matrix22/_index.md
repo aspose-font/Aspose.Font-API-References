@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ColorMatrix::get_Matrix22 Methode"
 linktitle: "get_Matrix22"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Imaging::ColorMatrix::get_Matrix22 Methode. Gibt einen Wert in der 2. Zeile und der 2. Spalte in C++ zurück."
+description: "System::Drawing::Imaging::ColorMatrix::get_Matrix22 Methode. Gibt einen Wert in der 2. Zeile und 2. Spalte in C++ zurück."
 type: docs
 weight: 1400
 url: /de/cpp/system.drawing.imaging/colormatrix/get_matrix22/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/colormatrix/get_matrix22/
 ## ColorMatrix::get_Matrix22 method
 
 
-Gibt einen Wert in Zeile 2 und Spalte 2 zurück.
+Gibt einen Wert in der 2. Zeile und der 2. Spalte zurück.
 
 ```cpp
 float System::Drawing::Imaging::ColorMatrix::get_Matrix22() const

@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::CacheControlHeaderValue::set_MaxAge method"
 linktitle: "set_MaxAge"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::set_MaxAge method. Устанавливает значение максимального возраста в секундах, определяющее период, в течение которого клиент будет принимать ответ, в C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::set_MaxAge method. Устанавливает значение максимального возраста в секундах, определяющее период, в течение которого клиент будет принимать ответ в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system.net.http.headers/cachecontrolheadervalue/set_maxage/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.http.headers/cachecontrolheadervalue/set_maxage/
 ## CacheControlHeaderValue::set_MaxAge method
 
 
-Устанавливает максимальное значение возраста в секундах, определяющее период, в течение которого клиент будет принимать ответ.
+Устанавливает значение максимального возраста в секундах, определяющее период, в течение которого клиент будет принимать ответ.
 
 ```cpp
 void System::Net::Http::Headers::CacheControlHeaderValue::set_MaxAge(Nullable<TimeSpan> value)
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::CacheControlHeaderValue::set_MaxAge(Nullable<Ti
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Nullable\<TimeSpan\> | Максимальный возраст, который необходимо установить. |
+| value | Nullable\<TimeSpan\> | Максимальный возраст, который необходимо установить. |
 
 ## См. также
 

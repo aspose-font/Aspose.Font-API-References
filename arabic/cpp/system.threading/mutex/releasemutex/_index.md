@@ -2,7 +2,7 @@
 title: "طريقة System::Threading::Mutex::ReleaseMutex"
 linktitle: "ReleaseMutex"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Mutex::ReleaseMutex. تُطلق mutex في C++."
+description: "طريقة System::Threading::Mutex::ReleaseMutex. تُطلق القفل المتبادل في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.threading/mutex/releasemutex/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading/mutex/releasemutex/
 ## Mutex::ReleaseMutex method
 
 
-يطلق القفل.
+يفرج عن الـ mutex.
 
 ```cpp
 void System::Threading::Mutex::ReleaseMutex()

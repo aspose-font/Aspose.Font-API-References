@@ -2,7 +2,7 @@
 title: "System::Net::IPEndPoint::GetImpl طريقة"
 linktitle: "GetImpl"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::IPEndPoint::GetImpl. تُرجع مؤشرًا إلى التنفيذ في C++."
+description: "System::Net::IPEndPoint::GetImpl طريقة. تُرجع مؤشرًا إلى التنفيذ في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.net/ipendpoint/getimpl/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/ipendpoint/getimpl/
 ## IPEndPoint::GetImpl method
 
 
-يرجع مؤشرًا إلى التنفيذ.
+يعيد مؤشرًا إلى التنفيذ.
 
 ```cpp
 ImplPtr System::Net::IPEndPoint::GetImpl() const override

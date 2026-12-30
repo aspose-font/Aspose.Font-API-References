@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Uri::IsWellFormedOriginalString"
+title: "System::Uri::IsWellFormedOriginalString طريقة"
 linktitle: "IsWellFormedOriginalString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Uri::IsWellFormedOriginalString. تشير إلى ما إذا كانت السلسلة المستخدمة لإنشاء هذا Uri صالحة ولا تحتاج إلى مزيد من الترميز في C++."
+description: "System::Uri::IsWellFormedOriginalString طريقة. تشير إلى ما إذا كانت السلسلة المستخدمة لإنشاء هذا Uri صالحة ولا تحتاج إلى مزيد من الهروب في C++."
 type: docs
 weight: 2900
 url: /ar/cpp/system/uri/iswellformedoriginalstring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/uri/iswellformedoriginalstring/
 ## Uri::IsWellFormedOriginalString method
 
 
-يشير إلى ما إذا كانت السلسلة المستخدمة لإنشاء هذا [Uri](../) صالحة بشكل صحيح ولا تحتاج إلى مزيد من الترميز.
+تشير إلى ما إذا كانت السلسلة المستخدمة لإنشاء هذا [Uri](../) صالحة ولا تحتاج إلى مزيد من الهروب.
 
 ```cpp
 bool System::Uri::IsWellFormedOriginalString() const

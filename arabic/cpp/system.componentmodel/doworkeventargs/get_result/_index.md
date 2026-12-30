@@ -10,7 +10,7 @@ url: /ar/cpp/system.componentmodel/doworkeventargs/get_result/
 ## DoWorkEventArgs::get_Result method
 
 
-يحصل على خاصية Result؛ غير مُنفَّذة.
+يحصل على خاصية Result؛ غير مُنفّذة.
 
 ```cpp
 SharedPtr<System::Object> System::ComponentModel::DoWorkEventArgs::get_Result()

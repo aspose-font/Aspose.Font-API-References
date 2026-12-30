@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_Use(Desc
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Description::SoapBindingUse | Значение, которое должно быть установлено. |
+| value | Description::SoapBindingUse | Значение, которое должно быть установлено. |
 
 ## См. также
 

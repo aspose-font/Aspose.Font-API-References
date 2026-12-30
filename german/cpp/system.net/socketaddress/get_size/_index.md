@@ -10,7 +10,7 @@ url: /de/cpp/system.net/socketaddress/get_size/
 ## SocketAddress::get_Size method
 
 
-Gibt die zugrunde liegende Puffergröße zurück.
+Gibt die Größe des zugrunde liegenden Puffers zurück.
 
 ```cpp
 int32_t System::Net::SocketAddress::get_Size()

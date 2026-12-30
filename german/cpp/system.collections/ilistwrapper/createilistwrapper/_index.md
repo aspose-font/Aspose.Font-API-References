@@ -2,7 +2,7 @@
 title: "System::Collections::IListWrapper::CreateIListWrapper Methode"
 linktitle: "CreateIListWrapper"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::IListWrapper::CreateIListWrapper Methode. Erstellt ein Objekt, das mit der ursprünglichen Sammlung über eine nicht‑generische Schnittstelle in C++ arbeitet."
+description: "System::Collections::IListWrapper::CreateIListWrapper Methode. Erstellt ein Objekt, das mit der ursprünglichen Sammlung über eine nicht-generische Schnittstelle in C++ arbeitet."
 type: docs
 weight: 100
 url: /de/cpp/system.collections/ilistwrapper/createilistwrapper/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections/ilistwrapper/createilistwrapper/
 ## IListWrapper::CreateIListWrapper method
 
 
-Erstellt ein Objekt, das mit der ursprünglichen Sammlung über eine nicht-generische Schnittstelle arbeitet.
+Erstellt ein Objekt, das über die nicht-generische Schnittstelle mit der ursprünglichen Sammlung arbeitet.
 
 ```cpp
 virtual SmartPtr<System::Collections::IList> System::Collections::IListWrapper::CreateIListWrapper()

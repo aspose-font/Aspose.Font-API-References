@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/color/get_olivedrab/
 ## Color::get_OliveDrab method
 
 
-Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Notation #FF6B8E23 ist.
+Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Schreibweise #FF6B8E23 ist.
 
 ```cpp
 static Color System::Drawing::Color::get_OliveDrab()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_OliveDrab()
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

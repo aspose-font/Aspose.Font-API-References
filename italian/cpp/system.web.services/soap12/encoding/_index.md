@@ -1,8 +1,8 @@
 ---
-title: "Campo System::Web::Services::Soap12::Encoding"
+title: "System::Web::Services::Soap12::Encoding campo"
 linktitle: "Encoding"
 second_title: "Aspose.Font per C++"
-description: "Campo System::Web::Services::Soap12::Encoding. Il valore dell'attributo ''xmlns:SOAP-ENC'' in C++."
+description: "System::Web::Services::Soap12::Encoding campo. Il valore dell'attributo ''xmlns:SOAP-ENC'' in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.web.services/soap12/encoding/

@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::TtfTables::TtfNameTable::NameRecord::get_LanguageId метод"
+title: "метод Aspose::Font::TtfTables::TtfNameTable::NameRecord::get_LanguageId"
 linktitle: "get_LanguageId"
 second_title: "Aspose.Font для C++"
 description: "Aspose::Font::TtfTables::TtfNameTable::NameRecord::get_LanguageId метод. Идентификатор языка в C++."

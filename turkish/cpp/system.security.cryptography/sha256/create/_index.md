@@ -1,7 +1,7 @@
 ---
 title: "System::Security::Cryptography::SHA256::Create yöntemi"
-linktitle: "Create"
-second_title: "Aspose.Font için C++"
+linktitle: "Oluştur"
+second_title: "Aspose.Font C++ için"
 description: "System::Security::Cryptography::SHA256::Create yöntemi. C++'ta hash algoritması örneği oluşturur."
 type: docs
 weight: 100
@@ -19,12 +19,11 @@ static SharedPtr<SHA256> System::Security::Cryptography::SHA256::Create()
 
 ### ReturnValue
 
-Yeni oluşturulan hasher örneği.
+Yeni oluşturulmuş hasher örneği.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SHA256](../)
 * Class [SHA256](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -44,12 +43,11 @@ static SharedPtr<SHA256> System::Security::Cryptography::SHA256::Create(const St
 
 ### ReturnValue
 
-Yeni oluşturulan hasher örneği.
+Yeni oluşturulmuş hasher örneği.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SHA256](../)
 * Class [String](../../../system/string/)
 * Class [SHA256](../)
 * Namespace [System::Security::Cryptography](../../)

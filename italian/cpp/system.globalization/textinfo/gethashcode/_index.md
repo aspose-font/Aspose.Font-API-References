@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TextInfo::GetHashCode metodo"
-linktitle: "OttieniCodiceHash"
+title: "Metodo System::Globalization::TextInfo::GetHashCode"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::TextInfo::GetHashCode. Analogo del metodo C# Object.GetHashCode(). Consente l'hashing di oggetti personalizzati in C++."
+description: "Metodo System::Globalization::TextInfo::GetHashCode. Analogo al metodo C# Object.GetHashCode(). Consente l'hashing di oggetti personalizzati in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.globalization/textinfo/gethashcode/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/textinfo/gethashcode/
 ## TextInfo::GetHashCode method
 
 
-Analogo del metodo C# [Object.GetHashCode()](../../../system/object/gethashcode/). Consente l'hashing di oggetti personalizzati.
+Analogo al metodo C# [Object.GetHashCode()](../../../system/object/gethashcode/). Consente l'hashing di oggetti personalizzati.
 
 ```cpp
 int System::Globalization::TextInfo::GetHashCode() const override

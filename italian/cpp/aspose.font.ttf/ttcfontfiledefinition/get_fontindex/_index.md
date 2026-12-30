@@ -2,7 +2,7 @@
 title: "Aspose::Font::Ttf::TtcFontFileDefinition::get_FontIndex metodo"
 linktitle: "get_FontIndex"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Ttf::TtcFontFileDefinition::get_FontIndex metodo. Ottiene l'indice del Font all'interno del Font TTC in C++."
+description: "Aspose::Font::Ttf::TtcFontFileDefinition::get_FontIndex method. Ottiene l'indice del font all'interno del TTC font in C++."
 type: docs
 weight: 200
 url: /it/cpp/aspose.font.ttf/ttcfontfiledefinition/get_fontindex/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::StringWithQualityHeaderValue::TryParse metodu"
+title: "System::Net::Http::Headers::StringWithQualityHeaderValue::TryParse yöntemi"
 linktitle: "TryParse"
-second_title: "Aspose.Font için C++"
-description: "System::Net::Http::Headers::StringWithQualityHeaderValue::TryParse metodu. Verilen bir dizeyi C++'da StringWithQualityHeaderValue sınıfının bir örneğine dönüştürmeye çalışır."
+second_title: "Aspose.Font C++ için"
+description: "System::Net::Http::Headers::StringWithQualityHeaderValue::TryParse yöntemi. Verilen bir dizeyi C++'ta StringWithQualityHeaderValue sınıfının bir örneğine dönüştürmeye çalışır."
 type: docs
 weight: 900
 url: /tr/cpp/system.net.http.headers/stringwithqualityheadervalue/tryparse/
@@ -24,13 +24,12 @@ static bool System::Net::Http::Headers::StringWithQualityHeaderValue::TryParse(S
 
 ### ReturnValue
 
-Ayrıştırma başarılı bir şekilde tamamlandığında doğru, aksi takdirde yanlış.
+Ayrıştırma başarıyla tamamlandığında doğru, aksi takdirde yanlış.
 
 ## Ayrıca Bakınız
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [StringWithQualityHeaderValue](../)
 * Class [StringWithQualityHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

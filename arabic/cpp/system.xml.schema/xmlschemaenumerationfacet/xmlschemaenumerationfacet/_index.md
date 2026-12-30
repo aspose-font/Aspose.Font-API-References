@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaEnumerationFacet::XmlSchemaEnumerationFacet مُنشئ"
+title: "منشئ System::Xml::Schema::XmlSchemaEnumerationFacet::XmlSchemaEnumerationFacet"
 linktitle: "XmlSchemaEnumerationFacet"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaEnumerationFacet::XmlSchemaEnumerationFacet مُنشئ. يُنشئ مثلاً جديدًا من الفئة XmlSchemaEnumerationFacet في C++."
+description: "منشئ System::Xml::Schema::XmlSchemaEnumerationFacet::XmlSchemaEnumerationFacet. يهيئ مثيلاً جديدًا لفئة XmlSchemaEnumerationFacet في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.schema/xmlschemaenumerationfacet/xmlschemaenumerationfacet/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaenumerationfacet/xmlschemaenumerationfac
 ## XmlSchemaEnumerationFacet::XmlSchemaEnumerationFacet constructor
 
 
-يُنشئ مثلاً جديدًا من الفئة [XmlSchemaEnumerationFacet](../).
+يهيئ مثيلاً جديدًا للفئة [XmlSchemaEnumerationFacet](../).
 
 ```cpp
 System::Xml::Schema::XmlSchemaEnumerationFacet::XmlSchemaEnumerationFacet()

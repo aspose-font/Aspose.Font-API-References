@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::Path::GetTempFileName_"
+title: "System::IO::Path::GetTempFileName_ طريقة"
 linktitle: "GetTempFileName_"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::Path::GetTempFileName_ . تنشئ ملفًا جديدًا باسم فريد وتعيد مسارًا كاملاً إليه في C++."
+description: "System::IO::Path::GetTempFileName_ طريقة. تُنشئ ملفًا جديدًا باسم فريد وتُرجِع مسارًا كاملاً إليه في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.io/path/gettempfilename_/

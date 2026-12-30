@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapProtocolVersion énumération"
+title: "System::Web::Services::Protocols::SoapProtocolVersion enum"
 linktitle: "SoapProtocolVersion"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Protocols::SoapProtocolVersion enum. Énumère les versions de SOAP en C++."
+description: "System::Web::Services::Protocols::SoapProtocolVersion enum. Enumère les versions de SOAP en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.web.services.protocols/soapprotocolversion/

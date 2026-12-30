@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Exceptions::LicenseRestrictionException typedef"
 linktitle: "LicenseRestrictionException"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Exceptions::LicenseRestrictionException typedef'i C++'ta nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'da Aspose::Font::Exceptions::LicenseRestrictionException typedef nasıl kullanılır?"
 type: docs
 weight: 900
 url: /tr/cpp/aspose.font.exceptions/licenserestrictionexception/
@@ -13,7 +13,7 @@ url: /tr/cpp/aspose.font.exceptions/licenserestrictionexception/
 
 
 ```cpp
-using Aspose::Font::Exceptions::LicenseRestrictionException =  System::ExceptionWrapper<Details_LicenseRestrictionException>
+using Aspose::Font::Exceptions::LicenseRestrictionException = System::ExceptionWrapper<Details_LicenseRestrictionException>
 ```
 
 ## Ayrıca Bakınız

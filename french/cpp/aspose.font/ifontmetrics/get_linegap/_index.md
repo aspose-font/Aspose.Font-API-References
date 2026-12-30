@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontMetrics::get_LineGap method"
+title: "Méthode Aspose::Font::IFontMetrics::get_LineGap"
 linktitle: "get_LineGap"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::IFontMetrics::get_LineGap method. Obtient la valeur de LineGap de la Font en unités de Font en C++."
+description: "Méthode Aspose::Font::IFontMetrics::get_LineGap. Obtient la valeur de LineGap de la police en unités de police en C++."
 type: docs
 weight: 600
 url: /fr/cpp/aspose.font/ifontmetrics/get_linegap/

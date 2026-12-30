@@ -1,5 +1,5 @@
 ---
-title: "Constructeur System::Collections::ObjectModel::Collection::reverse_iterator_prototype::reverse_iterator_prototype"
+title: "System::Collections::ObjectModel::Collection::reverse_iterator_prototype::reverse_iterator_prototype constructeur"
 linktitle: "reverse_iterator_prototype"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser le constructeur reverse_iterator_prototype de la classe System::Collections::ObjectModel::Collection::reverse_iterator_prototype en C++."

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::MediaTypeHeaderValue::get_CharSet طريقة"
+title: "طريقة System::Net::Http::Headers::MediaTypeHeaderValue::get_CharSet"
 linktitle: "get_CharSet"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::MediaTypeHeaderValue::get_CharSet طريقة. معلومات RTTI في C++."
+description: "طريقة System::Net::Http::Headers::MediaTypeHeaderValue::get_CharSet. معلومات RTTI في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net.http.headers/mediatypeheadervalue/get_charset/

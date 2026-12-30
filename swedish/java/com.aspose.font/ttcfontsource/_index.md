@@ -3,7 +3,7 @@ title: "TtcFontSource"
 second_title: "Aspose.Font för Java API-referens"
 description: "Representerar TTC-typsnittskälla."
 type: docs
-weight: 80
+weight: 88
 url: /sv/java/com.aspose.font/ttcfontsource/
 ---
 **Inheritance:**
@@ -20,15 +20,15 @@ Representerar TTC-typsnittskälla.
 
 | Konstruktor | Beskrivning |
 | --- | --- |
-| [TtcFontSource(StreamSource source)](#TtcFontSource-com.aspose.font.StreamSource-) | Skapar TTC Font-källa baserat på IStreamSource-ström som tillhandahåller objekt. |
-| [TtcFontSource(String filePath)](#TtcFontSource-java.lang.String-) | Skapar TTC Font-källa baserat på sökväg till ttc-typsnittssamlingsfil. |
+| [TtcFontSource(StreamSource source)](#TtcFontSource-com.aspose.font.StreamSource-) | Skapar TTC-typsnittskälla baserat på IStreamSource-ström som tillhandahåller objekt. |
+| [TtcFontSource(String filePath)](#TtcFontSource-java.lang.String-) | Skapar TTC Font-källa baserat på sökväg till ttc-teckensnittssamlingsfil. |
 ## Metoder
 
 | Metod | Beskrivning |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getFontDefinitions()](#getFontDefinitions--) | Returnerar Font-definitionsarray för TTC Font-källan. |
+| [getFontDefinitions()](#getFontDefinitions--) | Returnerar en array med fontdefinitioner för TTC Font-källan. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -42,12 +42,12 @@ public TtcFontSource(StreamSource source)
 ```
 
 
-Skapar TTC Font-källa baserat på IStreamSource-ström som tillhandahåller objekt.
+Skapar TTC-typsnittskälla baserat på IStreamSource-ström som tillhandahåller objekt.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| source | [StreamSource](../../com.aspose.font/streamsource) | Källström för att extrahera TTC Font-samlingsdata från. |
+| source | [StreamSource](../../com.aspose.font/streamsource) | Källström för att extrahera data från TTC Font-samlingen. |
 
 ### TtcFontSource(String filePath) {#TtcFontSource-java.lang.String-}
 ```
@@ -55,12 +55,12 @@ public TtcFontSource(String filePath)
 ```
 
 
-Skapar TTC Font-källa baserat på sökväg till ttc-typsnittssamlingsfil.
+Skapar TTC Font-källa baserat på sökväg till ttc-teckensnittssamlingsfil.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| filePath | java.lang.String | Typsnittssamlingsfil. |
+| filePath | java.lang.String | Teckensnittssamlingsfil. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -93,10 +93,10 @@ public FontDefinition[] getFontDefinitions()
 ```
 
 
-Returnerar Font-definitionsarray för TTC Font-källan.
+Returnerar en array med fontdefinitioner för TTC Font-källan.
 
 **Returns:**
-com.aspose.font.FontDefinition[] - Alla typsnittdefinitioner från TTC-typsnittskälla.
+com.aspose.font.FontDefinition[] - Alla fontdefinitioner från TTC Font-källan.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

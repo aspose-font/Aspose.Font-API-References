@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttfos2table/usupperopticalpointsize/
 public ushort USUpperOpticalPointSize { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfOs2Table](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

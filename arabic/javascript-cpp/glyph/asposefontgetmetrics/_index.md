@@ -1,16 +1,16 @@
 ---
 title: "FontGetFontMetrics"
-second_title: "Aspose.Font للـ JavaScript عبر C++"
-description: "الحصول على معلومات (metadata) من ملف Font-file."
+second_title: "Aspose.Font لـ JavaScript عبر C++"
+description: "الحصول على معلومات (بيانات تعريفية) من ملف الخط."
 type: docs
 url: /ar/javascript-cpp/glyph/asposefontgetmetrics/
 ---
-## FontGetFontMetrics function
+## AsposeFontGetMetrics function
 
 _احصل على عدد الرموز في الخط._
 
 ```js
-function FontGetFontMetrics(
+function AsposeFontGetMetrics(
     fileBlob,
     fileName
 )
@@ -31,11 +31,11 @@ function FontGetFontMetrics(
 |  | المقاييس | كائن JSON |
 | * الصعود |
 | * النزول |
-| * lineGap |
-| * advanceWidthMax |
-| * minLeftSideBearing |
-| * minRightSideBearing |
-| * xMaxExtent |
+| * الفجوة بين السطور |
+| * أقصى عرض متقدم |
+| * الحد الأدنى للجانب الأيسر |
+| * الحد الأدنى للجانب الأيمن |
+| * أقصى امتداد X |
 
 ### أمثلة
 
@@ -68,7 +68,7 @@ function FontGetFontMetrics(
   var ffileFontGetGlyphCount = function (e) {
     const file_reader = new FileReader();
     file_reader.onload = (event) => {
-      const json = FontGetFontMetrics(event.target.result, e.target.files[0].name);
+      const json = AsposeFontGetMetrics(event.target.result, e.target.files[0].name);
       if (json.errorCode == 0) {
         document.getElementById('output').textContent = "Glyph count: " + json.glyphCount;
       }

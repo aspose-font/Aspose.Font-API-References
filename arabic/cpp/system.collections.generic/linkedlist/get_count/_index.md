@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::get_Count method"
+title: "System::Collections::Generic::LinkedList::get_Count طريقة"
 linktitle: "get_Count"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::LinkedList::get_Count method. يحصل على عدد العناصر في القائمة في C++."
+description: "System::Collections::Generic::LinkedList::get_Count طريقة. يحصل على عدد العناصر في القائمة في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.collections.generic/linkedlist/get_count/

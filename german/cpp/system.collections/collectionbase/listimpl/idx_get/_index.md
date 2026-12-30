@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::CollectionBase::ListImpl::idx_get-Methode"
+title: "System::Collections::CollectionBase::ListImpl::idx_get method"
 linktitle: "idx_get"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::CollectionBase::ListImpl::idx_get-Methode. Gibt das Element am angegebenen Index in C++ zurück."
+description: "System::Collections::CollectionBase::ListImpl::idx_get method. Gibt das Element am angegebenen Index in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/system.collections/collectionbase/listimpl/idx_get/

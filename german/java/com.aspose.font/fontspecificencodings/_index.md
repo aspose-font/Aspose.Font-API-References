@@ -1,9 +1,9 @@
 ---
 title: "FontSpecificEncodings"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt spezifische Kodierungen für verbraucherbewusste Schriftarten dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt spezifische Kodierungen für verbraucherbewusste Schriften dar."
 type: docs
-weight: 46
+weight: 48
 url: /de/java/com.aspose.font/fontspecificencodings/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public class FontSpecificEncodings
 ```
 
-Stellt spezifische Kodierungen für verbraucherbewusste Schriftarten dar.
+Stellt spezifische Kodierungen für verbraucherbewusste Schriften dar.
 ## Methoden
 
 | Methode | Beschreibung |
@@ -22,7 +22,7 @@ Stellt spezifische Kodierungen für verbraucherbewusste Schriftarten dar.
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [registerEncoding(String fontName, String[] encoding)](#registerEncoding-java.lang.String-java.lang.String---) | Registriere Kodierung für verbraucherbewusste Fonts. |
+| [registerEncoding(String fontName, String[] encoding)](#registerEncoding-java.lang.String-java.lang.String---) | Kodierung für verbraucherorientierte Schriften registrieren. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -84,7 +84,7 @@ public void registerEncoding(String fontName, String[] encoding)
 ```
 
 
-Registriere Kodierung für verbraucherbewusste Fonts.
+Kodierung für verbraucherorientierte Schriften registrieren.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |

@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Collections::Generic::SortedList::SortedList"
+title: "System::Collections::Generic::SortedList::SortedList конструктор"
 linktitle: "SortedList"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Collections::Generic::SortedList::SortedList. Создаёт пустой список в C++."
+description: "System::Collections::Generic::SortedList::SortedList конструктор. Создаёт пустой список в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.generic/sortedlist/sortedlist/
@@ -33,7 +33,7 @@ System::Collections::Generic::SortedList<TKey, TValue>::SortedList(const map_t &
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| map | const map_t\& | Map, из которого копировать данные. |
+| map | const map_t\& | Map, из которой копировать данные. |
 
 ## См. также
 

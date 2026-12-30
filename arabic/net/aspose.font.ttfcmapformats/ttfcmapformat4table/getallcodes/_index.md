@@ -1,7 +1,7 @@
 ---
 title: "TtfCMapFormat4Table.GetAllCodes"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة TtfCMapFormat4Table. يسترجع جميع الرموز من جدول فرعي CMaps الحالي"
+description: "TtfCMapFormat4Table طريقة. يجلب جميع الرموز من جدول فرعي CMaps الحالي"
 type: docs
 weight: 10
 url: /ar/net/aspose.font.ttfcmapformats/ttfcmapformat4table/getallcodes/
@@ -18,7 +18,7 @@ public override List<uint> GetAllCodes()
 
 جميع الرموز من جدول فرعي CMap الحالي.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfCMapFormat4Table](../)
 * namespace [Aspose.Font.TtfCMapFormats](../../../aspose.font.ttfcmapformats/)

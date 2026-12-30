@@ -21,7 +21,7 @@ void System::Xml::XmlTextWriter::WriteDocType(const String &name, const String &
 | --- | --- | --- |
 | nom | const String\& | Le nom du DOCTYPE. Il doit être non vide. |
 | pubid | const String\& | Si non nul, il écrit également PUBLIC "pubid" "sysid" où **pubid** et **sysid** sont remplacés par la valeur des arguments fournis. |
-| sysid | const String\& | Si **pubid** est nul et que **sysid** n'est pas nul, il écrit SYSTEM "sysid" où **sysid** est remplacé par la valeur de cet argument. |
+| sysid | const String\& | Si **pubid** est nul et que **sysid** est non nul, il écrit SYSTEM "sysid" où **sysid** est remplacé par la valeur de cet argument. |
 | subset | const String\& | Si non nul, il écrit [subset] où subset est remplacé par la valeur de cet argument. |
 
 ## Voir aussi

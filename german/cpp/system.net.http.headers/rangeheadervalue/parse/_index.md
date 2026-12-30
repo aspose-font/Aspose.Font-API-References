@@ -28,7 +28,6 @@ Eine Instanz der [RangeHeaderValue](../) Klasse.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RangeHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [RangeHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileStream::WriteByte méthode"
+title: "Méthode System::IO::FileStream::WriteByte"
 linktitle: "WriteByte"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::FileStream::WriteByte méthode. Écrit la valeur entière non signée de 8 bits spécifiée dans le flux en C++."
+description: "Méthode System::IO::FileStream::WriteByte. Écrit la valeur entière non signée de 8 bits spécifiée dans le flux en C++."
 type: docs
 weight: 2100
 url: /fr/cpp/system.io/filestream/writebyte/

@@ -2,7 +2,7 @@
 title: "طريقة System::Console::get_Out"
 linktitle: "get_Out"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Console::get_Out. تُرجِع مؤشرًا مشتركًا يشير إلى الكائن الذي يمثل تدفق الإخراج القياسي في C++."
+description: "طريقة System::Console::get_Out. تُرجع مؤشرًا مشتركًا يشير إلى الكائن الذي يمثل تدفق الإخراج القياسي في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system/console/get_out/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/console/get_out/
 ## Console::get_Out method
 
 
-يرجع مؤشرًا مشتركًا يشير إلى الكائن الذي يمثل تدفق الإخراج القياسي.
+يعيد مؤشرًا مشتركًا يشير إلى الكائن الذي يمثل تدفق الإخراج القياسي.
 
 ```cpp
 static SharedPtr<System::IO::TextWriter> & System::Console::get_Out()

@@ -1,8 +1,8 @@
 ---
-title: "System::Array::get_Length method"
+title: "System::Array::get_Length metodu"
 linktitle: "get_Length"
-second_title: "Aspose.Font için C++"
-description: "System::Array::get_Length method. Dizinin tüm boyutlarındaki tüm öğelerin toplam sayısını temsil eden 32-bit tamsayı döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Array::get_Length metodu. Dizi içinde tüm boyutlardaki tüm öğelerin toplam sayısını temsil eden 32-bit tamsayı döndürür C++'ta."
 type: docs
 weight: 1800
 url: /tr/cpp/system/array/get_length/
@@ -13,7 +13,7 @@ url: /tr/cpp/system/array/get_length/
 Dizinin tüm boyutlarındaki tüm öğelerin toplam sayısını temsil eden 32-bit tamsayı döndürür.
 
 ```cpp
-int32_t System::Array<T>::get_Length() const
+int32_t System::Array<T>::get_Length() const override
 ```
 
 

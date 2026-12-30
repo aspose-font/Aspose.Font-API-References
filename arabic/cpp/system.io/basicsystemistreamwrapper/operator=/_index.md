@@ -2,7 +2,7 @@
 title: "طريقة System::IO::BasicSystemIStreamWrapper::operator="
 linktitle: "operator="
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::BasicSystemIStreamWrapper::operator=. مشغل إسناد النقل في C++."
+description: "طريقة System::IO::BasicSystemIStreamWrapper::operator= . عامل الإسناد بالنقل في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.io/basicsystemistreamwrapper/operator=/
@@ -19,7 +19,7 @@ BasicSystemIStreamWrapper & System::IO::BasicSystemIStreamWrapper<Elem, Traits>:
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| right | BasicSystemIStreamWrapper\&& | [Object](../../../system/object/) ليتم نقلها |
+| right | BasicSystemIStreamWrapper\&& | [Object](../../../system/object/) لتنقُل |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ BasicSystemIStreamWrapper & System::IO::BasicSystemIStreamWrapper<Elem, Traits>:
 
 ## انظر أيضًا
 
-* Class [BasicSystemIStreamWrapper](../)
 * Class [BasicSystemIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -42,7 +41,6 @@ BasicSystemIStreamWrapper & System::IO::BasicSystemIStreamWrapper<Elem, Traits>:
 
 ## انظر أيضًا
 
-* Class [BasicSystemIStreamWrapper](../)
 * Class [BasicSystemIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

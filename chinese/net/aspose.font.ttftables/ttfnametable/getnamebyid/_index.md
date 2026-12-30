@@ -1,7 +1,7 @@
 ---
 title: "TtfNameTable.GetNameById"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfNameTable 方法。返回通过 nameId 查找的名称，如果未找到则返回 null。"
+description: "TtfNameTable 方法。根据 nameId 返回名称，如果未找到则返回 null。"
 type: docs
 weight: 70
 url: /zh/net/aspose.font.ttftables/ttfnametable/getnamebyid/
@@ -22,7 +22,7 @@ public string GetNameById(NameId nameId)
 
 name
 
-### 另见
+### 另请参阅
 
 * enum [NameId](../../ttfnametable.nameid/)
 * class [TtfNameTable](../)

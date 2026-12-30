@@ -1,9 +1,9 @@
 ---
 title: "GaspRange"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Das Array von GaspRange-Datensätzen bietet empfohlene Verhaltensweisen für verschiedene ppem-Größen."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Das Array von GaspRange‑Datensätzen liefert empfohlene Verhaltensweisen für verschiedene ppem‑Größen"
 type: docs
-weight: 48
+weight: 50
 url: /de/java/com.aspose.font/gasprange/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public class GaspRange
 ```
 
-Das Array von GaspRange-Datensätzen bietet empfohlene Verhaltensweisen für verschiedene ppem-Größen.
+Das Array von GaspRange‑Datensätzen liefert empfohlene Verhaltensweisen für verschiedene ppem‑Größen
 ## Konstruktoren
 
 | Konstruktor | Beschreibung |
@@ -24,7 +24,7 @@ Das Array von GaspRange-Datensätzen bietet empfohlene Verhaltensweisen für ver
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getRangeGaspBehaviorFlags()](#getRangeGaspBehaviorFlags--) | Liefert die Flags, die das gewünschte Rasterizer-Verhalten beschreiben. |
+| [getRangeGaspBehaviorFlags()](#getRangeGaspBehaviorFlags--) | Liefert die Flags, die das gewünschte Rasterizer‑Verhalten beschreiben. |
 | [getRangeMaxPPEM()](#getRangeMaxPPEM--) | Liefert die obere Grenze des Bereichs in PPEM. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -76,7 +76,7 @@ public AsFoEnumSet<RangeGaspBehaviorFlags> getRangeGaspBehaviorFlags()
 ```
 
 
-Liefert die Flags, die das gewünschte Rasterizer-Verhalten beschreiben.
+Liefert die Flags, die das gewünschte Rasterizer‑Verhalten beschreiben.
 
 **Returns:**
 [AsFoEnumSet](../../com.aspose.font.util/asfoenumset) - The flags describing desired rasterizer behavior.

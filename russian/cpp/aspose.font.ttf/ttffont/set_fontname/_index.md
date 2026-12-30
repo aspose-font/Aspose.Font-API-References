@@ -2,7 +2,7 @@
 title: "Aspose::Font::Ttf::TtfFont::set_FontName метод"
 linktitle: "set_FontName"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Ttf::TtfFont::set_FontName метод. Получает или задает имя гарнитуры шрифта в C++."
+description: "Aspose::Font::Ttf::TtfFont::set_FontName метод. Получает или задаёт имя гарнитуры шрифта в C++."
 type: docs
 weight: 2200
 url: /ru/cpp/aspose.font.ttf/ttffont/set_fontname/

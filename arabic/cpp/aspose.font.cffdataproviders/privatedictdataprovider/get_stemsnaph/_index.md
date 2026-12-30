@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_StemSnapH"
+title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_StemSnapH طريقة"
 linktitle: "get_StemSnapH"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_StemSnapH. يحصل/يضبط StemSnapH في C++."
+description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_StemSnapH طريقة. يحصل على/يضبط StemSnapH في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_stemsnaph/

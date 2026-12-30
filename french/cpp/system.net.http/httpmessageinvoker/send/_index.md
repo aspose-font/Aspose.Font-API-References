@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::HttpMessageInvoker::Send méthode"
-linktitle: "Envoyer"
+linktitle: "Send"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::HttpMessageInvoker::Send méthode. Envoie la requête spécifiée en C++."
 type: docs

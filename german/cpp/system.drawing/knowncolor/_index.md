@@ -33,8 +33,8 @@ enum class KnownColor
 | Desktop | 11 | Die Farbe des Desktops. |
 | GrayText | 12 | Die Farbe von gedämpftem Text. |
 | Highlight | 13 | Die Hintergrundfarbe der ausgewählten Elemente. |
-| HighlightText | 14 | Die Farbe des Textes der ausgewählten Elemente. |
-| HotTrack | 15 | Die Farbe eines hot-tracked Elements. |
+| HighlightText | 14 | Die Farbe des Textes ausgewählter Elemente. |
+| HotTrack | 15 | Die Farbe eines hot‑tracked Elements. |
 | InactiveBorder | 16 | Die Farbe des Rahmens eines inaktiven Fensters. |
 | InactiveCaption | 17 | Die Farbe des Hintergrunds der Titelleiste eines inaktiven Fensters. |
 | InactiveCaptionText | 18 | Die Farbe des Textes in der Titelleiste eines inaktiven Fensters. |
@@ -54,21 +54,21 @@ enum class KnownColor
 | Azure | 32 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFF0FFFF ist. |
 | Beige | 33 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFF5F5DC ist. |
 | Bisque | 34 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFFE4C4 ist. |
-| Black | 35 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF000000 ist. |
+| Schwarz | 35 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF000000 ist. |
 | BlanchedAlmond | 36 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFFEBCD ist. |
 | Blau | 37 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF0000FF ist. |
 | Blauviolett | 38 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF8A2BE2 ist. |
 | Braun | 39 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFA52A2A ist. |
-| Holzbraun | 40 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFDEB887 ist. |
-| Kadettenblau | 41 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF5F9EA0 ist. |
+| BurlyWood | 40 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFDEB887 ist. |
+| CadetBlue | 41 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF5F9EA0 ist. |
 | Chartreuse | 42 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF7FFF00 ist. |
-| Schokolade | 43 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFD2691E ist. |
-| Koralle | 44 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFF7F50 ist. |
-| Kornblumenblau | 45 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF6495ED ist. |
-| Maisseide | 46 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFFF8DC ist. |
-| Karmesin | 47 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFDC143C ist. |
+| Chocolate | 43 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFD2691E ist. |
+| Coral | 44 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFF7F50 ist. |
+| CornflowerBlue | 45 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF6495ED ist. |
+| Cornsilk | 46 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFFF8DC ist. |
+| Crimson | 47 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFDC143C ist. |
 | Cyan | 48 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF00FFFF ist. |
-| Dunkelblau | 49 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF00008B ist. |
+| DarkBlue | 49 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF00008B ist. |
 | DarkCyan | 50 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF008B8B ist. |
 | DarkGoldenrod | 51 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFB8860B ist. |
 | DarkGray | 52 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFA9A9A9 ist. |
@@ -88,23 +88,23 @@ enum class KnownColor
 | DeepPink | 66 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFF1493 ist. |
 | DeepSkyBlue | 67 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF00BFFF ist. |
 | DimGray | 68 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF696969 ist. |
-| DodgerBlue | 69 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF1E90FF ist. |
-| Firebrick | 70 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFB22222 ist. |
-| FloralWhite | 71 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFFFAF0 ist. |
-| ForestGreen | 72 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF228B22 ist. |
-| Fuchsia | 73 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFF00FF ist. |
-| Gainsboro | 74 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFDCDCDC ist. |
-| GhostWhite | 75 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFF8F8FF ist. |
-| Gold | 76 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFFD700 ist. |
+| DodgerBlue | 69 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Notation #FF1E90FF ist. |
+| Firebrick | 70 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Notation #FFB22222 ist. |
+| FloralWhite | 71 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Notation #FFFFFAF0 ist. |
+| ForestGreen | 72 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Notation #FF228B22 ist. |
+| Fuchsia | 73 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Notation #FFFF00FF ist. |
+| Gainsboro | 74 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Notation #FFDCDCDC ist. |
+| GhostWhite | 75 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Notation #FFF8F8FF ist. |
+| Gold | 76 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Notation #FFFFD700 ist. |
 | Goldenrod | 77 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFDAA520 ist. |
-| Gray | 78 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF808080 ist. |
-| Green | 79 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF008000 ist. |
-| GreenYellow | 80 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFADFF2F ist. |
-| Honeydew | 81 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFF0FFF0 ist. |
-| HotPink | 82 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFF69B4 ist. |
-| IndianRed | 83 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFCD5C5C ist. |
+| Grau | 78 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF808080 ist. |
+| Grün | 79 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF008000 ist. |
+| Grüngelb | 80 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFADFF2F ist. |
+| Honigmelone | 81 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFF0FFF0 ist. |
+| Knallrosa | 82 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFF69B4 ist. |
+| Indischrot | 83 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFCD5C5C ist. |
 | Indigo | 84 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF4B0082 ist. |
-| Ivory | 85 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFFFFF0 ist. |
+| Elfenbein | 85 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFFFFF0 ist. |
 | Khaki | 86 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFF0E68C ist. |
 | Lavender | 87 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFE6E6FA ist. |
 | LavenderBlush | 88 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFFF0F5 ist. |
@@ -126,7 +126,7 @@ enum class KnownColor
 | Lime | 104 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF00FF00 ist. |
 | LimeGreen | 105 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF32CD32 ist. |
 | Linen | 106 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFAF0E6 ist. |
-| Magenta | 107 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFF00FF ist. |
+| Magenta | 107 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Notation #FFFF00FF ist. |
 | Maroon | 108 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF800000 ist. |
 | MediumAquamarine | 109 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF66CDAA ist. |
 | MediumBlue | 110 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF0000CD ist. |
@@ -156,27 +156,27 @@ enum class KnownColor
 | PapayaWhip | 134 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFFEFD5 ist. |
 | PeachPuff | 135 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFFDAB9 ist. |
 | Peru | 136 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFCD853F ist. |
-| Pink | 137 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFFC0CB ist. |
-| Plum | 138 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFDDA0DD ist. |
-| PowderBlue | 139 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFB0E0E6 ist. |
-| Purple | 140 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF800080 ist. |
-| Red | 141 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFF0000 ist. |
-| RosyBrown | 142 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFBC8F8F ist. |
-| RoyalBlue | 143 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF4169E1 ist. |
-| SaddleBrown | 144 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF8B4513 ist. |
-| Salmon | 145 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFA8072 ist. |
-| SandyBrown | 146 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFF4A460 ist. |
-| SeaGreen | 147 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF2E8B57 ist. |
-| SeaShell | 148 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFFF5EE ist. |
-| Sienna | 149 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFA0522D ist. |
-| Silver | 150 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFC0C0C0 ist. |
-| SkyBlue | 151 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF87CEEB ist. |
-| SlateBlue | 152 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF6A5ACD ist. |
-| SlateGray | 153 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF708090 ist. |
-| Snow | 154 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFFFAFA ist. |
-| SpringGreen | 155 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF00FF7F ist. |
-| SteelBlue | 156 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF4682B4 ist. |
-| Hellbraun | 157 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFD2B48C ist. |
+| Rosa | 137 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFFC0CB ist. |
+| Pflaume | 138 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFDDA0DD ist. |
+| Puderblau | 139 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFB0E0E6 ist. |
+| Lila | 140 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF800080 ist. |
+| Rot | 141 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFF0000 ist. |
+| Rosigbraun | 142 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFBC8F8F ist. |
+| Königsblau | 143 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF4169E1 ist. |
+| Sattelbraun | 144 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF8B4513 ist. |
+| Lachs | 145 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFA8072 ist. |
+| Sandbraun | 146 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFF4A460 ist. |
+| Meeresgrün | 147 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF2E8B57 ist. |
+| Muschel | 148 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFFF5EE ist. |
+| Siena | 149 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFA0522D ist. |
+| Silber | 150 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFC0C0C0 ist. |
+| Himmelblau | 151 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF87CEEB ist. |
+| Schieferblau | 152 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF6A5ACD ist. |
+| Schiefergrau | 153 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF708090 ist. |
+| Schnee | 154 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFFFAFA ist. |
+| Frühlingsgrün | 155 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF00FF7F ist. |
+| Stahlblau | 156 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF4682B4 ist. |
+| Sand | 157 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFD2B48C ist. |
 | Blaugrün | 158 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF008080 ist. |
 | Distel | 159 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFD8BFD8 ist. |
 | Tomate | 160 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFF6347 ist. |
@@ -185,15 +185,15 @@ enum class KnownColor
 | Weizen | 163 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFF5DEB3 ist. |
 | Weiß | 164 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFFFFFF ist. |
 | WhiteSmoke | 165 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFF5F5F5 ist. |
-| Yellow | 166 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFFFF00 ist. |
-| YellowGreen | 167 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF9ACD32 ist. |
+| Gelb | 166 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FFFFFF00 ist. |
+| Gelbgrün | 167 | Die systemdefinierte Farbe, deren ARGB-Wert in hexadezimaler Schreibweise #FF9ACD32 ist. |
 | ButtonFace | 168 | Die Vordergrundfarbe eines 3‑dimensionalen Elements. |
 | ButtonHighlight | 169 | Die Hervorhebungsfarbe eines 3‑dimensionalen Elements. |
 | ButtonShadow | 170 | Die Farbe des Schattens eines 3‑dimensionalen Elements. |
 | GradientActiveCaption | 171 | Die hellste Farbe im Farbverlauf der Titelleiste eines aktiven Fensters. |
 | GradientInactiveCaption | 172 | Die hellste Farbe im Farbverlauf der Titelleiste eines inaktiven Fensters. |
 | MenuBar | 173 | Die Farbe des Hintergrunds der Menüleiste. |
-| MenuHighlight | 174 | Die Farbe, die verwendet wird, um Menüpunkte hervorzuheben, wenn das Menü als flaches Menü angezeigt wird. |
+| MenuHighlight | 174 | Die Farbe, die verwendet wird, um Menüpunkte hervorzuheben, wenn das Menü als Flachmenü angezeigt wird. |
 
 ## Siehe auch
 

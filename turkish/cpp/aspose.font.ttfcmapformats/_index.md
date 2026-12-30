@@ -1,10 +1,10 @@
 ---
 title: "Aspose::Font::TtfCMapFormats ad alanı"
 linktitle: "Aspose::Font::TtfCMapFormats"
-second_title: "Aspose.Font için C++"
-description: "C++'ta Aspose::Font::TtfCMapFormats ad alanını nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "C++'ta Aspose::Font::TtfCMapFormats ad alanı nasıl kullanılır."
 type: docs
-weight: 1800
+weight: 2000
 url: /tr/cpp/aspose.font.ttfcmapformats/
 ---
 

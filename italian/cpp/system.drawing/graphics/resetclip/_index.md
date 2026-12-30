@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::ResetClip metodo"
+title: "System::Drawing::Graphics::ResetClip method"
 linktitle: "ResetClip"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Graphics::ResetClip metodo. Reimposta la regione di ritaglio per questa grafica a una regione infinita in C++."
+description: "System::Drawing::Graphics::ResetClip method. Reimposta la regione di ritaglio per questo oggetto grafico a una regione infinita in C++."
 type: docs
 weight: 6800
 url: /it/cpp/system.drawing/graphics/resetclip/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/graphics/resetclip/
 ## Graphics::ResetClip method
 
 
-Reimposta la regione di ritaglio per questo oggetto grafico a una regione infinita.
+Reimposta la regione di ritaglio per questa grafica a una regione infinita.
 
 ```cpp
 void System::Drawing::Graphics::ResetClip()

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ISet::SymmetricExceptWith метод"
-linktitle: "SymmetricExceptWith"
+title: "Метод System::Collections::Generic::ISet::SymmetricExceptWith"
+linktitle: "СимметрическоеИсключение"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::ISet::SymmetricExceptWith method. Вычисляет симметрическое исключение двух контейнеров. Удаляет все элементы, которые присутствуют в обоих контейнерах, но одновременно добавляет все элементы, присутствующие в другом, но не в текущем наборе в C++."
+description: "Метод System::Collections::Generic::ISet::SymmetricExceptWith. Вычисляет симметрическое исключение двух контейнеров. Удаляет все элементы, присутствующие в обоих контейнерах, но одновременно добавляет все элементы, присутствующие в **other**, но не в текущем наборе, в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.collections.generic/iset/symmetricexceptwith/

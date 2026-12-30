@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_LightCoral méthode"
-linktitle: "obtenir_CorailClair"
+linktitle: "get_LightCoral"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_LightCoral méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFF08080 en C++."
 type: docs

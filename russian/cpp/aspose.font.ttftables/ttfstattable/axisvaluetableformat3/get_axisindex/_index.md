@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat3/get_axisin
 ## AxisValueTableFormat3::get_AxisIndex method
 
 
-Получает нуль-основанный индекс в массиве записей оси, идентифицирующий ось вариации дизайна, к которой применяется таблица значений оси.
+Получает нулевой базовый индекс в массиве записей осей, идентифицирующий ось вариации дизайна, к которой применяется таблица значений осей.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3::get_AxisIndex() const

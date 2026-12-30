@@ -23,7 +23,7 @@ class XmlSchemaGroupBase : public System::Xml::Schema::XmlSchemaParticle
 | virtual [get_Items](./get_items/)() | Questa collezione è usata per aggiungere nuovi elementi al compositore. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Ptr](./ptr/) | Un alias per un puntatore condiviso a un'istanza di questa classe. |
 ## Vedi anche

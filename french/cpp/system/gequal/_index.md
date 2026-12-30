@@ -1,10 +1,10 @@
 ---
-title: "Méthode System::GEqual"
+title: "méthode System::GEqual"
 linktitle: "GEqual"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::GEqual. Implémente la traduction du motif relatif ''>='' en C++."
+description: "méthode System::GEqual. Implémente la traduction du motif relatif ''>='' en C++."
 type: docs
-weight: 20700
+weight: 22200
 url: /fr/cpp/system/gequal/
 ---
 ## System::GEqual method

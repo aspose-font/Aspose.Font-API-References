@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::get_UserAgent طريقة"
+title: "طريقة System::Net::Http::Headers::HttpRequestHeaders::get_UserAgent"
 linktitle: "get_UserAgent"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_UserAgent طريقة. إرجاع قيمة رأس ''User-Agent'' في C++."
+description: "طريقة System::Net::Http::Headers::HttpRequestHeaders::get_UserAgent. تُرجع قيمة رأس ''User-Agent'' في C++."
 type: docs
 weight: 3100
 url: /ar/cpp/system.net.http.headers/httprequestheaders/get_useragent/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httprequestheaders/get_useragent/
 ## HttpRequestHeaders::get_UserAgent method
 
 
-يعيد قيمة رأس 'User-Agent'.
+يرجع قيمة من رأس 'User-Agent'.
 
 ```cpp
 System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<ProductInfoHeaderValue>>> System::Net::Http::Headers::HttpRequestHeaders::get_UserAgent()

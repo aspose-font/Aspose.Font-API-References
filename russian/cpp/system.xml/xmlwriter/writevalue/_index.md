@@ -1,8 +1,8 @@
 ---
-title: "метод System::Xml::XmlWriter::WriteValue"
+title: "System::Xml::XmlWriter::WriteValue метод"
 linktitle: "WriteValue"
 second_title: "Aspose.Font для C++"
-description: "метод System::Xml::XmlWriter::WriteValue. Записывает логическое значение в C++."
+description: "System::Xml::XmlWriter::WriteValue метод. Записывает логическое значение в C++."
 type: docs
 weight: 3500
 url: /ru/cpp/system.xml/xmlwriter/writevalue/
@@ -128,7 +128,7 @@ virtual void System::Xml::XmlWriter::WriteValue(double value)
 ## XmlWriter::WriteValue(float) method
 
 
-Записывает число с одинарной точностью с плавающей запятой.
+Записывает число с одинарной точностью (float).
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteValue(float value)
@@ -137,7 +137,7 @@ virtual void System::Xml::XmlWriter::WriteValue(float value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | float | Число с плавающей запятой одинарной точности для записи. |
+| value | float | Число с одинарной точностью с плавающей запятой для записи. |
 
 ## См. также
 
@@ -194,12 +194,11 @@ virtual void System::Xml::XmlWriter::WriteValue(SharedPtr<Object> value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | SharedPtr\<Object\> | Значение объекта для записи. |
+| value | SharedPtr\<Object\> | Значение объекта для записи. |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlWriter](../)
 * Namespace [System::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

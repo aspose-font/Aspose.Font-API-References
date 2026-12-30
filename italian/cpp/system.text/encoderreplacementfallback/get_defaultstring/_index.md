@@ -10,7 +10,7 @@ url: /it/cpp/system.text/encoderreplacementfallback/get_defaultstring/
 ## EncoderReplacementFallback::get_DefaultString method
 
 
-Ottiene la stringa di sostituzione.
+Restituisce la stringa di sostituzione.
 
 ```cpp
 const String & System::Text::EncoderReplacementFallback::get_DefaultString() const

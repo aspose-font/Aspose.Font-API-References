@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpRequestHeaders::set_Referrer(System::Shared
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<Uri\> | Значение, которое должно быть установлено. |
+| value | System::SharedPtr\<Uri\> | Значение, которое должно быть установлено. |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexType::set_Particle-Methode"
+title: "System::Xml::Schema::XmlSchemaComplexType::set_Particle Methode"
 linktitle: "set_Particle"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaComplexType::set_Particle-Methode. Legt den Kompositor-Typ als eine der Klassen XmlSchemaGroupRef, XmlSchemaChoice, XmlSchemaAll oder XmlSchemaSequence in C++ fest."
+description: "System::Xml::Schema::XmlSchemaComplexType::set_Particle Methode. Legt den Kompositor-Typ als einen der Klassen XmlSchemaGroupRef, XmlSchemaChoice, XmlSchemaAll oder XmlSchemaSequence in C++ fest."
 type: docs
 weight: 1900
 url: /de/cpp/system.xml.schema/xmlschemacomplextype/set_particle/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemacomplextype/set_particle/
 ## XmlSchemaComplexType::set_Particle method
 
 
-Legt den Kompositor-Typ als eine der Klassen [XmlSchemaGroupRef](../../xmlschemagroupref/), [XmlSchemaChoice](../../xmlschemachoice/), [XmlSchemaAll](../../xmlschemaall/) oder [XmlSchemaSequence](../../xmlschemasequence/) fest.
+Legt den Kompositor-Typ als einen der Klassen [XmlSchemaGroupRef](../../xmlschemagroupref/), [XmlSchemaChoice](../../xmlschemachoice/), [XmlSchemaAll](../../xmlschemaall/) oder [XmlSchemaSequence](../../xmlschemasequence/) fest.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaComplexType::set_Particle(const SharedPtr<XmlSchemaParticle> &value)

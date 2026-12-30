@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::AddRectangle-Methode"
+title: "System::Drawing::Drawing2D::GraphicsPath::AddRectangle Methode"
 linktitle: "AddRectangle"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::AddRectangle-Methode. Fügt das angegebene Rechteck zum Pfad hinzu, der durch das aktuelle Objekt in C++ dargestellt wird."
+description: "System::Drawing::Drawing2D::GraphicsPath::AddRectangle Methode. Fügt das angegebene Rechteck zum Pfad hinzu, der durch das aktuelle Objekt in C++ dargestellt wird."
 type: docs
 weight: 1400
 url: /de/cpp/system.drawing.drawing2d/graphicspath/addrectangle/

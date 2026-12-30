@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::ReadOnly метод"
 linktitle: "ReadOnly"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::Calendar::ReadOnly метод. Получает только для чтения версию календаря в C++."
+description: "System::Globalization::Calendar::ReadOnly метод. Возвращает только-читабельную версию календаря в C++."
 type: docs
 weight: 4200
 url: /ru/cpp/system.globalization/calendar/readonly/
@@ -19,7 +19,7 @@ static CalendarPtr System::Globalization::Calendar::ReadOnly(const CalendarPtr &
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| calendar | const CalendarPtr\& | [Calendar](../) для получения только для чтения версии. |
+| calendar | const CalendarPtr\& | [Calendar](../) для получения версии только для чтения. |
 
 ### ReturnValue
 

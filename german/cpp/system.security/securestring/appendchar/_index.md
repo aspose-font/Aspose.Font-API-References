@@ -10,7 +10,7 @@ url: /de/cpp/system.security/securestring/appendchar/
 ## SecureString::AppendChar method
 
 
-Fügt ein Zeichen am Ende der Zeichenkette an.
+Fügt ein Zeichen am Ende der Zeichenkette hinzu.
 
 ```cpp
 void System::Security::SecureString::AppendChar(char16_t c)
@@ -19,7 +19,7 @@ void System::Security::SecureString::AppendChar(char16_t c)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| c | char16_t | Ein Zeichen zum Anhängen. |
+| c | char16_t | Ein anzufügendes Zeichen. |
 
 ## Siehe auch
 

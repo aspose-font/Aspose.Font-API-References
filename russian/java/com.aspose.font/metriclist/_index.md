@@ -1,6 +1,6 @@
 ---
 title: "TtfHmtxTable.MetricList"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет список метрик"
 type: docs
 weight: 11

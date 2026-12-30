@@ -2,7 +2,7 @@
 title: "طريقة System::Net::Http::Headers::TransferCodingHeaderValue::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::TransferCodingHeaderValue::ToString. تماثل طريقة C# Object.ToString(). تمكّن من تحويل الكائنات المخصصة إلى نص في C++."
+description: "طريقة System::Net::Http::Headers::TransferCodingHeaderValue::ToString. نظير طريقة C# Object.ToString(). يتيح تحويل الكائنات المخصصة إلى سلسلة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net.http.headers/transfercodingheadervalue/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/transfercodingheadervalue/tostring/
 ## TransferCodingHeaderValue::ToString method
 
 
-تمثيل لطريقة C# [Object.ToString()](../../../system/object/tostring/) . يتيح تحويل الكائنات المخصصة إلى سلسلة.
+نظير طريقة C# [Object.ToString()](../../../system/object/tostring/). يتيح تحويل الكائنات المخصصة إلى سلسلة.
 
 ```cpp
 String System::Net::Http::Headers::TransferCodingHeaderValue::ToString() const override

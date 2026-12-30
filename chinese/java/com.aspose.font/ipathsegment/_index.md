@@ -1,9 +1,9 @@
 ---
 title: "IPathSegment"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示任意路径段的接口。"
 type: docs
-weight: 131
+weight: 142
 url: /zh/java/com.aspose.font/ipathsegment/
 ---
 **All Implemented Interfaces:**
@@ -18,7 +18,7 @@ public interface IPathSegment extends Cloneable
 | 方法 | 描述 |
 | --- | --- |
 | [copy()](#copy--) | 创建段对象的副本。 |
-| [shift(double dx, double dy)](#shift-double-double-) | 通过 x 和 y 坐标执行平移。 |
+| [shift(double dx, double dy)](#shift-double-double-) | 按 x 和 y 坐标执行平移。 |
 | [transform(TransformationMatrix matrix)](#transform-com.aspose.font.TransformationMatrix-) | 使用变换矩阵转换坐标。 |
 ### copy() {#copy--}
 ```
@@ -36,7 +36,7 @@ public abstract void shift(double dx, double dy)
 ```
 
 
-通过 x 和 y 坐标执行平移。
+按 x 和 y 坐标执行平移。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |

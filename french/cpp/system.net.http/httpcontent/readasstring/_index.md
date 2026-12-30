@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Http::HttpContent::ReadAsString"
+title: "System::Net::Http::HttpContent::ReadAsString méthode"
 linktitle: "ReadAsString"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Http::HttpContent::ReadAsString. Sérialise le contenu et renvoie une chaîne en C++."
+description: "System::Net::Http::HttpContent::ReadAsString méthode. Sérialise le contenu et renvoie une chaîne en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.net.http/httpcontent/readasstring/

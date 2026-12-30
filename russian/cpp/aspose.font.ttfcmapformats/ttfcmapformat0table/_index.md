@@ -1,8 +1,8 @@
 ---
-title: "Класс Aspose::Font::TtfCMapFormats::TtfCMapFormat0Table class"
+title: "Aspose::Font::TtfCMapFormats::TtfCMapFormat0Table класс"
 linktitle: "TtfCMapFormat0Table"
 second_title: "Aspose.Font для C++"
-description: "Класс Aspose::Font::TtfCMapFormats::TtfCMapFormat0Table. Представляет подтаблицу CMap формата Format0 файла шрифта TTF в C++."
+description: "Aspose::Font::TtfCMapFormats::TtfCMapFormat0Table класс. Представляет подтаблицу CMap формата 0 файла TTF Font в C++."
 type: docs
 weight: 100
 url: /ru/cpp/aspose.font.ttfcmapformats/ttfcmapformat0table/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttfcmapformats/ttfcmapformat0table/
 ## TtfCMapFormat0Table class
 
 
-Представляет подтаблицу CMap формата Format0 файла TTF [Font](../../aspose.font/font/) file.
+Представляет подтаблицу CMap формата 0 файла TTF [Font](../../aspose.font/font/) файл.
 
 ```cpp
 class TtfCMapFormat0Table : public Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable

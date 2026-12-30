@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Collections::Generic::Queue::Clear"
-linktitle: "Clear"
+title: "System::Collections::Generic::Queue::Clear metodo"
+linktitle: "Cancella"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Collections::Generic::Queue::Clear. Elimina tutti gli elementi nella coda in C++."
+description: "System::Collections::Generic::Queue::Clear metodo. Elimina tutti gli elementi nella coda in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.collections.generic/queue/clear/

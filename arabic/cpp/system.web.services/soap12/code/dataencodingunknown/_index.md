@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap12::Code::DataEncodingUnknown حقل"
 linktitle: "DataEncodingUnknown"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Soap12::Code::DataEncodingUnknown حقل. التمثيل النصي لـ ''DataEncodingUnknown'' رمز SOAP الإصدار 1.2 في C++."
+description: "System::Web::Services::Soap12::Code::DataEncodingUnknown حقل. التمثيل النصي للرمز ''DataEncodingUnknown'' من SOAP الإصدار 1.2 في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.web.services/soap12/code/dataencodingunknown/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services/soap12/code/dataencodingunknown/
 ## DataEncodingUnknown field
 
 
-التمثيل النصي للرمز 'DataEncodingUnknown' في نسخة SOAP 1.2.
+التمثيل النصي لرمز SOAP الإصدار 1.2 'DataEncodingUnknown'
 
 ```cpp
 static const String System::Web::Services::Soap12::Code::DataEncodingUnknown

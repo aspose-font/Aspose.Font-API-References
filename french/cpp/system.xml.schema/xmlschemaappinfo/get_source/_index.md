@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::Schema::XmlSchemaAppInfo::get_Source méthode"
-linktitle: "obtenir_Source"
+linktitle: "get_Source"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaAppInfo::get_Source méthode. Renvoie la source des informations d'application en C++."
+description: "System::Xml::Schema::XmlSchemaAppInfo::get_Source méthode. Retourne la source des informations d'application en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml.schema/xmlschemaappinfo/get_source/

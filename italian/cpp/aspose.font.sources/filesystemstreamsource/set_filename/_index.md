@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::FileSystemStreamSource::set_FileName method"
+title: "Aspose::Font::Sources::FileSystemStreamSource::set_FileName metodo"
 linktitle: "set_FileName"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Sources::FileSystemStreamSource::set_FileName method. Imposta il nome del file in C++."
+description: "Metodo Aspose::Font::Sources::FileSystemStreamSource::set_FileName. Imposta il nome del file in C++."
 type: docs
 weight: 500
 url: /it/cpp/aspose.font.sources/filesystemstreamsource/set_filename/
@@ -13,7 +13,7 @@ url: /it/cpp/aspose.font.sources/filesystemstreamsource/set_filename/
 Imposta il nome del file.
 
 ```cpp
-void Aspose::Font::Sources::FileSystemStreamSource::set_FileName(System::String value)
+void Aspose::Font::Sources::FileSystemStreamSource::set_FileName(const System::String &value)
 ```
 
 ## Vedi anche

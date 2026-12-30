@@ -10,7 +10,7 @@ url: /de/cpp/system/timespan/ticksperhour/
 ## TicksPerHour field
 
 
-Die Anzahl der 100‑Nanosekunden‑Intervalle in einer Stunde.
+Die Anzahl der 100-nanosekunden-Intervalle in einer Stunde.
 
 ```cpp
 static int64_t System::TimeSpan::TicksPerHour

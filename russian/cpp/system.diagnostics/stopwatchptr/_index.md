@@ -1,10 +1,10 @@
 ---
-title: "typedef System::Diagnostics::StopwatchPtr"
+title: "System::Diagnostics::StopwatchPtr typedef"
 linktitle: "StopwatchPtr"
 second_title: "Aspose.Font для C++"
-description: "typedef System::Diagnostics::StopwatchPtr. Тип указателя в C++."
+description: "System::Diagnostics::StopwatchPtr typedef. Тип указателя в C++."
 type: docs
-weight: 1200
+weight: 1300
 url: /ru/cpp/system.diagnostics/stopwatchptr/
 ---
 ## StopwatchPtr typedef

@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::List::get_Count Methode"
 linktitle: "get_Count"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::List::get_Count-Methode. Gibt die Anzahl der Elemente in der aktuellen Liste in C++ zurück."
+description: "System::Collections::Generic::List::get_Count Methode. Gibt die Anzahl der Elemente in der aktuellen Liste in C++ zurück."
 type: docs
 weight: 2600
 url: /de/cpp/system.collections.generic/list/get_count/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/list/get_count/
 ## List::get_Count method
 
 
-Ermittelt die Anzahl der Elemente in der aktuellen Liste.
+Gibt die Anzahl der Elemente in der aktuellen Liste zurück.
 
 ```cpp
 int System::Collections::Generic::List<T>::get_Count() const override

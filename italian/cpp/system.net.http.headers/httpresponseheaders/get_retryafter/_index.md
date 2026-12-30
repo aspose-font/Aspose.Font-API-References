@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/httpresponseheaders/get_retryafter/
 ## HttpResponseHeaders::get_RetryAfter method
 
 
-Ottiene il valore dell'intestazione 'Retry-After'.
+Ottiene un valore dell'intestazione 'Retry-After'.
 
 ```cpp
 System::SharedPtr<RetryConditionHeaderValue> System::Net::Http::Headers::HttpResponseHeaders::get_RetryAfter()

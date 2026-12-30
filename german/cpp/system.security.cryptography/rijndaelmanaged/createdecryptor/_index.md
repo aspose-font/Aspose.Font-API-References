@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/rijndaelmanaged/createdecryptor/
 ## RijndaelManaged::CreateDecryptor() method
 
 
-Erstellt ein Entschlüsseler-Objekt mit Parametern, die vom Algorithmus-Objekt definiert werden.
+Erstellt ein Decryptor-Objekt mit Parametern, die vom Algorithmusobjekt definiert werden.
 
 ```cpp
 virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlgorithm::CreateDecryptor()
@@ -26,7 +26,7 @@ virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlg
 ## RijndaelManaged::CreateDecryptor(System::ArrayPtr\<uint8_t\>, System::ArrayPtr\<uint8_t\>) method
 
 
-Erstellt ein Entschlüsseler-Objekt mit expliziten Parametern.
+Erstellt ein Decryptor-Objekt mit expliziten Parametern.
 
 ```cpp
 SharedPtr<ICryptoTransform> System::Security::Cryptography::RijndaelManaged::CreateDecryptor(System::ArrayPtr<uint8_t> rgbKey, System::ArrayPtr<uint8_t> rgbIV) override
@@ -36,7 +36,7 @@ SharedPtr<ICryptoTransform> System::Security::Cryptography::RijndaelManaged::Cre
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | rgbKey | System::ArrayPtr\<uint8_t\> | Verschlüsselungsschlüssel in Byte-Array-Form. |
-| rgbIV | System::ArrayPtr\<uint8_t\> | Initialwert in Byte-Array-Form. |
+| rgbIV | System::ArrayPtr\<uint8_t\> | Initialer Wert in Byte-Array-Form. |
 
 ### ReturnValue
 

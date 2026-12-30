@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::FontMetrics::get_TypoLineGap метод"
+title: "Метод Aspose::Font::FontMetrics::get_TypoLineGap"
 linktitle: "get_TypoLineGap"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::FontMetrics::get_TypoLineGap метод. Получает значение TypoLineGap в C++."
+description: "Метод Aspose::Font::FontMetrics::get_TypoLineGap. Получает значение TypoLineGap в C++."
 type: docs
 weight: 900
 url: /ru/cpp/aspose.font/fontmetrics/get_typolinegap/

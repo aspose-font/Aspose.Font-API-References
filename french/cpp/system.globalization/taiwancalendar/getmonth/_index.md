@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TaiwanCalendar::GetMonth méthode"
+title: "Méthode System::Globalization::TaiwanCalendar::GetMonth"
 linktitle: "GetMonth"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::TaiwanCalendar::GetMonth méthode. Obtient le mois pour le point temporel spécifié en C++."
+description: "Méthode System::Globalization::TaiwanCalendar::GetMonth. Obtient le mois pour le point temporel spécifié en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.globalization/taiwancalendar/getmonth/

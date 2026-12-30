@@ -1,10 +1,10 @@
 ---
-title: "فئة System::Collections::Generic::SortedDictionaryPtr"
+title: "System::Collections::Generic::SortedDictionaryPtr فئة"
 linktitle: "SortedDictionaryPtr"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Collections::Generic::SortedDictionaryPtr. مؤشر قاموس مرتب مع عوامل الوصول. هذا النوع هو مؤشر لإدارة حذف كائن آخر. يجب تخصيصه على المكدس وتمريره إلى الدوال إما بالقيمة أو بالمرجع الثابت في C++."
+description: "System::Collections::Generic::SortedDictionaryPtr فئة. مؤشر قاموس مرتب مع عوامل وصول. هذا النوع هو مؤشر لإدارة حذف كائن آخر. يجب تخصيصه على المكدس وتمريره إلى الدوال إما بالقيمة أو بالمرجع الثابت في C++."
 type: docs
-weight: 4100
+weight: 4600
 url: /ar/cpp/system.collections.generic/sorteddictionaryptr/
 ---
 ## SortedDictionaryPtr class
@@ -20,7 +20,7 @@ template<typename T,typename V>class SortedDictionaryPtr : public System::SmartP
 
 | طريقة | الوصف |
 | --- | --- |
-| [operator[]](./operator[]/)(const T\&) const | دالة وصول. |
+| [operator[]](./operator[]/)(const T\&) const | دالة الوصول. |
 | [SortedDictionaryPtr](./sorteddictionaryptr/)() | ينشئ مؤشرًا فارغًا. |
 | [SortedDictionaryPtr](./sorteddictionaryptr/)(const SharedPtr\<SortedDictionary\<T, V\>\>\&) | ينشئ مؤشرًا إلى القاموس المرتب المحدد. |
 ## انظر أيضًا

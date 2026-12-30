@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfmaxptable/get_maxcomponentcontours/
 ## TtfMaxpTable::get_MaxComponentContours method
 
 
-Ottiene uint16 maxComponentContours contorni in un glifo composto.
+Ottiene uint16 maxComponentContours contorni in glifo composto.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfMaxpTable::get_MaxComponentContours() const

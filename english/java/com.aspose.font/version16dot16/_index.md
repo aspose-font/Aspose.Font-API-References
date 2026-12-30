@@ -3,7 +3,7 @@ title: Version16Dot16
 second_title: Aspose.Font for Java API Reference
 description: Represents Version16Dot16 datatype
 type: docs
-weight: 118
+weight: 129
 url: /java/com.aspose.font/version16dot16/
 ---
 **Inheritance:**
@@ -29,15 +29,15 @@ Represents Version16Dot16 datatype
 | [clone()](#clone--) | Create a copy of  Version16Dot16  object. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getMajorNumber()](#getMajorNumber--) | Gets major version number. |
-| [getMinorNumber()](#getMinorNumber--) | Gets minor version number. |
-| [getRawBytes()](#getRawBytes--) | Gets all raw bits for Version16Dot16 version number as byte array with size 4 bytes. |
+| [getMajorNumber()](#getMajorNumber--) | Gets major \_version number. |
+| [getMinorNumber()](#getMinorNumber--) | Gets minor \_version number. |
+| [getRawBytes()](#getRawBytes--) | Gets all raw bits for Version16Dot16 \_version number as byte array with size 4 bytes. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setMajorNumber(int value)](#setMajorNumber-int-) | Sets major version number. |
-| [setMinorNumber(int value)](#setMinorNumber-int-) | Sets minor version number. |
-| [toString()](#toString--) | Return version value as a formated string For example "0.5", "1.1", "3.0" etc. |
+| [setMajorNumber(int value)](#setMajorNumber-int-) | Sets major \_version number. |
+| [setMinorNumber(int value)](#setMinorNumber-int-) | Sets minor \_version number. |
+| [toString()](#toString--) | Return \_version value as a formated string For example "0.5", "1.1", "3.0" etc. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
 | [wait(long arg0, int arg1)](#wait-long-int-) |  |
@@ -60,8 +60,8 @@ Constructor
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| majorNumber | int | Major version number |
-| minorNumber | int | Minor version number |
+| majorNumber | int | Major \_version number |
+| minorNumber | int | Minor \_version number |
 
 ### clone() {#clone--}
 ```
@@ -104,30 +104,30 @@ public int getMajorNumber()
 ```
 
 
-Gets major version number. Value has sense only in hexademical notation, for example version 0.5 for 'maxp' in actual font files is 4 bytes: \{0, 0, 80, 0\}, what has hexademical representation 0x00005000. After reading this version from font file, Major and minor numbers for object  Version16Dot16  will be 0 and 20480 respectively. And these values in hexademical form are 0x0000 and 0x5000.
+Gets major \_version number. Value has sense only in hexademical notation, for example \_version 0.5 for 'maxp' in actual font files is 4 bytes: \{0, 0, 80, 0\}, what has hexademical representation 0x00005000. After reading this \_version from font file, Major and minor numbers for object  Version16Dot16  will be 0 and 20480 respectively. And these values in hexademical form are 0x0000 and 0x5000.
 
 **Returns:**
-int - Major version number.
+int - Major \_version number.
 ### getMinorNumber() {#getMinorNumber--}
 ```
 public int getMinorNumber()
 ```
 
 
-Gets minor version number. Value has sense only in hexademical notation, for example version 0.5 for 'maxp' in actual font files is 4 bytes: \{0, 0, 80, 0\}, what has hexademical representation 0x00005000. After reading this version from font file, Major and minor numbers for object  Version16Dot16  will be 0 and 20480 respectively. And these values in hexademical form are 0x0000 and 0x5000.
+Gets minor \_version number. Value has sense only in hexademical notation, for example \_version 0.5 for 'maxp' in actual font files is 4 bytes: \{0, 0, 80, 0\}, what has hexademical representation 0x00005000. After reading this \_version from font file, Major and minor numbers for object  Version16Dot16  will be 0 and 20480 respectively. And these values in hexademical form are 0x0000 and 0x5000.
 
 **Returns:**
-int - Minor version number.
+int - Minor \_version number.
 ### getRawBytes() {#getRawBytes--}
 ```
 public byte[] getRawBytes()
 ```
 
 
-Gets all raw bits for Version16Dot16 version number as byte array with size 4 bytes.
+Gets all raw bits for Version16Dot16 \_version number as byte array with size 4 bytes.
 
 **Returns:**
-byte[] - All raw bits for Version16Dot16 version number as byte array with size 4 bytes.
+byte[] - All raw bits for Version16Dot16 \_version number as byte array with size 4 bytes.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -160,12 +160,12 @@ public void setMajorNumber(int value)
 ```
 
 
-Sets major version number. Value has sense only in hexademical notation, for example version 0.5 for 'maxp' in actual font files is 4 bytes: \{0, 0, 80, 0\}, what has hexademical representation 0x00005000. After reading this version from font file, Major and minor numbers for object  Version16Dot16  will be 0 and 20480 respectively. And these values in hexademical form are 0x0000 and 0x5000.
+Sets major \_version number. Value has sense only in hexademical notation, for example \_version 0.5 for 'maxp' in actual font files is 4 bytes: \{0, 0, 80, 0\}, what has hexademical representation 0x00005000. After reading this \_version from font file, Major and minor numbers for object  Version16Dot16  will be 0 and 20480 respectively. And these values in hexademical form are 0x0000 and 0x5000.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | int | Major version number. |
+| value | int | Major \_version number. |
 
 ### setMinorNumber(int value) {#setMinorNumber-int-}
 ```
@@ -173,12 +173,12 @@ public void setMinorNumber(int value)
 ```
 
 
-Sets minor version number. Value has sense only in hexademical notation, for example version 0.5 for 'maxp' in actual font files is 4 bytes: \{0, 0, 80, 0\}, what has hexademical representation 0x00005000. After reading this version from font file, Major and minor numbers for object  Version16Dot16  will be 0 and 20480 respectively. And these values in hexademical form are 0x0000 and 0x5000.
+Sets minor \_version number. Value has sense only in hexademical notation, for example \_version 0.5 for 'maxp' in actual font files is 4 bytes: \{0, 0, 80, 0\}, what has hexademical representation 0x00005000. After reading this \_version from font file, Major and minor numbers for object  Version16Dot16  will be 0 and 20480 respectively. And these values in hexademical form are 0x0000 and 0x5000.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | int | Minor version number. |
+| value | int | Minor \_version number. |
 
 ### toString() {#toString--}
 ```
@@ -186,7 +186,7 @@ public String toString()
 ```
 
 
-Return version value as a formated string For example "0.5", "1.1", "3.0" etc.
+Return \_version value as a formated string For example "0.5", "1.1", "3.0" etc.
 
 **Returns:**
 java.lang.String - Object of  String  type

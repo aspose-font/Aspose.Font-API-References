@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemavalidator/getexpectedparticles/
 ## XmlSchemaValidator::GetExpectedParticles method
 
 
-Restituisce le particelle attese nel contesto dell'elemento corrente.
+Restituisce le particelle previste nel contesto dell'elemento corrente.
 
 ```cpp
 ArrayPtr<SharedPtr<XmlSchemaParticle>> System::Xml::Schema::XmlSchemaValidator::GetExpectedParticles()

@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Timers::Timer::Start"
-linktitle: "ابدأ"
+linktitle: "Start"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Timers::Timer::Start. يبدأ المؤقت. لا يعيد بدء عد الوقت إذا كان المؤقت قيد التنفيذ بالفعل في C++."
 type: docs

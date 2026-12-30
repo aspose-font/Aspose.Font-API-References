@@ -13,7 +13,7 @@ url: /de/cpp/system.xml/xmlreadersettings/ptr/
 Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse.
 
 ```cpp
-using System::Xml::XmlReaderSettings::Ptr =  SharedPtr<XmlReaderSettings>
+using System::Xml::XmlReaderSettings::Ptr = SharedPtr<XmlReaderSettings>
 ```
 
 ## Siehe auch

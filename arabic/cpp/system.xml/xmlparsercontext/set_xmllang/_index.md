@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlParserContext::set_XmlLang طريقة"
+title: "System::Xml::XmlParserContext::set_XmlLang method"
 linktitle: "set_XmlLang"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlParserContext::set_XmlLang طريقة. يقوم بتعيين نطاق xml:lang الحالي في C++."
+description: "System::Xml::XmlParserContext::set_XmlLang method. يضبط نطاق xml:lang الحالي في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.xml/xmlparsercontext/set_xmllang/
@@ -19,7 +19,7 @@ void System::Xml::XmlParserContext::set_XmlLang(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | القيمة التي سيتم تعيينها. |
+| القيمة | const String\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

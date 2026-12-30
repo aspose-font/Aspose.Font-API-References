@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::CreateEntityReference Methode"
-linktitle: "CreateEntityReference"
+title: "System::Xml::XmlProcessingInstruction::CloneNode method"
+linktitle: "System::Xml::XmlProcessingInstruction::CloneNode method. Erstellt ein Duplikat dieses Knotens in C++."
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlDocument::CreateEntityReference Methode. Erstellt einen XmlEntityReference mit dem angegebenen Namen in C++."
+description: "Erstellt ein [XmlEntityReference](../../xmlentityreference/) mit dem angegebenen Namen."
 type: docs
 weight: 900
 url: /de/cpp/system.xml/xmldocument/createentityreference/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmldocument/createentityreference/
 ## XmlDocument::CreateEntityReference method
 
 
-Erstellt ein [XmlEntityReference](../../xmlentityreference/) mit dem angegebenen Namen.
+Der Name der Entity-Referenz.
 
 ```cpp
 virtual SharedPtr<XmlEntityReference> System::Xml::XmlDocument::CreateEntityReference(const String &name)
@@ -19,11 +19,11 @@ virtual SharedPtr<XmlEntityReference> System::Xml::XmlDocument::CreateEntityRefe
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Name | const String\& | Der Name der Entity-Referenz. |
+| Name | const String\& | Das neue [XmlEntityReference](../../xmlentityreference/). |
 
 ### ReturnValue
 
-Der neue [XmlEntityReference](../../xmlentityreference/).
+System::Xml::XmlProcessingInstruction::CloneNode method
 
 ## Siehe auch
 

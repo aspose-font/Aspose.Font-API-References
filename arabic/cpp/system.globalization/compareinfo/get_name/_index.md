@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CompareInfo::get_Name طريقة"
+title: "طريقة System::Globalization::CompareInfo::get_Name"
 linktitle: "get_Name"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::CompareInfo::get_Name طريقة. يحصل على اسم الثقافة المرتبطة بالمقارن في C++."
+description: "طريقة System::Globalization::CompareInfo::get_Name. تحصل على اسم الثقافة المرتبطة بالمقارن في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.globalization/compareinfo/get_name/

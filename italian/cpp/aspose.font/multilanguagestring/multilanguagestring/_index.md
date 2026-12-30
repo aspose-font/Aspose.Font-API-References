@@ -1,8 +1,8 @@
 ---
-title: "Costruttore Aspose::Font::MultiLanguageString::MultiLanguageString"
+title: "Aspose::Font::MultiLanguageString::MultiLanguageString costruttore"
 linktitle: "MultiLanguageString"
 second_title: "Aspose.Font per C++"
-description: "Costruttore Aspose::Font::MultiLanguageString::MultiLanguageString. Crea una stringa multilingue vuota in C++."
+description: "Aspose::Font::MultiLanguageString::MultiLanguageString costruttore. Crea una stringa multilingue vuota in C++."
 type: docs
 weight: 100
 url: /it/cpp/aspose.font/multilanguagestring/multilanguagestring/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font/multilanguagestring/multilanguagestring/
 ## MultiLanguageString::MultiLanguageString constructor
 
 
-Crea una stringa multilingua vuota.
+Crea una stringa multilingue vuota.
 
 ```cpp
 Aspose::Font::MultiLanguageString::MultiLanguageString()

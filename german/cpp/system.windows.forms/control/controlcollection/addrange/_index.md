@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::Control::ControlCollection::AddRange Methode"
+title: "System::Windows::Forms::Control::ControlCollection::AddRange-Methode"
 linktitle: "AddRange"
 second_title: "Aspose.Font für C++"
-description: "System::Windows::Forms::Control::ControlCollection::AddRange Methode. Fügt mehrere Steuerelemente zur Sammlung in C++ hinzu."
+description: "System::Windows::Forms::Control::ControlCollection::AddRange-Methode. Fügt mehrere Steuerelemente zur Sammlung hinzu in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.windows.forms/control/controlcollection/addrange/
@@ -10,7 +10,7 @@ url: /de/cpp/system.windows.forms/control/controlcollection/addrange/
 ## ControlCollection::AddRange method
 
 
-Fügt mehrere Steuerelemente zur Sammlung hinzu.
+Prüft, ob ein bestimmtes Steuerelement in der Sammlung vorhanden ist.
 
 ```cpp
 virtual void System::Windows::Forms::Control::ControlCollection::AddRange(System::ArrayPtr<System::SharedPtr<Control>> controls)

@@ -2,7 +2,7 @@
 title: "طريقة System::Reflection::Assembly::GetManifestResourceStream"
 linktitle: "GetManifestResourceStream"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Reflection::Assembly::GetManifestResourceStream. يحصل على الدفق المتصل بمورد المانيفست في C++."
+description: "طريقة System::Reflection::Assembly::GetManifestResourceStream. يحصل على الدفق المتصل بمورد البيان في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.reflection/assembly/getmanifestresourcestream/
@@ -19,7 +19,7 @@ virtual System::SharedPtr<System::IO::Stream> System::Reflection::Assembly::GetM
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم المورد. |
+| name | سلسلة | اسم المورد. |
 
 ### ReturnValue
 

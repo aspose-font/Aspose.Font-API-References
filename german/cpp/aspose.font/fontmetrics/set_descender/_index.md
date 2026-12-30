@@ -2,7 +2,7 @@
 title: "Aspose::Font::FontMetrics::set_Descender Methode"
 linktitle: "set_Descender"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::FontMetrics::set_Descender Methode. Ermittelt den Descender-Wert in C++."
+description: "Aspose::Font::FontMetrics::set_Descender Methode. Gibt den Descender-Wert in C++ zurück."
 type: docs
 weight: 2100
 url: /de/cpp/aspose.font/fontmetrics/set_descender/

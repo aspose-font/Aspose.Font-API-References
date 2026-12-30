@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::BaseSet::virtualizeBeginIterator طريقة"
 linktitle: "virtualizeBeginIterator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::BaseSet::virtualizeBeginIterator طريقة. يحصل على تنفيذ مؤشر البداية للحاوية الحالية في C++."
+description: "System::Collections::Generic::BaseSet::virtualizeBeginIterator طريقة. يحصل على تنفيذ مُكرِّر البداية للحاوية الحالية في C++."
 type: docs
-weight: 1600
+weight: 1700
 url: /ar/cpp/system.collections.generic/baseset/virtualizebeginiterator/
 ---
 ## BaseSet::virtualizeBeginIterator method
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<T> * System::Collections::Generic::Base
 
 ### ReturnValue
 
-مؤشر إلى كائن نواة المؤشر الذي تم إنشاؤه حديثًا.
+مؤشر إلى كائن نواة المكرّر (iterator) الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

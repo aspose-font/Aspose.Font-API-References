@@ -1,8 +1,8 @@
 ---
-title: "System::TimeSpan::get_Minutes метод"
+title: "Метод System::TimeSpan::get_Minutes"
 linktitle: "get_Minutes"
 second_title: "Aspose.Font для C++"
-description: "System::TimeSpan::get_Minutes метод. Возвращает компонент минут временного интервала, представленного текущим объектом TimeSpan в C++."
+description: "Метод System::TimeSpan::get_Minutes. Возвращает компонент минут временного интервала, представленного текущим объектом TimeSpan в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system/timespan/get_minutes/

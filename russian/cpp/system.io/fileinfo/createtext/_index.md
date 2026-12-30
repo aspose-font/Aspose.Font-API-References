@@ -2,7 +2,7 @@
 title: "System::IO::FileInfo::CreateText метод"
 linktitle: "CreateText"
 second_title: "Aspose.Font для C++"
-description: "System::IO::FileInfo::CreateText метод. Создаёт файл по пути, указанному объектом, и открывает его для записи текста с кодировкой UTF-8 без совместного доступа в C++."
+description: "System::IO::FileInfo::CreateText метод. Создаёт файл в месте, указанном путем, представляемым текущим объектом, и открывает его для записи текста с использованием кодировки UTF-8 без совместного доступа в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.io/fileinfo/createtext/

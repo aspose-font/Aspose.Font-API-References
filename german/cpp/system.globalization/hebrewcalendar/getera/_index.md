@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/hebrewcalendar/getera/
 ## HebrewCalendar::GetEra method
 
 
-Liefert die Ära für den angegebenen Zeitpunkt.
+Ermittelt die Ära für den angegebenen Zeitpunkt.
 
 ```cpp
 int System::Globalization::HebrewCalendar::GetEra(DateTime time) const override

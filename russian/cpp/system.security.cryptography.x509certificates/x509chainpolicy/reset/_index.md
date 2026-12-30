@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Security::Cryptography::X509Certificates::X509ChainPolicy::Reset"
+title: "System::Security::Cryptography::X509Certificates::X509ChainPolicy::Reset метод"
 linktitle: "Reset"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод Reset класса System::Security::Cryptography::X509Certificates::X509ChainPolicy в C++."

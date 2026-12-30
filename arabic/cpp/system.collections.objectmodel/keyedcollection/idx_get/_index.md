@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::KeyedCollection::idx_get method"
+title: "طريقة System::Collections::ObjectModel::KeyedCollection::idx_get"
 linktitle: "idx_get"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::ObjectModel::KeyedCollection::idx_get method. يحصل على العنصر في فهرس محدد في C++."
+description: "طريقة System::Collections::ObjectModel::KeyedCollection::idx_get. تحصل على العنصر عند الفهرس المحدد في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.collections.objectmodel/keyedcollection/idx_get/
@@ -19,7 +19,7 @@ TItem System::Collections::ObjectModel::KeyedCollection<TKey, TItem>::idx_get(TK
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المفتاح | TKey | المفتاح للبحث عنه. |
+| key | TKey | المفتاح للبحث عنه. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Security::Cryptography::RSA::get_KeyExchangeAlgorithm"
+title: "System::Security::Cryptography::RSA::get_KeyExchangeAlgorithm method"
 linktitle: "get_KeyExchangeAlgorithm"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::Cryptography::RSA::get_KeyExchangeAlgorithm. Информация RTTI в C++."
+description: "System::Security::Cryptography::RSA::get_KeyExchangeAlgorithm method. Информация RTTI в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.security.cryptography/rsa/get_keyexchangealgorithm/

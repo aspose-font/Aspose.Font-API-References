@@ -19,7 +19,7 @@ static String System::Xml::XmlConvert::VerifyTOKEN(const String &token)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الرمز | const String\& | قيمة السلسلة التي ترغب في التحقق منها. |
+| token | const String\& | قيمة السلسلة التي ترغب في التحقق منها. |
 
 ### ReturnValue
 

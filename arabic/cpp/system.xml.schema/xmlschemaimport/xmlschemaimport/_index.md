@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaImport::XmlSchemaImport constructor"
+title: "System::Xml::Schema::XmlSchemaImport::XmlSchemaImport منشئ"
 linktitle: "XmlSchemaImport"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaImport::XmlSchemaImport constructor. يهيئ نسخة جديدة من فئة XmlSchemaImport في C++."
+description: "System::Xml::Schema::XmlSchemaImport::XmlSchemaImport منشئ. يهيئ نسخة جديدة من فئة XmlSchemaImport في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.schema/xmlschemaimport/xmlschemaimport/

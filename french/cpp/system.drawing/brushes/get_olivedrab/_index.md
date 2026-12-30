@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Brushes::get_OliveDrab méthode"
-linktitle: "obtenir_OliveTerne"
+linktitle: "get_OliveDrab"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Brushes::get_OliveDrab méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF6B8E23 en C++."
+description: "System::Drawing::Brushes::get_OliveDrab méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FF6B8E23 en C++."
 type: docs
 weight: 9900
 url: /fr/cpp/system.drawing/brushes/get_olivedrab/

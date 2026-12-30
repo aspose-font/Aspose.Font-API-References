@@ -1,10 +1,10 @@
 ---
-title: "System::String::operator== method"
+title: "System::String::operator== metodu"
 linktitle: "operator=="
-second_title: "Aspose.Font için C++"
-description: "System::String::operator== yöntemi. C++'da eşitlik karşılaştırma operatörü."
+second_title: "Aspose.Font C++ için"
+description: "System::String::operator== metodu. C++'ta eşitlik karşılaştırma operatörü."
 type: docs
-weight: 3200
+weight: 3300
 url: /tr/cpp/system/string/operator==/
 ---
 ## String::operator==(const String\&) const method
@@ -19,15 +19,14 @@ bool System::String::operator==(const String &str) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| str | const String\& | [String](../) mevcut olanla karşılaştırmak için. |
+| str | const String\& | Mevcut olanla karşılaştırmak için [String](../). |
 
 ### ReturnValue
 
-her iki dize de null ise veya her iki dize de null değil ve eşleşiyorsa true, aksi takdirde false.
+true if both strings are null or both are not null and match, false otherwise.
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,7 +42,7 @@ bool System::String::operator==(std::nullptr_t) const
 
 ### ReturnValue
 
-true eğer dize null ise, false aksi takdirde.
+Dize null ise true, aksi takdirde false.
 
 ## Ayrıca Bakınız
 

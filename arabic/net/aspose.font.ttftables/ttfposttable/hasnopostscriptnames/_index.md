@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfposttable/hasnopostscriptnames/
 public bool HasNoPostScriptNames { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfPostTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

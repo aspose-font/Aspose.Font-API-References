@@ -2,7 +2,7 @@
 title: "System::IO::MemoryStream::MemoryStream Konstruktor"
 linktitle: "MemoryStream"
 second_title: "Aspose.Font für C++"
-description: "System::IO::MemoryStream::MemoryStream Konstruktor. Erstellt eine neue Instanz der MemoryStream‑Klasse mit einer anfänglichen Kapazität von 0 in C++."
+description: "System::IO::MemoryStream::MemoryStream Konstruktor. Erstellt eine neue Instanz der MemoryStream‑Klasse mit einer Anfangskapazität von 0 in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.io/memorystream/memorystream/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/memorystream/memorystream/
 ## MemoryStream::MemoryStream() constructor
 
 
-Konstruiert eine neue Instanz der [MemoryStream](../)-Klasse mit einer anfänglichen Kapazität von 0.
+Erstellt eine neue Instanz der [MemoryStream](../)-Klasse mit einer Anfangskapazität von 0.
 
 ```cpp
 System::IO::MemoryStream::MemoryStream()
@@ -24,7 +24,7 @@ System::IO::MemoryStream::MemoryStream()
 ## MemoryStream::MemoryStream(const ArrayPtr\<uint8_t\>\&, bool) constructor
 
 
-Konstruiert eine neue Instanz der [MemoryStream](../)-Klasse, die einen Memory‑Stream darstellt, der mit dem angegebenen Speicherpuffer verbunden ist. Ein Parameter gibt an, ob der Stream schreibbar ist.
+Erstellt eine neue Instanz der [MemoryStream](../)-Klasse, die einen Memory‑Stream darstellt, der mit dem angegebenen Speicherpuffer verbunden ist. Ein Parameter gibt an, ob der Stream schreibbar ist.
 
 ```cpp
 System::IO::MemoryStream::MemoryStream(const ArrayPtr<uint8_t> &content, bool writable=true)
@@ -33,7 +33,7 @@ System::IO::MemoryStream::MemoryStream(const ArrayPtr<uint8_t> &content, bool wr
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Inhalt | const ArrayPtr\<uint8_t\>\& | Ein Byte‑Array, das als Speicherpuffer verwendet wird, auf dem der vom zu erstellenden Objekt dargestellte Stream basiert |
+| Inhalt | const ArrayPtr\<uint8_t\>\& | Ein Byte‑Array, das als Speicherpuffer verwendet wird, auf dem der vom zu erstellenden Objekt dargestellte Stream basiert. |
 | schreibbar | bool | Gibt an, ob der Stream schreibbar sein soll |
 
 ## Siehe auch
@@ -45,7 +45,7 @@ System::IO::MemoryStream::MemoryStream(const ArrayPtr<uint8_t> &content, bool wr
 ## MemoryStream::MemoryStream(const ArrayPtr\<uint8_t\>\&, int, int, bool, bool) constructor
 
 
-Konstruiert eine neue Instanz der [MemoryStream](../)-Klasse, die einen Memory‑Stream darstellt, der mit einem Segment des angegebenen Speicherpuffers verbunden ist, beginnend beim angegebenen Index und einschließlich der angegebenen Anzahl von Elementen. Parameter geben an, ob der Stream schreibbar ist und ob die Methode GetBytes() aufgerufen werden kann.
+Erstellt eine neue Instanz der [MemoryStream](../)-Klasse, die einen Memory‑Stream darstellt, der mit einem Segment des angegebenen Speicherpuffers verbunden ist, beginnend am angegebenen Index und einschließlich der angegebenen Anzahl von Elementen. Parameter geben an, ob der Stream schreibbar ist und ob die Methode GetBytes() aufgerufen werden kann.
 
 ```cpp
 System::IO::MemoryStream::MemoryStream(const ArrayPtr<uint8_t> &content, int index, int count, bool writable=true, bool publiclyVisible=false)
@@ -54,11 +54,11 @@ System::IO::MemoryStream::MemoryStream(const ArrayPtr<uint8_t> &content, int ind
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Inhalt | const ArrayPtr\<uint8_t\>\& | Ein Byte‑Array, dessen Segment als Speicherpuffer verwendet wird, auf dem der vom zu erstellenden Objekt dargestellte Stream basiert |
-| Index | int | Ein 0‑basierter Index des Elements in **content**, an dem das Segment beginnt |
-| count | int | Die Anzahl der Elemente von **content**, die im Segment enthalten sind |
+| Inhalt | const ArrayPtr\<uint8_t\>\& | Ein Byte‑Array, dessen Segment als Speicherpuffer verwendet wird, auf dem der vom zu erstellenden Objekt dargestellte Stream basiert. |
+| Index | int | Ein 0‑basierter Index des Elements in **content**, an dem das Segment beginnt. |
+| Anzahl | int | Die Anzahl der Elemente von **content**, die im Segment enthalten sind. |
 | schreibbar | bool | Gibt an, ob der Stream schreibbar sein soll |
-| publiclyVisible | bool | Gibt an, ob der zugrunde liegende Speicherpuffer dem Aufrufer der Methode GetByte() zur Verfügung gestellt werden soll |
+| publiclyVisible | bool | Gibt an, ob der zugrunde liegende Speicherpuffer dem Aufrufer der Methode GetByte() zur Verfügung gestellt werden soll. |
 
 ## Siehe auch
 
@@ -69,7 +69,7 @@ System::IO::MemoryStream::MemoryStream(const ArrayPtr<uint8_t> &content, int ind
 ## MemoryStream::MemoryStream(int) constructor
 
 
-Konstruiert eine neue Instanz der [MemoryStream](../)-Klasse, die einen Stream darstellt, der auf einem Speicherpuffer der angegebenen Größe basiert.
+Erstellt eine neue Instanz der [MemoryStream](../)-Klasse, die einen Stream darstellt, der auf einem Speicherpuffer der angegebenen Größe basiert.
 
 ```cpp
 System::IO::MemoryStream::MemoryStream(int capacity_)
@@ -78,7 +78,7 @@ System::IO::MemoryStream::MemoryStream(int capacity_)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| capacity_ | int | Die Größe in Bytes eines Speicherpuffers, der mit dem vom zu erstellenden Objekt dargestellten Stream verbunden ist |
+| capacity_ | int | Die Größe in Bytes eines Speicherpuffers, der dem vom zu erstellenden Objekt dargestellten Stream zugeordnet ist. |
 
 ## Siehe auch
 

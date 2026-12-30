@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReaderSettings::ValidationEventHandler_add метод"
 linktitle: "ValidationEventHandler_add"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlReaderSettings::ValidationEventHandler_add метод. Добавляет обработчик событий, который вызывается, когда читатель обнаруживает ошибки проверки в C++."
+description: "System::Xml::XmlReaderSettings::ValidationEventHandler_add метод. Добавляет обработчик события, который вызывается, когда читатель обнаруживает ошибки проверки в C++."
 type: docs
 weight: 3800
 url: /ru/cpp/system.xml/xmlreadersettings/validationeventhandler_add/
@@ -19,7 +19,7 @@ template<class...> void System::Xml::XmlReaderSettings::ValidationEventHandler_a
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Аргументы... | Связанная или статическая функция или экземпляр ValidationEventHandler. |
+| value | Аргументы... | Привязанный или статический метод или экземпляр ValidationEventHandler. |
 
 ## См. также
 

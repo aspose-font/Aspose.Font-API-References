@@ -23,6 +23,7 @@ template<std::size_t> std::tuple_element_t<Index, tuple_t> & System::ValueTuple<
 
 ## Voir aussi
 
+* Class [Index](../../index/)
 * Class [ValueTuple](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -42,6 +43,7 @@ template<std::size_t> const std::tuple_element_t<Index, tuple_t> & System::Value
 
 ## Voir aussi
 
+* Class [Index](../../index/)
 * Class [ValueTuple](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

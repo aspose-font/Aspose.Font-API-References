@@ -4,7 +4,7 @@ linktitle: "BoxedValue"
 second_title: "Aspose.Font لـ C++"
 description: "هيكل System::TypeInfo::BoxedValue. بنية TypeInfo لفئة BoxedValue في C++."
 type: docs
-weight: 5700
+weight: 6100
 url: /ar/cpp/system/typeinfo/boxedvalue/
 ---
 ## BoxedValue struct
@@ -21,6 +21,11 @@ template<class T>class BoxedValue : public System::TypeInfoPtr
 | طريقة | الوصف |
 | --- | --- |
 | [BoxedValue](./boxedvalue/)() | يملأ اسم النوع المناسب. |
+## الحقول
+
+| حقل | الوصف |
+| --- | --- |
+| [ptr](../../typeinfoptr/ptr/) | مؤشر فريد إلى كائن [TypeInfo](../). |
 ## انظر أيضًا
 
 * Class [TypeInfo](../)

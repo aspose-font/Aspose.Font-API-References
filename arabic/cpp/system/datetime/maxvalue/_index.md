@@ -1,6 +1,6 @@
 ---
 title: "System::DateTime::MaxValue حقل"
-linktitle: "القيمة القصوى"
+linktitle: "MaxValue"
 second_title: "Aspose.Font لـ C++"
 description: "System::DateTime::MaxValue حقل. نسخة من فئة DateTime تمثل أقصى قيمة ممكنة للتاريخ والوقت في C++."
 type: docs

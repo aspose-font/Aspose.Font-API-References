@@ -24,7 +24,7 @@ virtual DateTime System::Globalization::Calendar::AddDays(DateTime time, int day
 
 ### ReturnValue
 
-Punto temporale dopo il completamento del calcolo.
+Punto temporale dopo che il calcolo è stato eseguito.
 
 ## Vedi anche
 

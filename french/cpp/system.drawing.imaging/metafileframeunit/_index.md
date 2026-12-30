@@ -21,11 +21,11 @@ enum class MetafileFrameUnit
 | Nom | Valeur | Description |
 | --- | --- | --- |
 | Pixel | n/a | Spécifie un pixel comme unité de mesure. |
-| Point | n/a | Spécifie le point d'une imprimante comme unité de mesure. |
-| Pouce | n/a | Spécifie un pouce comme unité de mesure. |
+| Point | n/a | Spécifie le point d'imprimante comme unité de mesure. |
+| Inch | n/a | Spécifie un pouce comme unité de mesure. |
 | Document | n/a | Spécifie 1/300 de pouce comme unité de mesure. |
-| Millimètre | n/a | Spécifie un millimètre comme unité de mesure. |
-| GdiCompatible | n/a | Spécifie 0,01 millimètre comme unité de mesure. Fournie pour la compatibilité avec GDI. |
+| Millimeter | n/a | Spécifie un millimètre comme unité de mesure. |
+| GdiCompatible | n/a | Spécifie 0,01 millimètre comme unité de mesure. Fourni pour la compatibilité avec GDI. |
 
 ## Voir aussi
 

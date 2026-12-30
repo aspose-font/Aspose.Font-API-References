@@ -1,10 +1,10 @@
 ---
-title: "System::StaticCast_noexcept‑Methode"
+title: "System::StaticCast_noexcept Methode"
 linktitle: "StaticCast_noexcept"
 second_title: "Aspose.Font für C++"
-description: "System::StaticCast_noexcept‑Methode. Führt einen statischen Cast auf Exception‑Objekten in C++ durch."
+description: "System::StaticCast_noexcept Methode. Führt einen statischen Cast auf Exception‑Objekten in C++ durch."
 type: docs
-weight: 39500
+weight: 41500
 url: /de/cpp/system/staticcast_noexcept/
 ---
 ## System::StaticCast_noexcept(const TFrom\&) method
@@ -19,8 +19,8 @@ template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::
 
 | Parameter | Beschreibung |
 | --- | --- |
-| TTo | Ziel‑[Exception](../exception/)-Typ. |
-| TFrom | Quell‑[Exception](../exception/)-Typ. |
+| TTo | Ziel-[Exception](../exception/)‑Typ. |
+| TFrom | Quell-[Exception](../exception/)‑Typ. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
@@ -28,10 +28,10 @@ template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::
 
 ### ReturnValue
 
-Cast-Ergebnis, wenn der Cast erlaubt ist, sonst nullptr.
+Gibt das Cast‑Ergebnis zurück, wenn der Cast erlaubt ist, sonst nullptr.
 
 ## Deprecated
-Zurückwärtskompatibilität beibehalten. Verwenden Sie stattdessen AsCast.
+Zurückgelassen für Abwärtskompatibilität. Verwenden Sie stattdessen AsCast.
 
 ## Siehe auch
 
@@ -40,7 +40,7 @@ Zurückwärtskompatibilität beibehalten. Verwenden Sie stattdessen AsCast.
 ## System::StaticCast_noexcept(SmartPtr\<TFrom\> const\&) method
 
 
-Führt einen statischen Cast auf [SmartPtr](../smartptr/) Objekten aus.
+Führt einen statischen Cast auf [SmartPtr](../smartptr/)‑Objekten durch.
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::value, typenameCastResult<TTo>::type>::type System::StaticCast_noexcept(SmartPtr<TFrom> const &obj)
@@ -58,10 +58,10 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 
 ### ReturnValue
 
-Cast-Ergebnis, wenn der Cast erlaubt ist, sonst nullptr.
+Gibt das Cast‑Ergebnis zurück, wenn der Cast erlaubt ist, sonst nullptr.
 
 ## Deprecated
-Zurückwärtskompatibilität beibehalten. Verwenden Sie stattdessen AsCast.
+Zurückgelassen für Abwärtskompatibilität. Verwenden Sie stattdessen AsCast.
 
 ## Siehe auch
 
@@ -71,7 +71,7 @@ Zurückwärtskompatibilität beibehalten. Verwenden Sie stattdessen AsCast.
 ## System::StaticCast_noexcept(SmartPtr\<TFrom\>) method
 
 
-Führt einen statischen Cast von Objekten zu [Exception](../exception/) Objekten aus.
+Führt statisches Casting von Objekten zu [Exception](../exception/) Objekten durch.
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object, TFrom>::value &&IsExceptionWrapper<TTo>::value, TTo>::type System::StaticCast_noexcept(SmartPtr<TFrom> obj) noexcept
@@ -80,7 +80,7 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object
 
 | Parameter | Beschreibung |
 | --- | --- |
-| TTo | Ziel‑[Exception](../exception/)-Typ. |
+| TTo | Ziel-[Exception](../exception/)‑Typ. |
 | TFrom | [Object](../object/) Typ. |
 
 | Parameter | Typ | Beschreibung |
@@ -89,10 +89,10 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object
 
 ### ReturnValue
 
-Cast-Ergebnis, wenn der Cast erlaubt ist, sonst nullptr.
+Gibt das Cast‑Ergebnis zurück, wenn der Cast erlaubt ist, sonst nullptr.
 
 ## Deprecated
-Zurückwärtskompatibilität beibehalten. Verwenden Sie stattdessen AsCast.
+Zurückgelassen für Abwärtskompatibilität. Verwenden Sie stattdessen AsCast.
 
 ## Siehe auch
 
@@ -103,7 +103,7 @@ Zurückwärtskompatibilität beibehalten. Verwenden Sie stattdessen AsCast.
 ## System::StaticCast_noexcept(WeakPtr\<TFrom\> const\&) method
 
 
-Führt einen statischen Cast auf [WeakPtr](../weakptr/) Objekten aus.
+Führt statisches Casting von [WeakPtr](../weakptr/) Objekten durch.
 
 ```cpp
 template<typename TTo,typename TFrom> CastResult<TTo>::type System::StaticCast_noexcept(WeakPtr<TFrom> const &obj)
@@ -121,10 +121,10 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::StaticCast_n
 
 ### ReturnValue
 
-Cast-Ergebnis, wenn der Cast erlaubt ist, sonst nullptr.
+Gibt das Cast‑Ergebnis zurück, wenn der Cast erlaubt ist, sonst nullptr.
 
 ## Deprecated
-Zurückwärtskompatibilität beibehalten. Verwenden Sie stattdessen AsCast.
+Zurückgelassen für Abwärtskompatibilität. Verwenden Sie stattdessen AsCast.
 
 ## Siehe auch
 

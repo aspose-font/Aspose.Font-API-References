@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/japanesecalendar/getdayofyear/
 ## JapaneseCalendar::GetDayOfYear method
 
 
-Liefert den Tag des Jahres für den angegebenen Zeitpunkt.
+Ermittelt den Tag des Jahres für den angegebenen Zeitpunkt.
 
 ```cpp
 int System::Globalization::JapaneseCalendar::GetDayOfYear(DateTime time) const override
@@ -23,7 +23,7 @@ int System::Globalization::JapaneseCalendar::GetDayOfYear(DateTime time) const o
 
 ### ReturnValue
 
-Tag des Jahres im übergebenen Zeitpunkt.
+Tag des Jahres zum übergebenen Zeitpunkt.
 
 ## Siehe auch
 

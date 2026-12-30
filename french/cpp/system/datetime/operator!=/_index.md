@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::operator!= méthode"
+title: "Méthode System::DateTime::operator!="
 linktitle: "operator!="
 second_title: "Aspose.Font pour C++"
-description: "System::DateTime::operator!= méthode. Détermine si l'objet actuel et l'objet DateTime spécifié représentent des valeurs de date et d'heure distinctes en C++."
+description: "Méthode System::DateTime::operator!=. Détermine si l'objet actuel et l'objet DateTime spécifié représentent des valeurs de date et d'heure distinctes en C++."
 type: docs
 weight: 3100
 url: /fr/cpp/system/datetime/operator!=/
@@ -27,7 +27,6 @@ Vrai si l'objet actuel et l'objet spécifié représentent des valeurs de date e
 
 ## Voir aussi
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

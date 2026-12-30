@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaDocumentation::set_Language Methode"
+title: "System::Xml::Schema::XmlSchemaDocumentation::set_Language-Methode"
 linktitle: "set_Language"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaDocumentation::set_Language Methode. Setzt das xml:lang-Attribut. Dies dient als Hinweis auf die in den Inhalten verwendete Sprache in C++."
+description: "System::Xml::Schema::XmlSchemaDocumentation::set_Language-Methode. Setzt das xml:lang-Attribut. Dies dient als Hinweis auf die in den Inhalten verwendete Sprache in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.xml.schema/xmlschemadocumentation/set_language/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemadocumentation/set_language/
 ## XmlSchemaDocumentation::set_Language method
 
 
-Legt das **xml:lang** Attribut fest. Dies dient als Hinweis auf die in den Inhalten verwendete Sprache.
+Setzt das **xml:lang**-Attribut. Dies dient als Hinweis auf die in den Inhalten verwendete Sprache.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaDocumentation::set_Language(const String &value)

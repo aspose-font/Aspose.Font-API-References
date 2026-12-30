@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IKVCollection::idx_get-Methode"
+title: "System::Collections::Generic::IKVCollection::idx_get Methode"
 linktitle: "idx_get"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::IKVCollection::idx_get-Methode. Getter-Funktion in C++."
+description: "System::Collections::Generic::IKVCollection::idx_get Methode. Getter-Funktion in C++."
 type: docs
 weight: 700
 url: /de/cpp/system.collections.generic/ikvcollection/idx_get/
@@ -19,7 +19,7 @@ virtual T System::Collections::Generic::IKVCollection<T>::idx_get(int index) con
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Index, von dem das Element abgerufen wird. |
+| index | int | [Index](../../../system/index/) zum Abrufen des Elements aus. |
 
 ### ReturnValue
 

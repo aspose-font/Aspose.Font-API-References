@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::RenderingPath::ClosePath::get_X"
+title: "Aspose::Font::RenderingPath::ClosePath::get_X طريقة"
 linktitle: "get_X"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::RenderingPath::ClosePath::get_X. تحصل على إحداثي x في C++."
+description: "Aspose::Font::RenderingPath::ClosePath::get_X طريقة. يحصل على الإحداثي x في C++."
 type: docs
 weight: 500
 url: /ar/cpp/aspose.font.renderingpath/closepath/get_x/

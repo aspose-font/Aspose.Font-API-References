@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::EnumeratorWrapperIterator класс"
+title: "Класс System::Collections::Generic::EnumeratorWrapperIterator"
 linktitle: "EnumeratorWrapperIterator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::EnumeratorWrapperIterator класс. Итератор, который оборачивает предварительно созданный перечислитель и перенаправляет все вызовы к нему в C++."
+description: "Класс System::Collections::Generic::EnumeratorWrapperIterator. Итератор, который оборачивает заранее созданный перечислитель и перенаправляет все вызовы к нему в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.collections.generic/enumeratorwrapperiterator/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/enumeratorwrapperiterator/
 ## EnumeratorWrapperIterator class
 
 
-Итератор, который оборачивает предварительно созданный перечислитель и перенаправляет все вызовы к нему.
+Итератор, оборачивающий заранее созданный перечислитель и перенаправляющий все вызовы к нему.
 
 ```cpp
 template<typename Element>class EnumeratorWrapperIterator : public System::Details::VirtualizedIteratorBase<Element>
@@ -26,7 +26,7 @@ template<typename Element>class EnumeratorWrapperIterator : public System::Detai
 | --- | --- |
 | [CloneIterator](./cloneiterator/)() const override | Клонирует текущий итератор. |
 | [EnumeratorWrapperIterator](./enumeratorwrapperiterator/)(const SharedPtr\<IEnumerator\<Element\>\>\&) |  |
-| [IncrementIterator](./incrementiterator/)() override | Перемещает итератор на шаг вперёд. Должен обновлять m_is_end и m_pointer. |
+| [IncrementIterator](./incrementiterator/)() override | Перемещает итератор на один шаг вперёд. Должен обновлять m_is_end и m_pointer. |
 | [IteratorEquals](./iteratorequals/)(System::Details::VirtualizedIteratorBase\<Element\> *) const override | Проверяет, указывают ли два итератора на один и тот же элемент. |
 | virtual [~EnumeratorWrapperIterator](./~enumeratorwrapperiterator/)() | Деструктор. |
 

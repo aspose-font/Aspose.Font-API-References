@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::AsnEncodedData::AsnEncodedData costruttore"
+title: "costruttore System::Security::Cryptography::AsnEncodedData::AsnEncodedData"
 linktitle: "AsnEncodedData"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::AsnEncodedData::AsnEncodedData costruttore. Costruttore in C++."
+description: "costruttore System::Security::Cryptography::AsnEncodedData::AsnEncodedData. Costruttore in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.security.cryptography/asnencodeddata/asnencodeddata/
@@ -47,7 +47,6 @@ Costruttore di copia.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AsnEncodedData](../)
 * Class [AsnEncodedData](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

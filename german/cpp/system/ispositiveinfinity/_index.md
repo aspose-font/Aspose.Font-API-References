@@ -1,10 +1,10 @@
 ---
-title: "System::IsPositiveInfinity‑Methode"
-linktitle: "IsPositiveInfinity"
+title: "System::IsPositiveInfinity-Methode"
+linktitle: "IstPositiveUnendlich"
 second_title: "Aspose.Font für C++"
-description: "System::IsPositiveInfinity-Methode. Bestimmt, ob der angegebene Wert positive Unendlichkeit in C++ darstellt."
+description: "System::IsPositiveInfinity-Methode. Bestimmt, ob der angegebene Wert in C++ positive Unendlichkeit darstellt."
 type: docs
-weight: 23000
+weight: 24800
 url: /de/cpp/system/ispositiveinfinity/
 ---
 ## System::IsPositiveInfinity method
@@ -27,7 +27,7 @@ template<typename T> bool System::IsPositiveInfinity(const T &value)
 
 ### ReturnValue
 
-Wahr, wenn **value** positive Unendlichkeit darstellt, andernfalls – false
+Wahr, wenn **value** positive Unendlichkeit darstellt, sonst – false
 
 ## Siehe auch
 

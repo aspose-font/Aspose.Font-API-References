@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::CancellationToken::get_None"
+title: "System::Threading::CancellationToken::get_None metodo"
 linktitle: "get_None"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::CancellationToken::get_None. Restituisce un valore vuoto di System::Threading::CancellationToken in C++."
+description: "System::Threading::CancellationToken::get_None metodo. Restituisce un valore System::Threading::CancellationToken vuoto in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.threading/cancellationtoken/get_none/
@@ -10,7 +10,7 @@ url: /it/cpp/system.threading/cancellationtoken/get_none/
 ## CancellationToken::get_None method
 
 
-Restituisce un valore vuoto di [System::Threading::CancellationToken](../).
+Restituisce un valore [System::Threading::CancellationToken](../) vuoto.
 
 ```cpp
 static CancellationToken System::Threading::CancellationToken::get_None()
@@ -28,7 +28,6 @@ Il token restituito non passerà mai a uno stato annullato.
 
 ## Vedi anche
 
-* Class [CancellationToken](../)
 * Class [CancellationToken](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

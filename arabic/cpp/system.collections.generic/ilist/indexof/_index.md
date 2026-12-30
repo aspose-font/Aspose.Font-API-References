@@ -1,10 +1,10 @@
 ---
-title: "طريقة System::Collections::Generic::IList::IndexOf"
+title: "System::Collections::Generic::IList::IndexOf method"
 linktitle: "IndexOf"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::IList::IndexOf. يحصل على الفهرس لأول ظهور للعنصر في الحاوية في C++."
+description: "System::Collections::Generic::IList::IndexOf method. يحصل على فهرس الظهور الأول للعنصر في الحاوية في C++."
 type: docs
-weight: 400
+weight: 500
 url: /ar/cpp/system.collections.generic/ilist/indexof/
 ---
 ## IList::IndexOf method
@@ -23,7 +23,7 @@ virtual int System::Collections::Generic::IList<T>::IndexOf(const T &item) const
 
 ### ReturnValue
 
-فهرس الظهور الأول للعنصر في الحاوية أو -1 إذا لم يُعثر عليه.
+[Index](../../../system/index/) of first appearance of item in container or -1 if not found.
 
 ## انظر أيضًا
 

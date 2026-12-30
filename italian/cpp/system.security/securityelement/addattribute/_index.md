@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::SecurityElement::AddAttribute"
+title: "System::Security::SecurityElement::AddAttribute metodo"
 linktitle: "AddAttribute"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::SecurityElement::AddAttribute. Aggiunge un attributo al tag in C++."
+description: "System::Security::SecurityElement::AddAttribute metodo. Aggiunge un attributo al tag in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.security/securityelement/addattribute/
@@ -19,8 +19,8 @@ void System::Security::SecurityElement::AddAttribute(const String &name, const S
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| name | const String\& | Nome [Attribute](../../../system/attribute/). |
-| value | const String\& | Valore [Attribute](../../../system/attribute/). |
+| name | const String\& | [Attribute](../../../system/attribute/) nome. |
+| value | const String\& | [Attribute](../../../system/attribute/) valore. |
 
 ## Vedi anche
 

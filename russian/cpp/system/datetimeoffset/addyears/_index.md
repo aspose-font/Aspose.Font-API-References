@@ -1,5 +1,5 @@
 ---
-title: "System::DateTimeOffset::AddYears метод"
+title: "Метод System::DateTimeOffset::AddYears"
 linktitle: "AddYears"
 second_title: "Aspose.Font для C++"
 description: "System::DateTimeOffset::AddYears метод. Добавляет указанное количество лет к объекту DateTimeOffset в C++."
@@ -27,7 +27,6 @@ DateTimeOffset System::DateTimeOffset::AddYears(int years) const
 
 ## См. также
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

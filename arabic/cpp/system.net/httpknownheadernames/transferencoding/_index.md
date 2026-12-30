@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpKnownHeaderNames::TransferEncoding حقل"
+title: "حقل System::Net::HttpKnownHeaderNames::TransferEncoding"
 linktitle: "TransferEncoding"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpKnownHeaderNames::TransferEncoding حقل. اسم الترويسة ''Transfer-Encoding'' في C++."
+description: "حقل System::Net::HttpKnownHeaderNames::TransferEncoding. اسم الرأس ''Transfer-Encoding'' في C++."
 type: docs
 weight: 5600
 url: /ar/cpp/system.net/httpknownheadernames/transferencoding/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpknownheadernames/transferencoding/
 ## TransferEncoding field
 
 
-اسم الرأس 'Transfer-Encoding'.
+اسم رأس 'Transfer-Encoding'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::TransferEncoding

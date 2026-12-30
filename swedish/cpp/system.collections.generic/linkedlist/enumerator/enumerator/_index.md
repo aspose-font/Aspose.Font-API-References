@@ -1,0 +1,30 @@
+---
+title: "System::Collections::Generic::LinkedList::Enumerator::Enumerator-konstruktor"
+linktitle: "Enumerator"
+second_title: "Aspose.Font för C++"
+description: "System::Collections::Generic::LinkedList::Enumerator::Enumerator-konstruktor. Skapar uppräknare i C++."
+type: docs
+weight: 100
+url: /sv/cpp/system.collections.generic/linkedlist/enumerator/enumerator/
+---
+## Enumerator::Enumerator constructor
+
+
+Skapar uppräkning.
+
+```cpp
+System::Collections::Generic::LinkedList<T>::Enumerator::Enumerator(const SharedPtr<LinkedList<T>> &list)
+```
+
+
+| Parameter | Typ | Beskrivning |
+| --- | --- | --- |
+| list | const SharedPtr\<LinkedList\<T\>\>\& | [List](../../../list/) för att iterera igenom. |
+
+## Se även
+
+* Typedef [SharedPtr](../../../../system/sharedptr/)
+* Class [Enumerator](../)
+* Class [LinkedList](../../)
+* Namespace [System::Collections::Generic](../../../)
+* Library [Aspose.Font for C++](../../../../)

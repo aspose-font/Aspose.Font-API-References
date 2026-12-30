@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/webrequestmethods/ftp/appendfile/
 ## AppendFile field
 
 
-Строковое представление метода 'APPE' для FTP.
+Строковое представление метода 'APPE' FTP.
 
 ```cpp
 static const String System::Net::WebRequestMethods::Ftp::AppendFile

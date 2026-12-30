@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Decimal::GetBits"
+title: "System::Decimal::GetBits метод"
 linktitle: "GetBits"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Decimal::GetBits. Преобразует указанный объект Decimal в двоичное представление значения, которое он представляет, в C++."
+description: "System::Decimal::GetBits метод. Преобразует указанный объект Decimal в двоичное представление значения, которое он представляет, в C++."
 type: docs
 weight: 3800
 url: /ru/cpp/system/decimal/getbits/
@@ -28,7 +28,6 @@ static System::ArrayPtr<int> System::Decimal::GetBits(const Decimal &d)
 ## См. также
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "System::Collections::ObjectModel::ReadOnlyCollection::get_Count طريقة"
 linktitle: "get_Count"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::get_Count طريقة. يحصل على عدد عناصر الحاوية في C++."
+description: "طريقة System::Collections::ObjectModel::ReadOnlyCollection::get_Count. يحصل على عدد عناصر الحاوية في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.collections.objectmodel/readonlycollection/get_count/

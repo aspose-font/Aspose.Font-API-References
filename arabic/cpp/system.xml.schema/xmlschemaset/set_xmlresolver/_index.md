@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaSet::set_XmlResolver"
+title: "System::Xml::Schema::XmlSchemaSet::set_XmlResolver طريقة"
 linktitle: "set_XmlResolver"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaSet::set_XmlResolver. تُعيّن XmlResolver المستخدم لحل المساحات الاسمية أو المواقع المشار إليها في عناصر include و import لمخطط في C++."
+description: "System::Xml::Schema::XmlSchemaSet::set_XmlResolver طريقة. يحدد XmlResolver المستخدم لحل المساحات الاسمية أو المواقع المشار إليها في عناصر include و import لمخطط في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.xml.schema/xmlschemaset/set_xmlresolver/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaset/set_xmlresolver/
 ## XmlSchemaSet::set_XmlResolver method
 
 
-تُعيّن [XmlResolver](../../../system.xml/xmlresolver/) المستخدم لحل المساحات الاسمية أو المواقع المشار إليها في عناصر include و import لمخطط.
+يحدد [XmlResolver](../../../system.xml/xmlresolver/) المستخدم لحل المساحات الاسمية أو المواقع المشار إليها في عناصر include و import لمخطط.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaSet::set_XmlResolver(const SharedPtr<System::Xml::XmlResolver> &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaSet::set_XmlResolver(const SharedPtr<System::
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<System::Xml::XmlResolver\>\& | القيمة التي سيتم تعيينها. |
+| القيمة | const SharedPtr\<System::Xml::XmlResolver\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

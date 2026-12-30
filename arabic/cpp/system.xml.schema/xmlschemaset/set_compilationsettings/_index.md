@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSet::set_CompilationSettings طريقة"
+title: "طريقة System::Xml::Schema::XmlSchemaSet::set_CompilationSettings"
 linktitle: "set_CompilationSettings"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaSet::set_CompilationSettings طريقة. يضبط XmlSchemaCompilationSettings لـ XmlSchemaSet في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaSet::set_CompilationSettings. تُعيّن XmlSchemaCompilationSettings لـ XmlSchemaSet في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.xml.schema/xmlschemaset/set_compilationsettings/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaset/set_compilationsettings/
 ## XmlSchemaSet::set_CompilationSettings method
 
 
-يضبط [XmlSchemaCompilationSettings](../../xmlschemacompilationsettings/) لـ [XmlSchemaSet](../).
+تُعيّن [XmlSchemaCompilationSettings](../../xmlschemacompilationsettings/) لـ [XmlSchemaSet](../).
 
 ```cpp
 void System::Xml::Schema::XmlSchemaSet::set_CompilationSettings(const SharedPtr<XmlSchemaCompilationSettings> &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaSet::set_CompilationSettings(const SharedPtr<
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<XmlSchemaCompilationSettings\>\& | القيمة التي سيتم تعيينها. |
+| القيمة | const SharedPtr\<XmlSchemaCompilationSettings\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

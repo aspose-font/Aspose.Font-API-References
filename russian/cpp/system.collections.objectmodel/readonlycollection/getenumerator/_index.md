@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::ReadOnlyCollection::GetEnumerator method"
+title: "System::Collections::ObjectModel::ReadOnlyCollection::GetEnumerator метод"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::GetEnumerator method. Получает перечислитель коллекции в C++."
+description: "System::Collections::ObjectModel::ReadOnlyCollection::GetEnumerator метод. Получает перечислитель коллекции в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.collections.objectmodel/readonlycollection/getenumerator/

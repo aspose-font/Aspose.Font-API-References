@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Threading::Tasks::ResultValueTask::get_IsCompletedSuccessfully"
+title: "System::Threading::Tasks::ResultValueTask::get_IsCompletedSuccessfully طريقة"
 linktitle: "get_IsCompletedSuccessfully"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Tasks::ResultValueTask::get_IsCompletedSuccessfully. يحصل على قيمة تشير إلى ما إذا كانت المهمة قد انتهت بنجاح في C++."
+description: "System::Threading::Tasks::ResultValueTask::get_IsCompletedSuccessfully طريقة. يحصل على قيمة تشير إلى ما إذا كانت المهمة قد اكتملت بنجاح في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.threading.tasks/resultvaluetask/get_iscompletedsuccessfully/
@@ -19,7 +19,7 @@ bool System::Threading::Tasks::ResultValueTask<T>::get_IsCompletedSuccessfully()
 
 ### ReturnValue
 
-bool صحيح إذا انتهت المهمة إلى إكمالها أو تحتوي على نتيجة مباشرة؛ وإلا، خطأ.
+bool صحيح إذا كانت المهمة قد انتهت بنجاح أو تحتوي على نتيجة مباشرة؛ وإلا، خطأ.
 
 ## انظر أيضًا
 

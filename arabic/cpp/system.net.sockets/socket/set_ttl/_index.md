@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::set_Ttl طريقة"
+title: "طريقة System::Net::Sockets::Socket::set_Ttl"
 linktitle: "set_Ttl"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::Socket::set_Ttl طريقة. يضبط قيمة TTL في C++."
+description: "طريقة System::Net::Sockets::Socket::set_Ttl. تُعيّن قيمة TTL في C++."
 type: docs
 weight: 6100
 url: /ar/cpp/system.net.sockets/socket/set_ttl/
@@ -19,7 +19,7 @@ void System::Net::Sockets::Socket::set_Ttl(int16_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int16_t | القيمة التي يجب تعيينها. |
+| القيمة | int16_t | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

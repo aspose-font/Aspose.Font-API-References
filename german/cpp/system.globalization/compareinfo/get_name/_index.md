@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/compareinfo/get_name/
 ## CompareInfo::get_Name method
 
 
-Liefert den Namen der Kultur, die mit dem Vergleichsobjekt verknüpft ist.
+Ermittelt den Namen der Kultur, die dem Vergleichsobjekt zugeordnet ist.
 
 ```cpp
 virtual String System::Globalization::CompareInfo::get_Name() const

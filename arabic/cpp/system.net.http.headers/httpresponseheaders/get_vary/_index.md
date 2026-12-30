@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpResponseHeaders::get_Vary طريقة"
+title: "طريقة System::Net::Http::Headers::HttpResponseHeaders::get_Vary"
 linktitle: "get_Vary"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::get_Vary طريقة. يرجع قيمة رأس ''Vary'' في C++."
+description: "طريقة System::Net::Http::Headers::HttpResponseHeaders::get_Vary. إرجاع قيمة رأس ''Vary'' في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.net.http.headers/httpresponseheaders/get_vary/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httpresponseheaders/get_vary/
 ## HttpResponseHeaders::get_Vary method
 
 
-يرجع قيمة رأس 'Vary'.
+إرجاع قيمة من رأس 'Vary'.
 
 ```cpp
 System::SharedPtr<HttpHeaderValueCollection<String>> System::Net::Http::Headers::HttpResponseHeaders::get_Vary()
@@ -19,7 +19,7 @@ System::SharedPtr<HttpHeaderValueCollection<String>> System::Net::Http::Headers:
 
 ### ReturnValue
 
-قيمة رأس 'Vary'.
+قيمة من رأس 'Vary'.
 
 ## انظر أيضًا
 

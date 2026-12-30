@@ -19,10 +19,10 @@ RTaskPtr<int32_t> System::IO::FileStream::ReadAsync(const ArrayPtr<uint8_t> &buf
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Массив байтов, в который записываются прочитанные байты. |
+| буфер | const ArrayPtr\<uint8_t\>\& | Массив байтов, в который записываются прочитанные байты. |
 | смещение | int32_t | Позиция, начинающаяся с 0, в **buffer**, с которой начинать запись. |
 | count | int32_t | Количество байтов для чтения. |
-| cancellationToken | const Threading::CancellationToken\& | Токен для отслеживания запросов на отмену. |
+| cancellationToken | const Threading::CancellationToken\& | Токен для отслеживания запросов отмены. |
 
 ### ReturnValue
 

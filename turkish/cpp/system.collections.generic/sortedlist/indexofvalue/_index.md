@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedList::IndexOfValue metodu"
+title: "System::Collections::Generic::SortedList::IndexOfValue method"
 linktitle: "IndexOfValue"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::SortedList::IndexOfValue yöntemi. C++'da belirli bir değeri arar."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::SortedList::IndexOfValue method. C++'de belirli bir değeri arar."
 type: docs
 weight: 900
 url: /tr/cpp/system.collections.generic/sortedlist/indexofvalue/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.collections.generic/sortedlist/indexofvalue/
 ## SortedList::IndexOfValue method
 
 
-Belirli bir değeri arar.
+Belirli bir değer arar.
 
 ```cpp
 int System::Collections::Generic::SortedList<TKey, TValue>::IndexOfValue(TValue value) const
@@ -19,11 +19,11 @@ int System::Collections::Generic::SortedList<TKey, TValue>::IndexOfValue(TValue 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| değer | TValue | Aranacak değer. |
+| value | TValue | Aranacak değer. |
 
 ### ReturnValue
 
-Belirtilen değerin ilk oluşumunun indeksi veya bulunamazsa -1.
+[Index](../../../system/index/) of the first occurrence of specified value or -1 if not found.
 
 ## Ayrıca Bakınız
 

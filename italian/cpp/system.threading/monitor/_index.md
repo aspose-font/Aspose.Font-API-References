@@ -4,7 +4,7 @@ linktitle: "Monitor"
 second_title: "Aspose.Font per C++"
 description: "classe System::Threading::Monitor. La classe Monitor fornisce un meccanismo che sincronizza l'accesso agli oggetti in C++."
 type: docs
-weight: 800
+weight: 1100
 url: /it/cpp/system.threading/monitor/
 ---
 ## Monitor class
@@ -24,19 +24,19 @@ class Monitor : public System::Object
 | static [Enter](./enter/)(const System::SharedPtr\<Object\>\&, bool\&) | Acquisisce un lock esclusivo sull'oggetto specificato e imposta in modo atomico un valore che indica se il lock è stato acquisito. |
 | static [Exit](./exit/)(const SharedPtr\<Object\>\&) | Rilascia un lock esclusivo sull'oggetto specificato. |
 | static [IsEntered](./isentered/)(const System::SharedPtr\<Object\>\&) | Determina se il thread corrente possiede il lock sull'oggetto specificato. |
-| static [Pulse](./pulse/)(const SharedPtr\<Object\>\&) | Notifica a un thread nella coda di attesa un cambiamento nello stato dell'oggetto bloccato. Non implementato. |
-| static [PulseAll](./pulseall/)(const SharedPtr\<Object\>\&) | Notifica tutti i thread in attesa di un cambiamento nello stato dell'oggetto. Non implementato. |
-| static [TryEnter](./tryenter/)(const SharedPtr\<Object\>\&) | Tenta di acquisire un lock esclusivo sull'oggetto specificato. Non implementato. |
+| static [Pulse](./pulse/)(const SharedPtr\<Object\>\&) | Notifica un thread nella coda di attesa di una modifica nello stato dell'oggetto bloccato Non implementato. |
+| static [PulseAll](./pulseall/)(const SharedPtr\<Object\>\&) | Notifica tutti i thread in attesa di una modifica nello stato dell'oggetto Non implementato. |
+| static [TryEnter](./tryenter/)(const SharedPtr\<Object\>\&) | Tenta di acquisire un lock esclusivo sull'oggetto specificato Non implementato. |
 | static [TryEnter](./tryenter/)(const System::SharedPtr\<Object\>\&, bool\&) | Tenta di acquisire un lock esclusivo sull'oggetto specificato e imposta in modo atomico un valore che indica se il lock è stato acquisito. |
-| static [TryEnter](./tryenter/)(const SharedPtr\<Object\>\&, int32_t) | Tenta, per il numero specificato di millisecondi, di acquisire un lock esclusivo sull'oggetto specificato. Non implementato. |
-| static [TryEnter](./tryenter/)(const SharedPtr\<Object\>\&, TimeSpan) | Tenta, per la quantità di tempo specificata, di acquisire un lock esclusivo sull'oggetto specificato. Non implementato. |
-| static [TryEnter](./tryenter/)(const System::SharedPtr\<Object\>\&, int32_t, bool\&) | Tenta, per la quantità di tempo specificata, di acquisire un lock esclusivo sull'oggetto specificato e imposta in modo atomico un valore che indica se il lock è stato acquisito. |
-| static [TryEnter](./tryenter/)(const System::SharedPtr\<Object\>\&, TimeSpan, bool\&) | Tenta, per la quantità di tempo specificata, di acquisire un lock esclusivo sull'oggetto specificato e imposta in modo atomico un valore che indica se il lock è stato acquisito. |
-| static [Wait](./wait/)(const SharedPtr\<Object\>\&, int32_t, bool) | Rilascia il lock su un oggetto e blocca il thread corrente fino a quando non riacquista il lock. Se l'intervallo di timeout specificato scade, il thread entra nella coda di pronto. Opzionalmente esce dal dominio di sincronizzazione per il contesto sincronizzato prima dell'attesa e riacquista il dominio successivamente. Non implementato. |
-| static [Wait](./wait/)(const SharedPtr\<Object\>\&, TimeSpan, bool) | Rilascia il lock su un oggetto e blocca il thread corrente fino a quando non riacquista il lock. Se l'intervallo di timeout specificato scade, il thread entra nella coda di pronto. Opzionalmente esce dal dominio di sincronizzazione per il contesto sincronizzato prima dell'attesa e riacquista il dominio successivamente. Non implementato. |
-| static [Wait](./wait/)(const SharedPtr\<Object\>\&, int32_t) | Rilascia il lock su un oggetto e blocca il thread corrente fino a quando non riacquista il lock. Se l'intervallo di timeout specificato scade, il thread entra nella coda di pronto. Non implementato. |
-| static [Wait](./wait/)(const SharedPtr\<Object\>\&, TimeSpan) | Rilascia il lock su un oggetto e blocca il thread corrente fino a quando non riacquista il lock. Se l'intervallo di timeout specificato scade, il thread entra nella coda di pronto. Non implementato. |
-| static [Wait](./wait/)(const SharedPtr\<Object\>\&) | Rilascia il lock su un oggetto e blocca il thread corrente fino a quando non riacquista il lock. Non implementato. |
+| static [TryEnter](./tryenter/)(const SharedPtr\<Object\>\&, int32_t) | Tenta, per il numero specificato di millisecondi, di acquisire un lock esclusivo sull'oggetto specificato Non implementato. |
+| static [TryEnter](./tryenter/)(const SharedPtr\<Object\>\&, TimeSpan) | Tenta, per la durata specificata, di acquisire un lock esclusivo sull'oggetto specificato Non implementato. |
+| static [TryEnter](./tryenter/)(const System::SharedPtr\<Object\>\&, int32_t, bool\&) | Tenta, per la durata specificata, di acquisire un lock esclusivo sull'oggetto specificato e imposta in modo atomico un valore che indica se il lock è stato acquisito. |
+| static [TryEnter](./tryenter/)(const System::SharedPtr\<Object\>\&, TimeSpan, bool\&) | Tenta, per la durata specificata, di acquisire un lock esclusivo sull'oggetto specificato e imposta in modo atomico un valore che indica se il lock è stato acquisito. |
+| static [Wait](./wait/)(const SharedPtr\<Object\>\&, int32_t, bool) | Rilascia il lock su un oggetto e blocca il thread corrente finché non riacquista il lock. Se l'intervallo di timeout specificato scade, il thread entra nella coda pronta. Facoltativamente esce dal dominio di sincronizzazione per il contesto sincronizzato prima dell'attesa e riacquista il dominio successivamente. Non implementato. |
+| static [Wait](./wait/)(const SharedPtr\<Object\>\&, TimeSpan, bool) | Rilascia il lock su un oggetto e blocca il thread corrente finché non riacquista il lock. Se l'intervallo di timeout specificato scade, il thread entra nella coda pronta. Facoltativamente esce dal dominio di sincronizzazione per il contesto sincronizzato prima dell'attesa e riacquista il dominio successivamente. Non implementato. |
+| static [Wait](./wait/)(const SharedPtr\<Object\>\&, int32_t) | Rilascia il lock su un oggetto e blocca il thread corrente finché non riacquista il lock. Se l'intervallo di timeout specificato scade, il thread entra nella coda pronta. Non implementato. |
+| static [Wait](./wait/)(const SharedPtr\<Object\>\&, TimeSpan) | Rilascia il lock su un oggetto e blocca il thread corrente finché non riacquista il lock. Se l'intervallo di timeout specificato scade, il thread entra nella coda pronta. Non implementato. |
+| static [Wait](./wait/)(const SharedPtr\<Object\>\&) | Rilascia il lock su un oggetto e blocca il thread corrente finché non riacquista il lock. Non implementato. |
 ## Osservazioni
 
 

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaFacet::get_Value Methode"
 linktitle: "get_Value"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaFacet::get_Value Methode. Gibt das value-Attribut des Facets in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaFacet::get_Value Methode. Gibt das Attribut value des Facets in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.xml.schema/xmlschemafacet/get_value/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemafacet/get_value/
 ## XmlSchemaFacet::get_Value method
 
 
-Gibt das **value**-Attribut der Facette zurück.
+Gibt das **value** Attribut der Facette zurück.
 
 ```cpp
 String System::Xml::Schema::XmlSchemaFacet::get_Value()
@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlSchemaFacet::get_Value()
 
 ### ReturnValue
 
-Das value-Attribut.
+Das Attribut value.
 
 ## Siehe auch
 

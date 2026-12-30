@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWriter::WriteCharEntity Methode"
+title: "System::Xml::XmlWriter::WriteCharEntity‑Methode"
 linktitle: "WriteCharEntity"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlWriter::WriteCharEntity Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, erzwingt sie die Erzeugung einer Zeichenreferenz für den angegebenen Unicode‑Zeichenwert in C++."
+description: "System::Xml::XmlWriter::WriteCharEntity‑Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, erzwingt sie die Erzeugung einer Zeichen‑Entität für den angegebenen Unicode‑Zeichenwert in C++."
 type: docs
 weight: 1400
 url: /de/cpp/system.xml/xmlwriter/writecharentity/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlwriter/writecharentity/
 ## XmlWriter::WriteCharEntity method
 
 
-Wenn in einer abgeleiteten Klasse überschrieben, erzwingt die Erzeugung einer Zeichenentität für den angegebenen Unicode‑Zeichenwert.
+Wenn in einer abgeleiteten Klasse überschrieben, erzwingt es die Erzeugung einer Zeichenentität für den angegebenen Unicode‑Zeichenwert.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteCharEntity(char16_t ch)=0
@@ -19,7 +19,7 @@ virtual void System::Xml::XmlWriter::WriteCharEntity(char16_t ch)=0
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| ch | char16_t | Das Unicode‑Zeichen, für das eine Zeichenreferenz erzeugt werden soll. |
+| ch | char16_t | Das Unicode‑Zeichen, für das eine Zeichen‑Entität erzeugt werden soll. |
 
 ## Siehe auch
 

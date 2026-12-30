@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_BlanchedAlmond méthode"
-linktitle: "obtenir_AmandeBlanchie"
+title: "Méthode System::Drawing::Brushes::get_BlanchedAlmond"
+linktitle: "get_BlanchedAlmond"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Brushes::get_BlanchedAlmond méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFFFEBCD en C++."
+description: "Méthode System::Drawing::Brushes::get_BlanchedAlmond. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFFFEBCD en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.drawing/brushes/get_blanchedalmond/

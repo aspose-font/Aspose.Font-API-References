@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileInfo::AppendText method"
+title: "System::IO::FileInfo::AppendText metodo"
 linktitle: "AppendText"
 second_title: "Aspose.Font per C++"
-description: "System::IO::FileInfo::AppendText method. Apre un file rappresentato dall'oggetto corrente per scrivere testo usando la codifica UTF-8, in modalità ''Append'' senza condivisione in C++."
+description: "System::IO::FileInfo::AppendText metodo. Apre un file rappresentato dall'oggetto corrente per scrivere testo usando la codifica UTF-8, in modalità ''Append'' senza condivisione in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.io/fileinfo/appendtext/

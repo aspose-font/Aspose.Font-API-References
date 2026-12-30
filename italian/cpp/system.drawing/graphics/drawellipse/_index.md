@@ -19,7 +19,7 @@ void System::Drawing::Graphics::DrawEllipse(const SharedPtr<Pen> &pen, float x, 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| penna | const SharedPtr\<Pen\>\& | Una penna da usare per disegnare l'ellisse |
+| penna | const SharedPtr\<Pen\>\& | Una penna da usare quando si disegna l'ellisse |
 | x | float | La coordinata X dell'angolo in alto a sinistra del rettangolo che definisce l'ellisse |
 | y | float | La coordinata Y dell'angolo in alto a sinistra del rettangolo che definisce l'ellisse |
 | larghezza | float | La larghezza del rettangolo che definisce l'ellisse |
@@ -44,7 +44,7 @@ void System::Drawing::Graphics::DrawEllipse(const SharedPtr<Pen> &pen, int x, in
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| penna | const SharedPtr\<Pen\>\& | Una penna da usare per disegnare l'ellisse |
+| penna | const SharedPtr\<Pen\>\& | Una penna da usare quando si disegna l'ellisse |
 | x | int | La coordinata X dell'angolo in alto a sinistra del rettangolo che definisce l'ellisse |
 | y | int | La coordinata Y dell'angolo in alto a sinistra del rettangolo che definisce l'ellisse |
 | larghezza | int | La larghezza del rettangolo che definisce l'ellisse |
@@ -69,7 +69,7 @@ void System::Drawing::Graphics::DrawEllipse(const SharedPtr<Pen> &pen, Rectangle
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| penna | const SharedPtr\<Pen\>\& | Una penna da usare per disegnare l'ellisse |
+| penna | const SharedPtr\<Pen\>\& | Una penna da usare quando si disegna l'ellisse |
 | rect | Rectangle | Il rettangolo che definisce l'ellisse |
 
 ## Vedi anche
@@ -92,7 +92,7 @@ void System::Drawing::Graphics::DrawEllipse(const SharedPtr<Pen> &pen, Rectangle
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| penna | const SharedPtr\<Pen\>\& | Una penna da usare per disegnare l'ellisse |
+| penna | const SharedPtr\<Pen\>\& | Una penna da usare quando si disegna l'ellisse |
 | rect | RectangleF | Il rettangolo che definisce l'ellisse |
 
 ## Vedi anche

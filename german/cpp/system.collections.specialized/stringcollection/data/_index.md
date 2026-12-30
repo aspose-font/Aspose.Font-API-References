@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::StringCollection::data Methode"
 linktitle: "Daten"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Specialized::StringCollection::data Methode. Zugriff auf die interne Datenstruktur in C++."
+description: "System::Collections::Specialized::StringCollection::data Methode. Interner Datenstruktur‑Zugriff in C++."
 type: docs
 weight: 1200
 url: /de/cpp/system.collections.specialized/stringcollection/data/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.specialized/stringcollection/data/
 ## StringCollection::data() method
 
 
-Interner Zugriff auf die Datenstruktur.
+Interner Datenstruktur‑Zugriff.
 
 ```cpp
 std::vector<System::String> & System::Collections::Specialized::StringCollection::data()
@@ -19,7 +19,7 @@ std::vector<System::String> & System::Collections::Specialized::StringCollection
 
 ### ReturnValue
 
-Referenz auf die interne Datenstruktur.
+Verweis auf interne Datenstruktur.
 
 ## Siehe auch
 
@@ -30,7 +30,7 @@ Referenz auf die interne Datenstruktur.
 ## StringCollection::data() const method
 
 
-Interner Zugriff auf die Datenstruktur.
+Interner Datenstruktur‑Zugriff.
 
 ```cpp
 const std::vector<System::String> & System::Collections::Specialized::StringCollection::data() const
@@ -39,7 +39,7 @@ const std::vector<System::String> & System::Collections::Specialized::StringColl
 
 ### ReturnValue
 
-Konstante Referenz auf die interne Datenstruktur.
+Konstanter Verweis auf interne Datenstruktur.
 
 ## Siehe auch
 

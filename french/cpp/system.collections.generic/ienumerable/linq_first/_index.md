@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::IEnumerable::LINQ_First method"
 linktitle: "LINQ_First"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_First method. Retourne le premier élément d'une séquence en C++."
+description: "System::Collections::Generic::IEnumerable::LINQ_First method. Retourne le premier élément d’une séquence en C++."
 type: docs
-weight: 1500
+weight: 1700
 url: /fr/cpp/system.collections.generic/ienumerable/linq_first/
 ---
 ## IEnumerable::LINQ_First() method
@@ -38,7 +38,7 @@ T System::Collections::Generic::IEnumerable<T>::LINQ_First(const Func<T, bool> &
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| prédicat | const Func\<T, bool\>\& | Une fonction pour tester chaque élément selon une condition. |
+| predicate | const Func\<T, bool\>\& | Une fonction pour tester chaque élément selon une condition. |
 
 ### ReturnValue
 

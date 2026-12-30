@@ -1,6 +1,6 @@
 ---
 title: "Метод System::String::Insert"
-linktitle: "Вставить"
+linktitle: "Insert"
 second_title: "Aspose.Font для C++"
 description: "Метод System::String::Insert. Вставляет подстроку в указанную позицию в C++."
 type: docs
@@ -19,8 +19,8 @@ String System::String::Insert(int startIndex, const String &value) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| startIndex | int | Индекс в этой строке, с которого начинать вставку. |
-| значение | const String\& | Строка вставки. |
+| startIndex | int | [Index](../../index/) в этой строке, с которой начинать вставку. |
+| value | const String\& | Строка вставки. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ String System::String::Insert(int startIndex, const String &value) const
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

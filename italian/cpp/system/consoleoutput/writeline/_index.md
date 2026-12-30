@@ -10,7 +10,7 @@ url: /it/cpp/system/consoleoutput/writeline/
 ## ConsoleOutput::WriteLine() method
 
 
-Scrive il terminatore di riga corrente nel flusso di output rappresentato dall'oggetto corrente.
+Restituisce il terminatore di riga corrente al flusso di output rappresentato dall'oggetto corrente.
 
 ```cpp
 void System::ConsoleOutput::WriteLine() override
@@ -24,7 +24,7 @@ void System::ConsoleOutput::WriteLine() override
 ## ConsoleOutput::WriteLine(bool) method
 
 
-Scrive la rappresentazione stringa del valore bool specificato seguita dal terminatore di riga corrente nel flusso di output rappresentato dall'oggetto corrente.
+Restituisce la rappresentazione stringa del valore booleano specificato seguita dal terminatore di riga corrente al flusso di output rappresentato dall'oggetto corrente.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(bool value) override
@@ -33,7 +33,7 @@ void System::ConsoleOutput::WriteLine(bool value) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | bool | L'oggetto da emettere |
+| valore | bool | L'oggetto da stampare |
 
 ## Vedi anche
 
@@ -43,7 +43,7 @@ void System::ConsoleOutput::WriteLine(bool value) override
 ## ConsoleOutput::WriteLine(char_t) method
 
 
-Scrive il valore carattere specificato seguito dal terminatore di riga corrente nel flusso di output rappresentato dall'oggetto corrente.
+Restituisce il valore carattere specificato seguito dal terminatore di riga corrente al flusso di output rappresentato dall'oggetto corrente.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(char_t value) override
@@ -52,7 +52,7 @@ void System::ConsoleOutput::WriteLine(char_t value) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | char_t | Il valore da emettere |
+| valore | char_t | Il valore da stampare |
 
 ## Vedi anche
 
@@ -62,7 +62,7 @@ void System::ConsoleOutput::WriteLine(char_t value) override
 ## ConsoleOutput::WriteLine(const ArrayPtr\<char_t\>\&) method
 
 
-Scrive la rappresentazione stringa dell'array di caratteri specificato seguita dal terminatore di riga corrente nel flusso di output rappresentato dall'oggetto corrente.
+Restituisce la rappresentazione stringa dell'array di caratteri specificato seguita dal terminatore di riga corrente al flusso di output rappresentato dall'oggetto corrente.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(const ArrayPtr<char_t> &buffer) override
@@ -71,7 +71,7 @@ void System::ConsoleOutput::WriteLine(const ArrayPtr<char_t> &buffer) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | L'array da emettere |
+| buffer | const ArrayPtr\<char_t\>\& | L'array da stampare |
 
 ## Vedi anche
 
@@ -82,7 +82,7 @@ void System::ConsoleOutput::WriteLine(const ArrayPtr<char_t> &buffer) override
 ## ConsoleOutput::WriteLine(const ArrayPtr\<char_t\>\&, int32_t, int32_t) method
 
 
-Scrive la rappresentazione stringa di un intervallo di valori dell'array di caratteri specificato seguita dal terminatore di riga corrente nel flusso di output rappresentato dall'oggetto corrente.
+Restituisce la rappresentazione stringa di un intervallo di valori dell'array di caratteri specificato, seguita dal terminatore di riga corrente, sullo stream di output rappresentato dall'oggetto corrente.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(const ArrayPtr<char_t> &buffer, int32_t index, int32_t count) override
@@ -91,9 +91,9 @@ void System::ConsoleOutput::WriteLine(const ArrayPtr<char_t> &buffer, int32_t in
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | L'array contenente i valori da emettere |
-| indice | int32_t | L'indice al quale inizia l'intervallo di elementi da emettere |
-| count | int32_t | Il numero di elementi nell'intervallo di elementi da emettere |
+| buffer | const ArrayPtr\<char_t\>\& | L'array contenente i valori da stampare |
+| indice | int32_t | L'indice in cui inizia l'intervallo di elementi da stampare |
+| count | int32_t | Il numero di elementi nell'intervallo di elementi da stampare |
 
 ## Vedi anche
 
@@ -118,7 +118,7 @@ void System::ConsoleOutput::WriteLine(const char *)=delete
 ## ConsoleOutput::WriteLine(const char_t *) method
 
 
-Scrive la c-string specificata seguita dal terminatore di riga corrente nel flusso di output rappresentato dall'oggetto corrente.
+Restituisce la c-string specificata, seguita dal terminatore di riga corrente, sullo stream di output rappresentato dall'oggetto corrente.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(const char_t *value) override
@@ -127,7 +127,7 @@ void System::ConsoleOutput::WriteLine(const char_t *value) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const char_t * | La c-string da emettere |
+| valore | const char_t * | La c-string da stampare |
 
 ## Vedi anche
 
@@ -137,7 +137,7 @@ void System::ConsoleOutput::WriteLine(const char_t *value) override
 ## ConsoleOutput::WriteLine(const SharedPtr\<Object\>\&) method
 
 
-Scrive la rappresentazione stringa dell'oggetto specificato seguita dal terminatore di riga corrente nel flusso di output rappresentato dall'oggetto corrente.
+Restituisce la rappresentazione stringa dell'oggetto specificato seguita dal terminatore di riga corrente al flusso di output rappresentato dall'oggetto corrente.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(const SharedPtr<Object> &value) override
@@ -146,7 +146,7 @@ void System::ConsoleOutput::WriteLine(const SharedPtr<Object> &value) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const SharedPtr\<Object\>\& | L'oggetto da emettere |
+| valore | const SharedPtr\<Object\>\& | L'oggetto da stampare |
 
 ## Vedi anche
 
@@ -158,7 +158,7 @@ void System::ConsoleOutput::WriteLine(const SharedPtr<Object> &value) override
 ## ConsoleOutput::WriteLine(const String\&) method
 
 
-Scrive l'oggetto stringa specificato seguito dal terminatore di riga corrente nel flusso di output rappresentato dall'oggetto corrente.
+Restituisce l'oggetto stringa specificato seguito dal terminatore di riga corrente al flusso di output rappresentato dall'oggetto corrente.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(const String &value) override
@@ -167,7 +167,7 @@ void System::ConsoleOutput::WriteLine(const String &value) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | L'oggetto stringa da emettere |
+| valore | const String\\& | L'oggetto stringa da stampare |
 
 ## Vedi anche
 
@@ -178,7 +178,7 @@ void System::ConsoleOutput::WriteLine(const String &value) override
 ## ConsoleOutput::WriteLine(const TypeInfo\&) method
 
 
-Emette la rappresentazione stringa dell'oggetto [TypeInfo](../../typeinfo/) specificato, seguita dal terminatore di riga corrente, nello stream di output rappresentato dall'oggetto corrente.
+Emette la rappresentazione stringa dell'oggetto [TypeInfo](../../typeinfo/) specificato seguita dal terminatore di riga corrente nello stream di output rappresentato dall'oggetto corrente.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(const TypeInfo &value) override
@@ -187,7 +187,7 @@ void System::ConsoleOutput::WriteLine(const TypeInfo &value) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| value | const TypeInfo\& | L'oggetto [TypeInfo](../../typeinfo/) da emettere |
+| value | const TypeInfo\& | L'oggetto [TypeInfo](../../typeinfo/) da stampare |
 
 ## Vedi anche
 
@@ -207,7 +207,7 @@ void System::ConsoleOutput::WriteLine(Decimal value) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | Decimal | Il valore da emettere |
+| valore | Decimal | Il valore da stampare |
 
 ## Vedi anche
 
@@ -218,7 +218,7 @@ void System::ConsoleOutput::WriteLine(Decimal value) override
 ## ConsoleOutput::WriteLine(double) method
 
 
-Scrive la rappresentazione stringa del valore a virgola mobile a doppia precisione seguita dal terminatore di riga corrente nel flusso di output rappresentato dall'oggetto corrente.
+Restituisce la rappresentazione stringa del valore a virgola mobile a doppia precisione seguita dal terminatore di riga corrente al flusso di output rappresentato dall'oggetto corrente.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(double value) override
@@ -227,7 +227,7 @@ void System::ConsoleOutput::WriteLine(double value) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | double | Il valore da emettere |
+| valore | double | Il valore da stampare |
 
 ## Vedi anche
 
@@ -237,7 +237,7 @@ void System::ConsoleOutput::WriteLine(double value) override
 ## ConsoleOutput::WriteLine(float) method
 
 
-Scrive la rappresentazione stringa del valore a virgola mobile a precisione singola seguita dal terminatore di riga corrente nel flusso di output rappresentato dall'oggetto corrente.
+Restituisce la rappresentazione stringa del valore a virgola mobile a precisione singola seguita dal terminatore di riga corrente al flusso di output rappresentato dall'oggetto corrente.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(float value) override
@@ -246,7 +246,7 @@ void System::ConsoleOutput::WriteLine(float value) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | float | Il valore da emettere |
+| valore | float | Il valore da stampare |
 
 ## Vedi anche
 
@@ -256,7 +256,7 @@ void System::ConsoleOutput::WriteLine(float value) override
 ## ConsoleOutput::WriteLine(int) method
 
 
-Scrive la rappresentazione stringa del valore intero a 32 bit seguita dal terminatore di riga corrente nel flusso di output rappresentato dall'oggetto corrente.
+Restituisce la rappresentazione stringa del valore intero a 32 bit seguita dal terminatore di riga corrente al flusso di output rappresentato dall'oggetto corrente.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(int value) override
@@ -265,7 +265,7 @@ void System::ConsoleOutput::WriteLine(int value) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | int | Il valore da emettere |
+| valore | int | Il valore da stampare |
 
 ## Vedi anche
 
@@ -275,7 +275,7 @@ void System::ConsoleOutput::WriteLine(int value) override
 ## ConsoleOutput::WriteLine(int64_t) method
 
 
-Scrive la rappresentazione stringa del valore intero a 64 bit seguita dal terminatore di riga corrente nel flusso di output rappresentato dall'oggetto corrente.
+Restituisce la rappresentazione stringa del valore intero a 64 bit seguita dal terminatore di riga corrente al flusso di output rappresentato dall'oggetto corrente.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(int64_t value) override
@@ -284,7 +284,7 @@ void System::ConsoleOutput::WriteLine(int64_t value) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | int64_t | Il valore da emettere |
+| valore | int64_t | Il valore da stampare |
 
 ## Vedi anche
 
@@ -294,7 +294,7 @@ void System::ConsoleOutput::WriteLine(int64_t value) override
 ## ConsoleOutput::WriteLine(uint32_t) method
 
 
-Scrive la rappresentazione stringa del valore intero senza segno a 32 bit seguita dal terminatore di riga corrente nel flusso di output rappresentato dall'oggetto corrente.
+Restituisce la rappresentazione stringa del valore intero senza segno a 32 bit seguita dal terminatore di riga corrente al flusso di output rappresentato dall'oggetto corrente.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(uint32_t value) override
@@ -303,7 +303,7 @@ void System::ConsoleOutput::WriteLine(uint32_t value) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | uint32_t | Il valore da emettere |
+| valore | uint32_t | Il valore da stampare |
 
 ## Vedi anche
 
@@ -313,7 +313,7 @@ void System::ConsoleOutput::WriteLine(uint32_t value) override
 ## ConsoleOutput::WriteLine(uint64_t) method
 
 
-Scrive la rappresentazione stringa del valore intero senza segno a 64 bit seguita dal terminatore di riga corrente nel flusso di output rappresentato dall'oggetto corrente.
+Restituisce la rappresentazione stringa del valore intero senza segno a 64 bit seguita dal terminatore di riga corrente al flusso di output rappresentato dall'oggetto corrente.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(uint64_t value) override
@@ -322,7 +322,7 @@ void System::ConsoleOutput::WriteLine(uint64_t value) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | uint64_t | Il valore da emettere |
+| valore | uint64_t | Il valore da stampare |
 
 ## Vedi anche
 

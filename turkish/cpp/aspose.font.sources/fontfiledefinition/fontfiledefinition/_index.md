@@ -1,25 +1,25 @@
 ---
 title: "Aspose::Font::Sources::FontFileDefinition::FontFileDefinition yapıcı"
 linktitle: "FontFileDefinition"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Sources::FontFileDefinition::FontFileDefinition yapıcı. C++'de yalnızca dosya içeriği kullanarak bir dosya tanımı oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Sources::FontFileDefinition::FontFileDefinition yapıcı. Yalnızca dosya içeriğini kullanarak C++'ta bir dosya tanımı oluşturur."
 type: docs
 weight: 100
 url: /tr/cpp/aspose.font.sources/fontfiledefinition/fontfiledefinition/
 ---
-## FontFileDefinition::FontFileDefinition(System::SharedPtr\<Aspose::Font::Sources::StreamSource\>) constructor
+## FontFileDefinition::FontFileDefinition(const System::SharedPtr\<Aspose::Font::Sources::StreamSource\>\&) constructor
 
 
-Yalnızca dosya içeriğini kullanarak bir dosya tanımı oluşturur.
+Yalnızca dosya içeriği kullanarak bir dosya tanımı oluşturur.
 
 ```cpp
-Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(System::SharedPtr<Aspose::Font::Sources::StreamSource> streamSource)
+Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(const System::SharedPtr<Aspose::Font::Sources::StreamSource> &streamSource)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| streamSource | System::SharedPtr\<Aspose::Font::Sources::StreamSource\> | [Font](../../../aspose.font/font/) akış kaynağı. |
+| streamSource | const System::SharedPtr\<Aspose::Font::Sources::StreamSource\>\& | [Font](../../../aspose.font/font/) akış kaynağı. |
 
 ## Ayrıca Bakınız
 
@@ -28,19 +28,19 @@ Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(System::SharedPtr<
 * Class [FontFileDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontFileDefinition::FontFileDefinition(System::SharedPtr\<System::IO::FileInfo\>) constructor
+## FontFileDefinition::FontFileDefinition(const System::SharedPtr\<System::IO::FileInfo\>\&) constructor
 
 
-Font dosyasını (FileInfo tarafından temsil edilen) ve dosya içeriğini kullanarak bir dosya tanımı oluşturur.
+Bir dosya tanımı oluşturur, font dosyasını (FileInfo tarafından temsil edilen) ve dosya içeriğini kullanarak.
 
 ```cpp
-Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(System::SharedPtr<System::IO::FileInfo> fontFile)
+Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(const System::SharedPtr<System::IO::FileInfo> &fontFile)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| fontFile | System::SharedPtr\<System::IO::FileInfo\> | [Font](../../../aspose.font/font/) FileInfo nesnesi. |
+| fontFile | const System::SharedPtr\<System::IO::FileInfo\>\& | [Font](../../../aspose.font/font/) FileInfo nesnesi. |
 
 ## Ayrıca Bakınız
 
@@ -49,20 +49,20 @@ Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(System::SharedPtr<
 * Class [FontFileDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontFileDefinition::FontFileDefinition(System::String, System::SharedPtr\<Aspose::Font::Sources::StreamSource\>) constructor
+## FontFileDefinition::FontFileDefinition(const System::String\&, const System::SharedPtr\<Aspose::Font::Sources::StreamSource\>\&) constructor
 
 
-Yalnızca dosya içeriğini kullanarak bir dosya tanımı oluşturur.
+Yalnızca dosya içeriği kullanarak bir dosya tanımı oluşturur.
 
 ```cpp
-Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(System::String fileExtension, System::SharedPtr<Aspose::Font::Sources::StreamSource> streamSource)
+Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(const System::String &fileExtension, const System::SharedPtr<Aspose::Font::Sources::StreamSource> &streamSource)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| fileExtension | System::String | [Font](../../../aspose.font/font/) dosya uzantısı. |
-| streamSource | System::SharedPtr\<Aspose::Font::Sources::StreamSource\> | [Font](../../../aspose.font/font/) akış kaynağı. |
+| fileExtension | const System::String\& | [Font](../../../aspose.font/font/) dosya uzantısı. |
+| streamSource | const System::SharedPtr\<Aspose::Font::Sources::StreamSource\>\& | [Font](../../../aspose.font/font/) akış kaynağı. |
 
 ## Ayrıca Bakınız
 
@@ -72,21 +72,21 @@ Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(System::String fil
 * Class [FontFileDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontFileDefinition::FontFileDefinition(System::String, System::SharedPtr\<Aspose::Font::Sources::StreamSource\>, int64_t) constructor
+## FontFileDefinition::FontFileDefinition(const System::String\&, const System::SharedPtr\<Aspose::Font::Sources::StreamSource\>\&, int64_t) constructor
 
 
-Yalnızca dosya içeriğini kullanarak bir dosya tanımı oluşturur.
+Yalnızca dosya içeriği kullanarak bir dosya tanımı oluşturur.
 
 ```cpp
-Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(System::String fileExtension, System::SharedPtr<Aspose::Font::Sources::StreamSource> streamSource, int64_t offset)
+Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(const System::String &fileExtension, const System::SharedPtr<Aspose::Font::Sources::StreamSource> &streamSource, int64_t offset)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| fileExtension | System::String | [Font](../../../aspose.font/font/) dosya uzantısı. |
-| streamSource | System::SharedPtr\<Aspose::Font::Sources::StreamSource\> | [Font](../../../aspose.font/font/) akış kaynağı. |
-| offset | int64_t | Akış kaynağındaki yazı tipi verisinin ofseti. |
+| fileExtension | const System::String\& | [Font](../../../aspose.font/font/) dosya uzantısı. |
+| streamSource | const System::SharedPtr\<Aspose::Font::Sources::StreamSource\>\& | [Font](../../../aspose.font/font/) akış kaynağı. |
+| ofset | int64_t | Akış kaynağındaki yazı tipi verisine ofset. |
 
 ## Ayrıca Bakınız
 

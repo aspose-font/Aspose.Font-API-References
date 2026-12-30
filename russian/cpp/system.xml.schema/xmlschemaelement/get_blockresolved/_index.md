@@ -19,7 +19,7 @@ XmlSchemaDerivationMethod System::Xml::Schema::XmlSchemaElement::get_BlockResolv
 
 ### ReturnValue
 
-Посткомпиляционная интерпретация значения **Block**. По умолчанию используется значение **BlockDefault** в элементе **schema**.
+Посткомпиляционная интерпретация значения **Block**. Значение по умолчанию — значение **BlockDefault** в элементе **schema**.
 
 ## См. также
 

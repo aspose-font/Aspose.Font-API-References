@@ -2,7 +2,7 @@
 title: "Metodo System::Xml::Resolvers::XmlPreloadedResolver::Remove"
 linktitle: "Rimuovi"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::Resolvers::XmlPreloadedResolver::Remove. Rimuove i dati corrispondenti all'URI dal XmlPreloadedResolver in C++."
+description: "Metodo System::Xml::Resolvers::XmlPreloadedResolver::Remove. Rimuove i dati che corrispondono all'URI dal XmlPreloadedResolver in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.xml.resolvers/xmlpreloadedresolver/remove/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.resolvers/xmlpreloadedresolver/remove/
 ## XmlPreloadedResolver::Remove method
 
 
-Rimuove i dati corrispondenti all'URI dal [XmlPreloadedResolver](../).
+Rimuove i dati che corrispondono all'URI dal [XmlPreloadedResolver](../).
 
 ```cpp
 void System::Xml::Resolvers::XmlPreloadedResolver::Remove(const SharedPtr<Uri> &uri)

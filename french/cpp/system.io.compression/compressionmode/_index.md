@@ -2,7 +2,7 @@
 title: "System::IO::Compression::CompressionMode typedef"
 linktitle: "CompressionMode"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::Compression::CompressionMode typedef. Un alias pour Aspose::Zip::CompressionMode enum en C++."
+description: "System::IO::Compression::CompressionMode typedef. Un alias pour l'énumération Aspose::Zip::CompressionMode en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.io.compression/compressionmode/
@@ -13,7 +13,7 @@ url: /fr/cpp/system.io.compression/compressionmode/
 Un alias pour l'énumération **Aspose::Zip::CompressionMode**.
 
 ```cpp
-using System::IO::Compression::CompressionMode =  Aspose::Zip::CompressionMode
+using System::IO::Compression::CompressionMode = Aspose::Zip::CompressionMode
 ```
 
 ## Voir aussi

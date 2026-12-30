@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphStringId::Equals-Methode"
-linktitle: "Gleich"
+title: "Aspose::Font::Glyphs::GlyphStringId::Equals Methode"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Glyphs::GlyphStringId::Equals-Methode. Gibt true zurück, wenn die Zeichenketten-IDs in C++ gleich sind."
+description: "Aspose::Font::Glyphs::GlyphStringId::Equals Methode. Gibt true zurück, wenn die Zeichenketten-IDs in C++ gleich sind."
 type: docs
 weight: 300
 url: /de/cpp/aspose.font.glyphs/glyphstringid/equals/
@@ -19,11 +19,11 @@ bool Aspose::Font::Glyphs::GlyphStringId::Equals(System::SharedPtr<System::Objec
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| obj | System::SharedPtr\<System::Object\> | [Glyph](../../glyph/) Zeichenkettenbezeichner zum Vergleichen mit. |
+| obj | System::SharedPtr\<System::Object\> | [Glyph](../../glyph/) Zeichenkettenbezeichner zum Vergleichen. |
 
 ### ReturnValue
 
-Vergleichsergebnis.
+Ergebnis des Vergleichs.
 
 ## Siehe auch
 

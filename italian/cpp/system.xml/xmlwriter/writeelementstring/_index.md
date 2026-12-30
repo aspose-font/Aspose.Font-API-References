@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlWriter::WriteElementString"
+title: "System::Xml::XmlWriter::WriteElementString metodo"
 linktitle: "WriteElementString"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlWriter::WriteElementString. Scrive un elemento con il nome locale, l'URI dello spazio dei nomi e il valore specificati in C++."
+description: "System::Xml::XmlWriter::WriteElementString metodo. Scrive un elemento con il nome locale specificato, l'URI dello spazio dei nomi e il valore in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system.xml/xmlwriter/writeelementstring/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlwriter/writeelementstring/
 ## XmlWriter::WriteElementString(const String\&, const String\&, const String\&) method
 
 
-Scrive un elemento con il nome locale, l'URI dello spazio dei nomi e il valore specificati.
+Scrive un elemento con il nome locale, l'URI del namespace e il valore specificati.
 
 ```cpp
 void System::Xml::XmlWriter::WriteElementString(const String &localName, const String &ns, const String &value)
@@ -19,9 +19,9 @@ void System::Xml::XmlWriter::WriteElementString(const String &localName, const S
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| localName | const String\& | Il nome locale dell'elemento. |
-| ns | const String\& | L'URI dello spazio dei nomi da associare all'elemento. |
-| valore | const String\& | Il valore dell'elemento. |
+| localName | const String\\& | Il nome locale dell'elemento. |
+| ns | const String\\& | L'URI del namespace da associare all'elemento. |
+| valore | const String\\& | Il valore dell'elemento. |
 
 ## Vedi anche
 
@@ -41,8 +41,8 @@ void System::Xml::XmlWriter::WriteElementString(const String &localName, const S
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| localName | const String\& | Il nome locale dell'elemento. |
-| valore | const String\& | Il valore dell'elemento. |
+| localName | const String\\& | Il nome locale dell'elemento. |
+| valore | const String\\& | Il valore dell'elemento. |
 
 ## Vedi anche
 
@@ -53,7 +53,7 @@ void System::Xml::XmlWriter::WriteElementString(const String &localName, const S
 ## XmlWriter::WriteElementString(const String\&, const String\&, const String\&, const String\&) method
 
 
-Scrive un elemento con il prefisso, il nome locale, l'URI dello spazio dei nomi e il valore specificati.
+Scrive un elemento con il prefisso, il nome locale, l'URI del namespace e il valore specificati.
 
 ```cpp
 void System::Xml::XmlWriter::WriteElementString(const String &prefix, const String &localName, const String &ns, const String &value)
@@ -62,10 +62,10 @@ void System::Xml::XmlWriter::WriteElementString(const String &prefix, const Stri
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| prefisso | const String\& | Il prefisso dell'elemento. |
-| localName | const String\& | Il nome locale dell'elemento. |
-| ns | const String\& | L'URI dello spazio dei nomi dell'elemento. |
-| valore | const String\& | Il valore dell'elemento. |
+| prefisso | const String\\& | Il prefisso dell'elemento. |
+| localName | const String\\& | Il nome locale dell'elemento. |
+| ns | const String\\& | L'URI dello spazio dei nomi dell'elemento. |
+| valore | const String\\& | Il valore dell'elemento. |
 
 ## Vedi anche
 

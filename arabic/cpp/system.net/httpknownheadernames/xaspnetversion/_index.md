@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpKnownHeaderNames::XAspNetVersion الحقل"
+title: "System::Net::HttpKnownHeaderNames::XAspNetVersion حقل"
 linktitle: "XAspNetVersion"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpKnownHeaderNames::XAspNetVersion الحقل. اسم الرأس ''X-AspNet-Version'' في C++."
+description: "System::Net::HttpKnownHeaderNames::XAspNetVersion حقل. اسم الترويسة ''X-AspNet-Version'' في C++."
 type: docs
 weight: 6300
 url: /ar/cpp/system.net/httpknownheadernames/xaspnetversion/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpknownheadernames/xaspnetversion/
 ## XAspNetVersion field
 
 
-اسم الرأس 'X-AspNet-Version'.
+اسم رأس 'X-AspNet-Version'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::XAspNetVersion

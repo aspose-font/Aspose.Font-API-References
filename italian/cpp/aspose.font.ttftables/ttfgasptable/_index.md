@@ -21,7 +21,7 @@ class TtfGaspTable : public Aspose::Font::TtfTables::TtfTableBase
 * Class [GaspRange](./gasprange/)
 ## Enums
 
-| Enumerazione | Descrizione |
+| Enum | Descrizione |
 | --- | --- |
 | [RangeGaspBehaviorFlags](./rangegaspbehaviorflags/) | Flag che descrivono il comportamento desiderato del rasterizzatore. |
 ## Metodi

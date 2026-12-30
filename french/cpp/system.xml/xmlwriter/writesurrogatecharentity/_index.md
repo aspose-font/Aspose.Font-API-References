@@ -19,8 +19,8 @@ virtual void System::Xml::XmlWriter::WriteSurrogateCharEntity(char16_t lowChar, 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| lowChar | char16_t | Le substitut bas. Cela doit être une valeur comprise entre 0xDC00 et 0xDFFF. |
-| highChar | char16_t | Le substitut haut. Cela doit être une valeur comprise entre 0xD800 et 0xDBFF. |
+| lowChar | char16_t | Le substitut bas. Il doit s'agir d'une valeur comprise entre 0xDC00 et 0xDFFF. |
+| highChar | char16_t | Le substitut haut. Il doit s'agir d'une valeur comprise entre 0xD800 et 0xDBFF. |
 
 ## Voir aussi
 

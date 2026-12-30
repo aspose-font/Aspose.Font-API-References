@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::DrawIconUnstretched метод"
 linktitle: "DrawIconUnstretched"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::DrawIconUnstretched метод. НЕ РЕАЛИЗОВАН в C++."
+description: "System::Drawing::Graphics::DrawIconUnstretched метод. НЕ РЕАЛИЗОВАНО в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.drawing/graphics/drawiconunstretched/

@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_LightSlateGray Methode"
 linktitle: "get_LightSlateGray"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_LightSlateGray Methode. Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FF778899 in C++ ist."
+description: "System::Drawing::Brushes::get_LightSlateGray Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FF778899 in C++ ist."
 type: docs
 weight: 7400
 url: /de/cpp/system.drawing/brushes/get_lightslategray/

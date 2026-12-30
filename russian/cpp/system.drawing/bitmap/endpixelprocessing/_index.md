@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Bitmap::EndPixelProcessing метод"
+title: "Метод System::Drawing::Bitmap::EndPixelProcessing"
 linktitle: "EndPixelProcessing"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Bitmap::EndPixelProcessing метод. Отключает режим обработки пикселей в C++."
+description: "Метод System::Drawing::Bitmap::EndPixelProcessing. Отключает режим обработки пикселей в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.drawing/bitmap/endpixelprocessing/

@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::HashAlgorithm::get_InputBlockSize metodo"
 linktitle: "get_InputBlockSize"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::HashAlgorithm::get_InputBlockSize metodo. Dimensione del blocco di input in C++."
+description: "System::Security::Cryptography::HashAlgorithm::get_InputBlockSize method. Dimensione del blocco di input in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.security.cryptography/hashalgorithm/get_inputblocksize/

@@ -19,7 +19,7 @@ virtual void System::Net::WebRequest::set_ConnectionGroupName(System::String val
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::String | Имя группы соединений для установки. |
+| value | System::String | Имя группы соединений для установки. |
 
 ## См. также
 

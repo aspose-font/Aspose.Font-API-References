@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::set_IndentChar метод"
 linktitle: "set_IndentChar"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlTextWriter::set_IndentChar метод. Устанавливает, какой символ использовать для отступов, когда XmlTextWriter::set_Formatting установлен в Formatting::Indented в C++."
+description: "Метод System::Xml::XmlTextWriter::set_IndentChar. Устанавливает, какой символ использовать для отступов, когда XmlTextWriter::set_Formatting установлен в Formatting::Indented в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.xml/xmltextwriter/set_indentchar/
@@ -19,7 +19,7 @@ void System::Xml::XmlTextWriter::set_IndentChar(char16_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | char16_t | Значение для установки. |
+| value | char16_t | Значение для установки. |
 
 ## См. также
 

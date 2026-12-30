@@ -1,8 +1,8 @@
 ---
-title: "Konstruktor System::ValueTuple::ValueTuple"
+title: "System::ValueTuple::ValueTuple Konstruktor"
 linktitle: "ValueTuple"
 second_title: "Aspose.Font für C++"
-description: "Wie man den ValueTuple-Konstruktor der Klasse System::ValueTuple in C++ verwendet."
+description: "Wie man den ValueTuple-Konstruktor der System::ValueTuple-Klasse in C++ verwendet."
 type: docs
 weight: 100
 url: /de/cpp/system/valuetuple/valuetuple/
@@ -24,16 +24,16 @@ System::ValueTuple<Args>::ValueTuple()
 ## ValueTuple::ValueTuple(Args...) constructor
 
 
-Konstruiert ein Tupel‑Objekt.
+Erstellt ein Tupel-Objekt.
 
 ```cpp
-template<typename> System::ValueTuple<Args>::ValueTuple(Args... args)
+template<std::size_t,typename> System::ValueTuple<Args>::ValueTuple(Args... args)
 ```
 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| args | Args... | Die Argumente, die dem Konstruktor des [ValueTuple](../)-Objekts übergeben werden, das erstellt wird. |
+| args | Args... | Die Argumente, die an den Konstruktor des [ValueTuple](../)-Objekts übergeben werden, das erstellt wird. |
 
 ## Siehe auch
 

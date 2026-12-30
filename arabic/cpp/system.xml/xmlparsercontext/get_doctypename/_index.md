@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlParserContext::get_DocTypeName طريقة"
+title: "طريقة System::Xml::XmlParserContext::get_DocTypeName"
 linktitle: "get_DocTypeName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlParserContext::get_DocTypeName طريقة. تُرجِع اسم إعلان نوع المستند في C++."
+description: "طريقة System::Xml::XmlParserContext::get_DocTypeName. تُرجع اسم إعلان نوع المستند في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml/xmlparsercontext/get_doctypename/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlparsercontext/get_doctypename/
 ## XmlParserContext::get_DocTypeName method
 
 
-يعيد اسم إعلان نوع المستند.
+يرجع اسم إعلان نوع المستند.
 
 ```cpp
 String System::Xml::XmlParserContext::get_DocTypeName()

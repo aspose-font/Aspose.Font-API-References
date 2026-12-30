@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlEntityReference::get_Value"
+title: "System::Xml::XmlEntityReference::get_Value طريقة"
 linktitle: "get_Value"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlEntityReference::get_Value. تُرجِع قيمة العقدة في C++."
+description: "System::Xml::XmlEntityReference::get_Value طريقة. تُرجع قيمة العقدة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml/xmlentityreference/get_value/
@@ -19,7 +19,7 @@ String System::Xml::XmlEntityReference::get_Value() override
 
 ### ReturnValue
 
-قيمة العقدة. بالنسبة لعقد [XmlEntityReference](../)، تُرجِع هذه الطريقة **nullptr**.
+قيمة العقدة. بالنسبة لعقد [XmlEntityReference](../)، تُرجع هذه الطريقة **nullptr**.
 
 ## انظر أيضًا
 

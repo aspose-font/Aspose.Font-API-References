@@ -1,8 +1,8 @@
 ---
-title: "System::Object::SharedRefRemovedSafe метод"
+title: "Метод System::Object::SharedRefRemovedSafe."
 linktitle: "SharedRefRemovedSafe"
 second_title: "Aspose.Font для C++"
-description: "System::Object::SharedRefRemovedSafe метод. Декрементирует и возвращает счётчик общей ссылки. Не следует вызывать напрямую; вместо этого используйте умные указатели или ThisProtector в C++."
+description: "Метод System::Object::SharedRefRemovedSafe. Уменьшает и возвращает счётчик общих ссылок. Не следует вызывать напрямую; вместо этого используйте умные указатели или ThisProtector в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system/object/sharedrefremovedsafe/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/object/sharedrefremovedsafe/
 ## Object::SharedRefRemovedSafe method
 
 
-Уменьшает и возвращает значение счётчика совместных ссылок. Не следует вызывать напрямую; вместо этого используйте умные указатели или ThisProtector.
+Уменьшает и возвращает счётчик общих ссылок. Не следует вызывать напрямую; вместо этого используйте умные указатели или ThisProtector.
 
 ```cpp
 int System::Object::SharedRefRemovedSafe()
@@ -19,7 +19,7 @@ int System::Object::SharedRefRemovedSafe()
 
 ### ReturnValue
 
-Декрементированное значение счётчика общей ссылки.
+Уменьшенное значение счётчика общих ссылок.
 ## Примечания
 
 

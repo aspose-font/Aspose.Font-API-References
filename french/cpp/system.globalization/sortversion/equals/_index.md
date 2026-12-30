@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::SortVersion::Equals"
+title: "System::Globalization::SortVersion::Equals méthode"
 linktitle: "Equals"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::SortVersion::Equals. Vérifie si l'instance actuelle de SortVersion est égale à un objet SortVersion spécifié en C++."
+description: "System::Globalization::SortVersion::Equals méthode. Vérifie si l'instance actuelle de SortVersion est égale à un objet SortVersion spécifié en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.globalization/sortversion/equals/
@@ -23,12 +23,11 @@ bool System::Globalization::SortVersion::Equals(SharedPtr<Object> other) overrid
 
 ### ReturnValue
 
-true si les objets représentent la même version, sinon - false.
+Vrai si les objets représentent la même version, sinon - faux.
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [SortVersion](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -48,12 +47,11 @@ bool System::Globalization::SortVersion::Equals(SharedPtr<SortVersion> other) ov
 
 ### ReturnValue
 
-true si les objets représentent la même version, sinon - false.
+Vrai si les objets représentent la même version, sinon - faux.
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SortVersion](../)
 * Class [SortVersion](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

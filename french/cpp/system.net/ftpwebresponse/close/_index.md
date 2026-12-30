@@ -1,6 +1,6 @@
 ---
 title: "System::Net::FtpWebResponse::Close méthode"
-linktitle: "Fermer"
+linktitle: "Close"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::FtpWebResponse::Close méthode. Non implémentée en C++."
 type: docs

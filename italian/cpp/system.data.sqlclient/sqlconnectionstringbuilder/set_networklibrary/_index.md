@@ -1,8 +1,8 @@
 ---
-title: "Metodo set_NetworkLibrary di System::Data::SqlClient::SqlConnectionStringBuilder"
+title: "System::Data::SqlClient::SqlConnectionStringBuilder::set_NetworkLibrary metodo"
 linktitle: "set_NetworkLibrary"
 second_title: "Aspose.Font per C++"
-description: "Metodo set_NetworkLibrary di System::Data::SqlClient::SqlConnectionStringBuilder. Seleziona la libreria di rete da utilizzare in C++."
+description: "System::Data::SqlClient::SqlConnectionStringBuilder::set_NetworkLibrary metodo. Seleziona la libreria di rete da utilizzare in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.data.sqlclient/sqlconnectionstringbuilder/set_networklibrary/
@@ -19,7 +19,7 @@ void System::Data::SqlClient::SqlConnectionStringBuilder::set_NetworkLibrary(con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Nome della libreria di rete da utilizzare. |
+| valore | const String\\& | Nome della libreria di rete da utilizzare. |
 
 ## Vedi anche
 

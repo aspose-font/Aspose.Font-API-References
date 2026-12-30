@@ -19,12 +19,12 @@ bool System::Security::Cryptography::ECDsaBotan::VerifyHash(ByteArrayPtr hash, B
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| hash | ByteArrayPtr | Hash, der für empfangene Daten berechnet wurde. |
+| Hash | ByteArrayPtr | Hash, der für empfangene Daten berechnet wurde. |
 | Signatur | ByteArrayPtr | Signatur wie empfangen. |
 
 ### ReturnValue
 
-True, wenn die Signatur gültig ist, false sonst.
+True, wenn die Signatur gültig ist, sonst false.
 
 ## Siehe auch
 

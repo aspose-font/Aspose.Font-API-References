@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Drawing::Printing::PrinterSettings::set_PrinterName"
+title: "System::Drawing::Printing::PrinterSettings::set_PrinterName طريقة"
 linktitle: "set_PrinterName"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Drawing::Printing::PrinterSettings::set_PrinterName. غير مُنفَّذة في C++."

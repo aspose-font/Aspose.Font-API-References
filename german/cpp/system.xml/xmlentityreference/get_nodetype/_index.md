@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlEntityReference::get_NodeType-Methode"
+title: "System::Xml::XmlEntityReference::get_NodeType Methode"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlEntityReference::get_NodeType-Methode. Gibt den Typ des Knotens in C++ zurück."
+description: "System::Xml::XmlEntityReference::get_NodeType Methode. Gibt den Typ des Knotens in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/system.xml/xmlentityreference/get_nodetype/

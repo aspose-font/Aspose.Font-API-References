@@ -1,7 +1,7 @@
 ---
 title: "System::Threading::SynchronizationContext::Send yöntemi"
-linktitle: "Gönder"
-second_title: "Aspose.Font için C++"
+linktitle: "Send"
+second_title: "Aspose.Font C++ için"
 description: "System::Threading::SynchronizationContext::Send yöntemi. C++'ta geri çağırmayı senkron olarak çalıştırır."
 type: docs
 weight: 300
@@ -10,7 +10,7 @@ url: /tr/cpp/system.threading/synchronizationcontext/send/
 ## SynchronizationContext::Send method
 
 
-Geri aramayı senkron olarak çalıştırır.
+Geri çağırmayı senkron olarak çalıştırır.
 
 ```cpp
 virtual void System::Threading::SynchronizationContext::Send(SendOrPostCallback d, SharedPtr<Object> state)
@@ -19,19 +19,18 @@ virtual void System::Threading::SynchronizationContext::Send(SendOrPostCallback 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| d | SendOrPostCallback | Yürütülecek geri çağırma. |
-| state | SharedPtr\<Object\> | [Object](../../../system/object/) geri çağırma argümanı olarak geçirilecek. |
+| d | SendOrPostCallback | Çalıştırılacak geri çağırma. |
+| state | SharedPtr\<Object\> | [Object](../../../system/object/) geri çağırma argümanı olarak geçirmek için. |
 ## Açıklamalar
 
 
 
-Henüz uygulanmadı.
+Uygulanmadı.
 
 ## Ayrıca Bakınız
 
 * Typedef [SendOrPostCallback](../../sendorpostcallback/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [SynchronizationContext](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

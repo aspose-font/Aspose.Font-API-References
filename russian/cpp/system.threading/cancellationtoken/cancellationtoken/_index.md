@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::CancellationToken::CancellationToken конструктор"
+title: "Конструктор System::Threading::CancellationToken::CancellationToken"
 linktitle: "CancellationToken"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::CancellationToken::CancellationToken конструктор. Конструктор по умолчанию в C++."
+description: "Конструктор System::Threading::CancellationToken::CancellationToken. Конструктор по умолчанию в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.threading/cancellationtoken/cancellationtoken/

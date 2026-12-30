@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::PointF::get_IsEmpty"
 linktitle: "get_IsEmpty"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::PointF::get_IsEmpty. تحدد ما إذا كانت قيم إحداثيات X و Y مساوية للصفر في C++."
+description: "طريقة System::Drawing::PointF::get_IsEmpty. تحديد ما إذا كانت قيم إحداثيات X و Y كلاهما مساوية للصفر في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.drawing/pointf/get_isempty/
@@ -19,7 +19,7 @@ bool System::Drawing::PointF::get_IsEmpty() const
 
 ### ReturnValue
 
-صحيح إذا كانت إحداثيات X و Y الممثلة بالكائن الحالي تساوي الصفر؛ وإلا - خطأ
+صحيح إذا كانت إحداثيات X و Y التي يمثلها الكائن الحالي مساوية للصفر؛ وإلا - خطأ
 
 ## انظر أيضًا
 

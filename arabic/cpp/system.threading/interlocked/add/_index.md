@@ -1,6 +1,6 @@
 ---
 title: "System::Threading::Interlocked::Add طريقة"
-linktitle: "Add"
+linktitle: "إضافة"
 second_title: "Aspose.Font لـ C++"
 description: "System::Threading::Interlocked::Add طريقة. يزيد القيمة بصورة ذرية في C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading/interlocked/add/
 ## Interlocked::Add(int32_t\&, int32_t) method
 
 
-يزيد القيمة بصورة ذرية.
+يزيد القيمة بشكل ذري.
 
 ```cpp
 static int32_t System::Threading::Interlocked::Add(int32_t &location1, int32_t value)
@@ -20,11 +20,11 @@ static int32_t System::Threading::Interlocked::Add(int32_t &location1, int32_t v
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | location1 | int32_t\& | مرجع المتغير للزيادة. |
-| قيمة | int32_t | القيمة لإضافتها إلى **location1**. |
+| القيمة | int32_t | القيمة لإضافتها إلى **location1**. |
 
 ### ReturnValue
 
-قيمة المتغير مباشرةً بعد أن تم زيادةه.
+قيمة المتغير مباشرة بعد زيادتها.
 
 ## انظر أيضًا
 
@@ -34,7 +34,7 @@ static int32_t System::Threading::Interlocked::Add(int32_t &location1, int32_t v
 ## Interlocked::Add(int64_t\&, int64_t) method
 
 
-يزيد القيمة بصورة ذرية.
+يزيد القيمة بشكل ذري.
 
 ```cpp
 static int64_t System::Threading::Interlocked::Add(int64_t &location1, int64_t value)
@@ -44,11 +44,11 @@ static int64_t System::Threading::Interlocked::Add(int64_t &location1, int64_t v
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | location1 | int64_t\& | مرجع المتغير للزيادة. |
-| قيمة | int64_t | القيمة لإضافتها إلى **location1**. |
+| القيمة | int64_t | القيمة لإضافتها إلى **location1**. |
 
 ### ReturnValue
 
-قيمة المتغير مباشرةً بعد أن تم زيادةه.
+قيمة المتغير مباشرة بعد زيادتها.
 
 ## انظر أيضًا
 

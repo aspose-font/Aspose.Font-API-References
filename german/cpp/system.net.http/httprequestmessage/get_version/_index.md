@@ -23,7 +23,7 @@ Die HTTP-Version.
 ## Hinweise
 
 
-Gibt die HTTP-Version zurück.
+Ruft die HTTP-Version ab.
 ## Siehe auch
 
 * Class [Version](../../../system/version/)

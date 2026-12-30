@@ -16,13 +16,13 @@ public virtual void Save(Stream stream)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | 流 | 用于保存字体的流。 |
+| stream | Stream | 保存字体的流。 |
 
 ## 备注
 
-注意：支持以下字体类型的保存：新 TTF 字体；TTF 字体子集；CFF 字体子集；Type1 字体子集。
+注意：以下 Font 类型支持保存：新 TTF 字体；TTF 字体子集；CFF 字体子集；Type1 字体子集。
 
-### 另见
+### 另请参阅
 
 * class [Font](../)
 * namespace [Aspose.Font](../../../aspose.font/)
@@ -40,13 +40,13 @@ public virtual void Save(string fileName)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| fileName | String | 保存字体的文件。 |
+| fileName | String | 用于保存字体的文件。 |
 
 ## 备注
 
-注意：支持以下字体类型的保存：新 TTF 字体；TTF 字体子集；CFF 字体子集；Type1 字体子集。
+注意：以下 Font 类型支持保存：新 TTF 字体；TTF 字体子集；CFF 字体子集；Type1 字体子集。
 
-### 另见
+### 另请参阅
 
 * class [Font](../)
 * namespace [Aspose.Font](../../../aspose.font/)

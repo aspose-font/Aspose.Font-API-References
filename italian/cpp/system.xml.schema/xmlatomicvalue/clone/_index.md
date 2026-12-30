@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlAtomicValue::Clone metodo"
-linktitle: "Clona"
+linktitle: "Clone"
 second_title: "Aspose.Font per C++"
 description: "System::Xml::Schema::XmlAtomicValue::Clone metodo. Restituisce una copia di questo oggetto XmlAtomicValue in C++."
 type: docs

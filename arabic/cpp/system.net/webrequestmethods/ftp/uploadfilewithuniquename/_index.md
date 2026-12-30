@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Net::WebRequestMethods::Ftp::UploadFileWithUniqueName"
+title: "حقل UploadFileWithUniqueName في System::Net::WebRequestMethods::Ftp"
 linktitle: "UploadFileWithUniqueName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebRequestMethods::Ftp::UploadFileWithUniqueName حقل. تمثيل النص لسلسلة الطريقة ''STOU'' لبروتوكول FTP في C++."
+description: "حقل UploadFileWithUniqueName في System::Net::WebRequestMethods::Ftp. تمثيل السلسلة للطريقة ''STOU'' الخاصة بـ FTP في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.net/webrequestmethods/ftp/uploadfilewithuniquename/

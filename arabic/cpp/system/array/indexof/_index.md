@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Array::IndexOf"
+title: "System::Array::IndexOf method"
 linktitle: "IndexOf"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Array::IndexOf. تحدد فهرس أول ظهور للعنصر المحدد في المصفوفة في C++."
+description: "System::Array::IndexOf method. يحدِّد فهرس أول ظهور للعنصر المحدد في المصفوفة في C++."
 type: docs
 weight: 2900
 url: /ar/cpp/system/array/indexof/
@@ -23,7 +23,7 @@ virtual int System::Array<T>::IndexOf(const T &item) const override
 
 ### ReturnValue
 
-فهرس أول ظهور للعنصر المحدد إذا تم العثور على العنصر، وإلا -1
+[Index](../../index/) of the first occurrence of the specified item if the item is found, otherwise -1
 
 ## انظر أيضًا
 
@@ -42,17 +42,17 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Ind
 
 | معامل | الوصف |
 | --- | --- |
-| ArrayType | نوع العناصر في المصفوفة الهدف |
+| ArrayType | نوع العناصر في المصفوفة المستهدفة |
 | ValueType | نوع العنصر للبحث عنه في المصفوفة |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| arr | const ArrayPtr\<ArrayType\>\& | [Array](../) للبحث عن العنصر المحدد في |
-| قيمة | const ValueType\& | فهرس العنصر الذي يجب تحديده |
+| arr | const ArrayPtr\<ArrayType\>\& | [Array](../) للبحث عن العنصر المحدد فيه |
+| القيمة | const ValueType\& | فهرس العنصر الذي يجب تحديده |
 
 ### ReturnValue
 
-فهرس أول ظهور للعنصر المحدد إذا تم العثور على العنصر، وإلا -1
+[Index](../../index/) of the first occurrence specified item if the item is found, otherwise -1
 
 ## انظر أيضًا
 
@@ -73,18 +73,18 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Ind
 
 | معامل | الوصف |
 | --- | --- |
-| ArrayType | نوع العناصر في المصفوفة الهدف |
+| ArrayType | نوع العناصر في المصفوفة المستهدفة |
 | ValueType | نوع العنصر للبحث عنه في المصفوفة |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| arr | const ArrayPtr\<ArrayType\>\& | [Array](../) للبحث عن العنصر المحدد في |
-| قيمة | const ValueType\& | فهرس العنصر الذي يجب تحديده |
-| startIndex | int | الفهرس الذي يبدأ عنده البحث |
+| arr | const ArrayPtr\<ArrayType\>\& | [Array](../) للبحث عن العنصر المحدد فيه |
+| القيمة | const ValueType\& | فهرس العنصر الذي يجب تحديده |
+| startIndex | int | [Index](../../index/) الذي يبدأ عنده البحث |
 
 ### ReturnValue
 
-فهرس أول ظهور للعنصر المحدد إذا تم العثور على العنصر، وإلا -1
+[Index](../../index/) of the first occurrence of the specified item if the item is found, otherwise -1
 
 ## انظر أيضًا
 
@@ -96,7 +96,7 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Ind
 ## Array::IndexOf(const ArrayPtr\<ArrayType\>\&, const ValueType\&, int, int) method
 
 
-يحدد فهرس أول ظهور للعنصر المحدد في نطاق من عناصر المصفوفة المحددة بواسطة فهرس البداية وعدد العناصر في النطاق.
+يحدد فهرس أول ظهور للعنصر المحدد في نطاق من العناصر في المصفوفة المحددة بواسطة فهرس البداية وعدد العناصر في النطاق.
 
 ```cpp
 template<typename ArrayType,typename ValueType> static int System::Array<T>::IndexOf(const ArrayPtr<ArrayType> &arr, const ValueType &value, int startIndex, int count)
@@ -105,19 +105,19 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Ind
 
 | معامل | الوصف |
 | --- | --- |
-| ArrayType | نوع العناصر في المصفوفة الهدف |
+| ArrayType | نوع العناصر في المصفوفة المستهدفة |
 | ValueType | نوع العنصر للبحث عنه في المصفوفة |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| arr | const ArrayPtr\<ArrayType\>\& | [Array](../) للبحث عن العنصر المحدد في |
-| قيمة | const ValueType\& | فهرس العنصر الذي يجب تحديده |
-| startIndex | int | الفهرس الذي يبدأ عنده البحث |
-| count | int | عدد العناصر في النطاق للبحث فيه |
+| arr | const ArrayPtr\<ArrayType\>\& | [Array](../) للبحث عن العنصر المحدد فيه |
+| القيمة | const ValueType\& | فهرس العنصر الذي يجب تحديده |
+| startIndex | int | [Index](../../index/) الذي يبدأ عنده البحث |
+| عدد | int | عدد العناصر في النطاق المراد البحث فيه |
 
 ### ReturnValue
 
-فهرس أول ظهور للعنصر المحدد إذا تم العثور على العنصر، وإلا -1
+[Index](../../index/) of the first occurrence of the specified item if the item is found, otherwise -1
 
 ## انظر أيضًا
 

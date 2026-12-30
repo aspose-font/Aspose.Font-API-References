@@ -2,9 +2,9 @@
 title: "طريقة System::Array::Copy"
 linktitle: "Copy"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Array::Copy. تنسخ العدد المحدد من العناصر من المصفوفة المصدر إلى مصفوفة الوجهة في C++."
+description: "طريقة System::Array::Copy. تنسخ العدد المحدد من العناصر من مصفوفة المصدر إلى مصفوفة الوجهة في C++."
 type: docs
-weight: 4900
+weight: 5100
 url: /ar/cpp/system/array/copy/
 ---
 ## Array::Copy(const ArrayPtr\<SrcType\>\&, const ArrayPtr\<DstType\>\&, int64_t) method
@@ -20,8 +20,8 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(c
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | srcArray | const ArrayPtr\<SrcType\>\& | المصفوفة المصدر |
-| dstArray | const ArrayPtr\<DstType\>\& | المصفوفة الوجهة |
-| count | int64_t | عدد العناصر التي سيتم نسخها |
+| dstArray | const ArrayPtr\<DstType\>\& | مصفوفة الوجهة |
+| عدد | int64_t | عدد العناصر التي سيتم نسخها |
 
 ## انظر أيضًا
 
@@ -47,10 +47,10 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(c
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | srcArray | const ArrayPtr\<SrcType\>\& | المصفوفة المصدر |
-| srcIndex | int64_t | الفهرس في المصفوفة المصدر الذي يحدد بداية نطاق العناصر التي سيتم نسخها |
-| dstArray | const ArrayPtr\<DstType\>\& | المصفوفة الوجهة |
-| dstIndex | int64_t | الفهرس في المصفوفة الوجهة لبدء إدراج العناصر المنسوخة |
-| count | int64_t | عدد العناصر التي سيتم نسخها |
+| srcIndex | int64_t | [Index](../../index/) في مصفوفة المصدر التي تحدد بداية النطاق من العناصر التي سيتم نسخها |
+| dstArray | const ArrayPtr\<DstType\>\& | مصفوفة الوجهة |
+| dstIndex | int64_t | [Index](../../index/) في مصفوفة الوجهة لبدء إدراج العناصر المنسوخة عند |
+| عدد | int64_t | عدد العناصر التي سيتم نسخها |
 
 ## انظر أيضًا
 
@@ -76,10 +76,10 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(c
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | srcArray | const ArrayPtr\<SrcType\>\& | المصفوفة المصدر |
-| srcIndex | int64_t | الفهرس في المصفوفة المصدر الذي يحدد بداية نطاق العناصر التي سيتم نسخها |
+| srcIndex | int64_t | [Index](../../index/) في مصفوفة المصدر التي تحدد بداية النطاق من العناصر التي سيتم نسخها |
 | dstArray | System::Details::ArrayView\<DstType\> | عرض مصفوفة الوجهة |
-| dstIndex | int64_t | الفهرس في عرض مصفوفة الوجهة لبدء إدراج العناصر المنسوخة عنده |
-| count | int64_t | عدد العناصر التي سيتم نسخها |
+| dstIndex | int64_t | [Index](../../index/) في عرض مصفوفة الوجهة لبدء إدراج العناصر المنسوخة عند |
+| عدد | int64_t | عدد العناصر التي سيتم نسخها |
 
 ## انظر أيضًا
 
@@ -105,10 +105,10 @@ template<typename SrcType,typename DstType,std::size_t> static void System::Arra
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | srcArray | const ArrayPtr\<SrcType\>\& | المصفوفة المصدر |
-| srcIndex | int64_t | الفهرس في المصفوفة المصدر الذي يحدد بداية نطاق العناصر التي سيتم نسخها |
+| srcIndex | int64_t | [Index](../../index/) في مصفوفة المصدر التي تحدد بداية النطاق من العناصر التي سيتم نسخها |
 | dstArray | System::Details::StackArray\<DstType, N\>\& | مصفوفة الوجهة على المكدس |
-| dstIndex | int64_t | الفهرس في مصفوفة الوجهة على المكدس لبدء إدراج العناصر المنسوخة عنده |
-| count | int64_t | عدد العناصر التي سيتم نسخها |
+| dstIndex | int64_t | [الفهرس](../../index/) في مصفوفة الوجهة على المكدس لبدء إدراج العناصر المنسوخة عند |
+| عدد | int64_t | عدد العناصر التي سيتم نسخها |
 
 ## انظر أيضًا
 
@@ -130,7 +130,7 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(c
 | --- | --- | --- |
 | srcArray | const ArrayPtr\<SrcType\>\& | المصفوفة المصدر |
 | dstArray | System::Details::ArrayView\<DstType\> | عرض مصفوفة الوجهة |
-| count | int64_t | عدد العناصر التي سيتم نسخها |
+| عدد | int64_t | عدد العناصر التي سيتم نسخها |
 
 ## انظر أيضًا
 
@@ -152,7 +152,7 @@ template<typename SrcType,typename DstType,std::size_t> static void System::Arra
 | --- | --- | --- |
 | srcArray | const ArrayPtr\<SrcType\>\& | المصفوفة المصدر |
 | dstArray | System::Details::StackArray\<DstType, N\>\& | مصفوفة الوجهة على المكدس |
-| count | int64_t | عدد العناصر التي سيتم نسخها |
+| عدد | int64_t | عدد العناصر التي سيتم نسخها |
 
 ## انظر أيضًا
 
@@ -178,10 +178,10 @@ template<typename SrcType,typename DstType,std::size_t> static void System::Arra
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | srcArray | System::Details::ArrayView\<SrcType\>\& | عرض مصفوفة المصدر |
-| srcIndex | int64_t | الفهرس في عرض مصفوفة المصدر الذي يحدد بداية نطاق العناصر للنسخ |
+| srcIndex | int64_t | [الفهرس](../../index/) في عرض مصفوفة المصدر يحدد بداية النطاق من العناصر للنسخ |
 | dstArray | System::Details::StackArray\<DstType, ND\>\& | مصفوفة الوجهة على المكدس |
-| dstIndex | int64_t | الفهرس في مصفوفة الوجهة على المكدس لبدء إدراج العناصر المنسوخة عنده |
-| count | int64_t | عدد العناصر التي سيتم نسخها |
+| dstIndex | int64_t | [الفهرس](../../index/) في مصفوفة الوجهة على المكدس لبدء إدراج العناصر المنسوخة عند |
+| عدد | int64_t | عدد العناصر التي سيتم نسخها |
 
 ## انظر أيضًا
 
@@ -201,8 +201,8 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(S
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | srcArray | System::Details::ArrayView\<SrcType\> | عرض مصفوفة المصدر |
-| dstArray | const ArrayPtr\<DstType\>\& | المصفوفة الوجهة |
-| count | int64_t | عدد العناصر التي سيتم نسخها |
+| dstArray | const ArrayPtr\<DstType\>\& | مصفوفة الوجهة |
+| عدد | int64_t | عدد العناصر التي سيتم نسخها |
 
 ## انظر أيضًا
 
@@ -228,10 +228,10 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(S
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | srcArray | System::Details::ArrayView\<SrcType\> | عرض مصفوفة المصدر |
-| srcIndex | int64_t | الفهرس في عرض مصفوفة المصدر الذي يحدد بداية نطاق العناصر للنسخ |
-| dstArray | const ArrayPtr\<DstType\>\& | المصفوفة الوجهة |
-| dstIndex | int64_t | الفهرس في المصفوفة الوجهة لبدء إدراج العناصر المنسوخة |
-| count | int64_t | عدد العناصر التي سيتم نسخها |
+| srcIndex | int64_t | [الفهرس](../../index/) في عرض مصفوفة المصدر يحدد بداية النطاق من العناصر للنسخ |
+| dstArray | const ArrayPtr\<DstType\>\& | مصفوفة الوجهة |
+| dstIndex | int64_t | [Index](../../index/) في مصفوفة الوجهة لبدء إدراج العناصر المنسوخة عند |
+| عدد | int64_t | عدد العناصر التي سيتم نسخها |
 
 ## انظر أيضًا
 
@@ -257,10 +257,10 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(S
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | srcArray | System::Details::ArrayView\<SrcType\> | عرض مصفوفة المصدر |
-| srcIndex | int64_t | الفهرس في عرض مصفوفة المصدر الذي يحدد بداية نطاق العناصر للنسخ |
+| srcIndex | int64_t | [الفهرس](../../index/) في عرض مصفوفة المصدر يحدد بداية النطاق من العناصر للنسخ |
 | dstArray | System::Details::ArrayView\<DstType\> | عرض مصفوفة الوجهة |
-| dstIndex | int64_t | الفهرس في عرض مصفوفة الوجهة لبدء إدراج العناصر المنسوخة عنده |
-| count | int64_t | عدد العناصر التي سيتم نسخها |
+| dstIndex | int64_t | [Index](../../index/) في عرض مصفوفة الوجهة لبدء إدراج العناصر المنسوخة عند |
+| عدد | int64_t | عدد العناصر التي سيتم نسخها |
 
 ## انظر أيضًا
 
@@ -281,7 +281,7 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(S
 | --- | --- | --- |
 | srcArray | System::Details::ArrayView\<SrcType\> | عرض مصفوفة المصدر |
 | dstArray | System::Details::ArrayView\<DstType\> | عرض مصفوفة الوجهة |
-| count | int64_t | عدد العناصر التي سيتم نسخها |
+| عدد | int64_t | عدد العناصر التي سيتم نسخها |
 
 ## انظر أيضًا
 
@@ -300,9 +300,9 @@ template<typename SrcType,std::size_t,typename DstType> static void System::Arra
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| srcArray | System::Details::StackArray\<SrcType, N\>\& | المصفوفة المصدرية على المكدس |
-| dstArray | const ArrayPtr\<DstType\>\& | المصفوفة الوجهة |
-| count | int64_t | عدد العناصر التي سيتم نسخها |
+| srcArray | System::Details::StackArray\<SrcType, N\>\& | مصفوفة المصدر على المكدس |
+| dstArray | const ArrayPtr\<DstType\>\& | مصفوفة الوجهة |
+| عدد | int64_t | عدد العناصر التي سيتم نسخها |
 
 ## انظر أيضًا
 
@@ -327,11 +327,11 @@ template<typename SrcType,std::size_t,typename DstType> static void System::Arra
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| srcArray | System::Details::StackArray\<SrcType, N\>\& | المصفوفة المصدرية على المكدس |
-| srcIndex | int64_t | الفهرس في المصفوفة المصدرية على المكدس الذي يحدد بداية نطاق العناصر المراد نسخها |
-| dstArray | const ArrayPtr\<DstType\>\& | المصفوفة الوجهة |
-| dstIndex | int64_t | الفهرس في المصفوفة الوجهة لبدء إدراج العناصر المنسوخة |
-| count | int64_t | عدد العناصر التي سيتم نسخها |
+| srcArray | System::Details::StackArray\<SrcType, N\>\& | مصفوفة المصدر على المكدس |
+| srcIndex | int64_t | [الفهرس](../../index/) في مصفوفة المصدر على المكدس يحدد بداية النطاق من العناصر للنسخ |
+| dstArray | const ArrayPtr\<DstType\>\& | مصفوفة الوجهة |
+| dstIndex | int64_t | [Index](../../index/) في مصفوفة الوجهة لبدء إدراج العناصر المنسوخة عند |
+| عدد | int64_t | عدد العناصر التي سيتم نسخها |
 
 ## انظر أيضًا
 
@@ -356,11 +356,11 @@ template<typename SrcType,std::size_t,typename DstType,std::size_t> static void 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| srcArray | System::Details::StackArray\<SrcType, NS\>\& | المصفوفة المصدرية على المكدس |
-| srcIndex | int64_t | الفهرس في المصفوفة المصدرية على المكدس الذي يحدد بداية نطاق العناصر المراد نسخها |
+| srcArray | System::Details::StackArray\<SrcType, NS\>\& | مصفوفة المصدر على المكدس |
+| srcIndex | int64_t | [الفهرس](../../index/) في مصفوفة المصدر على المكدس يحدد بداية النطاق من العناصر للنسخ |
 | dstArray | System::Details::StackArray\<DstType, ND\>\& | مصفوفة الوجهة على المكدس |
-| dstIndex | int64_t | الفهرس في مصفوفة الوجهة على المكدس لبدء إدراج العناصر المنسوخة عنده |
-| count | int64_t | عدد العناصر التي سيتم نسخها |
+| dstIndex | int64_t | [الفهرس](../../index/) في مصفوفة الوجهة على المكدس لبدء إدراج العناصر المنسوخة عند |
+| عدد | int64_t | عدد العناصر التي سيتم نسخها |
 
 ## انظر أيضًا
 
@@ -379,9 +379,9 @@ template<typename SrcType,std::size_t,typename DstType,std::size_t> static void 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| srcArray | System::Details::StackArray\<SrcType, NS\>\& | المصفوفة المصدرية على المكدس |
+| srcArray | System::Details::StackArray\<SrcType, NS\>\& | مصفوفة المصدر على المكدس |
 | dstArray | System::Details::StackArray\<DstType, ND\>\& | مصفوفة الوجهة على المكدس |
-| count | int64_t | عدد العناصر التي سيتم نسخها |
+| عدد | int64_t | عدد العناصر التي سيتم نسخها |
 
 ## انظر أيضًا
 

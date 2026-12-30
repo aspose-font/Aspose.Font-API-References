@@ -23,7 +23,7 @@ virtual int System::Collections::Generic::IKVCollection<T>::IndexOf(const T &ite
 
 ### ReturnValue
 
-Indice dell'elemento nel contenitore.
+[Index](../../../system/index/) of item in container.
 
 ## Vedi anche
 

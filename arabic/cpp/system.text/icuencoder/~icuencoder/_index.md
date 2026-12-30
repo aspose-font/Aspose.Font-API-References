@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::ICUEncoder::~ICUEncoder"
+title: "System::Text::ICUEncoder::~ICUEncoder طريقة"
 linktitle: "~ICUEncoder"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::ICUEncoder::~ICUEncoder. المُدمّر في C++."
+description: "System::Text::ICUEncoder::~ICUEncoder طريقة. المدمر في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.text/icuencoder/~icuencoder/

@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::ConvertTime метод"
+title: "метод System::TimeZoneInfo::ConvertTime"
 linktitle: "ConvertTime"
 second_title: "Aspose.Font для C++"
-description: "System::TimeZoneInfo::ConvertTime метод. Преобразует время в время указанного часового пояса в C++."
+description: "метод System::TimeZoneInfo::ConvertTime. Преобразует время в время указанного часового пояса в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system/timezoneinfo/converttime/

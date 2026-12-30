@@ -2,7 +2,7 @@
 title: "System::ComponentModel::EnumConverter::ConvertFrom metodo"
 linktitle: "ConvertFrom"
 second_title: "Aspose.Font per C++"
-description: "System::ComponentModel::EnumConverter::ConvertFrom metodo. Esegue la conversione effettiva del tipo; non implementato in C++."
+description: "System::ComponentModel::EnumConverter::ConvertFrom metodo. Esegue la conversione reale del tipo; non implementato in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.componentmodel/enumconverter/convertfrom/
@@ -10,7 +10,7 @@ url: /it/cpp/system.componentmodel/enumconverter/convertfrom/
 ## EnumConverter::ConvertFrom method
 
 
-Esegue la conversione reale del tipo; non implementato.
+Esegue la conversione effettiva del tipo; non implementato.
 
 ```cpp
 System::SharedPtr<System::Object> System::ComponentModel::EnumConverter::ConvertFrom(const System::SharedPtr<ITypeDescriptorContext> &context, const System::SharedPtr<System::Globalization::CultureInfo> &culture, const System::SharedPtr<System::Object> &value) override

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ColorMatrix::get_Matrix31 метод"
+title: "System::Drawing::Imaging::ColorMatrix::get_Matrix31 method"
 linktitle: "get_Matrix31"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::ColorMatrix::get_Matrix31 метод. Возвращает значение из 3‑й строки и 1‑го столбца в C++."
+description: "System::Drawing::Imaging::ColorMatrix::get_Matrix31 method. Возвращает значение из 3‑й строки и 1‑го столбца в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.drawing.imaging/colormatrix/get_matrix31/

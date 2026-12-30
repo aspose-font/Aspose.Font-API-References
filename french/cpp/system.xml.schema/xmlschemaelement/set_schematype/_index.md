@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::set_SchemaType méthode"
+title: "System::Xml::Schema::XmlSchemaElement::set_SchemaType method"
 linktitle: "set_SchemaType"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaElement::set_SchemaType méthode. Définit le type de l'élément. Cela peut être soit un type complexe, soit un type simple en C++."
+description: "System::Xml::Schema::XmlSchemaElement::set_SchemaType method. Définit le type de l'élément. Il peut s'agir d'un type complexe ou d'un type simple en C++."
 type: docs
 weight: 2900
 url: /fr/cpp/system.xml.schema/xmlschemaelement/set_schematype/

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetRawCertDataString method"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetRawCertDataString طريقة"
 linktitle: "GetRawCertDataString"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetRawCertDataString method. يحصل على البيانات الخام من الشهادة كسلسلة سداسية عشرية في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetRawCertDataString طريقة. يحصل على البيانات الخام من الشهادة كسلسلة سداسية عشرية في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/getrawcertdatastring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/getra
 ## X509Certificate::GetRawCertDataString method
 
 
-يحصل على البيانات الخام من الشهادة كسلسلة سداسية عشرية.
+يسترجع البيانات الخام من الشهادة كسلسلة ست عشرية.
 
 ```cpp
 virtual String System::Security::Cryptography::X509Certificates::X509Certificate::GetRawCertDataString() const

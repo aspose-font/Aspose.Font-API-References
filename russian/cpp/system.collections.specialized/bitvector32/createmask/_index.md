@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::BitVector32::CreateMask method"
+title: "System::Collections::Specialized::BitVector32::CreateMask метод"
 linktitle: "CreateMask"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Specialized::BitVector32::CreateMask method. Создаёт первую маску в серии в C++."
+description: "System::Collections::Specialized::BitVector32::CreateMask метод. Создаёт первую маску в серии в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.collections.specialized/bitvector32/createmask/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.specialized/bitvector32/createmask/
 ## BitVector32::CreateMask() method
 
 
-Создаёт первую маску в серии.
+Создает первую маску в серии.
 
 ```cpp
 static int32_t System::Collections::Specialized::BitVector32::CreateMask()
@@ -24,7 +24,7 @@ static int32_t System::Collections::Specialized::BitVector32::CreateMask()
 ## BitVector32::CreateMask(int32_t) method
 
 
-Создаёт следующую маску в серии.
+Создает следующую маску в серии.
 
 ```cpp
 static int32_t System::Collections::Specialized::BitVector32::CreateMask(int32_t previous)

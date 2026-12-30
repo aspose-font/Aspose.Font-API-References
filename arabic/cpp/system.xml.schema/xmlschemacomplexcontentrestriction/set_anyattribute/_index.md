@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaComplexContentRestriction::set_AnyAttribute"
+title: "System::Xml::Schema::XmlSchemaComplexContentRestriction::set_AnyAttribute method"
 linktitle: "set_AnyAttribute"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaComplexContentRestriction::set_AnyAttribute. تُعيّن مكوّن XmlSchemaAnyAttribute لنموذج المحتوى المركب في C++."
+description: "System::Xml::Schema::XmlSchemaComplexContentRestriction::set_AnyAttribute method. يضبط مكوّن XmlSchemaAnyAttribute لنموذج المحتوى المعقّد في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/set_anyattribute/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/set_anyattribu
 ## XmlSchemaComplexContentRestriction::set_AnyAttribute method
 
 
-تُعيّن مكوّن [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/) لنموذج المحتوى المركب.
+يضبط مكوّن [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/) لنموذج المحتوى المعقّد.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaComplexContentRestriction::set_AnyAttribute(const SharedPtr<XmlSchemaAnyAttribute> &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaComplexContentRestriction::set_AnyAttribute(c
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<XmlSchemaAnyAttribute\>\& | القيمة التي سيتم تعيينها. |
+| القيمة | const SharedPtr\<XmlSchemaAnyAttribute\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

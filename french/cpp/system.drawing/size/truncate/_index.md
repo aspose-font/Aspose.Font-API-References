@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Drawing::Size::Truncate"
+title: "System::Drawing::Size::Truncate méthode"
 linktitle: "Tronquer"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Size::Truncate. Construit un objet Size à partir de l'objet SizeF spécifié en tronquant les valeurs de largeur et de hauteur de l'objet SizeF à l'entier inférieur suivant en C++."
+description: "System::Drawing::Size::Truncate méthode. Construit un objet Size à partir de l'objet SizeF spécifié en tronquant les valeurs de largeur et de hauteur de l'objet SizeF au prochain entier inférieur en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.drawing/size/truncate/
@@ -19,7 +19,7 @@ static Size System::Drawing::Size::Truncate(const SizeF &size)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| size | const SizeF\& | L'objet [SizeF](../../sizef/) à convertir afin de construire l'objet [Size](../) |
+| size | const SizeF\& | L'objet [SizeF](../../sizef/) à convertir pour construire l'objet [Size](../). |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Un objet [Size](../) construit à partir de **size**
 
 ## Voir aussi
 
-* Class [Size](../)
 * Class [SizeF](../../sizef/)
 * Class [Size](../)
 * Namespace [System::Drawing](../../)

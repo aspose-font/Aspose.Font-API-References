@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Directory::EnumerateDirectories метод"
+title: "System::IO::Directory::EnumerateDirectories method"
 linktitle: "EnumerateDirectories"
 second_title: "Aspose.Font для C++"
-description: "System::IO::Directory::EnumerateDirectories метод. Ищет каталоги, которые соответствуют указанным критериям поиска, либо в указанном каталоге, либо во всём дереве каталогов, корневым в указанном каталоге, в C++."
+description: "System::IO::Directory::EnumerateDirectories method. Ищет каталоги, соответствующие указанным критериям поиска, либо в заданном каталоге, либо во всём дереве каталогов, корнем которого является указанный каталог, в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.io/directory/enumeratedirectories/
@@ -19,7 +19,7 @@ static StringEnumerablePtr System::IO::Directory::EnumerateDirectories(const Str
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Полный или относительный путь к каталогу для поиска |
+| path | const String\& | Полный или относительный путь к каталогу для поиска |
 | searchPattern | const String\& | Шаблон имени каталогов для поиска |
 | searchOption | SearchOption | Указывает, должен ли поиск выполняться только в указанном каталоге или во всём дереве каталогов, корнем которого является указанный каталог |
 

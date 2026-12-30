@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::SetThreshold метод"
+title: "Метод System::Drawing::Imaging::ImageAttributes::SetThreshold"
 linktitle: "SetThreshold"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::ImageAttributes::SetThreshold метод. НЕ РЕАЛИЗОВАН в C++."
+description: "Метод System::Drawing::Imaging::ImageAttributes::SetThreshold. НЕ РЕАЛИЗОВАН в C++."
 type: docs
 weight: 2300
 url: /ru/cpp/system.drawing.imaging/imageattributes/setthreshold/

@@ -2,7 +2,7 @@
 title: "System::Globalization::PersianCalendar::IsLeapDay méthode"
 linktitle: "IsLeapDay"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::PersianCalendar::IsLeapDay méthode. Vérifie si le jour est bissextile en C++."
+description: "System::Globalization::PersianCalendar::IsLeapDay méthode. Vérifie si le jour est intercalaire en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.globalization/persiancalendar/isleapday/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/persiancalendar/isleapday/
 ## PersianCalendar::IsLeapDay(int, int, int) const method
 
 
-Vérifie si le jour est intercalaire.
+Vérifie si le jour est bissextile.
 
 ```cpp
 virtual bool System::Globalization::Calendar::IsLeapDay(int year, int month, int day) const
@@ -35,7 +35,7 @@ Vrai si la date spécifiée est bissextile, faux sinon.
 ## PersianCalendar::IsLeapDay(int, int, int, int) const method
 
 
-Vérifie si le jour est intercalaire.
+Vérifie si le jour est bissextile.
 
 ```cpp
 bool System::Globalization::PersianCalendar::IsLeapDay(int year, int month, int day, int era) const override

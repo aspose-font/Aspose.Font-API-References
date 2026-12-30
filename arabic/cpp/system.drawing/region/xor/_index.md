@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Region::Xor طريقة"
+title: "طريقة System::Drawing::Region::Xor"
 linktitle: "Xor"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Region::Xor طريقة. يستبدل المنطقة التي يمثلها الكائن الحالي بالأجزاء من هذه المنطقة والمنطقة المعرفة بالمستطيل المحدد والتي لا تتقاطع في C++."
+description: "طريقة System::Drawing::Region::Xor. تستبدل المنطقة التي يمثلها الكائن الحالي بالأجزاء من هذه المنطقة والمنطقة المحددة بالمستطيل المحدد والتي لا تتقاطع في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.drawing/region/xor/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/region/xor/
 ## Region::Xor(const Rectangle\&) method
 
 
-يستبدل المنطقة التي يمثلها الكائن الحالي بأجزاء هذه المنطقة والمنطقة المعرفة بالمستطيل المحدد التي لا تتقاطع.
+يستبدل المنطقة التي يمثلها الكائن الحالي بالأجزاء من هذه المنطقة والمنطقة المعرفة بالمستطيل المحدد التي لا تتقاطع.
 
 ```cpp
 void System::Drawing::Region::Xor(const Rectangle &rect)
@@ -19,7 +19,7 @@ void System::Drawing::Region::Xor(const Rectangle &rect)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| rect | const Rectangle\& | مستطيل يحدد منطقة لتطبيق XOR مع المنطقة التي يمثلها الكائن الحالي |
+| rect | const Rectangle\& | مستطيل يحدد منطقة لإجراء XOR مع المنطقة التي يمثلها الكائن الحالي |
 
 ## انظر أيضًا
 
@@ -30,7 +30,7 @@ void System::Drawing::Region::Xor(const Rectangle &rect)
 ## Region::Xor(const RectangleF\&) method
 
 
-يستبدل المنطقة التي يمثلها الكائن الحالي بأجزاء هذه المنطقة والمنطقة المعرفة بالمستطيل المحدد التي لا تتقاطع.
+يستبدل المنطقة التي يمثلها الكائن الحالي بالأجزاء من هذه المنطقة والمنطقة المعرفة بالمستطيل المحدد التي لا تتقاطع.
 
 ```cpp
 void System::Drawing::Region::Xor(const RectangleF &rect)
@@ -39,7 +39,7 @@ void System::Drawing::Region::Xor(const RectangleF &rect)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| rect | const RectangleF\& | مستطيل يحدد منطقة لتطبيق XOR مع المنطقة التي يمثلها الكائن الحالي |
+| rect | const RectangleF\& | مستطيل يحدد منطقة لإجراء XOR مع المنطقة التي يمثلها الكائن الحالي |
 
 ## انظر أيضًا
 
@@ -50,7 +50,7 @@ void System::Drawing::Region::Xor(const RectangleF &rect)
 ## Region::Xor(const SharedPtr\<Drawing2D::GraphicsPath\>\&) method
 
 
-يستبدل المنطقة التي يمثلها الكائن الحالي بأجزاء هذه المنطقة والمنطقة المعرفة بالمسار المحدد التي لا تتقاطع.
+يستبدل المنطقة التي يمثلها الكائن الحالي بالأجزاء من هذه المنطقة والمنطقة المعرفة بالمسار المحدد التي لا تتقاطع.
 
 ```cpp
 void System::Drawing::Region::Xor(const SharedPtr<Drawing2D::GraphicsPath> &path)
@@ -59,7 +59,7 @@ void System::Drawing::Region::Xor(const SharedPtr<Drawing2D::GraphicsPath> &path
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مسار | const SharedPtr\<Drawing2D::GraphicsPath\>\& | مسار يحدد منطقة لتطبيق XOR مع المنطقة التي يمثلها الكائن الحالي |
+| مسار | const SharedPtr\<Drawing2D::GraphicsPath\>\& | مسار يحدد منطقة لإجراء XOR مع المنطقة التي يمثلها الكائن الحالي |
 
 ## انظر أيضًا
 
@@ -71,7 +71,7 @@ void System::Drawing::Region::Xor(const SharedPtr<Drawing2D::GraphicsPath> &path
 ## Region::Xor(const SharedPtr\<Region\>\&) method
 
 
-يستبدل المنطقة التي يمثلها الكائن الحالي بأجزاء هذه المنطقة والمنطقة المحددة التي لا تتقاطع.
+يستبدل المنطقة التي يمثلها الكائن الحالي بالأجزاء من هذه المنطقة والمنطقة المحددة التي لا تتقاطع.
 
 ```cpp
 void System::Drawing::Region::Xor(const SharedPtr<Region> &region)
@@ -80,12 +80,11 @@ void System::Drawing::Region::Xor(const SharedPtr<Region> &region)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| منطقة | const SharedPtr\<Region\>\& | منطقة لتطبيق XOR مع المنطقة التي يمثلها الكائن الحالي |
+| منطقة | const SharedPtr\<Region\>\& | منطقة لإجراء XOR مع المنطقة التي يمثلها الكائن الحالي |
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

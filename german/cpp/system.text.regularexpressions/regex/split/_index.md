@@ -1,8 +1,8 @@
 ---
 title: "System::Text::RegularExpressions::Regex::Split Methode"
-linktitle: "Split"
+linktitle: "Aufteilen"
 second_title: "Aspose.Font für C++"
-description: "System::Text::RegularExpressions::Regex::Split Methode. Teilt den String anhand von Regex-Treffern in C++."
+description: "System::Text::RegularExpressions::Regex::Split-Methode. Teilt Zeichenfolge anhand von Regex‑Übereinstimmungen in C++."
 type: docs
 weight: 900
 url: /de/cpp/system.text.regularexpressions/regex/split/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text.regularexpressions/regex/split/
 ## Regex::Split(const String\&) method
 
 
-Teilt einen String anhand von Regex‑Übereinstimmungen.
+Teilt die Zeichenkette anhand von Regex-Treffern.
 
 ```cpp
 ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &input)
@@ -35,7 +35,7 @@ ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &in
 ## Regex::Split(const String\&, int) method
 
 
-Teilt einen String anhand von Regex‑Übereinstimmungen.
+Teilt die Zeichenkette anhand von Regex-Treffern.
 
 ```cpp
 ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &input, int count)
@@ -45,7 +45,7 @@ ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &in
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | input | const String\& | [String](../../../system/string/) zum Aufteilen. |
-| count | int | Begrenzung der Anzahl von Teilstrings. |
+| Anzahl | int | Begrenzung der Teilzeichenfolgenanzahl. |
 
 ### ReturnValue
 
@@ -61,7 +61,7 @@ ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &in
 ## Regex::Split(const String\&, int, int) method
 
 
-Teilt einen Eingabestring bis zu einer angegebenen maximalen Anzahl von Malen in ein Array von Teilstrings, an den Positionen, die durch einen regulären Ausdruck definiert sind, der im [Regex](../)-Konstruktor angegeben wird. Die Suche nach dem regulären Ausdrucksmuster beginnt an einer angegebenen Zeichenposition im Eingabestring.
+Teilt eine Eingabezeichenfolge bis zu einer angegebenen maximalen Anzahl von Malen in ein Array von Teilzeichenfolgen, an den Positionen, die durch einen im [Regex](../)-Konstruktor angegebenen regulären Ausdruck definiert sind. Die Suche nach dem regulären Ausdrucksmuster beginnt an einer angegebenen Zeichenposition in der Eingabezeichenfolge.
 
 ```cpp
 ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &input, int count, int startat)
@@ -70,13 +70,13 @@ ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &in
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Eingabe | const String\& | Der zu teilende String. |
-| count | int | Die maximale Anzahl, wie oft die Teilung auftreten kann. |
-| startat | int | Die Zeichenposition im Eingabestring, an der die Suche beginnt. |
+| Eingabe | const String\& | Die zu teilende Zeichenfolge. |
+| Anzahl | int | Die maximale Anzahl, wie oft die Aufteilung stattfinden kann. |
+| startat | int | Die Zeichenposition in der Eingabezeichenfolge, an der die Suche beginnt. |
 
 ### ReturnValue
 
-Ein Array von Strings.
+Ein Array von Zeichenfolgen.
 
 ## Siehe auch
 
@@ -88,7 +88,7 @@ Ein Array von Strings.
 ## Regex::Split(const String\&, const String\&, int, RegexOptions, TimeSpan) method
 
 
-Teilt einen String anhand von Regexp.
+Teilt die Zeichenkette anhand von Regexp.
 
 ```cpp
 static ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &input, const String &pattern, int count, RegexOptions options=RegexOptions::None, TimeSpan matchTimeout=InfiniteMatchTimeout)
@@ -99,9 +99,9 @@ static ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const Str
 | --- | --- | --- |
 | Eingabe | const String\& | Eingabezeichenkette. |
 | Muster | const String\& | Regexp-Muster. |
-| count | int | [Match](../../match/) Zahlenbegrenzung. |
-| Optionen | RegexOptions | Abgleichoptionen. |
-| matchTimeout | TimeSpan | Zeitlimit. |
+| count | int | [Match](../../match/) Zahlenlimit. |
+| options | RegexOptions | Matching-Optionen. |
+| matchTimeout | TimeSpan | Timeout. |
 
 ### ReturnValue
 
@@ -119,7 +119,7 @@ static ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const Str
 ## Regex::Split(const String\&, const String\&, RegexOptions, TimeSpan) method
 
 
-Teilt einen String anhand von Regexp.
+Teilt die Zeichenkette anhand von Regexp.
 
 ```cpp
 static ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &input, const String &pattern, RegexOptions options=RegexOptions::None, TimeSpan matchTimeout=InfiniteMatchTimeout)
@@ -130,8 +130,8 @@ static ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const Str
 | --- | --- | --- |
 | Eingabe | const String\& | Eingabezeichenkette. |
 | Muster | const String\& | Regexp-Muster. |
-| Optionen | RegexOptions | Abgleichoptionen. |
-| matchTimeout | TimeSpan | Zeitlimit. |
+| options | RegexOptions | Matching-Optionen. |
+| matchTimeout | TimeSpan | Timeout. |
 
 ### ReturnValue
 

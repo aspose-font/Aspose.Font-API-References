@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver Konstruktor"
+title: "System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver-Konstruktor"
 linktitle: "XmlPreloadedResolver"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver Konstruktor. Initialisiert eine neue Instanz der XmlPreloadedResolver-Klasse in C++."
+description: "System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver-Konstruktor. Initialisiert eine neue Instanz der XmlPreloadedResolver-Klasse in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.resolvers/xmlpreloadedresolver/xmlpreloadedresolver/
@@ -55,7 +55,7 @@ System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(const SharedP
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | fallbackResolver | const SharedPtr\<XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/) oder Ihr eigener Resolver. |
-| preloadedDtds | XmlKnownDtds | Die bekannten DTDs, die in den Cache vorab geladen werden sollen. |
+| preloadedDtds | XmlKnownDtds | Die bekannten DTDs, die in den Cache vorab geladen werden sollten. |
 
 ## Siehe auch
 
@@ -68,7 +68,7 @@ System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(const SharedP
 ## XmlPreloadedResolver::XmlPreloadedResolver(const SharedPtr\<XmlResolver\>\&, XmlKnownDtds, const SharedPtr\<Collections::Generic::IEqualityComparer\<SharedPtr\<Uri\>\>\>\&) constructor
 
 
-Initialisiert eine neue Instanz der [XmlPreloadedResolver](../)-Klasse mit dem angegebenen Fallback-Resolver, vorab geladenen bekannten DTDs und einem URI-Gleichheitsvergleich.
+Initialisiert eine neue Instanz der Klasse [XmlPreloadedResolver](../) mit dem angegebenen Fallback-Resolver, vorab geladenen bekannten DTDs und einem URI-Gleichheitsvergleich.
 
 ```cpp
 System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(const SharedPtr<XmlResolver> &fallbackResolver, XmlKnownDtds preloadedDtds, const SharedPtr<Collections::Generic::IEqualityComparer<SharedPtr<Uri>>> &uriComparer)
@@ -78,8 +78,8 @@ System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(const SharedP
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | fallbackResolver | const SharedPtr\<XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/) oder Ihr eigener Resolver. |
-| preloadedDtds | XmlKnownDtds | Die bekannten DTDs, die in den Cache vorab geladen werden sollen. |
-| uriComparer | const SharedPtr\<Collections::Generic::IEqualityComparer\<SharedPtr\<Uri\>\>\>\& | Die Implementierung des IEqualityComparer-Interfaces, die beim Vergleich von URIs verwendet werden soll. |
+| preloadedDtds | XmlKnownDtds | Die bekannten DTDs, die in den Cache vorab geladen werden sollten. |
+| uriComparer | const SharedPtr\<Collections::Generic::IEqualityComparer\<SharedPtr\<Uri\>\>\>\& | Die Implementierung des IEqualityComparer-Interfaces, die beim Vergleich von URIs verwendet wird. |
 
 ## Siehe auch
 
@@ -94,7 +94,7 @@ System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(const SharedP
 ## XmlPreloadedResolver::XmlPreloadedResolver(XmlKnownDtds) constructor
 
 
-Initialisiert eine neue Instanz der [XmlPreloadedResolver](../)-Klasse mit den angegebenen vorab geladenen bekannten DTDs.
+Initialisiert eine neue Instanz der Klasse [XmlPreloadedResolver](../) mit den angegebenen vorab geladenen bekannten DTDs.
 
 ```cpp
 System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(XmlKnownDtds preloadedDtds)
@@ -103,7 +103,7 @@ System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(XmlKnownDtds 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| preloadedDtds | XmlKnownDtds | Die bekannten DTDs, die in den Cache vorab geladen werden sollen. |
+| preloadedDtds | XmlKnownDtds | Die bekannten DTDs, die in den Cache vorab geladen werden sollten. |
 
 ## Siehe auch
 

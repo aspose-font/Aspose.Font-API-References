@@ -19,8 +19,8 @@ virtual Object::ptr System::Data::SqlClient::SqlConnectionStringBuilder::idx_set
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المفتاح | String | مفتاح العنصر. |
-| قيمة | Object::ptr | العنصر لربطه بالمفتاح المحدد. |
+| key | سلسلة | مفتاح العنصر. |
+| القيمة | Object::ptr | عنصر لربطه بالمفتاح المحدد. |
 
 ## انظر أيضًا
 

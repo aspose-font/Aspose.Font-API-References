@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentDispositionHeaderValue::ContentDispositionHeaderValue constructeur"
+title: "Constructeur System::Net::Http::Headers::ContentDispositionHeaderValue::ContentDispositionHeaderValue"
 linktitle: "ContentDispositionHeaderValue"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::ContentDispositionHeaderValue constructor. Crée une nouvelle instance en C++."
+description: "Constructeur System::Net::Http::Headers::ContentDispositionHeaderValue::ContentDispositionHeaderValue. Crée une nouvelle instance en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net.http.headers/contentdispositionheadervalue/contentdispositionheadervalue/
@@ -33,7 +33,7 @@ System::Net::Http::Headers::ContentDispositionHeaderValue::ContentDispositionHea
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| typeDisposition | String | Un type de disposition. |
+| dispositionType | Chaîne | Un type de disposition. |
 
 ## Voir aussi
 

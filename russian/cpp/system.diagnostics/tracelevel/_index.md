@@ -1,10 +1,10 @@
 ---
-title: "Перечисление System::Diagnostics::TraceLevel"
+title: "System::Diagnostics::TraceLevel enum"
 linktitle: "TraceLevel"
 second_title: "Aspose.Font для C++"
-description: "Перечисление System::Diagnostics::TraceLevel. Указывает, какие сообщения выводить для классов System.Diagnostics.Debug, System.Diagnostics.Trace и System.Diagnostics.TraceSwitch в C++."
+description: "System::Diagnostics::TraceLevel enum. Указывает, какие сообщения выводить для классов System.Diagnostics.Debug, System.Diagnostics.Trace и System.Diagnostics.TraceSwitch в C++."
 type: docs
-weight: 1100
+weight: 1200
 url: /ru/cpp/system.diagnostics/tracelevel/
 ---
 ## TraceLevel enum
@@ -20,11 +20,11 @@ enum class TraceLevel
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| Off | 0 | Не выводить сообщения трассировки и отладки. |
+| Выключено | 0 | Не выводить сообщения трассировки и отладки. |
 | Error | 1 | Выводить сообщения обработки ошибок. |
 | Warning | 2 | Выводить предупреждения и сообщения обработки ошибок. |
 | Info | 3 | Выводить информационные сообщения, предупреждения и сообщения обработки ошибок. |
-| Verbose | 4 | Выводить все сообщения отладки и трассировки. |
+| Подробно | 4 | Выводить все сообщения отладки и трассировки. |
 
 ## См. также
 

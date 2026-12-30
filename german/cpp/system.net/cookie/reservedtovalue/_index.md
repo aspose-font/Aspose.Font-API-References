@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cookie::ReservedToValue-Feld"
+title: "System::Net::Cookie::ReservedToValue Feld"
 linktitle: "ReservedToValue"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Cookie::ReservedToValue-Feld. Ein Wert, der für den Cookie-Wert in C++ reserviert ist."
+description: "System::Net::Cookie::ReservedToValue Feld. Ein Wert, der für den Cookie-Wert in C++ reserviert ist."
 type: docs
 weight: 5800
 url: /de/cpp/system.net/cookie/reservedtovalue/

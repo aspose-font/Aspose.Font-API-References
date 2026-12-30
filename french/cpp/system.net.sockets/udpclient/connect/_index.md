@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Sockets::UdpClient::Connect"
-linktitle: "Connect"
+title: "System::Net::Sockets::UdpClient::Connect méthode"
+linktitle: "Connecter"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Sockets::UdpClient::Connect. Établit une connexion au port spécifié sur l'hôte spécifié en C++."
+description: "System::Net::Sockets::UdpClient::Connect méthode. Établit une connexion au port spécifié sur l'hôte spécifié en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.net.sockets/udpclient/connect/
@@ -19,8 +19,8 @@ void System::Net::Sockets::UdpClient::Connect(String hostname, int32_t port)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom d'hôte | String | Le nom de l'hôte DNS distant auquel vous souhaitez vous connecter. |
-| port | int32_t | Le numéro de port local à partir duquel vous souhaitez communiquer. |
+| nom d'hôte | Chaîne | Le nom de l'hôte DNS distant auquel vous prévoyez de vous connecter. |
+| port | int32_t | Le numéro de port local à partir duquel vous prévoyez de communiquer. |
 
 ## Voir aussi
 
@@ -40,8 +40,8 @@ void System::Net::Sockets::UdpClient::Connect(System::SharedPtr<IPAddress> addr,
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| addr | System::SharedPtr\<IPAddress\> | L'[IPAddress](../../../system.net/ipaddress/) de l'hôte distant vers lequel envoyer les données. |
-| port | int32_t | Le numéro de port local à partir duquel vous souhaitez communiquer. |
+| addr | System::SharedPtr\<IPAddress\> | L'[IPAddress](../../../system.net/ipaddress/) de l'hôte distant vers lequel envoyer des données. |
+| port | int32_t | Le numéro de port local à partir duquel vous prévoyez de communiquer. |
 
 ## Voir aussi
 
@@ -62,7 +62,7 @@ void System::Net::Sockets::UdpClient::Connect(System::SharedPtr<IPEndPoint> endP
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| endPoint | System::SharedPtr\<IPEndPoint\> | Le point de terminaison auquel vous liez la connexion UDP. |
+| endPoint | System::SharedPtr\<IPEndPoint\> | le point de terminaison auquel vous liez la connexion UDP. |
 
 ## Voir aussi
 

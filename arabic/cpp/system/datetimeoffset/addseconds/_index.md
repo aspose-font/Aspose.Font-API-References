@@ -19,7 +19,7 @@ DateTimeOffset System::DateTimeOffset::AddSeconds(double seconds) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الثواني | double | عدد الثواني موجب أو سالب. |
+| ثوانٍ | double | عدد الثواني إيجابي أو سلبي. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ DateTimeOffset System::DateTimeOffset::AddSeconds(double seconds) const
 
 ## انظر أيضًا
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

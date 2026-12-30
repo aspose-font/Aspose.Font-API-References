@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttftables/ttfposttable/get_isfixedpitch/
 ## TtfPostTable::get_IsFixedPitch method
 
 
-Obtient uint32 isFixedPitch. 0 si la police est à espacement proportionnel, non zéro si la police n’est pas à espacement proportionnel (c’est‑à‑dire à chasse fixe).
+Obtient uint32 isFixedPitch. 0 si la police est à espacement proportionnel, non‑zéro si la police n’est pas à espacement proportionnel (c’est‑à‑dire monospaced).
 
 ```cpp
 uint32_t Aspose::Font::TtfTables::TtfPostTable::get_IsFixedPitch()

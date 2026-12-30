@@ -1,6 +1,6 @@
 ---
 title: "System::Web::Services::Soap::Code класс"
-linktitle: "Code"
+linktitle: "Код"
 second_title: "Aspose.Font для C++"
 description: "System::Web::Services::Soap::Code класс. Содержит имена SOAP‑кодов в C++."
 type: docs

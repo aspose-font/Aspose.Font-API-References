@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::CryptoStream::SetLength metodo"
 linktitle: "SetLength"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::CryptoStream::SetLength metodo. Imposta la dimensione del flusso. Non supportato in C++."
+description: "System::Security::Cryptography::CryptoStream::SetLength metodo. Imposta la dimensione dello stream. Non supportato in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.security.cryptography/cryptostream/setlength/

@@ -1,10 +1,10 @@
 ---
-title: "System::Array::virtualizeEndConstIterator yöntemi"
+title: "System::Array::virtualizeEndConstIterator metodu"
 linktitle: "virtualizeEndConstIterator"
-second_title: "Aspose.Font için C++"
-description: "System::Array::virtualizeEndConstIterator yöntemi. Mevcut konteyner için C++'ta son const yineleyicinin uygulamasını alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Array::virtualizeEndConstIterator metodu. C++'da geçerli konteyner için end const iterator'ın uygulamasını alır."
 type: docs
-weight: 4400
+weight: 4500
 url: /tr/cpp/system/array/virtualizeendconstiterator/
 ---
 ## Array::virtualizeEndConstIterator method

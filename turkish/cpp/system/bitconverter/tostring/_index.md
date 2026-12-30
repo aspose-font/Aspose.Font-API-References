@@ -1,8 +1,8 @@
 ---
-title: "System::BitConverter::ToString yöntemi"
+title: "System::BitConverter::ToString metodu"
 linktitle: "ToString"
-second_title: "Aspose.Font için C++"
-description: "System::BitConverter::ToString yöntemi. Belirtilen bayt dizisinin tüm değerlerini onların onaltılık dize temsiline dönüştürür. Onaltılık gösterimde kullanılacak harflerin büyük/küçük harf durumu ve komşu bayt çiftleri arasına eklenen ayırıcı, C++'ta ilgili argümanlarla belirtilir."
+second_title: "Aspose.Font C++ için"
+description: "System::BitConverter::ToString metodu. Belirtilen bayt dizisinin tüm değerlerini onaltılık dize temsiline dönüştürür. Onaltılık gösterimde kullanılacak harflerin büyük/küçük olması ve komşu bayt çiftleri arasına eklenecek ayraç, C++'da ilgili argümanlarla belirtilir."
 type: docs
 weight: 1200
 url: /tr/cpp/system/bitconverter/tostring/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/bitconverter/tostring/
 ## BitConverter::ToString(const ArrayPtr\<uint8_t\>\&, bool, const String\&) method
 
 
-Belirtilen bayt dizisinin tüm değerlerini, onaltılık dize temsiline dönüştürür. Onaltılık gösterimde kullanılacak harflerin büyük/küçük olması ve komşu bayt çiftleri arasına eklenecek ayırıcı, ilgili argümanlarla belirtilir.
+Belirtilen bayt dizisinin tüm değerlerini onların onaltılık dize temsiline dönüştürür. Onaltılık gösterimde kullanılacak harflerin büyük/küçük harf durumu ve komşu bayt çiftleri arasına eklenen ayırıcı, ilgili argümanlar aracılığıyla belirtilir.
 
 ```cpp
 static String System::BitConverter::ToString(const ArrayPtr<uint8_t> &value, bool uppercase=true, const String &separator=u"-")
@@ -20,7 +20,7 @@ static String System::BitConverter::ToString(const ArrayPtr<uint8_t> &value, boo
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | value | const ArrayPtr\<uint8_t\>\& | Dönüştürülecek baytları içeren [Array](../../array/) |
-| büyük harf | bool | Sonuçta oluşan onaltılık temsilde kullanılacak harflerin büyük/küçük harf durumunu belirtir |
+| büyük harf | bool | Sonuçta oluşan onaltılık temsilde kullanılacak harflerin büyük/küçük durumunu belirtir |
 | ayırıcı | const String\& | Sonuç dizesinde komşu bayt çiftleri arasına eklenen ayırıcı olarak kullanılan bir dize |
 
 ### ReturnValue
@@ -37,7 +37,7 @@ static String System::BitConverter::ToString(const ArrayPtr<uint8_t> &value, boo
 ## BitConverter::ToString(const ArrayPtr\<uint8_t\>\&, int) method
 
 
-Belirtilen bayt dizisinin değerlerini, belirtilen indeksden başlayarak onaltılık dize temsiline dönüştürür.
+Belirtilen bayt dizisinin değerlerini, belirtilen indeks'ten başlayarak onların onaltılık dize temsiline dönüştürür.
 
 ```cpp
 static String System::BitConverter::ToString(const ArrayPtr<uint8_t> &value, int startIndex)
@@ -47,7 +47,7 @@ static String System::BitConverter::ToString(const ArrayPtr<uint8_t> &value, int
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | value | const ArrayPtr\<uint8_t\>\& | Dönüştürülecek baytları içeren [Array](../../array/) |
-| startIndex | int | Dönüştürmeye başlanacak belirtilen dizideki indeks |
+| startIndex | int | [Index](../../index/) belirtilen dizide dönüştürmeye başlanacak konum |
 
 ### ReturnValue
 
@@ -63,7 +63,7 @@ static String System::BitConverter::ToString(const ArrayPtr<uint8_t> &value, int
 ## BitConverter::ToString(const ArrayPtr\<uint8_t\>\&, int, int) method
 
 
-Belirtilen bayt dizisinin bir değer aralığını, onaltılık dize temsiline dönüştürür.
+Belirtilen bayt dizisinin bir değer aralığını onların onaltılık dize temsiline dönüştürür.
 
 ```cpp
 static String System::BitConverter::ToString(const ArrayPtr<uint8_t> &value, int startIndex, int length)
@@ -73,7 +73,7 @@ static String System::BitConverter::ToString(const ArrayPtr<uint8_t> &value, int
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | value | const ArrayPtr\<uint8_t\>\& | Dönüştürülecek baytları içeren [Array](../../array/) |
-| startIndex | int | Dönüştürülecek bayt dizisi öğelerinin aralığının başladığı belirtilen dizideki indeks |
+| startIndex | int | [Index](../../index/) belirtilen dizide dönüştürülecek bayt dizisi öğelerinin aralığının başladığı konum |
 | uzunluk | int | Dönüştürülecek bayt dizisi öğelerinin aralığının uzunluğu |
 
 ### ReturnValue

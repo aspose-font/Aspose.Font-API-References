@@ -1,10 +1,10 @@
 ---
-title: "Classe System::Collections::Generic::ReverseEnumerator"
+title: "classe System::Collections::Generic::ReverseEnumerator"
 linktitle: "ReverseEnumerator"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Collections::Generic::ReverseEnumerator. Énumérateur qui parcourt le conteneur en sens inverse. Les objets de cette classe ne doivent être alloués qu’en utilisant la fonction System::MakeObject(). Ne créez jamais d’instance de ce type sur la pile ou avec l’opérateur new, car cela entraînera des erreurs d’exécution et/ou des échecs d’assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu’argument en C++."
+description: "classe System::Collections::Generic::ReverseEnumerator. Énumérateur qui parcourt le conteneur en sens inverse. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
 type: docs
-weight: 3800
+weight: 4300
 url: /fr/cpp/system.collections.generic/reverseenumerator/
 ---
 ## ReverseEnumerator class
@@ -20,12 +20,12 @@ template<typename Container,typename Element>class ReverseEnumerator : public Sy
 | Paramètre | Description |
 | --- | --- |
 | Conteneur | Conteneur à parcourir. |
-| Élément | Type d'élément. |
+| Element | Type d'élément. |
 ## Méthodes
 
 | Méthode | Description |
 | --- | --- |
-| [get_Current](./get_current/)() const override | Obtient l'élément 'courant'. |
+| [get_Current](./get_current/)() const override | Obtient l'élément 'current'. |
 | [IsValid](./isvalid/)() const | Vérifie si [MoveNext()](./movenext/) a été appelé et que la fin n'a pas été atteinte. |
 | [MoveNext](./movenext/)() override | Incrémentation de type énumérateur. |
 | [Reset](./reset/)() override | Réinitialise l'énumérateur pour permettre de réénumérer les éléments. |

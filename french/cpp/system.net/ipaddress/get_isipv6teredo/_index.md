@@ -2,7 +2,7 @@
 title: "System::Net::IPAddress::get_IsIPv6Teredo méthode"
 linktitle: "get_IsIPv6Teredo"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::IPAddress::get_IsIPv6Teredo méthode. Retourne une valeur qui indique si l'adresse est une adresse IPv6 Teredo en C++."
+description: "System::Net::IPAddress::get_IsIPv6Teredo méthode. Retourne une valeur qui indique si l'adresse est une adresse Teredo IPv6 en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.net/ipaddress/get_isipv6teredo/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/ipaddress/get_isipv6teredo/
 ## IPAddress::get_IsIPv6Teredo method
 
 
-Renvoie une valeur indiquant si l’adresse est une adresse IPv6 Teredo.
+Renvoie une valeur indiquant si l'adresse est une adresse IPv6 Teredo.
 
 ```cpp
 bool System::Net::IPAddress::get_IsIPv6Teredo()
@@ -19,7 +19,7 @@ bool System::Net::IPAddress::get_IsIPv6Teredo()
 
 ### ReturnValue
 
-Une valeur qui indique si l'adresse est une adresse IPv6 Teredo.
+Une valeur qui indique si l'adresse est une adresse Teredo IPv6.
 
 ## Voir aussi
 

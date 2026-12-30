@@ -2,7 +2,7 @@
 title: "System::Drawing::SystemColors::get_ControlDark Methode"
 linktitle: "get_ControlDark"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::SystemColors::get_ControlDark Methode. Gibt ein Color-Objekt zurück, das die Farbe des Schattens eines 3‑dimensionalen Elements darstellt, in C++."
+description: "System::Drawing::SystemColors::get_ControlDark Methode. Gibt ein Color-Objekt zurück, das die Farbe des Schattens eines 3‑dimensionalen Elements in C++ darstellt."
 type: docs
 weight: 900
 url: /de/cpp/system.drawing/systemcolors/get_controldark/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/systemcolors/get_controldark/
 ## SystemColors::get_ControlDark method
 
 
-Gibt ein [Color](../../color/)-Objekt zurück, das die Farbe des Schattens eines 3‑dimensionalen Elements darstellt.
+Gibt ein [Color](../../color/) Objekt zurück, das die Farbe des Schattens eines 3‑dimensionalen Elements darstellt.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_ControlDark()

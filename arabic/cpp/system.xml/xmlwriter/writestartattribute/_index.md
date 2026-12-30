@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlWriter::WriteStartAttribute"
 linktitle: "WriteStartAttribute"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlWriter::WriteStartAttribute. تقوم بكتابة بداية سمة بالاسم المحلي المحدد في C++."
+description: "طريقة System::Xml::XmlWriter::WriteStartAttribute. تكتب بداية سمة بالاسم المحلي المحدد في C++."
 type: docs
 weight: 3000
 url: /ar/cpp/system.xml/xmlwriter/writestartattribute/
@@ -30,7 +30,7 @@ void System::Xml::XmlWriter::WriteStartAttribute(const String &localName)
 ## XmlWriter::WriteStartAttribute(const String\&, const String\&) method
 
 
-يكتب بداية سمة بالاسم المحلي المحدد ومعرف مساحة الاسم.
+يكتب بداية سمة بالاسم المحلي المحدد ومعرّف مساحة الاسم.
 
 ```cpp
 void System::Xml::XmlWriter::WriteStartAttribute(const String &localName, const String &ns)
@@ -51,7 +51,7 @@ void System::Xml::XmlWriter::WriteStartAttribute(const String &localName, const 
 ## XmlWriter::WriteStartAttribute(const String\&, const String\&, const String\&) method
 
 
-عند تجاوزها في فئة مشتقة، تكتب بداية سمة بالبادئة المحددة والاسم المحلي ومعرف مساحة الاسم.
+عند تجاوزها في فئة مشتقة، تكتب بداية سمة بالبادئة المحددة والاسم المحلي ومعرّف مساحة الاسم.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteStartAttribute(const String &prefix, const String &localName, const String &ns)=0
@@ -62,7 +62,7 @@ virtual void System::Xml::XmlWriter::WriteStartAttribute(const String &prefix, c
 | --- | --- | --- |
 | البادئة | const String\& | بادئة مساحة الاسم للصفة. |
 | localName | const String\& | الاسم المحلي للخاصية. |
-| ns | const String\& | معرف URI للمساحة الاسمية للخاصية. |
+| ns | const String\& | معرف URI للمساحة الاسمية للصفة. |
 
 ## انظر أيضًا
 

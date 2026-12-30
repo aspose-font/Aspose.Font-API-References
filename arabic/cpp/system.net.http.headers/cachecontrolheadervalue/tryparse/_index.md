@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::TryParse طريقة"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::TryParse method"
 linktitle: "TryParse"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::TryParse طريقة. يحاول تحويل سلسلة مُمرَّرة إلى نسخة من فئة CacheControlHeaderValue في C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::TryParse method. يحاول تحويل سلسلة مُمرَّرة إلى مثال من فئة CacheControlHeaderValue في C++."
 type: docs
 weight: 3600
 url: /ar/cpp/system.net.http.headers/cachecontrolheadervalue/tryparse/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/cachecontrolheadervalue/tryparse/
 ## CacheControlHeaderValue::TryParse method
 
 
-يحاول تحويل سلسلة مُمرَّرة إلى نسخة من الفئة [CacheControlHeaderValue](../).
+يحاول تحويل سلسلة مُمرَّرة إلى مثال من فئة [CacheControlHeaderValue](../).
 
 ```cpp
 static bool System::Net::Http::Headers::CacheControlHeaderValue::TryParse(String input, System::SharedPtr<CacheControlHeaderValue> &parsedValue)
@@ -19,8 +19,8 @@ static bool System::Net::Http::Headers::CacheControlHeaderValue::TryParse(String
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | String | سلسلة للتحليل. |
-| parsedValue | System::SharedPtr\<CacheControlHeaderValue\>\& | نسخة حيث سيتم تعيين كائن مُحلَّل. |
+| الإدخال | سلسلة | سلسلة للتحليل. |
+| parsedValue | System::SharedPtr\<CacheControlHeaderValue\>\& | نسخة حيث سيتم تعيين كائن تم تحليله. |
 
 ### ReturnValue
 
@@ -30,7 +30,6 @@ static bool System::Net::Http::Headers::CacheControlHeaderValue::TryParse(String
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [CacheControlHeaderValue](../)
 * Class [CacheControlHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

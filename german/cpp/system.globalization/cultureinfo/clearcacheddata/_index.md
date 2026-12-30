@@ -2,7 +2,7 @@
 title: "System::Globalization::CultureInfo::ClearCachedData Methode"
 linktitle: "ClearCachedData"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::CultureInfo::ClearCachedData method. Aktualisiert zwischengespeicherte Kulturinformationen in C++."
+description: "System::Globalization::CultureInfo::ClearCachedData Methode. Aktualisiert zwischengespeicherte Kulturinformationen in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.globalization/cultureinfo/clearcacheddata/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/cultureinfo/clearcacheddata/
 ## CultureInfo::ClearCachedData method
 
 
-Aktualisiert zwischengespeicherte Kulturinformationen.
+Aktualisiert zwischengespeicherte Kulturdaten.
 
 ```cpp
 void System::Globalization::CultureInfo::ClearCachedData()

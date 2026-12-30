@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemaset/set_compilationsettings/
 ## XmlSchemaSet::set_CompilationSettings method
 
 
-Imposta le [XmlSchemaCompilationSettings](../../xmlschemacompilationsettings/) per l'[XmlSchemaSet](../).
+Imposta le [XmlSchemaCompilationSettings](../../xmlschemacompilationsettings/) per il [XmlSchemaSet](../).
 
 ```cpp
 void System::Xml::Schema::XmlSchemaSet::set_CompilationSettings(const SharedPtr<XmlSchemaCompilationSettings> &value)

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieParser::CookieParser constructeur"
-linktitle: "AnalyseurDeCookies"
+title: "Constructeur System::Net::CookieParser::CookieParser"
+linktitle: "CookieParser"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::CookieParser::CookieParser constructeur. Informations RTTI en C++."
+description: "Constructeur System::Net::CookieParser::CookieParser. Information RTTI en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net/cookieparser/cookieparser/
@@ -19,7 +19,7 @@ System::Net::CookieParser::CookieParser(String cookieString)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| cookieString | String | La représentation sous forme de chaîne d'un en-tête de cookie à analyser. |
+| cookieString | Chaîne | La représentation sous forme de chaîne d'un en-tête de cookie à analyser. |
 ## Remarques
 
 

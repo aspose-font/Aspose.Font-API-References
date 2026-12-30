@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaFacet::get_IsFixed méthode"
 linktitle: "get_IsFixed"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaFacet::get_IsFixed méthode. Retourne l'information indiquant que ce facet est fixe en C++."
+description: "System::Xml::Schema::XmlSchemaFacet::get_IsFixed méthode. Retourne des informations indiquant que ce facet est fixe en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml.schema/xmlschemafacet/get_isfixed/

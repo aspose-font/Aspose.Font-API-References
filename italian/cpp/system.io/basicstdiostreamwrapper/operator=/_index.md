@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::IO::BasicSTDIOStreamWrapper::operator="
+title: "System::IO::BasicSTDIOStreamWrapper::operator= metodo"
 linktitle: "operator="
 second_title: "Aspose.Font per C++"
-description: "Metodo System::IO::BasicSTDIOStreamWrapper::operator=. Operatore di assegnazione copia. Eliminato in C++."
+description: "System::IO::BasicSTDIOStreamWrapper::operator= metodo. Operatore di assegnazione di copia. Eliminato in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.io/basicstdiostreamwrapper/operator=/
@@ -18,7 +18,6 @@ BasicSTDIOStreamWrapper & System::IO::BasicSTDIOStreamWrapper<T, typename>::oper
 
 ## Vedi anche
 
-* Class [BasicSTDIOStreamWrapper](../)
 * Class [BasicSTDIOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

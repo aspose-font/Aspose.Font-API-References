@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::Glyphs::GlyphUInt32Id::set_Value"
+title: "Aspose::Font::Glyphs::GlyphUInt32Id::set_Value طريقة"
 linktitle: "set_Value"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Glyphs::GlyphUInt32Id::set_Value. تعيين قيمة int للمعرف في C++."
+description: "Aspose::Font::Glyphs::GlyphUInt32Id::set_Value طريقة. يعيّن قيمة عددية للمعرف في C++."
 type: docs
 weight: 700
 url: /ar/cpp/aspose.font.glyphs/glyphuint32id/set_value/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.glyphs/glyphuint32id/set_value/
 ## GlyphUInt32Id::set_Value method
 
 
-يعيّن القيمة الصحيحة للمعرف.
+يضبط القيمة الصحيحة للمعرّف.
 
 ```cpp
 void Aspose::Font::Glyphs::GlyphUInt32Id::set_Value(uint32_t value)

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNamespaceManager::HasNamespace méthode"
-linktitle: "PossèdeEspaceDeNoms"
+title: "System::Xml::XmlNamespaceManager::HasNamespace method"
+linktitle: "HasNamespace"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNamespaceManager::HasNamespace méthode. Retourne une valeur indiquant si le préfixe fourni possède un espace de noms défini pour la portée actuelle empilée en C++."
+description: "System::Xml::XmlNamespaceManager::HasNamespace method. Retourne une valeur indiquant si le préfixe fourni possède un espace de noms défini pour la portée actuellement empilée en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.xml/xmlnamespacemanager/hasnamespace/
@@ -19,7 +19,7 @@ virtual bool System::Xml::XmlNamespaceManager::HasNamespace(String prefix)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| préfixe | String | Le préfixe de l'espace de noms que vous souhaitez trouver. |
+| prefix | Chaîne | Le préfixe de l’espace de noms que vous souhaitez trouver. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::DSACryptoServiceProvider::set_UseMachineKeyStore метод"
+title: "Метод System::Security::Cryptography::DSACryptoServiceProvider::set_UseMachineKeyStore"
 linktitle: "set_UseMachineKeyStore"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::DSACryptoServiceProvider::set_UseMachineKeyStore метод. Определяет, сохраняется ли ключ в хранилище машины вместо пользовательского хранилища в C++."
+description: "Метод System::Security::Cryptography::DSACryptoServiceProvider::set_UseMachineKeyStore. Определяет, сохраняется ли ключ в хранилище машины вместо пользовательского хранилища в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system.security.cryptography/dsacryptoserviceprovider/set_usemachinekeystore/
@@ -19,7 +19,7 @@ static void System::Security::Cryptography::DSACryptoServiceProvider::set_UseMac
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | True, если ключ должен сохраняться в хранилище машины, false, если он должен сохраняться в пользовательском хранилище. |
+| value | bool | True, если ключ должен сохраняться в хранилище машины, false, если он должен сохраняться в пользовательском хранилище. |
 
 ## См. также
 

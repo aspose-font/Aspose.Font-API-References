@@ -1,8 +1,8 @@
 ---
-title: "System::BoxedValueBase::ToString طريقة"
+title: "طريقة System::BoxedValueBase::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "System::BoxedValueBase::ToString طريقة. تماثل طريقة C# Object.ToString(). تمكّن من تحويل الكائنات المخصصة إلى سلسلة نصية في C++."
+description: "طريقة System::BoxedValueBase::ToString. نظير طريقة C# Object.ToString(). يتيح تحويل الكائنات المخصصة إلى سلسلة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system/boxedvaluebase/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/boxedvaluebase/tostring/
 ## BoxedValueBase::ToString() const method
 
 
-تماثل طريقة C# [Object.ToString()](../../object/tostring/). تمكّن من تحويل الكائنات المخصصة إلى سلسلة.
+نظير طريقة C# [Object.ToString()](../../object/tostring/). يتيح تحويل الكائنات المخصصة إلى سلسلة.
 
 ```cpp
 virtual String System::Object::ToString() const
@@ -30,7 +30,7 @@ virtual String System::Object::ToString() const
 ## BoxedValueBase::ToString(const System::String\&) const method
 
 
-يحوِّل الكائن المُغَلَّف إلى سلسلة باستخدام سلسلة تنسيق محددة.
+يحوّل الكائن المُغَلَّف إلى سلسلة باستخدام سلسلة تنسيق محددة.
 
 ```cpp
 System::String System::BoxedValueBase::ToString(const System::String &format) const

@@ -1,6 +1,6 @@
 ---
 title: "TtfHmtxTable.LongHorMetric"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta il record delle metriche."
 type: docs
 weight: 10
@@ -27,7 +27,7 @@ Rappresenta il record delle metriche.
 | [equals(Object obj)](#equals-java.lang.Object-) |  |
 | [getAdvanceWidth()](#getAdvanceWidth--) | Ottiene il valore della larghezza di avanzamento. |
 | [getClass()](#getClass--) |  |
-| [getLeftSideBearing()](#getLeftSideBearing--) | Ottiene il valore del margine sinistro. |
+| [getLeftSideBearing()](#getLeftSideBearing--) | Ottiene il valore del margine laterale sinistro. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -108,7 +108,7 @@ public short getLeftSideBearing()
 ```
 
 
-Ottiene il valore del margine sinistro.
+Ottiene il valore del margine laterale sinistro.
 
 **Returns:**
 short - Valore del margine laterale sinistro.

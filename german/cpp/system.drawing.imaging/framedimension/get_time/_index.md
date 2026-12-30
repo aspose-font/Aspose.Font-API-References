@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/framedimension/get_time/
 ## FrameDimension::get_Time method
 
 
-Gibt die Zeitdimension zurück.
+Gibt die Zeitabmessung zurück.
 
 ```cpp
 static FrameDimensionPtr System::Drawing::Imaging::FrameDimension::get_Time()

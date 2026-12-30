@@ -2,7 +2,7 @@
 title: "System::Drawing::Font::get_Underline Methode"
 linktitle: "get_Underline"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Font::get_Underline Methode. Bestimmt, ob die vom aktuellen Objekt dargestellte Schrift den Unterstrich-Stil in C++ angewendet hat."
+description: "System::Drawing::Font::get_Underline Methode. Bestimmt, ob die vom aktuellen Objekt dargestellte Schrift den Unterstreichungsstil in C++ angewendet hat."
 type: docs
 weight: 1700
 url: /de/cpp/system.drawing/font/get_underline/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/font/get_underline/
 ## Font::get_Underline method
 
 
-Bestimmt, ob die vom aktuellen Objekt dargestellte Schriftart den Unterstrichen-Stil angewendet hat.
+Bestimmt, ob die vom aktuellen Objekt dargestellte Schriftart den Unterstreichungsstil angewendet hat.
 
 ```cpp
 bool System::Drawing::Font::get_Underline()

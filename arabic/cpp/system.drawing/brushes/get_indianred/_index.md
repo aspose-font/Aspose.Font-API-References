@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Brushes::get_IndianRed"
 linktitle: "get_IndianRed"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Brushes::get_IndianRed طريقة. يرجع لون التعبئة الصلب الذي قيمته السداسية #FFCD5C5C في C++."
+description: "طريقة System::Drawing::Brushes::get_IndianRed. تُرجع لون التعبئة الصلب الذي قيمته السداسية #FFCD5C5C في C++."
 type: docs
 weight: 5600
 url: /ar/cpp/system.drawing/brushes/get_indianred/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_indianred/
 ## Brushes::get_IndianRed method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية العشرية هو #FFCD5C5C.
+يعيد لون التعبئة الصلب الذي قيمته الست عشرية هو #FFCD5C5C.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_IndianRed()

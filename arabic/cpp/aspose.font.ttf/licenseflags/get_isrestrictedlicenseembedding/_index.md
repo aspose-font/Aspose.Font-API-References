@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttf/licenseflags/get_isrestrictedlicenseembedding/
 ## LicenseFlags::get_IsRestrictedLicenseEmbedding method
 
 
-يكتشف ما إذا كان fsType هو تضمين [الترخيص](../../../aspose.font/license/) مقيد.
+يكتشف ما إذا كان fsType هو تضمين [License](../../../aspose.font/license/) مقيد.
 
 ```cpp
 bool Aspose::Font::Ttf::LicenseFlags::get_IsRestrictedLicenseEmbedding()

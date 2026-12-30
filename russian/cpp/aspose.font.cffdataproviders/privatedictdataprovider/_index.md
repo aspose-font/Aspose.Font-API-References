@@ -40,20 +40,20 @@ class PrivateDictDataProvider : public System::Object
 | [set_BlueFuzz](./set_bluefuzz/)(int32_t) | Получает/устанавливает BlueFuzz. |
 | [set_BlueScale](./set_bluescale/)(double) | Получает/устанавливает BlueScale. |
 | [set_BlueShift](./set_blueshift/)(int32_t) | Получает/устанавливает BlueShift. |
-| [set_BlueValues](./set_bluevalues/)(System::ArrayPtr\<int32_t\>) | Получает/устанавливает BlueValues. |
+| [set_BlueValues](./set_bluevalues/)(const System::ArrayPtr\<int32_t\>\&) | Получает/устанавливает BlueValues. |
 | [set_DefaultWidthX](./set_defaultwidthx/)(int32_t) | Получает/устанавливает defaultWidthX. |
 | [set_ExpansionFactor](./set_expansionfactor/)(double) | Получает/устанавливает ExpansionFactor. |
-| [set_FamilyBlues](./set_familyblues/)(System::ArrayPtr\<int32_t\>) | Получает/устанавливает FamilyBlues. |
-| [set_FamilyOtherBlues](./set_familyotherblues/)(System::ArrayPtr\<int32_t\>) | Получает/устанавливает FamilyOtherBlues. |
+| [set_FamilyBlues](./set_familyblues/)(const System::ArrayPtr\<int32_t\>\&) | Получает/устанавливает FamilyBlues. |
+| [set_FamilyOtherBlues](./set_familyotherblues/)(const System::ArrayPtr\<int32_t\>\&) | Получает/устанавливает FamilyOtherBlues. |
 | [set_ForceBold](./set_forcebold/)(bool) | Получает/устанавливает ForceBold. |
 | [set_InitialRandomSeed](./set_initialrandomseed/)(int32_t) | Получает/устанавливает initialRandomSeed. |
 | [set_LanguageGroup](./set_languagegroup/)(int32_t) | Получает/устанавливает LanguageGroup. |
 | [set_NominalWidthX](./set_nominalwidthx/)(int32_t) | Получает/устанавливает nominalWidthX. |
-| [set_OtherBlues](./set_otherblues/)(System::ArrayPtr\<int32_t\>) | Получает/устанавливает OtherBlues. |
+| [set_OtherBlues](./set_otherblues/)(const System::ArrayPtr\<int32_t\>\&) | Получает/устанавливает OtherBlues. |
 | [set_StdHW](./set_stdhw/)(int32_t) | Получает/устанавливает StdHW. |
 | [set_StdVW](./set_stdvw/)(int32_t) | Получает/устанавливает StdVW. |
-| [set_StemSnapH](./set_stemsnaph/)(System::ArrayPtr\<int32_t\>) | Получает/устанавливает StemSnapH. |
-| [set_StemSnapV](./set_stemsnapv/)(System::ArrayPtr\<int32_t\>) | Получает/устанавливает StemSnapV. |
+| [set_StemSnapH](./set_stemsnaph/)(const System::ArrayPtr\<int32_t\>\&) | Получает/устанавливает StemSnapH. |
+| [set_StemSnapV](./set_stemsnapv/)(const System::ArrayPtr\<int32_t\>\&) | Получает/устанавливает StemSnapV. |
 ## См. также
 
 * Class [Object](../../system/object/)

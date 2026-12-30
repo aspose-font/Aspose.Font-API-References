@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::TextInfo::ToLower"
+title: "System::Globalization::TextInfo::ToLower طريقة"
 linktitle: "ToLower"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::TextInfo::ToLower. يحول الحرف إلى حرف صغير في C++."
+description: "System::Globalization::TextInfo::ToLower طريقة. يحول الحرف إلى حالة صغيرة في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.globalization/textinfo/tolower/
@@ -19,7 +19,7 @@ virtual char_t System::Globalization::TextInfo::ToLower(char_t c) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| c | char_t | الحرف المراد تحويله. |
+| c | char_t | حرف للتحويل. |
 
 ### ReturnValue
 

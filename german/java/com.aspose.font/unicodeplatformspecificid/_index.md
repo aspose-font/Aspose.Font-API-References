@@ -1,9 +1,9 @@
 ---
 title: "UnicodePlatformSpecificId"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt die Unicode-Plattform‑spezifische Aufzählung dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt die plattformabhängige Unicode-Aufzählung dar."
 type: docs
-weight: 143
+weight: 155
 url: /de/java/com.aspose.font/unicodeplatformspecificid/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Enum
 public enum UnicodePlatformSpecificId extends Enum<UnicodePlatformSpecificId>
 ```
 
-Stellt die Unicode-Plattform‑spezifische Aufzählung dar.
+Stellt die plattformabhängige Unicode-Aufzählung dar.
 ## Felder
 
 | Feld | Beschreibung |
@@ -20,8 +20,8 @@ Stellt die Unicode-Plattform‑spezifische Aufzählung dar.
 | [Default](#Default) | Wert 0 Standardsemantik (Unicode 1.0). |
 | [ISO10646_1993](#ISO10646-1993) | Wert 2 ISO 10646 1993 Semantik (veraltet). |
 | [Unicode1_1](#Unicode1-1) | Wert 1 Unicode 1.1 Semantik. |
-| [Unicode2_0](#Unicode2-0) | Wert 3 Unicode 2.0 oder spätere Semantik. |
-| [Unicode2_0_Full](#Unicode2-0-Full) | Wert 4 Unicode 2.0 und folgende Semantik (nicht‑BMP‑Zeichen erlaubt), Unicode‑vollständiges Repertoire. |
+| [Unicode2_0](#Unicode2-0) | Wert 3 Unicode 2.0 oder später Semantik. |
+| [Unicode2_0_Full](#Unicode2-0-Full) | Wert 4 Unicode 2.0 und danach Semantik (nicht‑BMP‑Zeichen erlaubt), Unicode‑Gesamtrepertoire. |
 ## Methoden
 
 | Methode | Beschreibung |
@@ -73,7 +73,7 @@ public static final UnicodePlatformSpecificId Unicode2_0
 ```
 
 
-Wert 3 Unicode 2.0 oder spätere Semantik. Nur Unicode‑BMP.
+Wert 3 Unicode 2.0 oder später Semantik. Unicode BMP nur.
 
 ### Unicode2_0_Full {#Unicode2-0-Full}
 ```
@@ -81,7 +81,7 @@ public static final UnicodePlatformSpecificId Unicode2_0_Full
 ```
 
 
-Wert 4 Unicode 2.0 und folgende Semantik (nicht‑BMP‑Zeichen erlaubt), Unicode‑vollständiges Repertoire.
+Wert 4 Unicode 2.0 und danach Semantik (nicht‑BMP‑Zeichen erlaubt), Unicode‑Gesamtrepertoire.
 
 ### <T>valueOf(Class<T> arg0, String arg1) {#-T-valueOf-java.lang.Class-T--java.lang.String-}
 ```

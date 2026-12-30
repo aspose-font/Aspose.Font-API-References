@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::IXmlSchemaInfo::get_IsNil Methode"
+title: "System::Xml::Schema::IXmlSchemaInfo::get_IsNil-Methode"
 linktitle: "get_IsNil"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::IXmlSchemaInfo::get_IsNil Methode. Gibt einen Wert zurück, der angibt, ob der Wert dieses validierten XML-Knotens in C++ nil ist."
+description: "System::Xml::Schema::IXmlSchemaInfo::get_IsNil-Methode. Gibt einen Wert zurück, der anzeigt, ob der Wert dieses validierten XML-Knotens in C++ nil ist."
 type: docs
 weight: 200
 url: /de/cpp/system.xml.schema/ixmlschemainfo/get_isnil/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/ixmlschemainfo/get_isnil/
 ## IXmlSchemaInfo::get_IsNil method
 
 
-Gibt einen Wert zurück, der angibt, ob der Wert dieses validierten XML‑Knotens **nil** ist.
+Gibt einen Wert zurück, der angibt, ob der Wert für diesen validierten XML‑Knoten **nil** ist.
 
 ```cpp
 virtual bool System::Xml::Schema::IXmlSchemaInfo::get_IsNil()=0

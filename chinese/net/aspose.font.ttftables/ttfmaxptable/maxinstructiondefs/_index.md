@@ -1,7 +1,7 @@
 ---
 title: "TtfMaxpTable.MaxInstructionDefs"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfMaxpTable 属性。获取 uint16 maxInstructionDefs，即 IDEF 的数量"
+description: "TtfMaxpTable 属性。获取 uint16 maxInstructionDefs 的 IDEF 数量"
 type: docs
 weight: 70
 url: /zh/net/aspose.font.ttftables/ttfmaxptable/maxinstructiondefs/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttfmaxptable/maxinstructiondefs/
 public ushort MaxInstructionDefs { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfMaxpTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

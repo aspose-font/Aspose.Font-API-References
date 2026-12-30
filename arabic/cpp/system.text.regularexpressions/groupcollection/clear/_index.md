@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::GroupCollection::Clear طريقة"
-linktitle: "Clear"
+title: "طريقة System::Text::RegularExpressions::GroupCollection::Clear"
+linktitle: "مسح"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::RegularExpressions::GroupCollection::Clear طريقة. يمنع حذف العناصر من المجموعة في C++."
+description: "طريقة System::Text::RegularExpressions::GroupCollection::Clear. يمنع حذف عناصر من المجموعة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.text.regularexpressions/groupcollection/clear/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text.regularexpressions/groupcollection/clear/
 ## GroupCollection::Clear method
 
 
-يعطل حذف العناصر من التجميع.
+يعطل حذف العناصر من المجموعة.
 
 ```cpp
 void System::Text::RegularExpressions::GroupCollection::Clear() override

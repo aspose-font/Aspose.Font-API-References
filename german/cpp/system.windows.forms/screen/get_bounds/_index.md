@@ -2,7 +2,7 @@
 title: "System::Windows::Forms::Screen::get_Bounds Methode"
 linktitle: "get_Bounds"
 second_title: "Aspose.Font für C++"
-description: "System::Windows::Forms::Screen::get_Bounds Methode. Gibt die Bildschirmgrenzen in C++ zurück."
+description: "System::Windows::Forms::Screen::get_Bounds Methode. Ermittelt die Bildschirmgrenzen in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.windows.forms/screen/get_bounds/
@@ -10,7 +10,7 @@ url: /de/cpp/system.windows.forms/screen/get_bounds/
 ## Screen::get_Bounds method
 
 
-Liefert Bildschirmgrenzen.
+Ermittelt die Bildschirmgrenzen.
 
 ```cpp
 Rectangle_ System::Windows::Forms::Screen::get_Bounds() const

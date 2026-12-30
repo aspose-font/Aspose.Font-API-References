@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::Calendar::get_Eras"
+title: "System::Globalization::Calendar::get_Eras method"
 linktitle: "get_Eras"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::Calendar::get_Eras طريقة. يحصل على قائمة العصور الموجودة في التقويم في C++."
+description: "System::Globalization::Calendar::get_Eras method. يحصل على قائمة العصور الموجودة في التقويم في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.globalization/calendar/get_eras/

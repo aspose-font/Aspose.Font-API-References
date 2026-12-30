@@ -1,8 +1,8 @@
 ---
-title: "System::Data::SqlClient::SqlConnectionStringBuilder فئة"
+title: "فئة System::Data::SqlClient::SqlConnectionStringBuilder"
 linktitle: "SqlConnectionStringBuilder"
 second_title: "Aspose.Font لـ C++"
-description: "System::Data::SqlClient::SqlConnectionStringBuilder فئة. مُنشئ اتصال يعتمد على SQL. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيسبّب أخطاء تشغيلية و/أو أعطال تأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "فئة System::Data::SqlClient::SqlConnectionStringBuilder. منشئ اتصال يعتمد على SQL. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.data.sqlclient/sqlconnectionstringbuilder/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.data.sqlclient/sqlconnectionstringbuilder/
 ## SqlConnectionStringBuilder class
 
 
-مُنشئ اتصال يعتمد على SQL. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيسبّب أخطاء تشغيلية و/أو أعطال تأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل.
+منشئ اتصال يعتمد على SQL. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ```cpp
 class SqlConnectionStringBuilder : public System::Data::Common::DbConnectionStringBuilder
@@ -33,7 +33,7 @@ class SqlConnectionStringBuilder : public System::Data::Common::DbConnectionStri
 | [set_Encrypt](./set_encrypt/)(bool) | يقلب حالة التشفير بين تشغيل وإيقاف. |
 | [set_InitialCatalog](./set_initialcatalog/)(const String\&) | يضبط اسم قاعدة البيانات المرتبطة بالاتصال. |
 | [set_NetworkLibrary](./set_networklibrary/)(const String\&) | يختار مكتبة الشبكة للاستخدام. |
-| [set_Password](./set_password/)(const String\&) | يضبط كلمة المرور التي ستُستخدم للاتصال بقاعدة البيانات. |
+| [set_Password](./set_password/)(const String\&) | يضبط كلمة المرور المستخدمة للاتصال بقاعدة البيانات. |
 | [set_TrustServerCertificate](./set_trustservercertificate/)(bool) | يحدد ما إذا كان الاتصال محميًا باستخدام شهادة الخادم الموثوقة. |
 | [set_UserID](./set_userid/)(const String\&) | يضبط معرف المستخدم للاستخدام في الاتصال. |
 ## انظر أيضًا

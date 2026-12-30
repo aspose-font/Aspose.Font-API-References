@@ -10,7 +10,7 @@ url: /ru/cpp/system/timespan/operator-=/
 ## TimeSpan::operator-= method
 
 
-Присваивает текущему объекту интервал времени, полученный в результате вычитания интервала, представленного указанным объектом, из интервала, представленного текущим объектом.
+Назначает текущему объекту интервал времени, полученный вычитанием интервала времени, представленного указанным объектом, из интервала времени, представленного текущим объектом.
 
 ```cpp
 TimeSpan & System::TimeSpan::operator-=(TimeSpan value)
@@ -27,7 +27,6 @@ TimeSpan & System::TimeSpan::operator-=(TimeSpan value)
 
 ## См. также
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

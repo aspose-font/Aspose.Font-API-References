@@ -1,9 +1,9 @@
 ---
 title: "FontSavingFormats"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Gibt den Schrifttyp an."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Gibt den Schriftarttyp an."
 type: docs
-weight: 135
+weight: 146
 url: /de/java/com.aspose.font/fontsavingformats/
 ---
 **Inheritance:**
@@ -12,16 +12,16 @@ java.lang.Object, java.lang.Enum
 public enum FontSavingFormats extends Enum<FontSavingFormats>
 ```
 
-Gibt den Schrifttyp an.
+Gibt den Schriftarttyp an.
 ## Felder
 
 | Feld | Beschreibung |
 | --- | --- |
 | [OTF](#OTF) | OpenType-Schrift. |
-| [SVG](#SVG) | SVG(Scalable Vector Graphics) Schriftartformat |
-| [TTF](#TTF) | TTF (TrueType) Schriftartformat. |
+| [SVG](#SVG) | SVG(Scalable Vector Graphics) Schriftformat |
+| [TTF](#TTF) | TTF (TrueType) Schriftformat. |
 | [WOFF](#WOFF) | WOFF(Web Open Font Format). |
-| [WOFF2](#WOFF2) | WOFF-Dateiformat 2.0 |
+| [WOFF2](#WOFF2) | WOFF Dateiformat 2.0 |
 ## Methoden
 
 | Methode | Beschreibung |
@@ -57,7 +57,7 @@ public static final FontSavingFormats SVG
 ```
 
 
-SVG(Scalable Vector Graphics) Schriftartformat
+SVG(Scalable Vector Graphics) Schriftformat
 
 ### TTF {#TTF}
 ```
@@ -65,7 +65,7 @@ public static final FontSavingFormats TTF
 ```
 
 
-TTF (TrueType) Schriftartformat.
+TTF (TrueType) Schriftformat.
 
 ### WOFF {#WOFF}
 ```
@@ -81,7 +81,7 @@ public static final FontSavingFormats WOFF2
 ```
 
 
-WOFF-Dateiformat 2.0
+WOFF Dateiformat 2.0
 
 ### <T>valueOf(Class<T> arg0, String arg1) {#-T-valueOf-java.lang.Class-T--java.lang.String-}
 ```

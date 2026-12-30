@@ -1,8 +1,8 @@
 ---
 title: "System::Globalization::StringInfo::StringInfo yapıcı"
 linktitle: "StringInfo"
-second_title: "Aspose.Font için C++"
-description: "System::Globalization::StringInfo::StringInfo yapıcı. C++'de RTTI bilgisi."
+second_title: "Aspose.Font C++ için"
+description: "System::Globalization::StringInfo::StringInfo yapıcı. C++'ta RTTI bilgisi."
 type: docs
 weight: 100
 url: /tr/cpp/system.globalization/stringinfo/stringinfo/
@@ -56,7 +56,6 @@ System::Globalization::StringInfo::StringInfo(const StringInfo &)=delete
 
 ## Ayrıca Bakınız
 
-* Class [StringInfo](../)
 * Class [StringInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

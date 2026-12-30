@@ -1,9 +1,9 @@
 ---
 title: "NameRecord"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل بنية NameRecord لجدول الأسماء."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل بنية NameRecord لجدول الأسماء"
 type: docs
-weight: 69
+weight: 72
 url: /ar/java/com.aspose.font/namerecord/
 ---
 **Inheritance:**
@@ -13,9 +13,9 @@ public class NameRecord
 ```
 
 يمثل بنية NameRecord لجدول 'name'
-## المنشئات
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
 | [NameRecord()](#NameRecord--) |  |
 ## الطرق
@@ -28,7 +28,7 @@ public class NameRecord
 | [getNameId()](#getNameId--) | يحصل على معرف الاسم. |
 | [getPlatformId()](#getPlatformId--) | يحصل على رمز معرف المنصة. |
 | [getPlatformSpecificId()](#getPlatformSpecificId--) | يحصل على معرف الترميز الخاص بالمنصة. |
-| [getString()](#getString--) | يحصل على السلسلة في تخزين السلاسل المتعلقة بسجل الاسم هذا. |
+| [getString()](#getString--) | يحصل على السلسلة في مخزن السلاسل المتعلق بهذا سجل الاسم. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -113,10 +113,10 @@ public String getString()
 ```
 
 
-يحصل على السلسلة في تخزين السلاسل المتعلقة بسجل الاسم هذا.
+يحصل على السلسلة في مخزن السلاسل المتعلق بهذا سجل الاسم.
 
 **Returns:**
-java.lang.String - السلسلة في تخزين السلاسل المتعلقة بسجل الاسم هذا.
+java.lang.String - السلسلة في مخزن السلاسل المتعلق بهذا سجل الاسم.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

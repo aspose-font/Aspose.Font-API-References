@@ -1,7 +1,7 @@
 ---
 title: "AsposeFontPrepareBase64"
-second_title: "Aspose.Font للـ JavaScript عبر C++"
-description: "حفظ الـ BLOB الممثل كسلسلة نصية في نظام الملفات الذاكرة (Memory FS) للمعالجة."
+second_title: "Aspose.Font لـ JavaScript عبر C++"
+description: "حفظ تمثيل السلسلة كـ BLOB في نظام الملفات الذاكرة للمعالجة."
 type: docs
 url: /ar/javascript-cpp/core/asposefontpreparebase64/
 ---

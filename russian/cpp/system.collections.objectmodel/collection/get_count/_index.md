@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::Collection::get_Count метод"
+title: "Метод System::Collections::ObjectModel::Collection::get_Count"
 linktitle: "get_Count"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::ObjectModel::Collection::get_Count метод. Получает количество элементов в C++."
+description: "Метод System::Collections::ObjectModel::Collection::get_Count. Получает количество элементов в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.collections.objectmodel/collection/get_count/

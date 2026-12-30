@@ -10,7 +10,7 @@ url: /fr/cpp/system/datetimeoffset/maxvalue/
 ## MaxValue field
 
 
-Obtient la plus grande valeur de [DateTimeOffset](../).
+Obtient la plus grande valeur [DateTimeOffset](../).
 
 ```cpp
 static const DateTimeOffset System::DateTimeOffset::MaxValue

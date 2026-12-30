@@ -1,8 +1,8 @@
 ---
-title: "System::Data::IDataReader::Read metodo"
-linktitle: "Read"
+title: "Metodo System::Data::IDataReader::Read"
+linktitle: "Leggi"
 second_title: "Aspose.Font per C++"
-description: "Metodo Read di System::Data::IDataReader. Informazioni RTTI in C++."
+description: "Metodo System::Data::IDataReader::Read. Informazioni RTTI in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.data/idatareader/read/
@@ -23,7 +23,7 @@ Vero se ci sono altre righe, falso altrimenti.
 ## Osservazioni
 
 
-Passa alla riga successiva.
+Si sposta alla riga successiva.
 ## Vedi anche
 
 * Class [IDataReader](../)

@@ -1,9 +1,9 @@
 ---
 title: "MSPlatformSpecificId"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "تمثل تعداد PlatformSpecificId لمنصة مايكروسوفت."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل تعداد PlatformSpecificId لمنصة مايكروسوفت."
 type: docs
-weight: 139
+weight: 150
 url: /ar/java/com.aspose.font/msplatformspecificid/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Enum
 public enum MSPlatformSpecificId extends Enum<MSPlatformSpecificId>
 ```
 
-تمثل تعداد PlatformSpecificId لمنصة مايكروسوفت.
+يمثل تعداد PlatformSpecificId لمنصة مايكروسوفت.
 ## الحقول
 
 | حقل | الوصف |

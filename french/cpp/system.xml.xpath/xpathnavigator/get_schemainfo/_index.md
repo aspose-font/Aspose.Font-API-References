@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Xml::XPath::XPathNavigator::get_SchemaInfo"
+title: "Méthode System::Xml::XPath::XPathNavigator::get_SchemaInfo"
 linktitle: "get_SchemaInfo"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Xml::XPath::XPathNavigator::get_SchemaInfo. Retourne les informations de schéma qui ont été attribuées au nœud actuel à la suite d'une validation de schéma en C++."
+description: "Méthode System::Xml::XPath::XPathNavigator::get_SchemaInfo. Retourne les informations de schéma qui ont été assignées au nœud actuel à la suite d'une validation de schéma en C++."
 type: docs
 weight: 2700
 url: /fr/cpp/system.xml.xpath/xpathnavigator/get_schemainfo/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.xpath/xpathnavigator/get_schemainfo/
 ## XPathNavigator::get_SchemaInfo method
 
 
-Renvoie les informations de schéma qui ont été assignées au nœud actuel à la suite de la validation du schéma.
+Renvoie les informations de schéma qui ont été attribuées au nœud actuel à la suite de la validation du schéma.
 
 ```cpp
 virtual SharedPtr<System::Xml::Schema::IXmlSchemaInfo> System::Xml::XPath::XPathNavigator::get_SchemaInfo()

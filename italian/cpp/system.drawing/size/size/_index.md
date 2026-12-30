@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Drawing::Size::Size"
+title: "System::Drawing::Size::Size costruttore"
 linktitle: "Size"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Drawing::Size::Size. Crea un nuovo oggetto Size e inizializza i suoi valori di larghezza e altezza a 0 in C++."
+description: "System::Drawing::Size::Size costruttore. Costruisce un nuovo oggetto Size e inizializza i suoi valori di larghezza e altezza a 0 in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.drawing/size/size/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/size/size/
 ## Size::Size() constructor
 
 
-Crea un nuovo oggetto [Size](../) e inizializza i suoi valori di larghezza e altezza a 0.
+Costruisce un nuovo oggetto [Size](../) e inizializza i suoi valori di larghezza e altezza a 0.
 
 ```cpp
 System::Drawing::Size::Size()
@@ -24,7 +24,7 @@ System::Drawing::Size::Size()
 ## Size::Size(const Point\&) constructor
 
 
-Crea un nuovo oggetto [Size](../) e lo inizializza con i valori delle coordinate X e Y del punto specificato corrispondentemente.
+Costruisce un nuovo oggetto [Size](../) e lo inizializza con il valore specificato.
 
 ```cpp
 System::Drawing::Size::Size(const Point &point)
@@ -33,7 +33,7 @@ System::Drawing::Size::Size(const Point &point)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| point | const Point\& | Un oggetto [Point](../../point/) le cui coordinate X e Y sono usate per inizializzare i valori di larghezza e altezza dell'oggetto [Size](../) in fase di creazione |
+| point | const Point\& | Il valore per la larghezza |
 
 ## Vedi anche
 
@@ -44,7 +44,7 @@ System::Drawing::Size::Size(const Point &point)
 ## Size::Size(int, int) constructor
 
 
-Crea un nuovo oggetto [Size](../) e lo inizializza con il valore specificato.
+Il valore dell'altezza
 
 ```cpp
 System::Drawing::Size::Size(int width, int height)

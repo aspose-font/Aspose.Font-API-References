@@ -1,8 +1,8 @@
 ---
-title: "System::Text::Encoding::get_Default metodo"
+title: "Metodo System::Text::Encoding::get_Default"
 linktitle: "get_Default"
 second_title: "Aspose.Font per C++"
-description: "System::Text::Encoding::get_Default metodo. Ottiene la codifica predefinita in C++."
+description: "Metodo System::Text::Encoding::get_Default. Ottiene la codifica predefinita in C++."
 type: docs
 weight: 3400
 url: /it/cpp/system.text/encoding/get_default/
@@ -10,7 +10,7 @@ url: /it/cpp/system.text/encoding/get_default/
 ## Encoding::get_Default method
 
 
-Restituisce la codifica predefinita.
+Ottiene la codifica predefinita.
 
 ```cpp
 static EncodingPtr System::Text::Encoding::get_Default()

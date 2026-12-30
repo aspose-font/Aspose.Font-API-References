@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TextUtils::LetterPosition énum"
+title: "Aspose::Font::TextUtils::LetterPosition énumération"
 linktitle: "LetterPosition"
 second_title: "Aspose.Font pour C++"
-description: "Comment utiliser l’énumération Aspose::Font::TextUtils::LetterPosition en C++."
+description: "Comment utiliser l'énumération Aspose::Font::TextUtils::LetterPosition en C++."
 type: docs
 weight: 600
 url: /fr/cpp/aspose.font.textutils/letterposition/

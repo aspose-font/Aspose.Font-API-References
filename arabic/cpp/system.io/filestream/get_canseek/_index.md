@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/filestream/get_canseek/
 ## FileStream::get_CanSeek method
 
 
-يحدد ما إذا كان التدفق يدعم البحث.
+يحدد ما إذا كان التدفق يدعم التحريك.
 
 ```cpp
 bool System::IO::FileStream::get_CanSeek() const override

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlEntityReference::CloneNode метод"
+title: "Метод System::Xml::XmlEntityReference::CloneNode"
 linktitle: "CloneNode"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlEntityReference::CloneNode метод. Создаёт дубликат этого узла в C++."
+description: "Метод System::Xml::XmlEntityReference::CloneNode. Создаёт дубликат этого узла в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml/xmlentityreference/clonenode/
@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlEntityReference::CloneNode(bool deep) overrid
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| deep | bool | **true** — рекурсивно клонировать поддерево под указанным узлом; **false** — клонировать только сам узел. Для узлов [XmlEntityReference](../) этот метод всегда возвращает узел ссылки на сущность без дочерних элементов. Текст замены устанавливается, когда узел вставляется в родитель. |
+| deep | bool | **true** для рекурсивного клонирования поддерева под указанным узлом; **false** для клонирования только самого узла. Для узлов [XmlEntityReference](../) этот метод всегда возвращает узел ссылки на сущность без дочерних элементов. Текст замены устанавливается, когда узел вставляется в родитель. |
 
 ### ReturnValue
 

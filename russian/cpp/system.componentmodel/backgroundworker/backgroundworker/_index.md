@@ -1,8 +1,8 @@
 ---
-title: "System::ComponentModel::BackgroundWorker::BackgroundWorker конструктор"
+title: "Конструктор System::ComponentModel::BackgroundWorker::BackgroundWorker"
 linktitle: "BackgroundWorker"
 second_title: "Aspose.Font для C++"
-description: "System::ComponentModel::BackgroundWorker::BackgroundWorker конструктор. Информация RTTI в C++."
+description: "Конструктор System::ComponentModel::BackgroundWorker::BackgroundWorker. Информация RTTI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.componentmodel/backgroundworker/backgroundworker/

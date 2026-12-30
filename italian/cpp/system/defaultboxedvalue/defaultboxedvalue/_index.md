@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::DefaultBoxedValue::DefaultBoxedValue"
+title: "System::DefaultBoxedValue::DefaultBoxedValue costruttore"
 linktitle: "DefaultBoxedValue"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::DefaultBoxedValue::DefaultBoxedValue. Crea una nuova istanza della classe DefaultBoxedValue che rappresenta il valore specificato in C++."
+description: "System::DefaultBoxedValue::DefaultBoxedValue costruttore. Crea una nuova istanza della classe DefaultBoxedValue che rappresenta il valore specificato in C++."
 type: docs
 weight: 100
 url: /it/cpp/system/defaultboxedvalue/defaultboxedvalue/

@@ -3,7 +3,7 @@ title: "结构体 TtfHmtxTable.LongHorMetric"
 second_title: "Aspose.Font for .NET API 参考"
 description: "Aspose.Font.TtfTables.TtfHmtxTableLongHorMetric 结构体。表示度量记录"
 type: docs
-weight: 1120
+weight: 1160
 url: /zh/net/aspose.font.ttftables/ttfhmtxtable.longhormetric/
 ---
 ## TtfHmtxTable.LongHorMetric structure
@@ -19,9 +19,9 @@ public struct LongHorMetric
 | 名称 | 描述 |
 | --- | --- |
 | [AdvanceWidth](../../aspose.font.ttftables/ttfhmtxtable.longhormetric/advancewidth) { get; } | 获取前进宽度值。 |
-| [LeftSideBearing](../../aspose.font.ttftables/ttfhmtxtable.longhormetric/leftsidebearing) { get; } | 获取左侧间距值。 |
+| [LeftSideBearing](../../aspose.font.ttftables/ttfhmtxtable.longhormetric/leftsidebearing) { get; } | 获取左侧留白值。 |
 
-### 另见
+### 另请参阅
 
 * class [TtfHmtxTable](../ttfhmtxtable/)
 * namespace [Aspose.Font.TtfTables](../../aspose.font.ttftables/)

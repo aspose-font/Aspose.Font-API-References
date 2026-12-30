@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetIssuerName méthode"
-linktitle: "ObtenirNomÉmetteur"
+linktitle: "GetIssuerName"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetIssuerName méthode. Obtient le nom de l'autorité de certification qui a émis le certificat actuel en C++."
 type: docs

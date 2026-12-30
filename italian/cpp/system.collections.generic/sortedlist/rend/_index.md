@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedList::rend metodo"
 linktitle: "rend"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::SortedList::rend metodo. Ottiene un iteratore inverso per un elemento non esistente prima dell'inizio della collezione qualificata const in C++."
+description: "System::Collections::Generic::SortedList::rend metodo. Ottiene un iteratore inverso per un elemento inesistente prima dell'inizio della collezione const-qualified in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.collections.generic/sortedlist/rend/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/sortedlist/rend/
 ## SortedList::rend() const method
 
 
-Ottiene un iteratore inverso per un elemento non esistente prima dell'inizio della raccolta qualificata const.
+Ottiene un iteratore inverso per un elemento non esistente prima dell'inizio della collezione qualificata come const.
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::SortedList<TKey, TValue>::rend() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Generic::SortedList<TKey, TValue>::r
 
 ### ReturnValue
 
-Un iteratore inverso che punta all'elemento teorico precedente il primo elemento nella mappa qualificata const (ultimo in ordine inverso).
+Un iteratore inverso che punta all'elemento teorico precedente il primo elemento nella mappa const-qualified (ultimo in ordine inverso).
 
 ## Vedi anche
 
@@ -30,7 +30,7 @@ Un iteratore inverso che punta all'elemento teorico precedente il primo elemento
 ## SortedList::rend() method
 
 
-Ottiene un iteratore inverso per un elemento non esistente prima dell'inizio della raccolta.
+Ottiene un iteratore inverso per un elemento non esistente prima dell'inizio della collezione.
 
 ```cpp
 reverse_iterator System::Collections::Generic::SortedList<TKey, TValue>::rend() noexcept

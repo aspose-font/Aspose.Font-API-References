@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::get_InvariantInfo méthode"
 linktitle: "get_InvariantInfo"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::NumberFormatInfo::get_InvariantInfo méthode. Obtient les informations de format numérique définies par la culture invariante en C++."
+description: "Méthode System::Globalization::NumberFormatInfo::get_InvariantInfo. Obtient les informations de format numérique définies par la culture invariante en C++."
 type: docs
 weight: 6100
 url: /fr/cpp/system.globalization/numberformatinfo/get_invariantinfo/

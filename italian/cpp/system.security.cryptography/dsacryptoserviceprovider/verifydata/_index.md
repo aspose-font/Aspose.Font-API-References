@@ -1,8 +1,8 @@
 ---
-title: "metodo System::Security::Cryptography::DSACryptoServiceProvider::VerifyData"
+title: "System::Security::Cryptography::DSACryptoServiceProvider::VerifyData method"
 linktitle: "VerifyData"
 second_title: "Aspose.Font per C++"
-description: "metodo System::Security::Cryptography::DSACryptoServiceProvider::VerifyData. Verifica la firma dei dati in C++."
+description: "System::Security::Cryptography::DSACryptoServiceProvider::VerifyData method. Verifica la firma dei dati in C++."
 type: docs
 weight: 1700
 url: /it/cpp/system.security.cryptography/dsacryptoserviceprovider/verifydata/
@@ -19,12 +19,12 @@ bool System::Security::Cryptography::DSACryptoServiceProvider::VerifyData(const 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| buffer | const ByteArrayPtr\& | [Data](../../../system.data/) per verificare la firma. |
-| signature | const ByteArrayPtr\& | Firma così come ricevuta. |
+| buffer | const ByteArrayPtr\& | [Data](../../../system.data/) per verificare la firma di. |
+| firma | const ByteArrayPtr\& | Firma così ricevuta. |
 
 ### ReturnValue
 
-True se la firma è valida, false altrimenti.
+Vero se la firma è valida, falso altrimenti.
 
 ## Vedi anche
 
@@ -45,7 +45,7 @@ bool System::Security::Cryptography::DSA::VerifyData(const ByteArrayPtr &data, c
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | dati | const ByteArrayPtr\& | Dati firmati. |
-| signature | const ByteArrayPtr\& | Dati della firma. |
+| firma | const ByteArrayPtr\& | Dati della firma. |
 | hash_algorithm | const HashAlgorithmName\& | Algoritmo di hash. restituisce true se la firma è valida, altrimenti - false. |
 
 ## Vedi anche
@@ -67,9 +67,9 @@ bool System::Security::Cryptography::DSA::VerifyData(const ByteArrayPtr &data, i
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | dati | const ByteArrayPtr\& | Dati firmati. |
-| offset | int32_t | Scostamento in **data**. |
+| offset | int32_t | Offset in **data**. |
 | count | int32_t | Numero di byte da hashare. |
-| signature | const ByteArrayPtr\& | Dati della firma. |
+| firma | const ByteArrayPtr\& | Dati della firma. |
 | hash_algorithm | const HashAlgorithmName\& | Algoritmo di hash. restituisce true se la firma è valida, altrimenti - false. |
 
 ## Vedi anche
@@ -90,8 +90,8 @@ bool System::Security::Cryptography::DSA::VerifyData(const StreamPtr &stream, co
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | const StreamPtr\& | Dati firmati. |
-| signature | const ByteArrayPtr\& | Dati della firma. |
+| flusso | const StreamPtr\& | Dati firmati. |
+| firma | const ByteArrayPtr\& | Dati della firma. |
 | hash_algorithm | const HashAlgorithmName\& | Algoritmo di hash. restituisce true se la firma è valida, altrimenti - false. |
 
 ## Vedi anche

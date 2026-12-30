@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::HashAlgorithm::Initialize"
-linktitle: "Initialize"
+title: "System::Security::Cryptography::HashAlgorithm::Initialize method"
+linktitle: "تهيئة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::HashAlgorithm::Initialize. تعيد ضبط أداة التجزئة إلى الحالة الأولية في C++."
+description: "System::Security::Cryptography::HashAlgorithm::Initialize method. يعيد ضبط المُجَزِّئ إلى الحالة الأولية في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.security.cryptography/hashalgorithm/initialize/

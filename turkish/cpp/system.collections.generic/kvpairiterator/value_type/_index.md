@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::KVPairIterator::value_type typedef"
 linktitle: "value_type"
-second_title: "Aspose.Font için C++"
-description: "C++'de System::Collections::Generic::KVPairIterator sınıfının value_type typedef'ını nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'de System::Collections::Generic::KVPairIterator sınıfının System::Collections::Generic::KVPairIterator::value_type typedef'ini nasıl kullanılır?"
 type: docs
 weight: 900
 url: /tr/cpp/system.collections.generic/kvpairiterator/value_type/
@@ -13,7 +13,7 @@ url: /tr/cpp/system.collections.generic/kvpairiterator/value_type/
 
 
 ```cpp
-using System::Collections::Generic::KVPairIterator< KVPair, Container >::value_type =  KVPair
+using System::Collections::Generic::KVPairIterator< KVPair, Container >::value_type = KVPair
 ```
 
 ## Ayrıca Bakınız

@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml/xmlwritersettings/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::XmlWriterSettings::Ptr =  SharedPtr<XmlWriterSettings>
+using System::Xml::XmlWriterSettings::Ptr = SharedPtr<XmlWriterSettings>
 ```
 
 ## См. также

@@ -1,8 +1,8 @@
 ---
-title: "System::Object::WeakRefRemoved méthode"
+title: "Méthode System::Object::WeakRefRemoved"
 linktitle: "WeakRefRemoved"
 second_title: "Aspose.Font pour C++"
-description: "System::Object::WeakRefRemoved méthode. Décrémente le compteur de références faibles. Ne doit pas être appelé directement ; à la place, utilisez les pointeurs intelligents ou ThisProtector en C++."
+description: "Méthode System::Object::WeakRefRemoved. Décrémente le compteur de références faibles. Ne doit pas être appelée directement ; utilisez plutôt des pointeurs intelligents ou ThisProtector en C++."
 type: docs
 weight: 2100
 url: /fr/cpp/system/object/weakrefremoved/

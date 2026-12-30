@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::BeginContainer‑Methode"
+title: "System::Drawing::Graphics::BeginContainer-Methode"
 linktitle: "BeginContainer"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::BeginContainer‑Methode. Speichert einen Container mit dem aktuellen Zustand dieses Objekts, öffnet und verwendet einen neuen Container und gibt den gespeicherten Container in C++ zurück."
+description: "System::Drawing::Graphics::BeginContainer-Methode. Speichert einen Container mit dem aktuellen Zustand dieses Objekts, öffnet und verwendet einen neuen Container und gibt den gespeicherten Container in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/system.drawing/graphics/begincontainer/
@@ -35,9 +35,9 @@ SharedPtr<Drawing2D::GraphicsContainer> System::Drawing::Graphics::BeginContaine
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| dstrect | Rechteck | Das Rechteck, das eine Skalierungstransformation des neuen Containers angibt. Wird zusammen mit **srcrect** verwendet. |
-| srcrect | Rechteck | Das Rechteck, das eine Skalierungstransformation des neuen Containers angibt. Wird zusammen mit **dstrect** verwendet. |
-| unit | GraphicsUnit | Der Wert, der die Maßeinheit des neuen Containers angibt. |
+| dstrect | Rectangle | Das Rechteck, das eine Skalierungstransformation des neuen Containers angibt. Wird zusammen mit **srcrect** verwendet. |
+| srcrect | Rectangle | Das Rechteck, das eine Skalierungstransformation des neuen Containers angibt. Wird zusammen mit **dstrect** verwendet. |
+| Einheit | GraphicsUnit | Der Wert, der die Maßeinheit des neuen Containers angibt |
 
 ## Siehe auch
 
@@ -62,7 +62,7 @@ SharedPtr<Drawing2D::GraphicsContainer> System::Drawing::Graphics::BeginContaine
 | --- | --- | --- |
 | dstrect | RectangleF | Das Rechteck, das eine Skalierungstransformation des neuen Containers angibt. Wird zusammen mit **srcrect** verwendet. |
 | srcrect | RectangleF | Das Rechteck, das eine Skalierungstransformation des neuen Containers angibt. Wird zusammen mit **dstrect** verwendet. |
-| unit | GraphicsUnit | Der Wert, der die Maßeinheit des neuen Containers angibt. |
+| Einheit | GraphicsUnit | Der Wert, der die Maßeinheit des neuen Containers angibt |
 
 ## Siehe auch
 

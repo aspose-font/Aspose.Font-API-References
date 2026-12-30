@@ -1,7 +1,7 @@
 ---
 title: "TtfVmtxTable.LongVerMetric.AdvanceHeight"
 second_title: "Aspose.Font for .NET API 参考"
-description: "LongVerMetric 属性。获取前进高度值"
+description: "LongVerMetric 属性。获取 advance height 值"
 type: docs
 weight: 10
 url: /zh/net/aspose.font.ttftables/ttfvmtxtable.longvermetric/advanceheight/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttfvmtxtable.longvermetric/advanceheight/
 public ushort AdvanceHeight { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * struct [LongVerMetric](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

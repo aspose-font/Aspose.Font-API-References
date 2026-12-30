@@ -1,10 +1,10 @@
 ---
 title: "System::Threading::Thread sınıfı"
-linktitle: "Thread"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::Thread sınıfı. Thread uygulaması. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tipin örneğini yığına (stack) ya da new operatörüyle asla oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirmek için kullanın."
+linktitle: "İş Parçacığı"
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::Thread sınıfı. İş parçacığı uygulaması. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Bu tür bir örneği yığına (stack) ya da operator new kullanarak asla oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına neden olur. Bu sınıfı her zaman System::SmartPtr işaretçisine sarın ve bu işaretçiyi C++'ta fonksiyonlara argüman olarak geçirin."
 type: docs
-weight: 1200
+weight: 1500
 url: /tr/cpp/system.threading/thread/
 ---
 ## Thread class
@@ -20,38 +20,38 @@ class Thread : public System::Object
 
 | Yöntem | Açıklama |
 | --- | --- |
-| [Abort](./abort/)() | Thread'i iptal eder. Henüz uygulanmadı. |
-| [get_CurrentCulture](./get_currentculture/)() | Thread kültürünü alır. |
-| static [get_CurrentThread](./get_currentthread/)() | Mevcut thread'i tanımlayan nesneyi alır. |
-| [get_CurrentUICulture](./get_currentuiculture/)() | Thread tarafından kullanılan kullanıcı arayüzü kültürünü alır. |
-| [get_IsAlive](./get_isalive/)() | Thread'in hâlâ çalışıp çalışmadığını kontrol eder. |
-| [get_IsBackground](./get_isbackground/)() | Thread'in arka plan olup olmadığını kontrol eder. |
-| [get_IsThreadPoolThread](./get_isthreadpoolthread/)() | Thread'in bir thread havuzu tarafından sahiplenilip sahiplenilmediğini kontrol eder. |
-| [get_ManagedThreadId](./get_managedthreadid/)() const | Thread kimliğini alır. OS'den alınabilir, ancak OS thread kimliği int sınırlarını aşarsa, thread kimlikleri çakışabilir. |
-| [get_Name](./get_name/)() | Thread adını alır. |
-| [get_ThreadState](./get_threadstate/)() | Thread durumunu alır. |
-| static [GetCurrentThreadId](./getcurrentthreadid/)() | Mevcut thread'in kimliğini alır. |
+| [Abort](./abort/)() | İş parçacığını iptal eder. Henüz uygulanmadı. |
+| [get_CurrentCulture](./get_currentculture/)() | İş parçacığının kültürünü alır. |
+| static [get_CurrentThread](./get_currentthread/)() | Geçerli iş parçacığını tanımlayan nesneyi alır. |
+| [get_CurrentUICulture](./get_currentuiculture/)() | İş parçacığı tarafından kullanılan kullanıcı arayüzü kültürünü alır. |
+| [get_IsAlive](./get_isalive/)() | İş parçacığının hâlâ çalışıp çalışmadığını kontrol eder. |
+| [get_IsBackground](./get_isbackground/)() | İş parçacığının arka plan olup olmadığını kontrol eder. |
+| [get_IsThreadPoolThread](./get_isthreadpoolthread/)() | İş parçacığının bir iş parçacığı havuzu tarafından sahiplenilip sahiplenilmediğini kontrol eder. |
+| [get_ManagedThreadId](./get_managedthreadid/)() const | İş parçacığının tanımlayıcısını alır. İşletim sisteminden alınabilir, ancak OS iş parçacığı tanımlayıcısı int sınırlarını aşarsa, iş parçacığı kimlikleri çakışabilir. |
+| [get_Name](./get_name/)() | İş parçacığının adını alır. |
+| [get_ThreadState](./get_threadstate/)() | İş parçacığının durumunu alır. |
+| static [GetCurrentThreadId](./getcurrentthreadid/)() | Geçerli iş parçacığının tanımlayıcısını alır. |
 | [GetHashCode](./gethashcode/)() const override |  |
-| [Interrupt](./interrupt/)() | Thread'i kesintiye uğratır. Henüz uygulanmadı. |
-| [Join](./join/)() | Yönetilen thread'e katılır. Gerekirse sınırsız bekleme yapar. |
-| [Join](./join/)(int) | Yönetilen thread'e katılır. Sınırlı bekleme yapar. |
-| [Join](./join/)(TimeSpan) | Yönetilen thread'e katılır. Sınırlı bekleme yapar. |
+| [Interrupt](./interrupt/)() | WaitSleepJoin durumunda olan bir iş parçacığını kesintiye uğratır. İş parçacığı şu anda Running (Çalışıyor) durumundaysa, kesinti beklemede olarak kaydedilir ve bir sonraki [Sleep()](./sleep/) çağrısında uygulanır. Henüz başlatılmamış veya zaten Stopped (Durdurulmuş) bir iş parçacığı üzerinde etkisi yoktur. Running durumu için .NET davranışıyla eşleşir. |
+| [Join](./join/)() | Yönetilen iş parçacığına katılır. Gerekirse sınırsız bekleme yapar. |
+| [Join](./join/)(int) | Yönetilen iş parçacığına katılır. Sınırlı bekleme yapar. |
+| [Join](./join/)(TimeSpan) | Yönetilen iş parçacığına katılır. Sınırlı bekleme yapar. |
 | static [MemoryBarrier](./memorybarrier/)() | Bellek erişimini senkronize eder. |
-| [operator=](./operator=/)(const Thread\&) | Farklı bir thread'ten TLS verilerini kopyalar. |
-| [set_CurrentCulture](./set_currentculture/)(const SharedPtr\<Globalization::CultureInfo\>\&) | Thread kültürünü ayarlar. |
-| [set_CurrentUICulture](./set_currentuiculture/)(const SharedPtr\<Globalization::CultureInfo\>\&) | Thread tarafından kullanılan kullanıcı arayüzü kültürünü ayarlar. |
-| [set_IsBackground](./set_isbackground/)(bool) | Thread'i arka plan ya da ön plan olarak ayarlar. |
-| [set_Name](./set_name/)(const System::String\&) | Thread adını ayarlar. |
-| static [Sleep](./sleep/)(int) | Mevcut thread'i belirtilen zaman aşımı süresi boyunca durdurur. |
-| static [Sleep](./sleep/)(TimeSpan) | Mevcut thread'i belirtilen zaman aşımı süresi boyunca durdurur. |
+| [operator=](./operator=/)(const Thread\&) | Farklı bir iş parçacığından TLS verilerini kopyalar. |
+| [set_CurrentCulture](./set_currentculture/)(const SharedPtr\<Globalization::CultureInfo\>\&) | İş parçacığının kültürünü ayarlar. |
+| [set_CurrentUICulture](./set_currentuiculture/)(const SharedPtr\<Globalization::CultureInfo\>\&) | İş parçacığı tarafından kullanılan kullanıcı arayüzü kültürünü ayarlar. |
+| [set_IsBackground](./set_isbackground/)(bool) | İş parçacığını arka plan ya da ön plan olarak ayarlar. |
+| [set_Name](./set_name/)(const System::String\&) | İş parçacığının adını ayarlar. |
+| static [Sleep](./sleep/)(int) | Geçerli iş parçacığını belirtilen zaman aşımı süresi boyunca durdurur. |
+| static [Sleep](./sleep/)(TimeSpan) | Geçerli iş parçacığını belirtilen zaman aşımı süresi boyunca durdurur. |
 | static [SpinWait](./spinwait/)(int) | Belirli sayıda döngü yinelemesi için bekler. |
-| [Start](./start/)() | Thread'i null argüman nesnesiyle başlatır. |
-| [Start](./start/)(const System::SharedPtr\<System::Object\>\&) | Thread'i başlatır. |
+| [Start](./start/)() | İş parçacığını null argüman nesnesiyle başlatır. |
+| [Start](./start/)(const System::SharedPtr\<System::Object\>\&) | İş parçacığını başlatır. |
 | [Thread](./thread/)() | Yapıcı. |
 | [Thread](./thread/)(ThreadStart) | Yapıcı. |
 | [Thread](./thread/)(ParameterizedThreadStart) | Yapıcı. |
 | [Thread](./thread/)(Thread\&) | Kopya yapıcı. |
-| static [Yield](./yield/)() | İş parçacığı üretir. |
+| static [Yield](./yield/)() | İş parçacığını boş bırakır. |
 | virtual [~Thread](./~thread/)() | Yıkıcı. |
 ## Açıklamalar
 

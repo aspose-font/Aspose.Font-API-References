@@ -1,9 +1,9 @@
 ---
 title: "TtfCffTable"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta la tabella cff del file di font TTF."
 type: docs
-weight: 90
+weight: 98
 url: /it/java/com.aspose.font/ttfcfftable/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfCffTable extends TtfTableBase
 ```
 
-Rappresenta la tabella "cff" del file TTF Font.
+Rappresenta la tabella "cff" del file font TTF.
 ## Metodi
 
 | Metodo | Descrizione |
@@ -21,7 +21,7 @@ Rappresenta la tabella "cff" del file TTF Font.
 | [getCffSource()](#getCffSource--) | Byte grezzi per i contorni nella rappresentazione Compact Font Format. |
 | [getClass()](#getClass--) |  |
 | [getOffset()](#getOffset--) | Ottiene l'offset dall'inizio di sfnt. |
-| [getTag()](#getTag--) | Ottiene l'etichetta della tabella. |
+| [getTag()](#getTag--) | Ottiene il tag della tabella. |
 | [getTtfTables()](#getTtfTables--) | Riferimento al repository della tabella TTF. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -82,10 +82,10 @@ public static String getTag()
 ```
 
 
-Ottiene l'etichetta della tabella.
+Ottiene il tag della tabella.
 
 **Returns:**
-java.lang.String - Etichetta della tabella.
+java.lang.String - Tag della tabella.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()

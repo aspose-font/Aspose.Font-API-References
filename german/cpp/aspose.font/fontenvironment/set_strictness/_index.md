@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/fontenvironment/set_strictness/
 ## FontEnvironment::set_Strictness method
 
 
-Einige Fonts können unerwartete Daten, nicht spezifizierte Features enthalten oder grob beschnitten sein.
+Einige Schriften können unerwartete Daten, nicht spezifizierte Funktionen enthalten oder grob beschnitten sein.
 
 ```cpp
 void Aspose::Font::FontEnvironment::set_Strictness(FontEnvironment::ParsingStrictness value)
@@ -19,7 +19,7 @@ void Aspose::Font::FontEnvironment::set_Strictness(FontEnvironment::ParsingStric
 ## Hinweise
 
 
-Tolerante Einstellung wird empfohlen für Anwender, die jede Schrift öffnen möchten, ungeachtet möglicher Unzulänglichkeiten der [Font](../../font/). Die internen Strukturen der [Font](../../font/) sind nicht garantiert konsistent. Strenge Einstellung wird empfohlen für Anwender, die überwiegend gültige und solide Schriften öffnen möchten.
+Die tolerante Einstellung wird für Verbraucher empfohlen, die jede Schrift öffnen möchten, ungeachtet möglicher Unzulänglichkeiten der [Font](../../font/). Die internen Strukturen der [Font](../../font/) sind nicht garantiert konsistent. Die strenge Einstellung wird für Verbraucher empfohlen, die überwiegend gültige und solide Schriften öffnen möchten.
 ## Siehe auch
 
 * Enum [ParsingStrictness](../parsingstrictness/)

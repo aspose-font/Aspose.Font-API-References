@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Globalization::JapaneseCalendar::GetLeapMonth"
+title: "System::Globalization::JapaneseCalendar::GetLeapMonth طريقة"
 linktitle: "GetLeapMonth"
 second_title: "Aspose.Font لـ C++"
 description: "System::Globalization::JapaneseCalendar::GetLeapMonth طريقة. يحصل على الشهر الكبيس للسنة المحددة في C++."
@@ -23,7 +23,7 @@ virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
 
 ### ReturnValue
 
-الشهر الكبيس للسنة المحددة أو صفر إذا لم تكن السنة لها شهر كبيس.
+الشهر الكبيس للسنة المحددة أو صفر إذا لم يكن للسنة شهر كبيس.
 
 ## انظر أيضًا
 
@@ -47,7 +47,7 @@ int System::Globalization::JapaneseCalendar::GetLeapMonth(int year, int era) con
 
 ### ReturnValue
 
-الشهر الكبيس للسنة المحددة من العصر المحدد أو صفر إذا لم تكن السنة لها شهر كبيس.
+الشهر الكبيس للسنة المحددة من العصر المحدد أو صفر إذا لم يكن للسنة شهر كبيس.
 
 ## انظر أيضًا
 

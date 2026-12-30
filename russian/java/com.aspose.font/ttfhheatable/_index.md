@@ -1,9 +1,9 @@
 ---
 title: "TtfHheaTable"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет таблицу hhea файла шрифта TTF."
 type: docs
-weight: 100
+weight: 109
 url: /ru/java/com.aspose.font/ttfhheatable/
 ---
 **Inheritance:**
@@ -12,28 +12,28 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfHheaTable extends TtfTableBase
 ```
 
-Представляет таблицу "hhea" файла шрифта TTF.
+Представляет таблицу "hhea" файла TTF‑шрифта.
 ## Методы
 
 | Метод | Описание |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAdvanceWidthMax()](#getAdvanceWidthMax--) | Получает uFWord advanceWidthMax, которое должно быть согласовано с горизонтальными метриками. |
+| [getAdvanceWidthMax()](#getAdvanceWidthMax--) | Получает uFWord advanceWidthMax должно быть согласовано с горизонтальными метриками. |
 | [getAscent()](#getAscent--) | Получает подъем. |
 | [getCaretOffset()](#getCaretOffset--) | Получает смещение каретки. |
-| [getCaretSlopeRise()](#getCaretSlopeRise--) | Получает наклон каретки по вертикали. |
-| [getCaretSlopeRun()](#getCaretSlopeRun--) | Получает наклон каретки по горизонтали. |
+| [getCaretSlopeRise()](#getCaretSlopeRise--) | Получает подъем наклона каретки. |
+| [getCaretSlopeRun()](#getCaretSlopeRun--) | Получает пройденное расстояние наклона каретки. |
 | [getClass()](#getClass--) |  |
 | [getDescent()](#getDescent--) | Получает спуск. |
-| [getLineGap()](#getLineGap--) | Получает lineGap. |
+| [getLineGap()](#getLineGap--) | Получает межстрочный интервал. |
 | [getMetricDataFormat()](#getMetricDataFormat--) | Получает формат данных метрик. |
 | [getMinLeftSideBearing()](#getMinLeftSideBearing--) | Получает значение MinLeftSideBearing. |
 | [getMinRightSideBearing()](#getMinRightSideBearing--) | Получает значение MinRightSideBearing. |
-| [getNumOfLongHorMetrics()](#getNumOfLongHorMetrics--) | Получает uint16 numOfLongHorMetrics — количество ширин продвижения в таблице метрик. |
+| [getNumOfLongHorMetrics()](#getNumOfLongHorMetrics--) | Получает uint16 numOfLongHorMetrics количество ширин продвижения в таблице метрик. |
 | [getOffset()](#getOffset--) | Получает смещение от начала sfnt. |
 | [getTag()](#getTag--) | Получает тег таблицы. |
-| [getTtfTables()](#getTtfTables--) | Ссылка на репозиторий таблицы TTF. |
-| [getVersion()](#getVersion--) | Получает версию. |
+| [getTtfTables()](#getTtfTables--) | Ссылка на репозиторий таблиц TTF. |
+| [getVersion()](#getVersion--) | Получает \_version. |
 | [getXMaxExtent()](#getXMaxExtent--) | Получает значение XMaxExtent. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -63,10 +63,10 @@ public int getAdvanceWidthMax()
 ```
 
 
-Получает uFWord advanceWidthMax, которое должно быть согласовано с горизонтальными метриками.
+Получает uFWord advanceWidthMax должно быть согласовано с горизонтальными метриками.
 
 **Returns:**
-int - uFWord advanceWidthMax должно быть согласовано с горизонтальными метриками.
+int - uFWord advanceWidthMax должен быть согласован с горизонтальными метриками.
 ### getAscent() {#getAscent--}
 ```
 public short getAscent()
@@ -76,7 +76,7 @@ public short getAscent()
 Получает подъем.
 
 **Returns:**
-short - Подъем.
+short - Подъём.
 ### getCaretOffset() {#getCaretOffset--}
 ```
 public short getCaretOffset()
@@ -93,20 +93,20 @@ public short getCaretSlopeRise()
 ```
 
 
-Получает наклон каретки по вертикали.
+Получает подъем наклона каретки.
 
 **Returns:**
-short - Наклон каретки по вертикали.
+short - Подъём наклона каретки.
 ### getCaretSlopeRun() {#getCaretSlopeRun--}
 ```
 public short getCaretSlopeRun()
 ```
 
 
-Получает наклон каретки по горизонтали.
+Получает пройденное расстояние наклона каретки.
 
 **Returns:**
-short - Наклон каретки по горизонтали.
+short - Бег наклона каретки.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -133,7 +133,7 @@ public short getLineGap()
 ```
 
 
-Получает lineGap.
+Получает межстрочный интервал.
 
 **Returns:**
 short - Межстрочный интервал.
@@ -173,7 +173,7 @@ public int getNumOfLongHorMetrics()
 ```
 
 
-Получает uint16 numOfLongHorMetrics — количество ширин продвижения в таблице метрик.
+Получает uint16 numOfLongHorMetrics количество ширин продвижения в таблице метрик.
 
 **Returns:**
 int - UInt16 numOfLongHorMetrics количество ширин продвижения в таблице метрик.
@@ -186,7 +186,7 @@ public long getOffset()
 Получает смещение от начала sfnt.
 
 **Returns:**
-long — Смещение от начала sfnt.
+long - Смещение от начала sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
@@ -196,14 +196,14 @@ public static String getTag()
 Получает тег таблицы.
 
 **Returns:**
-java.lang.String - Тег таблицы.
+java.lang.String - тег таблицы.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
 ```
 
 
-Ссылка на репозиторий таблицы TTF.
+Ссылка на репозиторий таблиц TTF.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - Reference to TTF table repository.
@@ -213,10 +213,10 @@ public float getVersion()
 ```
 
 
-Получает версию.
+Получает \_version.
 
 **Returns:**
-float - Версия формата таблицы.
+float - Формат таблицы \_version.
 ### getXMaxExtent() {#getXMaxExtent--}
 ```
 public short getXMaxExtent()

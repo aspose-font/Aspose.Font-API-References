@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::NameValueCollection::Add method"
-linktitle: "Add"
+title: "طريقة System::Collections::Specialized::NameValueCollection::Add"
+linktitle: "إضافة"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Specialized::NameValueCollection::Add method. تجاوز طريقة ICollection - غير مُنفذة في C++."
+description: "طريقة System::Collections::Specialized::NameValueCollection::Add. تجاوز طريقة ICollection - غير مُنفَّذة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections.specialized/namevaluecollection/add/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.specialized/namevaluecollection/add/
 ## NameValueCollection::Add(const String\&) method
 
 
-تجاوز طريقة [ICollection](../../../system.collections/icollection/) - غير مُنفذة.
+تجاوز طريقة [ICollection](../../../system.collections/icollection/) - غير مُنفَّذة.
 
 ```cpp
 virtual void System::Collections::Specialized::NameValueCollection::Add(const String &item) override
@@ -40,7 +40,7 @@ virtual void System::Collections::Specialized::NameValueCollection::Add(const St
 ## NameValueCollection::Add(const System::SharedPtr\<NameValueCollection\>\&) method
 
 
-ينسخ الإدخالات في [NameValueCollection](../) المحددة إلى الحالية.
+ينسخ الإدخالات في [NameValueCollection](../) المحدد إلى الحالي.
 
 ```cpp
 void System::Collections::Specialized::NameValueCollection::Add(const System::SharedPtr<NameValueCollection> &c)
@@ -49,7 +49,6 @@ void System::Collections::Specialized::NameValueCollection::Add(const System::Sh
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NameValueCollection](../)
 * Class [NameValueCollection](../)
 * Namespace [System::Collections::Specialized](../../)
 * Library [Aspose.Font for C++](../../../)

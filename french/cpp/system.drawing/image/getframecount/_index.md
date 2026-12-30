@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Image::GetFrameCount méthode"
+title: "System::Drawing::Image::GetFrameCount method"
 linktitle: "GetFrameCount"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Image::GetFrameCount méthode. Retourne le nombre d'images de la dimension de trame spécifiée en C++."
+description: "System::Drawing::Image::GetFrameCount method. Retourne le nombre de cadres de la dimension de trame spécifiée en C++."
 type: docs
 weight: 1700
 url: /fr/cpp/system.drawing/image/getframecount/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/image/getframecount/
 ## Image::GetFrameCount method
 
 
-Renvoie le nombre de cadres de la dimension de cadre spécifiée.
+Renvoie le nombre de cadres de la dimension de trame spécifiée.
 
 ```cpp
 int System::Drawing::Image::GetFrameCount(const Imaging::FrameDimensionPtr &dimension)
@@ -23,7 +23,7 @@ int System::Drawing::Image::GetFrameCount(const Imaging::FrameDimensionPtr &dime
 
 ### ReturnValue
 
-Le nombre d'images de la **dimension** de trame.
+Le nombre de cadres de la **dimension** de trame.
 
 ## Voir aussi
 

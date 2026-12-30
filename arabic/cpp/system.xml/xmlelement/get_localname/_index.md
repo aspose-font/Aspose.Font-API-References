@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlElement::get_LocalName"
 linktitle: "get_LocalName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlElement::get_LocalName. تُرجع الاسم المحلي للعقدة الحالية في C++."
+description: "طريقة System::Xml::XmlElement::get_LocalName. تُرجِع الاسم المحلي للعقدة الحالية في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml/xmlelement/get_localname/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlelement/get_localname/
 ## XmlElement::get_LocalName method
 
 
-يعيد الاسم المحلي للعقدة الحالية.
+يرجع الاسم المحلي للعقدة الحالية.
 
 ```cpp
 String System::Xml::XmlElement::get_LocalName() override

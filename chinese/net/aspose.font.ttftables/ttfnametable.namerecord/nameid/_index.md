@@ -1,7 +1,7 @@
 ---
 title: "TtfNameTable.NameRecord.NameId"
 second_title: "Aspose.Font for .NET API 参考"
-description: "NameRecord property. 名称标识符"
+description: "NameRecord 属性。名称标识符"
 type: docs
 weight: 30
 url: /zh/net/aspose.font.ttftables/ttfnametable.namerecord/nameid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttfnametable.namerecord/nameid/
 public ushort NameId { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [NameRecord](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

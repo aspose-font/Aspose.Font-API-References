@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::Sources::StreamSource::Clone method"
-linktitle: "Клонировать"
+linktitle: "Clone"
 second_title: "Aspose.Font для C++"
 description: "Aspose::Font::Sources::StreamSource::Clone method. Клонирует объект источника потока в C++."
 type: docs

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaElement::get_SubstitutionGroup méthode"
 linktitle: "get_SubstitutionGroup"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaElement::get_SubstitutionGroup méthode. Retourne le nom d'un élément qui est substitué par cet élément en C++."
+description: "System::Xml::Schema::XmlSchemaElement::get_SubstitutionGroup méthode. Retourne le nom d'un élément qui est remplacé par cet élément en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system.xml.schema/xmlschemaelement/get_substitutiongroup/
@@ -19,7 +19,7 @@ SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaElement::get_Substitut
 
 ### ReturnValue
 
-Le nom qualifié d'un élément qui est substitué par cet élément. Optionnel.
+Le nom qualifié d'un élément qui est remplacé par cet élément. Facultatif.
 
 ## Voir aussi
 

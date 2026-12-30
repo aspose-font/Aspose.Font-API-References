@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::ChineseLunisolarCalendar::Clone method"
-linktitle: "استنساخ"
+title: "طريقة System::Globalization::ChineseLunisolarCalendar::Clone"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Clone في System::Globalization::ChineseLunisolarCalendar. معلومات RTTI في C++."
+description: "طريقة System::Globalization::ChineseLunisolarCalendar::Clone. معلومات RTTI في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.globalization/chineselunisolarcalendar/clone/

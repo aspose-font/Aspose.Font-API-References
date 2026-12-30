@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNamespaceScope перечисление"
 linktitle: "XmlNamespaceScope"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlNamespaceScope перечисление. Определяет область пространства имен в C++."
+description: "System::Xml::XmlNamespaceScope перечисление. Определяет область видимости пространств имён в C++."
 type: docs
 weight: 5900
 url: /ru/cpp/system.xml/xmlnamespacescope/

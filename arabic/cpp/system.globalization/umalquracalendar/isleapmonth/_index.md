@@ -2,7 +2,7 @@
 title: "طريقة System::Globalization::UmAlQuraCalendar::IsLeapMonth"
 linktitle: "IsLeapMonth"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::UmAlQuraCalendar::IsLeapMonth. يتحقق مما إذا كان الشهر كبيسًا في C++."
+description: "طريقة System::Globalization::UmAlQuraCalendar::IsLeapMonth. يتحقق مما إذا كان الشهر سنة كبيسة في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.globalization/umalquracalendar/isleapmonth/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/umalquracalendar/isleapmonth/
 ## UmAlQuraCalendar::IsLeapMonth(int, int) const method
 
 
-يتحقق مما إذا كان الشهر كبيسًا.
+يتحقق مما إذا كان الشهر كبيساً.
 
 ```cpp
 virtual bool System::Globalization::Calendar::IsLeapMonth(int year, int month) const
@@ -24,7 +24,7 @@ virtual bool System::Globalization::Calendar::IsLeapMonth(int year, int month) c
 
 ### ReturnValue
 
-صحيح إذا كان الشهر المحدد كبيس، وإلا خطأ.
+صحيح إذا كان الشهر المحدد كبيسًا، وإلا خاطئ.
 
 ## انظر أيضًا
 
@@ -34,7 +34,7 @@ virtual bool System::Globalization::Calendar::IsLeapMonth(int year, int month) c
 ## UmAlQuraCalendar::IsLeapMonth(int, int, int) const method
 
 
-يتحقق مما إذا كان الشهر كبيسًا.
+يتحقق مما إذا كان الشهر كبيساً.
 
 ```cpp
 bool System::Globalization::UmAlQuraCalendar::IsLeapMonth(int year, int month, int era) const override
@@ -49,7 +49,7 @@ bool System::Globalization::UmAlQuraCalendar::IsLeapMonth(int year, int month, i
 
 ### ReturnValue
 
-صحيح إذا كان الشهر المحدد كبيس، وإلا خطأ.
+صحيح إذا كان الشهر المحدد كبيسًا، وإلا خاطئ.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "Поле System::Web::Services::Soap::DimeContentType"
+title: "System::Web::Services::Soap::DimeContentType поле"
 linktitle: "DimeContentType"
 second_title: "Aspose.Font для C++"
-description: "Поле System::Web::Services::Soap::DimeContentType. Строковое представление MIME‑типа ''application/dime'' в C++."
+description: "System::Web::Services::Soap::DimeContentType поле. Строковое представление MIME‑типа ''application/dime'' в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.web.services/soap/dimecontenttype/

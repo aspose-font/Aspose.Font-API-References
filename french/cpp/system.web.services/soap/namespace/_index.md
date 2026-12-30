@@ -10,7 +10,7 @@ url: /fr/cpp/system.web.services/soap/namespace/
 ## Namespace field
 
 
-La valeur de l'attribut 'xmlns:soap'.
+La valeur de l’attribut 'xmlns:soap'.
 
 ```cpp
 static const String System::Web::Services::Soap::Namespace

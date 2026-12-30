@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_Goldenrod méthode"
-linktitle: "obtenir_VergeDorée"
+linktitle: "get_Goldenrod"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_Goldenrod méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFDAA520 en C++."
 type: docs

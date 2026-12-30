@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Http::Headers::HttpResponseHeaders::get_Pragma method"
+title: "System::Net::Http::Headers::HttpResponseHeaders::get_Pragma Methode"
 linktitle: "get_Pragma"
 second_title: "Aspose.Font für C++"
 description: "System::Net::Http::Headers::HttpResponseHeaders::get_Pragma Methode. Gibt einen Wert des ''Pragma''-Headers in C++ zurück."

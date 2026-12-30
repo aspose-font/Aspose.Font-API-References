@@ -13,7 +13,7 @@ url: /fr/cpp/system.xml.schema/xmlschemamaxinclusivefacet/ptr/
 Un alias pour un pointeur partagé vers une instance de cette classe.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaMaxInclusiveFacet::Ptr =  SharedPtr<XmlSchemaMaxInclusiveFacet>
+using System::Xml::Schema::XmlSchemaMaxInclusiveFacet::Ptr = SharedPtr<XmlSchemaMaxInclusiveFacet>
 ```
 
 ## Voir aussi

@@ -2,7 +2,7 @@
 title: "Aspose::Font::Type1::Type1FontMetrics::get_UnderlinePosition metodo"
 linktitle: "get_UnderlinePosition"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Type1::Type1FontMetrics::get_UnderlinePosition metodo. Ottiene il valore della posizione di sottolineatura in C++."
+description: "Aspose::Font::Type1::Type1FontMetrics::get_UnderlinePosition metodo. Ottiene il valore della posizione del sottolineato in C++."
 type: docs
 weight: 900
 url: /it/cpp/aspose.font.type1/type1fontmetrics/get_underlineposition/

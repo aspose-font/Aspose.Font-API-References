@@ -2,7 +2,7 @@
 title: "System::Array::GetEnumerator method"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font для C++"
-description: "System::Array::GetEnumerator method. Возвращает указатель на объект Enumerator, предоставляющий интерфейс IEnumerator элементам массива, представленного текущим объектом, в C++."
+description: "System::Array::GetEnumerator method. Возвращает указатель на объект Enumerator, который предоставляет интерфейс IEnumerator элементам массива, представленного текущим объектом, в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system/array/getenumerator/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/array/getenumerator/
 ## Array::GetEnumerator method
 
 
-Возвращает указатель на объект [Enumerator](../enumerator/), предоставляющий интерфейс IEnumerator элементам массива, представленного текущим объектом.
+Возвращает указатель на объект [Enumerator](../enumerator/), который предоставляет интерфейс IEnumerator элементам массива, представленного текущим объектом.
 
 ```cpp
 virtual EnumeratorPtr System::Array<T>::GetEnumerator() override

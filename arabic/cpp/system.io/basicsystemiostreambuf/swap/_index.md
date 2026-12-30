@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::BasicSystemIOStreamBuf::swap"
+title: "System::IO::BasicSystemIOStreamBuf::swap طريقة"
 linktitle: "swap"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::BasicSystemIOStreamBuf::swap. استدعاء لتبديل *this و right إذا لم يكونا متساويين في C++."
+description: "System::IO::BasicSystemIOStreamBuf::swap طريقة. استدعاء swap *this و right إذا لم يكونا متساويين في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.io/basicsystemiostreambuf/swap/
@@ -19,11 +19,10 @@ void System::IO::BasicSystemIOStreamBuf<Elem, Traits>::swap(BasicSystemIOStreamB
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| يمين | BasicSystemIOStreamBuf\& | مرجع قيمة مضافة إلى الكائن ليتم تبديله |
+| يمين | BasicSystemIOStreamBuf\& | مرجع قيمة منقولة إلى الكائن لتبديله |
 
 ## انظر أيضًا
 
-* Class [BasicSystemIOStreamBuf](../)
 * Class [BasicSystemIOStreamBuf](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::XmlReader::Ptr typedef"
 linktitle: "Ptr"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::XmlReader::Ptr typedef. C++'ta bu sınıfın bir örneğine ortak gösterici için bir takma addır."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::XmlReader::Ptr typedef. C++'da bu sınıfın bir örneğine paylaşımlı gösterici için bir takma addır."
 type: docs
 weight: 8000
 url: /tr/cpp/system.xml/xmlreader/ptr/
@@ -10,10 +10,10 @@ url: /tr/cpp/system.xml/xmlreader/ptr/
 ## Ptr typedef
 
 
-Bu sınıfın bir örneğine ortak gösterici için bir takma ad.
+Bu sınıfın bir örneğine yönelik paylaşımlı işaretçi için bir takma ad.
 
 ```cpp
-using System::Xml::XmlReader::Ptr =  SharedPtr<XmlReader>
+using System::Xml::XmlReader::Ptr = SharedPtr<XmlReader>
 ```
 
 ## Ayrıca Bakınız

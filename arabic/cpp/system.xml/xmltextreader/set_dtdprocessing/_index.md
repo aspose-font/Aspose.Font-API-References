@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmltextreader/set_dtdprocessing/
 ## XmlTextReader::set_DtdProcessing method
 
 
-يضبط تعداد [DtdProcessing](../../dtdprocessing/).
+يُعيّن تعداد [DtdProcessing](../../dtdprocessing/).
 
 ```cpp
 void System::Xml::XmlTextReader::set_DtdProcessing(System::Xml::DtdProcessing value)
@@ -19,7 +19,7 @@ void System::Xml::XmlTextReader::set_DtdProcessing(System::Xml::DtdProcessing va
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::Xml::DtdProcessing | القيمة التي سيتم تعيينها. |
+| القيمة | System::Xml::DtdProcessing | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

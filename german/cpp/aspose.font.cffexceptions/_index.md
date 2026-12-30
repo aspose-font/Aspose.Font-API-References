@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffExceptions namespace"
+title: "Namensraum Aspose::Font::CffExceptions"
 linktitle: "Aspose::Font::CffExceptions"
 second_title: "Aspose.Font für C++"
-description: "Wie man den Namespace Aspose::Font::CffExceptions in C++ verwendet."
+description: "Wie man den Namensraum Aspose::Font::CffExceptions in C++ verwendet."
 type: docs
 weight: 400
 url: /de/cpp/aspose.font.cffexceptions/
@@ -12,7 +12,7 @@ url: /de/cpp/aspose.font.cffexceptions/
 
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
 | [CffFontException](./cfffontexception/) |  |
 | [CffParsingException](./cffparsingexception/) |  |

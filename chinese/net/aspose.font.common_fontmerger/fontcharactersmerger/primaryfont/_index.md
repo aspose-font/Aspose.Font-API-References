@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.common_fontmerger/fontcharactersmerger/primaryfont/
 public abstract Font PrimaryFont { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [Font](../../../aspose.font/font/)
 * class [FontCharactersMerger](../)

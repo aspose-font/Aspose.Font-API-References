@@ -1,6 +1,6 @@
 ---
 title: "AxisValueTableFormat1"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示轴值表格式 1"
 type: docs
 weight: 13
@@ -23,12 +23,12 @@ public class AxisValueTableFormat1 extends AxisValueTableBase
 | 方法 | 描述 |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAxisIndex()](#getAxisIndex--) | 获取指向轴记录数组的零基索引，用于标识设计变体的轴，该轴值表适用于此轴。 |
+| [getAxisIndex()](#getAxisIndex--) | 获取指向轴记录数组的零基索引，该索引标识轴值表适用的设计变体轴。 |
 | [getClass()](#getClass--) |  |
 | [getFlags()](#getFlags--) | 获取轴值表标志字段。 |
-| [getFormat()](#getFormat--) | 获取格式标识符（版本号）。 |
+| [getFormat()](#getFormat--) | 获取格式标识符（\_version 编号）。 |
 | [getValue()](#getValue--) | 此属性值的数值。 |
-| [getValueName()](#getValueName--) | 获取 'name' 表中的名称，为此属性值提供显示字符串。 |
+| [getValueName()](#getValueName--) | 从 'name' 表获取名称，为此属性值提供显示字符串。 |
 | [getValueNameId()](#getValueNameId--) | 获取 'name' 表中条目的名称 ID，为此属性值提供显示字符串。 |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -49,8 +49,8 @@ public AxisValueTableFormat1(int flags, int valueNameId, int axisIndex, float va
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 标志 | int | 标志 |
-| valueNameId | int | 用于 'name' 表中条目提供此属性值显示字符串的名称 ID |
-| axisIndex | int | 规范：指向轴记录数组的零基索引，用于标识设计变体的轴，该轴值表适用于此轴。必须小于 designAxisCount。 |
+| valueNameId | int | 用于提供此属性值显示字符串的 'name' 表条目的名称 ID |
+| axisIndex | int | 规范：零基索引到轴记录数组，用于标识设计变体的轴，该轴值表适用于该轴。必须小于 designAxisCount。 |
 | 值 | float | 此属性值的数值。 |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
@@ -74,10 +74,10 @@ public int getAxisIndex()
 ```
 
 
-获取指向轴记录数组的零基索引，用于标识设计变体的轴，该轴值表适用于此轴。
+获取指向轴记录数组的零基索引，该索引标识轴值表适用的设计变体轴。
 
 **Returns:**
-int - 零基索引，指向轴记录数组，用于标识轴值表适用的设计变体轴。
+int - 零基索引到轴记录数组，用于标识设计变体的轴，该轴值表适用于该轴。
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -104,10 +104,10 @@ public int getFormat()
 ```
 
 
-获取格式标识符（版本号）。
+获取格式标识符（\_version 编号）。
 
 **Returns:**
-int - 格式标识符（版本号）。
+int - 格式标识符（\\_version 编号）。
 ### getValue() {#getValue--}
 ```
 public float getValue()
@@ -124,7 +124,7 @@ public String getValueName()
 ```
 
 
-获取 'name' 表中的名称，为此属性值提供显示字符串。
+从 'name' 表获取名称，为此属性值提供显示字符串。
 
 **Returns:**
 java.lang.String - 来自 'name' 表的名称，为此属性值提供显示字符串。
@@ -137,7 +137,7 @@ public int getValueNameId()
 获取 'name' 表中条目的名称 ID，为此属性值提供显示字符串。
 
 **Returns:**
-int - 'name' 表中条目的名称 ID，用于为此属性值提供显示字符串。
+int - 用于提供此属性值显示字符串的 'name' 表条目的名称 ID。
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

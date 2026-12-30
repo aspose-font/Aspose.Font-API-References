@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CultureInfo::get_InstalledUICulture Methode"
+title: "System::Globalization::CultureInfo::get_InstalledUICulture-Methode"
 linktitle: "get_InstalledUICulture"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::CultureInfo::get_InstalledUICulture Methode. Gibt die mit dem Betriebssystem installierte Kultur in C++ zurück."
+description: "System::Globalization::CultureInfo::get_InstalledUICulture-Methode. Gibt die mit dem Betriebssystem installierte Kultur in C++ zurück."
 type: docs
 weight: 4000
 url: /de/cpp/system.globalization/cultureinfo/get_installeduiculture/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/cultureinfo/get_installeduiculture/
 ## CultureInfo::get_InstalledUICulture method
 
 
-Gibt die mit dem Betriebssystem installierte Kultur zurück.
+Ermittelt die mit dem Betriebssystem installierte Kultur.
 
 ```cpp
 static const CultureInfoPtr & System::Globalization::CultureInfo::get_InstalledUICulture()

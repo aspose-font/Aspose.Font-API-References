@@ -2,7 +2,7 @@
 title: "System::Text::UTF8Encoding::GetMaxCharCount metodo"
 linktitle: "GetMaxCharCount"
 second_title: "Aspose.Font per C++"
-description: "System::Text::UTF8Encoding::GetMaxCharCount metodo. Ottieni il numero massimo di caratteri necessari per decodificare un numero specificato di byte in C++."
+description: "System::Text::UTF8Encoding::GetMaxCharCount metodo. Restituisce il numero massimo di caratteri necessari per decodificare un numero specificato di byte in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.text/utf8encoding/getmaxcharcount/
@@ -23,7 +23,7 @@ int System::Text::UTF8Encoding::GetMaxCharCount(int byte_count) override
 
 ### ReturnValue
 
-Numero di byte sufficiente per decodificare qualsiasi stringa di data lunghezza di caratteri.
+Numero di byte sufficienti per decodificare qualsiasi stringa di data lunghezza di caratteri.
 
 ## Vedi anche
 

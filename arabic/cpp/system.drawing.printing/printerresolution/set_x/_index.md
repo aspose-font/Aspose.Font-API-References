@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Printing::PrinterResolution::set_X"
+title: "System::Drawing::Printing::PrinterResolution::set_X طريقة"
 linktitle: "set_X"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Printing::PrinterResolution::set_X. تُعيّن الدقة الأفقية في C++."
+description: "System::Drawing::Printing::PrinterResolution::set_X طريقة. تُعيّن الدقة الأفقية في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.drawing.printing/printerresolution/set_x/
@@ -19,7 +19,7 @@ void System::Drawing::Printing::PrinterResolution::set_X(int value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int | القيمة المراد تعيينها |
+| القيمة | int | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::EndConnect طريقة"
 linktitle: "EndConnect"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::Socket::EndConnect طريقة. ينتظر حتى يكتمل عملية الاتصال غير المتزامنة المحددة في C++."
+description: "System::Net::Sockets::Socket::EndConnect طريقة. ينتظر حتى تكتمل عملية الاتصال غير المتزامنة المحددة في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.net.sockets/socket/endconnect/

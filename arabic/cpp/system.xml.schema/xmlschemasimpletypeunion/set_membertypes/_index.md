@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::set_MemberTypes method"
+title: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::set_MemberTypes طريقة"
 linktitle: "set_MemberTypes"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::set_MemberTypes method. يضبط مصفوفة أسماء الأعضاء المؤهلة لأنواع البيانات المدمجة أو عناصر **simpleType** المعرفة في هذا المخطط (أو مخطط آخر يُحدَّد بالمساحة الاسمية المحددة) في C++."
+description: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::set_MemberTypes طريقة. يحدد مصفوفة أسماء الأعضاء المؤهلة لأنواع البيانات المدمجة أو عناصر simpleType المعرفة في هذا المخطط (أو مخطط آخر يُشار إليه بالمساحة الاسمية المحددة) في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml.schema/xmlschemasimpletypeunion/set_membertypes/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemasimpletypeunion/set_membertypes/
 ## XmlSchemaSimpleTypeUnion::set_MemberTypes method
 
 
-يضبط مصفوفة من أسماء الأعضاء المؤهلة للأنواع البيانات المدمجة أو عناصر **simpleType** المعرفة في هذا المخطط (أو مخطط آخر يُشار إليه بالمساحة الاسمية المحددة).
+يضبط مصفوفة من أسماء الأعضاء المؤهلة للأنواع البيانات المدمجة أو عناصر **simpleType** المعرفة في هذا المخطط (أو مخطط آخر يشير إليه الفضاء الاسمي المحدد).
 
 ```cpp
 void System::Xml::Schema::XmlSchemaSimpleTypeUnion::set_MemberTypes(const ArrayPtr<SharedPtr<XmlQualifiedName>> &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaSimpleTypeUnion::set_MemberTypes(const ArrayP
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const ArrayPtr\<SharedPtr\<XmlQualifiedName\>\>\& | القيمة التي سيتم تعيينها. |
+| القيمة | const ArrayPtr\<SharedPtr\<XmlQualifiedName\>\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieContainer::Add méthode"
-linktitle: "Add"
+title: "Méthode System::Net::CookieContainer::Add"
+linktitle: "Ajouter"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::CookieContainer::Add méthode. Ajoute un cookie à la collection en C++."
+description: "Méthode System::Net::CookieContainer::Add. Ajoute un cookie à la collection en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.net/cookiecontainer/add/
@@ -41,7 +41,7 @@ void System::Net::CookieContainer::Add(System::SharedPtr<Cookie> cookie, bool th
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | cookie | System::SharedPtr\<Cookie\> | Le cookie à ajouter. |
-| throwOnError | bool | Une valeur qui indique si une exception sera levée lorsqu'une erreur se produit. |
+| throwOnError | bool | Une valeur qui indique si une exception sera levée lorsqu’une erreur se produit. |
 
 ## Voir aussi
 
@@ -74,7 +74,7 @@ void System::Net::CookieContainer::Add(System::SharedPtr<CookieCollection> cooki
 ## CookieContainer::Add(System::SharedPtr\<Uri\>, System::SharedPtr\<Cookie\>) method
 
 
-Ajoute un cookie pour l'URI spécifié.
+Ajoute un cookie pour l'URI spécifiée.
 
 ```cpp
 void System::Net::CookieContainer::Add(System::SharedPtr<Uri> uri, System::SharedPtr<Cookie> cookie)
@@ -97,7 +97,7 @@ void System::Net::CookieContainer::Add(System::SharedPtr<Uri> uri, System::Share
 ## CookieContainer::Add(System::SharedPtr\<Uri\>, System::SharedPtr\<CookieCollection\>) method
 
 
-Copie les cookies de la collection spécifiée pour l'URI spécifié vers la collection actuelle.
+Copie les cookies de la collection spécifiée pour l'URI spécifiée vers la collection actuelle.
 
 ```cpp
 void System::Net::CookieContainer::Add(System::SharedPtr<Uri> uri, System::SharedPtr<CookieCollection> cookies)

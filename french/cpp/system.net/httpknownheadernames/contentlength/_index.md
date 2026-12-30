@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpKnownHeaderNames::ContentLength champ"
-linktitle: "LongueurDuContenu"
+linktitle: "ContentLength"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpKnownHeaderNames::ContentLength champ. Le nom d'en-tête ''Content-Length'' en C++."
 type: docs

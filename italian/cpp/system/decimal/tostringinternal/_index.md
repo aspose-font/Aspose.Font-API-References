@@ -10,7 +10,7 @@ url: /it/cpp/system/decimal/tostringinternal/
 ## Decimal::ToStringInternal method
 
 
-Restituisce la rappresentazione stringa del valore rappresentato dall'oggetto. Per uso interno.
+Restituisce la rappresentazione testuale del valore rappresentato dall'oggetto. Per uso interno.
 
 ```cpp
 String System::Decimal::ToStringInternal() const

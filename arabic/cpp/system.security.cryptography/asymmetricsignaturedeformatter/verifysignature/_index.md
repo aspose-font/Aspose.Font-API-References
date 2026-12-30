@@ -19,12 +19,12 @@ virtual bool System::Security::Cryptography::AsymmetricSignatureDeformatter::Ver
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| rgbHash | System::ArrayPtr\<uint8_t\> | [البيانات](../../../system.data/) موقّعة بـ **rgbSignature**. |
+| rgbHash | System::ArrayPtr\<uint8_t\> | [Data](../../../system.data/) موقّع بـ **rgbSignature**. |
 | rgbSignature | System::ArrayPtr\<uint8_t\> | التوقيع الذي سيُتحقق منه للبيانات. |
 
 ### ReturnValue
 
-صحيح إذا نجح فحص التوقيع، خطأ خلاف ذلك.
+صحيح إذا نجحت فحص التوقيع، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 
@@ -44,12 +44,12 @@ virtual bool System::Security::Cryptography::AsymmetricSignatureDeformatter::Ver
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الهاش | System::SharedPtr\<HashAlgorithm\> | الخوارزمية المستخدمة للتجزئة. |
+| تجزئة | System::SharedPtr\<HashAlgorithm\> | الخوارزمية المستخدمة للتجزئة. |
 | rgbSignature | System::ArrayPtr\<uint8_t\> | التوقيع الذي سيُتحقق منه للبيانات. |
 
 ### ReturnValue
 
-صحيح إذا نجح فحص التوقيع، خطأ خلاف ذلك.
+صحيح إذا نجحت فحص التوقيع، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

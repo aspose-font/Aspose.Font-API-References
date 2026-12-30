@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWriter::WriteAttributes méthode"
+title: "Méthode System::Xml::XmlWriter::WriteAttributes"
 linktitle: "WriteAttributes"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlWriter::WriteAttributes méthode. Lorsqu'elle est remplacée dans une classe dérivée, elle écrit tous les attributs trouvés à la position actuelle dans le XmlReader en C++."
+description: "Méthode System::Xml::XmlWriter::WriteAttributes. Lorsqu'elle est remplacée dans une classe dérivée, elle écrit tous les attributs trouvés à la position actuelle dans le XmlReader en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.xml/xmlwriter/writeattributes/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlwriter/writeattributes/
 ## XmlWriter::WriteAttributes method
 
 
-Lorsqu'elle est remplacée dans une classe dérivée, écrit tous les attributs trouvés à la position actuelle dans le [XmlReader](../../xmlreader/).
+Lorsqu'elle est remplacée dans une classe dérivée, elle écrit tous les attributs trouvés à la position actuelle dans le [XmlReader](../../xmlreader/).
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteAttributes(SharedPtr<XmlReader> reader, bool defattr)
@@ -20,7 +20,7 @@ virtual void System::Xml::XmlWriter::WriteAttributes(SharedPtr<XmlReader> reader
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | reader | SharedPtr\<XmlReader\> | Le [XmlReader](../../xmlreader/) à partir duquel copier les attributs. |
-| defattr | bool | **true** pour copier les attributs par défaut du [XmlReader](../../xmlreader/); sinon, **false**. |
+| defattr | bool | **true** pour copier les attributs par défaut du [XmlReader](../../xmlreader/) ; sinon, **false**. |
 
 ## Voir aussi
 

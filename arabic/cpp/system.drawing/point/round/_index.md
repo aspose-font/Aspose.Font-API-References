@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Drawing::Point::Round"
-linktitle: "تقريب"
+linktitle: "Round"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Drawing::Point::Round. تُنشئ كائن Point من كائن PointF المحدد عن طريق تقريب قيم إحداثيات X و Y لكائن PointF إلى أقرب قيم صحيحة في C++."
 type: docs
@@ -19,7 +19,7 @@ static Point System::Drawing::Point::Round(const PointF &point)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| point | const PointF\& | كائن [PointF](../../pointf/) لبناء كائن [Point](../) منه |
+| point | const PointF\& | كائن [PointF](../../pointf/) لإنشاء كائن [Point](../) منه |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ static Point System::Drawing::Point::Round(const PointF &point)
 
 ## انظر أيضًا
 
-* Class [Point](../)
 * Class [PointF](../../pointf/)
 * Class [Point](../)
 * Namespace [System::Drawing](../../)

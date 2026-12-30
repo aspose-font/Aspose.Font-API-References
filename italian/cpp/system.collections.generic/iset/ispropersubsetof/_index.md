@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ISet::IsProperSubsetOf method"
+title: "System::Collections::Generic::ISet::IsProperSubsetOf metodo"
 linktitle: "IsProperSubsetOf"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::ISet::IsProperSubsetOf method. Verifica se l'insieme corrente è un sottoinsieme rigoroso di un altro contenitore in C++."
+description: "System::Collections::Generic::ISet::IsProperSubsetOf metodo. Verifica se l'insieme corrente è un sottoinsieme proprio di un altro contenitore in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.collections.generic/iset/ispropersubsetof/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/iset/ispropersubsetof/
 ## ISet::IsProperSubsetOf method
 
 
-Verifica se l'insieme corrente è un sottoinsieme stretto di un altro contenitore.
+Verifica se l'insieme corrente è un sottoinsieme strettamente contenuto in un altro contenitore.
 
 ```cpp
 virtual bool System::Collections::Generic::ISet<T>::IsProperSubsetOf(IEnumerablePtr other)=0

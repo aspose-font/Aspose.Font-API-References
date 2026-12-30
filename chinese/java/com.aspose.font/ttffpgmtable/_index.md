@@ -1,9 +1,9 @@
 ---
 title: "TtfFpgmTable"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 TTF 字体文件的 fpgm 表。"
 type: docs
-weight: 96
+weight: 105
 url: /zh/java/com.aspose.font/ttffpgmtable/
 ---
 **Inheritance:**

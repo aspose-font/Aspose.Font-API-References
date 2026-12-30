@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.glyphs/glyphidlist/clear/
 public void Clear()
 ```
 
-### 另见
+### 另请参阅
 
 * class [GlyphIdList](../)
 * namespace [Aspose.Font.Glyphs](../../../aspose.font.glyphs/)

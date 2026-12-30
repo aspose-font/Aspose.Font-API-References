@@ -1,8 +1,8 @@
 ---
 title: "Metodo System::ICustomFormatter::Format"
-linktitle: "Formato"
+linktitle: "Format"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::ICustomFormatter::Format. Restituisce una rappresentazione stringa di un valore rappresentato dall'oggetto corrente utilizzando il formato specificato in C++."
+description: "Metodo System::ICustomFormatter::Format. Restituisce una rappresentazione stringa di un valore rappresentato dall'oggetto corrente usando il formato specificato in C++."
 type: docs
 weight: 100
 url: /it/cpp/system/icustomformatter/format/

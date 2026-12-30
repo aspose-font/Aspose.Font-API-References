@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::SignedXml::CheckSignatureReturningKey метод"
+title: "Метод System::Security::Cryptography::Xml::SignedXml::CheckSignatureReturningKey"
 linktitle: "CheckSignatureReturningKey"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод CheckSignatureReturningKey класса System::Security::Cryptography::Xml::SignedXml в C++."

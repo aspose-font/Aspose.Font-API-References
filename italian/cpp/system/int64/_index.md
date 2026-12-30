@@ -1,10 +1,10 @@
 ---
-title: "classe System::Int64"
+title: "Classe System::Int64"
 linktitle: "Int64"
 second_title: "Aspose.Font per C++"
-description: "classe System::Int64. Contiene metodi per lavorare con l'intero a 64 bit in C++."
+description: "Classe System::Int64. Contiene metodi per lavorare con l'intero a 64 bit in C++."
 type: docs
-weight: 4200
+weight: 4600
 url: /it/cpp/system/int64/
 ---
 ## Int64 class

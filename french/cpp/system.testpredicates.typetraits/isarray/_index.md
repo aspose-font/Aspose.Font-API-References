@@ -13,7 +13,7 @@ url: /fr/cpp/system.testpredicates.typetraits/isarray/
 Vérifie si le type est une spécialisation de [System::Array](../../system/array/). Le cas échéant, le membre value est défini sur true, sinon il est défini sur false.
 
 ```cpp
-using System::TestPredicates::TypeTraits::IsArray =  std::is_same<T, System::Array<typename T::ValueType>>
+using System::TestPredicates::TypeTraits::IsArray = std::is_same<T, System::Array<typename T::ValueType>>
 ```
 
 

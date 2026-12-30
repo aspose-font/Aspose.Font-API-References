@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::HttpRequestHeaders::set_From méthode"
-linktitle: "définir_From"
+linktitle: "set_From"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::Headers::HttpRequestHeaders::set_From méthode. Définit une valeur de l'en-tête ''From'' en C++."
 type: docs
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpRequestHeaders::set_From(String value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | La valeur qui doit être définie. |
+| valeur | Chaîne | La valeur qui doit être définie. |
 
 ## Voir aussi
 

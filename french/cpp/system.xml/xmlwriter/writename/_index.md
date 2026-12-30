@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlWriter::WriteName"
+title: "System::Xml::XmlWriter::WriteName méthode"
 linktitle: "WriteName"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlWriter::WriteName. Lorsqu'elle est remplacée dans une classe dérivée, écrit le nom spécifié, en s'assurant qu'il s'agit d'un nom valide selon la recommandation W3C XML 1.0 () en C++."
+description: "System::Xml::XmlWriter::WriteName méthode. Lorsqu'il est remplacé dans une classe dérivée, écrit le nom spécifié, en veillant à ce qu'il soit un nom valide selon la recommandation W3C XML 1.0 () en C++."
 type: docs
 weight: 2400
 url: /fr/cpp/system.xml/xmlwriter/writename/

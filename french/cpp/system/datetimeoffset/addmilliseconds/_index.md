@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::DateTimeOffset::AddMilliseconds"
-linktitle: "AjouterMillisecondes"
+linktitle: "AddMilliseconds"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::DateTimeOffset::AddMilliseconds. Ajoute un nombre spécifié de millisecondes à l'objet DateTimeOffset en C++."
 type: docs
@@ -19,7 +19,7 @@ DateTimeOffset System::DateTimeOffset::AddMilliseconds(double milliseconds) cons
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| millisecondes | double | Nombre positif ou négatif de millisecondes. |
+| millisecondes | double | Nombre de millisecondes positif ou négatif. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Résultat de l'opération.
 
 ## Voir aussi
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

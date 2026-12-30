@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Web::HttpResponse::get_OutputStream"
+title: "System::Web::HttpResponse::get_OutputStream méthode"
 linktitle: "get_OutputStream"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Web::HttpResponse::get_OutputStream. Non implémentée en C++."
+description: "System::Web::HttpResponse::get_OutputStream méthode. Non implémenté en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.web/httpresponse/get_outputstream/

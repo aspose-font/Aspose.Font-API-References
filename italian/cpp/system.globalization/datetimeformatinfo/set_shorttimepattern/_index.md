@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::DateTimeFormatInfo::set_ShortTimePattern metodo"
+title: "Metodo System::Globalization::DateTimeFormatInfo::set_ShortTimePattern"
 linktitle: "set_ShortTimePattern"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::DateTimeFormatInfo::set_ShortTimePattern metodo. Imposta il modello di ora breve in C++."
+description: "Metodo System::Globalization::DateTimeFormatInfo::set_ShortTimePattern. Imposta il modello di ora breve in C++."
 type: docs
 weight: 6000
 url: /it/cpp/system.globalization/datetimeformatinfo/set_shorttimepattern/
@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_ShortTimePattern(const Strin
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Stringa di formato. |
+| valore | const String\\& | Stringa di formato. |
 
 ## Vedi anche
 

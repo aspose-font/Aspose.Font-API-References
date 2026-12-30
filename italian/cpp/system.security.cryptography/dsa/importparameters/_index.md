@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::DSA::ImportParameters metodo"
 linktitle: "ImportParameters"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::DSA::ImportParameters metodo. Importa tutti i parametri dalla struttura dati in C++."
+description: "Metodo System::Security::Cryptography::DSA::ImportParameters. Importa tutti i parametri dalla struttura dati in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.security.cryptography/dsa/importparameters/

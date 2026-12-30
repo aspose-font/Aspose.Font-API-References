@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpVersion::Version10 حقل"
+title: "حقل System::Net::HttpVersion::Version10"
 linktitle: "Version10"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpVersion::Version10 حقل. يمثل إصدار HTTP 1.0 في C++."
+description: "حقل System::Net::HttpVersion::Version10. يمثل إصدار HTTP 1.0 في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net/httpversion/version10/

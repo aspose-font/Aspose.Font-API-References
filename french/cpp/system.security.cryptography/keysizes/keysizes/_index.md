@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::KeySizes::KeySizes constructeur"
+title: "Constructeur System::Security::Cryptography::KeySizes::KeySizes"
 linktitle: "KeySizes"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::KeySizes::KeySizes constructor. Informations RTTI en C++."
+description: "Constructeur System::Security::Cryptography::KeySizes::KeySizes. Informations RTTI en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.security.cryptography/keysizes/keysizes/

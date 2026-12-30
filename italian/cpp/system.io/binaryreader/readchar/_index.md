@@ -10,7 +10,7 @@ url: /it/cpp/system.io/binaryreader/readchar/
 ## BinaryReader::ReadChar method
 
 
-Legge un singolo carattere dallo stream di input.
+Legge un singolo carattere dal flusso di input.
 
 ```cpp
 virtual char_t System::IO::BinaryReader::ReadChar()
@@ -19,7 +19,7 @@ virtual char_t System::IO::BinaryReader::ReadChar()
 
 ### ReturnValue
 
-Un carattere letto; se il carattere letto è rappresentato da due codepoint nella codifica UTF-16, allora viene restituito solo il surragate alto.
+Un carattere letto; se il carattere letto è rappresentato da due punti di codice nella codifica UTF-16, viene restituito solo il surragate alto.
 
 ## Vedi anche
 

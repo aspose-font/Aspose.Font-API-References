@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::GetResult"
+title: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::GetResult метод"
 linktitle: "GetResult"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::GetResult. Завершает операцию await в C++."
+description: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::GetResult метод. Завершает операцию await в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.runtime.compilerservices/yieldawaitable/yieldawaiter/getresult/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebHeaderCollection::idx_get метод"
+title: "Метод System::Net::WebHeaderCollection::idx_get"
 linktitle: "idx_get"
 second_title: "Aspose.Font для C++"
-description: "System::Net::WebHeaderCollection::idx_get метод. Получает значение заголовка, используя указанный заголовок запроса''s в C++."
+description: "Метод System::Net::WebHeaderCollection::idx_get. Получает значение заголовка, используя указанный заголовок запроса в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.net/webheadercollection/idx_get/
@@ -60,7 +60,7 @@ String System::Net::WebHeaderCollection::idx_get(HttpResponseHeader header)
 ## WebHeaderCollection::idx_get(String) method
 
 
-Получает значение заголовка по указанному имени заголовка.
+Получает значение заголовка, используя указанное имя заголовка.
 
 ```cpp
 String System::Net::WebHeaderCollection::idx_get(String name)
@@ -69,7 +69,7 @@ String System::Net::WebHeaderCollection::idx_get(String name)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя заголовка. |
+| name | Строка | Имя заголовка. |
 
 ### ReturnValue
 

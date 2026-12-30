@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSAEncryptionPaddingMode перечисление"
+title: "System::Security::Cryptography::RSAEncryptionPaddingMode enum"
 linktitle: "RSAEncryptionPaddingMode"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::RSAEncryptionPaddingMode перечисление. Режим заполнения, используемый при операциях шифрования или дешифрования RSA в C++."
+description: "System::Security::Cryptography::RSAEncryptionPaddingMode enum. Режим заполнения, используемый при операциях шифрования или дешифрования RSA в C++."
 type: docs
 weight: 6000
 url: /ru/cpp/system.security.cryptography/rsaencryptionpaddingmode/

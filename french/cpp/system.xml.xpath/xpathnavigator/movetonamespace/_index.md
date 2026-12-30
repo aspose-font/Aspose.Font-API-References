@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XPath::XPathNavigator::MoveToNamespace"
+title: "System::Xml::XPath::XPathNavigator::MoveToNamespace méthode"
 linktitle: "MoveToNamespace"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XPath::XPathNavigator::MoveToNamespace. Déplace le XPathNavigator vers le nœud d'espace de noms avec le préfixe d'espace de noms spécifié en C++."
+description: "System::Xml::XPath::XPathNavigator::MoveToNamespace méthode. Déplace le XPathNavigator vers le nœud d'espace de noms avec le préfixe d'espace de noms spécifié en C++."
 type: docs
 weight: 5900
 url: /fr/cpp/system.xml.xpath/xpathnavigator/movetonamespace/
@@ -19,7 +19,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToNamespace(String name)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le préfixe d'espace de noms du nœud d'espace de noms. |
+| nom | Chaîne | Le préfixe d'espace de noms du nœud d'espace de noms. |
 
 ### ReturnValue
 

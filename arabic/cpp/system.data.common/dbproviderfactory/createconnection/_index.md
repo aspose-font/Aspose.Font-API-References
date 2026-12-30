@@ -19,7 +19,7 @@ virtual SharedPtr<DbConnection> System::Data::Common::DbProviderFactory::CreateC
 
 ### ReturnValue
 
-اتصال فارغ بقاعدة البيانات يغطيه هذا الموفر.
+اتصال فارغ بقاعدة البيانات مغطى بهذا الموفر.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Path::GetDirectoryName Methode"
+title: "System::IO::Path::GetDirectoryName-Methode"
 linktitle: "GetDirectoryName"
 second_title: "Aspose.Font für C++"
-description: "System::IO::Path::GetDirectoryName Methode. Gibt den Namen des Verzeichnisses zurück, auf das der angegebene Pfad in C++ verweist."
+description: "System::IO::Path::GetDirectoryName-Methode. Gibt den Namen des Verzeichnisses zurück, auf das der angegebene Pfad in C++ verweist."
 type: docs
 weight: 400
 url: /de/cpp/system.io/path/getdirectoryname/

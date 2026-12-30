@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::get_NamespaceURI metodo"
+title: "Metodo System::Xml::XmlNode::get_NamespaceURI"
 linktitle: "get_NamespaceURI"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNode::get_NamespaceURI metodo. Restituisce l'URI dello spazio dei nomi di questo nodo in C++."
+description: "Metodo System::Xml::XmlNode::get_NamespaceURI. Restituisce l'URI dello spazio dei nomi di questo nodo in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.xml/xmlnode/get_namespaceuri/

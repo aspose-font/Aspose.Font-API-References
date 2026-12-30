@@ -37,7 +37,7 @@ template<std::size_t> System::Array<T>::Array(const std::array<UnderlyingType, I
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| init | const std::array\<UnderlyingType, InitArraySize\>\& | [Array](../) для копирования в создаваемый массив. |
+| init | const std::array\<UnderlyingType, InitArraySize\>\& | Объект [Array](../) для копирования в создаваемый массив. |
 
 ## См. также
 
@@ -61,7 +61,7 @@ template<typename Q,typename> System::Array<T>::Array(const std::vector<Q> &valu
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const std::vector\<Q\>\& | std::vector, из которого копировать значения |
+| value | const std::vector\<Q\>\& | std::vector, из которого копировать значения |
 
 ## См. также
 
@@ -120,7 +120,7 @@ System::Array<T>::Array(int count, const T inits[])
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | count | int | Начальный размер массива |
-| инициализирует | const T | Значения для заполнения массива |
+| inits | const T | Значения для заполнения массива |
 
 ## См. также
 
@@ -130,7 +130,7 @@ System::Array<T>::Array(int count, const T inits[])
 ## Array::Array(std::initializer_list\<bool\>, int) constructor
 
 
-Создает объект [Array](../) и заполняет его значениями из указанного списка инициализации, содержащего элементы типа bool.
+Создаёт объект [Array](../) и заполняет его значениями из указанного списка инициализации, содержащего элементы типа bool.
 
 ```cpp
 System::Array<T>::Array(std::initializer_list<bool> init, int=0)
@@ -149,7 +149,7 @@ System::Array<T>::Array(std::initializer_list<bool> init, int=0)
 ## Array::Array(std::initializer_list\<UnderlyingType\>) constructor
 
 
-Создает объект [Array](../) и заполняет его значениями из указанного списка инициализации, содержащего элементы типа **[UnderlyingType](../underlyingtype/)**.
+Создаёт объект [Array](../) и заполняет его значениями из указанного списка инициализации, содержащего элементы типа **[UnderlyingType](../underlyingtype/)**.
 
 ```cpp
 System::Array<T>::Array(std::initializer_list<UnderlyingType> init)
@@ -169,7 +169,7 @@ System::Array<T>::Array(std::initializer_list<UnderlyingType> init)
 ## Array::Array(std::vector\<Q\>\&&) constructor
 
 
-Создает объект [Array](../) и заполняет его значениями, перемещенными из объекта std::vector, тип значений которого совпадает с **T**, но отличается от **[UnderlyingType](../underlyingtype/)**.
+Создает объект [Array](../) и заполняет его значениями, перемещенными из объекта std::vector, тип значений которого тот же, что **T**, но отличается от **[UnderlyingType](../underlyingtype/)**.
 
 ```cpp
 template<typename Q,typename> System::Array<T>::Array(std::vector<Q> &&value)
@@ -182,7 +182,7 @@ template<typename Q,typename> System::Array<T>::Array(std::vector<Q> &&value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | std::vector\<Q\>\&& | std::vector, из которого копировать значения |
+| value | std::vector\<Q\>\&& | std::vector, из которого копировать значения |
 
 ## См. также
 
@@ -226,7 +226,7 @@ System::Array<T>::Array(vector_t &&value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | vector_t\&& | std::vector, элементы которого получаются массивом |
+| value | vector_t\&& | std::vector, элементы которого получаются массивом |
 
 ## См. также
 

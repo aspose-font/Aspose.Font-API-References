@@ -10,7 +10,7 @@ url: /fr/cpp/system.web.services/soap/action/
 ## Action field
 
 
-La représentation sous forme de chaîne du nom d'attribut 'SOAPAction'.
+La représentation sous forme de chaîne du nom d’attribut 'SOAPAction'.
 
 ```cpp
 static const String System::Web::Services::Soap::Action

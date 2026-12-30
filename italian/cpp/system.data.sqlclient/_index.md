@@ -2,9 +2,9 @@
 title: "Namespace System::Data::SqlClient"
 linktitle: "System::Data::SqlClient"
 second_title: "Aspose.Font per C++"
-description: "Come utilizzare lo spazio dei nomi System::Data::SqlClient in C++."
+description: "Come utilizzare il namespace System::Data::SqlClient in C++."
 type: docs
-weight: 3500
+weight: 3900
 url: /it/cpp/system.data.sqlclient/
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::ObjectModel::Collection::Clear Methode"
-linktitle: "Clear"
+linktitle: "Löschen"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::ObjectModel::Collection::Clear Methode. Löscht alle Elemente in C++."
 type: docs

@@ -2,7 +2,7 @@
 title: "System::TimeZoneInfo::AdjustmentRulePtr typedef"
 linktitle: "AdjustmentRulePtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::TimeZoneInfo::AdjustmentRulePtr typedef. اسم مستعار لمؤشر مشترك إلى نسخة من الفئة AdjustmentRule في C++."
+description: "System::TimeZoneInfo::AdjustmentRulePtr typedef. اسم مستعار لمؤشر مشترك إلى نسخة من فئة AdjustmentRule في C++."
 type: docs
 weight: 3200
 url: /ar/cpp/system/timezoneinfo/adjustmentruleptr/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/timezoneinfo/adjustmentruleptr/
 ## AdjustmentRulePtr typedef
 
 
-اسم مستعار لمؤشر مشترك إلى نسخة من الفئة [AdjustmentRule](../adjustmentrule/).
+اسم مستعار لمؤشر مشترك إلى نسخة من فئة [AdjustmentRule](../adjustmentrule/).
 
 ```cpp
 typedef SharedPtr<AdjustmentRule> System::TimeZoneInfo::AdjustmentRulePtr

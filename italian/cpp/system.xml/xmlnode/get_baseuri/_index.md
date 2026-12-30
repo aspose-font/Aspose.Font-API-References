@@ -19,7 +19,7 @@ virtual String System::Xml::XmlNode::get_BaseURI()
 
 ### ReturnValue
 
-La posizione da cui il nodo è stato caricato o [String::Empty](../../../system/string/empty/) se il nodo non ha un URI di base.
+La posizione da cui è stato caricato il nodo o [String::Empty](../../../system/string/empty/) se il nodo non ha un URI di base.
 
 ## Vedi anche
 

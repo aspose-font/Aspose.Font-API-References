@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchema::get_Elements metodo"
+title: "System::Xml::Schema::XmlSchema::get_Elements method"
 linktitle: "get_Elements"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchema::get_Elements metodo. Restituisce il valore post-compilazione dello schema per tutti gli elementi nello schema in C++."
+description: "Metodo System::Xml::Schema::XmlSchema::get_Elements. Restituisce il valore post-compilazione dello schema per tutti gli elementi nello schema in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.xml.schema/xmlschema/get_elements/

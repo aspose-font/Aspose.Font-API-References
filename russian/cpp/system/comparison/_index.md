@@ -1,10 +1,10 @@
 ---
-title: "Класс System::Comparison"
+title: "System::Comparison класс"
 linktitle: "Сравнение"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Comparison. Представляет указатель на метод, который сравнивает два объекта одного типа. Этот тип должен быть выделен в стеке и передаваться в функции по значению или по ссылке. Никогда не используйте класс System::SmartPtr для управления объектами этого типа в C++."
+description: "System::Comparison класс. Представляет указатель на метод, который сравнивает два объекта одного типа. Этот тип должен быть выделен в стеке и передаваться в функции по значению или по ссылке. Никогда не используйте класс System::SmartPtr для управления объектами этого типа в C++."
 type: docs
-weight: 1300
+weight: 1500
 url: /ru/cpp/system/comparison/
 ---
 ## Comparison class
@@ -24,7 +24,6 @@ template<typename T>class Comparison : public System::MulticastDelegate<int(T, T
 
 | Метод | Описание |
 | --- | --- |
-| [Comparison](./comparison/)(Y) | Создаёт экземпляр делегата [Comparison](./), представляющего указатель на указанную вызываемую сущность. |
 | [operator()](./operator()/)(T, T) | Вызывает вызываемый объект, на который указывает текущий объект. |
 ## Примечания
 
@@ -63,7 +62,7 @@ public:
     std::sort(m_data.begin(), m_data.end(), comparison);
   }
 
-  // Возвращает количество элементов, хранящихся в нашем динамическом массиве.
+  // Возвращает количество элементов, которые хранит наш динамический массив.
   size_t get_Size()
   {
     return m_data.size();
@@ -84,7 +83,7 @@ int main() {
   // Создайте экземпляр класса MyArray с указанными элементами.
   MyArray<String> arr = {u"a", u"e", u"c", u"b", u"d"};
 
-  // Сортировать элементы динамического массива по возрастанию.
+  // Сортировать по возрастанию элементы динамического массива.
   arr.Sort([](const String &a, const String &b) -> int
   {
     return String::Compare(a, b);

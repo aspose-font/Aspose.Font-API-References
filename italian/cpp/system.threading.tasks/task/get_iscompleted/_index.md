@@ -1,16 +1,16 @@
 ---
-title: "System::Threading::Tasks::Task::get_IsCompleted metodo"
+title: "System::Threading::Tasks::Task::get_IsCompleted method"
 linktitle: "get_IsCompleted"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::Tasks::Task::get_IsCompleted metodo. Restituisce se l'attività è completata in C++."
+description: "System::Threading::Tasks::Task::get_IsCompleted method. Restituisce se il task è completato in C++."
 type: docs
-weight: 1500
+weight: 1600
 url: /it/cpp/system.threading.tasks/task/get_iscompleted/
 ---
 ## Task::get_IsCompleted method
 
 
-Ottiene se il task è stato completato.
+Restituisce se il task è stato completato.
 
 ```cpp
 bool System::Threading::Tasks::Task::get_IsCompleted() const
@@ -19,7 +19,7 @@ bool System::Threading::Tasks::Task::get_IsCompleted() const
 
 ### ReturnValue
 
-bool True se l'attività è completata (con successo, con errore o annullata)
+bool Vero se il task è completato (con successo, con errore o annullato)
 
 ## Vedi anche
 

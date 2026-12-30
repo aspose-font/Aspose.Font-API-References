@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::RegexPtr Typedef"
+title: "System::Text::RegularExpressions::RegexPtr typedef"
 linktitle: "RegexPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Text::RegularExpressions::RegexPtr Typedef. Regex-Zeiger in C++."
+description: "System::Text::RegularExpressions::RegexPtr typedef. Regex-Zeiger in C++."
 type: docs
 weight: 1600
 url: /de/cpp/system.text.regularexpressions/regexptr/

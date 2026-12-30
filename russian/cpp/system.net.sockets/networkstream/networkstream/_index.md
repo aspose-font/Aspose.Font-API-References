@@ -19,7 +19,7 @@ System::Net::Sockets::NetworkStream::NetworkStream(System::SharedPtr<System::Net
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| socket | System::SharedPtr\<System::Net::Sockets::Socket\> | Сокет, который используется для отправки и получения данных. |
+| сокет | System::SharedPtr\<System::Net::Sockets::Socket\> | Сокет, который используется для отправки и получения данных. |
 
 ## См. также
 
@@ -40,8 +40,8 @@ System::Net::Sockets::NetworkStream::NetworkStream(System::SharedPtr<System::Net
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| socket | System::SharedPtr\<System::Net::Sockets::Socket\> | Сокет, который используется для отправки и получения данных. |
-| ownsSocket | bool | Значение, указывающее, берёт ли текущий экземпляр владение указанным сокетом, когда значение равно true. |
+| сокет | System::SharedPtr\<System::Net::Sockets::Socket\> | Сокет, который используется для отправки и получения данных. |
+| ownsSocket | bool | Значение, указывающее, берёт ли текущий экземпляр владение указанным сокетом, когда значение true. |
 
 ## См. также
 
@@ -62,9 +62,9 @@ System::Net::Sockets::NetworkStream::NetworkStream(System::SharedPtr<System::Net
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| socket | System::SharedPtr\<System::Net::Sockets::Socket\> | Сокет, который используется для отправки и получения данных. |
-| access | System::IO::FileAccess | Указывает тип доступа, предоставляемый экземпляру через указанный сокет. |
-| ownsSocket | bool | Значение, указывающее, берёт ли текущий экземпляр владение указанным сокетом, когда значение равно true. |
+| сокет | System::SharedPtr\<System::Net::Sockets::Socket\> | Сокет, который используется для отправки и получения данных. |
+| доступ | System::IO::FileAccess | Указывает тип доступа, предоставляемый экземпляру для указанного сокета. |
+| ownsSocket | bool | Значение, указывающее, берёт ли текущий экземпляр владение указанным сокетом, когда значение true. |
 
 ## См. также
 

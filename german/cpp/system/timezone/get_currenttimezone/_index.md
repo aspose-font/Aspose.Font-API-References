@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZone::get_CurrentTimeZone Methode"
+title: "System::TimeZone::get_CurrentTimeZone‑Methode"
 linktitle: "get_CurrentTimeZone"
 second_title: "Aspose.Font für C++"
-description: "System::TimeZone::get_CurrentTimeZone Methode. Gibt eine neue Instanz der TimeZone-Klasse zurück, die die aktuelle Zeitzone in C++ darstellt."
+description: "System::TimeZone::get_CurrentTimeZone‑Methode. Gibt eine neue Instanz der TimeZone‑Klasse zurück, die die aktuelle Zeitzone in C++ darstellt."
 type: docs
 weight: 600
 url: /de/cpp/system/timezone/get_currenttimezone/
@@ -10,7 +10,7 @@ url: /de/cpp/system/timezone/get_currenttimezone/
 ## TimeZone::get_CurrentTimeZone method
 
 
-Gibt eine neue Instanz der [TimeZone](../)-Klasse zurück, die die aktuelle Zeitzone darstellt.
+Gibt eine neue Instanz der [TimeZone](../) Klasse zurück, die die aktuelle Zeitzone darstellt.
 
 ```cpp
 static TimeZonePtr System::TimeZone::get_CurrentTimeZone()

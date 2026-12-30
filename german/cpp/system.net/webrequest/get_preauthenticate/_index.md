@@ -2,7 +2,7 @@
 title: "System::Net::WebRequest::get_PreAuthenticate Methode"
 linktitle: "get_PreAuthenticate"
 second_title: "Aspose.Font für C++"
-description: "System::Net::WebRequest::get_PreAuthenticate Methode. Gibt einen Wert zurück, der angibt, ob die Anforderung vorab authentifiziert werden muss in C++."
+description: "System::Net::WebRequest::get_PreAuthenticate Methode. Gibt einen Wert zurück, der angibt, ob die Anforderung vorab authentifiziert werden muss, in C++."
 type: docs
 weight: 2100
 url: /de/cpp/system.net/webrequest/get_preauthenticate/

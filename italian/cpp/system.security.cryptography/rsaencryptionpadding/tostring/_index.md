@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RSAEncryptionPadding::ToString metodo"
 linktitle: "ToString"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::RSAEncryptionPadding::ToString metodo. Analogo al metodo C# Object.ToString(). Consente di convertire oggetti personalizzati in stringa in C++."
+description: "System::Security::Cryptography::RSAEncryptionPadding::ToString metodo. Analogo al metodo C# Object.ToString(). Consente la conversione di oggetti personalizzati in stringa in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.security.cryptography/rsaencryptionpadding/tostring/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/rsaencryptionpadding/tostring/
 ## RSAEncryptionPadding::ToString method
 
 
-Analogo del metodo C# [Object.ToString()](../../../system/object/tostring/) . Consente la conversione di oggetti personalizzati in stringa.
+Analogo del metodo C# [Object.ToString()](../../../system/object/tostring/). Consente la conversione di oggetti personalizzati in stringa.
 
 ```cpp
 String System::Security::Cryptography::RSAEncryptionPadding::ToString() const override

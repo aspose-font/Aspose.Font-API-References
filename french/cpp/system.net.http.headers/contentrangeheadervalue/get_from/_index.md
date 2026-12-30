@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/contentrangeheadervalue/get_from/
 ## ContentRangeHeaderValue::get_From method
 
 
-Obtient une position à laquelle l'envoi de données doit commencer.
+Obtient une position à laquelle l'envoi des données doit commencer.
 
 ```cpp
 Nullable<int64_t> System::Net::Http::Headers::ContentRangeHeaderValue::get_From()

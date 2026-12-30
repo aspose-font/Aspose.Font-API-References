@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttflocatable/tag/
 public static string Tag { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfLocaTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

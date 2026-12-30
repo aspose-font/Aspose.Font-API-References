@@ -1,0 +1,28 @@
+---
+title: "System::Globalization::KoreanCalendar::Clone metod"
+linktitle: "Clone"
+second_title: "Aspose.Font för C++"
+description: "System::Globalization::KoreanCalendar::Clone metod. RTTI-information i C++."
+type: docs
+weight: 200
+url: /sv/cpp/system.globalization/koreancalendar/clone/
+---
+## KoreanCalendar::Clone method
+
+
+RTTI-information.
+
+```cpp
+SharedPtr<Object> System::Globalization::KoreanCalendar::Clone() override
+```
+
+## Anmärkningar
+
+
+Skapar en kopia av det aktuella objektet och returnerar en delad pekare till det.
+## Se även
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [KoreanCalendar](../)
+* Namespace [System::Globalization](../../)
+* Library [Aspose.Font for C++](../../../)

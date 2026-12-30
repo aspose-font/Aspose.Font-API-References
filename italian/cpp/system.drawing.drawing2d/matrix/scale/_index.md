@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::Scale method"
-linktitle: "Scala"
+title: "System::Drawing::Drawing2D::Matrix::Scale metodo"
+linktitle: "Scale"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::Matrix::Scale method. Applica il vettore di scala specificato alla matrice rappresentata dall'oggetto corrente in C++."
+description: "System::Drawing::Drawing2D::Matrix::Scale metodo. Applica il vettore di scala specificato alla matrice rappresentata dall'oggetto corrente in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.drawing.drawing2d/matrix/scale/

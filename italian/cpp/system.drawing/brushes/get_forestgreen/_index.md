@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_ForestGreen method"
+title: "System::Drawing::Brushes::get_ForestGreen metodo"
 linktitle: "get_ForestGreen"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Brushes::get_ForestGreen method. Restituisce il colore di riempimento solido il cui valore esadecimale è #FF228B22 in C++."
+description: "System::Drawing::Brushes::get_ForestGreen metodo. Restituisce il colore di riempimento solido il cui valore esadecimale è #FF228B22 in C++."
 type: docs
 weight: 4500
 url: /it/cpp/system.drawing/brushes/get_forestgreen/

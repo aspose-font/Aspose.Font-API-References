@@ -2,7 +2,7 @@
 title: "Classe System::Security::Cryptography::RSA"
 linktitle: "RSA"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Security::Cryptography::RSA. Classe base per le implementazioni dell'algoritmo RSA. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "Classe System::Security::Cryptography::RSA. Classe base per le implementazioni dell'algoritmo RSA. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 3400
 url: /it/cpp/system.security.cryptography/rsa/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/rsa/
 ## RSA class
 
 
-Classe base per le implementazioni dell'algoritmo [RSA](./). Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare questo puntatore per passarlo alle funzioni come argomento.
+Classe base per le implementazioni dell'algoritmo [RSA](./). Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class RSA : public System::Security::Cryptography::AsymmetricAlgorithm
@@ -22,9 +22,9 @@ class RSA : public System::Security::Cryptography::AsymmetricAlgorithm
 | --- | --- |
 | static [Create](./create/)() | Crea l'implementazione predefinita dell'algoritmo [RSA](./). |
 | static [Create](./create/)(const String\&) | Crea l'implementazione predefinita dell'algoritmo [RSA](./). |
-| static [Create](./create/)(int32_t) | Crea l'implementazione predefinita dell'algoritmo [RSA](./) con dimensione della chiave specificata. |
-| static [Create](./create/)(const RSAParameters\&) | Crea l'implementazione predefinita dell'algoritmo [RSA](./) con parametri specificati. |
-| static [CreateFromXmlString](./createfromxmlstring/)(const String\&) | Crea l'implementazione predefinita dell'algoritmo [RSA](./) con parametri codificati in XML specificati. |
+| static [Create](./create/)(int32_t) | Crea l'implementazione predefinita dell'algoritmo [RSA](./) con la dimensione della chiave specificata. |
+| static [Create](./create/)(const RSAParameters\&) | Crea l'implementazione predefinita dell'algoritmo [RSA](./) con i parametri specificati. |
+| static [CreateFromXmlString](./createfromxmlstring/)(const String\&) | Crea l'implementazione predefinita dell'algoritmo [RSA](./) con i parametri codificati in XML specificati. |
 | virtual [Decrypt](./decrypt/)(ByteArrayPtr, SharedPtr\<RSAEncryptionPadding\>) | Decripta i dati di input usando la modalità di padding specificata. |
 | virtual [DecryptValue](./decryptvalue/)(ByteArrayPtr) | Decripta il valore usando la chiave privata. |
 | virtual [Encrypt](./encrypt/)(ByteArrayPtr, SharedPtr\<RSAEncryptionPadding\>) | Cripta i dati di input usando la modalità di padding specificata. |

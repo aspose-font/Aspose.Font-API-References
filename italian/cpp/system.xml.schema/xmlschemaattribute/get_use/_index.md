@@ -19,7 +19,7 @@ XmlSchemaUse System::Xml::Schema::XmlSchemaAttribute::get_Use()
 
 ### ReturnValue
 
-Uno dei seguenti valori: None, Prohibited, Optional o Required. Il valore predefinito è Optional. Optional.
+Uno dei seguenti valori: None, Prohibited, Optional o Required. Il valore predefinito è Optional. Opzionale.
 
 ## Vedi anche
 

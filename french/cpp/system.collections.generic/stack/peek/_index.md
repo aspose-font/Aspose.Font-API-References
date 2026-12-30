@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::Stack::Peek method"
 linktitle: "Peek"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::Stack::Peek method. Obtient l'élément du sommet de la pile, mais le conserve dans la pile en C++."
+description: "Méthode System::Collections::Generic::Stack::Peek. Obtient l'élément du sommet de la pile, mais le conserve dans la pile en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.collections.generic/stack/peek/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/stack/peek/
 ## Stack::Peek method
 
 
-Obtient l'élément du sommet de la pile, mais le conserve dans la pile.
+Récupère l'élément du sommet de la pile, mais le laisse dans la pile.
 
 ```cpp
 T System::Collections::Generic::Stack<T>::Peek()

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedList::Enumerator classe"
+title: "Classe System::Collections::Generic::SortedList::Enumerator"
 linktitle: "Enumerator"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::SortedList::Enumerator classe. Classe enumeratore per iterare attraverso la lista. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "Classe System::Collections::Generic::SortedList::Enumerator. Classe enumeratore per iterare attraverso la lista. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarla alle funzioni come argomento in C++."
 type: docs
 weight: 2600
 url: /it/cpp/system.collections.generic/sortedlist/enumerator/
@@ -23,7 +23,7 @@ class Enumerator : public System::Collections::Generic::SimpleEnumerator<map_t, 
 | [Enumerator](./enumerator/)(const Ptr\&) | Crea un enumeratore che itera attraverso un dizionario specifico. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [EnumeratorType](./enumeratortype/) | [Enumerator](./) alias di tipo. |
 ## Vedi anche

@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Size::Truncate метод"
-linktitle: "Обрезка"
+linktitle: "Обрезать"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Size::Truncate метод. Создаёт объект Size из указанного объекта SizeF, обрезая значения ширины и высоты объекта SizeF до ближайших меньших целых значений в C++."
+description: "System::Drawing::Size::Truncate метод. Создает объект Size из указанного объекта SizeF, отбрасывая дробную часть ширины и высоты объекта SizeF до ближайших меньших целых значений в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.drawing/size/truncate/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/size/truncate/
 ## Size::Truncate method
 
 
-Создаёт объект [Size](../) из указанного объекта [SizeF](../../sizef/), обрезая значения ширины и высоты объекта [SizeF](../../sizef/) до ближайших меньших целых значений.
+Создает объект [Size](../) из указанного объекта [SizeF](../../sizef/), усекшая значения ширины и высоты объекта [SizeF](../../sizef/) до следующего меньшего целого значения.
 
 ```cpp
 static Size System::Drawing::Size::Truncate(const SizeF &size)
@@ -19,7 +19,7 @@ static Size System::Drawing::Size::Truncate(const SizeF &size)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| size | const SizeF\& | Объект [SizeF](../../sizef/) для преобразования при построении объекта [Size](../) |
+| size | const SizeF\& | Объект [SizeF](../../sizef/) для преобразования при создании объекта [Size](../) |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ static Size System::Drawing::Size::Truncate(const SizeF &size)
 
 ## См. также
 
-* Class [Size](../)
 * Class [SizeF](../../sizef/)
 * Class [Size](../)
 * Namespace [System::Drawing](../../)

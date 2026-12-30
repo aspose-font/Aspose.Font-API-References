@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::BitArray::Remove метод"
-linktitle: "Удалить"
+linktitle: "Remove"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::BitArray::Remove метод. Возвращает первое вхождение указанного значения. Не реализовано в C++."
 type: docs
@@ -19,11 +19,11 @@ bool System::Collections::BitArray::Remove(const bool &item) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const bool\& | Значение для удаления. |
+| item | const bool\& | Значение для удаления. |
 
 ### ReturnValue
 
-true, если значение найдено и удалено, иначе false.
+true, если значение найдено и удалено, false в противном случае.
 
 ## См. также
 

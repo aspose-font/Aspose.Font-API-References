@@ -1,8 +1,8 @@
 ---
-title: "метод System::Drawing::SystemFonts::get_DefaultFont"
+title: "System::Drawing::SystemFonts::get_DefaultFont метод"
 linktitle: "get_DefaultFont"
 second_title: "Aspose.Font для C++"
-description: "метод System::Drawing::SystemFonts::get_DefaultFont. Возвращает объект Font, представляющий шрифт по умолчанию, который приложение может использовать для диалоговых окон и форм в C++."
+description: "System::Drawing::SystemFonts::get_DefaultFont метод. Возвращает объект Font, который представляет шрифт по умолчанию, который приложение может использовать для диалоговых окон и форм в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.drawing/systemfonts/get_defaultfont/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/systemfonts/get_defaultfont/
 ## SystemFonts::get_DefaultFont method
 
 
-Возвращает объект [Font](../../font/), представляющий шрифт по умолчанию, который приложение может использовать для диалоговых окон и форм.
+Возвращает объект [Font](../../font/) объект, который представляет шрифт по умолчанию, который приложение может использовать для диалоговых окон и форм.
 
 ```cpp
 static SharedPtr<Font> System::Drawing::SystemFonts::get_DefaultFont()

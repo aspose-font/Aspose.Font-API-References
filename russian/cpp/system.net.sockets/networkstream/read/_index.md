@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::Sockets::NetworkStream::Read"
+title: "System::Net::Sockets::NetworkStream::Read метод"
 linktitle: "Read"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Sockets::NetworkStream::Read. Считывает указанное количество байтов из потока и записывает их в заданный массив байтов в C++."
+description: "System::Net::Sockets::NetworkStream::Read метод. Считывает указанное количество байтов из потока и записывает их в указанный массив байтов в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system.net.sockets/networkstream/read/
@@ -19,13 +19,13 @@ int32_t System::Net::Sockets::NetworkStream::Read(const ArrayPtr<uint8_t> &buffe
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Массив байтов, в который будут записаны прочитанные байты. |
+| буфер | const ArrayPtr\<uint8_t\>\& | Массив байтов, в который будут записаны прочитанные байты. |
 | смещение | int32_t | Смещение в байтах в указанном массиве. |
 | size | int32_t | Количество байтов для чтения. |
 
 ### ReturnValue
 
-Количество считанных байтов.
+Количество прочитанных байтов.
 
 ## См. также
 
@@ -45,7 +45,7 @@ int32_t System::Net::Sockets::NetworkStream::Read(const System::Details::ArrayVi
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const System::Details::ArrayView\<uint8_t\>\& | Представление массива байтов, в которое записываются считанные байты |
+| буфер | const System::Details::ArrayView\<uint8_t\>\& | Представление массива байтов, в которое записываются прочитанные байты |
 | смещение | int32_t | Нулевая позиция в **buffer**, с которой начинать запись |
 | size | int32_t | Количество байтов для чтения |
 

@@ -1,0 +1,26 @@
+---
+title: "طريقة System::Text::Json::ThrowHelper::ThrowJsonException_MetadataInvalidPropertyInArrayMetadata"
+linktitle: "ThrowJsonException_MetadataInvalidPropertyInArrayMetadata"
+second_title: "Aspose.Font لـ C++"
+description: "كيفية استخدام طريقة ThrowJsonException_MetadataInvalidPropertyInArrayMetadata من فئة System::Text::Json::ThrowHelper في C++."
+type: docs
+weight: 10600
+url: /ar/cpp/system.text.json/throwhelper/throwjsonexception_metadatainvalidpropertyinarraymetadata/
+---
+## ThrowHelper::ThrowJsonException_MetadataInvalidPropertyInArrayMetadata method
+
+
+
+
+```cpp
+static void System::Text::Json::ThrowHelper::ThrowJsonException_MetadataInvalidPropertyInArrayMetadata(ReadStack &state, const TypeInfo &propertyType, Utf8JsonReader &reader)
+```
+
+## انظر أيضًا
+
+* Class [ReadStack](../../readstack/)
+* Class [TypeInfo](../../../system/typeinfo/)
+* Class [Utf8JsonReader](../../utf8jsonreader/)
+* Class [ThrowHelper](../)
+* Namespace [System::Text::Json](../../)
+* Library [Aspose.Font for C++](../../../)

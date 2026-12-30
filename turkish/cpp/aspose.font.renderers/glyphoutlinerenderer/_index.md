@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Renderers::GlyphOutlineRenderer sınıfı"
 linktitle: "GlyphOutlineRenderer"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::Renderers::GlyphOutlineRenderer sınıfı. C++'da glif kontur renderleyicisini temsil eder."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::Renderers::GlyphOutlineRenderer sınıfı. C++'ta glif kontur renderleyicisini temsil eder."
 type: docs
 weight: 100
 url: /tr/cpp/aspose.font.renderers/glyphoutlinerenderer/
@@ -10,7 +10,7 @@ url: /tr/cpp/aspose.font.renderers/glyphoutlinerenderer/
 ## GlyphOutlineRenderer class
 
 
-Glif kontur işleyicisini temsil eder.
+Glif kontur renderleyicisini temsil eder.
 
 ```cpp
 class GlyphOutlineRenderer : public Aspose::Font::Renderers::GlyphRendererBase
@@ -20,7 +20,7 @@ class GlyphOutlineRenderer : public Aspose::Font::Renderers::GlyphRendererBase
 
 | Yöntem | Açıklama |
 | --- | --- |
-| [GlyphOutlineRenderer](./glyphoutlinerenderer/)(System::SharedPtr\<Rendering::IGlyphOutlinePainter\>) | Yeni bir [GlyphOutlineRenderer](./) nesnesi başlatır. |
+| [GlyphOutlineRenderer](./glyphoutlinerenderer/)(const System::SharedPtr\<Rendering::IGlyphOutlinePainter\>\&) | Yeni bir [GlyphOutlineRenderer](./) nesnesi başlatır. |
 ## Ayrıca Bakınız
 
 * Class [GlyphRendererBase](../glyphrendererbase/)

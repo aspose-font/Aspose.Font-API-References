@@ -2,7 +2,7 @@
 title: "System::SmartPtr::end Methode"
 linktitle: "end"
 second_title: "Aspose.Font für C++"
-description: "System::SmartPtr::end Methode. Zugriffsmethode für die end()-Methode einer zugrunde liegenden Sammlung. Kompiliert nur, wenn SmartPtr_ ein Spezialisierungstyp mit einer end()-Methode in C++ ist."
+description: "System::SmartPtr::end-Methode. Zugriffsmethode für die end()-Methode einer zugrunde liegenden Sammlung. Kompiliert nur, wenn SmartPtr_ ein Spezialisierungstyp mit end()-Methode in C++ ist."
 type: docs
 weight: 900
 url: /de/cpp/system/smartptr/end/
@@ -10,7 +10,7 @@ url: /de/cpp/system/smartptr/end/
 ## SmartPtr::end() method
 
 
-Zugriffsmethode für die [end()](./)-Methode einer zugrunde liegenden Sammlung. Kompiliert nur, wenn [SmartPtr_](../smartptr_/) ein Spezialisierungstyp mit einer [end()](./)-Methode ist.
+Zugriffsmethode für die [end()](./)-Methode einer zugrunde liegenden Sammlung. Kompiliert nur, wenn [SmartPtr_](../smartptr_/) ein Spezialisierungstyp mit [end()](./)-Methode ist.
 
 ```cpp
 template<typename Q> decltype(std::declval<Q>().end()) System::SmartPtr<T>::end()
@@ -29,7 +29,7 @@ Iterator zum Ende der Sammlung
 ## SmartPtr::end() const method
 
 
-Zugriffsmethode für die [end()](./)-Methode einer zugrunde liegenden Sammlung. Kompiliert nur, wenn [SmartPtr_](../smartptr_/) ein Spezialisierungstyp mit einer [end()](./)-Methode ist.
+Zugriffsmethode für die [end()](./)-Methode einer zugrunde liegenden Sammlung. Kompiliert nur, wenn [SmartPtr_](../smartptr_/) ein Spezialisierungstyp mit [end()](./)-Methode ist.
 
 ```cpp
 template<typename Q> decltype(std::declval<const Q>().end()) System::SmartPtr<T>::end() const

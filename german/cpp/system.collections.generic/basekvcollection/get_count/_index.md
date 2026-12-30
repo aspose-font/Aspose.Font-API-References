@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseKVCollection::get_Count Methode"
+title: "System::Collections::Generic::BaseKVCollection::get_Count-Methode"
 linktitle: "get_Count"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::BaseKVCollection::get_Count Methode. Gibt die Anzahl der Elemente in C++ zurück."
+description: "System::Collections::Generic::BaseKVCollection::get_Count-Methode. Gibt die Anzahl der Elemente in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.collections.generic/basekvcollection/get_count/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/basekvcollection/get_count/
 ## BaseKVCollection::get_Count method
 
 
-Gibt die Anzahl der Elemente zurück.
+Ermittelt die Anzahl der Elemente.
 
 ```cpp
 virtual int System::Collections::Generic::BaseKVCollection<Dict, KV>::get_Count() const override

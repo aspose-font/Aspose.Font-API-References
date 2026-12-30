@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::Schema::XmlSchemaTotalDigitsFacet::XmlSchemaTotalDigitsFacet constructeur"
+title: "Constructeur System::Xml::Schema::XmlSchemaTotalDigitsFacet::XmlSchemaTotalDigitsFacet"
 linktitle: "XmlSchemaTotalDigitsFacet"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::Schema::XmlSchemaTotalDigitsFacet::XmlSchemaTotalDigitsFacet constructeur. Initialise une nouvelle instance de la classe XmlSchemaTotalDigitsFacet en C++."

@@ -19,7 +19,7 @@ bool System::Diagnostics::ProcessStartInfo::get_RedirectStandardInput() const
 
 ### ReturnValue
 
-إذا كان صحيحًا، يتم إعادة توجيه الإدخال القياسي، وإلا يكون خاطئًا.
+إذا كان true، يتم إعادة توجيه مخرجات الإدخال القياسي، وإلا false.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecureStringMarshal class"
+title: "classe System::Security::SecureStringMarshal"
 linktitle: "SecureStringMarshal"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::SecureStringMarshal class. Collection de méthodes pour allouer et copier des blocs de mémoire non gérés en C++."
+description: "classe System::Security::SecureStringMarshal. Collection de méthodes pour allouer et copier des blocs de mémoire non gérée en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.security/securestringmarshal/

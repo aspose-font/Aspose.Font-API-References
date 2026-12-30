@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Web::Services::Soap12::Attribute::Relay"
+title: "System::Web::Services::Soap12::Attribute::Relay حقل"
 linktitle: "Relay"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Web::Services::Soap12::Attribute::Relay. التمثيل النصي لاسم السمة ''relay'' في C++."
+description: "System::Web::Services::Soap12::Attribute::Relay حقل. تمثيل السلسلة لاسم السمة ''relay'' في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.web.services/soap12/attribute/relay/

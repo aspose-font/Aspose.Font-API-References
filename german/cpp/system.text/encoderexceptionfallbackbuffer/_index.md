@@ -2,9 +2,9 @@
 title: "System::Text::EncoderExceptionFallbackBuffer Klasse"
 linktitle: "EncoderExceptionFallbackBuffer"
 second_title: "Aspose.Font für C++"
-description: "System::Text::EncoderExceptionFallbackBuffer Klasse. Puffer für eine Ausnahmewürfende Kodierungs‑Fallback‑Strategie. Speichert tatsächlich nichts, wirft stattdessen eine Ausnahme. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse stets in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Text::EncoderExceptionFallbackBuffer Klasse. Puffer für eine Ausnahmewürfende Codierungs‑Fallback‑Strategie. Speichert tatsächlich nichts, wirft aber stattdessen. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
-weight: 1100
+weight: 1200
 url: /de/cpp/system.text/encoderexceptionfallbackbuffer/
 ---
 ## EncoderExceptionFallbackBuffer class
@@ -21,10 +21,10 @@ class EncoderExceptionFallbackBuffer : public System::Text::EncoderFallbackBuffe
 | Methode | Beschreibung |
 | --- | --- |
 | [EncoderExceptionFallbackBuffer](./encoderexceptionfallbackbuffer/)() | Konstruktor. |
-| [Fallback](./fallback/)(char_t, int) override | Behandelt Kodierungsfehler. |
-| [Fallback](./fallback/)(char_t, char_t, int) override | Behandelt Kodierungsfehler. |
+| [Fallback](./fallback/)(char_t, int) override | Behandelt Codierungsfehler. |
+| [Fallback](./fallback/)(char_t, char_t, int) override | Behandelt Codierungsfehler. |
 | [get_Remaining](./get_remaining/)() const override | Ermittelt die Anzahl verbleibender Zeichen. |
-| [GetNextChar](./getnextchar/)() override | Liefert das nächste verfügbare Zeichen. |
+| [GetNextChar](./getnextchar/)() override | Ermittelt das nächste verfügbare Zeichen. |
 | [MovePrevious](./moveprevious/)() override | Bewegt zum vorherigen Zeichen. |
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::Stack::virtualizeEndConstIterator"
+title: "System::Collections::Generic::Stack::virtualizeEndConstIterator метод"
 linktitle: "virtualizeEndConstIterator"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::Stack::virtualizeEndConstIterator. Получает реализацию end const iterator для текущего контейнера в C++."
+description: "System::Collections::Generic::Stack::virtualizeEndConstIterator метод. Получает реализацию константного итератора end для текущего контейнера в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.collections.generic/stack/virtualizeendconstiterator/

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::CreateCDataSection method"
+title: "Метод System::Xml::XmlDocument::CreateCDataSection"
 linktitle: "CreateCDataSection"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlDocument::CreateCDataSection method. Создает XmlCDataSection, содержащий указанные данные на C++."
+description: "Метод System::Xml::XmlDocument::CreateCDataSection. Создаёт XmlCDataSection, содержащий указанные данные в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.xml/xmldocument/createcdatasection/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmldocument/createcdatasection/
 ## XmlDocument::CreateCDataSection method
 
 
-Создает [XmlCDataSection](../../xmlcdatasection/), содержащий указанные данные.
+Создаёт [XmlCDataSection](../../xmlcdatasection/), содержащий указанные данные.
 
 ```cpp
 virtual SharedPtr<XmlCDataSection> System::Xml::XmlDocument::CreateCDataSection(const String &data)

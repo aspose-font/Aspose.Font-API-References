@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaappinfo/set_source/
 ## XmlSchemaAppInfo::set_Source method
 
 
-Устанавливает источник информации о приложении.
+Устанавливает источник информации приложения.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaAppInfo::set_Source(const String &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaAppInfo::set_Source(const String &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Значение для установки. |
+| value | const String\& | Значение для установки. |
 
 ## См. также
 

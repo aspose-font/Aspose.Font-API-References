@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::operator%=-Methode"
+title: "System::Decimal::operator%= Methode"
 linktitle: "operator%="
 second_title: "Aspose.Font für C++"
-description: "System::Decimal::operator%=-Methode. Weist dem aktuellen Objekt einen neuen Wert zu, der das Ergebnis der Modulo‑Operation mit den vom aktuellen und dem angegebenen Objekt dargestellten Werten in C++ ist."
+description: "System::Decimal::operator%= Methode. Weist dem aktuellen Objekt einen neuen Wert zu, der das Ergebnis der Modulo-Operation mit den vom aktuellen und dem angegebenen Objekt dargestellten Werten in C++ ist."
 type: docs
 weight: 1200
 url: /de/cpp/system/decimal/operator%=/
@@ -27,7 +27,6 @@ Eine Referenz auf das aktuelle Objekt
 
 ## Siehe auch
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

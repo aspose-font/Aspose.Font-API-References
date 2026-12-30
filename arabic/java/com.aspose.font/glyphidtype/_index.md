@@ -1,9 +1,9 @@
 ---
 title: "GlyphIdType"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يحدد أنواع معرف الحرف."
 type: docs
-weight: 137
+weight: 148
 url: /ar/java/com.aspose.font/glyphidtype/
 ---
 **Inheritance:**

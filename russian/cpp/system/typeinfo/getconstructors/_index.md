@@ -4,13 +4,13 @@ linktitle: "GetConstructors"
 second_title: "Aspose.Font для C++"
 description: "System::TypeInfo::GetConstructors метод. Возвращает все публичные конструкторы, определённые для текущего типа в C++."
 type: docs
-weight: 2900
+weight: 3100
 url: /ru/cpp/system/typeinfo/getconstructors/
 ---
 ## TypeInfo::GetConstructors() const method
 
 
-Возвращает все публичные конструкторы, определённые для текущего Type.
+Возвращает все публичные конструкторы, определённые для текущего типа.
 
 ```cpp
 ArrayPtr<SharedPtr<System::Reflection::ConstructorInfo>> System::TypeInfo::GetConstructors() const
@@ -27,7 +27,7 @@ ArrayPtr<SharedPtr<System::Reflection::ConstructorInfo>> System::TypeInfo::GetCo
 ## TypeInfo::GetConstructors(System::Reflection::BindingFlags) const method
 
 
-Ищет конструкторы, определённые для текущего Type, используя указанные BindingFlags.
+Ищет конструкторы, определённые для текущего типа, используя указанные BindingFlags.
 
 ```cpp
 ArrayPtr<SharedPtr<System::Reflection::ConstructorInfo>> System::TypeInfo::GetConstructors(System::Reflection::BindingFlags bindingAttr) const

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RC2Managed::GenerateIV طريقة"
+title: "طريقة System::Security::Cryptography::RC2Managed::GenerateIV"
 linktitle: "GenerateIV"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::RC2Managed::GenerateIV طريقة. ينشئ قيمة أولية عشوائية ويخزنها في البنية الداخلية للخوارزمية في C++."
+description: "طريقة System::Security::Cryptography::RC2Managed::GenerateIV. تنشئ قيمة أولية عشوائية وتخزنها في داخلية الخوارزمية في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.security.cryptography/rc2managed/generateiv/

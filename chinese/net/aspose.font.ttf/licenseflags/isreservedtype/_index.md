@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttf/licenseflags/isreservedtype/
 public bool IsReservedType { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [LicenseFlags](../)
 * namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)

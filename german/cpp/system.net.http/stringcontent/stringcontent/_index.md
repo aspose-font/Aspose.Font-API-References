@@ -23,7 +23,7 @@ System::Net::Http::StringContent::StringContent(String content)
 ## Hinweise
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 ## Siehe auch
 
 * Class [String](../../../system/string/)
@@ -33,7 +33,7 @@ Erstellt eine neue Instanz.
 ## StringContent::StringContent(String, System::SharedPtr\<Text::Encoding\>) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::StringContent::StringContent(String content, System::SharedPtr<Text::Encoding> encoding)
@@ -43,7 +43,7 @@ System::Net::Http::StringContent::StringContent(String content, System::SharedPt
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Inhalt | String | HTTP-Inhalt. |
-| encoding | System::SharedPtr\<Text::Encoding\> | Die Codierung des HTTP-Inhalts. |
+| encoding | System::SharedPtr\<Text::Encoding\> | Die Kodierung des HTTP-Inhalts. |
 
 ## Siehe auch
 
@@ -56,7 +56,7 @@ System::Net::Http::StringContent::StringContent(String content, System::SharedPt
 ## StringContent::StringContent(String, System::SharedPtr\<Text::Encoding\>, String) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::StringContent::StringContent(String content, System::SharedPtr<Text::Encoding> encoding, String mediaType)
@@ -66,7 +66,7 @@ System::Net::Http::StringContent::StringContent(String content, System::SharedPt
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Inhalt | String | HTTP-Inhalt. |
-| encoding | System::SharedPtr\<Text::Encoding\> | Die Codierung des HTTP-Inhalts. |
+| encoding | System::SharedPtr\<Text::Encoding\> | Die Kodierung des HTTP-Inhalts. |
 | mediaType | String | Der MIME-Typ. |
 
 ## Siehe auch

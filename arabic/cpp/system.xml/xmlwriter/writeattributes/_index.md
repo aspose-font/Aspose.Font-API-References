@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWriter::WriteAttributes method"
+title: "طريقة System::Xml::XmlWriter::WriteAttributes"
 linktitle: "WriteAttributes"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlWriter::WriteAttributes method. عند تجاوزها في فئة مشتقة، تقوم بكتابة جميع السمات الموجودة في الموضع الحالي في XmlReader في C++."
+description: "طريقة System::Xml::XmlWriter::WriteAttributes. عند تجاوزها في فئة مشتقة، تقوم بكتابة جميع السمات الموجودة في الموضع الحالي في XmlReader بلغة C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.xml/xmlwriter/writeattributes/
@@ -19,8 +19,8 @@ virtual void System::Xml::XmlWriter::WriteAttributes(SharedPtr<XmlReader> reader
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| reader | SharedPtr\<XmlReader\> | ‏[XmlReader](../../xmlreader/) الذي تُنسخ منه السمات. |
-| defattr | bool | **true** لنسخ السمات الافتراضية من [XmlReader](../../xmlreader/); وإلا **false**. |
+| reader | SharedPtr\<XmlReader\> | الـ [XmlReader](../../xmlreader/) الذي ستنسخ منه السمات. |
+| defattr | bool | **true** لنسخ السمات الافتراضية من [XmlReader](../../xmlreader/); وإلا، **false**. |
 
 ## انظر أيضًا
 

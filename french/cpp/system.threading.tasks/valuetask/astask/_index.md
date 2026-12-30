@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Threading::Tasks::ValueTask::AsTask"
+title: "System::Threading::Tasks::ValueTask::AsTask méthode"
 linktitle: "AsTask"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Threading::Tasks::ValueTask::AsTask. Convertit ce ValueTask en un pointeur partagé vers Task en C++."
+description: "System::Threading::Tasks::ValueTask::AsTask méthode. Convertit ce ValueTask en un pointeur partagé vers Task en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.threading.tasks/valuetask/astask/

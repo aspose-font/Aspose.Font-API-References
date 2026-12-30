@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Uri::GetComponents"
+title: "System::Uri::GetComponents метод"
 linktitle: "GetComponents"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Uri::GetComponents. Возвращает указанные компоненты URI, представленного текущим объектом, используя заданное экранирование, в C++."
+description: "System::Uri::GetComponents метод. Возвращает указанные компоненты URI, представленного текущим объектом, с использованием указанного экранирования в C++."
 type: docs
 weight: 2500
 url: /ru/cpp/system/uri/getcomponents/

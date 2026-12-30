@@ -19,7 +19,7 @@ SharedPtr<XmlElement> System::Xml::XmlDocument::CreateElement(const String &name
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| name | const String\& | Полное имя элемента. Если имя содержит двоеточие, значение [XmlNode::get_Prefix](../../xmlnode/get_prefix/) отражает часть имени до двоеточия, а значение [XmlDocument::get_LocalName](../get_localname/) — часть имени после двоеточия. Полное имя не может включать префикс **xmlns**. |
+| name | const String\& | Полное имя элемента. Если имя содержит двоеточие, то значение [XmlNode::get_Prefix](../../xmlnode/get_prefix/) отражает часть имени до двоеточия, а значение [XmlDocument::get_LocalName](../get_localname/) отражает часть имени после двоеточия. Полное имя не может включать префикс **xmlns**. |
 
 ### ReturnValue
 
@@ -36,7 +36,7 @@ SharedPtr<XmlElement> System::Xml::XmlDocument::CreateElement(const String &name
 ## XmlDocument::CreateElement(const String\&, const String\&, const String\&) method
 
 
-Создает элемент с указанными [XmlNode::get_Prefix](../../xmlnode/get_prefix/), [XmlDocument::get_LocalName](../get_localname/) и [XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/).
+Создаёт элемент с указанными [XmlNode::get_Prefix](../../xmlnode/get_prefix/), [XmlDocument::get_LocalName](../get_localname/) и [XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/).
 
 ```cpp
 virtual SharedPtr<XmlElement> System::Xml::XmlDocument::CreateElement(const String &prefix, const String &localName, const String &namespaceURI)
@@ -47,7 +47,7 @@ virtual SharedPtr<XmlElement> System::Xml::XmlDocument::CreateElement(const Stri
 | --- | --- | --- |
 | prefix | const String\& | Префикс нового элемента (если есть). [String::Empty](../../../system/string/empty/) и **nullptr** эквивалентны. |
 | localName | const String\& | Локальное имя нового элемента. |
-| namespaceURI | const String\& | URI пространства имен нового элемента (если есть). [String::Empty](../../../system/string/empty/) и **nullptr** эквивалентны. |
+| namespaceURI | const String\& | URI пространства имён нового элемента (если есть). [String::Empty](../../../system/string/empty/) и **nullptr** эквивалентны. |
 
 ### ReturnValue
 
@@ -64,7 +64,7 @@ virtual SharedPtr<XmlElement> System::Xml::XmlDocument::CreateElement(const Stri
 ## XmlDocument::CreateElement(const String\&, const String\&) method
 
 
-Создает [XmlElement](../../xmlelement/) с квалифицированным именем и [XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/).
+Создаёт [XmlElement](../../xmlelement/) с полным именем и [XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/).
 
 ```cpp
 SharedPtr<XmlElement> System::Xml::XmlDocument::CreateElement(const String &qualifiedName, const String &namespaceURI)
@@ -73,7 +73,7 @@ SharedPtr<XmlElement> System::Xml::XmlDocument::CreateElement(const String &qual
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| qualifiedName | const String\& | Квалифицированное имя элемента. Если имя содержит двоеточие, то значение [XmlNode::get_Prefix](../../xmlnode/get_prefix/) будет отражать часть имени до двоеточия, а значение [XmlDocument::get_LocalName](../get_localname/) — часть имени после двоеточия. Квалифицированное имя не может включать префикс **xmlns**. |
+| qualifiedName | const String\& | Полное имя элемента. Если имя содержит двоеточие, то значение [XmlNode::get_Prefix](../../xmlnode/get_prefix/) будет отражать часть имени до двоеточия, а значение [XmlDocument::get_LocalName](../get_localname/) будет отражать часть имени после двоеточия. Полное имя не может включать префикс **xmlns**. |
 | namespaceURI | const String\& | URI пространства имён элемента. |
 
 ### ReturnValue

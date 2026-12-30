@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::IFontSource::GetFontDefinitions"
+title: "Aspose::Font::IFontSource::GetFontDefinitions طريقة"
 linktitle: "GetFontDefinitions"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::IFontSource::GetFontDefinitions. تُعيد مصفوفة تعريف الخط لمصدر الخط في C++."
+description: "Aspose::Font::IFontSource::GetFontDefinitions طريقة. يرجع مصفوفة تعريف الخط لمصدر الخط في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font/ifontsource/getfontdefinitions/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/ifontsource/getfontdefinitions/
 ## IFontSource::GetFontDefinitions method
 
 
-تُعيد مصفوفة تعريف الخط لمصدر الـ[Font](../../font/).
+يرجع مصفوفة تعريف الـ[Font](../../font/) للمصدر.
 
 ```cpp
 virtual System::ArrayPtr<System::SharedPtr<Sources::FontDefinition>> Aspose::Font::IFontSource::GetFontDefinitions()=0

@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::CffDataProviders::TopDictDataProvider::set_PostScript"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_PostScript طريقة"
 linktitle: "set_PostScript"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::CffDataProviders::TopDictDataProvider::set_PostScript. يحصل على/يضبط PostScript في C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_PostScript طريقة. يحصل/يضبط PostScript في C++."
 type: docs
 weight: 4300
 url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_postscript/
@@ -13,7 +13,7 @@ url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_postscript/
 يحصل/يضبط PostScript.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_PostScript(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_PostScript(const System::String &value)
 ```
 
 ## انظر أيضًا

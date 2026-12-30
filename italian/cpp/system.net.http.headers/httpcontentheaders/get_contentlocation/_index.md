@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/httpcontentheaders/get_contentlocation/
 ## HttpContentHeaders::get_ContentLocation method
 
 
-Ottiene un valore dell'intestazione 'Content-Location'.
+Ottiene il valore dell'intestazione 'Content-Location'.
 
 ```cpp
 System::SharedPtr<Uri> System::Net::Http::Headers::HttpContentHeaders::get_ContentLocation()

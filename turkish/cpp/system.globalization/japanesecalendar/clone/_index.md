@@ -1,7 +1,7 @@
 ---
 title: "System::Globalization::JapaneseCalendar::Clone yöntemi"
-linktitle: "Klonla"
-second_title: "Aspose.Font için C++"
+linktitle: "Clone"
+second_title: "Aspose.Font C++ için"
 description: "System::Globalization::JapaneseCalendar::Clone yöntemi. C++'de RTTI bilgisi."
 type: docs
 weight: 200
@@ -23,7 +23,6 @@ Geçerli nesnenin bir kopyasını oluşturur ve ona bir paylaşımlı işaretçi
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [JapaneseCalendar](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

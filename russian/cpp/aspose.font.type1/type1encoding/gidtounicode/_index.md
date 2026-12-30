@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1Encoding::GidToUnicode метод"
+title: "Метод Aspose::Font::Type1::Type1Encoding::GidToUnicode"
 linktitle: "GidToUnicode"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Type1::Type1Encoding::GidToUnicode метод. Декодирует Gid в Unicode. Glyph id — уникальный номер глифа, зависящий от типа шрифта. Например: идентификатор Type1 — имя глифа, экземпляр класса (GlyphStringId). Идентификатор TTF — целочисленный индекс, экземпляр класса (GlyphUInt32Id) в C++."
+description: "Метод Aspose::Font::Type1::Type1Encoding::GidToUnicode. Декодирует Gid в Unicode. Glyph id — уникальный номер глифа, зависящий от типа шрифта. Например: Type1''s id — имя глифа, экземпляр класса (GlyphStringId). TTF''s id — целочисленный индекс, экземпляр класса (GlyphUInt32Id) в C++."
 type: docs
 weight: 500
 url: /ru/cpp/aspose.font.type1/type1encoding/gidtounicode/
@@ -10,16 +10,16 @@ url: /ru/cpp/aspose.font.type1/type1encoding/gidtounicode/
 ## Type1Encoding::GidToUnicode method
 
 
-Декодирует Gid в Unicode. Glyph id — уникальный номер глифа, зависящий от типа шрифта. Например: идентификатор [Type1](../../) — имя глифа, экземпляр класса ([GlyphStringId](../)). Идентификатор TTF — целочисленный индекс, экземпляр класса ([GlyphUInt32Id](../)).
+Декодирует Gid в Unicode. Glyph id — уникальный номер глифа, зависящий от типа шрифта. Для примера: идентификатор [Type1](../../) — имя глифа, экземпляр класса ([GlyphStringId](../)). Идентификатор TTF — целочисленный индекс, экземпляр класса ([GlyphUInt32Id](../)).
 
 ```cpp
-uint32_t Aspose::Font::Type1::Type1Encoding::GidToUnicode(System::SharedPtr<Glyphs::GlyphId> gid) override
+uint32_t Aspose::Font::Type1::Type1Encoding::GidToUnicode(const System::SharedPtr<Glyphs::GlyphId> &gid) override
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| gid | System::SharedPtr\<Glyphs::GlyphId\> | Идентификатор глифа символа для декодирования. |
+| gid | const System::SharedPtr\<Glyphs::GlyphId\>\& | Идентификатор глифа символа для декодирования. |
 
 ### ReturnValue
 

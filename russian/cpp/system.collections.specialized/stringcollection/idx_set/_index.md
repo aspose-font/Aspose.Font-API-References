@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::StringCollection::idx_set method"
+title: "System::Collections::Specialized::StringCollection::idx_set метод"
 linktitle: "idx_set"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Specialized::StringCollection::idx_set method. Устанавливает значение в указанной позиции в C++."
+description: "System::Collections::Specialized::StringCollection::idx_set метод. Устанавливает значение в указанной позиции в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.collections.specialized/stringcollection/idx_set/
@@ -19,7 +19,7 @@ void System::Collections::Specialized::StringCollection::idx_set(int index, cons
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Индекс, в котором устанавливается строка. |
+| index | int | [Index](../../../system/index/) для установки строки по индексу. |
 | value | const System::String\& | [String](../../../system/string/) значение для установки по указанному индексу. |
 
 ## См. также

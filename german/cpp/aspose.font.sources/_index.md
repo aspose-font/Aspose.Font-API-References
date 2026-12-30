@@ -1,10 +1,10 @@
 ---
-title: "Namensraum Aspose::Font::Sources"
+title: "Aspose::Font::Sources Namespace"
 linktitle: "Aspose::Font::Sources"
 second_title: "Aspose.Font für C++"
-description: "So verwenden Sie den Namespace Aspose::Font::Sources in C++."
+description: "So verwenden Sie das Aspose::Font::Sources Namespace in C++."
 type: docs
-weight: 1500
+weight: 1700
 url: /de/cpp/aspose.font.sources/
 ---
 
@@ -14,8 +14,8 @@ url: /de/cpp/aspose.font.sources/
 
 | Klasse | Beschreibung |
 | --- | --- |
-| [ByteContentStreamSource](./bytecontentstreamsource/) | Stellt eine Stream-Quelle basierend auf einem Inhalts-Stream dar. |
-| [FileSystemStreamSource](./filesystemstreamsource/) | Stellt eine Stream-Quelle basierend auf dem Dateisystem dar. |
-| [FontDefinition](./fontdefinition/) | Stellt die Dateisatzdefinition für [Font](../aspose.font/font/) dar. Diese Klasse enthält Felder, die nicht mit internen Font-Daten zusammenhängen. Diese Felder beschreiben die Font-Platzierung und weitere Daten, die zum Laden einer Font aus einer Font-Quelle (Datei, Speicher usw.) benötigt werden. |
-| [FontFileDefinition](./fontfiledefinition/) | Stellt die Dateidefinition für [Font](../aspose.font/font/) dar. |
-| [StreamSource](./streamsource/) | Definiert eine Möglichkeit, einen Dateistream bei Bedarf zu erhalten. |
+| [ByteContentStreamSource](./bytecontentstreamsource/) | Stellt eine Stream-Quelle dar, die auf einem Inhalts-Stream basiert. |
+| [FileSystemStreamSource](./filesystemstreamsource/) | Stellt eine Stream-Quelle dar, die auf dem Dateisystem basiert. |
+| [FontDefinition](./fontdefinition/) | Stellt die Definition eines [Font](../aspose.font/font/) Dateisatzes dar. Diese Klasse enthält Felder, die nicht mit internen Font-Daten zusammenhängen. Diese Felder beschreiben die Font-Platzierung und weitere Daten, die zum Laden einer Font aus einer Font-Quelle (Datei, Speicher usw.) erforderlich sind. |
+| [FontFileDefinition](./fontfiledefinition/) | Stellt die Definition einer [Font](../aspose.font/font/) Datei dar. |
+| [StreamSource](./streamsource/) | Definiert eine Methode, um bei Bedarf einen Dateistream zu erhalten. |

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNamedNodeMap::RemoveNamedItem-Methode"
+title: "System::Xml::XmlNamedNodeMap::RemoveNamedItem‑Methode"
 linktitle: "RemoveNamedItem"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNamedNodeMap::RemoveNamedItem-Methode. Entfernt ein Knoten mit den passenden XmlNode::get_LocalName- und XmlNode::get_NamespaceURI-Werten in C++."
+description: "System::Xml::XmlNamedNodeMap::RemoveNamedItem‑Methode. Entfernt einen Knoten, dessen XmlNode::get_LocalName‑ und XmlNode::get_NamespaceURI‑Werte übereinstimmen, in C++."
 type: docs
 weight: 900
 url: /de/cpp/system.xml/xmlnamednodemap/removenameditem/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlnamednodemap/removenameditem/
 ## XmlNamedNodeMap::RemoveNamedItem(String, String) method
 
 
-Entfernt einen Knoten mit den passenden [XmlNode::get_LocalName](../../xmlnode/get_localname/) und [XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/) Werten.
+Entfernt einen Knoten mit den passenden [XmlNode::get_LocalName](../../xmlnode/get_localname/)‑ und [XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/)‑Werten.
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::XmlNamedNodeMap::RemoveNamedItem(String localName, String namespaceURI)
@@ -20,11 +20,11 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNamedNodeMap::RemoveNamedItem(String 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | localName | String | Der lokale Name des zu entfernenden Knotens. |
-| namespaceURI | String | Der Namespace-URI des zu entfernenden Knotens. |
+| namespaceURI | String | Der Namespace‑URI des zu entfernenden Knotens. |
 
 ### ReturnValue
 
-Der [XmlNode](../../xmlnode/) entfernt oder **nullptr**, falls kein passender Knoten gefunden wurde.
+Der entfernte [XmlNode](../../xmlnode/) oder **nullptr**, falls kein passender Knoten gefunden wurde.
 
 ## Siehe auch
 
@@ -37,7 +37,7 @@ Der [XmlNode](../../xmlnode/) entfernt oder **nullptr**, falls kein passender Kn
 ## XmlNamedNodeMap::RemoveNamedItem(String) method
 
 
-Entfernt den Knoten aus dem [XmlNamedNodeMap](../).
+Entfernt den Knoten aus der [XmlNamedNodeMap](../).
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::XmlNamedNodeMap::RemoveNamedItem(String name)
@@ -50,7 +50,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNamedNodeMap::RemoveNamedItem(String 
 
 ### ReturnValue
 
-Der [XmlNode](../../xmlnode/) aus diesem [XmlNamedNodeMap](../) entfernt oder **nullptr**, falls kein passender Knoten gefunden wurde.
+Der aus dieser [XmlNamedNodeMap](../) entfernte [XmlNode](../../xmlnode/) oder **nullptr**, falls kein passender Knoten gefunden wurde.
 
 ## Siehe auch
 

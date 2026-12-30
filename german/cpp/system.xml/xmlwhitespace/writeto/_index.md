@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWhitespace::WriteTo Methode"
+title: "System::Xml::XmlWhitespace::WriteTo-Methode"
 linktitle: "WriteTo"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlWhitespace::WriteTo-Methode. Speichert den Knoten im angegebenen XmlWriter in C++."
+description: "System::Xml::XmlWhitespace::WriteTo-Methode. Speichert den Knoten in den angegebenen XmlWriter in C++."
 type: docs
 weight: 900
 url: /de/cpp/system.xml/xmlwhitespace/writeto/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlwhitespace/writeto/
 ## XmlWhitespace::WriteTo method
 
 
-Speichert den Knoten im angegebenen [XmlWriter](../../xmlwriter/).
+Speichert den Knoten in den angegebenen [XmlWriter](../../xmlwriter/).
 
 ```cpp
 void System::Xml::XmlWhitespace::WriteTo(const SharedPtr<XmlWriter> &w) override

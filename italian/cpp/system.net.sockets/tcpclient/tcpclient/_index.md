@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Sockets::TcpClient::TcpClient constructor"
+title: "System::Net::Sockets::TcpClient::TcpClient costruttore"
 linktitle: "TcpClient"
 second_title: "Aspose.Font per C++"
 description: "System::Net::Sockets::TcpClient::TcpClient costruttore. Costruisce una nuova istanza in C++."
@@ -53,7 +53,7 @@ System::Net::Sockets::TcpClient::TcpClient(String hostname, int32_t port)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome host | Stringa | Un nome host remoto a cui connettersi. |
+| hostname | Stringa | Un nome host remoto a cui connettersi. |
 | porta | int32_t | Una porta dell'host remoto a cui connettersi. |
 
 ## Vedi anche

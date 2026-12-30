@@ -19,7 +19,7 @@ void System::Collections::Specialized::StringCollection::RemoveAt(int index)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | الفهرس لإزالة العنصر عنده. |
+| index | int | [Index](../../../system/index/) لإزالة العنصر في. |
 
 ## انظر أيضًا
 

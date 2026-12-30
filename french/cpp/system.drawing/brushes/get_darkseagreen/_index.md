@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_DarkSeaGreen méthode"
-linktitle: "obtenir_VertMerFoncé"
+linktitle: "get_DarkSeaGreen"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_DarkSeaGreen méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF8FBC8F en C++."
 type: docs

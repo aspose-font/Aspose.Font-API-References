@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlAtomicValue::Clone Methode"
+title: "System::Xml::Schema::XmlAtomicValue::Clone-Methode"
 linktitle: "Clone"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlAtomicValue::Clone Methode. Gibt eine Kopie dieses XmlAtomicValue-Objekts in C++ zurück."
+description: "System::Xml::Schema::XmlAtomicValue::Clone-Methode. Gibt eine Kopie dieses XmlAtomicValue-Objekts in C++ zurück."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.schema/xmlatomicvalue/clone/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlatomicvalue/clone/
 ## XmlAtomicValue::Clone method
 
 
-Gibt eine Kopie dieses [XmlAtomicValue](../) Objekts zurück.
+Gibt eine Kopie dieses [XmlAtomicValue](../)-Objekts zurück.
 
 ```cpp
 SharedPtr<XmlAtomicValue> System::Xml::Schema::XmlAtomicValue::Clone()
@@ -19,7 +19,7 @@ SharedPtr<XmlAtomicValue> System::Xml::Schema::XmlAtomicValue::Clone()
 
 ### ReturnValue
 
-Eine [XmlAtomicValue](../) Objektkopie dieses [XmlAtomicValue](../) Objekts.
+Ein [XmlAtomicValue](../)-Objektkopie dieses [XmlAtomicValue](../)-Objekts.
 
 ## Siehe auch
 

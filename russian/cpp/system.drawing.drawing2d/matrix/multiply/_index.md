@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::Multiply метод"
+title: "Метод System::Drawing::Drawing2D::Matrix::Multiply"
 linktitle: "Умножить"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::Drawing2D::Matrix::Multiply метод. Умножает матрицу, представленную текущим объектом, на указанную матрицу в C++."
@@ -19,12 +19,11 @@ void System::Drawing::Drawing2D::Matrix::Multiply(const SharedPtr<Matrix> &matri
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| matrix | const SharedPtr\<Matrix\>\& | Матрица, на которую умножается матрица, представленная текущим объектом |
+| матрица | const SharedPtr\<Matrix\>\& | Матрица, на которую умножается матрица, представленная текущим объектом |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Matrix](../)
 * Class [Matrix](../)
 * Namespace [System::Drawing::Drawing2D](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -40,13 +39,12 @@ void System::Drawing::Drawing2D::Matrix::Multiply(const SharedPtr<Matrix> &matri
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| matrix | const SharedPtr\<Matrix\>\& | Матрица, на которую умножается матрица, представленная текущим объектом |
-| order | MatrixOrder | Порядок умножения |
+| матрица | const SharedPtr\<Matrix\>\& | Матрица, на которую умножается матрица, представленная текущим объектом |
+| порядок | MatrixOrder | Порядок умножения |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Matrix](../)
 * Enum [MatrixOrder](../../matrixorder/)
 * Class [Matrix](../)
 * Namespace [System::Drawing::Drawing2D](../../)

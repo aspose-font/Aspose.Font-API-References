@@ -19,8 +19,8 @@ static Rectangle System::Drawing::Rectangle::Union(const Rectangle &a, const Rec
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| a | const Rectangle\& | Das erste Rechteck zum Vereinen |
-| b | const Rectangle\& | Das zweite Rechteck zum Vereinen |
+| a | const Rectangle\& | Das erste Rechteck für die Vereinigung |
+| b | const Rectangle\& | Das zweite Rechteck für die Vereinigung |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ Das Ergebnis der Vereinigung von **a** mit **b**
 
 ## Siehe auch
 
-* Class [Rectangle](../)
 * Class [Rectangle](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

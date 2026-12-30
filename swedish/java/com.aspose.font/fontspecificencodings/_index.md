@@ -3,7 +3,7 @@ title: "FontSpecificEncodings"
 second_title: "Aspose.Font för Java API-referens"
 description: "Representerar specifika kodningar för konsumentmedvetna teckensnitt."
 type: docs
-weight: 46
+weight: 48
 url: /sv/java/com.aspose.font/fontspecificencodings/
 ---
 **Inheritance:**
@@ -89,7 +89,7 @@ Registrera kodning för konsumentmedvetna teckensnitt.
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fontName | java.lang.String | Teckensnittsnamn. |
+| fontName | java.lang.String | Fontnamn. |
 | kodning | java.lang.String[] | Kodning. |
 
 ### toString() {#toString--}

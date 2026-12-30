@@ -2,7 +2,7 @@
 title: "System::Diagnostics::Process класс"
 linktitle: "Process"
 second_title: "Aspose.Font для C++"
-description: "System::Diagnostics::Process класс. Инкапсулирует информацию о процессе и его управление. Объекты этого класса должны выделяться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Diagnostics::Process класс. Инкапсулирует информацию о процессе и его управление. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.diagnostics/process/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.diagnostics/process/
 ## Process class
 
 
-Инкапсулирует информацию о процессе и его управление. Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Инкапсулирует информацию о процессе и его управление. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 class Process : public System::Object
@@ -20,14 +20,14 @@ class Process : public System::Object
 
 | Метод | Описание |
 | --- | --- |
-| [get_EnableRaisingEvents](./get_enableraisingevents/)() const | Возвращает, следует ли генерировать событие Exited при завершении процесса. |
-| [get_ExitCode](./get_exitcode/)() const | Возвращает код завершения процесса. |
-| [get_PrivateMemorySize64](./get_privatememorysize64/)() const | Возвращает размер частного набора памяти процесса. |
-| [get_ProcessName](./get_processname/)() const | Возвращает имя процесса. |
+| [get_EnableRaisingEvents](./get_enableraisingevents/)() const | Получает, следует ли генерировать событие Exited при завершении процесса. |
+| [get_ExitCode](./get_exitcode/)() const | Получает код завершения процесса. |
+| [get_PrivateMemorySize64](./get_privatememorysize64/)() const | Получает размер приватного набора памяти процесса. |
+| [get_ProcessName](./get_processname/)() const | Получает имя процесса. |
 | [get_StandardError](./get_standarderror/)() const | Предоставляет средство чтения вывода ошибок процесса. Не реализовано. |
-| [get_StandardOutput](./get_standardoutput/)() const | Предоставляет средство чтения вывода процесса со стандартного потока. Не реализовано. |
+| [get_StandardOutput](./get_standardoutput/)() const | Предоставляет средство чтения стандартного вывода процесса. Не реализовано. |
 | [get_StartInfo](./get_startinfo/)() const | Получает информацию о запуске процесса. |
-| [get_WorkingSet64](./get_workingset64/)() const | Получает размер рабочей области памяти процесса. |
+| [get_WorkingSet64](./get_workingset64/)() const | Получает размер рабочего набора памяти процесса. |
 | static [GetCurrentProcess](./getcurrentprocess/)() | Получает информацию о текущем процессе. Только [Windows](../../system.windows/). |
 | [GetOutputText](./getoutputtext/)() const | Получает текст вывода процесса. |
 | [set_EnableRaisingEvents](./set_enableraisingevents/)(bool) | Устанавливает, следует ли генерировать событие Exited при завершении процесса. |

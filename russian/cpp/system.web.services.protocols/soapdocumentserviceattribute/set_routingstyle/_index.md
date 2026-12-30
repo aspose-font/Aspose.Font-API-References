@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapDocumentServiceAttribute::set_Routing
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | SoapServiceRoutingStyle | Значение, которое должно быть установлено. |
+| value | SoapServiceRoutingStyle | Значение, которое должно быть установлено. |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IDictionary::get_Count Methode"
+title: "System::Collections::Generic::IDictionary::get_Count-Methode"
 linktitle: "get_Count"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::IDictionary::get_Count Methode. Gibt die get_Count-Mitgliedsfunktion in C++ frei."
+description: "System::Collections::Generic::IDictionary::get_Count-Methode. macht die get_Count‑Memberfunktion in C++ sichtbar."
 type: docs
 weight: 400
 url: /de/cpp/system.collections.generic/idictionary/get_count/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/idictionary/get_count/
 ## IDictionary::get_Count method
 
 
-Blendet die Memberfunktion get_Count ein.
+Blendet die Memberfunktion get_Count wieder ein.
 
 ```cpp
 virtual int System::Collections::Generic::ICollection<KeyValuePair<TKey, TValue>>::get_Count() const =0

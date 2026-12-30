@@ -1,8 +1,8 @@
 ---
-title: "Перечисление System::Web::Services::Protocols::SoapHeaderDirection"
+title: "System::Web::Services::Protocols::SoapHeaderDirection перечисление"
 linktitle: "SoapHeaderDirection"
 second_title: "Aspose.Font для C++"
-description: "Перечисление System::Web::Services::Protocols::SoapHeaderDirection. Перечисляет направления SOAP‑заголовков в C++."
+description: "System::Web::Services::Protocols::SoapHeaderDirection перечисление. Перечисляет направления SOAP‑заголовков в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.web.services.protocols/soapheaderdirection/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services.protocols/soapheaderdirection/
 ## SoapHeaderDirection enum
 
 
-Перечисляет направления заголовка SOAP.
+Перечисляет направления заголовков SOAP.
 
 ```cpp
 enum class SoapHeaderDirection
@@ -20,10 +20,10 @@ enum class SoapHeaderDirection
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| In | 1 | Получателем SOAP‑заголовка является XML‑[Web](../../system.web/) сервис. |
-| InOut | 3 | Получателями SOAP‑заголовка являются как XML‑[Web](../../system.web/) сервис, так и клиент XML‑[Web](../../system.web/) сервиса. |
-| Out | 2 | Получателем SOAP‑заголовка является клиент XML‑[Web](../../system.web/) сервиса. |
-| Fault | 4 | SOAP‑заголовок отправляется клиенту XML‑[Web](../../system.web/) сервиса, когда метод XML‑[Web](../../system.web/) сервиса генерирует исключение. |
+| In | 1 | Получателем SOAP‑заголовка является XML [Web](../../system.web/) служба. |
+| InOut | 3 | Получателями SOAP‑заголовка являются как XML [Web](../../system.web/) служба, так и XML [Web](../../system.web/) клиент службы. |
+| Out | 2 | Получателем SOAP‑заголовка является XML [Web](../../system.web/) клиент службы. |
+| Fault | 4 | SOAP‑заголовок отправляется XML [Web](../../system.web/) клиенту службы, когда исключение выбрасывается методом XML [Web](../../system.web/) службы. |
 
 ## См. также
 

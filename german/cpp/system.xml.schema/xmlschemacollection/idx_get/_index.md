@@ -23,7 +23,7 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::idx_get(const Str
 
 ### ReturnValue
 
-Das [XmlSchema](../../xmlschema/) das dem Namespace-URI zugeordnet ist; **nullptr**, falls kein geladenes Schema mit dem angegebenen Namespace verknüpft ist oder der Namespace mit einem XDR-Schema verknüpft ist.
+Das [XmlSchema](../../xmlschema/) zum Namespace-URI; **nullptr**, falls kein geladenes Schema dem angegebenen Namespace zugeordnet ist oder falls der Namespace einem XDR-Schema zugeordnet ist.
 
 ## Siehe auch
 

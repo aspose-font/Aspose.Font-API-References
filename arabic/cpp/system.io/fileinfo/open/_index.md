@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::FileInfo::Open"
+title: "System::IO::FileInfo::Open طريقة"
 linktitle: "Open"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::FileInfo::Open. يفتح الملف الممثل بواسطة الكائن الحالي في الوضع المحدد للقراءة والكتابة دون مشاركة في C++."
+description: "System::IO::FileInfo::Open طريقة. يفتح الملف الذي يمثله الكائن الحالي في الوضع المحدد للقراءة والكتابة دون مشاركة في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.io/fileinfo/open/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/fileinfo/open/
 ## FileInfo::Open(FileMode) method
 
 
-يفتح الملف الممثل بالكائن الحالي في الوضع المحدد للقراءة والكتابة دون مشاركة.
+يفتح الملف الذي يمثله الكائن الحالي في الوضع المحدد للقراءة والكتابة دون مشاركة.
 
 ```cpp
 FileStreamPtr System::IO::FileInfo::Open(FileMode mode)
@@ -19,11 +19,11 @@ FileStreamPtr System::IO::FileInfo::Open(FileMode mode)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| mode | FileMode | يحدد الوضع الذي يتم فيه فتح الملف |
+| mode | FileMode | يحدد الوضع الذي يتم فتح الملف به |
 
 ### ReturnValue
 
-كائن [FileStream](../../filestream/) مرتبط بالملف الممثل بواسطة الكائن الحالي
+كائن [FileStream](../../filestream/) مرتبط بالملف الذي يمثله الكائن الحالي
 
 ## انظر أيضًا
 
@@ -35,7 +35,7 @@ FileStreamPtr System::IO::FileInfo::Open(FileMode mode)
 ## FileInfo::Open(FileMode, FileAccess) method
 
 
-يفتح الملف الممثل بالكائن الحالي في الوضع المحدد، مع نوع الوصول المحدد ودون مشاركة.
+يفتح الملف الذي يمثله الكائن الحالي في الوضع المحدد، مع نوع الوصول المحدد ودون مشاركة.
 
 ```cpp
 FileStreamPtr System::IO::FileInfo::Open(FileMode mode, FileAccess access)
@@ -44,12 +44,12 @@ FileStreamPtr System::IO::FileInfo::Open(FileMode mode, FileAccess access)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| mode | FileMode | يحدد الوضع الذي يتم فيه فتح الملف |
+| mode | FileMode | يحدد الوضع الذي يتم فتح الملف به |
 | وصول | FileAccess | نوع الوصول المطلوب |
 
 ### ReturnValue
 
-كائن [FileStream](../../filestream/) مرتبط بالملف الممثل بواسطة الكائن الحالي
+كائن [FileStream](../../filestream/) مرتبط بالملف الذي يمثله الكائن الحالي
 
 ## انظر أيضًا
 
@@ -62,7 +62,7 @@ FileStreamPtr System::IO::FileInfo::Open(FileMode mode, FileAccess access)
 ## FileInfo::Open(FileMode, FileAccess, FileShare) method
 
 
-يفتح الملف الممثل بالكائن الحالي في الوضع المحدد، مع نوع الوصول المحدد وخيار المشاركة.
+يفتح الملف الذي يمثله الكائن الحالي في الوضع المحدد، مع نوع الوصول المحدد وخيار المشاركة.
 
 ```cpp
 FileStreamPtr System::IO::FileInfo::Open(FileMode mode, FileAccess access, FileShare share)
@@ -71,13 +71,13 @@ FileStreamPtr System::IO::FileInfo::Open(FileMode mode, FileAccess access, FileS
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| mode | FileMode | يحدد الوضع الذي يتم فيه فتح الملف |
+| mode | FileMode | يحدد الوضع الذي يتم فتح الملف به |
 | وصول | FileAccess | نوع الوصول المطلوب |
 | share | FileShare | نوع الوصول الذي تمتلكه كائنات [FileStream](../../filestream/) الأخرى إلى الملف المفتوح |
 
 ### ReturnValue
 
-كائن [FileStream](../../filestream/) مرتبط بالملف الممثل بواسطة الكائن الحالي
+كائن [FileStream](../../filestream/) مرتبط بالملف الذي يمثله الكائن الحالي
 
 ## انظر أيضًا
 

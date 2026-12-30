@@ -1,8 +1,8 @@
 ---
-title: "Énumération System::Xml::Schema::XmlSchemaValidity"
-linktitle: "ValiditéXmlSchema"
+title: "System::Xml::Schema::XmlSchemaValidity enum"
+linktitle: "XmlSchemaValidity"
 second_title: "Aspose.Font pour C++"
-description: "Énumération System::Xml::Schema::XmlSchemaValidity. Représente la validité d'un élément XML validé par la classe XmlSchemaValidator en C++."
+description: "System::Xml::Schema::XmlSchemaValidity enum. Représente la validité d'un élément XML validé par la classe XmlSchemaValidator en C++."
 type: docs
 weight: 8000
 url: /fr/cpp/system.xml.schema/xmlschemavalidity/
@@ -20,9 +20,9 @@ enum class XmlSchemaValidity
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Inconnu | 0 | La validité de l'élément XML n'est pas connue. |
-| Valide | 1 | L'élément XML est valide. |
-| Invalide | 2 | L'élément XML est invalide. |
+| NotKnown | 0 | La validité de l'élément XML n'est pas connue. |
+| Valid | 1 | L'élément XML est valide. |
+| Invalid | 2 | L'élément XML est invalide. |
 
 ## Voir aussi
 

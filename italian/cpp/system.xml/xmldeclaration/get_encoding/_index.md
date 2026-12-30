@@ -29,7 +29,7 @@ I nomi di codifica dei caratteri più comunemente supportati per XML sono i segu
 | Categoria | Nomi di codifica |
 | Unicode | UTF-8, UTF-16 |
 | ISO 10646 | ISO-10646-UCS-2, ISO-10646-UCS-4 |
-| ISO 8859 | ISO-8859-n (dove "n" è una cifra da 1 a 9) |
+| ISO 8859 | ISO-8859-n (dove \"n\" è una cifra da 1 a 9) |
 | JIS X-0208-1997 | ISO-2022-JP, Shift_JIS, EUC-JP |
 
 Questo valore è opzionale. Se un valore non è impostato, questo metodo restituisce [String::Empty](../../../system/string/empty/). Se non è incluso un attributo di codifica, si assume la codifica UTF-8 quando il documento viene scritto o salvato.

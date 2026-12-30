@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::CaptureCollection::get_Count metodo"
+title: "System::Text::RegularExpressions::CaptureCollection::get_Count method"
 linktitle: "get_Count"
 second_title: "Aspose.Font per C++"
-description: "System::Text::RegularExpressions::CaptureCollection::get_Count metodo. Ottiene il numero di catture in C++."
+description: "System::Text::RegularExpressions::CaptureCollection::get_Count method. Ottiene il numero di catture in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.text.regularexpressions/capturecollection/get_count/

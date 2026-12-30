@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::MulticastDelegate< ReturnType(ArgumentTypes...)>::GetHashCode"
-linktitle: "احصل على رمز التجزئة"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة GetHashCode في فئة System::MulticastDelegate< ReturnType(ArgumentTypes...)> في C++."
 type: docs

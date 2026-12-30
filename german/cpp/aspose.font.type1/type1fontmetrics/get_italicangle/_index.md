@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1FontMetrics::get_ItalicAngle Methode"
+title: "Aspose::Font::Type1::Type1FontMetrics::get_ItalicAngle-Methode"
 linktitle: "get_ItalicAngle"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Type1::Type1FontMetrics::get_ItalicAngle Methode. Ermittelt den Kursivwinkelwert in C++."
+description: "Aspose::Font::Type1::Type1FontMetrics::get_ItalicAngle-Methode. Gibt den Kursivwinkelwert in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/aspose.font.type1/type1fontmetrics/get_italicangle/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.type1/type1fontmetrics/get_italicangle/
 ## Type1FontMetrics::get_ItalicAngle method
 
 
-Liefert den Kursivwinkel-Wert.
+Liefert den Wert des Kursivwinkels.
 
 ```cpp
 double Aspose::Font::Type1::Type1FontMetrics::get_ItalicAngle() const

@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/ecdsabotan/signdata/
 ## ECDsaBotan::SignData(const ByteArrayPtr\&) method
 
 
-Berechnet den Hash-Wert des angegebenen Datenarrays und signiert das Ergebnis.
+Berechnet den Hashwert des angegebenen Datenarrays und signiert das Ergebnis.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::ECDsaBotan::SignData(const ByteArrayPtr &data)
@@ -45,7 +45,7 @@ virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const ByteA
 ## ECDsaBotan::SignData(const ByteArrayPtr\&, int32_t, int32_t) method
 
 
-Berechnet den Hash-Wert des angegebenen Datenarrays und signiert das Ergebnis.
+Berechnet den Hashwert des angegebenen Datenarrays und signiert das Ergebnis.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::ECDsaBotan::SignData(const ByteArrayPtr &data, int32_t offset, int32_t count)
@@ -54,9 +54,9 @@ ByteArrayPtr System::Security::Cryptography::ECDsaBotan::SignData(const ByteArra
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Daten | const ByteArrayPtr\& | Eingabedatenarray. |
-| Offset | int32_t | Versatz in **data**. |
-| count | int32_t | Anzahl der Bytes, die als Eingabedaten verwendet werden. Gibt die ECDSA-Signatur für die Eingabedaten zurück. |
+| Daten | const ByteArrayPtr\& | Eingabedaten-Array. |
+| Versatz | int32_t | Versatz in **data**. |
+| Anzahl | int32_t | Anzahl der Bytes, die als Eingabedaten verwendet werden sollen. Gibt die ECDSA-Signatur für die Eingabedaten zurück. |
 
 ## Siehe auch
 
@@ -82,7 +82,7 @@ virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const ByteA
 ## ECDsaBotan::SignData(const StreamPtr\&) method
 
 
-Berechnet den Hash-Wert des angegebenen Binärstroms und signiert das Ergebnis.
+Berechnet den Hashwert des angegebenen Binärstroms und signiert das Ergebnis.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::ECDsaBotan::SignData(const StreamPtr &stream)

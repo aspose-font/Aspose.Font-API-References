@@ -2,7 +2,7 @@
 title: "Méthode System::Array::Insert"
 linktitle: "Insérer"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Array::Insert. Non prise en charge car le tableau représenté par l'objet actuel est en lecture seule en C++."
+description: "Méthode System::Array::Insert. Non pris en charge car le tableau représenté par l'objet actuel est en lecture seule en C++."
 type: docs
 weight: 3200
 url: /fr/cpp/system/array/insert/

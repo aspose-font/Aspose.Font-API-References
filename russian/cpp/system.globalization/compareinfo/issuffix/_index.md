@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CompareInfo::IsSuffix method"
+title: "System::Globalization::CompareInfo::IsSuffix метод"
 linktitle: "IsSuffix"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::CompareInfo::IsSuffix method. Проверяет, заканчивается ли указанная строка указанным суффиксом в C++."
+description: "System::Globalization::CompareInfo::IsSuffix метод. Проверяет, заканчивается ли указанная строка указанным суффиксом в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.globalization/compareinfo/issuffix/
@@ -19,12 +19,12 @@ virtual bool System::Globalization::CompareInfo::IsSuffix(const String &source, 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| источник | const String\& | Строка источника. |
+| source | const String\& | Строка-источник. |
 | суффикс | const String\& | Строка суффикса. |
 
 ### ReturnValue
 
-Истина, если строка заканчивается суффиксом; иначе ложь.
+True, если строка заканчивается суффиксом; иначе false.
 
 ## См. также
 
@@ -44,13 +44,13 @@ virtual bool System::Globalization::CompareInfo::IsSuffix(const String &source, 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| источник | const String\& | Строка источника. |
+| source | const String\& | Строка-источник. |
 | суффикс | const String\& | Строка суффикса. |
-| опции | CompareOptions | Параметры сравнения. |
+| options | CompareOptions | Параметры сравнения. |
 
 ### ReturnValue
 
-Истина, если строка заканчивается суффиксом; иначе ложь.
+True, если строка заканчивается суффиксом; иначе false.
 
 ## См. также
 

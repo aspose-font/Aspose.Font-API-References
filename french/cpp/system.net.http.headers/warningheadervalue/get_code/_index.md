@@ -1,6 +1,6 @@
 ---
-title: "System::Net::Http::Headers::WarningHeaderValue::obtenir_Code méthode"
-linktitle: "obtenir_Code"
+title: "System::Net::Http::Headers::WarningHeaderValue::get_Code méthode"
+linktitle: "get_Code"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::Headers::WarningHeaderValue::get_Code méthode. Informations RTTI en C++."
 type: docs

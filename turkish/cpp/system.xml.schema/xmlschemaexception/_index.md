@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::Schema::XmlSchemaException typedef"
 linktitle: "XmlSchemaException"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::Schema::XmlSchemaException typedef'ı C++'ta nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::Schema::XmlSchemaException typedef'i C++'da nasıl kullanılır."
 type: docs
 weight: 8400
 url: /tr/cpp/system.xml.schema/xmlschemaexception/
@@ -13,7 +13,7 @@ url: /tr/cpp/system.xml.schema/xmlschemaexception/
 
 
 ```cpp
-using System::Xml::Schema::XmlSchemaException =  System::ExceptionWrapper<Details_XmlSchemaException>
+using System::Xml::Schema::XmlSchemaException = System::ExceptionWrapper<Details_XmlSchemaException>
 ```
 
 ## Ayrıca Bakınız

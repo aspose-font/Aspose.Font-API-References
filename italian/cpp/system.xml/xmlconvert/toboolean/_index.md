@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlConvert::ToBoolean metodo"
+title: "Metodo System::Xml::XmlConvert::ToBoolean"
 linktitle: "ToBoolean"
 second_title: "Aspose.Font per C++"
 description: "System::Xml::XmlConvert::ToBoolean metodo. Converte la String in un equivalente Boolean in C++."

@@ -2,7 +2,7 @@
 title: "System::Data::SqlClient::SqlConnectionStringBuilder::set_DataSource طريقة"
 linktitle: "set_DataSource"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة set_DataSource. يحصل على مصدر البيانات (مثل اسم المضيف والمنفذ) في C++."
+description: "System::Data::SqlClient::SqlConnectionStringBuilder::set_DataSource طريقة. يحصل على مصدر البيانات (مثل اسم المضيف والمنفذ) في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.data.sqlclient/sqlconnectionstringbuilder/set_datasource/

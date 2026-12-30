@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Image::Dispose"
 linktitle: "Dispose"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Image::Dispose. تُفرج عن جميع الموارد التي حصل عليها الكائن الحالي في C++."
+description: "طريقة System::Drawing::Image::Dispose. تحرر جميع الموارد التي حصل عليها الكائن الحالي في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.drawing/image/dispose/

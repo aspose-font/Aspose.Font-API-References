@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ToBase64Transform::Dispose Methode"
+title: "System::Security::Cryptography::ToBase64Transform::Dispose-Methode"
 linktitle: "Dispose"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::ToBase64Transform::Dispose Methode. Gibt die vom aktuellen Objekt in C++ erworbenen Betriebssystemressourcen frei."
+description: "System::Security::Cryptography::ToBase64Transform::Dispose-Methode. Gibt die vom aktuellen Objekt in C++ erworbenen Betriebssystemressourcen frei."
 type: docs
 weight: 300
 url: /de/cpp/system.security.cryptography/tobase64transform/dispose/

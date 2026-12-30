@@ -19,7 +19,7 @@ void System::Net::Http::Headers::ContentDispositionHeaderValue::set_DispositionT
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Значение, которое будет установлено. |
+| value | Строка | Значение, которое будет установлено. |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::DynamicWeakPtr::DynamicWeakPtr_ typedef"
+title: "System::DynamicWeakPtr::DynamicWeakPtr_ تعريف نوع"
 linktitle: "DynamicWeakPtr_"
 second_title: "Aspose.Font لـ C++"
-description: "System::DynamicWeakPtr::DynamicWeakPtr_ typedef. اسم مستعار للنوع نفسه في C++."
+description: "System::DynamicWeakPtr::DynamicWeakPtr_ تعريف نوع. اسم مستعار للنوع نفسه في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system/dynamicweakptr/dynamicweakptr_/

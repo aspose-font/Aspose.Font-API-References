@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::KVPairIterator::KVPairIterator costruttore"
+title: "System::Collections::Generic::KVPairIterator::KVPairIterator constructor"
 linktitle: "KVPairIterator"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il costruttore KVPairIterator della classe System::Collections::Generic::KVPairIterator in C++."

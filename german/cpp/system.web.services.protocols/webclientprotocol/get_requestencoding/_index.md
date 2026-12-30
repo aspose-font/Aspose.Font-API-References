@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::WebClientProtocol::get_RequestEncoding method"
+title: "System::Web::Services::Protocols::WebClientProtocol::get_RequestEncoding Methode"
 linktitle: "get_RequestEncoding"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::get_RequestEncoding method. Gibt die Kodierung zurück, die für die Client-Anfragen verwendet wird in C++."
+description: "System::Web::Services::Protocols::WebClientProtocol::get_RequestEncoding Methode. Ruft die Codierung ab, die für die Client-Anfragen in C++ verwendet wird."
 type: docs
 weight: 500
 url: /de/cpp/system.web.services.protocols/webclientprotocol/get_requestencoding/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/webclientprotocol/get_requestencoding
 ## WebClientProtocol::get_RequestEncoding method
 
 
-Liefert die Kodierung, die für die Client-Anfragen verwendet wird.
+Ermittelt die Codierung, die für die Client‑Anfragen verwendet wird.
 
 ```cpp
 System::SharedPtr<Text::Encoding> System::Web::Services::Protocols::WebClientProtocol::get_RequestEncoding()
@@ -19,7 +19,7 @@ System::SharedPtr<Text::Encoding> System::Web::Services::Protocols::WebClientPro
 
 ### ReturnValue
 
-Die Kodierung, die für die Client-Anfragen verwendet wird.
+Die Codierung, die für die Client-Anfragen verwendet wird.
 
 ## Siehe auch
 

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaValidator::set_ValidationEventSender Methode"
 linktitle: "set_ValidationEventSender"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaValidator::set_ValidationEventSender Methode. Legt das Objekt fest, das als Senderobjekt eines Validierungsereignisses in C++ gesendet wird."
+description: "System::Xml::Schema::XmlSchemaValidator::set_ValidationEventSender Methode. Legt das Objekt fest, das als Sender eines Validierungsereignisses in C++ übermittelt wird."
 type: docs
 weight: 1300
 url: /de/cpp/system.xml.schema/xmlschemavalidator/set_validationeventsender/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemavalidator/set_validationeventsender/
 ## XmlSchemaValidator::set_ValidationEventSender method
 
 
-Setzt das Objekt, das als Senderobjekt eines Validierungsereignisses gesendet wird.
+Setzt das als Sender‑Objekt eines Validierungs‑Ereignisses übermittelte Objekt.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaValidator::set_ValidationEventSender(const SharedPtr<Object> &value)
@@ -24,7 +24,6 @@ void System::Xml::Schema::XmlSchemaValidator::set_ValidationEventSender(const Sh
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlSchemaValidator](../)
 * Namespace [System::Xml::Schema](../../)
 * Library [Aspose.Font for C++](../../../)

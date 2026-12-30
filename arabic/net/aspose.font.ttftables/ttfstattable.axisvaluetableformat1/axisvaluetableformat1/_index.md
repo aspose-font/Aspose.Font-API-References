@@ -8,7 +8,7 @@ url: /ar/net/aspose.font.ttftables/ttfstattable.axisvaluetableformat1/axisvaluet
 ---
 ## TtfStatTable.AxisValueTableFormat1 constructor
 
-الباني
+منشئ
 
 ```csharp
 public AxisValueTableFormat1(ushort flags, ushort valueNameId, ushort axisIndex, float value)
@@ -16,12 +16,12 @@ public AxisValueTableFormat1(ushort flags, ushort valueNameId, ushort axisIndex,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الأعلام | UInt16 | الأعلام |
-| valueNameId | UInt16 | معرّف الاسم للمدخلات في جدول 'name' التي توفر سلسلة عرض لهذه القيمة السمة |
-| axisIndex | UInt16 | المواصفة: فهرس صفر-قواعد في مصفوفة سجلات المحور يحدد محور التغيّر التصميمي الذي ينطبق عليه جدول قيم المحور. يجب أن يكون أقل من designAxisCount. |
-| القيمة | فردي | القيمة الرقمية لهذه القيمة السمة. |
+| علامات | UInt16 | علامات |
+| valueNameId | UInt16 | معرّف الاسم للإدخالات في جدول 'name' التي توفر سلسلة عرض لهذه القيمة السمة |
+| axisIndex | UInt16 | المواصفة: فهرس صفر-أساسي في مصفوفة سجلات المحور يحدد محور التباين التصميمي الذي ينطبق عليه جدول قيم المحور. يجب أن يكون أقل من designAxisCount. |
+| قيمة | فردي | القيمة الرقمية لهذه القيمة السمة. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [AxisValueTableFormat1](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

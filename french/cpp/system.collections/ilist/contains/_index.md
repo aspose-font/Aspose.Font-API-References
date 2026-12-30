@@ -2,7 +2,7 @@
 title: "System::Collections::IList::Contains méthode"
 linktitle: "Contains"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::IList::Contains méthode. Vérifie si l'élément est dans la liste en C++."
+description: "System::Collections::IList::Contains méthode. Vérifie si l'élément est présent dans la liste en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.collections/ilist/contains/

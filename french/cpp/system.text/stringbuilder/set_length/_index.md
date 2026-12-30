@@ -1,10 +1,10 @@
 ---
-title: "Méthode set_Length de System::Text::StringBuilder"
+title: "System::Text::StringBuilder::set_Length méthode"
 linktitle: "set_Length"
 second_title: "Aspose.Font pour C++"
-description: "Méthode set_Length de System::Text::StringBuilder. Tronque ou étend le builder à la longueur spécifiée en C++."
+description: "System::Text::StringBuilder::set_Length méthode. Tronque ou étend le StringBuilder à la longueur spécifiée en C++."
 type: docs
-weight: 1700
+weight: 1800
 url: /fr/cpp/system.text/stringbuilder/set_length/
 ---
 ## StringBuilder::set_Length method

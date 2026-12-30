@@ -1,10 +1,10 @@
 ---
 title: "System::operator+ yöntemi"
 linktitle: "operator+"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::operator+ yöntemi. C++'da dize birleştirme."
 type: docs
-weight: 27600
+weight: 29600
 url: /tr/cpp/system/operator+/
 ---
 ## System::operator+(const char_t, const String\&) method
@@ -20,7 +20,7 @@ String System::operator+(const char_t left, const String &right)
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | sol | const char_t | Dizeye eklenecek karakter. |
-| right | const String\& | [String](../string/) birleştirilecek. |
+| right | const String\& | Birleştirilecek [String](../string/). |
 
 ### ReturnValue
 
@@ -43,12 +43,12 @@ template<typename T,typename _> Decimal System::operator+(const T &x, const Deci
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| x | const T\& | İlk toplama terimi |
-| d | const Decimal\& | İkinci toplama terimini temsil eden [Decimal](../decimal/) nesnesine sabit referans |
+| x | const T\& | İlk toplandık |
+| d | const Decimal\& | İkinci toplandığı temsil eden [Decimal](../decimal/) nesnesine sabit referans |
 
 ### ReturnValue
 
-Bir [Decimal](../decimal/) sınıfının yeni bir örneği, **x** ve **d** tarafından temsil edilen değerin toplamını temsil eder.
+**x** ve **d** tarafından temsil edilen değerin toplamını temsil eden yeni bir [Decimal](../decimal/) sınıfı örneği.
 
 ## Ayrıca Bakınız
 
@@ -58,7 +58,7 @@ Bir [Decimal](../decimal/) sınıfının yeni bir örneği, **x** ve **d** taraf
 ## System::operator+(const T1\&, const Nullable\<T2\>\&) method
 
 
-Null olmayan ve null olabilen değerleri toplar.
+Null olmayan ve nullable değerleri toplar.
 
 ```cpp
 template<typename T1,typename T2,typename> System::Nullable<decltype(some+other.get_Value())> System::operator+(const T1 &some, const Nullable<T2> &other)
@@ -67,8 +67,8 @@ template<typename T1,typename T2,typename> System::Nullable<decltype(some+other.
 
 | Parametre | Açıklama |
 | --- | --- |
-| T1 | Sol operand türü. |
-| T2 | Sağ operand türü. |
+| T1 | Sol operand tipi. |
+| T2 | Sağ operand tipi. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
@@ -87,7 +87,7 @@ Toplama sonucu.
 ## System::operator+(MulticastDelegate\<T\>, MulticastDelegate\<T\>) method
 
 
-Sağ el delegesinden gelen tüm geri çağırmaları, sol el delegesinin geri çağırma listesine sonuna bağlar.
+Sağ el delegesinden tüm geri çağırmaları sol el delegesinin geri çağırma listesine bağlar.
 
 ```cpp
 template<typename T> MulticastDelegate<T> System::operator+(MulticastDelegate<T> lhv, MulticastDelegate<T> rhv)
@@ -97,42 +97,14 @@ template<typename T> MulticastDelegate<T> System::operator+(MulticastDelegate<T>
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | lhv | MulticastDelegate\<T\> | Geri çağırmaların eklendiği delege. |
-| rhv | MulticastDelegate\<T\> | Geri çağırmaları eklenen delege. |
+| rhv | MulticastDelegate\<T\> | Geri çağırmalarının eklendiği delege. |
 
 ### ReturnValue
 
-Sol el değerinin geri çağırmalarını ve ardından sağ el değerinin geri çağırmalarını içeren bir delege döndürür.
+Sol el değerinin geri aramalarını ve ardından sağ el değerinin geri aramalarını içeren bir temsilci döndürür.
 
 ## Ayrıca Bakınız
 
-* Namespace [System](../)
-* Library [Aspose.Font for C++](../../)
-## System::operator+(T\&, const String\&) method
-
-
-[String](../string/) concatenation.
-
-```cpp
-template<typename T> std::enable_if<IsStringLiteral<T, char_t>::value, String>::type System::operator+(T &left, const String &right)
-```
-
-
-| Parametre | Açıklama |
-| --- | --- |
-| T | [String](../string/) literal tipi. |
-
-| Parametre | Tür | Açıklama |
-| --- | --- | --- |
-| sol | T\& | Dizeye eklemek için bir literal. |
-| right | const String\& | [String](../string/) birleştirilecek. |
-
-### ReturnValue
-
-Birleştirilmiş dize.
-
-## Ayrıca Bakınız
-
-* Class [String](../string/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ## System::operator+(T\&, const String\&) method
@@ -151,8 +123,36 @@ template<typename T> std::enable_if<IsStringPointer<T, char_t>::value, String>::
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| left | T\& | [String](../string/) dizisine eklemek için gösterici. |
-| right | const String\& | [String](../string/) birleştirilecek. |
+| left | T\& | [String](../string/) dizeye birleştirmek için işaretçi. |
+| right | const String\& | Birleştirilecek [String](../string/). |
+
+### ReturnValue
+
+Birleştirilmiş dize.
+
+## Ayrıca Bakınız
+
+* Class [String](../string/)
+* Namespace [System](../)
+* Library [Aspose.Font for C++](../../)
+## System::operator+(T\&, const String\&) method
+
+
+[String](../string/) concatenation.
+
+```cpp
+template<typename T> std::enable_if<IsStringLiteral<T, char_t>::value, String>::type System::operator+(T &left, const String &right)
+```
+
+
+| Parametre | Açıklama |
+| --- | --- |
+| T | [String](../string/) literal türü. |
+
+| Parametre | Tür | Açıklama |
+| --- | --- | --- |
+| sol | T\& | Dizeye birleştirilecek literal. |
+| right | const String\& | Birleştirilecek [String](../string/). |
 
 ### ReturnValue
 

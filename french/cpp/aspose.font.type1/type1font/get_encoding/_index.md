@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1Font::get_Encoding method"
-linktitle: "obtenir_Encodage"
+title: "Aspose::Font::Type1::Type1Font::get_Encoding méthode"
+linktitle: "get_Encoding"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Type1::Type1Font::get_Encoding method. Obtient l'encodage de la police en C++."
+description: "Aspose::Font::Type1::Type1Font::get_Encoding méthode. Obtient l'encodage de la police en C++."
 type: docs
 weight: 200
 url: /fr/cpp/aspose.font.type1/type1font/get_encoding/

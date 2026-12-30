@@ -3,7 +3,7 @@ title: "TtfCMapFormat10Table"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa la subtabla Format10 CMap del archivo de fuente TTF."
 type: docs
-weight: 82
+weight: 90
 url: /es/java/com.aspose.font/ttfcmapformat10table/
 ---
 **Inheritance:**
@@ -54,7 +54,7 @@ public ArrayList<Long> getAllCodes()
 Obtiene todos los códigos de la subtabla actual del CMap.
 
 **Returns:**
-java.util.ArrayList<java.lang.Long> - Todos los códigos de la subtabla actual del CMap.
+java.util.ArrayList<java.lang.Long> - Todos los códigos de la subtabla del CMap actual.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()

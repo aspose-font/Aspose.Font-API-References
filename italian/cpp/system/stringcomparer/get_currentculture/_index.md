@@ -10,7 +10,7 @@ url: /it/cpp/system/stringcomparer/get_currentculture/
 ## StringComparer::get_CurrentCulture method
 
 
-Singleton del comparatore per la cultura corrente.
+Singleton del comparatore della cultura corrente.
 
 ```cpp
 static StringComparerPtr System::StringComparer::get_CurrentCulture()

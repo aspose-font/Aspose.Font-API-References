@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHeadTable::get_LowestRecPPEM méthode"
+title: "méthode Aspose::Font::TtfTables::TtfHeadTable::get_LowestRecPPEM"
 linktitle: "get_LowestRecPPEM"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfHeadTable::get_LowestRecPPEM méthode. Obtient le uint16 lowestRecPPEM plus petite taille lisible en pixels en C++."
+description: "méthode Aspose::Font::TtfTables::TtfHeadTable::get_LowestRecPPEM. Obtient uint16 lowestRecPPEM plus petite taille lisible en pixels en C++."
 type: docs
 weight: 900
 url: /fr/cpp/aspose.font.ttftables/ttfheadtable/get_lowestrecppem/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttftables/ttfheadtable/get_lowestrecppem/
 ## TtfHeadTable::get_LowestRecPPEM method
 
 
-Obtient uint16 lowestRecPPEM plus petite taille lisible en pixels.
+Obtient uint16 lowestRecPPEM la plus petite taille lisible en pixels.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfHeadTable::get_LowestRecPPEM() const

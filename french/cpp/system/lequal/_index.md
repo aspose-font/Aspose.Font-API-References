@@ -1,10 +1,10 @@
 ---
-title: "Méthode System::LEqual"
-linktitle: "Égal"
+title: "System::LEqual méthode"
+linktitle: "LEqual"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::LEqual. Implémente la traduction du motif relatif ''<='' en C++."
+description: "System::LEqual méthode. Implémente la traduction du motif relatif ''<='' en C++."
 type: docs
-weight: 23900
+weight: 25700
 url: /fr/cpp/system/lequal/
 ---
 ## System::LEqual method

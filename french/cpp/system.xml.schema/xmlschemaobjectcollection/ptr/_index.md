@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaObjectCollection::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaObjectCollection::Ptr typedef. Un alias pour un pointeur partagé vers une instance de cette classe en C++."
+description: "System::Xml::Schema::XmlSchemaObjectCollection::Ptr typedef. Un alias pour pointeur partagé vers une instance de cette classe en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.xml.schema/xmlschemaobjectcollection/ptr/
@@ -13,7 +13,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaobjectcollection/ptr/
 Un alias pour un pointeur partagé vers une instance de cette classe.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaObjectCollection::Ptr =  SharedPtr<XmlSchemaObjectCollection>
+using System::Xml::Schema::XmlSchemaObjectCollection::Ptr = SharedPtr<XmlSchemaObjectCollection>
 ```
 
 ## Voir aussi

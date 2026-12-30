@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaValidator::ValidateElement"
+title: "System::Xml::Schema::XmlSchemaValidator::ValidateElement method"
 linktitle: "ValidateElement"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Xml::Schema::XmlSchemaValidator::ValidateElement. تتحقق من صحة العنصر في السياق الحالي في C++."
@@ -34,7 +34,7 @@ void System::Xml::Schema::XmlSchemaValidator::ValidateElement(const String &loca
 ## XmlSchemaValidator::ValidateElement(const String\&, const String\&, const SharedPtr\<XmlSchemaInfo\>\&, const String\&, const String\&, const String\&, const String\&) method
 
 
-يتحقق من العنصر في السياق الحالي مع قيم السمات **xsi:Type**، **xsi:Nil**، **xsi:SchemaLocation**، و**xsi:NoNamespaceSchemaLocation** المحددة.
+يتحقق من العنصر في السياق الحالي مع قيم السمات **xsi:Type** و **xsi:Nil** و **xsi:SchemaLocation** و **xsi:NoNamespaceSchemaLocation** المحددة.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaValidator::ValidateElement(const String &localName, const String &namespaceUri, const SharedPtr<XmlSchemaInfo> &schemaInfo, const String &xsiType, const String &xsiNil, const String &xsiSchemaLocation, const String &xsiNoNamespaceSchemaLocation)
@@ -48,8 +48,8 @@ void System::Xml::Schema::XmlSchemaValidator::ValidateElement(const String &loca
 | schemaInfo | const SharedPtr\<XmlSchemaInfo\>\& | كائن [XmlSchemaInfo](../../xmlschemainfo/) تُضبط خصائصه عند نجاح التحقق من اسم العنصر. يمكن أن تكون هذه المعلمة **nullptr**. |
 | xsiType | const String\& | قيمة السمة **xsi:Type** للعنصر. يمكن أن تكون هذه المعلمة **nullptr**. |
 | xsiNil | const String\& | قيمة السمة **xsi:Nil** للعنصر. يمكن أن تكون هذه المعلمة **nullptr**. |
-| xsiSchemaLocation | const String\& | قيمة سمة **xsi:SchemaLocation** للعنصر. يمكن أن تكون هذه المعلمة **nullptr**. |
-| xsiNoNamespaceSchemaLocation | const String\& | قيمة سمة **xsi:NoNamespaceSchemaLocation** للعنصر. يمكن أن تكون هذه المعلمة **nullptr**. |
+| xsiSchemaLocation | const String\& | قيمة السمة **xsi:SchemaLocation** للعنصر. يمكن أن تكون هذه المعلمة **nullptr**. |
+| xsiNoNamespaceSchemaLocation | const String\& | قيمة السمة **xsi:NoNamespaceSchemaLocation** للعنصر. يمكن أن تكون هذه المعلمة **nullptr**. |
 
 ## انظر أيضًا
 

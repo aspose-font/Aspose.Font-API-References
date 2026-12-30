@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::Cryptography::ECDsa::Create"
+title: "metodo System::Security::Cryptography::ECDsa::Create"
 linktitle: "Create"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::ECDsa::Create. Crea l'implementazione predefinita dell'algoritmo ECDSA in C++."
+description: "metodo System::Security::Cryptography::ECDsa::Create. Crea l'implementazione predefinita dell'algoritmo ECDSA in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.security.cryptography/ecdsa/create/
@@ -19,12 +19,11 @@ static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create()
 
 ### ReturnValue
 
-Oggetto algoritmo ECDSA.
+oggetto algoritmo ECDSA.
 
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ECDsa](../)
 * Class [ECDsa](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -40,16 +39,15 @@ static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create(const ECCu
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| curve | const ECCurve\& | Curva da utilizzare per la creazione della chiave. |
+| curva | const ECCurve\& | Curva da utilizzare per la creazione della chiave. |
 
 ### ReturnValue
 
-Oggetto algoritmo ECDSA.
+oggetto algoritmo ECDSA.
 
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ECDsa](../)
 * Class [ECDsa](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -69,19 +67,18 @@ static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create(const ECPa
 
 ### ReturnValue
 
-Oggetto algoritmo ECDSA.
+oggetto algoritmo ECDSA.
 
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ECDsa](../)
 * Class [ECDsa](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ECDsa::Create(const String\&) method
 
 
-Crea l'implementazione specificata dell'algoritmo ECDSA.
+Crea l'implementazione dell'algoritmo ECDSA specificata.
 
 ```cpp
 static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create(const String &algorithm)
@@ -90,16 +87,15 @@ static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create(const Stri
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| algoritmo | const String\& | Nome algoritmo. |
+| algoritmo | const String\\& | Nome dell'algoritmo. |
 
 ### ReturnValue
 
-Oggetto algoritmo ECDSA.
+oggetto algoritmo ECDSA.
 
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ECDsa](../)
 * Class [String](../../../system/string/)
 * Class [ECDsa](../)
 * Namespace [System::Security::Cryptography](../../)

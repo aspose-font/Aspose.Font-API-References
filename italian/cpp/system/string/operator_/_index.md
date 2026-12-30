@@ -2,9 +2,9 @@
 title: "Metodo System::String::operator<"
 linktitle: "operator<"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::String::operator<. Confronta le stringhe in ordine in C++."
+description: "Metodo System::String::operator<. Confronta l'ordine delle stringhe in C++."
 type: docs
-weight: 3000
+weight: 3100
 url: /it/cpp/system/string/operator_/
 ---
 ## String::operator< method
@@ -19,25 +19,24 @@ bool System::String::operator<(const String &str) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | [String](../) per confrontare quella corrente. |
+| str | const String\& | [String](../) da confrontare con quello corrente. |
 
 ### ReturnValue
 
-true se questo è considerato minore di str, false altrimenti.
+vero se questo è considerato minore di str, falso altrimenti.
 
 ## Vedi anche
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
-title: Metodo System::String::operator>
-titoloLink: operator>
-second_title: Aspose.Font for C++
-description: 'Metodo System::String::operator> method. Confronta le stringhe in ordine in C++.'
-type: docs
-weight: 3300
+titolo: Metodo System::String::operator>
+linktitle: operator>
+secondo_titolo: Aspose.Font per C++
+descrizione: 'Metodo System::String::operator> . Confronta l'ordine delle stringhe in C++.'
+tipo: docs
+peso: 3400
 url: /cpp/system/string/operator_/
 ---
 ## String::operator> method
@@ -52,15 +51,14 @@ bool System::String::operator>(const String &str) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | [String](../) per confrontare quella corrente. |
+| str | const String\& | [String](../) da confrontare con quello corrente. |
 
 ### ReturnValue
 
-true se questo è considerato maggiore di str, false altrimenti.
+vero se questo è considerato maggiore di str, falso altrimenti.
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

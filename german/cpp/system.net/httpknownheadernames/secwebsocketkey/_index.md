@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::SecWebSocketKey Feld"
 linktitle: "SecWebSocketKey"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpKnownHeaderNames::SecWebSocketKey Feld. Der ''Sec-WebSocket-Key'' Header-Name in C++."
+description: "System::Net::HttpKnownHeaderNames::SecWebSocketKey Feld. Der ''Sec-WebSocket-Key''-Headername in C++."
 type: docs
 weight: 4800
 url: /de/cpp/system.net/httpknownheadernames/secwebsocketkey/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpknownheadernames/secwebsocketkey/
 ## SecWebSocketKey field
 
 
-Der 'Sec-WebSocket-Key'-Header-Name.
+Der 'Sec-WebSocket-Key'-Headername.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::SecWebSocketKey

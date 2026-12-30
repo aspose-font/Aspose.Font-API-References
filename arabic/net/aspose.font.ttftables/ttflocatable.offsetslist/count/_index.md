@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttflocatable.offsetslist/count/
 public int Count { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [OffsetsList](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

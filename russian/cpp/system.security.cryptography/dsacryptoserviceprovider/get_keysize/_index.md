@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::DSACryptoServiceProvider::get_KeySize метод"
 linktitle: "get_KeySize"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::DSACryptoServiceProvider::get_KeySize метод. Возвращает размер ключа в C++."
+description: "System::Security::Cryptography::DSACryptoServiceProvider::get_KeySize метод. Получает размер ключа в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.security.cryptography/dsacryptoserviceprovider/get_keysize/

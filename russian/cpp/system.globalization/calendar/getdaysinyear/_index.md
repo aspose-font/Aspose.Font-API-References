@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::Calendar::GetDaysInYear метод"
+title: "Метод System::Globalization::Calendar::GetDaysInYear"
 linktitle: "GetDaysInYear"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::Calendar::GetDaysInYear метод. Получает количество дней в конкретном году в C++."
+description: "Метод System::Globalization::Calendar::GetDaysInYear. Получает количество дней в указанном году в C++."
 type: docs
 weight: 2300
 url: /ru/cpp/system.globalization/calendar/getdaysinyear/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/calendar/getdaysinyear/
 ## Calendar::GetDaysInYear(int) const method
 
 
-Получает количество дней в указанном году.
+Возвращает количество дней в указанном году.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDaysInYear(int year) const
@@ -33,7 +33,7 @@ virtual int System::Globalization::Calendar::GetDaysInYear(int year) const
 ## Calendar::GetDaysInYear(int, int) const method
 
 
-Получает количество дней в указанном году.
+Возвращает количество дней в указанном году.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDaysInYear(int year, int era) const

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequestMethods::Ftp::MakeDirectory حقل"
+title: "حقل MakeDirectory في System::Net::WebRequestMethods::Ftp"
 linktitle: "MakeDirectory"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebRequestMethods::Ftp::MakeDirectory حقل. تمثيل النص لسلسلة الطريقة ''MKD'' لبروتوكول FTP في C++."
+description: "حقل MakeDirectory في System::Net::WebRequestMethods::Ftp. تمثيل السلسلة للطريقة ''MKD'' الخاصة بـ FTP في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.net/webrequestmethods/ftp/makedirectory/

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocumentType::get_InternalSubset Methode"
 linktitle: "get_InternalSubset"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlDocumentType::get_InternalSubset Methode. Gibt den Wert des internen Subsets der Dokumenttypdefinition (DTD) in der DOCTYPE‑Deklaration in C++ zurück."
+description: "System::Xml::XmlDocumentType::get_InternalSubset Methode. Gibt den Wert des internen Teilbereichs der Dokumenttypdefinition (DTD) in der DOCTYPE-Deklaration in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.xml/xmldocumenttype/get_internalsubset/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmldocumenttype/get_internalsubset/
 ## XmlDocumentType::get_InternalSubset method
 
 
-Gibt den Wert des internen Teilbereichs der Dokumenttypdefinition (DTD) in der DOCTYPE-Deklaration zurück.
+Gibt den Wert des internen Subsets der Dokumenttypdefinition (DTD) in der DOCTYPE-Deklaration zurück.
 
 ```cpp
 String System::Xml::XmlDocumentType::get_InternalSubset()
@@ -19,7 +19,7 @@ String System::Xml::XmlDocumentType::get_InternalSubset()
 
 ### ReturnValue
 
-Das interne DTD‑Subset im DOCTYPE. Wenn kein internes DTD‑Subset vorhanden ist, wird [String::Empty](../../../system/string/empty/) zurückgegeben.
+Der interne DTD-Teilbereich im DOCTYPE. Wenn kein interner DTD-Teilbereich vorhanden ist, wird [String::Empty](../../../system/string/empty/) zurückgegeben.
 
 ## Siehe auch
 

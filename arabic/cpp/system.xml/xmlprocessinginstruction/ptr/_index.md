@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlProcessingInstruction::Ptr typedef"
+title: "System::Xml::XmlProcessingInstruction::Ptr تعريف نوع"
 linktitle: "Ptr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlProcessingInstruction::Ptr typedef. اسم مستعار لمؤشر مشترك إلى مثال من هذا الصف في C++."
+description: "System::Xml::XmlProcessingInstruction::Ptr تعريف نوع. اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.xml/xmlprocessinginstruction/ptr/
@@ -10,10 +10,10 @@ url: /ar/cpp/system.xml/xmlprocessinginstruction/ptr/
 ## Ptr typedef
 
 
-اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة.
+اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة.
 
 ```cpp
-using System::Xml::XmlProcessingInstruction::Ptr =  SharedPtr<XmlProcessingInstruction>
+using System::Xml::XmlProcessingInstruction::Ptr = SharedPtr<XmlProcessingInstruction>
 ```
 
 ## انظر أيضًا

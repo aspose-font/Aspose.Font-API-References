@@ -24,7 +24,7 @@ static bool System::Threading::ThreadPool::SetMinThreads(int wt, int cpt)
 
 ### ReturnValue
 
-Vrai si les paramètres ont été acceptés, faux sinon.
+True si les paramètres ont été acceptés, false sinon.
 
 ## Voir aussi
 

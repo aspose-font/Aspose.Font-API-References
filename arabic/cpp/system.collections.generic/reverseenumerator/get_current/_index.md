@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ReverseEnumerator::get_Current طريقة"
+title: "طريقة System::Collections::Generic::ReverseEnumerator::get_Current"
 linktitle: "get_Current"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::ReverseEnumerator::get_Current طريقة. يحصل على العنصر ''current'' في C++."
+description: "طريقة System::Collections::Generic::ReverseEnumerator::get_Current. يحصل على العنصر ''current'' في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.collections.generic/reverseenumerator/get_current/
@@ -19,7 +19,7 @@ virtual MakeConstRef_t<Element> System::Collections::Generic::ReverseEnumerator<
 
 ### ReturnValue
 
-العنصر الحالي (إن وجد) أو عنصر مُنشأ افتراضيًا خلاف ذلك.
+العنصر الحالي (إن وجد) أو عنصر مُنشأ افتراضيًا إذا لم يكن كذلك.
 
 ## انظر أيضًا
 

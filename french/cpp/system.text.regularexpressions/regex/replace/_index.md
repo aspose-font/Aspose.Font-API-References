@@ -2,7 +2,7 @@
 title: "Méthode System::Text::RegularExpressions::Regex::Replace"
 linktitle: "Remplacer"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Text::RegularExpressions::Regex::Replace. Remplace toutes les correspondances de la regex dans la chaîne par la chaîne de remplacement en C++."
+description: "Méthode System::Text::RegularExpressions::Regex::Replace. Remplace toutes les correspondances de regex dans la chaîne par la chaîne de remplacement en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.text.regularexpressions/regex/replace/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.text.regularexpressions/regex/replace/
 ## Regex::Replace(const String\&, const char_t *) method
 
 
-Remplace toutes les correspondances de l'expression régulière dans la chaîne par la chaîne de remplacement.
+Remplace toutes les correspondances de la regex dans la chaîne par la chaîne de remplacement.
 
 ```cpp
 String System::Text::RegularExpressions::Regex::Replace(const String &input, const char_t *replacement)
@@ -19,12 +19,12 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | const String\& | Chaîne d'entrée. |
+| entrée | const String\& | Chaîne d'entrée. |
 | remplacement | const char_t * | Chaîne de remplacement. |
 
 ### ReturnValue
 
-Chaîne d'entrée avec toutes les correspondances de regex remplacées par la chaîne de remplacement.
+Chaîne d’entrée avec toutes les correspondances de regex remplacées par la chaîne de remplacement.
 
 ## Voir aussi
 
@@ -35,7 +35,7 @@ Chaîne d'entrée avec toutes les correspondances de regex remplacées par la ch
 ## Regex::Replace(const String\&, const MatchEvaluator\&) method
 
 
-Remplace toutes les correspondances dans la chaîne par des chaînes de remplacement générées par un délégué.
+Remplace toutes les correspondances dans la chaîne par des chaînes de remplacement générées par le délégué.
 
 ```cpp
 String System::Text::RegularExpressions::Regex::Replace(const String &input, const MatchEvaluator &evaluator)
@@ -44,12 +44,12 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | const String\& | Chaîne d'entrée. |
-| évaluateur | const MatchEvaluator\& | Délégation pour générer des chaînes de remplacement à partir des correspondances. |
+| entrée | const String\& | Chaîne d'entrée. |
+| évaluateur | const MatchEvaluator\& | Délégué pour générer les chaînes de remplacement à partir des correspondances. |
 
 ### ReturnValue
 
-Chaînes d'entrée avec toutes les correspondances remplacées.
+Chaînes d’entrée avec toutes les correspondances remplacées.
 
 ## Voir aussi
 
@@ -61,7 +61,7 @@ Chaînes d'entrée avec toutes les correspondances remplacées.
 ## Regex::Replace(const String\&, const MatchEvaluator\&, int) method
 
 
-Remplace toutes les correspondances dans la chaîne par des chaînes de remplacement générées par un délégué.
+Remplace toutes les correspondances dans la chaîne par des chaînes de remplacement générées par le délégué.
 
 ```cpp
 String System::Text::RegularExpressions::Regex::Replace(const String &input, const MatchEvaluator &evaluator, int count)
@@ -70,13 +70,13 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | const String\& | Chaîne d'entrée. |
-| évaluateur | const MatchEvaluator\& | Délégation pour générer des chaînes de remplacement à partir des correspondances. |
+| entrée | const String\& | Chaîne d'entrée. |
+| évaluateur | const MatchEvaluator\& | Délégué pour générer les chaînes de remplacement à partir des correspondances. |
 | count | int | Limite du nombre de remplacements. |
 
 ### ReturnValue
 
-Chaînes d'entrée avec toutes les correspondances remplacées.
+Chaînes d’entrée avec toutes les correspondances remplacées.
 
 ## Voir aussi
 
@@ -88,7 +88,7 @@ Chaînes d'entrée avec toutes les correspondances remplacées.
 ## Regex::Replace(const String\&, const MatchEvaluator\&, int, int) method
 
 
-Remplace toutes les correspondances dans la chaîne par des chaînes de remplacement générées par un délégué.
+Remplace toutes les correspondances dans la chaîne par des chaînes de remplacement générées par le délégué.
 
 ```cpp
 String System::Text::RegularExpressions::Regex::Replace(const String &input, const MatchEvaluator &evaluator, int count, int startat)
@@ -97,14 +97,14 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | const String\& | Chaîne d'entrée. |
-| évaluateur | const MatchEvaluator\& | Délégation pour générer des chaînes de remplacement à partir des correspondances. |
+| entrée | const String\& | Chaîne d'entrée. |
+| évaluateur | const MatchEvaluator\& | Délégué pour générer les chaînes de remplacement à partir des correspondances. |
 | count | int | Limite du nombre de remplacements. |
-| startat | int | Indice dans la chaîne d'entrée où commencer le remplacement. |
+| startat | int | [Index](../../../system/index/) dans la chaîne d’entrée où commencer le remplacement. |
 
 ### ReturnValue
 
-Chaînes d'entrée avec toutes les correspondances remplacées.
+Chaînes d’entrée avec toutes les correspondances remplacées.
 
 ## Voir aussi
 
@@ -116,7 +116,7 @@ Chaînes d'entrée avec toutes les correspondances remplacées.
 ## Regex::Replace(const String\&, const String\&) method
 
 
-Remplace toutes les correspondances de l'expression régulière dans la chaîne par la chaîne de remplacement.
+Remplace toutes les correspondances de la regex dans la chaîne par la chaîne de remplacement.
 
 ```cpp
 String System::Text::RegularExpressions::Regex::Replace(const String &input, const String &replacement)
@@ -125,12 +125,12 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | const String\& | Chaîne d'entrée. |
+| entrée | const String\& | Chaîne d'entrée. |
 | remplacement | const String\& | Chaîne de remplacement. |
 
 ### ReturnValue
 
-Chaîne d'entrée avec toutes les correspondances de regex remplacées par la chaîne de remplacement.
+Chaîne d’entrée avec toutes les correspondances de regex remplacées par la chaîne de remplacement.
 
 ## Voir aussi
 
@@ -141,7 +141,7 @@ Chaîne d'entrée avec toutes les correspondances de regex remplacées par la ch
 ## Regex::Replace(const String\&, const String\&, int) method
 
 
-Remplace les sous‑chaînes dans la chaîne. Non implémenté.
+Remplace les sous-chaînes dans la chaîne. Non implémenté.
 
 ```cpp
 String System::Text::RegularExpressions::Regex::Replace(const String &input, const String &replacement, int count)
@@ -156,7 +156,7 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 ## Regex::Replace(const String\&, const String\&, int, int) method
 
 
-Remplace les sous‑chaînes dans la chaîne. Non implémenté.
+Remplace les sous-chaînes dans la chaîne. Non implémenté.
 
 ```cpp
 String System::Text::RegularExpressions::Regex::Replace(const String &input, const String &replacement, int count, int startat)
@@ -171,7 +171,7 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 ## Regex::Replace(const String\&, const char_t *, const char_t *) method
 
 
-Remplace toutes les correspondances de l'expression régulière dans la chaîne par la chaîne de remplacement.
+Remplace toutes les correspondances de la regex dans la chaîne par la chaîne de remplacement.
 
 ```cpp
 static String System::Text::RegularExpressions::Regex::Replace(const String &input, const char_t *pattern, const char_t *replacement)
@@ -180,13 +180,13 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | const String\& | Chaîne d'entrée. |
+| entrée | const String\& | Chaîne d'entrée. |
 | pattern | const char_t * | [Regex](../) modèle. |
 | remplacement | const char_t * | Chaîne de remplacement. |
 
 ### ReturnValue
 
-Chaîne d'entrée avec toutes les correspondances de regex remplacées par la chaîne de remplacement.
+Chaîne d’entrée avec toutes les correspondances de regex remplacées par la chaîne de remplacement.
 
 ## Voir aussi
 
@@ -197,7 +197,7 @@ Chaîne d'entrée avec toutes les correspondances de regex remplacées par la ch
 ## Regex::Replace(const String\&, const String\&, const char_t *) method
 
 
-Remplace toutes les correspondances de l'expression régulière dans la chaîne par la chaîne de remplacement.
+Remplace toutes les correspondances de la regex dans la chaîne par la chaîne de remplacement.
 
 ```cpp
 static String System::Text::RegularExpressions::Regex::Replace(const String &input, const String &pattern, const char_t *replacement)
@@ -206,13 +206,13 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | const String\& | Chaîne d'entrée. |
+| entrée | const String\& | Chaîne d'entrée. |
 | pattern | const String\& | [Regex](../) modèle. |
 | remplacement | const char_t * | Chaîne de remplacement. |
 
 ### ReturnValue
 
-Chaîne d'entrée avec toutes les correspondances de regex remplacées par la chaîne de remplacement.
+Chaîne d’entrée avec toutes les correspondances de regex remplacées par la chaîne de remplacement.
 
 ## Voir aussi
 
@@ -223,7 +223,7 @@ Chaîne d'entrée avec toutes les correspondances de regex remplacées par la ch
 ## Regex::Replace(const String\&, const String\&, const MatchEvaluator\&) method
 
 
-Remplace les correspondances d'expressions régulières.
+Remplace les correspondances de regex.
 
 ```cpp
 static String System::Text::RegularExpressions::Regex::Replace(const String &input, const String &pattern, const MatchEvaluator &evaluator)
@@ -232,9 +232,9 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | const String\& | Chaîne d'entrée. |
-| motif | const String\& | Modèle Regexp. |
-| évaluateur | const MatchEvaluator\& | Délégué pour générer la chaîne de remplacement pour chaque correspondance. |
+| entrée | const String\& | Chaîne d'entrée. |
+| motif | const String\& | Motif d’expression régulière. |
+| évaluateur | const MatchEvaluator\& | Délégué pour générer une chaîne de remplacement pour chaque correspondance. |
 
 ### ReturnValue
 
@@ -250,7 +250,7 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 ## Regex::Replace(const String\&, const String\&, const MatchEvaluator\&, RegexOptions) method
 
 
-Remplace toutes les correspondances dans la chaîne par des chaînes de remplacement générées par un délégué (fonction statique).
+Remplace toutes les correspondances dans la chaîne par des chaînes de remplacement générées par le délégué (fonction statique).
 
 ```cpp
 static String System::Text::RegularExpressions::Regex::Replace(const String &input, const String &pattern, const MatchEvaluator &evaluator, RegexOptions options)
@@ -259,14 +259,14 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | const String\& | Chaîne d'entrée. |
+| entrée | const String\& | Chaîne d'entrée. |
 | pattern | const String\& | [Regex](../) modèle. |
-| évaluateur | const MatchEvaluator\& | Délégation pour générer des chaînes de remplacement à partir des correspondances. |
+| évaluateur | const MatchEvaluator\& | Délégué pour générer les chaînes de remplacement à partir des correspondances. |
 | options | RegexOptions | [Regex](../) options. |
 
 ### ReturnValue
 
-Chaînes d'entrée avec toutes les correspondances remplacées.
+Chaînes d’entrée avec toutes les correspondances remplacées.
 
 ## Voir aussi
 
@@ -279,7 +279,7 @@ Chaînes d'entrée avec toutes les correspondances remplacées.
 ## Regex::Replace(const String\&, const String\&, const String\&) method
 
 
-Remplace les correspondances d'expressions régulières.
+Remplace les correspondances de regex.
 
 ```cpp
 static String System::Text::RegularExpressions::Regex::Replace(const String &input, const String &pattern, const String &replacement)
@@ -288,8 +288,8 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | const String\& | Chaîne d'entrée. |
-| motif | const String\& | Modèle Regexp. |
+| entrée | const String\& | Chaîne d'entrée. |
+| motif | const String\& | Motif d’expression régulière. |
 | remplacement | const String\& | Chaîne de remplacement. |
 
 ### ReturnValue
@@ -305,7 +305,7 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 ## Regex::Replace(const String\&, const String\&, const String\&, RegexOptions) method
 
 
-Remplace toutes les correspondances de l'expression régulière dans la chaîne par la chaîne de remplacement.
+Remplace toutes les correspondances de la regex dans la chaîne par la chaîne de remplacement.
 
 ```cpp
 static String System::Text::RegularExpressions::Regex::Replace(const String &input, const String &pattern, const String &replacement, RegexOptions options)
@@ -314,14 +314,14 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | const String\& | Chaîne d'entrée. |
+| entrée | const String\& | Chaîne d'entrée. |
 | pattern | const String\& | [Regex](../) modèle. |
 | remplacement | const String\& | Chaîne de remplacement. |
 | options | RegexOptions | [Regex](../) options. |
 
 ### ReturnValue
 
-Chaîne d'entrée avec toutes les correspondances de regex remplacées par la chaîne de remplacement.
+Chaîne d’entrée avec toutes les correspondances de regex remplacées par la chaîne de remplacement.
 
 ## Voir aussi
 

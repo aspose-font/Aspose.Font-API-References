@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttfstattable.axisrecord/axisnameid/
 public ushort AxisNameId { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [AxisRecord](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

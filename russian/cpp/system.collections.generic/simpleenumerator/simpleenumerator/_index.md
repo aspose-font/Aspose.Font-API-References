@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SimpleEnumerator::SimpleEnumerator конструктор"
 linktitle: "SimpleEnumerator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::SimpleEnumerator::SimpleEnumerator конструктор. Создает простой итератор в C++."
+description: "System::Collections::Generic::SimpleEnumerator::SimpleEnumerator конструктор. Создаёт простой итератор в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.generic/simpleenumerator/simpleenumerator/
@@ -19,8 +19,8 @@ System::Collections::Generic::SimpleEnumerator<Container, Element>::SimpleEnumer
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| владелец | Object::ptr | Объект-владелец, который удерживается, пока живет итератор. |
-| контейнер | Контейнер\& | Ссылка на контейнер. |
+| владелец | Object::ptr | Объект‑владелец, удерживаемый, пока живёт итератор. |
+| cont | Container\& | Ссылка на контейнер. |
 
 ## См. также
 

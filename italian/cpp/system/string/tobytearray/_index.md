@@ -2,9 +2,9 @@
 title: "Metodo System::String::ToByteArray"
 linktitle: "ToByteArray"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::String::ToByteArray. Converte una stringa o sottostringa in un array di byte in C++."
+description: "Metodo System::String::ToByteArray. Converte una stringa o una sottostringa in un array di byte in C++."
 type: docs
-weight: 4700
+weight: 4800
 url: /it/cpp/system/string/tobytearray/
 ---
 ## String::ToByteArray method
@@ -21,7 +21,7 @@ ArrayPtr<uint8_t> System::String::ToByteArray(int32_t startIndex=0, int32_t leng
 | --- | --- | --- |
 | startIndex | int32_t | Indice di inizio della sottostringa. |
 | lunghezza | int32_t | Lunghezza della sottostringa. |
-| LE | bool | Se vero, codifica i caratteri usando il little endian; altrimenti, usa il big endian. |
+| LE | bool | Se true, codifica i caratteri usando il little endian; altrimenti, usa il big endian. |
 
 ### ReturnValue
 

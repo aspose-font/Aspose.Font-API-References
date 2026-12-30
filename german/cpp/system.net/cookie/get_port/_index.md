@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::get_Port Methode"
 linktitle: "get_Port"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Cookie::get_Port method. Ruft den Wert des ''Port''-Attributs in C++ ab."
+description: "System::Net::Cookie::get_Port Methode. Gibt den Wert des ''Port''-Attributs in C++ zurück."
 type: docs
 weight: 1600
 url: /de/cpp/system.net/cookie/get_port/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/cookie/get_port/
 ## Cookie::get_Port method
 
 
-Liefert den Wert des Attributs 'Port'.
+Ermittelt den Wert des 'Port'-Attributs.
 
 ```cpp
 String System::Net::Cookie::get_Port() const

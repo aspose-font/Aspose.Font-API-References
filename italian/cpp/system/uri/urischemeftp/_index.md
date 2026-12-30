@@ -1,8 +1,8 @@
 ---
-title: "Campo System::Uri::UriSchemeFtp"
+title: "System::Uri::UriSchemeFtp campo"
 linktitle: "UriSchemeFtp"
 second_title: "Aspose.Font per C++"
-description: "Campo System::Uri::UriSchemeFtp. Specifica che l'Uri è accessibile tramite il File Transfer Protocol in C++."
+description: "System::Uri::UriSchemeFtp campo. Specifica che il Uri è accessibile tramite il File Transfer Protocol in C++."
 type: docs
 weight: 4800
 url: /it/cpp/system/uri/urischemeftp/

@@ -4,7 +4,7 @@ linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة ToString لفئة System::ValueTuple في C++."
 type: docs
-weight: 800
+weight: 1200
 url: /ar/cpp/system/valuetuple/tostring/
 ---
 ## ValueTuple::ToString method

@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading/cancellationtoken/throwifcancellationrequested/
 ## CancellationToken::ThrowIfCancellationRequested method
 
 
-Lance une OperationCanceledException si l'annulation a été demandée.
+Lance une OperationCanceledException si une annulation a été demandée.
 
 ```cpp
 void System::Threading::CancellationToken::ThrowIfCancellationRequested() const

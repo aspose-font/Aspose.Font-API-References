@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfGaspTable::GaspRange::get_RangeMaxPPEM-Methode"
+title: "Aspose::Font::TtfTables::TtfGaspTable::GaspRange::get_RangeMaxPPEM Methode"
 linktitle: "get_RangeMaxPPEM"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfGaspTable::GaspRange::get_RangeMaxPPEM-Methode. Obergrenze des Bereichs in PPEM in C++."
+description: "Aspose::Font::TtfTables::TtfGaspTable::GaspRange::get_RangeMaxPPEM Methode. Oberes Limit des Bereichs, in PPEM in C++."
 type: docs
 weight: 300
 url: /de/cpp/aspose.font.ttftables/ttfgasptable/gasprange/get_rangemaxppem/

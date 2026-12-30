@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSAEncryptionPadding::get_OaepSHA1 طريقة"
+title: "طريقة System::Security::Cryptography::RSAEncryptionPadding::get_OaepSHA1"
 linktitle: "get_OaepSHA1"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::RSAEncryptionPadding::get_OaepSHA1 طريقة. يحصل على وضع OAEP مع خوارزمية التجزئة SHA1 في C++."
+description: "طريقة System::Security::Cryptography::RSAEncryptionPadding::get_OaepSHA1. يحصل على وضع OAEP مع خوارزمية التجزئة SHA1 في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security.cryptography/rsaencryptionpadding/get_oaepsha1/
@@ -19,7 +19,6 @@ static SharedPtr<RSAEncryptionPadding> System::Security::Cryptography::RSAEncryp
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RSAEncryptionPadding](../)
 * Class [RSAEncryptionPadding](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

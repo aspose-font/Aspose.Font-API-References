@@ -1,8 +1,8 @@
 ---
-title: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::continueOnCapturedContext-Feld"
+title: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::continueOnCapturedContext Feld"
 linktitle: "continueOnCapturedContext"
 second_title: "Aspose.Font für C++"
-description: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::continueOnCapturedContext-Feld. Gibt an, ob im erfassten Synchronisationskontext in C++ fortgesetzt werden soll."
+description: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::continueOnCapturedContext Feld. Gibt an, ob im erfassten Synchronisationskontext in C++ fortgesetzt werden soll."
 type: docs
 weight: 400
 url: /de/cpp/system.runtime.compilerservices/yieldawaitable/yieldawaiter/continueoncapturedcontext/

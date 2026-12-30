@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAnnotated::get_UnhandledAttributes طريقة"
 linktitle: "get_UnhandledAttributes"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaAnnotated::get_UnhandledAttributes طريقة. يعيد السمات المؤهلة التي لا تنتمي إلى مساحة الاسم المستهدفة للمخطط الحالي في C++."
+description: "System::Xml::Schema::XmlSchemaAnnotated::get_UnhandledAttributes طريقة. تُرجع السمات المؤهلة التي لا تنتمي إلى مساحة الاسم الهدف للمخطط الحالي في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.schema/xmlschemaannotated/get_unhandledattributes/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaannotated/get_unhandledattributes/
 ## XmlSchemaAnnotated::get_UnhandledAttributes method
 
 
-يرجع السمات المؤهلة التي لا تنتمي إلى مساحة الاسم الهدف للمخطط الحالي.
+يعيد السمات المؤهلة التي لا تنتمي إلى مساحة اسم الهدف للمخطط الحالي.
 
 ```cpp
 ArrayPtr<SharedPtr<XmlAttribute>> System::Xml::Schema::XmlSchemaAnnotated::get_UnhandledAttributes()
@@ -19,7 +19,7 @@ ArrayPtr<SharedPtr<XmlAttribute>> System::Xml::Schema::XmlSchemaAnnotated::get_U
 
 ### ReturnValue
 
-مصفوفة من الكائنات [XmlAttribute](../../../system.xml/xmlattribute/) المؤهلة التي لا تنتمي إلى مساحة الاسم المستهدفة للمخطط.
+مصفوفة من كائنات [XmlAttribute](../../../system.xml/xmlattribute/) المؤهلة التي لا تنتمي إلى مساحة الاسم الهدف للمخطط.
 
 ## انظر أيضًا
 

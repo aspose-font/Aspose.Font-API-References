@@ -20,8 +20,8 @@ enum class SoapParameterStyle
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| Default | 0 | Se '[SoapDocumentServiceAttribute](../soapdocumentserviceattribute/)' non è applicato alla classe, allora il valore predefinito è 'Wrapped'. |
-| Bare | 1 | I parametri sono posizionati negli elementi XML che seguono l'elemento 'Body'. |
+| Default | 0 | Se '[SoapDocumentServiceAttribute](../soapdocumentserviceattribute/)' non è applicato alla classe, il valore predefinito è 'Wrapped'. |
+| Bare | 1 | I parametri sono collocati negli elementi XML che seguono l'elemento 'Body'. |
 | Wrapped | 2 | I parametri sono incapsulati all'interno di un singolo elemento XML che segue l'elemento 'Body'. |
 
 ## Vedi anche

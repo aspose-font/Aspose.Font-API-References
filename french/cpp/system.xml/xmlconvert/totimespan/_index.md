@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlConvert::ToTimeSpan méthode"
+title: "Méthode System::Xml::XmlConvert::ToTimeSpan"
 linktitle: "ToTimeSpan"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlConvert::ToTimeSpan méthode. Convertit la chaîne en un équivalent TimeSpan en C++."
+description: "Méthode System::Xml::XmlConvert::ToTimeSpan. Convertit la String en un équivalent TimeSpan en C++."
 type: docs
 weight: 2500
 url: /fr/cpp/system.xml/xmlconvert/totimespan/
@@ -19,7 +19,7 @@ static TimeSpan System::Xml::XmlConvert::ToTimeSpan(const String &s)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| s | const String\& | La chaîne à convertir. Le format de la chaîne doit respecter la recommandation de la partie 2 du [Schema](../../../system.xml.schema/) XML W3C : Types de données pour la durée. |
+| s | const String\& | La chaîne à convertir. Le format de la chaîne doit se conformer à la recommandation de la partie 2 du [Schema](../../../system.xml.schema/) XML W3C pour les types de données de durée. |
 
 ### ReturnValue
 

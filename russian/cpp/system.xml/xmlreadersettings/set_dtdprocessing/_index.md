@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReaderSettings::set_DtdProcessing метод"
+title: "Метод System::Xml::XmlReaderSettings::set_DtdProcessing"
 linktitle: "set_DtdProcessing"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlReaderSettings::set_DtdProcessing метод. Устанавливает значение, определяющее обработку DTD в C++."
+description: "Метод System::Xml::XmlReaderSettings::set_DtdProcessing. Устанавливает значение, определяющее обработку DTD в C++."
 type: docs
 weight: 2400
 url: /ru/cpp/system.xml/xmlreadersettings/set_dtdprocessing/
@@ -19,7 +19,7 @@ void System::Xml::XmlReaderSettings::set_DtdProcessing(System::Xml::DtdProcessin
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::Xml::DtdProcessing | Значение для установки. |
+| value | System::Xml::DtdProcessing | Значение для установки. |
 
 ## См. также
 

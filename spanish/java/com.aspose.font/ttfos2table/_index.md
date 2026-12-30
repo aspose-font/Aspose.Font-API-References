@@ -3,7 +3,7 @@ title: "TtfOs2Table"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa la tabla OS/2 del archivo de fuente TTF."
 type: docs
-weight: 106
+weight: 115
 url: /es/java/com.aspose.font/ttfos2table/
 ---
 **Inheritance:**
@@ -18,37 +18,37 @@ Representa la tabla "OS/2" del archivo de fuente TTF.
 | Método | Descripción |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAchVendId()](#getAchVendId--) | Obtiene el valor de AchVendId. |
+| [getAchVendId()](#getAchVendId--) | Obtiene el valor AchVendId. |
 | [getClass()](#getClass--) |  |
 | [getFSSelection()](#getFSSelection--) | Contiene información sobre la naturaleza de los patrones de fuente. |
-| [getFSType()](#getFSType--) | Obtiene el valor de FSType. |
+| [getFSType()](#getFSType--) | Obtiene el valor FSType. |
 | [getLicenseFlags()](#getLicenseFlags--) | Obtiene una bandera incrustada (fsType) en la representación del objeto. |
-| [getOffset()](#getOffset--) | Obtiene el desplazamiento desde el inicio de sfnt. |
+| [getOffset()](#getOffset--) | Obtiene el desplazamiento desde el comienzo de sfnt. |
 | [getPanose()](#getPanose--) | Esta serie de 10 bytes de números se utiliza para describir las características visuales de una tipografía dada. |
-| [getSCapHeight()](#getSCapHeight--) | Obtiene el valor de SCapHeight. |
+| [getSCapHeight()](#getSCapHeight--) | Obtiene el valor SCapHeight. |
 | [getSFamilyClass()](#getSFamilyClass--) | Este parámetro es una clasificación del diseño de la familia tipográfica. |
-| [getSTypoAscender()](#getSTypoAscender--) | Obtiene el valor de STypoAscender. |
-| [getSTypoDescender()](#getSTypoDescender--) | Obtiene el valor de STypoDescender. |
-| [getSTypoLineGap()](#getSTypoLineGap--) | Obtiene el valor de STypoLineGap. |
-| [getSXHeight()](#getSXHeight--) | Obtiene el valor de SXHeight. |
+| [getSTypoAscender()](#getSTypoAscender--) | Obtiene el valor STypoAscender. |
+| [getSTypoDescender()](#getSTypoDescender--) | Obtiene el valor STypoDescender. |
+| [getSTypoLineGap()](#getSTypoLineGap--) | Obtiene el valor STypoLineGap. |
+| [getSXHeight()](#getSXHeight--) | Obtiene el valor SXHeight. |
 | [getSupportedTableVersions()](#getSupportedTableVersions--) | Obtiene las versiones compatibles de la tabla OS/2. |
-| [getTag()](#getTag--) | Obtiene la etiqueta de la tabla. |
+| [getTag()](#getTag--) | Obtiene la etiqueta de tabla. |
 | [getTtfTables()](#getTtfTables--) | Referencia al repositorio de tabla TTF. |
-| [getULCodePageRange()](#getULCodePageRange--) | Obtiene el valor de ULCodePageRange. |
-| [getULUnicodeRange()](#getULUnicodeRange--) | Obtiene el valor de ULUnicodeRange. |
-| [getUSBreakChar()](#getUSBreakChar--) | Obtiene el valor de USBreakChar. |
-| [getUSDefaultChar()](#getUSDefaultChar--) | Obtiene el valor de USDefaultChar. |
-| [getUSFirstCharIndex()](#getUSFirstCharIndex--) | Obtiene el valor de USFirstCharIndex. |
-| [getUSLastCharIndex()](#getUSLastCharIndex--) | Obtiene el valor de USLastCharIndex. |
-| [getUSLowerOpticalPointSize()](#getUSLowerOpticalPointSize--) | Obtiene el valor de USLowerOpticalPointSize. |
-| [getUSMaxContext()](#getUSMaxContext--) | Obtiene el valor de USMaxContext. |
-| [getUSUpperOpticalPointSize()](#getUSUpperOpticalPointSize--) | Obtiene el valor de USUpperOpticalPointSize. |
-| [getUSWeightClass()](#getUSWeightClass--) | Indica el peso visual (grado de oscuridad o grosor de los trazos) de los caracteres en la Fuente. |
-| [getUSWidthClass()](#getUSWidthClass--) | Indica un cambio relativo respecto a la proporción de aspecto normal (relación ancho/alto) según lo especificado por el diseñador de fuentes para los glifos en una Fuente. |
-| [getUSWinAscent()](#getUSWinAscent--) | Obtiene el valor de USWinAscent. |
-| [getUSWinDescent()](#getUSWinDescent--) | Obtiene el valor de USWinDescent. |
+| [getULCodePageRange()](#getULCodePageRange--) | Obtiene el valor ULCodePageRange. |
+| [getULUnicodeRange()](#getULUnicodeRange--) | Obtiene el valor ULUnicodeRange. |
+| [getUSBreakChar()](#getUSBreakChar--) | Obtiene el valor USBreakChar. |
+| [getUSDefaultChar()](#getUSDefaultChar--) | Obtiene el valor USDefaultChar. |
+| [getUSFirstCharIndex()](#getUSFirstCharIndex--) | Obtiene el valor USFirstCharIndex. |
+| [getUSLastCharIndex()](#getUSLastCharIndex--) | Obtiene el valor USLastCharIndex. |
+| [getUSLowerOpticalPointSize()](#getUSLowerOpticalPointSize--) | Obtiene el valor USLowerOpticalPointSize. |
+| [getUSMaxContext()](#getUSMaxContext--) | Obtiene el valor USMaxContext. |
+| [getUSUpperOpticalPointSize()](#getUSUpperOpticalPointSize--) | Obtiene el valor USUpperOpticalPointSize. |
+| [getUSWeightClass()](#getUSWeightClass--) | Indica el peso visual (grado de oscuridad o grosor de los trazos) de los caracteres en la fuente. |
+| [getUSWidthClass()](#getUSWidthClass--) | Indica un cambio relativo respecto a la proporción de aspecto normal (relación ancho/alto) según lo especificado por el diseñador de fuentes para los glifos en una fuente. |
+| [getUSWinAscent()](#getUSWinAscent--) | Obtiene el valor USWinAscent. |
+| [getUSWinDescent()](#getUSWinDescent--) | Obtiene el valor USWinDescent. |
 | [getVersion()](#getVersion--) | Obtiene el valor Version. |
-| [getXAvgCharWidth()](#getXAvgCharWidth--) | Obtiene el parámetro Average Character Width. |
+| [getXAvgCharWidth()](#getXAvgCharWidth--) | Obtiene el parámetro Ancho Promedio de Carácter. |
 | [getYStrikeoutPosition()](#getYStrikeoutPosition--) | Obtiene el valor YStrikeoutPosition. |
 | [getYStrikeoutSize()](#getYStrikeoutSize--) | Obtiene el valor YStrikeoutSize. |
 | [getYSubscriptXOffset()](#getYSubscriptXOffset--) | Obtiene el valor YSubscriptXOffset. |
@@ -87,10 +87,10 @@ public byte[] getAchVendId()
 ```
 
 
-Obtiene el valor de AchVendId.
+Obtiene el valor AchVendId.
 
 **Returns:**
-byte[] - AchVendId valor.
+byte[] - valor AchVendId.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -127,7 +127,7 @@ public int getFSType()
 ```
 
 
-Obtiene el valor de FSType.
+Obtiene el valor FSType.
 
 --------------------
 
@@ -151,30 +151,30 @@ public long getOffset()
 ```
 
 
-Obtiene el desplazamiento desde el inicio de sfnt.
+Obtiene el desplazamiento desde el comienzo de sfnt.
 
 **Returns:**
-long - Desplazamiento desde el inicio de sfnt.
+long - Desplazamiento desde el comienzo de sfnt.
 ### getPanose() {#getPanose--}
 ```
 public byte[] getPanose()
 ```
 
 
-Esta serie de 10 bytes de números se utiliza para describir las características visuales de un tipo de letra dado. Estas características se utilizan luego para asociar la fuente con otras fuentes de apariencia similar que tienen nombres diferentes.
+Esta serie de 10 bytes se utiliza para describir las características visuales de una tipografía dada. Estas características se usan luego para asociar la fuente con otras fuentes de apariencia similar que tienen nombres diferentes.
 
 **Returns:**
-byte[] - Las características visuales de un tipo de letra dado.
+byte[] - Las características visuales de una tipografía dada.
 ### getSCapHeight() {#getSCapHeight--}
 ```
 public short getSCapHeight()
 ```
 
 
-Obtiene el valor de SCapHeight.
+Obtiene el valor SCapHeight.
 
 **Returns:**
-short - SCapHeight valor.
+short - valor SCapHeight.
 ### getSFamilyClass() {#getSFamilyClass--}
 ```
 public short getSFamilyClass()
@@ -191,40 +191,40 @@ public short getSTypoAscender()
 ```
 
 
-Obtiene el valor de STypoAscender.
+Obtiene el valor STypoAscender.
 
 **Returns:**
-short - STypoAscender valor.
+short - valor STypoAscender.
 ### getSTypoDescender() {#getSTypoDescender--}
 ```
 public short getSTypoDescender()
 ```
 
 
-Obtiene el valor de STypoDescender.
+Obtiene el valor STypoDescender.
 
 **Returns:**
-short - STypoDescender valor.
+short - valor STypoDescender.
 ### getSTypoLineGap() {#getSTypoLineGap--}
 ```
 public short getSTypoLineGap()
 ```
 
 
-Obtiene el valor de STypoLineGap.
+Obtiene el valor STypoLineGap.
 
 **Returns:**
-short - STypoLineGap valor.
+short - valor STypoLineGap.
 ### getSXHeight() {#getSXHeight--}
 ```
 public short getSXHeight()
 ```
 
 
-Obtiene el valor de SXHeight.
+Obtiene el valor SXHeight.
 
 **Returns:**
-short - SXHeight valor.
+short - valor SXHeight.
 ### getSupportedTableVersions() {#getSupportedTableVersions--}
 ```
 public int[] getSupportedTableVersions()
@@ -241,10 +241,10 @@ public static String getTag()
 ```
 
 
-Obtiene la etiqueta de la tabla.
+Obtiene la etiqueta de tabla.
 
 **Returns:**
-java.lang.String - Etiqueta de tabla.
+java.lang.String - etiqueta de tabla.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
@@ -261,130 +261,130 @@ public long[] getULCodePageRange()
 ```
 
 
-Obtiene el valor de ULCodePageRange.
+Obtiene el valor ULCodePageRange.
 
 **Returns:**
-long[] - Valor de ULCodePageRange.
+long[] - valor ULCodePageRange.
 ### getULUnicodeRange() {#getULUnicodeRange--}
 ```
 public long[] getULUnicodeRange()
 ```
 
 
-Obtiene el valor de ULUnicodeRange.
+Obtiene el valor ULUnicodeRange.
 
 **Returns:**
-long[] - Valor de ULUnicodeRange.
+long[] - valor ULUnicodeRange.
 ### getUSBreakChar() {#getUSBreakChar--}
 ```
 public int getUSBreakChar()
 ```
 
 
-Obtiene el valor de USBreakChar.
+Obtiene el valor USBreakChar.
 
 **Returns:**
-int - Valor de USBreakChar.
+int - USBreakChar valor.
 ### getUSDefaultChar() {#getUSDefaultChar--}
 ```
 public int getUSDefaultChar()
 ```
 
 
-Obtiene el valor de USDefaultChar.
+Obtiene el valor USDefaultChar.
 
 **Returns:**
-int - Valor de USDefaultChar.
+int - USDefaultChar valor.
 ### getUSFirstCharIndex() {#getUSFirstCharIndex--}
 ```
 public int getUSFirstCharIndex()
 ```
 
 
-Obtiene el valor de USFirstCharIndex.
+Obtiene el valor USFirstCharIndex.
 
 **Returns:**
-int - Valor de USFirstCharIndex.
+int - USFirstCharIndex valor.
 ### getUSLastCharIndex() {#getUSLastCharIndex--}
 ```
 public int getUSLastCharIndex()
 ```
 
 
-Obtiene el valor de USLastCharIndex.
+Obtiene el valor USLastCharIndex.
 
 **Returns:**
-int - Valor de USLastCharIndex.
+int - USLastCharIndex valor.
 ### getUSLowerOpticalPointSize() {#getUSLowerOpticalPointSize--}
 ```
 public int getUSLowerOpticalPointSize()
 ```
 
 
-Obtiene el valor de USLowerOpticalPointSize.
+Obtiene el valor USLowerOpticalPointSize.
 
 **Returns:**
-int - El valor de USLowerOpticalPointSize.
+int - El USLowerOpticalPointSize valor.
 ### getUSMaxContext() {#getUSMaxContext--}
 ```
 public int getUSMaxContext()
 ```
 
 
-Obtiene el valor de USMaxContext.
+Obtiene el valor USMaxContext.
 
 **Returns:**
-int - Valor de UsMaxContext.
+int - UsMaxContext valor.
 ### getUSUpperOpticalPointSize() {#getUSUpperOpticalPointSize--}
 ```
 public int getUSUpperOpticalPointSize()
 ```
 
 
-Obtiene el valor de USUpperOpticalPointSize.
+Obtiene el valor USUpperOpticalPointSize.
 
 **Returns:**
-int - El valor de USUpperOpticalPointSize.
+int - El USUpperOpticalPointSize valor.
 ### getUSWeightClass() {#getUSWeightClass--}
 ```
 public int getUSWeightClass()
 ```
 
 
-Indica el peso visual (grado de oscuridad o grosor de los trazos) de los caracteres en la Fuente.
+Indica el peso visual (grado de oscuridad o grosor de los trazos) de los caracteres en la fuente.
 
 **Returns:**
-int - El peso visual (grado de negrura o grosor de los trazos) de los caracteres en la Font.
+int - El peso visual (grado de negrura o grosor de los trazos) de los caracteres en el Font.
 ### getUSWidthClass() {#getUSWidthClass--}
 ```
 public int getUSWidthClass()
 ```
 
 
-Indica un cambio relativo respecto a la proporción de aspecto normal (relación ancho/alto) según lo especificado por el diseñador de fuentes para los glifos en una Fuente.
+Indica un cambio relativo respecto a la proporción de aspecto normal (relación ancho/alto) según lo especificado por el diseñador de fuentes para los glifos en una fuente.
 
 **Returns:**
-int - Un cambio relativo respecto a la proporción de aspecto normal (relación ancho/alto) según lo especificado por un diseñador de fuentes para los glifos en una Font.
+int - Un cambio relativo respecto a la relación de aspecto normal (relación ancho/alto) según lo especificado por un diseñador de tipografía para los glifos en un Font.
 ### getUSWinAscent() {#getUSWinAscent--}
 ```
 public int getUSWinAscent()
 ```
 
 
-Obtiene el valor de USWinAscent.
+Obtiene el valor USWinAscent.
 
 **Returns:**
-int - Valor de USWinAscent.
+int - USWinAscent valor.
 ### getUSWinDescent() {#getUSWinDescent--}
 ```
 public int getUSWinDescent()
 ```
 
 
-Obtiene el valor de USWinDescent.
+Obtiene el valor USWinDescent.
 
 **Returns:**
-int - Valor de USWinDescent.
+int - USWinDescent valor.
 ### getVersion() {#getVersion--}
 ```
 public int getVersion()
@@ -394,17 +394,17 @@ public int getVersion()
 Obtiene el valor Version.
 
 **Returns:**
-int - Valor de Version.
+int - Versión valor.
 ### getXAvgCharWidth() {#getXAvgCharWidth--}
 ```
 public short getXAvgCharWidth()
 ```
 
 
-Obtiene el parámetro Average Character Width.
+Obtiene el parámetro Ancho Promedio de Carácter.
 
 **Returns:**
-short - El parámetro Average Character Width.
+short - El parámetro Ancho Medio de Carácter.
 ### getYStrikeoutPosition() {#getYStrikeoutPosition--}
 ```
 public short getYStrikeoutPosition()
@@ -414,7 +414,7 @@ public short getYStrikeoutPosition()
 Obtiene el valor YStrikeoutPosition.
 
 **Returns:**
-short - Valor de YStrikeoutPosition.
+short - YStrikeoutPosition valor.
 ### getYStrikeoutSize() {#getYStrikeoutSize--}
 ```
 public short getYStrikeoutSize()
@@ -424,7 +424,7 @@ public short getYStrikeoutSize()
 Obtiene el valor YStrikeoutSize.
 
 **Returns:**
-short - Valor de YStrikeoutSize.
+short - YStrikeoutSize valor.
 ### getYSubscriptXOffset() {#getYSubscriptXOffset--}
 ```
 public short getYSubscriptXOffset()
@@ -434,7 +434,7 @@ public short getYSubscriptXOffset()
 Obtiene el valor YSubscriptXOffset.
 
 **Returns:**
-short - Valor de YSubscriptXOffset.
+short - YSubscriptXOffset valor.
 ### getYSubscriptXSize() {#getYSubscriptXSize--}
 ```
 public short getYSubscriptXSize()
@@ -444,7 +444,7 @@ public short getYSubscriptXSize()
 Obtiene el valor YSubscriptXSize.
 
 **Returns:**
-short - Valor de YSubscriptXSize.
+short - YSubscriptXSize valor.
 ### getYSubscriptYOffset() {#getYSubscriptYOffset--}
 ```
 public short getYSubscriptYOffset()
@@ -454,7 +454,7 @@ public short getYSubscriptYOffset()
 Obtiene el valor YSubscriptYOffset.
 
 **Returns:**
-short - Valor de YSubscriptYOffset.
+short - YSubscriptYOffset valor.
 ### getYSubscriptYSize() {#getYSubscriptYSize--}
 ```
 public short getYSubscriptYSize()
@@ -464,7 +464,7 @@ public short getYSubscriptYSize()
 Obtiene el valor YSubscriptYSize.
 
 **Returns:**
-short - Valor de YSubscriptYSize.
+short - YSubscriptYSize valor.
 ### getYSuperscriptXOffset() {#getYSuperscriptXOffset--}
 ```
 public short getYSuperscriptXOffset()
@@ -474,7 +474,7 @@ public short getYSuperscriptXOffset()
 Obtiene el valor YSuperscriptXOffset.
 
 **Returns:**
-short - Valor de YSuperscriptXOffset.
+short - YSuperscriptXOffset valor.
 ### getYSuperscriptXSize() {#getYSuperscriptXSize--}
 ```
 public short getYSuperscriptXSize()
@@ -484,7 +484,7 @@ public short getYSuperscriptXSize()
 Obtiene el valor YSuperscriptXSize.
 
 **Returns:**
-short - Valor de YSuperscriptXSize.
+short - YSuperscriptXSize valor.
 ### getYSuperscriptYOffset() {#getYSuperscriptYOffset--}
 ```
 public short getYSuperscriptYOffset()
@@ -494,7 +494,7 @@ public short getYSuperscriptYOffset()
 Obtiene el valor YSuperscriptYOffset.
 
 **Returns:**
-short - Valor de YSuperscriptYOffset.
+short - YSuperscriptYOffset valor.
 ### getYSuperscriptYSize() {#getYSuperscriptYSize--}
 ```
 public short getYSuperscriptYSize()
@@ -504,7 +504,7 @@ public short getYSuperscriptYSize()
 Obtiene el valor YSuperscriptYSize.
 
 **Returns:**
-corto - valor YSuperscriptYSize.
+short - YSuperscriptYSize valor.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

@@ -1,9 +1,9 @@
 ---
 title: "WoffFormatException"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar undantag relaterat till WOFF-typsnittshantering."
+description: "Representerar WOFF-typsnittshanteringsrelaterat undantag."
 type: docs
-weight: 119
+weight: 130
 url: /sv/java/com.aspose.font/woffformatexception/
 ---
 **Inheritance:**
@@ -12,14 +12,14 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class WoffFormatException extends IllegalStateException
 ```
 
-Representerar undantag relaterat till WOFF-typsnittshantering.
+Representerar WOFF-typsnittshanteringsrelaterat undantag.
 ## Konstruktörer
 
 | Konstruktor | Beskrivning |
 | --- | --- |
-| [WoffFormatException()](#WoffFormatException--) | Initierar ett nytt  WoffFormatException  objekt. |
-| [WoffFormatException(String message)](#WoffFormatException-java.lang.String-) | Initierar ett nytt  WoffFormatException  objekt. |
-| [WoffFormatException(String message, RuntimeException innerException)](#WoffFormatException-java.lang.String-java.lang.RuntimeException-) | Initierar ett nytt  WoffFormatException  objekt. |
+| [WoffFormatException()](#WoffFormatException--) | Initierar ett nytt WoffFormatException-objekt. |
+| [WoffFormatException(String message)](#WoffFormatException-java.lang.String-) | Initierar ett nytt WoffFormatException-objekt. |
+| [WoffFormatException(String message, RuntimeException innerException)](#WoffFormatException-java.lang.String-java.lang.RuntimeException-) | Initierar ett nytt WoffFormatException-objekt. |
 ## Metoder
 
 | Metod | Beskrivning |
@@ -51,7 +51,7 @@ public WoffFormatException()
 ```
 
 
-Initierar ett nytt  WoffFormatException  objekt.
+Initierar ett nytt WoffFormatException-objekt.
 
 ### WoffFormatException(String message) {#WoffFormatException-java.lang.String-}
 ```
@@ -59,7 +59,7 @@ public WoffFormatException(String message)
 ```
 
 
-Initierar ett nytt  WoffFormatException  objekt.
+Initierar ett nytt WoffFormatException-objekt.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
@@ -72,7 +72,7 @@ public WoffFormatException(String message, RuntimeException innerException)
 ```
 
 
-Initierar ett nytt  WoffFormatException  objekt.
+Initierar ett nytt WoffFormatException-objekt.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |

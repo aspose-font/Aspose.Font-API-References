@@ -1,7 +1,7 @@
 ---
 title: "System::Drawing::FontFamily::get_GenericSansSerif yöntemi"
 linktitle: "get_GenericSansSerif"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Drawing::FontFamily::get_GenericSansSerif yöntemi. C++'ta Genel Sans Serif yazı tipi ailesini temsil eden bir FontFamily nesnesi döndürür."
 type: docs
 weight: 1500
@@ -19,7 +19,6 @@ static SharedPtr<FontFamily> System::Drawing::FontFamily::get_GenericSansSerif()
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [FontFamily](../)
 * Class [FontFamily](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

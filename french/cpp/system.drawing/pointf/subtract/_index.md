@@ -2,7 +2,7 @@
 title: "Méthode System::Drawing::PointF::Subtract"
 linktitle: "Soustraire"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::PointF::Subtract. Soustrait les valeurs de largeur et de hauteur de l'objet Size spécifié des valeurs des coordonnées X et Y de l'objet PointF spécifié, respectivement, en C++."
+description: "Méthode System::Drawing::PointF::Subtract. Soustrait les valeurs de largeur et de hauteur de l'objet Size spécifié des valeurs des coordonnées X et Y de l'objet PointF spécifié, respectivement en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.drawing/pointf/subtract/
@@ -19,7 +19,7 @@ static PointF System::Drawing::PointF::Subtract(const PointF &point, const Size 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| point | const PointF\& | Le point à traduire |
+| point | const PointF\& | Le point à translater |
 | size | const Size\& | L'objet [Size](../../size/) qui spécifie les valeurs à soustraire des valeurs des coordonnées du **point** |
 
 ### ReturnValue
@@ -28,7 +28,6 @@ Un nouvel objet [PointF](../) dont la valeur de la coordonnée X est égale au r
 
 ## Voir aussi
 
-* Class [PointF](../)
 * Class [Size](../../size/)
 * Class [PointF](../)
 * Namespace [System::Drawing](../../)
@@ -36,7 +35,7 @@ Un nouvel objet [PointF](../) dont la valeur de la coordonnée X est égale au r
 ## PointF::Subtract(const PointF\&, const SizeF\&) method
 
 
-Soustrait les valeurs de largeur et de hauteur de l'objet [SizeF](../../sizef/) spécifié des valeurs des coordonnées X et Y de l'objet [PointF](../) spécifié, respectivement.
+Soustrait les valeurs de largeur et de hauteur de l'objet [SizeF](../../sizef/) spécifié aux valeurs des coordonnées X et Y de l'objet [PointF](../) spécifié, respectivement.
 
 ```cpp
 static PointF System::Drawing::PointF::Subtract(const PointF &point, const SizeF &size)
@@ -45,7 +44,7 @@ static PointF System::Drawing::PointF::Subtract(const PointF &point, const SizeF
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| point | const PointF\& | Le point à traduire |
+| point | const PointF\& | Le point à translater |
 | size | const SizeF\& | L'objet [SizeF](../../sizef/) qui spécifie les valeurs à soustraire des valeurs des coordonnées du **point**. |
 
 ### ReturnValue
@@ -54,7 +53,6 @@ Un nouvel objet [PointF](../) dont la valeur de la coordonnée X est égale au r
 
 ## Voir aussi
 
-* Class [PointF](../)
 * Class [SizeF](../../sizef/)
 * Class [PointF](../)
 * Namespace [System::Drawing](../../)

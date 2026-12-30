@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/dsacryptoserviceprovider/importparamet
 ## DSACryptoServiceProvider::ImportParameters method
 
 
-Importe tous les paramètres de la structure de données.
+Importe tous les paramètres depuis la structure de données.
 
 ```cpp
 void System::Security::Cryptography::DSACryptoServiceProvider::ImportParameters(DSAParameters parameters) override

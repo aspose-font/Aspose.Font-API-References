@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNodeChangedEventArgs::get_Node metodo"
+title: "System::Xml::XmlNodeChangedEventArgs::get_Node method"
 linktitle: "get_Node"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNodeChangedEventArgs::get_Node metodo. Restituisce l'XmlNode che viene aggiunto, rimosso o modificato in C++."
+description: "System::Xml::XmlNodeChangedEventArgs::get_Node method. Restituisce l'XmlNode che viene aggiunto, rimosso o modificato in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.xml/xmlnodechangedeventargs/get_node/

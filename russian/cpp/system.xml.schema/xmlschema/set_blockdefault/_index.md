@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchema::set_BlockDefault метод"
 linktitle: "set_BlockDefault"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchema::set_BlockDefault метод. Устанавливает атрибут blockDefault, который задаёт значение по умолчанию атрибута block для элементов и сложных типов в целевом пространстве имён схемы в C++."
+description: "System::Xml::Schema::XmlSchema::set_BlockDefault метод. Устанавливает атрибут blockDefault, который задаёт значение по умолчанию атрибута block для элементов и сложных типов в целевом пространстве имён (targetNamespace) схемы в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system.xml.schema/xmlschema/set_blockdefault/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchema::set_BlockDefault(XmlSchemaDerivationMethod 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | XmlSchemaDerivationMethod | Значение для установки. |
+| value | XmlSchemaDerivationMethod | Значение для установки. |
 
 ## См. также
 

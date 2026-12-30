@@ -2,7 +2,7 @@
 title: "System::Data::SqlClient::SqlConnectionStringBuilder::set_Encrypt метод"
 linktitle: "set_Encrypt"
 second_title: "Aspose.Font для C++"
-description: "System::Data::SqlClient::SqlConnectionStringBuilder::set_Encrypt метод. Переключает шифрование включено/выключено в C++."
+description: "System::Data::SqlClient::SqlConnectionStringBuilder::set_Encrypt метод. Включает или отключает шифрование в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.data.sqlclient/sqlconnectionstringbuilder/set_encrypt/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.data.sqlclient/sqlconnectionstringbuilder/set_encrypt/
 ## SqlConnectionStringBuilder::set_Encrypt method
 
 
-Включает или выключает шифрование.
+Включает или отключает шифрование.
 
 ```cpp
 void System::Data::SqlClient::SqlConnectionStringBuilder::set_Encrypt(bool value)
@@ -19,7 +19,7 @@ void System::Data::SqlClient::SqlConnectionStringBuilder::set_Encrypt(bool value
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Если true, включает SSL, иначе выключает его. |
+| value | bool | Если true, включает SSL, иначе отключает его. |
 
 ## См. также
 

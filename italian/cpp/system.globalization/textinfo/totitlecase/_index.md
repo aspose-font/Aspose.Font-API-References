@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::TextInfo::ToTitleCase"
+title: "System::Globalization::TextInfo::ToTitleCase method"
 linktitle: "ToTitleCase"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::TextInfo::ToTitleCase. Converte una stringa in formato titolo (eccetto gli acronimi già in maiuscolo) in C++."
+description: "System::Globalization::TextInfo::ToTitleCase method. Converte la stringa in formato titolo (eccetto per gli acronimi già in maiuscolo) in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system.globalization/textinfo/totitlecase/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/textinfo/totitlecase/
 ## TextInfo::ToTitleCase method
 
 
-Converte la stringa in formato titolo (eccetto per gli acronimi già in maiuscolo).
+Converte la stringa in formato titolo (eccetto gli acronimi già in maiuscolo).
 
 ```cpp
 String System::Globalization::TextInfo::ToTitleCase(String str) const

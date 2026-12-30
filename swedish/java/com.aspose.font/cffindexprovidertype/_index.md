@@ -3,7 +3,7 @@ title: "CffIndexProviderType"
 second_title: "Aspose.Font för Java API-referens"
 description: "Specificerar INDEX-strukturer som stöds av familjen av indexleverantörsgränssnitt."
 type: docs
-weight: 133
+weight: 144
 url: /sv/java/com.aspose.font/cffindexprovidertype/
 ---
 **Inheritance:**
@@ -17,8 +17,8 @@ Specificerar INDEX-strukturer som stöds av familjen av indexleverantörsgränss
 
 | Fält | Beskrivning |
 | --- | --- |
-| [NameIndex](#NameIndex) | Name INDEX |
-| [StringIndex](#StringIndex) | String INDEX |
+| [NameIndex](#NameIndex) | Namn INDEX |
+| [StringIndex](#StringIndex) | Sträng INDEX |
 ## Metoder
 
 | Metod | Beskrivning |
@@ -46,7 +46,7 @@ public static final CffIndexProviderType NameIndex
 ```
 
 
-Name INDEX
+Namn INDEX
 
 ### StringIndex {#StringIndex}
 ```
@@ -54,7 +54,7 @@ public static final CffIndexProviderType StringIndex
 ```
 
 
-String INDEX
+Sträng INDEX
 
 ### <T>valueOf(Class<T> arg0, String arg1) {#-T-valueOf-java.lang.Class-T--java.lang.String-}
 ```

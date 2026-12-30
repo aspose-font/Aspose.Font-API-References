@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecurityElement::IsValidTag طريقة"
+title: "طريقة System::Security::SecurityElement::IsValidTag"
 linktitle: "IsValidTag"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::SecurityElement::IsValidTag طريقة. يتحقق مما إذا كانت العلامة صالحة في C++."
+description: "طريقة System::Security::SecurityElement::IsValidTag. تتحقق مما إذا كانت العلامة صالحة في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system.security/securityelement/isvalidtag/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security/securityelement/isvalidtag/
 ## SecurityElement::IsValidTag method
 
 
-يتحقق مما إذا كانت العلامة صالحة.
+يتحقق مما إذا كان الوسم صالحًا.
 
 ```cpp
 static bool System::Security::SecurityElement::IsValidTag(const String &tag)
@@ -23,7 +23,7 @@ static bool System::Security::SecurityElement::IsValidTag(const String &tag)
 
 ### ReturnValue
 
-صحيح إذا كانت العلامة صالحة، خطأ وإلا.
+صحيح إذا كانت العلامة صالحة، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

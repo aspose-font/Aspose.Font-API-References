@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Data::Common::DbConnectionStringBuilder"
+title: "System::Data::Common::DbConnectionStringBuilder فئة"
 linktitle: "DbConnectionStringBuilder"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Data::Common::DbConnectionStringBuilder. واجهة برمجة تطبيقات لبناء سلسلة الاتصال من الحقول المسماة. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "فئة System::Data::Common::DbConnectionStringBuilder. API لبناء سلسلة الاتصال للحقول المسماة. يجب إنشاء كائنات هذه الفئة باستخدام الدالة System::MakeObject() فقط. لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيسبب أخطاء وقت التشغيل أو أعطال التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.data.common/dbconnectionstringbuilder/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.data.common/dbconnectionstringbuilder/
 ## DbConnectionStringBuilder class
 
 
-واجهة برمجة تطبيقات لبناء سلسلة الاتصال من الحقول المسماة. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
+API لبناء سلسلة الاتصال للحقول المسماة. يجب إنشاء كائنات هذه الفئة باستخدام الدالة [System::MakeObject()](../../system/makeobject/) فقط. لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيسبب أخطاء وقت التشغيل أو أعطال التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ```cpp
 class DbConnectionStringBuilder : public System::Object

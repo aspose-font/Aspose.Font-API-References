@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNodeList::get_Count метод"
 linktitle: "get_Count"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlNodeList::get_Count method. Возвращает количество узлов в XmlNodeList в C++."
+description: "System::Xml::XmlNodeList::get_Count метод. Возвращает количество узлов в XmlNodeList в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml/xmlnodelist/get_count/

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Dictionary::GetEnumerator طريقة"
+title: "System::Collections::Generic::Dictionary::GetEnumerator method"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::Dictionary::GetEnumerator طريقة. ينشئ كائن عداد في C++."
+description: "System::Collections::Generic::Dictionary::GetEnumerator method. ينشئ كائن المُعدِّد في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections.generic/dictionary/getenumerator/
@@ -19,7 +19,7 @@ virtual IEnumeratorPtr System::Collections::Generic::Dictionary<TKey, TValue>::G
 
 ### ReturnValue
 
-كائن المُعدِّد الذي تم إنشاؤه حديثًا.
+كائن المُعدِّد المُنشأ حديثًا.
 
 ## انظر أيضًا
 

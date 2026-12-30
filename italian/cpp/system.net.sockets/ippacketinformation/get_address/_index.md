@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::IPPacketInformation::get_Address metodo"
+title: "System::Net::Sockets::IPPacketInformation::get_Address method"
 linktitle: "get_Address"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::IPPacketInformation::get_Address metodo. Restituisce l'indirizzo da cui viene ricevuto il pacchetto in C++."
+description: "System::Net::Sockets::IPPacketInformation::get_Address metodo. Restituisce l'indirizzo da cui il pacchetto viene ricevuto in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.net.sockets/ippacketinformation/get_address/

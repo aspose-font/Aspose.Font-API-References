@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpknownheadernames/te/
 ## TE field
 
 
-اسم الرأس 'TE'.
+اسم رأس 'TE'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::TE

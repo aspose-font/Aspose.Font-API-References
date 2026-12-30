@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlSpace عدد"
+title: "System::Xml::XmlSpace تعداد"
 linktitle: "XmlSpace"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlSpace عدد. يحدد نطاق xml:space الحالي في C++."
+description: "System::Xml::XmlSpace تعداد. يحدد نطاق xml:space الحالي في C++."
 type: docs
 weight: 6400
 url: /ar/cpp/system.xml/xmlspace/
@@ -20,9 +20,9 @@ enum class XmlSpace
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| None | 0 | لا نطاق **xml:space**. |
-| الافتراضي | 1 | النطاق **xml:space** يساوي **default**. |
-| حفظ | 2 | النطاق **xml:space** يساوي **preserve**. |
+| بدون | 0 | لا نطاق **xml:space**. |
+| افتراضي | 1 | نطاق **xml:space** يساوي **default**. |
+| Preserve | 2 | نطاق **xml:space** يساوي **preserve**. |
 
 ## انظر أيضًا
 

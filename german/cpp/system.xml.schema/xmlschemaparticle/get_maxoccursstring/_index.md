@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaParticle::get_MaxOccursString‑Methode"
+title: "System::Xml::Schema::XmlSchemaParticle::get_MaxOccursString Methode"
 linktitle: "get_MaxOccursString"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaParticle::get_MaxOccursString‑Methode. Gibt die Zahl als Zeichenkettenwert zurück. Maximale Anzahl, wie oft das Partikel in C++ auftreten kann."
+description: "System::Xml::Schema::XmlSchemaParticle::get_MaxOccursString Methode. Gibt die Zahl als Zeichenkettenwert zurück. Maximale Anzahl, wie oft das Partikel in C++ auftreten kann."
 type: docs
 weight: 300
 url: /de/cpp/system.xml.schema/xmlschemaparticle/get_maxoccursstring/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaparticle/get_maxoccursstring/
 ## XmlSchemaParticle::get_MaxOccursString method
 
 
-Gibt die Zahl als Zeichenkettenwert zurück. Maximale Anzahl an Wiederholungen des Partikels.
+Gibt die Zahl als Zeichenkettenwert zurück. Maximale Anzahl von Vorkommen des Partikels.
 
 ```cpp
 String System::Xml::Schema::XmlSchemaParticle::get_MaxOccursString()

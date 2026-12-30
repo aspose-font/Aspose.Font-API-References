@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Drawing2D::LinearGradientBrush::Clone method"
-linktitle: "Клонировать"
+linktitle: "Clone"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::Drawing2D::LinearGradientBrush::Clone method. Создает копию текущего объекта в C++."
 type: docs
@@ -19,12 +19,11 @@ SharedPtr<Object> System::Drawing::Drawing2D::LinearGradientBrush::Clone() overr
 
 ### ReturnValue
 
-Умный указатель shared_ptr на копию текущего объекта.
+Умный указатель (shared pointer) на копию текущего объекта.
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [LinearGradientBrush](../)
 * Namespace [System::Drawing::Drawing2D](../../)
 * Library [Aspose.Font for C++](../../../)

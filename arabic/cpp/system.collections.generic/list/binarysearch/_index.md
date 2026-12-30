@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::BinarySearch طريقة"
+title: "طريقة System::Collections::Generic::List::BinarySearch"
 linktitle: "BinarySearch"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::List::BinarySearch طريقة. يبحث عن عنصر في قائمة مرتبة في C++."
+description: "طريقة System::Collections::Generic::List::BinarySearch. يبحث عن عنصر في قائمة مرتبة في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.collections.generic/list/binarysearch/
@@ -23,7 +23,7 @@ int System::Collections::Generic::List<T>::BinarySearch(const T &item) const
 
 ### ReturnValue
 
-فهرس العنصر في القائمة المرتبة أو مكمل أقرب فهرس.
+[Index](../../../system/index/) of the item in sorted list or complement of closest index.
 
 ## انظر أيضًا
 
@@ -47,7 +47,7 @@ int System::Collections::Generic::List<T>::BinarySearch(const T &item, const Sha
 
 ### ReturnValue
 
-فهرس العنصر في القائمة المرتبة أو مكمل أقرب فهرس.
+[Index](../../../system/index/) of the item in sorted list or complement of closest index.
 
 ## انظر أيضًا
 
@@ -68,14 +68,14 @@ int System::Collections::Generic::List<T>::BinarySearch(int index, int count, co
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | بداية النطاق. |
-| count | int | حجم النطاق. |
+| index | int | [Range](../../../system/range/) البداية. |
+| count | int | حجم [Range](../../../system/range/). |
 | item | const T\& | العنصر المراد البحث عنه. |
 | comparer | const SharedPtr\<System::Collections::Generic::IComparer\<T\>\>\& | [Comparer](../../comparer/) للاستخدام. |
 
 ### ReturnValue
 
-فهرس العنصر في القائمة المرتبة أو مكمل أقرب فهرس.
+[Index](../../../system/index/) of the item in sorted list or complement of closest index.
 
 ## انظر أيضًا
 

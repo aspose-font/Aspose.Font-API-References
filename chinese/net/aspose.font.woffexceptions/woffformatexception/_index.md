@@ -3,7 +3,7 @@ title: "类 WoffFormatException"
 second_title: "Aspose.Font for .NET API 参考"
 description: "Aspose.Font.WoffExceptions.WoffFormatException 类。表示与 WOFF 字体处理相关的异常"
 type: docs
-weight: 1500
+weight: 1540
 url: /zh/net/aspose.font.woffexceptions/woffformatexception/
 ---
 ## WoffFormatException class
@@ -23,7 +23,7 @@ public class WoffFormatException : ApplicationException
 | [WoffFormatException](woffformatexception/#constructor_1)(SerializationInfo, StreamingContext) | 初始化新的 `WoffFormatException` 对象。 |
 | [WoffFormatException](woffformatexception/#constructor_3)(string, Exception) | 初始化新的 `WoffFormatException` 对象。 |
 
-### 另见
+### 另请参阅
 
 * namespace [Aspose.Font.WoffExceptions](../../aspose.font.woffexceptions/)
 * assembly [Aspose.Font](../../)

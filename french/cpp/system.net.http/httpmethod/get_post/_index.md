@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::HttpMethod::get_Post méthode"
-linktitle: "obtenir_Post"
+linktitle: "get_Post"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::HttpMethod::get_Post méthode. Retourne la méthode HTTP ''POST'' en C++."
 type: docs
@@ -24,7 +24,6 @@ La méthode HTTP 'POST'.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [HttpMethod](../)
 * Class [HttpMethod](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)

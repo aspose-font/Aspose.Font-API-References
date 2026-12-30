@@ -1,6 +1,6 @@
 ---
-title: "طريقة System::IO::TextReader::Read"
-linktitle: "Read"
+title: "System::IO::TextReader::Read method"
+linktitle: "قراءة"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::IO::TextReader::Read. تقرأ حرفًا واحدًا من الدفق في C++."
 type: docs
@@ -19,7 +19,7 @@ virtual int System::IO::TextReader::Read()
 
 ### ReturnValue
 
-قراءة حرف مشفر بترميز UTF-16؛ إذا كان الحرف المقروء ممثلاً بنقطتي شفرة في ترميز UTF-16 فسيتم إرجاع الجزء العالي فقط.
+قراءة حرف مشفر بترميز UTF-16؛ إذا كان الحرف المقروء ممثلاً بنقطتي شفرة في ترميز UTF-16 فسيتم إرجاع الـ high surragate فقط.
 
 ## انظر أيضًا
 
@@ -29,7 +29,7 @@ virtual int System::IO::TextReader::Read()
 ## TextReader::Read(ArrayPtr\<char_t\>, int, int) method
 
 
-يقرأ عدد الأحرف المحدد من الدفق ويكتبها إلى مصفوفة الأحرف المحددة بدءًا من الموضع المحدد.
+يقرأ العدد المحدد من الأحرف من الدفق ويكتبها إلى مصفوفة الأحرف المحددة بدءًا من الموضع المحدد.
 
 ```cpp
 virtual int System::IO::TextReader::Read(ArrayPtr<char_t> buffer, int index, int count)
@@ -38,9 +38,9 @@ virtual int System::IO::TextReader::Read(ArrayPtr<char_t> buffer, int index, int
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | ArrayPtr\<char_t\> | مصفوفة الأحرف UTF-16 لكتابة الأحرف المقروءة من الدفق إليها |
-| الفهرس | int | فهرس يبدأ من الصفر في **buffer** لبدء الكتابة عنده |
-| count | int | عدد الأحرف التي يجب قراءتها من التدفق |
+| الذاكرة المؤقتة | ArrayPtr\<char_t\> | مصفوفة الأحرف UTF-16 لكتابة الأحرف المقروءة من الدفق إليها |
+| المؤشر | int | فهرس يبدأ من الصفر في **buffer** لتحديد موقع بدء الكتابة |
+| عدد | int | عدد الأحرف التي يجب قراءتها من الدفق |
 
 ### ReturnValue
 

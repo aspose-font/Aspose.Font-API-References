@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaCollectionEnumerator::get_Current Methode"
+title: "System::Xml::Schema::XmlSchemaCollectionEnumerator::get_Current method"
 linktitle: "get_Current"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaCollectionEnumerator::get_Current Methode. Gibt das aktuelle XmlSchema in der Sammlung in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaCollectionEnumerator::get_Current method. Gibt das aktuelle XmlSchema in der Sammlung in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.xml.schema/xmlschemacollectionenumerator/get_current/

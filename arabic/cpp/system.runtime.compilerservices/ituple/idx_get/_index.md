@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Runtime::CompilerServices::ITuple::idx_get method"
+title: "طريقة System::Runtime::CompilerServices::ITuple::idx_get"
 linktitle: "idx_get"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Runtime::CompilerServices::ITuple::idx_get method. معلومات RTTI في C++."
+description: "طريقة System::Runtime::CompilerServices::ITuple::idx_get. معلومات RTTI في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.runtime.compilerservices/ituple/idx_get/
@@ -19,7 +19,7 @@ virtual SharedPtr<Object> System::Runtime::CompilerServices::ITuple::idx_get(int
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| index | int32_t | عنصر [Tuple](../../../system/tuple/) المحدد. |
+| index | int32_t | من العنصر [Tuple](../../../system/tuple/) المحدد. |
 
 ### ReturnValue
 
@@ -31,7 +31,6 @@ virtual SharedPtr<Object> System::Runtime::CompilerServices::ITuple::idx_get(int
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [ITuple](../)
 * Namespace [System::Runtime::CompilerServices](../../)
 * Library [Aspose.Font for C++](../../../)

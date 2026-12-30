@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Brushes::get_SaddleBrown"
+title: "System::Drawing::Brushes::get_SaddleBrown طريقة"
 linktitle: "get_SaddleBrown"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Brushes::get_SaddleBrown. تُرجع لون التعبئة الصلبة الذي قيمته الست عشرية #FF8B4513 في C++."
+description: "System::Drawing::Brushes::get_SaddleBrown طريقة. تُرجع لون التعبئة الصلب الذي قيمته السداسية #FF8B4513 في C++."
 type: docs
 weight: 11700
 url: /ar/cpp/system.drawing/brushes/get_saddlebrown/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_saddlebrown/
 ## Brushes::get_SaddleBrown method
 
 
-يرجع لون التعبئة الصلب الذي قيمته السداسية #FF8B4513.
+يعيد لون التعبئة الصلب الذي قيمته السداسية #FF8B4513.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_SaddleBrown()

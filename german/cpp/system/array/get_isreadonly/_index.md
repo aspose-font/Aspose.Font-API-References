@@ -1,8 +1,8 @@
 ---
-title: "System::Array::get_IsReadOnly Methode"
+title: "System::Array::get_IsReadOnly-Methode"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font für C++"
-description: "System::Array::get_IsReadOnly Methode. Gibt an, ob das Array in C++ schreibgeschützt ist."
+description: "System::Array::get_IsReadOnly-Methode. Gibt an, ob das Array in C++ schreibgeschützt ist."
 type: docs
 weight: 1700
 url: /de/cpp/system/array/get_isreadonly/

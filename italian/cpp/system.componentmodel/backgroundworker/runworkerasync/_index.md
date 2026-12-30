@@ -33,7 +33,7 @@ void System::ComponentModel::BackgroundWorker::RunWorkerAsync(const System::Shar
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| argomento | const System::SharedPtr\<System::Object\>\& | Un parametro da utilizzare dall'operazione in background da eseguire nel gestore dell'evento **System::ComponentModel::BackgroundWorker::DoWork**. |
+| argument | const System::SharedPtr\<System::Object\>\& | Un parametro da utilizzare dall'operazione in background da eseguire nel gestore dell'evento [System::ComponentModel::BackgroundWorker::DoWork](../dowork/). |
 
 ## Vedi anche
 

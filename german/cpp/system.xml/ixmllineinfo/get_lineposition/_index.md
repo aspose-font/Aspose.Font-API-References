@@ -19,7 +19,7 @@ virtual int32_t System::Xml::IXmlLineInfo::get_LinePosition()=0
 
 ### ReturnValue
 
-Die aktuelle Zeilenposition oder 0, wenn keine Zeileninformation verfügbar ist (zum Beispiel gibt [IXmlLineInfo::HasLineInfo](../haslineinfo/) **false** zurück).
+Die aktuelle Zeilenposition oder 0, wenn keine Zeileninformationen verfügbar sind (zum Beispiel gibt [IXmlLineInfo::HasLineInfo](../haslineinfo/) **false** zurück).
 
 ## Siehe auch
 

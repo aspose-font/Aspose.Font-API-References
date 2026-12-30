@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpRequestMessage класс"
+title: "System::Net::Http::HttpRequestMessage class"
 linktitle: "HttpRequestMessage"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::HttpRequestMessage класс. Представляет сообщение HTTP‑запроса. Объекты этого класса должны выделяться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью operator new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Net::Http::HttpRequestMessage class. Представляет сообщение HTTP-запроса. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.net.http/httprequestmessage/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.http/httprequestmessage/
 ## HttpRequestMessage class
 
 
-Представляет сообщение HTTP‑запроса. Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью operator new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Представляет сообщение HTTP-запроса. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 class HttpRequestMessage : public System::IDisposable
@@ -20,9 +20,9 @@ class HttpRequestMessage : public System::IDisposable
 
 | Метод | Описание |
 | --- | --- |
-| [Dispose](./dispose/)() override | Освобождает текущий экземпляр. Этот метод также освобождает содержимое HTTP‑запроса. |
-| [get_Content](./get_content/)() | Получает содержимое HTTP‑запроса. |
-| [get_Headers](./get_headers/)() | Возвращает заголовки содержимого HTTP. |
+| [Dispose](./dispose/)() override | Освобождает текущий экземпляр. Этот метод также освобождает содержимое HTTP-запроса. |
+| [get_Content](./get_content/)() | Получает содержимое HTTP-запроса. |
+| [get_Headers](./get_headers/)() | Возвращает заголовки HTTP‑содержимого. |
 | [get_Method](./get_method/)() | Получает метод HTTP‑запроса. |
 | [get_Properties](./get_properties/)() | Возвращает коллекцию свойств HTTP‑запроса. |
 | [get_RequestUri](./get_requesturi/)() | Получает URI запрашиваемого ресурса. |

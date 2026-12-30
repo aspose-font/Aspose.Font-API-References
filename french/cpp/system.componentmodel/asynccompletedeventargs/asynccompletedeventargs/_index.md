@@ -1,8 +1,8 @@
 ---
-title: "System::ComponentModel::AsyncCompletedEventArgs::AsyncCompletedEventArgs constructor"
+title: "Constructeur System::ComponentModel::AsyncCompletedEventArgs::AsyncCompletedEventArgs"
 linktitle: "AsyncCompletedEventArgs"
 second_title: "Aspose.Font pour C++"
-description: "System::ComponentModel::AsyncCompletedEventArgs::AsyncCompletedEventArgs constructor. Constructeur en C++."
+description: "Constructeur System::ComponentModel::AsyncCompletedEventArgs::AsyncCompletedEventArgs. Constructeur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.componentmodel/asynccompletedeventargs/asynccompletedeventargs/
@@ -33,9 +33,9 @@ System::ComponentModel::AsyncCompletedEventArgs::AsyncCompletedEventArgs(const S
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| error | const System::Exception\& | Toute erreur survenue pendant l'opération asynchrone. |
-| canceled | bool | Une valeur indiquant si l'opération asynchrone a été annulée. |
-| userState | const System::SharedPtr\<System::Object\>\& | L'objet d'état facultatif fourni par l'utilisateur passé à la méthode [System.ComponentModel.BackgroundWorker.RunWorkerAsync](../../backgroundworker/runworkerasync/)([System.Object](../../../system/object/)). |
+| erreur | const System::Exception\& | Toute erreur survenue pendant l'opération asynchrone. |
+| annulé | bool | Une valeur indiquant si l'opération asynchrone a été annulée. |
+| userState | const System::SharedPtr\<System::Object\>\& | L'objet d'état optionnel fourni par l'utilisateur passé à la méthode [System.ComponentModel.BackgroundWorker.RunWorkerAsync](../../backgroundworker/runworkerasync/)([System.Object](../../../system/object/)). |
 
 ## Voir aussi
 

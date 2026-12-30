@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::set_PreserveWhitespace méthode"
+title: "Méthode System::Xml::XmlDocument::set_PreserveWhitespace"
 linktitle: "set_PreserveWhitespace"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlDocument::set_PreserveWhitespace méthode. Définit une valeur indiquant s'il faut préserver les espaces blancs dans le contenu des éléments en C++."
+description: "Méthode System::Xml::XmlDocument::set_PreserveWhitespace. Définit une valeur indiquant s’il faut conserver les espaces blancs dans le contenu des éléments en C++."
 type: docs
 weight: 4000
 url: /fr/cpp/system.xml/xmldocument/set_preservewhitespace/

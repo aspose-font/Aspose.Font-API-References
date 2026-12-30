@@ -10,7 +10,7 @@ url: /ru/cpp/system.runtime.serialization/formatterconverter/toint64/
 ## FormatterConverter::ToInt64 method
 
 
-Преобразует значение в int64_t.
+Преобразует значение в тип int64_t.
 
 ```cpp
 int64_t System::Runtime::Serialization::FormatterConverter::ToInt64(System::SharedPtr<Object> value) override
@@ -19,7 +19,7 @@ int64_t System::Runtime::Serialization::FormatterConverter::ToInt64(System::Shar
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<Object\> | Объект, который нужно преобразовать. |
+| value | System::SharedPtr\<Object\> | Объект, который будет преобразован. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ int64_t System::Runtime::Serialization::FormatterConverter::ToInt64(System::Shar
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

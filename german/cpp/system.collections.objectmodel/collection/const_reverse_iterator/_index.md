@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::Collection::const_reverse_iterator-Typedef"
+title: "System::Collections::ObjectModel::Collection::const_reverse_iterator typedef"
 linktitle: "const_reverse_iterator"
 second_title: "Aspose.Font für C++"
-description: "Wie man das const_reverse_iterator-Typedef der Klasse System::Collections::ObjectModel::Collection in C++ verwendet."
+description: "Wie man den const_reverse_iterator typedef der Klasse System::Collections::ObjectModel::Collection in C++ verwendet."
 type: docs
 weight: 2500
 url: /de/cpp/system.collections.objectmodel/collection/const_reverse_iterator/

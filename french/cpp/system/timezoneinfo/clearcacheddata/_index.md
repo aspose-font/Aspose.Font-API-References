@@ -10,7 +10,7 @@ url: /fr/cpp/system/timezoneinfo/clearcacheddata/
 ## TimeZoneInfo::ClearCachedData method
 
 
-Efface les données de fuseau horaire mises en cache.
+Efface les données de fuseau horaire en cache.
 
 ```cpp
 static void System::TimeZoneInfo::ClearCachedData()

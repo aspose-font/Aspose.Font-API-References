@@ -10,7 +10,7 @@ url: /it/cpp/system.reflection/memberinfo/typeinternal/get_fullname/
 ## TypeInternal::get_FullName method
 
 
-Ottiene il nome completo del tipo.
+Restituisce il nome completo del tipo.
 
 ```cpp
 const String & System::Reflection::MemberInfo::TypeInternal::get_FullName() const

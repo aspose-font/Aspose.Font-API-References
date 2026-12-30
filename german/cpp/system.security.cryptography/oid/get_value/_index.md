@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Oid::get_Value‑Methode"
+title: "System::Security::Cryptography::Oid::get_Value Methode"
 linktitle: "get_Value"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::Oid::get_Value‑Methode. Gibt die Objektbezeichner‑Zeichenkette in C++ zurück."
+description: "System::Security::Cryptography::Oid::get_Value Methode. Gibt die Objektbezeichnerzeichenfolge in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.security.cryptography/oid/get_value/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/oid/get_value/
 ## Oid::get_Value method
 
 
-Liefert die Objektbezeichnerzeichenkette.
+Liefert Objektbezeichnerzeichenfolge.
 
 ```cpp
 String System::Security::Cryptography::Oid::get_Value() const

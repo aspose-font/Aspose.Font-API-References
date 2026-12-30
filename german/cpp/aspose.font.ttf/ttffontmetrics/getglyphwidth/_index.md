@@ -10,16 +10,16 @@ url: /de/cpp/aspose.font.ttf/ttffontmetrics/getglyphwidth/
 ## TtfFontMetrics::GetGlyphWidth method
 
 
-Gibt die Glyph-Breite anhand der Glyph-ID zurück.
+Gibt die Breite des Glyphs anhand der Glyph-ID zurück.
 
 ```cpp
-double Aspose::Font::Ttf::TtfFontMetrics::GetGlyphWidth(System::SharedPtr<Glyphs::GlyphId> glyphId) override
+double Aspose::Font::Ttf::TtfFontMetrics::GetGlyphWidth(const System::SharedPtr<Glyphs::GlyphId> &glyphId) override
 ```
 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | Glyph-Bezeichner. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Glyph-Identifikator. |
 
 ### ReturnValue
 

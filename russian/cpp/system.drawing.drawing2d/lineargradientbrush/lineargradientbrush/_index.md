@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/lineargradientbrush/lineargradientbrush/
 ## LinearGradientBrush::LinearGradientBrush(const Point\&, const Point\&, const Color\&, const Color\&) constructor
 
 
-Создает новый экземпляр [LinearGradientBrush](../).
+Создаёт новый экземпляр [LinearGradientBrush](../).
 
 ```cpp
 System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Point &point1, const Point &point2, const Color &color1, const Color &color2)
@@ -50,7 +50,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Point
 ## Примечания
 
 
-Создает новый экземпляр [LinearGradientBrush](../).
+Создаёт новый экземпляр [LinearGradientBrush](../).
 ## См. также
 
 * Class [PointF](../../../system.drawing/pointf/)
@@ -61,7 +61,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Point
 ## LinearGradientBrush::LinearGradientBrush(const Rectangle\&, const Color\&, const Color\&, float, bool) constructor
 
 
-Создает новый экземпляр [LinearGradientBrush](../).
+Создаёт новый экземпляр [LinearGradientBrush](../).
 
 ```cpp
 System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Rectangle &rect, const Color &color1, const Color &color2, float angle, bool isAngleScaleable=false)
@@ -70,11 +70,11 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rect | const Rectangle\& | Ограничивающий прямоугольник градиента |
+| rect | const Rectangle\& | Обрамляющий прямоугольник градиента |
 | color1 | const Color\& | Начальный цвет градиента |
 | color2 | const Color\& | Конечный цвет градиента |
-| angle | float | Угол линии ориентации градиента; измеряется в градусах по часовой стрелке от оси X |
-| isAngleScaleable | bool | Указывает, влияет ли угол градиента на трансформацию, связанную с кистью |
+| угол | float | Угол линии ориентации градиента; измеряется в градусах по часовой стрелке от оси X |
+| isAngleScaleable | bool | Указывает, влияет ли трансформация, связанная с кистью, на угол градиента |
 
 ## См. также
 
@@ -86,7 +86,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 ## LinearGradientBrush::LinearGradientBrush(const Rectangle\&, const Color\&, const Color\&, LinearGradientMode) constructor
 
 
-Создает новый экземпляр [LinearGradientBrush](../).
+Создаёт новый экземпляр [LinearGradientBrush](../).
 
 ```cpp
 System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Rectangle &rect, const Color &color1, const Color &color2, LinearGradientMode linearGradientMode)
@@ -95,7 +95,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rect | const Rectangle\& | Ограничивающий прямоугольник градиента |
+| rect | const Rectangle\& | Обрамляющий прямоугольник градиента |
 | color1 | const Color\& | Начальный цвет градиента |
 | color2 | const Color\& | Конечный цвет градиента |
 | linearGradientMode | LinearGradientMode | Направление градиента |
@@ -111,7 +111,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 ## LinearGradientBrush::LinearGradientBrush(const RectangleF\&, const Color\&, const Color\&, float, bool) constructor
 
 
-Создает новый экземпляр [LinearGradientBrush](../).
+Создаёт новый экземпляр [LinearGradientBrush](../).
 
 ```cpp
 System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const RectangleF &rect, const Color &color1, const Color &color2, float angle, bool isAngleScaleable=false)
@@ -120,11 +120,11 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rect | const RectangleF\& | Ограничивающий прямоугольник градиента |
+| rect | const RectangleF\& | Обрамляющий прямоугольник градиента |
 | color1 | const Color\& | Начальный цвет градиента |
 | color2 | const Color\& | Конечный цвет градиента |
-| angle | float | Угол линии ориентации градиента; измеряется в градусах по часовой стрелке от оси X |
-| isAngleScaleable | bool | Указывает, влияет ли угол градиента на трансформацию, связанную с кистью |
+| угол | float | Угол линии ориентации градиента; измеряется в градусах по часовой стрелке от оси X |
+| isAngleScaleable | bool | Указывает, влияет ли трансформация, связанная с кистью, на угол градиента |
 
 ## См. также
 
@@ -136,7 +136,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 ## LinearGradientBrush::LinearGradientBrush(const RectangleF\&, const Color\&, const Color\&, LinearGradientMode) constructor
 
 
-Создает новый экземпляр [LinearGradientBrush](../).
+Создаёт новый экземпляр [LinearGradientBrush](../).
 
 ```cpp
 System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const RectangleF &rect, const Color &color1, const Color &color2, LinearGradientMode linearGradientMode)
@@ -145,7 +145,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rect | const RectangleF\& | Ограничивающий прямоугольник градиента |
+| rect | const RectangleF\& | Обрамляющий прямоугольник градиента |
 | color1 | const Color\& | Начальный цвет градиента |
 | color2 | const Color\& | Конечный цвет градиента |
 | linearGradientMode | LinearGradientMode | Направление градиента |

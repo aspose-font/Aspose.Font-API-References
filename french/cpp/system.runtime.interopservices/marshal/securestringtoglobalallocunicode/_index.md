@@ -1,10 +1,10 @@
 ---
-title: "méthode System::Runtime::InteropServices::Marshal::SecureStringToGlobalAllocUnicode"
+title: "System::Runtime::InteropServices::Marshal::SecureStringToGlobalAllocUnicode méthode"
 linktitle: "SecureStringToGlobalAllocUnicode"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Runtime::InteropServices::Marshal::SecureStringToGlobalAllocUnicode. Copie le contenu d’une chaîne sécurisée spécifiée dans la mémoire non gérée en C++."
+description: "System::Runtime::InteropServices::Marshal::SecureStringToGlobalAllocUnicode méthode. Copie le contenu de la chaîne sécurisée spécifiée dans la mémoire non gérée en C++."
 type: docs
-weight: 1300
+weight: 1500
 url: /fr/cpp/system.runtime.interopservices/marshal/securestringtoglobalallocunicode/
 ---
 ## Marshal::SecureStringToGlobalAllocUnicode method
@@ -23,7 +23,7 @@ static IntPtr System::Runtime::InteropServices::Marshal::SecureStringToGlobalAll
 
 ### ReturnValue
 
-L’adresse dans la mémoire non gérée.
+L'adresse dans la mémoire non gérée.
 
 ## Voir aussi
 

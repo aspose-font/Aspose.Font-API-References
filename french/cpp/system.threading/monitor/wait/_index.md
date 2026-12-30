@@ -2,7 +2,7 @@
 title: "System::Threading::Monitor::Wait méthode"
 linktitle: "Attendre"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Threading::Monitor::Wait. Libère le verrou sur un objet et bloque le thread actuel jusqu'à ce qu'il récupère le verrou. Non implémenté en C++."
+description: "System::Threading::Monitor::Wait méthode. Libère le verrou sur un objet et bloque le thread actuel jusqu'à ce qu'il récupère le verrou. Non implémenté en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.threading/monitor/wait/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading/monitor/wait/
 ## Monitor::Wait(const SharedPtr\<Object\>\&) method
 
 
-Libère le verrou sur un objet et bloque le thread actuel jusqu'à ce qu'il récupère le verrou Non implémenté.
+Libère le verrou sur un objet et bloque le thread actuel jusqu'à ce qu'il récupère le verrou. Non implémenté.
 
 ```cpp
 static bool System::Threading::Monitor::Wait(const SharedPtr<Object> &obj)
@@ -20,7 +20,6 @@ static bool System::Threading::Monitor::Wait(const SharedPtr<Object> &obj)
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -37,14 +36,13 @@ static bool System::Threading::Monitor::Wait(const SharedPtr<Object> &obj, int32
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Monitor::Wait(const SharedPtr\<Object\>\&, int32_t, bool) method
 
 
-Libère le verrou sur un objet et bloque le thread actuel jusqu'à ce qu'il récupère le verrou. Si l'intervalle d'expiration spécifié s'écoule, le thread entre dans la file d'attente prête. Optionnellement, sort du domaine de synchronisation pour le contexte synchronisé avant l'attente et récupère le domaine ensuite. Non implémenté.
+Libère le verrou sur un objet et bloque le thread actuel jusqu'à ce qu'il récupère le verrou. Si l'intervalle d'expiration spécifié s'écoule, le thread entre dans la file d'attente prête. Optionnellement, sort du domaine de synchronisation pour le contexte synchronisé avant l'attente et récupère le domaine par la suite. Non implémenté.
 
 ```cpp
 static bool System::Threading::Monitor::Wait(const SharedPtr<Object> &obj, int32_t millisecondsTimeout, bool exitContext)
@@ -54,7 +52,6 @@ static bool System::Threading::Monitor::Wait(const SharedPtr<Object> &obj, int32
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -71,7 +68,6 @@ static bool System::Threading::Monitor::Wait(const SharedPtr<Object> &obj, TimeS
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TimeSpan](../../../system/timespan/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
@@ -79,7 +75,7 @@ static bool System::Threading::Monitor::Wait(const SharedPtr<Object> &obj, TimeS
 ## Monitor::Wait(const SharedPtr\<Object\>\&, TimeSpan, bool) method
 
 
-Libère le verrou sur un objet et bloque le thread actuel jusqu'à ce qu'il récupère le verrou. Si l'intervalle d'expiration spécifié s'écoule, le thread entre dans la file d'attente prête. Optionnellement, sort du domaine de synchronisation pour le contexte synchronisé avant l'attente et récupère le domaine ensuite. Non implémenté.
+Libère le verrou sur un objet et bloque le thread actuel jusqu'à ce qu'il récupère le verrou. Si l'intervalle d'expiration spécifié s'écoule, le thread entre dans la file d'attente prête. Optionnellement, sort du domaine de synchronisation pour le contexte synchronisé avant l'attente et récupère le domaine par la suite. Non implémenté.
 
 ```cpp
 static bool System::Threading::Monitor::Wait(const SharedPtr<Object> &obj, TimeSpan timeout, bool exitContext)
@@ -89,7 +85,6 @@ static bool System::Threading::Monitor::Wait(const SharedPtr<Object> &obj, TimeS
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TimeSpan](../../../system/timespan/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)

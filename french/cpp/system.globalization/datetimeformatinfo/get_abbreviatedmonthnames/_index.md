@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/datetimeformatinfo/get_abbreviatedmonthnames/
 ## DateTimeFormatInfo::get_AbbreviatedMonthNames method
 
 
-Obtient les noms de mois abrégés.
+Obtient les noms abrégés des mois.
 
 ```cpp
 ArrayPtr<String> System::Globalization::DateTimeFormatInfo::get_AbbreviatedMonthNames() const

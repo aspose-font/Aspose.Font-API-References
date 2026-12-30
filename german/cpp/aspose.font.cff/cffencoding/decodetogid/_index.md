@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffEncoding::DecodeToGid Methode"
+title: "Aspose::Font::Cff::CffEncoding::DecodeToGid method"
 linktitle: "DecodeToGid"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Cff::CffEncoding::DecodeToGid Methode. Gibt die Gid für den übergebenen charCode zurück. Diese Methode ist für CFF CIDFonts konzipiert, bei denen charCode ein gültiger CID‑Wert sein muss. Die Glyph‑ID ist eine eindeutige Nummer für ein Glyph, die vom Font‑Typ abhängt. Die CFF Font‑Glyph‑ID kann eine Instanz der Klasse (GlyphStringId) oder der Klasse (GlyphUInt32Id) in C++ sein."
+description: "Aspose::Font::Cff::CffEncoding::DecodeToGid‑Methode. Gibt die Gid für den übergebenen charCode zurück. Diese Methode ist für CFF‑CIDFonts konzipiert, bei denen charCode ein gültiger CID‑Wert sein muss. Die Glyph‑ID ist eine eindeutige Nummer für ein Glyph, die vom Font‑Typ abhängt. Die CFF‑Font‑Glyph‑ID kann eine Instanz der Klasse (GlyphStringId) oder der Klasse (GlyphUInt32Id) in C++ sein."
 type: docs
 weight: 100
 url: /de/cpp/aspose.font.cff/cffencoding/decodetogid/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cff/cffencoding/decodetogid/
 ## CffEncoding::DecodeToGid method
 
 
-Gibt die Gid für den übergebenen charCode zurück. Diese Methode ist für CFF CIDFonts konzipiert, bei denen charCode ein gültiger CID‑Wert sein muss. Die Glyph‑ID ist eine eindeutige Nummer für ein Glyph, die vom Font‑Typ abhängt. Die CFF [Font](../../../aspose.font/font/) Glyph‑ID kann eine Instanz der ([GlyphStringId](../)) Klasse oder der ([GlyphUInt32Id](../)) Klasse sein.
+Gibt die Gid für den übergebenen charCode zurück. Diese Methode ist für CFF‑CIDFonts konzipiert, bei denen charCode ein gültiger CID‑Wert sein muss. Die Glyph‑ID ist eine eindeutige Nummer für ein Glyph, die vom Font‑Typ abhängt. CFF [Font](../../../aspose.font/font/) Glyph‑ID kann eine Instanz der Klasse ([GlyphStringId](../)) oder der Klasse ([GlyphUInt32Id](../)) sein.
 
 ```cpp
 System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Cff::CffEncoding::DecodeToGid(uint32_t charCode) override
@@ -23,7 +23,7 @@ System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Cff::CffEncoding::DecodeToGid(u
 
 ### ReturnValue
 
-Glyph‑Bezeichner, der dem übergebenen CID zugeordnet ist.
+Glyph‑Bezeichner bezogen auf übergebenes CID.
 
 ## Siehe auch
 

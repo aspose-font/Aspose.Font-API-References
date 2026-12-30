@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_CadetBlue метод"
+title: "System::Drawing::Pens::get_CadetBlue method"
 linktitle: "get_CadetBlue"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_CadetBlue метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной записи, значение которого #FF5F9EA0 в C++."
+description: "System::Drawing::Pens::get_CadetBlue method. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FF5F9EA0 в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.drawing/pens/get_cadetblue/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_cadetblue/
 ## Pens::get_CadetBlue method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной записи, значение которого #FF5F9EA0.
+Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FF5F9EA0.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_CadetBlue()

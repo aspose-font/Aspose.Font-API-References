@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RNGCryptoServiceProvider::GetBytes metodo"
+title: "Metodo System::Security::Cryptography::RNGCryptoServiceProvider::GetBytes"
 linktitle: "GetBytes"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::RNGCryptoServiceProvider::GetBytes metodo. Riempie gli elementi dell'array esistente con byte casuali in C++."
+description: "Metodo System::Security::Cryptography::RNGCryptoServiceProvider::GetBytes. Riempie gli elementi dell'array esistente con byte casuali in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.security.cryptography/rngcryptoserviceprovider/getbytes/

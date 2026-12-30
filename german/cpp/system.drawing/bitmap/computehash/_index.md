@@ -19,7 +19,7 @@ ArrayPtr<uint8_t> System::Drawing::Bitmap::ComputeHash()
 
 ### ReturnValue
 
-Der berechnete Hashcode.
+Der berechnete Hash-Code.
 
 ## Siehe auch
 

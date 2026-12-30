@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedListNode::get_Next metod"
+title: "System::Collections::Generic::LinkedListNode::get_Next yöntemi"
 linktitle: "get_Next"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::LinkedListNode::get_Next metod. C++'da sonraki düğümü alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::LinkedListNode::get_Next yöntemi. C++'de sonraki düğümü alır."
 type: docs
 weight: 300
 url: /tr/cpp/system.collections.generic/linkedlistnode/get_next/
@@ -19,12 +19,11 @@ SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedListNode<T>::ge
 
 ### ReturnValue
 
-Sonraki düğüme işaretçi (varsa) veya null.
+Sonraki düğüme (varsa) veya null'a işaretçi.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [LinkedListNode](../)
 * Class [LinkedListNode](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

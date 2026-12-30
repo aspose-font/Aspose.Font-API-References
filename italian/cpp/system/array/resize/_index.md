@@ -1,16 +1,16 @@
 ---
 title: "Metodo System::Array::Resize"
-linktitle: "Ridimensiona"
+linktitle: "Resize"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Array::Resize. Cambia la dimensione dell'array specificato al valore indicato o crea un nuovo array con la dimensione specificata in C++."
 type: docs
-weight: 5600
+weight: 5800
 url: /it/cpp/system/array/resize/
 ---
 ## Array::Resize method
 
 
-Cambia la dimensione dell'array specificato al valore specificato o crea un nuovo array con la dimensione specificata.
+Modifica la dimensione dell'array specificato al valore specificato o crea un nuovo array con la dimensione specificata.
 
 ```cpp
 template<typename Type> static void System::Array<T>::Resize(ArrayPtr<Type> &arr, int new_size)
@@ -19,8 +19,8 @@ template<typename Type> static void System::Array<T>::Resize(ArrayPtr<Type> &arr
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| arr | ArrayPtr\<Type\>\& | [Array](../) da ridimensionare. Se **arr** è un puntatore nullo, verrà creato il nuovo array. |
-| new_size | int | La nuova dimensione dell'array, o la dimensione del nuovo array se **arr** è nullo |
+| arr | ArrayPtr\<Type\>\& | [Array](../) da ridimensionare. Se **arr** è un puntatore nullo, verrà creato il nuovo array |
+| new_size | int | La nuova dimensione dell'array, o la dimensione del nuovo array di **arr** è null |
 
 ## Vedi anche
 

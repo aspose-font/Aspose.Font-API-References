@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseSet::Remove méthode"
+title: "méthode System::Collections::Generic::BaseSet::Remove"
 linktitle: "Supprimer"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::BaseSet::Remove méthode. Supprime l'élément du set en C++."
+description: "méthode System::Collections::Generic::BaseSet::Remove. Supprime l'élément du set en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.collections.generic/baseset/remove/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/baseset/remove/
 ## BaseSet::Remove method
 
 
-Supprime l’élément de l’ensemble.
+Supprime l'élément de l'ensemble.
 
 ```cpp
 bool System::Collections::Generic::BaseSet<T, SET_T>::Remove(const T &item) override

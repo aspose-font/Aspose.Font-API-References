@@ -3,7 +3,7 @@ title: "StringIndexDataProvider"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Declara la funcionalidad para acceder a la estructura CFF String INDEX."
 type: docs
-weight: 75
+weight: 83
 url: /es/java/com.aspose.font/stringindexdataprovider/
 ---
 **Inheritance:**
@@ -25,7 +25,7 @@ Declara la funcionalidad para acceder a la estructura CFF String INDEX.
 
 | Método | Descripción |
 | --- | --- |
-| [addString(String value)](#addString-java.lang.String-) | Agrega cadena en la estructura CFF String INDEX. |
+| [addString(String value)](#addString-java.lang.String-) | Agrega una cadena a la estructura CFF String INDEX. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [get(int index)](#get-int-) | Obtiene/establece la cadena en el índice especificado. |
 | [getClass()](#getClass--) |  |
@@ -54,7 +54,7 @@ public abstract void addString(String value)
 ```
 
 
-Agrega cadena en la estructura CFF String INDEX.
+Agrega una cadena a la estructura CFF String INDEX.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |

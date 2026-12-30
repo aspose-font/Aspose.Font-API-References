@@ -2,7 +2,7 @@
 title: "System::Text::ICUEncoder::GetBytes metodo"
 linktitle: "GetBytes"
 second_title: "Aspose.Font per C++"
-description: "System::Text::ICUEncoder::GetBytes metodo. Ottieni i byte che risultano dalla codifica di un buffer in C++."
+description: "System::Text::ICUEncoder::GetBytes metodo. Ottiene i byte risultanti dalla codifica di un buffer in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.text/icuencoder/getbytes/
@@ -24,7 +24,7 @@ virtual int System::Text::ICUEncoder::GetBytes(ArrayPtr<char_t> chars, int charI
 | charCount | int | Lunghezza del sottoarray di origine. |
 | byte | ArrayPtr\<uint8_t\> | Buffer di byte di destinazione. |
 | byteIndex | int | Offset del buffer di destinazione. |
-| flush | bool | Se true, pulisce lo stato interno del codificatore dopo il calcolo. |
+| flush | bool | Se true, pulisce lo stato interno dell'encoder dopo il calcolo. |
 
 ### ReturnValue
 
@@ -52,7 +52,7 @@ virtual int System::Text::ICUEncoder::GetBytes(const char_t *chars, int charCoun
 | charCount | int | Lunghezza dell'array di origine. |
 | byte | uint8_t * | Buffer di byte di destinazione. |
 | byteCount | int | Dimensione del buffer di destinazione. |
-| flush | bool | Se true, pulisce lo stato interno del codificatore dopo il calcolo. |
+| flush | bool | Se true, pulisce lo stato interno dell'encoder dopo il calcolo. |
 
 ### ReturnValue
 

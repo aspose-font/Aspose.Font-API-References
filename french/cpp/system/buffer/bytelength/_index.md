@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Buffer::ByteLength"
+title: "System::Buffer::ByteLength méthode"
 linktitle: "ByteLength"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Buffer::ByteLength. Détermine le nombre d'octets occupés par tous les éléments du tableau spécifié en C++."
+description: "System::Buffer::ByteLength méthode. Détermine le nombre d'octets occupés par tous les éléments du tableau spécifié en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system/buffer/bytelength/
@@ -23,7 +23,7 @@ template<class T> static int System::Buffer::ByteLength(const SharedPtr<Array<T>
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tableau | const SharedPtr\<Array\<T\>\>\& | Un tableau |
+| array | const SharedPtr\<Array\<T\>\>\& | Un tableau |
 
 ### ReturnValue
 
@@ -52,7 +52,7 @@ template<class T> static int System::Buffer::ByteLength(const System::Details::A
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tableau | const System::Details::ArrayView\<T\>\& | Une vue de tableau |
+| array | const System::Details::ArrayView\<T\>\& | Une vue de tableau |
 
 ### ReturnValue
 
@@ -80,7 +80,7 @@ template<class T,std::size_t> static int System::Buffer::ByteLength(const System
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tableau | const System::Details::StackArray\<T, N\>\& | Un tableau de pile |
+| array | const System::Details::StackArray\<T, N\>\& | Un tableau de pile |
 
 ### ReturnValue
 

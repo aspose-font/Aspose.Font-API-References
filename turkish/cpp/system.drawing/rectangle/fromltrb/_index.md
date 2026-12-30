@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Rectangle::FromLTRB yöntemi"
+title: "System::Drawing::Rectangle::FromLTRB metodu"
 linktitle: "FromLTRB"
-second_title: "Aspose.Font için C++"
-description: "System::Drawing::Rectangle::FromLTRB yöntemi. Belirtilen kenar konumlarıyla bir dikdörtgeni temsil eden yeni bir Rectangle nesnesi oluşturur C++'de."
+second_title: "Aspose.Font C++ için"
+description: "System::Drawing::Rectangle::FromLTRB metodu. Belirtilen kenar konumlarıyla bir dikdörtgeni temsil eden yeni bir Rectangle nesnesi oluşturur C++'da."
 type: docs
 weight: 3100
 url: /tr/cpp/system.drawing/rectangle/fromltrb/
@@ -30,7 +30,6 @@ Belirtilen dikdörtgeni temsil eden [Rectangle](../) sınıfının bir örneği
 
 ## Ayrıca Bakınız
 
-* Class [Rectangle](../)
 * Class [Rectangle](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

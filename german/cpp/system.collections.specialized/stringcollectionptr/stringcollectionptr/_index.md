@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::StringCollectionPtr::StringCollectionPtr Konstruktor"
+title: "System::Collections::Specialized::StringCollectionPtr::StringCollectionPtr-Konstruktor"
 linktitle: "StringCollectionPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Specialized::StringCollectionPtr::StringCollectionPtr constructor. Konstruiert einen Nullzeiger in C++."
+description: "System::Collections::Specialized::StringCollectionPtr::StringCollectionPtr-Konstruktor. Erstellt einen Nullzeiger in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.collections.specialized/stringcollectionptr/stringcollectionptr/
@@ -33,7 +33,7 @@ System::Collections::Specialized::StringCollectionPtr::StringCollectionPtr(const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| obj | const SharedPtr\<StringCollection\>\& | Sammlung, auf die verwiesen werden soll. |
+| obj | const SharedPtr\<StringCollection\>\& | Sammlung, auf die verwiesen wird. |
 
 ## Siehe auch
 

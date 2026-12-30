@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetCertHashString Methode"
 linktitle: "GetCertHashString"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetCertHashString Methode. Gibt den SHA1-Hash für das aktuelle Objekt als hexadezimale Zeichenkette in C++ zurück."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetCertHashString Methode. Gibt den SHA1-Hash des aktuellen Objekts als hexadezimale Zeichenkette zurück, in C++."
 type: docs
 weight: 900
 url: /de/cpp/system.security.cryptography.x509certificates/x509certificate/getcerthashstring/
@@ -39,7 +39,7 @@ virtual String System::Security::Cryptography::X509Certificates::X509Certificate
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| hash_algorithm | const HashAlgorithmName\& | Name des Hash‑Algorithmus. |
+| hash_algorithm | const HashAlgorithmName\& | Name des Hash-Algorithmus. |
 
 ### ReturnValue
 

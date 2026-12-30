@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Mutex::WaitOne метод"
+title: "Метод System::Threading::Mutex::WaitOne"
 linktitle: "WaitOne"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::Mutex::WaitOne. Блокирует мьютекс. Выполняет неограниченное ожидание, если необходимо, в C++."
+description: "Метод System::Threading::Mutex::WaitOne. Блокирует мьютекс. Выполняет неограниченное ожидание при необходимости в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.threading/mutex/waitone/
@@ -19,7 +19,7 @@ virtual bool System::Threading::Mutex::WaitOne() override
 
 ### ReturnValue
 
-Всегда возвращает true, так как не возвращает управление, пока мьютекс не будет заблокирован.
+Всегда возвращает true, так как не возвращается, пока мьютекс не будет заблокирован.
 
 ## См. также
 
@@ -42,7 +42,7 @@ virtual bool System::Threading::Mutex::WaitOne(int millisecondsTimeout) override
 
 ### ReturnValue
 
-Возвращает true, если мьютекс был заблокирован, или false, если время ожидания превышено.
+Возвращает true, если мьютекс был заблокирован, или false, если время ожидания истекло.
 
 ## См. также
 
@@ -61,11 +61,11 @@ virtual bool System::Threading::Mutex::WaitOne(TimeSpan timeout) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| timeout | TimeSpan | [System::TimeSpan](../../../system/timespan/) представляющий количество миллисекунд для ожидания, или [System::TimeSpan](../../../system/timespan/) представляющий -1 миллисекунд для бесконечного ожидания. |
+| timeout | TimeSpan | Объект [System::TimeSpan](../../../system/timespan/) представляющий количество миллисекунд для ожидания, либо [System::TimeSpan](../../../system/timespan/) представляющий -1 миллисекунд для бесконечного ожидания. |
 
 ### ReturnValue
 
-Возвращает true, если мьютекс был заблокирован, или false, если время ожидания превышено.
+Возвращает true, если мьютекс был заблокирован, или false, если время ожидания истекло.
 
 ## См. также
 

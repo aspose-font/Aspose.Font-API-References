@@ -27,8 +27,8 @@ function AsposeFontConvertToWOFF2(
 كائن JSON
 | حقل | الوصف |
 | ----- | ----------- |
-|  | errorCode | خطأ الكود (0 لا يوجد خطأ) |
-|  | errorText | خطأ النص ("" لا يوجد خطأ) |
+|  | errorCode | رمز الخطأ (0 لا يوجد خطأ) |
+|  | errorText | نص الخطأ ("" لا يوجد خطأ) |
 |  | fileNameResult | اسم ملف النتيجة |
 
 ### أمثلة

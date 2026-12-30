@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/wrapstdiostream/
 ## System::IO::WrapSTDIOStream(std::basic_iostream\<char_type, traits_type\>\&, STDIOStreamWrappingMode, STDIOStreamPositionPreference) method
 
 
-Функция-обёртка для потоков, похожих на std::basic_iostream.
+Обёртка функции для потоков, похожих на std::basic_iostream.
 
 ```cpp
 template<typename char_type,typename traits_type> SharedPtr<Stream> System::IO::WrapSTDIOStream(std::basic_iostream<char_type, traits_type> &stream, STDIOStreamWrappingMode mode=STDIOStreamWrappingMode::Binary, STDIOStreamPositionPreference pref_pos=STDIOStreamPositionPreference::Zero)
@@ -21,7 +21,7 @@ template<typename char_type,typename traits_type> SharedPtr<Stream> System::IO::
 | --- | --- | --- |
 | поток | std::basic_iostream\<char_type, traits_type\>\& | Поток, похожий на std::basic_iostream |
 | режим | STDIOStreamWrappingMode | Режим обёртывания |
-| pref_pos | STDIOStreamPositionPreference | Позиция, которая будет предпочтительной в качестве позиции чтения и записи, если они различаются |
+| pref_pos | STDIOStreamPositionPreference | Позиция, которая будет предпочтительной для чтения и записи, если они различаются. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::LockContext::LockContext"
+title: "System::LockContext::LockContext منشئ"
 linktitle: "LockContext"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::LockContext::LockContext. يقفل الكائن في C++."
+description: "System::LockContext::LockContext منشئ. يقفل الكائن في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system/lockcontext/lockcontext/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/lockcontext/lockcontext/
 ## LockContext::LockContext constructor
 
 
-قفل الكائن.
+يقفل الكائن.
 
 ```cpp
 System::LockContext::LockContext(Object *lockable)

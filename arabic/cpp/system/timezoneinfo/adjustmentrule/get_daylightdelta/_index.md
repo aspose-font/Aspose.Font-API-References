@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::TimeZoneInfo::AdjustmentRule::get_DaylightDelta"
+title: "System::TimeZoneInfo::AdjustmentRule::get_DaylightDelta method"
 linktitle: "get_DaylightDelta"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::TimeZoneInfo::AdjustmentRule::get_DaylightDelta. تُرجع كائن TimeSpan يمثل مقدار الوقت المطلوب لتكوين التوقيت الصيفي للمنطقة الزمنية في C++."
@@ -10,7 +10,7 @@ url: /ar/cpp/system/timezoneinfo/adjustmentrule/get_daylightdelta/
 ## AdjustmentRule::get_DaylightDelta method
 
 
-تُرجع كائن [TimeSpan](../../../timespan/) يمثل مقدار الوقت المطلوب لتكوين التوقيت الصيفي للمنطقة الزمنية.
+تُرجع كائنًا من نوع [TimeSpan](../../../timespan/) يمثل مقدار الوقت المطلوب لتكوين التوقيت الصيفي للمنطقة الزمنية.
 
 ```cpp
 TimeSpan System::TimeZoneInfo::AdjustmentRule::get_DaylightDelta() const

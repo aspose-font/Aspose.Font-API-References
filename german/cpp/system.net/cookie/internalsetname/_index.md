@@ -23,7 +23,7 @@ bool System::Net::Cookie::InternalSetName(String value)
 
 ### ReturnValue
 
-Wahr, wenn der angegebene Wert leer oder speziell ist, andernfalls falsch.
+Wahr, wenn der angegebene Wert leer oder speziell ist, sonst falsch.
 
 ## Siehe auch
 

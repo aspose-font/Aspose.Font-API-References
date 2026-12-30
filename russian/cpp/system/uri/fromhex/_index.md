@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Uri::FromHex"
+title: "System::Uri::FromHex метод"
 linktitle: "FromHex"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Uri::FromHex. Получает десятичное значение шестнадцатеричной цифры в C++."
+description: "System::Uri::FromHex метод. Получает десятичное значение шестнадцатеричной цифры в C++."
 type: docs
 weight: 3800
 url: /ru/cpp/system/uri/fromhex/

@@ -10,7 +10,7 @@ url: /de/cpp/system.threading.tasks/parallelloopresult/
 ## ParallelLoopResult class
 
 
-Gibt den Abschlussstatus einer [Parallel](../parallel/)-Schleife an.
+Gibt den Abschlussstatus einer [Parallel](../parallel/) Schleife an.
 
 ```cpp
 class ParallelLoopResult : public System::Object,
@@ -21,9 +21,9 @@ class ParallelLoopResult : public System::Object,
 
 | Methode | Beschreibung |
 | --- | --- |
-| [get_IsCompleted](./get_iscompleted/)() | Ruft ab, ob die Schleife bis zum Abschluss ausgeführt wurde. |
-| [get_LowestBreakIteration](./get_lowestbreakiteration/)() | Ruft den niedrigsten Iterationsindex ab, bei dem ein Abbruch auftrat. |
-| [ParallelLoopResult](./parallelloopresult/)() | Erstellt ein [ParallelLoopResult](./). |
+| [get_IsCompleted](./get_iscompleted/)() | Ermittelt, ob die Schleife bis zum Ende ausgeführt wurde. |
+| [get_LowestBreakIteration](./get_lowestbreakiteration/)() | Ermittelt den niedrigsten Iterationsindex, bei dem ein Abbruch auftrat. |
+| [ParallelLoopResult](./parallelloopresult/)() | Konstruiert ein [ParallelLoopResult](./). |
 ## Hinweise
 
 

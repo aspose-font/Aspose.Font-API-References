@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RNGCryptoServiceProvider::~RNGCryptoServiceProvider طريقة"
+title: "طريقة System::Security::Cryptography::RNGCryptoServiceProvider::~RNGCryptoServiceProvider"
 linktitle: "~RNGCryptoServiceProvider"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::RNGCryptoServiceProvider::~RNGCryptoServiceProvider طريقة. المدمر في C++."
+description: "طريقة System::Security::Cryptography::RNGCryptoServiceProvider::~RNGCryptoServiceProvider. المُدمّر في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security.cryptography/rngcryptoserviceprovider/~rngcryptoserviceprovider/

@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpknownheadernames/secwebsocketaccept/
 ## SecWebSocketAccept field
 
 
-Der 'Sec-WebSocket-Accept'-Header-Name.
+Der 'Sec-WebSocket-Accept'-Headername.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::SecWebSocketAccept

@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_MediumPurple метод"
 linktitle: "get_MediumPurple"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_MediumPurple метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FF9370DB в C++."
+description: "System::Drawing::Pens::get_MediumPurple метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FF9370DB в C++."
 type: docs
 weight: 8500
 url: /ru/cpp/system.drawing/pens/get_mediumpurple/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_mediumpurple/
 ## Pens::get_MediumPurple method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FF9370DB.
+Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FF9370DB.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_MediumPurple()

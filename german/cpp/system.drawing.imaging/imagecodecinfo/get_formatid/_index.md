@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ImageCodecInfo::get_FormatID Methode"
 linktitle: "get_FormatID"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Imaging::ImageCodecInfo::get_FormatID Methode. Gibt eine GUID zurück, die mit dem Format des vom aktuellen Objekt in C++ dargestellten Codecs verknüpft ist."
+description: "System::Drawing::Imaging::ImageCodecInfo::get_FormatID Methode. Gibt eine GUID zurück, die mit dem Format des durch das aktuelle Objekt in C++ dargestellten Codecs verknüpft ist."
 type: docs
 weight: 300
 url: /de/cpp/system.drawing.imaging/imagecodecinfo/get_formatid/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/imagecodecinfo/get_formatid/
 ## ImageCodecInfo::get_FormatID method
 
 
-Gibt eine GUID zurück, die mit dem Format des vom aktuellen Objekt dargestellten Codecs verknüpft ist.
+Gibt eine GUID zurück, die dem Format des vom aktuellen Objekt dargestellten Codecs zugeordnet ist.
 
 ```cpp
 Guid System::Drawing::Imaging::ImageCodecInfo::get_FormatID() const

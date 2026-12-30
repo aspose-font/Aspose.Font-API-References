@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaComplexType::set_ContentModel metodo"
 linktitle: "set_ContentModel"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaComplexType::set_ContentModel metodo. Imposta il XmlSchemaContentModel post-compilazione di questo tipo complesso in C++."
+description: "Metodo System::Xml::Schema::XmlSchemaComplexType::set_ContentModel. Imposta il XmlSchemaContentModel post-compilazione di questo tipo complesso in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.xml.schema/xmlschemacomplextype/set_contentmodel/

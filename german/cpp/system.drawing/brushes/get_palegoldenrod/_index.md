@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_palegoldenrod/
 ## Brushes::get_PaleGoldenrod method
 
 
-Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFEEE8AA ist.
+Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFEEE8AA ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_PaleGoldenrod()

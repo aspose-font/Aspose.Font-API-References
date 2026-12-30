@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::GroupCollectionPtr::GroupCollectionPtr constructor"
+title: "منشئ System::Text::RegularExpressions::GroupCollectionPtr::GroupCollectionPtr"
 linktitle: "GroupCollectionPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::RegularExpressions::GroupCollectionPtr::GroupCollectionPtr constructor. منشئ مؤشر فارغ في C++."
+description: "منشئ System::Text::RegularExpressions::GroupCollectionPtr::GroupCollectionPtr. منشئ مؤشر فارغ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.text.regularexpressions/groupcollectionptr/groupcollectionptr/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text.regularexpressions/groupcollectionptr/groupcollectionpt
 ## GroupCollectionPtr::GroupCollectionPtr() constructor
 
 
-منشئ مؤشر فارغ.
+منشئ المؤشر الفارغ.
 
 ```cpp
 System::Text::RegularExpressions::GroupCollectionPtr::GroupCollectionPtr()

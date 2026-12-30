@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Size::Equals metodo"
-linktitle: "Uguali"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
 description: "System::Drawing::Size::Equals metodo. Determina se l'oggetto corrente e l'oggetto specificato sono uguali, cioè rappresentano la stessa coppia di valori di larghezza e altezza in C++."
 type: docs
@@ -27,7 +27,6 @@ Vero se gli oggetti sono uguali, altrimenti - falso
 
 ## Vedi anche
 
-* Class [Size](../)
 * Class [Size](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

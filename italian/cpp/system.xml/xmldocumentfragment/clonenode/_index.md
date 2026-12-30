@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocumentFragment::CloneNode metodo"
+title: "System::Xml::XmlDocumentFragment::CloneNode method"
 linktitle: "CloneNode"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlDocumentFragment::CloneNode metodo. Crea un duplicato di questo nodo in C++."
+description: "System::Xml::XmlDocumentFragment::CloneNode method. Crea un duplicato di questo nodo in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.xml/xmldocumentfragment/clonenode/
@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlDocumentFragment::CloneNode(bool deep) overri
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| profondo | bool | **true** per clonare ricorsivamente il sottoalbero sotto il nodo specificato; **false** per clonare solo il nodo stesso. |
+| deep | bool | **true** per clonare ricorsivamente il sottoalbero sotto il nodo specificato; **false** per clonare solo il nodo stesso. |
 
 ### ReturnValue
 

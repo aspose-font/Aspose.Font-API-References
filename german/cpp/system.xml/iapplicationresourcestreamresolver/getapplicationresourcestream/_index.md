@@ -2,7 +2,7 @@
 title: "System::Xml::IApplicationResourceStreamResolver::GetApplicationResourceStream Methode"
 linktitle: "GetApplicationResourceStream"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::IApplicationResourceStreamResolver::GetApplicationResourceStream Methode. Gibt einen Anwendungsressourcen-Stream von der angegebenen URI in C++ zurück."
+description: "System::Xml::IApplicationResourceStreamResolver::GetApplicationResourceStream Methode. Gibt einen Anwendungsressourcen-Stream aus dem angegebenen URI in C++ zurück."
 type: docs
 weight: 100
 url: /de/cpp/system.xml/iapplicationresourcestreamresolver/getapplicationresourcestream/
@@ -19,7 +19,7 @@ virtual SharedPtr<IO::Stream> System::Xml::IApplicationResourceStreamResolver::G
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| relativeUri | SharedPtr\<Uri\> | Die relative URI. |
+| relativeUri | SharedPtr\<Uri\> | Der relative URI. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::SystemColors::get_ControlLight metodo"
+title: "Metodo System::Drawing::SystemColors::get_ControlLight"
 linktitle: "get_ControlLight"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::SystemColors::get_ControlLight metodo. Restituisce un oggetto Color che rappresenta il colore della luce di un elemento tridimensionale in C++."
+description: "Metodo System::Drawing::SystemColors::get_ControlLight. Restituisce un oggetto Color che rappresenta il colore della luce di un elemento tridimensionale in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.drawing/systemcolors/get_controllight/

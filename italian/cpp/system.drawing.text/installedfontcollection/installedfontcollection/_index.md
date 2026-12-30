@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Text::InstalledFontCollection::InstalledFontCollection constructor"
+title: "System::Drawing::Text::InstalledFontCollection::InstalledFontCollection costruttore"
 linktitle: "InstalledFontCollection"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Text::InstalledFontCollection::InstalledFontCollection constructor. Costruisce una nuova istanza della classe InstalledFontCollection in C++."
+description: "System::Drawing::Text::InstalledFontCollection::InstalledFontCollection costruttore. Crea una nuova istanza della classe InstalledFontCollection in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.drawing.text/installedfontcollection/installedfontcollection/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.text/installedfontcollection/installedfontcollection
 ## InstalledFontCollection::InstalledFontCollection constructor
 
 
-Costruisce una nuova istanza della classe [InstalledFontCollection](../).
+Crea una nuova istanza della classe [InstalledFontCollection](../).
 
 ```cpp
 System::Drawing::Text::InstalledFontCollection::InstalledFontCollection()

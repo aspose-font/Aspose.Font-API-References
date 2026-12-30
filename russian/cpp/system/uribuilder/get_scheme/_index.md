@@ -1,8 +1,8 @@
 ---
-title: "System::UriBuilder::get_Scheme метод"
+title: "Метод System::UriBuilder::get_Scheme"
 linktitle: "get_Scheme"
 second_title: "Aspose.Font для C++"
-description: "System::UriBuilder::get_Scheme метод. Возвращает схему URI, построенного текущим объектом в C++."
+description: "Метод System::UriBuilder::get_Scheme. Возвращает схему URI, построенного текущим объектом, в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system/uribuilder/get_scheme/

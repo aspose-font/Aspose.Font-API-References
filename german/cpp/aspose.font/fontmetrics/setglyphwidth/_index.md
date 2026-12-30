@@ -2,7 +2,7 @@
 title: "Aspose::Font::FontMetrics::SetGlyphWidth Methode"
 linktitle: "SetGlyphWidth"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::FontMetrics::SetGlyphWidth Methode. Setzt die Glyph-Breite in C++."
+description: "Aspose::Font::FontMetrics::SetGlyphWidth Methode. Setzt die Glyphenbreite in C++."
 type: docs
 weight: 2500
 url: /de/cpp/aspose.font/fontmetrics/setglyphwidth/
@@ -13,13 +13,13 @@ url: /de/cpp/aspose.font/fontmetrics/setglyphwidth/
 Setzt die Glyph-Breite.
 
 ```cpp
-void Aspose::Font::FontMetrics::SetGlyphWidth(System::SharedPtr<Glyphs::GlyphId> glyphId, double value) override=0
+void Aspose::Font::FontMetrics::SetGlyphWidth(const System::SharedPtr<Glyphs::GlyphId> &glyphId, double value) override=0
 ```
 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | Glyph-Bezeichner. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Glyph-Identifikator. |
 | Wert | double | Neue Breite |
 
 ## Siehe auch

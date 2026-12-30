@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Web::Services::WebServiceAttribute::set_Description"
+title: "System::Web::Services::WebServiceAttribute::set_Description method"
 linktitle: "set_Description"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Web::Services::WebServiceAttribute::set_Description. تُعيّن رسالة تحتوي على وصف خدمة الويب XML في C++."
+description: "System::Web::Services::WebServiceAttribute::set_Description method. يضبط رسالة تحتوي على وصف خدمة الويب XML في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.web.services/webserviceattribute/set_description/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services/webserviceattribute/set_description/
 ## WebServiceAttribute::set_Description method
 
 
-يُعيّن رسالة تحتوي على وصف خدمة [Web](../../../system.web/) XML.
+يضبط رسالة تحتوي على وصف خدمة XML [Web](../../../system.web/).
 
 ```cpp
 void System::Web::Services::WebServiceAttribute::set_Description(String value)
@@ -19,7 +19,7 @@ void System::Web::Services::WebServiceAttribute::set_Description(String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي يجب تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmltextwriter/writeprocessinginstruction/
 ## XmlTextWriter::WriteProcessingInstruction method
 
 
-Schreibt eine Verarbeitungsanweisung mit einem Leerzeichen zwischen Name und Text wie folgt: **<?name text?>**.
+Gibt eine Verarbeitungsanweisung mit einem Leerzeichen zwischen Name und Text wie folgt aus: **<?name text?>**.
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteProcessingInstruction(String name, String text) override

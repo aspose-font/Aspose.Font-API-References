@@ -8,13 +8,13 @@ url: /zh/net/aspose.font/multilanguagestring/isempty/
 ---
 ## MultiLanguageString.IsEmpty property
 
-如果 MultiLanguageString 没有任何语言的字符串，则为 True。
+True，如果 MultiLanguageString 没有任何语言的字符串。
 
 ```csharp
 public bool IsEmpty { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [MultiLanguageString](../)
 * namespace [Aspose.Font](../../../aspose.font/)

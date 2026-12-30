@@ -3,7 +3,7 @@ title: "FileSystemStreamSource"
 second_title: "Aspose.Font för Java API-referens"
 description: "Representerar en strömkälla baserad på filsystemet."
 type: docs
-weight: 31
+weight: 32
 url: /sv/java/com.aspose.font/filesystemstreamsource/
 ---
 **Inheritance:**
@@ -17,23 +17,23 @@ Representerar en strömkälla baserad på filsystemet.
 
 | Konstruktor | Beskrivning |
 | --- | --- |
-| [FileSystemStreamSource(String fileName)](#FileSystemStreamSource-java.lang.String-) | Initierar ett nytt FileSystemStreamSource‑objekt. |
+| [FileSystemStreamSource(String fileName)](#FileSystemStreamSource-java.lang.String-) | Initierar ett nytt  FileSystemStreamSource  objekt. |
 ## Metoder
 
 | Metod | Beskrivning |
 | --- | --- |
-| [deepClone()](#deepClone--) | Klonar FileSystemStreamSource‑objektet. |
+| [deepClone()](#deepClone--) | Klonar FileSystemStreamSource-objektet. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getFileName()](#getFileName--) | Hämtar filnamn. |
-| [getFontStream()](#getFontStream--) | Returnerar Font-filström. |
-| [getOffset()](#getOffset--) | Hämtar förskjutning i källan. |
+| [getFontStream()](#getFontStream--) | Returnerar teckensnittfilström. |
+| [getOffset()](#getOffset--) | Hämtar förskjutning inuti källan. |
 | [hashCode()](#hashCode--) |  |
-| [mustCloseAfterUse()](#mustCloseAfterUse--) | Avärvade klasser kan förhindra att strömmen stängs. |
+| [mustCloseAfterUse()](#mustCloseAfterUse--) | Arvingarna kan förhindra att strömmen stängs. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [setFileName(String value)](#setFileName-java.lang.String-) | Ställer in filnamn. |
-| [setOffset(long value)](#setOffset-long-) | Ställer in förskjutning i källan. |
+| [setOffset(long value)](#setOffset-long-) | Ställer in förskjutning inuti källan. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -44,7 +44,7 @@ public FileSystemStreamSource(String fileName)
 ```
 
 
-Initierar ett nytt FileSystemStreamSource‑objekt.
+Initierar ett nytt  FileSystemStreamSource  objekt.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
@@ -57,10 +57,10 @@ public Object deepClone()
 ```
 
 
-Klonar FileSystemStreamSource‑objektet.
+Klonar FileSystemStreamSource-objektet.
 
 **Returns:**
-java.lang.Object - Kopia av FileSystemStreamSource‑objekt.
+java.lang.Object - Kopia av FileSystemStreamSource-objekt.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)
@@ -102,20 +102,20 @@ public InputStream getFontStream()
 ```
 
 
-Returnerar Font-filström. Glöm inte att stänga strömmen efter användning.
+Returnerar teckensnittfilström. Glöm inte att stänga strömmen efter användning.
 
 **Returns:**
-java.io.InputStream - Font-filström.
+java.io.InputStream - Teckensnittfilström.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
 ```
 
 
-Hämtar förskjutning i källan.
+Hämtar förskjutning inuti källan.
 
 **Returns:**
-long - Förskjutning i källan.
+long - Förskjutning inuti källan.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -132,10 +132,10 @@ public boolean mustCloseAfterUse()
 ```
 
 
-Avärvade klasser kan förhindra att strömmen stängs. Returnerar true om strömkälla vill att strömmen stängs efter användning. Annars returneras false.
+Arvingarna kan förhindra att strömmen stängs. Returnerar true om strömkällan vill att strömmen ska stängas efter användning. Returnerar annars false.
 
 **Returns:**
-boolean - True om strömkälla vill att strömmen stängs efter användning, annars false.
+boolean - True om strömkällan vill att strömmen ska stängas efter användning, annars false.
 ### notify() {#notify--}
 ```
 public final native void notify()
@@ -171,12 +171,12 @@ public void setOffset(long value)
 ```
 
 
-Ställer in förskjutning i källan.
+Ställer in förskjutning inuti källan.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| värde | long | Förskjutning i källan. |
+| värde | long | Förskjutning inuti källan. |
 
 ### toString() {#toString--}
 ```

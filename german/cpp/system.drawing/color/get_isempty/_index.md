@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_IsEmpty Methode"
 linktitle: "get_IsEmpty"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Color::get_IsEmpty Methode. Gibt einen Wert zurück, der angibt, ob das aktuelle Objekt \"leer\" ist, d.h. keine Farbe darstellt in C++."
+description: "System::Drawing::Color::get_IsEmpty Methode. Gibt einen Wert zurück, der angibt, ob das aktuelle Objekt \"empty\" ist, d. h. keine Farbe darstellt in C++."
 type: docs
 weight: 600
 url: /de/cpp/system.drawing/color/get_isempty/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/color/get_isempty/
 ## Color::get_IsEmpty method
 
 
-Gibt einen Wert zurück, der angibt, ob das aktuelle Objekt \"leer\" ist, d. h. keine Farbe darstellt.
+Gibt einen Wert zurück, der angibt, ob das aktuelle Objekt \"empty\" ist, d. h. keine Farbe darstellt.
 
 ```cpp
 bool System::Drawing::Color::get_IsEmpty() const
@@ -19,7 +19,7 @@ bool System::Drawing::Color::get_IsEmpty() const
 
 ### ReturnValue
 
-Wahr, wenn das aktuelle Objekt keine Farbe darstellt, sonst - falsch
+True, wenn das aktuelle Objekt keine Farbe darstellt, sonst - false
 
 ## Siehe auch
 

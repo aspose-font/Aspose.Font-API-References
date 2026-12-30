@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::UmAlQuraCalendar::set_TwoDigitYearMax"
+title: "System::Globalization::UmAlQuraCalendar::set_TwoDigitYearMax метод"
 linktitle: "set_TwoDigitYearMax"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::UmAlQuraCalendar::set_TwoDigitYearMax. Устанавливает последний год, который может быть представлен двухзначным числом в C++."
+description: "System::Globalization::UmAlQuraCalendar::set_TwoDigitYearMax метод. Устанавливает последний год, который может быть представлен двухзначным числом в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.globalization/umalquracalendar/set_twodigityearmax/
@@ -19,7 +19,7 @@ void System::Globalization::UmAlQuraCalendar::set_TwoDigitYearMax(int value) ove
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int | Последний год 100-летнего диапазона. |
+| value | int | Последний год в диапазоне в 100 лет. |
 
 ## См. также
 

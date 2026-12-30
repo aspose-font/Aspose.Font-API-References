@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IEnumeratorImplRefType::get_Current method"
+title: "Metodo System::Collections::IEnumeratorImplRefType::get_Current"
 linktitle: "get_Current"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::IEnumeratorImplRefType::get_Current method. Ottiene l'elemento corrente in C++."
+description: "Metodo System::Collections::IEnumeratorImplRefType::get_Current. Ottiene l'elemento corrente in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.collections/ienumeratorimplreftype/get_current/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections/ienumeratorimplreftype/get_current/
 ## IEnumeratorImplRefType::get_Current method
 
 
-Restituisce l'elemento corrente.
+Ottiene l'elemento corrente.
 
 ```cpp
 virtual const SharedPtr<System::Object> & System::Collections::IEnumeratorImplRefType<T>::get_Current() const override

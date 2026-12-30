@@ -2,7 +2,7 @@
 title: "System::Drawing::RectangleF::get_Top méthode"
 linktitle: "get_Top"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::RectangleF::get_Top. Retourne la coordonnée Y du bord supérieur du rectangle représenté par l'objet actuel en C++."
+description: "System::Drawing::RectangleF::get_Top méthode. Retourne la coordonnée Y du bord supérieur du rectangle représenté par l'objet actuel en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.drawing/rectanglef/get_top/

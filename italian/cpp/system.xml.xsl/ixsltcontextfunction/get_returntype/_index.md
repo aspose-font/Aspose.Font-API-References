@@ -2,7 +2,7 @@
 title: "System::Xml::Xsl::IXsltContextFunction::get_ReturnType metodo"
 linktitle: "get_ReturnType"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Xsl::IXsltContextFunction::get_ReturnType metodo. Restituisce il XPathResultType che rappresenta il tipo XPath restituito dalla funzione in C++."
+description: "System::Xml::Xsl::IXsltContextFunction::get_ReturnType metodo. Restituisce l'XPathResultType che rappresenta il tipo XPath restituito dalla funzione in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.xml.xsl/ixsltcontextfunction/get_returntype/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.xsl/ixsltcontextfunction/get_returntype/
 ## IXsltContextFunction::get_ReturnType method
 
 
-Restituisce il XPathResultType che rappresenta il tipo [XPath](../../../system.xml.xpath/) restituito dalla funzione.
+Restituisce l'XPathResultType che rappresenta il tipo [XPath](../../../system.xml.xpath/) restituito dalla funzione.
 
 ```cpp
 virtual System::Xml::XPath::XPathResultType System::Xml::Xsl::IXsltContextFunction::get_ReturnType()=0

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ICryptoTransform::TransformBlock méthode"
+title: "Méthode TransformBlock de System::Security::Cryptography::ICryptoTransform"
 linktitle: "TransformBlock"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::ICryptoTransform::TransformBlock méthode. Informations RTTI en C++."
+description: "Méthode TransformBlock de System::Security::Cryptography::ICryptoTransform. Informations RTTI en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.security.cryptography/icryptotransform/transformblock/
@@ -20,14 +20,14 @@ virtual int System::Security::Cryptography::ICryptoTransform::TransformBlock(Arr
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | inputBuffer | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) pour lire les données depuis. |
-| inputOffset | int | Décalage du tampon d'entrée. |
+| inputOffset | int | Offset du tampon d'entrée. |
 | inputCount | int | Nombre d'octets à traiter. |
 | outputBuffer | ArrayPtr\<uint8_t\> | Tampon de sortie dans lequel copier les données ; nullptr pour ne pas copier. |
 | outputOffset | int | Décalage du tampon de sortie. |
 
 ### ReturnValue
 
-Nombre d'octets écrits.
+Nombre d’octets écrits.
 ## Remarques
 
 

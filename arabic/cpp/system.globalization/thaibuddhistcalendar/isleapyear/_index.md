@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::ThaiBuddhistCalendar::IsLeapYear"
+title: "System::Globalization::ThaiBuddhistCalendar::IsLeapYear method"
 linktitle: "IsLeapYear"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::ThaiBuddhistCalendar::IsLeapYear. تتحقق مما إذا كانت السنة كبيسة في C++."
+description: "System::Globalization::ThaiBuddhistCalendar::IsLeapYear طريقة. يتحقق مما إذا كان العام سنة كبيسة في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.globalization/thaibuddhistcalendar/isleapyear/
@@ -23,7 +23,7 @@ virtual bool System::Globalization::Calendar::IsLeapYear(int year) const
 
 ### ReturnValue
 
-صحيح إذا كانت السنة المحددة كبيسة، خطأ وإلا.
+True إذا كان العام المحدد سنة كبيسة، false غير ذلك.
 
 ## انظر أيضًا
 
@@ -47,7 +47,7 @@ bool System::Globalization::ThaiBuddhistCalendar::IsLeapYear(int year, int era) 
 
 ### ReturnValue
 
-صحيح إذا كانت السنة المحددة كبيسة، خطأ وإلا.
+True إذا كان العام المحدد سنة كبيسة، false غير ذلك.
 
 ## انظر أيضًا
 

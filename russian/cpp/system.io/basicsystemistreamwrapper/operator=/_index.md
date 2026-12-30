@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::BasicSystemIStreamWrapper::operator="
+title: "System::IO::BasicSystemIStreamWrapper::operator= метод"
 linktitle: "operator="
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::BasicSystemIStreamWrapper::operator=. Оператор перемещения присваивания в C++."
+description: "System::IO::BasicSystemIStreamWrapper::operator= метод. Оператор перемещения присваивания в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.io/basicsystemistreamwrapper/operator=/
@@ -28,13 +28,12 @@ BasicSystemIStreamWrapper & System::IO::BasicSystemIStreamWrapper<Elem, Traits>:
 ## См. также
 
 * Class [BasicSystemIStreamWrapper](../)
-* Class [BasicSystemIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSystemIStreamWrapper::operator=(const BasicSystemIStreamWrapper\&) method
 
 
-Оператор копирующего присваивания. Удалён.
+Оператор присваивания копированием. Удалён.
 
 ```cpp
 BasicSystemIStreamWrapper & System::IO::BasicSystemIStreamWrapper<Elem, Traits>::operator=(const BasicSystemIStreamWrapper &)=delete
@@ -42,7 +41,6 @@ BasicSystemIStreamWrapper & System::IO::BasicSystemIStreamWrapper<Elem, Traits>:
 
 ## См. также
 
-* Class [BasicSystemIStreamWrapper](../)
 * Class [BasicSystemIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::FontEnvironment::get_CffCommonFontsSettings"
+title: "Aspose::Font::FontEnvironment::get_CffCommonFontsSettings méthode"
 linktitle: "get_CffCommonFontsSettings"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::FontEnvironment::get_CffCommonFontsSettings. Paramètres communs aux polices CFF en C++."
+description: "Aspose::Font::FontEnvironment::get_CffCommonFontsSettings méthode. Paramètres communs aux polices CFF en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font/fontenvironment/get_cffcommonfontssettings/

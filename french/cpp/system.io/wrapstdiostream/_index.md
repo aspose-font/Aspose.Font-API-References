@@ -20,8 +20,8 @@ template<typename char_type,typename traits_type> SharedPtr<Stream> System::IO::
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | flux | std::basic_iostream\<char_type, traits_type\>\& | Flux de type std::basic_iostream |
-| mode | STDIOStreamWrappingMode | Mode d'enveloppement |
-| pref_pos | STDIOStreamPositionPreference | Position qui sera préférée comme position de lecture et d'écriture, si elles sont différentes. |
+| mode | STDIOStreamWrappingMode | Mode d'enveloppe |
+| pref_pos | STDIOStreamPositionPreference | Position qui sera préférée comme position de lecture et d'écriture, si elles sont différentes |
 
 ### ReturnValue
 
@@ -48,7 +48,7 @@ template<typename char_type,typename traits_type> SharedPtr<Stream> System::IO::
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | flux | std::basic_istream\<char_type, traits_type\>\& | Flux de type std::basic_istream |
-| mode | STDIOStreamWrappingMode | Mode d'enveloppement |
+| mode | STDIOStreamWrappingMode | Mode d'enveloppe |
 
 ### ReturnValue
 
@@ -74,7 +74,7 @@ template<typename char_type,typename traits_type> SharedPtr<Stream> System::IO::
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | flux | std::basic_ostream\<char_type, traits_type\>\& | Flux de type std::basic_ostream |
-| mode | STDIOStreamWrappingMode | Mode d'enveloppement |
+| mode | STDIOStreamWrappingMode | Mode d'enveloppe |
 
 ### ReturnValue
 

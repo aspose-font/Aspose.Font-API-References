@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSTDOStreamWrapper::Write-Methode"
-linktitle: "Write"
+title: "System::IO::BasicSTDOStreamWrapper::Write Methode"
+linktitle: "Schreiben"
 second_title: "Aspose.Font für C++"
-description: "System::IO::BasicSTDOStreamWrapper::Write-Methode. Wenn der Wrapper-Modus binär ist, schreibt sie den angegebenen Teilbereich von Bytes aus dem angegebenen Byte‑Array in den Stream, andernfalls wird der angegebene Teilbereich von Bytes aus dem angegebenen Byte‑Array in den Typ char_type konvertiert und das Ergebnis in den Stream geschrieben in C++."
+description: "System::IO::BasicSTDOStreamWrapper::Write Methode. Wenn der Wrapper‑Modus binär ist, schreibt sie den angegebenen Teilbereich von Bytes aus dem angegebenen Byte‑Array in den Stream, andernfalls wird der angegebene Teilbereich von Bytes aus dem angegebenen Byte‑Array in den Typ char_type konvertiert und das Ergebnis in den Stream geschrieben in C++."
 type: docs
 weight: 700
 url: /de/cpp/system.io/basicstdostreamwrapper/write/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/basicstdostreamwrapper/write/
 ## BasicSTDOStreamWrapper::Write(const ArrayPtr\<uint8_t\>\&, int32_t, int32_t) method
 
 
-Wenn der Wrapper-Modus binär ist, schreibt sie den angegebenen Teilbereich von Bytes aus dem angegebenen Byte‑Array in den Stream, andernfalls wird der angegebene Teilbereich von Bytes aus dem angegebenen Byte‑Array in den Typ [char_type](../char_type/) konvertiert und das Ergebnis in den Stream geschrieben.
+Wenn der Wrapper‑Modus binär ist, schreibt sie den angegebenen Teilbereich von Bytes aus dem angegebenen Byte‑Array in den Stream, andernfalls wird der angegebene Teilbereich von Bytes aus dem angegebenen Byte‑Array in den Typ [char_type](../char_type/) konvertiert und das Ergebnis in den Stream geschrieben.
 
 ```cpp
 virtual void System::IO::BasicSTDOStreamWrapper<T, typename>::Write(const ArrayPtr<uint8_t> &buffer, int32_t offset, int32_t count) override
@@ -19,9 +19,9 @@ virtual void System::IO::BasicSTDOStreamWrapper<T, typename>::Write(const ArrayP
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Das Array, das die zu schreibenden Bytes enthält |
-| Offset | int32_t | Ein 0-basierter Index des Elements im **buffer**, an dem der zu schreibende Teilbereich beginnt |
-| count | int32_t | Die Anzahl der Elemente im zu schreibenden Teilbereich |
+| Puffer | const ArrayPtr\<uint8_t\>\& | Das Array, das die zu schreibenden Bytes enthält |
+| Versatz | int32_t | Ein 0-basierter Index des Elements in **buffer**, an dem der zu schreibende Teilbereich beginnt |
+| Anzahl | int32_t | Die Anzahl der Elemente im zu schreibenden Teilbereich |
 
 ## Siehe auch
 
@@ -41,9 +41,9 @@ virtual void System::IO::BasicSTDOStreamWrapper<T, typename>::Write(const System
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const System::Details::ArrayView\<uint8_t\>\& | Die Array-Ansicht, die die zu schreibenden Bytes enthält |
-| Offset | int32_t | Ein 0-basierter Index des Elements in **buffer**, an dem der zu schreibende Teilbereich beginnt |
-| count | int32_t | Die Anzahl der Elemente im zu schreibenden Teilbereich |
+| Puffer | const System::Details::ArrayView\<uint8_t\>\& | Die Array‑Ansicht, die die zu schreibenden Bytes enthält |
+| Versatz | int32_t | Ein nullbasierter Index des Elements in **buffer**, an dem der zu schreibende Teilbereich beginnt |
+| Anzahl | int32_t | Die Anzahl der Elemente im zu schreibenden Teilbereich |
 
 ## Siehe auch
 

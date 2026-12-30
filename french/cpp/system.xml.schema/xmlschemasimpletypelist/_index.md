@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleTypeList classe"
+title: "classe System::Xml::Schema::XmlSchemaSimpleTypeList"
 linktitle: "XmlSchemaSimpleTypeList"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeList classe. Représente l'élément list du schéma XML tel que spécifié par le World Wide Web Consortium (W3C). Cette classe peut être utilisée pour définir un élément simpleType comme une liste de valeurs d'un type de données spécifié en C++."
+description: "classe System::Xml::Schema::XmlSchemaSimpleTypeList. Représente l'élément liste du XML Schema tel que spécifié par le World Wide Web Consortium (W3C). Cette classe peut être utilisée pour définir un élément simpleType comme une liste de valeurs d'un type de données spécifié en C++."
 type: docs
 weight: 6400
 url: /fr/cpp/system.xml.schema/xmlschemasimpletypelist/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemasimpletypelist/
 ## XmlSchemaSimpleTypeList class
 
 
-Représente l'élément **list** du [Schema](../) XML tel que spécifié par le World Wide [Web](../../system.web/) Consortium (W3C). Cette classe peut être utilisée pour définir un élément **simpleType** comme une liste de valeurs d'un type de données spécifié.
+Représente l'élément **list** du XML [Schema](../) tel que spécifié par le World Wide [Web](../../system.web/) Consortium (W3C). Cette classe peut être utilisée pour définir un élément **simpleType** comme une liste de valeurs d'un type de données spécifié.
 
 ```cpp
 class XmlSchemaSimpleTypeList : public System::Xml::Schema::XmlSchemaSimpleTypeContent
@@ -36,7 +36,7 @@ class XmlSchemaSimpleTypeList : public System::Xml::Schema::XmlSchemaSimpleTypeC
 
 
 
-Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ## Voir aussi
 

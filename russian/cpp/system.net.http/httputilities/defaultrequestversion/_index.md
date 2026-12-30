@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpUtilities::DefaultRequestVersion поле"
+title: "поле System::Net::Http::HttpUtilities::DefaultRequestVersion"
 linktitle: "DefaultRequestVersion"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::HttpUtilities::DefaultRequestVersion поле. Информация RTTI в C++."
+description: "поле System::Net::Http::HttpUtilities::DefaultRequestVersion. Информация RTTI в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.net.http/httputilities/defaultrequestversion/

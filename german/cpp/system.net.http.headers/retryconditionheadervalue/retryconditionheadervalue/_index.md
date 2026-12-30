@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::RetryConditionHeaderValue::RetryConditionHeaderValue Konstruktor"
 linktitle: "RetryConditionHeaderValue"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::RetryConditionHeaderValue::RetryConditionHeaderValue Konstruktor. Erstellt eine neue Instanz in C++."
+description: "System::Net::Http::Headers::RetryConditionHeaderValue::RetryConditionHeaderValue Konstruktor. Konstruiert eine neue Instanz in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.net.http.headers/retryconditionheadervalue/retryconditionheadervalue/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/retryconditionheadervalue/retryconditionhea
 ## RetryConditionHeaderValue::RetryConditionHeaderValue(DateTimeOffset) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::RetryConditionHeaderValue::RetryConditionHeaderValue(DateTimeOffset date)
@@ -30,7 +30,7 @@ System::Net::Http::Headers::RetryConditionHeaderValue::RetryConditionHeaderValue
 ## RetryConditionHeaderValue::RetryConditionHeaderValue(TimeSpan) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::RetryConditionHeaderValue::RetryConditionHeaderValue(TimeSpan delta)

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::PersianCalendar::IsLeapDay metodo"
+title: "Metodo System::Globalization::PersianCalendar::IsLeapDay"
 linktitle: "IsLeapDay"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::PersianCalendar::IsLeapDay metodo. Verifica se il giorno è bisestile in C++."
+description: "Metodo System::Globalization::PersianCalendar::IsLeapDay. Verifica se il giorno è bisestile in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.globalization/persiancalendar/isleapday/

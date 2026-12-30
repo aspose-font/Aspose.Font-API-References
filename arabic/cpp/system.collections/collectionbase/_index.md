@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Collections::CollectionBase"
+title: "System::Collections::CollectionBase class"
 linktitle: "CollectionBase"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Collections::CollectionBase. توفر فئة أساسية مجردة لمجموعة ذات نوعية قوية في C++."
+description: "System::Collections::CollectionBase class. يوفر فئة أساسية مجردة لمجموعة ذات نوعية قوية في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.collections/collectionbase/
@@ -30,15 +30,15 @@ template<typename T>class CollectionBase : public virtual System::Collections::G
 | [Clear](./clear/)() | يزيل جميع الكائنات من نسخة المجموعة. لا يمكن تجاوز هذه الطريقة. |
 | [get_Capacity](./get_capacity/)() | يعيد عدد العناصر التي يمكن للمجموعة احتواؤها. |
 | [get_Count](./get_count/)() | يعيد عدد العناصر الموجودة في نسخة المجموعة. لا يمكن تجاوز هذه الطريقة. |
-| [GetEnumerator](./getenumerator/)() override | يعيد كائن تعداد يتنقل عبر نسخة المجموعة. |
-| [RemoveAt](./removeat/)(int32_t) | يزيل العنصر عند الفهرس المحدد في نسخة المجموعة. هذه الطريقة غير قابلة للتجاوز. |
+| [GetEnumerator](./getenumerator/)() override | يعيد عدّادًا يتنقل عبر نسخة المجموعة. |
+| [RemoveAt](./removeat/)(int32_t) | يزيل العنصر في الفهرس المحدد من نسخة المجموعة. هذه الطريقة غير قابلة للتجاوز. |
 | [set_Capacity](./set_capacity/)(int32_t) | يضبط عدد العناصر التي يمكن للمجموعة احتواؤها. |
-| [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | عيّن معامل القالب الـ n'th إلى مؤشر ضعيف (بدلاً من المشترك). يسمح بتبديل المؤشرات في الحاويات إلى الوضع الضعيف. |
+| [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | تعيين الوسيط n'th للقالب إلى مؤشر ضعيف (بدلاً من مشترك). يسمح بتبديل المؤشرات في الحاويات إلى الوضع الضعيف. |
 ## Typedefs
 
 | تعريف نوع | الوصف |
 | --- | --- |
-| [Ptr](./ptr/) | اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة. |
+| [Ptr](./ptr/) | اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة. |
 
 ## انظر أيضًا
 

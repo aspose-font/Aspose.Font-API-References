@@ -1,10 +1,10 @@
 ---
 title: "System::Threading::CancellationTokenSource sınıfı"
 linktitle: "CancellationTokenSource"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::CancellationTokenSource sınıfı. C++'da iptal bildirimlerini tetiklemek için kullanılabilen bir iptal belirteci kaynağı."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::CancellationTokenSource sınıfı. C++'ta iptal bildirimlerini tetiklemek için kullanılabilecek bir iptal belirteci kaynağı."
 type: docs
-weight: 400
+weight: 500
 url: /tr/cpp/system.threading/cancellationtokensource/
 ---
 ## CancellationTokenSource class
@@ -23,13 +23,13 @@ class CancellationTokenSource : public System::IDisposable
 | [Cancel](./cancel/)() | İptal isteğini iletir. |
 | [CancellationTokenSource](./cancellationtokensource/)() | Yeni bir [CancellationTokenSource](./) oluşturur. |
 | static [CreateLinkedTokenSource](./createlinkedtokensource/)(const CancellationToken\&, const CancellationToken\&) | Sağlanan belirteçlerden herhangi biri iptal edildiğinde iptal olan bağlı bir belirteç kaynağı oluşturur. |
-| [Dispose](./dispose/)() override | Kullanılan tüm kaynakları serbest bırakır [CancellationTokenSource](./). |
-| [get_IsCancellationRequested](./get_iscancellationrequested/)() const | İptalin talep edilip edilmediğini alır. |
+| [Dispose](./dispose/)() override | [CancellationTokenSource](./) tarafından kullanılan tüm kaynakları serbest bırakır. |
+| [get_IsCancellationRequested](./get_iscancellationrequested/)() const | İptalin istenip istenmediğini alır. |
 | [get_Token](./get_token/)() const | Bu kaynakla ilişkili iptal belirtecini alır. |
 ## Açıklamalar
 
 
-İşlemlerin işbirlikçi iptali için iptal belirteçlerini oluşturma ve kontrol etme mekanizmaları sağlar.
+Operasyonların işbirlikçi iptali için iptal belirteçleri oluşturma ve kontrol etme mekanizmaları sağlar.
 ## Ayrıca Bakınız
 
 * Class [IDisposable](../../system/idisposable/)

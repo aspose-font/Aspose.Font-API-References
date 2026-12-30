@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlelement/removeattributeat/
 ## XmlElement::RemoveAttributeAt method
 
 
-Entfernt den Attributknoten mit dem angegebenen Index vom Element. (Falls das entfernte Attribut einen Standardwert hat, wird dieser sofort ersetzt).
+Entfernt den Attributknoten mit dem angegebenen Index aus dem Element. (Falls das entfernte Attribut einen Standardwert hat, wird dieser sofort ersetzt).
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::XmlElement::RemoveAttributeAt(int32_t i)
@@ -23,7 +23,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlElement::RemoveAttributeAt(int32_t i)
 
 ### ReturnValue
 
-Der entfernte Attributknoten oder **nullptr**, falls am angegebenen Index kein Knoten vorhanden ist.
+Der entfernte Attributknoten oder **nullptr**, falls es keinen Knoten am angegebenen Index gibt.
 
 ## Siehe auch
 

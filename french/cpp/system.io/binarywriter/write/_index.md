@@ -1,6 +1,6 @@
 ---
 title: "System::IO::BinaryWriter::Write méthode"
-linktitle: "Write"
+linktitle: "Écrire"
 second_title: "Aspose.Font pour C++"
 description: "System::IO::BinaryWriter::Write méthode. Écrit un octet unique avec une valeur de 0 si la valeur est ''true'' et 1 si la valeur est ''false'' dans le flux de sortie en C++."
 type: docs
@@ -29,7 +29,7 @@ virtual void System::IO::BinaryWriter::Write(bool value)
 ## BinaryWriter::Write(char16_t) method
 
 
-Écrit la valeur de caractère large de 16 bits spécifiée dans le flux de sortie.
+Écrit la valeur de caractère large de 16 bits spécifiée dans le flux de sortie.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(char16_t value)
@@ -58,8 +58,8 @@ virtual void System::IO::BinaryWriter::Write(const ArrayPtr<char_t> &buffer, int
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | tampon | const ArrayPtr\<char_t\>\& | Le tableau contenant les caractères à écrire |
-| indice | int | Un indice basé sur 0 de l'élément dans **buffer** où commence la sous-plage à écrire |
-| count | int | Le nombre de caractères dans la sous-plage à écrire ; -1 indique que la sous-plage se termine là où le tableau **buffer** se termine |
+| indice | int | Un indice basé sur 0 de l'élément dans **buffer** à partir duquel commence la sous-plage à écrire |
+| count | int | Le nombre de caractères dans la sous-plage à écrire ; -1 indique que la sous-plage se termine là où le tableau **buffer** se termine |
 
 ## Voir aussi
 
@@ -80,8 +80,8 @@ virtual void System::IO::BinaryWriter::Write(const ArrayPtr<uint8_t> &buffer, in
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | tampon | const ArrayPtr\<uint8_t\>\& | Le tableau contenant les octets à écrire |
-| indice | int | Un indice basé sur 0 de l'élément dans **buffer** où commence la sous-plage à écrire |
-| count | int | Le nombre d'éléments dans la sous-plage à écrire ; -1 indique que la sous-plage se termine où le tableau **buffer** se termine |
+| indice | int | Un indice basé sur 0 de l'élément dans **buffer** à partir duquel commence la sous-plage à écrire |
+| count | int | Le nombre d'éléments dans la sous-plage à écrire ; -1 indique que la sous-plage se termine là où le tableau **buffer** se termine |
 
 ## Voir aussi
 
@@ -92,7 +92,7 @@ virtual void System::IO::BinaryWriter::Write(const ArrayPtr<uint8_t> &buffer, in
 ## BinaryWriter::Write(const char_t *) method
 
 
-Écrit une chaîne préfixée par sa longueur dans le codage actuel dans le flux de sortie.
+Écrit une chaîne préfixée par sa longueur dans l'encodage actuel vers le flux de sortie.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(const char_t *value)
@@ -101,7 +101,7 @@ virtual void System::IO::BinaryWriter::Write(const char_t *value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | const char_t * | La c-string à écrire |
+| valeur | const char_t * | La chaîne C à écrire |
 
 ## Voir aussi
 
@@ -131,7 +131,7 @@ virtual void System::IO::BinaryWriter::Write(const Decimal &value)
 ## BinaryWriter::Write(const String\&) method
 
 
-Écrit une chaîne préfixée par sa longueur dans le codage actuel dans le flux de sortie.
+Écrit une chaîne préfixée par sa longueur dans l'encodage actuel vers le flux de sortie.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(const String &value)
@@ -151,7 +151,7 @@ virtual void System::IO::BinaryWriter::Write(const String &value)
 ## BinaryWriter::Write(double) method
 
 
-Écrit la valeur à virgule flottante double précision spécifiée dans le flux de sortie.
+Écrit la valeur en virgule flottante double précision spécifiée dans le flux de sortie.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(double value)
@@ -170,7 +170,7 @@ virtual void System::IO::BinaryWriter::Write(double value)
 ## BinaryWriter::Write(float) method
 
 
-Écrit la valeur à virgule flottante simple précision spécifiée dans le flux de sortie.
+Écrit la valeur en virgule flottante simple précision spécifiée dans le flux de sortie.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(float value)
@@ -189,7 +189,7 @@ virtual void System::IO::BinaryWriter::Write(float value)
 ## BinaryWriter::Write(int) method
 
 
-Écrit la valeur entière de 32 bits spécifiée dans le flux de sortie.
+Écrit la valeur entière de 32 bits spécifiée dans le flux de sortie.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(int value)
@@ -208,7 +208,7 @@ virtual void System::IO::BinaryWriter::Write(int value)
 ## BinaryWriter::Write(int16_t) method
 
 
-Écrit la valeur entière de 16 bits spécifiée dans le flux de sortie.
+Écrit la valeur entière de 16 bits spécifiée dans le flux de sortie.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(int16_t value)
@@ -227,7 +227,7 @@ virtual void System::IO::BinaryWriter::Write(int16_t value)
 ## BinaryWriter::Write(int64_t) method
 
 
-Écrit la valeur entière de 64 bits spécifiée dans le flux de sortie.
+Écrit la valeur entière de 64 bits spécifiée dans le flux de sortie.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(int64_t value)
@@ -243,10 +243,29 @@ virtual void System::IO::BinaryWriter::Write(int64_t value)
 * Class [BinaryWriter](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
+## BinaryWriter::Write(int8_t) method
+
+
+Écrit la valeur entière signée de 8 bits spécifiée dans le flux de sortie.
+
+```cpp
+virtual void System::IO::BinaryWriter::Write(int8_t value)
+```
+
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| valeur | int8_t | La valeur à écrire |
+
+## Voir aussi
+
+* Class [BinaryWriter](../)
+* Namespace [System::IO](../../)
+* Library [Aspose.Font for C++](../../../)
 ## BinaryWriter::Write(uint16_t) method
 
 
-Écrit la valeur entière non signée de 16 bits spécifiée dans le flux de sortie.
+Écrit la valeur entière non signée de 16 bits spécifiée dans le flux de sortie.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(uint16_t value)
@@ -265,7 +284,7 @@ virtual void System::IO::BinaryWriter::Write(uint16_t value)
 ## BinaryWriter::Write(uint32_t) method
 
 
-Écrit la valeur entière non signée de 32 bits spécifiée dans le flux de sortie.
+Écrit la valeur entière non signée de 32 bits spécifiée dans le flux de sortie.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(uint32_t value)
@@ -284,7 +303,7 @@ virtual void System::IO::BinaryWriter::Write(uint32_t value)
 ## BinaryWriter::Write(uint64_t) method
 
 
-Écrit la valeur entière non signée de 64 bits spécifiée dans le flux de sortie.
+Écrit la valeur entière non signée de 64 bits spécifiée dans le flux de sortie.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(uint64_t value)
@@ -303,7 +322,7 @@ virtual void System::IO::BinaryWriter::Write(uint64_t value)
 ## BinaryWriter::Write(uint8_t) method
 
 
-Écrit la valeur entière non signée de 8 bits spécifiée dans le flux de sortie.
+Écrit la valeur entière non signée de 8 bits spécifiée dans le flux de sortie.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(uint8_t value)

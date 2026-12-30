@@ -20,7 +20,7 @@ class HelpersFactory
 
 | Metodo | Descrizione |
 | --- | --- |
-| static [GetFontCharactersMerger](./getfontcharactersmerger/)(System::SharedPtr\<Ttf::TtfFont\>, System::SharedPtr\<Ttf::TtfFont\>) | Crea un'istanza di [IFontCharactersMerger](../ifontcharactersmerger/). |
+| static [GetFontCharactersMerger](./getfontcharactersmerger/)(const System::SharedPtr\<Ttf::TtfFont\>\&, const System::SharedPtr\<Ttf::TtfFont\>\&) | Crea un'istanza di [IFontCharactersMerger](../ifontcharactersmerger/). |
 | [HelpersFactory](./helpersfactory/)() |  |
 ## Vedi anche
 

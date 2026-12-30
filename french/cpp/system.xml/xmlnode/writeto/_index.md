@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::WriteTo méthode"
+title: "Méthode System::Xml::XmlNode::WriteTo"
 linktitle: "WriteTo"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNode::WriteTo méthode. Enregistre le nœud actuel dans le XmlWriter spécifié, lorsqu'elle est remplacée dans une classe dérivée en C++."
+description: "Méthode System::Xml::XmlNode::WriteTo. Enregistre le nœud actuel dans le XmlWriter spécifié, lorsqu'elle est remplacée dans une classe dérivée en C++."
 type: docs
 weight: 4600
 url: /fr/cpp/system.xml/xmlnode/writeto/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlnode/writeto/
 ## XmlNode::WriteTo method
 
 
-Enregistre le nœud actuel dans le [XmlWriter](../../xmlwriter/), lorsqu'il est remplacé dans une classe dérivée.
+Enregistre le nœud actuel dans le [XmlWriter](../../xmlwriter/) spécifié, lorsqu'elle est remplacée dans une classe dérivée.
 
 ```cpp
 virtual void System::Xml::XmlNode::WriteTo(const SharedPtr<XmlWriter> &w)=0

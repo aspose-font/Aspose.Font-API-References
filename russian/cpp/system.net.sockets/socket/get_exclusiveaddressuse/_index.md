@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::get_ExclusiveAddressUse метод"
 linktitle: "get_ExclusiveAddressUse"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::Socket::get_ExclusiveAddressUse метод. Возвращает значение, указывающее, может ли только один процесс привязать сокет к порту в C++."
+description: "System::Net::Sockets::Socket::get_ExclusiveAddressUse метод. Получает значение, указывающее, может ли только один процесс привязать сокет к порту в C++."
 type: docs
 weight: 2400
 url: /ru/cpp/system.net.sockets/socket/get_exclusiveaddressuse/

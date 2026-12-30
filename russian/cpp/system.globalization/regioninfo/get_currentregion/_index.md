@@ -19,7 +19,7 @@ static RegionInfoPtr System::Globalization::RegionInfo::get_CurrentRegion()
 
 ### ReturnValue
 
-Новый объект региона.
+Новосозданный объект региона.
 
 ## См. также
 

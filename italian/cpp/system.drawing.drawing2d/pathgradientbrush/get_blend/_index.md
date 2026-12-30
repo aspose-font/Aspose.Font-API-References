@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::PathGradientBrush::get_Blend metodo"
+title: "System::Drawing::Drawing2D::PathGradientBrush::get_Blend method"
 linktitle: "get_Blend"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::get_Blend metodo. NON IMPLEMENTATO in C++."
+description: "System::Drawing::Drawing2D::PathGradientBrush::get_Blend method. NON IMPLEMENTATO in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.drawing.drawing2d/pathgradientbrush/get_blend/

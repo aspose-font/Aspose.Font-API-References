@@ -10,7 +10,7 @@ url: /it/cpp/system.text.regularexpressions/capture/get_value/
 ## Capture::get_Value method
 
 
-Ottiene la sottostringa catturata.
+Restituisce la sottostringa catturata.
 
 ```cpp
 String System::Text::RegularExpressions::Capture::get_Value() const

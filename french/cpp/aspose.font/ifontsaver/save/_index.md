@@ -2,24 +2,24 @@
 title: "Méthode Aspose::Font::IFontSaver::Save"
 linktitle: "Save"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::IFontSaver::Save. Enregistre la police dans le format original en C++."
+description: "Méthode Aspose::Font::IFontSaver::Save. Enregistre le Font dans le format original en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font/ifontsaver/save/
 ---
-## IFontSaver::Save(System::SharedPtr\<System::IO::Stream\>) method
+## IFontSaver::Save(const System::SharedPtr\<System::IO::Stream\>\&) method
 
 
 Enregistre le [Font](../../font/) dans le format original.
 
 ```cpp
-virtual void Aspose::Font::IFontSaver::Save(System::SharedPtr<System::IO::Stream> stream)=0
+virtual void Aspose::Font::IFontSaver::Save(const System::SharedPtr<System::IO::Stream> &stream)=0
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| flux | System::SharedPtr\<System::IO::Stream\> | flux pour enregistrer la police |
+| flux | const System::SharedPtr\<System::IO::Stream\>\& | flux pour enregistrer le font |
 
 ## Voir aussi
 
@@ -28,19 +28,19 @@ virtual void Aspose::Font::IFontSaver::Save(System::SharedPtr<System::IO::Stream
 * Class [IFontSaver](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)
-## IFontSaver::Save(System::String) method
+## IFontSaver::Save(const System::String\&) method
 
 
 Enregistre le [Font](../../font/) dans le format original.
 
 ```cpp
-virtual void Aspose::Font::IFontSaver::Save(System::String fileName)=0
+virtual void Aspose::Font::IFontSaver::Save(const System::String &fileName)=0
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| fileName | System::String | fichier pour enregistrer la police |
+| fileName | const System::String\& | fichier pour enregistrer le font |
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Security::SslStream::get_LocalCertificate method"
+title: "System::Net::Security::SslStream::get_LocalCertificate metodo"
 linktitle: "get_LocalCertificate"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Security::SslStream::get_LocalCertificate method. Restituisce il certificato utilizzato per autenticare il punto finale locale in C++."
+description: "System::Net::Security::SslStream::get_LocalCertificate metodo. Restituisce il certificato utilizzato per autenticare il punto finale locale in C++."
 type: docs
 weight: 2600
 url: /it/cpp/system.net.security/sslstream/get_localcertificate/

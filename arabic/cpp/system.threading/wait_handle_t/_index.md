@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::wait_handle_t تعريف نوع"
+title: "System::Threading::wait_handle_t typedef"
 linktitle: "wait_handle_t"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::wait_handle_t تعريف نوع. نوع المقبض في C++."
+description: "System::Threading::wait_handle_t typedef. نوع المقابض في C++."
 type: docs
-weight: 2500
+weight: 2800
 url: /ar/cpp/system.threading/wait_handle_t/
 ---
 ## wait_handle_t typedef

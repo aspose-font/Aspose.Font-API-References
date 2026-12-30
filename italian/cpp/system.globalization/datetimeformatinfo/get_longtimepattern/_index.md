@@ -1,8 +1,8 @@
 ---
-title: "metodo System::Globalization::DateTimeFormatInfo::get_LongTimePattern"
+title: "System::Globalization::DateTimeFormatInfo::get_LongTimePattern metodo"
 linktitle: "get_LongTimePattern"
 second_title: "Aspose.Font per C++"
-description: "metodo System::Globalization::DateTimeFormatInfo::get_LongTimePattern. Restituisce il modello di ora lunga in C++."
+description: "System::Globalization::DateTimeFormatInfo::get_LongTimePattern metodo. Ottiene il modello di ora lunga in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.globalization/datetimeformatinfo/get_longtimepattern/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/datetimeformatinfo/get_longtimepattern/
 ## DateTimeFormatInfo::get_LongTimePattern method
 
 
-Ottiene il modello di ora lunga.
+Restituisce il modello di ora lunga.
 
 ```cpp
 String System::Globalization::DateTimeFormatInfo::get_LongTimePattern() const

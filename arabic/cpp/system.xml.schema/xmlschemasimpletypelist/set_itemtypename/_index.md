@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemasimpletypelist/set_itemtypename/
 ## XmlSchemaSimpleTypeList::set_ItemTypeName method
 
 
-يضبط اسم نوع بيانات مدمج أو عنصر **simpleType** معرف في هذا المخطط (أو مخطط آخر يُشار إليه بالمساحة الاسمية المحددة).
+يضبط اسم نوع بيانات مدمج أو عنصر **simpleType** معرف في هذا المخطط (أو مخطط آخر مشار إليه بواسطة مساحة الاسم المحددة).
 
 ```cpp
 void System::Xml::Schema::XmlSchemaSimpleTypeList::set_ItemTypeName(const SharedPtr<XmlQualifiedName> &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaSimpleTypeList::set_ItemTypeName(const Shared
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<XmlQualifiedName\>\& | القيمة التي سيتم تعيينها. |
+| القيمة | const SharedPtr\<XmlQualifiedName\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

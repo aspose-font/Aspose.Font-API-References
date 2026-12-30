@@ -1,8 +1,8 @@
 ---
-title: "System::TimeSpan::operator+= method"
+title: "Metodo System::TimeSpan::operator+="
 linktitle: "operator+="
 second_title: "Aspose.Font per C++"
-description: "System::TimeSpan::operator+= method. Assegna all'oggetto corrente l'intervallo di tempo che è la somma dell'intervallo di tempo rappresentato dall'oggetto corrente e da quello specificato in C++."
+description: "Metodo System::TimeSpan::operator+=. Assegna all'oggetto corrente l'intervallo di tempo che è la somma dell'intervallo rappresentato dall'oggetto corrente e da quello specificato in C++."
 type: docs
 weight: 2200
 url: /it/cpp/system/timespan/operator+=/
@@ -27,7 +27,6 @@ Un riferimento a se stesso
 
 ## Vedi anche
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

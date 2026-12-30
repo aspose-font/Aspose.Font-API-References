@@ -10,10 +10,10 @@ url: /ru/cpp/system.drawing/graphics/drawimageabort/
 ## DrawImageAbort typedef
 
 
-Тип объекта функции обратного вызова, используемого в качестве аргумента метода DrawImage.
+Тип объекта функции обратного вызова, используемого в качестве аргумента для метода DrawImage.
 
 ```cpp
-using System::Drawing::Graphics::DrawImageAbort =  std::function<bool(IntPtr ptr)>
+using System::Drawing::Graphics::DrawImageAbort = std::function<bool(IntPtr ptr)>
 ```
 
 ## См. также

@@ -1,10 +1,10 @@
 ---
-title: "Classe System::Net::HttpRequestHeaderExtensions"
+title: "System::Net::HttpRequestHeaderExtensions classe"
 linktitle: "HttpRequestHeaderExtensions"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Net::HttpRequestHeaderExtensions. Contient des méthodes utilitaires pour travailler avec les valeurs d'énumération HttpRequestHeader en C++."
+description: "System::Net::HttpRequestHeaderExtensions classe. Contient des méthodes utilitaires pour travailler avec les valeurs d'énumération HttpRequestHeader en C++."
 type: docs
-weight: 1600
+weight: 1700
 url: /fr/cpp/system.net/httprequestheaderextensions/
 ---
 ## HttpRequestHeaderExtensions class

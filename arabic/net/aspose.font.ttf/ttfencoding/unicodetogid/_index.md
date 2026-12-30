@@ -1,14 +1,14 @@
 ---
 title: "TtfEncoding.UnicodeToGid"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة TtfEncoding. تقوم بفك ترميز يونيكود وتعيد معرف glyph."
+description: "طريقة TtfEncoding. تقوم بفك تشفير Unicode وتعيد معرف glyph."
 type: docs
 weight: 50
 url: /ar/net/aspose.font.ttf/ttfencoding/unicodetogid/
 ---
 ## TtfEncoding.UnicodeToGid method
 
-يفك ترميز Unicode ويعيد معرف الشكل.
+يفك ترميز يونيكود ويعيد معرف glyph.
 
 ```csharp
 public GlyphId UnicodeToGid(uint unicode)
@@ -16,13 +16,13 @@ public GlyphId UnicodeToGid(uint unicode)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| unicode | UInt32 | يونيكود للحصول على معرف glyph له. |
+| unicode | UInt32 | Unicode للحصول على معرف glyph. |
 
 ### قيمة الإرجاع
 
-معرف glyph المتعلق بيونيكود الممرر.
+معرف glyph المتعلق بـ Unicode الممرر.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
 * class [TtfEncoding](../)

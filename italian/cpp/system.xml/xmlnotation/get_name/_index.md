@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNotation::get_Name metodo"
+title: "Metodo System::Xml::XmlNotation::get_Name"
 linktitle: "get_Name"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNotation::get_Name metodo. Restituisce il nome del nodo corrente in C++."
+description: "Metodo System::Xml::XmlNotation::get_Name. Restituisce il nome del nodo corrente in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.xml/xmlnotation/get_name/

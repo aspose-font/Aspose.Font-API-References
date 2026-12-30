@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_PowderBlue méthode"
-linktitle: "get_BleuPoudre"
+linktitle: "get_PowderBlue"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_PowderBlue méthode. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFB0E0E6 en C++."
 type: docs

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfOs2Table::get_SCapHeight Methode"
+title: "Aspose::Font::TtfTables::TtfOs2Table::get_SCapHeight method"
 linktitle: "get_SCapHeight"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfOs2Table::get_SCapHeight Methode. Ermittelt den SCapHeight-Wert in C++."
+description: "Aspose::Font::TtfTables::TtfOs2Table::get_SCapHeight method. Ruft den SCapHeight-Wert in C++ ab."
 type: docs
 weight: 600
 url: /de/cpp/aspose.font.ttftables/ttfos2table/get_scapheight/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfos2table/get_scapheight/
 ## TtfOs2Table::get_SCapHeight method
 
 
-Liefert den SCapHeight-Wert.
+Liest den SCapHeight-Wert.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfOs2Table::get_SCapHeight() const

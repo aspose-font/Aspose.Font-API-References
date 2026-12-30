@@ -3,7 +3,7 @@ title: "GlyphOutlineRenderer"
 second_title: "Referencia de API de Aspose.Font para Java"
 description: "Representa el renderizador de contorno de glifos."
 type: docs
-weight: 52
+weight: 54
 url: /es/java/com.aspose.font/glyphoutlinerenderer/
 ---
 **Inheritance:**
@@ -28,7 +28,7 @@ Representa el renderizador de contorno de glifos.
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [renderGlyph(IFont font, GlyphId glyphId)](#renderGlyph-com.aspose.font.IFont-com.aspose.font.GlyphId-) | Renderiza el glifo. |
-| [renderGlyph(IFont font, GlyphId glyphId, Glyph glyph, TransformationMatrix glyphPlacementMatrix)](#renderGlyph-com.aspose.font.IFont-com.aspose.font.GlyphId-com.aspose.font.Glyph-com.aspose.font.TransformationMatrix-) | Renderiza el glifo, un objetivo de esta versión sobrecargada - para ser usado con caché de glifos. |
+| [renderGlyph(IFont font, GlyphId glyphId, Glyph glyph, TransformationMatrix glyphPlacementMatrix)](#renderGlyph-com.aspose.font.IFont-com.aspose.font.GlyphId-com.aspose.font.Glyph-com.aspose.font.TransformationMatrix-) | Renderiza el glifo, un objetivo de esta versión sobrecargada \_version - para ser usada con caché de glifos. |
 | [renderGlyph(IFont font, GlyphId glyphId, TransformationMatrix glyphPlacementMatrix)](#renderGlyph-com.aspose.font.IFont-com.aspose.font.GlyphId-com.aspose.font.TransformationMatrix-) | Renderiza el glifo. |
 | [renderGlyph(IFont font, long glyphIndex)](#renderGlyph-com.aspose.font.IFont-long-) | Renderiza el glifo |
 | [renderGlyph(IFont font, long glyphIndex, TransformationMatrix glyphPlacementMatrix)](#renderGlyph-com.aspose.font.IFont-long-com.aspose.font.TransformationMatrix-) | Renderiza el glifo. |
@@ -113,7 +113,7 @@ Renderiza el glifo.
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | font | [IFont](../../com.aspose.font/ifont) | La fuente que contiene el glifo. |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Índice físico del glifo dentro de la fuente. Nota que esto no es un unicode. |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Índice físico del glifo dentro de la fuente. Tenga en cuenta que esto no es un unicode. |
 
 ### renderGlyph(IFont font, GlyphId glyphId, Glyph glyph, TransformationMatrix glyphPlacementMatrix) {#renderGlyph-com.aspose.font.IFont-com.aspose.font.GlyphId-com.aspose.font.Glyph-com.aspose.font.TransformationMatrix-}
 ```
@@ -121,13 +121,13 @@ public void renderGlyph(IFont font, GlyphId glyphId, Glyph glyph, Transformation
 ```
 
 
-Renderiza el glifo, un objetivo de esta versión sobrecargada - para ser usado con caché de glifos.
+Renderiza el glifo, un objetivo de esta versión sobrecargada \_version - para ser usada con caché de glifos.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | font | [IFont](../../com.aspose.font/ifont) | La fuente que contiene el glifo. |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Índice físico del glifo dentro de la fuente. Nota que esto no es un unicode. |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Índice físico del glifo dentro de la fuente. Tenga en cuenta que esto no es un unicode. |
 | glyph | [Glyph](../../com.aspose.font/glyph) | Glifo a renderizar. |
 | glyphPlacementMatrix | [TransformationMatrix](../../com.aspose.font/transformationmatrix) | Matriz que se aplica a las coordenadas del glifo. |
 
@@ -143,7 +143,7 @@ Renderiza el glifo.
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | font | [IFont](../../com.aspose.font/ifont) | La fuente que contiene el glifo. |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Índice físico del glifo dentro de la fuente. Nota que esto no es un unicode. |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Índice físico del glifo dentro de la fuente. Tenga en cuenta que esto no es un unicode. |
 | glyphPlacementMatrix | [TransformationMatrix](../../com.aspose.font/transformationmatrix) | Matriz que se aplica a las coordenadas del glifo. |
 
 ### renderGlyph(IFont font, long glyphIndex) {#renderGlyph-com.aspose.font.IFont-long-}
@@ -158,7 +158,7 @@ Renderiza el glifo
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | font | [IFont](../../com.aspose.font/ifont) | La fuente que contiene el glifo. |
-| glyphIndex | long | Índice físico del glifo dentro de la fuente. Nota que esto no es un unicode. |
+| glyphIndex | long | Índice físico del glifo dentro de la fuente. Tenga en cuenta que esto no es un unicode. |
 
 ### renderGlyph(IFont font, long glyphIndex, TransformationMatrix glyphPlacementMatrix) {#renderGlyph-com.aspose.font.IFont-long-com.aspose.font.TransformationMatrix-}
 ```
@@ -172,7 +172,7 @@ Renderiza el glifo.
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | font | [IFont](../../com.aspose.font/ifont) | La fuente que contiene el glifo. |
-| glyphIndex | long | Índice físico del glifo dentro de la fuente. Nota que esto no es un unicode. |
+| glyphIndex | long | Índice físico del glifo dentro de la fuente. Tenga en cuenta que esto no es un unicode. |
 | glyphPlacementMatrix | [TransformationMatrix](../../com.aspose.font/transformationmatrix) | Matriz que se aplica a las coordenadas del glifo. |
 
 ### renderIndependentGlyphPath(IFont font, GlyphId glyphId, Glyph glyph, TransformationMatrix glyphPlacementMatrix) {#renderIndependentGlyphPath-com.aspose.font.IFont-com.aspose.font.GlyphId-com.aspose.font.Glyph-com.aspose.font.TransformationMatrix-}
@@ -181,13 +181,13 @@ public void renderIndependentGlyphPath(IFont font, GlyphId glyphId, Glyph glyph,
 ```
 
 
-Renderiza el glifo usando una ruta de glifo independiente. La familia de funciones RenderGlyph() cambia la ruta del glifo al renderizar. Esto lleva a la necesidad de recargar este glifo nuevamente. Esta función usa una copia de la ruta del glifo y no cambia la ruta original del glifo, por lo que el mismo glifo puede reutilizarse varias veces. Esta versión de la función está destinada a usarse con una caché de glifos.
+Renderiza el glifo usando una ruta de glifo independiente. La familia de funciones RenderGlyph() cambia la ruta del glifo al renderizar. Esto lleva a la necesidad de recargar este glifo nuevamente. Esta \_version de la función está destinada a usarse con caché de glifos.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | font | [IFont](../../com.aspose.font/ifont) | La fuente que contiene el glifo. |
-| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Índice físico del glifo dentro de la fuente. Nota que esto no es un unicode. |
+| glyphId | [GlyphId](../../com.aspose.font/glyphid) | Índice físico del glifo dentro de la fuente. Tenga en cuenta que esto no es un unicode. |
 | glyph | [Glyph](../../com.aspose.font/glyph) | Glifo a renderizar. |
 | glyphPlacementMatrix | [TransformationMatrix](../../com.aspose.font/transformationmatrix) | Matriz que se aplica a las coordenadas del glifo. |
 

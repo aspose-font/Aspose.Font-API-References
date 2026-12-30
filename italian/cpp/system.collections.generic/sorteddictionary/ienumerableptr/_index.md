@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedDictionary::IEnumerablePtr typedef"
 linktitle: "IEnumerablePtr"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::SortedDictionary::IEnumerablePtr typedef. Collezione di stessi elementi in C++."
+description: "System::Collections::Generic::SortedDictionary::IEnumerablePtr typedef. Collezione di elementi identici in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.collections.generic/sorteddictionary/ienumerableptr/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/sorteddictionary/ienumerableptr/
 ## IEnumerablePtr typedef
 
 
-Collezione di elementi identici.
+Raccolta di elementi uguali.
 
 ```cpp
 typedef SharedPtr< IEnumerable<KVPair> > System::Collections::Generic::SortedDictionary< TKey, TValue >::IEnumerablePtr

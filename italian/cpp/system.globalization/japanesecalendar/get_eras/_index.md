@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::JapaneseCalendar::get_Eras metodo"
+title: "Metodo System::Globalization::JapaneseCalendar::get_Eras"
 linktitle: "get_Eras"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::JapaneseCalendar::get_Eras metodo. Ottiene l'elenco delle ere esistenti nel calendario in C++."
+description: "Metodo System::Globalization::JapaneseCalendar::get_Eras. Ottiene l'elenco delle ere esistenti nel calendario in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.globalization/japanesecalendar/get_eras/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/japanesecalendar/get_eras/
 ## JapaneseCalendar::get_Eras method
 
 
-Restituisce l'elenco delle ere presenti nel calendario.
+Ottiene l'elenco delle ere presenti nel calendario.
 
 ```cpp
 ArrayPtr<int> System::Globalization::JapaneseCalendar::get_Eras() const override

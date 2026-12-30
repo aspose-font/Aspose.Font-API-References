@@ -1,16 +1,43 @@
 ---
 title: "System::MakeObject yöntemi"
-linktitle: "MakeObject"
-second_title: "Aspose.Font için C++"
-description: "System::MakeObject yöntemi. Nesneyi yığıt (heap) üzerinde oluşturur ve C++'ta ona paylaşımlı bir gösterici döndürür."
+linktitle: "NesneOluştur"
+second_title: "Aspose.Font C++ için"
+description: "System::MakeObject yöntemi. C++'ta nesneyi yığıt üzerinde oluşturur ve ona bir shared pointer döndürür."
 type: docs
-weight: 24600
+weight: 26400
 url: /tr/cpp/system/makeobject/
 ---
 ## System::MakeObject(Args\&&...) method
 
 
-Nesneyi yığıt üzerinde oluşturur ve ona paylaşımlı bir gösterici döndürür.
+Nesneyi yığıt üzerinde oluşturur ve ona bir shared pointer döndürür.
+
+```cpp
+template<class T,class ...> std::enable_if<IsSmartPtr<T>::value, T>::type System::MakeObject(Args &&... args)
+```
+
+
+| Parametre | Açıklama |
+| --- | --- |
+| T | Örneklemek için sınıfa ait [SmartPtr](../smartptr/). |
+| Argümanlar | Yapıcı argümanlarının tipleri. |
+
+| Parametre | Tür | Açıklama |
+| --- | --- | --- |
+| args | Args\&&... | Yapıcı argümanları. |
+
+### ReturnValue
+
+[SmartPtr](../smartptr/) to newly created object, always in shared mode.
+
+## Ayrıca Bakınız
+
+* Namespace [System](../)
+* Library [Aspose.Font for C++](../../)
+## System::MakeObject(Args\&&...) method
+
+
+Nesneyi yığıt üzerinde oluşturur ve ona bir shared pointer döndürür.
 
 ```cpp
 template<class T,class ...> std::enable_if<!IsSmartPtr<T>::value, SmartPtr<T>>::type System::MakeObject(Args &&... args)
@@ -19,8 +46,8 @@ template<class T,class ...> std::enable_if<!IsSmartPtr<T>::value, SmartPtr<T>>::
 
 | Parametre | Açıklama |
 | --- | --- |
-| T | Örneklenmesi gereken sınıf. |
-| Args | Yapıcı argümanlarının tipleri. |
+| T | Örneklemek için sınıf. |
+| Argümanlar | Yapıcı argümanlarının tipleri. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
@@ -33,32 +60,5 @@ template<class T,class ...> std::enable_if<!IsSmartPtr<T>::value, SmartPtr<T>>::
 ## Ayrıca Bakınız
 
 * Class [SmartPtr](../smartptr/)
-* Namespace [System](../)
-* Library [Aspose.Font for C++](../../)
-## System::MakeObject(Args\&&...) method
-
-
-Nesneyi yığıt üzerinde oluşturur ve ona paylaşımlı bir gösterici döndürür.
-
-```cpp
-template<class T,class ...> std::enable_if<IsSmartPtr<T>::value, T>::type System::MakeObject(Args &&... args)
-```
-
-
-| Parametre | Açıklama |
-| --- | --- |
-| T | [SmartPtr](../smartptr/) örneklenmesi gereken sınıfa. |
-| Args | Yapıcı argümanlarının tipleri. |
-
-| Parametre | Tür | Açıklama |
-| --- | --- | --- |
-| args | Args\&&... | Yapıcı argümanları. |
-
-### ReturnValue
-
-[SmartPtr](../smartptr/) to newly created object, always in shared mode.
-
-## Ayrıca Bakınız
-
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

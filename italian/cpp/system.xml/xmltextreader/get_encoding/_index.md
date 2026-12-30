@@ -19,7 +19,7 @@ SharedPtr<System::Text::Encoding> System::Xml::XmlTextReader::get_Encoding()
 
 ### ReturnValue
 
-Il valore della codifica. Se non esiste alcun attributo di codifica e non c'è un marcatore di ordine dei byte, il valore predefinito è UTF-8.
+Il valore della codifica. Se non esiste alcun attributo di codifica e non è presente un byte-order mark, il valore predefinito è UTF-8.
 
 ## Vedi anche
 

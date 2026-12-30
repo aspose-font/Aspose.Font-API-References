@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::Ttf::TtfFontMetrics::get_FontBBox"
+title: "Aspose::Font::Ttf::TtfFontMetrics::get_FontBBox طريقة"
 linktitle: "get_FontBBox"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Ttf::TtfFontMetrics::get_FontBBox. يحصل على قيمة FontBBox في C++."
+description: "Aspose::Font::Ttf::TtfFontMetrics::get_FontBBox طريقة. يحصل على قيمة FontBBox في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font.ttf/ttffontmetrics/get_fontbbox/

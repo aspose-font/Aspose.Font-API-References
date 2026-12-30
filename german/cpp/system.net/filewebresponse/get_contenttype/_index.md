@@ -10,7 +10,7 @@ url: /de/cpp/system.net/filewebresponse/get_contenttype/
 ## FileWebResponse::get_ContentType method
 
 
-Gibt den MIME-Typ der Ressource zurück.
+Gibt den MIME‑Typ der Ressource zurück.
 
 ```cpp
 String System::Net::FileWebResponse::get_ContentType() override
@@ -19,7 +19,7 @@ String System::Net::FileWebResponse::get_ContentType() override
 
 ### ReturnValue
 
-Der MIME-Typ der Ressource.
+Der MIME‑Typ der Ressource.
 
 ## Siehe auch
 

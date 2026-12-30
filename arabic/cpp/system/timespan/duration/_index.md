@@ -2,7 +2,7 @@
 title: "طريقة System::TimeSpan::Duration"
 linktitle: "Duration"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::TimeSpan::Duration. تُرجع نسخة جديدة من كائن TimeSpan تكون قيمته القيمة المطلقة للكائن الحالي في C++."
+description: "طريقة System::TimeSpan::Duration. تُعيد نسخة جديدة من كائن TimeSpan تكون قيمتها القيمة المطلقة للكيان الحالي في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system/timespan/duration/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/timespan/duration/
 ## TimeSpan::Duration method
 
 
-يُرجع نسخة جديدة من كائن [TimeSpan](../) تكون قيمته القيمة المطلقة للكائن الحالي.
+تُعيد نسخة جديدة من كائن [TimeSpan](../) تكون قيمتها القيمة المطلقة للكيان الحالي.
 
 ```cpp
 TimeSpan System::TimeSpan::Duration() const
@@ -18,7 +18,6 @@ TimeSpan System::TimeSpan::Duration() const
 
 ## انظر أيضًا
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

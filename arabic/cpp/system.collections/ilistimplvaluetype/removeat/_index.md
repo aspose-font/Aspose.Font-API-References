@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::IListImplValueType::RemoveAt"
 linktitle: "RemoveAt"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::IListImplValueType::RemoveAt. يزيل العنصر في الموضع المحدد في C++."
+description: "طريقة System::Collections::IListImplValueType::RemoveAt. تُزيل العنصر في الموضع المحدد في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.collections/ilistimplvaluetype/removeat/
@@ -19,7 +19,7 @@ virtual void System::Collections::IListImplValueType<T>::RemoveAt(int index) ove
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | الفهرس لحذف العنصر عنده. |
+| index | int | [الفهرس](../../../system/index/) لحذف العنصر عنده. |
 
 ## انظر أيضًا
 

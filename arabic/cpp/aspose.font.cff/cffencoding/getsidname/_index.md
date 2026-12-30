@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::Cff::CffEncoding::GetSidName"
+title: "Aspose::Font::Cff::CffEncoding::GetSidName طريقة"
 linktitle: "GetSidName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Cff::CffEncoding::GetSidName. تحصل على الاسم للـ SID المحدد في C++."
+description: "Aspose::Font::Cff::CffEncoding::GetSidName طريقة. تحصل على الاسم للـ SID المحدد في C++."
 type: docs
 weight: 700
 url: /ar/cpp/aspose.font.cff/cffencoding/getsidname/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.cff/cffencoding/getsidname/
 ## CffEncoding::GetSidName method
 
 
-يحصل على الاسم للـ SID المحدد.
+يحصل على الاسم للمعرف SID المحدد.
 
 ```cpp
 System::String Aspose::Font::Cff::CffEncoding::GetSidName(int32_t sid)

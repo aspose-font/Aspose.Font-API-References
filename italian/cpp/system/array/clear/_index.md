@@ -1,8 +1,8 @@
 ---
 title: "System::Array::Clear method"
-linktitle: "Clear"
+linktitle: "Cancella"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Array::Clear. Non supportato perché l'array rappresentato dall'oggetto corrente è di sola lettura in C++."
+description: "System::Array::Clear method. Non supportato perché l'array rappresentato dall'oggetto corrente è di sola lettura in C++."
 type: docs
 weight: 600
 url: /it/cpp/system/array/clear/
@@ -25,7 +25,7 @@ virtual void System::Array<T>::Clear() override
 ## Array::Clear(const ArrayPtr\<Type\>\&, int, int) method
 
 
-Sostituisce i valori **count** a partire dall'indice **startIndex** nell'array specificato con i valori predefiniti.
+Sostituisce **count** valori a partire dall'indice **startIndex** nell'array specificato con valori predefiniti.
 
 ```cpp
 template<typename Type> static void System::Array<T>::Clear(const ArrayPtr<Type> &arr, int startIndex, int count)
@@ -39,7 +39,7 @@ template<typename Type> static void System::Array<T>::Clear(const ArrayPtr<Type>
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | arr | const ArrayPtr\<Type\>\& | Array di destinazione |
-| startIndex | int | Indice a partire dal quale iniziare a sostituire gli elementi |
+| startIndex | int | [Index](../../index/) a partire dal quale iniziare a sostituire gli elementi |
 | count | int | Il numero di elementi da sostituire |
 
 ## Vedi anche

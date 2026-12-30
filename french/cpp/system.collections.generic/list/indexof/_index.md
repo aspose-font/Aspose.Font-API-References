@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Collections::Generic::List::IndexOf"
-linktitle: "IndexDe"
+title: "System::Collections::Generic::List::IndexOf method"
+linktitle: "IndexOf"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::Generic::List::IndexOf. Obtient le premier indice d'un élément spécifique en C++."
+description: "System::Collections::Generic::List::IndexOf method. Obtient le premier indice d'un élément spécifique en C++."
 type: docs
 weight: 3100
 url: /fr/cpp/system.collections.generic/list/indexof/
@@ -23,7 +23,7 @@ int System::Collections::Generic::List<T>::IndexOf(const T &item) const override
 
 ### ReturnValue
 
-Indice de la première occurrence de l'élément spécifié ou -1 si non trouvé.
+[Index](../../../system/index/) of first occurance of specified item or -1 if not found.
 
 ## Voir aussi
 
@@ -43,11 +43,11 @@ int System::Collections::Generic::List<T>::IndexOf(const T &item, int index) con
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | élément | const T\& | Élément à rechercher. |
-| indice | int | Indice à partir duquel commencer la recherche. |
+| index | int | [Index](../../../system/index/) pour commencer la recherche à. |
 
 ### ReturnValue
 
-Indice de la première occurrence de l'élément spécifié ou -1 si non trouvé.
+[Index](../../../system/index/) of first instance of specified item or -1 if not found.
 
 ## Voir aussi
 

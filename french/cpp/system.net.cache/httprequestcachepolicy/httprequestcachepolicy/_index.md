@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy constructeur"
+title: "System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy constructor"
 linktitle: "HttpRequestCachePolicy"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy constructeur. Construit une nouvelle instance en C++."
+description: "System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy constructor. Construit une nouvelle instance en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net.cache/httprequestcachepolicy/httprequestcachepolicy/
@@ -123,7 +123,7 @@ System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy(HttpRequestCa
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| niveau | HttpRequestCacheLevel | Le comportement de mise en cache des ressources. |
+| level | HttpRequestCacheLevel | Le comportement de mise en cache des ressources. |
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::ImageAttributes منشئ"
+title: "System::Drawing::Imaging::ImageAttributes::ImageAttributes المُنشئ"
 linktitle: "ImageAttributes"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::ImageAttributes::ImageAttributes منشئ. المنشئ الافتراضي في C++."
+description: "System::Drawing::Imaging::ImageAttributes::ImageAttributes المُنشئ. المُنشئ الافتراضي في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing.imaging/imageattributes/imageattributes/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/imageattributes/imageattributes/
 ## ImageAttributes::ImageAttributes constructor
 
 
-منشئ افتراضي.
+المنشئ الافتراضي.
 
 ```cpp
 System::Drawing::Imaging::ImageAttributes::ImageAttributes()

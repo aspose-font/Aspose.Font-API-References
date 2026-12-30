@@ -1,8 +1,8 @@
 ---
-title: "énumération System::Drawing::Text::GenericFontFamilies"
+title: "System::Drawing::Text::GenericFontFamilies énum"
 linktitle: "GenericFontFamilies"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Text::GenericFontFamilies enum. Représente une famille de polices générique en C++."
+description: "System::Drawing::Text::GenericFontFamilies énum. Représente une famille de polices générique en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.drawing.text/genericfontfamilies/

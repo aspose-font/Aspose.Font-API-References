@@ -19,7 +19,7 @@ System::SharedPtr<IAsyncResult> System::Net::Security::SslStream::BeginWrite(Sys
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Массив байтов, в который записываются данные. |
+| буфер | System::ArrayPtr\<uint8_t\> | Массив байтов, в который записываются данные. |
 | смещение | int32_t | Смещение в байтах в указанном массиве. |
 | count | int32_t | Количество байтов для записи. |
 | asyncCallback | AsyncCallback | Обратный вызов, который будет вызван после завершения операции. |
@@ -35,7 +35,6 @@ System::SharedPtr<IAsyncResult> System::Net::Security::SslStream::BeginWrite(Sys
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [SslStream](../)
 * Namespace [System::Net::Security](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_Chocolate метод"
+title: "Метод System::Drawing::Brushes::get_Chocolate"
 linktitle: "get_Chocolate"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_Chocolate метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFD2691E в C++."
+description: "Метод System::Drawing::Brushes::get_Chocolate. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFD2691E в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.drawing/brushes/get_chocolate/

@@ -1,16 +1,16 @@
 ---
-title: "System::Net::HttpRequestHeader enum"
+title: "enum System::Net::HttpRequestHeader"
 linktitle: "HttpRequestHeader"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::HttpRequestHeader enum. Enumère les en-têtes de requête en C++."
+description: "enum System::Net::HttpRequestHeader. Énumère les en-têtes de requête en C++."
 type: docs
-weight: 4400
+weight: 4500
 url: /fr/cpp/system.net/httprequestheader/
 ---
 ## HttpRequestHeader enum
 
 
-Énumère les en-têtes de requête. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Énumère les en-têtes de requête.
 
 ```cpp
 enum class HttpRequestHeader
@@ -23,23 +23,23 @@ enum class HttpRequestHeader
 | CacheControl | 0 | L'en-tête 'Cache-Control'. |
 | Connection | 1 | L'en-tête 'Connection'. |
 | Date | 2 | L'en-tête 'Date'. |
-| MaintenirEnVie | 3 | L'en-tête 'Keep-Alive'. |
+| GarderEnVie | 3 | L'en-tête 'Keep-Alive'. |
 | Pragma | 4 | L'en-tête 'Pragma'. |
 | Trailer | 5 | L'en-tête 'Trailer'. |
 | TransferEncoding | 6 | L'en-tête 'Transfer-Encoding'. |
-| Mise à niveau | 7 | L'en-tête 'Upgrade'. |
+| Upgrade | 7 | L'en-tête 'Upgrade'. |
 | Via | 8 | L'en-tête 'Via'. |
-| Avertissement | 9 | L'en-tête 'Warning'. |
-| Autoriser | 10 | L'en-tête 'Allow'. |
-| LongueurDuContenu | 11 | L'en-tête 'Content-Length'. |
-| TypeDeContenu | 12 | L'en-tête 'Content-Type'. |
-| EncodageDuContenu | 13 | L'en-tête 'Content-Encoding'. |
-| LangueDuContenu | 14 | L'en-tête 'Content-Language'. |
-| EmplacementDuContenu | 15 | L'en-tête 'Content-Location'. |
-| MD5DuContenu | 16 | L'en-tête 'Content-MD5'. |
-| PlageDeContenu | 17 | L'en-tête 'Content-Range'. |
-| Expiration | 18 | L'en-tête 'Expires'. |
-| DernièreModification | 19 | L'en-tête 'Last-Modified'. |
+| Warning | 9 | L'en-tête 'Warning'. |
+| Allow | 10 | L'en-tête 'Allow'. |
+| ContentLength | 11 | L'en-tête 'Content-Length'. |
+| ContentType | 12 | L'en-tête 'Content-Type'. |
+| ContentEncoding | 13 | L'en-tête 'Content-Encoding'. |
+| ContentLanguage | 14 | L'en-tête 'Content-Language'. |
+| ContentLocation | 15 | L'en-tête 'Content-Location'. |
+| ContentMd5 | 16 | L'en-tête 'Content-MD5'. |
+| ContentRange | 17 | L'en-tête 'Content-Range'. |
+| Expires | 18 | L'en-tête 'Expires'. |
+| LastModified | 19 | L'en-tête 'Last-Modified'. |
 | Accept | 20 | L'en-tête 'Accept'. |
 | AcceptCharset | 21 | L'en-tête 'Accept-Charset'. |
 | AcceptEncoding | 22 | L'en-tête 'Accept-Encoding'. |
@@ -57,7 +57,7 @@ enum class HttpRequestHeader
 | MaxForwards | 34 | L'en-tête 'Max-Forwards'. |
 | ProxyAuthorization | 35 | L'en-tête 'Proxy-Authorization'. |
 | Referer | 36 | L'en-tête 'Referer'. |
-| Range | 37 | L'en-tête 'Range'. |
+| Range | 37 | L'en-tête '[Range](../../system/range/)'. |
 | Te | 38 | L'en-tête 'TE'. |
 | Translate | 39 | L'en-tête 'Translate'. |
 | UserAgent | 40 | L'en-tête 'User-Agent'. |

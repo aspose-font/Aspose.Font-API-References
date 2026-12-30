@@ -2,7 +2,7 @@
 title: "System::Xml::Xsl::XsltContext classe"
 linktitle: "XsltContext"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Xsl::XsltContext classe. Encapsule le contexte d'exécution actuel du processeur Extensible Stylesheet Language for Transformations (XSLT) permettant au XML Path Language (XPath) de résoudre les fonctions, paramètres et espaces de noms dans les expressions XPath en C++."
+description: "System::Xml::Xsl::XsltContext classe. Encapsule le contexte d'exécution actuel du processeur Extensible Stylesheet Language for Transformations (XSLT) permettant au langage XML Path (XPath) de résoudre les fonctions, paramètres et espaces de noms dans les expressions XPath en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.xml.xsl/xsltcontext/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.xsl/xsltcontext/
 ## XsltContext class
 
 
-Encapsule le contexte d'exécution actuel du processeur Extensible Stylesheet Language for Transformations (XSLT) permettant au XML Path Language ([XPath](../../system.xml.xpath/)) de résoudre les fonctions, paramètres et espaces de noms dans les expressions [XPath](../../system.xml.xpath/).
+Encapsule le contexte d'exécution actuel du processeur Extensible Stylesheet Language for Transformations (XSLT) permettant au langage XML Path ([XPath](../../system.xml.xpath/)) de résoudre les fonctions, paramètres et espaces de noms dans les expressions [XPath](../../system.xml.xpath/).
 
 ```cpp
 class XsltContext : public System::Xml::XmlNamespaceManager
@@ -20,7 +20,7 @@ class XsltContext : public System::Xml::XmlNamespaceManager
 
 | Méthode | Description |
 | --- | --- |
-| virtual [CompareDocument](./comparedocument/)(String, String) | Lorsqu'elle est remplacée dans une classe dérivée, compare les Identifiants Uniformes de Ressource (URI) de base de deux documents en fonction de l'ordre dans lequel les documents ont été chargés par le processeur XSLT (c’est‑à‑dire la classe [XslTransform](../xsltransform/)). |
+| virtual [CompareDocument](./comparedocument/)(String, String) | Lorsqu'elle est remplacée dans une classe dérivée, compare les Uniform Resource Identifiers (URI) de base de deux documents en fonction de l'ordre dans lequel les documents ont été chargés par le processeur XSLT (c'est‑à‑dire la classe [XslTransform](../xsltransform/)). |
 | virtual [get_Whitespace](./get_whitespace/)() | Lorsqu'elle est remplacée dans une classe dérivée, obtient une valeur indiquant s'il faut inclure les nœuds d'espaces blancs dans la sortie. |
 | virtual [PreserveWhitespace](./preservewhitespace/)(SharedPtr\<System::Xml::XPath::XPathNavigator\>) | Lorsqu'elle est remplacée dans une classe dérivée, évalue s'il faut préserver les nœuds d'espaces blancs ou les supprimer pour le contexte donné. |
 | virtual [ResolveFunction](./resolvefunction/)(String, String, ArrayPtr\<System::Xml::XPath::XPathResultType\>) | Lorsqu'elle est remplacée dans une classe dérivée, résout une référence de fonction et renvoie un [IXsltContextFunction](../ixsltcontextfunction/) représentant la fonction. Le [IXsltContextFunction](../ixsltcontextfunction/) est utilisé au moment de l'exécution pour obtenir la valeur de retour de la fonction. |

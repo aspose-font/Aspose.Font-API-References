@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.drawing2d/pathgradientbrush/set_centerpoint/
 ## PathGradientBrush::set_CenterPoint method
 
 
-Imposta il punto centrale della sfumatura.
+Imposta il punto centrale del gradiente.
 
 ```cpp
 void System::Drawing::Drawing2D::PathGradientBrush::set_CenterPoint(const PointF &value)

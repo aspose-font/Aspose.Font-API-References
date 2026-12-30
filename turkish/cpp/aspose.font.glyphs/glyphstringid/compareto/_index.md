@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphStringId::CompareTo metodu"
+title: "Aspose::Font::Glyphs::GlyphStringId::CompareTo yöntemi"
 linktitle: "CompareTo"
-second_title: "Aspose.Font için C++"
-description: "C++'de Aspose::Font::Glyphs::GlyphStringId sınıfının CompareTo metodunu nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'ta Aspose::Font::Glyphs::GlyphStringId sınıfının CompareTo yöntemini nasıl kullanılır?"
 type: docs
 weight: 200
 url: /tr/cpp/aspose.font.glyphs/glyphstringid/compareto/
@@ -19,7 +19,6 @@ int32_t Aspose::Font::Glyphs::GlyphStringId::CompareTo(System::SharedPtr<GlyphId
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [GlyphId](../../glyphid/)
 * Class [GlyphStringId](../)
 * Namespace [Aspose::Font::Glyphs](../../)
 * Library [Aspose.Font for C++](../../../)

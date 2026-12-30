@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfHmtxTable::get_LeftSidebearings Methode"
 linktitle: "get_LeftSidebearings"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfHmtxTable::get_LeftSidebearings Methode. Gibt linke Seitenabstände in C++ zurück."
+description: "Aspose::Font::TtfTables::TtfHmtxTable::get_LeftSidebearings Methode. Gibt die linken Seitenabstände in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/aspose.font.ttftables/ttfhmtxtable/get_leftsidebearings/

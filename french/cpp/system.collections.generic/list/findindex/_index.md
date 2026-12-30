@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::List::FindIndex méthode"
 linktitle: "FindIndex"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::List::FindIndex méthode. Recherche un élément correspondant à un prédicat spécifique en C++."
+description: "System::Collections::Generic::List::FindIndex méthode. Recherche un élément répondant à un prédicat spécifique en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.collections.generic/list/findindex/
@@ -19,13 +19,13 @@ int System::Collections::Generic::List<T>::FindIndex(int startIndex, int count, 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| startIndex | int | Index à partir duquel commencer la recherche. |
+| startIndex | int | [Index](../../../system/index/) à partir duquel commencer la recherche. |
 | count | int | Nombre d'éléments à parcourir. |
 | match | System::Predicate\<T\> | [Predicate](../../../system/predicate/) pour vérifier les éléments avec. |
 
 ### ReturnValue
 
-Index de l'élément correspondant ou -1 si non trouvé.
+[Index](../../../system/index/) of matching element or -1 if not found.
 
 ## Voir aussi
 
@@ -45,12 +45,12 @@ int System::Collections::Generic::List<T>::FindIndex(int startIndex, System::Pre
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| startIndex | int | Index à partir duquel commencer la recherche. |
+| startIndex | int | [Index](../../../system/index/) à partir duquel commencer la recherche. |
 | match | System::Predicate\<T\> | [Predicate](../../../system/predicate/) pour vérifier les éléments avec. |
 
 ### ReturnValue
 
-Index de l'élément correspondant ou -1 si non trouvé.
+[Index](../../../system/index/) of matching element or -1 if not found.
 
 ## Voir aussi
 
@@ -74,7 +74,7 @@ int System::Collections::Generic::List<T>::FindIndex(System::Predicate<T> match)
 
 ### ReturnValue
 
-Index de l'élément correspondant ou -1 si non trouvé.
+[Index](../../../system/index/) of matching element or -1 if not found.
 
 ## Voir aussi
 

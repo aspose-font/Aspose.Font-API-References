@@ -4,7 +4,7 @@ linktitle: "InvalidatableTracker"
 second_title: "Aspose.Font для C++"
 description: "Класс System::Collections::InvalidatableTracker. Класс, реализующий трекеры объектов Invalidatable в C++."
 type: docs
-weight: 1500
+weight: 1600
 url: /ru/cpp/system.collections/invalidatabletracker/
 ---
 ## InvalidatableTracker class
@@ -21,7 +21,7 @@ class InvalidatableTracker
 | Метод | Описание |
 | --- | --- |
 | [CheckValidity](./checkvalidity/)() const | Проверяет, изменилось ли состояние отслеживаемого объекта. |
-| [InvalidatableTracker](./invalidatabletracker/)(Invalidatable *) | Создаёт объект трекера. |
+| [InvalidatableTracker](./invalidatabletracker/)(Invalidatable *) | Создает объект трекера. |
 ## См. также
 
 * Namespace [System::Collections](../)

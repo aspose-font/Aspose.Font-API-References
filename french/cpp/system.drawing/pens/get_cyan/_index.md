@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Pens::get_Cyan"
-linktitle: "obtenir_Cyan"
+title: "System::Drawing::Pens::get_Cyan méthode"
+linktitle: "get_Cyan"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Pens::get_Cyan. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF00FFFF en C++."
+description: "System::Drawing::Pens::get_Cyan méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF00FFFF en C++."
 type: docs
 weight: 2100
 url: /fr/cpp/system.drawing/pens/get_cyan/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pens/get_cyan/
 ## Pens::get_Cyan method
 
 
-Renvoie un objet [Pen](../../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF00FFFF.
+Retourne un objet [Pen](../../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF00FFFF.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Cyan()

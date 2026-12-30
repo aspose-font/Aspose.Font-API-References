@@ -2,7 +2,7 @@
 title: "System::Diagnostics::ProcessStartInfo::get_CreateNoWindow Methode"
 linktitle: "get_CreateNoWindow"
 second_title: "Aspose.Font für C++"
-description: "System::Diagnostics::ProcessStartInfo::get_CreateNoWindow Methode. Gibt die NoWindow-Eigenschaft in C++ zurück."
+description: "System::Diagnostics::ProcessStartInfo::get_CreateNoWindow-Methode. Gibt die NoWindow-Eigenschaft in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.diagnostics/processstartinfo/get_createnowindow/
@@ -10,7 +10,7 @@ url: /de/cpp/system.diagnostics/processstartinfo/get_createnowindow/
 ## ProcessStartInfo::get_CreateNoWindow method
 
 
-Liest die NoWindow-Eigenschaft.
+Liest NoWindow-Eigenschaft.
 
 ```cpp
 bool System::Diagnostics::ProcessStartInfo::get_CreateNoWindow() const

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::RangeHeaderValue class"
+title: "System::Net::Http::Headers::RangeHeaderValue classe"
 linktitle: "RangeHeaderValue"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::RangeHeaderValue class. Représente une valeur de l’en-tête ''Range''. Les objets de cette classe ne doivent être alloués qu’en utilisant la fonction System::MakeObject(). Ne créez jamais d’instance de ce type sur la pile ou en utilisant l’opérateur new, car cela entraînera des erreurs d’exécution et/ou des fautes d’assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en argument en C++."
+description: "System::Net::Http::Headers::RangeHeaderValue classe. Représente une valeur de l’en‑tête ''Range''. Les objets de cette classe ne doivent être alloués qu’en utilisant la fonction System::MakeObject(). Ne créez jamais d’instance de ce type sur la pile ou avec l’opérateur new, car cela entraînera des erreurs d’exécution et/ou des échecs d’assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour la transmettre aux fonctions en tant qu’argument en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.net.http.headers/rangeheadervalue/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/rangeheadervalue/
 ## RangeHeaderValue class
 
 
-Représente une valeur de l’en-tête 'Range'. Les objets de cette classe ne doivent être alloués qu’en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d’instance de ce type sur la pile ou en utilisant l’opérateur new, car cela entraînera des erreurs d’exécution et/ou des fautes d’assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en argument.
+Représente une valeur de l’en‑tête '[Range](../../system/range/)'. Les objets de cette classe ne doivent être alloués qu’en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d’instance de ce type sur la pile ou avec l’opérateur new, car cela entraînera des erreurs d’exécution et/ou des échecs d’assertion. Enveloppez toujours cette classe dans le pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour la transmettre aux fonctions en tant qu’argument.
 
 ```cpp
 class RangeHeaderValue : public System::ICloneable
@@ -23,7 +23,7 @@ class RangeHeaderValue : public System::ICloneable
 | [Equals](./equals/)(System::SharedPtr\<Object\>) override | Compare les objets en utilisant la sémantique C# [Object.Equals](../../system/object/equals/). |
 | [get_Ranges](./get_ranges/)() | Renvoie la collection des intervalles. |
 | [get_Unit](./get_unit/)() | Informations RTTI. |
-| [GetHashCode](./gethashcode/)() const override | Analogue de la méthode C# [Object.GetHashCode()](../../system/object/gethashcode/) . Permet le hachage d'objets personnalisés. |
+| [GetHashCode](./gethashcode/)() const override | Analogue de la méthode C# [Object.GetHashCode()](../../system/object/gethashcode/). Permet le hachage d'objets personnalisés. |
 | static [GetRangeLength](./getrangelength/)(String, int32_t, System::SharedPtr\<Object\>\&) | Convertit une chaîne passée à partir de l’index spécifié en une instance de la classe [RangeHeaderValue](./). |
 | static [Parse](./parse/)(String) | Convertit une chaîne passée en une instance de la classe [RangeHeaderValue](./). |
 | [RangeHeaderValue](./rangeheadervalue/)() | Construit une nouvelle instance. |

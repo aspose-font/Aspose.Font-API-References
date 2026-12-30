@@ -1,8 +1,8 @@
 ---
-title: "Champ System::Net::WebRequestMethods::Ftp::ListDirectoryDetails"
-linktitle: "ListerDétailsRépertoire"
+title: "System::Net::WebRequestMethods::Ftp::ListDirectoryDetails champ"
+linktitle: "ListDirectoryDetails"
 second_title: "Aspose.Font pour C++"
-description: "Champ System::Net::WebRequestMethods::Ftp::ListDirectoryDetails. La représentation sous forme de chaîne de la méthode ''LIST'' de FTP en C++."
+description: "System::Net::WebRequestMethods::Ftp::ListDirectoryDetails champ. La représentation sous forme de chaîne de la méthode ''LIST'' du FTP en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.net/webrequestmethods/ftp/listdirectorydetails/

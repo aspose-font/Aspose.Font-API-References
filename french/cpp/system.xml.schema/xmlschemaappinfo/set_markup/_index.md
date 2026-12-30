@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlSchemaAppInfo::set_Markup méthode"
-linktitle: "définir_Markup"
+linktitle: "set_Markup"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::Schema::XmlSchemaAppInfo::set_Markup méthode. Définit un tableau d'objets XmlNode qui représente les nœuds enfants appinfo en C++."
 type: docs

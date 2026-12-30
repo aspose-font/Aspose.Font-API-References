@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/namevalueheadervalue/namevalueheadervalue/
 ## NameValueHeaderValue::NameValueHeaderValue() constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::NameValueHeaderValue::NameValueHeaderValue()
@@ -24,7 +24,7 @@ System::Net::Http::Headers::NameValueHeaderValue::NameValueHeaderValue()
 ## NameValueHeaderValue::NameValueHeaderValue(String) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::NameValueHeaderValue::NameValueHeaderValue(String name)
@@ -44,7 +44,7 @@ System::Net::Http::Headers::NameValueHeaderValue::NameValueHeaderValue(String na
 ## NameValueHeaderValue::NameValueHeaderValue(String, String) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::NameValueHeaderValue::NameValueHeaderValue(String name, String value)

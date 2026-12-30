@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::WebClientProtocol::set_Credentials(System
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<Net::ICredentials\> | معلومات المصادقة. |
+| القيمة | System::SharedPtr\<Net::ICredentials\> | معلومات المصادقة. |
 
 ## انظر أيضًا
 

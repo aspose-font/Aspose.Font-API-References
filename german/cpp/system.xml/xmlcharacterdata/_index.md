@@ -31,10 +31,10 @@ class XmlCharacterData : public System::Xml::XmlLinkedNode
 | virtual [set_Data](./set_data/)(String) | Setzt die Daten des Knotens. |
 | [set_InnerText](./set_innertext/)(String) override | Setzt die zusammengefügten Werte des Knotens und aller seiner Kindknoten. |
 | [set_Value](./set_value/)(String) override | Setzt den Wert des Knotens. |
-| virtual [Substring](./substring/)(int32_t, int32_t) | Ruft einen Teilstring der gesamten Zeichenkette aus dem angegebenen Bereich ab. |
+| virtual [Substring](./substring/)(int32_t, int32_t) | Ruft eine Teilzeichenfolge der gesamten Zeichenkette aus dem angegebenen Bereich ab. |
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
 | [Ptr](./ptr/) | Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse. |
 ## Siehe auch

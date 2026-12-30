@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XslCompiledTransform::Ptr typedef"
+title: "Typedef System::Xml::Xsl::XslCompiledTransform::Ptr"
 linktitle: "Ptr"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Xsl::XslCompiledTransform::Ptr typedef. Ein Alias für einen Shared Pointer auf eine Instanz dieser Klasse in C++."
+description: "Typedef System::Xml::Xsl::XslCompiledTransform::Ptr. Ein Alias für einen Shared Pointer auf eine Instanz dieser Klasse in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.xml.xsl/xslcompiledtransform/ptr/
@@ -13,7 +13,7 @@ url: /de/cpp/system.xml.xsl/xslcompiledtransform/ptr/
 Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse.
 
 ```cpp
-using System::Xml::Xsl::XslCompiledTransform::Ptr =  SharedPtr<XslCompiledTransform>
+using System::Xml::Xsl::XslCompiledTransform::Ptr = SharedPtr<XslCompiledTransform>
 ```
 
 ## Siehe auch

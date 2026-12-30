@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Imaging::ImageFormat::get_Tiff"
+title: "System::Drawing::Imaging::ImageFormat::get_Tiff metodo"
 linktitle: "get_Tiff"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Imaging::ImageFormat::get_Tiff metodo. Restituisce un puntatore condiviso a un oggetto ImageFormat che rappresenta il formato Tagged Image File Format (TIFF) in C++."
+description: "System::Drawing::Imaging::ImageFormat::get_Tiff method. Restituisce un puntatore condiviso a un oggetto ImageFormat che rappresenta il formato Tagged Image File Format (TIFF) in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.drawing.imaging/imageformat/get_tiff/

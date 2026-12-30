@@ -2,7 +2,7 @@
 title: "System::Linq::IOrderedEnumerable::GetEnumerator méthode"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Linq::IOrderedEnumerable::GetEnumerator. Obtient l'énumérateur en C++."
+description: "System::Linq::IOrderedEnumerable::GetEnumerator méthode. Obtient l'énumérateur en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.linq/iorderedenumerable/getenumerator/
@@ -19,7 +19,7 @@ virtual SharedPtr<System::Collections::Generic::IEnumerator<T>> System::Linq::IO
 
 ### ReturnValue
 
-Pointeur vers l'objet énumérateur nouvellement créé qui peut être utilisé pour parcourir l'objet interfacé.
+Pointeur vers l'objet énumérateur nouvellement créé qui peut être utilisé pour itérer à travers l'objet interfacé.
 
 ## Voir aussi
 

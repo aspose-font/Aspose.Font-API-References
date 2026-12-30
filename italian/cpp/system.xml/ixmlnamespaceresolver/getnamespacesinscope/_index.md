@@ -2,7 +2,7 @@
 title: "System::Xml::IXmlNamespaceResolver::GetNamespacesInScope metodo"
 linktitle: "GetNamespacesInScope"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::IXmlNamespaceResolver::GetNamespacesInScope metodo. Restituisce una collezione di mappature prefisso-spazio dei nomi definite che sono attualmente nel contesto in C++."
+description: "System::Xml::IXmlNamespaceResolver::GetNamespacesInScope metodo. Restituisce una raccolta di mappature prefisso-spazio dei nomi definite che sono attualmente in ambito in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.xml/ixmlnamespaceresolver/getnamespacesinscope/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/ixmlnamespaceresolver/getnamespacesinscope/
 ## IXmlNamespaceResolver::GetNamespacesInScope method
 
 
-Restituisce una raccolta delle mappature prefisso-spazio dei nomi definite attualmente in ambito.
+Restituisce una collezione di mappature prefisso-namespace definite che sono attualmente nel contesto.
 
 ```cpp
 virtual SharedPtr<Collections::Generic::IDictionary<String, String>> System::Xml::IXmlNamespaceResolver::GetNamespacesInScope(XmlNamespaceScope scope)=0
@@ -19,11 +19,11 @@ virtual SharedPtr<Collections::Generic::IDictionary<String, String>> System::Xml
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| scope | XmlNamespaceScope | Un valore [XmlNamespaceScope](../../xmlnamespacescope/) che specifica il tipo di nodi di namespace da restituire. |
+| scope | XmlNamespaceScope | Un valore [XmlNamespaceScope](../../xmlnamespacescope/) che specifica il tipo di nodi namespace da restituire. |
 
 ### ReturnValue
 
-Una collezione IDictionary che contiene gli spazi dei nomi attualmente nel contesto.
+Una raccolta IDictionary che contiene gli spazi dei nomi attualmente in ambito.
 
 ## Vedi anche
 

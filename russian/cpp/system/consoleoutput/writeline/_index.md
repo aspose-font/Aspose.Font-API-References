@@ -10,7 +10,7 @@ url: /ru/cpp/system/consoleoutput/writeline/
 ## ConsoleOutput::WriteLine() method
 
 
-Выводит текущий разделитель строк в поток вывода, представляемый текущим объектом.
+Выводит текущий разделитель строк в поток вывода, представленный текущим объектом.
 
 ```cpp
 void System::ConsoleOutput::WriteLine() override
@@ -24,7 +24,7 @@ void System::ConsoleOutput::WriteLine() override
 ## ConsoleOutput::WriteLine(bool) method
 
 
-Выводит строковое представление указанного логического значения, за которым следует текущий разделитель строк, в поток вывода, представляемый текущим объектом.
+Выводит строковое представление указанного логического значения, за которым следует текущий разделитель строк, в поток вывода, представленный текущим объектом.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(bool value) override
@@ -33,7 +33,7 @@ void System::ConsoleOutput::WriteLine(bool value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Объект для вывода |
+| value | bool | Объект для вывода |
 
 ## См. также
 
@@ -43,7 +43,7 @@ void System::ConsoleOutput::WriteLine(bool value) override
 ## ConsoleOutput::WriteLine(char_t) method
 
 
-Выводит указанное символьное значение, за которым следует текущий разделитель строк, в поток вывода, представляемый текущим объектом.
+Выводит указанное символьное значение, за которым следует текущий разделитель строк, в поток вывода, представленный текущим объектом.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(char_t value) override
@@ -52,7 +52,7 @@ void System::ConsoleOutput::WriteLine(char_t value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | char_t | Значение для вывода |
+| value | char_t | Значение для вывода |
 
 ## См. также
 
@@ -62,7 +62,7 @@ void System::ConsoleOutput::WriteLine(char_t value) override
 ## ConsoleOutput::WriteLine(const ArrayPtr\<char_t\>\&) method
 
 
-Выводит строковое представление указанного массива символов, за которым следует текущий разделитель строк, в поток вывода, представляемый текущим объектом.
+Выводит строковое представление указанного массива символов, за которым следует текущий разделитель строк, в поток вывода, представленный текущим объектом.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(const ArrayPtr<char_t> &buffer) override
@@ -71,7 +71,7 @@ void System::ConsoleOutput::WriteLine(const ArrayPtr<char_t> &buffer) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Массив для вывода |
+| буфер | const ArrayPtr\<char_t\>\& | Массив для вывода |
 
 ## См. также
 
@@ -91,7 +91,7 @@ void System::ConsoleOutput::WriteLine(const ArrayPtr<char_t> &buffer, int32_t in
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Массив, содержащий значения для вывода |
+| буфер | const ArrayPtr\<char_t\>\& | Массив, содержащий значения для вывода |
 | индекс | int32_t | Индекс, с которого начинается диапазон элементов для вывода |
 | count | int32_t | Количество элементов в диапазоне элементов для вывода |
 
@@ -118,7 +118,7 @@ void System::ConsoleOutput::WriteLine(const char *)=delete
 ## ConsoleOutput::WriteLine(const char_t *) method
 
 
-Выводит указанную C‑строку, за которым следует текущий разделитель строк, в поток вывода, представляемый текущим объектом.
+Выводит указанную C-строку, за которой следует текущий разделитель строк, в поток вывода, представляемый текущим объектом.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(const char_t *value) override
@@ -127,7 +127,7 @@ void System::ConsoleOutput::WriteLine(const char_t *value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const char_t * | C-строка для вывода |
+| value | const char_t * | C-строка для вывода |
 
 ## См. также
 
@@ -137,7 +137,7 @@ void System::ConsoleOutput::WriteLine(const char_t *value) override
 ## ConsoleOutput::WriteLine(const SharedPtr\<Object\>\&) method
 
 
-Выводит строковое представление указанного объекта, за которым следует текущий разделитель строк, в поток вывода, представляемый текущим объектом.
+Выводит строковое представление указанного объекта, за которым следует текущий разделитель строк, в поток вывода, представленный текущим объектом.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(const SharedPtr<Object> &value) override
@@ -146,7 +146,7 @@ void System::ConsoleOutput::WriteLine(const SharedPtr<Object> &value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<Object\>\& | Объект для вывода |
+| value | const SharedPtr\<Object\>\& | Объект для вывода |
 
 ## См. также
 
@@ -158,7 +158,7 @@ void System::ConsoleOutput::WriteLine(const SharedPtr<Object> &value) override
 ## ConsoleOutput::WriteLine(const String\&) method
 
 
-Выводит указанный объект строки, за которым следует текущий разделитель строк, в поток вывода, представляемый текущим объектом.
+Выводит указанный строковый объект, за которым следует текущий разделитель строк, в поток вывода, представленный текущим объектом.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(const String &value) override
@@ -167,7 +167,7 @@ void System::ConsoleOutput::WriteLine(const String &value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Объект строки для вывода |
+| value | const String\& | Объект строки для вывода |
 
 ## См. также
 
@@ -207,7 +207,7 @@ void System::ConsoleOutput::WriteLine(Decimal value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Decimal | Значение для вывода |
+| value | Decimal | Значение для вывода |
 
 ## См. также
 
@@ -218,7 +218,7 @@ void System::ConsoleOutput::WriteLine(Decimal value) override
 ## ConsoleOutput::WriteLine(double) method
 
 
-Выводит строковое представление значения двойной точности плавающей запятой, за которым следует текущий разделитель строк, в поток вывода, представляемый текущим объектом.
+Выводит строковое представление значения двойной точности с плавающей запятой, за которым следует текущий разделитель строк, в поток вывода, представленный текущим объектом.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(double value) override
@@ -227,7 +227,7 @@ void System::ConsoleOutput::WriteLine(double value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | double | Значение для вывода |
+| value | double | Значение для вывода |
 
 ## См. также
 
@@ -237,7 +237,7 @@ void System::ConsoleOutput::WriteLine(double value) override
 ## ConsoleOutput::WriteLine(float) method
 
 
-Выводит строковое представление значения с одинарной точностью плавающей запятой, за которым следует текущий разделитель строк, в поток вывода, представляемый текущим объектом.
+Выводит строковое представление значения одинарной точности с плавающей запятой, за которым следует текущий разделитель строк, в поток вывода, представленный текущим объектом.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(float value) override
@@ -246,7 +246,7 @@ void System::ConsoleOutput::WriteLine(float value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | float | Значение для вывода |
+| value | float | Значение для вывода |
 
 ## См. также
 
@@ -256,7 +256,7 @@ void System::ConsoleOutput::WriteLine(float value) override
 ## ConsoleOutput::WriteLine(int) method
 
 
-Выводит строковое представление 32‑битного целочисленного значения, за которым следует текущий разделитель строк, в поток вывода, представляемый текущим объектом.
+Выводит строковое представление 32‑битного целочисленного значения, за которым следует текущий разделитель строк, в поток вывода, представленный текущим объектом.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(int value) override
@@ -265,7 +265,7 @@ void System::ConsoleOutput::WriteLine(int value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int | Значение для вывода |
+| value | int | Значение для вывода |
 
 ## См. также
 
@@ -275,7 +275,7 @@ void System::ConsoleOutput::WriteLine(int value) override
 ## ConsoleOutput::WriteLine(int64_t) method
 
 
-Выводит строковое представление 64‑битного целочисленного значения, за которым следует текущий разделитель строк, в поток вывода, представляемый текущим объектом.
+Выводит строковое представление 64‑битного целочисленного значения, за которым следует текущий разделитель строк, в поток вывода, представленный текущим объектом.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(int64_t value) override
@@ -284,7 +284,7 @@ void System::ConsoleOutput::WriteLine(int64_t value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int64_t | Значение для вывода |
+| value | int64_t | Значение для вывода |
 
 ## См. также
 
@@ -294,7 +294,7 @@ void System::ConsoleOutput::WriteLine(int64_t value) override
 ## ConsoleOutput::WriteLine(uint32_t) method
 
 
-Выводит строковое представление беззнакового 32‑битного целочисленного значения, за которым следует текущий разделитель строк, в поток вывода, представляемый текущим объектом.
+Выводит строковое представление беззнакового 32‑битного целочисленного значения, за которым следует текущий разделитель строк, в поток вывода, представленный текущим объектом.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(uint32_t value) override
@@ -303,7 +303,7 @@ void System::ConsoleOutput::WriteLine(uint32_t value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | uint32_t | Значение для вывода |
+| value | uint32_t | Значение для вывода |
 
 ## См. также
 
@@ -313,7 +313,7 @@ void System::ConsoleOutput::WriteLine(uint32_t value) override
 ## ConsoleOutput::WriteLine(uint64_t) method
 
 
-Выводит строковое представление беззнакового 64‑битного целочисленного значения, за которым следует текущий разделитель строк, в поток вывода, представляемый текущим объектом.
+Выводит строковое представление беззнакового 64‑битного целочисленного значения, за которым следует текущий разделитель строк, в поток вывода, представленный текущим объектом.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(uint64_t value) override
@@ -322,7 +322,7 @@ void System::ConsoleOutput::WriteLine(uint64_t value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | uint64_t | Значение для вывода |
+| value | uint64_t | Значение для вывода |
 
 ## См. также
 

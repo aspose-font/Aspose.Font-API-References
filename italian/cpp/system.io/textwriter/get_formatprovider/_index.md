@@ -1,8 +1,8 @@
 ---
-title: "System::IO::TextWriter::get_FormatProvider metodo"
+title: "Metodo System::IO::TextWriter::get_FormatProvider"
 linktitle: "get_FormatProvider"
 second_title: "Aspose.Font per C++"
-description: "System::IO::TextWriter::get_FormatProvider metodo. Restituisce l'oggetto IFormatProvider attualmente utilizzato in C++."
+description: "Metodo System::IO::TextWriter::get_FormatProvider. Restituisce l'oggetto IFormatProvider attualmente utilizzato in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.io/textwriter/get_formatprovider/

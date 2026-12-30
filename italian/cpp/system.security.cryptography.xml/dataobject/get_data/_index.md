@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::DataObject::get_Data metodo"
+title: "metodo System::Security::Cryptography::Xml::DataObject::get_Data"
 linktitle: "get_Data"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo get_Data della classe System::Security::Cryptography::Xml::DataObject in C++."

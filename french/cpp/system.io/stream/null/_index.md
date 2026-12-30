@@ -1,8 +1,8 @@
 ---
-title: "Champ System::IO::Stream::Null"
+title: "System::IO::Stream::Null champ"
 linktitle: "Null"
 second_title: "Aspose.Font pour C++"
-description: "Champ System::IO::Stream::Null. Un flux sans stockage sous-jacent en C++."
+description: "System::IO::Stream::Null champ. Un flux sans stockage sous-jacent en C++."
 type: docs
 weight: 2900
 url: /fr/cpp/system.io/stream/null/

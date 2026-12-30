@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::ICollection::ValueType typedef"
+title: "typedef System::Collections::Generic::ICollection::ValueType"
 linktitle: "ValueType"
 second_title: "Aspose.Font لـ C++"
 description: "System::Collections::Generic::ICollection::ValueType typedef. معلومات RTTI في C++."

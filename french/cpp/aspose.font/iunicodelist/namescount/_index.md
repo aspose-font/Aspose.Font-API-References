@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::IUnicodeList::NamesCount méthode"
+title: "Méthode Aspose::Font::IUnicodeList::NamesCount"
 linktitle: "NamesCount"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode NamesCount de la classe Aspose::Font::IUnicodeList en C++."

@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ProductHeaderValue::TryParse метод"
 linktitle: "TryParse"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::ProductHeaderValue::TryParse метод. Пытается преобразовать переданную строку в экземпляр класса ProductHeaderValue в C++."
+description: "System::Net::Http::Headers::ProductHeaderValue::TryParse метод. Пытается преобразовать переданную строку в экземпляр класса ProductHeaderValue на C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.net.http.headers/productheadervalue/tryparse/
@@ -19,18 +19,17 @@ static bool System::Net::Http::Headers::ProductHeaderValue::TryParse(String inpu
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строка для разбора. |
+| ввод | Строка | Строка для разбора. |
 | parsedValue | System::SharedPtr\<ProductHeaderValue\>\& | Экземпляр, в который будет присвоен разобранный объект. |
 
 ### ReturnValue
 
-True, когда разбор выполнен успешно, иначе false.
+Истина, когда разбор выполнен успешно, иначе ложь.
 
 ## См. также
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ProductHeaderValue](../)
 * Class [ProductHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

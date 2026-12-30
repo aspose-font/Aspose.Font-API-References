@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::X509Certificates::X509ChainStatus::get_StatusInformation"
+title: "System::Security::Cryptography::X509Certificates::X509ChainStatus::get_StatusInformation طريقة"
 linktitle: "get_StatusInformation"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة get_StatusInformation في فئة System::Security::Cryptography::X509Certificates::X509ChainStatus في C++."
+description: "كيفية استخدام طريقة get_StatusInformation من فئة System::Security::Cryptography::X509Certificates::X509ChainStatus في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.security.cryptography.x509certificates/x509chainstatus/get_statusinformation/

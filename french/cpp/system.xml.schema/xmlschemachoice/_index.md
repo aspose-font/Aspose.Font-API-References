@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaChoice classe"
-linktitle: "ChoixXmlSchema"
+title: "System::Xml::Schema::XmlSchemaChoice class"
+linktitle: "XmlSchemaChoice"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaChoice classe. Représente l'élément choice (compositeur) du schéma XML tel que spécifié par le World Wide Web Consortium (W3C). Le choice ne permet qu'un seul de ses enfants d'apparaître dans une instance en C++."
+description: "Classe System::Xml::Schema::XmlSchemaChoice. Représente l'élément choice (compositeur) du schéma XML tel que spécifié par le World Wide Web Consortium (W3C). Le choice ne permet qu'un seul de ses enfants d'apparaître dans une instance en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.xml.schema/xmlschemachoice/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemachoice/
 ## XmlSchemaChoice class
 
 
-Représente l'élément **choice** (compositeur) du XML [Schema](../) tel que spécifié par le Consortium World Wide [Web](../../system.web/) (W3C). Le **choice** ne permet qu'un seul de ses enfants d'apparaître dans une instance.
+Représente l'élément **choice** (compositeur) du [Schema](../) XML tel que spécifié par le World Wide [Web](../../system.web/) Consortium (W3C). Le **choice** ne permet qu'un seul de ses enfants d'apparaître dans une instance.
 
 ```cpp
 class XmlSchemaChoice : public System::Xml::Schema::XmlSchemaGroupBase
@@ -31,7 +31,7 @@ class XmlSchemaChoice : public System::Xml::Schema::XmlSchemaGroupBase
 
 
 
-Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ## Voir aussi
 

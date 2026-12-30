@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::Xml::Reference::set_Uri"
 linktitle: "set_Uri"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة set_Uri لفئة System::Security::Cryptography::Xml::Reference في C++."
+description: "كيفية استخدام طريقة set_Uri من فئة System::Security::Cryptography::Xml::Reference في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.security.cryptography.xml/reference/set_uri/

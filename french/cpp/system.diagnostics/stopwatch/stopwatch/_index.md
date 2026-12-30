@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::Stopwatch::Stopwatch constructeur"
+title: "Constructeur System::Diagnostics::Stopwatch::Stopwatch"
 linktitle: "Stopwatch"
 second_title: "Aspose.Font pour C++"
-description: "System::Diagnostics::Stopwatch::Stopwatch constructeur. Informations RTTI en C++."
+description: "Constructeur System::Diagnostics::Stopwatch::Stopwatch. Informations RTTI en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.diagnostics/stopwatch/stopwatch/

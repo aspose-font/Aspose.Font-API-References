@@ -1,6 +1,6 @@
 ---
 title: "System::Globalization::DateTimeFormatInfo::set_DayNames méthode"
-linktitle: "définir_NomsJours"
+linktitle: "set_DayNames"
 second_title: "Aspose.Font pour C++"
 description: "System::Globalization::DateTimeFormatInfo::set_DayNames méthode. Définit les noms des jours en C++."
 type: docs
@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_DayNames(const ArrayPtr<Stri
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) des noms de jours, commençant par dimanche. |
+| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) des noms de jour, commençant par dimanche. |
 
 ## Voir aussi
 

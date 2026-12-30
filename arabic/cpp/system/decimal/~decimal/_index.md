@@ -2,7 +2,7 @@
 title: "System::Decimal::~Decimal طريقة"
 linktitle: "~Decimal"
 second_title: "Aspose.Font لـ C++"
-description: "System::Decimal::~Decimal طريقة. المُدمّر في C++."
+description: "طريقة System::Decimal::~Decimal. المُدمّر في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system/decimal/~decimal/

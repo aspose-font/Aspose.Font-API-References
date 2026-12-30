@@ -2,7 +2,7 @@
 title: "منشئ System::Net::Http::Headers::ProductInfoHeaderValue::ProductInfoHeaderValue"
 linktitle: "ProductInfoHeaderValue"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Net::Http::Headers::ProductInfoHeaderValue::ProductInfoHeaderValue. يُنشئ نسخة جديدة في C++."
+description: "منشئ System::Net::Http::Headers::ProductInfoHeaderValue::ProductInfoHeaderValue. ينشئ نسخة جديدة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.http.headers/productinfoheadervalue/productinfoheadervalue/
@@ -19,7 +19,7 @@ System::Net::Http::Headers::ProductInfoHeaderValue::ProductInfoHeaderValue(Strin
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| تعليق | String | التعليق. |
+| comment | سلسلة | التعليق. |
 
 ## انظر أيضًا
 
@@ -39,8 +39,8 @@ System::Net::Http::Headers::ProductInfoHeaderValue::ProductInfoHeaderValue(Strin
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| productName | String | اسم رمز المنتج. |
-| productVersion | String | إصدار رمز المنتج. |
+| productName | سلسلة | اسم رمز المنتج. |
+| productVersion | سلسلة | إصدار رمز المنتج. |
 
 ## انظر أيضًا
 
@@ -60,7 +60,7 @@ System::Net::Http::Headers::ProductInfoHeaderValue::ProductInfoHeaderValue(Syste
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| product | System::SharedPtr\<ProductHeaderValue\> | كائن فئة ProductHeaderValue الذي يُستخدم لتهيئة الكائن الجديد. |
+| product | System::SharedPtr\<ProductHeaderValue\> | مثيل فئة ProductHeaderValue الذي يُستخدم لتهيئة النسخة الجديدة. |
 
 ## انظر أيضًا
 

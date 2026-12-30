@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlAttributeCollection::InsertAfter méthode"
+title: "System::Xml::XmlAttributeCollection::InsertAfter method"
 linktitle: "InsertAfter"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlAttributeCollection::InsertAfter méthode. Insère l'attribut spécifié immédiatement après l'attribut de référence spécifié en C++."
+description: "System::Xml::XmlAttributeCollection::InsertAfter method. Insère l'attribut spécifié immédiatement après l'attribut de référence spécifié en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.xml/xmlattributecollection/insertafter/

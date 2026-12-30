@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSTDIOStreamWrapper::BaseOType تعريف نوع"
+title: "تعريف typedef System::IO::BasicSTDIOStreamWrapper::BaseOType"
 linktitle: "BaseOType"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام تعريف نوع System::IO::BasicSTDIOStreamWrapper::BaseOType من فئة System::IO::BasicSTDIOStreamWrapper في C++."
+description: "كيفية استخدام typedef System::IO::BasicSTDIOStreamWrapper::BaseOType لفئة System::IO::BasicSTDIOStreamWrapper في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.io/basicstdiostreamwrapper/baseotype/
@@ -13,7 +13,7 @@ url: /ar/cpp/system.io/basicstdiostreamwrapper/baseotype/
 
 
 ```cpp
-using System::IO::BasicSTDIOStreamWrapper< T, typename >::BaseOType =  BasicSTDOStreamWrapper<T>
+using System::IO::BasicSTDIOStreamWrapper< T, typename >::BaseOType = BasicSTDOStreamWrapper<T>
 ```
 
 ## انظر أيضًا

@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::FontMetrics::set_TypoAscender"
+title: "Aspose::Font::FontMetrics::set_TypoAscender méthode"
 linktitle: "set_TypoAscender"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::FontMetrics::set_TypoAscender. Obtient la valeur de TypoAscender en C++."
+description: "Aspose::Font::FontMetrics::set_TypoAscender méthode. Obtient la valeur TypoAscender en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/aspose.font/fontmetrics/set_typoascender/

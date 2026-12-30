@@ -1,6 +1,6 @@
 ---
 title: "System::Globalization::Calendar::AddWeeks méthode"
-linktitle: "AjouterSemaines"
+linktitle: "AddWeeks"
 second_title: "Aspose.Font pour C++"
 description: "System::Globalization::Calendar::AddWeeks méthode. Ajoute des semaines au point temporel en C++."
 type: docs

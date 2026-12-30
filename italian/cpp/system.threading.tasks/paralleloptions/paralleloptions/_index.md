@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::ParallelOptions::ParallelOptions costruttore"
 linktitle: "ParallelOptions"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::Tasks::ParallelOptions::ParallelOptions costruttore. Crea un'istanza di ParallelOptions con valori predefiniti in C++."
+description: "System::Threading::Tasks::ParallelOptions::ParallelOptions costruttore. Costruisce un'istanza di ParallelOptions con valori predefiniti in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.threading.tasks/paralleloptions/paralleloptions/
@@ -10,7 +10,7 @@ url: /it/cpp/system.threading.tasks/paralleloptions/paralleloptions/
 ## ParallelOptions::ParallelOptions constructor
 
 
-Crea un'istanza di [ParallelOptions](../) con valori predefiniti.
+Costruisce un'istanza di [ParallelOptions](../) con valori predefiniti.
 
 ```cpp
 System::Threading::Tasks::ParallelOptions::ParallelOptions()

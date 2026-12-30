@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::UmAlQuraCalendar::IsLeapMonth"
+title: "System::Globalization::UmAlQuraCalendar::IsLeapMonth metodo"
 linktitle: "IsLeapMonth"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::UmAlQuraCalendar::IsLeapMonth. Verifica se il mese è bisestile in C++."
+description: "System::Globalization::UmAlQuraCalendar::IsLeapMonth metodo. Verifica se il mese è bisestile in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.globalization/umalquracalendar/isleapmonth/

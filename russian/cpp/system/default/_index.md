@@ -1,19 +1,19 @@
 ---
-title: "Метод System::Default"
+title: "System::Default метод"
 linktitle: "Default"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Default. Возвращает ссылку на единственный экземпляр типа исключения, созданный конструктором по умолчанию, в C++."
+description: "Метод System::Default. Возвращает ссылку на единственный экземпляр, созданный по умолчанию, типа без исключений в C++."
 type: docs
-weight: 16300
+weight: 17800
 url: /ru/cpp/system/default/
 ---
 ## System::Default() method
 
 
-Возвращает ссылку на единственный экземпляр типа исключения, созданный конструктором по умолчанию.
+Возвращает ссылку на единственный экземпляр, созданный по умолчанию, типа без исключений.
 
 ```cpp
-template<typename T> std::enable_if<IsExceptionWrapper<T>::value, constT &>::type System::Default()
+template<typename T> std::enable_if<!IsExceptionWrapper<T>::value, constT &>::type System::Default()
 ```
 
 
@@ -28,10 +28,10 @@ template<typename T> std::enable_if<IsExceptionWrapper<T>::value, constT &>::typ
 ## System::Default() method
 
 
-Возвращает ссылку на единственный экземпляр не-исключительного типа, созданный конструктором по умолчанию.
+Возвращает ссылку на единственный экземпляр типа исключения, созданный конструктором по умолчанию.
 
 ```cpp
-template<typename T> std::enable_if<!IsExceptionWrapper<T>::value, constT &>::type System::Default()
+template<typename T> std::enable_if<IsExceptionWrapper<T>::value, constT &>::type System::Default()
 ```
 
 

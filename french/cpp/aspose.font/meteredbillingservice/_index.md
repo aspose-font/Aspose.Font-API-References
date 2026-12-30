@@ -1,8 +1,8 @@
 ---
-title: "Classe Aspose::Font::MeteredBillingService"
+title: "Aspose::Font::MeteredBillingService classe"
 linktitle: "MeteredBillingService"
 second_title: "Aspose.Font pour C++"
-description: "Classe Aspose::Font::MeteredBillingService. Cette classe interne est utilisée pour gérer l'état de facturation au compteur du client en C++."
+description: "Aspose::Font::MeteredBillingService classe. Cette classe interne est utilisée pour gérer l'état facturé au compteur du client en C++."
 type: docs
 weight: 2600
 url: /fr/cpp/aspose.font/meteredbillingservice/
@@ -25,10 +25,10 @@ class MeteredBillingService : public System::Object
 | static [get_Instance](./get_instance/)() |  |
 | [GetCustomerCredit](./getcustomercredit/)() |  |
 | [GetCustomerData](./getcustomerdata/)() |  |
-| static [GetMeteredState](./getmeteredstate/)() | Obtient l'état de facturation au compteur. |
+| static [GetMeteredState](./getmeteredstate/)() | Obtient l'état facturé au compteur. |
 | [MeteredBillingService](./meteredbillingservice/)() |  |
 | static [ResetMeteredKey](./resetmeteredkey/)() |  |
-| [Setkey](./setkey/)(System::String, System::String) | Définit la clé publique et privée de l'abonnement. |
+| [Setkey](./setkey/)(const System::String\&, const System::String\&) | Définit la clé publique et privée de l'abonnement. |
 | [UploadCustomerData](./uploadcustomerdata/)() | Téléverse les données de consommation du client. |
 ## Champs
 

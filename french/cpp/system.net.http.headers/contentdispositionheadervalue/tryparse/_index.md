@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentDispositionHeaderValue::TryParse méthode"
+title: "System::Net::Http::Headers::ContentDispositionHeaderValue::TryParse method"
 linktitle: "TryParse"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::TryParse méthode. Tente de convertir une chaîne passée en une instance de la classe ContentDispositionHeaderValue en C++."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::TryParse method. Tente de convertir une chaîne passée en une instance de la classe ContentDispositionHeaderValue en C++."
 type: docs
 weight: 2400
 url: /fr/cpp/system.net.http.headers/contentdispositionheadervalue/tryparse/
@@ -19,8 +19,8 @@ static bool System::Net::Http::Headers::ContentDispositionHeaderValue::TryParse(
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | String | Une chaîne à analyser. |
-| parsedValue | System::SharedPtr\<ContentDispositionHeaderValue\>\& | Une instance où un objet analysé sera assigné. |
+| entrée | Chaîne | Une chaîne à analyser. |
+| parsedValue | System::SharedPtr\\<ContentDispositionHeaderValue\\>\\& | Une instance où un objet analysé sera assigné. |
 
 ### ReturnValue
 
@@ -30,7 +30,6 @@ Vrai lorsque l'analyse est réussie, sinon faux.
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ContentDispositionHeaderValue](../)
 * Class [ContentDispositionHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

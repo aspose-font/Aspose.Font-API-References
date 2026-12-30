@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Runtime::Serialization::FormatterConverter::ToString"
+title: "System::Runtime::Serialization::FormatterConverter::ToString metodo"
 linktitle: "ToString"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Runtime::Serialization::FormatterConverter::ToString. Converte un valore in String in C++."
+description: "System::Runtime::Serialization::FormatterConverter::ToString metodo. Converte un valore in una String in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.runtime.serialization/formatterconverter/tostring/
@@ -29,7 +29,6 @@ Il valore convertito.
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

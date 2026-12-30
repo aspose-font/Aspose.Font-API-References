@@ -8,13 +8,13 @@ url: /ar/net/aspose.font.ttftables/ttfheadtable/xmin/
 ---
 ## TtfHeadTable.XMin property
 
-يحصل على FWord xMin لجميع مربعات حدود الرموز.
+يحصل على FWord xMin لجميع صناديق حدود الرموز.
 
 ```csharp
 public short XMin { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfHeadTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

@@ -1,9 +1,9 @@
 ---
 title: "Type1MetricFont"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Type1-Metrik-Schriftimplementierung."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Implementierung einer Type1-Metrikschriftart."
 type: docs
-weight: 117
+weight: 128
 url: /de/java/com.aspose.font/type1metricfont/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.Font](../../com.aspose.font/font), [com.aspos
 public class Type1MetricFont extends Type1Font
 ```
 
-Type1-Metrik-Schriftart-Implementierung. Diese Type1-Schriftart wird ausschließlich anhand von Metriken erstellt. Glyph‑Abruffunktionen und einige andere, die eine echte Schriftart benötigen, sind nicht erlaubt; nicht erlaubte Funktionen werfen die Ausnahme Type1NotSupportedException. Andere Eigenschaften (FontName, Weight, Metrics und Encoding) werden aus der Metrikdatei übernommen.
+Implementierung einer Type1-Metrik-Schrift. Diese Type1-Schrift wird ausschließlich anhand von Metriken erstellt. Glyph-Abruffunktionen und einige andere, die eine echte Schrift benötigen, sind nicht erlaubt; nicht erlaubte Funktionen werfen die Ausnahme Type1NotSupportedException. Andere Eigenschaften (FontName, Weight, Metrics und Encoding) werden aus der Metrikdatei verwendet.
 
 --------------------
 
@@ -31,38 +31,39 @@ Type1-Metrik-Schriftart-Implementierung. Diese Type1-Schriftart wird ausschließ
 
 | Methode | Beschreibung |
 | --- | --- |
-| [convert(FontType fontType)](#convert-com.aspose.font.FontType-) | Konvertiert die Font in ein anderes Format. |
+| [convert(FontType fontType)](#convert-com.aspose.font.FontType-) | Konvertiert die Schrift in ein anderes Format. |
+| [convert(FontType fontType, ConversionOptions options)](#convert-com.aspose.font.FontType-com.aspose.font.ConversionOptions-) | Konvertiert die Schrift in ein anderes Format unter Verwendung der angegebenen Konvertierungsoptionen. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAllGlyphIds()](#getAllGlyphIds--) | Gibt alle Glyph‑IDs zurück, die in der Font verfügbar sind. |
+| [getAllGlyphIds()](#getAllGlyphIds--) | Gibt alle Glyph-IDs zurück, die in der Schrift verfügbar sind. |
 | [getClass()](#getClass--) |  |
-| [getEncoding()](#getEncoding--) | Kodierung ist in der Metrikdatei definiert. |
-| [getFontDefinition()](#getFontDefinition--) | Liefert Font‑Definition. |
-| [getFontFamily()](#getFontFamily--) | Liefert Font‑Familie. |
-| [getFontName()](#getFontName--) | Ermittelt den Font‑Namen. |
-| [getFontNames()](#getFontNames--) | Liefert Font‑Namen. |
-| [getFontSaver()](#getFontSaver--) | Liefert Font‑Speicherfunktionalität. |
-| [getFontStyle()](#getFontStyle--) | Liefert Font‑Stil. |
-| [getFontType()](#getFontType--) | Liefert Font‑Typ. |
-| [getGlyphAccessor()](#getGlyphAccessor--) | Font‑Glyph‑Zugriff. |
-| [getGlyphById(GlyphId id)](#getGlyphById-com.aspose.font.GlyphId-) | Gibt das Glyph anhand der Glyph‑ID zurück. |
-| [getGlyphById(String id)](#getGlyphById-java.lang.String-) | Gibt das Glyph anhand der Glyph‑ID zurück. |
-| [getGlyphById(long id)](#getGlyphById-long-) | Gibt Glyph nach Glyph-ID zurück. |
-| [getGlyphIdType()](#getGlyphIdType--) | Glyph id Typenspezifikation. |
-| [getGlyphsForText(String text)](#getGlyphsForText-java.lang.String-) | Liest Glyphenrepräsentation für Text. |
-| [getMetrics()](#getMetrics--) | Liefert Font‑Metriken. |
-| [getNumGlyphs()](#getNumGlyphs--) | Ermittelt die Anzahl der Glyphen im Font. |
-| [getPostscriptNames()](#getPostscriptNames--) | Liest Postscript-Schriftnamen. |
-| [getStyle()](#getStyle--) | Liefert Font‑Stil. |
+| [getEncoding()](#getEncoding--) | Die Kodierung ist in der Metrikdatei definiert. |
+| [getFontDefinition()](#getFontDefinition--) | Liefert die Schriftdefinition. |
+| [getFontFamily()](#getFontFamily--) | Liefert die Schriftfamilie. |
+| [getFontName()](#getFontName--) | Ermittelt den Schriftartnamen. |
+| [getFontNames()](#getFontNames--) | Liefert die Schriftnamen. |
+| [getFontSaver()](#getFontSaver--) | Liefert die Speicherfunktionalität für die Schrift. |
+| [getFontStyle()](#getFontStyle--) | Ruft den Schriftstil ab. |
+| [getFontType()](#getFontType--) | Ruft den Schrifttyp ab. |
+| [getGlyphAccessor()](#getGlyphAccessor--) | Glyph-Zugriff für Schrift. |
+| [getGlyphById(GlyphId id)](#getGlyphById-com.aspose.font.GlyphId-) | Gibt das Glyph für die angegebene Glyph-ID zurück. |
+| [getGlyphById(String id)](#getGlyphById-java.lang.String-) | Gibt das Glyph für die angegebene Glyph-ID zurück. |
+| [getGlyphById(long id)](#getGlyphById-long-) | Gibt das Glyph anhand der Glyph-ID zurück. |
+| [getGlyphIdType()](#getGlyphIdType--) | Glyph-ID-Typenspezifikation. |
+| [getGlyphsForText(String text)](#getGlyphsForText-java.lang.String-) | Liefert die Glyphen-Darstellung für Text. |
+| [getMetrics()](#getMetrics--) | Liest die Schriftmetriken. |
+| [getNumGlyphs()](#getNumGlyphs--) | Liest die Anzahl der Glyphs in der Schrift. |
+| [getPostscriptNames()](#getPostscriptNames--) | Liefert die Postscript-Schriftartnamen. |
+| [getStyle()](#getStyle--) | Ruft den Schriftstil ab. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [open(FontDefinition fontDefinition)](#open-com.aspose.font.FontDefinition-) | Öffnet einen Font mithilfe eines FontDefinition-Objekts. |
-| [open(FontType fontType, byte[] fontData)](#open-com.aspose.font.FontType-byte---) | Öffnet einen Font mithilfe des Font-Typs und eines Byte-Arrays mit Font-Daten. |
-| [open(FontType fontType, StreamSource fontStreamSource)](#open-com.aspose.font.FontType-com.aspose.font.StreamSource-) | Öffnet einen Font mithilfe des Font-Typs und einer Stream-Quelle. |
-| [open(FontType fontType, String fileName)](#open-com.aspose.font.FontType-java.lang.String-) | Öffnet einen Font mithilfe des Font-Typs und des Font-Dateinamens. |
-| [save(OutputStream stream)](#save-java.io.OutputStream-) | Speichert den Font im Originalformat. |
-| [save(String fileName)](#save-java.lang.String-) | Speichert den Font im Originalformat. |
-| [saveToFormat(OutputStream stream, FontSavingFormats outFormat)](#saveToFormat-java.io.OutputStream-com.aspose.font.FontSavingFormats-) | Speichert den Font im angegebenen Format. |
+| [open(FontDefinition fontDefinition)](#open-com.aspose.font.FontDefinition-) | Öffnet eine Schrift, unter Verwendung eines FontDefinition-Objekts. |
+| [open(FontType fontType, byte[] fontData)](#open-com.aspose.font.FontType-byte---) | Öffnet eine Schrift, unter Verwendung des Schrifttyps und eines Byte-Arrays mit Schrift-Daten. |
+| [open(FontType fontType, StreamSource fontStreamSource)](#open-com.aspose.font.FontType-com.aspose.font.StreamSource-) | Öffnet eine Schrift, unter Verwendung des Schrifttyps und einer Stream-Quelle. |
+| [open(FontType fontType, String fileName)](#open-com.aspose.font.FontType-java.lang.String-) | Öffnet eine Schrift, unter Verwendung des Schrifttyps und des Schriftdateinamens. |
+| [save(OutputStream stream)](#save-java.io.OutputStream-) | Speichert die Schrift im Originalformat. |
+| [save(String fileName)](#save-java.lang.String-) | Speichert die Schrift im Originalformat. |
+| [saveToFormat(OutputStream stream, FontSavingFormats outFormat)](#saveToFormat-java.io.OutputStream-com.aspose.font.FontSavingFormats-) | Speichert die Schrift im angegebenen Format. |
 | [setFontFamily(String value)](#setFontFamily-java.lang.String-) | Der Setter für die Schriftfamilie ist noch nicht implementiert. |
 | [setFontName(String value)](#setFontName-java.lang.String-) | Der Setter für den Schriftartnamen ist noch nicht implementiert. |
 | [setStyle(String value)](#setStyle-java.lang.String-) | Der Setter für den Stil ist noch nicht implementiert. |
@@ -76,7 +77,7 @@ public Font convert(FontType fontType)
 ```
 
 
-Konvertiert die Font in ein anderes Format.
+Konvertiert die Schrift in ein anderes Format.
 
 > ```
 > Note: TTF Font type is now supported only.
@@ -85,10 +86,28 @@ Konvertiert die Font in ein anderes Format.
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| fontType | [FontType](../../com.aspose.font/fonttype) | Font-Formattyp, in den konvertiert werden soll. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Schriftformattyp, in den konvertiert werden soll. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font converted into new format.
+### convert(FontType fontType, ConversionOptions options) {#convert-com.aspose.font.FontType-com.aspose.font.ConversionOptions-}
+```
+public FontConversionResult convert(FontType fontType, ConversionOptions options)
+```
+
+
+Konvertiert die Schrift in ein anderes Format unter Verwendung der angegebenen Konvertierungsoptionen.
+
+Hinweis: TTF- und CFF-Schriftarten werden jetzt ausschließlich unterstützt.
+
+**Parameters:**
+| Parameter | Typ | Beschreibung |
+| --- | --- | --- |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Schriftformattyp, in den konvertiert werden soll. |
+| options | [ConversionOptions](../../com.aspose.font/conversionoptions) | Optionen, die den Konvertierungsprozess steuern. |
+
+**Returns:**
+[FontConversionResult](../../com.aspose.font/fontconversionresult) - A conversion result containing the converted font and additional conversion-specific information, if available.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)
@@ -110,10 +129,10 @@ public GlyphId[] getAllGlyphIds()
 ```
 
 
-Gibt alle Glyph‑IDs zurück, die in der Font verfügbar sind. Nicht unterstützt für den Typ Type1MetricFont.
+Gibt alle Glyph-IDs zurück, die in der Schrift verfügbar sind. Nicht unterstützt für den Typ Type1MetricFont.
 
 **Returns:**
-com.aspose.font.GlyphId[] - Alle Glyph‑Bezeichner, die in der Font verfügbar sind.
+com.aspose.font.GlyphId[] - Alle Glyph-Bezeichner, die in der Schrift verfügbar sind.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -130,7 +149,7 @@ public IFontEncoding getEncoding()
 ```
 
 
-Kodierung ist in der Metrikdatei definiert. StandardAdobeEncoding: Die Kodierung wird automatisch gefüllt.
+Die Kodierung ist in der Metrikdatei definiert. StandardAdobeEncoding: Die Kodierung wird automatisch befüllt.
 
 --------------------
 
@@ -155,7 +174,7 @@ public FontDefinition getFontDefinition()
 ```
 
 
-Liefert Font‑Definition.
+Liefert die Schriftdefinition.
 
 **Returns:**
 [FontDefinition](../../com.aspose.font/fontdefinition) - Font definition.
@@ -165,27 +184,27 @@ public String getFontFamily()
 ```
 
 
-Liefert Font‑Familie.
+Liefert die Schriftfamilie.
 
 **Returns:**
-java.lang.String - Font‑Familie.
+java.lang.String - Schriftfamilie.
 ### getFontName() {#getFontName--}
 ```
 public String getFontName()
 ```
 
 
-Ermittelt den Font‑Namen.
+Ermittelt den Schriftartnamen.
 
 **Returns:**
-java.lang.String - Schriftartname.
+java.lang.String - Font‑Name.
 ### getFontNames() {#getFontNames--}
 ```
 public MultiLanguageString getFontNames()
 ```
 
 
-Liefert Font‑Namen.
+Liefert die Schriftnamen.
 
 **Returns:**
 [MultiLanguageString](../../com.aspose.font/multilanguagestring) - Font names.
@@ -195,7 +214,7 @@ public IFontSaver getFontSaver()
 ```
 
 
-Liefert Font‑Speicherfunktionalität.
+Liefert die Speicherfunktionalität für die Schrift.
 
 **Returns:**
 [IFontSaver](../../com.aspose.font/ifontsaver) - Font save functionality.
@@ -205,17 +224,17 @@ public int getFontStyle()
 ```
 
 
-Ermittelt den Font-Stil. Dies ist ein Wert, der berechnet und in einem generalisierten Typ dargestellt wird.
+Liefert den Schriftstil. Dies ist ein Wert, der berechnet und in einem verallgemeinerten Typ dargestellt wird.
 
 **Returns:**
-int - Ermittelt den Font‑Stil. In der Regel eine Kombination von Konstanten‑Flag‑Werten der FontStyle‑Klasse oder 0.
+int - Ermittelt den Schriftstil. In der Regel eine Kombination von Konstanten-Flag-Werten der Klasse FontStyle oder 0.
 ### getFontType() {#getFontType--}
 ```
 public FontType getFontType()
 ```
 
 
-Ermittelt den Font-Typ. Gibt den Wert FontType.Type1 zurück.
+Ermittelt den Schrifttyp. Gibt den Wert FontType.Type1 zurück.
 
 **Returns:**
 [FontType](../../com.aspose.font/fonttype) - Font type.
@@ -225,7 +244,7 @@ public IGlyphAccessor getGlyphAccessor()
 ```
 
 
-Schriftzeichen-Glyph-Zugriff. Ruft Glyphs und Glyph-Identifikatoren ab.
+Schrift‑Glyph‑Zugriff. Ruft Glyphen und Glyph‑Bezeichner ab.
 
 **Returns:**
 [IGlyphAccessor](../../com.aspose.font/iglyphaccessor) - Font glyph accessor.
@@ -235,12 +254,12 @@ public Glyph getGlyphById(GlyphId id)
 ```
 
 
-Gibt das Glyph anhand der Glyph‑ID zurück. Nicht unterstützt für den Typ (@code Type1MetricFont\}.
+Gibt das Glyph für die Glyph-ID zurück. Nicht unterstützt für den Typ (@code Type1MetricFont\}.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| id | [GlyphId](../../com.aspose.font/glyphid) | Glyph‑Bezeichner. |
+| id | [GlyphId](../../com.aspose.font/glyphid) | Glyph-Identifikator. |
 
 **Returns:**
 [Glyph](../../com.aspose.font/glyph) - Glyph.
@@ -250,12 +269,12 @@ public Glyph getGlyphById(String id)
 ```
 
 
-Gibt das Glyph anhand der Glyph‑ID zurück. Nicht unterstützt für den Typ (@code Type1MetricFont\}.
+Gibt das Glyph für die Glyph-ID zurück. Nicht unterstützt für den Typ (@code Type1MetricFont\}.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| id | java.lang.String | Glyph‑Bezeichner. |
+| id | java.lang.String | Glyph-Identifikator. |
 
 **Returns:**
 [Glyph](../../com.aspose.font/glyph) - Glyph.
@@ -265,12 +284,12 @@ public Glyph getGlyphById(long id)
 ```
 
 
-Gibt Glyph nach Glyph-ID zurück.
+Gibt das Glyph anhand der Glyph-ID zurück.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| id | long | Glyph-ID. |
+| id | long | Glyph‑ID. |
 
 **Returns:**
 [Glyph](../../com.aspose.font/glyph) - Glyph.
@@ -280,7 +299,7 @@ public GlyphIdType getGlyphIdType()
 ```
 
 
-Glyph id Typenspezifikation.
+Glyph-ID-Typenspezifikation.
 
 **Returns:**
 [GlyphIdType](../../com.aspose.font/glyphidtype)
@@ -290,22 +309,22 @@ public GlyphId[] getGlyphsForText(String text)
 ```
 
 
-Liest Glyphenrepräsentation für Text.
+Liefert die Glyphen-Darstellung für Text.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| text | java.lang.String | Eingabetext. |
+| Text | java.lang.String | Eingabetext. |
 
 **Returns:**
-com.aspose.font.GlyphId[] – GlyphId-Array.
+com.aspose.font.GlyphId[] - GlyphId-Array.
 ### getMetrics() {#getMetrics--}
 ```
 public IFontMetrics getMetrics()
 ```
 
 
-Liefert Font‑Metriken.
+Liest die Schriftmetriken.
 
 **Returns:**
 [IFontMetrics](../../com.aspose.font/ifontmetrics) - Font metrics.
@@ -315,17 +334,17 @@ public int getNumGlyphs()
 ```
 
 
-Ermittelt die Anzahl der Glyphen im Font.
+Liest die Anzahl der Glyphs in der Schrift.
 
 **Returns:**
-int – Anzahl der Glyphs in der Schrift.
+int - Anzahl der Glyphen in der Schrift.
 ### getPostscriptNames() {#getPostscriptNames--}
 ```
 public MultiLanguageString getPostscriptNames()
 ```
 
 
-Liest Postscript-Schriftnamen.
+Liefert die Postscript-Schriftartnamen.
 
 **Returns:**
 [MultiLanguageString](../../com.aspose.font/multilanguagestring) - Postscript Font names
@@ -335,10 +354,10 @@ public String getStyle()
 ```
 
 
-Liefert Font‑Stil.
+Ruft den Schriftstil ab.
 
 **Returns:**
-java.lang.String – Schriftstil.
+java.lang.String - Schriftstil.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -371,12 +390,12 @@ public static Font open(FontDefinition fontDefinition)
 ```
 
 
-Öffnet einen Font mithilfe eines FontDefinition-Objekts.
+Öffnet eine Schrift, unter Verwendung eines FontDefinition-Objekts.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| fontDefinition | [FontDefinition](../../com.aspose.font/fontdefinition) | Schriftdefinitions-Objekt. |
+| fontDefinition | [FontDefinition](../../com.aspose.font/fontdefinition) | Schriftdefinitionsobjekt. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.
@@ -386,13 +405,13 @@ public static Font open(FontType fontType, byte[] fontData)
 ```
 
 
-Öffnet einen Font mithilfe des Font-Typs und eines Byte-Arrays mit Font-Daten.
+Öffnet eine Schrift, unter Verwendung des Schrifttyps und eines Byte-Arrays mit Schrift-Daten.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | fontType | [FontType](../../com.aspose.font/fonttype) | Schrifttyp. |
-| fontData | byte[] | Byte-Array, aus dem die Schrift geladen wird. |
+| fontData | byte[] | Byte-Array, um die Schrift zu laden. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.
@@ -402,7 +421,7 @@ public static Font open(FontType fontType, StreamSource fontStreamSource)
 ```
 
 
-Öffnet einen Font mithilfe des Font-Typs und einer Stream-Quelle.
+Öffnet eine Schrift, unter Verwendung des Schrifttyps und einer Stream-Quelle.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -418,7 +437,7 @@ public static Font open(FontType fontType, String fileName)
 ```
 
 
-Öffnet einen Font mithilfe des Font-Typs und des Font-Dateinamens.
+Öffnet eine Schrift, unter Verwendung des Schrifttyps und des Schriftdateinamens.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -434,7 +453,7 @@ public void save(OutputStream stream)
 ```
 
 
-Speichert den Font im Originalformat.
+Speichert die Schrift im Originalformat.
 
 --------------------
 
@@ -457,7 +476,7 @@ public void save(String fileName)
 ```
 
 
-Speichert den Font im Originalformat.
+Speichert die Schrift im Originalformat.
 
 --------------------
 
@@ -480,7 +499,7 @@ public void saveToFormat(OutputStream stream, FontSavingFormats outFormat)
 ```
 
 
-Speichert den Font im angegebenen Format.
+Speichert die Schrift im angegebenen Format.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -520,7 +539,7 @@ public void setStyle(String value)
 ```
 
 
-Der Style-Setter ist noch nicht implementiert. Dies ist ein Rohzeichenfolgenwert, der von der Font-Datei bereitgestellt wird.
+Der Style-Setter ist noch nicht implementiert. Dies ist ein Rohzeichenkettenwert, der von der Schriftdatei bereitgestellt wird.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |

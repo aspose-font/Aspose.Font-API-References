@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::NetworkStream::get_ReadTimeout Methode"
+title: "System::Net::Sockets::NetworkStream::get_ReadTimeout-Methode"
 linktitle: "get_ReadTimeout"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::NetworkStream::get_ReadTimeout Methode. Gibt einen Wert in Millisekunden zurück, der bestimmt, wie lange der Stream versucht zu lesen, bevor er in C++ abläuft."
+description: "System::Net::Sockets::NetworkStream::get_ReadTimeout-Methode. Gibt einen Wert in Millisekunden zurück, der bestimmt, wie lange der Stream versucht zu lesen, bevor er in C++ eine Zeitüberschreitung erfährt."
 type: docs
 weight: 1600
 url: /de/cpp/system.net.sockets/networkstream/get_readtimeout/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.sockets/networkstream/get_readtimeout/
 ## NetworkStream::get_ReadTimeout method
 
 
-Ermittelt einen Wert in Millisekunden, der bestimmt, wie lange der Stream versucht zu lesen, bevor er eine Zeitüberschreitung erfährt.
+Ruft einen Wert in Millisekunden ab, der bestimmt, wie lange der Stream versucht zu lesen, bevor er eine Zeitüberschreitung erfährt.
 
 ```cpp
 int32_t System::Net::Sockets::NetworkStream::get_ReadTimeout() const override
@@ -19,7 +19,7 @@ int32_t System::Net::Sockets::NetworkStream::get_ReadTimeout() const override
 
 ### ReturnValue
 
-Ein Wert in Millisekunden, der bestimmt, wie lange der Stream versucht zu lesen, bevor er abläuft.
+Ein Wert in Millisekunden, der bestimmt, wie lange der Stream versucht zu lesen, bevor er eine Zeitüberschreitung erfährt.
 
 ## Siehe auch
 

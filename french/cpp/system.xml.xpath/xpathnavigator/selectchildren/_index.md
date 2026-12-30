@@ -19,8 +19,8 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectC
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom local des nœuds enfants. |
-| namespaceURI | String | L'URI d'espace de noms des nœuds enfants. |
+| nom | Chaîne | Le nom local des nœuds enfants. |
+| namespaceURI | Chaîne | L'URI d'espace de noms des nœuds enfants. |
 
 ### ReturnValue
 

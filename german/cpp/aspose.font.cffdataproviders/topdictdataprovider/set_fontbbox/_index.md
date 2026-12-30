@@ -10,10 +10,10 @@ url: /de/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_fontbbox/
 ## TopDictDataProvider::set_FontBBox method
 
 
-Liest/Setzt [FontBBox](../../../aspose.font/fontbbox/).
+Liest/Schreibt [FontBBox](../../../aspose.font/fontbbox/).
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontBBox(System::SharedPtr<Aspose::Font::FontBBox> value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontBBox(const System::SharedPtr<Aspose::Font::FontBBox> &value)
 ```
 
 ## Siehe auch

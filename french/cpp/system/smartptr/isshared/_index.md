@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::IsShared méthode"
+title: "Méthode System::SmartPtr::IsShared"
 linktitle: "IsShared"
 second_title: "Aspose.Font pour C++"
-description: "System::SmartPtr::IsShared méthode. Vérifie si le pointeur est en mode partagé en C++."
+description: "Méthode System::SmartPtr::IsShared. Vérifie si le pointeur est en mode partagé en C++."
 type: docs
 weight: 2100
 url: /fr/cpp/system/smartptr/isshared/
@@ -19,7 +19,7 @@ bool System::SmartPtr<T>::IsShared() const
 
 ### ReturnValue
 
-Vrai si le pointeur est en mode partagé, faux sinon.
+Vrai si le pointeur est en mode partagé, sinon faux.
 
 ## Voir aussi
 

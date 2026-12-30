@@ -1,9 +1,9 @@
 ---
 title: "FontDefinition"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 Font 文件集定义。"
 type: docs
-weight: 38
+weight: 40
 url: /zh/java/com.aspose.font/fontdefinition/
 ---
 **Inheritance:**
@@ -12,21 +12,21 @@ java.lang.Object
 public class FontDefinition
 ```
 
-表示字体文件集定义。此类包含与字体内部数据无关的字段。这些字段描述字体的放置以及从某些字体源（文件、内存等）加载字体所需的其他数据。
+表示字体文件集定义。此类包含与字体内部数据无关的字段。这些字段描述字体的放置以及从某些字体来源（文件、内存等）加载字体所需的其他数据。
 ## 构造函数
 
 | 构造函数 | 描述 |
 | --- | --- |
-| [FontDefinition(FontType fontType, String fileExtension, StreamSource streamSource)](#FontDefinition-com.aspose.font.FontType-java.lang.String-com.aspose.font.StreamSource-) | 创建单文件字体定义。 |
-| [FontDefinition(FontType fontType, StreamSource streamSource)](#FontDefinition-com.aspose.font.FontType-com.aspose.font.StreamSource-) | 创建单文件字体定义。 |
-| [FontDefinition(String fontName, FontType fontType, String fileExtension, StreamSource streamSource)](#FontDefinition-java.lang.String-com.aspose.font.FontType-java.lang.String-com.aspose.font.StreamSource-) | 创建单文件字体定义。 |
-| [FontDefinition(FontType fontType, FontFileDefinition fileDefinition)](#FontDefinition-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-) | 创建单文件字体定义。 |
-| [FontDefinition(String fontName, FontType fontType, FontFileDefinition fileDefinition)](#FontDefinition-java.lang.String-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-) | 创建单文件字体定义。 |
-| [FontDefinition(String fontName, String postscriptName, FontType fontType, FontFileDefinition fileDefinition)](#FontDefinition-java.lang.String-java.lang.String-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-) | 创建单文件字体定义。 |
-| [FontDefinition(FontType fontType, FontFileDefinition[] fileDefinitions)](#FontDefinition-com.aspose.font.FontType-com.aspose.font.FontFileDefinition---) | 创建多文件字体定义。 |
-| [FontDefinition(String fontName, String postscriptName, FontType fontType, FontFileDefinition[] fileDefinitions)](#FontDefinition-java.lang.String-java.lang.String-com.aspose.font.FontType-com.aspose.font.FontFileDefinition---) | 创建多文件字体定义。 |
-| [FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscriptNames, FontType fontType, FontFileDefinition fileDefinition)](#FontDefinition-com.aspose.font.MultiLanguageString-com.aspose.font.MultiLanguageString-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-) | 创建多文件字体定义。 |
-| [FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscriptNames, FontType fontType, FontFileDefinition[] fileDefinitions)](#FontDefinition-com.aspose.font.MultiLanguageString-com.aspose.font.MultiLanguageString-com.aspose.font.FontType-com.aspose.font.FontFileDefinition---) | 创建多文件字体定义。 |
+| [FontDefinition(FontType fontType, String fileExtension, StreamSource streamSource)](#FontDefinition-com.aspose.font.FontType-java.lang.String-com.aspose.font.StreamSource-) | 创建单文件 Font 定义。 |
+| [FontDefinition(FontType fontType, StreamSource streamSource)](#FontDefinition-com.aspose.font.FontType-com.aspose.font.StreamSource-) | 创建单文件 Font 定义。 |
+| [FontDefinition(String fontName, FontType fontType, String fileExtension, StreamSource streamSource)](#FontDefinition-java.lang.String-com.aspose.font.FontType-java.lang.String-com.aspose.font.StreamSource-) | 创建单文件 Font 定义。 |
+| [FontDefinition(FontType fontType, FontFileDefinition fileDefinition)](#FontDefinition-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-) | 创建单文件 Font 定义。 |
+| [FontDefinition(String fontName, FontType fontType, FontFileDefinition fileDefinition)](#FontDefinition-java.lang.String-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-) | 创建单文件 Font 定义。 |
+| [FontDefinition(String fontName, String postscriptName, FontType fontType, FontFileDefinition fileDefinition)](#FontDefinition-java.lang.String-java.lang.String-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-) | 创建单文件 Font 定义。 |
+| [FontDefinition(FontType fontType, FontFileDefinition[] fileDefinitions)](#FontDefinition-com.aspose.font.FontType-com.aspose.font.FontFileDefinition---) | 创建多文件 Font 定义。 |
+| [FontDefinition(String fontName, String postscriptName, FontType fontType, FontFileDefinition[] fileDefinitions)](#FontDefinition-java.lang.String-java.lang.String-com.aspose.font.FontType-com.aspose.font.FontFileDefinition---) | 创建多文件 Font 定义。 |
+| [FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscriptNames, FontType fontType, FontFileDefinition fileDefinition)](#FontDefinition-com.aspose.font.MultiLanguageString-com.aspose.font.MultiLanguageString-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-) | 创建多文件 Font 定义。 |
+| [FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscriptNames, FontType fontType, FontFileDefinition[] fileDefinitions)](#FontDefinition-com.aspose.font.MultiLanguageString-com.aspose.font.MultiLanguageString-com.aspose.font.FontType-com.aspose.font.FontFileDefinition---) | 创建多文件 Font 定义。 |
 ## 方法
 
 | 方法 | 描述 |
@@ -35,15 +35,15 @@ public class FontDefinition
 | [getClass()](#getClass--) |  |
 | [getFileDefinitions()](#getFileDefinitions--) | 获取文件定义集合。 |
 | [getFontName()](#getFontName--) | 返回字体名称。 |
-| [getFontNames()](#getFontNames--) | 获取字体名称作为一个  MultiLanguageString 。 |
-| [getFontType()](#getFontType--) | 获取 Font 类型。 |
-| [getPostscriptName()](#getPostscriptName--) | 获取 Postscript 字体名称。 |
-| [getPostscriptNames()](#getPostscriptNames--) | 获取 Postscript 字体名称作为一个  MultiLanguageString 。 |
+| [getFontNames()](#getFontNames--) | 获取字体名称作为 MultiLanguageString。 |
+| [getFontType()](#getFontType--) | 获取字体类型。 |
+| [getPostscriptName()](#getPostscriptName--) | 获取 PostScript 字体名称。 |
+| [getPostscriptNames()](#getPostscriptNames--) | 获取 PostScript 字体名称作为 MultiLanguageString。 |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [open(StreamSource source, FontType fontType)](#open-com.aspose.font.StreamSource-com.aspose.font.FontType-) | 返回针对字体流源和字体类型的 FontDefinition。 |
-| [open(String fileName, FontType fontType)](#open-java.lang.String-com.aspose.font.FontType-) | 返回针对字体文件和字体类型的 FontDefinition。 |
+| [open(StreamSource source, FontType fontType)](#open-com.aspose.font.StreamSource-com.aspose.font.FontType-) | 返回用于字体流源和字体类型的 FontDefinition。 |
+| [open(String fileName, FontType fontType)](#open-java.lang.String-com.aspose.font.FontType-) | 返回用于字体文件和字体类型的 FontDefinition。 |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -54,7 +54,7 @@ public FontDefinition(FontType fontType, String fileExtension, StreamSource stre
 ```
 
 
-创建单文件字体定义。
+创建单文件 Font 定义。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -69,7 +69,7 @@ public FontDefinition(FontType fontType, StreamSource streamSource)
 ```
 
 
-创建单文件字体定义。
+创建单文件 Font 定义。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -83,7 +83,7 @@ public FontDefinition(String fontName, FontType fontType, String fileExtension, 
 ```
 
 
-创建单文件字体定义。
+创建单文件 Font 定义。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -99,13 +99,13 @@ public FontDefinition(FontType fontType, FontFileDefinition fileDefinition)
 ```
 
 
-创建单文件字体定义。
+创建单文件 Font 定义。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | fontType | [FontType](../../com.aspose.font/fonttype) | 字体类型。 |
-| fileDefinition | [FontFileDefinition](../../com.aspose.font/fontfiledefinition) | FontFileDefinition. |
+| fileDefinition | [FontFileDefinition](../../com.aspose.font/fontfiledefinition) | FontFileDefinition。 |
 
 ### FontDefinition(String fontName, FontType fontType, FontFileDefinition fileDefinition) {#FontDefinition-java.lang.String-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-}
 ```
@@ -113,14 +113,14 @@ public FontDefinition(String fontName, FontType fontType, FontFileDefinition fil
 ```
 
 
-创建单文件字体定义。
+创建单文件 Font 定义。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | fontName | java.lang.String | 字体名称。 |
 | fontType | [FontType](../../com.aspose.font/fonttype) | 字体类型。 |
-| fileDefinition | [FontFileDefinition](../../com.aspose.font/fontfiledefinition) | FontFileDefinition. |
+| fileDefinition | [FontFileDefinition](../../com.aspose.font/fontfiledefinition) | FontFileDefinition。 |
 
 ### FontDefinition(String fontName, String postscriptName, FontType fontType, FontFileDefinition fileDefinition) {#FontDefinition-java.lang.String-java.lang.String-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-}
 ```
@@ -128,7 +128,7 @@ public FontDefinition(String fontName, String postscriptName, FontType fontType,
 ```
 
 
-创建单文件字体定义。
+创建单文件 Font 定义。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -136,7 +136,7 @@ public FontDefinition(String fontName, String postscriptName, FontType fontType,
 | fontName | java.lang.String | 字体名称。 |
 | postscriptName | java.lang.String | Postscript 字体名称。 |
 | fontType | [FontType](../../com.aspose.font/fonttype) | 字体类型。 |
-| fileDefinition | [FontFileDefinition](../../com.aspose.font/fontfiledefinition) | FontFileDefinition. |
+| fileDefinition | [FontFileDefinition](../../com.aspose.font/fontfiledefinition) | FontFileDefinition。 |
 
 ### FontDefinition(FontType fontType, FontFileDefinition[] fileDefinitions) {#FontDefinition-com.aspose.font.FontType-com.aspose.font.FontFileDefinition---}
 ```
@@ -144,7 +144,7 @@ public FontDefinition(FontType fontType, FontFileDefinition[] fileDefinitions)
 ```
 
 
-创建多文件字体定义。
+创建多文件 Font 定义。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -158,7 +158,7 @@ public FontDefinition(String fontName, String postscriptName, FontType fontType,
 ```
 
 
-创建多文件字体定义。
+创建多文件 Font 定义。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -174,7 +174,7 @@ public FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscr
 ```
 
 
-创建多文件字体定义。
+创建多文件 Font 定义。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -182,7 +182,7 @@ public FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscr
 | fontNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | 字体名称。 |
 | postscriptNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | Postscript 字体名称。 |
 | fontType | [FontType](../../com.aspose.font/fonttype) | 字体类型。 |
-| fileDefinition | [FontFileDefinition](../../com.aspose.font/fontfiledefinition) | FontFileDefinition. |
+| fileDefinition | [FontFileDefinition](../../com.aspose.font/fontfiledefinition) | FontFileDefinition。 |
 
 ### FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscriptNames, FontType fontType, FontFileDefinition[] fileDefinitions) {#FontDefinition-com.aspose.font.MultiLanguageString-com.aspose.font.MultiLanguageString-com.aspose.font.FontType-com.aspose.font.FontFileDefinition---}
 ```
@@ -190,7 +190,7 @@ public FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscr
 ```
 
 
-创建多文件字体定义。
+创建多文件 Font 定义。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -251,7 +251,7 @@ public MultiLanguageString getFontNames()
 ```
 
 
-获取字体名称作为一个  MultiLanguageString 。
+获取字体名称作为 MultiLanguageString。
 
 **Returns:**
 [MultiLanguageString](../../com.aspose.font/multilanguagestring) - Font names as a  MultiLanguageString .
@@ -261,7 +261,7 @@ public FontType getFontType()
 ```
 
 
-获取 Font 类型。
+获取字体类型。
 
 **Returns:**
 [FontType](../../com.aspose.font/fonttype) - Font type.
@@ -271,7 +271,7 @@ public String getPostscriptName()
 ```
 
 
-获取 Postscript 字体名称。
+获取 PostScript 字体名称。
 
 **Returns:**
 java.lang.String - Postscript 字体名称。
@@ -281,7 +281,7 @@ public MultiLanguageString getPostscriptNames()
 ```
 
 
-获取 Postscript 字体名称作为一个  MultiLanguageString 。
+获取 PostScript 字体名称作为 MultiLanguageString。
 
 **Returns:**
 [MultiLanguageString](../../com.aspose.font/multilanguagestring) - Postscript Font names as a  MultiLanguageString .
@@ -317,7 +317,7 @@ public static FontDefinition open(StreamSource source, FontType fontType)
 ```
 
 
-返回针对字体流源和字体类型的 FontDefinition。
+返回用于字体流源和字体类型的 FontDefinition。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -333,12 +333,12 @@ public static FontDefinition open(String fileName, FontType fontType)
 ```
 
 
-返回针对字体文件和字体类型的 FontDefinition。
+返回用于字体文件和字体类型的 FontDefinition。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 文件名 | java.lang.String | 字体文件名。 |
+| fileName | java.lang.String | 字体文件名。 |
 | fontType | [FontType](../../com.aspose.font/fonttype) | 字体类型。 |
 
 **Returns:**

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Uri::get_DnsSafeHost"
+title: "System::Uri::get_DnsSafeHost طريقة"
 linktitle: "get_DnsSafeHost"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Uri::get_DnsSafeHost. تُرجع اسم مضيف غير مُهَرَّب في C++."
+description: "System::Uri::get_DnsSafeHost طريقة. تُرجع اسم مضيف غير مشفر في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system/uri/get_dnssafehost/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/uri/get_dnssafehost/
 ## Uri::get_DnsSafeHost method
 
 
-يعيد اسم المضيف غير المُهَرَّج.
+يرجع اسم مضيف غير مُهَرَّب.
 
 ```cpp
 String System::Uri::get_DnsSafeHost() const

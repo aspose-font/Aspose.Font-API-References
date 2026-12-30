@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_AntiqueWhite метод"
 linktitle: "get_AntiqueWhite"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_AntiqueWhite метод. Возвращает объект Pen шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FFFAEBD7 в C++."
+description: "System::Drawing::Pens::get_AntiqueWhite метод. Возвращает объект Pen шириной 1 и у которого ARGB‑цвет в шестнадцатеричной нотации имеет значение #FFFAEBD7 в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.drawing/pens/get_antiquewhite/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_antiquewhite/
 ## Pens::get_AntiqueWhite method
 
 
-Возвращает объект [Pen](../../pen/) шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FFFAEBD7.
+Возвращает объект [Pen](../../pen/) шириной 1 и у которого ARGB‑цвет в шестнадцатеричной нотации имеет значение #FFFAEBD7.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_AntiqueWhite()

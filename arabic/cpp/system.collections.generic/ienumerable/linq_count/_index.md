@@ -4,13 +4,13 @@ linktitle: "LINQ_Count"
 second_title: "Aspose.Font لـ C++"
 description: "System::Collections::Generic::IEnumerable::LINQ_Count طريقة. تُرجع عدد العناصر في التسلسل (محسوبًا عبر العد المباشر) في C++."
 type: docs
-weight: 1200
+weight: 1300
 url: /ar/cpp/system.collections.generic/ienumerable/linq_count/
 ---
 ## IEnumerable::LINQ_Count() method
 
 
-يعيد عدد العناصر في التسلسل (محسوبًا عبر العد المباشر).
+يعيد عدد العناصر في التسلسل (محسوبًا عن طريق العد المباشر).
 
 ```cpp
 int System::Collections::Generic::IEnumerable<T>::LINQ_Count()
@@ -29,7 +29,7 @@ int System::Collections::Generic::IEnumerable<T>::LINQ_Count()
 ## IEnumerable::LINQ_Count(const Func\<T, bool\>\&) method
 
 
-يعيد عدد العناصر في التسلسل التي تفي بالشرط المحدد.
+يعيد عدد العناصر في التسلسل التي تحقق الشرط المحدد.
 
 ```cpp
 int System::Collections::Generic::IEnumerable<T>::LINQ_Count(const Func<T, bool> &predicate)
@@ -38,7 +38,7 @@ int System::Collections::Generic::IEnumerable<T>::LINQ_Count(const Func<T, bool>
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| predicate | const Func\<T, bool\>\& | دالة لاختبار كل عنصر وفق شرط. |
+| دالة شرطية | const Func\<T, bool\>\& | دالة لاختبار كل عنصر وفق شرط. |
 
 ### ReturnValue
 

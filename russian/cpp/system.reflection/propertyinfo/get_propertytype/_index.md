@@ -1,8 +1,8 @@
 ---
-title: "метод System::Reflection::PropertyInfo::get_PropertyType"
+title: "System::Reflection::PropertyInfo::get_PropertyType метод"
 linktitle: "get_PropertyType"
 second_title: "Aspose.Font для C++"
-description: "метод System::Reflection::PropertyInfo::get_PropertyType. Возвращает тип свойства в C++."
+description: "System::Reflection::PropertyInfo::get_PropertyType метод. Получает тип свойства в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.reflection/propertyinfo/get_propertytype/

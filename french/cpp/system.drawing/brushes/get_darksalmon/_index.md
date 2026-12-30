@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_DarkSalmon méthode"
-linktitle: "obtenir_SaumonSombre"
+linktitle: "get_DarkSalmon"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_DarkSalmon méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFE9967A en C++."
 type: docs

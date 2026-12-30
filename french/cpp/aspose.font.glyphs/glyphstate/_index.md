@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphState énumération"
+title: "Aspose::Font::Glyphs::GlyphState enum"
 linktitle: "GlyphState"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::Glyphs::GlyphState enum. Spécifie l'état du glyphe en C++."

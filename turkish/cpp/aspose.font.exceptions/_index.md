@@ -1,10 +1,10 @@
 ---
 title: "Aspose::Font::Exceptions ad alanı"
 linktitle: "Aspose::Font::Exceptions"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "C++'ta Aspose::Font::Exceptions ad alanını nasıl kullanılır."
 type: docs
-weight: 600
+weight: 700
 url: /tr/cpp/aspose.font.exceptions/
 ---
 

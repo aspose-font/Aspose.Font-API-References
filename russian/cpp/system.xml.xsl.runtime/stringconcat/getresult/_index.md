@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::Runtime::StringConcat::GetResult method"
+title: "Метод System::Xml::Xsl::Runtime::StringConcat::GetResult"
 linktitle: "GetResult"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Xsl::Runtime::StringConcat::GetResult method. Возвращает строку результата в C++."
+description: "Метод System::Xml::Xsl::Runtime::StringConcat::GetResult. Возвращает строку результата в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml.xsl.runtime/stringconcat/getresult/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.xsl.runtime/stringconcat/getresult/
 ## StringConcat::GetResult method
 
 
-Возвращает строку результата.
+Возвращает результирующую строку.
 
 ```cpp
 String System::Xml::Xsl::Runtime::StringConcat::GetResult()

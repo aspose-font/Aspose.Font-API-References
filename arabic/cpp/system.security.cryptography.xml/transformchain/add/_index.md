@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Security::Cryptography::Xml::TransformChain::Add"
-linktitle: "Add"
+linktitle: "إضافة"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة Add الخاصة بفئة System::Security::Cryptography::Xml::TransformChain في C++."
+description: "كيفية استخدام طريقة Add في فئة System::Security::Cryptography::Xml::TransformChain بلغة C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security.cryptography.xml/transformchain/add/

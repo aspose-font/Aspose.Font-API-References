@@ -19,7 +19,6 @@ void System::Security::Cryptography::Xml::XmlDsigC14NTransform::LoadInput(Shared
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlDsigC14NTransform](../)
 * Namespace [System::Security::Cryptography::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::NameValueWithParametersHeaderValue::get_Parameters"
+title: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::get_Parameters طريقة"
 linktitle: "get_Parameters"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::NameValueWithParametersHeaderValue::get_Parameters. معلومات RTTI في C++."
+description: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::get_Parameters طريقة. معلومات RTTI في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net.http.headers/namevaluewithparametersheadervalue/get_parameters/
@@ -23,12 +23,11 @@ System::SharedPtr<Collections::Generic::ICollection<System::SharedPtr<NameValueH
 ## ملاحظات
 
 
-يعيد المعلمات من النسخة الحالية.
+يرجع المعلمات من النسخة الحالية.
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ICollection](../../../system.collections.generic/icollection/)
-* Class [NameValueHeaderValue](../../namevalueheadervalue/)
 * Class [NameValueWithParametersHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

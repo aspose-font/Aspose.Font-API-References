@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Decimal::TryParse"
+title: "System::Decimal::TryParse метод"
 linktitle: "TryParse"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Decimal::TryParse. Преобразует указанную строку, содержащую строковое представление числа, в эквивалентное значение Decimal в C++."
+description: "System::Decimal::TryParse метод. Преобразует указанную строку, содержащую строковое представление числа, в эквивалентное значение Decimal в C++."
 type: docs
 weight: 5800
 url: /ru/cpp/system/decimal/tryparse/
@@ -19,17 +19,16 @@ static bool System::Decimal::TryParse(const String &value, Decimal &result)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Строка для преобразования |
+| value | const String\& | Строка для преобразования |
 | result | Decimal\& | Ссылка на переменную [Decimal](../), в которую помещается результат преобразования |
 
 ### ReturnValue
 
-True, если преобразование удалось, иначе — false
+True, если преобразование удалось, иначе - false
 
 ## См. также
 
 * Class [String](../../string/)
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -45,14 +44,14 @@ static bool System::Decimal::TryParse(const String &value, Globalization::Number
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Строка для преобразования |
-| стили | Globalization::NumberStyles | Побитовая комбинация значений перечисления NumberStyles, указывающая допустимый стиль строкового представления числа |
-| поставщик | const SharedPtr\<IFormatProvider\>\& | Указатель на объект, содержащий информацию о формате строки |
+| value | const String\& | Строка для преобразования |
+| стили | Globalization::NumberStyles | Битовая комбинация значений перечисления NumberStyles, указывающая разрешённый стиль строкового представления числа |
+| provider | const SharedPtr\<IFormatProvider\>\& | Указатель на объект, содержащий информацию о формате строки |
 | result | Decimal\& | Выходной аргумент; содержит результат преобразования |
 
 ### ReturnValue
 
-True, если преобразование удалось, иначе — false
+True, если преобразование удалось, иначе - false
 
 ## См. также
 
@@ -60,7 +59,6 @@ True, если преобразование удалось, иначе — false
 * Enum [NumberStyles](../../../system.globalization/numberstyles/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

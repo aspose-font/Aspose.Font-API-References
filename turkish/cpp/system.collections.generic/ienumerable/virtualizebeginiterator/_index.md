@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IEnumerable::virtualizeBeginIterator method"
+title: "System::Collections::Generic::IEnumerable::virtualizeBeginIterator yöntemi"
 linktitle: "virtualizeBeginIterator"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::IEnumerable::virtualizeBeginIterator method. Mevcut konteyner için başlangıç iteratorünün uygulamasını C++'de alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::IEnumerable::virtualizeBeginIterator yöntemi. Mevcut konteyner için başlangıç yineleyicisinin (begin iterator) uygulamasını C++'ta alır."
 type: docs
-weight: 3300
+weight: 4100
 url: /tr/cpp/system.collections.generic/ienumerable/virtualizebeginiterator/
 ---
 ## IEnumerable::virtualizeBeginIterator method

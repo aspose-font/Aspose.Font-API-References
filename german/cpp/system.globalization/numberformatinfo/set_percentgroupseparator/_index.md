@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/set_percentgroupseparator/
 ## NumberFormatInfo::set_PercentGroupSeparator method
 
 
-Legt das Gruppentrennzeichen für Prozentwerte fest.
+Legt das Gruppentrennzeichen in Prozentwerten fest.
 
 ```cpp
 void System::Globalization::NumberFormatInfo::set_PercentGroupSeparator(const String &value)

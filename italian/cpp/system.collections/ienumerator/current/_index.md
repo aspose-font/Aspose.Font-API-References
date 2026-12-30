@@ -2,7 +2,7 @@
 title: "System::Collections::IEnumerator::Current metodo"
 linktitle: "Corrente"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::IEnumerator::Current metodo. Ottiene l'elemento corrente in C++."
+description: "System::Collections::IEnumerator::Current metodo. Restituisce l'elemento corrente in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.collections/ienumerator/current/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections/ienumerator/current/
 ## IEnumerator::Current method
 
 
-Restituisce l'elemento corrente.
+Ottiene l'elemento corrente.
 
 ```cpp
 virtual const SharedPtr<System::Object> & System::Collections::IEnumerator::Current() const

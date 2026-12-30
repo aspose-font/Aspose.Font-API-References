@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_OliveDrab метод"
 linktitle: "get_OliveDrab"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_OliveDrab метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF6B8E23, в C++."
+description: "System::Drawing::Brushes::get_OliveDrab метод. Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FF6B8E23 в C++."
 type: docs
 weight: 9900
 url: /ru/cpp/system.drawing/brushes/get_olivedrab/

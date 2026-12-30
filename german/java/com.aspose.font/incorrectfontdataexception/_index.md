@@ -1,9 +1,9 @@
 ---
 title: "IncorrectFontDataException"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt Ausnahmen für Fälle dar, in denen einige Werte des Font-Objekts ungültig sind."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt Ausnahmen für Fälle dar, in denen einige Werte des Font‑Objekts ungültig sind."
 type: docs
-weight: 57
+weight: 59
 url: /de/java/com.aspose.font/incorrectfontdataexception/
 ---
 **Inheritance:**
@@ -12,14 +12,14 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class IncorrectFontDataException extends FontException
 ```
 
-Stellt Ausnahmen für Fälle dar, in denen einige Werte des Font-Objekts ungültig sind.
+Stellt Ausnahmen für Fälle dar, in denen einige Werte des Font‑Objekts ungültig sind.
 ## Konstruktoren
 
 | Konstruktor | Beschreibung |
 | --- | --- |
-| [IncorrectFontDataException()](#IncorrectFontDataException--) | Initialisiert ein neues FontAgrumentException-Objekt. |
-| [IncorrectFontDataException(String message)](#IncorrectFontDataException-java.lang.String-) | Initialisiert ein neues FontAgrumentException-Objekt. |
-| [IncorrectFontDataException(String message, RuntimeException innerException)](#IncorrectFontDataException-java.lang.String-java.lang.RuntimeException-) | Initialisiert ein neues FontAgrumentException-Objekt. |
+| [IncorrectFontDataException()](#IncorrectFontDataException--) | Initialisiert ein neues FontAgrumentException‑Objekt. |
+| [IncorrectFontDataException(String message)](#IncorrectFontDataException-java.lang.String-) | Initialisiert ein neues FontAgrumentException‑Objekt. |
+| [IncorrectFontDataException(String message, RuntimeException innerException)](#IncorrectFontDataException-java.lang.String-java.lang.RuntimeException-) | Initialisiert ein neues FontAgrumentException‑Objekt. |
 ## Methoden
 
 | Methode | Beschreibung |
@@ -51,7 +51,7 @@ public IncorrectFontDataException()
 ```
 
 
-Initialisiert ein neues FontAgrumentException-Objekt.
+Initialisiert ein neues FontAgrumentException‑Objekt.
 
 ### IncorrectFontDataException(String message) {#IncorrectFontDataException-java.lang.String-}
 ```
@@ -59,7 +59,7 @@ public IncorrectFontDataException(String message)
 ```
 
 
-Initialisiert ein neues FontAgrumentException-Objekt.
+Initialisiert ein neues FontAgrumentException‑Objekt.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |
@@ -72,7 +72,7 @@ public IncorrectFontDataException(String message, RuntimeException innerExceptio
 ```
 
 
-Initialisiert ein neues FontAgrumentException-Objekt.
+Initialisiert ein neues FontAgrumentException‑Objekt.
 
 **Parameters:**
 | Parameter | Typ | Beschreibung |

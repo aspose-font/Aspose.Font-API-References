@@ -1,14 +1,14 @@
 ---
 title: "TtfStatTable.AddAxisRecord"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة TtfStatTable. تُضيف بنية Axis Record إلى الجدول"
+description: "طريقة TtfStatTable. تُضيف هيكل سجل المحور إلى الجدول"
 type: docs
 weight: 70
 url: /ar/net/aspose.font.ttftables/ttfstattable/addaxisrecord/
 ---
 ## TtfStatTable.AddAxisRecord method
 
-يضيف بنية Axis Record إلى الجدول.
+يضيف بنية سجل المحور إلى الجدول.
 
 ```csharp
 public void AddAxisRecord(AxisRecord axisRecord)
@@ -16,9 +16,9 @@ public void AddAxisRecord(AxisRecord axisRecord)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| axisRecord | AxisRecord | بنية AxisRecord |
+| axisRecord | AxisRecord | هيكل AxisRecord |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [AxisRecord](../../ttfstattable.axisrecord/)
 * class [TtfStatTable](../)

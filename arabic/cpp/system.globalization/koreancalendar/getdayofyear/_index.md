@@ -2,7 +2,7 @@
 title: "System::Globalization::KoreanCalendar::GetDayOfYear طريقة"
 linktitle: "GetDayOfYear"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::KoreanCalendar::GetDayOfYear طريقة. يحصل على اليوم من السنة للنقطة الزمنية المحددة في C++."
+description: "System::Globalization::KoreanCalendar::GetDayOfYear طريقة. يسترجع اليوم من السنة للنقطة الزمنية المحددة في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.globalization/koreancalendar/getdayofyear/
@@ -23,7 +23,7 @@ int System::Globalization::KoreanCalendar::GetDayOfYear(DateTime time) const ove
 
 ### ReturnValue
 
-يوم السنة في النقطة الزمنية الممررة.
+اليوم من السنة في النقطة الزمنية الممررة.
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfFpgmTable classe"
 linktitle: "TtfFpgmTable"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfFpgmTable classe. Représente la table \"fpgm\" du fichier de police TTF en C++."
+description: "Aspose::Font::TtfTables::TtfFpgmTable class. Représente la table \"fpgm\" du fichier de police TTF en C++."
 type: docs
 weight: 400
 url: /fr/cpp/aspose.font.ttftables/ttffpgmtable/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttftables/ttffpgmtable/
 ## TtfFpgmTable class
 
 
-Représente la table "fpgm" du fichier de [Font](../../aspose.font/font/) TTF.
+Représente la table "fpgm" du fichier TTF [Font](../../aspose.font/font/).
 
 ```cpp
 class TtfFpgmTable : public Aspose::Font::TtfTables::TtfTableBase

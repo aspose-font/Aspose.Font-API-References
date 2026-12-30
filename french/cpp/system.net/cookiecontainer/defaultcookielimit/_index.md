@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieContainer::DefaultCookieLimit champ"
+title: "Champ System::Net::CookieContainer::DefaultCookieLimit"
 linktitle: "DefaultCookieLimit"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::CookieContainer::DefaultCookieLimit champ. Informations RTTI en C++."
+description: "Champ System::Net::CookieContainer::DefaultCookieLimit. Informations RTTI en C++."
 type: docs
 weight: 1700
 url: /fr/cpp/system.net/cookiecontainer/defaultcookielimit/

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSAPKCS1SignatureDeformatter::VerifySignature Methode"
+title: "System::Security::Cryptography::RSAPKCS1SignatureDeformatter::VerifySignature-Methode"
 linktitle: "VerifySignature"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::RSAPKCS1SignatureDeformatter::VerifySignature Methode. Verifiziert die Signatur des Daten-Hashs in C++."
+description: "System::Security::Cryptography::RSAPKCS1SignatureDeformatter::VerifySignature method. Überprüft die Signatur des Daten-Hashes in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.security.cryptography/rsapkcs1signaturedeformatter/verifysignature/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/rsapkcs1signaturedeformatter/verifysig
 ## RSAPKCS1SignatureDeformatter::VerifySignature method
 
 
-Verifiziert die Signatur des Daten-Hashes.
+Verifiziert die Signatur des Daten-Hashs.
 
 ```cpp
 virtual bool System::Security::Cryptography::RSAPKCS1SignatureDeformatter::VerifySignature(System::ArrayPtr<uint8_t> rgbHash, System::ArrayPtr<uint8_t> rgbSignature) override
@@ -24,7 +24,7 @@ virtual bool System::Security::Cryptography::RSAPKCS1SignatureDeformatter::Verif
 
 ### ReturnValue
 
-True, wenn die Signatur gültig ist, false sonst.
+True, wenn die Signatur gültig ist, sonst false.
 
 ## Siehe auch
 

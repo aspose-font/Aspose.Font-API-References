@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlWriterSettings::get_DoNotEscapeUriAttributes"
+title: "System::Xml::XmlWriterSettings::get_DoNotEscapeUriAttributes طريقة"
 linktitle: "get_DoNotEscapeUriAttributes"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlWriterSettings::get_DoNotEscapeUriAttributes. تُرجِع قيمة تُشير إلى ما إذا كان XmlWriter لا يُهرب سمات URI في C++."
+description: "System::Xml::XmlWriterSettings::get_DoNotEscapeUriAttributes طريقة. يعيد قيمة تشير إلى ما إذا كان XmlWriter لا يهرب سمات URI في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml/xmlwritersettings/get_donotescapeuriattributes/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlwritersettings/get_donotescapeuriattributes/
 ## XmlWriterSettings::get_DoNotEscapeUriAttributes method
 
 
-تُرجِع قيمة تُشير إلى ما إذا كان [XmlWriter](../../xmlwriter/) لا يُهرب سمات URI.
+يعيد قيمة تشير إلى ما إذا كان [XmlWriter](../../xmlwriter/) لا يهرب سمات URI.
 
 ```cpp
 bool System::Xml::XmlWriterSettings::get_DoNotEscapeUriAttributes()

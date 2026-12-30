@@ -3,7 +3,7 @@ title: FileSystemStreamSource
 second_title: Aspose.Font for Java API Reference
 description: Represents a stream source based on file system.
 type: docs
-weight: 31
+weight: 32
 url: /java/com.aspose.font/filesystemstreamsource/
 ---
 **Inheritance:**

@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::ResultTask::GetAwaiter метод"
+title: "System::Threading::Tasks::ResultTask::GetAwaiter method"
 linktitle: "GetAwaiter"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Tasks::ResultTask::GetAwaiter метод. Получает awaiter для этой задачи-результата для использования с Await в C++."
+description: "System::Threading::Tasks::ResultTask::GetAwaiter method. Возвращает awaiter для этой задачи результата для использования с Await в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.threading.tasks/resulttask/getawaiter/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.threading.tasks/resulttask/getawaiter/
 ## ResultTask::GetAwaiter method
 
 
-Получает awaiter для этой задачи результата для использования с Await.
+Получает awaiter для этого результирующего задания для использования с Await.
 
 ```cpp
 Runtime::CompilerServices::ResultTaskAwaiter<T> System::Threading::Tasks::ResultTask<T>::GetAwaiter() const
@@ -24,7 +24,7 @@ Runtime::CompilerServices::ResultTaskAwaiter<T> System::Threading::Tasks::Result
 
 
 
-При ожидании корутина возобновится, когда значение результата будет доступно
+При ожидании coroutine возобновится, когда значение результата будет доступно
 
 ## См. также
 

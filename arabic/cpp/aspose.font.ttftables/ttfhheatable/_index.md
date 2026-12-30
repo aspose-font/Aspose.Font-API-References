@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHheaTable الصف"
+title: "فئة Aspose::Font::TtfTables::TtfHheaTable"
 linktitle: "TtfHheaTable"
 second_title: "Aspose.Font لـ C++"
-description: "فئة Aspose::Font::TtfTables::TtfHheaTable. تمثل جدول \"hhea\" لملف الخط TTF في C++."
+description: "فئة Aspose::Font::TtfTables::TtfHheaTable. يمثل جدول \\\"hhea\\\" لملف TTF Font في C++."
 type: docs
 weight: 800
 url: /ar/cpp/aspose.font.ttftables/ttfhheatable/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfhheatable/
 ## TtfHheaTable class
 
 
-تمثل جدول "hhea" لملف [Font](../../aspose.font/font/) TTF.
+يمثل جدول \"hhea\" لملف TTF [Font](../../aspose.font/font/) .
 
 ```cpp
 class TtfHheaTable : public Aspose::Font::TtfTables::TtfTableBase
@@ -21,13 +21,13 @@ class TtfHheaTable : public Aspose::Font::TtfTables::TtfTableBase
 | طريقة | الوصف |
 | --- | --- |
 | [get_AdvanceWidthMax](./get_advancewidthmax/)() const | يحصل على uFWord advanceWidthMax يجب أن يكون متسقًا مع المقاييس الأفقية. |
-| [get_Ascent](./get_ascent/)() const | يحصل على الصعود. |
-| [get_CaretOffset](./get_caretoffset/)() const | يحصل على إزاحة المؤشر. Spec: مقدار الإزاحة التي يحتاجها التظليل المائل على الحرف لتوفير أفضل مظهر. |
-| [get_CaretSlopeRise](./get_caretsloperise/)() const | يحصل على ارتفاع انحدار المؤشر. |
-| [get_CaretSlopeRun](./get_caretsloperun/)() const | يحصل على امتداد انحدار المؤشر. |
-| [get_Descent](./get_descent/)() const | يحصل على النزول. |
-| [get_LineGap](./get_linegap/)() const | يحصل على الفجوة بين السطور. |
-| [get_MetricDataFormat](./get_metricdataformat/)() const | يحصل على تنسيق بيانات القياس. |
+| [get_Ascent](./get_ascent/)() const | يحصل على ascent. |
+| [get_CaretOffset](./get_caretoffset/)() const | يحصل على caret offset. Spec: المبلغ الذي يجب أن يُزاح به التظليل المائل على الحرف لإنتاج أفضل مظهر. |
+| [get_CaretSlopeRise](./get_caretsloperise/)() const | يحصل على caret slop rise. |
+| [get_CaretSlopeRun](./get_caretsloperun/)() const | يحصل على caret slop run. |
+| [get_Descent](./get_descent/)() const | يحصل على descent. |
+| [get_LineGap](./get_linegap/)() const | يحصل على lineGap. |
+| [get_MetricDataFormat](./get_metricdataformat/)() const | يحصل على metric data format. |
 | [get_MinLeftSideBearing](./get_minleftsidebearing/)() const | يحصل على قيمة MinLeftSideBearing. |
 | [get_MinRightSideBearing](./get_minrightsidebearing/)() const | يحصل على قيمة MinRightSideBearing. |
 | [get_NumOfLongHorMetrics](./get_numoflonghormetrics/)() const | يحصل على uint16 numOfLongHorMetrics عدد عرض التقدم في جدول المقاييس. |

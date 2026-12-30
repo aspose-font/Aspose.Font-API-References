@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::AsymmetricAlgorithm::get_KeyExchangeAlgorithm metodo"
+title: "Metodo get_KeyExchangeAlgorithm di System::Security::Cryptography::AsymmetricAlgorithm"
 linktitle: "get_KeyExchangeAlgorithm"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::AsymmetricAlgorithm::get_KeyExchangeAlgorithm metodo. Ottiene l'algoritmo di scambio chiavi da utilizzare in C++."
+description: "Metodo get_KeyExchangeAlgorithm di System::Security::Cryptography::AsymmetricAlgorithm. Ottiene l'algoritmo di scambio chiavi da utilizzare in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.security.cryptography/asymmetricalgorithm/get_keyexchangealgorithm/
@@ -19,7 +19,7 @@ virtual String System::Security::Cryptography::AsymmetricAlgorithm::get_KeyExcha
 
 ### ReturnValue
 
-Nome algoritmo.
+Nome dell'algoritmo.
 
 ## Vedi anche
 

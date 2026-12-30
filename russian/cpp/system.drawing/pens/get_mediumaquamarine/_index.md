@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_MediumAquamarine метод"
 linktitle: "get_MediumAquamarine"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_MediumAquamarine метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, значение которого #FF66CDAA в C++."
+description: "System::Drawing::Pens::get_MediumAquamarine метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FF66CDAA в C++."
 type: docs
 weight: 8200
 url: /ru/cpp/system.drawing/pens/get_mediumaquamarine/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_mediumaquamarine/
 ## Pens::get_MediumAquamarine method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, значение которого #FF66CDAA.
+Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FF66CDAA.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_MediumAquamarine()

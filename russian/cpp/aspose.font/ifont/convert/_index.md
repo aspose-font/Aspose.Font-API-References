@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::IFont::Convert метод"
-linktitle: "Convert"
+linktitle: "Конвертировать"
 second_title: "Aspose.Font для C++"
 description: "Aspose::Font::IFont::Convert метод. Преобразует шрифт в другой формат в C++."
 type: docs
@@ -19,11 +19,11 @@ virtual System::SharedPtr<Font> Aspose::Font::IFont::Convert(Aspose::Font::FontT
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| fontType | Aspose::Font::FontType | тип, в который преобразовать шрифт |
+| fontType | Aspose::Font::FontType | тип для преобразования шрифта в |
 
 ### ReturnValue
 
-шрифт, преобразованный в указанный формат
+шрифт преобразован в указанный формат
 
 ## См. также
 

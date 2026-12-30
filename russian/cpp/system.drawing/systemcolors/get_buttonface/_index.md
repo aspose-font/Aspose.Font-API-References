@@ -2,7 +2,7 @@
 title: "System::Drawing::SystemColors::get_ButtonFace метод"
 linktitle: "get_ButtonFace"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::SystemColors::get_ButtonFace метод. Возвращает объект Color, который представляет цвет поверхности трехмерного элемента в C++."
+description: "System::Drawing::SystemColors::get_ButtonFace метод. Возвращает объект Color, который представляет основной цвет трёхмерного элемента в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.drawing/systemcolors/get_buttonface/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/systemcolors/get_buttonface/
 ## SystemColors::get_ButtonFace method
 
 
-Возвращает объект [Color](../../color/), который представляет цвет поверхности трехмерного элемента.
+Возвращает объект [Color](../../color/) объект, который представляет основной цвет трёхмерного элемента.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_ButtonFace()

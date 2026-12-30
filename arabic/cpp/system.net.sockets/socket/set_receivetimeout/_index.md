@@ -2,7 +2,7 @@
 title: "طريقة System::Net::Sockets::Socket::set_ReceiveTimeout"
 linktitle: "set_ReceiveTimeout"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Sockets::Socket::set_ReceiveTimeout. تحدد فترة ينتهي بعدها مهلة استدعاء ''Receive'' في C++."
+description: "طريقة System::Net::Sockets::Socket::set_ReceiveTimeout. تُعيّن فترة يُنتهي بعدها استدعاء ''Receive'' بالمهلة في C++."
 type: docs
 weight: 5800
 url: /ar/cpp/system.net.sockets/socket/set_receivetimeout/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.sockets/socket/set_receivetimeout/
 ## Socket::set_ReceiveTimeout method
 
 
-يضبط فترة يتجاوزها استدعاء 'Receive' وينتهي مهله.
+يضبط فترة زمنية بعد انتهائها سينتهي مهلة استدعاء 'Receive'.
 
 ```cpp
 void System::Net::Sockets::Socket::set_ReceiveTimeout(int32_t value)
@@ -19,7 +19,7 @@ void System::Net::Sockets::Socket::set_ReceiveTimeout(int32_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int32_t | القيمة التي يجب تعيينها. |
+| القيمة | int32_t | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

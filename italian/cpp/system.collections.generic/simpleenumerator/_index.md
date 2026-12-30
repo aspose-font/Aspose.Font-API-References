@@ -1,16 +1,16 @@
 ---
-title: "classe System::Collections::Generic::SimpleEnumerator"
+title: "System::Collections::Generic::SimpleEnumerator classe"
 linktitle: "SimpleEnumerator"
 second_title: "Aspose.Font per C++"
-description: "classe System::Collections::Generic::SimpleEnumerator. Classe iteratore per contenitori semplici che contengono gli elementi direttamente usando le funzioni rbegin() e rend(). Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarla alle funzioni come argomento in C++."
+description: "System::Collections::Generic::SimpleEnumerator classe. Classe iteratore per contenitori semplici che contengono elementi direttamente usando le funzioni rbegin() e rend(). Gli oggetti di questa classe devono essere allocati solo mediante la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
-weight: 3900
+weight: 4400
 url: /it/cpp/system.collections.generic/simpleenumerator/
 ---
 ## SimpleEnumerator class
 
 
-Classe iteratore per contenitori semplici che contengono gli elementi direttamente usando le funzioni rbegin() e rend(). Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarla alle funzioni come argomento.
+Classe iteratore per contenitori semplici che contengono elementi direttamente usando le funzioni rbegin() e rend(). Gli oggetti di questa classe devono essere allocati solo mediante la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 template<typename Container,typename Element>class SimpleEnumerator : public System::Collections::Generic::BaseEnumerator<Container, typename Container::value_type>
@@ -20,7 +20,7 @@ template<typename Container,typename Element>class SimpleEnumerator : public Sys
 | Parametro | Descrizione |
 | --- | --- |
 | Contenitore | Tipo di contenitore da iterare. |
-| Element | Tipo di elemento. |
+| Elemento | Tipo elemento. |
 ## Metodi
 
 | Metodo | Descrizione |

@@ -1,10 +1,10 @@
 ---
-title: "System::IsPositiveInfinity метод"
+title: "Метод System::IsPositiveInfinity"
 linktitle: "IsPositiveInfinity"
 second_title: "Aspose.Font для C++"
 description: "Метод System::IsPositiveInfinity. Определяет, представляет ли указанное значение положительную бесконечность в C++."
 type: docs
-weight: 23000
+weight: 24800
 url: /ru/cpp/system/ispositiveinfinity/
 ---
 ## System::IsPositiveInfinity method
@@ -23,7 +23,7 @@ template<typename T> bool System::IsPositiveInfinity(const T &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const T\& | Значение для проверки |
+| value | const T\& | Значение для проверки |
 
 ### ReturnValue
 

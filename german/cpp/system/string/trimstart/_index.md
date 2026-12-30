@@ -1,10 +1,10 @@
 ---
-title: "System::String::TrimStart-Methode"
+title: "Methode System::String::TrimStart"
 linktitle: "TrimStart"
 second_title: "Aspose.Font für C++"
-description: "System::String::TrimStart-Methode. Entfernt alle Leerzeichen vom Anfang der Zeichenkette in C++."
+description: "Methode System::String::TrimStart. Entfernt alle Leerzeichenzeichen vom Anfang der Zeichenkette in C++."
 type: docs
-weight: 6000
+weight: 6100
 url: /de/cpp/system/string/trimstart/
 ---
 ## String::TrimStart() const method
@@ -23,7 +23,6 @@ String System::String::TrimStart() const
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -48,7 +47,6 @@ Entfernungsergebnis.
 ## Siehe auch
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::TrimStart(const ArrayPtr\<char_t\>\&) const method
@@ -71,7 +69,6 @@ String System::String::TrimStart(const ArrayPtr<char_t> &anyOf) const
 
 ## Siehe auch
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -96,7 +93,6 @@ String System::String::TrimStart(const String &anyOf) const
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::IO::UnmanagedMemoryStream::get_CanSeek"
+title: "System::IO::UnmanagedMemoryStream::get_CanSeek metodo"
 linktitle: "get_CanSeek"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::IO::UnmanagedMemoryStream::get_CanSeek. Determina se lo stream supporta lo spostamento in C++."
+description: "System::IO::UnmanagedMemoryStream::get_CanSeek metodo. Determina se lo stream supporta lo spostamento in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.io/unmanagedmemorystream/get_canseek/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/unmanagedmemorystream/get_canseek/
 ## UnmanagedMemoryStream::get_CanSeek method
 
 
-Determina se il flusso supporta il posizionamento.
+Determina se lo stream supporta il posizionamento.
 
 ```cpp
 virtual bool System::IO::UnmanagedMemoryStream::get_CanSeek() const override
@@ -19,7 +19,7 @@ virtual bool System::IO::UnmanagedMemoryStream::get_CanSeek() const override
 
 ### ReturnValue
 
-True se lo stream supporta la ricerca; altrimenti - false
+True se il flusso supporta la ricerca; altrimenti - false
 
 ## Vedi anche
 

@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmltextreader/get_nodetype/
 ## XmlTextReader::get_NodeType method
 
 
-يعيد نوع العقدة الحالية.
+يرجع نوع العقدة الحالية.
 
 ```cpp
 XmlNodeType System::Xml::XmlTextReader::get_NodeType() override

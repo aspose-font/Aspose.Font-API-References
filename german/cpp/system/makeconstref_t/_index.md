@@ -4,7 +4,7 @@ linktitle: "MakeConstRef_t"
 second_title: "Aspose.Font für C++"
 description: "System::MakeConstRef_t typedef. Hilfstyp für den MakeConstRef‑Modifier in C++."
 type: docs
-weight: 12400
+weight: 13700
 url: /de/cpp/system/makeconstref_t/
 ---
 ## MakeConstRef_t typedef
@@ -13,7 +13,7 @@ url: /de/cpp/system/makeconstref_t/
 Hilfstyp für den [MakeConstRef](../makeconstref/)‑Modifier.
 
 ```cpp
-using System::MakeConstRef_t =  typename MakeConstRef<T>::type
+using System::MakeConstRef_t = typename MakeConstRef<T>::type
 ```
 
 ## Siehe auch

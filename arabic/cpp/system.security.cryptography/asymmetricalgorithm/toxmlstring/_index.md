@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::AsymmetricAlgorithm::ToXmlString method"
+title: "System::Security::Cryptography::AsymmetricAlgorithm::ToXmlString طريقة"
 linktitle: "ToXmlString"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::AsymmetricAlgorithm::ToXmlString method. يكتب معلمات الخوارزمية إلى سلسلة XML في C++."
+description: "System::Security::Cryptography::AsymmetricAlgorithm::ToXmlString طريقة. يكتب معلمات الخوارزمية إلى سلسلة XML في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.security.cryptography/asymmetricalgorithm/toxmlstring/

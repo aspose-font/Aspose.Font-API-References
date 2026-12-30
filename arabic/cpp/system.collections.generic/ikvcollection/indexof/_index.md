@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::IKVCollection::IndexOf"
+title: "System::Collections::Generic::IKVCollection::IndexOf طريقة"
 linktitle: "IndexOf"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::IKVCollection::IndexOf. يحصل على فهرس العنصر في الحاوية في C++."
+description: "System::Collections::Generic::IKVCollection::IndexOf طريقة. يحصل على فهرس العنصر في الحاوية في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.collections.generic/ikvcollection/indexof/
@@ -23,7 +23,7 @@ virtual int System::Collections::Generic::IKVCollection<T>::IndexOf(const T &ite
 
 ### ReturnValue
 
-فهرس العنصر في الحاوية.
+[Index](../../../system/index/) of item in container.
 
 ## انظر أيضًا
 

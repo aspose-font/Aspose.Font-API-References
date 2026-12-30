@@ -2,9 +2,9 @@
 title: "typedef System::Event"
 linktitle: "Événement"
 second_title: "Aspose.Font pour C++"
-description: "typedef System::Event. Représente un événement - un mécanisme par lequel les abonnés sont informés d'une occurrence d'intérêt au moyen d'une invocation de délégué en C++."
+description: "typedef System::Event. Représente un événement - un mécanisme par lequel les abonnés sont notifiés d'une occurrence d'intérêt via l'invocation d'un délégué en C++."
 type: docs
-weight: 11300
+weight: 12500
 url: /fr/cpp/system/event/
 ---
 ## Event typedef
@@ -13,7 +13,7 @@ url: /fr/cpp/system/event/
 Représente un événement - un mécanisme par lequel les abonnés sont informés d'une occurrence d'intérêt au moyen d'une invocation de délégué.
 
 ```cpp
-using System::Event =  MulticastDelegate<Args...>
+using System::Event = MulticastDelegate<Args...>
 ```
 
 

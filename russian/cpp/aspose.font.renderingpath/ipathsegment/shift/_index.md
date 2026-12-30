@@ -1,8 +1,8 @@
 ---
-title: "Метод Aspose::Font::RenderingPath::IPathSegment::Shift"
+title: "Aspose::Font::RenderingPath::IPathSegment::Shift метод"
 linktitle: "Shift"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::RenderingPath::IPathSegment::Shift. Выполняет сдвиг по координатам x и y в C++."
+description: "Aspose::Font::RenderingPath::IPathSegment::Shift метод. Выполняет сдвиг по координатам x и y в C++."
 type: docs
 weight: 300
 url: /ru/cpp/aspose.font.renderingpath/ipathsegment/shift/

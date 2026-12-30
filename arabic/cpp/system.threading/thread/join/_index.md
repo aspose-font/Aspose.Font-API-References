@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading/thread/join/
 ## Thread::Join() method
 
 
-ينضم إلى الخيط المُدار. يُجري انتظاراً غير محدود إذا لزم الأمر.
+ينضم إلى الخيط المدار. ينفذ انتظارًا غير محدود إذا لزم الأمر.
 
 ```cpp
 void System::Threading::Thread::Join()
@@ -24,7 +24,7 @@ void System::Threading::Thread::Join()
 ## Thread::Join(int) method
 
 
-ينضم إلى الخيط المُدار. يُجري انتظاراً محدوداً.
+ينضم إلى الخيط المدار. ينفذ انتظارًا محدودًا.
 
 ```cpp
 bool System::Threading::Thread::Join(int millisecondsTimeout)
@@ -33,7 +33,7 @@ bool System::Threading::Thread::Join(int millisecondsTimeout)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| millisecondsTimeout | int | مهلة الانتظار بالمللي ثانية. |
+| millisecondsTimeout | int | مهلة الانتظار بالميليثانية. |
 
 ### ReturnValue
 
@@ -47,7 +47,7 @@ bool System::Threading::Thread::Join(int millisecondsTimeout)
 ## Thread::Join(TimeSpan) method
 
 
-ينضم إلى الخيط المُدار. يُجري انتظاراً محدوداً.
+ينضم إلى الخيط المدار. ينفذ انتظارًا محدودًا.
 
 ```cpp
 bool System::Threading::Thread::Join(TimeSpan timeout)

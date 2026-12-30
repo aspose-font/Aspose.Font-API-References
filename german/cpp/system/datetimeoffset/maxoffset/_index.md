@@ -2,7 +2,7 @@
 title: "System::DateTimeOffset::MaxOffset Feld"
 linktitle: "MaxOffset"
 second_title: "Aspose.Font für C++"
-description: "System::DateTimeOffset::MaxOffset Feld. Gibt den maximalen Offset in Ticks zurück in C++."
+description: "System::DateTimeOffset::MaxOffset Feld. Gibt den maximalen Offset in Ticks in C++ zurück."
 type: docs
 weight: 6000
 url: /de/cpp/system/datetimeoffset/maxoffset/

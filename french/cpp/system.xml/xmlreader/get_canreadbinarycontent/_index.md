@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::Xml::XmlReader::get_CanReadBinaryContent"
+title: "System::Xml::XmlReader::get_CanReadBinaryContent méthode"
 linktitle: "get_CanReadBinaryContent"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Xml::XmlReader::get_CanReadBinaryContent. Retourne une valeur indiquant si le XmlReader implémente les méthodes de lecture de contenu binaire en C++."

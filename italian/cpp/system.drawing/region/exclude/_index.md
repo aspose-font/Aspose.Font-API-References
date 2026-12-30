@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Region::Exclude metodo"
-linktitle: "Escludi"
+linktitle: "Exclude"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Region::Exclude method. Sostituisce la regione rappresentata dall'oggetto corrente con il risultato dell'esclusione della regione definita dal rettangolo specificato da essa in C++."
+description: "System::Drawing::Region::Exclude metodo. Sostituisce la regione rappresentata dall'oggetto corrente con il risultato dell'esclusione della regione definita dal rettangolo specificato da essa in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.drawing/region/exclude/
@@ -85,7 +85,6 @@ void System::Drawing::Region::Exclude(const SharedPtr<Region> &region)
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

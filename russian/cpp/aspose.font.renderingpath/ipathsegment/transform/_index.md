@@ -1,8 +1,8 @@
 ---
-title: "Метод Aspose::Font::RenderingPath::IPathSegment::Transform"
+title: "Aspose::Font::RenderingPath::IPathSegment::Transform метод"
 linktitle: "Transform"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::RenderingPath::IPathSegment::Transform. Преобразует координаты с помощью матрицы преобразования в C++."
+description: "Aspose::Font::RenderingPath::IPathSegment::Transform метод. Преобразует координаты с помощью матрицы преобразования в C++."
 type: docs
 weight: 400
 url: /ru/cpp/aspose.font.renderingpath/ipathsegment/transform/
@@ -13,13 +13,13 @@ url: /ru/cpp/aspose.font.renderingpath/ipathsegment/transform/
 Преобразует координаты с помощью матрицы преобразования.
 
 ```cpp
-virtual void Aspose::Font::RenderingPath::IPathSegment::Transform(System::SharedPtr<TransformationMatrix> matrix)=0
+virtual void Aspose::Font::RenderingPath::IPathSegment::Transform(const System::SharedPtr<TransformationMatrix> &matrix)=0
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| matrix | System::SharedPtr\<TransformationMatrix\> | Матрица преобразования. |
+| матрица | const System::SharedPtr\<TransformationMatrix\>\& | Матрица преобразования. |
 
 ## См. также
 

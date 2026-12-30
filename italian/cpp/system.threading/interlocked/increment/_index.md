@@ -1,8 +1,8 @@
 ---
 title: "System::Threading::Interlocked::Increment metodo"
-linktitle: "Increment"
+linktitle: "Incrementa"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::Interlocked::Increment metodo. Incrementa il valore in modo atomico in C++."
+description: "Metodo System::Threading::Interlocked::Increment. Incrementa il valore in modo atomico in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.threading/interlocked/increment/
@@ -19,7 +19,7 @@ static int32_t System::Threading::Interlocked::Increment(int32_t &location)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| location | int32_t\& | Riferimento variabile da incrementare. |
+| posizione | int32_t\& | Riferimento della variabile da incrementare. |
 
 ### ReturnValue
 
@@ -42,7 +42,7 @@ static int64_t System::Threading::Interlocked::Increment(int64_t &location)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| location | int64_t\& | Riferimento variabile da incrementare. |
+| posizione | int64_t\& | Riferimento della variabile da incrementare. |
 
 ### ReturnValue
 

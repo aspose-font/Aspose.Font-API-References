@@ -1,42 +1,42 @@
 ---
-title: MergeFonts
-second_title: Aspose.Font for .NET API Referansı
-description: Yazı tiplerini geçirilen glif listelerine göre birleştirir. Geçilen her glif için bir karakter kodu arar ve bulunan karakter kodunu karşılık gelen glif ile ortaya çıkan yeni yazı tipine ekler.
+title: "IFontCharactersMerger.MergeFonts"
+second_title: "Aspose.Font for .NET API Referansı"
+description: "IFontCharactersMerger yöntemi. Geçilen glif listelerine göre yazı tiplerini birleştirir. Geçilen her glif için bir karakter kodu arar ve bulunan karakter kodunu ilgili glif ile yeni oluşturulan yazı tipine ekler."
 type: docs
 weight: 10
 url: /tr/net/aspose.font.ttfhelpers/ifontcharactersmerger/mergefonts/
 ---
 ## MergeFonts(GlyphId[], GlyphId[], string) {#mergefonts}
 
-Yazı tiplerini geçirilen glif listelerine göre birleştirir. Geçilen her glif için bir karakter kodu arar ve bulunan karakter kodunu karşılık gelen glif ile ortaya çıkan yeni yazı tipine ekler.
+Geçirilen glif listelerine göre yazı tiplerini birleştirir. Geçirilen her glif için bir karakter kodu arar ve bulunan karakter kodunu ilgili glif ile birlikte ortaya çıkan yeni yazı tipine ekler.
 
 ```csharp
 public TtfFont MergeFonts(GlyphId[] font1Glyphs, GlyphId[] font2Glyphs, string newFontName)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | font1Glyphs | GlyphId[] | İlk yazı tipinden gliflerin listesi |
 | font2Glyphs | GlyphId[] | İkinci yazı tipinden gliflerin listesi |
-| newFontName | String | Elde edilen yazı tipi için istenen ad |
+| newFontName | Dize | Sonuç yazı tipi için istenen ad |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-birleştirilmiş yazı tipi
+Birleştirilmiş yazı tipi
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [TtfFont](../../../aspose.font.ttf/ttffont)
-* class [GlyphId](../../../aspose.font.glyphs/glyphid)
-* interface [IFontCharactersMerger](../../ifontcharactersmerger)
-* ad alanı [Aspose.Font.TtfHelpers](../../ifontcharactersmerger)
-* toplantı [Aspose.Font](../../../)
+* class [TtfFont](../../../aspose.font.ttf/ttffont/)
+* class [GlyphId](../../../aspose.font.glyphs/glyphid/)
+* interface [IFontCharactersMerger](../)
+* namespace [Aspose.Font.TtfHelpers](../../../aspose.font.ttfhelpers/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## MergeFonts(uint[], uint[], string) {#mergefonts_2}
 
-Yazı tiplerini, geçirilen karakter kodları listelerine göre birleştirir. İstenilen sonuç yazı tipini oluşturmak için, sonuç yazı tipine eklemek istediğiniz orijinal yazı tiplerinden sembol kodlarını geçirmeniz yeterlidir. Geçilen kodlarla ilgili glifler otomatik olarak bulunacaktır. Örneğin, birinci fonttan A ve B harfleriyle ilgili glifleri ve ikinci fonttan C ve D harfleriyle ilgili glifleri elde edilen fonta dahil etmek istiyorsanız, bu yöntemi aşağıdaki gibi çağırmanız yeterlidir. bu:
+Geçirilen karakter kodu listelerine göre yazı tiplerini birleştirir. İstenen sonuç yazı tipini oluşturmak için, sonuç yazı tipine dahil etmek istediğiniz orijinal yazı tiplerinden sembol kodlarını geçirin. Geçirilen kodlarla ilgili glifler otomatik olarak bulunur. Örneğin, ilk yazı tipinden A ve B harflerine, ikinci yazı tipinden C ve D harflerine ait glifleri sonuç yazı tipine dahil etmek istiyorsanız, bu yöntemi şu şekilde çağırın:
 
 ```csharp
 MergeFonts(new uint[] { 'A', 'B' }, new uint[] { 'C', 'D' }, "NewFont")
@@ -46,50 +46,50 @@ MergeFonts(new uint[] { 'A', 'B' }, new uint[] { 'C', 'D' }, "NewFont")
 public TtfFont MergeFonts(uint[] font1CharCodes, uint[] font2CharCodes, string newFontName)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| font1CharCodes | UInt32[] | İlk fonttan alınacak kodlar |
-| font2CharCodes | UInt32[] | İkinci fonttan alınacak kodlar |
-| newFontName | String | Elde edilen yazı tipi için istenen ad |
+| font1CharCodes | UInt32[] | İlk yazı tipinden alınacak kodlar |
+| font2CharCodes | UInt32[] | İkinci yazı tipinden alınacak kodlar |
+| newFontName | Dize | Sonuç yazı tipi için istenen ad |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-birleştirilmiş yazı tipi
+Birleştirilmiş yazı tipi
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [TtfFont](../../../aspose.font.ttf/ttffont)
-* interface [IFontCharactersMerger](../../ifontcharactersmerger)
-* ad alanı [Aspose.Font.TtfHelpers](../../ifontcharactersmerger)
-* toplantı [Aspose.Font](../../../)
+* class [TtfFont](../../../aspose.font.ttf/ttffont/)
+* interface [IFontCharactersMerger](../)
+* namespace [Aspose.Font.TtfHelpers](../../../aspose.font.ttfhelpers/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## MergeFonts(IDictionary&lt;uint, GlyphId&gt;, IDictionary&lt;uint, GlyphId&gt;, string) {#mergefonts_1}
 
-Bu yöntem sürümü, sonuçta ortaya çıkan yazı tipindeki glifler için karakter kodlarını açıkça ayarlamak istediğiniz durumlar için tasarlanmıştır. Sağladığınız glif kodunun orijinal yazı tipine dahil edilmesi zorunlu değildir. iletilen kodun anlamı, sonuçta ortaya çıkan yazı tipinde karşılık gelen glif tanımlayıcı ile ilişkilendirileceğidir. Bu nedenle, sözlük parametresi[kod, glif tanımlayıcı] tarafından iletilen her çiftini işlemek için kural, yalnızca glif tanımlayıcısının orijinal yazı tipinden alınması ve ardından sonuçta ortaya çıkan yazı tipinde karşılık gelen kodla ilişkilendirilmesidir. Bazı durumlarda yardımcı olabilir. ilk yazı tipinden gelen kodlar, ikinci yazı tipinden gelen aynı kodlarla çakışıyor.
+Bu yöntem sürümü, sonuç yazı tipindeki glifler için karakter kodlarını açıkça ayarlamak istediğiniz durumlar için tasarlanmıştır. Sağladığınız glifin kodunun orijinal yazı tipinde bulunması zorunlu değildir. Geçirilen kodun anlamı, sonuç yazı tipindeki ilgili glif tanımlayıcısı ile ilişkilendirileceğidir. Bu nedenle, sözlük parametresi[code, glyph ideitifier] ile geçirilen her çiftin işlenme kuralı, yalnızca glif tanımlayıcısının orijinal yazı tipinden alınması ve ardından sonuç yazı tipinde ilgili kodla bağlanmasıdır. İlk yazı tipindeki bazı kodların ikinci yazı tipindeki aynı kodlarla çakışması durumunda yardımcı olabilir.
 
 ```csharp
 public TtfFont MergeFonts(IDictionary<uint, GlyphId> font1Dict, 
     IDictionary<uint, GlyphId> font2Dict, string newFontName)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| font1Dict | IDictionary`2 | İlk yazı tipinden çiftler [sembol kodu, glif tanımlayıcı] içeren sözlük |
-| font2Dict | IDictionary`2 | İkinci yazı tipinden [sembol kodu, glif tanımlayıcı] çiftleri içeren sözlük |
-| newFontName | String | Elde edilen yazı tipi için istenen ad |
+| font1Dict | IDictionary`2 | İlk yazı tipinden [sembol kodu, glif tanımlayıcısı] çiftlerini içeren sözlük |
+| font2Dict | IDictionary`2 | İkinci yazı tipinden [sembol kodu, glif tanımlayıcısı] çiftlerini içeren sözlük |
+| newFontName | Dize | Sonuç yazı tipi için istenen ad |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-birleştirilmiş yazı tipi
+Birleştirilmiş yazı tipi
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [TtfFont](../../../aspose.font.ttf/ttffont)
-* class [GlyphId](../../../aspose.font.glyphs/glyphid)
-* interface [IFontCharactersMerger](../../ifontcharactersmerger)
-* ad alanı [Aspose.Font.TtfHelpers](../../ifontcharactersmerger)
-* toplantı [Aspose.Font](../../../)
+* class [TtfFont](../../../aspose.font.ttf/ttffont/)
+* class [GlyphId](../../../aspose.font.glyphs/glyphid/)
+* interface [IFontCharactersMerger](../)
+* namespace [Aspose.Font.TtfHelpers](../../../aspose.font.ttfhelpers/)
+* assembly [Aspose.Font](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+

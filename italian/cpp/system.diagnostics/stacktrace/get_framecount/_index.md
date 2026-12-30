@@ -2,7 +2,7 @@
 title: "System::Diagnostics::StackTrace::get_FrameCount metodo"
 linktitle: "get_FrameCount"
 second_title: "Aspose.Font per C++"
-description: "System::Diagnostics::StackTrace::get_FrameCount metodo. Ottiene il conteggio dei frame nella traccia di stack in C++."
+description: "System::Diagnostics::StackTrace::get_FrameCount metodo. Ottiene il conteggio dei frame nella traccia dello stack in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.diagnostics/stacktrace/get_framecount/
@@ -10,7 +10,7 @@ url: /it/cpp/system.diagnostics/stacktrace/get_framecount/
 ## StackTrace::get_FrameCount method
 
 
-Restituisce il conteggio dei frame nello stack trace.
+Ottiene il conteggio dei frame nello stack trace.
 
 ```cpp
 int System::Diagnostics::StackTrace::get_FrameCount() const

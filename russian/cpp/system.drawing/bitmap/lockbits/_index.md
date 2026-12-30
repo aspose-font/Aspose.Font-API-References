@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Bitmap::LockBits метод"
+title: "Метод System::Drawing::Bitmap::LockBits"
 linktitle: "LockBits"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Bitmap::LockBits метод. Блокирует Bitmap в системной памяти в C++."
+description: "Метод System::Drawing::Bitmap::LockBits. Блокирует Bitmap в системной памяти в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.drawing/bitmap/lockbits/
@@ -20,12 +20,12 @@ Imaging::BitmapDataPtr System::Drawing::Bitmap::LockBits(const Rectangle &rect, 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | rect | const Rectangle\& | Прямоугольник, определяющий область изображения для блокировки |
-| флаги | Imaging::ImageLockMode | Указывает уровень доступа к bitmap |
-| формат | Imaging::PixelFormat | Формат данных этого bitmap |
+| флаги | Imaging::ImageLockMode | Указывает уровень доступа к битмапу |
+| формат | Imaging::PixelFormat | Формат данных этого битмапа |
 
 ### ReturnValue
 
-Умный указатель на объект BitmapData, содержащий информацию о выполненной операции блокировки
+Указатель shared pointer на объект BitmapData, содержащий информацию о выполненной операции блокировки
 
 ## См. также
 
@@ -49,13 +49,13 @@ Imaging::BitmapDataPtr System::Drawing::Bitmap::LockBits(const Rectangle &rect, 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | rect | const Rectangle\& | Прямоугольник, определяющий область изображения для блокировки |
-| флаги | Imaging::ImageLockMode | Указывает уровень доступа к bitmap |
-| формат | Imaging::PixelFormat | Формат данных этого bitmap |
+| флаги | Imaging::ImageLockMode | Указывает уровень доступа к битмапу |
+| формат | Imaging::PixelFormat | Формат данных этого битмапа |
 | bitmap_data | const Imaging::BitmapDataPtr\& | Содержит информацию о операции блокировки |
 
 ### ReturnValue
 
-Умный указатель на объект BitmapData, содержащий информацию о выполненной операции блокировки
+Указатель shared pointer на объект BitmapData, содержащий информацию о выполненной операции блокировки
 
 ## См. также
 

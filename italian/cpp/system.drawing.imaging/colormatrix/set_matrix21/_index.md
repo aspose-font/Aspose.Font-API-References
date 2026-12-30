@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ColorMatrix::set_Matrix21 metodo"
 linktitle: "set_Matrix21"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Imaging::ColorMatrix::set_Matrix21 metodo. Imposta un valore nella 2ª riga e nella 1ª colonna in C++."
+description: "System::Drawing::Imaging::ColorMatrix::set_Matrix21 metodo. Imposta un valore nella seconda riga e nella prima colonna in C++."
 type: docs
 weight: 4000
 url: /it/cpp/system.drawing.imaging/colormatrix/set_matrix21/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.imaging/colormatrix/set_matrix21/
 ## ColorMatrix::set_Matrix21 method
 
 
-Imposta un valore nella riga 2 e nella colonna 1.
+Imposta un valore nella seconda riga e nella seconda colonna.
 
 ```cpp
 void System::Drawing::Imaging::ColorMatrix::set_Matrix21(float value)

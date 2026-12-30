@@ -20,6 +20,5 @@ virtual int32_t Aspose::Font::Glyphs::GlyphId::CompareTo(System::SharedPtr<Glyph
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [GlyphId](../)
-* Class [GlyphId](../)
 * Namespace [Aspose::Font::Glyphs](../../)
 * Library [Aspose.Font for C++](../../../)

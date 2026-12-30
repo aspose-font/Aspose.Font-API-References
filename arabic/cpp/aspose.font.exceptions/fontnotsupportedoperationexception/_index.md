@@ -1,8 +1,8 @@
 ---
-title: "تعريف النوع Aspose::Font::Exceptions::FontNotSupportedOperationException typedef"
+title: "Aspose::Font::Exceptions::FontNotSupportedOperationException typedef"
 linktitle: "FontNotSupportedOperationException"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام تعريف النوع Aspose::Font::Exceptions::FontNotSupportedOperationException typedef في C++."
+description: "كيفية استخدام Aspose::Font::Exceptions::FontNotSupportedOperationException typedef في C++."
 type: docs
 weight: 700
 url: /ar/cpp/aspose.font.exceptions/fontnotsupportedoperationexception/
@@ -13,7 +13,7 @@ url: /ar/cpp/aspose.font.exceptions/fontnotsupportedoperationexception/
 
 
 ```cpp
-using Aspose::Font::Exceptions::FontNotSupportedOperationException =  System::ExceptionWrapper<Details_FontNotSupportedOperationException>
+using Aspose::Font::Exceptions::FontNotSupportedOperationException = System::ExceptionWrapper<Details_FontNotSupportedOperationException>
 ```
 
 ## انظر أيضًا

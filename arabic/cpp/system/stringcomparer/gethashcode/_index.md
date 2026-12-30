@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::StringComparer::GetHashCode"
-linktitle: "احصل على رمز التجزئة"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::StringComparer::GetHashCode. يحصل على قيمة التجزئة للسلسلة في C++."
+description: "طريقة System::StringComparer::GetHashCode. يحصل على قيمة التجزئة للنص في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system/stringcomparer/gethashcode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/stringcomparer/gethashcode/
 ## StringComparer::GetHashCode method
 
 
-يحصل على قيمة التجزئة للسلسلة.
+يحصل على قيمة تجزئة السلسلة.
 
 ```cpp
 virtual int System::StringComparer::GetHashCode(String obj) const override

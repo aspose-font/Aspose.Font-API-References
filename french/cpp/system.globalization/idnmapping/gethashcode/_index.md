@@ -2,7 +2,7 @@
 title: "System::Globalization::IdnMapping::GetHashCode méthode"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::IdnMapping::GetHashCode méthode. Obtient le code de hachage de l'objet IdnMapping actuel en C++."
+description: "System::Globalization::IdnMapping::GetHashCode méthode. Obtient le code de hachage pour l'objet IdnMapping actuel en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.globalization/idnmapping/gethashcode/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/idnmapping/gethashcode/
 ## IdnMapping::GetHashCode method
 
 
-Obtient le code de hachage de l'objet [IdnMapping](../) actuel.
+Obtient le code de hachage pour l'objet [IdnMapping](../) actuel.
 
 ```cpp
 int System::Globalization::IdnMapping::GetHashCode() const override

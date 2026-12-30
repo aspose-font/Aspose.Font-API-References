@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Group::get_Success metodo"
+title: "Metodo System::Text::RegularExpressions::Group::get_Success"
 linktitle: "get_Success"
 second_title: "Aspose.Font per C++"
-description: "System::Text::RegularExpressions::Group::get_Success metodo. Verifica se la cattura è stata eseguita con successo per questo gruppo in C++."
+description: "Metodo System::Text::RegularExpressions::Group::get_Success. Verifica se la cattura è stata eseguita con successo per questo gruppo in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.text.regularexpressions/group/get_success/
@@ -10,7 +10,7 @@ url: /it/cpp/system.text.regularexpressions/group/get_success/
 ## Group::get_Success method
 
 
-Verifica se la cattura è riuscita per questo gruppo.
+Verifica se la cattura è stata eseguita con successo per questo gruppo.
 
 ```cpp
 bool System::Text::RegularExpressions::Group::get_Success()

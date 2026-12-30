@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/cryptostream/flush/
 ## CryptoStream::Flush method
 
 
-Svuota il buffer nello stream avvolto. Non fa nulla poiché l'algoritmo di trasformazione può essere ancora in attesa di più dati.
+Svuota il buffer nello stream avvolto. Non fa nulla poiché l'algoritmo di trasformazione può ancora attendere più dati.
 
 ```cpp
 void System::Security::Cryptography::CryptoStream::Flush() override

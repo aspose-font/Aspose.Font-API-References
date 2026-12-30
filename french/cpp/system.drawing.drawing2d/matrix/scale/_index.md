@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::Scale méthode"
-linktitle: "Échelle"
+title: "Méthode System::Drawing::Drawing2D::Matrix::Scale"
+linktitle: "Scale"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::Matrix::Scale méthode. Applique le vecteur d'échelle spécifié à la matrice représentée par l'objet actuel en C++."
+description: "Méthode System::Drawing::Drawing2D::Matrix::Scale. Applique le vecteur d'échelle spécifié à la matrice représentée par l'objet actuel en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.drawing.drawing2d/matrix/scale/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/matrix/scale/
 ## Matrix::Scale(float, float) method
 
 
-Applique le vecteur d’échelle spécifié à la matrice représentée par l’objet actuel.
+Applique le vecteur d'échelle spécifié à la matrice représentée par l'objet actuel.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::Scale(float scaleX, float scaleY)
@@ -30,7 +30,7 @@ void System::Drawing::Drawing2D::Matrix::Scale(float scaleX, float scaleY)
 ## Matrix::Scale(float, float, MatrixOrder) method
 
 
-Applique le vecteur d’échelle spécifié à la matrice représentée par l’objet actuel.
+Applique le vecteur d'échelle spécifié à la matrice représentée par l'objet actuel.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::Scale(float scaleX, float scaleY, MatrixOrder order)

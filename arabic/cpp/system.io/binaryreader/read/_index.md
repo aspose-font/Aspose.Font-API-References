@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::IO::BinaryReader::Read"
-linktitle: "Read"
+linktitle: "قراءة"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::IO::BinaryReader::Read. تقرأ حرفًا واحدًا من تدفق الإدخال في C++."
 type: docs
@@ -19,7 +19,7 @@ virtual int System::IO::BinaryReader::Read()
 
 ### ReturnValue
 
-قراءة حرف مشفر بترميز UTF-16؛ إذا كان الحرف المقروء ممثلاً بنقطتي شفرة في ترميز UTF-16 فسيتم إرجاع الجزء العالي فقط.
+قراءة حرف مشفر بترميز UTF-16؛ إذا كان الحرف المقروء ممثلاً بنقطتي شفرة في ترميز UTF-16 فسيتم إرجاع الـ high surragate فقط.
 
 ## انظر أيضًا
 
@@ -29,7 +29,7 @@ virtual int System::IO::BinaryReader::Read()
 ## BinaryReader::Read(ArrayPtr\<char_t\>, int, int) method
 
 
-يقرأ عدد الأحرف المحدد من تدفق الإدخال، يحولها إلى ترميز UTF-16 ويكتب الأحرف الناتجة بترميز UTF-16 إلى مصفوفة الأحرف المحددة بدءًا من الموضع المحدد.
+يقرأ العدد المحدد من الأحرف من تدفق الإدخال، يحولها إلى ترميز UTF-16 ويكتب الأحرف الناتجة بترميز UTF-16 إلى مصفوفة الأحرف المحددة بدءًا من الموضع المحدد.
 
 ```cpp
 virtual int System::IO::BinaryReader::Read(ArrayPtr<char_t> buffer, int index, int count)
@@ -38,13 +38,13 @@ virtual int System::IO::BinaryReader::Read(ArrayPtr<char_t> buffer, int index, i
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | ArrayPtr\<char_t\> | مصفوفة الأحرف UTF-16 لكتابة الأحرف المقروءة من تدفق الإدخال إليها |
-| الفهرس | int | فهرس يبدأ من الصفر في **buffer** لبدء الكتابة عنده |
-| count | int | عدد الأحرف التي يجب قراءتها من التدفق |
+| الذاكرة المؤقتة | ArrayPtr\<char_t\> | مصفوفة الأحرف UTF-16 لكتابة الأحرف المقروءة من تدفق الإدخال إليها |
+| المؤشر | int | فهرس يبدأ من الصفر في **buffer** لتحديد موقع بدء الكتابة |
+| عدد | int | عدد الأحرف التي يجب قراءتها من الدفق |
 
 ### ReturnValue
 
-عدد الأحرف المقروءة من تدفق الإدخال
+عدد الأحرف المقروءة من دفق الإدخال
 
 ## انظر أيضًا
 
@@ -55,7 +55,7 @@ virtual int System::IO::BinaryReader::Read(ArrayPtr<char_t> buffer, int index, i
 ## BinaryReader::Read(ArrayPtr\<uint8_t\>, int, int) method
 
 
-يقرأ عدد البايتات المحدد من تدفق الإدخال ويكتبها إلى مصفوفة البايتات المحددة.
+يقرأ العدد المحدد من البايتات من تدفق الإدخال ويكتبها في مصفوفة البايت المحددة.
 
 ```cpp
 virtual int System::IO::BinaryReader::Read(ArrayPtr<uint8_t> buffer, int index, int count)
@@ -64,9 +64,9 @@ virtual int System::IO::BinaryReader::Read(ArrayPtr<uint8_t> buffer, int index, 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | ArrayPtr\<uint8_t\> | مصفوفة البايتات لكتابة البايتات المقروءة إليها |
-| الفهرس | int | موضع يبدأ من الصفر في **buffer** لبدء الكتابة عنده |
-| count | int | عدد البايتات للقراءة |
+| الذاكرة المؤقتة | ArrayPtr\<uint8_t\> | مصفوفة البايت لكتابة البايتات المقروءة إليها |
+| المؤشر | int | موضع يبدأ من الصفر في **buffer** للبدء بالكتابة |
+| عدد | int | عدد البايتات للقراءة |
 
 ### ReturnValue
 

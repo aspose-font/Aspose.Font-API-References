@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::MeteredBillingService::ResetMeteredKey Methode"
+title: "Aspose::Font::MeteredBillingService::ResetMeteredKey-Methode"
 linktitle: "ResetMeteredKey"
 second_title: "Aspose.Font für C++"
-description: "Wie man die ResetMeteredKey Methode der Klasse Aspose::Font::MeteredBillingService in C++ verwendet."
+description: "Wie man die ResetMeteredKey-Methode der Klasse Aspose::Font::MeteredBillingService in C++ verwendet."
 type: docs
 weight: 400
 url: /de/cpp/aspose.font/meteredbillingservice/resetmeteredkey/

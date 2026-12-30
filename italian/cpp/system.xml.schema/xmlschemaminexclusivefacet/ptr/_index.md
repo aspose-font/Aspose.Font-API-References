@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaMinExclusiveFacet::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaMinExclusiveFacet::Ptr typedef. Un alias per un puntatore condiviso a un'istanza di questa classe in C++."
+description: "System::Xml::Schema::XmlSchemaMinExclusiveFacet::Ptr typedef. Un alias per shared pointer a un'istanza di questa classe in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.xml.schema/xmlschemaminexclusivefacet/ptr/
@@ -13,7 +13,7 @@ url: /it/cpp/system.xml.schema/xmlschemaminexclusivefacet/ptr/
 Un alias per un puntatore condiviso a un'istanza di questa classe.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaMinExclusiveFacet::Ptr =  SharedPtr<XmlSchemaMinExclusiveFacet>
+using System::Xml::Schema::XmlSchemaMinExclusiveFacet::Ptr = SharedPtr<XmlSchemaMinExclusiveFacet>
 ```
 
 ## Vedi anche

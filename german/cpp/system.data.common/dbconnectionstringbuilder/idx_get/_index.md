@@ -27,7 +27,7 @@ Gepackter Wert der benannten Eigenschaft.
 ## Hinweise
 
 
-Liefert benannten Wert.
+Gibt benannten Wert zurück.
 ## Siehe auch
 
 * Typedef [ptr](../../../system/object/ptr/)

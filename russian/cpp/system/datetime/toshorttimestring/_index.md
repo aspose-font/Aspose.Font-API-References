@@ -2,7 +2,7 @@
 title: "System::DateTime::ToShortTimeString метод"
 linktitle: "ToShortTimeString"
 second_title: "Aspose.Font для C++"
-description: "System::DateTime::ToShortTimeString метод. Возвращает строку, содержащую краткое представление времени текущего объекта в C++."
+description: "System::DateTime::ToShortTimeString метод. Возвращает строку, содержащую короткое строковое представление времени текущего объекта в C++."
 type: docs
 weight: 5100
 url: /ru/cpp/system/datetime/toshorttimestring/

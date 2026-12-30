@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Drawing2D::GraphicsPath::CloseAllFigures"
+title: "System::Drawing::Drawing2D::GraphicsPath::CloseAllFigures méthode"
 linktitle: "CloseAllFigures"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Drawing2D::GraphicsPath::CloseAllFigures. Ferme toutes les figures ouvertes et en démarre une nouvelle en C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::CloseAllFigures méthode. Ferme toutes les figures ouvertes et en démarre une nouvelle en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system.drawing.drawing2d/graphicspath/closeallfigures/

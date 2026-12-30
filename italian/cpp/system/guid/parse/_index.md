@@ -19,7 +19,7 @@ static Guid System::Guid::Parse(const String &input)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| input | const String\& | La stringa contenente la rappresentazione stringa del GUID |
+| input | const String\\& | La stringa contenente la rappresentazione stringa del GUID |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Un oggetto [Guid](../) che rappresenta un GUID equivalente a quello rappresentat
 
 ## Vedi anche
 
-* Class [Guid](../)
 * Class [String](../../string/)
 * Class [Guid](../)
 * Namespace [System](../../)

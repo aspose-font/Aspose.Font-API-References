@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNodeChangedEventArgs::get_NewValue yöntemi"
+title: "System::Xml::XmlNodeChangedEventArgs::get_NewValue method"
 linktitle: "get_NewValue"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::XmlNodeChangedEventArgs::get_NewValue yöntemi. Düğümün yeni değerini C++'ta döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::XmlNodeChangedEventArgs::get_NewValue method. C++'da düğümün yeni değerini döndürür."
 type: docs
 weight: 400
 url: /tr/cpp/system.xml/xmlnodechangedeventargs/get_newvalue/
@@ -19,7 +19,7 @@ String System::Xml::XmlNodeChangedEventArgs::get_NewValue()
 
 ### ReturnValue
 
-Düğümün yeni değeri. Bu yöntem, düğüm bir öznitelik ya da metin düğümü değilse veya düğüm kaldırılıyorsa **nullptr** döndürür. **XmlDocument::NodeChanging** olayında çağrılırsa, **get_NewValue** değişiklik başarılıysa düğümün değerini döndürür. **XmlDocument::NodeChanged** olayında çağrılırsa, **get_NewValue** düğümün mevcut değerini döndürür.
+Node'un yeni değeri. Bu yöntem, düğüm ne bir öznitelik ne de bir metin düğümü ise ya da düğüm kaldırılıyorsa **nullptr** döndürür. Eğer bir [XmlDocument::NodeChanging](../../xmldocument/nodechanging/) olayında çağrılırsa, **get_NewValue** değişiklik başarılıysa düğümün değerini döndürür. Eğer bir [XmlDocument::NodeChanged](../../xmldocument/nodechanged/) olayında çağrılırsa, **get_NewValue** düğümün mevcut değerini döndürür.
 
 ## Ayrıca Bakınız
 

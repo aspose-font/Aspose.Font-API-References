@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::ThaiBuddhistCalendar::IsLeapYear-Methode"
+title: "System::Globalization::ThaiBuddhistCalendar::IsLeapYear Methode"
 linktitle: "IsLeapYear"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::ThaiBuddhistCalendar::IsLeapYear-Methode. Prüft, ob das Jahr ein Schaltjahr ist, in C++."
+description: "System::Globalization::ThaiBuddhistCalendar::IsLeapYear Methode. Prüft, ob das Jahr ein Schaltjahr ist in C++."
 type: docs
 weight: 1900
 url: /de/cpp/system.globalization/thaibuddhistcalendar/isleapyear/
@@ -23,7 +23,7 @@ virtual bool System::Globalization::Calendar::IsLeapYear(int year) const
 
 ### ReturnValue
 
-Wahr, wenn das angegebene Jahr ein Schaltjahr ist, andernfalls falsch.
+Wahr, wenn das angegebene Jahr ein Schaltjahr ist, sonst falsch.
 
 ## Siehe auch
 
@@ -47,7 +47,7 @@ bool System::Globalization::ThaiBuddhistCalendar::IsLeapYear(int year, int era) 
 
 ### ReturnValue
 
-Wahr, wenn das angegebene Jahr ein Schaltjahr ist, andernfalls falsch.
+Wahr, wenn das angegebene Jahr ein Schaltjahr ist, sonst falsch.
 
 ## Siehe auch
 

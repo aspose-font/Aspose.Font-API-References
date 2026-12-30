@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedDictionary::rbegin method"
 linktitle: "rbegin"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::SortedDictionary::rbegin method. Gibt einen Reverse-Iterator auf das letzte Element der const‑qualifizierten Sammlung (erstes im Reverse) in C++ zurück."
+description: "System::Collections::Generic::SortedDictionary::rbegin method. Gibt einen Reverse-Iterator zum letzten Element der const‑qualifizierten Sammlung (erstes im Reverse) in C++ zurück."
 type: docs
 weight: 700
 url: /de/cpp/system.collections.generic/sorteddictionary/rbegin/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/sorteddictionary/rbegin/
 ## SortedDictionary::rbegin() const method
 
 
-Gibt einen Reverse‑Iterator auf das letzte Element der const‑qualifizierten Sammlung zurück (erstes im Reverse).
+Erhält einen Rückwärts-Iterator zum letzten Element der const-qualifizierten Sammlung (erstes im Rückwärtsmodus).
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::SortedDictionary<TKey, TValue>::rbegin() const noexcept
@@ -30,7 +30,7 @@ Ein Reverse-Iterator, der auf das letzte Element in der const‑qualifizierten M
 ## SortedDictionary::rbegin() method
 
 
-Gibt einen Reverse‑Iterator auf das letzte Element der Sammlung zurück (erstes im Reverse).
+Erhält einen Rückwärts-Iterator zum letzten Element der Sammlung (erstes im Rückwärtsmodus).
 
 ```cpp
 reverse_iterator System::Collections::Generic::SortedDictionary<TKey, TValue>::rbegin() noexcept

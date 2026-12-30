@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::Ptr Typedef"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::Ptr Typedef. Zeigertyp in C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::Ptr typedef. Zeigertyp in C++."
 type: docs
 weight: 3100
 url: /de/cpp/system.security.cryptography.x509certificates/x509certificate/ptr/

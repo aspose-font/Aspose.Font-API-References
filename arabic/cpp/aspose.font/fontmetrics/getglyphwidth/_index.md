@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::FontMetrics::GetGlyphWidth"
+title: "Aspose::Font::FontMetrics::GetGlyphWidth طريقة"
 linktitle: "GetGlyphWidth"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::FontMetrics::GetGlyphWidth. تُرجع عرض الحرف. قد يتم تجاوزها بواسطة الوراثة الخاصة بترميز الخط المحدد في C++."
+description: "Aspose::Font::FontMetrics::GetGlyphWidth طريقة. يرجع عرض الرمز. قد يتم تجاوزها بواسطة الوراثة الخاصة بترميز الخط في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/aspose.font/fontmetrics/getglyphwidth/
@@ -13,13 +13,13 @@ url: /ar/cpp/aspose.font/fontmetrics/getglyphwidth/
 يرجع عرض الرمز. قد يتم تجاوزها من قبل وراثي ترميز الخط المحدد.
 
 ```cpp
-double Aspose::Font::FontMetrics::GetGlyphWidth(System::SharedPtr<Glyphs::GlyphId> glyphId) override
+double Aspose::Font::FontMetrics::GetGlyphWidth(const System::SharedPtr<Glyphs::GlyphId> &glyphId) override
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | معرف الحرف. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | معرف الرمز. |
 
 ### ReturnValue
 

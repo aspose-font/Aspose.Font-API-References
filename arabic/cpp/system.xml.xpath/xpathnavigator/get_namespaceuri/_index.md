@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/get_namespaceuri/
 ## XPathNavigator::get_NamespaceURI method
 
 
-عند تجاوزها في فئة مشتقة، يحصل على عنوان URI للفضاء الاسمي للعقدة الحالية.
+عند تجاوزها في فئة مشتقة، تحصل على معرف URI لمساحة الاسم للعقدة الحالية.
 
 ```cpp
 virtual String System::Xml::XPath::XPathNavigator::get_NamespaceURI()=0
@@ -19,7 +19,7 @@ virtual String System::Xml::XPath::XPathNavigator::get_NamespaceURI()=0
 
 ### ReturnValue
 
-سلسلة [String](../../../system/string/) تحتوي على URI مساحة الاسم للعقدة الحالية، أو [String::Empty](../../../system/string/empty/) إذا لم يكن للعقدة الحالية URI مساحة اسم.
+[String](../../../system/string/) يحتوي على URI مساحة الاسم للعقدة الحالية، أو [String::Empty](../../../system/string/empty/) إذا لم تكن للعقدة الحالية مساحة اسم.
 
 ## انظر أيضًا
 

@@ -4,7 +4,7 @@ linktitle: "IndexOf"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Generic::IList::IndexOf метод. Получает индекс первого появления элемента в контейнере в C++."
 type: docs
-weight: 400
+weight: 500
 url: /ru/cpp/system.collections.generic/ilist/indexof/
 ---
 ## IList::IndexOf method
@@ -19,11 +19,11 @@ virtual int System::Collections::Generic::IList<T>::IndexOf(const T &item) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const T\& | Элемент для поиска. |
+| item | const T\& | Элемент для поиска. |
 
 ### ReturnValue
 
-Индекс первого появления элемента в контейнере или -1, если не найден.
+[Index](../../../system/index/) of first appearance of item in container or -1 if not found.
 
 ## См. также
 

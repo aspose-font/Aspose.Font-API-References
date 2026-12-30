@@ -19,7 +19,7 @@ virtual void System::IO::BasicSTDOStreamWrapper<T, typename>::SetLength(int64_t 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int64_t | Длина в байтах, которую необходимо установить |
+| value | int64_t | Длина в байтах, которую нужно установить |
 
 ## См. также
 

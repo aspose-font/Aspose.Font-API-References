@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric::get_AdvanceWidth метод"
+title: "метод Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric::get_AdvanceWidth"
 linktitle: "get_AdvanceWidth"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric::get_AdvanceWidth метод. Получает значение ширины продвижения в C++."
+description: "метод Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric::get_AdvanceWidth. Получает значение ширины продвижения в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font.ttftables/ttfhmtxtable/longhormetric/get_advancewidth/

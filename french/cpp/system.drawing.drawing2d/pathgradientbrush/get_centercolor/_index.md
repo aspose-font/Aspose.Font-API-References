@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::PathGradientBrush::get_CenterColor method"
+title: "System::Drawing::Drawing2D::PathGradientBrush::get_CenterColor méthode"
 linktitle: "get_CenterColor"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::get_CenterColor method. Retourne une couleur qui se trouve au centre du chemin rempli par l'objet actuel en C++."
+description: "System::Drawing::Drawing2D::PathGradientBrush::get_CenterColor méthode. Retourne une couleur qui se trouve au centre du chemin rempli par l'objet actuel en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.drawing.drawing2d/pathgradientbrush/get_centercolor/

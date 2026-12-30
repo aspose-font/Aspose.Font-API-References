@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::FromBase64TransformMode Enum"
 linktitle: "FromBase64TransformMode"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::FromBase64TransformMode Enum. Gibt an, ob Leerzeichen bei der Base‑64-Transformation in C++ ignoriert werden sollen."
+description: "System::Security::Cryptography::FromBase64TransformMode Enum. Gibt an, ob Leerzeichen bei der Base‑64‑Transformation in C++ ignoriert werden sollen."
 type: docs
 weight: 5600
 url: /de/cpp/system.security.cryptography/frombase64transformmode/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/frombase64transformmode/
 ## FromBase64TransformMode enum
 
 
-Gibt an, ob Leerzeichen bei der Base-64-Transformation ignoriert werden sollen.
+Gibt an, ob Leerzeichen bei der Base64‑Transformation ignoriert werden sollen.
 
 ```cpp
 enum class FromBase64TransformMode

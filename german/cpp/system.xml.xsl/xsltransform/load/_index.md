@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XslTransform::Load Methode"
-linktitle: "Load"
+title: "System::Xml::Xsl::XslTransform::Load-Methode"
+linktitle: "SharedPtr\\<IO::Stream\\>"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Xsl::XslTransform::Load Methode. Lädt das XSLT-Stylesheet, das im IXPathNavigable in C++ enthalten ist."
+description: "System::Xml::Xsl::XslTransform::Load-Methode. Lädt das XSLT-Stylesheet, das im IXPathNavigable in C++ enthalten ist."
 type: docs
 weight: 200
 url: /de/cpp/system.xml.xsl/xsltransform/load/
@@ -41,7 +41,7 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<System::Xml::XPath::IX
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | stylesheet | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Ein Objekt, das das IXPathNavigable-Interface implementiert. Es kann entweder ein [XmlNode](../../../system.xml/xmlnode/) (typischerweise ein [XmlDocument](../../../system.xml/xmldocument/)) oder ein XPathDocument sein, das das XSLT-Stylesheet enthält. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/) verwendet, um alle Stylesheets zu laden, die in **xsl:import**- und **xsl:include**-Elementen referenziert werden. Wenn dies **nullptr** ist, werden externe Ressourcen nicht aufgelöst. Der [XmlResolver](../../../system.xml/xmlresolver/) wird nach Abschluss dieser Methode nicht zwischengespeichert. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/), der zum Laden von Stylesheets verwendet wird, die in **xsl:import**- und **xsl:include**-Elementen referenziert werden. Wenn dies **nullptr** ist, werden externe Ressourcen nicht aufgelöst. Der [XmlResolver](../../../system.xml/xmlresolver/) wird nach Abschluss dieser Methode nicht **cached**. |
 
 ## Siehe auch
 
@@ -63,7 +63,7 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<System::Xml::XPath::XP
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Stylesheet | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | Ein XPathNavigator-Objekt, das das XSLT-Stylesheet enthält. |
+| stylesheet | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | Ein XPathNavigator-Objekt, das das XSLT-Stylesheet enthält. |
 
 ## Siehe auch
 
@@ -84,8 +84,8 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<System::Xml::XPath::XP
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Stylesheet | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | Ein XPathNavigator-Objekt, das das XSLT-Stylesheet enthält. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/) verwendet, um alle Stylesheets zu laden, die in **xsl:import**- und **xsl:include**-Elementen referenziert werden. Wenn dies **nullptr** ist, werden externe Ressourcen nicht aufgelöst. Der [XmlResolver](../../../system.xml/xmlresolver/) wird nach Abschluss dieser Methode nicht zwischengespeichert. |
+| stylesheet | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | Ein XPathNavigator-Objekt, das das XSLT-Stylesheet enthält. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/), der zum Laden von Stylesheets verwendet wird, die in **xsl:import**- und **xsl:include**-Elementen referenziert werden. Wenn dies **nullptr** ist, werden externe Ressourcen nicht aufgelöst. Der [XmlResolver](../../../system.xml/xmlresolver/) wird nach Abschluss dieser Methode nicht **cached**. |
 
 ## Siehe auch
 
@@ -129,7 +129,7 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<XmlReader> &stylesheet
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | stylesheet | const SharedPtr\<XmlReader\>\& | Ein [XmlReader](../../../system.xml/xmlreader/)-Objekt, das das XSLT-Stylesheet enthält. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/) verwendet, um alle Stylesheets zu laden, die in **xsl:import**- und **xsl:include**-Elementen referenziert werden. Wenn dies **nullptr** ist, werden externe Ressourcen nicht aufgelöst. Der [XmlResolver](../../../system.xml/xmlresolver/) wird nach Abschluss dieser Methode nicht zwischengespeichert. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/), der zum Laden von Stylesheets verwendet wird, die in **xsl:import**- und **xsl:include**-Elementen referenziert werden. Wenn dies **nullptr** ist, werden externe Ressourcen nicht aufgelöst. Der [XmlResolver](../../../system.xml/xmlresolver/) wird nach Abschluss dieser Methode nicht **cached**. |
 
 ## Siehe auch
 
@@ -172,7 +172,7 @@ void System::Xml::Xsl::XslTransform::Load(const String &url, const SharedPtr<Sys
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | url | const String\& | Die URL, die das zu ladende XSLT-Stylesheet angibt. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/), der zum Laden des Stylesheets und aller darin referenzierten Stylesheets (über **xsl:import** und **xsl:include**) verwendet wird. Wenn dies **nullptr** ist, wird ein Standard-[XmlUrlResolver](../../../system.xml/xmlurlresolver/) ohne Benutzeranmeldeinformationen verwendet, um das Stylesheet zu öffnen. Der Standard-[XmlUrlResolver](../../../system.xml/xmlurlresolver/) wird nicht zum Auflösen externer Ressourcen im Stylesheet verwendet, sodass **xsl:import**- und **xsl:include**-Elemente nicht aufgelöst werden. Der [XmlResolver](../../../system.xml/xmlresolver/) wird nach Abschluss dieser Methode nicht zwischengespeichert. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/) zu verwenden, um das Stylesheet und alle in **xsl:import** und **xsl:include** Elementen referenzierten Stylesheet(s) zu laden. Wenn dies **nullptr** ist, wird ein standardmäßiger [XmlUrlResolver](../../../system.xml/xmlurlresolver/) ohne Benutzeranmeldeinformationen verwendet, um das Stylesheet zu öffnen. Der standardmäßige [XmlUrlResolver](../../../system.xml/xmlurlresolver/) wird nicht verwendet, um externe Ressourcen im Stylesheet aufzulösen, sodass **xsl:import** und **xsl:include** Elemente nicht aufgelöst werden. Der [XmlResolver](../../../system.xml/xmlresolver/) wird nach Abschluss dieser Methode nicht zwischengespeichert. |
 
 ## Siehe auch
 

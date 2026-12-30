@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::ChineseLunisolarCalendar::GetEra metodo"
+title: "Metodo System::Globalization::ChineseLunisolarCalendar::GetEra"
 linktitle: "GetEra"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::ChineseLunisolarCalendar::GetEra metodo. Ottiene l'era per il punto temporale specificato in C++."
+description: "Metodo System::Globalization::ChineseLunisolarCalendar::GetEra. Ottiene l'era per il punto temporale specificato in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.globalization/chineselunisolarcalendar/getera/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/chineselunisolarcalendar/getera/
 ## ChineseLunisolarCalendar::GetEra method
 
 
-Restituisce l'era per il punto temporale specificato.
+Ottiene l'era per il punto temporale specificato.
 
 ```cpp
 int System::Globalization::ChineseLunisolarCalendar::GetEra(DateTime time) const override

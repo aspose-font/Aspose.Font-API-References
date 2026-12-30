@@ -1,13 +1,13 @@
 ---
 title: "GlyphUInt32Id"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示整数字形 ID。"
 type: docs
-weight: 55
+weight: 57
 url: /zh/java/com.aspose.font/glyphuint32id/
 ---
 **Inheritance:**
-java.lang.Object, [com.aspose.font.GlyphId](../../com.aspose.font/glyphid)
+java.lang.Object，[com.aspose.font.GlyphId](../../com.aspose.font/glyphid)
 ```
 public class GlyphUInt32Id extends GlyphId
 ```
@@ -22,18 +22,18 @@ public class GlyphUInt32Id extends GlyphId
 
 | 方法 | 描述 |
 | --- | --- |
-| [equals(Object obj)](#equals-java.lang.Object-) | 如果 Ids 相等则返回 true。 |
+| [equals(Object obj)](#equals-java.lang.Object-) | 如果 Id 相等则返回 true。 |
 | [getClass()](#getClass--) |  |
-| [getNotDefId()](#getNotDefId--) | 获取未定义的字形 ID。 |
-| [getValue()](#getValue--) | 获取 ID 的 int 值。 |
+| [getNotDefId()](#getNotDefId--) | 获取未定义的 glyph id。 |
+| [getValue()](#getValue--) | 获取 ID 的整数值。 |
 | [hashCode()](#hashCode--) | GetHashCode 实现。 |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [op_Equality(GlyphId obj1, Object obj2)](#op-Equality-com.aspose.font.GlyphId-java.lang.Object-) | 如果两个字形 ID 相等则返回 true。 |
+| [op_Equality(GlyphId obj1, Object obj2)](#op-Equality-com.aspose.font.GlyphId-java.lang.Object-) | 如果两个 glyph ids 相等，则返回 true。 |
 | [op_Equality(GlyphUInt32Id obj1, Object obj2)](#op-Equality-com.aspose.font.GlyphUInt32Id-java.lang.Object-) | 相等运算符实现。 |
-| [op_Inequality(GlyphId obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphId-java.lang.Object-) | 如果两个字形 ID 不相等则返回 true。 |
+| [op_Inequality(GlyphId obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphId-java.lang.Object-) | 如果两个 glyph ids 不相等，则返回 true。 |
 | [op_Inequality(GlyphUInt32Id obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphUInt32Id-java.lang.Object-) | 不等运算符实现。 |
-| [setValue(long value)](#setValue-long-) | 设置 ID 的 int 值。 |
+| [setValue(long value)](#setValue-long-) | 设置 ID 的整数值。 |
 | [toGlyphStringId()](#toGlyphStringId--) | 虚拟转换为 GlyphStringId。 |
 | [toGlyphUInt32Id()](#toGlyphUInt32Id--) | 将 GlyphId 转换为 GlyphUInt32Id |
 | [toString()](#toString--) | 获取整数值的字符串表示。 |
@@ -51,7 +51,7 @@ public GlyphUInt32Id(long value)
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | long | 字形标识符。 |
+| 值 | long | Glyph 标识符。 |
 
 ### equals(Object obj) {#equals-java.lang.Object-}
 ```
@@ -59,7 +59,7 @@ public boolean equals(Object obj)
 ```
 
 
-如果 Ids 相等则返回 true。
+如果 Id 相等则返回 true。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -67,7 +67,7 @@ public boolean equals(Object obj)
 | obj | java.lang.Object | 用于比较的字形标识符 |
 
 **Returns:**
-boolean - 比较结果
+布尔值 - 比较结果
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -84,7 +84,7 @@ public static GlyphUInt32Id getNotDefId()
 ```
 
 
-获取未定义的字形 ID。
+获取未定义的 glyph id。
 
 **Returns:**
 [GlyphUInt32Id](../../com.aspose.font/glyphuint32id) - Not defined glyph id.
@@ -94,10 +94,10 @@ public long getValue()
 ```
 
 
-获取 ID 的 int 值。
+获取 ID 的整数值。
 
 **Returns:**
-long - ID 的 int 值。
+long - ID 的整数值。
 ### hashCode() {#hashCode--}
 ```
 public int hashCode()
@@ -130,7 +130,7 @@ public static boolean op_Equality(GlyphId obj1, Object obj2)
 ```
 
 
-如果两个字形 ID 相等则返回 true。
+如果两个 glyph ids 相等，则返回 true。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -155,14 +155,14 @@ public static boolean op_Equality(GlyphUInt32Id obj1, Object obj2)
 | obj2 | java.lang.Object | 第二个用于比较的字形标识符 |
 
 **Returns:**
-boolean - 比较结果
+布尔值 - 比较结果
 ### op_Inequality(GlyphId obj1, Object obj2) {#op-Inequality-com.aspose.font.GlyphId-java.lang.Object-}
 ```
 public static boolean op_Inequality(GlyphId obj1, Object obj2)
 ```
 
 
-如果两个字形 ID 不相等则返回 true。
+如果两个 glyph ids 不相等，则返回 true。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -187,19 +187,19 @@ public static boolean op_Inequality(GlyphUInt32Id obj1, Object obj2)
 | obj2 | java.lang.Object | 第二个用于比较的字形标识符 |
 
 **Returns:**
-boolean - 比较结果
+布尔值 - 比较结果
 ### setValue(long value) {#setValue-long-}
 ```
 public void setValue(long value)
 ```
 
 
-设置 ID 的 int 值。
+设置 ID 的整数值。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | long | ID 的 Int 值。 |
+| 值 | long | ID 的整数值。 |
 
 ### toGlyphStringId() {#toGlyphStringId--}
 ```
@@ -207,7 +207,7 @@ public GlyphStringId toGlyphStringId()
 ```
 
 
-对 GlyphStringId 的虚拟强制转换。GlyphStringId 重写以返回实例。
+虚拟转换为 GlyphStringId。GlyphStringId 重写以返回实例。
 
 **Returns:**
 [GlyphStringId](../../com.aspose.font/glyphstringid) - null

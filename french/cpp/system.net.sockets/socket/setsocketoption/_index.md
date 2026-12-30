@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Sockets::Socket::SetSocketOption méthode"
-linktitle: "DéfinirOptionSocket"
+linktitle: "SetSocketOption"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Sockets::Socket::SetSocketOption méthode. Définit l'option de socket spécifiée à la valeur spécifiée en C++."
 type: docs
@@ -98,7 +98,6 @@ void System::Net::Sockets::Socket::SetSocketOption(SocketOptionLevel optionLevel
 * Enum [SocketOptionLevel](../../socketoptionlevel/)
 * Enum [SocketOptionName](../../socketoptionname/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)

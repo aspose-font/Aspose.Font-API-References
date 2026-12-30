@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/sorteddictionary/const_reverse_iterator/
 ## const_reverse_iterator typedef
 
 
-نوع المكرر العكسي الثابت.
+نوع المكرِّر العكسي الثابت.
 
 ```cpp
 typedef map_t::const_reverse_iterator System::Collections::Generic::SortedDictionary< TKey, TValue >::const_reverse_iterator

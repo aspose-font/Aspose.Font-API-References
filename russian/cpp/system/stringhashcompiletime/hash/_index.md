@@ -1,8 +1,8 @@
 ---
-title: "Метод System::StringHashCompiletime::Hash"
+title: "System::StringHashCompiletime::Hash метод"
 linktitle: "Хеш"
 second_title: "Aspose.Font для C++"
-description: "Метод System::StringHashCompiletime::Hash. Генерирует хеш‑значение из указанной c‑строки заданной длины в C++."
+description: "System::StringHashCompiletime::Hash метод. Генерирует хеш-значение из указанной C-строки заданной длины в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/stringhashcompiletime/hash/
@@ -19,9 +19,9 @@ static void System::StringHashCompiletime<i>::Hash(uint32_t &hash, int strLen, c
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | uint32_t\& | Указатель на начало c‑строки. |
-| strLen | int | Длина указанной c‑строки |
-| hash | const char_t * | Выходной параметр, содержащий полученное хеш‑значение при возврате из метода |
+| ввод | uint32_t\& | Указатель на начало C-строки. |
+| strLen | int | Длина указанной C-строки |
+| хеш | const char_t * | Выходной параметр, содержащий полученное хеш-значение при возврате из метода |
 
 ## См. также
 

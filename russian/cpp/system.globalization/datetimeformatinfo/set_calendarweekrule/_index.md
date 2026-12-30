@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_CalendarWeekRule(CalendarWee
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | CalendarWeekRule | Правило недели. |
+| value | CalendarWeekRule | Правило недели. |
 
 ## См. также
 

@@ -19,7 +19,7 @@ void System::Net::Http::HttpClient::set_BaseAddress(System::SharedPtr<Uri> value
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<Uri\> | Значение, которое будет установлено. |
+| value | System::SharedPtr\<Uri\> | Значение, которое будет установлено. |
 
 ## См. также
 

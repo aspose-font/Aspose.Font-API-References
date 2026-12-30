@@ -10,7 +10,7 @@ url: /de/cpp/system.io/fileinfo/tostring/
 ## FileInfo::ToString method
 
 
-Gibt einen Pfad zurück, der vom aktuellen Objekt repräsentiert wird.
+Gibt einen Pfad zurück, der vom aktuellen Objekt dargestellt wird.
 
 ```cpp
 String System::IO::FileInfo::ToString() const override

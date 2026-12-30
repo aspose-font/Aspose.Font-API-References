@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/graphicspath/addellipse/
 ## GraphicsPath::AddEllipse(const Rectangle\&) method
 
 
-Добавляет указанную эллипс к пути, представленному текущим объектом.
+Добавляет указанный эллипс к пути, представленному текущим объектом.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddEllipse(const Rectangle &rect)
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddEllipse(const Rectangle &rect)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rect | const Rectangle\& | Указывает прямоугольник, ограничивающий добавляемый эллипс |
+| rect | const Rectangle\& | Задает прямоугольник, ограничивающий добавляемый эллипс |
 
 ## См. также
 
@@ -30,7 +30,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddEllipse(const Rectangle &rect)
 ## GraphicsPath::AddEllipse(const RectangleF\&) method
 
 
-Добавляет указанную эллипс к пути, представленному текущим объектом.
+Добавляет указанный эллипс к пути, представленному текущим объектом.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddEllipse(const RectangleF &rect)
@@ -39,7 +39,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddEllipse(const RectangleF &rect
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rect | const RectangleF\& | Указывает прямоугольник, ограничивающий добавляемый эллипс |
+| rect | const RectangleF\& | Задает прямоугольник, ограничивающий добавляемый эллипс |
 
 ## См. также
 
@@ -50,7 +50,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddEllipse(const RectangleF &rect
 ## GraphicsPath::AddEllipse(float, float, float, float) method
 
 
-Добавляет указанную эллипс к пути, представленному текущим объектом.
+Добавляет указанный эллипс к пути, представленному текущим объектом.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddEllipse(float x, float y, float width, float height)
@@ -61,8 +61,8 @@ void System::Drawing::Drawing2D::GraphicsPath::AddEllipse(float x, float y, floa
 | --- | --- | --- |
 | x | float | Координата X верхнего левого угла прямоугольника, ограничивающего добавляемый эллипс |
 | y | float | Координата Y верхнего левого угла прямоугольника, ограничивающего добавляемый эллипс |
-| width | float | Ширина прямоугольника, ограничивающего добавляемый эллипс |
-| height | float | Высота прямоугольника, ограничивающего добавляемый эллипс |
+| ширина | float | Ширина прямоугольника, ограничивающего добавляемый эллипс |
+| высота | float | Высота прямоугольника, ограничивающего добавляемый эллипс |
 
 ## См. также
 
@@ -72,7 +72,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddEllipse(float x, float y, floa
 ## GraphicsPath::AddEllipse(int, int, int, int) method
 
 
-Добавляет указанную эллипс к пути, представленному текущим объектом.
+Добавляет указанный эллипс к пути, представленному текущим объектом.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddEllipse(int x, int y, int width, int height)
@@ -83,8 +83,8 @@ void System::Drawing::Drawing2D::GraphicsPath::AddEllipse(int x, int y, int widt
 | --- | --- | --- |
 | x | int | Координата X верхнего левого угла прямоугольника, ограничивающего добавляемый эллипс |
 | y | int | Координата Y верхнего левого угла прямоугольника, ограничивающего добавляемый эллипс |
-| width | int | Ширина прямоугольника, ограничивающего добавляемый эллипс |
-| height | int | Высота прямоугольника, ограничивающего добавляемый эллипс |
+| ширина | int | Ширина прямоугольника, ограничивающего добавляемый эллипс |
+| высота | int | Высота прямоугольника, ограничивающего добавляемый эллипс |
 
 ## См. также
 

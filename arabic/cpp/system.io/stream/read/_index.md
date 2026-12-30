@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::IO::Stream::Read"
-linktitle: "Read"
+linktitle: "قراءة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::Stream::Read. تقرأ العدد المحدد من البايتات من المجرى وتكتبها إلى مصفوفة البايتات المحددة في C++."
+description: "طريقة System::IO::Stream::Read. تقرأ عدد البايتات المحدد من الدفق وتكتبها إلى مصفوفة البايتات المحددة في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.io/stream/read/
@@ -19,9 +19,9 @@ virtual int32_t System::IO::Stream::Read(const ArrayPtr<uint8_t> &buffer, int32_
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | مصفوفة البايتات لكتابة البايتات المقروءة إليها |
-| إزاحة | int32_t | موضع يبدأ من الصفر في **buffer** لبدء الكتابة عنده |
-| count | int32_t | عدد البايتات للقراءة |
+| الذاكرة المؤقتة | const ArrayPtr\<uint8_t\>\& | مصفوفة البايت لكتابة البايتات المقروءة إليها |
+| الإزاحة | int32_t | موضع يبدأ من الصفر في **buffer** للبدء بالكتابة |
+| عدد | int32_t | عدد البايتات للقراءة |
 
 ### ReturnValue
 
@@ -45,9 +45,9 @@ virtual int32_t System::IO::Stream::Read(const System::Details::ArrayView<uint8_
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const System::Details::ArrayView\<uint8_t\>\& | عرض المصفوفة البايتية لكتابة البايتات المقروءة إليه |
-| إزاحة | int32_t | موضع يبدأ من الصفر في **buffer** لبدء الكتابة عنده |
-| count | int32_t | عدد البايتات للقراءة |
+| الذاكرة المؤقتة | const System::Details::ArrayView\<uint8_t\>\& | عرض مصفوفة البايتات لكتابة البايتات المقروءة إليه |
+| الإزاحة | int32_t | موضع يبدأ من الصفر في **buffer** للبدء بالكتابة |
+| عدد | int32_t | عدد البايتات للقراءة |
 
 ### ReturnValue
 
@@ -74,9 +74,9 @@ template<std::size_t> int32_t System::IO::Stream::Read(const System::Details::St
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const System::Details::StackArray\<uint8_t, N\>\& | مصفوفة مكدس البايتات لكتابة البايتات المقروءة إليها |
-| إزاحة | int32_t | موضع يبدأ من الصفر في **buffer** لبدء الكتابة عنده |
-| count | int32_t | عدد البايتات للقراءة |
+| الذاكرة المؤقتة | const System::Details::StackArray\<uint8_t, N\>\& | مصفوفة مكدس البايتات لكتابة البايتات المقروءة إليها |
+| الإزاحة | int32_t | موضع يبدأ من الصفر في **buffer** للبدء بالكتابة |
+| عدد | int32_t | عدد البايتات للقراءة |
 
 ### ReturnValue
 
@@ -84,6 +84,30 @@ template<std::size_t> int32_t System::IO::Stream::Read(const System::Details::St
 
 ## انظر أيضًا
 
+* Class [Stream](../)
+* Namespace [System::IO](../../)
+* Library [Aspose.Font for C++](../../../)
+## Stream::Read(const System::Span\<uint8_t\>\&) method
+
+
+يقرأ العدد المحدد من البايتات من الدفق ويكتبها إلى النطاق البايت المحدد.
+
+```cpp
+virtual int32_t System::IO::Stream::Read(const System::Span<uint8_t> &buffer)
+```
+
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| الذاكرة المؤقتة | const System::Span\<uint8_t\>\& | مجال البايتات لكتابة البايتات المقروءة إليه |
+
+### ReturnValue
+
+عدد البايتات المقروءة
+
+## انظر أيضًا
+
+* Class [Span](../../../system/span/)
 * Class [Stream](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

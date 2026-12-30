@@ -1,8 +1,8 @@
 ---
-title: "طريقة GetLeapMonth في System::Globalization::PersianCalendar"
+title: "طريقة System::Globalization::PersianCalendar::GetLeapMonth"
 linktitle: "GetLeapMonth"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة GetLeapMonth في System::Globalization::PersianCalendar. يحصل على الشهر الكبيس للسنة المحددة في C++."
+description: "طريقة System::Globalization::PersianCalendar::GetLeapMonth. يحصل على الشهر الكبيس للسنة المحددة في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.globalization/persiancalendar/getleapmonth/
@@ -23,7 +23,7 @@ virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
 
 ### ReturnValue
 
-الشهر الكبيس للسنة المحددة أو صفر إذا لم تكن السنة لها شهر كبيس.
+الشهر الكبيس للسنة المحددة أو صفر إذا لم يكن للسنة شهر كبيس.
 
 ## انظر أيضًا
 
@@ -47,7 +47,7 @@ int System::Globalization::PersianCalendar::GetLeapMonth(int year, int era) cons
 
 ### ReturnValue
 
-الشهر الكبيس للسنة المحددة من العصر المحدد أو صفر إذا لم تكن السنة لها شهر كبيس.
+الشهر الكبيس للسنة المحددة من العصر المحدد أو صفر إذا لم يكن للسنة شهر كبيس.
 
 ## انظر أيضًا
 

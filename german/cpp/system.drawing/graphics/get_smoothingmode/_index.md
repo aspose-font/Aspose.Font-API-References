@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/graphics/get_smoothingmode/
 ## Graphics::get_SmoothingMode method
 
 
-Gibt einen Wert zurück, der den beim Rendern auf der von dem aktuellen Objekt dargestellten Oberfläche verwendeten Glättungsmodus angibt.
+Gibt einen Wert zurück, der einen beruhigenden Modus angibt, der beim Rendern auf der von dem aktuellen Objekt dargestellten Oberfläche verwendet wird.
 
 ```cpp
 Drawing2D::SmoothingMode System::Drawing::Graphics::get_SmoothingMode()

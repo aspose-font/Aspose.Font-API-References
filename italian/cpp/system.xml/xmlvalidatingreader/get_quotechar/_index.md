@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::get_QuoteChar metodo"
+title: "System::Xml::XmlValidatingReader::get_QuoteChar method"
 linktitle: "get_QuoteChar"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlValidatingReader::get_QuoteChar metodo. Restituisce il carattere di virgolette usato per racchiudere il valore di un nodo attributo in C++."
+description: "System::Xml::XmlValidatingReader::get_QuoteChar method. Restituisce il carattere di virgolette usato per racchiudere il valore di un nodo attributo in C++."
 type: docs
 weight: 2300
 url: /it/cpp/system.xml/xmlvalidatingreader/get_quotechar/

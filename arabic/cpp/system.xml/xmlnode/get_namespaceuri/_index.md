@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnode/get_namespaceuri/
 ## XmlNode::get_NamespaceURI method
 
 
-يعيد URI مساحة الاسم لهذه العقدة.
+يرجع URI مساحة الاسم لهذه العقدة.
 
 ```cpp
 virtual String System::Xml::XmlNode::get_NamespaceURI()
@@ -19,7 +19,7 @@ virtual String System::Xml::XmlNode::get_NamespaceURI()
 
 ### ReturnValue
 
-URI مساحة الاسم لهذه العقدة. إذا لم يكن هناك URI مساحة اسم، تُرجع هذه الطريقة [String::Empty](../../../system/string/empty/).
+URI مساحة الاسم لهذه العقدة. إذا لم يكن هناك URI مساحة اسم، تُرجِع هذه الطريقة [String::Empty](../../../system/string/empty/).
 
 ## انظر أيضًا
 

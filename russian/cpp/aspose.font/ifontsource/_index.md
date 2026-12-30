@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontSource class"
+title: "Aspose::Font::IFontSource класс"
 linktitle: "IFontSource"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::IFontSource class. представляет источник шрифтов, часто это коллекция шрифтов, пример: файлы ttc, папки и т.д. в C++."
+description: "Aspose::Font::IFontSource класс. представляет источник шрифтов, часто это коллекция шрифтов, пример: файлы ttc, папки и т.д. в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/aspose.font/ifontsource/

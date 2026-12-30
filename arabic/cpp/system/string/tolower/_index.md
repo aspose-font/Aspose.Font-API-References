@@ -1,10 +1,10 @@
 ---
-title: "طريقة System::String::ToLower"
+title: "System::String::ToLower طريقة"
 linktitle: "ToLower"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::String::ToLower. يحول جميع أحرف السلسلة إلى أحرف صغيرة في C++."
+description: "System::String::ToLower طريقة. يحول جميع أحرف السلسلة إلى أحرف صغيرة في C++."
 type: docs
-weight: 4900
+weight: 5000
 url: /ar/cpp/system/string/tolower/
 ---
 ## String::ToLower() const method
@@ -24,13 +24,12 @@ String System::String::ToLower() const
 ## انظر أيضًا
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::ToLower(const SharedPtr\<System::Globalization::CultureInfo\>\&) const method
 
 
-يقوم بتحويل جميع أحرف السلسلة إلى أحرف صغيرة باستخدام ثقافة محددة.
+يحوّل جميع أحرف السلسلة إلى أحرف صغيرة باستخدام ثقافة محددة.
 
 ```cpp
 String System::String::ToLower(const SharedPtr<System::Globalization::CultureInfo> &cultureInfo) const
@@ -47,7 +46,6 @@ String System::String::ToLower(const SharedPtr<System::Globalization::CultureInf
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [String](../)

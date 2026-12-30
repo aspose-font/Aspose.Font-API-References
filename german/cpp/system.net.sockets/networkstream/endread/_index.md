@@ -19,11 +19,11 @@ int32_t System::Net::Sockets::NetworkStream::EndRead(System::SharedPtr<IAsyncRes
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| asyncResult | System::SharedPtr\<IAsyncResult\> | Ein [IAsyncResult](../../../system/iasyncresult/)‑Objekt, das eine asynchrone Leseoperation darstellt |
+| asyncResult | System::SharedPtr\<IAsyncResult\> | Ein [IAsyncResult](../../../system/iasyncresult/) Objekt, das einen asynchronen Lesevorgang darstellt |
 
 ### ReturnValue
 
-Die Anzahl der während der von **asyncResult** dargestellten Leseoperation gelesenen Bytes
+Die Anzahl der während des Lesevorgangs gelesenen Bytes, dargestellt durch **asyncResult**
 
 ## Siehe auch
 

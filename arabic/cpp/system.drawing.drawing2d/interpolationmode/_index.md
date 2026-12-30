@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::InterpolationMode enum"
+title: "System::Drawing::Drawing2D::InterpolationMode تعداد"
 linktitle: "InterpolationMode"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::InterpolationMode enum. يحدد خوارزمية تُستخدم عندما يتم تدوير أو تحجيم الصور في C++."
+description: "System::Drawing::Drawing2D::InterpolationMode تعداد. يحدد خوارزمية تُستخدم عندما يتم تدوير أو تحجيم الصور في C++."
 type: docs
 weight: 2300
 url: /ar/cpp/system.drawing.drawing2d/interpolationmode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/interpolationmode/
 ## InterpolationMode enum
 
 
-يحدد الخوارزمية التي تُستخدم عندما يتم تدوير الصور أو تحجيمها.
+يحدد الخوارزمية المستخدمة عند تدوير أو تحجيم الصور.
 
 ```cpp
 enum class InterpolationMode
@@ -21,14 +21,14 @@ enum class InterpolationMode
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
 | Invalid | n/a | ما يعادل [QualityMode::Invalid](../qualitymode/). |
-| الافتراضي | غير متوفر | الوضع الافتراضي. |
-| منخفض | غير متوفر | جودة منخفضة. |
-| عالي | غير متوفر | جودة عالية. |
-| ثنائي الخطية | غير متوفر | استيفاء ثنائي الخطية. |
-| ثنائي مكعب | غير متوفر | استيفاء ثنائي مكعب. |
-| أقرب جار | غير متوفر | استيفاء أقرب جار. |
-| HighQualityBilinear | غير متوفر | استيفاء ثنائي الخطية بجودة عالية. |
-| HighQualityBicubic | غير متوفر | استيفاء ثنائي مكعب بجودة عالية. |
+| افتراضي | n/a | الوضع الافتراضي. |
+| منخفض | n/a | جودة منخفضة. |
+| عالي | n/a | جودة عالية. |
+| Bilinear | n/a | استيفاء ثنائي الخطية. |
+| Bicubic | n/a | استيفاء ثلاثي مكعب. |
+| NearestNeighbor | n/a | استيفاء أقرب جار. |
+| HighQualityBilinear | n/a | استيفاء ثنائي الخطية عالي الجودة. |
+| HighQualityBicubic | n/a | استيفاء بيكوبيك عالي الجودة. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNamedNodeMap::GetNamedItem méthode"
+title: "System::Xml::XmlNamedNodeMap::GetNamedItem method"
 linktitle: "GetNamedItem"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNamedNodeMap::GetNamedItem méthode. Récupère un nœud dont les valeurs XmlNode::get_LocalName et XmlNode::get_NamespaceURI correspondent en C++."
+description: "System::Xml::XmlNamedNodeMap::GetNamedItem method. Récupère un nœud dont les valeurs XmlNode::get_LocalName et XmlNode::get_NamespaceURI correspondent en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.xml/xmlnamednodemap/getnameditem/
@@ -19,8 +19,8 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNamedNodeMap::GetNamedItem(String loc
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| localName | String | Le nom local du nœud à récupérer. |
-| namespaceURI | String | L'identifiant uniforme de ressource (URI) de l'espace de noms du nœud à récupérer. |
+| localName | Chaîne | Le nom local du nœud à récupérer. |
+| namespaceURI | Chaîne | L'identifiant uniforme de ressource (URI) de l'espace de noms du nœud à récupérer. |
 
 ### ReturnValue
 

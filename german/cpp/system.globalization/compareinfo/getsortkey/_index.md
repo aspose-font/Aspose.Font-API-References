@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::CompareInfo::GetSortKey Methode"
+title: "System::Globalization::CompareInfo::GetSortKey-Methode"
 linktitle: "GetSortKey"
 second_title: "Aspose.Font für C++"
 description: "System::Globalization::CompareInfo::GetSortKey-Methode. Gibt ein SortKey-Objekt für die angegebene Zeichenkette in C++ zurück."
@@ -45,7 +45,7 @@ virtual SortKeyPtr System::Globalization::CompareInfo::GetSortKey(const String &
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Wert | const String\& | Eingabezeichenkette. |
-| Optionen | CompareOptions | Vergleichsoptionen. |
+| options | CompareOptions | Vergleichsoptionen. |
 
 ### ReturnValue
 

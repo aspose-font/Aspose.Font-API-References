@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::NameValueCollection::get_Count méthode"
+title: "Méthode System::Collections::Specialized::NameValueCollection::get_Count"
 linktitle: "get_Count"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Specialized::NameValueCollection::get_Count méthode. Obtient le nombre de paires clé/valeur en C++."
+description: "Méthode System::Collections::Specialized::NameValueCollection::get_Count. Obtient le nombre de paires clé/valeur en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.collections.specialized/namevaluecollection/get_count/

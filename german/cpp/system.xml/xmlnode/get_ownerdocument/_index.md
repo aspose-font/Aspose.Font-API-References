@@ -19,7 +19,7 @@ virtual SharedPtr<XmlDocument> System::Xml::XmlNode::get_OwnerDocument()
 
 ### ReturnValue
 
-Das [XmlDocument](../../xmldocument/) zu dem dieser Knoten gehört. Wenn der Knoten ein [XmlDocument](../../xmldocument/) ist (NodeType gleich [XmlNodeType::Document](../../xmlnodetype/)), gibt diese Methode **nullptr** zurück.
+Das [XmlDocument](../../xmldocument/), zu dem dieser Knoten gehört. Wenn der Knoten ein [XmlDocument](../../xmldocument/) ist (NodeType entspricht [XmlNodeType::Document](../../xmlnodetype/)), gibt diese Methode **nullptr** zurück.
 
 ## Siehe auch
 

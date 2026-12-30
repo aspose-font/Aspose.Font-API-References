@@ -1,8 +1,8 @@
 ---
-title: "System::Nullable::operator+ method"
+title: "System::Nullable::operator+ метод"
 linktitle: "operator+"
 second_title: "Aspose.Font для C++"
-description: "System::Nullable::operator+ method. Суммирует nullable‑значения в C++."
+description: "System::Nullable::operator+ метод. Суммирует nullable‑значения в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system/nullable/operator+/
@@ -60,7 +60,6 @@ template<typename T1,typename> Nullable<decltype(get_Value()+other)> System::Nul
 ## См. также
 
 * Class [Nullable](../)
-* Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Nullable::operator+(std::nullptr_t) const method
@@ -74,7 +73,6 @@ Nullable<T> System::Nullable<T>::operator+(std::nullptr_t) const
 
 ## См. также
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

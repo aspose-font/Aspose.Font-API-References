@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpClient::get_ReceiveTimeout méthode"
+title: "Méthode System::Net::Sockets::TcpClient::get_ReceiveTimeout"
 linktitle: "get_ReceiveTimeout"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::TcpClient::get_ReceiveTimeout méthode. Obtient une valeur qui indique une durée après laquelle la réception de données expirera en C++."
+description: "Méthode System::Net::Sockets::TcpClient::get_ReceiveTimeout. Obtient une valeur qui indique une durée après laquelle la réception de données expirera en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.net.sockets/tcpclient/get_receivetimeout/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.sockets/tcpclient/get_receivetimeout/
 ## TcpClient::get_ReceiveTimeout method
 
 
-Obtient une valeur indiquant une durée après laquelle la réception des données expirera.
+Obtient une valeur indiquant une durée après laquelle la réception de données expirera.
 
 ```cpp
 int32_t System::Net::Sockets::TcpClient::get_ReceiveTimeout()

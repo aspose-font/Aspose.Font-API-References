@@ -52,7 +52,7 @@ virtual void System::Xml::XPath::XPathNavigator::AppendChild(SharedPtr<XmlReader
 ## XPathNavigator::AppendChild(SharedPtr\<XPathNavigator\>) method
 
 
-Создает новый дочерний узел в конце списка дочерних узлов текущего узла, используя указанные узлы в [XPathNavigator](../).
+Создаёт новый дочерний узел в конце списка дочерних узлов текущего узла, используя узлы указанного [XPathNavigator](../).
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::AppendChild(SharedPtr<XPathNavigator> newChild)
@@ -61,7 +61,7 @@ virtual void System::Xml::XPath::XPathNavigator::AppendChild(SharedPtr<XPathNavi
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| newChild | SharedPtr\<XPathNavigator\> | Объект [XPathNavigator](../), расположенный на узле, который будет добавлен в качестве нового дочернего узла. |
+| newChild | SharedPtr\<XPathNavigator\> | Объект [XPathNavigator](../), расположенный на узле, который будет добавлен как новый дочерний узел. |
 
 ## См. также
 
@@ -82,7 +82,7 @@ virtual void System::Xml::XPath::XPathNavigator::AppendChild(String newChild)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| newChild | String | Строка XML‑данных для нового дочернего узла. |
+| newChild | Строка | Строка XML‑данных для нового дочернего узла. |
 
 ## См. также
 

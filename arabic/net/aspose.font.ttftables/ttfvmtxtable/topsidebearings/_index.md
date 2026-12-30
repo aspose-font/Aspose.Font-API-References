@@ -8,13 +8,13 @@ url: /ar/net/aspose.font.ttftables/ttfvmtxtable/topsidebearings/
 ---
 ## TtfVmtxTable.TopSideBearings property
 
-يحصل على الحوامل العلوية الجانبية. مصفوفة من الحوامل العلوية الجانبية للرمز.
+يحصل على الحوامل الجانبية العليا. مصفوفة من الحوامل الجانبية العليا للحرف.
 
 ```csharp
 public short[] TopSideBearings { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfVmtxTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

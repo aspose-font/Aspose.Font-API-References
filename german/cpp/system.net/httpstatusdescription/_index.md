@@ -2,15 +2,15 @@
 title: "System::Net::HttpStatusDescription Klasse"
 linktitle: "HttpStatusDescription"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpStatusDescription Klasse. Enthält die Hilfsmethoden, um die String‑Darstellung des HTTP‑Status in C++ zu erhalten."
+description: "System::Net::HttpStatusDescription Klasse. Enthält Hilfsmethoden, um die Zeichenkettenrepräsentation des HTTP-Status in C++ zu erhalten."
 type: docs
-weight: 1800
+weight: 1900
 url: /de/cpp/system.net/httpstatusdescription/
 ---
 ## HttpStatusDescription class
 
 
-Enthält die Hilfsmethoden, um die String-Darstellung des HTTP-Status zu erhalten.
+Enthält die Hilfsmethoden, um die Zeichenkettenrepräsentation des HTTP-Status zu erhalten.
 
 ```cpp
 class HttpStatusDescription : public System::Object
@@ -21,7 +21,7 @@ class HttpStatusDescription : public System::Object
 | Methode | Beschreibung |
 | --- | --- |
 | static [Get](./get/)(HttpStatusCode) | RTTI-Informationen. |
-| static [Get](./get/)(int32_t) | Gibt eine Zeichenkettenbeschreibung des angegebenen HTTP‑Statuscodes zurück. |
+| static [Get](./get/)(int32_t) | Gibt eine Zeichenkettenbeschreibung des angegebenen HTTP-Statuscodes zurück. |
 | [HttpStatusDescription](./httpstatusdescription/)() | Der gelöschte Standardkonstruktor. |
 ## Siehe auch
 

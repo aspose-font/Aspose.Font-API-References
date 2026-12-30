@@ -1,10 +1,10 @@
 ---
-title: "Méthode System::String::ToAsciiString"
+title: "System::String::ToAsciiString méthode"
 linktitle: "ToAsciiString"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::String::ToAsciiString. Convertit la chaîne en std::string. Utilise l'encodage ASCII en C++."
+description: "System::String::ToAsciiString méthode. Convertit la chaîne en std::string. Utilise l'encodage ASCII en C++."
 type: docs
-weight: 4600
+weight: 4700
 url: /fr/cpp/system/string/toasciistring/
 ---
 ## String::ToAsciiString method

@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Drawing2D::LinearGradientBrush::get_Blend"
 linktitle: "get_Blend"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Drawing2D::LinearGradientBrush::get_Blend. تُرجع مزيجًا يحدد العوامل ومواقع الألوان الأساسية لهذه الفرشاة في C++."
+description: "طريقة System::Drawing::Drawing2D::LinearGradientBrush::get_Blend. تُعيد مزيجًا يحدّد العوامل والمواقع للألوان الأساسية لهذه الفرشاة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.drawing.drawing2d/lineargradientbrush/get_blend/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/lineargradientbrush/get_blend/
 ## LinearGradientBrush::get_Blend method
 
 
-يعيد مزيجًا يحدد العوامل والمواقع للألوان الأساسية لهذه الفرشاة.
+يعيد مزيجًا يحدد العوامل ومواقع الألوان الأساسية لهذه الفرشاة.
 
 ```cpp
 SharedPtr<Blend> System::Drawing::Drawing2D::LinearGradientBrush::get_Blend() const

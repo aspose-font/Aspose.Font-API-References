@@ -1,5 +1,5 @@
 ---
-title: "Costruttore System::Net::Http::Headers::RetryConditionHeaderValue::RetryConditionHeaderValue"
+title: "System::Net::Http::Headers::RetryConditionHeaderValue::RetryConditionHeaderValue costruttore"
 linktitle: "RetryConditionHeaderValue"
 second_title: "Aspose.Font per C++"
 description: "System::Net::Http::Headers::RetryConditionHeaderValue::RetryConditionHeaderValue costruttore. Crea una nuova istanza in C++."

@@ -37,6 +37,5 @@ System::Globalization::IdnMapping::IdnMapping(const IdnMapping &)=delete
 ## См. также
 
 * Class [IdnMapping](../)
-* Class [IdnMapping](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

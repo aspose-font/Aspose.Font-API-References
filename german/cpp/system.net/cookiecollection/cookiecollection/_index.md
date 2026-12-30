@@ -10,7 +10,7 @@ url: /de/cpp/system.net/cookiecollection/cookiecollection/
 ## CookieCollection::CookieCollection constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::CookieCollection::CookieCollection()

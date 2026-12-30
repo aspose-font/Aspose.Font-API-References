@@ -19,7 +19,7 @@ static boost::filesystem::path System::IO::Path::ToBoost(const String &path)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | Un percorso |
+| percorso | const String\\& | Un percorso |
 
 ### ReturnValue
 

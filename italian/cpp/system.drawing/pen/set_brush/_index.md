@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Pen::set_Brush"
+title: "System::Drawing::Pen::set_Brush metodo"
 linktitle: "set_Brush"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Pen::set_Brush. Imposta l'oggetto Brush di questa penna in C++."
+description: "System::Drawing::Pen::set_Brush metodo. Imposta l'oggetto Brush di questa penna in C++."
 type: docs
 weight: 2400
 url: /it/cpp/system.drawing/pen/set_brush/

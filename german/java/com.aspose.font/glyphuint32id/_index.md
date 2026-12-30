@@ -1,9 +1,9 @@
 ---
 title: "GlyphUInt32Id"
-second_title: "Aspose.Font für Java API-Referenz"
-description: "Stellt eine Ganzzahl-Glyph-ID dar."
+second_title: "Aspose.Font für Java API‑Referenz"
+description: "Stellt eine Integer‑Glyph‑ID dar."
 type: docs
-weight: 55
+weight: 57
 url: /de/java/com.aspose.font/glyphuint32id/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.GlyphId](../../com.aspose.font/glyphid)
 public class GlyphUInt32Id extends GlyphId
 ```
 
-Stellt eine Ganzzahl-Glyph-ID dar.
+Stellt eine Integer‑Glyph‑ID dar.
 ## Konstruktoren
 
 | Konstruktor | Beschreibung |
@@ -24,7 +24,7 @@ Stellt eine Ganzzahl-Glyph-ID dar.
 | --- | --- |
 | [equals(Object obj)](#equals-java.lang.Object-) | Gibt true zurück, wenn die IDs gleich sind. |
 | [getClass()](#getClass--) |  |
-| [getNotDefId()](#getNotDefId--) | Liefert nicht definierte Glyph-ID. |
+| [getNotDefId()](#getNotDefId--) | Gibt nicht definierten Glyph-ID zurück. |
 | [getValue()](#getValue--) | Liefert den int-Wert der ID. |
 | [hashCode()](#hashCode--) | Implementierung von GetHashCode. |
 | [notify()](#notify--) |  |
@@ -51,7 +51,7 @@ Initialisiert ein neues GlyphUInt32Id-Objekt.
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | long | Glyph‑Bezeichner. |
+| Wert | long | Glyph-Identifikator. |
 
 ### equals(Object obj) {#equals-java.lang.Object-}
 ```
@@ -64,7 +64,7 @@ Gibt true zurück, wenn die IDs gleich sind.
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| obj | java.lang.Object | Glyph-Bezeichner zum Vergleich mit |
+| obj | java.lang.Object | Glyph-Bezeichner zum Vergleichen mit |
 
 **Returns:**
 boolean - Vergleichsergebnis
@@ -84,7 +84,7 @@ public static GlyphUInt32Id getNotDefId()
 ```
 
 
-Liefert nicht definierte Glyph-ID.
+Gibt nicht definierten Glyph-ID zurück.
 
 **Returns:**
 [GlyphUInt32Id](../../com.aspose.font/glyphuint32id) - Not defined glyph id.
@@ -97,7 +97,7 @@ public long getValue()
 Liefert den int-Wert der ID.
 
 **Returns:**
-long - Int-Wert der ID.
+long – int-Wert der ID.
 ### hashCode() {#hashCode--}
 ```
 public int hashCode()
@@ -151,8 +151,8 @@ Implementierung des Gleichheitsoperators.
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| obj1 | [GlyphUInt32Id](../../com.aspose.font/glyphuint32id) | erster Glyph-Bezeichner zum Vergleich |
-| obj2 | java.lang.Object | zweiter Glyph-Bezeichner zum Vergleich |
+| obj1 | [GlyphUInt32Id](../../com.aspose.font/glyphuint32id) | erster Glyph-Bezeichner zum Vergleichen |
+| obj2 | java.lang.Object | zweiter Glyph-Bezeichner zum Vergleichen |
 
 **Returns:**
 boolean - Vergleichsergebnis
@@ -183,8 +183,8 @@ Implementierung des Ungleichheitsoperators.
 **Parameters:**
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| obj1 | [GlyphUInt32Id](../../com.aspose.font/glyphuint32id) | erster Glyph-Bezeichner zum Vergleich |
-| obj2 | java.lang.Object | zweiter Glyph-Bezeichner zum Vergleich |
+| obj1 | [GlyphUInt32Id](../../com.aspose.font/glyphuint32id) | erster Glyph-Bezeichner zum Vergleichen |
+| obj2 | java.lang.Object | zweiter Glyph-Bezeichner zum Vergleichen |
 
 **Returns:**
 boolean - Vergleichsergebnis
@@ -207,7 +207,7 @@ public GlyphStringId toGlyphStringId()
 ```
 
 
-Virtueller Cast zu GlyphStringId. GlyphStringId überschreibt, um eine Instanz zurückzugeben.
+Virtueller Cast zu GlyphStringId. GlyphStringId überschreibt, um die Instanz zurückzugeben.
 
 **Returns:**
 [GlyphStringId](../../com.aspose.font/glyphstringid) - null

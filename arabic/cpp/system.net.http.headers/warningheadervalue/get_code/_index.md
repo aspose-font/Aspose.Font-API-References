@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Http::Headers::WarningHeaderValue::get_Code method"
+title: "System::Net::Http::Headers::WarningHeaderValue::get_Code طريقة"
 linktitle: "get_Code"
 second_title: "Aspose.Font لـ C++"
 description: "System::Net::Http::Headers::WarningHeaderValue::get_Code طريقة. معلومات RTTI في C++."
@@ -23,7 +23,7 @@ int32_t System::Net::Http::Headers::WarningHeaderValue::get_Code()
 ## ملاحظات
 
 
-يرجع رمز التحذير.
+يرجع رمز تحذير.
 ## انظر أيضًا
 
 * Class [WarningHeaderValue](../)

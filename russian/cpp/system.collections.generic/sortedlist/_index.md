@@ -2,15 +2,15 @@
 title: "System::Collections::Generic::SortedList класс"
 linktitle: "SortedList"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::SortedList класс. Отсортированный список, оборачивающий структуру FlatMap. Объекты этого класса должны выделяться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Collections::Generic::SortedList класс. Отсортированный список, реализованный на основе структуры FlatMap. Объекты этого класса должны выделяться только с помощью функции System::MakeObject() . Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
-weight: 4200
+weight: 4700
 url: /ru/cpp/system.collections.generic/sortedlist/
 ---
 ## SortedList class
 
 
-Отсортированный список, оборачивающий структуру FlatMap. Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Отсортированный список, реализованный на основе структуры FlatMap. Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/) . Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 template<typename TKey,typename TValue>class SortedList : public System::Collections::Generic::SortedListHelper<TKey, TValue>,
@@ -42,7 +42,7 @@ template<typename TKey,typename TValue>class SortedList : public System::Collect
 | [RemoveAt](./removeat/)(int) | Удаляет элемент в указанной позиции. |
 | [rend](./rend/)() | Получает обратный итератор для несуществующего элемента перед началом коллекции. |
 | [rend](./rend/)() const | Получает обратный итератор для несуществующего элемента перед началом const‑квалифицированной коллекции. |
-| [set_Capacity](./set_capacity/)(int) | Устанавливает текущую ёмкость списка. |
+| [set_Capacity](./set_capacity/)(int) | Устанавливает ёмкость текущего списка. |
 | [SortedList](./sortedlist/)() | Создаёт пустой список. |
 | [SortedList](./sortedlist/)(const SharedPtr\<IComparer\<TKey\>\>\&) | Создаёт пустой список. |
 | [SortedList](./sortedlist/)(const SharedPtr\<IDictionary\<TKey, TValue\>\>\&) | Конструктор копирования. |
@@ -50,19 +50,19 @@ template<typename TKey,typename TValue>class SortedList : public System::Collect
 | [SortedList](./sortedlist/)(int) | Создаёт пустой список. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [const_iterator](./const_iterator/) | Тип константного итератора. |
 | [const_reverse_iterator](./const_reverse_iterator/) | Тип константного обратного итератора. |
-| [IEnumerablePtr](./ienumerableptr/) | Коллекция пар одинакового типа. |
-| [IEnumeratorPtr](./ienumeratorptr/) | Тип [Enumerator](./enumerator/). |
+| [IEnumerablePtr](./ienumerableptr/) | Коллекция пар одного типа. |
+| [IEnumeratorPtr](./ienumeratorptr/) | [Enumerator](./enumerator/) тип. |
 | [iterator](./iterator/) | Тип итератора. |
 | [KeyCollection](./keycollection/) | Тип коллекции ключей. |
 | [KVPair](./kvpair/) | Тип пары ключ‑значение. |
 | [map_t](./map_t/) | Базовый тип данных. |
 | [Ptr](./ptr/) | Тип указателя. |
 | [reverse_iterator](./reverse_iterator/) | Тип обратного итератора. |
-| [this_t](./this_t/) | Этот тип. |
+| [this_t](./this_t/) | Текущий тип. |
 | [ValueCollection](./valuecollection/) | Тип коллекции значений. |
 
 ## См. также

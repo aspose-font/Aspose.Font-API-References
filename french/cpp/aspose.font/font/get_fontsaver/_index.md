@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::Font::get_FontSaver"
+title: "Aspose::Font::Font::get_FontSaver méthode"
 linktitle: "get_FontSaver"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::Font::get_FontSaver. Obtient la fonctionnalité d'enregistrement de police en C++."
+description: "Aspose::Font::Font::get_FontSaver méthode. Obtient la fonctionnalité d'enregistrement de Font en C++."
 type: docs
 weight: 700
 url: /fr/cpp/aspose.font/font/get_fontsaver/

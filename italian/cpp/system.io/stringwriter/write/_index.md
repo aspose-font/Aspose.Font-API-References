@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StringWriter::Write metodo"
-linktitle: "Write"
+title: "System::IO::StringWriter::Write method"
+linktitle: "Scrivi"
 second_title: "Aspose.Font per C++"
-description: "System::IO::StringWriter::Write metodo. Scrive il carattere specificato nello stream in C++."
+description: "System::IO::StringWriter::Write method. Scrive il carattere specificato nel flusso in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.io/stringwriter/write/
@@ -29,7 +29,7 @@ virtual void System::IO::StringWriter::Write(char_t value) override
 ## StringWriter::Write(const ArrayPtr\<char_t\>\&, int32_t, int32_t) method
 
 
-Scrive il sottointervallo specificato di caratteri dall'array di caratteri specificato nel flusso.
+Scrive il sottointervallo specificato di caratteri dall'array di caratteri specificato nello stream.
 
 ```cpp
 virtual void System::IO::StringWriter::Write(const ArrayPtr<char_t> &buffer, int32_t index, int32_t count) override
@@ -39,7 +39,7 @@ virtual void System::IO::StringWriter::Write(const ArrayPtr<char_t> &buffer, int
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | buffer | const ArrayPtr\<char_t\>\& | L'array contenente i caratteri da scrivere |
-| indice | int32_t | Un indice basato su zero dell'elemento in **buffer** al quale inizia il sottointervallo da scrivere |
+| indice | int32_t | Un indice basato su 0 dell'elemento in **buffer** al quale inizia il sottointervallo da scrivere |
 | count | int32_t | Il numero di caratteri nella sottointervallo da scrivere |
 
 ## Vedi anche
@@ -51,7 +51,7 @@ virtual void System::IO::StringWriter::Write(const ArrayPtr<char_t> &buffer, int
 ## StringWriter::Write(const String\&) method
 
 
-Scrive la stringa specificata nel flusso.
+Scrive la stringa specificata nello stream.
 
 ```cpp
 virtual void System::IO::StringWriter::Write(const String &value) override
@@ -60,7 +60,7 @@ virtual void System::IO::StringWriter::Write(const String &value) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | La stringa da scrivere |
+| valore | const String\\& | La stringa da scrivere |
 
 ## Vedi anche
 

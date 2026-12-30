@@ -1,8 +1,8 @@
 ---
-title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::IsNull‑Methode"
-linktitle: "IsNull"
+title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::IsNull Methode"
+linktitle: "IstNull"
 second_title: "Aspose.Font für C++"
-description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::IsNull‑Methode. Bestimmt, ob die Delegatensammlung in C++ leer ist."
+description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::IsNull Methode. Bestimmt, ob die Delegatensammlung in C++ leer ist."
 type: docs
 weight: 1300
 url: /de/cpp/system/multicastdelegate_returntype(argumenttypes...)_/isnull/
@@ -19,7 +19,7 @@ bool System::MulticastDelegate<ReturnType(ArgumentTypes...)>::IsNull() const
 
 ### ReturnValue
 
-True, wenn die Delegatensammlung leer ist, andernfalls – false
+Wahr, wenn die Delegatensammlung leer ist, andernfalls – falsch
 
 ## Siehe auch
 

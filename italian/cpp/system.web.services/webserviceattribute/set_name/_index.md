@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceAttribute::set_Name method"
+title: "System::Web::Services::WebServiceAttribute::set_Name metodo"
 linktitle: "set_Name"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::WebServiceAttribute::set_Name method. Imposta il nome del servizio XML Web in C++."
+description: "System::Web::Services::WebServiceAttribute::set_Name metodo. Imposta il nome del servizio XML Web in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.web.services/webserviceattribute/set_name/

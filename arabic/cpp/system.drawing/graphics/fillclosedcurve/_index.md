@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Graphics::FillClosedCurve"
+title: "System::Drawing::Graphics::FillClosedCurve method"
 linktitle: "FillClosedCurve"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Graphics::FillClosedCurve. يرسم منحنى مغلق باستخدام الفرشاة المحددة في C++."
+description: "System::Drawing::Graphics::FillClosedCurve method. يرسم منحنى مغلق باستخدام الفرشاة المحددة في C++."
 type: docs
 weight: 3200
 url: /ar/cpp/system.drawing/graphics/fillclosedcurve/
@@ -19,10 +19,10 @@ void System::Drawing::Graphics::FillClosedCurve(const SharedPtr<Brush> &brush, c
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| فرشاة | const SharedPtr\<Brush\>\& | فرشاة لاستخدامها عند رسم المنحنى |
-| points | const ArrayPtr\<Point\>\& | [Array](../../../system/array/) من النقاط التي تحدد المنحنى |
+| brush | const SharedPtr\<Brush\>\& | فرشاة للاستخدام عند رسم المنحنى |
+| points | const ArrayPtr\<Point\>\& | مصفوفة [Array](../../../system/array/) من النقاط التي تحدد المنحنى |
 | fillmode | Drawing2D::FillMode | متجاهل |
-| توتر | float | القيمة التي تحدد توتر المنحنى |
+| الشد | float | القيمة التي تحدد شد المنحنى |
 
 ## انظر أيضًا
 
@@ -46,10 +46,10 @@ void System::Drawing::Graphics::FillClosedCurve(const SharedPtr<Brush> &brush, c
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| فرشاة | const SharedPtr\<Brush\>\& | فرشاة لاستخدامها عند رسم المنحنى |
-| points | const ArrayPtr\<PointF\>\& | [Array](../../../system/array/) من النقاط التي تحدد المنحنى |
+| brush | const SharedPtr\<Brush\>\& | فرشاة للاستخدام عند رسم المنحنى |
+| points | const ArrayPtr\<PointF\>\& | مصفوفة [Array](../../../system/array/) من النقاط التي تحدد المنحنى |
 | fillmode | Drawing2D::FillMode | متجاهل |
-| توتر | float | القيمة التي تحدد توتر المنحنى |
+| الشد | float | القيمة التي تحدد شد المنحنى |
 
 ## انظر أيضًا
 

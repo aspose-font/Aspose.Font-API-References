@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::PathData::get_Points méthode"
+title: "Méthode System::Drawing::Drawing2D::PathData::get_Points"
 linktitle: "get_Points"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::PathData::get_Points méthode. Retourne un tableau contenant les points qui composent un chemin en C++."
+description: "Méthode System::Drawing::Drawing2D::PathData::get_Points. Retourne un tableau contenant les points qui composent un chemin en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.drawing.drawing2d/pathdata/get_points/

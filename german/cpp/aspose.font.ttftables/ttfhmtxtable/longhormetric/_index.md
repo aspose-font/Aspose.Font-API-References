@@ -21,8 +21,8 @@ class LongHorMetric : public System::Object,
 
 | Methode | Beschreibung |
 | --- | --- |
-| [get_AdvanceWidth](./get_advancewidth/)() const | Gibt den Vorwärtsbreitenwert zurück. |
-| [get_LeftSideBearing](./get_leftsidebearing/)() const | Gibt den Wert des linken Seitenrandes zurück. |
+| [get_AdvanceWidth](./get_advancewidth/)() const | Gibt den Vorschubbreitenwert zurück. |
+| [get_LeftSideBearing](./get_leftsidebearing/)() const | Gibt den Wert des linken Seitenabstands zurück. |
 | [LongHorMetric](./longhormetric/)() |  |
 ## Siehe auch
 

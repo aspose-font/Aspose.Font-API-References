@@ -2,7 +2,7 @@
 title: "طريقة System::Uri::GetComponents"
 linktitle: "GetComponents"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Uri::GetComponents. تُرجِع المكونات المحددة للـ URI الممثَّل بواسطة الكائن الحالي باستخدام الهروب المحدد في C++."
+description: "طريقة System::Uri::GetComponents. تُرجع المكونات المحددة للـ URI التي يمثلها الكائن الحالي باستخدام الهروب المحدد في C++."
 type: docs
 weight: 2500
 url: /ar/cpp/system/uri/getcomponents/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/uri/getcomponents/
 ## Uri::GetComponents method
 
 
-يعيد المكوّنات المحددة لـ URI الممثَّل بواسطة الكائن الحالي باستخدام التهَرِيج المحدد.
+يرجع المكوّنات المحددة لـ URI الممثل بواسطة الكائن الحالي باستخدام الهروب المحدد.
 
 ```cpp
 String System::Uri::GetComponents(UriComponents components, UriFormat format) const
@@ -19,7 +19,7 @@ String System::Uri::GetComponents(UriComponents components, UriFormat format) co
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| components | UriComponents | تركيبة بتية من قيم [UriComponents](../../uricomponents/) التي تحدد أي أجزاء من URI يجب إرجاعها |
+| components | UriComponents | تركيبة بتية من قيم [UriComponents](../../uricomponents/) التي تحدد أي أجزاء من الـ URI يجب إرجاعها |
 | صيغة | UriFormat | يحدد كيفية هروب الأحرف الخاصة |
 
 ### ReturnValue

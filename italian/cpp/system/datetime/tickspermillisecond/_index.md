@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::TicksPerMillisecond campo"
+title: "Campo System::DateTime::TicksPerMillisecond"
 linktitle: "TicksPerMillisecond"
 second_title: "Aspose.Font per C++"
-description: "System::DateTime::TicksPerMillisecond campo. Il numero di tick in un millisecondo in C++."
+description: "Campo System::DateTime::TicksPerMillisecond. Il numero di tick in un millisecondo in C++."
 type: docs
 weight: 7900
 url: /it/cpp/system/datetime/tickspermillisecond/

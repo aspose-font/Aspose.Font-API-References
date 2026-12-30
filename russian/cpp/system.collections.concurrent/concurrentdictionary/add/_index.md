@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Concurrent::ConcurrentDictionary::Add"
-linktitle: "Add"
+title: "System::Collections::Concurrent::ConcurrentDictionary::Add method"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Concurrent::ConcurrentDictionary::Add. Добавляет значение в словарь в C++."
+description: "System::Collections::Concurrent::ConcurrentDictionary::Add method. Добавляет значение в словарь в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.concurrent/concurrentdictionary/add/
@@ -19,8 +19,8 @@ virtual void System::Collections::Concurrent::ConcurrentDictionary<TKey, TValue>
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключ | const TKey\& | Ключ для добавления. |
-| значение | const TValue\& | Значение для добавления. |
+| key | const TKey\& | Ключ для добавления. |
+| value | const TValue\& | Значение для добавления. |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::OperatingSystem::get_Version"
+title: "System::OperatingSystem::get_Version méthode"
 linktitle: "get_Version"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::OperatingSystem::get_Version. Retourne une référence constante à un objet Version représentant la version du système d'exploitation représenté par l'objet actuel en C++."
+description: "System::OperatingSystem::get_Version méthode. Retourne une référence constante à un objet Version représentant la version du système d'exploitation représenté par l'objet actuel en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system/operatingsystem/get_version/

@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_BlueViolet méthode"
-linktitle: "get_BleuViolet"
+linktitle: "get_BlueViolet"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_BlueViolet méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF8A2BE2 en C++."
 type: docs

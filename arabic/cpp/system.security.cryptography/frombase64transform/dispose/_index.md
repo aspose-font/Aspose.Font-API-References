@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::FromBase64Transform::Dispose method"
+title: "System::Security::Cryptography::FromBase64Transform::Dispose طريقة"
 linktitle: "Dispose"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::FromBase64Transform::Dispose method. يحرر موارد نظام التشغيل التي حصل عليها الكائن الحالي في C++."
+description: "System::Security::Cryptography::FromBase64Transform::Dispose طريقة. يفرج عن موارد نظام التشغيل التي حصل عليها الكائن الحالي في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.security.cryptography/frombase64transform/dispose/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/frombase64transform/dispose/
 ## FromBase64Transform::Dispose method
 
 
-يطلق موارد نظام التشغيل التي حصل عليها الكائن الحالي.
+يطلق موارد نظام التشغيل التي تم الحصول عليها بواسطة الكائن الحالي.
 
 ```cpp
 void System::Security::Cryptography::FromBase64Transform::Dispose()

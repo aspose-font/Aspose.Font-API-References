@@ -27,7 +27,7 @@ Eine neu erstellte Instanz der IPHostEntry-Klasse.
 ## Hinweise
 
 
-Erstellt eine neue Instanz der IPHostEntry-Klasse mit dem angegebenen Hostnamen.
+Erstellt eine neue IPHostEntry-Klasse-Instanz unter Verwendung des angegebenen Hostnamens.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

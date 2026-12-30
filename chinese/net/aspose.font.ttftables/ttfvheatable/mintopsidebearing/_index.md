@@ -8,13 +8,13 @@ url: /zh/net/aspose.font.ttftables/ttfvheatable/mintopsidebearing/
 ---
 ## TtfVheaTable.MinTopSideBearing property
 
-获取 MinTopSideBearing。字体中以 FUnits 为单位的最小顶部侧边距测量值。
+获取 MinTopSideBearing。此字体中发现的最小顶部侧边距测量值，单位为 FUnits。
 
 ```csharp
 public short MinTopSideBearing { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfVheaTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

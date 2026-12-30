@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/numberformatinfo/get_currencydecimaldigits/
 ## NumberFormatInfo::get_CurrencyDecimalDigits method
 
 
-Obtient le nombre de décimales monétaires.
+Obtient le nombre de décimales de la monnaie.
 
 ```cpp
 int System::Globalization::NumberFormatInfo::get_CurrencyDecimalDigits() const
@@ -19,7 +19,7 @@ int System::Globalization::NumberFormatInfo::get_CurrencyDecimalDigits() const
 
 ### ReturnValue
 
-Nombre de décimales de la monnaie.
+Nombre de décimales monétaires.
 
 ## Voir aussi
 

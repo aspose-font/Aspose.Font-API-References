@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpKnownHeaderNames::ProxyAuthenticate حقل"
+title: "System::Net::HttpKnownHeaderNames::ProxyAuthenticate الحقل"
 linktitle: "ProxyAuthenticate"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpKnownHeaderNames::ProxyAuthenticate حقل. اسم رأس ''Proxy-Authenticate'' في C++."
+description: "System::Net::HttpKnownHeaderNames::ProxyAuthenticate الحقل. اسم الرأس ''Proxy-Authenticate'' في C++."
 type: docs
 weight: 4000
 url: /ar/cpp/system.net/httpknownheadernames/proxyauthenticate/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpknownheadernames/proxyauthenticate/
 ## ProxyAuthenticate field
 
 
-اسم الرأس 'Proxy-Authenticate'.
+اسم رأس 'Proxy-Authenticate'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::ProxyAuthenticate

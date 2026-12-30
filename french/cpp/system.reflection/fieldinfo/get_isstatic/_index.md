@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Reflection::FieldInfo::get_IsStatic"
+title: "Méthode get_IsStatic de System::Reflection::FieldInfo"
 linktitle: "get_IsStatic"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Reflection::FieldInfo::get_IsStatic. Obtient une valeur indiquant si le champ est statique en C++."
+description: "Méthode get_IsStatic de System::Reflection::FieldInfo. Obtient une valeur indiquant si le champ est statique en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.reflection/fieldinfo/get_isstatic/
@@ -19,7 +19,7 @@ bool System::Reflection::FieldInfo::get_IsStatic()
 
 ### ReturnValue
 
-true si ce champ est statique ; sinon, false.
+true si ce champ est statique ; sinon, false.
 
 ## Voir aussi
 

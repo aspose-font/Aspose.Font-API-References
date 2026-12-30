@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::ThreadPoolImpl::QueueUserWorkItem metodo"
+title: "Metodo System::Threading::ThreadPoolImpl::QueueUserWorkItem"
 linktitle: "QueueUserWorkItem"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::ThreadPoolImpl::QueueUserWorkItem metodo. Aggiunge un'unità di lavoro alla coda in C++."
+description: "Metodo System::Threading::ThreadPoolImpl::QueueUserWorkItem. Aggiunge un elemento di lavoro alla coda in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.threading/threadpoolimpl/queueuserworkitem/
@@ -20,7 +20,7 @@ bool System::Threading::ThreadPoolImpl::QueueUserWorkItem(WaitCallback callback,
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | callback | WaitCallback | Funzione di callback da eseguire. |
-| stato | const System::SharedPtr\<System::Object\>\& | Argomento della funzione di callback. |
+| state | const System::SharedPtr\<System::Object\>\& | Argomento della funzione di callback. |
 
 ### ReturnValue
 

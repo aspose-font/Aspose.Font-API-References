@@ -1,9 +1,9 @@
 ---
 title: "UnicodePlatformSpecificId"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "تمثل تعداد خاص بمنصة Unicode."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل تعداد خاص بمنصة Unicode."
 type: docs
-weight: 143
+weight: 155
 url: /ar/java/com.aspose.font/unicodeplatformspecificid/
 ---
 **Inheritance:**
@@ -12,16 +12,16 @@ java.lang.Object, java.lang.Enum
 public enum UnicodePlatformSpecificId extends Enum<UnicodePlatformSpecificId>
 ```
 
-تمثل تعداد خاص بمنصة Unicode.
+يمثل تعداد خاص بمنصة Unicode.
 ## الحقول
 
 | حقل | الوصف |
 | --- | --- |
-| [Default](#Default) | القيمة 0 الدلالات الافتراضية (Unicode 1.0). |
-| [ISO10646_1993](#ISO10646-1993) | القيمة 2 دلالات ISO 10646 1993 (مهمل). |
-| [Unicode1_1](#Unicode1-1) | القيمة 1 دلالات Unicode 1.1. |
-| [Unicode2_0](#Unicode2-0) | القيمة 3 دلالات Unicode 2.0 أو أحدث. |
-| [Unicode2_0_Full](#Unicode2-0-Full) | القيمة 4 دلالات Unicode 2.0 وما بعده (يسمح بأحرف غير BMP)، مجموعة Unicode الكاملة. |
+| [Default](#Default) | القيمة 0 الدلالة الافتراضية (Unicode 1.0). |
+| [ISO10646_1993](#ISO10646-1993) | القيمة 2 دلالة ISO 10646 1993 (مهملة). |
+| [Unicode1_1](#Unicode1-1) | القيمة 1 دلالة Unicode 1.1. |
+| [Unicode2_0](#Unicode2-0) | القيمة 3 دلالة Unicode 2.0 أو أحدث. |
+| [Unicode2_0_Full](#Unicode2-0-Full) | القيمة 4 دلالة Unicode 2.0 وما بعده (يسمح بأحرف غير BMP)، مجموعة Unicode الكاملة. |
 ## الطرق
 
 | طريقة | الوصف |
@@ -49,7 +49,7 @@ public static final UnicodePlatformSpecificId Default
 ```
 
 
-القيمة 0 الدلالات الافتراضية (Unicode 1.0).
+القيمة 0 الدلالة الافتراضية (Unicode 1.0).
 
 ### ISO10646_1993 {#ISO10646-1993}
 ```
@@ -57,7 +57,7 @@ public static final UnicodePlatformSpecificId ISO10646_1993
 ```
 
 
-القيمة 2 دلالات ISO 10646 1993 (مهمل).
+القيمة 2 دلالة ISO 10646 1993 (مهملة).
 
 ### Unicode1_1 {#Unicode1-1}
 ```
@@ -65,7 +65,7 @@ public static final UnicodePlatformSpecificId Unicode1_1
 ```
 
 
-القيمة 1 دلالات Unicode 1.1.
+القيمة 1 دلالة Unicode 1.1.
 
 ### Unicode2_0 {#Unicode2-0}
 ```
@@ -73,7 +73,7 @@ public static final UnicodePlatformSpecificId Unicode2_0
 ```
 
 
-القيمة 3 دلالات Unicode 2.0 أو أحدث. Unicode BMP فقط.
+القيمة 3 دلالة Unicode 2.0 أو أحدث. Unicode BMP فقط.
 
 ### Unicode2_0_Full {#Unicode2-0-Full}
 ```
@@ -81,7 +81,7 @@ public static final UnicodePlatformSpecificId Unicode2_0_Full
 ```
 
 
-القيمة 4 دلالات Unicode 2.0 وما بعده (يسمح بأحرف غير BMP)، مجموعة Unicode الكاملة.
+القيمة 4 دلالة Unicode 2.0 وما بعده (يسمح بأحرف غير BMP)، مجموعة Unicode الكاملة.
 
 ### <T>valueOf(Class<T> arg0, String arg1) {#-T-valueOf-java.lang.Class-T--java.lang.String-}
 ```

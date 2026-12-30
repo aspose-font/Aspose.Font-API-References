@@ -19,15 +19,14 @@ bool System::Drawing::Color::operator==(const Color &r) const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| r | const Color\& | Das [Color](../)-Objekt, mit dem das aktuelle Objekt verglichen wird |
+| r | const Color\& | Das [Color](../)-Objekt, mit dem das aktuelle Objekt verglichen wird. |
 
 ### ReturnValue
 
-Wahr, wenn sowohl das aktuelle als auch das angegebene Objekt dieselbe Farbe darstellen, andernfalls - falsch
+Wahr, wenn sowohl das aktuelle als auch das angegebene Objekt dieselbe Farbe darstellen, andernfalls – false
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

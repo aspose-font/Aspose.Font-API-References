@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric::LongVerMetric منشئ"
 linktitle: "LongVerMetric"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام منشئ LongVerMetric من فئة Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric في C++."
+description: "كيفية استخدام منشئ LongVerMetric لفئة Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.ttftables/ttfvmtxtable/longvermetric/longvermetric/

@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpknownheadernames/contenttype/
 ## ContentType field
 
 
-Заголовок 'Content-Type'.
+Имя заголовка 'Content-Type'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::ContentType

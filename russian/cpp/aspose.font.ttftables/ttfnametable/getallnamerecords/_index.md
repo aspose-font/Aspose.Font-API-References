@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfNameTable::GetAllNameRecords метод"
+title: "Aspose::Font::TtfTables::TtfNameTable::GetAllNameRecords method"
 linktitle: "GetAllNameRecords"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfNameTable::GetAllNameRecords метод. Возвращает все структуры NameRecord из таблицы в C++."
+description: "Aspose::Font::TtfTables::TtfNameTable::GetAllNameRecords method. Возвращает все структуры NameRecord из таблицы в C++."
 type: docs
 weight: 600
 url: /ru/cpp/aspose.font.ttftables/ttfnametable/getallnamerecords/

@@ -10,7 +10,7 @@ url: /it/cpp/system.io/textreader/readtoend/
 ## TextReader::ReadToEnd method
 
 
-Legge i caratteri dal flusso fino alla fine del flusso.
+Legge i caratteri dallo stream fino alla fine dello stream.
 
 ```cpp
 virtual System::String System::IO::TextReader::ReadToEnd()

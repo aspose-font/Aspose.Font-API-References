@@ -2,7 +2,7 @@
 title: "System::DateTimeOffset::ToString méthode"
 linktitle: "ToString"
 second_title: "Aspose.Font pour C++"
-description: "System::DateTimeOffset::ToString method. Convertit l'objet actuel en chaîne en C++."
+description: "System::DateTimeOffset::ToString méthode. Convertit l'objet actuel en chaîne en C++."
 type: docs
 weight: 4500
 url: /fr/cpp/system/datetimeoffset/tostring/
@@ -80,7 +80,7 @@ String System::DateTimeOffset::ToString(const String &format) const
 ## DateTimeOffset::ToString(const String\&, const SharedPtr\<IFormatProvider\>\&) const method
 
 
-Convertit l'objet actuel en chaîne en utilisant le format spécifié et le fournisseur de format.
+Convertit l'objet actuel en chaîne en utilisant le format et le fournisseur de format spécifiés.
 
 ```cpp
 String System::DateTimeOffset::ToString(const String &format, const SharedPtr<IFormatProvider> &provider) const

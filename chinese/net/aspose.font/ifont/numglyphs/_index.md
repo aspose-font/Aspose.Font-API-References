@@ -1,7 +1,7 @@
 ---
 title: "IFont.NumGlyphs"
 second_title: "Aspose.Font for .NET API 参考"
-description: "IFont 属性。获取字体中的字形数量"
+description: "IFont 属性。获取字体中字形的数量"
 type: docs
 weight: 110
 url: /zh/net/aspose.font/ifont/numglyphs/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font/ifont/numglyphs/
 public int NumGlyphs { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * interface [IFont](../)
 * namespace [Aspose.Font](../../../aspose.font/)

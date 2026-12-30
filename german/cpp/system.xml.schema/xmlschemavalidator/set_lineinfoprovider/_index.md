@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaValidator::set_LineInfoProvider Methode"
 linktitle: "set_LineInfoProvider"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaValidator::set_LineInfoProvider-Methode. Legt die Zeilennummerinformationen für den zu validierenden XML-Knoten in C++ fest."
+description: "System::Xml::Schema::XmlSchemaValidator::set_LineInfoProvider‑Methode. Legt die Zeilennummerinformationen für den zu validierenden XML‑Knoten in C++ fest."
 type: docs
 weight: 1100
 url: /de/cpp/system.xml.schema/xmlschemavalidator/set_lineinfoprovider/

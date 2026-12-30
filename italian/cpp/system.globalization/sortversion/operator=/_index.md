@@ -19,6 +19,5 @@ SortVersion & System::Globalization::SortVersion::operator=(const SortVersion &)
 ## Vedi anche
 
 * Class [SortVersion](../)
-* Class [SortVersion](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Object::GetType"
+title: "System::Object::GetType метод"
 linktitle: "GetType"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Object::GetType. Получает фактический тип объекта. Аналог вызова C# System.Object.GetType() в C++."
+description: "System::Object::GetType метод. Получает фактический тип объекта. Аналог вызова C# System.Object.GetType() в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system/object/gettype/

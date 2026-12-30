@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ColorMatrix::ColorMatrix constructor"
+title: "System::Drawing::Imaging::ColorMatrix::ColorMatrix конструктор"
 linktitle: "ColorMatrix"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::ColorMatrix::ColorMatrix constructor. Создаёт новый экземпляр класса ColorMatrix и инициализирует его значениями единичной матрицы в C++."
+description: "System::Drawing::Imaging::ColorMatrix::ColorMatrix конструктор. Создаёт новый экземпляр класса ColorMatrix и инициализирует его значениями единичной матрицы в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.drawing.imaging/colormatrix/colormatrix/
@@ -33,7 +33,7 @@ System::Drawing::Imaging::ColorMatrix::ColorMatrix(const System::ArrayPtr<System
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| matrix | const System::ArrayPtr\<System::ArrayPtr\<float\>\>\& | Двумерный массив, содержащий значения для инициализации матрицы. |
+| матрица | const System::ArrayPtr\<System::ArrayPtr\<float\>\>\& | Двумерный массив, содержащий значение для инициализации матрицы |
 
 ## См. также
 

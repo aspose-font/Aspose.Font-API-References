@@ -19,12 +19,12 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, ch
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const String\& | Quellzeichenkette. |
+| Quelle | const String\& | Quellzeichenfolge. |
 | Wert | char16_t | Zeichen. |
 
 ### ReturnValue
 
-Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Siehe auch
 
@@ -35,7 +35,7 @@ Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
 ## CompareInfo::IndexOf(const String\&, char16_t, CompareOptions) const method
 
 
-Sucht nach dem angegebenen Zeichen. Nur der Ordinalmodus wird unterstützt.
+Sucht nach dem angegebenen Zeichen. Nur der Modus Ordinal wird unterstützt.
 
 ```cpp
 virtual int System::Globalization::CompareInfo::IndexOf(const String &source, char16_t value, CompareOptions options) const
@@ -44,13 +44,13 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, ch
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const String\& | Quellzeichenkette. |
+| Quelle | const String\& | Quellzeichenfolge. |
 | Wert | char16_t | Zeichen. |
-| Optionen | CompareOptions | Suchoptionen. |
+| options | CompareOptions | Suchoptionen. |
 
 ### ReturnValue
 
-Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Siehe auch
 
@@ -71,13 +71,13 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, ch
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const String\& | Quellzeichenkette. |
+| Quelle | const String\& | Quellzeichenfolge. |
 | Wert | char16_t | Zeichen. |
-| start_index | int | Startindex für die Suche im Quellstring. |
+| start_index | int | Nachschlage-Startindex im Quellstring. |
 
 ### ReturnValue
 
-Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Siehe auch
 
@@ -88,7 +88,7 @@ Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
 ## CompareInfo::IndexOf(const String\&, char16_t, int, CompareOptions) const method
 
 
-Sucht nach dem angegebenen Zeichen. Nur der Ordinalmodus wird unterstützt.
+Sucht nach dem angegebenen Zeichen. Nur der Modus Ordinal wird unterstützt.
 
 ```cpp
 virtual int System::Globalization::CompareInfo::IndexOf(const String &source, char16_t value, int start_index, CompareOptions options) const
@@ -97,14 +97,14 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, ch
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const String\& | Quellzeichenkette. |
+| Quelle | const String\& | Quellzeichenfolge. |
 | Wert | char16_t | Zeichen. |
-| start_index | int | Startindex für die Suche im Quellstring. |
-| Optionen | CompareOptions | Suchoptionen. |
+| start_index | int | Nachschlage-Startindex im Quellstring. |
+| options | CompareOptions | Suchoptionen. |
 
 ### ReturnValue
 
-Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Siehe auch
 
@@ -125,14 +125,14 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, ch
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const String\& | Quellzeichenkette. |
+| Quelle | const String\& | Quellzeichenfolge. |
 | Wert | char16_t | Zeichen. |
-| start_index | int | Startindex für die Suche im Quellstring. |
-| count | int | Anzahl der Zeichen im Quellstring. |
+| start_index | int | Nachschlage-Startindex im Quellstring. |
+| Anzahl | int | Anzahl der Zeichen im Quellstring. |
 
 ### ReturnValue
 
-Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Siehe auch
 
@@ -143,7 +143,7 @@ Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
 ## CompareInfo::IndexOf(const String\&, char16_t, int, int, CompareOptions) const method
 
 
-Sucht nach dem angegebenen Zeichen. Nur der Ordinalmodus wird unterstützt.
+Sucht nach dem angegebenen Zeichen. Nur der Modus Ordinal wird unterstützt.
 
 ```cpp
 virtual int System::Globalization::CompareInfo::IndexOf(const String &source, char16_t value, int start_index, int count, CompareOptions options) const
@@ -152,15 +152,15 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, ch
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const String\& | Quellzeichenkette. |
+| Quelle | const String\& | Quellzeichenfolge. |
 | Wert | char16_t | Zeichen. |
-| start_index | int | Startindex für die Suche im Quellstring. |
-| count | int | Anzahl der Zeichen im Quellstring. |
-| Optionen | CompareOptions | Suchoptionen. |
+| start_index | int | Nachschlage-Startindex im Quellstring. |
+| Anzahl | int | Anzahl der Zeichen im Quellstring. |
+| options | CompareOptions | Suchoptionen. |
 
 ### ReturnValue
 
-Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Siehe auch
 
@@ -172,7 +172,7 @@ Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
 ## CompareInfo::IndexOf(const String\&, const String\&) const method
 
 
-Sucht nach Teilzeichenfolge.
+Sucht nach Teilzeichenkette.
 
 ```cpp
 virtual int System::Globalization::CompareInfo::IndexOf(const String &source, const String &value) const
@@ -181,12 +181,12 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, co
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const String\& | Quellzeichenkette. |
+| Quelle | const String\& | Quellzeichenfolge. |
 | Wert | const String\& | Nachschlagewert. |
 
 ### ReturnValue
 
-Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Siehe auch
 
@@ -197,7 +197,7 @@ Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
 ## CompareInfo::IndexOf(const String\&, const String\&, CompareOptions) const method
 
 
-Sucht nach Teilzeichenfolge. Nur der Ordinalmodus wird unterstützt.
+Sucht nach Teilzeichenkette. Nur der Modus Ordinal wird unterstützt.
 
 ```cpp
 virtual int System::Globalization::CompareInfo::IndexOf(const String &source, const String &value, CompareOptions options) const
@@ -206,13 +206,13 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, co
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const String\& | Quellzeichenkette. |
+| Quelle | const String\& | Quellzeichenfolge. |
 | Wert | const String\& | Nachschlagewert. |
-| Optionen | CompareOptions | Suchoptionen. |
+| options | CompareOptions | Suchoptionen. |
 
 ### ReturnValue
 
-Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Siehe auch
 
@@ -224,7 +224,7 @@ Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
 ## CompareInfo::IndexOf(const String\&, const String\&, int) const method
 
 
-Sucht nach Teilzeichenfolge.
+Sucht nach Teilzeichenkette.
 
 ```cpp
 virtual int System::Globalization::CompareInfo::IndexOf(const String &source, const String &value, int start_index) const
@@ -233,13 +233,13 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, co
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const String\& | Quellzeichenkette. |
+| Quelle | const String\& | Quellzeichenfolge. |
 | Wert | const String\& | Nachschlagewert. |
-| start_index | int | Startindex für die Suche im Quellstring. |
+| start_index | int | Nachschlage-Startindex im Quellstring. |
 
 ### ReturnValue
 
-Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Siehe auch
 
@@ -250,7 +250,7 @@ Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
 ## CompareInfo::IndexOf(const String\&, const String\&, int, CompareOptions) const method
 
 
-Sucht nach Teilzeichenfolge. Nur der Ordinalmodus wird unterstützt.
+Sucht nach Teilzeichenkette. Nur der Modus Ordinal wird unterstützt.
 
 ```cpp
 virtual int System::Globalization::CompareInfo::IndexOf(const String &source, const String &value, int start_index, CompareOptions options) const
@@ -259,14 +259,14 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, co
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const String\& | Quellzeichenkette. |
+| Quelle | const String\& | Quellzeichenfolge. |
 | Wert | const String\& | Nachschlagewert. |
-| start_index | int | Startindex für die Suche im Quellstring. |
-| Optionen | CompareOptions | Suchoptionen. |
+| start_index | int | Nachschlage-Startindex im Quellstring. |
+| options | CompareOptions | Suchoptionen. |
 
 ### ReturnValue
 
-Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Siehe auch
 
@@ -278,7 +278,7 @@ Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
 ## CompareInfo::IndexOf(const String\&, const String\&, int, int) const method
 
 
-Sucht nach Teilzeichenfolge.
+Sucht nach Teilzeichenkette.
 
 ```cpp
 virtual int System::Globalization::CompareInfo::IndexOf(const String &source, const String &value, int start_index, int count) const
@@ -287,14 +287,14 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, co
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const String\& | Quellzeichenkette. |
+| Quelle | const String\& | Quellzeichenfolge. |
 | Wert | const String\& | Nachschlagewert. |
-| start_index | int | Startindex für die Suche im Quellstring. |
-| count | int | Anzahl der Zeichen im Quellstring. |
+| start_index | int | Nachschlage-Startindex im Quellstring. |
+| Anzahl | int | Anzahl der Zeichen im Quellstring. |
 
 ### ReturnValue
 
-Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Siehe auch
 
@@ -305,7 +305,7 @@ Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
 ## CompareInfo::IndexOf(const String\&, const String\&, int, int, CompareOptions) const method
 
 
-Sucht nach Teilzeichenfolge. Nur der Ordinalmodus wird unterstützt.
+Sucht nach Teilzeichenkette. Nur der Modus Ordinal wird unterstützt.
 
 ```cpp
 virtual int System::Globalization::CompareInfo::IndexOf(const String &source, const String &value, int start_index, int count, CompareOptions options) const
@@ -314,15 +314,15 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, co
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const String\& | Quellzeichenkette. |
+| Quelle | const String\& | Quellzeichenfolge. |
 | Wert | const String\& | Nachschlagewert. |
-| start_index | int | Startindex für die Suche im Quellstring. |
-| count | int | Anzahl der Zeichen im Quellstring. |
-| Optionen | CompareOptions | Suchoptionen. |
+| start_index | int | Nachschlage-Startindex im Quellstring. |
+| Anzahl | int | Anzahl der Zeichen im Quellstring. |
+| options | CompareOptions | Suchoptionen. |
 
 ### ReturnValue
 
-Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Siehe auch
 

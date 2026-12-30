@@ -4,13 +4,13 @@ linktitle: "rbegin"
 second_title: "Aspose.Font для C++"
 description: "Метод System::String::rbegin. Возвращает обратный итератор к последнему символу (если он есть) фактического буфера строки в C++."
 type: docs
-weight: 3700
+weight: 3800
 url: /ru/cpp/system/string/rbegin/
 ---
 ## String::rbegin method
 
 
-Возвращает обратный итератор к последнему символу (если есть) фактического буфера строки.
+Возвращает обратный итератор к последнему символу (если он есть) фактического буфера строки.
 
 ```cpp
 reverse_iterator System::String::rbegin() const
@@ -19,7 +19,7 @@ reverse_iterator System::String::rbegin() const
 
 ### ReturnValue
 
-Обратный итератор к последнему символу фактического буфера строки (если он есть) или тот же, что и [rend()](../rend/).
+Обратный итератор к последнему символу фактического буфера строки (если он есть) или то же, что и [rend()](../rend/).
 
 ## См. также
 

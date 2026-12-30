@@ -4,7 +4,7 @@ linktitle: "Событие"
 second_title: "Aspose.Font для C++"
 description: "typedef System::Event. Представляет событие — механизм, с помощью которого подписчики уведомляются о событии интереса посредством вызова делегата в C++."
 type: docs
-weight: 11300
+weight: 12500
 url: /ru/cpp/system/event/
 ---
 ## Event typedef
@@ -13,7 +13,7 @@ url: /ru/cpp/system/event/
 Представляет событие — механизм, с помощью которого подписчики уведомляются о событии интереса посредством вызова делегата.
 
 ```cpp
-using System::Event =  MulticastDelegate<Args...>
+using System::Event = MulticastDelegate<Args...>
 ```
 
 

@@ -2,7 +2,7 @@
 title: "System::ExceptionWrapper::ExceptionType typedef"
 linktitle: "ExceptionType"
 second_title: "Aspose.Font per C++"
-description: "System::ExceptionWrapper::ExceptionType typedef. Utilizzato per le funzioni di casting in C++."
+description: "System::ExceptionWrapper::ExceptionType typedef. Utilizzato per le funzioni di cast in C++."
 type: docs
 weight: 800
 url: /it/cpp/system/exceptionwrapper/exceptiontype/
@@ -10,10 +10,10 @@ url: /it/cpp/system/exceptionwrapper/exceptiontype/
 ## ExceptionType typedef
 
 
-Utilizzato per funzioni di casting.
+Utilizzato per funzioni di cast.
 
 ```cpp
-using System::ExceptionWrapper< T >::ExceptionType =  T
+using System::ExceptionWrapper< T >::ExceptionType = T
 ```
 
 ## Vedi anche

@@ -1,8 +1,8 @@
 ---
 title: "System::Threading::Thread::Start метод"
-linktitle: "Запуск"
+linktitle: "Start"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Thread::Start метод. Запускает поток, используя объект аргумента null в C++."
+description: "System::Threading::Thread::Start метод. Запускает поток, используя объект нулевого аргумента в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system.threading/thread/start/

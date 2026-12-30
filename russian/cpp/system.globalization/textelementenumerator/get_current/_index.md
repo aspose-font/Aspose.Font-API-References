@@ -24,7 +24,6 @@ SharedPtr<Object> System::Globalization::TextElementEnumerator::get_Current() co
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TextElementEnumerator](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

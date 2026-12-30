@@ -4,7 +4,7 @@ linktitle: "IsInfinity"
 second_title: "Aspose.Font для C++"
 description: "Метод System::IsInfinity. Определяет, представляет ли указанное значение бесконечность в C++."
 type: docs
-weight: 22700
+weight: 24400
 url: /ru/cpp/system/isinfinity/
 ---
 ## System::IsInfinity method
@@ -23,7 +23,7 @@ template<typename T> bool System::IsInfinity(const T &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const T\& | Значение для проверки |
+| value | const T\& | Значение для проверки |
 
 ### ReturnValue
 

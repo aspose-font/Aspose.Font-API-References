@@ -2,7 +2,7 @@
 title: "System::EnumValues::GetValueOf méthode"
 linktitle: "GetValueOf"
 second_title: "Aspose.Font pour C++"
-description: "System::EnumValues::GetValueOf méthode. Retourne la valeur encapsulée de la constante d'énumération avec le nom spécifié en C++."
+description: "Méthode System::EnumValues::GetValueOf. Retourne la valeur empaquetée de la constante d'énumération portant le nom spécifié en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system/enumvalues/getvalueof/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/enumvalues/getvalueof/
 ## EnumValues::GetValueOf(const String\&, bool) const method
 
 
-Renvoie la valeur empaquetée de la constante d’énumération avec le nom spécifié.
+Renvoie la valeur empaquetée de la constante d'énumération avec le nom spécifié.
 
 ```cpp
 virtual SharedPtr<Object> System::EnumValues<E, Guard>::GetValueOf(const String &str, bool ignoreCase) const override
@@ -37,7 +37,7 @@ Une valeur encapsulée de la constante d'énumération dont le nom est spécifi�
 ## EnumValues::GetValueOf(long) const method
 
 
-Renvoie la valeur empaquetée de la constante d’énumération avec la valeur spécifiée.
+Renvoie la valeur empaquetée de la constante d'énumération avec la valeur spécifiée.
 
 ```cpp
 virtual SharedPtr<Object> System::EnumValues<E, Guard>::GetValueOf(long val) const override

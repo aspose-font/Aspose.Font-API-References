@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadSubtree Methode"
+title: "System::Xml::XmlReader::ReadSubtree-Methode"
 linktitle: "ReadSubtree"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlReader::ReadSubtree Methode. Gibt eine neue XmlReader-Instanz zurück, die verwendet werden kann, um den aktuellen Knoten und alle seine Nachfolger in C++ zu lesen."
+description: "System::Xml::XmlReader::ReadSubtree-Methode. Gibt eine neue XmlReader-Instanz zurück, die zum Lesen des aktuellen Knotens und aller seiner Nachkommen in C++ verwendet werden kann."
 type: docs
 weight: 7000
 url: /de/cpp/system.xml/xmlreader/readsubtree/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreader/readsubtree/
 ## XmlReader::ReadSubtree method
 
 
-Gibt eine neue [XmlReader](../)-Instanz zurück, die verwendet werden kann, um den aktuellen Knoten und alle seine Nachfolger zu lesen.
+Gibt eine neue [XmlReader](../)-Instanz zurück, die zum Lesen des aktuellen Knotens und aller seiner Nachkommen verwendet werden kann.
 
 ```cpp
 virtual SharedPtr<XmlReader> System::Xml::XmlReader::ReadSubtree()

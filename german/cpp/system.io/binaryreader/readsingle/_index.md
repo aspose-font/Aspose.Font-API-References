@@ -10,7 +10,7 @@ url: /de/cpp/system.io/binaryreader/readsingle/
 ## BinaryReader::ReadSingle method
 
 
-Liest 4 Bytes aus dem Eingabestream und gibt sie als single‑Präzisions‑Gleitkommawert zurück.
+Liest 4 Bytes aus dem Eingabestream und gibt sie als Gleitkommawert mit einfacher Genauigkeit zurück.
 
 ```cpp
 virtual float System::IO::BinaryReader::ReadSingle()
@@ -19,7 +19,7 @@ virtual float System::IO::BinaryReader::ReadSingle()
 
 ### ReturnValue
 
-Ein Gleitkommawert mit einfacher Genauigkeit gelesen
+Ein gelesener Gleitkommawert mit einfacher Genauigkeit
 
 ## Siehe auch
 

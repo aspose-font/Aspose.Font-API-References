@@ -1,8 +1,8 @@
 ---
 title: "Méthode System::Net::Http::Headers::HttpHeaders::TryGetValues"
-linktitle: "EssayerObtenirValeurs"
+linktitle: "TryGetValues"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Http::Headers::HttpHeaders::TryGetValues. Essaie d’obtenir les valeurs correspondantes par le nom spécifié en C++."
+description: "Méthode System::Net::Http::Headers::HttpHeaders::TryGetValues. Tente d'obtenir les valeurs correspondantes par le nom spécifié en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system.net.http.headers/httpheaders/trygetvalues/
@@ -19,12 +19,12 @@ bool System::Net::Http::Headers::HttpHeaders::TryGetValues(String name, System::
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom de l'en-tête. |
+| nom | Chaîne | Le nom de l'en-tête. |
 | valeurs | System::SharedPtr\<Collections::Generic::IEnumerable\<String\>\>\& | Une instance où les valeurs correspondantes seront assignées. |
 
 ### ReturnValue
 
-Vrai lorsque les valeurs d’en-tête sont trouvées par le nom spécifié, sinon faux.
+Vrai lorsque les valeurs d'en-tête sont trouvées par le nom spécifié, sinon faux.
 
 ## Voir aussi
 

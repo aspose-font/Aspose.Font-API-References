@@ -2,15 +2,15 @@
 title: "System::Collections::Generic::SortedSetPtr класс"
 linktitle: "SortedSetPtr"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::SortedSetPtr класс. Указатель для хранения ссылок на SortedSet. Этот тип является указателем для управления удалением других объектов. Его следует выделять в стеке и передавать функциям либо по значению, либо по константной ссылке в C++."
+description: "System::Collections::Generic::SortedSetPtr класс. Указатель для хранения ссылок на SortedSet. Этот тип является указателем для управления удалением других объектов. Его следует выделять в стеке и передавать функциям по значению или по константной ссылке в C++."
 type: docs
-weight: 4500
+weight: 5000
 url: /ru/cpp/system.collections.generic/sortedsetptr/
 ---
 ## SortedSetPtr class
 
 
-Указатель для хранения ссылок на [SortedSet](../sortedset/). Этот тип является указателем для управления удалением другого объекта. Его следует выделять в стеке и передавать функциям либо по значению, либо по константной ссылке.
+Указатель для хранения ссылок на [SortedSet](../sortedset/). Этот тип является указателем для управления удалением другого объекта. Его следует выделять в стеке и передавать функциям по значению или по константной ссылке.
 
 ```cpp
 template<typename T>class SortedSetPtr : public System::SmartPtr<T0>

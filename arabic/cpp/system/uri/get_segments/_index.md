@@ -10,7 +10,7 @@ url: /ar/cpp/system/uri/get_segments/
 ## Uri::get_Segments method
 
 
-يعيد مصفوفة من السلاسل التي تحتوي على مقاطع المسار لـ URI الممثَّل بواسطة الكائن الحالي.
+يرجع مصفوفة من السلاسل التي تحتوي على مقاطع المسار لـ URI الممثل بواسطة الكائن الحالي.
 
 ```cpp
 ArrayPtr<String> System::Uri::get_Segments() const

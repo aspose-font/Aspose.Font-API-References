@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Net::WebRequest::get_Credentials"
+title: "System::Net::WebRequest::get_Credentials méthode"
 linktitle: "get_Credentials"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Net::WebRequest::get_Credentials. Obtient les informations d'authentification associées à la requête en cours en C++."
+description: "System::Net::WebRequest::get_Credentials méthode. Obtient les informations d'authentification associées à la requête actuelle en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system.net/webrequest/get_credentials/

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::IO::Directory::Exists"
-linktitle: "Exists"
+title: "System::IO::Directory::Exists méthode"
+linktitle: "Existe"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::Directory::Exists. Détermine si le chemin spécifié fait référence à un répertoire existant en C++."
+description: "System::IO::Directory::Exists méthode. Détermine si le chemin spécifié fait référence à un répertoire existant en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.io/directory/exists/
@@ -23,7 +23,7 @@ static bool System::IO::Directory::Exists(const String &path)
 
 ### ReturnValue
 
-Vrai si le chemin spécifié fait référence à un répertoire existant, sinon - faux
+True si le chemin spécifié fait référence à un répertoire existant, sinon - false
 
 ## Voir aussi
 

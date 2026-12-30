@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::Timer sınıfı"
+title: "System::Threading::Timer class"
 linktitle: "Timer"
-second_title: "Aspose.Font için C++"
-description: "System::Threading::Timer sınıfı. Gecikmeden sonra işi ayrı bir thread içinde yürüten zamanlayıcı sınıfı. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Yığını üzerinde veya operator new ile bu tipin örneğini asla oluşturmayın, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisiyle sarın ve C++'de fonksiyonlara argüman olarak geçirmek için bu işaretçiyi kullanın."
+second_title: "Aspose.Font C++ için"
+description: "System::Threading::Timer sınıfı. Gecikmeden sonra işi ayrı bir iş parçacığında yürüten zamanlayıcı sınıfı. Bu sınıfın nesneleri yalnızca System::MakeObject() işlevi kullanılarak ayrılmalıdır. Yığını üzerinde veya operator new kullanarak bu türün örneğini asla oluşturmayınız, çünkü çalışma zamanı hatalarına ve/veya doğrulama hatalarına yol açar. Bu sınıfı her zaman System::SmartPtr işaretçisiyle sarmalayın ve bu işaretçiyi C++'da fonksiyonlara argüman olarak geçirin."
 type: docs
-weight: 1500
+weight: 1800
 url: /tr/cpp/system.threading/timer/
 ---
 ## Timer class

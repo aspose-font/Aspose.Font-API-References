@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::CacheControlHeaderValue::get_Public طريقة"
 linktitle: "get_Public"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::get_Public طريقة. يحصل على القيمة التي تحدد ما إذا كان يمكن تخزين استجابة HTTP في أي ذاكرة تخزين مؤقت في C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::get_Public طريقة. يحصل على القيمة التي تحدد ما إذا كان يمكن تخزين استجابة HTTP في أي ذاكرة مؤقتة في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.net.http.headers/cachecontrolheadervalue/get_public/
@@ -19,7 +19,7 @@ bool System::Net::Http::Headers::CacheControlHeaderValue::get_Public()
 
 ### ReturnValue
 
-القيمة التي تحدد ما إذا كان يمكن تخزين استجابة HTTP في أي ذاكرة تخزين مؤقت.
+القيمة التي تحدد ما إذا كان يمكن تخزين استجابة HTTP في أي ذاكرة مؤقتة.
 
 ## انظر أيضًا
 

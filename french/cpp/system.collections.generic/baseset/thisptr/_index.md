@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::BaseSet::ThisPtr typedef"
+title: "typedef System::Collections::Generic::BaseSet::ThisPtr"
 linktitle: "ThisPtr"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::BaseSet::ThisPtr typedef. Type de pointeur en C++."
+description: "typedef System::Collections::Generic::BaseSet::ThisPtr. Type de pointeur en C++."
 type: docs
-weight: 2500
+weight: 2600
 url: /fr/cpp/system.collections.generic/baseset/thisptr/
 ---
 ## ThisPtr typedef
@@ -13,7 +13,7 @@ url: /fr/cpp/system.collections.generic/baseset/thisptr/
 Type de pointeur.
 
 ```cpp
-using System::Collections::Generic::BaseSet< T, SET_T >::ThisPtr =  SharedPtr<ThisType>
+using System::Collections::Generic::BaseSet< T, SET_T >::ThisPtr = SharedPtr<ThisType>
 ```
 
 ## Voir aussi

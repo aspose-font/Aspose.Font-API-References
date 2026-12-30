@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/calendar/getdayofmonth/
 ## Calendar::GetDayOfMonth method
 
 
-Restituisce il giorno del mese per il punto temporale specificato.
+Ottiene il giorno del mese per il punto temporale specificato.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDayOfMonth(DateTime time) const

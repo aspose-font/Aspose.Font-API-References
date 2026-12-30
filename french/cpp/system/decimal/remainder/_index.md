@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::Remainder méthode"
-linktitle: "Remainder"
+title: "Méthode System::Decimal::Remainder"
+linktitle: "Reste"
 second_title: "Aspose.Font pour C++"
-description: "System::Decimal::Remainder méthode. Calcule le reste après la division de deux valeurs Decimal en C++."
+description: "Méthode System::Decimal::Remainder. Calcule le reste après la division de deux valeurs Decimal en C++."
 type: docs
 weight: 4300
 url: /fr/cpp/system/decimal/remainder/
@@ -28,7 +28,6 @@ Le reste après la division de **d1** par **d2**.
 
 ## Voir aussi
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

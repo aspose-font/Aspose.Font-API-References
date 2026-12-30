@@ -2,7 +2,7 @@
 title: "System::IO::StringWriter::ToString Methode"
 linktitle: "ToString"
 second_title: "Aspose.Font für C++"
-description: "System::IO::StringWriter::ToString Methode. Gibt die zugrunde liegende Zeichenkette in C++ zurück."
+description: "System::IO::StringWriter::ToString Methode. Gibt den zugrunde liegenden String in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/system.io/stringwriter/tostring/

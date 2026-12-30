@@ -1,10 +1,10 @@
 ---
-title: "Metodo System::String::ToWCS"
+title: "System::String::ToWCS metodo"
 linktitle: "ToWCS"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::String::ToWCS. Converte la stringa in std::wstring in C++."
+description: "System::String::ToWCS metodo. Converte la stringa in std::wstring in C++."
 type: docs
-weight: 5700
+weight: 5800
 url: /it/cpp/system/string/towcs/
 ---
 ## String::ToWCS method

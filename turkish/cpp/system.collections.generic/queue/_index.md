@@ -1,10 +1,10 @@
 ---
 title: "System::Collections::Generic::Queue sınıfı"
-linktitle: "Kuyruk"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::Queue sınıfı. Queue sınıfının C++'daki ileri bildirim."
+linktitle: "Queue"
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::Queue sınıfı. C++'ta Queue sınıfının ileri bildirimi."
 type: docs
-weight: 3600
+weight: 4100
 url: /tr/cpp/system.collections.generic/queue/
 ---
 ## Queue class
@@ -19,7 +19,7 @@ template<typename T>class Queue : public System::Collections::Generic::IEnumerab
 
 | Parametre | Açıklama |
 | --- | --- |
-| T | Eleman tipi. |
+| T | Öğe türü. |
 ## Nested classes
 
 * Class [Enumerator](./enumerator/)
@@ -27,12 +27,12 @@ template<typename T>class Queue : public System::Collections::Generic::IEnumerab
 
 | Yöntem | Açıklama |
 | --- | --- |
-| virtual [Clear](./clear/)() | Kuyruktaki tüm öğeleri siler. |
+| virtual [Clear](./clear/)() | Kuyruktaki tüm elemanları siler. |
 | virtual [Contains](./contains/)(const T\&) const | Kuyruğun belirli bir öğeyi içerip içermediğini, öğeleri karşılaştırmak için == operatörünü kullanarak kontrol eder. |
 | [data](./data/)() | Altta yatan veri yapısı erişicisi. |
 | [data](./data/)() const | Altta yatan veri yapısı erişicisi. |
 | [Dequeue](./dequeue/)() | Kuyruğun başından öğeyi alır. |
-| [Enqueue](./enqueue/)(const T\&) | Öğeyi kuyruğun sonuna koyar. |
+| [Enqueue](./enqueue/)(const T\&) | Öğeyi kuyruğun sonuna ekler. |
 | virtual [get_Count](./get_count/)() const | Kuyruktaki öğe sayısını alır. |
 | [GetEnumerator](./getenumerator/)() override | Kuyruğu yinelemek için bir enumerator alır. |
 | [Peek](./peek/)() | Kuyruğun başından öğeyi alır, ancak kuyruğun içinden kaldırmaz. |
@@ -47,8 +47,8 @@ template<typename T>class Queue : public System::Collections::Generic::IEnumerab
 
 | Typedef | Açıklama |
 | --- | --- |
-| [IEnumerablePtr](./ienumerableptr/) | Aynı tipteki öğelerin konteyneri. |
-| [IEnumeratorPtr](./ienumeratorptr/) | [Enumerator](./enumerator/) türü. |
+| [IEnumerablePtr](./ienumerableptr/) | Aynı tipte öğelerden oluşan kapsayıcı. |
+| [IEnumeratorPtr](./ienumeratorptr/) | [Enumerator](./enumerator/) tipi. |
 | [queue_t](./queue_t/) | RTTI bilgisi. |
 | [ValueType](./valuetype/) | Bu tip. |
 ## Açıklamalar
@@ -88,7 +88,7 @@ int main()
   // Kuyruk öğelerini yazdır.
   PrintItems(queue);
 
-  // İlk kuyruk öğesini yazdır. Dequeue yöntemi, kuyruğun bir öğesini kaldırır.
+  // İlk kuyruk öğesini yazdır. Dequeue yöntemi kuyruğun bir öğesini kaldırır.
   std::cout << queue->Dequeue() << std::endl;
   // Kuyruk öğelerini yazdır.
   PrintItems(queue);

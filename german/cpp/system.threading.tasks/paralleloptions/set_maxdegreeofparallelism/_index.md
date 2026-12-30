@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::ParallelOptions::set_MaxDegreeOfParallelism Methode"
 linktitle: "set_MaxDegreeOfParallelism"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::ParallelOptions::set_MaxDegreeOfParallelism Methode. Legt den maximalen Parallelitätsgrad fest, der von dieser ParallelOptions-Instanz in C++ aktiviert ist."
+description: "System::Threading::Tasks::ParallelOptions::set_MaxDegreeOfParallelism Methode. Legt den maximalen Parallelitätsgrad fest, der von dieser ParallelOptions-Instanz in C++ aktiviert wird."
 type: docs
 weight: 600
 url: /de/cpp/system.threading.tasks/paralleloptions/set_maxdegreeofparallelism/
@@ -10,7 +10,7 @@ url: /de/cpp/system.threading.tasks/paralleloptions/set_maxdegreeofparallelism/
 ## ParallelOptions::set_MaxDegreeOfParallelism method
 
 
-Legt den maximalen Parallelitätsgrad fest, der von dieser [ParallelOptions](../)-Instanz aktiviert ist.
+Legt den maximalen Parallelitätsgrad fest, der von dieser [ParallelOptions](../)-Instanz aktiviert wird.
 
 ```cpp
 void System::Threading::Tasks::ParallelOptions::set_MaxDegreeOfParallelism(int32_t value)

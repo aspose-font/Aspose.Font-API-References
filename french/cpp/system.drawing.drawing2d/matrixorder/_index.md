@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Drawing2D::MatrixOrder énumération"
+title: "System::Drawing::Drawing2D::MatrixOrder enum"
 linktitle: "MatrixOrder"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Drawing2D::MatrixOrder enum. Spécifie l'ordre des opérations de transformation de matrice en C++."

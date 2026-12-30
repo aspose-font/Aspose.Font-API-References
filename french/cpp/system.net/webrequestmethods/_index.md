@@ -1,16 +1,16 @@
 ---
-title: "System::Net::WebRequestMethods classe"
+title: "Classe System::Net::WebRequestMethods"
 linktitle: "WebRequestMethods"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::WebRequestMethods classe. Représente les constantes de chaînes des requêtes web en C++."
+description: "Classe System::Net::WebRequestMethods. Représente les constantes de chaîne des requêtes web en C++."
 type: docs
-weight: 3900
+weight: 4000
 url: /fr/cpp/system.net/webrequestmethods/
 ---
 ## WebRequestMethods class
 
 
-Représente les constantes de chaîne des requêtes web. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Représente les constantes de chaîne des requêtes web.
 
 ```cpp
 class WebRequestMethods

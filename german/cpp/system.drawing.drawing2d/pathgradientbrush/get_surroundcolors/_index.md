@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.drawing2d/pathgradientbrush/get_surroundcolors/
 ## PathGradientBrush::get_SurroundColors method
 
 
-Gibt Farben zurück, die den Punkten im Pfad entsprechen, den dieses [PathGradientBrush](../) füllt.
+Gibt Farben zurück, die den Punkten im Pfad entsprechen, den dieser [PathGradientBrush](../) füllt.
 
 ```cpp
 ArrayPtr<Color> System::Drawing::Drawing2D::PathGradientBrush::get_SurroundColors() const

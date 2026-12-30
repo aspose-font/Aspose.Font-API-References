@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::XmlSerializer::Deserialize طريقة"
+title: "طريقة System::Xml::Serialization::XmlSerializer::Deserialize"
 linktitle: "Deserialize"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Serialization::XmlSerializer::Deserialize طريقة. يفك تسلسل مستند XML إلى كائن في C++."
+description: "طريقة System::Xml::Serialization::XmlSerializer::Deserialize. يقوم بفك تسلسل مستند XML إلى كائن في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.serialization/xmlserializer/deserialize/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.serialization/xmlserializer/deserialize/
 ## XmlSerializer::Deserialize(System::SharedPtr\<IO::Stream\>) method
 
 
-يفكّك مستند XML إلى كائن.
+يلغى تسلسل مستند XML إلى كائن.
 
 ```cpp
 System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize(System::SharedPtr<IO::Stream> stream)
@@ -28,7 +28,6 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Stream](../../../system.io/stream/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
@@ -36,7 +35,7 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 ## XmlSerializer::Deserialize(System::SharedPtr\<IO::TextReader\>) method
 
 
-يفكّك مستند XML إلى كائن.
+يلغى تسلسل مستند XML إلى كائن.
 
 ```cpp
 System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize(System::SharedPtr<IO::TextReader> textReader)
@@ -54,7 +53,6 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TextReader](../../../system.io/textreader/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
@@ -62,7 +60,7 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 ## XmlSerializer::Deserialize(System::SharedPtr\<XmlReader\>) method
 
 
-يفكّك مستند XML إلى كائن.
+يلغى تسلسل مستند XML إلى كائن.
 
 ```cpp
 System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize(System::SharedPtr<XmlReader> xmlReader)
@@ -80,7 +78,6 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlReader](../../../system.xml/xmlreader/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
@@ -88,7 +85,7 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 ## XmlSerializer::Deserialize(System::SharedPtr\<XmlReader\>, String) method
 
 
-يفكّك مستند XML إلى كائن.
+يلغى تسلسل مستند XML إلى كائن.
 
 ```cpp
 System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize(System::SharedPtr<XmlReader> xmlReader, String encodingStyle)
@@ -98,7 +95,7 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | xmlReader | System::SharedPtr\<XmlReader\> | قارئ لقراءة المستند منه. |
-| encodingStyle | String | النمط المستخدم لتسلسل الكائن. |
+| encodingStyle | سلسلة | النمط المستخدم لتسلسل الكائن. |
 
 ### ReturnValue
 
@@ -107,7 +104,6 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlReader](../../../system.xml/xmlreader/)
 * Class [String](../../../system/string/)
 * Class [XmlSerializer](../)

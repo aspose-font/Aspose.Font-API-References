@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::String::GetHashCode"
-linktitle: "احصل على رمز التجزئة"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::String::GetHashCode. تقوم بإنشاء تجزئة للسلسلة المحتواة. تم تنفيذها في ICU، ولا تتطابق التجزئات مع تلك في C# في C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ar/cpp/system/string/gethashcode/
 ## String::GetHashCode method
 
 
-يحسب تجزئة السلسلة المحتواة. تم تنفيذها في ICU، ولا تتطابق التجزئات مع تلك في C#.
+يُجري تجزئة السلسلة المحتواة. تم تنفيذها في ICU، ولا تتطابق التجزئات مع تلك في C#.
 
 ```cpp
 int System::String::GetHashCode() const

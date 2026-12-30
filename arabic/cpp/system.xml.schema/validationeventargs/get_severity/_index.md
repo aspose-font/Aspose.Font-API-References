@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/validationeventargs/get_severity/
 ## ValidationEventArgs::get_Severity method
 
 
-تُرجع شدة حدث التحقق.
+يعيد شدة حدث التحقق.
 
 ```cpp
 XmlSeverityType System::Xml::Schema::ValidationEventArgs::get_Severity()
@@ -19,7 +19,7 @@ XmlSeverityType System::Xml::Schema::ValidationEventArgs::get_Severity()
 
 ### ReturnValue
 
-قيمة [XmlSeverityType](../../xmlseveritytype/) تمثل شدة حدث التحقق.
+قيمة من نوع [XmlSeverityType](../../xmlseveritytype/) تمثّل شدة حدث التحقق.
 
 ## انظر أيضًا
 

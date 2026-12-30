@@ -20,7 +20,7 @@ void System::Xml::Serialization::XmlSerializationReader::Initialize(System::Shar
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | lettore | System::SharedPtr\<XmlReader\> | Reader da utilizzare. |
-| eventSource | System::SharedPtr\<XmlSerializer\> | [Event](../../../system/event/) sorgente da utilizzare. |
+| eventSource | System::SharedPtr\<XmlSerializer\> | Sorgente [Event](../../../system/event/) da utilizzare. |
 
 ## Vedi anche
 

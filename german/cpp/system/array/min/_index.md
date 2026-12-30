@@ -1,8 +1,8 @@
 ---
-title: "System::Array::Min method"
+title: "System::Array::Min-Methode"
 linktitle: "Min"
 second_title: "Aspose.Font für C++"
-description: "System::Array::Min-Methode. Findet das kleinste Element im Array unter Verwendung von operator<() zum Vergleichen der Elemente in C++."
+description: "System::Array::Min-Methode. Findet das kleinste Element im Array, indem operator<() zum Vergleich der Elemente in C++ verwendet wird."
 type: docs
 weight: 3400
 url: /de/cpp/system/array/min/
@@ -10,7 +10,7 @@ url: /de/cpp/system/array/min/
 ## Array::Min method
 
 
-Findet das kleinste Element im Array unter Verwendung von [operator<()](../../operator_/) zum Vergleichen der Elemente.
+Findet das kleinste Element im Array, indem [operator<()](../../operator_/) zum Vergleich der Elemente verwendet wird.
 
 ```cpp
 UnderlyingType System::Array<T>::Min() const

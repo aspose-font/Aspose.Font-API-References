@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::SetTemplateWeakPtr طريقة"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::SetTemplateWeakPtr طريقة. تعيين الوسيط القالب n''th إلى مؤشر ضعيف (بدلاً من مشترك). يسمح بتحويل المؤشرات في الحاويات إلى الوضع الضعيف في C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::SetTemplateWeakPtr طريقة. يحدد الوسيط القالب رقم n'' ضع مؤشرًا ضعيفًا (بدلاً من مشترك). يسمح بتبديل المؤشرات في الحاويات إلى الوضع الضعيف في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.net.http.headers/string_/settemplateweakptr/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/string_/settemplateweakptr/
 ## String >::SetTemplateWeakPtr method
 
 
-عيّن معامل القالب الـ n'th إلى مؤشر ضعيف (بدلاً من المشترك). يسمح بتبديل المؤشرات في الحاويات إلى الوضع الضعيف.
+تعيين الوسيط n'th للقالب إلى مؤشر ضعيف (بدلاً من مشترك). يسمح بتبديل المؤشرات في الحاويات إلى الوضع الضعيف.
 
 ```cpp
 void System::Net::Http::Headers::HttpHeaderValueCollection<System::String>::SetTemplateWeakPtr(uint32_t argument) override
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpHeaderValueCollection<System::String>::SetT
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| وسيط | uint32_t | فهرس وسيط القالب لتعامل معه كإشارة ضعيفة. |
+| argument | uint32_t | [Index](../../../system/index/) لوسيط القالب لتعامل معه كإشارة ضعيفة. |
 
 ## انظر أيضًا
 

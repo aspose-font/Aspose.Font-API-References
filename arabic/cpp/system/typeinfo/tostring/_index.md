@@ -4,13 +4,13 @@ linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::TypeInfo::ToString. تُرجع سلسلة تحتوي على اسم النوع الممثَّل بواسطة الكائن الحالي في C++."
 type: docs
-weight: 5300
+weight: 5700
 url: /ar/cpp/system/typeinfo/tostring/
 ---
 ## TypeInfo::ToString method
 
 
-يرجع سلسلة تحتوي على اسم النوع الممثّل بواسطة الكائن الحالي.
+يعيد سلسلة تحتوي على اسم النوع الممثّل بواسطة الكائن الحالي.
 
 ```cpp
 String System::TypeInfo::ToString() const

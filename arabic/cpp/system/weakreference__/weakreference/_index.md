@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::WeakReference<>::WeakReference"
+title: "System::WeakReference<>::WeakReference طريقة"
 linktitle: "WeakReference"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::WeakReference<>::WeakReference. مُنشئ افتراضي في C++."
+description: "طريقة System::WeakReference<>::WeakReference. المُنشئ الافتراضي في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system/weakreference__/weakreference/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/weakreference__/weakreference/
 ## WeakReference<>::WeakReference() method
 
 
-منشئ افتراضي.
+المنشئ الافتراضي.
 
 ```cpp
 System::WeakReference<>::WeakReference()
@@ -24,7 +24,7 @@ System::WeakReference<>::WeakReference()
 ## WeakReference<>::WeakReference(const SmartPtr\<Object\>\&) method
 
 
-يقوم بإنشاء نسخة جديدة من الفئة [WeakReference](../../weakreference/)، مع الإشارة إلى الكائن المحدد.
+يُنشئ مثيلًا جديدًا من الفئة [WeakReference](../../weakreference/)، مُشيرًا إلى الكائن المحدد.
 
 ```cpp
 System::WeakReference<>::WeakReference(const SmartPtr<Object> &data)
@@ -45,7 +45,7 @@ System::WeakReference<>::WeakReference(const SmartPtr<Object> &data)
 ## WeakReference<>::WeakReference(const SmartPtr\<Object\>\&, bool) method
 
 
-يقوم بإنشاء نسخة جديدة من الفئة [WeakReference](../../weakreference/)، مع الإشارة إلى الكائن المحدد.
+يُنشئ مثيلًا جديدًا من الفئة [WeakReference](../../weakreference/)، مُشيرًا إلى الكائن المحدد.
 
 ```cpp
 System::WeakReference<>::WeakReference(const SmartPtr<Object> &data, bool trackResurrection)

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Security::SslStream::get_HashAlgorithm Methode"
+title: "System::Net::Security::SslStream::get_HashAlgorithm-Methode"
 linktitle: "get_HashAlgorithm"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Security::SslStream::get_HashAlgorithm Methode. Gibt den Hash-Algorithmus in C++ zurück."
+description: "System::Net::Security::SslStream::get_HashAlgorithm-Methode. Gibt den Hash-Algorithmus in C++ zurück."
 type: docs
 weight: 1700
 url: /de/cpp/system.net.security/sslstream/get_hashalgorithm/

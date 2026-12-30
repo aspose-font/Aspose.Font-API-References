@@ -1,7 +1,7 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_Format method"
+title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_Format yöntemi"
 linktitle: "get_Format"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_Format yöntemi. C++'da format tanımlayıcısını (sürüm numarası) alır."
 type: docs
 weight: 200
@@ -10,7 +10,7 @@ url: /tr/cpp/aspose.font.ttftables/ttfstattable/axisvaluetablebase/get_format/
 ## AxisValueTableBase::get_Format method
 
 
-Biçim tanımlayıcısını (sürüm numarası) alır
+format tanımlayıcısını (sürüm numarası) alır.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_Format() const

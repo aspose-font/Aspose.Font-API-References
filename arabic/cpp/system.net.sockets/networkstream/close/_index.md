@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::NetworkStream::Close طريقة"
+title: "طريقة System::Net::Sockets::NetworkStream::Close"
 linktitle: "Close"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::NetworkStream::Close طريقة. يغلق العنصر الحالي بعد انتهاء الوقت المحدد في C++."
+description: "طريقة System::Net::Sockets::NetworkStream::Close. يغلق النسخة الحالية بعد انتهاء الوقت المحدد في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net.sockets/networkstream/close/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.sockets/networkstream/close/
 ## NetworkStream::Close method
 
 
-يغلق المثيل الحالي بعد انتهاء الوقت المحدد.
+يغلق النسخة الحالية بعد انتهاء الوقت المحدد.
 
 ```cpp
 void System::Net::Sockets::NetworkStream::Close(int timeout)

@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::List::crbegin метод"
 linktitle: "crbegin"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::List::crbegin метод. Получает обратный итератор к последнему константному элементу коллекции (первому в обратном порядке) в C++."
+description: "System::Collections::Generic::List::crbegin метод. Получает обратный итератор к последнему элементу коллекции с const-квалификатором (первый в обратном порядке) в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.collections.generic/list/crbegin/
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Generic::List<T>::crbegin() const no
 
 ### ReturnValue
 
-Обратный итератор, указывающий на последний элемент списка с const‑квалификатором (первый в обратном порядке).
+Обратный итератор, указывающий на последний элемент списка с const‑квалификацией (первый в обратном порядке).
 
 ## См. также
 

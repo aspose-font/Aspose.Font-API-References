@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::ReadTypedValue method"
+title: "System::Xml::XmlValidatingReader::ReadTypedValue yöntemi"
 linktitle: "ReadTypedValue"
-second_title: "Aspose.Font için C++"
-description: "System::Xml::XmlValidatingReader::ReadTypedValue yöntemi. Belirtilen XML Schema tanım dili (XSD) türü için çalışma zamanı türünü C++'ta döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Xml::XmlValidatingReader::ReadTypedValue yöntemi. C++'da belirtilen XML Schema tanım dili (XSD) türü için çalışma zaman tipi döndürür."
 type: docs
 weight: 4600
 url: /tr/cpp/system.xml/xmlvalidatingreader/readtypedvalue/
@@ -10,7 +10,7 @@ url: /tr/cpp/system.xml/xmlvalidatingreader/readtypedvalue/
 ## XmlValidatingReader::ReadTypedValue method
 
 
-Belirtilen XML [Schema](../../../system.xml.schema/) tanım dili (XSD) türü için çalışma zamanı türünü döndürür.
+Belirtilen XML [Schema](../../../system.xml.schema/) tanım dili (XSD) türü için çalışma zaman tipini döndürür.
 
 ```cpp
 SharedPtr<Object> System::Xml::XmlValidatingReader::ReadTypedValue()
@@ -19,12 +19,11 @@ SharedPtr<Object> System::Xml::XmlValidatingReader::ReadTypedValue()
 
 ### ReturnValue
 
-Belirtilen XML [Schema](../../../system.xml.schema/) türü için çalışma zamanı türü.
+Belirtilen XML [Schema](../../../system.xml.schema/) türü için çalışma zaman tipi.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlValidatingReader](../)
 * Namespace [System::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

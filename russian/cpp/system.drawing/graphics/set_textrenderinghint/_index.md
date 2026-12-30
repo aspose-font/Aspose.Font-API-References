@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::set_TextRenderingHint метод"
 linktitle: "set_TextRenderingHint"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::set_TextRenderingHint метод. Устанавливает значение, определяющее качество отображения текста в C++."
+description: "System::Drawing::Graphics::set_TextRenderingHint метод. Устанавливает значение, которое определяет качество отображения текста в C++."
 type: docs
 weight: 8400
 url: /ru/cpp/system.drawing/graphics/set_textrenderinghint/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/graphics/set_textrenderinghint/
 ## Graphics::set_TextRenderingHint method
 
 
-Устанавливает значение, определяющее качество отрисовки текста.
+Устанавливает значение, определяющее качество отображения текста.
 
 ```cpp
 void System::Drawing::Graphics::set_TextRenderingHint(Text::TextRenderingHint hint)
@@ -19,7 +19,7 @@ void System::Drawing::Graphics::set_TextRenderingHint(Text::TextRenderingHint hi
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| hint | Text::TextRenderingHint | Значение для установки |
+| подсказка | Text::TextRenderingHint | Значение для установки |
 
 ## См. также
 

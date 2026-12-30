@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNodeReader::get_NamespaceURI Methode"
 linktitle: "get_NamespaceURI"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNodeReader::get_NamespaceURI Methode. Gibt den Namespace‑URI (wie in der W3C‑Namespace‑Spezifikation definiert) des Knotens zurück, auf dem der Reader in C++ positioniert ist."
+description: "System::Xml::XmlNodeReader::get_NamespaceURI Methode. Gibt die Namespace-URI (wie in der W3C Namespace-Spezifikation definiert) des Knotens zurück, auf dem sich der Reader in C++ befindet."
 type: docs
 weight: 1500
 url: /de/cpp/system.xml/xmlnodereader/get_namespaceuri/
@@ -19,7 +19,7 @@ String System::Xml::XmlNodeReader::get_NamespaceURI() override
 
 ### ReturnValue
 
-Der Namespace‑URI des aktuellen Knotens; andernfalls eine leere Zeichenkette.
+Die Namespace-URI des aktuellen Knotens; andernfalls ein leerer String.
 
 ## Siehe auch
 

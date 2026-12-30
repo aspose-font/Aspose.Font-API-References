@@ -1,16 +1,16 @@
 ---
 title: "System::Text::StringBuilder::set_Capacity yöntemi"
 linktitle: "set_Capacity"
-second_title: "Aspose.Font için C++"
-description: "System::Text::StringBuilder::set_Capacity yöntemi. String builder'ın mevcut kapasitesini C++'ta ayarlar."
+second_title: "Aspose.Font C++ için"
+description: "System::Text::StringBuilder::set_Capacity yöntemi. C++'ta string builder'ın mevcut kapasitesini ayarlar."
 type: docs
-weight: 1600
+weight: 1700
 url: /tr/cpp/system.text/stringbuilder/set_capacity/
 ---
 ## StringBuilder::set_Capacity method
 
 
-String builder'ın mevcut kapasitesini ayarlar.
+Dize yapıcısının mevcut kapasitesini ayarlar.
 
 ```cpp
 void System::Text::StringBuilder::set_Capacity(int capacity)
@@ -19,7 +19,7 @@ void System::Text::StringBuilder::set_Capacity(int capacity)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| kapasite | int | Mevcut örnek tarafından ayrılan bellekte bulunabilecek maksimum karakter sayısı. |
+| kapasite | int | Geçerli örnek tarafından ayrılan bellekte bulunabilecek azami karakter sayısı. |
 
 ## Ayrıca Bakınız
 

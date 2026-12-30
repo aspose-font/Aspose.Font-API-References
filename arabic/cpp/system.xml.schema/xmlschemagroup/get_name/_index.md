@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaGroup::get_Name"
+title: "System::Xml::Schema::XmlSchemaGroup::get_Name method"
 linktitle: "get_Name"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaGroup::get_Name. تُرجِع اسم مجموعة المخطط في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaGroup::get_Name. تُرجع اسم مجموعة المخطط في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.schema/xmlschemagroup/get_name/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemagroup/get_name/
 ## XmlSchemaGroup::get_Name method
 
 
-إرجاع اسم مجموعة المخطط.
+تُرجِع اسم مجموعة المخطط.
 
 ```cpp
 String System::Xml::Schema::XmlSchemaGroup::get_Name()

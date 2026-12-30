@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::EscapeDataString طريقة"
+title: "طريقة System::Uri::EscapeDataString"
 linktitle: "EscapeDataString"
 second_title: "Aspose.Font لـ C++"
-description: "System::Uri::EscapeDataString طريقة. يحول سلسلة إلى تمثيلها المُهَرَّب في C++."
+description: "طريقة System::Uri::EscapeDataString. تحول سلسلة إلى تمثيلها المُهَرَّب في C++."
 type: docs
 weight: 3600
 url: /ar/cpp/system/uri/escapedatastring/
@@ -23,7 +23,7 @@ static String System::Uri::EscapeDataString(const String &stringToEscape)
 
 ### ReturnValue
 
-سلسلة جديدة تحتوي على التمثيل المُهَرَّب لـ **stringToEscape**
+سلسلة جديدة تحتوي على التمثيل المهرب لـ **stringToEscape**
 
 ## انظر أيضًا
 

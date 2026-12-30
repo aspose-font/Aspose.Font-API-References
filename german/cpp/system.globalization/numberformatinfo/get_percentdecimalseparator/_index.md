@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/get_percentdecimalseparator/
 ## NumberFormatInfo::get_PercentDecimalSeparator method
 
 
-Gibt das Dezimaltrennzeichen in Prozentwerten zurück.
+Ermittelt das Dezimaltrennzeichen in Prozentwerten.
 
 ```cpp
 String System::Globalization::NumberFormatInfo::get_PercentDecimalSeparator() const

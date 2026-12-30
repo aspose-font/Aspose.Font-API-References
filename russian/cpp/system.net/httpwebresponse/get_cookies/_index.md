@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebResponse::get_Cookies метод"
+title: "Метод System::Net::HttpWebResponse::get_Cookies"
 linktitle: "get_Cookies"
 second_title: "Aspose.Font для C++"
-description: "System::Net::HttpWebResponse::get_Cookies метод. Возвращает куки, связанные с веб-ответом в C++."
+description: "Метод System::Net::HttpWebResponse::get_Cookies. Возвращает файлы cookie, связанные с веб-ответом, в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.net/httpwebresponse/get_cookies/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpwebresponse/get_cookies/
 ## HttpWebResponse::get_Cookies method
 
 
-Возвращает cookie, связанные с веб‑ответом.
+Возвращает cookies, связанные с веб‑ответом.
 
 ```cpp
 virtual System::SharedPtr<CookieCollection> System::Net::HttpWebResponse::get_Cookies()
@@ -19,7 +19,7 @@ virtual System::SharedPtr<CookieCollection> System::Net::HttpWebResponse::get_Co
 
 ### ReturnValue
 
-Куки, связанные с веб-ответом.
+Файлы cookie, связанные с веб-ответом.
 
 ## См. также
 

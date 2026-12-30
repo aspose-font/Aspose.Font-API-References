@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::NumberFormatInfo::get_CurrencyGroupSizes"
+title: "System::Globalization::NumberFormatInfo::get_CurrencyGroupSizes метод"
 linktitle: "get_CurrencyGroupSizes"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::NumberFormatInfo::get_CurrencyGroupSizes. Получает количество десятичных знаков валюты в группе в C++."
+description: "System::Globalization::NumberFormatInfo::get_CurrencyGroupSizes метод. Получает количество десятичных знаков валюты в группе в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.globalization/numberformatinfo/get_currencygroupsizes/

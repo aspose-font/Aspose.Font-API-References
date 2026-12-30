@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::CookieContainer::get_Capacity"
+title: "System::Net::CookieContainer::get_Capacity الطريقة"
 linktitle: "get_Capacity"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::CookieContainer::get_Capacity. يحصل على سعة المجموعة في C++."
+description: "System::Net::CookieContainer::get_Capacity الطريقة. يحصل على سعة المجموعة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net/cookiecontainer/get_capacity/

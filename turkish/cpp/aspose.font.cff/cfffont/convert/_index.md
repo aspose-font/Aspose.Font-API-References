@@ -1,7 +1,7 @@
 ---
 title: "Aspose::Font::Cff::CffFont::Convert yöntemi"
-linktitle: "Convert"
-second_title: "Aspose.Font için C++"
+linktitle: "Dönüştür"
+second_title: "Aspose.Font C++ için"
 description: "Aspose::Font::Cff::CffFont::Convert yöntemi. Fontu C++'da başka bir formata dönüştürür."
 type: docs
 weight: 100
@@ -27,12 +27,11 @@ System::SharedPtr<Font> Aspose::Font::Cff::CffFont::Convert(Aspose::Font::FontTy
 ## Açıklamalar
 
 
-Not: TTF [Font](../../../aspose.font/font/) türü şu anda yalnızca desteklenmektedir.
+Not: TTF [Font](../../../aspose.font/font/) türü artık yalnızca desteklenmektedir.
 
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../../aspose.font/font/)
 * Enum [FontType](../../../aspose.font/fonttype/)
 * Class [CffFont](../)
 * Namespace [Aspose::Font::Cff](../../)

@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Threading::ThreadPool::JoinAllThreads"
+title: "System::Threading::ThreadPool::JoinAllThreads метод"
 linktitle: "JoinAllThreads"
 second_title: "Aspose.Font для C++"
 description: "System::Threading::ThreadPool::JoinAllThreads метод. Объединяет все принадлежащие потоки. Ожидает бесконечно в C++."
@@ -10,7 +10,7 @@ url: /ru/cpp/system.threading/threadpool/joinallthreads/
 ## ThreadPool::JoinAllThreads method
 
 
-Ожидает завершения всех принадлежащих потоков. Ждёт бесконечно.
+Ожидает завершения всех принадлежащих потоков. Ожидает бесконечно.
 
 ```cpp
 static void System::Threading::ThreadPool::JoinAllThreads()

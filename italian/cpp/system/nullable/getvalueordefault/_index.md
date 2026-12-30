@@ -1,5 +1,5 @@
 ---
-title: "System::Nullable::GetValueOrDefault metodo"
+title: "System::Nullable::GetValueOrDefault method"
 linktitle: "GetValueOrDefault"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo GetValueOrDefault della classe System::Nullable in C++."
@@ -33,11 +33,11 @@ T System::Nullable<T>::GetValueOrDefault(T default_value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| default_value | T | Il valore restituito dal metodo se il valore rappresentato dall'oggetto corrente è nullo |
+| default_value | T | Il valore restituito dal metodo se il valore rappresentato dall'oggetto corrente è null |
 
 ### ReturnValue
 
-Una copia del valore rappresentato dall'oggetto corrente se non è nullo, altrimenti viene restituito il valore specificato
+Una copia del valore rappresentato dall'oggetto corrente se non è null, altrimenti viene restituito il valore specificato
 
 ## Vedi anche
 

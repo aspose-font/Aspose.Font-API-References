@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/encoding/get_latin1/
 ## Encoding::get_Latin1 method
 
 
-يحصل على ترميز Latin1. للاستخدام الداخلي.
+يحصل على ترميز Latin1. للاستخدام الداخلي فقط.
 
 ```cpp
 static EncodingPtr System::Text::Encoding::get_Latin1()

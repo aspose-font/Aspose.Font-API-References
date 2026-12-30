@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Cookie::get_Expired"
+title: "System::Net::Cookie::get_Expired method"
 linktitle: "get_Expired"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Cookie::get_Expired. يحصل على قيمة تشير إلى ما إذا كان ملف تعريف الارتباط قد انتهت صلاحيته في C++."
+description: "System::Net::Cookie::get_Expired method. يحصل على قيمة تُشير إلى ما إذا انتهت صلاحية الكوكي في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.net/cookie/get_expired/
@@ -19,7 +19,7 @@ bool System::Net::Cookie::get_Expired()
 
 ### ReturnValue
 
-قيمة تشير إلى ما إذا كان ملف تعريف الارتباط قد انتهت صلاحيته.
+قيمة تُشير إلى ما إذا انتهت صلاحية الكوكي.
 
 ## انظر أيضًا
 

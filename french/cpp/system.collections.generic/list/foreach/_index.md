@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/list/foreach/
 ## List::ForEach method
 
 
-Applique une action à tous les éléments de la liste.
+Applique l'action à tous les éléments de la liste.
 
 ```cpp
 void System::Collections::Generic::List<T>::ForEach(System::Action<T> action)

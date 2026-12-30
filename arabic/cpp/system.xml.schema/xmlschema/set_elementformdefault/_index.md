@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchema::set_ElementFormDefault"
+title: "System::Xml::Schema::XmlSchema::set_ElementFormDefault طريقة"
 linktitle: "set_ElementFormDefault"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchema::set_ElementFormDefault. يحدد الشكل للعناصر المعلنة في نطاق الاسم الهدف للمخطط في C++."
+description: "System::Xml::Schema::XmlSchema::set_ElementFormDefault طريقة. يحدد الشكل للعناصر المعلنة في مساحة الاسم الهدف للمخطط في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system.xml.schema/xmlschema/set_elementformdefault/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschema/set_elementformdefault/
 ## XmlSchema::set_ElementFormDefault method
 
 
-يضبط الشكل للعناصر المعلنة في مساحة الاسم الهدف للمخطط.
+يضبط النموذج للعناصر المعلنة في مجال اسم الهدف للمخطط.
 
 ```cpp
 void System::Xml::Schema::XmlSchema::set_ElementFormDefault(XmlSchemaForm value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchema::set_ElementFormDefault(XmlSchemaForm value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | XmlSchemaForm | القيمة التي سيتم تعيينها. |
+| القيمة | XmlSchemaForm | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

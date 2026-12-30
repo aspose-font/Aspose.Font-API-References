@@ -1,8 +1,8 @@
 ---
-title: "System::Net::ServicePointManager::get_EncryptionPolicy metodo"
+title: "Metodo System::Net::ServicePointManager::get_EncryptionPolicy"
 linktitle: "get_EncryptionPolicy"
 second_title: "Aspose.Font per C++"
-description: "System::Net::ServicePointManager::get_EncryptionPolicy metodo. Restituisce la politica di crittografia utilizzata dall'istanza corrente in C++."
+description: "Metodo System::Net::ServicePointManager::get_EncryptionPolicy. Restituisce la politica di crittografia utilizzata dall'istanza corrente in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.net/servicepointmanager/get_encryptionpolicy/

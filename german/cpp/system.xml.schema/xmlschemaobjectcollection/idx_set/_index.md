@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObjectCollection::idx_set Methode"
+title: "System::Xml::Schema::XmlSchemaObjectCollection::idx_set-Methode"
 linktitle: "idx_set"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaObjectCollection::idx_set Methode. Setzt das XmlSchemaObject am angegebenen Index in C++."
+description: "System::Xml::Schema::XmlSchemaObjectCollection::idx_set-Methode. Setzt das XmlSchemaObject am angegebenen Index in C++."
 type: docs
 weight: 700
 url: /de/cpp/system.xml.schema/xmlschemaobjectcollection/idx_set/

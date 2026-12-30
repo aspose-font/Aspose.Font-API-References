@@ -19,7 +19,7 @@ void System::Collections::Generic::List<T>::Insert(int index, const T &item) ove
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | int | Indice où insérer l'élément. |
+| index | int | [Index](../../../system/index/) dans lequel insérer l'élément. |
 | élément | const T\& | Élément à insérer. |
 
 ## Voir aussi

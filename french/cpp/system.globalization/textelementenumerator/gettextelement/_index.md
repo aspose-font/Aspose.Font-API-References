@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::TextElementEnumerator::GetTextElement"
+title: "System::Globalization::TextElementEnumerator::GetTextElement méthode"
 linktitle: "GetTextElement"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::TextElementEnumerator::GetTextElement. Obtient l'élément actuel en C++."
+description: "System::Globalization::TextElementEnumerator::GetTextElement méthode. Obtient l'élément actuel en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.globalization/textelementenumerator/gettextelement/

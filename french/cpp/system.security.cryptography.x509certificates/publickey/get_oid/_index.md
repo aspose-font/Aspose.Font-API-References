@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::PublicKey::get_Oid méthode"
+title: "méthode get_Oid de System::Security::Cryptography::X509Certificates::PublicKey"
 linktitle: "get_Oid"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::X509Certificates::PublicKey::get_Oid méthode. Obtient l'identifiant (OID) de la clé publique en C++."
+description: "Méthode System::Security::Cryptography::X509Certificates::PublicKey::get_Oid. Obtient l'identifiant (OID) de la clé publique en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.security.cryptography.x509certificates/publickey/get_oid/

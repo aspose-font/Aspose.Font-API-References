@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/ipaddress/networktohostorder/
 ## IPAddress::NetworkToHostOrder(int16_t) method
 
 
-يقوم بتحويل ترتيب البايتات الشبكي المحدد إلى ترتيب البايتات الخاص بالمضيف المقابل.
+يحوّل ترتيب البايت الشبكي المحدد إلى ترتيب البايت الخاص بالمضيف المقابل.
 
 ```cpp
 static int16_t System::Net::IPAddress::NetworkToHostOrder(int16_t network)
@@ -33,7 +33,7 @@ static int16_t System::Net::IPAddress::NetworkToHostOrder(int16_t network)
 ## IPAddress::NetworkToHostOrder(int32_t) method
 
 
-يقوم بتحويل ترتيب البايتات الشبكي المحدد إلى ترتيب البايتات الخاص بالمضيف المقابل.
+يحوّل ترتيب البايت الشبكي المحدد إلى ترتيب البايت الخاص بالمضيف المقابل.
 
 ```cpp
 static int32_t System::Net::IPAddress::NetworkToHostOrder(int32_t network)
@@ -56,7 +56,7 @@ static int32_t System::Net::IPAddress::NetworkToHostOrder(int32_t network)
 ## IPAddress::NetworkToHostOrder(int64_t) method
 
 
-يقوم بتحويل ترتيب البايتات الشبكي المحدد إلى ترتيب البايتات الخاص بالمضيف المقابل.
+يحوّل ترتيب البايت الشبكي المحدد إلى ترتيب البايت الخاص بالمضيف المقابل.
 
 ```cpp
 static int64_t System::Net::IPAddress::NetworkToHostOrder(int64_t network)

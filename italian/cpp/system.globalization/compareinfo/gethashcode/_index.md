@@ -1,6 +1,6 @@
 ---
 title: "Metodo System::Globalization::CompareInfo::GetHashCode"
-linktitle: "OttieniCodiceHash"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Globalization::CompareInfo::GetHashCode. Analogo al metodo C# Object.GetHashCode(). Consente l'hashing di oggetti personalizzati in C++."
 type: docs
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/compareinfo/gethashcode/
 ## CompareInfo::GetHashCode() const method
 
 
-Analogo del metodo C# [Object.GetHashCode()](../../../system/object/gethashcode/). Consente l'hashing di oggetti personalizzati.
+Analogo al metodo C# [Object.GetHashCode()](../../../system/object/gethashcode/). Consente l'hashing di oggetti personalizzati.
 
 ```cpp
 int System::Globalization::CompareInfo::GetHashCode() const override
@@ -38,7 +38,7 @@ virtual int System::Globalization::CompareInfo::GetHashCode(const String &value,
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Stringa di input. |
+| valore | const String\\& | Stringa di input. |
 | options | CompareOptions | Opzioni di confronto di [String](../../../system/string/). |
 
 ### ReturnValue

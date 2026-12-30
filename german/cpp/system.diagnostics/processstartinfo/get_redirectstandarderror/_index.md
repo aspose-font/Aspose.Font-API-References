@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::ProcessStartInfo::get_RedirectStandardError-Methode"
+title: "System::Diagnostics::ProcessStartInfo::get_RedirectStandardError Methode"
 linktitle: "get_RedirectStandardError"
 second_title: "Aspose.Font für C++"
-description: "System::Diagnostics::ProcessStartInfo::get_RedirectStandardError-Methode. Gibt die RedirectStandardError-Eigenschaft in C++ zurück."
+description: "System::Diagnostics::ProcessStartInfo::get_RedirectStandardError Methode. Gibt die RedirectStandardError-Eigenschaft in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/system.diagnostics/processstartinfo/get_redirectstandarderror/
@@ -10,7 +10,7 @@ url: /de/cpp/system.diagnostics/processstartinfo/get_redirectstandarderror/
 ## ProcessStartInfo::get_RedirectStandardError method
 
 
-Liest die RedirectStandardError-Eigenschaft.
+Liest RedirectStandardError-Eigenschaft.
 
 ```cpp
 bool System::Diagnostics::ProcessStartInfo::get_RedirectStandardError() const
@@ -19,7 +19,7 @@ bool System::Diagnostics::ProcessStartInfo::get_RedirectStandardError() const
 
 ### ReturnValue
 
-Wenn true, wird die Fehlerausgabe umgeleitet, andernfalls false.
+Wenn true, wird die Fehlerausgabe umgeleitet, sonst false.
 
 ## Siehe auch
 

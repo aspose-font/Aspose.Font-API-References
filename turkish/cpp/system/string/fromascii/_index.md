@@ -1,10 +1,10 @@
 ---
-title: "System::String::FromAscii yöntemi"
+title: "System::String::FromAscii metodu"
 linktitle: "FromAscii"
-second_title: "Aspose.Font için C++"
-description: "System::String::FromAscii yöntemi. C++'ta ASCII dizesinden String oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::String::FromAscii metodu. C++'ta ASCII dizesinden String oluşturur."
 type: docs
-weight: 6700
+weight: 6800
 url: /tr/cpp/system/string/fromascii/
 ---
 ## String::FromAscii(const char *) method
@@ -27,7 +27,6 @@ static String System::String::FromAscii(const char *asciiStr)
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -53,7 +52,6 @@ static String System::String::FromAscii(const char *asciiStr, int len)
 ## Ayrıca Bakınız
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::FromAscii(const std::string\&) method
@@ -76,7 +74,6 @@ static String System::String::FromAscii(const std::string &asciiStr)
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

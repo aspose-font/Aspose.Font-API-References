@@ -1,6 +1,6 @@
 ---
-title: "System::Array::Clone method"
-linktitle: "Клонировать"
+title: "Метод System::Array::Clone"
+linktitle: "Clone"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Array::Clone. Клонирует массив в C++."
 type: docs

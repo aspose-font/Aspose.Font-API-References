@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::AddLine method"
+title: "Metodo System::Drawing::Drawing2D::GraphicsPath::AddLine"
 linktitle: "AddLine"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::AddLine method. Aggiunge la linea specificata al percorso rappresentato dall'oggetto corrente in C++."
+description: "Metodo System::Drawing::Drawing2D::GraphicsPath::AddLine. Aggiunge la linea specificata al percorso rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.drawing.drawing2d/graphicspath/addline/

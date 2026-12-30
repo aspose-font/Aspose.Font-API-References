@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Bitmap::ConvertToARGBImage"
+title: "System::Drawing::Bitmap::ConvertToARGBImage méthode"
 linktitle: "ConvertToARGBImage"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Bitmap::ConvertToARGBImage. Crée une copie de l'image bitmap spécifiée avec le format de pixel changé en Format32bppArgb en C++."
+description: "System::Drawing::Bitmap::ConvertToARGBImage méthode. Crée une copie de l'image bitmap spécifiée avec le format de pixel changé en Format32bppArgb en C++."
 type: docs
 weight: 2400
 url: /fr/cpp/system.drawing/bitmap/converttoargbimage/
@@ -28,7 +28,6 @@ La copie du bitmap original avec le format de pixel changé en Format32bppArgb
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Bitmap](../)
 * Class [Bitmap](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

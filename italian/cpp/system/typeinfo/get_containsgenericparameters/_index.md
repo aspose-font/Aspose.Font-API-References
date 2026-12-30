@@ -1,10 +1,10 @@
 ---
-title: "Metodo System::TypeInfo::get_ContainsGenericParameters"
+title: "System::TypeInfo::get_ContainsGenericParameters metodo"
 linktitle: "get_ContainsGenericParameters"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::TypeInfo::get_ContainsGenericParameters. Restituisce un valore che indica se l'oggetto Type corrente ha parametri di tipo che non sono stati sostituiti da tipi specifici in C++."
+description: "System::TypeInfo::get_ContainsGenericParameters metodo. Restituisce un valore che indica se l'oggetto Type corrente ha parametri di tipo che non sono stati sostituiti da tipi specifici in C++."
 type: docs
-weight: 1200
+weight: 1300
 url: /it/cpp/system/typeinfo/get_containsgenericparameters/
 ---
 ## TypeInfo::get_ContainsGenericParameters method

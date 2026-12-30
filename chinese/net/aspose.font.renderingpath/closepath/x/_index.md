@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.renderingpath/closepath/x/
 public double X { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [ClosePath](../)
 * namespace [Aspose.Font.RenderingPath](../../../aspose.font.renderingpath/)

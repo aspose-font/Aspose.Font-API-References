@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/hebrewcalendar/get_maxsupporteddatetime/
 ## HebrewCalendar::get_MaxSupportedDateTime method
 
 
-النقطة الزمنية القصوى التي يدعمها التقويم.
+أقصى نقطة زمنية يدعمها التقويم.
 
 ```cpp
 DateTime System::Globalization::HebrewCalendar::get_MaxSupportedDateTime() const override

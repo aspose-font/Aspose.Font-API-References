@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Bitmap::SetPixel metodo"
+title: "Metodo System::Drawing::Bitmap::SetPixel"
 linktitle: "SetPixel"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Bitmap::SetPixel metodo. Imposta il colore del pixel specificato nell'immagine bitmap rappresentata dall'oggetto corrente in C++."
+description: "Metodo System::Drawing::Bitmap::SetPixel. Imposta il colore del pixel specificato nell'immagine bitmap rappresentata dall'oggetto corrente in C++."
 type: docs
 weight: 2100
 url: /it/cpp/system.drawing/bitmap/setpixel/
@@ -21,7 +21,7 @@ void System::Drawing::Bitmap::SetPixel(int x, int y, Color color)
 | --- | --- | --- |
 | x | int | Coordinata X del pixel |
 | y | int | Coordinata Y del pixel |
-| color | Color | Il nuovo colore da impostare |
+| colore | Colore | Il nuovo colore da impostare |
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::get_DpiY metodo"
+title: "Metodo System::Drawing::Graphics::get_DpiY"
 linktitle: "get_DpiY"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Graphics::get_DpiY metodo. Restituisce la risoluzione verticale in C++."
+description: "Metodo System::Drawing::Graphics::get_DpiY. Restituisce la risoluzione verticale in C++."
 type: docs
 weight: 4600
 url: /it/cpp/system.drawing/graphics/get_dpiy/

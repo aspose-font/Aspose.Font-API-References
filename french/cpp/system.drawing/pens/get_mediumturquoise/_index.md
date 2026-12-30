@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Pens::get_MediumTurquoise"
-linktitle: "obtenir_TurquoiseMoyen"
+title: "System::Drawing::Pens::get_MediumTurquoise méthode"
+linktitle: "get_MediumTurquoise"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Pens::get_MediumTurquoise. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF48D1CC en C++."
+description: "System::Drawing::Pens::get_MediumTurquoise méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF48D1CC en C++."
 type: docs
 weight: 8900
 url: /fr/cpp/system.drawing/pens/get_mediumturquoise/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pens/get_mediumturquoise/
 ## Pens::get_MediumTurquoise method
 
 
-Renvoie un objet [Pen](../../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF48D1CC.
+Renvoie un [Pen](../../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF48D1CC.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_MediumTurquoise()

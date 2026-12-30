@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::FindSystemTimeZoneById method"
+title: "System::TimeZoneInfo::FindSystemTimeZoneById метод"
 linktitle: "FindSystemTimeZoneById"
 second_title: "Aspose.Font для C++"
-description: "System::TimeZoneInfo::FindSystemTimeZoneById method. Получает часовой пояс с указанным идентификатором в C++."
+description: "System::TimeZoneInfo::FindSystemTimeZoneById метод. Получает часовой пояс с указанным идентификатором в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system/timezoneinfo/findsystemtimezonebyid/

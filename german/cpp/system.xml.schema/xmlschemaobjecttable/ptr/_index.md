@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObjectTable::Ptr Typedef"
+title: "System::Xml::Schema::XmlSchemaObjectTable::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaObjectTable::Ptr Typedef. Ein Alias für einen Shared Pointer zu einer Instanz dieser Klasse in C++."
+description: "System::Xml::Schema::XmlSchemaObjectTable::Ptr typedef. Ein Alias für einen Shared Pointer zu einer Instanz dieser Klasse in C++."
 type: docs
 weight: 700
 url: /de/cpp/system.xml.schema/xmlschemaobjecttable/ptr/
@@ -13,7 +13,7 @@ url: /de/cpp/system.xml.schema/xmlschemaobjecttable/ptr/
 Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaObjectTable::Ptr =  SharedPtr<XmlSchemaObjectTable>
+using System::Xml::Schema::XmlSchemaObjectTable::Ptr = SharedPtr<XmlSchemaObjectTable>
 ```
 
 ## Siehe auch

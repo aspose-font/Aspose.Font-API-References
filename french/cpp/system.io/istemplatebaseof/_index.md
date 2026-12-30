@@ -10,10 +10,10 @@ url: /fr/cpp/system.io/istemplatebaseof/
 ## IsTemplateBaseOf typedef
 
 
-Représente le pendant de std::is_base_of<Base, Derived> qui détermine l'héritage d'une classe modèle Base non instanciée à partir d'une classe modèle Derived instanciée. Échouera en cas d'héritage multiple ou d'héritage non public depuis Base.
+Représente le pendant de std::is_base_of<Base, Derived> qui détermine l'héritage d'une classe modèle Base non instanciée à partir d'une classe modèle Derived instanciée. Échouera en cas d'héritage multiple ou d'héritage non public de Base.
 
 ```cpp
-using System::Details::IsTemplateBaseOf =  typename IsTemplateBaseOfImpl<Base, Derived>::type
+using System::Details::IsTemplateBaseOf = typename IsTemplateBaseOfImpl<Base, Derived>::type
 ```
 
 

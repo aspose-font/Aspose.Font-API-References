@@ -2,7 +2,7 @@
 title: "System::Globalization::JulianCalendar::get_MinSupportedDateTime метод"
 linktitle: "get_MinSupportedDateTime"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::JulianCalendar::get_MinSupportedDateTime метод. Минимальная точка во времени, поддерживаемая календарем, в C++."
+description: "System::Globalization::JulianCalendar::get_MinSupportedDateTime метод. Минимальная точка во времени, поддерживаемая календарём в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.globalization/juliancalendar/get_minsupporteddatetime/

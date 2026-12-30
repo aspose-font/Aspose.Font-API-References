@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::Xml::Reference::get_DigestMethod"
 linktitle: "get_DigestMethod"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة get_DigestMethod من فئة System::Security::Cryptography::Xml::Reference في C++."
+description: "كيفية استخدام طريقة get_DigestMethod في فئة System::Security::Cryptography::Xml::Reference بلغة C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.security.cryptography.xml/reference/get_digestmethod/

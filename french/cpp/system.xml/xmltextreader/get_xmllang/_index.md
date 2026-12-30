@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextReader::get_XmlLang méthode"
+title: "Méthode System::Xml::XmlTextReader::get_XmlLang"
 linktitle: "get_XmlLang"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlTextReader::get_XmlLang méthode. Retourne la portée xml:lang actuelle en C++."
+description: "Méthode System::Xml::XmlTextReader::get_XmlLang. Retourne la portée xml:lang actuelle en C++."
 type: docs
 weight: 3100
 url: /fr/cpp/system.xml/xmltextreader/get_xmllang/
@@ -19,7 +19,7 @@ String System::Xml::XmlTextReader::get_XmlLang() override
 
 ### ReturnValue
 
-La portée actuelle **xml:lang**.
+La portée **xml:lang** actuelle.
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "System::ValueTuple::ValueTuple yapıcı"
+title: "System::ValueTuple::ValueTuple yapıcısı"
 linktitle: "ValueTuple"
-second_title: "Aspose.Font için C++"
-description: "C++'ta System::ValueTuple sınıfının ValueTuple yapıcısını nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "System::ValueTuple sınıfının ValueTuple yapıcısını C++'ta nasıl kullanılır."
 type: docs
 weight: 100
 url: /tr/cpp/system/valuetuple/valuetuple/
@@ -27,13 +27,13 @@ System::ValueTuple<Args>::ValueTuple()
 Bir tuple nesnesi oluşturur.
 
 ```cpp
-template<typename> System::ValueTuple<Args>::ValueTuple(Args... args)
+template<std::size_t,typename> System::ValueTuple<Args>::ValueTuple(Args... args)
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| args | Args... | Yapılandırıcısına geçirilen argümanlar [ValueTuple](../) nesnesinin oluşturulması sırasında |
+| args | Args... | Oluşturulan [ValueTuple](../) nesnesinin yapıcıya geçirilen argümanlar |
 
 ## Ayrıca Bakınız
 

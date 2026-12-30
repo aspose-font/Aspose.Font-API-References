@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::FromBase64Transform::FromBase64Transform costruttore"
+title: "System::Security::Cryptography::FromBase64Transform::FromBase64Transform constructor"
 linktitle: "FromBase64Transform"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::FromBase64Transform::FromBase64Transform costruttore. Costruttore in C++."
+description: "System::Security::Cryptography::FromBase64Transform::FromBase64Transform constructor. Costruttore in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.security.cryptography/frombase64transform/frombase64transform/

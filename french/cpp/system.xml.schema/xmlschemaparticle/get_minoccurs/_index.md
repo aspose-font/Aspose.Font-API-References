@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaParticle::get_MinOccurs méthode"
 linktitle: "get_MinOccurs"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaParticle::get_MinOccurs méthode. Retourne le nombre minimal de fois que la particule peut se produire en C++."
+description: "System::Xml::Schema::XmlSchemaParticle::get_MinOccurs méthode. Retourne le nombre minimum de fois que la particule peut se produire en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.xml.schema/xmlschemaparticle/get_minoccurs/
@@ -19,7 +19,7 @@ Decimal System::Xml::Schema::XmlSchemaParticle::get_MinOccurs()
 
 ### ReturnValue
 
-Le nombre minimal de fois que la particule peut se produire. La valeur par défaut est 1.
+Le nombre minimum de fois que la particule peut se produire. La valeur par défaut est 1.
 
 ## Voir aussi
 

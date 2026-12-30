@@ -10,7 +10,7 @@ url: /ru/cpp/system/boxedvalue/tostring/
 ## BoxedValue::ToString method
 
 
-Преобразует упакованное значение, представляемое текущим объектом, в строку.
+Преобразует упакованное значение, представленное текущим объектом, в строку.
 
 ```cpp
 String System::BoxedValue<T>::ToString() const override

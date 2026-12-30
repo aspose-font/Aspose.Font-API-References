@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Text::ICUDecoder::Reset"
+title: "System::Text::ICUDecoder::Reset метод"
 linktitle: "Reset"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Text::ICUDecoder::Reset. Устанавливает внутренние переменные в исходное состояние в C++."

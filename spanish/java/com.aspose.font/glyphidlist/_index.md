@@ -1,9 +1,9 @@
 ---
 title: "GlyphIdList"
 second_title: "Referencia de API de Aspose.Font para Java"
-description: "Representa una lista de IDs de glifos."
+description: "Representa una lista de identificadores de glifos."
 type: docs
-weight: 51
+weight: 53
 url: /es/java/com.aspose.font/glyphidlist/
 ---
 **Inheritance:**
@@ -12,26 +12,26 @@ java.lang.Object, java.util.AbstractCollection, java.util.AbstractList, java.uti
 public class GlyphIdList extends ArrayList<GlyphId>
 ```
 
-Representa una lista de IDs de glifos.
+Representa una lista de identificadores de glifos.
 ## Métodos
 
 | Método | Descripción |
 | --- | --- |
 | [<T>toArray(T[] arg0)](#-T-toArray-T---) |  |
 | [add(E arg0)](#add-E-) |  |
-| [add(GlyphId glyphId)](#add-com.aspose.font.GlyphId-) | Agrega un id de glifo a la lista. |
+| [add(GlyphId glyphId)](#add-com.aspose.font.GlyphId-) | Agrega el identificador de glifo a la lista. |
 | [add(int arg0, E arg1)](#add-int-E-) |  |
 | [addAll(int arg0, Collection<? extends E> arg1)](#addAll-int-java.util.Collection---extends-E--) |  |
 | [addAll(Collection<? extends E> arg0)](#addAll-java.util.Collection---extends-E--) |  |
 | [clear()](#clear--) | Limpia la lista. |
 | [clone()](#clone--) |  |
-| [contains(GlyphId glyphId)](#contains-com.aspose.font.GlyphId-) | Devuelve true si el id del glifo está en la lista. |
+| [contains(GlyphId glyphId)](#contains-com.aspose.font.GlyphId-) | Devuelve true si el identificador de glifo está en la lista. |
 | [contains(Object arg0)](#contains-java.lang.Object-) |  |
 | [containsAll(Collection<?> arg0)](#containsAll-java.util.Collection----) |  |
 | [ensureCapacity(int arg0)](#ensureCapacity-int-) |  |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [forEach(Consumer<? super E> arg0)](#forEach-java.util.function.Consumer---super-E--) |  |
-| [get(int index)](#get-int-) | Devuelve el id del glifo por el índice. |
+| [get(int index)](#get-int-) | Devuelve el identificador de glifo por el índice. |
 | [getClass()](#getClass--) |  |
 | [hashCode()](#hashCode--) |  |
 | [indexOf(Object arg0)](#indexOf-java.lang.Object-) |  |
@@ -42,7 +42,7 @@ Representa una lista de IDs de glifos.
 | [listIterator(int arg0)](#listIterator-int-) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [remove(GlyphId glyphId)](#remove-com.aspose.font.GlyphId-) | Elimina el id del glifo de la lista. |
+| [remove(GlyphId glyphId)](#remove-com.aspose.font.GlyphId-) | Elimina el identificador de glifo de la lista. |
 | [remove(int arg0)](#remove-int-) |  |
 | [remove(Object arg0)](#remove-java.lang.Object-) |  |
 | [removeAll(Collection<?> arg0)](#removeAll-java.util.Collection----) |  |
@@ -96,7 +96,7 @@ public boolean add(GlyphId glyphId)
 ```
 
 
-Agrega un id de glifo a la lista.
+Agrega el identificador de glifo a la lista.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
@@ -174,7 +174,7 @@ public boolean contains(GlyphId glyphId)
 ```
 
 
-Devuelve true si el id del glifo está en la lista.
+Devuelve true si el identificador de glifo está en la lista.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
@@ -182,7 +182,7 @@ Devuelve true si el id del glifo está en la lista.
 | glyphId | [GlyphId](../../com.aspose.font/glyphid) | identificador de glifo |
 
 **Returns:**
-boolean - true si el id del glifo está en la lista, de lo contrario false
+boolean - true si el identificador de glifo está en la lista, de lo contrario false
 ### contains(Object arg0) {#contains-java.lang.Object-}
 ```
 public boolean contains(Object arg0)
@@ -260,7 +260,7 @@ public GlyphId get(int index)
 ```
 
 
-Devuelve el id del glifo por el índice.
+Devuelve el identificador de glifo por el índice.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |
@@ -386,7 +386,7 @@ public boolean remove(GlyphId glyphId)
 ```
 
 
-Elimina el id del glifo de la lista.
+Elimina el identificador de glifo de la lista.
 
 **Parameters:**
 | Parámetro | Tipo | Descripción |

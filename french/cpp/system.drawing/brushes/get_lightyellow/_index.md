@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_LightYellow méthode"
-linktitle: "obtenir_JauneClair"
+linktitle: "get_LightYellow"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_LightYellow méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFFFFFE0 en C++."
 type: docs

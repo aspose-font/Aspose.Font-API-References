@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::AsymmetricAlgorithm::Clear method"
-linktitle: "Clear"
+title: "System::Security::Cryptography::AsymmetricAlgorithm::Clear طريقة"
+linktitle: "مسح"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::AsymmetricAlgorithm::Clear method. يحرر جميع الموارد في C++."
+description: "System::Security::Cryptography::AsymmetricAlgorithm::Clear طريقة. يطلق جميع الموارد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography/asymmetricalgorithm/clear/

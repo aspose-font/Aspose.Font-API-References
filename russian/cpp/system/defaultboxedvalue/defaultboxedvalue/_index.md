@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::DefaultBoxedValue::DefaultBoxedValue"
+title: "System::DefaultBoxedValue::DefaultBoxedValue конструктор"
 linktitle: "DefaultBoxedValue"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::DefaultBoxedValue::DefaultBoxedValue. Создаёт новый экземпляр класса DefaultBoxedValue, представляющий указанное значение в C++."
+description: "System::DefaultBoxedValue::DefaultBoxedValue конструктор. Создаёт новый экземпляр класса DefaultBoxedValue, представляющий указанное значение в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/defaultboxedvalue/defaultboxedvalue/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/defaultboxedvalue/defaultboxedvalue/
 ## DefaultBoxedValue::DefaultBoxedValue constructor
 
 
-Создаёт новый экземпляр класса [DefaultBoxedValue](../), представляющего указанное значение.
+Создаёт новый экземпляр класса [DefaultBoxedValue](../) класса, представляющего указанное значение.
 
 ```cpp
 System::DefaultBoxedValue<T>::DefaultBoxedValue(const T &value)
@@ -19,7 +19,7 @@ System::DefaultBoxedValue<T>::DefaultBoxedValue(const T &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const T\& | Значение для упаковки |
+| value | const T\& | Значение для упаковки |
 
 ## См. также
 

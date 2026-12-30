@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlentity/get_baseuri/
 ## XmlEntity::get_BaseURI method
 
 
-Renvoie l'identifiant uniforme de ressource (URI) de base du nœud actuel.
+Renvoie l’identifiant uniforme de ressource (URI) de base du nœud actuel.
 
 ```cpp
 String System::Xml::XmlEntity::get_BaseURI() override
@@ -19,7 +19,7 @@ String System::Xml::XmlEntity::get_BaseURI() override
 
 ### ReturnValue
 
-L'emplacement à partir duquel le nœud a été chargé.
+L’emplacement à partir duquel le nœud a été chargé.
 
 ## Voir aussi
 

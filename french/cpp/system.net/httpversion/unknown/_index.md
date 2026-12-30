@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpVersion::Unknown champ"
+title: "Champ System::Net::HttpVersion::Unknown"
 linktitle: "Inconnu"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::HttpVersion::Unknown champ. Représente une version inconnue du HTTP en C++."
+description: "Champ System::Net::HttpVersion::Unknown. Représente une version inconnue du HTTP en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.net/httpversion/unknown/

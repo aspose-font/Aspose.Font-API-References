@@ -1,10 +1,10 @@
 ---
 title: "System::Threading::Tasks::Task::Start yöntemi"
 linktitle: "Başlat"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::Threading::Tasks::Task::Start yöntemi. C++'da varsayılan zamanlayıcıyı kullanarak görev yürütmesini başlatır."
 type: docs
-weight: 2400
+weight: 2500
 url: /tr/cpp/system.threading.tasks/task/start/
 ---
 ## Task::Start() method
@@ -34,7 +34,7 @@ void System::Threading::Tasks::Task::Start(const SharedPtr<TaskScheduler> &sched
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| scheduler | const SharedPtr\<TaskScheduler\>\& | Yürütme için kullanılacak zamanlayıcı |
+| zamanlayıcı | const SharedPtr\<TaskScheduler\>\& | Yürütme için kullanılacak zamanlayıcı |
 
 ## Ayrıca Bakınız
 

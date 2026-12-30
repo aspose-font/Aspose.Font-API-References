@@ -2,7 +2,7 @@
 title: "System::Net::IPAddress::ToString طريقة"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::IPAddress::ToString طريقة. نظير طريقة C# Object.ToString(). يتيح تحويل الكائنات المخصصة إلى سلسلة في C++."
+description: "System::Net::IPAddress::ToString طريقة. تمثيل مماثل لطريقة C# Object.ToString(). يتيح تحويل الكائنات المخصصة إلى سلسلة في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.net/ipaddress/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/ipaddress/tostring/
 ## IPAddress::ToString method
 
 
-تمثيل لطريقة C# [Object.ToString()](../../../system/object/tostring/) . يتيح تحويل الكائنات المخصصة إلى سلسلة.
+نظير طريقة C# [Object.ToString()](../../../system/object/tostring/). يتيح تحويل الكائنات المخصصة إلى سلسلة.
 
 ```cpp
 String System::Net::IPAddress::ToString() const override

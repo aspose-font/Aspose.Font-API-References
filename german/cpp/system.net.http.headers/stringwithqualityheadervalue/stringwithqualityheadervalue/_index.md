@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::StringWithQualityHeaderValue::StringWithQualityHeaderValue-Konstruktor"
+title: "System::Net::Http::Headers::StringWithQualityHeaderValue::StringWithQualityHeaderValue Konstruktor"
 linktitle: "StringWithQualityHeaderValue"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::StringWithQualityHeaderValue::StringWithQualityHeaderValue-Konstruktor. Erstellt eine neue Instanz in C++."
+description: "System::Net::Http::Headers::StringWithQualityHeaderValue::StringWithQualityHeaderValue Konstruktor. Erstellt eine neue Instanz in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.net.http.headers/stringwithqualityheadervalue/stringwithqualityheadervalue/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/stringwithqualityheadervalue/stringwithqual
 ## StringWithQualityHeaderValue::StringWithQualityHeaderValue(String) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::StringWithQualityHeaderValue::StringWithQualityHeaderValue(String value)
@@ -30,7 +30,7 @@ System::Net::Http::Headers::StringWithQualityHeaderValue::StringWithQualityHeade
 ## StringWithQualityHeaderValue::StringWithQualityHeaderValue(String, double) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::StringWithQualityHeaderValue::StringWithQualityHeaderValue(String value, double quality)

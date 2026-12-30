@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::_ValueList::idx_get yöntemi"
 linktitle: "idx_get"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::_ValueList::idx_get yöntemi. Belirtilen konumdaki değeri C++'ta alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::_ValueList::idx_get yöntemi. C++'ta belirtilen konumdaki değeri alır."
 type: docs
 weight: 200
 url: /tr/cpp/system.collections.generic/_valuelist/idx_get/
@@ -19,7 +19,7 @@ virtual TValue System::Collections::Generic::_ValueList<Dict>::idx_get(int index
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Değerin alınacağı indeks. |
+| index | int | [Index](../../../system/index/) değeri almak için. |
 
 ### ReturnValue
 

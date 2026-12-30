@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttributeGroup::get_RedefinedAttributeGroup method"
+title: "System::Xml::Schema::XmlSchemaAttributeGroup::get_RedefinedAttributeGroup Methode"
 linktitle: "get_RedefinedAttributeGroup"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaAttributeGroup::get_RedefinedAttributeGroup method. Gibt die neu definierte Attributgruppen‑Eigenschaft aus dem XML‑Schema in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaAttributeGroup::get_RedefinedAttributeGroup Methode. Gibt die neu definierte Attributgruppen‑Eigenschaft aus dem XML‑Schema in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/system.xml.schema/xmlschemaattributegroup/get_redefinedattributegroup/
@@ -24,7 +24,6 @@ Die neu definierte Attributgruppen‑Eigenschaft.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSchemaAttributeGroup](../)
 * Class [XmlSchemaAttributeGroup](../)
 * Namespace [System::Xml::Schema](../../)
 * Library [Aspose.Font for C++](../../../)

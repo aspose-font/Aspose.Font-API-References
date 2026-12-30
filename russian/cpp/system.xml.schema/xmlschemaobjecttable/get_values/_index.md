@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::Schema::XmlSchemaObjectTable::get_Values"
+title: "System::Xml::Schema::XmlSchemaObjectTable::get_Values метод"
 linktitle: "get_Values"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Schema::XmlSchemaObjectTable::get_Values. Возвращает коллекцию всех значений для всех элементов в XmlSchemaObjectTable в C++."
+description: "System::Xml::Schema::XmlSchemaObjectTable::get_Values метод. Возвращает коллекцию всех значений для всех элементов в XmlSchemaObjectTable в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.xml.schema/xmlschemaobjecttable/get_values/

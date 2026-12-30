@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_Chartreuse méthode"
-linktitle: "obtenir_Chartreuse"
+linktitle: "get_Chartreuse"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_Chartreuse méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FF7FFF00 en C++."
 type: docs

@@ -1,6 +1,6 @@
 ---
 title: "System::Net::CookieCollection::Stamp Enum"
-linktitle: "Stempel"
+linktitle: "Stamp"
 second_title: "Aspose.Font für C++"
 description: "System::Net::CookieCollection::Stamp Enum. RTTI-Informationen in C++."
 type: docs
@@ -20,15 +20,15 @@ enum class Stamp
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Prüfen | 0 | Nichts tun. |
+| Check | 0 | Nichts tun. |
 | Set | 1 | Setze das aktuelle Datum und die Uhrzeit. |
-| SetToUnused | 2 | Setze den Minimalwert. |
-| SetToMaxUsed | 3 | Setze den Maximalwert. |
+| SetToUnused | 2 | Setzen Sie den minimalen Wert. |
+| SetToMaxUsed | 3 | Setzen Sie den maximalen Wert. |
 
 ## Hinweise
 
 
-Enumeriert die Zeitstempel-Set-Operationen.
+Enumeriert die Vorgänge zum Setzen von Zeitstempeln.
 ## Siehe auch
 
 * Class [CookieCollection](../)

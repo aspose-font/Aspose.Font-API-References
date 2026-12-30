@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebRequest::get_ContinueTimeout metodo"
 linktitle: "get_ContinueTimeout"
 second_title: "Aspose.Font per C++"
-description: "System::Net::HttpWebRequest::get_ContinueTimeout metodo. Ottiene un timeout per attendere fino a quando viene ricevuto il codice di stato 100-Continue in C++."
+description: "System::Net::HttpWebRequest::get_ContinueTimeout metodo. Ottiene un timeout da attendere fino a quando non viene ricevuto il codice di stato 100-Continue in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.net/httpwebrequest/get_continuetimeout/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net/httpwebrequest/get_continuetimeout/
 ## HttpWebRequest::get_ContinueTimeout method
 
 
-Ottiene un timeout per attendere fino a quando non viene ricevuto il codice di stato 100-Continue.
+Ottiene un timeout per attendere fino al ricevimento del codice di stato 100-Continue.
 
 ```cpp
 int32_t System::Net::HttpWebRequest::get_ContinueTimeout()
@@ -19,7 +19,7 @@ int32_t System::Net::HttpWebRequest::get_ContinueTimeout()
 
 ### ReturnValue
 
-Un timeout per attendere fino a quando viene ricevuto il codice di stato 100-Continue.
+Un timeout da attendere fino a quando non viene ricevuto il codice di stato 100-Continue.
 
 ## Vedi anche
 

@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::LinearGradientBrush::get_Transform method"
 linktitle: "get_Transform"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Drawing2D::LinearGradientBrush::get_Transform method. Возвращает копию объекта Matrix, который задает геометрические преобразования кисти, представленной текущим объектом, в C++."
+description: "System::Drawing::Drawing2D::LinearGradientBrush::get_Transform method. Возвращает копию объекта Matrix, который определяет геометрические преобразования кисти, представленной текущим объектом, в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.drawing.drawing2d/lineargradientbrush/get_transform/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/lineargradientbrush/get_transform/
 ## LinearGradientBrush::get_Transform method
 
 
-Возвращает копию объекта [Matrix](../../matrix/), который задает геометрические преобразования кисти, представленной текущим объектом.
+Возвращает копию объекта [Matrix](../../matrix/), который определяет геометрические преобразования кисти, представленной текущим объектом.
 
 ```cpp
 SharedPtr<Matrix> System::Drawing::Drawing2D::LinearGradientBrush::get_Transform() const

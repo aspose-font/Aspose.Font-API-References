@@ -1,8 +1,8 @@
 ---
 title: "System::Threading::CancellationToken::Register метод"
-linktitle: "Регистрация"
+linktitle: "Register"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::CancellationToken::Register метод. Регистрирует обратный вызов, который будет выполнен, когда будет запрошена отмена в C++."
+description: "System::Threading::CancellationToken::Register метод. Регистрирует обратный вызов, который будет выполнен при запросе отмены в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.threading/cancellationtoken/register/
@@ -19,11 +19,11 @@ CancellationTokenRegistration System::Threading::CancellationToken::Register(con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| callback | const Action<>\& | Объект [Action<>](../../../system/action/) будет выполнен при запросе отмены. |
+| callback | const Action<>\& | Объект [Action<>](../../../system/action/), который будет выполнен при запросе отмены. |
 
 ### ReturnValue
 
-Объект [CancellationTokenRegistration](../../cancellationtokenregistration/) который можно использовать для отмены регистрации обратного вызова.
+Объект [CancellationTokenRegistration](../../cancellationtokenregistration/), который можно использовать для отмены регистрации обратного вызова.
 ## Примечания
 
 

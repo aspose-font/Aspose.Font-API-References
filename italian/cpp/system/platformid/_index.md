@@ -4,7 +4,7 @@ linktitle: "PlatformID"
 second_title: "Aspose.Font per C++"
 description: "System::PlatformID enum. Rappresenta una piattaforma del sistema operativo in C++."
 type: docs
-weight: 8400
+weight: 9400
 url: /it/cpp/system/platformid/
 ---
 ## PlatformID enum

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Threading::CancellationTokenRegistration::Dispose"
+title: "System::Threading::CancellationTokenRegistration::Dispose метод"
 linktitle: "Dispose"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::CancellationTokenRegistration::Dispose. Удаляет регистрацию и удаляет обратный вызов из связанного CancellationTokenSource. После вызова этого метода зарегистрированный обратный вызов больше не будет вызываться, когда связанный CancellationTokenSource будет отменён в C++."
+description: "System::Threading::CancellationTokenRegistration::Dispose метод. Удаляет регистрацию и удаляет обратный вызов из связанного CancellationTokenSource. После вызова этого метода зарегистрированный обратный вызов больше не будет вызываться, когда связанный CancellationTokenSource будет отменён в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.threading/cancellationtokenregistration/dispose/
@@ -20,7 +20,7 @@ void System::Threading::CancellationTokenRegistration::Dispose()
 
 
 
-Безопасно вызывать этот метод несколько раз — последующие вызовы не окажут никакого эффекта.
+Безопасно вызывать этот метод несколько раз — последующие вызовы не окажут влияния.
 
 ## См. также
 

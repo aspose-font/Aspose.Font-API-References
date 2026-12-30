@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::IXmlLineInfo::get_LinePosition"
+title: "System::Xml::IXmlLineInfo::get_LinePosition метод"
 linktitle: "get_LinePosition"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::IXmlLineInfo::get_LinePosition. Возвращает текущую позицию в строке в C++."
+description: "System::Xml::IXmlLineInfo::get_LinePosition метод. Возвращает текущую позицию в строке в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml/ixmllineinfo/get_lineposition/

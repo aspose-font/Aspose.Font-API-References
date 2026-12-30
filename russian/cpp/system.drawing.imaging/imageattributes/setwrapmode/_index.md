@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::SetWrapMode метод"
+title: "Метод System::Drawing::Imaging::ImageAttributes::SetWrapMode"
 linktitle: "SetWrapMode"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::ImageAttributes::SetWrapMode метод. Устанавливает режим обтекания и цвет, используемые для определения того, как заполнять текстуру по форме или на границах формы в C++."
+description: "Метод System::Drawing::Imaging::ImageAttributes::SetWrapMode. Устанавливает режим обтекания и цвет, используемые для определения того, как заполнять текстуру по фигуре или на границах фигур в C++."
 type: docs
 weight: 2400
 url: /ru/cpp/system.drawing.imaging/imageattributes/setwrapmode/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.imaging/imageattributes/setwrapmode/
 ## ImageAttributes::SetWrapMode method
 
 
-Устанавливает режим обтекания и цвет, используемые для определения того, как текстура заполняет форму или её границы.
+Устанавливает режим обтекания и цвет, используемые для определения способа наложения текстуры на форму или на границы формы.
 
 ```cpp
 void System::Drawing::Imaging::ImageAttributes::SetWrapMode(Drawing2D::WrapMode mode, Color color=Color(), bool clamp=false)

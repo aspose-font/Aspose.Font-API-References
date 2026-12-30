@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieCollection::Contains metodo"
+title: "Metodo System::Net::CookieCollection::Contains"
 linktitle: "Contains"
 second_title: "Aspose.Font per C++"
-description: "System::Net::CookieCollection::Contains metodo. Verifica se la collezione contiene il cookie specificato in C++."
+description: "Metodo System::Net::CookieCollection::Contains. Verifica se la raccolta contiene il cookie specificato in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.net/cookiecollection/contains/
@@ -23,7 +23,7 @@ bool System::Net::CookieCollection::Contains(const System::SharedPtr<Cookie> &co
 
 ### ReturnValue
 
-True quando la collezione contiene il cookie specificato, altrimenti false.
+Vero quando la raccolta contiene il cookie specificato, altrimenti falso.
 
 ## Vedi anche
 

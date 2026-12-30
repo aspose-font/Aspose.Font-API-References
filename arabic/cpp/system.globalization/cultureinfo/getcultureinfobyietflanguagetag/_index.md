@@ -2,7 +2,7 @@
 title: "طريقة System::Globalization::CultureInfo::GetCultureInfoByIetfLanguageTag"
 linktitle: "GetCultureInfoByIetfLanguageTag"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::CultureInfo::GetCultureInfoByIetfLanguageTag. مهجّرة. يحصل على كائن CultureInfo للقراءة فقط بواسطة علامة اللغة RFC 4646 المحددة في C++."
+description: "طريقة System::Globalization::CultureInfo::GetCultureInfoByIetfLanguageTag. مهجور. يحصل على كائن CultureInfo للقراءة فقط بواسطة علامة اللغة RFC 4646 المحددة في C++."
 type: docs
 weight: 4300
 url: /ar/cpp/system.globalization/cultureinfo/getcultureinfobyietflanguagetag/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/cultureinfo/getcultureinfobyietflanguagetag/
 ## CultureInfo::GetCultureInfoByIetfLanguageTag method
 
 
-مهجّرة. يحصل على كائن [CultureInfo](../) للقراءة فقط بواسطة علامة اللغة RFC 4646 المحددة.
+مهجور. يحصل على كائن [CultureInfo](../) للقراءة فقط بواسطة علامة اللغة RFC 4646 المحددة.
 
 ```cpp
 static CultureInfoPtr System::Globalization::CultureInfo::GetCultureInfoByIetfLanguageTag(const String &name)

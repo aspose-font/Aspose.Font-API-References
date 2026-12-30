@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::WebRequest::EndGetResponse"
+title: "System::Net::WebRequest::EndGetResponse metodo"
 linktitle: "EndGetResponse"
 second_title: "Aspose.Font per C++"
-description: "System::Net::WebRequest::EndGetResponse method. Attende fino al completamento della richiesta asincrona specificata per la risorsa in C++."
+description: "Metodo System::Net::WebRequest::EndGetResponse. Attende fino al completamento della richiesta asincrona specificata per la risorsa in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.net/webrequest/endgetresponse/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net/webrequest/endgetresponse/
 ## WebRequest::EndGetResponse method
 
 
-Attende finché la richiesta asincrona specificata per la risorsa non termina.
+Attende fino al completamento della richiesta asincrona specificata per la risorsa.
 
 ```cpp
 virtual System::SharedPtr<WebResponse> System::Net::WebRequest::EndGetResponse(System::SharedPtr<IAsyncResult> asyncResult)=0

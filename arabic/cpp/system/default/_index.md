@@ -1,19 +1,19 @@
 ---
 title: "طريقة System::Default"
-linktitle: "الافتراضي"
+linktitle: "افتراضي"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Default. تُرجع المرجع إلى النسخة الوحيدة المُنشأة افتراضيًا من نوع الاستثناء في C++."
+description: "طريقة System::Default. تُرجع المرجع إلى النسخة الوحيدة المُنشأة افتراضيًا من النوع غير الاستثنائي في C++."
 type: docs
-weight: 16300
+weight: 17800
 url: /ar/cpp/system/default/
 ---
 ## System::Default() method
 
 
-تُرجع المرجع إلى النسخة الوحيدة المُنشأة افتراضيًا من نوع الاستثناء.
+تُرجع المرجع إلى النسخة الوحيدة المُنشأة افتراضيًا من النوع غير الاستثنائي.
 
 ```cpp
-template<typename T> std::enable_if<IsExceptionWrapper<T>::value, constT &>::type System::Default()
+template<typename T> std::enable_if<!IsExceptionWrapper<T>::value, constT &>::type System::Default()
 ```
 
 
@@ -28,10 +28,10 @@ template<typename T> std::enable_if<IsExceptionWrapper<T>::value, constT &>::typ
 ## System::Default() method
 
 
-تُرجع المرجع إلى النسخة الوحيدة المُنشأة افتراضيًا من النوع غير الاستثنائي.
+تُرجع المرجع إلى النسخة الوحيدة المُنشأة افتراضيًا من النوع الاستثنائي.
 
 ```cpp
-template<typename T> std::enable_if<!IsExceptionWrapper<T>::value, constT &>::type System::Default()
+template<typename T> std::enable_if<IsExceptionWrapper<T>::value, constT &>::type System::Default()
 ```
 
 

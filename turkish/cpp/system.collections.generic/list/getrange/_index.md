@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::GetRange yöntemi"
+title: "System::Collections::Generic::List::GetRange metodu"
 linktitle: "GetRange"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::List::GetRange yöntemi. C++'da listenin bir dilimini oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::List::GetRange metodu. C++'de listenin bir dilimini oluşturur."
 type: docs
 weight: 2800
 url: /tr/cpp/system.collections.generic/list/getrange/
@@ -19,8 +19,8 @@ ThisPtr System::Collections::Generic::List<T>::GetRange(int index, int count)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| indeks | int | Aralık başlangıç indeksi. |
-| count | int | Aralık boyutu. |
+| index | int | [Range](../../../system/range/) başlangıç indeksi. |
+| count | int | [Range](../../../system/range/) boyutu. |
 
 ### ReturnValue
 

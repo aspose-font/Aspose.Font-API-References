@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaattribute/set_refname/
 ## XmlSchemaAttribute::set_RefName method
 
 
-Définit le nom d'un attribut déclaré dans ce schéma (ou dans un autre schéma indiqué par l'espace de noms spécifié).
+Définit le nom d'un attribut déclaré dans ce schéma (ou un autre schéma indiqué par l'espace de noms spécifié).
 
 ```cpp
 void System::Xml::Schema::XmlSchemaAttribute::set_RefName(const SharedPtr<XmlQualifiedName> &value)

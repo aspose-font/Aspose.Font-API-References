@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Graphics::FillRectangle"
+title: "System::Drawing::Graphics::FillRectangle طريقة"
 linktitle: "FillRectangle"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Graphics::FillRectangle. يملأ المستطيل المحدد بالفرشاة المحددة في C++."
+description: "System::Drawing::Graphics::FillRectangle طريقة. يملأ المستطيل المحدد بالفرشاة المحددة في C++."
 type: docs
 weight: 3700
 url: /ar/cpp/system.drawing/graphics/fillrectangle/
@@ -20,10 +20,10 @@ void System::Drawing::Graphics::FillRectangle(const SharedPtr<Brush> &brush, flo
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | brush | const SharedPtr\<Brush\>\& | كائن [Brush](../../brush/) لاستخدامه في التعبئة |
-| x | float | إحداثي X للزاوية العلوية اليسرى للمستطيل المراد تعبئته |
-| y | float | إحداثي Y للزاوية العلوية اليسرى للمستطيل المراد تعبئته |
-| العرض | float | عرض المستطيل المراد تعبئته |
-| الارتفاع | float | ارتفاع المستطيل المراد تعبئته |
+| x | float | إحداثي X للزاوية العلوية اليسرى للمستطيل الذي سيتم ملؤه |
+| y | float | إحداثي Y للزاوية العلوية اليسرى للمستطيل الذي سيتم ملؤه |
+| العرض | float | عرض المستطيل الذي سيتم ملؤه |
+| الارتفاع | float | ارتفاع المستطيل الذي سيتم ملؤه |
 
 ## انظر أيضًا
 
@@ -45,10 +45,10 @@ void System::Drawing::Graphics::FillRectangle(const SharedPtr<Brush> &brush, int
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | brush | const SharedPtr\<Brush\>\& | كائن [Brush](../../brush/) لاستخدامه في التعبئة |
-| x | int | إحداثي X للزاوية العلوية اليسرى للمستطيل المراد تعبئته |
-| y | int | إحداثي Y للزاوية العلوية اليسرى للمستطيل المراد تعبئته |
-| العرض | int | عرض المستطيل المراد تعبئته |
-| الارتفاع | int | ارتفاع المستطيل المراد تعبئته |
+| x | int | إحداثي X للزاوية العلوية اليسرى للمستطيل الذي سيتم ملؤه |
+| y | int | إحداثي Y للزاوية العلوية اليسرى للمستطيل الذي سيتم ملؤه |
+| العرض | int | عرض المستطيل الذي سيتم ملؤه |
+| الارتفاع | int | ارتفاع المستطيل الذي سيتم ملؤه |
 
 ## انظر أيضًا
 
@@ -70,7 +70,7 @@ void System::Drawing::Graphics::FillRectangle(const SharedPtr<Brush> &brush, Rec
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | brush | const SharedPtr\<Brush\>\& | كائن [Brush](../../brush/) لاستخدامه في التعبئة |
-| rect | Rectangle | كائن [Rectangle](../../rectangle/) يحدد موقع وحجم المستطيل المراد تعبئته |
+| rect | Rectangle | كائن [Rectangle](../../rectangle/) يحدد موقع وحجم المستطيل الذي سيتم ملؤه |
 
 ## انظر أيضًا
 
@@ -93,7 +93,7 @@ void System::Drawing::Graphics::FillRectangle(const SharedPtr<Brush> &brush, Rec
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | brush | const SharedPtr\<Brush\>\& | كائن [Brush](../../brush/) لاستخدامه في التعبئة |
-| rect | RectangleF | كائن [RectangleF](../../rectanglef/) يحدد موقع وحجم المستطيل المراد تعبئته |
+| rect | RectangleF | كائن [RectangleF](../../rectanglef/) يحدد موقع وحجم المستطيل الذي سيتم ملؤه |
 
 ## انظر أيضًا
 

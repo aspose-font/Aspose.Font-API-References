@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IListImplRefType::IListImplRefType constructor"
+title: "Costruttore System::Collections::IListImplRefType::IListImplRefType"
 linktitle: "IListImplRefType"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::IListImplRefType::IListImplRefType constructor. Crea una nuova istanza di oggetto in C++."
+description: "Costruttore System::Collections::IListImplRefType::IListImplRefType. Crea una nuova istanza di oggetto in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.collections/ilistimplreftype/ilistimplreftype/
@@ -19,7 +19,7 @@ System::Collections::IListImplRefType<T>::IListImplRefType(System::SharedPtr<Sys
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| elenco | System::SharedPtr\<System::Collections::Generic::List\<System::SharedPtr\<T\>\>\> | collezione generica da avvolgere |
+| lista | System::SharedPtr\<System::Collections::Generic::List\<System::SharedPtr\<T\>\>\> | collezione generica da incapsulare |
 
 ## Vedi anche
 

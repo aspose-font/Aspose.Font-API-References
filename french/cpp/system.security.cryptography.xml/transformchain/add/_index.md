@@ -1,6 +1,6 @@
 ---
-title: "System::Security::Cryptography::Xml::TransformChain::Add méthode"
-linktitle: "Add"
+title: "Méthode System::Security::Cryptography::Xml::TransformChain::Add"
+linktitle: "Ajouter"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode Add de la classe System::Security::Cryptography::Xml::TransformChain en C++."
 type: docs

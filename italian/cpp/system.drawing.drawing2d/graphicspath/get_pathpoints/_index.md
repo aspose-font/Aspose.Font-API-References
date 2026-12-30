@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::get_PathPoints method"
+title: "System::Drawing::Drawing2D::GraphicsPath::get_PathPoints metodo"
 linktitle: "get_PathPoints"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::get_PathPoints method. Restituisce un array che contiene i punti che compongono un percorso rappresentato dall'oggetto corrente in C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::get_PathPoints metodo. Restituisce un array che contiene i punti che costituiscono un percorso rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 2400
 url: /it/cpp/system.drawing.drawing2d/graphicspath/get_pathpoints/

@@ -19,11 +19,11 @@ virtual ArrayPtr<uint8_t> System::IO::BinaryReader::ReadBytes(int count)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| count | int | Die Anzahl der zu lesenden Bytes |
+| Anzahl | int | Die Anzahl der zu lesenden Bytes |
 
 ### ReturnValue
 
-Ein Byte‑Array, das die gelesenen Bytes enthält
+Ein Byte-Array, das die gelesenen Bytes enthält
 
 ## Siehe auch
 

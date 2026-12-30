@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::ListPtr فئة"
 linktitle: "ListPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::ListPtr فئة. مؤشر قائمة مع عوامل الوصول. هذا النوع هو مؤشر لإدارة حذف الكائن الآخر. يجب تخصيصه على المكدس وتمريره إلى الدوال إما بالقيمة أو بالمرجع الثابت في C++."
+description: "فئة System::Collections::Generic::ListPtr. مؤشر قائمة مع عوامل الوصول. هذا النوع هو مؤشر لإدارة حذف الكائن''. يجب تخصيصه على المكدس وتمريره إلى الدوال إما بالقيمة أو بالمرجع الثابت في C++."
 type: docs
-weight: 3500
+weight: 3900
 url: /ar/cpp/system.collections.generic/listptr/
 ---
 ## ListPtr class
@@ -20,8 +20,8 @@ template<typename T>class ListPtr : public System::SmartPtr<T0>
 
 | طريقة | الوصف |
 | --- | --- |
-| [ListPtr](./listptr/)(std::nullptr_t) | يُهيئ مؤشرًا فارغًا. |
-| [ListPtr](./listptr/)(const SharedPtr\<List\<T\>\>\&) | يُهيئ مؤشرًا إلى القائمة المحددة. |
+| [ListPtr](./listptr/)(std::nullptr_t) | يقوم بتهيئة مؤشر فارغ. |
+| [ListPtr](./listptr/)(const SharedPtr\<List\<T\>\>\&) | يقوم بتهيئة مؤشر إلى القائمة المحددة. |
 | [operator==](./operator==/)(std::nullptr_t) const | يتحقق مما إذا كان مؤشر [List](../list/) فارغًا. |
 | [operator[]](./operator[]/)(int) | الوصول. |
 | [operator[]](./operator[]/)(int) const | الوصول. |

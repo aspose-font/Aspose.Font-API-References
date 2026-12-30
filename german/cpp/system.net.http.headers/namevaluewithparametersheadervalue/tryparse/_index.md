@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::TryParse-Methode"
+title: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::TryParse Methode"
 linktitle: "TryParse"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::TryParse-Methode. Versucht, einen übergebenen String in eine Instanz der Klasse NameValueWithParametersHeaderValue in C++ zu konvertieren."
+description: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::TryParse Methode. Versucht, einen übergebenen String in eine Instanz der Klasse NameValueWithParametersHeaderValue in C++ zu konvertieren."
 type: docs
 weight: 800
 url: /de/cpp/system.net.http.headers/namevaluewithparametersheadervalue/tryparse/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/namevaluewithparametersheadervalue/tryparse
 ## NameValueWithParametersHeaderValue::TryParse method
 
 
-Versucht, einen übergebenen String in eine Instanz der [NameValueWithParametersHeaderValue](../)-Klasse zu konvertieren.
+Versucht, einen übergebenen String in eine Instanz der Klasse [NameValueWithParametersHeaderValue](../) zu konvertieren.
 
 ```cpp
 static bool System::Net::Http::Headers::NameValueWithParametersHeaderValue::TryParse(String input, System::SharedPtr<NameValueWithParametersHeaderValue> &parsedValue)
@@ -24,13 +24,12 @@ static bool System::Net::Http::Headers::NameValueWithParametersHeaderValue::TryP
 
 ### ReturnValue
 
-Wahr, wenn das Parsen erfolgreich abgeschlossen ist, andernfalls falsch.
+Wahr, wenn das Parsen erfolgreich abgeschlossen ist, sonst falsch.
 
 ## Siehe auch
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NameValueWithParametersHeaderValue](../)
 * Class [NameValueWithParametersHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

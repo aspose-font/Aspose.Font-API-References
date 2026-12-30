@@ -1,9 +1,9 @@
 ---
 title: "IGlyphOutlinePainter"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "定义一种轮廓方式来绘制字形。"
 type: docs
-weight: 128
+weight: 139
 url: /zh/java/com.aspose.font/iglyphoutlinepainter/
 ---
 **All Implemented Interfaces:**

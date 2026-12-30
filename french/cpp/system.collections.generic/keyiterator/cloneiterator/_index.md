@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::KeyIterator::CloneIterator méthode"
-linktitle: "ClonerItérateur"
+title: "Méthode System::Collections::Generic::KeyIterator::CloneIterator"
+linktitle: "CloneIterator"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::KeyIterator::CloneIterator méthode. Clone l'itérateur actuel en C++."
+description: "Méthode System::Collections::Generic::KeyIterator::CloneIterator. Clone l'itérateur actuel en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.collections.generic/keyiterator/cloneiterator/

@@ -1,8 +1,8 @@
 ---
-title: "تعريف نوع System::SmartPtr::ArrayType"
+title: "تعريف النوع System::SmartPtr::ArrayType"
 linktitle: "ArrayType"
 second_title: "Aspose.Font لـ C++"
-description: "System::SmartPtr::ArrayType typedef. نفسها مثل Pointee_، إذا كانت تخصيصًا لـ System::Array، وإلا تكون void في C++."
+description: "تعريف النوع System::SmartPtr::ArrayType. هو نفسه Pointee_ إذا كان تخصصًا من System::Array، وإلا فهو void في C++."
 type: docs
 weight: 3800
 url: /ar/cpp/system/smartptr/arraytype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/smartptr/arraytype/
 ## ArrayType typedef
 
 
-نفسها مثل [Pointee_](../pointee_/)، إذا كانت تخصيصًا لـ [System::Array](../../array/)، وإلا تكون void.
+نفس [Pointee_](../pointee_/)، إذا كان تخصيصًا لـ [System::Array](../../array/)، وإلا void.
 
 ```cpp
 typedef System::Details::ArrayTypeResolver<T>::type System::SmartPtr< T >::ArrayType

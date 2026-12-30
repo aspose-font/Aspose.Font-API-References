@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_IssuerName طريقة"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_IssuerName method"
 linktitle: "get_IssuerName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_IssuerName طريقة. يحصل على اسم الطرف الذي أصدر شهادة في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_IssuerName method. يحصل على اسم الطرف الذي أصدر الشهادة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate2/get_issuername/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate2/get_
 ## X509Certificate2::get_IssuerName method
 
 
-يحصل على اسم الجهة التي أصدرت الشهادة.
+يحصل على اسم الطرف الذي أصدر الشهادة.
 
 ```cpp
 SharedPtr<X500DistinguishedName> System::Security::Cryptography::X509Certificates::X509Certificate2::get_IssuerName() const

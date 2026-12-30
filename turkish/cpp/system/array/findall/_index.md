@@ -1,10 +1,10 @@
 ---
-title: "System::Array::FindAll method"
+title: "System::Array::FindAll metodu"
 linktitle: "FindAll"
-second_title: "Aspose.Font için C++"
-description: "System::Array::FindAll method. Belirtilen koşulu sağlayan tüm öğeleri C++'da getirir."
+second_title: "Aspose.Font C++ için"
+description: "System::Array::FindAll metodu. Belirtilen koşul (predicate) tarafından tanımlanan koşullara uyan tüm öğeleri C++'ta getirir."
 type: docs
-weight: 5200
+weight: 5400
 url: /tr/cpp/system/array/findall/
 ---
 ## Array::FindAll method
@@ -20,11 +20,11 @@ static System::ArrayPtr<T> System::Array<T>::FindAll(System::ArrayPtr<T> arr, Sy
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | arr | System::ArrayPtr\<T\> | [Array](../) içinde öğeleri aramak için |
-| eşleşme | System::Predicate\<T\> | Dizi öğelerinin eşleşmesi için koşulları tanımlayan bir predicate |
+| eşleşme | System::Predicate\<T\> | Dizi öğelerini eşleştirmek için koşulları tanımlayan bir koşul fonksiyonu |
 
 ### ReturnValue
 
-Belirtilen koşulu sağlayan tüm öğeleri içeren bir [Array](../) (bulunursa); aksi takdirde boş bir [Array](../).
+Belirtilen koşul (predicate) tarafından tanımlanan koşullara uyan tüm öğeleri içeren bir [Array](../), eğer bulunursa; aksi takdirde boş bir [Array](../).
 
 ## Ayrıca Bakınız
 

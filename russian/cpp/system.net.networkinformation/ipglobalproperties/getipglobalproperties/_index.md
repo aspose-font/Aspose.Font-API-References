@@ -19,7 +19,7 @@ static System::SharedPtr<IPGlobalProperties> System::Net::NetworkInformation::IP
 
 ### ReturnValue
 
-Новый созданный экземпляр класса.
+Новый экземпляр класса.
 ## Примечания
 
 

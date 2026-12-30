@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::Encoder::ScanMethod حقل"
+title: "System::Drawing::Imaging::Encoder::ScanMethod field"
 linktitle: "ScanMethod"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::Encoder::ScanMethod حقل. مثال على فئة Encoder التي تمثل فئة معلمة طريقة المسح في C++."
+description: "System::Drawing::Imaging::Encoder::ScanMethod field. مثال على فئة Encoder التي تمثل فئة معلمة طريقة المسح في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.drawing.imaging/encoder/scanmethod/

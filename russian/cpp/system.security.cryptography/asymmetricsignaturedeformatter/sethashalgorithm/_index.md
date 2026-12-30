@@ -23,7 +23,7 @@ virtual void System::Security::Cryptography::AsymmetricSignatureDeformatter::Set
 ## Примечания
 
 
-Устанавливает алгоритм хеширования, связанный с деформаттером.
+Устанавливает алгоритм хеширования, связанный с деформатером.
 ## См. также
 
 * Class [String](../../../system/string/)

@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Sockets::NetworkStream::get_Socket method"
+title: "System::Net::Sockets::NetworkStream::get_Socket метод"
 linktitle: "get_Socket"
 second_title: "Aspose.Font для C++"
 description: "System::Net::Sockets::NetworkStream::get_Socket метод. Получает базовый Socket в C++."

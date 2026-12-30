@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::SecurityElement::AddAttribute"
+title: "System::Security::SecurityElement::AddAttribute طريقة"
 linktitle: "AddAttribute"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::SecurityElement::AddAttribute. يضيف السمة إلى العلامة في C++."
+description: "System::Security::SecurityElement::AddAttribute طريقة. يضيف السمة إلى العلامة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security/securityelement/addattribute/
@@ -19,8 +19,8 @@ void System::Security::SecurityElement::AddAttribute(const String &name, const S
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | const String\& | [السمة](../../../system/attribute/) الاسم. |
-| value | const String\& | [السمة](../../../system/attribute/) القيمة. |
+| name | const String\& | [Attribute](../../../system/attribute/) الاسم. |
+| value | const String\& | [Attribute](../../../system/attribute/) القيمة. |
 
 ## انظر أيضًا
 

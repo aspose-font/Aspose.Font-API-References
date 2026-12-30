@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::HashAlgorithm::TransformFinalBlock method"
+title: "System::Security::Cryptography::HashAlgorithm::TransformFinalBlock метод"
 linktitle: "TransformFinalBlock"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::HashAlgorithm::TransformFinalBlock method. Обрабатывает последний блок данных и вычисляет хеш в C++."
+description: "System::Security::Cryptography::HashAlgorithm::TransformFinalBlock метод. Обрабатывает последний блок данных и вычисляет хеш в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.security.cryptography/hashalgorithm/transformfinalblock/
@@ -19,7 +19,7 @@ ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::TransformFinalB
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| inputBuffer | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) для чтения данных. |
+| inputBuffer | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) для чтения данных из. |
 | inputOffset | int | Смещение входного буфера. |
 | inputCount | int | Количество байтов для обработки. |
 

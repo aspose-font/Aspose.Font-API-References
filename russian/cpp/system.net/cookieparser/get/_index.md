@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/cookieparser/get/
 ## CookieParser::Get method
 
 
-Возвращает экземпляр на основе указанной строки.
+Возвращает экземпляр, основанный на указанной строке.
 
 ```cpp
 System::SharedPtr<Cookie> System::Net::CookieParser::Get()

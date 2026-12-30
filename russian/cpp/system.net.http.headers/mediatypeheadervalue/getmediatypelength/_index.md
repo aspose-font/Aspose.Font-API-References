@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::MediaTypeHeaderValue::GetMediaTypeLength метод"
+title: "Метод System::Net::Http::Headers::MediaTypeHeaderValue::GetMediaTypeLength"
 linktitle: "GetMediaTypeLength"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::MediaTypeHeaderValue::GetMediaTypeLength метод. Преобразует переданную строку, начиная с указанного индекса, в экземпляр класса MediaTypeHeaderValue в C++."
+description: "Метод System::Net::Http::Headers::MediaTypeHeaderValue::GetMediaTypeLength. Преобразует переданную строку, начиная с указанного индекса, в экземпляр класса MediaTypeHeaderValue в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.net.http.headers/mediatypeheadervalue/getmediatypelength/
@@ -19,7 +19,7 @@ static int32_t System::Net::Http::Headers::MediaTypeHeaderValue::GetMediaTypeLen
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строка для разбора. |
+| ввод | Строка | Строка для разбора. |
 | startIndex | int32_t | Начальная позиция для разбора. |
 | mediaTypeCreator | HeaderFunc\<System::SharedPtr\<MediaTypeHeaderValue\>\> | Делегат, используемый для создания экземпляров класса [MediaTypeHeaderValue](../). |
 | parsedValue | System::SharedPtr\<MediaTypeHeaderValue\>\& | Экземпляр, в который будет присвоен разобранный объект. |
@@ -33,7 +33,6 @@ static int32_t System::Net::Http::Headers::MediaTypeHeaderValue::GetMediaTypeLen
 * Class [String](../../../system/string/)
 * Typedef [HeaderFunc](../../headerfunc/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [MediaTypeHeaderValue](../)
 * Class [MediaTypeHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

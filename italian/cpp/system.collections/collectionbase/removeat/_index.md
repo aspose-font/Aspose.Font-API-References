@@ -1,8 +1,8 @@
 ---
-title: "metodo System::Collections::CollectionBase::RemoveAt"
+title: "System::Collections::CollectionBase::RemoveAt metodo"
 linktitle: "RemoveAt"
 second_title: "Aspose.Font per C++"
-description: "metodo System::Collections::CollectionBase::RemoveAt. Rimuove l'elemento all'indice specificato dell'istanza della collezione. Questo metodo non è sovrascrivibile in C++."
+description: "System::Collections::CollectionBase::RemoveAt metodo. Rimuove l'elemento all'indice specificato dell'istanza della collezione. Questo metodo non è sovrascrivibile in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.collections/collectionbase/removeat/

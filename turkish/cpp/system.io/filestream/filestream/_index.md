@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileStream::FileStream yapıcısı"
+title: "System::IO::FileStream::FileStream yapıcı"
 linktitle: "FileStream"
-second_title: "Aspose.Font için C++"
-description: "C++'da System::IO::FileStream sınıfının FileStream yapıcısını nasıl kullanılır."
+second_title: "Aspose.Font C++ için"
+description: "C++'ta System::IO::FileStream sınıfının FileStream yapıcısını nasıl kullanılır?"
 type: docs
 weight: 100
 url: /tr/cpp/system.io/filestream/filestream/
@@ -19,13 +19,12 @@ System::IO::FileStream::FileStream(const FileStream &)=delete
 ## Ayrıca Bakınız
 
 * Class [FileStream](../)
-* Class [FileStream](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## FileStream::FileStream(const String\&, FileMode) constructor
 
 
-Yeni bir [FileStream](../) sınıfı örneği oluşturur ve belirtilen parametrelerle başlatır.
+Belirtilen parametrelerle yeni bir [FileStream](../) sınıfı örneği oluşturur ve başlatır.
 
 ```cpp
 System::IO::FileStream::FileStream(const String &path, FileMode mode)
@@ -47,7 +46,7 @@ System::IO::FileStream::FileStream(const String &path, FileMode mode)
 ## FileStream::FileStream(const String\&, FileMode, FileAccess, FileShare, int32_t, bool) constructor
 
 
-Yeni bir [FileStream](../) sınıfı örneği oluşturur ve belirtilen parametrelerle başlatır.
+Belirtilen parametrelerle yeni bir [FileStream](../) sınıfı örneği oluşturur ve başlatır.
 
 ```cpp
 System::IO::FileStream::FileStream(const String &path, FileMode mode, FileAccess access, FileShare share, int32_t buffer_size, bool useAsync)
@@ -58,15 +57,15 @@ System::IO::FileStream::FileStream(const String &path, FileMode mode, FileAccess
 | --- | --- | --- |
 | yol | const String\& | Açılacak dosyanın yolu. |
 | mod | FileMode | Dosyanın açılacağı modu belirtir. |
-| erişim | FileAccess | İstenen erişim türü. |
+| access | FileAccess | İstenen erişim türü. |
 | share | FileShare | Açılan dosyaya diğer [FileStream](../) nesnelerinin sahip olduğu erişim türü. |
 | buffer_size | int32_t | Okuma ve yazma işlemleri sırasında tamponlanan bayt sayısı. |
-| useAsync | bool | Asenkron I/O veya senkron I/O kullanılacağını belirtir. |
+| useAsync | bool | Asenkron I/O mu yoksa senkron I/O mu kullanılacağını belirtir. |
 ## Açıklamalar
 
 
 
-Alttaki işletim sistemi asenkron I/O'yu desteklemeyebilir.
+Altta yatan işletim sistemi asenkron I/O'yu desteklemeyebilir.
 
 ## Ayrıca Bakınız
 
@@ -80,7 +79,7 @@ Alttaki işletim sistemi asenkron I/O'yu desteklemeyebilir.
 ## FileStream::FileStream(const String\&, FileMode, FileAccess, FileShare, int32_t, FileOptions) constructor
 
 
-Yeni bir [FileStream](../) sınıfı örneği oluşturur ve belirtilen parametrelerle başlatır.
+Belirtilen parametrelerle yeni bir [FileStream](../) sınıfı örneği oluşturur ve başlatır.
 
 ```cpp
 System::IO::FileStream::FileStream(const String &path, FileMode mode, FileAccess access, FileShare share=FileShare::Read, int32_t buffer_size=DefaultBufferSize, FileOptions options=FileOptions::SequentialScan)
@@ -91,10 +90,10 @@ System::IO::FileStream::FileStream(const String &path, FileMode mode, FileAccess
 | --- | --- | --- |
 | yol | const String\& | Açılacak dosyanın yolu. |
 | mod | FileMode | Dosyanın açılacağı modu belirtir. |
-| erişim | FileAccess | İstenen erişim türü. |
+| access | FileAccess | İstenen erişim türü. |
 | share | FileShare | Açılan dosyaya diğer [FileStream](../) nesnelerinin sahip olduğu erişim türü. |
 | buffer_size | int32_t | Okuma ve yazma işlemleri sırasında tamponlanan bayt sayısı. |
-| seçenekler | FileOptions | Ek seçenekler. |
+| options | FileOptions | Ek seçenekler. |
 
 ## Ayrıca Bakınız
 

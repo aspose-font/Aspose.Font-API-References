@@ -13,7 +13,7 @@ url: /ru/cpp/system.io/stdostreamwrapper/
 Специализации [BasicSTDOStreamWrapper](../basicstdostreamwrapper/) для типов символов char.
 
 ```cpp
-using System::IO::STDOStreamWrapper =  BasicSTDOStreamWrapper<std::ostream>
+using System::IO::STDOStreamWrapper = BasicSTDOStreamWrapper<std::ostream>
 ```
 
 ## См. также

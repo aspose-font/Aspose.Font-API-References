@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemamaxinclusivefacet/xmlschemamaxinclusivef
 ## XmlSchemaMaxInclusiveFacet::XmlSchemaMaxInclusiveFacet constructor
 
 
-Инициализирует новый экземпляр класса [XmlSchemaMaxInclusiveFacet](../) class.
+Инициализирует новый экземпляр класса [XmlSchemaMaxInclusiveFacet](../).
 
 ```cpp
 System::Xml::Schema::XmlSchemaMaxInclusiveFacet::XmlSchemaMaxInclusiveFacet()

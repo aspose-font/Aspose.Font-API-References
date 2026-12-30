@@ -19,7 +19,7 @@ bool System::DateTimeOffset::operator!=(const DateTimeOffset &other) const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| other | const DateTimeOffset\& | L'objet [DateTimeOffset](../) à comparer avec l'objet actuel |
+| other | const DateTimeOffset\& | L'objet [DateTimeOffset](../) avec lequel comparer l'objet actuel |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Vrai si l'objet actuel et l'objet spécifié représentent des valeurs de date e
 
 ## Voir aussi
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

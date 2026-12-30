@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlReader::get_Depth"
+title: "System::Xml::XmlReader::get_Depth metodo"
 linktitle: "get_Depth"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlReader::get_Depth. Quando sovrascritto in una classe derivata, ottiene la profondità del nodo corrente nel documento XML in C++."
+description: "System::Xml::XmlReader::get_Depth metodo. Quando sovrascritto in una classe derivata, ottiene la profondità del nodo corrente nel documento XML in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.xml/xmlreader/get_depth/

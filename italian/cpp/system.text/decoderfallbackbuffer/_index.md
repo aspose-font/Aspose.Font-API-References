@@ -2,15 +2,15 @@
 title: "System::Text::DecoderFallbackBuffer classe"
 linktitle: "DecoderFallbackBuffer"
 second_title: "Aspose.Font per C++"
-description: "System::Text::DecoderFallbackBuffer classe. Fornisce un buffer per l'implementazione di fallback. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarla alle funzioni come argomento in C++."
+description: "System::Text::DecoderFallbackBuffer classe. Fornisce un buffer per l'implementazione di fallback. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
-weight: 600
+weight: 700
 url: /it/cpp/system.text/decoderfallbackbuffer/
 ---
 ## DecoderFallbackBuffer class
 
 
-Fornisce un buffer per l'implementazione di fallback. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarlo alle funzioni come argomento.
+Fornisce un buffer per l'implementazione di fallback. Gli oggetti di questa classe devono essere allocati solo mediante la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class DecoderFallbackBuffer : public System::Object
@@ -21,9 +21,9 @@ class DecoderFallbackBuffer : public System::Object
 | Metodo | Descrizione |
 | --- | --- |
 | virtual [Fallback](./fallback/)(ArrayPtr\<uint8_t\>, int) | Implementa la procedura di fallback reale. |
-| virtual [get_Remaining](./get_remaining/)() const | Ottiene il conteggio rimanente dei caratteri da elaborare. |
+| virtual [get_Remaining](./get_remaining/)() const | Restituisce il conteggio rimanente di caratteri da elaborare. |
 | virtual [GetNextChar](./getnextchar/)() | Estrae il carattere successivo nel buffer di fallback. |
-| virtual [MovePrevious](./moveprevious/)() | Sposta la posizione del buffer indietro di un passo, se possibile. |
+| virtual [MovePrevious](./moveprevious/)() | Sposta la posizione del buffer di un passo indietro, se possibile. |
 | virtual [Reset](./reset/)() | Reimposta il buffer allo stato iniziale. |
 ## Vedi anche
 

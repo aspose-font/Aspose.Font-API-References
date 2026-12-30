@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpwebrequest/set_preauthenticate/
 ## HttpWebRequest::set_PreAuthenticate method
 
 
-Устанавливает значение, указывающее, должно ли запрос быть предварительно аутентифицирован.
+Устанавливает значение, указывающее, должен ли запрос быть предварительно аутентифицирован.
 
 ```cpp
 void System::Net::HttpWebRequest::set_PreAuthenticate(bool value) override
@@ -19,7 +19,7 @@ void System::Net::HttpWebRequest::set_PreAuthenticate(bool value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение для установки. |
+| value | bool | Значение для установки. |
 
 ## См. также
 

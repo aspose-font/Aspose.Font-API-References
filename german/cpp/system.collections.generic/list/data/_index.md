@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::data-Methode"
+title: "System::Collections::Generic::List::data Methode"
 linktitle: "Daten"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::List::data-Methode. Zugriffsfunktion auf die zugrunde liegende Datenstruktur in C++."
+description: "System::Collections::Generic::List::data Methode. Zugriffsfunktion auf die zugrunde liegende Datenstruktur in C++."
 type: docs
 weight: 1700
 url: /de/cpp/system.collections.generic/list/data/

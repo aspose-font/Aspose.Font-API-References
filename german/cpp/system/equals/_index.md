@@ -1,16 +1,16 @@
 ---
-title: "System::Equals Methode"
-linktitle: "Gleich"
+title: "System::Equals method"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
-description: "System::Equals Methode. Bestimmt die Gleichheit von zwei Werten, indem operator==() in C++ auf sie angewendet wird."
+description: "System::Equals method. Bestimmt die Gleichheit zweier Werte, indem operator==() auf sie in C++ angewendet wird."
 type: docs
-weight: 18300
+weight: 19800
 url: /de/cpp/system/equals/
 ---
 ## System::Equals method
 
 
-Bestimmt die Gleichheit von zwei Werten, indem [operator==()](../operator==/) auf sie angewendet wird.
+Bestimmt die Gleichheit zweier Werte, indem [operator==()](../operator==/) auf sie angewendet wird.
 
 ```cpp
 template<typename TA,typename TB> bool System::Equals(const TA &a, const TB &b)

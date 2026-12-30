@@ -10,7 +10,7 @@ url: /fr/cpp/system.web.services/soap/element/faultstring/
 ## FaultString field
 
 
-La représentation sous forme de chaîne du nom de l'élément 'faultstring'.
+La représentation sous forme de chaîne du nom d'élément 'faultstring'.
 
 ```cpp
 static const String System::Web::Services::Soap::Element::FaultString

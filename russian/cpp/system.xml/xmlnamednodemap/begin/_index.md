@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlnamednodemap/begin/
 ## XmlNamedNodeMap::begin method
 
 
-Получает итератор к первому элементу коллекции.
+Получает итератор на первый элемент коллекции.
 
 ```cpp
 iterator System::Xml::XmlNamedNodeMap::begin() const noexcept

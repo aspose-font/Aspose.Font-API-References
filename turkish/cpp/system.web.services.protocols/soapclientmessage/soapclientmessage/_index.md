@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapClientMessage::SoapClientMessage yapıcı"
+title: "System::Web::Services::Protocols::SoapClientMessage::SoapClientMessage constructor"
 linktitle: "SoapClientMessage"
-second_title: "Aspose.Font için C++"
-description: "System::Web::Services::Protocols::SoapClientMessage::SoapClientMessage yapıcı. C++ içinde yeni bir örnek oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::Web::Services::Protocols::SoapClientMessage::SoapClientMessage constructor. C++'da yeni bir örnek oluşturur."
 type: docs
 weight: 100
 url: /tr/cpp/system.web.services.protocols/soapclientmessage/soapclientmessage/
@@ -19,9 +19,9 @@ System::Web::Services::Protocols::SoapClientMessage::SoapClientMessage(System::S
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| istemci | System::SharedPtr\<SoapHttpClientProtocol\> | İstemci proxy sınıfının bir örneği. |
-| msi | System::SharedPtr\<SoapMethodStubInfo\> | Yöntem stub bilgisi. |
-| url | Dize | Bir XML web hizmetinin URL'si. |
+| istemci | System::SharedPtr\<SoapHttpClientProtocol\> | İstemci vekil sınıfının bir örneği. |
+| msi | System::SharedPtr\<SoapMethodStubInfo\> | Metod stub bilgisi. |
+| url | Dize | XML web hizmetinin URL'si. |
 | parametreler | System::ArrayPtr\<System::SharedPtr\<Object\>\> | Parametrelerin bir koleksiyonu. |
 
 ## Ayrıca Bakınız
@@ -30,7 +30,6 @@ System::Web::Services::Protocols::SoapClientMessage::SoapClientMessage(System::S
 * Class [SoapHttpClientProtocol](../../soaphttpclientprotocol/)
 * Class [String](../../../system/string/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
-* Class [Object](../../../system/object/)
 * Class [SoapClientMessage](../)
 * Namespace [System::Web::Services::Protocols](../../)
 * Library [Aspose.Font for C++](../../../)

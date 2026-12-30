@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::get_Connection méthode"
+title: "Méthode System::Net::Http::Headers::HttpRequestHeaders::get_Connection"
 linktitle: "get_Connection"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_Connection méthode. Retourne une valeur de l'en-tête ''Connection'' en C++."
+description: "Méthode System::Net::Http::Headers::HttpRequestHeaders::get_Connection. Retourne une valeur de l'en-tête ''Connection'' en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.net.http.headers/httprequestheaders/get_connection/

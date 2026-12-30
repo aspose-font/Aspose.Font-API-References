@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_Aquamarine méthode"
-linktitle: "obtenir_AigueMarine"
+linktitle: "get_Aquamarine"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_Aquamarine méthode. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF7FFFD4 en C++."
 type: docs

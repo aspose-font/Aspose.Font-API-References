@@ -13,7 +13,7 @@ url: /it/cpp/system/multicastdelegate_returntype(argumenttypes...)_/callback/
 Il tipo dei delegati rappresentati dalla classe MulticastDelegate.
 
 ```cpp
-using System::MulticastDelegate< ReturnType(ArgumentTypes...)>::Callback =  Delegate<ReturnType(ArgumentTypes...)>
+using System::MulticastDelegate< ReturnType(ArgumentTypes...)>::Callback = Delegate<ReturnType(ArgumentTypes...)>
 ```
 
 ## Vedi anche

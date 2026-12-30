@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::TextElementEnumerator::get_Current"
+title: "System::Globalization::TextElementEnumerator::get_Current طريقة"
 linktitle: "get_Current"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::TextElementEnumerator::get_Current. يحصل على العنصر النصي الحالي في C++."
+description: "System::Globalization::TextElementEnumerator::get_Current طريقة. يحصل على العنصر النصي الحالي في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.globalization/textelementenumerator/get_current/
@@ -24,7 +24,6 @@ SharedPtr<Object> System::Globalization::TextElementEnumerator::get_Current() co
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TextElementEnumerator](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

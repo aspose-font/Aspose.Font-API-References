@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlWriter::get_WriteState"
+title: "System::Xml::XmlWriter::get_WriteState طريقة"
 linktitle: "get_WriteState"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlWriter::get_WriteState. عند تجاوزها في فئة مشتقة، تحصل على حالة الكاتب في C++."
+description: "System::Xml::XmlWriter::get_WriteState طريقة. عند تجاوزها في فئة مشتقة، تُحصل على حالة الكاتب في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml/xmlwriter/get_writestate/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlwriter/get_writestate/
 ## XmlWriter::get_WriteState method
 
 
-عند تجاوزها في فئة مشتقة، تحصل على حالة الكاتب.
+عند تجاوزها في فئة مشتقة، يحصل على حالة الكاتب.
 
 ```cpp
 virtual System::Xml::WriteState System::Xml::XmlWriter::get_WriteState()=0
@@ -19,7 +19,7 @@ virtual System::Xml::WriteState System::Xml::XmlWriter::get_WriteState()=0
 
 ### ReturnValue
 
-إحدى قيم [WriteState](../../writestate/).
+أحد قيم [WriteState](../../writestate/).
 
 ## انظر أيضًا
 

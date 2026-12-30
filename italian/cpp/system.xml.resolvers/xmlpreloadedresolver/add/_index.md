@@ -1,8 +1,8 @@
 ---
 title: "Metodo System::Xml::Resolvers::XmlPreloadedResolver::Add"
-linktitle: "Add"
+linktitle: "Aggiungi"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::Resolvers::XmlPreloadedResolver::Add. Aggiunge un array di byte al deposito XmlPreloadedResolver e lo mappa a un URI. Se il deposito contiene già una mappatura per lo stesso URI, la mappatura esistente viene sovrascritta in C++."
+description: "Metodo System::Xml::Resolvers::XmlPreloadedResolver::Add. Aggiunge un array di byte al deposito XmlPreloadedResolver e lo associa a un URI. Se il deposito contiene già una mappatura per lo stesso URI, la mappatura esistente viene sovrascritta in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.xml.resolvers/xmlpreloadedresolver/add/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.resolvers/xmlpreloadedresolver/add/
 ## XmlPreloadedResolver::Add(const SharedPtr\<Uri\>\&, const ArrayPtr\<uint8_t\>\&) method
 
 
-Aggiunge un array di byte al deposito [XmlPreloadedResolver](../) e lo mappa a un URI. Se il deposito contiene già una mappatura per lo stesso URI, la mappatura esistente viene sovrascritta.
+Aggiunge un array di byte al deposito [XmlPreloadedResolver](../) e lo associa a un URI. Se il deposito contiene già una mappatura per lo stesso URI, la mappatura esistente viene sovrascritta.
 
 ```cpp
 void System::Xml::Resolvers::XmlPreloadedResolver::Add(const SharedPtr<Uri> &uri, const ArrayPtr<uint8_t> &value)
@@ -33,7 +33,7 @@ void System::Xml::Resolvers::XmlPreloadedResolver::Add(const SharedPtr<Uri> &uri
 ## XmlPreloadedResolver::Add(const SharedPtr\<Uri\>\&, const ArrayPtr\<uint8_t\>\&, int32_t, int32_t) method
 
 
-Aggiunge un array di byte al deposito [XmlPreloadedResolver](../) e lo mappa a un URI. Se il deposito contiene già una mappatura per lo stesso URI, la mappatura esistente viene sovrascritta.
+Aggiunge un array di byte al deposito [XmlPreloadedResolver](../) e lo associa a un URI. Se il deposito contiene già una mappatura per lo stesso URI, la mappatura esistente viene sovrascritta.
 
 ```cpp
 void System::Xml::Resolvers::XmlPreloadedResolver::Add(const SharedPtr<Uri> &uri, const ArrayPtr<uint8_t> &value, int32_t offset, int32_t count)
@@ -58,7 +58,7 @@ void System::Xml::Resolvers::XmlPreloadedResolver::Add(const SharedPtr<Uri> &uri
 ## XmlPreloadedResolver::Add(const SharedPtr\<Uri\>\&, const SharedPtr\<IO::Stream\>\&) method
 
 
-Aggiunge un Stream al deposito [XmlPreloadedResolver](../) e lo mappa a un URI. Se il deposito contiene già una mappatura per lo stesso URI, la mappatura esistente viene sovrascritta.
+Aggiunge un Stream al deposito [XmlPreloadedResolver](../) e lo associa a un URI. Se il deposito contiene già una mappatura per lo stesso URI, la mappatura esistente viene sovrascritta.
 
 ```cpp
 void System::Xml::Resolvers::XmlPreloadedResolver::Add(const SharedPtr<Uri> &uri, const SharedPtr<IO::Stream> &value)
@@ -81,7 +81,7 @@ void System::Xml::Resolvers::XmlPreloadedResolver::Add(const SharedPtr<Uri> &uri
 ## XmlPreloadedResolver::Add(const SharedPtr\<Uri\>\&, const String\&) method
 
 
-Aggiunge una stringa con dati precaricati al deposito [XmlPreloadedResolver](../) e la mappa a un URI. Se il deposito contiene già una mappatura per lo stesso URI, la mappatura esistente viene sovrascritta.
+Aggiunge una stringa con dati precaricati al deposito [XmlPreloadedResolver](../) e la associa a un URI. Se il deposito contiene già una mappatura per lo stesso URI, la mappatura esistente viene sovrascritta.
 
 ```cpp
 void System::Xml::Resolvers::XmlPreloadedResolver::Add(const SharedPtr<Uri> &uri, const String &value)

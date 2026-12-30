@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/dictionaryptr/dictionaryptr/
 ## DictionaryPtr::DictionaryPtr() constructor
 
 
-يُهيئ مؤشرًا فارغًا.
+يقوم بتهيئة المؤشر الفارغ.
 
 ```cpp
 System::Collections::Generic::DictionaryPtr<T, V>::DictionaryPtr()

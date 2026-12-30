@@ -2,7 +2,7 @@
 title: "طريقة Aspose::Font::MultiLanguageString::GetStringForLanguageId"
 linktitle: "GetStringForLanguageId"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::MultiLanguageString::GetStringForLanguageId. تُرجع السلسلة المرتبطة بمعرف اللغة الممرَّر إذا وُجدت. وإلا تُرجع سلسلة فارغة في C++."
+description: "طريقة Aspose::Font::MultiLanguageString::GetStringForLanguageId. تُرجع السلسلة المرتبطة بمعرّف اللغة الممرَّر إذا وُجدت. وإلا تُرجع سلسلة فارغة في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/aspose.font/multilanguagestring/getstringforlanguageid/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/multilanguagestring/getstringforlanguageid/
 ## MultiLanguageString::GetStringForLanguageId method
 
 
-يرجع السلسلة المرتبطة بمعرف اللغة الممرَّر، إذا وجدت. وإلا سلسلة فارغة.
+يرجع السلسلة المتعلقة بمعرف اللغة الممرَّر، إذا وجدت. وإلا سلسلة فارغة.
 
 ```cpp
 System::String Aspose::Font::MultiLanguageString::GetStringForLanguageId(int32_t languageId)
@@ -19,11 +19,11 @@ System::String Aspose::Font::MultiLanguageString::GetStringForLanguageId(int32_t
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| languageId | int32_t | معرف اللغة |
+| languageId | int32_t | معرّف اللغة |
 
 ### ReturnValue
 
-السلسلة المرتبطة بمعرف اللغة الممرَّر إذا وُجدت. وإلا سلسلة فارغة.
+السلسلة المرتبطة بمعرّف اللغة الممرَّر إذا وُجدت. وإلا سلسلة فارغة.
 
 ## انظر أيضًا
 

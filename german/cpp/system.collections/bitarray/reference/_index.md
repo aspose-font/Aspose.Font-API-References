@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::Reference Klasse"
-linktitle: "Reference"
+title: "System::Collections::BitArray::Reference-Klasse"
+linktitle: "Referenz"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::BitArray::Reference Klasse. Referenzklasse, die es ermöglicht, BitArray-Elemente in Kontexten zu behandeln, in denen ein bool in C++ erforderlich ist."
+description: "System::Collections::BitArray::Reference-Klasse. Referenzklasse, die es ermöglicht, BitArray-Elemente in Kontexten zu behandeln, in denen ein bool in C++ erforderlich ist."
 type: docs
 weight: 3000
 url: /de/cpp/system.collections/bitarray/reference/
@@ -27,7 +27,7 @@ class Reference
 | [operator=](./operator=/)(const Reference\&) | Kopiert den Bitwert. |
 | [operator^=](./operator^=/)(bool) | Zuweisungs-XOR-Operator. |
 | [operator | =](./operator_=/)(bool) | Zuweisungs-OR-Operator. |
-| [operator~](./operator~/)() const | Invertiert den referenzierten Wert. |
+| [operator~](./operator~/)() const | Kehrt den referenzierten Wert um. |
 | [~Reference](./~reference/)() | Löscht die Referenz. |
 ## Siehe auch
 

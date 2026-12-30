@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::NumberFormatInfo::get_PerMilleSymbol"
+title: "System::Globalization::NumberFormatInfo::get_PerMilleSymbol method"
 linktitle: "get_PerMilleSymbol"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::NumberFormatInfo::get_PerMilleSymbol. يحصل على رمز الألف في C++."
+description: "System::Globalization::NumberFormatInfo::get_PerMilleSymbol method. يحصل على رمز الألفية في C++."
 type: docs
 weight: 2800
 url: /ar/cpp/system.globalization/numberformatinfo/get_permillesymbol/
@@ -19,7 +19,7 @@ String System::Globalization::NumberFormatInfo::get_PerMilleSymbol() const
 
 ### ReturnValue
 
-رمز الألف.
+رمز الألفية.
 
 ## انظر أيضًا
 

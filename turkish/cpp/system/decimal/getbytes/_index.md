@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::GetBytes metodu"
+title: "System::Decimal::GetBytes yöntemi"
 linktitle: "GetBytes"
-second_title: "Aspose.Font için C++"
-description: "System::Decimal::GetBytes metodu. Belirtilen Decimal değerini C++'da bir bayt dizisine dönüştürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Decimal::GetBytes yöntemi. Belirtilen Decimal değerini C++'ta bir bayt dizisine dönüştürür."
 type: docs
 weight: 3900
 url: /tr/cpp/system/decimal/getbytes/
@@ -20,11 +20,10 @@ static void System::Decimal::GetBytes(const Decimal &value, const System::ArrayP
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | value | const Decimal\& | Dönüştürülecek [Decimal](../) değeri |
-| buffer | const System::ArrayPtr\<uint8_t\>\& | Dönüşüm başarılı olursa, yöntem döndüğünde dönüşüm sonucunu içeren çıktı parametresi. |
+| tampon | const System::ArrayPtr\<uint8_t\>\& | Dönüşüm başarılı olursa, yöntemin döndüğünde dönüşüm sonucunu içeren çıktı parametresi. |
 
 ## Ayrıca Bakınız
 
-* Class [Decimal](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [Decimal](../)
 * Namespace [System](../../)

@@ -39,8 +39,8 @@ static String System::Xml::XmlQualifiedName::ToString(const String &name, const 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome | const String\& | Il nome dell'oggetto. |
-| ns | const String\& | Il namespace dell'oggetto. |
+| nome | const String\\& | Il nome dell'oggetto. |
+| ns | const String\\& | Il namespace dell'oggetto. |
 
 ### ReturnValue
 

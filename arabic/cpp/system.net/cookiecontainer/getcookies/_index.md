@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::CookieContainer::GetCookies"
+title: "System::Net::CookieContainer::GetCookies الطريقة"
 linktitle: "GetCookies"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::CookieContainer::GetCookies. تُرجِع مجموعة من ملفات تعريف الارتباط المرتبطة بالـ URI المحدد في C++."
+description: "System::Net::CookieContainer::GetCookies الطريقة. تُرجع مجموعة من ملفات تعريف الارتباط المرتبطة بـ URI المحدد في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.net/cookiecontainer/getcookies/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/cookiecontainer/getcookies/
 ## CookieContainer::GetCookies method
 
 
-يعيد مجموعة من ملفات تعريف الارتباط المرتبطة بالـ URI المحدد.
+إرجاع مجموعة من ملفات تعريف الارتباط المرتبطة بعنوان URI المحدد.
 
 ```cpp
 System::SharedPtr<CookieCollection> System::Net::CookieContainer::GetCookies(System::SharedPtr<Uri> uri)
@@ -19,11 +19,11 @@ System::SharedPtr<CookieCollection> System::Net::CookieContainer::GetCookies(Sys
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| uri | System::SharedPtr\<Uri\> | الـ URI الذي سيتم البحث عن ملفات تعريف الارتباط له. |
+| uri | System::SharedPtr\<Uri\> | URI الذي سيتم البحث عن ملفات تعريف الارتباط له. |
 
 ### ReturnValue
 
-مجموعة من ملفات تعريف الارتباط المرتبطة بعنوان URI المحدد.
+مجموعة من ملفات تعريف الارتباط المرتبطة بالعنوان (URI) المحدد.
 
 ## انظر أيضًا
 

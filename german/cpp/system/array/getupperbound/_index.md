@@ -1,5 +1,5 @@
 ---
-title: "System::Array::GetUpperBound-Methode"
+title: "System::Array::GetUpperBound Methode"
 linktitle: "GetUpperBound"
 second_title: "Aspose.Font für C++"
 description: "System::Array::GetUpperBound-Methode. Gibt die obere Grenze der angegebenen Dimension in C++ zurück."

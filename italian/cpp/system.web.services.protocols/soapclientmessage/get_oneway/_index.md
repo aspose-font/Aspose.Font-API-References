@@ -19,7 +19,7 @@ virtual bool System::Web::Services::Protocols::SoapClientMessage::get_OneWay()
 
 ### ReturnValue
 
-Un valore che indica se un client non attende che il server termini l'elaborazione di un metodo.
+Un valore che indica se un client non attende che un server termini l'elaborazione di un metodo.
 
 ## Vedi anche
 

@@ -20,14 +20,14 @@ class XsltContext : public System::Xml::XmlNamespaceManager
 
 | Метод | Описание |
 | --- | --- |
-| virtual [CompareDocument](./comparedocument/)(String, String) | При переопределении в производном классе сравнивает базовые Uniform Resource Identifiers (URI) двух документов в зависимости от порядка, в котором документы были загружены процессором XSLT (то есть классом [XslTransform](../xsltransform/)). |
+| virtual [CompareDocument](./comparedocument/)(String, String) | При переопределении в производном классе сравнивает базовые Uniform Resource Identifiers (URI) двух документов в зависимости от порядка, в котором документы были загружены процессором XSLT (то есть класс [XslTransform](../xsltransform/)). |
 | virtual [get_Whitespace](./get_whitespace/)() | При переопределении в производном классе получает значение, указывающее, следует ли включать узлы пробельных символов в вывод. |
-| virtual [PreserveWhitespace](./preservewhitespace/)(SharedPtr\<System::Xml::XPath::XPathNavigator\>) | При переопределении в производном классе определяет, следует ли сохранять узлы пробельных символов или удалять их в данном контексте. |
-| virtual [ResolveFunction](./resolvefunction/)(String, String, ArrayPtr\<System::Xml::XPath::XPathResultType\>) | При переопределении в производном классе разрешает ссылку на функцию и возвращает [IXsltContextFunction](../ixsltcontextfunction/), представляющий функцию. [IXsltContextFunction](../ixsltcontextfunction/) используется во время выполнения для получения возвращаемого значения функции. |
-| virtual [ResolveVariable](./resolvevariable/)(String, String) | При переопределении в производном классе разрешает ссылку на переменную и возвращает [IXsltContextVariable](../ixsltcontextvariable/), представляющий переменную. |
+| virtual [PreserveWhitespace](./preservewhitespace/)(SharedPtr\<System::Xml::XPath::XPathNavigator\>) | При переопределении в производном классе определяет, сохранять ли узлы пробельных символов или удалять их в данном контексте. |
+| virtual [ResolveFunction](./resolvefunction/)(String, String, ArrayPtr\<System::Xml::XPath::XPathResultType\>) | При переопределении в производном классе разрешает ссылку на функцию и возвращает [IXsltContextFunction](../ixsltcontextfunction/), представляющую функцию. [IXsltContextFunction](../ixsltcontextfunction/) используется во время выполнения для получения возвращаемого значения функции. |
+| virtual [ResolveVariable](./resolvevariable/)(String, String) | При переопределении в производном классе разрешает ссылку на переменную и возвращает [IXsltContextVariable](../ixsltcontextvariable/), представляющую переменную. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## См. также

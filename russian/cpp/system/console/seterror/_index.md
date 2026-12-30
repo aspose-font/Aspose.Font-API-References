@@ -4,7 +4,7 @@ linktitle: "SetError"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Console::SetError. Присваивает указанный объект свойству Error класса в C++."
 type: docs
-weight: 700
+weight: 800
 url: /ru/cpp/system/console/seterror/
 ---
 ## Console::SetError method
@@ -19,7 +19,7 @@ static void System::Console::SetError(const SharedPtr<System::IO::TextWriter> &v
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<System::IO::TextWriter\>\& | Объект TextWrite, который нужно присвоить свойству Error |
+| value | const SharedPtr\<System::IO::TextWriter\>\& | Объект TextWrite, который будет присвоен свойству Error |
 
 ## См. также
 

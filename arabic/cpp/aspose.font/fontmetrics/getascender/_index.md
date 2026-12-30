@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::FontMetrics::GetAscender"
+title: "Aspose::Font::FontMetrics::GetAscender طريقة"
 linktitle: "GetAscender"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::FontMetrics::GetAscender. تُرجع ارتفاع الصاعد لحجم خط معين في C++."
+description: "Aspose::Font::FontMetrics::GetAscender طريقة. يرجع الصاعد (ascender) لحجم الخط المحدد في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/aspose.font/fontmetrics/getascender/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/fontmetrics/getascender/
 ## FontMetrics::GetAscender method
 
 
-يُرجع الصاعد لحجم [Font](../../font/) المحدد.
+يعيد الصاعد لحجم [Font](../../font/) المحدد.
 
 ```cpp
 double Aspose::Font::FontMetrics::GetAscender(double fontSize) override
@@ -19,7 +19,7 @@ double Aspose::Font::FontMetrics::GetAscender(double fontSize) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fontSize | double | حجم [Font](../../font/). |
+| fontSize | double | [Font](../../font/) حجم. |
 
 ### ReturnValue
 

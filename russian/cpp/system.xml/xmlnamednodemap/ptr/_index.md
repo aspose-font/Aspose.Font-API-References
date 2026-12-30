@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml/xmlnamednodemap/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::XmlNamedNodeMap::Ptr =  SharedPtr<XmlNamedNodeMap>
+using System::Xml::XmlNamedNodeMap::Ptr = SharedPtr<XmlNamedNodeMap>
 ```
 
 ## См. также

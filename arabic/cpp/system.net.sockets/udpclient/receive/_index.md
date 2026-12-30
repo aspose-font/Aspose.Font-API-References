@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Sockets::UdpClient::Receive method"
-linktitle: "استلام"
+linktitle: "يعطل المقبس للاستقبال."
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::UdpClient::Receive method. يُرجِع حزمة بيانات أُرسلت من خادم في C++."
+description: "طريقة System::Net::Sockets::UdpClient::Receive. تُرجع حزمة بيانات أُرسلت من قبل خادم في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net.sockets/udpclient/receive/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.sockets/udpclient/receive/
 ## UdpClient::Receive method
 
 
-يرجع حزمة بيانات أُرسلت من قبل الخادم.
+يعيد حزمة بيانات أرسلتها الخادم.
 
 ```cpp
 System::ArrayPtr<uint8_t> System::Net::Sockets::UdpClient::Receive(System::SharedPtr<IPEndPoint> &remoteEP)
@@ -19,11 +19,11 @@ System::ArrayPtr<uint8_t> System::Net::Sockets::UdpClient::Receive(System::Share
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| remoteEP | System::SharedPtr\<IPEndPoint\>\& | ‏[IPEndPoint](../../../system.net/ipendpoint/) الذي يمثل المضيف البعيد الذي أُرسلت منه البيانات. |
+| remoteEP | System::SharedPtr\<IPEndPoint\>\& | نقطة النهاية [IPEndPoint](../../../system.net/ipendpoint/) التي تمثل المضيف البعيد الذي أُرسلت منه البيانات. |
 
 ### ReturnValue
 
-مصفوفة بايت حيث سيتم تعيين البيانات المستلمة.
+مصفوفة بايت سيتم تعيين البيانات المستلمة فيها.
 
 ## انظر أيضًا
 

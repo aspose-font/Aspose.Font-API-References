@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageFormat::ToString method"
+title: "System::Drawing::Imaging::ImageFormat::ToString метод"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::ImageFormat::ToString method. Преобразует этот объект ImageFormat в человекочитаемую строку в C++."
+description: "System::Drawing::Imaging::ImageFormat::ToString метод. Преобразует этот объект ImageFormat в человекочитаемую строку в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.drawing.imaging/imageformat/tostring/

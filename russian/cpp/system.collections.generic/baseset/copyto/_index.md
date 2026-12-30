@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseSet::CopyTo метод"
+title: "System::Collections::Generic::BaseSet::CopyTo method"
 linktitle: "CopyTo"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::BaseSet::CopyTo метод. Копирует содержимое хэша в существующие элементы массива в C++."
+description: "System::Collections::Generic::BaseSet::CopyTo method. Копирует содержимое хэша в существующие элементы массива в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.collections.generic/baseset/copyto/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/baseset/copyto/
 ## BaseSet::CopyTo method
 
 
-Копирует содержимое хеша в существующие элементы массива.
+Копирует содержимое хэша в существующие элементы массива.
 
 ```cpp
 void System::Collections::Generic::BaseSet<T, SET_T>::CopyTo(ArrayPtr<T> arr, int index) override

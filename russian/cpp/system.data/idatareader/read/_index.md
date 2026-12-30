@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Data::IDataReader::Read"
+title: "System::Data::IDataReader::Read метод"
 linktitle: "Read"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Data::IDataReader::Read. Информация RTTI в C++."
+description: "System::Data::IDataReader::Read метод. RTTI информация в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.data/idatareader/read/
@@ -19,7 +19,7 @@ virtual bool System::Data::IDataReader::Read()=0
 
 ### ReturnValue
 
-True, если есть дополнительные строки, иначе false.
+Истина, если есть больше строк, иначе ложь.
 ## Примечания
 
 

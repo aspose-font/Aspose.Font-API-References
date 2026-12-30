@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::set_ConnectionTimeout метод"
+title: "Метод System::Net::Sockets::Socket::set_ConnectionTimeout"
 linktitle: "set_ConnectionTimeout"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::Socket::set_ConnectionTimeout метод. Устанавливает тайм‑аут соединения в C++."
+description: "Метод System::Net::Sockets::Socket::set_ConnectionTimeout. Устанавливает тайм-аут соединения в C++."
 type: docs
 weight: 4900
 url: /ru/cpp/system.net.sockets/socket/set_connectiontimeout/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.sockets/socket/set_connectiontimeout/
 ## Socket::set_ConnectionTimeout method
 
 
-Устанавливает тайм‑аут соединения.
+Устанавливает тайм-аут соединения.
 
 ```cpp
 void System::Net::Sockets::Socket::set_ConnectionTimeout(int32_t value)
@@ -19,7 +19,7 @@ void System::Net::Sockets::Socket::set_ConnectionTimeout(int32_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int32_t | Значение, которое должно быть установлено. |
+| value | int32_t | Значение, которое должно быть установлено. |
 
 ## См. также
 

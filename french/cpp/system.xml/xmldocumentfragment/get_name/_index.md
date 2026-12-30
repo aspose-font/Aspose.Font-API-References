@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocumentFragment::get_Name méthode"
 linktitle: "get_Name"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlDocumentFragment::get_Name méthode. Retourne le nom qualifié du nœud en C++."
+description: "System::Xml::XmlDocumentFragment::get_Name méthode. Renvoie le nom qualifié du nœud en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.xml/xmldocumentfragment/get_name/

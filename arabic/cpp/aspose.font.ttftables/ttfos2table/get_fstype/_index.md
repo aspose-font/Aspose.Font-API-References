@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfOs2Table::get_FSType"
+title: "Aspose::Font::TtfTables::TtfOs2Table::get_FSType طريقة"
 linktitle: "get_FSType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfOs2Table::get_FSType. يحصل على قيمة FSType في C++."
+description: "Aspose::Font::TtfTables::TtfOs2Table::get_FSType طريقة. يحصل على قيمة FSType في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font.ttftables/ttfos2table/get_fstype/
@@ -19,7 +19,7 @@ uint16_t Aspose::Font::TtfTables::TtfOs2Table::get_FSType() const
 ## ملاحظات
 
 
-تشير إلى حقوق ترخيص تضمين الخط للـ [Font](../../../aspose.font/font/).
+يشير إلى حقوق ترخيص تضمين الخط للـ [Font](../../../aspose.font/font/).
 ## انظر أيضًا
 
 * Class [TtfOs2Table](../)

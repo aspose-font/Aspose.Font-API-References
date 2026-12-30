@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::GetMonthGenitiveName metodo"
 linktitle: "GetMonthGenitiveName"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::DateTimeFormatInfo::GetMonthGenitiveName method. Restituisce il nome del mese in forma genitiva in C++."
+description: "System::Globalization::DateTimeFormatInfo::GetMonthGenitiveName metodo. Ottiene il nome del mese al genitivo in C++."
 type: docs
 weight: 3800
 url: /it/cpp/system.globalization/datetimeformatinfo/getmonthgenitivename/

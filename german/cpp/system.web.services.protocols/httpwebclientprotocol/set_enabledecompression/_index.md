@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::HttpWebClientProtocol::set_EnableDecompression Methode"
 linktitle: "set_EnableDecompression"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::HttpWebClientProtocol::set_EnableDecompression Methode. Setzt einen Wert, der angibt, ob die Dekomprimierung in C++ aktiviert ist."
+description: "System::Web::Services::Protocols::HttpWebClientProtocol::set_EnableDecompression Methode. Setzt einen Wert, der angibt, ob die Dekompression in C++ aktiviert ist."
 type: docs
 weight: 1100
 url: /de/cpp/system.web.services.protocols/httpwebclientprotocol/set_enabledecompression/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/httpwebclientprotocol/set_enabledecom
 ## HttpWebClientProtocol::set_EnableDecompression method
 
 
-Legt einen Wert fest, der angibt, ob die Dekomprimierung aktiviert ist.
+Setzt einen Wert, der angibt, ob die Dekompression aktiviert ist.
 
 ```cpp
 void System::Web::Services::Protocols::HttpWebClientProtocol::set_EnableDecompression(bool value)

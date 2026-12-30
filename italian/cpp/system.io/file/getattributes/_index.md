@@ -1,5 +1,5 @@
 ---
-title: "Metodo System::IO::File::GetAttributes"
+title: "System::IO::File::GetAttributes metodo"
 linktitle: "GetAttributes"
 second_title: "Aspose.Font per C++"
 description: "System::IO::File::GetAttributes metodo. Restituisce gli attributi dell'entità specificata in C++."
@@ -19,11 +19,11 @@ static FileAttributes System::IO::File::GetAttributes(const String &path)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | Il percorso dell'entità di cui restituire gli attributi |
+| percorso | const String\\& | Il percorso dell'entità di cui restituire gli attributi |
 
 ### ReturnValue
 
-Gli attributi dell'entità a cui fa riferimento **path**
+Gli attributi dell'entità a cui si riferisce **path**
 
 ## Vedi anche
 

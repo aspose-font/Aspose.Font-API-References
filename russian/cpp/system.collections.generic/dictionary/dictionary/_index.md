@@ -53,7 +53,7 @@ System::Collections::Generic::Dictionary<TKey, TValue>::Dictionary(const SharedP
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| src | const SharedPtr\<IDictionary\<TKey, TValue\>\>\& | [Dictionary](../) для копирования данных из. |
+| src | const SharedPtr\<IDictionary\<TKey, TValue\>\>\& | [Dictionary](../) из которой копировать данные. |
 
 ## См. также
 
@@ -109,7 +109,7 @@ System::Collections::Generic::Dictionary<TKey, TValue>::Dictionary(const SharedP
 ## Dictionary::Dictionary(int) constructor
 
 
-Перегрузка, соответствующая созданию предварительно выделенного словаря; фактически не выполняет выделение.
+Перегрузка, соответствующая созданию предварительно выделенного словаря; фактически не выполняет выделение памяти.
 
 ```cpp
 System::Collections::Generic::Dictionary<TKey, TValue>::Dictionary(int capacity)
@@ -118,7 +118,7 @@ System::Collections::Generic::Dictionary<TKey, TValue>::Dictionary(int capacity)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ёмкость | int | Ёмкость для выделения; игнорируется. |
+| ёмкость | int | Вместимость для выделения; игнорируется. |
 
 ## См. также
 
@@ -137,7 +137,7 @@ System::Collections::Generic::Dictionary<TKey, TValue>::Dictionary(int capacity,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| capacity | int | [Dictionary](../) ёмкость после создания; игнорируется. |
+| capacity | int | [Dictionary](../) вместимость после создания; игнорируется. |
 | comparer | const SharedPtr\<IEqualityComparer\<TKey\>\>\& | [Comparer](../../comparer/) для использования. |
 
 ## См. также

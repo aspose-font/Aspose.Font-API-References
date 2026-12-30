@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_Honeydew méthode"
-linktitle: "obtenir_Miel"
+linktitle: "get_Honeydew"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_Honeydew méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFF0FFF0 en C++."
 type: docs

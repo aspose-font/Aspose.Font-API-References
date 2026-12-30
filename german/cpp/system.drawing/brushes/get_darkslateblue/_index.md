@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_DarkSlateBlue Methode"
 linktitle: "get_DarkSlateBlue"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_DarkSlateBlue Methode. Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FF483D8B in C++ ist."
+description: "System::Drawing::Brushes::get_DarkSlateBlue Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FF483D8B in C++ ist."
 type: docs
 weight: 3500
 url: /de/cpp/system.drawing/brushes/get_darkslateblue/

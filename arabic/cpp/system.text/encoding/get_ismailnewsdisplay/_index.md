@@ -19,7 +19,7 @@ virtual bool System::Text::Encoding::get_IsMailNewsDisplay()
 
 ### ReturnValue
 
-صحيح إذا كان يمكن استخدام الترميز في عميل البريد لعرض المحتوى، وإلا خطأ.
+True إذا كان يمكن استخدام الترميز في عميل البريد لعرض المحتوى، false غير ذلك.
 
 ## انظر أيضًا
 

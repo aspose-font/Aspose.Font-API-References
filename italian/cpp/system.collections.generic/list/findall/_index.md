@@ -1,8 +1,8 @@
 ---
-title: "Metodo FindAll di System::Collections::Generic::List"
+title: "System::Collections::Generic::List::FindAll metodo"
 linktitle: "FindAll"
 second_title: "Aspose.Font per C++"
-description: "Metodo FindAll di System::Collections::Generic::List. Cerca gli elementi che soddisfano un predicato specifico in C++."
+description: "System::Collections::Generic::List::FindAll metodo. Cerca gli elementi che soddisfano un predicato specifico in C++."
 type: docs
 weight: 2100
 url: /it/cpp/system.collections.generic/list/findall/
@@ -19,7 +19,7 @@ ListPtr<T> System::Collections::Generic::List<T>::FindAll(System::Predicate<T> m
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| match | System::Predicate\<T\> | [Predicato](../../../system/predicate/) per verificare gli elementi. |
+| match | System::Predicate\<T\> | [Predicate](../../../system/predicate/) per verificare gli elementi. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfNameTable::GetMultiLanguageNameById method"
+title: "Aspose::Font::TtfTables::TtfNameTable::GetMultiLanguageNameById Methode"
 linktitle: "GetMultiLanguageNameById"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfNameTable::GetMultiLanguageNameById method. Gibt einen Namen anhand von nameId in C++ zurück."
+description: "Aspose::Font::TtfTables::TtfNameTable::GetMultiLanguageNameById Methode. Gibt einen Namen anhand von nameId in C++ zurück."
 type: docs
 weight: 700
 url: /de/cpp/aspose.font.ttftables/ttfnametable/getmultilanguagenamebyid/
@@ -19,7 +19,7 @@ System::SharedPtr<MultiLanguageString> Aspose::Font::TtfTables::TtfNameTable::Ge
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| nameId | TtfNameTable::NameId | Name-ID. |
+| nameId | TtfNameTable::NameId | Name‑Id. |
 
 ### ReturnValue
 
@@ -36,7 +36,7 @@ Name.
 ## TtfNameTable::GetMultiLanguageNameById(TtfNameTable::NameId, TtfNameTable::PlatformId) method
 
 
-Gibt einen Namen anhand von nameId unter Verwendung des übergebenen Plattformidentifikators zurück.
+Gibt einen Namen anhand von nameId unter Verwendung des übergebenen Plattform‑Identifikators zurück.
 
 ```cpp
 System::SharedPtr<MultiLanguageString> Aspose::Font::TtfTables::TtfNameTable::GetMultiLanguageNameById(TtfNameTable::NameId nameId, TtfNameTable::PlatformId platformId)
@@ -45,7 +45,7 @@ System::SharedPtr<MultiLanguageString> Aspose::Font::TtfTables::TtfNameTable::Ge
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| nameId | TtfNameTable::NameId | Name-ID. |
+| nameId | TtfNameTable::NameId | Name‑Id. |
 | platformId | TtfNameTable::PlatformId | Plattform-ID. |
 
 ### ReturnValue
@@ -64,7 +64,7 @@ Name.
 ## TtfNameTable::GetMultiLanguageNameById(TtfNameTable::NameId, TtfNameTable::PlatformId, uint16_t) method
 
 
-Gibt einen Namen als Objekt des Typs [MultiLanguageString](../../../aspose.font/multilanguagestring/) zurück. Die Methode sammelt alle [NameRecord](../namerecord/)-Strukturen, die mit den übergebenen Parametern nameId, platformId und platformSpecificId übereinstimmen, und erstellt dann ein Ergebnisobjekt basierend auf dieser Strukturliste.
+Gibt einen Namen als Objekt des Typs [MultiLanguageString](../../../aspose.font/multilanguagestring/) zurück. Die Methode sammelt alle [NameRecord](../namerecord/)-Strukturen, die mit den übergebenen Parametern nameId, platformId und platformSpecificId übereinstimmen, und erstellt dann das resultierende Objekt basierend auf dieser Strukturliste.
 
 ```cpp
 System::SharedPtr<MultiLanguageString> Aspose::Font::TtfTables::TtfNameTable::GetMultiLanguageNameById(TtfNameTable::NameId nameId, TtfNameTable::PlatformId platformId, uint16_t platformSpecificId)
@@ -73,9 +73,9 @@ System::SharedPtr<MultiLanguageString> Aspose::Font::TtfTables::TtfNameTable::Ge
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| nameId | TtfNameTable::NameId | Name-ID. |
+| nameId | TtfNameTable::NameId | Name‑Id. |
 | platformId | TtfNameTable::PlatformId | Plattform-ID. |
-| platformSpecificId | uint16_t | Plattformspezifische Id. |
+| platformSpecificId | uint16_t | Plattformspezifische ID. |
 
 ### ReturnValue
 

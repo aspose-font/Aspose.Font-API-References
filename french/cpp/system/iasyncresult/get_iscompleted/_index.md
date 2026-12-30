@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::IAsyncResult::get_IsCompleted"
+title: "System::IAsyncResult::get_IsCompleted méthode"
 linktitle: "get_IsCompleted"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IAsyncResult::get_IsCompleted. Retourne une valeur qui indique si l'opération asynchrone est terminée en C++."
+description: "System::IAsyncResult::get_IsCompleted méthode. Retourne une valeur qui indique si l'opération asynchrone est terminée en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system/iasyncresult/get_iscompleted/

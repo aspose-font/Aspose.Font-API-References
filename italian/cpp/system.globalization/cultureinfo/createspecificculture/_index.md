@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/cultureinfo/createspecificculture/
 ## CultureInfo::CreateSpecificCulture method
 
 
-Crea una cultura a partire dal nome.
+Crea una cultura per nome.
 
 ```cpp
 static CultureInfoPtr System::Globalization::CultureInfo::CreateSpecificCulture(const String &name)
@@ -19,11 +19,11 @@ static CultureInfoPtr System::Globalization::CultureInfo::CreateSpecificCulture(
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome | const String\& | Nome della cultura predefinita o nome dell'oggetto cultura esistente. |
+| nome | const String\\& | Nome di cultura predefinito o nome dell'oggetto cultura esistente. |
 
 ### ReturnValue
 
-Oggetto cultura.
+Oggetto Culture.
 
 ## Vedi anche
 

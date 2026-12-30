@@ -1,8 +1,8 @@
 ---
-title: "Campo System::Net::WebRequestMethods::File::DownloadFile"
+title: "System::Net::WebRequestMethods::File::DownloadFile campo"
 linktitle: "DownloadFile"
 second_title: "Aspose.Font per C++"
-description: "Campo System::Net::WebRequestMethods::File::DownloadFile. La rappresentazione stringa del metodo ''GET'' di FILE in C++."
+description: "System::Net::WebRequestMethods::File::DownloadFile campo. La rappresentazione stringa del metodo ''GET'' di FILE in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.net/webrequestmethods/file/downloadfile/

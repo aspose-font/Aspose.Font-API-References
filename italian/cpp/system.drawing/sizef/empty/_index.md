@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::SizeF::Empty campo"
+title: "Campo System::Drawing::SizeF::Empty"
 linktitle: "Vuoto"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::SizeF::Empty campo. Un'istanza vuota della classe SizeF i cui valori di larghezza e altezza sono 0 in C++."
+description: "Campo System::Drawing::SizeF::Empty. Un'istanza vuota della classe SizeF i cui valori di larghezza e altezza sono 0 in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.drawing/sizef/empty/

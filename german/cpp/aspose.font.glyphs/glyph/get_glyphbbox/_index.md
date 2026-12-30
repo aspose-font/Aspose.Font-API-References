@@ -2,7 +2,7 @@
 title: "Aspose::Font::Glyphs::Glyph::get_GlyphBBox Methode"
 linktitle: "get_GlyphBBox"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Glyphs::Glyph::get_GlyphBBox Methode. Gibt das Glyph-BBox in C++ zurück."
+description: "Aspose::Font::Glyphs::Glyph::get_GlyphBBox Methode. Gibt das Glyph‑BBox in C++ zurück."
 type: docs
 weight: 200
 url: /de/cpp/aspose.font.glyphs/glyph/get_glyphbbox/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.glyphs/glyph/get_glyphbbox/
 ## Glyph::get_GlyphBBox method
 
 
-Ermittelt das Glyph‑BBox.
+Ermittelt das Glyph-BBox.
 
 ```cpp
 System::SharedPtr<FontBBox> Aspose::Font::Glyphs::Glyph::get_GlyphBBox()

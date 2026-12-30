@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StringReader::StringReader constructor"
+title: "System::IO::StringReader::StringReader مُنشئ"
 linktitle: "StringReader"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::IO::StringReader::StringReader. ينشئ نسخة جديدة من فئة StringReader التي تقرأ الأحرف من السلسلة المحددة في C++."
+description: "System::IO::StringReader::StringReader مُنشئ. يُنشئ نسخة جديدة من فئة StringReader التي تقرأ الأحرف من السلسلة المحددة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.io/stringreader/stringreader/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/stringreader/stringreader/
 ## StringReader::StringReader constructor
 
 
-ينشئ نسخة جديدة من فئة [StringReader](../) التي تقرأ الأحرف من السلسلة المحددة.
+يُنشئ نسخة جديدة من فئة [StringReader](../) التي تقرأ الأحرف من السلسلة المحددة.
 
 ```cpp
 System::IO::StringReader::StringReader(const String &s)

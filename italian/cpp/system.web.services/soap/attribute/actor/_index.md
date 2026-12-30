@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap::Attribute::Actor campo"
 linktitle: "Actor"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Soap::Attribute::Actor field. La rappresentazione stringa del nome dell'attributo ''actor'' in C++."
+description: "System::Web::Services::Soap::Attribute::Actor campo. La rappresentazione stringa del nome dell'attributo ''actor'' in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.web.services/soap/attribute/actor/

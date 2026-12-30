@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSASignaturePadding::get_Pss metodu"
+title: "System::Security::Cryptography::RSASignaturePadding::get_Pss method"
 linktitle: "get_Pss"
-second_title: "Aspose.Font için C++"
-description: "System::Security::Cryptography::RSASignaturePadding::get_Pss metodu. C++'ta PSS modunu alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Security::Cryptography::RSASignaturePadding::get_Pss method. C++'da PSS modunu alır."
 type: docs
 weight: 200
 url: /tr/cpp/system.security.cryptography/rsasignaturepadding/get_pss/
@@ -19,7 +19,6 @@ static SharedPtr<RSASignaturePadding> System::Security::Cryptography::RSASignatu
 ## Ayrıca Bakınız
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RSASignaturePadding](../)
 * Class [RSASignaturePadding](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

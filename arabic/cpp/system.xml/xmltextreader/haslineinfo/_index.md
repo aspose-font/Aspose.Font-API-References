@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlTextReader::HasLineInfo"
 linktitle: "HasLineInfo"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlTextReader::HasLineInfo. تُرجع قيمة تشير إلى ما إذا كانت الفئة يمكنها إرجاع معلومات السطر في C++."
+description: "طريقة System::Xml::XmlTextReader::HasLineInfo. تُعيد قيمة تُشير إلى ما إذا كانت الفئة يمكنها إرجاع معلومات السطر في C++."
 type: docs
 weight: 3600
 url: /ar/cpp/system.xml/xmltextreader/haslineinfo/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmltextreader/haslineinfo/
 ## XmlTextReader::HasLineInfo method
 
 
-يرجع قيمة تشير إلى ما إذا كانت الفئة يمكنها إرجاع معلومات السطر.
+يرجع قيمة تشير إلى ما إذا كان الصنف يمكنه إرجاع معلومات السطر.
 
 ```cpp
 bool System::Xml::XmlTextReader::HasLineInfo() override

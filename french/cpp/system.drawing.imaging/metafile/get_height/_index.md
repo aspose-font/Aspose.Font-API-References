@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::Metafile::get_Height méthode"
 linktitle: "get_Height"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::Metafile::get_Height méthode. Retourne la hauteur de l'image en pixels en C++."
+description: "System::Drawing::Imaging::Metafile::get_Height méthode. Renvoie la hauteur de l'image en pixels en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.drawing.imaging/metafile/get_height/

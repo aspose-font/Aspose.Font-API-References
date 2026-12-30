@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Rectangle::Offset méthode"
-linktitle: "Décalage"
+linktitle: "Offset"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Rectangle::Offset méthode. Décale la position du rectangle représenté par l'objet actuel des quantités spécifiées en C++."
+description: "System::Drawing::Rectangle::Offset méthode. Décale la position du rectangle représenté par l'objet actuel selon les quantités spécifiées en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system.drawing/rectangle/offset/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/rectangle/offset/
 ## Rectangle::Offset(const Point\&) method
 
 
-Décale la position du rectangle représenté par l'objet actuel des quantités spécifiées.
+Décale la position du rectangle représenté par l'objet actuel des valeurs spécifiées.
 
 ```cpp
 void System::Drawing::Rectangle::Offset(const Point &pos)
@@ -19,7 +19,7 @@ void System::Drawing::Rectangle::Offset(const Point &pos)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| pos | const Point\& | L'objet [Point](../../point/) qui spécifie la quantité de décalage du rectangle ; la valeur de coordonnée X du point indique la quantité à ajouter à la coordonnée X du coin supérieur gauche du rectangle et la coordonnée Y du point indique la quantité à ajouter à la coordonnée Y du coin supérieur gauche du rectangle. |
+| pos | const Point\& | L'objet [Point](../../point/) qui spécifie la quantité de décalage du rectangle ; la valeur X du point spécifie le montant à ajouter à la coordonnée X du coin supérieur gauche du rectangle et la coordonnée Y du point spécifie le montant à ajouter à la coordonnée Y du coin supérieur gauche du rectangle |
 
 ## Voir aussi
 
@@ -30,7 +30,7 @@ void System::Drawing::Rectangle::Offset(const Point &pos)
 ## Rectangle::Offset(int, int) method
 
 
-Décale la position du rectangle représenté par l'objet actuel des quantités spécifiées.
+Décale la position du rectangle représenté par l'objet actuel des valeurs spécifiées.
 
 ```cpp
 void System::Drawing::Rectangle::Offset(int x, int y)

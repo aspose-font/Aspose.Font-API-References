@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::LinearGradientBrush::SetBlendTriangularShape метод"
 linktitle: "SetBlendTriangularShape"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Drawing2D::LinearGradientBrush::SetBlendTriangularShape метод. НЕ РЕАЛИЗОВАНО в C++."
+description: "System::Drawing::Drawing2D::LinearGradientBrush::SetBlendTriangularShape метод. НЕ РЕАЛИЗОВАН в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system.drawing.drawing2d/lineargradientbrush/setblendtriangularshape/

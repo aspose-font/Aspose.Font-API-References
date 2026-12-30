@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Net::FileWebRequest::FileWebRequest"
+title: "System::Net::FileWebRequest::FileWebRequest منشئ"
 linktitle: "FileWebRequest"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Net::FileWebRequest::FileWebRequest. يُنشئ نسخة جديدة في C++."
+description: "منشئ System::Net::FileWebRequest::FileWebRequest. ينشئ مثلاً جديداً في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net/filewebrequest/filewebrequest/

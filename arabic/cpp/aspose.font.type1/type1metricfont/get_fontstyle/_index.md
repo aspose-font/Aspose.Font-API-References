@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1MetricFont::get_FontStyle طريقة"
+title: "طريقة Aspose::Font::Type1::Type1MetricFont::get_FontStyle"
 linktitle: "get_FontStyle"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Type1::Type1MetricFont::get_FontStyle طريقة. يحصل على نمط الخط. هذه قيمة محسوبة وممثلة في نوع عام في C++."
+description: "طريقة Aspose::Font::Type1::Type1MetricFont::get_FontStyle. يحصل على نمط الخط. هذه قيمة محسوبة وممثلة في النوع العام في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font.type1/type1metricfont/get_fontstyle/

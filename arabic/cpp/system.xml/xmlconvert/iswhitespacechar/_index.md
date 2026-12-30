@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlConvert::IsWhitespaceChar"
 linktitle: "IsWhitespaceChar"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlConvert::IsWhitespaceChar. يتحقق مما إذا كان الحرف المُمرَّ هو حرف مسافة فارغ صالح في XML في C++."
+description: "طريقة System::Xml::XmlConvert::IsWhitespaceChar. تتحقق مما إذا كان الحرف المُمرَّر هو حرف مسافة فارغ صالح في XML في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.xml/xmlconvert/iswhitespacechar/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlconvert/iswhitespacechar/
 ## XmlConvert::IsWhitespaceChar method
 
 
-يفحص ما إذا كان الحرف المُمرَّ هو حرف مسافة فارغة XML صالح.
+يتحقق مما إذا كان الحرف المُمرَّر حرف مسافة بيضاء XML صالح.
 
 ```cpp
 static bool System::Xml::XmlConvert::IsWhitespaceChar(char16_t ch)

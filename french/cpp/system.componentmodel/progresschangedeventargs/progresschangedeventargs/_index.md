@@ -1,8 +1,8 @@
 ---
-title: "System::ComponentModel::ProgressChangedEventArgs::ProgressChangedEventArgs constructeur"
+title: "Constructeur System::ComponentModel::ProgressChangedEventArgs::ProgressChangedEventArgs"
 linktitle: "ProgressChangedEventArgs"
 second_title: "Aspose.Font pour C++"
-description: "System::ComponentModel::ProgressChangedEventArgs::ProgressChangedEventArgs constructeur. Constructeur en C++."
+description: "Constructeur System::ComponentModel::ProgressChangedEventArgs::ProgressChangedEventArgs. Constructeur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.componentmodel/progresschangedeventargs/progresschangedeventargs/
@@ -19,7 +19,7 @@ System::ComponentModel::ProgressChangedEventArgs::ProgressChangedEventArgs(int p
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| progressPercentage | int | Le pourcentage d'une tâche asynchrone qui a été complété. |
+| progressPercentage | int | Le pourcentage d’une tâche asynchrone qui a été complété. |
 | userState | System::SharedPtr\<System::Object\> | Un état utilisateur unique. |
 
 ## Voir aussi

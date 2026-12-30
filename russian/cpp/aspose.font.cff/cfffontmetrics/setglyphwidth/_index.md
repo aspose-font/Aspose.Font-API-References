@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffFontMetrics::SetGlyphWidth метод"
+title: "Метод Aspose::Font::Cff::CffFontMetrics::SetGlyphWidth"
 linktitle: "SetGlyphWidth"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Cff::CffFontMetrics::SetGlyphWidth метод. Устанавливает ширину глифа в C++."
+description: "Метод Aspose::Font::Cff::CffFontMetrics::SetGlyphWidth. Устанавливает ширину глифа в C++."
 type: docs
 weight: 900
 url: /ru/cpp/aspose.font.cff/cfffontmetrics/setglyphwidth/
@@ -13,14 +13,14 @@ url: /ru/cpp/aspose.font.cff/cfffontmetrics/setglyphwidth/
 Устанавливает ширину глифа.
 
 ```cpp
-void Aspose::Font::Cff::CffFontMetrics::SetGlyphWidth(System::SharedPtr<Glyphs::GlyphId> glyphId, double value) override
+void Aspose::Font::Cff::CffFontMetrics::SetGlyphWidth(const System::SharedPtr<Glyphs::GlyphId> &glyphId, double value) override
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | Идентификатор глифа. |
-| значение | double | Новая ширина |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Идентификатор глифа. |
+| value | double | Новая ширина |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::MD5CryptoServiceProvider::MD5CryptoServiceProvider costruttore"
+title: "Costruttore MD5CryptoServiceProvider di System::Security::Cryptography::MD5CryptoServiceProvider"
 linktitle: "MD5CryptoServiceProvider"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::MD5CryptoServiceProvider::MD5CryptoServiceProvider costruttore. Costruttore. Non implementato in C++."
+description: "System::Security::Cryptography::MD5CryptoServiceProvider::MD5CryptoServiceProvider constructor. Costruttore. Non implementato in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.security.cryptography/md5cryptoserviceprovider/md5cryptoserviceprovider/

@@ -1,8 +1,8 @@
 ---
-title: "طريقة GetDayOfWeek في System::Globalization::ThaiBuddhistCalendar"
+title: "System::Globalization::ThaiBuddhistCalendar::GetDayOfWeek طريقة"
 linktitle: "GetDayOfWeek"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة GetDayOfWeek في System::Globalization::ThaiBuddhistCalendar. يحصل على يوم الأسبوع للنقطة الزمنية المحددة في C++."
+description: "System::Globalization::ThaiBuddhistCalendar::GetDayOfWeek طريقة. يحصل على يوم الأسبوع للنقطة الزمنية المحددة في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.globalization/thaibuddhistcalendar/getdayofweek/
@@ -23,7 +23,7 @@ DayOfWeek System::Globalization::ThaiBuddhistCalendar::GetDayOfWeek(DateTime tim
 
 ### ReturnValue
 
-يوم الأسبوع في النقطة الزمنية الممررة.
+اليوم من الأسبوع في النقطة الزمنية الممررة.
 
 ## انظر أيضًا
 

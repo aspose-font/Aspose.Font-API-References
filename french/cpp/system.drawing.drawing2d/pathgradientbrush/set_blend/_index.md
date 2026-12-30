@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::PathGradientBrush::set_Blend méthode"
 linktitle: "set_Blend"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::set_Blend méthode. Définit un mélange qui spécifie les facteurs et les positions des couleurs de base pour cette brosse en C++."
+description: "System::Drawing::Drawing2D::PathGradientBrush::set_Blend méthode. Définit un mélange qui spécifie les facteurs et les positions des couleurs de base pour ce pinceau en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.drawing.drawing2d/pathgradientbrush/set_blend/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/pathgradientbrush/set_blend/
 ## PathGradientBrush::set_Blend method
 
 
-Définit un mélange qui spécifie les facteurs et les positions des couleurs de base pour ce pinceau.
+Définit un mélange qui spécifie les facteurs et les positions des couleurs de base pour cette brosse.
 
 ```cpp
 void System::Drawing::Drawing2D::PathGradientBrush::set_Blend(const SharedPtr<Blend> &value)

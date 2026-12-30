@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Ttf::TtfFontMetrics::get_Ascender metodo"
+title: "Aspose::Font::Ttf::TtfFontMetrics::get_Ascender method"
 linktitle: "get_Ascender"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Ttf::TtfFontMetrics::get_Ascender metodo. Ottiene il valore ascender in C++."
+description: "Aspose::Font::Ttf::TtfFontMetrics::get_Ascender method. Ottiene il valore ascendente in C++."
 type: docs
 weight: 100
 url: /it/cpp/aspose.font.ttf/ttffontmetrics/get_ascender/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttf/ttffontmetrics/get_ascender/
 ## TtfFontMetrics::get_Ascender method
 
 
-Restituisce il valore ascendente.
+Ottiene il valore dell'ascendente.
 
 ```cpp
 double Aspose::Font::Ttf::TtfFontMetrics::get_Ascender() override

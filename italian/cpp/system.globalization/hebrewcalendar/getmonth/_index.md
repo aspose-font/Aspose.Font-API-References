@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::HebrewCalendar::GetMonth"
+title: "System::Globalization::HebrewCalendar::GetMonth metodo"
 linktitle: "GetMonth"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::HebrewCalendar::GetMonth. Ottiene il mese per il punto temporale specificato in C++."
+description: "System::Globalization::HebrewCalendar::GetMonth metodo. Ottiene il mese per il punto temporale specificato in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.globalization/hebrewcalendar/getmonth/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/hebrewcalendar/getmonth/
 ## HebrewCalendar::GetMonth method
 
 
-Restituisce il mese per il punto temporale specificato.
+Ottiene il mese per il punto temporale specificato.
 
 ```cpp
 int System::Globalization::HebrewCalendar::GetMonth(DateTime time) const override

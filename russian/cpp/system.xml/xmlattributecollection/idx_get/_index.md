@@ -46,7 +46,7 @@ SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::idx_get(const Strin
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const String\& | Полное имя атрибута. |
+| name | const String\& | Полное имя атрибута. |
 
 ### ReturnValue
 

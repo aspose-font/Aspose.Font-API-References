@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Sources::FileSystemStreamSource::Clone метод"
-linktitle: "Клонировать"
+linktitle: "Clone"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Sources::FileSystemStreamSource::Clone метод. Создаёт копию объекта FileSystemStreamSource в C++."
+description: "Aspose::Font::Sources::FileSystemStreamSource::Clone метод. Клонирует объект FileSystemStreamSource в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font.sources/filesystemstreamsource/clone/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.sources/filesystemstreamsource/clone/
 ## FileSystemStreamSource::Clone method
 
 
-Создаёт копию объекта [FileSystemStreamSource](../).
+Клонирует объект [FileSystemStreamSource](../).
 
 ```cpp
 System::SharedPtr<System::Object> Aspose::Font::Sources::FileSystemStreamSource::Clone() override

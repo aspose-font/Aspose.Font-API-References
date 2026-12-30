@@ -1,8 +1,8 @@
 ---
-title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator= метод"
+title: "Метод System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator="
 linktitle: "operator="
 second_title: "Aspose.Font для C++"
-description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator= метод. Присваивает коллекцию делегатов, представленную указанным объектом, текущему объекту. В результате оба объекта указывают на одну и ту же коллекцию делегатов в C++."
+description: "Метод System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator=. Присваивает коллекцию делегатов, представляемую указанным объектом, текущему объекту. В результате оба объекта указывают на одну и ту же коллекцию делегатов в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system/multicastdelegate_returntype(argumenttypes...)_/operator=/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/multicastdelegate_returntype(argumenttypes...)_/operator=/
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::operator=(const MulticastDelegate\&) method
 
 
-Назначает коллекцию делегатов, представленную указанным объектом, текущему объекту. В результате оба объекта указывают на одну и ту же коллекцию делегатов.
+Назначает коллекцию делегатов, представляемую указанным объектом, текущему объекту. В результате оба объекта указывают на одну и ту же коллекцию делегатов.
 
 ```cpp
 MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator=(const MulticastDelegate &o)
@@ -19,7 +19,7 @@ MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::ope
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| o | const MulticastDelegate\& | Экземпляр класса MulticastDelegate, содержащий коллекцию делегатов, которую необходимо присвоить текущему объекту. |
+| o | const MulticastDelegate\& | Экземпляр класса MulticastDelegate, содержащий коллекцию делегатов, которую нужно присвоить текущему объекту. |
 
 ## См. также
 
@@ -29,7 +29,7 @@ MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::ope
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::operator=(MulticastDelegate\&&) method
 
 
-Оператор перемещающего присваивания.
+Оператор присваивания перемещения.
 
 ```cpp
 MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator=(MulticastDelegate &&o) noexcept

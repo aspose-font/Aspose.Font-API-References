@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_FileName Methode"
 linktitle: "get_FileName"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_FileName Methode. Gibt einen Wert zurück, der bestimmt, wie ein Dateiname für die Speicherung der Nachrichten‑Payload konstruiert wird. Er wird verwendet, wenn die Entität getrennt ist und in einer separaten Datei gespeichert wird, in C++."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_FileName Methode. Gibt einen Wert zurück, der bestimmt, wie ein Dateiname zum Speichern der Nachrichten‑Payload konstruiert wird. Er wird verwendet, wenn die Entität getrennt ist und in einer separaten Datei in C++ gespeichert wird."
 type: docs
 weight: 500
 url: /de/cpp/system.net.http.headers/contentdispositionheadervalue/get_filename/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/contentdispositionheadervalue/get_filename/
 ## ContentDispositionHeaderValue::get_FileName method
 
 
-Ermittelt einen Wert, der bestimmt, wie ein Dateiname für die Speicherung der Nachrichten-Payload konstruiert wird. Er wird verwendet, wenn die Entität getrennt und in einer separaten Datei gespeichert wird.
+Liefert einen Wert, der bestimmt, wie ein Dateiname für die Speicherung der Nachrichten-Payload konstruiert wird. Er wird verwendet, wenn die Entität getrennt ist und in einer separaten Datei gespeichert wird.
 
 ```cpp
 String System::Net::Http::Headers::ContentDispositionHeaderValue::get_FileName()
@@ -19,7 +19,7 @@ String System::Net::Http::Headers::ContentDispositionHeaderValue::get_FileName()
 
 ### ReturnValue
 
-Ein Wert, der bestimmt, wie ein Dateiname für die Speicherung der Nachrichten‑Payload konstruiert wird.
+Ein Wert, der bestimmt, wie ein Dateiname zum Speichern der Nachrichten‑Payload konstruiert wird.
 
 ## Siehe auch
 

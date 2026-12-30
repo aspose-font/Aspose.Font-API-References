@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::PersianCalendar::Clone"
-linktitle: "استنساخ"
+title: "System::Globalization::PersianCalendar::Clone طريقة"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::PersianCalendar::Clone. معلومات RTTI في C++."
+description: "System::Globalization::PersianCalendar::Clone طريقة. معلومات RTTI في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.globalization/persiancalendar/clone/
@@ -23,7 +23,6 @@ SharedPtr<Object> System::Globalization::PersianCalendar::Clone() override
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [PersianCalendar](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

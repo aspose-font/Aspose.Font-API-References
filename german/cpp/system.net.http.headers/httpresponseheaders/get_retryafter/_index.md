@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpResponseHeaders::get_RetryAfter Methode"
 linktitle: "get_RetryAfter"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::get_RetryAfter Methode. Liest einen Wert des ''Retry-After''-Headers in C++."
+description: "System::Net::Http::Headers::HttpResponseHeaders::get_RetryAfter Methode. Ruft einen Wert des ''Retry-After''-Headers in C++ ab."
 type: docs
 weight: 1300
 url: /de/cpp/system.net.http.headers/httpresponseheaders/get_retryafter/

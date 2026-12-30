@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::JapaneseCalendar::Clone"
-linktitle: "استنساخ"
+title: "System::Globalization::JapaneseCalendar::Clone طريقة"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::JapaneseCalendar::Clone. معلومات RTTI في C++."
+description: "System::Globalization::JapaneseCalendar::Clone طريقة. معلومات RTTI في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.globalization/japanesecalendar/clone/
@@ -23,7 +23,6 @@ SharedPtr<Object> System::Globalization::JapaneseCalendar::Clone() override
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [JapaneseCalendar](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Sockets::Socket::Close méthode"
-linktitle: "Fermer"
+linktitle: "Close"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Sockets::Socket::Close méthode. Ferme la connexion du socket en C++."
 type: docs
@@ -24,7 +24,7 @@ void System::Net::Sockets::Socket::Close()
 ## Socket::Close(int) method
 
 
-Ferme la connexion du socket avec le délai spécifié pour permettre l'envoi des données en file d'attente.
+Ferme la connexion du socket avec le délai d'attente spécifié pour permettre l'envoi des données en file d'attente.
 
 ```cpp
 void System::Net::Sockets::Socket::Close(int timeout)

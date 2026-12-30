@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpRequestHeaders::set_IfModifiedSince(Nullabl
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Nullable\<DateTimeOffset\> | Значение, которое должно быть установлено. |
+| value | Nullable\<DateTimeOffset\> | Значение, которое должно быть установлено. |
 
 ## См. также
 

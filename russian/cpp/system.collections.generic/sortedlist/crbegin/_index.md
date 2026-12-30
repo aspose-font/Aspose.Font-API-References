@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedList::crbegin метод"
+title: "System::Collections::Generic::SortedList::crbegin method"
 linktitle: "crbegin"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::SortedList::crbegin метод. Возвращает обратный итератор к последнему элементу коллекции с const‑квалификатором (первый в обратном порядке) в C++."
+description: "System::Collections::Generic::SortedList::crbegin method. Возвращает обратный итератор к последнему элементу, константно‑квалифицированному, коллекции (первый в обратном порядке) в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.collections.generic/sortedlist/crbegin/
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Generic::SortedList<TKey, TValue>::c
 
 ### ReturnValue
 
-Обратный итератор, указывающий на последний элемент с const‑квалификацией в карте (первый в обратном порядке).
+Обратный итератор, указывающий на последний элемент, квалифицированный как const, в карте (первый в обратном порядке).
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::HttpWebRequest::set_Credentials"
+title: "System::Net::HttpWebRequest::set_Credentials طريقة"
 linktitle: "set_Credentials"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::HttpWebRequest::set_Credentials. يحدد معلومات المصادقة المرتبطة بالطلب الحالي في C++."
+description: "System::Net::HttpWebRequest::set_Credentials طريقة. يحدد معلومات المصادقة المرتبطة بالطلب الحالي في C++."
 type: docs
 weight: 4600
 url: /ar/cpp/system.net/httpwebrequest/set_credentials/
@@ -19,7 +19,7 @@ void System::Net::HttpWebRequest::set_Credentials(System::SharedPtr<ICredentials
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<ICredentials\> | معلومات المصادقة لتحديدها. |
+| القيمة | System::SharedPtr\<ICredentials\> | معلومات المصادقة لتحديدها. |
 
 ## انظر أيضًا
 

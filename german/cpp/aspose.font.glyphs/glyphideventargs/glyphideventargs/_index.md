@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphIdEventArgs::GlyphIdEventArgs-Konstruktor"
+title: "Aspose::Font::Glyphs::GlyphIdEventArgs::GlyphIdEventArgs Konstruktor"
 linktitle: "GlyphIdEventArgs"
 second_title: "Aspose.Font für C++"
 description: "Wie man den GlyphIdEventArgs-Konstruktor der Klasse Aspose::Font::Glyphs::GlyphIdEventArgs in C++ verwendet."
@@ -13,7 +13,7 @@ url: /de/cpp/aspose.font.glyphs/glyphideventargs/glyphideventargs/
 
 
 ```cpp
-Aspose::Font::Glyphs::GlyphIdEventArgs::GlyphIdEventArgs(System::SharedPtr<Aspose::Font::Glyphs::GlyphId> glyphId)
+Aspose::Font::Glyphs::GlyphIdEventArgs::GlyphIdEventArgs(const System::SharedPtr<Aspose::Font::Glyphs::GlyphId> &glyphId)
 ```
 
 ## Siehe auch

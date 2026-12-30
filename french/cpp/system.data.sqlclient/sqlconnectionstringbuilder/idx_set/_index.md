@@ -19,7 +19,7 @@ virtual Object::ptr System::Data::SqlClient::SqlConnectionStringBuilder::idx_set
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| clé | String | Clé de l'élément. |
+| key | Chaîne | Clé de l'élément. |
 | valeur | Object::ptr | Élément à associer à la clé spécifiée. |
 
 ## Voir aussi

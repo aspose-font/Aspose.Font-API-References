@@ -1,7 +1,7 @@
 ---
 title: "System::ComponentModel::BackgroundWorker::ReportProgress yöntemi"
 linktitle: "ReportProgress"
-second_title: "Aspose.Font için C++"
+second_title: "Aspose.Font C++ için"
 description: "System::ComponentModel::BackgroundWorker::ReportProgress yöntemi. C++'ta System::ComponentModel::BackgroundWorker::ProgressChanged olayını tetikler."
 type: docs
 weight: 400
@@ -10,7 +10,7 @@ url: /tr/cpp/system.componentmodel/backgroundworker/reportprogress/
 ## BackgroundWorker::ReportProgress(int) method
 
 
-**System::ComponentModel::BackgroundWorker::ProgressChanged** olayını tetikler.
+[System::ComponentModel::BackgroundWorker::ProgressChanged](../progresschanged/) olayını tetikler.
 
 ```cpp
 void System::ComponentModel::BackgroundWorker::ReportProgress(int percentProgress)
@@ -19,7 +19,7 @@ void System::ComponentModel::BackgroundWorker::ReportProgress(int percentProgres
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| percentProgress | int | Tamamlanan arka plan işleminin yüzde değeri, 0 ile 100 arasında. |
+| percentProgress | int | Arka plan işleminin tamamlanmış yüzde değeri, 0 ile 100 arasında. |
 
 ## Ayrıca Bakınız
 
@@ -29,7 +29,7 @@ void System::ComponentModel::BackgroundWorker::ReportProgress(int percentProgres
 ## BackgroundWorker::ReportProgress(int, const System::SharedPtr\<System::Object\>\&) method
 
 
-**System::ComponentModel::BackgroundWorker::ProgressChanged** olayını userState nesnesiyle tetikler.
+userState nesnesiyle [System::ComponentModel::BackgroundWorker::ProgressChanged](../progresschanged/) olayını tetikler.
 
 ```cpp
 void System::ComponentModel::BackgroundWorker::ReportProgress(int percentProgress, const System::SharedPtr<System::Object> &userState)
@@ -38,8 +38,8 @@ void System::ComponentModel::BackgroundWorker::ReportProgress(int percentProgres
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| percentProgress | int | Tamamlanan arka plan işleminin yüzde değeri, 0 ile 100 arasında. |
-| userState | const System::SharedPtr\<System::Object\>\& | System::ComponentModel::BackgroundWorker::RunWorkerAsync(System::Object) metoduna geçirilen durum nesnesi. |
+| percentProgress | int | Arka plan işleminin tamamlanmış yüzde değeri, 0 ile 100 arasında. |
+| userState | const System::SharedPtr\<System::Object\>\& | System::ComponentModel::BackgroundWorker::RunWorkerAsync(System::Object) yöntemine geçirilen durum nesnesi. |
 
 ## Ayrıca Bakınız
 

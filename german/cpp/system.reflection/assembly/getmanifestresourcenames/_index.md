@@ -2,7 +2,7 @@
 title: "System::Reflection::Assembly::GetManifestResourceNames Methode"
 linktitle: "GetManifestResourceNames"
 second_title: "Aspose.Font für C++"
-description: "System::Reflection::Assembly::GetManifestResourceNames Methode. Erhält die Namen der Manifest-Ressourcen in C++."
+description: "System::Reflection::Assembly::GetManifestResourceNames Methode. Gibt die Namen der Manifest-Ressourcen in C++ zurück."
 type: docs
 weight: 500
 url: /de/cpp/system.reflection/assembly/getmanifestresourcenames/
@@ -10,7 +10,7 @@ url: /de/cpp/system.reflection/assembly/getmanifestresourcenames/
 ## Assembly::GetManifestResourceNames method
 
 
-Liefert die Namen der Manifest-Ressourcen.
+Gibt die Namen der Manifest-Ressourcen zurück.
 
 ```cpp
 virtual ArrayPtr<String> System::Reflection::Assembly::GetManifestResourceNames() const

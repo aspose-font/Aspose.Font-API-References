@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::ProcessStartInfo::get_RedirectStandardInput méthode"
+title: "Méthode System::Diagnostics::ProcessStartInfo::get_RedirectStandardInput"
 linktitle: "get_RedirectStandardInput"
 second_title: "Aspose.Font pour C++"
-description: "System::Diagnostics::ProcessStartInfo::get_RedirectStandardInput méthode. Obtient la propriété RedirectStandardInput en C++."
+description: "Méthode System::Diagnostics::ProcessStartInfo::get_RedirectStandardInput. Obtient la propriété RedirectStandardInput en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.diagnostics/processstartinfo/get_redirectstandardinput/
@@ -19,7 +19,7 @@ bool System::Diagnostics::ProcessStartInfo::get_RedirectStandardInput() const
 
 ### ReturnValue
 
-Si vrai, l'entrée standard est redirigée, false sinon.
+Si vrai, l’entrée standard est redirigée, sinon faux.
 
 ## Voir aussi
 

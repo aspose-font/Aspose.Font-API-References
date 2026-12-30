@@ -22,8 +22,8 @@ enum class SocketError
 | --- | --- | --- |
 | Success | 0 | Ein Socket-Vorgang wurde erfolgreich abgeschlossen. |
 | SocketError | -1 | Ein nicht spezifizierter Socket-Fehler ist aufgetreten. |
-| Interrupted | 10004 | Ein blockierender Socket-Aufruf wird abgebrochen. |
-| AccessDenied | 10013 | Der Zugriff auf einen Socket wird verweigert. |
+| Interrupted | 10004 | Ein blockierender Socket-Aufruf wurde abgebrochen. |
+| AccessDenied | 10013 | Der Zugriff auf einen Socket wurde verweigert. |
 | Fault | 10014 | Eine ungültige Zeigeradresse wurde erkannt. |
 | InvalidArgument | 10022 | Ein ungültiges Argument wurde übergeben. |
 | TooManyOpenSockets | 10024 | Es gibt zu viele offene Sockets im zugrunde liegenden Socket-Anbieter. |
@@ -44,27 +44,27 @@ enum class SocketError
 | AddressNotAvailable | 10049 | Die ausgewählte IP-Adresse ist in diesem Kontext nicht gültig. |
 | NetworkDown | 10050 | Das Netzwerk ist nicht verfügbar. |
 | NetworkUnreachable | 10051 | Keine Route zum Remote-Host vorhanden. |
-| NetworkReset | 10052 | Eine Anwendung hat versucht, 'Keep-Alive' für eine Verbindung zu setzen, die bereits abgelaufen ist. |
+| NetworkReset | 10052 | Eine Anwendung versuchte, 'Keep-Alive' für eine Verbindung zu setzen, die bereits abgelaufen ist. |
 | ConnectionAborted | 10053 | Eine Verbindung wurde abgebrochen. |
 | ConnectionReset | 10054 | Eine Verbindung wurde von einem Remote-Partner zurückgesetzt. |
 | NoBufferSpaceAvailable | 10055 | Kein freier Pufferplatz für einen Socket-Vorgang verfügbar. |
 | IsConnected | 10056 | Ein Socket ist bereits verbunden. |
-| NotConnected | 10057 | Eine Anwendung hat versucht, Daten zu senden oder zu empfangen, und ein Socket ist nicht verbunden. |
-| Shutdown | 10058 | Eine Anfrage zum Senden oder Empfangen von Daten ist verboten, weil der Socket bereits geschlossen wurde. |
-| TimedOut | 10060 | Ein Verbindungsversuch hat eine Zeitüberschreitung verursacht, oder ein verbundener Host hat nicht geantwortet. |
+| NotConnected | 10057 | Eine Anwendung versuchte, Daten zu senden oder zu empfangen, aber ein Socket ist nicht verbunden. |
+| Shutdown | 10058 | Eine Anforderung zum Senden oder Empfangen von Daten ist verboten, weil der Socket bereits geschlossen wurde. |
+| TimedOut | 10060 | Ein Verbindungsversuch hat ein Zeitlimit überschritten, oder ein verbundener Host hat nicht geantwortet. |
 | ConnectionRefused | 10061 | Ein Remote-Host verweigert aktiv eine Verbindung. |
 | HostDown | 10064 | Ein Vorgang ist fehlgeschlagen, weil ein Remote-Host ausgefallen ist. |
-| HostUnreachable | 10065 | Es gibt keine Netzwerkroute zum angegebenen Host. |
+| HostUnreachable | 10065 | Keine Netzwerkroute zum angegebenen Host vorhanden. |
 | ProcessLimit | 10067 | Zu viele Prozesse verwenden den zugrunde liegenden Socket-Anbieter. |
 | SystemNotReady | 10091 | Ein Netzwerk-Subsystem ist nicht verfügbar. |
 | VersionNotSupported | 10092 | Eine Version des zugrunde liegenden Socket-Anbieters liegt außerhalb des zulässigen Bereichs. |
 | NotInitialized | 10093 | Der zugrunde liegende Socket-Anbieter ist nicht initialisiert. |
-| Trennen | 10101 | Ein geordneter Shutdown ist im Gange. |
+| Disconnecting | 10101 | Ein geordneter Shutdown wird durchgeführt. |
 | TypeNotFound | 10109 | Die angegebene Klasse wurde nicht gefunden. |
 | HostNotFound | 11001 | Der angegebene Host ist unbekannt. |
 | TryAgain | 11002 | Ein Hostname kann nicht aufgelöst werden. |
 | NoRecovery | 11003 | Ein Fehler ist nicht wiederherstellbar oder die angeforderte Datenbank kann nicht gefunden werden. |
-| NoData | 11004 | Ein angeforderter Name oder eine IP-Adresse wurde nicht im Namensserver gefunden. |
+| NoData | 11004 | Ein angeforderter Name oder eine IP-Adresse wurde auf dem Namensserver nicht gefunden. |
 
 ## Siehe auch
 

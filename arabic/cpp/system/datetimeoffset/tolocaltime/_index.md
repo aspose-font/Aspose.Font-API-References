@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::ToLocalTime طريقة"
+title: "طريقة System::DateTimeOffset::ToLocalTime"
 linktitle: "ToLocalTime"
 second_title: "Aspose.Font لـ C++"
-description: "System::DateTimeOffset::ToLocalTime طريقة. يحول الكائن الحالي إلى كائن يمثل الوقت المحلي، في C++."
+description: "طريقة System::DateTimeOffset::ToLocalTime. تُحوّل الكائن الحالي إلى كائن يمثل الوقت المحلي، في C++."
 type: docs
 weight: 4300
 url: /ar/cpp/system/datetimeoffset/tolocaltime/
@@ -23,7 +23,6 @@ DateTimeOffset System::DateTimeOffset::ToLocalTime() const
 
 ## انظر أيضًا
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

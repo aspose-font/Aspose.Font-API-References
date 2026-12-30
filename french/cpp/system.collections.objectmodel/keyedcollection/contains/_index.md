@@ -1,8 +1,8 @@
 ---
-title: "Méthode Contains de System::Collections::ObjectModel::KeyedCollection"
+title: "System::Collections::ObjectModel::KeyedCollection::Contains méthode"
 linktitle: "Contains"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Contains de System::Collections::ObjectModel::KeyedCollection. Vérifie si la clé est présente dans le conteneur en C++."
+description: "System::Collections::ObjectModel::KeyedCollection::Contains méthode. Vérifie si la clé est présente dans le conteneur en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.collections.objectmodel/keyedcollection/contains/
@@ -19,7 +19,7 @@ bool System::Collections::ObjectModel::KeyedCollection<TKey, TItem>::Contains(TK
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| clé | TKey | Clé à rechercher. |
+| key | TKey | Clé à rechercher. |
 
 ### ReturnValue
 

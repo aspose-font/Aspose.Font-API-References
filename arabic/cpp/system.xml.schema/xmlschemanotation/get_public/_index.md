@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaNotation::get_Public"
+title: "System::Xml::Schema::XmlSchemaNotation::get_Public طريقة"
 linktitle: "get_Public"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaNotation::get_Public. تُرجع المعرف العام في C++."
+description: "System::Xml::Schema::XmlSchemaNotation::get_Public طريقة. يرجع المعرف العام في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.schema/xmlschemanotation/get_public/

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::Add method"
-linktitle: "Add"
+title: "System::Collections::Generic::List::Add-Methode"
+linktitle: "Addieren"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::List::Add Methode. Fügt ein Element am Ende der Liste in C++ hinzu."
+description: "System::Collections::Generic::List::Add-Methode. Fügt ein Element am Ende der Liste in C++ hinzu."
 type: docs
 weight: 300
 url: /de/cpp/system.collections.generic/list/add/

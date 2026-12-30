@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltContext::ResolveFunction метод"
+title: "Метод System::Xml::Xsl::XsltContext::ResolveFunction"
 linktitle: "ResolveFunction"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Xsl::XsltContext::ResolveFunction метод. При переопределении в производном классе разрешает ссылку на функцию и возвращает IXsltContextFunction, представляющий функцию. IXsltContextFunction используется во время выполнения для получения возвращаемого значения функции в C++."
+description: "Метод System::Xml::Xsl::XsltContext::ResolveFunction. При переопределении в производном классе разрешает ссылку на функцию и возвращает IXsltContextFunction, представляющий функцию. IXsltContextFunction используется во время выполнения для получения возвращаемого значения функции в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.xml.xsl/xsltcontext/resolvefunction/
@@ -20,7 +20,7 @@ virtual SharedPtr<IXsltContextFunction> System::Xml::Xsl::XsltContext::ResolveFu
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | prefix | String | Префикс функции, как он появляется в выражении [XPath](../../../system.xml.xpath/). |
-| имя | String | Имя функции. |
+| name | Строка | Имя функции. |
 | ArgTypes | ArrayPtr\<System::Xml::XPath::XPathResultType\> | Массив типов аргументов для разрешаемой функции. Это позволяет выбирать между методами с одинаковым именем (например, перегруженными методами). |
 
 ### ReturnValue

@@ -4,7 +4,7 @@ linktitle: "Aspose::Font::TtfCommon"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام مساحة الأسماء Aspose::Font::TtfCommon في C++."
 type: docs
-weight: 1900
+weight: 2100
 url: /ar/cpp/aspose.font.ttfcommon/
 ---
 

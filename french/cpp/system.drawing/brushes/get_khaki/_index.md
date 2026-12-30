@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Brushes::get_Khaki méthode"
-linktitle: "obtenir_Kaki"
+linktitle: "get_Khaki"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Brushes::get_Khaki méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFF0E68C en C++."
+description: "System::Drawing::Brushes::get_Khaki méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFF0E68C en C++."
 type: docs
 weight: 5900
 url: /fr/cpp/system.drawing/brushes/get_khaki/

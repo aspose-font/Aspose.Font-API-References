@@ -2,9 +2,9 @@
 title: "فئة System::DefaultBoxedValue"
 linktitle: "DefaultBoxedValue"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::DefaultBoxedValue. تنفيذ فئة BoxedValue. يسمح بتعريف تخصيصات BoxingValue دون تكرار الشيفرة المشتركة. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبدًا بإنشاء مثال من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريرها إلى الدوال كمعامل في C++."
+description: "فئة System::DefaultBoxedValue. تنفيذ فئة BoxedValue. يسمح بتعريف تخصيصات BoxingValue دون تكرار الشيفرة المشتركة. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبدًا بإنشاء مثال من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيتسبب ذلك في أخطاء وقت التشغيل و/أو أخطاء التأكيد. دائمًا غلف هذه الفئة في مؤشر System::SmartPtr واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
-weight: 2000
+weight: 2200
 url: /ar/cpp/system/defaultboxedvalue/
 ---
 ## DefaultBoxedValue class

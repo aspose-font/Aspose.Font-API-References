@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Xsl::XsltSettings::set_EnableDocumentFunction"
+title: "System::Xml::Xsl::XsltSettings::set_EnableDocumentFunction method"
 linktitle: "set_EnableDocumentFunction"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Xsl::XsltSettings::set_EnableDocumentFunction. تُعيّن قيمة تُشير إلى ما إذا كان يجب تمكين دعم دالة XSLT document() في C++."
+description: "System::Xml::Xsl::XsltSettings::set_EnableDocumentFunction method. يضبط قيمة تشير إلى ما إذا كان يجب تمكين دعم دالة XSLT document() في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml.xsl/xsltsettings/set_enabledocumentfunction/
@@ -19,7 +19,7 @@ void System::Xml::Xsl::XsltSettings::set_EnableDocumentFunction(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي سيتم تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

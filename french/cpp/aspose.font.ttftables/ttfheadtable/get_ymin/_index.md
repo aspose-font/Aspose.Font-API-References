@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::TtfTables::TtfHeadTable::get_YMin"
+title: "Aspose::Font::TtfTables::TtfHeadTable::get_YMin méthode"
 linktitle: "get_YMin"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::TtfTables::TtfHeadTable::get_YMin. Obtient le FWord yMin pour toutes les boîtes englobantes des glyphes en C++."
+description: "Aspose::Font::TtfTables::TtfHeadTable::get_YMin méthode. Obtient le FWord yMin pour toutes les boîtes englobantes des glyphes en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/aspose.font.ttftables/ttfheadtable/get_ymin/

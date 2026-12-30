@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_DarkOliveGreen méthode"
-linktitle: "obtenir_VertOliveFoncé"
+linktitle: "get_DarkOliveGreen"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_DarkOliveGreen méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF556B2F en C++."
 type: docs

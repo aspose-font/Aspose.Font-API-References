@@ -1,7 +1,7 @@
 ---
 title: "Font.FontName"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية Font. تحصل أو تعين اسم واجهة Font"
+description: "خاصية Font. تحصل أو تعين اسم وجه Font"
 type: docs
 weight: 50
 url: /ar/net/aspose.font/font/fontname/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font/font/fontname/
 public abstract string FontName { get; set; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Font](../)
 * namespace [Aspose.Font](../../../aspose.font/)

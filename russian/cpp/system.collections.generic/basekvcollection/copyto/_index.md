@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseKVCollection::CopyTo метод"
+title: "Метод System::Collections::Generic::BaseKVCollection::CopyTo"
 linktitle: "CopyTo"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::BaseKVCollection::CopyTo метод. Копирует данные в существующие элементы массива в C++."
+description: "Метод System::Collections::Generic::BaseKVCollection::CopyTo. Копирует данные в существующие элементы массива в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.collections.generic/basekvcollection/copyto/
@@ -19,8 +19,8 @@ virtual void System::Collections::Generic::BaseKVCollection<Dict, KV>::CopyTo(Ar
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| arr | ArrayPtr\<KV\> | Массив назначения с достаточным размером. |
-| индекс | int | Начальный индекс в массиве назначения. |
+| arr | ArrayPtr\<KV\> | Массив‑назначения достаточного размера. |
+| индекс | int | Начальный индекс в массиве‑назначении. |
 
 ## См. также
 

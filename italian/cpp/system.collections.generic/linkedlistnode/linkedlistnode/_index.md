@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedListNode::LinkedListNode constructor"
+title: "System::Collections::Generic::LinkedListNode::LinkedListNode costruttore"
 linktitle: "LinkedListNode"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::LinkedListNode::LinkedListNode constructor. Costruttore in C++."
+description: "System::Collections::Generic::LinkedListNode::LinkedListNode costruttore. Costruttore in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.collections.generic/linkedlistnode/linkedlistnode/

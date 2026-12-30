@@ -10,7 +10,7 @@ url: /de/cpp/system.security/securityelement/copy/
 ## SecurityElement::Copy method
 
 
-Kopiert das Tag.
+Klont das Tag.
 
 ```cpp
 SecurityElement System::Security::SecurityElement::Copy()
@@ -23,7 +23,6 @@ Tag-Kopie.
 
 ## Siehe auch
 
-* Class [SecurityElement](../)
 * Class [SecurityElement](../)
 * Namespace [System::Security](../../)
 * Library [Aspose.Font for C++](../../../)

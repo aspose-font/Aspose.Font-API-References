@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_DodgerBlue méthode"
-linktitle: "obtenir_BleuDodger"
+linktitle: "get_DodgerBlue"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_DodgerBlue méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF1E90FF en C++."
 type: docs

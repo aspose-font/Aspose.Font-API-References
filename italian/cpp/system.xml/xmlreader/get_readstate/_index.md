@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::get_ReadState metodo"
+title: "Metodo System::Xml::XmlReader::get_ReadState"
 linktitle: "get_ReadState"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlReader::get_ReadState metodo. Quando viene sovrascritto in una classe derivata, restituisce lo stato del lettore in C++."
+description: "Metodo System::Xml::XmlReader::get_ReadState. Quando viene sovrascritto in una classe derivata, ottiene lo stato del lettore in C++."
 type: docs
 weight: 2100
 url: /it/cpp/system.xml/xmlreader/get_readstate/

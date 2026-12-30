@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ICollection::get_Count Methode"
+title: "System::Collections::ICollection::get_Count-Methode"
 linktitle: "get_Count"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::ICollection::get_Count Methode. RTTI-Informationen in C++."
+description: "System::Collections::ICollection::get_Count-Methode. RTTI-Informationen in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.collections/icollection/get_count/
@@ -23,7 +23,7 @@ Anzahl der Elemente.
 ## Hinweise
 
 
-Ermittelt die Anzahl der Elemente in der Sammlung.
+Liefert die Anzahl der Elemente in der Sammlung.
 ## Siehe auch
 
 * Class [ICollection](../)

@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font/transformationmatrix/get_ty/
 ## TransformationMatrix::get_TY method
 
 
-Obtient la valeur de la matrice de transformation TY.
+Obtient la valeur TY de la matrice de transformation.
 
 ```cpp
 double Aspose::Font::TransformationMatrix::get_TY() const

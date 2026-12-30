@@ -2,7 +2,7 @@
 title: "Méthode System::String::EndsWith"
 linktitle: "EndsWith"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::String::EndsWith. Vérifie si la chaîne se termine par la sous‑chaîne spécifiée en C++."
+description: "Méthode System::String::EndsWith. Vérifie si la chaîne se termine par la sous-chaîne spécifiée en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system/string/endswith/
@@ -23,11 +23,10 @@ bool System::String::EndsWith(const String &value) const
 
 ### ReturnValue
 
-true si la chaîne se termine par la sous‑chaîne spécifiée, false sinon.
+true si la chaîne se termine par la sous-chaîne spécifiée, false sinon.
 
 ## Voir aussi
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -49,11 +48,10 @@ bool System::String::EndsWith(const String &value, bool ignoreCase, const Shared
 
 ### ReturnValue
 
-true si la chaîne se termine par la sous‑chaîne spécifiée, false sinon.
+true si la chaîne se termine par la sous-chaîne spécifiée, false sinon.
 
 ## Voir aussi
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [String](../)
@@ -72,15 +70,14 @@ bool System::String::EndsWith(const String &value, System::StringComparison comp
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | valeur | const String\& | Chaîne de recherche. |
-| comparisonType | System::StringComparison | [Comparaison](../../comparison/) mode, voir [System::StringComparison](../../stringcomparison/) pour plus de détails. |
+| comparisonType | System::StringComparison | mode [Comparison](../../comparison/), voir [System::StringComparison](../../stringcomparison/) pour plus de détails. |
 
 ### ReturnValue
 
-true si la chaîne se termine par la sous‑chaîne spécifiée, false sinon.
+true si la chaîne se termine par la sous-chaîne spécifiée, false sinon.
 
 ## Voir aussi
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)

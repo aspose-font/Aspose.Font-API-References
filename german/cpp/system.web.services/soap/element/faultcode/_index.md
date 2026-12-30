@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap::Element::FaultCode Feld"
 linktitle: "FaultCode"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Soap::Element::FaultCode Feld. Die String-Darstellung des ''faultcode''-Elementnamens in C++."
+description: "System::Web::Services::Soap::Element::FaultCode Feld. Die Zeichenkettenrepräsentation des ''faultcode''-Elementnamens in C++."
 type: docs
 weight: 700
 url: /de/cpp/system.web.services/soap/element/faultcode/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services/soap/element/faultcode/
 ## FaultCode field
 
 
-Die Zeichenkettenrepräsentation des Elementnamens 'faultcode'.
+Die String-Darstellung des Elementnamens 'faultcode'.
 
 ```cpp
 static const String System::Web::Services::Soap::Element::FaultCode

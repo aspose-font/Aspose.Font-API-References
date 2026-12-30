@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHeader::set_EncodedMustUnderstand12 Methode"
 linktitle: "set_EncodedMustUnderstand12"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::SoapHeader::set_EncodedMustUnderstand12 Methode. Setzt einen Wert des ''mustUnderstand''-Attributs, wenn die SOAP-Version 1.2 in C++ verwendet wird."
+description: "System::Web::Services::Protocols::SoapHeader::set_EncodedMustUnderstand12 Methode. Setzt einen Wert des ''mustUnderstand''-Attributs, wenn SOAP-Version 1.2 in C++ verwendet wird."
 type: docs
 weight: 1300
 url: /de/cpp/system.web.services.protocols/soapheader/set_encodedmustunderstand12/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soapheader/set_encodedmustunderstand1
 ## SoapHeader::set_EncodedMustUnderstand12 method
 
 
-Setzt den Wert des 'mustUnderstand'-Attributs, wenn SOAP-Version 1.2 verwendet wird.
+Setzt den Wert des Attributs 'mustUnderstand', wenn SOAP-Version 1.2 verwendet wird.
 
 ```cpp
 void System::Web::Services::Protocols::SoapHeader::set_EncodedMustUnderstand12(String value)

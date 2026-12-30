@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFont::get_FontFamily Methode"
+title: "Aspose::Font::IFont::get_FontFamily-Methode"
 linktitle: "get_FontFamily"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::IFont::get_FontFamily Methode. Ruft Schriftfamilie in C++ ab."
+description: "Aspose::Font::IFont::get_FontFamily-Methode. Gibt die Schriftfamilie in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/aspose.font/ifont/get_fontfamily/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/ifont/get_fontfamily/
 ## IFont::get_FontFamily method
 
 
-Ruft [Font](../../font/) Familie ab.
+Gibt die [Font](../../font/)-Familie zurück.
 
 ```cpp
 virtual System::String Aspose::Font::IFont::get_FontFamily()=0

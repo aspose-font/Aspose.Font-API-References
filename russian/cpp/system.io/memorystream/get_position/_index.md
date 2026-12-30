@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::MemoryStream::get_Position"
+title: "System::IO::MemoryStream::get_Position метод"
 linktitle: "get_Position"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::MemoryStream::get_Position. Возвращает текущую позицию потока в C++."
+description: "System::IO::MemoryStream::get_Position метод. Возвращает текущую позицию потока в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.io/memorystream/get_position/

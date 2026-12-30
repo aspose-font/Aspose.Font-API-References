@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Xml::Schema::XmlSchemaAnnotated"
+title: "الفئة System::Xml::Schema::XmlSchemaAnnotated"
 linktitle: "XmlSchemaAnnotated"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Xml::Schema::XmlSchemaAnnotated. الفئة الأساسية لأي عنصر يمكنه احتواء عناصر التعليق التوضيحي في C++."
+description: "الفئة System::Xml::Schema::XmlSchemaAnnotated. الفئة الأساسية لأي عنصر يمكنه احتواء عناصر التعليق التوضيحي في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml.schema/xmlschemaannotated/
@@ -20,22 +20,22 @@ class XmlSchemaAnnotated : public System::Xml::Schema::XmlSchemaObject
 
 | طريقة | الوصف |
 | --- | --- |
-| [get_Annotation](./get_annotation/)() | يرجع الخاصية **annotation**. |
-| [get_Id](./get_id/)() | إرجاع معرف السلسلة. |
-| [get_UnhandledAttributes](./get_unhandledattributes/)() | يرجع السمات المؤهلة التي لا تنتمي إلى مساحة الاسم الهدف للمخطط الحالي. |
+| [get_Annotation](./get_annotation/)() | يعيد الخاصية **annotation**. |
+| [get_Id](./get_id/)() | يعيد معرف السلسلة. |
+| [get_UnhandledAttributes](./get_unhandledattributes/)() | يعيد السمات المؤهلة التي لا تنتمي إلى مساحة اسم الهدف للمخطط الحالي. |
 | [set_Annotation](./set_annotation/)(const SharedPtr\<XmlSchemaAnnotation\>\&) | يضبط الخاصية **annotation**. |
 | [set_Id](./set_id/)(const String\&) | يضبط معرف السلسلة. |
-| [set_UnhandledAttributes](./set_unhandledattributes/)(const ArrayPtr\<SharedPtr\<XmlAttribute\>\>\&) | يضبط السمات المؤهلة التي لا تنتمي إلى مساحة الاسم الهدف للمخطط الحالي. |
+| [set_UnhandledAttributes](./set_unhandledattributes/)(const ArrayPtr\<SharedPtr\<XmlAttribute\>\>\&) | يضبط السمات المؤهلة التي لا تنتمي إلى مساحة اسم الهدف للمخطط الحالي. |
 ## Typedefs
 
 | تعريف نوع | الوصف |
 | --- | --- |
-| [Ptr](./ptr/) | اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة. |
+| [Ptr](./ptr/) | اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة. |
 ## ملاحظات
 
 
 
-يجب تخصيص كائنات هذه الفئة فقط باستخدام دالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء نسخ من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. قم دائمًا بلف هذه الفئة داخل مؤشر [System::SmartPtr](../../system/smartptr/) واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل.
+يجب تخصيص كائنات هذه الفئة فقط باستخدام دالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء مثيلات من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة داخل مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ## انظر أيضًا
 

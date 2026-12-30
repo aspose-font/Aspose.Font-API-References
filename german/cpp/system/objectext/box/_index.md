@@ -36,65 +36,7 @@ Verpackter Wert oder null, wenn die Quellzeichenkette null ist.
 ## ObjectExt::Box(const T\&) method
 
 
-Verpackt Werttypen zum Konvertieren in [Object](../../object/). Implementierung für Enum-Typen.
-
-```cpp
-template<typename T> static std::enable_if<std::is_enum<T>::value, System::SmartPtr<System::Object>>::type System::ObjectExt::Box(const T &value)
-```
-
-
-| Parameter | Beschreibung |
-| --- | --- |
-| T | [Enum](../../enum/) Typ. |
-
-| Parameter | Typ | Beschreibung |
-| --- | --- | --- |
-| value | const T\& | [Enum](../../enum/) Wert zum Verpacken. |
-
-### ReturnValue
-
-Smart-Pointer zu einem Objekt, das den verpackten Wert hält.
-
-## Siehe auch
-
-* Class [SmartPtr](../../smartptr/)
-* Class [Object](../../object/)
-* Class [ObjectExt](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectExt::Box(const T\&) method
-
-
-Verpackt Werttypen zum Konvertieren in [Object](../../object/). Implementierung für Nicht-Enum-Typen.
-
-```cpp
-template<typename T> static std::enable_if<!std::is_enum<T>::value &&!IsNullable<T>::value, System::SmartPtr<System::Object>>::type System::ObjectExt::Box(const T &value)
-```
-
-
-| Parameter | Beschreibung |
-| --- | --- |
-| T | Werttyp. |
-
-| Parameter | Typ | Beschreibung |
-| --- | --- | --- |
-| Wert | const T\& | Wert zum Verpacken. |
-
-### ReturnValue
-
-Smart-Pointer zu einem Objekt, das den verpackten Wert hält.
-
-## Siehe auch
-
-* Class [SmartPtr](../../smartptr/)
-* Class [Object](../../object/)
-* Class [ObjectExt](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectExt::Box(const T\&) method
-
-
-Verpackt [Nullable](../../nullable/)-Typen zum Konvertieren in [Object](../../object/).
+Verpackt [Nullable](../../nullable/)-Typen, um sie in [Object](../../object/) zu konvertieren.
 
 ```cpp
 template<typename T> static std::enable_if<IsNullable<T>::value, System::SmartPtr<System::Object>>::type System::ObjectExt::Box(const T &value)
@@ -111,7 +53,65 @@ template<typename T> static std::enable_if<IsNullable<T>::value, System::SmartPt
 
 ### ReturnValue
 
-Smart-Pointer zu einem Objekt, das den verpackten Wert hält.
+Smart‑Pointer auf ein Objekt, das den verpackten Wert hält.
+
+## Siehe auch
+
+* Class [SmartPtr](../../smartptr/)
+* Class [Object](../../object/)
+* Class [ObjectExt](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectExt::Box(const T\&) method
+
+
+Verpackt Werttypen, um sie in [Object](../../object/) zu konvertieren. Implementierung für Nicht‑Aufzählungstypen.
+
+```cpp
+template<typename T> static std::enable_if<!std::is_enum<T>::value &&!IsNullable<T>::value, System::SmartPtr<System::Object>>::type System::ObjectExt::Box(const T &value)
+```
+
+
+| Parameter | Beschreibung |
+| --- | --- |
+| T | Werttyp. |
+
+| Parameter | Typ | Beschreibung |
+| --- | --- | --- |
+| Wert | const T\& | Wert zum Verpacken. |
+
+### ReturnValue
+
+Smart‑Pointer auf ein Objekt, das den verpackten Wert hält.
+
+## Siehe auch
+
+* Class [SmartPtr](../../smartptr/)
+* Class [Object](../../object/)
+* Class [ObjectExt](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectExt::Box(const T\&) method
+
+
+Verpackt Werttypen, um sie in [Object](../../object/) zu konvertieren. Implementierung für Aufzählungstypen.
+
+```cpp
+template<typename T> static std::enable_if<std::is_enum<T>::value, System::SmartPtr<System::Object>>::type System::ObjectExt::Box(const T &value)
+```
+
+
+| Parameter | Beschreibung |
+| --- | --- |
+| T | [Enum](../../enum/) Typ. |
+
+| Parameter | Typ | Beschreibung |
+| --- | --- | --- |
+| value | const T\& | [Enum](../../enum/) Wert zum Verpacken. |
+
+### ReturnValue
+
+Smart‑Pointer auf ein Objekt, das den verpackten Wert hält.
 
 ## Siehe auch
 

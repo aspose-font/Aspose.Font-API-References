@@ -1,8 +1,8 @@
 ---
-title: "System::TimeSpan::CompareTo metodu"
+title: "System::TimeSpan::CompareTo yöntemi"
 linktitle: "CompareTo"
-second_title: "Aspose.Font için C++"
-description: "System::TimeSpan::CompareTo metodu. Geçerli ve belirtilen nesneleri C++'ta karşılaştırır."
+second_title: "Aspose.Font C++ için"
+description: "System::TimeSpan::CompareTo yöntemi. Mevcut ve belirtilen nesneleri C++'da karşılaştırır."
 type: docs
 weight: 300
 url: /tr/cpp/system/timespan/compareto/
@@ -10,7 +10,7 @@ url: /tr/cpp/system/timespan/compareto/
 ## TimeSpan::CompareTo(const SharedPtr\<Object\>\&) const method
 
 
-Geçerli ve belirtilen nesneleri karşılaştırır.
+Geçerli nesneyi ve belirtilen nesneyi karşılaştırır.
 
 ```cpp
 int System::TimeSpan::CompareTo(const SharedPtr<Object> &obj) const
@@ -19,7 +19,7 @@ int System::TimeSpan::CompareTo(const SharedPtr<Object> &obj) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| obj | const SharedPtr\<Object\>\& | Mevcut nesneyle karşılaştırılacak [TimeSpan](../) nesnesi |
+| obj | const SharedPtr\<Object\>\& | Mevcut nesneyle karşılaştırmak için [TimeSpan](../) nesnesi |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ int System::TimeSpan::CompareTo(const SharedPtr<Object> &obj) const
 ## TimeSpan::CompareTo(TimeSpan) const method
 
 
-Geçerli ve belirtilen nesneleri karşılaştırır.
+Geçerli nesneyi ve belirtilen nesneyi karşılaştırır.
 
 ```cpp
 int System::TimeSpan::CompareTo(TimeSpan value) const
@@ -44,7 +44,7 @@ int System::TimeSpan::CompareTo(TimeSpan value) const
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| value | TimeSpan | Mevcut nesneyle karşılaştırılacak [TimeSpan](../) nesnesi |
+| value | TimeSpan | Mevcut nesneyle karşılaştırmak için [TimeSpan](../) nesnesi |
 
 ### ReturnValue
 
@@ -52,7 +52,6 @@ int System::TimeSpan::CompareTo(TimeSpan value) const
 
 ## Ayrıca Bakınız
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

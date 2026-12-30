@@ -2,7 +2,7 @@
 title: "Aspose::Font::Type1::Type1MetricFont::GetAllGlyphIds Methode"
 linktitle: "GetAllGlyphIds"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Type1::Type1MetricFont::GetAllGlyphIds Methode. Gibt alle Glyph-IDs zurück, die im Font verfügbar sind. Nicht unterstützt für den Typ Type1MetricFont in C++."
+description: "Aspose::Font::Type1::Type1MetricFont::GetAllGlyphIds Methode. Gibt alle Glyph-IDs zurück, die in der Schrift verfügbar sind. Nicht unterstützt für den Type1MetricFont-Typ in C++."
 type: docs
 weight: 700
 url: /de/cpp/aspose.font.type1/type1metricfont/getallglyphids/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.type1/type1metricfont/getallglyphids/
 ## Type1MetricFont::GetAllGlyphIds method
 
 
-Gibt alle Glyph-IDs zurück, die im [Font](../../../aspose.font/font/) verfügbar sind. Nicht unterstützt für den Typ [Type1MetricFont](../).
+Gibt alle Glyph-IDs zurück, die im [Font](../../../aspose.font/font/) verfügbar sind. Nicht unterstützt für den [Type1MetricFont](../)-Typ.
 
 ```cpp
 System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Type1::Type1MetricFont::GetAllGlyphIds() override
@@ -19,7 +19,7 @@ System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Type1::Type1M
 
 ### ReturnValue
 
-Alle Glyph‑Bezeichner, die im [Font](../../../aspose.font/font/) verfügbar sind.
+Alle Glyph-Bezeichner, die im [Font](../../../aspose.font/font/) verfügbar sind.
 
 ## Siehe auch
 

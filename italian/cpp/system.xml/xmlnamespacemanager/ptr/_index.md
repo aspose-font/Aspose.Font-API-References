@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNamespaceManager::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNamespaceManager::Ptr typedef. Un alias per shared pointer a un'istanza di questa classe in C++."
+description: "System::Xml::XmlNamespaceManager::Ptr typedef. Un alias per un puntatore condiviso a un'istanza di questa classe in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.xml/xmlnamespacemanager/ptr/
@@ -13,7 +13,7 @@ url: /it/cpp/system.xml/xmlnamespacemanager/ptr/
 Un alias per un puntatore condiviso a un'istanza di questa classe.
 
 ```cpp
-using System::Xml::XmlNamespaceManager::Ptr =  SharedPtr<XmlNamespaceManager>
+using System::Xml::XmlNamespaceManager::Ptr = SharedPtr<XmlNamespaceManager>
 ```
 
 ## Vedi anche

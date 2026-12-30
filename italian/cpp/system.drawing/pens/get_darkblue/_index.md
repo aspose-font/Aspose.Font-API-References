@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_DarkBlue metodo"
+title: "Metodo System::Drawing::Pens::get_DarkBlue"
 linktitle: "get_DarkBlue"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pens::get_DarkBlue metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF00008B in C++."
+description: "Metodo System::Drawing::Pens::get_DarkBlue. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF00008B in C++."
 type: docs
 weight: 2200
 url: /it/cpp/system.drawing/pens/get_darkblue/

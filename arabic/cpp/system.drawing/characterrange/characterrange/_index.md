@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::CharacterRange::CharacterRange منشئ"
+title: "منشئ System::Drawing::CharacterRange::CharacterRange"
 linktitle: "CharacterRange"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::CharacterRange::CharacterRange منشئ. ينشئ مثيلاً جديداً لفئة CharacterRange التي تمثل نطاقًا فارغًا في C++."
+description: "منشئ System::Drawing::CharacterRange::CharacterRange. ينشئ مثيلاً جديداً من الفئة CharacterRange التي تمثل نطاقاً فارغاً في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing/characterrange/characterrange/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/characterrange/characterrange/
 ## CharacterRange::CharacterRange() constructor
 
 
-ينشئ مثيلاً جديداً لفئة [CharacterRange](../) التي تمثل نطاقًا فارغًا.
+ينشئ مثيلاً جديداً من الفئة [CharacterRange](../) التي تمثل نطاقاً فارغاً.
 
 ```cpp
 System::Drawing::CharacterRange::CharacterRange()
@@ -24,7 +24,7 @@ System::Drawing::CharacterRange::CharacterRange()
 ## CharacterRange::CharacterRange(int32_t, int32_t) constructor
 
 
-ينشئ مثيلاً جديداً لفئة [CharacterRange](../) التي تمثل النطاق المحدد.
+ينشئ مثيلاً جديداً من الفئة [CharacterRange](../) التي تمثل النطاق المحدد.
 
 ```cpp
 System::Drawing::CharacterRange::CharacterRange(int32_t first, int32_t length)
@@ -33,7 +33,7 @@ System::Drawing::CharacterRange::CharacterRange(int32_t first, int32_t length)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الأول | int32_t | الموضع في سلسلة الحرف الأول للنطاق الذي يمثله الكائن الحالي |
+| الأول | int32_t | الموضع في السلسلة لأول حرف من النطاق الذي تمثله الكائن الحالي |
 | الطول | int32_t | عدد الأحرف في النطاق |
 
 ## انظر أيضًا

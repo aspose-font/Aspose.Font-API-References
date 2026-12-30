@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/numberformatinfo/get_percentsymbol/
 ## NumberFormatInfo::get_PercentSymbol method
 
 
-Obtient le symbole de pourcentage.
+Obtient le symbole du pourcentage.
 
 ```cpp
 String System::Globalization::NumberFormatInfo::get_PercentSymbol() const

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebProxy::WebProxy конструктор"
+title: "Конструктор System::Net::WebProxy::WebProxy"
 linktitle: "WebProxy"
 second_title: "Aspose.Font для C++"
-description: "System::Net::WebProxy::WebProxy конструктор. Создаёт новый экземпляр в C++."
+description: "Конструктор System::Net::WebProxy::WebProxy. Создаёт новый экземпляр в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net/webproxy/webproxy/
@@ -33,7 +33,7 @@ System::Net::WebProxy::WebProxy(String Address)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| Address | String | Адрес прокси‑сервера. |
+| Address | Строка | Адрес прокси‑сервера. |
 
 ## См. также
 
@@ -53,7 +53,7 @@ System::Net::WebProxy::WebProxy(String Address, bool BypassOnLocal)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| Address | String | Адрес прокси‑сервера. |
+| Address | Строка | Адрес прокси‑сервера. |
 | BypassOnLocal | bool | Значение, указывающее, должен ли прокси‑сервер использоваться для локальных адресов. |
 
 ## См. также
@@ -74,7 +74,7 @@ System::Net::WebProxy::WebProxy(String Address, bool BypassOnLocal, System::Arra
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| Address | String | Адрес прокси‑сервера. |
+| Address | Строка | Адрес прокси‑сервера. |
 | BypassOnLocal | bool | Значение, указывающее, должен ли прокси‑сервер использоваться для локальных адресов. |
 | BypassList | System::ArrayPtr\<String\> | Список адресов, которые не используют прокси‑сервер. |
 
@@ -97,10 +97,10 @@ System::Net::WebProxy::WebProxy(String Address, bool BypassOnLocal, System::Arra
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| Address | String | Адрес прокси‑сервера. |
+| Address | Строка | Адрес прокси‑сервера. |
 | BypassOnLocal | bool | Значение, указывающее, должен ли прокси‑сервер использоваться для локальных адресов. |
 | BypassList | System::ArrayPtr\<String\> | Список адресов, которые не используют прокси‑сервер. |
-| Credentials | System::SharedPtr\<ICredentials\> | Учётные данные, которые отправляются прокси‑серверу для аутентификации. |
+| Credentials | System::SharedPtr\<ICredentials\> | Учётные данные, отправляемые прокси‑серверу для аутентификации. |
 
 ## См. также
 
@@ -123,7 +123,7 @@ System::Net::WebProxy::WebProxy(String Host, int32_t Port)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| Host | String | Имя хоста. |
+| Host | Строка | Имя хоста. |
 | Port | int32_t | Номер порта. |
 
 ## См. также
@@ -215,7 +215,7 @@ System::Net::WebProxy::WebProxy(System::SharedPtr<Uri> Address, bool BypassOnLoc
 | Address | System::SharedPtr\<Uri\> | Адрес прокси‑сервера. |
 | BypassOnLocal | bool | Значение, указывающее, должен ли прокси‑сервер использоваться для локальных адресов. |
 | BypassList | System::ArrayPtr\<String\> | Список адресов, которые не используют прокси‑сервер. |
-| Credentials | System::SharedPtr\<ICredentials\> | Учётные данные, которые отправляются прокси‑серверу для аутентификации. |
+| Credentials | System::SharedPtr\<ICredentials\> | Учётные данные, отправляемые прокси‑серверу для аутентификации. |
 
 ## См. также
 

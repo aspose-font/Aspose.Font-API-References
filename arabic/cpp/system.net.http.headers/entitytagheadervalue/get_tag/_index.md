@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::EntityTagHeaderValue::get_Tag"
+title: "System::Net::Http::Headers::EntityTagHeaderValue::get_Tag طريقة"
 linktitle: "get_Tag"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::EntityTagHeaderValue::get_Tag. معلومات RTTI في C++."
+description: "System::Net::Http::Headers::EntityTagHeaderValue::get_Tag طريقة. معلومات RTTI في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net.http.headers/entitytagheadervalue/get_tag/
@@ -19,7 +19,7 @@ String System::Net::Http::Headers::EntityTagHeaderValue::get_Tag()
 
 ### ReturnValue
 
-تمثيل نصي لنسخة من فئة EntityTagHeaderValue.
+تمثيل نصي لمثيل من فئة EntityTagHeaderValue.
 ## ملاحظات
 
 

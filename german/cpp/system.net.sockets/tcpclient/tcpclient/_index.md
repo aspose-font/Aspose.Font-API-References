@@ -10,7 +10,7 @@ url: /de/cpp/system.net.sockets/tcpclient/tcpclient/
 ## TcpClient::TcpClient() constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Sockets::TcpClient::TcpClient()
@@ -24,7 +24,7 @@ System::Net::Sockets::TcpClient::TcpClient()
 ## TcpClient::TcpClient(AddressFamily) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Sockets::TcpClient::TcpClient(AddressFamily family)
@@ -44,7 +44,7 @@ System::Net::Sockets::TcpClient::TcpClient(AddressFamily family)
 ## TcpClient::TcpClient(String, int32_t) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Sockets::TcpClient::TcpClient(String hostname, int32_t port)
@@ -53,8 +53,8 @@ System::Net::Sockets::TcpClient::TcpClient(String hostname, int32_t port)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| hostname | String | Ein Remote-Hostname zum Verbinden. |
-| port | int32_t | Ein Port des Remote-Hosts zum Verbinden. |
+| Hostname | String | Ein Remote-Hostname zum Verbinden. |
+| Port | int32_t | Ein Port des Remote-Hosts zum Verbinden. |
 
 ## Siehe auch
 
@@ -65,7 +65,7 @@ System::Net::Sockets::TcpClient::TcpClient(String hostname, int32_t port)
 ## TcpClient::TcpClient(System::SharedPtr\<IPEndPoint\>) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Sockets::TcpClient::TcpClient(System::SharedPtr<IPEndPoint> localEP)

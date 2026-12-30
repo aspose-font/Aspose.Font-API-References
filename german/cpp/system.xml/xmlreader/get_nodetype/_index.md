@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::get_NodeType-Methode"
+title: "System::Xml::XmlReader::get_NodeType Methode"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlReader::get_NodeType-Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, liefert sie den Typ des aktuellen Knotens in C++."
+description: "System::Xml::XmlReader::get_NodeType Methode. Wird sie in einer abgeleiteten Klasse überschrieben, liefert sie den Typ des aktuellen Knotens in C++."
 type: docs
 weight: 1800
 url: /de/cpp/system.xml/xmlreader/get_nodetype/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreader/get_nodetype/
 ## XmlReader::get_NodeType method
 
 
-Wenn in einer abgeleiteten Klasse überschrieben, gibt den Typ des aktuellen Knotens zurück.
+Wird in einer abgeleiteten Klasse überschrieben, gibt den Typ des aktuellen Knotens zurück.
 
 ```cpp
 virtual XmlNodeType System::Xml::XmlReader::get_NodeType()=0

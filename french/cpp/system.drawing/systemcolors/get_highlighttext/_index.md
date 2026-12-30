@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::SystemColors::get_HighlightText méthode"
-linktitle: "obtenir_HighlightText"
+linktitle: "get_HighlightText"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::SystemColors::get_HighlightText méthode. Retourne un objet Color qui représente la couleur du texte des éléments sélectionnés en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/systemcolors/get_highlighttext/
 ## SystemColors::get_HighlightText method
 
 
-Retourne un objet [Color](../../color/) qui représente la couleur du texte des éléments sélectionnés.
+Renvoie un objet [Color](../../color/) qui représente la couleur du texte des éléments sélectionnés.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_HighlightText()

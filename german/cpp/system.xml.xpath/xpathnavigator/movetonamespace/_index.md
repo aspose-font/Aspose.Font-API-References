@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::MoveToNamespace Methode"
+title: "System::Xml::XPath::XPathNavigator::MoveToNamespace-Methode"
 linktitle: "MoveToNamespace"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::MoveToNamespace Methode. Verschiebt den XPathNavigator zum Namensraumknoten mit dem angegebenen Namensraumpräfix in C++."
+description: "System::Xml::XPath::XPathNavigator::MoveToNamespace-Methode. Verschiebt den XPathNavigator zum Namespace-Knoten mit dem angegebenen Namespace-Präfix in C++."
 type: docs
 weight: 5900
 url: /de/cpp/system.xml.xpath/xpathnavigator/movetonamespace/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathnavigator/movetonamespace/
 ## XPathNavigator::MoveToNamespace method
 
 
-Verschiebt den [XPathNavigator](../) zum Namensraumknoten mit dem angegebenen Namensraumpräfix.
+Verschiebt den [XPathNavigator](../) zum Namespace-Knoten mit dem angegebenen Namespace-Präfix.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToNamespace(String name)
@@ -19,7 +19,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToNamespace(String name)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Name | String | Das Namensraumpräfix des Namensraumknotens. |
+| Name | String | Das Namespace-Präfix des Namespace-Knotens. |
 
 ### ReturnValue
 

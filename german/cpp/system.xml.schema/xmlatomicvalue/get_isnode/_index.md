@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlAtomicValue::get_IsNode-Methode"
+title: "System::Xml::Schema::XmlAtomicValue::get_IsNode Methode"
 linktitle: "get_IsNode"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlAtomicValue::get_IsNode-Methode. Gibt einen Wert zurück, der angibt, ob das validierte XML-Element oder Attribut ein XPath-Knoten oder ein atomarer Wert in C++ ist."
+description: "System::Xml::Schema::XmlAtomicValue::get_IsNode Methode. Gibt einen Wert zurück, der angibt, ob das validierte XML-Element oder Attribut ein XPath-Knoten oder ein atomarer Wert in C++ ist."
 type: docs
 weight: 200
 url: /de/cpp/system.xml.schema/xmlatomicvalue/get_isnode/

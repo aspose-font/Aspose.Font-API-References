@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::AddClosedCurve méthode"
+title: "Méthode System::Drawing::Drawing2D::GraphicsPath::AddClosedCurve"
 linktitle: "AddClosedCurve"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::AddClosedCurve méthode. Ajoute la courbe fermée spécifiée au chemin représenté par l'objet actuel en C++."
+description: "Méthode System::Drawing::Drawing2D::GraphicsPath::AddClosedCurve. Ajoute la courbe fermée spécifiée au chemin représenté par l'objet actuel en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.drawing.drawing2d/graphicspath/addclosedcurve/

@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebResponse::GetResponseHeader طريقة"
 linktitle: "GetResponseHeader"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::HttpWebResponse::GetResponseHeader. تُرجع القيمة المقابلة لاسم الرأس المحدد في C++."
+description: "System::Net::HttpWebResponse::GetResponseHeader طريقة. تُرجِع القيمة المقابلة لاسم الرأس المحدد في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.net/httpwebresponse/getresponseheader/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpwebresponse/getresponseheader/
 ## HttpWebResponse::GetResponseHeader method
 
 
-يعيد القيمة المقابلة لاسم الرأس المحدد.
+إرجاع القيمة المقابلة لاسم الرأس المحدد.
 
 ```cpp
 String System::Net::HttpWebResponse::GetResponseHeader(String headerName)
@@ -19,7 +19,7 @@ String System::Net::HttpWebResponse::GetResponseHeader(String headerName)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| headerName | String | اسم الرأس. |
+| headerName | سلسلة | اسم الرأس. |
 
 ### ReturnValue
 

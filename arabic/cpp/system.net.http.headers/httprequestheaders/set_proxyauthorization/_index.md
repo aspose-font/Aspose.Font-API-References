@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders::set_ProxyAuthorization طريقة"
 linktitle: "set_ProxyAuthorization"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::set_ProxyAuthorization طريقة. يضبط قيمة رأس ''Proxy-Authorization'' في C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::set_ProxyAuthorization طريقة. يحدد قيمة رأس ''Proxy-Authorization'' في C++."
 type: docs
 weight: 4500
 url: /ar/cpp/system.net.http.headers/httprequestheaders/set_proxyauthorization/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httprequestheaders/set_proxyauthorization/
 ## HttpRequestHeaders::set_ProxyAuthorization method
 
 
-يضبط قيمة رأس 'Proxy-Authorization'.
+يضبط قيمة لعنوان 'Proxy-Authorization'.
 
 ```cpp
 void System::Net::Http::Headers::HttpRequestHeaders::set_ProxyAuthorization(System::SharedPtr<AuthenticationHeaderValue> value)
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpRequestHeaders::set_ProxyAuthorization(Syst
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<AuthenticationHeaderValue\> | القيمة التي يجب تعيينها. |
+| القيمة | System::SharedPtr\<AuthenticationHeaderValue\> | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

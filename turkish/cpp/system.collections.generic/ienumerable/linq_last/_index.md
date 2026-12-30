@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_Last method"
+title: "System::Collections::Generic::IEnumerable::LINQ_Last yöntemi"
 linktitle: "LINQ_Last"
-second_title: "Aspose.Font için C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_Last yöntemi. C++'ta bir dizinin son elemanını döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::Collections::Generic::IEnumerable::LINQ_Last yöntemi. C++'da bir dizinin son elemanını döndürür."
 type: docs
-weight: 1800
+weight: 2000
 url: /tr/cpp/system.collections.generic/ienumerable/linq_last/
 ---
 ## IEnumerable::LINQ_Last method

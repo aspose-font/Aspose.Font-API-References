@@ -10,7 +10,7 @@ url: /ar/cpp/system/uri/get_authority/
 ## Uri::get_Authority method
 
 
-يعيد اسم المضيف ورقم المنفذ للخادم.
+يرجع اسم المضيف ورقم المنفذ للخادم.
 
 ```cpp
 String System::Uri::get_Authority() const

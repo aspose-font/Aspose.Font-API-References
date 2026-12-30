@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/sorteddictionaryptr/sorteddictionaryptr/
 ## SortedDictionaryPtr::SortedDictionaryPtr() constructor
 
 
-Costruisce un puntatore nullo.
+Crea un puntatore nullo.
 
 ```cpp
 System::Collections::Generic::SortedDictionaryPtr<T, V>::SortedDictionaryPtr()

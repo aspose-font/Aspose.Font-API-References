@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Http::Headers::TransferCodingHeaderValue::Parse"
+title: "System::Net::Http::Headers::TransferCodingHeaderValue::Parse méthode"
 linktitle: "Analyser"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Http::Headers::TransferCodingHeaderValue::Parse. Convertit une chaîne passée en une instance de la classe TransferCodingHeaderValue en C++."
+description: "System::Net::Http::Headers::TransferCodingHeaderValue::Parse méthode. Convertit une chaîne passée en une instance de la classe TransferCodingHeaderValue en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.net.http.headers/transfercodingheadervalue/parse/
@@ -19,7 +19,7 @@ static System::SharedPtr<TransferCodingHeaderValue> System::Net::Http::Headers::
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | String | Une chaîne à analyser. |
+| entrée | Chaîne | Une chaîne à analyser. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ Une instance de la classe [TransferCodingHeaderValue](../).
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TransferCodingHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [TransferCodingHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

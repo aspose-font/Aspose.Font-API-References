@@ -1,10 +1,10 @@
 ---
-title: "System::MakeArray yöntemi"
-linktitle: "MakeArray"
-second_title: "Aspose.Font için C++"
-description: "System::MakeArray yöntemi. Belirtilen argümanları C++'ta yapıcıya geçirerek yeni bir Array nesnesi oluşturan bir fabrika işlevi."
+title: "System::MakeArray metodu"
+linktitle: "DiziOluştur"
+second_title: "Aspose.Font C++ için"
+description: "System::MakeArray metodu. C++'ta belirtilen argümanları yapıcıya geçirerek yeni bir Array nesnesi oluşturan bir fabrika işlevi."
 type: docs
-weight: 24100
+weight: 25900
 url: /tr/cpp/system/makearray/
 ---
 ## System::MakeArray(Args\&&...) method
@@ -19,7 +19,7 @@ template<class T,class...> ArrayPtr<T> System::MakeArray(Args &&... args)
 
 | Parametre | Açıklama |
 | --- | --- |
-| T | Fonksiyonun oluşturduğu [Array](../array/) nesnesinin öğe türü |
+| T | Fonksiyonun oluşturduğu [Array](../array/) nesnesinin eleman tipi |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
@@ -46,12 +46,12 @@ template<class T,class Integral,class...> std::enable_if<std::is_integral<Integr
 
 | Parametre | Açıklama |
 | --- | --- |
-| T | Fonksiyonun oluşturduğu [Array](../array/) nesnesinin öğe türü |
-| Tam sayı | Dizi boyutu türü. |
+| T | Fonksiyonun oluşturduğu [Array](../array/) nesnesinin eleman tipi |
+| Tamsayı | Dizi boyutunun tipi. |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| size | Tam sayı | Oluşturulan dizinin boyutu. |
+| size | Tamsayı | Oluşturulan dizinin boyutu. |
 | args | Args\&&... | Oluşturulan [Array](../array/) nesnesinin yapıcısına geçirilen argümanlar |
 
 ### ReturnValue
@@ -66,7 +66,7 @@ Oluşturulan [Array](../array/) nesnesine işaret eden bir akıllı işaretçi
 ## System::MakeArray(std::initializer_list\<T\>) method
 
 
-Belirtilen başlatma listesindeki öğelerle dolduran ve yeni bir [Array](../array/) nesnesi oluşturan, ardından bu [Array](../array/) nesnesine işaret eden bir akıllı işaretçi döndüren bir fabrika işlevi.
+Belirtilen başlatma listesindeki elemanlarla yeni bir [Array](../array/) nesnesi oluşturan, onu dolduran ve [Array](../array/) nesnesine işaret eden bir akıllı işaretçi döndüren bir fabrika işlevi.
 
 ```cpp
 template<typename T> ArrayPtr<T> System::MakeArray(std::initializer_list<T> init)
@@ -75,11 +75,11 @@ template<typename T> ArrayPtr<T> System::MakeArray(std::initializer_list<T> init
 
 | Parametre | Açıklama |
 | --- | --- |
-| T | Fonksiyonun oluşturduğu [Array](../array/) nesnesinin öğe türü |
+| T | Fonksiyonun oluşturduğu [Array](../array/) nesnesinin eleman tipi |
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| init | std::initializer_list\<T\> | Diziyi doldurmak için gereken öğeleri içeren başlatma listesi |
+| init | std::initializer_list\<T\> | Diziyi doldurmak için elemanları içeren başlatma listesi |
 
 ### ReturnValue
 

@@ -8,13 +8,13 @@ url: /ar/net/aspose.font/ifontmetrics/unitsperem/
 ---
 ## IFontMetrics.UnitsPerEM property
 
-يحصل على الوحدات لكل وحدة em.
+يحصل على الوحدات لكل إيم.
 
 ```csharp
 public uint UnitsPerEM { get; set; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFontMetrics](../)
 * namespace [Aspose.Font](../../../aspose.font/)

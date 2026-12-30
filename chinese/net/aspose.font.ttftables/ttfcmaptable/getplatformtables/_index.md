@@ -16,14 +16,14 @@ public TtfCMapFormatBaseTable[] GetPlatformTables(ushort platformId, ushort plat
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| platformId | UInt16 | 平台标识。 |
-| platformSpecificId | UInt16 | 平台特定编码标识。 |
+| platformId | UInt16 | 平台 Id。 |
+| platformSpecificId | UInt16 | 平台特定编码 Id。 |
 
 ### 返回值
 
 CMap 子表。
 
-### 另见
+### 另请参阅
 
 * class [TtfCMapFormatBaseTable](../../../aspose.font.ttfcmapformats/ttfcmapformatbasetable/)
 * class [TtfCMapTable](../)

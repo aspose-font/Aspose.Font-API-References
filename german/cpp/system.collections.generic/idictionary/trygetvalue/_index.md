@@ -19,7 +19,7 @@ virtual bool System::Collections::Generic::IDictionary<TKey, TValue>::TryGetValu
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Schlüssel | const TKey\& | Schlüssel zum Suchen. |
+| Schlüssel | const TKey\& | Schlüssel, nach dem gesucht wird. |
 | Wert | TValue\& | Referenz, in die der abgerufene Wert gespeichert wird. |
 
 ### ReturnValue

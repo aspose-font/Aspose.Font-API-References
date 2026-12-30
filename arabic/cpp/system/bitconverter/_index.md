@@ -1,16 +1,16 @@
 ---
-title: "الفئة System::BitConverter"
+title: "فئة System::BitConverter"
 linktitle: "BitConverter"
 second_title: "Aspose.Font لـ C++"
-description: "الفئة System::BitConverter. تحتوي على طرق تقوم بتحويل تسلسل من البايتات إلى نوع قيمة والعكس بالعكس. هذه فئة ثابتة لا توفر خدمات مثيل. لا ينبغي لك أبدًا إنشاء مثيلات منها بأي وسيلة في C++."
+description: "فئة System::BitConverter. تحتوي على طرق تقوم بتحويل تسلسل من البايتات إلى نوع قيمة والعكس. هذه فئة ثابتة بدون خدمات مثيل. يجب ألا تنشئ أي مثيلات لها بأي وسيلة في C++."
 type: docs
-weight: 500
+weight: 700
 url: /ar/cpp/system/bitconverter/
 ---
 ## BitConverter class
 
 
-يحتوي على طرق تقوم بتحويل تسلسل البايتات إلى نوع قيمة والعكس. هذا نوع ثابت لا يقدم خدمات مثيلات. يجب ألا تنشئ أي مثيلات له بأي وسيلة.
+يحتوي على طرق تقوم بتحويل تسلسل البايتات إلى نوع قيمة والعكس. هذا نوع ثابت لا يقدم خدمات مثيلات. يجب ألا تنشئ مثيلات له بأي وسيلة.
 
 ```cpp
 class BitConverter
@@ -20,8 +20,8 @@ class BitConverter
 
 | طريقة | الوصف |
 | --- | --- |
-| static [_IsLittleEndian](./_islittleendian/)() | يشير إلى ترتيب البايتات للمعمارية الحالية. |
-| static [DoubleToInt64Bits](./doubletoint64bits/)(double) | يرجع قيمة عدد صحيح 64-بت تمثيلها الثنائي يساوي التمثيل الثنائي للقيمة ذات الفاصلة العائمة ذات الدقة المزدوجة المحددة. |
+| static [_IsLittleEndian](./_islittleendian/)() | يشير إلى ترتيب البايتات (endianness) للمعمارية الحالية. |
+| static [DoubleToInt64Bits](./doubletoint64bits/)(double) | يعيد قيمة عدد صحيح 64-بت تمثيله الثنائي يساوي التمثيل الثنائي للقيمة ذات الفاصلة العائمة مزدوجة الدقة المحددة. |
 | static [GetBytes](./getbytes/)(bool) | يحوّل القيمة المنطقية المحددة إلى مصفوفة من البايتات. |
 | static [GetBytes](./getbytes/)(char_t) | يحوّل قيمة char_t المحددة إلى مصفوفة من البايتات. |
 | static [GetBytes](./getbytes/)(int16_t) | يحوّل قيمة عدد صحيح 16-بت المحددة إلى مصفوفة من البايتات. |
@@ -30,32 +30,32 @@ class BitConverter
 | static [GetBytes](./getbytes/)(uint16_t) | يحوّل قيمة عدد صحيح غير موقع 16-بت المحددة إلى مصفوفة من البايتات. |
 | static [GetBytes](./getbytes/)(uint32_t) | يحوّل قيمة عدد صحيح غير موقع 32-بت المحددة إلى مصفوفة من البايتات. |
 | static [GetBytes](./getbytes/)(uint64_t) | يحوّل قيمة عدد صحيح غير موقع 64-بت المحددة إلى مصفوفة من البايتات. |
-| static [GetBytes](./getbytes/)(float) | يحوّل قيمة عدد عائم بدقة مفردة محددة إلى مصفوفة من البايتات. |
-| static [GetBytes](./getbytes/)(double) | يحوّل قيمة عدد عائم بدقة مزدوجة محددة إلى مصفوفة من البايتات. |
-| static [Int64BitsToDouble](./int64bitstodouble/)(int64_t) | يرجع قيمة عدد عائم بدقة مزدوجة تكون قيمتها مكافئة للقيمة. |
-| static [ToBoolean](./toboolean/)(const System::ArrayPtr\<uint8_t\>\&, int) | يقوم بتحويل بايت واحد من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة منطقية. |
-| static [ToBoolean](./toboolean/)(const System::Details::ArrayView\<uint8_t\>\&, int) | يقوم بتحويل بايت واحد من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة منطقية. |
-| static [ToChar](./tochar/)(const System::ArrayPtr\<uint8_t\>\&, int) | يقوم بتحويل بايتين من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة char_t. |
-| static [ToChar](./tochar/)(const System::Details::ArrayView\<uint8_t\>\&, int) | يقوم بتحويل بايتين من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة char_t. |
-| static [ToDouble](./todouble/)(const System::ArrayPtr\<uint8_t\>\&, int) | يقوم بتحويل ثمانية بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد عائم مزدوج الدقة. |
-| static [ToDouble](./todouble/)(const System::Details::ArrayView\<uint8_t\>\&, int) | يقوم بتحويل ثمانية بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد عائم مزدوج الدقة. |
-| static [ToInt16](./toint16/)(const System::ArrayPtr\<uint8_t\>\&, int) | يقوم بتحويل بايتين من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد صحيح 16-بت. |
-| static [ToInt16](./toint16/)(const System::Details::ArrayView\<uint8_t\>\&, int) | يقوم بتحويل بايتين من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد صحيح 16-بت. |
-| static [ToInt32](./toint32/)(const System::ArrayPtr\<uint8_t\>\&, int) | يقوم بتحويل أربعة بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد صحيح 32-بت. |
-| static [ToInt32](./toint32/)(const System::Details::ArrayView\<uint8_t\>\&, int) | يقوم بتحويل أربعة بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد صحيح 32-بت. |
-| static [ToInt64](./toint64/)(const System::ArrayPtr\<uint8_t\>\&, int) | يقوم بتحويل ثمانية بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد صحيح 64-بت. |
-| static [ToInt64](./toint64/)(const System::Details::ArrayView\<uint8_t\>\&, int) | يقوم بتحويل ثمانية بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد صحيح 64-بت. |
-| static [ToSingle](./tosingle/)(const System::ArrayPtr\<uint8_t\>\&, int) | يقوم بتحويل أربعة بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد عائم أحادي الدقة. |
-| static [ToSingle](./tosingle/)(const System::Details::ArrayView\<uint8_t\>\&, int) | يقوم بتحويل أربعة بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد عائم أحادي الدقة. |
-| static [ToString](./tostring/)(const ArrayPtr\<uint8_t\>\&, bool, const String\&) | يقوم بتحويل جميع قيم مصفوفة البايت المحددة إلى تمثيلها كسلسلة ست عشرية. حالة الأحرف المستخدمة في الترميز الست عشري والفاصل المُدرج بين كل زوج من البايتات المتجاورة محددان من خلال الوسائط المقابلة. |
+| static [GetBytes](./getbytes/)(float) | يحوّل قيمة عدد عائم ذات دقة مفردة المحددة إلى مصفوفة من البايتات. |
+| static [GetBytes](./getbytes/)(double) | يحوّل قيمة عدد عائم ذات دقة مزدوجة المحددة إلى مصفوفة من البايتات. |
+| static [Int64BitsToDouble](./int64bitstodouble/)(int64_t) | يعيد قيمة عدد عائم ذات دقة مزدوجة تكون قيمتها مساوية للقيمة. |
+| static [ToBoolean](./toboolean/)(const System::ArrayPtr\<uint8_t\>\&, int) | يحوّل بايت واحد من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة منطقية. |
+| static [ToBoolean](./toboolean/)(const System::Details::ArrayView\<uint8_t\>\&, int) | يحوّل بايت واحد من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة منطقية. |
+| static [ToChar](./tochar/)(const System::ArrayPtr\<uint8_t\>\&, int) | يحوّل بايتين من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة char_t. |
+| static [ToChar](./tochar/)(const System::Details::ArrayView\<uint8_t\>\&, int) | يحوّل بايتين من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة char_t. |
+| static [ToDouble](./todouble/)(const System::ArrayPtr\<uint8_t\>\&, int) | يحوّل ثمانية بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد عائم ذات دقة مزدوجة. |
+| static [ToDouble](./todouble/)(const System::Details::ArrayView\<uint8_t\>\&, int) | يحوّل ثمانية بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد عائم ذات دقة مزدوجة. |
+| static [ToInt16](./toint16/)(const System::ArrayPtr\<uint8_t\>\&, int) | يحوّل بايتين من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد صحيح 16-بت. |
+| static [ToInt16](./toint16/)(const System::Details::ArrayView\<uint8_t\>\&, int) | يحوّل بايتين من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد صحيح 16-بت. |
+| static [ToInt32](./toint32/)(const System::ArrayPtr\<uint8_t\>\&, int) | يحوّل أربعة بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد صحيح 32-بت. |
+| static [ToInt32](./toint32/)(const System::Details::ArrayView\<uint8_t\>\&, int) | يحوّل أربعة بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد صحيح 32-بت. |
+| static [ToInt64](./toint64/)(const System::ArrayPtr\<uint8_t\>\&, int) | يحوّل ثمانية بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد صحيح 64-بت. |
+| static [ToInt64](./toint64/)(const System::Details::ArrayView\<uint8_t\>\&, int) | يحوّل ثمانية بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد صحيح 64-بت. |
+| static [ToSingle](./tosingle/)(const System::ArrayPtr\<uint8_t\>\&, int) | يقوم بتحويل أربعة بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عددية عائمة ذات دقة مفردة. |
+| static [ToSingle](./tosingle/)(const System::Details::ArrayView\<uint8_t\>\&, int) | يقوم بتحويل أربعة بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عددية عائمة ذات دقة مفردة. |
+| static [ToString](./tostring/)(const ArrayPtr\<uint8_t\>\&, bool, const String\&) | يقوم بتحويل جميع قيم مصفوفة البايت المحددة إلى تمثيلها كسلسلة ست عشرية. حالة الأحرف المستخدمة في التدوين الست عشري والفاصل المُدرج بين كل زوج من البايتات المتجاورة تُحددان عبر الوسائط المقابلة. |
 | static [ToString](./tostring/)(const ArrayPtr\<uint8_t\>\&, int) | يقوم بتحويل قيم مصفوفة البايت المحددة إلى تمثيلها كسلسلة ست عشرية بدءًا من الفهرس المحدد. |
 | static [ToString](./tostring/)(const ArrayPtr\<uint8_t\>\&, int, int) | يقوم بتحويل نطاق من قيم مصفوفة البايت المحددة إلى تمثيلها كسلسلة ست عشرية. |
-| static [ToUInt16](./touint16/)(const System::ArrayPtr\<uint8_t\>\&, int) | يقوم بتحويل بايتين من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد صحيح غير موقع 16-بت. |
-| static [ToUInt16](./touint16/)(const System::Details::ArrayView\<uint8_t\>\&, int) | يقوم بتحويل بايتين من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد صحيح غير موقع 16-بت. |
-| static [ToUInt32](./touint32/)(const System::ArrayPtr\<uint8_t\>\&, int) | يقوم بتحويل أربعة بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد صحيح غير موقع 32-بت. |
-| static [ToUInt32](./touint32/)(const System::Details::ArrayView\<uint8_t\>\&, int) | يقوم بتحويل أربعة بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد صحيح غير موقع 32-بت. |
-| static [ToUInt64](./touint64/)(const System::ArrayPtr\<uint8_t\>\&, int) | يقوم بتحويل ثمانية بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد صحيح غير موقع 64-بت. |
-| static [ToUInt64](./touint64/)(const System::Details::ArrayView\<uint8_t\>\&, int) | يقوم بتحويل ثمانية بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد صحيح غير موقع 64-بت. |
+| static [ToUInt16](./touint16/)(const System::ArrayPtr\<uint8_t\>\&, int) | يقوم بتحويل بايتين من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد صحيح غير موقع 16‑بت. |
+| static [ToUInt16](./touint16/)(const System::Details::ArrayView\<uint8_t\>\&, int) | يقوم بتحويل بايتين من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد صحيح غير موقع 16‑بت. |
+| static [ToUInt32](./touint32/)(const System::ArrayPtr\<uint8_t\>\&, int) | يقوم بتحويل أربعة بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد صحيح غير موقع 32‑بت. |
+| static [ToUInt32](./touint32/)(const System::Details::ArrayView\<uint8_t\>\&, int) | يقوم بتحويل أربعة بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد صحيح غير موقع 32‑بت. |
+| static [ToUInt64](./touint64/)(const System::ArrayPtr\<uint8_t\>\&, int) | يقوم بتحويل ثمانية بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد صحيح غير موقع 64‑بت. |
+| static [ToUInt64](./touint64/)(const System::Details::ArrayView\<uint8_t\>\&, int) | يقوم بتحويل ثمانية بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد صحيح غير موقع 64‑بت. |
 ## الحقول
 
 | حقل | الوصف |

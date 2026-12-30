@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::Parse method"
+title: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::Parse metodo"
 linktitle: "Analizza"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::Parse method. Converte una stringa fornita in un'istanza della classe NameValueWithParametersHeaderValue in C++."
+description: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::Parse metodo. Converte una stringa fornita in un'istanza della classe NameValueWithParametersHeaderValue in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.net.http.headers/namevaluewithparametersheadervalue/parse/
@@ -28,7 +28,6 @@ Un'istanza della classe [NameValueWithParametersHeaderValue](../).
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NameValueWithParametersHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [NameValueWithParametersHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

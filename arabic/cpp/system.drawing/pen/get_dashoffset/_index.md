@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Pen::get_DashOffset طريقة"
+title: "طريقة System::Drawing::Pen::get_DashOffset"
 linktitle: "get_DashOffset"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Drawing::Pen::get_DashOffset. تُرجع المسافة من بداية الخط إلى بداية نمط الشرط في C++."

@@ -1,13 +1,13 @@
 ---
 title: "AsposeFontGetInfo"
 second_title: "Aspose.Font für JavaScript über C++"
-description: "Lese Informationen (Metadaten) aus einer Schriftdatei."
+description: "Rufe Informationen (Metadaten) aus einer Schriftdatei ab."
 type: docs
 url: /de/javascript-cpp/metadata/asposefontgetinfo/
 ---
 ## AsposeFontGetInfo function
 
-_Informationen (Metadaten) aus einer Schriftdatei abrufen._
+_Lese Informationen (Metadaten) aus einer Font-Datei._
 
 ```js
 function AsposeFontGetInfo(
@@ -27,11 +27,11 @@ JSON-Objekt
 | Feld | Beschreibung |
 | ----- | ----------- |
 |  | errorCode | Fehlercode (0 kein Fehler) |
-|  | errorText | Fehlertext ("" kein Fehler) |
-|  | Datensätze | Array von JSON-Objekten : |
+|  | errorText | Fehlertext (\"\" kein Fehler) |
+|  | Datensätze | Array von JSON-Objekten: |
 |  | * NameId | Namensbezeichner |
 |  | * PlatformId | Plattformbezeichner |
-|  | * PlatformSpecificId | plattform-spezifischer Bezeichner |
+|  | * PlatformSpecificId | Plattform-spezifischer Bezeichner |
 |  | * LanguageId | Sprachbezeichner |
 |  | * Info | Inhalt des Namensdatensatzes |
 

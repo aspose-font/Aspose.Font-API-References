@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Array::Init"
+title: "System::Array::Init method"
 linktitle: "Init"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Array::Init. تملأ المصفوفة التي يمثلها الكائن الحالي بالقيم من المصفوفة المحددة في C++."
+description: "System::Array::Init method. يملأ المصفوفة التي يمثلها الكائن الحالي بالقيم من المصفوفة المحددة في C++."
 type: docs
 weight: 3000
 url: /ar/cpp/system/array/init/
@@ -19,7 +19,7 @@ ArrayPtr<T> System::Array<T>::Init(const T inits[])
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| تهيئات | const T | المصفوفة التي تُنسخ القيم منها |
+| inits | const T | المصفوفة التي تُنسخ القيم منها |
 
 ### ReturnValue
 

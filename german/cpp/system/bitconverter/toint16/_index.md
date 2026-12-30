@@ -10,7 +10,7 @@ url: /de/cpp/system/bitconverter/toint16/
 ## BitConverter::ToInt16(const System::ArrayPtr\<uint8_t\>\&, int) method
 
 
-Konvertiert zwei Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen 16-bit Integerwert.
+Konvertiert zwei Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen 16-Bit-Integer-Wert.
 
 ```cpp
 static int16_t System::BitConverter::ToInt16(const System::ArrayPtr<uint8_t> &value, int startIndex)
@@ -20,7 +20,7 @@ static int16_t System::BitConverter::ToInt16(const System::ArrayPtr<uint8_t> &va
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | value | const System::ArrayPtr\<uint8_t\>\& | [Array](../../array/) das Bytes zum Konvertieren enthält |
-| startIndex | int | Index im Array, an dem die Bytes für die Konvertierung entnommen werden sollen |
+| startIndex | int | [Index](../../index/) im Array, an dem das Entnehmen von Bytes für die Konvertierung beginnt |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ static int16_t System::BitConverter::ToInt16(const System::ArrayPtr<uint8_t> &va
 ## BitConverter::ToInt16(const System::Details::ArrayView\<uint8_t\>\&, int) method
 
 
-Konvertiert zwei Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen 16-bit Integerwert.
+Konvertiert zwei Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen 16-Bit-Integer-Wert.
 
 ```cpp
 static int16_t System::BitConverter::ToInt16(const System::Details::ArrayView<uint8_t> &value, int startIndex)
@@ -45,7 +45,7 @@ static int16_t System::BitConverter::ToInt16(const System::Details::ArrayView<ui
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Wert | const System::Details::ArrayView\<uint8_t\>\& | ArrayView, das Bytes zum Konvertieren enthält |
-| startIndex | int | Index im Array, an dem die Bytes für die Konvertierung entnommen werden sollen |
+| startIndex | int | [Index](../../index/) im Array, an dem das Entnehmen von Bytes für die Konvertierung beginnt |
 
 ### ReturnValue
 

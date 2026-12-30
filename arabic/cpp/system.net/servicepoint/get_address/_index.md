@@ -1,8 +1,8 @@
 ---
-title: "System::Net::ServicePoint::get_Address طريقة"
+title: "طريقة System::Net::ServicePoint::get_Address"
 linktitle: "get_Address"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::ServicePoint::get_Address طريقة. تُرجع عنوان URI للخادم الذي يتصل به الكائن الحالي في C++."
+description: "طريقة System::Net::ServicePoint::get_Address. تُرجع عنوان URI للخادم الذي يتصل به الكائن الحالي في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net/servicepoint/get_address/

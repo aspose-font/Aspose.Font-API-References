@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::ValueIterator::~ValueIterator method"
+title: "System::Collections::Generic::ValueIterator::~ValueIterator Methode"
 linktitle: "~ValueIterator"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::Generic::ValueIterator::~ValueIterator Methode. Destruktor in C++."

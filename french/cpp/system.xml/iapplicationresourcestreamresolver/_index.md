@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Xml::IApplicationResourceStreamResolver"
+title: "classe System::Xml::IApplicationResourceStreamResolver"
 linktitle: "IApplicationResourceStreamResolver"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Xml::IApplicationResourceStreamResolver. Représente un résolveur de flux de ressources d’application en C++."
+description: "classe System::Xml::IApplicationResourceStreamResolver. Représente un résolveur de flux de ressources d'application en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml/iapplicationresourcestreamresolver/

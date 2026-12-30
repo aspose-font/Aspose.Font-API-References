@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemaelement/get_schematypename/
 ## XmlSchemaElement::get_SchemaTypeName method
 
 
-Restituisce il nome di un tipo di dato integrato definito in questo schema o in un altro schema indicato dallo spazio dei nomi specificato.
+Restituisce il nome di un tipo di dati incorporato definito in questo schema o in un altro schema indicato dallo spazio dei nomi specificato.
 
 ```cpp
 SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaElement::get_SchemaTypeName()

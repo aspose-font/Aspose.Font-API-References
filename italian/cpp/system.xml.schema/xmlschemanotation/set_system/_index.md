@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaNotation::set_System metodo"
+title: "System::Xml::Schema::XmlSchemaNotation::set_System method"
 linktitle: "set_System"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaNotation::set_System metodo. Imposta l'identificatore system in C++."
+description: "System::Xml::Schema::XmlSchemaNotation::set_System method. Imposta l'identificatore di sistema in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.xml.schema/xmlschemanotation/set_system/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaNotation::set_System(const String &value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Il valore da impostare. |
+| valore | const String\\& | Il valore da impostare. |
 
 ## Vedi anche
 

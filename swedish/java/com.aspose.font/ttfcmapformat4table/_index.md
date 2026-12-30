@@ -1,9 +1,9 @@
 ---
 title: "TtfCMapFormat4Table"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar Format4 CMap-undertabell i TTF-typsnittsfilen."
+description: "Representerar Format4 CMap-subtabell i TTF-typsnittsfilen."
 type: docs
-weight: 85
+weight: 93
 url: /sv/java/com.aspose.font/ttfcmapformat4table/
 ---
 **Inheritance:**
@@ -12,13 +12,13 @@ java.lang.Object, [com.aspose.font.TtfCMapFormatBaseTable](../../com.aspose.font
 public class TtfCMapFormat4Table extends TtfCMapFormatBaseTable
 ```
 
-Representerar Format4 CMap-undertabell i TTF-typsnittsfilen.
+Representerar Format4 CMap-subtabell i TTF-typsnittsfilen.
 ## Metoder
 
 | Metod | Beskrivning |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAllCodes()](#getAllCodes--) | Hämtar alla koder från den aktuella CMap:s deltabell. |
+| [getAllCodes()](#getAllCodes--) | Hämtar alla koder från den aktuella CMap-undertabellen. |
 | [getClass()](#getClass--) |  |
 | [getGlyphIndex(long charCode)](#getGlyphIndex-long-) | Hämtar ett glyfindex för en given teckenkod. |
 | [getPlatformId()](#getPlatformId--) | Hämtar PlatformId. |
@@ -51,10 +51,10 @@ public ArrayList<Long> getAllCodes()
 ```
 
 
-Hämtar alla koder från den aktuella CMap:s deltabell.
+Hämtar alla koder från den aktuella CMap-undertabellen.
 
 **Returns:**
-java.util.ArrayList<java.lang.Long> - Alla koder från aktuell CMap:s deltabell.
+java.util.ArrayList<java.lang.Long> - Alla koder från aktuell CMaps deltabell.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -89,7 +89,7 @@ public int getPlatformId()
 Hämtar PlatformId.
 
 **Returns:**
-int - PlatformId.
+int - PlattformId.
 ### getPlatformSpecificId() {#getPlatformSpecificId--}
 ```
 public int getPlatformSpecificId()
@@ -99,7 +99,7 @@ public int getPlatformSpecificId()
 Hämtar PlatformSpecificId.
 
 **Returns:**
-int - PlatformSpecificId.
+int - PlattformSpecifikId.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

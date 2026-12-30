@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::HashDictionary::operator[]"
+title: "System::Collections::Generic::HashDictionary::operator[] طريقة"
 linktitle: "operator[]"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::HashDictionary::operator[]. نموذج طريقة وصول في C++."
+description: "System::Collections::Generic::HashDictionary::operator[] طريقة. قالب طريقة وصول في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/hashdictionary/operator[]/
@@ -19,11 +19,11 @@ T2 System::Collections::Generic::HashDictionary<T, T2>::operator[](const T &key)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| key | const T\& | مفتاح [Dictionary](../../dictionary/); تم تجاهله. |
+| key | const T\& | [القاموس](../../dictionary/) المفتاح؛ تم تجاهله. |
 
 ### ReturnValue
 
-قيمة وهمية.
+قيمة تجريبية.
 
 ## انظر أيضًا
 

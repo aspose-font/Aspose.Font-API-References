@@ -1,6 +1,6 @@
 ---
 title: "System::Web::Services::Soap12::Attribute::Role campo"
-linktitle: "Role"
+linktitle: "Ruolo"
 second_title: "Aspose.Font per C++"
 description: "System::Web::Services::Soap12::Attribute::Role campo. La rappresentazione stringa del nome dell'attributo ''role'' in C++."
 type: docs

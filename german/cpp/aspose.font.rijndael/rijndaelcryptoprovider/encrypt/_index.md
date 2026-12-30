@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::Encrypt method"
-linktitle: "Encrypt"
+title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::Encrypt-Methode"
+linktitle: "Verschlüsseln"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::Encrypt method. Verschlüsselt einen Stream in C++."
+description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::Encrypt-Methode. Verschlüsselt einen Stream in C++."
 type: docs
 weight: 300
 url: /de/cpp/aspose.font.rijndael/rijndaelcryptoprovider/encrypt/
@@ -13,13 +13,13 @@ url: /de/cpp/aspose.font.rijndael/rijndaelcryptoprovider/encrypt/
 Verschlüsselt einen Stream.
 
 ```cpp
-System::ArrayPtr<uint8_t> Aspose::Font::Rijndael::RijndaelCryptoProvider::Encrypt(System::SharedPtr<System::IO::Stream> input)
+System::ArrayPtr<uint8_t> Aspose::Font::Rijndael::RijndaelCryptoProvider::Encrypt(const System::SharedPtr<System::IO::Stream> &input)
 ```
 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Eingabe | System::SharedPtr\<System::IO::Stream\> | Der Eingabestream zum Verschlüsseln. |
+| Eingabe | const System::SharedPtr\<System::IO::Stream\>\& | Der Eingabestream zum Verschlüsseln. |
 
 ### ReturnValue
 

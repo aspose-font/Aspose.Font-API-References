@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::set_InterpolationMode метод"
 linktitle: "set_InterpolationMode"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::set_InterpolationMode метод. Устанавливает значение, указывающее режим интерполяции, связанный с текущим объектом, в C++."
+description: "System::Drawing::Graphics::set_InterpolationMode метод. Устанавливает значение, которое указывает режим интерполяции, связанный с текущим объектом в C++."
 type: docs
 weight: 7700
 url: /ru/cpp/system.drawing/graphics/set_interpolationmode/

@@ -2,7 +2,7 @@
 title: "System::Text::Decoder::GetCharCount metodo"
 linktitle: "GetCharCount"
 second_title: "Aspose.Font per C++"
-description: "System::Text::Decoder::GetCharCount metodo. Ottiene il numero di caratteri necessari per decodificare un buffer in C++."
+description: "System::Text::Decoder::GetCharCount metodo. Restituisce il numero di caratteri necessari per decodificare un buffer in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.text/decoder/getcharcount/
@@ -10,7 +10,7 @@ url: /it/cpp/system.text/decoder/getcharcount/
 ## Decoder::GetCharCount(ArrayPtr\<uint8_t\>, int, int) method
 
 
-Restituisce il numero di caratteri necessari per decodificare un buffer.
+Ottiene il numero di caratteri necessari per decodificare un buffer.
 
 ```cpp
 virtual int System::Text::Decoder::GetCharCount(ArrayPtr<uint8_t> bytes, int index, int count)
@@ -20,7 +20,7 @@ virtual int System::Text::Decoder::GetCharCount(ArrayPtr<uint8_t> bytes, int ind
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | byte | ArrayPtr\<uint8_t\> | Byte da decodificare. |
-| index | int | Offset di [Buffer](../../../system/buffer/). |
+| index | int | [Buffer](../../../system/buffer/) offset. |
 | count | int | Numero di byte da decodificare. |
 
 ### ReturnValue
@@ -36,7 +36,7 @@ Numero di caratteri richiesti per decodificare il buffer.
 ## Decoder::GetCharCount(ArrayPtr\<uint8_t\>, int, int, bool) method
 
 
-Restituisce il numero di caratteri necessari per decodificare un buffer.
+Ottiene il numero di caratteri necessari per decodificare un buffer.
 
 ```cpp
 virtual int System::Text::Decoder::GetCharCount(ArrayPtr<uint8_t> bytes, int index, int count, bool flush)
@@ -46,9 +46,9 @@ virtual int System::Text::Decoder::GetCharCount(ArrayPtr<uint8_t> bytes, int ind
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | byte | ArrayPtr\<uint8_t\> | Byte da decodificare. |
-| index | int | Offset di [Buffer](../../../system/buffer/). |
+| index | int | [Buffer](../../../system/buffer/) offset. |
 | count | int | Numero di byte da decodificare. |
-| flush | bool | Se vero, pulisce lo stato interno del decodificatore dopo il calcolo. |
+| flush | bool | Se true, pulisce lo stato interno del decodificatore dopo il calcolo. |
 
 ### ReturnValue
 
@@ -63,7 +63,7 @@ Numero di caratteri richiesti per decodificare il buffer.
 ## Decoder::GetCharCount(const uint8_t *, int, bool) method
 
 
-Restituisce il numero di caratteri necessari per decodificare un buffer.
+Ottiene il numero di caratteri necessari per decodificare un buffer.
 
 ```cpp
 virtual int System::Text::Decoder::GetCharCount(const uint8_t *bytes, int count, bool flush)
@@ -74,7 +74,7 @@ virtual int System::Text::Decoder::GetCharCount(const uint8_t *bytes, int count,
 | --- | --- | --- |
 | byte | const uint8_t * | Byte da decodificare. |
 | count | int | Numero di byte da decodificare. |
-| flush | bool | Se vero, pulisce lo stato interno del decodificatore dopo il calcolo. |
+| flush | bool | Se true, pulisce lo stato interno del decodificatore dopo il calcolo. |
 
 ### ReturnValue
 

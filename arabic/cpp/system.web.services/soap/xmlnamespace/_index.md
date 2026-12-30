@@ -1,5 +1,5 @@
 ---
-title: "System::Web::Services::Soap::XmlNamespace حقل"
+title: "حقل System::Web::Services::Soap::XmlNamespace"
 linktitle: "XmlNamespace"
 second_title: "Aspose.Font لـ C++"
 description: "System::Web::Services::Soap::XmlNamespace حقل. قيمة السمة ''namespace'' في C++."

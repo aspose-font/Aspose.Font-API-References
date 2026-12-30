@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::GroupCollectionPtr::GroupCollectionPtr constructor"
+title: "конструктор System::Text::RegularExpressions::GroupCollectionPtr::GroupCollectionPtr"
 linktitle: "GroupCollectionPtr"
 second_title: "Aspose.Font для C++"
-description: "System::Text::RegularExpressions::GroupCollectionPtr::GroupCollectionPtr constructor. Конструктор нулевого указателя в C++."
+description: "конструктор System::Text::RegularExpressions::GroupCollectionPtr::GroupCollectionPtr. Конструктор нулевого указателя в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.text.regularexpressions/groupcollectionptr/groupcollectionptr/
@@ -33,7 +33,7 @@ System::Text::RegularExpressions::GroupCollectionPtr::GroupCollectionPtr(const S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | const SharedPtr\<GroupCollection\>\& | [Object](../../../system/object/) для ссылки. |
+| obj | const SharedPtr\<GroupCollection\>\& | [Объект](../../../system/object/) для ссылки. |
 
 ## См. также
 

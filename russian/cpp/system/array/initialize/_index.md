@@ -1,8 +1,8 @@
 ---
-title: "System::Array::Initialize метод"
+title: "Метод System::Array::Initialize"
 linktitle: "Инициализировать"
 second_title: "Aspose.Font для C++"
-description: "System::Array::Initialize метод. Заполняет массив объектами типа T, созданными по умолчанию, в C++."
+description: "Метод System::Array::Initialize. Заполняет массив объектами типа T, созданными по умолчанию, в C++."
 type: docs
 weight: 3100
 url: /ru/cpp/system/array/initialize/

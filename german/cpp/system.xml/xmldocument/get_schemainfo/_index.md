@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocument::get_SchemaInfo Methode"
 linktitle: "get_SchemaInfo"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlDocument::get_SchemaInfo Methode. Gibt das Post-Schema-Validation-Infoset (PSVI) des Knotens in C++ zurück."
+description: "System::Xml::XmlDocument::get_SchemaInfo-Methode. Gibt das Post-Schema-Validation-Infoset (PSVI) des Knotens in C++ zurück."
 type: docs
 weight: 2900
 url: /de/cpp/system.xml/xmldocument/get_schemainfo/

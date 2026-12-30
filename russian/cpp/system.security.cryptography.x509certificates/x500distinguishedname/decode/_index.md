@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Security::Cryptography::X509Certificates::X500DistinguishedName::Decode"
+title: "System::Security::Cryptography::X509Certificates::X500DistinguishedName::Decode method"
 linktitle: "Decode"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::Cryptography::X509Certificates::X500DistinguishedName::Decode. Декодирует имя, используя параметры, указанные флагами, в C++."
+description: "System::Security::Cryptography::X509Certificates::X500DistinguishedName::Decode method. Декодирует имя, используя параметры, указанные флагами в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.security.cryptography.x509certificates/x500distinguishedname/decode/
@@ -19,7 +19,7 @@ String System::Security::Cryptography::X509Certificates::X500DistinguishedName::
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| флаги | X500DistinguishedNameFlags | Битовое объединение флагов для использования. |
+| флаги | X500DistinguishedNameFlags | Битовое соединение флагов, которые следует использовать. |
 
 ### ReturnValue
 

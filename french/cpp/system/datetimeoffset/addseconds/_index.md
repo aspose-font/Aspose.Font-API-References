@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::DateTimeOffset::AddSeconds"
-linktitle: "AjouterSecondes"
+title: "System::DateTimeOffset::AddSeconds méthode"
+linktitle: "AddSeconds"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::DateTimeOffset::AddSeconds. Ajoute un nombre spécifié de secondes à l'objet DateTimeOffset en C++."
+description: "System::DateTimeOffset::AddSeconds méthode. Ajoute un nombre spécifié de secondes à l'objet DateTimeOffset en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system/datetimeoffset/addseconds/
@@ -27,7 +27,6 @@ Résultat de l'opération.
 
 ## Voir aussi
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

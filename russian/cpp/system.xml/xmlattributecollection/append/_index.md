@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlAttributeCollection::Append"
-linktitle: "Добавить"
+title: "System::Xml::XmlAttributeCollection::Append метод"
+linktitle: "Добавить в конец"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlAttributeCollection::Append. Вставляет указанный атрибут как последний узел в коллекцию в C++."
+description: "System::Xml::XmlAttributeCollection::Append метод. Вставляет указанный атрибут как последний узел в коллекцию в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml/xmlattributecollection/append/

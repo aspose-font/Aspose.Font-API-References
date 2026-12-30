@@ -19,7 +19,7 @@ static String System::Web::HttpUtility::HtmlEncode(const SharedPtr<Object> &valu
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const SharedPtr\<Object\>\& | HTML-Fragment zu kodieren. |
+| Wert | const SharedPtr\<Object\>\& | Zu kodierendes HTML-Fragment. |
 
 ### ReturnValue
 
@@ -29,7 +29,6 @@ Kodiertes HTML-Fragment.
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HttpUtility](../)
 * Namespace [System::Web](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -45,7 +44,7 @@ static String System::Web::HttpUtility::HtmlEncode(const String &str)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| str | const String\& | HTML-Fragment zu kodieren. |
+| str | const String\& | Zu kodierendes HTML-Fragment. |
 
 ### ReturnValue
 
@@ -69,7 +68,7 @@ static void System::Web::HttpUtility::HtmlEncode(const String &str, const Shared
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| str | const String\& | HTML-Fragment zu kodieren. |
+| str | const String\& | Zu kodierendes HTML-Fragment. |
 | Ausgabe | const SharedPtr\<IO::TextWriter\>\& | Ein TextWriter-Objekt für die Ausgabe. |
 
 ## Siehe auch

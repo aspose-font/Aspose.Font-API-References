@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::License::License منشئ"
+title: "منشئ Aspose::Font::License::License"
 linktitle: "License"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::License::License منشئ. يقوم بتهيئة نسخة جديدة من هذه الفئة في C++."
+description: "منشئ Aspose::Font::License::License. يهيئ نسخة جديدة من هذه الفئة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font/license/license/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/license/license/
 ## License::License constructor
 
 
-ينشئ نسخة جديدة من هذه الفئة.
+ينشئ مثيلًا جديدًا لهذه الفئة.
 
 ```cpp
 Aspose::Font::License::License()

@@ -1,9 +1,9 @@
 ---
 title: "MacLanguageId"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "Macintosh 平台语言 ID 枚举。"
 type: docs
-weight: 63
+weight: 66
 url: /zh/java/com.aspose.font/maclanguageid/
 ---
 **Inheritance:**
@@ -23,17 +23,17 @@ Macintosh 平台语言 ID 枚举。
 | [Arabic](#Arabic) | Arabic LanguageId 值 |
 | [Armenian](#Armenian) | Armenian LanguageId 值 |
 | [Assamese](#Assamese) | Assamese LanguageId 值 |
-| [Aymara](#Aymara) | 艾马拉 LanguageId 值 |
-| [Azerbaijani_Arabic](#Azerbaijani-Arabic) | 阿塞拜疆语（阿拉伯字母） LanguageId 值 |
-| [Azerbaijani_Cyrillic](#Azerbaijani-Cyrillic) | 阿塞拜疆语（西里尔字母） LanguageId 值 |
-| [Azerbaijani_Roman](#Azerbaijani-Roman) | 阿塞拜疆语（罗马字母） LanguageId 值 |
-| [Basque](#Basque) | 巴斯克语 LanguageId 值 |
-| [Bengali](#Bengali) | 孟加拉语 LanguageId 值 |
-| [Breton](#Breton) | 布列塔尼语 LanguageId 值 |
-| [Bulgarian](#Bulgarian) | 保加利亚语 LanguageId 值 |
-| [Burmese](#Burmese) | 缅甸语 LanguageId 值 |
-| [Byelorussian](#Byelorussian) | 白俄罗斯语 LanguageId 值 |
-| [Catalan](#Catalan) | 加泰罗尼亚语 LanguageId 值 |
+| [Aymara](#Aymara) | Aymara LanguageId 值 |
+| [Azerbaijani_Arabic](#Azerbaijani-Arabic) | Azerbaijani (阿拉伯文字) LanguageId 值 |
+| [Azerbaijani_Cyrillic](#Azerbaijani-Cyrillic) | Azerbaijani (西里尔文字) LanguageId 值 |
+| [Azerbaijani_Roman](#Azerbaijani-Roman) | Azerbaijani (罗马文字) LanguageId 值 |
+| [Basque](#Basque) | Basque LanguageId 值 |
+| [Bengali](#Bengali) | Bengali LanguageId 值 |
+| [Breton](#Breton) | Breton LanguageId 值 |
+| [Bulgarian](#Bulgarian) | Bulgarian LanguageId 值 |
+| [Burmese](#Burmese) | Burmese LanguageId 值 |
+| [Byelorussian](#Byelorussian) | Byelorussian LanguageId 值 |
+| [Catalan](#Catalan) | Catalan LanguageId 值 |
 | [Chinese_Simplified](#Chinese-Simplified) | 中文（简体） LanguageId 值 |
 | [Chinese_Traditional](#Chinese-Traditional) | 中文（繁体） LanguageId 值 |
 | [Croatian](#Croatian) | 克罗地亚语 LanguageId 值 |
@@ -47,7 +47,7 @@ Macintosh 平台语言 ID 枚举。
 | [Faroese](#Faroese) | 法罗语 LanguageId 值 |
 | [Farsi_Persian](#Farsi-Persian) | 波斯语 LanguageId 值 |
 | [Finnish](#Finnish) | 芬兰语 LanguageId 值 |
-| [Flemish](#Flemish) | 弗拉芒语 LanguageId 值 |
+| [Flemish](#Flemish) | 佛兰芒语 LanguageId 值 |
 | [French](#French) | 法语 LanguageId 值 |
 | [Galician](#Galician) | 加利西亚语 LanguageId 值 |
 | [Galla](#Galla) | 加拉语 LanguageId 值 |
@@ -62,47 +62,47 @@ Macintosh 平台语言 ID 枚举。
 | [Hindi](#Hindi) | 印地语 LanguageId 值 |
 | [Hungarian](#Hungarian) | 匈牙利语 LanguageId 值 |
 | [Icelandic](#Icelandic) | 冰岛语 LanguageId 值 |
-| [Indonesian](#Indonesian) | 印尼语 LanguageId 值 |
+| [Indonesian](#Indonesian) | 印度尼西亚语 LanguageId 值 |
 | [Inuktitut](#Inuktitut) | 因纽特语 LanguageId 值 |
 | [Irish_Gaelic](#Irish-Gaelic) | 爱尔兰盖尔语 LanguageId 值 |
-| [Irish_Gaelic_WDA](#Irish-Gaelic-WDA) | 爱尔兰盖尔语（带上点） LanguageId 值 |
+| [Irish_Gaelic_WDA](#Irish-Gaelic-WDA) | 带点的爱尔兰盖尔语 LanguageId 值 |
 | [Italian](#Italian) | 意大利语 LanguageId 值 |
 | [Japanese](#Japanese) | 日语 LanguageId 值 |
-| [Javanese](#Javanese) | 爪哇语（罗马字母） LanguageId 值 |
+| [Javanese](#Javanese) | 爪哇语（罗马字） LanguageId 值 |
 | [Kannada](#Kannada) | 卡纳达语 LanguageId 值 |
 | [Kashmiri](#Kashmiri) | 克什米尔语 LanguageId 值 |
 | [Kazakh](#Kazakh) | 哈萨克语 LanguageId 值 |
 | [Khmer](#Khmer) | 高棉语 LanguageId 值 |
-| [Kinyarwanda_Ruanda](#Kinyarwanda-Ruanda) | Kinyarwanda/Ruanda LanguageId 值 |
-| [Kirghiz](#Kirghiz) | Kirghiz LanguageId 值 |
-| [Korean](#Korean) | Korean LanguageId 值 |
-| [Kurdish](#Kurdish) | Kurdish LanguageId 值 |
-| [Lao](#Lao) | Lao LanguageId 值 |
-| [Latin](#Latin) | Latin LanguageId 值 |
-| [Latvian](#Latvian) | Latvian LanguageId 值 |
-| [Lithuanian](#Lithuanian) | Lithuanian LanguageId 值 |
-| [Macedonian](#Macedonian) | Macedonian LanguageId 值 |
-| [Malagasy](#Malagasy) | Malagasy LanguageId 值 |
-| [Malay_Arabic](#Malay-Arabic) | Malay (Arabic script) LanguageId 值 |
-| [Malay_Roman](#Malay-Roman) | Malay (Roman script) LanguageId 值 |
-| [Malayalam](#Malayalam) | Malayalam LanguageId 值 |
-| [Maltese](#Maltese) | Maltese LanguageId 值 |
-| [Manx_Gaelic](#Manx-Gaelic) | Manx Gaelic LanguageId 值 |
-| [Marathi](#Marathi) | Marathi LanguageId 值 |
-| [Moldavian](#Moldavian) | Moldavian LanguageId 值 |
-| [Mongolian_Cyrillic](#Mongolian-Cyrillic) | Mongolian (Cyrillic script) LanguageId 值 |
-| [Mongolian_Mongolian](#Mongolian-Mongolian) | Mongolian (Mongolian script) LanguageId 值 |
-| [Nepali](#Nepali) | Nepali LanguageId 值 |
-| [Norwegian](#Norwegian) | Norwegian LanguageId 值 |
-| [Nyanja_Chewa](#Nyanja-Chewa) | Nyanja/Chewa LanguageId 值 |
-| [Oriya](#Oriya) | Oriya LanguageId 值 |
-| [Pashto](#Pashto) | Pashto LanguageId 值 |
-| [Polish](#Polish) | Polish LanguageId 值 |
+| [Kinyarwanda_Ruanda](#Kinyarwanda-Ruanda) | 基尼亚卢旺达语/卢旺达语 LanguageId 值 |
+| [Kirghiz](#Kirghiz) | 吉尔吉斯语 LanguageId 值 |
+| [Korean](#Korean) | 韩语 LanguageId 值 |
+| [Kurdish](#Kurdish) | 库尔德语 LanguageId 值 |
+| [Lao](#Lao) | 老挝语 LanguageId 值 |
+| [Latin](#Latin) | 拉丁语 LanguageId 值 |
+| [Latvian](#Latvian) | 拉脱维亚语 LanguageId 值 |
+| [Lithuanian](#Lithuanian) | 立陶宛语 LanguageId 值 |
+| [Macedonian](#Macedonian) | 马其顿语 LanguageId 值 |
+| [Malagasy](#Malagasy) | 马尔加什语 LanguageId 值 |
+| [Malay_Arabic](#Malay-Arabic) | 阿拉伯字母马来语 LanguageId 值 |
+| [Malay_Roman](#Malay-Roman) | 马来语（罗马字母）LanguageId 值 |
+| [Malayalam](#Malayalam) | 马拉雅拉姆语 LanguageId 值 |
+| [Maltese](#Maltese) | 马耳他语 LanguageId 值 |
+| [Manx_Gaelic](#Manx-Gaelic) | 曼岛盖尔语 LanguageId 值 |
+| [Marathi](#Marathi) | 马拉地语 LanguageId 值 |
+| [Moldavian](#Moldavian) | 摩尔达维亚语 LanguageId 值 |
+| [Mongolian_Cyrillic](#Mongolian-Cyrillic) | 蒙古语（西里尔字母）LanguageId 值 |
+| [Mongolian_Mongolian](#Mongolian-Mongolian) | 蒙古语（蒙古文）LanguageId 值 |
+| [Nepali](#Nepali) | 尼泊尔语 LanguageId 值 |
+| [Norwegian](#Norwegian) | 挪威语 LanguageId 值 |
+| [Nyanja_Chewa](#Nyanja-Chewa) | 尼扬贾/恰瓦语 LanguageId 值 |
+| [Oriya](#Oriya) | 奥里亚语 LanguageId 值 |
+| [Pashto](#Pashto) | 普什图语 LanguageId 值 |
+| [Polish](#Polish) | 波兰语 LanguageId 值 |
 | [Portuguese](#Portuguese) | 葡萄牙语 LanguageId 值 |
 | [Punjabi](#Punjabi) | 旁遮普语 LanguageId 值 |
 | [Quechua](#Quechua) | 克丘亚语 LanguageId 值 |
 | [Romanian](#Romanian) | 罗马尼亚语 LanguageId 值 |
-| [Rundi](#Rundi) | 隆迪语 LanguageId 值 |
+| [Rundi](#Rundi) | 卢恩迪语 LanguageId 值 |
 | [Russian](#Russian) | 俄语 LanguageId 值 |
 | [Sami](#Sami) | 萨米语 LanguageId 值 |
 | [Sanskrit](#Sanskrit) | 梵语 LanguageId 值 |
@@ -114,7 +114,7 @@ Macintosh 平台语言 ID 枚举。
 | [Slovenian](#Slovenian) | 斯洛文尼亚语 LanguageId 值 |
 | [Somali](#Somali) | 索马里语 LanguageId 值 |
 | [Spanish](#Spanish) | 西班牙语 LanguageId 值 |
-| [Sundanese](#Sundanese) | 巽他语（罗马字） LanguageId 值 |
+| [Sundanese](#Sundanese) | 巽他语（罗马字母） LanguageId 值 |
 | [Swahili](#Swahili) | 斯瓦希里语 LanguageId 值 |
 | [Swedish](#Swedish) | 瑞典语 LanguageId 值 |
 | [Tagalog](#Tagalog) | 他加禄语 LanguageId 值 |
@@ -203,7 +203,7 @@ public static final MacLanguageId Aymara
 ```
 
 
-艾马拉 LanguageId 值
+Aymara LanguageId 值
 
 ### Azerbaijani_Arabic {#Azerbaijani-Arabic}
 ```
@@ -211,7 +211,7 @@ public static final MacLanguageId Azerbaijani_Arabic
 ```
 
 
-阿塞拜疆语（阿拉伯字母） LanguageId 值
+Azerbaijani (阿拉伯文字) LanguageId 值
 
 ### Azerbaijani_Cyrillic {#Azerbaijani-Cyrillic}
 ```
@@ -219,7 +219,7 @@ public static final MacLanguageId Azerbaijani_Cyrillic
 ```
 
 
-阿塞拜疆语（西里尔字母） LanguageId 值
+Azerbaijani (西里尔文字) LanguageId 值
 
 ### Azerbaijani_Roman {#Azerbaijani-Roman}
 ```
@@ -227,7 +227,7 @@ public static final MacLanguageId Azerbaijani_Roman
 ```
 
 
-阿塞拜疆语（罗马字母） LanguageId 值
+Azerbaijani (罗马文字) LanguageId 值
 
 ### Basque {#Basque}
 ```
@@ -235,7 +235,7 @@ public static final MacLanguageId Basque
 ```
 
 
-巴斯克语 LanguageId 值
+Basque LanguageId 值
 
 ### Bengali {#Bengali}
 ```
@@ -243,7 +243,7 @@ public static final MacLanguageId Bengali
 ```
 
 
-孟加拉语 LanguageId 值
+Bengali LanguageId 值
 
 ### Breton {#Breton}
 ```
@@ -251,7 +251,7 @@ public static final MacLanguageId Breton
 ```
 
 
-布列塔尼语 LanguageId 值
+Breton LanguageId 值
 
 ### Bulgarian {#Bulgarian}
 ```
@@ -259,7 +259,7 @@ public static final MacLanguageId Bulgarian
 ```
 
 
-保加利亚语 LanguageId 值
+Bulgarian LanguageId 值
 
 ### Burmese {#Burmese}
 ```
@@ -267,7 +267,7 @@ public static final MacLanguageId Burmese
 ```
 
 
-缅甸语 LanguageId 值
+Burmese LanguageId 值
 
 ### Byelorussian {#Byelorussian}
 ```
@@ -275,7 +275,7 @@ public static final MacLanguageId Byelorussian
 ```
 
 
-白俄罗斯语 LanguageId 值
+Byelorussian LanguageId 值
 
 ### Catalan {#Catalan}
 ```
@@ -283,7 +283,7 @@ public static final MacLanguageId Catalan
 ```
 
 
-加泰罗尼亚语 LanguageId 值
+Catalan LanguageId 值
 
 ### Chinese_Simplified {#Chinese-Simplified}
 ```
@@ -395,7 +395,7 @@ public static final MacLanguageId Flemish
 ```
 
 
-弗拉芒语 LanguageId 值
+佛兰芒语 LanguageId 值
 
 ### French {#French}
 ```
@@ -515,7 +515,7 @@ public static final MacLanguageId Indonesian
 ```
 
 
-印尼语 LanguageId 值
+印度尼西亚语 LanguageId 值
 
 ### Inuktitut {#Inuktitut}
 ```
@@ -539,7 +539,7 @@ public static final MacLanguageId Irish_Gaelic_WDA
 ```
 
 
-爱尔兰盖尔语（带上点） LanguageId 值
+带点的爱尔兰盖尔语 LanguageId 值
 
 ### Italian {#Italian}
 ```
@@ -563,7 +563,7 @@ public static final MacLanguageId Javanese
 ```
 
 
-爪哇语（罗马字母） LanguageId 值
+爪哇语（罗马字） LanguageId 值
 
 ### Kannada {#Kannada}
 ```
@@ -603,7 +603,7 @@ public static final MacLanguageId Kinyarwanda_Ruanda
 ```
 
 
-Kinyarwanda/Ruanda LanguageId 值
+基尼亚卢旺达语/卢旺达语 LanguageId 值
 
 ### Kirghiz {#Kirghiz}
 ```
@@ -611,7 +611,7 @@ public static final MacLanguageId Kirghiz
 ```
 
 
-Kirghiz LanguageId 值
+吉尔吉斯语 LanguageId 值
 
 ### Korean {#Korean}
 ```
@@ -619,7 +619,7 @@ public static final MacLanguageId Korean
 ```
 
 
-Korean LanguageId 值
+韩语 LanguageId 值
 
 ### Kurdish {#Kurdish}
 ```
@@ -627,7 +627,7 @@ public static final MacLanguageId Kurdish
 ```
 
 
-Kurdish LanguageId 值
+库尔德语 LanguageId 值
 
 ### Lao {#Lao}
 ```
@@ -635,7 +635,7 @@ public static final MacLanguageId Lao
 ```
 
 
-Lao LanguageId 值
+老挝语 LanguageId 值
 
 ### Latin {#Latin}
 ```
@@ -643,7 +643,7 @@ public static final MacLanguageId Latin
 ```
 
 
-Latin LanguageId 值
+拉丁语 LanguageId 值
 
 ### Latvian {#Latvian}
 ```
@@ -651,7 +651,7 @@ public static final MacLanguageId Latvian
 ```
 
 
-Latvian LanguageId 值
+拉脱维亚语 LanguageId 值
 
 ### Lithuanian {#Lithuanian}
 ```
@@ -659,7 +659,7 @@ public static final MacLanguageId Lithuanian
 ```
 
 
-Lithuanian LanguageId 值
+立陶宛语 LanguageId 值
 
 ### Macedonian {#Macedonian}
 ```
@@ -667,7 +667,7 @@ public static final MacLanguageId Macedonian
 ```
 
 
-Macedonian LanguageId 值
+马其顿语 LanguageId 值
 
 ### Malagasy {#Malagasy}
 ```
@@ -675,7 +675,7 @@ public static final MacLanguageId Malagasy
 ```
 
 
-Malagasy LanguageId 值
+马尔加什语 LanguageId 值
 
 ### Malay_Arabic {#Malay-Arabic}
 ```
@@ -683,7 +683,7 @@ public static final MacLanguageId Malay_Arabic
 ```
 
 
-Malay (Arabic script) LanguageId 值
+阿拉伯字母马来语 LanguageId 值
 
 ### Malay_Roman {#Malay-Roman}
 ```
@@ -691,7 +691,7 @@ public static final MacLanguageId Malay_Roman
 ```
 
 
-Malay (Roman script) LanguageId 值
+马来语（罗马字母）LanguageId 值
 
 ### Malayalam {#Malayalam}
 ```
@@ -699,7 +699,7 @@ public static final MacLanguageId Malayalam
 ```
 
 
-Malayalam LanguageId 值
+马拉雅拉姆语 LanguageId 值
 
 ### Maltese {#Maltese}
 ```
@@ -707,7 +707,7 @@ public static final MacLanguageId Maltese
 ```
 
 
-Maltese LanguageId 值
+马耳他语 LanguageId 值
 
 ### Manx_Gaelic {#Manx-Gaelic}
 ```
@@ -715,7 +715,7 @@ public static final MacLanguageId Manx_Gaelic
 ```
 
 
-Manx Gaelic LanguageId 值
+曼岛盖尔语 LanguageId 值
 
 ### Marathi {#Marathi}
 ```
@@ -723,7 +723,7 @@ public static final MacLanguageId Marathi
 ```
 
 
-Marathi LanguageId 值
+马拉地语 LanguageId 值
 
 ### Moldavian {#Moldavian}
 ```
@@ -731,7 +731,7 @@ public static final MacLanguageId Moldavian
 ```
 
 
-Moldavian LanguageId 值
+摩尔达维亚语 LanguageId 值
 
 ### Mongolian_Cyrillic {#Mongolian-Cyrillic}
 ```
@@ -739,7 +739,7 @@ public static final MacLanguageId Mongolian_Cyrillic
 ```
 
 
-Mongolian (Cyrillic script) LanguageId 值
+蒙古语（西里尔字母）LanguageId 值
 
 ### Mongolian_Mongolian {#Mongolian-Mongolian}
 ```
@@ -747,7 +747,7 @@ public static final MacLanguageId Mongolian_Mongolian
 ```
 
 
-Mongolian (Mongolian script) LanguageId 值
+蒙古语（蒙古文）LanguageId 值
 
 ### Nepali {#Nepali}
 ```
@@ -755,7 +755,7 @@ public static final MacLanguageId Nepali
 ```
 
 
-Nepali LanguageId 值
+尼泊尔语 LanguageId 值
 
 ### Norwegian {#Norwegian}
 ```
@@ -763,7 +763,7 @@ public static final MacLanguageId Norwegian
 ```
 
 
-Norwegian LanguageId 值
+挪威语 LanguageId 值
 
 ### Nyanja_Chewa {#Nyanja-Chewa}
 ```
@@ -771,7 +771,7 @@ public static final MacLanguageId Nyanja_Chewa
 ```
 
 
-Nyanja/Chewa LanguageId 值
+尼扬贾/恰瓦语 LanguageId 值
 
 ### Oriya {#Oriya}
 ```
@@ -779,7 +779,7 @@ public static final MacLanguageId Oriya
 ```
 
 
-Oriya LanguageId 值
+奥里亚语 LanguageId 值
 
 ### Pashto {#Pashto}
 ```
@@ -787,7 +787,7 @@ public static final MacLanguageId Pashto
 ```
 
 
-Pashto LanguageId 值
+普什图语 LanguageId 值
 
 ### Polish {#Polish}
 ```
@@ -795,7 +795,7 @@ public static final MacLanguageId Polish
 ```
 
 
-Polish LanguageId 值
+波兰语 LanguageId 值
 
 ### Portuguese {#Portuguese}
 ```
@@ -835,7 +835,7 @@ public static final MacLanguageId Rundi
 ```
 
 
-隆迪语 LanguageId 值
+卢恩迪语 LanguageId 值
 
 ### Russian {#Russian}
 ```
@@ -931,7 +931,7 @@ public static final MacLanguageId Sundanese
 ```
 
 
-巽他语（罗马字） LanguageId 值
+巽他语（罗马字母） LanguageId 值
 
 ### Swahili {#Swahili}
 ```

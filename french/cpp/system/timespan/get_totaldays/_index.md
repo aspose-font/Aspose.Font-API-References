@@ -10,7 +10,7 @@ url: /fr/cpp/system/timespan/get_totaldays/
 ## TimeSpan::get_TotalDays method
 
 
-Renvoie la valeur de l'objet [TimeSpan](../) actuel exprimée en jours entiers et fractionnaires.
+Retourne la valeur de l'objet [TimeSpan](../) actuel exprimée en jours entiers et fractionnaires.
 
 ```cpp
 double System::TimeSpan::get_TotalDays() const

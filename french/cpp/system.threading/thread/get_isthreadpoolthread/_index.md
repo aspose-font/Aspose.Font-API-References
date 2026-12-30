@@ -19,7 +19,7 @@ bool System::Threading::Thread::get_IsThreadPoolThread()
 
 ### ReturnValue
 
-Vrai si le thread fait partie de [ThreadPool](../../threadpool/), faux sinon.
+True si le thread fait partie de [ThreadPool](../../threadpool/), false sinon.
 
 ## Voir aussi
 

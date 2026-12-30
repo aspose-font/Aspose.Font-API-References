@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebRequest::BeginGetResponse metodo"
+title: "System::Net::HttpWebRequest::BeginGetResponse method"
 linktitle: "BeginGetResponse"
 second_title: "Aspose.Font per C++"
-description: "System::Net::HttpWebRequest::BeginGetResponse metodo. Avvia una richiesta asincrona per la risorsa in C++."
+description: "System::Net::HttpWebRequest::BeginGetResponse method. Avvia una richiesta asincrona per la risorsa in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.net/httpwebrequest/begingetresponse/
@@ -19,8 +19,8 @@ System::SharedPtr<IAsyncResult> System::Net::HttpWebRequest::BeginGetResponse(As
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| callback | AsyncCallback | Una callback da chiamare al completamento dell'operazione. |
-| stato | System::SharedPtr\<Object\> | Dati forniti dall'utente utilizzati per identificare in modo univoco ogni operazione asincrona. |
+| callback | AsyncCallback | Una callback da chiamare quando l'operazione è completata. |
+| state | System::SharedPtr\<Object\> | Dati forniti dall'utente usati per identificare in modo univoco ogni operazione asincrona. |
 
 ### ReturnValue
 
@@ -31,7 +31,6 @@ Un oggetto [IAsyncResult](../../../system/iasyncresult/) che rappresenta l'opera
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [HttpWebRequest](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

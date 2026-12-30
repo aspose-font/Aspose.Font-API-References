@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlDocument::CreateSignificantWhitespace"
 linktitle: "CreateSignificantWhitespace"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlDocument::CreateSignificantWhitespace. تُنشئ عقدة XmlSignificantWhitespace في C++."
+description: "طريقة System::Xml::XmlDocument::CreateSignificantWhitespace. تنشئ عقدة XmlSignificantWhitespace في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.xml/xmldocument/createsignificantwhitespace/
@@ -19,11 +19,11 @@ virtual SharedPtr<XmlSignificantWhitespace> System::Xml::XmlDocument::CreateSign
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| نص | const String\& | يجب أن يحتوي النص فقط على الأحرف التالية **'\x20'**, **'\x0d'**, **'\x0a'**, **'\x09'**. |
+| نص | const String\& | يجب أن تحتوي السلسلة على الأحرف التالية فقط **'\x20'**, **'\x0d'**, **'\x0a'**, **'\x09'**. |
 
 ### ReturnValue
 
-عقدة [XmlSignificantWhitespace](../../xmlsignificantwhitespace/) جديدة.
+عقدة جديدة [XmlSignificantWhitespace](../../xmlsignificantwhitespace/).
 
 ## انظر أيضًا
 

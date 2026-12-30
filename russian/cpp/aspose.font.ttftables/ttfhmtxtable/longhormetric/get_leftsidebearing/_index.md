@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric::get_LeftSideBearing метод"
+title: "метод Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric::get_LeftSideBearing"
 linktitle: "get_LeftSideBearing"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric::get_LeftSideBearing метод. Получает значение левого бокового отступа в C++."
+description: "метод Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric::get_LeftSideBearing. Получает значение левого бокового отступа в C++."
 type: docs
 weight: 300
 url: /ru/cpp/aspose.font.ttftables/ttfhmtxtable/longhormetric/get_leftsidebearing/

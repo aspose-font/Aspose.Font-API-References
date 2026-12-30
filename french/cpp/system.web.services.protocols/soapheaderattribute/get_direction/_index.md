@@ -19,11 +19,11 @@ SoapHeaderDirection System::Web::Services::Protocols::SoapHeaderAttribute::get_D
 
 ### ReturnValue
 
-La direction de l'en-tête SOAP.
+La direction de l’en-tête SOAP.
 ## Remarques
 
 
-Obtient la direction de l'en-tête SOAP.
+Obtient la direction de l’en-tête SOAP.
 ## Voir aussi
 
 * Enum [SoapHeaderDirection](../../soapheaderdirection/)

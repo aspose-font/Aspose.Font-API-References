@@ -2,7 +2,7 @@
 title: "System::Security::SecurityElement::IsValidAttributeValue طريقة"
 linktitle: "IsValidAttributeValue"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::SecurityElement::IsValidAttributeValue. تتحقق مما إذا كانت قيمة السمة صالحة في C++."
+description: "System::Security::SecurityElement::IsValidAttributeValue طريقة. يتحقق مما إذا كانت قيمة السمة صالحة في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.security/securityelement/isvalidattributevalue/
@@ -19,11 +19,11 @@ static bool System::Security::SecurityElement::IsValidAttributeValue(const Strin
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | القيمة للتحقق منها. |
+| القيمة | const String\& | القيمة للتحقق. |
 
 ### ReturnValue
 
-صحيح إذا كانت القيمة صالحة، خطأ إذا لم تكن كذلك.
+صحيح إذا كانت القيمة صالحة، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

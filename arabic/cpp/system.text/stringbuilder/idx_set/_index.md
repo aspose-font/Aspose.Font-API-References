@@ -1,10 +1,10 @@
 ---
-title: "طريقة System::Text::StringBuilder::idx_set"
+title: "System::Text::StringBuilder::idx_set طريقة"
 linktitle: "idx_set"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::StringBuilder::idx_set. تعيين حرف في الموضع المحدد في C++."
+description: "System::Text::StringBuilder::idx_set طريقة. يضبط الحرف في الموضع المحدد في C++."
 type: docs
-weight: 1100
+weight: 1200
 url: /ar/cpp/system.text/stringbuilder/idx_set/
 ---
 ## StringBuilder::idx_set method
@@ -19,7 +19,7 @@ void System::Text::StringBuilder::idx_set(int index, char_t c)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | الموضع في المُنشئ. |
+| المؤشر | int | الموضع في المُنشئ. |
 | c | char_t | الحرف المراد تعيينه. |
 
 ## انظر أيضًا

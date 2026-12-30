@@ -10,7 +10,7 @@ url: /de/cpp/system.net/cookiecollection/contains/
 ## CookieCollection::Contains method
 
 
-Überprüft, ob die Sammlung das angegebene Cookie enthält.
+Prüft, ob die Sammlung das angegebene Cookie enthält.
 
 ```cpp
 bool System::Net::CookieCollection::Contains(const System::SharedPtr<Cookie> &cookie) const override
@@ -23,7 +23,7 @@ bool System::Net::CookieCollection::Contains(const System::SharedPtr<Cookie> &co
 
 ### ReturnValue
 
-True, wenn die Sammlung das angegebene Cookie enthält, sonst false.
+Wahr, wenn die Sammlung das angegebene Cookie enthält, sonst falsch.
 
 ## Siehe auch
 

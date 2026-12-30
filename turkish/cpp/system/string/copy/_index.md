@@ -1,16 +1,16 @@
 ---
-title: "System::String::Copy yöntemi"
+title: "System::String::Copy metodu"
 linktitle: "Kopyala"
-second_title: "Aspose.Font için C++"
-description: "System::String::Copy yöntemi. C++'ta bir dize kopyası oluşturur."
+second_title: "Aspose.Font C++ için"
+description: "System::String::Copy metodu. C++'ta dize kopyası oluşturur."
 type: docs
-weight: 6500
+weight: 6600
 url: /tr/cpp/system/string/copy/
 ---
 ## String::Copy method
 
 
-String kopyası oluşturur.
+Dize kopyası oluşturur.
 
 ```cpp
 static String System::String::Copy(const String &str)
@@ -19,15 +19,14 @@ static String System::String::Copy(const String &str)
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| str | const String\& | [String](../) kopyalamak için. |
+| str | const String\& | Kopyalamak için [String](../). |
 
 ### ReturnValue
 
-Verilen dizeyin kopyası.
+Geçilen dizenin kopyası.
 
 ## Ayrıca Bakınız
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::Serialization::XmlSerializerImplementation::get_WriteMethods طريقة"
+title: "طريقة System::Xml::Serialization::XmlSerializerImplementation::get_WriteMethods"
 linktitle: "get_WriteMethods"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة get_WriteMethods في فئة System::Xml::Serialization::XmlSerializerImplementation بلغة C++."

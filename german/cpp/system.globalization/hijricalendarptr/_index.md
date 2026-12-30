@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::HijriCalendarPtr typedef"
+title: "System::Globalization::HijriCalendarPtr Typedef"
 linktitle: "HijriCalendarPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::HijriCalendarPtr typedef. HijriCalendar-Zeigertyp in C++."
+description: "System::Globalization::HijriCalendarPtr Typedef. HijriCalendar‑Zeigertyp in C++."
 type: docs
 weight: 5000
 url: /de/cpp/system.globalization/hijricalendarptr/

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::Collection::idx_set metodo"
+title: "Metodo System::Collections::ObjectModel::Collection::idx_set"
 linktitle: "idx_set"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::ObjectModel::Collection::idx_set metodo. Imposta il valore all'indice specificato in C++."
+description: "Metodo System::Collections::ObjectModel::Collection::idx_set. Imposta il valore all'indice specificato in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.collections.objectmodel/collection/idx_set/
@@ -19,7 +19,7 @@ virtual void System::Collections::ObjectModel::Collection<T>::idx_set(int index,
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice in cui impostare il valore. |
+| index | int | [Index](../../../system/index/) per impostare il valore a. |
 | valore | T | Valore da impostare all'indice specificato. |
 
 ## Vedi anche

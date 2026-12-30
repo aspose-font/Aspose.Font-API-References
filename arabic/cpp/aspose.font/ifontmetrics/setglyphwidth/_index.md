@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::IFontMetrics::SetGlyphWidth"
+title: "Aspose::Font::IFontMetrics::SetGlyphWidth طريقة"
 linktitle: "SetGlyphWidth"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::IFontMetrics::SetGlyphWidth. يحدد عرض الحرف في C++."
+description: "Aspose::Font::IFontMetrics::SetGlyphWidth طريقة. يضبط عرض الحرف في C++."
 type: docs
 weight: 2500
 url: /ar/cpp/aspose.font/ifontmetrics/setglyphwidth/
@@ -10,17 +10,17 @@ url: /ar/cpp/aspose.font/ifontmetrics/setglyphwidth/
 ## IFontMetrics::SetGlyphWidth method
 
 
-يضبط عرض الشكل.
+يضبط عرض glyph.
 
 ```cpp
-virtual void Aspose::Font::IFontMetrics::SetGlyphWidth(System::SharedPtr<Glyphs::GlyphId> glyphId, double value)=0
+virtual void Aspose::Font::IFontMetrics::SetGlyphWidth(const System::SharedPtr<Glyphs::GlyphId> &glyphId, double value)=0
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | معرف الحرف. |
-| قيمة | double | العرض الجديد |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | معرف الرمز. |
+| القيمة | double | العرض الجديد |
 
 ## انظر أيضًا
 

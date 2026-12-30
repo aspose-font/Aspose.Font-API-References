@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Security::Cryptography::X509Certificates::X509Extension::X509Extension"
+title: "System::Security::Cryptography::X509Certificates::X509Extension::X509Extension منشئ"
 linktitle: "X509Extension"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Security::Cryptography::X509Certificates::X509Extension::X509Extension. معلومات RTTI في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Extension::X509Extension منشئ. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography.x509certificates/x509extension/x509extension/
@@ -20,22 +20,21 @@ System::Security::Cryptography::X509Certificates::X509Extension::X509Extension(c
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | encoded_extension | const SharedPtr\<AsnEncodedData\>\& | البيانات المشفرة المرتبطة بالشهادة. |
-| حرجة | bool | إشارة الحرجية. |
+| حاسم | bool | علامة الحسم. |
 ## ملاحظات
 
 
-المُنشئ.
+منشئ.
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AsnEncodedData](../../../system.security.cryptography/asnencodeddata/)
 * Class [X509Extension](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)
 ## X509Extension::X509Extension(const SharedPtr\<Oid\>\&, const ByteArrayPtr\&, bool) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::X509Certificates::X509Extension::X509Extension(const SharedPtr<Oid> &oid, const ByteArrayPtr &raw_data, bool critical)
@@ -46,7 +45,7 @@ System::Security::Cryptography::X509Certificates::X509Extension::X509Extension(c
 | --- | --- | --- |
 | oid | const SharedPtr\<Oid\>\& | معرف [Object](../../../system/object/) المرتبط بالامتداد. |
 | raw_data | const ByteArrayPtr\& | البيانات الخام المرتبطة بالشهادة. |
-| حرجة | bool | إشارة الحرجية. |
+| حاسم | bool | علامة الحسم. |
 
 ## انظر أيضًا
 
@@ -59,7 +58,7 @@ System::Security::Cryptography::X509Certificates::X509Extension::X509Extension(c
 ## X509Extension::X509Extension(const String\&, const ByteArrayPtr\&, bool) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::X509Certificates::X509Extension::X509Extension(const String &oid, const ByteArrayPtr &raw_data, bool critical)
@@ -70,7 +69,7 @@ System::Security::Cryptography::X509Certificates::X509Extension::X509Extension(c
 | --- | --- | --- |
 | oid | const String\& | معرف [Object](../../../system/object/) المرتبط بالامتداد. |
 | raw_data | const ByteArrayPtr\& | البيانات الخام المرتبطة بالشهادة. |
-| حرجة | bool | إشارة الحرجية. |
+| حاسم | bool | علامة الحسم. |
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Graphics::FillRectangles"
 linktitle: "FillRectangles"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Graphics::FillRectangles. تقوم بملء سلسلة من المستطيلات باستخدام الفرشاة المحددة في C++."
+description: "طريقة System::Drawing::Graphics::FillRectangles. يملأ سلسلة من المستطيلات باستخدام الفرشاة المحددة في C++."
 type: docs
 weight: 3800
 url: /ar/cpp/system.drawing/graphics/fillrectangles/
@@ -19,7 +19,7 @@ void System::Drawing::Graphics::FillRectangles(const SharedPtr<Brush> &brush, co
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| فرشاة | const SharedPtr\<Brush\>\& | فرشاة لاستخدامها عند ملء المستطيلات |
+| brush | const SharedPtr\<Brush\>\& | فرشاة لاستخدامها عند ملء المستطيلات |
 | rects | const ArrayPtr\<Rectangle\>\& | [Array](../../../system/array/) من المستطيلات للرسم |
 
 ## انظر أيضًا
@@ -43,7 +43,7 @@ void System::Drawing::Graphics::FillRectangles(const SharedPtr<Brush> &brush, co
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| فرشاة | const SharedPtr\<Brush\>\& | فرشاة لاستخدامها عند ملء المستطيلات |
+| brush | const SharedPtr\<Brush\>\& | فرشاة لاستخدامها عند ملء المستطيلات |
 | rects | const ArrayPtr\<RectangleF\>\& | [Array](../../../system/array/) من المستطيلات للرسم |
 
 ## انظر أيضًا

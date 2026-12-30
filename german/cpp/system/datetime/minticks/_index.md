@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::MinTicks-Feld"
+title: "System::DateTime::MinTicks Feld"
 linktitle: "MinTicks"
 second_title: "Aspose.Font für C++"
-description: "System::DateTime::MinTicks-Feld. Die minimale Anzahl von Ticks, die eine Instanz der DateTime-Klasse in C++ darstellen kann."
+description: "System::DateTime::MinTicks Feld. Die minimale Anzahl von Ticks, die eine Instanz der DateTime‑Klasse in C++ darstellen kann."
 type: docs
 weight: 7400
 url: /de/cpp/system/datetime/minticks/

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Windows::Forms::Control::ControlCollection::AddRange"
+title: "System::Windows::Forms::Control::ControlCollection::AddRange metodo"
 linktitle: "AddRange"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Windows::Forms::Control::ControlCollection::AddRange. Aggiunge diversi controlli nella collezione in C++."
+description: "System::Windows::Forms::Control::ControlCollection::AddRange metodo. Aggiunge diversi controlli nella collezione in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.windows.forms/control/controlcollection/addrange/

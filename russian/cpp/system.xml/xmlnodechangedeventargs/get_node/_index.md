@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlNodeChangedEventArgs::get_Node()
 
 ### ReturnValue
 
-[XmlNode](../../xmlnode/), который добавляется, удаляется или изменяется; этот метод никогда не возвращает **nullptr**.
+Элемент [XmlNode](../../xmlnode/) который добавляется, удаляется или изменяется; этот метод никогда не возвращает **nullptr**.
 
 ## См. также
 

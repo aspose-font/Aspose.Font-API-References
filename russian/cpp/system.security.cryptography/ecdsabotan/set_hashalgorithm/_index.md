@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::ECDsaBotan::set_HashAlgorithm метод"
+title: "Метод System::Security::Cryptography::ECDsaBotan::set_HashAlgorithm"
 linktitle: "set_HashAlgorithm"
 second_title: "Aspose.Font для C++"
 description: "System::Security::Cryptography::ECDsaBotan::set_HashAlgorithm метод. Устанавливает алгоритм хеширования в C++."
@@ -19,7 +19,7 @@ void System::Security::Cryptography::ECDsaBotan::set_HashAlgorithm(const HashAlg
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const HashAlgorithmName\& | Имя алгоритма хеширования. |
+| value | const HashAlgorithmName\& | Имя алгоритма хеширования. |
 
 ## См. также
 

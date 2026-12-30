@@ -1,10 +1,10 @@
 ---
-title: "méthode System::String::PadLeft"
+title: "System::String::PadLeft méthode"
 linktitle: "PadLeft"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::String::PadLeft. Ajoute un remplissage à gauche de la chaîne originale en C++."
+description: "Méthode System::String::PadLeft. Ajoute un remplissage à gauche de la chaîne originale en C++."
 type: docs
-weight: 3500
+weight: 3600
 url: /fr/cpp/system/string/padleft/
 ---
 ## String::PadLeft method
@@ -28,7 +28,6 @@ String System::String::PadLeft(int totalWidth, char_t c=u' ') const
 
 ## Voir aussi
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

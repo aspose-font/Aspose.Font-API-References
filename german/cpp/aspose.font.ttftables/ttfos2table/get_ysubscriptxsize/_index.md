@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfos2table/get_ysubscriptxsize/
 ## TtfOs2Table::get_YSubscriptXSize method
 
 
-Ruft den Wert von YSubscriptXSize ab.
+Liest den Wert von YSubscriptXSize.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfOs2Table::get_YSubscriptXSize() const

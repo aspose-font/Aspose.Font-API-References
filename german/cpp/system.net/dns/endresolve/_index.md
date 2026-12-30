@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Dns::EndResolve Methode"
+title: "System::Net::Dns::EndResolve-Methode"
 linktitle: "EndResolve"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Dns::EndResolve Methode. Wartet, bis der angegebene asynchrone Vorgang zur Erstellung einer neuen IPHostEntry-class Instanz in C++ abgeschlossen ist."
+description: "System::Net::Dns::EndResolve-Methode. Wartet, bis die angegebene asynchrone Operation zur Erstellung einer neuen IPHostEntry-Klasseninstanz in C++ abgeschlossen ist."
 type: docs
 weight: 800
 url: /de/cpp/system.net/dns/endresolve/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/dns/endresolve/
 ## Dns::EndResolve method
 
 
-Wartet, bis die angegebene asynchrone Operation zur Erstellung einer neuen IPHostEntry-class-Instanz abgeschlossen ist.
+Wartet, bis die angegebene asynchrone Operation zum Erstellen einer neuen IPHostEntry-Klasse-Instanz abgeschlossen ist.
 
 ```cpp
 static System::SharedPtr<IPHostEntry> System::Net::Dns::EndResolve(System::SharedPtr<IAsyncResult> asyncResult)

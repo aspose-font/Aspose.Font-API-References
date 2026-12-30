@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::FontMetrics::MeasureString metodu"
 linktitle: "MeasureString"
-second_title: "Aspose.Font için C++"
-description: "Aspose::Font::FontMetrics::MeasureString metodu. Dizeyi ölçer ve dize genişliğini C++'da döndürür."
+second_title: "Aspose.Font C++ için"
+description: "Aspose::Font::FontMetrics::MeasureString metodu. Dizeyi ölçer ve C++'da dize genişliğini döndürür."
 type: docs
 weight: 1900
 url: /tr/cpp/aspose.font/fontmetrics/measurestring/
@@ -13,13 +13,13 @@ url: /tr/cpp/aspose.font/fontmetrics/measurestring/
 Dizeyi ölçer ve dize genişliğini döndürür.
 
 ```cpp
-double Aspose::Font::FontMetrics::MeasureString(System::String unicode, double fontSize) override=0
+double Aspose::Font::FontMetrics::MeasureString(const System::String &unicode, double fontSize) override=0
 ```
 
 
 | Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| unicode | System::String | Unicode dizesi. |
+| unicode | const System::String\& | Unicode dizesi. |
 | fontSize | double | [Font](../../font/) boyutu. |
 
 ### ReturnValue

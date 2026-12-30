@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::DateTimeFormatInfo::get_PMDesignator Methode"
+title: "System::Globalization::DateTimeFormatInfo::get_PMDesignator-Methode"
 linktitle: "get_PMDesignator"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::DateTimeFormatInfo::get_PMDesignator Methode. Gibt den PM-Bezeichner in C++ zurück."
+description: "System::Globalization::DateTimeFormatInfo::get_PMDesignator-Methode. Gibt das PM-Designatorzeichen in C++ zurück."
 type: docs
 weight: 2000
 url: /de/cpp/system.globalization/datetimeformatinfo/get_pmdesignator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/datetimeformatinfo/get_pmdesignator/
 ## DateTimeFormatInfo::get_PMDesignator method
 
 
-Liefert das PM‑Kennzeichen.
+Liefert PM-Bezeichner.
 
 ```cpp
 String System::Globalization::DateTimeFormatInfo::get_PMDesignator() const
@@ -19,7 +19,7 @@ String System::Globalization::DateTimeFormatInfo::get_PMDesignator() const
 
 ### ReturnValue
 
-PM-Bezeichnerzeichenfolge.
+PM-Designatorzeichenfolge.
 
 ## Siehe auch
 

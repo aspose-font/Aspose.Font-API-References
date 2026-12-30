@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::ReadOnlyCollection::get_Count-Methode"
+title: "System::Collections::ObjectModel::ReadOnlyCollection::get_Count method"
 linktitle: "get_Count"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::get_Count-Methode. Gibt die Anzahl der Containerelemente in C++ zurück."
+description: "System::Collections::ObjectModel::ReadOnlyCollection::get_Count method. Ruft die Anzahl der Containerelemente in C++ ab."
 type: docs
 weight: 400
 url: /de/cpp/system.collections.objectmodel/readonlycollection/get_count/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.objectmodel/readonlycollection/get_count/
 ## ReadOnlyCollection::get_Count method
 
 
-Gibt die Anzahl der Container‑Elemente zurück.
+Ermittelt die Anzahl der Container-Elemente.
 
 ```cpp
 virtual int System::Collections::ObjectModel::ReadOnlyCollection<T>::get_Count() const override

@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Color::get_IndianRed méthode"
-linktitle: "get_RougeIndien"
+linktitle: "get_IndianRed"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Color::get_IndianRed méthode. Renvoie une couleur dont la valeur ARGB en notation hexadécimale est #FFCD5C5C en C++."
 type: docs
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_IndianRed()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

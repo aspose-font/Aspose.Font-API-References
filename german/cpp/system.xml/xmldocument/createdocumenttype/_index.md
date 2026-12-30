@@ -1,8 +1,8 @@
 ---
-title: "Methode System::Xml::XmlDocument::CreateDocumentType"
+title: "System::Xml::XmlDocument::CreateDocumentType Methode"
 linktitle: "CreateDocumentType"
 second_title: "Aspose.Font für C++"
-description: "Methode System::Xml::XmlDocument::CreateDocumentType. Gibt ein neues XmlDocumentType-Objekt in C++ zurück."
+description: "System::Xml::XmlDocument::CreateDocumentType Methode. Gibt ein neues XmlDocumentType-Objekt in C++ zurück."
 type: docs
 weight: 700
 url: /de/cpp/system.xml/xmldocument/createdocumenttype/

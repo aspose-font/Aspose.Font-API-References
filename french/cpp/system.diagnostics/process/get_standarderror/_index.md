@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::Process::get_StandardError méthode"
+title: "méthode System::Diagnostics::Process::get_StandardError"
 linktitle: "get_StandardError"
 second_title: "Aspose.Font pour C++"
-description: "System::Diagnostics::Process::get_StandardError méthode. Fournit un lecteur pour lire la sortie d'erreur du processus. Non implémenté en C++."
+description: "méthode System::Diagnostics::Process::get_StandardError. Fournit un lecteur pour lire la sortie d'erreur du processus. Non implémenté en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.diagnostics/process/get_standarderror/

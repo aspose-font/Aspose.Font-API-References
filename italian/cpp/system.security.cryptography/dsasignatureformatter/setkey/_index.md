@@ -1,21 +1,25 @@
 ---
-title: "Metodo System::Security::Cryptography::DSASignatureFormatter::SetKey"
+title: "System::Security::Cryptography::DSASignatureFormatter::SetKey metodo"
 linktitle: "SetKey"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::DSASignatureFormatter::SetKey. NON IMPLEMENTATO in C++."
+description: "System::Security::Cryptography::DSASignatureFormatter::SetKey metodo. Imposta la chiave da utilizzare per la firma in C++."
 type: docs
-weight: 300
+weight: 400
 url: /it/cpp/system.security.cryptography/dsasignatureformatter/setkey/
 ---
 ## DSASignatureFormatter::SetKey method
 
 
-NON IMPLEMENTATO.
+Imposta la chiave da utilizzare per la firma.
 
 ```cpp
 void System::Security::Cryptography::DSASignatureFormatter::SetKey(SharedPtr<AsymmetricAlgorithm> key) override
 ```
 
+
+| Parametro | Tipo | Descrizione |
+| --- | --- | --- |
+| key | SharedPtr\<AsymmetricAlgorithm\> | [DSA](../../dsa/) algoritmo che contiene la chiave privata. |
 
 ## Vedi anche
 

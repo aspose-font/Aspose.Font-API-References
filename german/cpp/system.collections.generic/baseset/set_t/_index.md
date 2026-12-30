@@ -4,7 +4,7 @@ linktitle: "set_t"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::Generic::BaseSet::set_t Typedef. Unterliegender Datentyp in C++."
 type: docs
-weight: 2400
+weight: 2500
 url: /de/cpp/system.collections.generic/baseset/set_t/
 ---
 ## set_t typedef
@@ -13,7 +13,7 @@ url: /de/cpp/system.collections.generic/baseset/set_t/
 Zugrundeliegender Datentyp.
 
 ```cpp
-using System::Collections::Generic::BaseSet< T, SET_T >::set_t =  SET_T
+using System::Collections::Generic::BaseSet< T, SET_T >::set_t = SET_T
 ```
 
 ## Siehe auch

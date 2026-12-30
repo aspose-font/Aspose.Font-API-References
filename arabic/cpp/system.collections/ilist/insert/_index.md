@@ -19,7 +19,7 @@ virtual void System::Collections::IList::Insert(int index, SharedPtr<System::Obj
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | الفهرس لإدراج العنصر فيه. |
+| المؤشر | int | الفهرس لإدراج العنصر فيه. |
 | item | SharedPtr\<System::Object\> | العنصر المراد إدراجه. |
 
 ## انظر أيضًا

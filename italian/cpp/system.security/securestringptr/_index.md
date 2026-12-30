@@ -2,7 +2,7 @@
 title: "System::Security::SecureStringPtr typedef"
 linktitle: "SecureStringPtr"
 second_title: "Aspose.Font per C++"
-description: "System::Security::SecureStringPtr typedef. Tipo puntatore SecureString in C++."
+description: "System::Security::SecureStringPtr typedef. Tipo di puntatore SecureString in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.security/securestringptr/

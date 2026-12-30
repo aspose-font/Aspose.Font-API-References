@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpVersion::HttpVersion конструктор"
+title: "Конструктор System::Net::HttpVersion::HttpVersion"
 linktitle: "HttpVersion"
 second_title: "Aspose.Font для C++"
-description: "System::Net::HttpVersion::HttpVersion конструктор. Удаленный конструктор по умолчанию в C++."
+description: "Конструктор System::Net::HttpVersion::HttpVersion. Удалённый конструктор по умолчанию в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net/httpversion/httpversion/

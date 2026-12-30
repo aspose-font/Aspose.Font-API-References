@@ -1,9 +1,9 @@
 ---
 title: "الفئة TtfStatTable.AxisValue"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "الفئة Aspose.Font.TtfTables.TtfStatTableAxisValue. يمثل سجل AxisValue"
+description: "الفئة Aspose.Font.TtfTables.TtfStatTableAxisValue. تمثّل سجل AxisValue."
 type: docs
-weight: 1320
+weight: 1360
 url: /ar/net/aspose.font.ttftables/ttfstattable.axisvalue/
 ---
 ## TtfStatTable.AxisValue class
@@ -18,16 +18,16 @@ public class AxisValue
 
 | الاسم | الوصف |
 | --- | --- |
-| [AxisValue](../../aspose.font.ttftables/ttfstattable.axisvalue/.ctor)(ushort, float) | الباني |
+| [AxisValue](../../aspose.font.ttftables/ttfstattable.axisvalue/.ctor)(ushort, float) | منشئ |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [AxisIndex](../../aspose.font.ttftables/ttfstattable.axisvalue/axisindex) { get; } | يحصل على حقل axisIndex. المواصفة: فهرس يبدأ من الصفر داخل مصفوفة سجلات المحور لتحديد المحور الذي ينطبق عليه هذه القيمة. يجب أن يكون أقل من designAxisCount. |
-| [Value](../../aspose.font.ttftables/ttfstattable.axisvalue/value) { get; } | يحصل على قيمة رقمية لهذه السمة. |
+| [AxisIndex](../../aspose.font.ttftables/ttfstattable.axisvalue/axisindex) { get; } | يحصل على حقل axisIndex. المواصفة: فهرس يبدأ من الصفر داخل مصفوفة سجلات المحور لتحديد المحور الذي ينطبق عليه هذه القيمة. يجب أن يكون أصغر من designAxisCount. |
+| [Value](../../aspose.font.ttftables/ttfstattable.axisvalue/value) { get; } | يحصل على قيمة رقمية لهذه القيمة السِّمِيَّة. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfStatTable](../ttfstattable/)
 * namespace [Aspose.Font.TtfTables](../../aspose.font.ttftables/)

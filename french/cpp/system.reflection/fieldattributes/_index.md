@@ -4,7 +4,7 @@ linktitle: "FieldAttributes"
 second_title: "Aspose.Font pour C++"
 description: "System::Reflection::FieldAttributes enum. Attributs de champ reflétés en C++."
 type: docs
-weight: 1200
+weight: 1300
 url: /fr/cpp/system.reflection/fieldattributes/
 ---
 ## FieldAttributes enum
@@ -20,25 +20,25 @@ enum class FieldAttributes
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| FieldAccessMask | 7 | Masque d'accès aux membres. Utilisez ce masque pour récupérer les informations d'accessibilité. |
+| FieldAccessMask | 7 | Masque d’accès aux membres. Utilisez ce masque pour récupérer les informations d’accessibilité. |
 | PrivateScope | 0 | Membres non référencables. |
 | Private | 1 | Membres privés. |
-| FamANDAssem | 2 | Membres privés et à portée d'assembly. |
-| Assembly | 3 | Membres à portée d'assembly. |
-| Famille | 4 | Membres accessibles par type et sous-types. |
-| FamORAssem | 5 | Membres accessibles par type, sous-types et assembly. |
-| Public | 6 | Membres accessibles par tout le monde. |
-| Statique | 16 | Membres statiques par opposition aux membres d'instance. |
+| FamANDAssem | 2 | Membres privés et limités à l'assembly. |
+| Assembly | 3 | Membres limités à l'assembly. |
+| Family | 4 | Membres accessibles par le type et ses sous-types. |
+| FamORAssem | 5 | Membres accessibles par le type, les sous-types et l'assembly. |
+| Public | 6 | Membres accessibles par n'importe qui. |
+| Static | 16 | Membres statiques par opposition aux membres d'instance. |
 | InitOnly | 32 | Membres const qui ne peuvent être initialisés qu'une fois et ne peuvent pas être modifiés. |
 | Littéral | 64 | Membres constants à la compilation. |
 | NotSerialized | 128 | Membres non sérialisés. |
-| SpecialName | 512 | Champ spécial parmi les noms ci‑dessous. |
+| SpecialName | 512 | Champ spécial parmi les noms ci-dessous. |
 | PinvokeImpl | 8192 | Implémentation interopérabilité transférée. |
-| ReservedMask | 38144 | Drapeaux réservés à l'usage du runtime uniquement. |
-| RTSpecialName | 1024 | Runtim devrait vérifier l'encodage du nom. |
-| HasFieldMarshal | 4096 | Les informations de marshaling sont présentes. |
+| ReservedMask | 38144 | Drapeaux réservés à l'usage uniquement à l'exécution. |
+| RTSpecialName | 1024 | Le Runtime doit vérifier l'encodage du nom. |
+| HasFieldMarshal | 4096 | Les informations de marshalling sont présentes. |
 | HasDefault | 32768 | La valeur par défaut est présente. |
-| HasFieldRVA | 256 | RVA est présent. |
+| HasFieldRVA | 256 | Le RVA est présent. |
 
 ## Voir aussi
 

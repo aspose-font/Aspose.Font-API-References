@@ -10,7 +10,7 @@ url: /de/cpp/system/boolean/parse/
 ## Boolean::Parse method
 
 
-Konvertiert die angegebene Zeichenkette in einen Wert des bool-Typs.
+Konvertiert die angegebene Zeichenkette in einen bool‑Wert.
 
 ```cpp
 static bool System::Boolean::Parse(const String &value)
@@ -19,7 +19,7 @@ static bool System::Boolean::Parse(const String &value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const String\& | Die Zeichenkette zum Konvertieren. |
+| Wert | const String\& | Die zu konvertierende Zeichenkette. |
 
 ### ReturnValue
 

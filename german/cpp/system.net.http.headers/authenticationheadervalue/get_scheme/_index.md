@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::AuthenticationHeaderValue::get_Scheme-Methode"
+title: "System::Net::Http::Headers::AuthenticationHeaderValue::get_Scheme Methode"
 linktitle: "get_Scheme"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::AuthenticationHeaderValue::get_Scheme-Methode. RTTI-Informationen in C++."
+description: "System::Net::Http::Headers::AuthenticationHeaderValue::get_Scheme Methode. RTTI-Informationen in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.net.http.headers/authenticationheadervalue/get_scheme/

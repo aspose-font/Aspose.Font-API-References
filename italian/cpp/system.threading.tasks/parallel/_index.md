@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::Parallel classe"
+title: "Classe System::Threading::Tasks::Parallel"
 linktitle: "Parallel"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::Tasks::Parallel classe. Fornisce supporto per cicli e regioni parallele in C++."
+description: "Classe System::Threading::Tasks::Parallel. Fornisce supporto per cicli e regioni parallele in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.threading.tasks/parallel/
@@ -10,7 +10,7 @@ url: /it/cpp/system.threading.tasks/parallel/
 ## Parallel class
 
 
-Fornisce supporto per cicli e regioni paralleli.
+Fornisce supporto per cicli e regioni parallele.
 
 ```cpp
 class Parallel

@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschematype/get_derivedby/
 ## XmlSchemaType::get_DerivedBy method
 
 
-Gibt die nach der Kompilierung ermittelten Informationen darüber zurück, wie dieses Element von seinem Basistyp abgeleitet wurde.
+Gibt die nach der Kompilierung erzeugten Informationen darüber zurück, wie dieses Element von seinem Basistyp abgeleitet wurde.
 
 ```cpp
 XmlSchemaDerivationMethod System::Xml::Schema::XmlSchemaType::get_DerivedBy()

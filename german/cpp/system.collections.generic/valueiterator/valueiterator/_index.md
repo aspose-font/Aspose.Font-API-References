@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::ValueIterator::ValueIterator Konstruktor"
 linktitle: "ValueIterator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::ValueIterator::ValueIterator-Konstruktor. Konstruktor in C++."
+description: "System::Collections::Generic::ValueIterator::ValueIterator Konstruktor. Konstruktor in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.collections.generic/valueiterator/valueiterator/
@@ -50,7 +50,7 @@ System::Collections::Generic::ValueIterator<Dict>::ValueIterator(typename Dict::
 ## ValueIterator::ValueIterator(ValueIterator\&&) constructor
 
 
-Move-Konstruktor.
+Move‑Konstruktor.
 
 ```cpp
 System::Collections::Generic::ValueIterator<Dict>::ValueIterator(ValueIterator &&other) noexcept
@@ -59,11 +59,10 @@ System::Collections::Generic::ValueIterator<Dict>::ValueIterator(ValueIterator &
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| andere | ValueIterator\&& | Iterator, von dem Daten verschoben werden. |
+| anderes | ValueIterator\&& | Iteratro zum Verschieben von Daten aus. |
 
 ## Siehe auch
 
-* Class [ValueIterator](../)
 * Class [ValueIterator](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

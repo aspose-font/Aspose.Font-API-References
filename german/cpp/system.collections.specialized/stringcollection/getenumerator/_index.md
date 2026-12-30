@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.specialized/stringcollection/getenumerator/
 ## StringCollection::GetEnumerator method
 
 
-Ermittelt den Enumerator, der durch die aktuelle Sammlung iteriert.
+Liefert den Enumerator, der durch die aktuelle Sammlung iteriert.
 
 ```cpp
 SharedPtr<Generic::IEnumerator<System::String>> System::Collections::Specialized::StringCollection::GetEnumerator() override

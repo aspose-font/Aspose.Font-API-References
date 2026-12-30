@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextReader::get_QuoteChar méthode"
+title: "Méthode System::Xml::XmlTextReader::get_QuoteChar"
 linktitle: "get_QuoteChar"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlTextReader::get_QuoteChar méthode. Retourne le caractère de guillemet utilisé pour entourer la valeur d'un nœud d'attribut en C++."
+description: "Méthode System::Xml::XmlTextReader::get_QuoteChar. Retourne le caractère de guillemet utilisé pour entourer la valeur d'un nœud d'attribut en C++."
 type: docs
 weight: 2700
 url: /fr/cpp/system.xml/xmltextreader/get_quotechar/

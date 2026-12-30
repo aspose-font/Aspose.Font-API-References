@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlelement/removeattribute/
 ## XmlElement::RemoveAttribute(String, String) method
 
 
-Entfernt ein Attribut mit dem angegebenen lokalen Namen und Namespace-URI. (Falls das entfernte Attribut einen Standardwert hat, wird dieser sofort ersetzt).
+Entfernt ein Attribut mit dem angegebenen lokalen Namen und der Namespace-URI. (Falls das entfernte Attribut einen Standardwert hat, wird dieser sofort ersetzt).
 
 ```cpp
 virtual void System::Xml::XmlElement::RemoveAttribute(String localName, String namespaceURI)
@@ -40,7 +40,7 @@ virtual void System::Xml::XmlElement::RemoveAttribute(String name)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Name | String | Der Name des zu entfernenden Attributs. Dies ist ein qualifizierter Name. Er wird mit dem **get_Name**‑Wert des passenden Knotens abgeglichen. |
+| Name | String | Der Name des zu entfernenden Attributs. Dies ist ein qualifizierter Name. Er wird mit dem **get_Name**-Wert des passenden Knotens abgeglichen. |
 
 ## Siehe auch
 

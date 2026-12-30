@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::Dispose Methode"
+title: "System::Net::Sockets::Socket::Dispose method"
 linktitle: "Dispose"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::Socket::Dispose Methode. Tut nichts in C++."
+description: "System::Net::Sockets::Socket::Dispose method. Führt in C++ nichts aus."
 type: docs
 weight: 1300
 url: /de/cpp/system.net.sockets/socket/dispose/

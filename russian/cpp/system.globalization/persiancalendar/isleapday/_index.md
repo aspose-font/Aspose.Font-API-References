@@ -1,8 +1,8 @@
 ---
-title: "Метод IsLeapDay класса System::Globalization::PersianCalendar"
+title: "System::Globalization::PersianCalendar::IsLeapDay метод"
 linktitle: "IsLeapDay"
 second_title: "Aspose.Font для C++"
-description: "Метод IsLeapDay класса System::Globalization::PersianCalendar. Проверяет, является ли день високосным в C++."
+description: "System::Globalization::PersianCalendar::IsLeapDay метод. Проверяет, является ли день високосным в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.globalization/persiancalendar/isleapday/
@@ -25,7 +25,7 @@ virtual bool System::Globalization::Calendar::IsLeapDay(int year, int month, int
 
 ### ReturnValue
 
-True, если указанная дата является високосной, false в противном случае.
+True, если указанная дата является високосной, иначе false.
 
 ## См. также
 
@@ -51,7 +51,7 @@ bool System::Globalization::PersianCalendar::IsLeapDay(int year, int month, int 
 
 ### ReturnValue
 
-True, если указанная дата является високосной, false в противном случае.
+True, если указанная дата является високосной, иначе false.
 
 ## См. также
 

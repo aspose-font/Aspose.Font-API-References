@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/icuencoding/getmaxcharcount/
 ## ICUEncoding::GetMaxCharCount method
 
 
-Получить максимальное количество символов, необходимое для декодирования указанного количества байтов.
+Получить максимальное количество символов, необходимое для декодирования заданного количества байтов.
 
 ```cpp
 int System::Text::ICUEncoding::GetMaxCharCount(int byte_count) override

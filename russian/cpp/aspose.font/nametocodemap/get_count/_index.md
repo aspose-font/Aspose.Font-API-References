@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::NameToCodeMap::get_Count метод"
+title: "Aspose::Font::NameToCodeMap::get_Count method"
 linktitle: "get_Count"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::NameToCodeMap::get_Count метод. Получает количество пар имя‑код в карте в C++."
+description: "Aspose::Font::NameToCodeMap::get_Count method. Получает количество пар имя‑код в карте в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font/nametocodemap/get_count/

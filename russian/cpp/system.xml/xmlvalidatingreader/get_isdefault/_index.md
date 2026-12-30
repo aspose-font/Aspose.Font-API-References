@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::get_IsDefault метод"
-linktitle: "The number of attributes on the current node. This number includes default attributes."
+title: "System::Xml::XmlValidatingReader::get_IsDefault method"
+linktitle: "get_IsDefault"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlValidatingReader::get_IsDefault метод. Возвращает значение, указывающее, является ли текущий узел атрибутом, сгенерированным из значения по умолчанию, определённого в определении типа документа (DTD) или схеме в C++."
+description: "System::Xml::XmlValidatingReader::get_IsDefault method. Возвращает значение, указывающее, является ли текущий узел атрибутом, сгенерированным из значения по умолчанию, определённого в определении типа документа (DTD) или схеме в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.xml/xmlvalidatingreader/get_isdefault/

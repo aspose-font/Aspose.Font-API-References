@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Sockets::Socket::SendTo méthode"
-linktitle: "EnvoyerÀ"
+linktitle: "SendTo"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Sockets::Socket::SendTo méthode. Envoie les données spécifiées à l'extrémité spécifiée en C++."
 type: docs
@@ -21,9 +21,9 @@ int32_t System::Net::Sockets::Socket::SendTo(System::ArrayPtr<uint8_t> buffer, i
 | --- | --- | --- |
 | tampon | System::ArrayPtr\<uint8_t\> | Les données à envoyer. |
 | décalage | int32_t | Le décalage en octets dans le tableau spécifié. |
-| taille | int32_t | Le nombre d'octets dans le tableau spécifié à partir du paramètre 'offset'. |
+| size | int32_t | Le nombre d'octets dans le tableau spécifié à partir du paramètre 'offset'. |
 | socketFlags | SocketFlags | Le comportement d'envoi. |
-| remoteEP | System::SharedPtr\<EndPoint\> | L'endpoint distant. |
+| remoteEP | System::SharedPtr\<EndPoint\> | L'extrémité distante. |
 
 ### ReturnValue
 
@@ -51,9 +51,9 @@ int32_t System::Net::Sockets::Socket::SendTo(System::ArrayPtr<uint8_t> buffer, i
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | tampon | System::ArrayPtr\<uint8_t\> | Les données à envoyer. |
-| taille | int32_t | Le nombre d'octets dans le tableau spécifié. |
+| size | int32_t | Le nombre d'octets dans le tableau spécifié. |
 | socketFlags | SocketFlags | Le comportement d'envoi. |
-| remoteEP | System::SharedPtr\<EndPoint\> | L'endpoint distant. |
+| remoteEP | System::SharedPtr\<EndPoint\> | L'extrémité distante. |
 
 ### ReturnValue
 
@@ -82,7 +82,7 @@ int32_t System::Net::Sockets::Socket::SendTo(System::ArrayPtr<uint8_t> buffer, S
 | --- | --- | --- |
 | tampon | System::ArrayPtr\<uint8_t\> | Les données à envoyer. |
 | socketFlags | SocketFlags | Le comportement d'envoi. |
-| remoteEP | System::SharedPtr\<EndPoint\> | L'endpoint distant. |
+| remoteEP | System::SharedPtr\<EndPoint\> | L'extrémité distante. |
 
 ### ReturnValue
 
@@ -110,7 +110,7 @@ int32_t System::Net::Sockets::Socket::SendTo(System::ArrayPtr<uint8_t> buffer, S
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | tampon | System::ArrayPtr\<uint8_t\> | Les données à envoyer. |
-| remoteEP | System::SharedPtr\<EndPoint\> | L'endpoint distant. |
+| remoteEP | System::SharedPtr\<EndPoint\> | L'extrémité distante. |
 
 ### ReturnValue
 
@@ -138,9 +138,9 @@ int32_t System::Net::Sockets::Socket::SendTo(System::Details::ArrayView<uint8_t>
 | --- | --- | --- |
 | tampon | System::Details::ArrayView\<uint8_t\> | Les données à envoyer. |
 | décalage | int32_t | Le décalage en octets dans le tableau spécifié. |
-| taille | int32_t | Le nombre d'octets dans le tableau spécifié à partir du paramètre 'offset'. |
+| size | int32_t | Le nombre d'octets dans le tableau spécifié à partir du paramètre 'offset'. |
 | socketFlags | SocketFlags | Le comportement d'envoi. |
-| remoteEP | System::SharedPtr\<EndPoint\> | L'endpoint distant. |
+| remoteEP | System::SharedPtr\<EndPoint\> | L'extrémité distante. |
 
 ### ReturnValue
 
@@ -167,9 +167,9 @@ int32_t System::Net::Sockets::Socket::SendTo(System::Details::ArrayView<uint8_t>
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | tampon | System::Details::ArrayView\<uint8_t\> | Les données à envoyer. |
-| taille | int32_t | Le nombre d'octets dans le tableau spécifié. |
+| size | int32_t | Le nombre d'octets dans le tableau spécifié. |
 | socketFlags | SocketFlags | Le comportement d'envoi. |
-| remoteEP | System::SharedPtr\<EndPoint\> | L'endpoint distant. |
+| remoteEP | System::SharedPtr\<EndPoint\> | L'extrémité distante. |
 
 ### ReturnValue
 
@@ -197,7 +197,7 @@ int32_t System::Net::Sockets::Socket::SendTo(System::Details::ArrayView<uint8_t>
 | --- | --- | --- |
 | tampon | System::Details::ArrayView\<uint8_t\> | Les données à envoyer. |
 | socketFlags | SocketFlags | Le comportement d'envoi. |
-| remoteEP | System::SharedPtr\<EndPoint\> | L'endpoint distant. |
+| remoteEP | System::SharedPtr\<EndPoint\> | L'extrémité distante. |
 
 ### ReturnValue
 
@@ -224,7 +224,7 @@ int32_t System::Net::Sockets::Socket::SendTo(System::Details::ArrayView<uint8_t>
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | tampon | System::Details::ArrayView\<uint8_t\> | Les données à envoyer. |
-| remoteEP | System::SharedPtr\<EndPoint\> | L'endpoint distant. |
+| remoteEP | System::SharedPtr\<EndPoint\> | L'extrémité distante. |
 
 ### ReturnValue
 
@@ -251,9 +251,9 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::SendTo(System::Detai
 | --- | --- | --- |
 | tampon | System::Details::StackArray\<uint8_t, N\>\& | Les données à envoyer. |
 | décalage | int32_t | Le décalage en octets dans le tableau spécifié. |
-| taille | int32_t | Le nombre d'octets dans le tableau spécifié à partir du paramètre 'offset'. |
+| size | int32_t | Le nombre d'octets dans le tableau spécifié à partir du paramètre 'offset'. |
 | socketFlags | SocketFlags | Le comportement d'envoi. |
-| remoteEP | System::SharedPtr\<EndPoint\> | L'endpoint distant. |
+| remoteEP | System::SharedPtr\<EndPoint\> | L'extrémité distante. |
 
 ### ReturnValue
 
@@ -280,9 +280,9 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::SendTo(System::Detai
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | tampon | System::Details::StackArray\<uint8_t, N\>\& | Les données à envoyer. |
-| taille | int32_t | Le nombre d'octets dans le tableau spécifié. |
+| size | int32_t | Le nombre d'octets dans le tableau spécifié. |
 | socketFlags | SocketFlags | Le comportement d'envoi. |
-| remoteEP | System::SharedPtr\<EndPoint\> | L'endpoint distant. |
+| remoteEP | System::SharedPtr\<EndPoint\> | L'extrémité distante. |
 
 ### ReturnValue
 
@@ -310,7 +310,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::SendTo(System::Detai
 | --- | --- | --- |
 | tampon | System::Details::StackArray\<uint8_t, N\>\& | Les données à envoyer. |
 | socketFlags | SocketFlags | Le comportement d'envoi. |
-| remoteEP | System::SharedPtr\<EndPoint\> | L'endpoint distant. |
+| remoteEP | System::SharedPtr\<EndPoint\> | L'extrémité distante. |
 
 ### ReturnValue
 
@@ -337,7 +337,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::SendTo(System::Detai
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | tampon | System::Details::StackArray\<uint8_t, N\>\& | Les données à envoyer. |
-| remoteEP | System::SharedPtr\<EndPoint\> | L'endpoint distant. |
+| remoteEP | System::SharedPtr\<EndPoint\> | L'extrémité distante. |
 
 ### ReturnValue
 

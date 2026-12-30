@@ -1,8 +1,8 @@
 ---
-title: "System::String::Clone-Methode"
+title: "Methode System::String::Clone"
 linktitle: "Clone"
 second_title: "Aspose.Font für C++"
-description: "System::String::Clone-Methode. Erstellt eine Kopie der aktuellen Zeichenkette in C++."
+description: "Methode System::String::Clone. Erstellt eine Kopie der aktuellen Zeichenkette in C++."
 type: docs
 weight: 500
 url: /de/cpp/system/string/clone/
@@ -23,7 +23,6 @@ Vollständige Kopie der aktuellen Zeichenkette, die niemals null ist.
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

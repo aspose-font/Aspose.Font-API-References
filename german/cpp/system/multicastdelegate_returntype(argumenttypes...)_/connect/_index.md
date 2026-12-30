@@ -19,7 +19,7 @@ MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::con
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Rückruf | Callback | Der Delegat, der zur Sammlung hinzugefügt werden soll |
+| Callback | Callback | Der Delegat, der zur Sammlung hinzugefügt werden soll |
 
 ### ReturnValue
 
@@ -34,7 +34,7 @@ Eine Referenz auf das aktuelle Objekt
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::connect(MemberType ClassType::*, ClassType *) method
 
 
-Fügt die angegebene nicht-statische Methode des angegebenen Objekts zur Delegatensammlung hinzu.
+Fügt die angegebene nicht‑statische Methode des angegebenen Objekts zur Delegatensammlung hinzu.
 
 ```cpp
 template<class MemberType,class ClassType> MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::connect(MemberType ClassType::*member, ClassType *obj)
@@ -48,7 +48,7 @@ template<class MemberType,class ClassType> MulticastDelegate & System::Multicast
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Mitglied | MemberType ClassType::* | Ein Zeiger auf die nicht-statische Methode des angegebenen Objekts |
+| Mitglied | MemberType ClassType::* | Ein Zeiger auf die nicht‑statische Methode des angegebenen Objekts |
 | obj | ClassType * | Ein Zeiger auf eine Objektmitgliedsmethode, die zur Delegaten‑Sammlung hinzugefügt werden soll |
 
 ### ReturnValue
@@ -63,7 +63,7 @@ Eine Referenz auf das aktuelle Objekt
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::connect(MemberType ClassType::*, const SharedPtr\<ClassType\>\&) method
 
 
-Fügt die angegebene nicht-statische Methode des angegebenen Objekts zur Delegatensammlung hinzu.
+Fügt die angegebene nicht‑statische Methode des angegebenen Objekts zur Delegatensammlung hinzu.
 
 ```cpp
 template<class MemberType,class ClassType> MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::connect(MemberType ClassType::*member, const SharedPtr<ClassType> &obj)
@@ -73,11 +73,11 @@ template<class MemberType,class ClassType> MulticastDelegate & System::Multicast
 | Parameter | Beschreibung |
 | --- | --- |
 | MemberType | Der Typ der nicht‑statischen Methode, die zur Delegaten‑Sammlung hinzugefügt werden soll |
-| ClassType | Der Typ der Objektmitgliedsmethode, die zur Delegaten‑Sammlung hinzugefügt werden soll |
+| ClassType | Der Typ der Objektmethode, die zur Delegaten‑Sammlung hinzugefügt werden soll |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Mitglied | MemberType ClassType::* | Ein Zeiger auf die nicht-statische Methode des angegebenen Objekts |
+| Mitglied | MemberType ClassType::* | Ein Zeiger auf die nicht‑statische Methode des angegebenen Objekts |
 | obj | const SharedPtr\<ClassType\>\& | Ein Shared‑Pointer auf eine Objektmitgliedsmethode, die zur Delegaten‑Sammlung hinzugefügt werden soll |
 
 ### ReturnValue
@@ -102,7 +102,7 @@ MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::con
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| andere | MulticastDelegate\& | Eine Instanz der Klasse MulticastDelegate, die zur Delegaten‑Sammlung hinzugefügt werden soll |
+| anderes | MulticastDelegate\& | Eine Instanz der Klasse MulticastDelegate, die zur Delegaten‑Sammlung hinzugefügt werden soll |
 
 ### ReturnValue
 
@@ -116,7 +116,7 @@ Eine Referenz auf das aktuelle Objekt
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::connect(std::function\<R(Args...)>) method
 
 
-Fügt das angegebene Funktionsobjekt zur Delegaten‑Sammlung hinzu. Das Funktionsobjekt wird vor dem Hinzufügen in den Delegatentyp [Callback](../callback/) konvertiert.
+Fügt das angegebene Funktionsobjekt zur Delegaten‑Sammlung hinzu. Das Funktionsobjekt wird vor dem Hinzufügen zur Sammlung in den [Callback](../callback/) Delegatentyp konvertiert.
 
 ```cpp
 template<class R,class...> MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::connect(std::function<R(Args...)> f)
@@ -126,11 +126,38 @@ template<class R,class...> MulticastDelegate & System::MulticastDelegate<ReturnT
 | Parameter | Beschreibung |
 | --- | --- |
 | R | Der Rückgabetyp des Funktionsobjekts, das zur Sammlung hinzugefügt werden soll |
-| Argumente | Die Argumentliste des Funktionsobjekts, das zur Sammlung hinzugefügt werden soll |
+| Args | Die Argumentliste des Funktionsobjekts, das zur Sammlung hinzugefügt werden soll |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | f | std::function\<R(Args...)> | Das Funktionsobjekt, das zur Sammlung hinzugefügt werden soll |
+
+### ReturnValue
+
+Eine Referenz auf das aktuelle Objekt
+
+## Siehe auch
+
+* Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## MulticastDelegate< ReturnType(ArgumentTypes...)>::connect(T\&&) method
+
+
+Fügt die Delegaten des angegebenen temporären MulticastDelegate-Objekts zur Delegatensammlung hinzu. Ermöglicht das Verbinden des Ergebnisses eines Casts zum Delegatentyp des Ereignisses, z. B. connect(static_cast<Handler>(lambda)), was dem entspricht, wie C#‑Code wie 'event += ((a, b) => ...)' übersetzt wird.
+
+```cpp
+template<class T,typename std::enable_if< std::is_same< T, MulticastDelegate >::value, int >::type> MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::connect(T &&other)
+```
+
+
+| Parameter | Beschreibung |
+| --- | --- |
+| T | Muss exakt MulticastDelegate sein (nur rvalue); eingeschränkt, damit andere Aufrufobjekte weiterhin zu [connect(Callback)](./) aufgelöst werden können |
+
+| Parameter | Typ | Beschreibung |
+| --- | --- | --- |
+| anderes | T\&& | Eine temporäre Instanz der Klasse MulticastDelegate, die zur Delegaten‑Sammlung hinzugefügt werden soll |
 
 ### ReturnValue
 

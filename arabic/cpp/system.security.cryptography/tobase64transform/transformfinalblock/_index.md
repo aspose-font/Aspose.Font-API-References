@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::ToBase64Transform::TransformFinalBlock"
+title: "System::Security::Cryptography::ToBase64Transform::TransformFinalBlock طريقة"
 linktitle: "TransformFinalBlock"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::ToBase64Transform::TransformFinalBlock. يعالج آخر كتلة من البيانات ويحسب قيمة الإخراج في C++."
+description: "System::Security::Cryptography::ToBase64Transform::TransformFinalBlock طريقة. يعالج الكتلة الأخيرة من البيانات ويحسب قيمة الإخراج في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.security.cryptography/tobase64transform/transformfinalblock/
@@ -21,7 +21,7 @@ System::ArrayPtr<uint8_t> System::Security::Cryptography::ToBase64Transform::Tra
 | --- | --- | --- |
 | inputBuffer | System::ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) لقراءة البيانات من. |
 | inputOffset | int32_t | إزاحة مخزن الإدخال. |
-| inputCount | int32_t | عدد البايتات للمعالجة. |
+| inputCount | int32_t | عدد البايتات التي سيتم معالجتها. |
 
 ### ReturnValue
 

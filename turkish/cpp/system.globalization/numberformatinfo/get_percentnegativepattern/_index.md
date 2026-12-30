@@ -1,8 +1,8 @@
 ---
 title: "System::Globalization::NumberFormatInfo::get_PercentNegativePattern yöntemi"
 linktitle: "get_PercentNegativePattern"
-second_title: "Aspose.Font için C++"
-description: "System::Globalization::NumberFormatInfo::get_PercentNegativePattern yöntemi. C++'de yüzde negatif desenini alır."
+second_title: "Aspose.Font C++ için"
+description: "System::Globalization::NumberFormatInfo::get_PercentNegativePattern yöntemi. C++'ta yüzde negatif desenini alır."
 type: docs
 weight: 2500
 url: /tr/cpp/system.globalization/numberformatinfo/get_percentnegativepattern/
@@ -19,7 +19,7 @@ int System::Globalization::NumberFormatInfo::get_PercentNegativePattern() const
 
 ### ReturnValue
 
-Desenin dizi içindeki indeksi {"-n %", "-n%", "-%n", "%-n", "%n-", "n-%", "n%-", "-% n", "n %-", "% n-", "% -n", "n- %"}, burada "n" sayı, "%" yüzde işareti ve "-" eksi işaretidir.
+[Index](../../../system/index/) of the pattern in array {"-n %", "-n%", "-%n", "%-n", "%n-", "n-%", "n%-", "-% n", "n %-", "% n-", "% -n", "n- %"}, where "n" is number, "%" is percent sign and "-" is minus sign.
 
 ## Ayrıca Bakınız
 

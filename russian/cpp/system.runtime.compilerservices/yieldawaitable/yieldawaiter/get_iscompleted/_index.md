@@ -2,7 +2,7 @@
 title: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::get_IsCompleted метод"
 linktitle: "get_IsCompleted"
 second_title: "Aspose.Font для C++"
-description: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::get_IsCompleted метод. Получает, завершена ли операция yield в C++."
+description: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::get_IsCompleted метод. Возвращает, завершена ли операция yield в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.runtime.compilerservices/yieldawaitable/yieldawaiter/get_iscompleted/

@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::JapaneseCalendar::get_MaxSupportedDateTime metodo"
+title: "Metodo System::Globalization::JapaneseCalendar::get_MaxSupportedDateTime"
 linktitle: "get_MaxSupportedDateTime"
 second_title: "Aspose.Font per C++"
 description: "System::Globalization::JapaneseCalendar::get_MaxSupportedDateTime metodo. Punto temporale massimo supportato dal calendario in C++."

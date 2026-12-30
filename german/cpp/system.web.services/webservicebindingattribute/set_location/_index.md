@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceBindingAttribute::set_Location method"
+title: "System::Web::Services::WebServiceBindingAttribute::set_Location Methode"
 linktitle: "set_Location"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::WebServiceBindingAttribute::set_Location method. Setzt den Ort, an dem die Bindung in C++ definiert ist."
+description: "System::Web::Services::WebServiceBindingAttribute::set_Location Methode. Legt den Ort fest, an dem die Bindung in C++ definiert ist."
 type: docs
 weight: 900
 url: /de/cpp/system.web.services/webservicebindingattribute/set_location/

@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::UpdateHeaderValues method"
+title: "System::Web::Services::Protocols::SoapMessage::UpdateHeaderValues طريقة"
 linktitle: "UpdateHeaderValues"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Web::Services::Protocols::SoapMessage::UpdateHeaderValues. تقوم بتحديث المجموعة الداخلية لرؤوس SOAP في C++."
+description: "System::Web::Services::Protocols::SoapMessage::UpdateHeaderValues طريقة. يُحدّث المجموعة الداخلية لرؤوس SOAP في C++."
 type: docs
 weight: 2800
 url: /ar/cpp/system.web.services.protocols/soapmessage/updateheadervalues/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services.protocols/soapmessage/updateheadervalues/
 ## SoapMessage::UpdateHeaderValues method
 
 
-يقوم بتحديث مجموعة رؤوس SOAP الداخلية.
+يقوم بتحديث مجموعة الرؤوس الداخلية لـ SOAP.
 
 ```cpp
 void System::Web::Services::Protocols::SoapMessage::UpdateHeaderValues(System::SharedPtr<Object> target, System::ArrayPtr<System::SharedPtr<SoapHeaderMapping>> headersInfo)
@@ -25,7 +25,6 @@ void System::Web::Services::Protocols::SoapMessage::UpdateHeaderValues(System::S
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [SoapMessage](../)
 * Namespace [System::Web::Services::Protocols](../../)

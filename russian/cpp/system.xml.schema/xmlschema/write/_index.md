@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchema::Write метод"
 linktitle: "Write"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchema::Write метод. Записывает XML Schema в предоставленный поток данных в C++."
+description: "System::Xml::Schema::XmlSchema::Write метод. Записывает XML‑схему в предоставленный поток данных в C++."
 type: docs
 weight: 2800
 url: /ru/cpp/system.xml.schema/xmlschema/write/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschema/write/
 ## XmlSchema::Write(const SharedPtr\<IO::Stream\>\&) method
 
 
-Записывает XML [Schema](../../) в предоставленный поток данных.
+Записывает XML‑[Schema](../../) в предоставленный поток данных.
 
 ```cpp
 void System::Xml::Schema::XmlSchema::Write(const SharedPtr<IO::Stream> &stream)
@@ -31,7 +31,7 @@ void System::Xml::Schema::XmlSchema::Write(const SharedPtr<IO::Stream> &stream)
 ## XmlSchema::Write(const SharedPtr\<IO::Stream\>\&, const SharedPtr\<XmlNamespaceManager\>\&) method
 
 
-Записывает XML [Schema](../../) в предоставленный Stream, используя указанный [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/).
+Записывает XML‑[Schema](../../) в предоставленный поток, используя указанный [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/).
 
 ```cpp
 void System::Xml::Schema::XmlSchema::Write(const SharedPtr<IO::Stream> &stream, const SharedPtr<XmlNamespaceManager> &namespaceManager)
@@ -54,7 +54,7 @@ void System::Xml::Schema::XmlSchema::Write(const SharedPtr<IO::Stream> &stream, 
 ## XmlSchema::Write(const SharedPtr\<IO::TextWriter\>\&) method
 
 
-Записывает XML [Schema](../../) в предоставленный [IO::TextWriter](../../../system.io/textwriter/).
+Записывает XML‑[Schema](../../) в предоставленный [IO::TextWriter](../../../system.io/textwriter/).
 
 ```cpp
 void System::Xml::Schema::XmlSchema::Write(const SharedPtr<IO::TextWriter> &writer)
@@ -63,7 +63,7 @@ void System::Xml::Schema::XmlSchema::Write(const SharedPtr<IO::TextWriter> &writ
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| writer | const SharedPtr\<IO::TextWriter\>\& | [IO::TextWriter](../../../system.io/textwriter/) для записи. |
+| writer | const SharedPtr\<IO::TextWriter\>\& | Объект [IO::TextWriter](../../../system.io/textwriter/), в который будет записываться. |
 
 ## См. также
 
@@ -75,7 +75,7 @@ void System::Xml::Schema::XmlSchema::Write(const SharedPtr<IO::TextWriter> &writ
 ## XmlSchema::Write(const SharedPtr\<IO::TextWriter\>\&, const SharedPtr\<XmlNamespaceManager\>\&) method
 
 
-Записывает XML [Schema](../../) в предоставленный TextWriter.
+Записывает XML‑[Schema](../../) в предоставленный TextWriter.
 
 ```cpp
 void System::Xml::Schema::XmlSchema::Write(const SharedPtr<IO::TextWriter> &writer, const SharedPtr<XmlNamespaceManager> &namespaceManager)
@@ -84,7 +84,7 @@ void System::Xml::Schema::XmlSchema::Write(const SharedPtr<IO::TextWriter> &writ
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| writer | const SharedPtr\<IO::TextWriter\>\& | [IO::TextWriter](../../../system.io/textwriter/) для записи. |
+| writer | const SharedPtr\<IO::TextWriter\>\& | Объект [IO::TextWriter](../../../system.io/textwriter/), в который будет записываться. |
 | namespaceManager | const SharedPtr\<XmlNamespaceManager\>\& | Объект [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/). |
 
 ## См. также
@@ -98,7 +98,7 @@ void System::Xml::Schema::XmlSchema::Write(const SharedPtr<IO::TextWriter> &writ
 ## XmlSchema::Write(const SharedPtr\<XmlWriter\>\&) method
 
 
-Записывает XML [Schema](../../) в предоставленный [XmlWriter](../../../system.xml/xmlwriter/).
+Записывает XML‑[Schema](../../) в предоставленный [XmlWriter](../../../system.xml/xmlwriter/).
 
 ```cpp
 void System::Xml::Schema::XmlSchema::Write(const SharedPtr<XmlWriter> &writer)
@@ -107,7 +107,7 @@ void System::Xml::Schema::XmlSchema::Write(const SharedPtr<XmlWriter> &writer)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| writer | const SharedPtr\<XmlWriter\>\& | Для записи в [XmlWriter](../../../system.xml/xmlwriter/). |
+| writer | const SharedPtr\<XmlWriter\>\& | Объект [XmlWriter](../../../system.xml/xmlwriter/), в который будет записываться. |
 
 ## См. также
 
@@ -119,7 +119,7 @@ void System::Xml::Schema::XmlSchema::Write(const SharedPtr<XmlWriter> &writer)
 ## XmlSchema::Write(const SharedPtr\<XmlWriter\>\&, const SharedPtr\<XmlNamespaceManager\>\&) method
 
 
-Записывает XML [Schema](../../) в предоставленный [XmlWriter](../../../system.xml/xmlwriter/).
+Записывает XML‑[Schema](../../) в предоставленный [XmlWriter](../../../system.xml/xmlwriter/).
 
 ```cpp
 void System::Xml::Schema::XmlSchema::Write(const SharedPtr<XmlWriter> &writer, const SharedPtr<XmlNamespaceManager> &namespaceManager)
@@ -128,7 +128,7 @@ void System::Xml::Schema::XmlSchema::Write(const SharedPtr<XmlWriter> &writer, c
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| writer | const SharedPtr\<XmlWriter\>\& | Для записи в [XmlWriter](../../../system.xml/xmlwriter/). |
+| writer | const SharedPtr\<XmlWriter\>\& | Объект [XmlWriter](../../../system.xml/xmlwriter/), в который будет записываться. |
 | namespaceManager | const SharedPtr\<XmlNamespaceManager\>\& | Объект [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/). |
 
 ## См. также

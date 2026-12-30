@@ -19,15 +19,14 @@ bool System::Threading::Tasks::ValueTask::operator!=(const ValueTask &other) con
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| other | const ValueTask\& | [ValueTask](../) الآخر للمقارنة مع هذا المثيل. |
+| other | const ValueTask\& | الـ [ValueTask](../) الآخر للمقارنة مع هذه الحالة. |
 
 ### ReturnValue
 
-`bool` True إذا لم تكن المثيلات متساوية؛ وإلا false.
+bool صحيح إذا كانت الحالات غير متساوية؛ وإلا، خطأ.
 
 ## انظر أيضًا
 
-* Class [ValueTask](../)
 * Class [ValueTask](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)

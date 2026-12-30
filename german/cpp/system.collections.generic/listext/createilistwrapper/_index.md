@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ListExt::CreateIListWrapper-Methode"
+title: "System::Collections::Generic::ListExt::CreateIListWrapper Methode"
 linktitle: "CreateIListWrapper"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::ListExt::CreateIListWrapper-Methode. RTTI-Informationen in C++."
+description: "System::Collections::Generic::ListExt::CreateIListWrapper Methode. RTTI-Informationen in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.collections.generic/listext/createilistwrapper/

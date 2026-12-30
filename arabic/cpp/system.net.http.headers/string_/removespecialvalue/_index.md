@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::RemoveSpecialValue طريقة"
+title: "طريقة System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::RemoveSpecialValue"
 linktitle: "RemoveSpecialValue"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة RemoveSpecialValue في فئة System::Net::Http::Headers::HttpHeaderValueCollection< System::String > في C++."
+description: "كيفية استخدام طريقة RemoveSpecialValue لفئة System::Net::Http::Headers::HttpHeaderValueCollection< System::String > في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.net.http.headers/string_/removespecialvalue/

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RNGCryptoServiceProvider::GetBytes طريقة"
+title: "طريقة System::Security::Cryptography::RNGCryptoServiceProvider::GetBytes"
 linktitle: "GetBytes"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::RNGCryptoServiceProvider::GetBytes طريقة. يملأ عناصر المصفوفة الحالية بالبايتات العشوائية في C++."
+description: "طريقة System::Security::Cryptography::RNGCryptoServiceProvider::GetBytes. يملأ عناصر المصفوفة الموجودة ببايتات عشوائية في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.security.cryptography/rngcryptoserviceprovider/getbytes/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/rngcryptoserviceprovider/getbytes/
 ## RNGCryptoServiceProvider::GetBytes(ArrayPtr\<uint8_t\>) method
 
 
-يملأ عناصر المصفوفة الحالية ببايتات عشوائية.
+يملأ عناصر المصفوفة الموجودة بالبايتات العشوائية.
 
 ```cpp
 void System::Security::Cryptography::RNGCryptoServiceProvider::GetBytes(ArrayPtr<uint8_t> bytes) override
@@ -30,7 +30,7 @@ void System::Security::Cryptography::RNGCryptoServiceProvider::GetBytes(ArrayPtr
 ## RNGCryptoServiceProvider::GetBytes(System::Details::ArrayView\<uint8_t\>) method
 
 
-يملأ عناصر عرض المصفوفة الحالية ببايتات عشوائية.
+يملأ عناصر عرض المصفوفة الموجودة بالبايتات العشوائية.
 
 ```cpp
 void System::Security::Cryptography::RNGCryptoServiceProvider::GetBytes(System::Details::ArrayView<uint8_t> bytes) override

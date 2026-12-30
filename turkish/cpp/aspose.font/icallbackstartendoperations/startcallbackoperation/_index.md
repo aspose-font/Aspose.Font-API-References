@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::ICallbackStartEndOperations::StartCallbackOperation method"
+title: "Aspose::Font::ICallbackStartEndOperations::StartCallbackOperation metodu"
 linktitle: "StartCallbackOperation"
-second_title: "Aspose.Font için C++"
-description: "C++'ta Aspose::Font::ICallbackStartEndOperations sınıfının StartCallbackOperation metodunu nasıl kullanılır?"
+second_title: "Aspose.Font C++ için"
+description: "C++'ta Aspose::Font::ICallbackStartEndOperations sınıfının StartCallbackOperation metodunu nasıl kullanılır."
 type: docs
 weight: 200
 url: /tr/cpp/aspose.font/icallbackstartendoperations/startcallbackoperation/
@@ -13,7 +13,7 @@ url: /tr/cpp/aspose.font/icallbackstartendoperations/startcallbackoperation/
 
 
 ```cpp
-virtual void Aspose::Font::ICallbackStartEndOperations::StartCallbackOperation(System::SharedPtr<ICallbackOperationParams> args)=0
+virtual void Aspose::Font::ICallbackStartEndOperations::StartCallbackOperation(const System::SharedPtr<ICallbackOperationParams> &args)=0
 ```
 
 ## Ayrıca Bakınız

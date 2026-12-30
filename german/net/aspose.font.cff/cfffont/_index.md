@@ -1,14 +1,14 @@
 ---
-title: CffFont
-second_title: Aspose.Font für .NET-API-Referenz
-description: steht für Compact Font Format CFF.
+title: "Klasse CffFont"
+second_title: "Aspose.Font für .NET API-Referenz"
+description: "Aspose.Font.Cff.CffFont Klasse. Stellt das Compact Font Format CFF dar"
 type: docs
 weight: 30
 url: /de/net/aspose.font.cff/cfffont/
 ---
 ## CffFont class
 
-steht für Compact Font Format (CFF).
+Stellt das Compact Font Format (CFF) dar.
 
 ```csharp
 public class CffFont : Font
@@ -18,40 +18,44 @@ public class CffFont : Font
 
 | Name | Beschreibung |
 | --- | --- |
-| override [Encoding](../../aspose.font.cff/cfffont/encoding) { get; } | Ruft die Schriftartcodierung ab. |
-| override [FontDefinition](../../aspose.font.cff/cfffont/fontdefinition) { get; } | Ruft die Schriftartdefinition ab. |
-| override [FontFamily](../../aspose.font.cff/cfffont/fontfamily) { get; set; } | Ruft die Schriftfamilie ab. Der Setter für die Schriftfamilie ist noch nicht implementiert. |
-| override [FontName](../../aspose.font.cff/cfffont/fontname) { get; set; } | Ruft den Namen der Schriftart ab. Der Setter für den Namen der Schriftart ist noch nicht implementiert. |
-| override [FontNames](../../aspose.font.cff/cfffont/fontnames) { get; } | Schriftnamen abrufen. |
-| [FontSaver](../../aspose.font/font/fontsaver) { get; } | Ruft die Funktion zum Speichern von Schriftarten ab. |
-| override [FontStyle](../../aspose.font.cff/cfffont/fontstyle) { get; } | Ruft den Schriftstil ab. Dies ist ein Wert, der in verallgemeinertem Typ berechnet und dargestellt wird. |
-| override [FontType](../../aspose.font.cff/cfffont/fonttype) { get; } | Ruft den Schriftarttyp ab. Gibt den FontType.CFF-Wert zurück. |
-| [GlyphAccessor](../../aspose.font/font/glyphaccessor) { get; } | Font-Glyphen-Accessor. Ruft Glyphen und Glyphenkennungen ab. |
-| override [GlyphIdType](../../aspose.font.cff/cfffont/glyphidtype) { get; } | Ruft die Spezifikation des Glyphen-ID-Typs ab. |
-| [IsCidKeyedFont](../../aspose.font.cff/cfffont/iscidkeyedfont) { get; } | Ruft einen Wert ab, der angibt, dass die Schriftart einen CID-Schlüssel hat. |
-| override [Metrics](../../aspose.font.cff/cfffont/metrics) { get; } | Ruft Schriftartmetriken ab. |
-| override [NumGlyphs](../../aspose.font.cff/cfffont/numglyphs) { get; } | Ruft die Anzahl der Glyphen in der Schriftart ab. |
-| override [PostscriptNames](../../aspose.font.cff/cfffont/postscriptnames) { get; } | Ruft Postscript-Schriftartennamen ab. |
-| override [Style](../../aspose.font.cff/cfffont/style) { get; set; } | Ruft den Schriftstil ab. Dies ist ein roher Stringwert, der von der Schriftdatei bereitgestellt wird. Der Style-Setter ist noch nicht implementiert. |
+| [CommonFontsSettings](../../aspose.font.cff/cfffont/commonfontssettings/) { get; set; } | Liest/legt Einstellungen fest, die für CFF-Schriften gemeinsam sind. Diese Einstellungen werden in verschiedenen Szenarien verwendet und können für jede einzelne Schrift geändert werden. |
+| override [Encoding](../../aspose.font.cff/cfffont/encoding/) { get; } | Liefert Schriftkodierung. |
+| override [FontDefinition](../../aspose.font.cff/cfffont/fontdefinition/) { get; } | Liefert Schriftdefinition. |
+| override [FontFamily](../../aspose.font.cff/cfffont/fontfamily/) { get; set; } | Liest die Schriftfamilie. Der Setter für die Schriftfamilie ist noch nicht implementiert. |
+| override [FontName](../../aspose.font.cff/cfffont/fontname/) { get; set; } | Liest oder legt den Schriftartnamen fest. |
+| override [FontNames](../../aspose.font.cff/cfffont/fontnames/) { get; } | Schriftartnamen abrufen. |
+| [FontSaver](../../aspose.font/font/fontsaver/) { get; } | Liefert Speicherfunktionalität für Schrift. |
+| override [FontStyle](../../aspose.font.cff/cfffont/fontstyle/) { get; } | Liefert Schriftstil. Dies ist ein berechneter Wert, der in einem verallgemeinerten Typ dargestellt wird. |
+| override [FontType](../../aspose.font.cff/cfffont/fonttype/) { get; } | Gibt den Schriftarttyp zurück. Gibt den Wert FontType.CFF zurück. |
+| [GlyphAccessor](../../aspose.font/font/glyphaccessor/) { get; } | Schriftzeichen-Zugriff. Ruft Glyphen und Glyphenkennungen ab. |
+| override [GlyphIdType](../../aspose.font.cff/cfffont/glyphidtype/) { get; } | Liefert Glyphen-ID-Typenspezifikation. |
+| [IsCidKeyedFont](../../aspose.font.cff/cfffont/iscidkeyedfont/) { get; } | Gibt den Wert zurück, der anzeigt, dass die Schriftart CID-basiert ist. |
+| override [Metrics](../../aspose.font.cff/cfffont/metrics/) { get; } | Liefert Schriftmetriken. |
+| override [NumGlyphs](../../aspose.font.cff/cfffont/numglyphs/) { get; } | Liefert die Anzahl der Glyphen in der Schrift. |
+| override [PostscriptNames](../../aspose.font.cff/cfffont/postscriptnames/) { get; } | Gibt PostScript-Schriftartnamen zurück. |
+| override [Style](../../aspose.font.cff/cfffont/style/) { get; set; } | Liest oder setzt den Schriftstil. Dies ist ein Rohzeichenfolgenwert, der von der Schriftdatei bereitgestellt wird. |
+| [TopDictDataProvider](../../aspose.font.cff/cfffont/topdictdataprovider/) { get; } | Liefert den Zugriff auf das erste DICT der obersten Ebene in der Top DICT INDEX-Struktur. |
 
 ## Methoden
 
 | Name | Beschreibung |
 | --- | --- |
-| override [Convert](../../aspose.font.cff/cfffont/convert)(FontType) | Konvertiert die Schriftart in ein anderes Format. |
-| override [GetAllGlyphIds](../../aspose.font.cff/cfffont/getallglyphids)() | Gibt ein Array aller Glyphen-IDs zurück, die in der Schriftart verfügbar sind. Die Glyphen-ID ist eine eindeutige Nummer für eine Glyphe, die vom Schriftarttyp abhängig ist. Die Glyphen-ID der CFF-Schriftart kann eine Instanz von sein ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid)) Klasse oder ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id) Klasse. |
-| override [GetGlyphById](../../aspose.font.cff/cfffont/getglyphbyid#getglyphbyid)(GlyphId) | Gibt Glyphe nach Glyphen-ID zurück. Die Glyphen-ID ist eine eindeutige Nummer für eine Glyphe, die vom Schriftarttyp abhängig ist. Die Glyphen-ID der CFF-Schriftart kann eine Instanz von sein ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid)) Klasse oder ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id) Klasse. |
-| [GetGlyphById](../../aspose.font.cff/cfffont/getglyphbyid#getglyphbyid_1)(string) | Gibt Glyphe nach Glyphenname zurück. |
-| [GetGlyphById](../../aspose.font.cff/cfffont/getglyphbyid#getglyphbyid_2)(uint) | Gibt Glyphe nach Glyphen-ID zurück. |
-| virtual [GetGlyphsForText](../../aspose.font/font/getglyphsfortext)(string) | Ruft Glyphendarstellung für Text ab. |
-| virtual [Save](../../aspose.font/font/save)(Stream) | Speichert die Schriftart im Originalformat. |
-| virtual [Save](../../aspose.font/font/save)(string) | Speichert die Schriftart im Originalformat. |
-| [SaveToFormat](../../aspose.font/font/savetoformat)(Stream, FontSavingFormats) | Speichert die Schriftart im angegebenen Format. |
+| override [Convert](../../aspose.font.cff/cfffont/convert/#convert_1)(FontType) | Konvertiert die Schriftart in ein anderes Format. |
+| virtual [Convert](../../aspose.font/font/convert/)(FontType, ConversionOptions) | Konvertiert die Schriftart in ein anderes Format unter Verwendung der angegebenen Konvertierungsoptionen. |
+| override [GetAllGlyphIds](../../aspose.font.cff/cfffont/getallglyphids/)() | Gibt ein Array aller Glyph‑IDs zurück, die in der Schriftart verfügbar sind. Eine Glyph‑ID ist eine eindeutige Nummer für ein Glyph, die vom Schriftarttyp abhängt. Eine CFF‑Schriftart‑Glyph‑ID kann eine Instanz der Klasse ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid/)) oder der Klasse ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id/)) sein. |
+| override [GetGlyphById](../../aspose.font.cff/cfffont/getglyphbyid/#getglyphbyid)(GlyphId) | Gibt das Glyph anhand der Glyph‑ID zurück. Eine Glyph‑ID ist eine eindeutige Nummer für ein Glyph, die vom Schriftarttyp abhängt. Eine CFF‑Schriftart‑Glyph‑ID kann eine Instanz der Klasse ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid/)) oder der Klasse ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id/)) sein. |
+| [GetGlyphById](../../aspose.font.cff/cfffont/getglyphbyid/#getglyphbyid_1)(string) | Gibt das Glyph anhand des Glyph‑Namens zurück. |
+| [GetGlyphById](../../aspose.font.cff/cfffont/getglyphbyid/#getglyphbyid_2)(uint) | Gibt das Glyph anhand der Glyph‑ID zurück. |
+| virtual [GetGlyphsForText](../../aspose.font/font/getglyphsfortext/)(string) | Liefert die Glyph‑Darstellung für Text. |
+| [GetIndexDataProvider](../../aspose.font.cff/cfffont/getindexdataprovider/)(CffIndexProviderType) | Liefert den Anbieter für den angegebenen CFF‑INDEX-Strukturtyp. |
+| virtual [Save](../../aspose.font/font/save/)(Stream) | Speichert die Schriftart im Originalformat. |
+| virtual [Save](../../aspose.font/font/save/)(string) | Speichert die Schriftart im Originalformat. |
+| [SaveToFormat](../../aspose.font/font/savetoformat/)(Stream, FontSavingFormats) | Speichert die Schriftart im angegebenen Format. |
 
 ### Siehe auch
 
-* class [Font](../../aspose.font/font)
-* namensraum [Aspose.Font.Cff](../../aspose.font.cff)
-* Montage [Aspose.Font](../../)
+* class [Font](../../aspose.font/font/)
+* namespace [Aspose.Font.Cff](../../aspose.font.cff/)
+* assembly [Aspose.Font](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+

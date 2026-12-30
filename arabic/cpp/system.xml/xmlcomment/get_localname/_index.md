@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlComment::get_LocalName method"
+title: "طريقة System::Xml::XmlComment::get_LocalName"
 linktitle: "get_LocalName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlComment::get_LocalName method. يرجع الاسم المحلي للعقدة في C++."
+description: "طريقة System::Xml::XmlComment::get_LocalName. تُعيد الاسم المحلي للعقدة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml/xmlcomment/get_localname/

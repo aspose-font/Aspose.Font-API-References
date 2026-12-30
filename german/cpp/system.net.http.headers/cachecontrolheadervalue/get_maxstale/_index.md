@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/cachecontrolheadervalue/get_maxstale/
 ## CacheControlHeaderValue::get_MaxStale method
 
 
-Gibt den Wert zurück, der bestimmt, ob der Client abgelaufene Antworten akzeptiert.
+Ermittelt den Wert, der festlegt, ob der Client abgelaufene Antworten akzeptiert.
 
 ```cpp
 bool System::Net::Http::Headers::CacheControlHeaderValue::get_MaxStale()

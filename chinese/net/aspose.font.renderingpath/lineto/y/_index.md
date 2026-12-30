@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.renderingpath/lineto/y/
 public double Y { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [LineTo](../)
 * namespace [Aspose.Font.RenderingPath](../../../aspose.font.renderingpath/)

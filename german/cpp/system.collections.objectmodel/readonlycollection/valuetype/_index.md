@@ -2,7 +2,7 @@
 title: "System::Collections::ObjectModel::ReadOnlyCollection::ValueType typedef"
 linktitle: "ValueType"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::ValueType typedef. Werttyp in C++."
+description: "System::Collections::ObjectModel::ReadOnlyCollection::ValueType typedef. Typ des Wertes in C++."
 type: docs
 weight: 1600
 url: /de/cpp/system.collections.objectmodel/readonlycollection/valuetype/

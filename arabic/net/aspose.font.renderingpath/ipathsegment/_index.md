@@ -1,9 +1,9 @@
 ---
-title: "واجهة IPathSegment"
+title: "الواجهة IPathSegment"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
 description: "واجهة Aspose.Font.RenderingPath.IPathSegment. تمثل واجهة أي مقطع مسار"
 type: docs
-weight: 660
+weight: 700
 url: /ar/net/aspose.font.renderingpath/ipathsegment/
 ---
 ## IPathSegment interface
@@ -18,11 +18,11 @@ public interface IPathSegment : ICloneable
 
 | الاسم | الوصف |
 | --- | --- |
-| [Copy](../../aspose.font.renderingpath/ipathsegment/copy/)() | ينشئ نسخة من كائن المقطع. |
-| [Shift](../../aspose.font.renderingpath/ipathsegment/shift/)(double, double) | ينفّذ إزاحة بواسطة إحداثيات x و y. |
+| [Copy](../../aspose.font.renderingpath/ipathsegment/copy/)() | ينشئ نسخة من كائن القطعة. |
+| [Shift](../../aspose.font.renderingpath/ipathsegment/shift/)(double, double) | ينفذ إزاحة بواسطة إحداثيات x و y. |
 | [Transform](../../aspose.font.renderingpath/ipathsegment/transform/)(TransformationMatrix) | يحوّل الإحداثيات باستخدام مصفوفة التحويل. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * namespace [Aspose.Font.RenderingPath](../../aspose.font.renderingpath/)
 * assembly [Aspose.Font](../../)

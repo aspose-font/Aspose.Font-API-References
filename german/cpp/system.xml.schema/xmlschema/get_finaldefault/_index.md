@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchema::get_FinalDefault Methode"
 linktitle: "get_FinalDefault"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchema::get_FinalDefault Methode. Gibt das finalDefault‑Attribut zurück, das den Standardwert des final‑Attributs für Elemente und komplexe Typen im Zielnamensraum des Schemas in C++ festlegt."
+description: "System::Xml::Schema::XmlSchema::get_FinalDefault Methode. Gibt das finalDefault-Attribut zurück, das den Standardwert des final-Attributs für Elemente und komplexe Typen im Zielnamensraum des Schemas in C++ festlegt."
 type: docs
 weight: 900
 url: /de/cpp/system.xml.schema/xmlschema/get_finaldefault/
@@ -19,7 +19,7 @@ XmlSchemaDerivationMethod System::Xml::Schema::XmlSchema::get_FinalDefault()
 
 ### ReturnValue
 
-Ein [XmlSchemaDerivationMethod](../../xmlschemaderivationmethod/)-Wert, der die verschiedenen Methoden zur Verhinderung von Ableitungen darstellt. Der Standardwert ist [XmlSchemaDerivationMethod::None](../../xmlschemaderivationmethod/).
+Ein [XmlSchemaDerivationMethod](../../xmlschemaderivationmethod/) Wert, der die verschiedenen Methoden zur Verhinderung von Ableitungen darstellt. Der Standardwert ist [XmlSchemaDerivationMethod::None](../../xmlschemaderivationmethod/).
 
 ## Siehe auch
 

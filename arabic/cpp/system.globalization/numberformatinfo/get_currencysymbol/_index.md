@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::NumberFormatInfo::get_CurrencySymbol"
+title: "System::Globalization::NumberFormatInfo::get_CurrencySymbol method"
 linktitle: "get_CurrencySymbol"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::NumberFormatInfo::get_CurrencySymbol. يحصل على رمز العملة في C++."
+description: "System::Globalization::NumberFormatInfo::get_CurrencySymbol method. يحصل على رمز العملة في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.globalization/numberformatinfo/get_currencysymbol/

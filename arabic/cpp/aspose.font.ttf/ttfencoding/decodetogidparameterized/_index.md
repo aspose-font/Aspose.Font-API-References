@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Ttf::TtfEncoding::DecodeToGidParameterized method"
+title: "طريقة Aspose::Font::Ttf::TtfEncoding::DecodeToGidParameterized"
 linktitle: "DecodeToGidParameterized"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Ttf::TtfEncoding::DecodeToGidParameterized. النسخة المعلمة تسمح باستخدام جدول CMap محدد (ليس يونيكود) في C++."
+description: "طريقة Aspose::Font::Ttf::TtfEncoding::DecodeToGidParameterized. النسخة المعلمة تسمح باستخدام جدول CMap محدد (ليس unicode) في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.ttf/ttfencoding/decodetogidparameterized/
@@ -13,18 +13,18 @@ url: /ar/cpp/aspose.font.ttf/ttfencoding/decodetogidparameterized/
 الإصدار المعلم يسمح باستخدام جدول CMap محدد (ليس Unicode).
 
 ```cpp
-System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Ttf::TtfEncoding::DecodeToGidParameterized(System::SharedPtr<IEncodingParameters> parameters, uint32_t charCode) override
+System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Ttf::TtfEncoding::DecodeToGidParameterized(const System::SharedPtr<IEncodingParameters> &parameters, uint32_t charCode) override
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| parameters | System::SharedPtr\<IEncodingParameters\> | تنفيذ واجهة [IEncodingParameters](../../../aspose.font/iencodingparameters/). |
-| charCode | uint32_t | رمز الحرف للحصول على معرف الشكل له. |
+| parameters | const System::SharedPtr\<IEncodingParameters\>\& | تنفيذ واجهة [IEncodingParameters](../../../aspose.font/iencodingparameters/). |
+| charCode | uint32_t | رمز الحرف للحصول على معرف الشكل. |
 
 ### ReturnValue
 
-معرف الشكل المرتبط برمز الحرف الممرَّر.
+معرف الشكل المتعلق برمز الحرف الممرَّر.
 
 ## انظر أيضًا
 

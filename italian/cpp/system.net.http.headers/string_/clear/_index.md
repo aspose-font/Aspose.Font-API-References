@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Clear metodo"
-linktitle: "Clear"
+linktitle: "Cancella"
 second_title: "Aspose.Font per C++"
 description: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Clear metodo. Elimina tutti gli elementi dalla collezione in C++."
 type: docs

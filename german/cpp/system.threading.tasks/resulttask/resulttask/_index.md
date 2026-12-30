@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::ResultTask::ResultTask-Konstruktor"
 linktitle: "ResultTask"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::ResultTask::ResultTask-Konstruktor. Interne Implementierung. Nicht für Benutzercode in C++."
+description: "System::Threading::Tasks::ResultTask::ResultTask constructor. Interne Implementierung. Nicht für Benutzercode in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.threading.tasks/resulttask/resulttask/
@@ -19,7 +19,7 @@ System::Threading::Tasks::ResultTask<T>::ResultTask()
 ## Hinweise
 
 
-Interner Konstruktor zum Erstellen nicht initialisierter Ergebnis-Tasks
+Interner Konstruktor zum Erstellen nicht initialisierter ResultTask-Aufgaben
 ## Siehe auch
 
 * Class [ResultTask](../)
@@ -28,7 +28,7 @@ Interner Konstruktor zum Erstellen nicht initialisierter Ergebnis-Tasks
 ## ResultTask::ResultTask(const Func\<T\>\&) constructor
 
 
-Erstellt ein [ResultTask](../) mit einer Funktion, die einen Wert zurückgibt.
+Konstruiert ein [ResultTask](../) mit einer Funktion, die einen Wert zurückgibt.
 
 ```cpp
 System::Threading::Tasks::ResultTask<T>::ResultTask(const Func<T> &function)
@@ -37,7 +37,7 @@ System::Threading::Tasks::ResultTask<T>::ResultTask(const Func<T> &function)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Funktion | const Func\<T\>\& | Die Funktion, die asynchron ausgeführt wird und ein Ergebnis zurückgibt |
+| Funktion | const Func\<T\>\& | Die Funktion, die asynchron ausgeführt wird und ein Ergebnis zurückgibt. |
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadElementContentAsBoolean method"
+title: "طريقة System::Xml::XmlReader::ReadElementContentAsBoolean"
 linktitle: "ReadElementContentAsBoolean"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlReader::ReadElementContentAsBoolean method. يقرأ العنصر الحالي ويعيد المحتوى ككائن Boolean في C++."
+description: "طريقة System::Xml::XmlReader::ReadElementContentAsBoolean. يقرأ العنصر الحالي ويعيد المحتوى ككائن Boolean في C++."
 type: docs
 weight: 5500
 url: /ar/cpp/system.xml/xmlreader/readelementcontentasboolean/
@@ -29,7 +29,7 @@ virtual bool System::Xml::XmlReader::ReadElementContentAsBoolean()
 ## XmlReader::ReadElementContentAsBoolean(String, String) method
 
 
-يتحقق من أن الاسم المحلي والمسار الفريد للمجال المحددين يطابقان ما للعنصر الحالي، ثم يقرأ العنصر الحالي ويعيد المحتوى ككائن [Boolean](../../../system/boolean/).
+يتحقق من أن الاسم المحلي المحدد ومعرف مساحة الاسم يطابقان العنصر الحالي، ثم يقرأ العنصر الحالي ويعيد المحتويات ككائن [Boolean](../../../system/boolean/).
 
 ```cpp
 virtual bool System::Xml::XmlReader::ReadElementContentAsBoolean(String localName, String namespaceURI)
@@ -38,8 +38,8 @@ virtual bool System::Xml::XmlReader::ReadElementContentAsBoolean(String localNam
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| localName | String | الاسم المحلي للعنصر. |
-| namespaceURI | String | معرف مساحة الاسم (URI) للعنصر. |
+| localName | سلسلة | الاسم المحلي للعنصر. |
+| namespaceURI | سلسلة | معرف URI للمساحة الاسمية للعنصر. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Nullable::Equals"
+title: "System::Nullable::Equals méthode"
 linktitle: "Equals"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Nullable::Equals . Détermine si la valeur représentée par l'objet actuel est égale à la valeur représentée par l'objet Nullable spécifié en C++."
+description: "System::Nullable::Equals méthode. Détermine si la valeur représentée par l'objet actuel est égale à la valeur représentée par l'objet Nullable spécifié en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system/nullable/equals/
@@ -19,11 +19,11 @@ template<typename T1> std::enable_if<IsNullable<T1>::value, bool>::type System::
 
 | Paramètre | Description |
 | --- | --- |
-| T1 | Le type sous-jacent de l'objet [Nullable](../) à comparer. |
+| T1 | Le type sous-jacent de l'objet [Nullable](../) à comparer |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| other | const T1\& | Une référence constante à l'objet [Nullable](../) à comparer. |
+| other | const T1\& | Une référence constante à l'objet [Nullable](../) à comparer |
 
 ### ReturnValue
 

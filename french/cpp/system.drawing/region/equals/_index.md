@@ -30,7 +30,5 @@ Vrai si l'intérieur de la région spécifiée est identique à l'intérieur de 
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Region](../)
-* Class [Graphics](../../graphics/)
-* Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

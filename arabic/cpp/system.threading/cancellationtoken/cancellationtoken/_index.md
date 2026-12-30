@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading/cancellationtoken/cancellationtoken/
 ## CancellationToken::CancellationToken constructor
 
 
-منشئ افتراضي.
+المنشئ الافتراضي.
 
 ```cpp
 System::Threading::CancellationToken::CancellationToken()
@@ -19,7 +19,7 @@ System::Threading::CancellationToken::CancellationToken()
 ## ملاحظات
 
 
-ينشئ رمزًا لن يتم إلغاؤه أبدًا (ما يعادل None).
+ينشئ رمزًا لا يمكن إلغاؤه أبدًا (ما يعادل None).
 ## انظر أيضًا
 
 * Class [CancellationToken](../)

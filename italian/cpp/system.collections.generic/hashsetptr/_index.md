@@ -2,15 +2,15 @@
 title: "System::Collections::Generic::HashSetPtr classe"
 linktitle: "HashSetPtr"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::HashSetPtr classe. Puntatore per mantenere riferimenti a HashSet. Questo tipo è un puntatore per gestire la cancellazione di altri oggetti. Deve essere allocato sullo stack e passato alle funzioni sia per valore sia per riferimento costante in C++."
+description: "System::Collections::Generic::HashSetPtr classe. Puntatore per mantenere riferimenti a HashSet. Questo tipo è un puntatore per gestire la cancellazione di altri oggetti. Dovrebbe essere allocato sullo stack e passato alle funzioni sia per valore sia per riferimento costante in C++."
 type: docs
-weight: 1800
+weight: 1900
 url: /it/cpp/system.collections.generic/hashsetptr/
 ---
 ## HashSetPtr class
 
 
-Puntatore per mantenere riferimenti a [HashSet](../hashset/). Questo tipo è un puntatore per gestire la cancellazione di altri oggetti. Deve essere allocato sullo stack e passato alle funzioni sia per valore sia per riferimento costante.
+Puntatore per mantenere riferimenti a [HashSet](../hashset/). Questo tipo è un puntatore per gestire la cancellazione di altri oggetti. Dovrebbe essere allocato sullo stack e passato alle funzioni sia per valore sia per riferimento costante.
 
 ```cpp
 template<typename T>class HashSetPtr : public System::SmartPtr<T0>

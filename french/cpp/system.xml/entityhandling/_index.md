@@ -1,6 +1,6 @@
 ---
-title: "énumération System::Xml::EntityHandling"
-linktitle: "Gestion d'entité"
+title: "System::Xml::EntityHandling enum"
+linktitle: "EntityHandling"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::EntityHandling enum. Spécifie comment le XmlTextReader ou le XmlValidatingReader gèrent les entités en C++."
 type: docs
@@ -20,8 +20,8 @@ enum class EntityHandling
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Développer les entités | 1 | Développe toutes les entités et renvoie les nœuds développés. |
-| ExpandCharEntities | 2 | Développe les entités de caractères et renvoie les entités générales sous forme de nœuds [XmlNodeType::EntityReference](../xmlnodetype/). |
+| ExpandEntities | 1 | Développe toutes les entités et renvoie les nœuds développés. |
+| ExpandCharEntities | 2 | Développe les entités de caractères et renvoie les entités générales en tant que nœuds [XmlNodeType::EntityReference](../xmlnodetype/). |
 
 ## Voir aussi
 

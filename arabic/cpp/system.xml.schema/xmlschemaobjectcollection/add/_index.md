@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlSchemaObjectCollection::Add طريقة"
-linktitle: "Add"
+linktitle: "إضافة"
 second_title: "Aspose.Font لـ C++"
 description: "System::Xml::Schema::XmlSchemaObjectCollection::Add طريقة. يضيف XmlSchemaObject إلى XmlSchemaObjectCollection في C++."
 type: docs
@@ -19,11 +19,11 @@ int32_t System::Xml::Schema::XmlSchemaObjectCollection::Add(const SharedPtr<XmlS
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| item | const SharedPtr\<XmlSchemaObject\>\& | [XmlSchemaObject](../../xmlschemaobject/). |
+| item | const SharedPtr\<XmlSchemaObject\>\& | الـ [XmlSchemaObject](../../xmlschemaobject/). |
 
 ### ReturnValue
 
-الفهرس الذي تم إضافة العنصر عنده.
+الفهرس الذي تم إضافة العنصر فيه.
 
 ## انظر أيضًا
 

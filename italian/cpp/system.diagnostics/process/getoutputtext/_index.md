@@ -10,7 +10,7 @@ url: /it/cpp/system.diagnostics/process/getoutputtext/
 ## Process::GetOutputText method
 
 
-Ottiene il testo di output del processo.
+Restituisce il testo di output del processo.
 
 ```cpp
 String System::Diagnostics::Process::GetOutputText() const

@@ -1,6 +1,6 @@
 ---
 title: "System::IO::StringWriter::Write méthode"
-linktitle: "Write"
+linktitle: "Écrire"
 second_title: "Aspose.Font pour C++"
 description: "System::IO::StringWriter::Write méthode. Écrit le caractère spécifié dans le flux en C++."
 type: docs
@@ -39,7 +39,7 @@ virtual void System::IO::StringWriter::Write(const ArrayPtr<char_t> &buffer, int
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | tampon | const ArrayPtr\<char_t\>\& | Le tableau contenant les caractères à écrire |
-| indice | int32_t | Un indice basé sur 0 de l'élément dans **buffer** où commence la sous-plage à écrire |
+| indice | int32_t | Un indice basé sur 0 de l'élément dans **buffer** à partir duquel commence la sous-plage à écrire |
 | count | int32_t | Le nombre de caractères dans la sous-plage à écrire |
 
 ## Voir aussi

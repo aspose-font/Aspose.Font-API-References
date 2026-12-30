@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::MinValue حقل"
-linktitle: "القيمة الصغرى"
+title: "حقل System::Decimal::MinValue"
+linktitle: "MinValue"
 second_title: "Aspose.Font لـ C++"
-description: "System::Decimal::MinValue حقل. يمثل أصغر رقم يمكن تمثيله بواسطة فئة Decimal في C++."
+description: "حقل System::Decimal::MinValue. يمثل أصغر رقم يمكن تمثيله بواسطة فئة Decimal في C++."
 type: docs
 weight: 6200
 url: /ar/cpp/system/decimal/minvalue/

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CultureInfo::CultureInfo منشئ"
+title: "منشئ System::Globalization::CultureInfo::CultureInfo"
 linktitle: "CultureInfo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::CultureInfo::CultureInfo منشئ. المنشئ في C++."
+description: "منشئ System::Globalization::CultureInfo::CultureInfo. منشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.globalization/cultureinfo/cultureinfo/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/cultureinfo/cultureinfo/
 ## CultureInfo::CultureInfo(const String\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Globalization::CultureInfo::CultureInfo(const String &name)
@@ -30,7 +30,7 @@ System::Globalization::CultureInfo::CultureInfo(const String &name)
 ## CultureInfo::CultureInfo(const String\&, bool) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Globalization::CultureInfo::CultureInfo(const String &name, bool use_user_override)
@@ -40,7 +40,7 @@ System::Globalization::CultureInfo::CultureInfo(const String &name, bool use_use
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | name | const String\& | اسم الثقافة. |
-| use_user_override | bool | إذا كان صحيحًا، استخدم القيم المعرفة من قبل المستخدم بدلاً من القيم النظامية؛ تم تجاهل المعامل. |
+| use_user_override | bool | إذا كان صحيحًا، استخدم القيم المعرفة من قبل المستخدم بدلاً من النظام؛ تم تجاهل المعامل. |
 
 ## انظر أيضًا
 
@@ -64,7 +64,7 @@ System::Globalization::CultureInfo::CultureInfo(int culture)
 ## ملاحظات
 
 
-المُنشئ.
+منشئ.
 ## انظر أيضًا
 
 * Class [CultureInfo](../)
@@ -73,7 +73,7 @@ System::Globalization::CultureInfo::CultureInfo(int culture)
 ## CultureInfo::CultureInfo(int, bool) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Globalization::CultureInfo::CultureInfo(int culture, bool use_user_override)
@@ -83,7 +83,7 @@ System::Globalization::CultureInfo::CultureInfo(int culture, bool use_user_overr
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | الثقافة | int | معرف الثقافة. |
-| use_user_override | bool | إذا كان صحيحًا، استخدم القيم المعرفة من قبل المستخدم بدلاً من القيم النظامية؛ تم تجاهل المعامل. |
+| use_user_override | bool | إذا كان صحيحًا، استخدم القيم المعرفة من قبل المستخدم بدلاً من النظام؛ تم تجاهل المعامل. |
 
 ## انظر أيضًا
 
@@ -93,7 +93,7 @@ System::Globalization::CultureInfo::CultureInfo(int culture, bool use_user_overr
 ## CultureInfo::CultureInfo(std::nullptr_t) constructor
 
 
-دائمًا يرمي استثناء ArgumentNullException.
+دائمًا يطرح استثناء ArgumentNullException.
 
 ```cpp
 System::Globalization::CultureInfo::CultureInfo(std::nullptr_t)

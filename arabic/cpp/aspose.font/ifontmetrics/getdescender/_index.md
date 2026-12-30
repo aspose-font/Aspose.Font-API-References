@@ -2,7 +2,7 @@
 title: "Aspose::Font::IFontMetrics::GetDescender method"
 linktitle: "GetDescender"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::IFontMetrics::GetDescender method. يُرجع النزول لحجم الخط المحدد في C++."
+description: "Aspose::Font::IFontMetrics::GetDescender method. يعيد النزول لحجم خط محدد في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/aspose.font/ifontmetrics/getdescender/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/ifontmetrics/getdescender/
 ## IFontMetrics::GetDescender method
 
 
-يُرجع النزول لحجم [Font](../../font/) المحدد.
+يعيد النزول لحجم [Font](../../font/) المحدد.
 
 ```cpp
 virtual double Aspose::Font::IFontMetrics::GetDescender(double fontSize)=0
@@ -19,7 +19,7 @@ virtual double Aspose::Font::IFontMetrics::GetDescender(double fontSize)=0
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fontSize | double | حجم [Font](../../font/). |
+| fontSize | double | [Font](../../font/) حجم. |
 
 ### ReturnValue
 

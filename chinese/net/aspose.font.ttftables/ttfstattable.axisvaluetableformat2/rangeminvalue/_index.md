@@ -8,13 +8,13 @@ url: /zh/net/aspose.font.ttftables/ttfstattable.axisvaluetableformat2/rangeminva
 ---
 ## TtfStatTable.AxisValueTableFormat2.RangeMinValue property
 
-指定名称 ID 关联范围的最小值。
+与指定名称 ID 关联的范围的最小值。
 
 ```csharp
 public float RangeMinValue { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [AxisValueTableFormat2](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

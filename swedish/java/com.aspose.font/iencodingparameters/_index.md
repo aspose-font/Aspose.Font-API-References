@@ -3,7 +3,7 @@ title: "IEncodingParameters"
 second_title: "Aspose.Font för Java API-referens"
 description: "Gemensamt gränssnitt för att stödja kodningsparametrar."
 type: docs
-weight: 121
+weight: 132
 url: /sv/java/com.aspose.font/iencodingparameters/
 ---```
 public interface IEncodingParameters

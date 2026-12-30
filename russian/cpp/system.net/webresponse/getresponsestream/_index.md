@@ -2,7 +2,7 @@
 title: "System::Net::WebResponse::GetResponseStream метод"
 linktitle: "GetResponseStream"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::WebResponse::GetResponseStream. Возвращает поток ответа в C++."
+description: "System::Net::WebResponse::GetResponseStream метод. Возвращает поток ответа в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.net/webresponse/getresponsestream/

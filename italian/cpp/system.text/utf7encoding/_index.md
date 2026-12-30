@@ -1,16 +1,16 @@
 ---
-title: "Classe System::Text::UTF7Encoding"
+title: "classe System::Text::UTF7Encoding"
 linktitle: "UTF7Encoding"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Text::UTF7Encoding. Codifica UTF-7. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "classe System::Text::UTF7Encoding. Codifica UTF-7. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarla alle funzioni come argomento in C++."
 type: docs
-weight: 2700
+weight: 2900
 url: /it/cpp/system.text/utf7encoding/
 ---
 ## UTF7Encoding class
 
 
-Codifica UTF-7. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Codifica UTF-7. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class UTF7Encoding : public System::Text::Encoding
@@ -26,7 +26,7 @@ class UTF7Encoding : public System::Text::Encoding
 | virtual [GetByteCount](./getbytecount/)(ArrayPtr\<char_t\>, int, int) | Ottieni il numero di caratteri necessari per codificare un buffer di caratteri. |
 | virtual [GetByteCount](./getbytecount/)(System::Details::ArrayView\<char_t\>, int, int) | Ottieni il numero di caratteri necessari per codificare un buffer di caratteri. |
 | [GetByteCount](./getbytecount/)(const System::Details::StackArray\<char_t, N\>\&, int, int) | Ottieni il numero di caratteri necessari per codificare un buffer di caratteri. |
-| virtual [GetByteCount](./getbytecount/)(const String\&) | Ottieni il numero di caratteri necessari per codificare una stringa. |
+| virtual [GetByteCount](./getbytecount/)(const String\&) | Ottiene il numero di caratteri necessari per codificare una stringa. |
 | virtual [GetByteCount](./getbytecount/)(ArrayPtr\<char_t\>) | Ottieni il numero di caratteri necessari per codificare un buffer di caratteri. |
 | [GetBytes](./getbytes/)(ArrayPtr\<char_t\>, int, int, ArrayPtr\<uint8_t\>, int) override | Ottieni i byte risultanti dalla codifica di un buffer di caratteri. |
 | [GetBytes](./getbytes/)(const char_t *, int, uint8_t *, int) override | Ottieni i byte risultanti dalla codifica di un buffer di caratteri. |
@@ -52,6 +52,7 @@ class UTF7Encoding : public System::Text::Encoding
 | [GetMaxCharCount](./getmaxcharcount/)(int) override | Restituisce il numero massimo di caratteri necessari per decodificare un numero specificato di byte. |
 | [GetString](./getstring/)(ArrayPtr\<uint8_t\>, int, int) override | Decodifica un buffer di byte in una stringa. |
 | virtual [GetString](./getstring/)(uint8_t *, int) | Decodifica un buffer di byte in una stringa. |
+| [GetString](./getstring/)(const ReadOnlySpan\<uint8_t\>\&) | Decodifica un buffer di byte in una stringa. |
 | virtual [GetString](./getstring/)(ArrayPtr\<uint8_t\>) | Decodifica un buffer di byte in una stringa. |
 | virtual [GetString](./getstring/)(const System::Details::ArrayView\<uint8_t\>\&) | Decodifica un buffer di byte in una stringa. |
 | [GetString](./getstring/)(System::Details::StackArray\<uint8_t, N\>\&) | Decodifica un buffer di byte in una stringa. |
@@ -65,7 +66,7 @@ class UTF7Encoding : public System::Text::Encoding
 | Campo | Descrizione |
 | --- | --- |
 | static constexpr [DEFAULT_CODE_PAGE](../encoding/default_code_page/) | Valore predefinito della pagina di codice. |
-| static constexpr [UTF7_CODE_PAGE](./utf7_code_page/) | Numero magico usato da [Windows](../../system.windows/) per l'ID della pagina di codice UTF-7. |
+| static constexpr [UTF7_CODE_PAGE](./utf7_code_page/) | Numero magico usato da [Windows](../../system.windows/) per l'ID della codepage UTF-7. |
 ## Vedi anche
 
 * Class [Encoding](../encoding/)

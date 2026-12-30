@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextReader::GetAttribute-Methode"
+title: "System::Xml::XmlTextReader::GetAttribute Methode"
 linktitle: "GetAttribute"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlTextReader::GetAttribute-Methode. Gibt den Wert des Attributs mit dem angegebenen Index in C++ zurück."
+description: "System::Xml::XmlTextReader::GetAttribute Methode. Gibt den Wert des Attributs mit dem angegebenen Index in C++ zurück."
 type: docs
 weight: 3300
 url: /de/cpp/system.xml/xmltextreader/getattribute/
@@ -34,7 +34,7 @@ Der Wert des angegebenen Attributs.
 ## XmlTextReader::GetAttribute(String, String) method
 
 
-Gibt den Wert des Attributs mit dem angegebenen lokalen Namen und Namespace-URI zurück.
+Gibt den Wert des Attributs mit dem angegebenen lokalen Namen und der Namespace-URI zurück.
 
 ```cpp
 String System::Xml::XmlTextReader::GetAttribute(String localName, String namespaceURI) override

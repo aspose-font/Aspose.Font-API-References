@@ -2,7 +2,7 @@
 title: "System::SmartPtr::operator* method"
 linktitle: "operator*"
 second_title: "Aspose.Font لـ C++"
-description: "System::SmartPtr::operator* method. يحصل على مرجع للعنصر المشار إليه. يؤكد أن المؤشر ليس فارغًا في C++."
+description: "System::SmartPtr::operator* method. يحصل على مرجع إلى الكائن المشار إليه. يضمن أن المؤشر ليس فارغًا في C++."
 type: docs
 weight: 2500
 url: /ar/cpp/system/smartptr/operator_/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/smartptr/operator_/
 ## SmartPtr::operator* method
 
 
-يحصل على مرجع للكائن المشار إليه. يؤكد أن المؤشر غير فارغ.
+يحصل على مرجع للعنصر المشار إليه. يثبت أن المؤشر ليس فارغًا.
 
 ```cpp
 Pointee_ & System::SmartPtr<T>::operator*() const
@@ -19,7 +19,7 @@ Pointee_ & System::SmartPtr<T>::operator*() const
 
 ### ReturnValue
 
-مرجع للعنصر المشار إليه.
+مرجع إلى الكائن المشار إليه.
 
 ## انظر أيضًا
 
@@ -29,12 +29,12 @@ Pointee_ & System::SmartPtr<T>::operator*() const
 * Library [Aspose.Font for C++](../../../)
 ---
 العنوان: System::SmartPtr::operator< method
-عنوان الرابط: operator<
-العنوان_الثاني: Aspose.Font for C++
-الوصف: 'System::SmartPtr::operator< method. يوفر دلالات مقارنة أصغر لفئة SmartPtr في C++.'
+linktitle: operator<
+العنوان الثانوي: Aspose.Font for C++
+الوصف: 'System::SmartPtr::operator< method. يوفر دلالات مقارنة أقل لفئة SmartPtr في C++.'
 النوع: docs
 الوزن: 2700
-عنوان URL: /cpp/system/smartptr/operator_/
+الرابط: /cpp/system/smartptr/operator_/
 ---
 ## SmartPtr::operator<(SmartPtr\<Y\> const\&) const method
 
@@ -56,11 +56,10 @@ template<class Y> bool System::SmartPtr<T>::operator<(SmartPtr<Y> const &x) cons
 
 ### ReturnValue
 
-صحيح إذا كان الكائن المشار إليه بواسطة [SmartPtr](../) 'أقل' من x وخطأ غير ذلك.
+صحيح إذا كان الكائن المشار إليه بواسطة [SmartPtr](../) 'أقل' من x وخطأ خلاف ذلك.
 
 ## انظر أيضًا
 
-* Class [SmartPtr](../)
 * Class [SmartPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -84,7 +83,7 @@ template<class Y> bool System::SmartPtr<T>::operator<(Y *p) const
 
 ### ReturnValue
 
-صحيح إذا كان الكائن المشار إليه بواسطة [SmartPtr](../) 'أقل' من p وخطأ غير ذلك.
+صحيح إذا كان الكائن المشار إليه بواسطة [SmartPtr](../) 'أقل' من p وخطأ خلاف ذلك.
 
 ## انظر أيضًا
 

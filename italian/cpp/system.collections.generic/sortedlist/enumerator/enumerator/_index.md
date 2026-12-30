@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedList::Enumerator::Enumerator costruttore"
+title: "System::Collections::Generic::SortedList::Enumerator::Enumerator constructor"
 linktitle: "Enumerator"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::SortedList::Enumerator::Enumerator costruttore. Crea un enumeratore che itera attraverso un dizionario specifico in C++."
+description: "System::Collections::Generic::SortedList::Enumerator::Enumerator constructor. Crea un enumeratore che itera attraverso un dizionario specifico in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.collections.generic/sortedlist/enumerator/enumerator/

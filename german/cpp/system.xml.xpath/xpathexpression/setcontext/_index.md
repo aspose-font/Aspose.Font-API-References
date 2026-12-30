@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathExpression::SetContext Methode"
+title: "System::Xml::XPath::XPathExpression::SetContext-Methode"
 linktitle: "SetContext"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathExpression::SetContext Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, gibt sie das IXmlNamespaceResolver-Objekt an, das für die Namensauflösung in C++ verwendet werden soll."
+description: "System::Xml::XPath::XPathExpression::SetContext-Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, gibt sie das IXmlNamespaceResolver-Objekt an, das für die Namespace-Auflösung in C++ verwendet werden soll."
 type: docs
 weight: 500
 url: /de/cpp/system.xml.xpath/xpathexpression/setcontext/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathexpression/setcontext/
 ## XPathExpression::SetContext(SharedPtr\<IXmlNamespaceResolver\>) method
 
 
-Wenn sie in einer abgeleiteten Klasse überschrieben wird, gibt sie das [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/)-Objekt an, das für die Namensauflösung verwendet werden soll.
+Wenn sie in einer abgeleiteten Klasse überschrieben wird, gibt sie das [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/)-Objekt an, das für die Namespace-Auflösung verwendet werden soll.
 
 ```cpp
 virtual void System::Xml::XPath::XPathExpression::SetContext(SharedPtr<IXmlNamespaceResolver> nsResolver)=0
@@ -19,7 +19,7 @@ virtual void System::Xml::XPath::XPathExpression::SetContext(SharedPtr<IXmlNames
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| nsResolver | SharedPtr\<IXmlNamespaceResolver\> | Ein Objekt, das das Interface [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) implementiert, um die Namensauflösung zu nutzen. |
+| nsResolver | SharedPtr\<IXmlNamespaceResolver\> | Ein Objekt, das das [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/)-Interface für die Namespace-Auflösung verwendet. |
 
 ## Siehe auch
 
@@ -31,7 +31,7 @@ virtual void System::Xml::XPath::XPathExpression::SetContext(SharedPtr<IXmlNames
 ## XPathExpression::SetContext(SharedPtr\<XmlNamespaceManager\>) method
 
 
-Wenn es in einer abgeleiteten Klasse überschrieben wird, gibt es das Objekt [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/) an, das für die Namensauflösung verwendet werden soll.
+Wenn sie in einer abgeleiteten Klasse überschrieben wird, gibt sie das [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/)-Objekt an, das für die Namespace-Auflösung verwendet werden soll.
 
 ```cpp
 virtual void System::Xml::XPath::XPathExpression::SetContext(SharedPtr<XmlNamespaceManager> nsManager)=0
@@ -40,7 +40,7 @@ virtual void System::Xml::XPath::XPathExpression::SetContext(SharedPtr<XmlNamesp
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| nsManager | SharedPtr\<XmlNamespaceManager\> | Ein [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/)-Objekt, das für die Namensauflösung verwendet wird. |
+| nsManager | SharedPtr\<XmlNamespaceManager\> | Ein [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/)-Objekt, das für die Namespace-Auflösung verwendet wird. |
 
 ## Siehe auch
 

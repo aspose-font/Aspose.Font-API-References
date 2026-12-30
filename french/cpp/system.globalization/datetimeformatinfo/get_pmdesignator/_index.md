@@ -1,6 +1,6 @@
 ---
 title: "System::Globalization::DateTimeFormatInfo::get_PMDesignator méthode"
-linktitle: "obtenir_IndicateurPM"
+linktitle: "get_PMDesignator"
 second_title: "Aspose.Font pour C++"
 description: "System::Globalization::DateTimeFormatInfo::get_PMDesignator méthode. Obtient le désignateur PM en C++."
 type: docs

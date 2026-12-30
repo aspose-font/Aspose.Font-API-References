@@ -1,16 +1,16 @@
 ---
-title: "System::ValueTuple::Type yöntemi"
+title: "System::ValueTuple::Type metodu"
 linktitle: "Tür"
-second_title: "Aspose.Font için C++"
-description: "System::ValueTuple::Type yöntemi. C++'ta ValueTuple sınıfı tip bilgilerini temsil eden TypeInfo nesnesine bir referans döndürür."
+second_title: "Aspose.Font C++ için"
+description: "System::ValueTuple::Type metodu. C++'ta ValueTuple sınıfı tip bilgilerini temsil eden TypeInfo nesnesine bir referans döndürür."
 type: docs
-weight: 1000
+weight: 1400
 url: /tr/cpp/system/valuetuple/type/
 ---
 ## ValueTuple::Type method
 
 
-[ValueTuple](../) sınıfı tip bilgisini temsil eden [TypeInfo](../../typeinfo/) nesnesine bir referans döndürür.
+[TypeInfo](../../typeinfo/) nesnesine, [ValueTuple](../) sınıfı tip bilgisini temsil eden bir referans döndürür.
 
 ```cpp
 static const TypeInfo & System::ValueTuple<Args>::Type()

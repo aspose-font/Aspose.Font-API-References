@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::IFontMetrics::GetTypoLineGap"
+title: "Aspose::Font::IFontMetrics::GetTypoLineGap method"
 linktitle: "GetTypoLineGap"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::IFontMetrics::GetTypoLineGap. تُرجع الفجوة بين السطور لحجم الخط المحدد في C++."
+description: "Aspose::Font::IFontMetrics::GetTypoLineGap method. يُرجِع الفجوة بين السطور لحجم الخط المحدد في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/aspose.font/ifontmetrics/gettypolinegap/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/ifontmetrics/gettypolinegap/
 ## IFontMetrics::GetTypoLineGap method
 
 
-تُرجع الفجوة بين السطور لحجم الـ[Font](../../font/) المحدد.
+يُرجِع الفجوة بين السطور لحجم الـ[Font](../../font/) المحدد.
 
 ```cpp
 virtual double Aspose::Font::IFontMetrics::GetTypoLineGap(double fontSize)=0
@@ -19,7 +19,7 @@ virtual double Aspose::Font::IFontMetrics::GetTypoLineGap(double fontSize)=0
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fontSize | double | حجم [Font](../../font/). |
+| fontSize | double | [Font](../../font/) حجم. |
 
 ### ReturnValue
 

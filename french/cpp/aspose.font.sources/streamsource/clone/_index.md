@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::StreamSource::Clone méthode"
+title: "Méthode Aspose::Font::Sources::StreamSource::Clone"
 linktitle: "Clone"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Sources::StreamSource::Clone méthode. Clone l'objet source du flux en C++."
+description: "Méthode Aspose::Font::Sources::StreamSource::Clone. Clone l'objet source du flux en C++."
 type: docs
 weight: 200
 url: /fr/cpp/aspose.font.sources/streamsource/clone/

@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfstattable.axisvaluetablebase/format/
 public ushort Format { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [AxisValueTableBase](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

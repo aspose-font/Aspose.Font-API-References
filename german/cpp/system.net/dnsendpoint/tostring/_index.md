@@ -2,7 +2,7 @@
 title: "System::Net::DnsEndPoint::ToString Methode"
 linktitle: "ToString"
 second_title: "Aspose.Font für C++"
-description: "System::Net::DnsEndPoint::ToString Methode. Analog zur C#-Methode Object.ToString(). Ermöglicht die Konvertierung benutzerdefinierter Objekte in einen String in C++."
+description: "System::Net::DnsEndPoint::ToString Methode. Analog zur C# Object.ToString()-Methode. Ermöglicht die Umwandlung benutzerdefinierter Objekte in einen String in C++."
 type: docs
 weight: 700
 url: /de/cpp/system.net/dnsendpoint/tostring/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/dnsendpoint/tostring/
 ## DnsEndPoint::ToString method
 
 
-Analog der C# [Object.ToString()](../../../system/object/tostring/) Methode. Ermöglicht das Konvertieren benutzerdefinierter Objekte in einen String.
+Analogie zur C# [Object.ToString()](../../../system/object/tostring/)-Methode. Ermöglicht die Umwandlung benutzerdefinierter Objekte in einen String.
 
 ```cpp
 String System::Net::DnsEndPoint::ToString() const override

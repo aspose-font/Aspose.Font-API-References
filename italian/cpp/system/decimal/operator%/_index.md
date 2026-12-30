@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::operator% metodo"
+title: "Metodo System::Decimal::operator%"
 linktitle: "operator%"
 second_title: "Aspose.Font per C++"
-description: "System::Decimal::operator% metodo. Restituisce una nuova istanza della classe Decimal che rappresenta un valore risultato dell'operazione modulo con i valori rappresentati dall'oggetto corrente e da quello specificato in C++."
+description: "Metodo System::Decimal::operator%. Restituisce una nuova istanza della classe Decimal che rappresenta un valore risultato dell'operazione modulo con i valori rappresentati dall'oggetto corrente e da quello specificato in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system/decimal/operator%/
@@ -27,7 +27,6 @@ Una nuova istanza della classe [Decimal](../) che rappresenta un valore risultat
 
 ## Vedi anche
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Concurrent::ConcurrentDictionary::idx_set طريقة"
+title: "System::Collections::Concurrent::ConcurrentDictionary::idx_set method"
 linktitle: "idx_set"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Concurrent::ConcurrentDictionary::idx_set طريقة. معلومات RTTI في C++."
+description: "System::Collections::Concurrent::ConcurrentDictionary::idx_set method. معلومات RTTI في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.collections.concurrent/concurrentdictionary/idx_set/
@@ -19,12 +19,12 @@ virtual void System::Collections::Concurrent::ConcurrentDictionary<TKey, TValue>
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المفتاح | const TKey\& | الموضع لتعيين العنصر عنده. |
-| قيمة | TValue | القيمة لتعيينها في موضع محدد. |
+| key | const TKey\& | الموضع لتعيين العنصر فيه. |
+| القيمة | TValue | القيمة لتعيينها في موضع محدد. |
 ## ملاحظات
 
 
-يحدد العنصر في موضع محدد.
+يضبط العنصر في موقع محدد.
 ## انظر أيضًا
 
 * Class [ConcurrentDictionary](../)
